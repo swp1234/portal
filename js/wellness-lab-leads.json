@@ -9514,5 +9514,369 @@
       "Восстановление режима сна 2027 за 5 дней",
       "Сбили сон на праздниках? Мягко сдвиньте биологические часы назад по 30 минут в день без стресса."
     ]
+  },
+  "crypto-fomo-revenge-trading-breaker": {
+    "cat": "anxiety",
+    "emoji": "📉",
+    "en": [
+      "Bitcoin, Crypto & Stock FOMO Revenge-Trading Breaker",
+      "Tempted to chase a sudden 12% green candle or revenge-trade after a red-day loss? Audit 5 behavioral-finance impulse loops and activate a 15-minute cooling-off shield locally."
+    ],
+    "ko": [
+      "비트코인·코인·주식 FOMO & 뇌동매매·복구매매 차단기",
+      "급등 추격 포모와 손실 직후 복구매매 충동을 행동재무 심리학으로 점검하고 15분 쿨다운을 실행합니다."
+    ],
+    "zh": [
+      "比特币与股票FOMO及报复性交易冷静中断器",
+      "评估追涨FOMO与亏损后报复性交易冲动，本地启动15分钟行为金融冷静盾。"
+    ],
+    "ja": [
+      "ビットコイン・株FOMO＆リベンジ売買ストッパー",
+      "急騰への焦りや損失直後の取り返し売買衝動を点検し、15分クールダウンを実行します。"
+    ],
+    "es": [
+      "Freno de FOMO Cripto/Bolsa y Trading por Revancha",
+      "Evalúa 5 impulsos de psicología financiera y activa una pausa de 15 minutos antes de operar."
+    ],
+    "pt": [
+      "Freio de FOMO Cripto/Ações e Trade de Vingança",
+      "Audite 5 armadilhas emocionais do mercado e ative uma pausa local de 15 minutos antes de agir."
+    ],
+    "de": [
+      "Krypto- & Aktien-FOMO / Revenge-Trading-Stopper",
+      "Prüfe 5 Verhaltensfinanz-Impulse lokal und aktiviere eine 15-Minuten-Abkühlpause vor jedem Order-Klick."
+    ],
+    "fr": [
+      "Coupe-Circuit FOMO Crypto/Bourse & Revenge Trading",
+      "Évaluez 5 pièges de finance comportementale en local et activez une pause calme de 15 minutes."
+    ],
+    "id": [
+      "Pemutus FOMO Kripto/Saham & Revenge Trading",
+      "Audit 5 jebakan psikologi trading secara lokal dan aktifkan jeda tenang 15 menit sebelum transaksi."
+    ],
+    "tr": [
+      "Kripto ve Borsa FOMO / İntikam İşlemi Kırıcı",
+      "5 davranışsal finans dürtüsünü kontrol edin ve işlem öncesi 15 dakikalık sakinleşme molası verin."
+    ],
+    "hi": [
+      "क्रिप्टो/स्टॉक FOMO और रिवेंज-ट्रेडिंग ब्रेकर",
+      "बाज़ार के आवेग और FOMO को जांचें और कोई भी कदम उठाने से पहले 15-मिनट शांत ब्रेक लें।"
+    ],
+    "ru": [
+      "Стоп-кран для крипто/биржевого FOMO и тильта",
+      "Оцените 5 импульсов поведенческих финансов и включите 15-минутную паузу до сделки."
+    ]
+  },
+  "portfolio-red-day-chart-compulsion-reset": {
+    "cat": "anxiety",
+    "emoji": "📊",
+    "en": [
+      "Portfolio Red-Day Anxiety & Chart-Checking Compulsion Reset",
+      "Checked your crypto or stock app 40 times today staring at red numbers? Understand Myopic Loss Aversion and install a calm 2-window check-in boundary locally."
+    ],
+    "ko": [
+      "하락장 파란불 불안 & 40회 차트 새로고침 중독 리셋",
+      "하루 수십 번 증권·코인 앱을 여는 근시안적 손실 회피 강박을 점검하고 하루 2회 확인 경계를 만듭니다."
+    ],
+    "zh": [
+      "下跌日焦虑与高频盯盘强迫症重置器",
+      "一天刷新行情40次？用短视损失厌恶心理学建立每日两次冷静查看边界。"
+    ],
+    "ja": [
+      "下落相場の不安＆チャート見すぎ強迫リセット",
+      "1日40回も資産アプリを開いて消耗していませんか？近視眼的損失回避を整える1日2回ルールを設計。"
+    ],
+    "es": [
+      "Reset de Ansiedad en Días Rojos y Obsesión por Gráficos",
+      "¿Revisas tu cartera 40 veces al día? Rompe la aversión miope a la pérdida con 2 ventanas fijas."
+    ],
+    "pt": [
+      "Reset de Ansiedade em Dias Vermelhos e Vício em Gráficos",
+      "Olhou o gráfico 40 vezes hoje? Quebre a aversão míope à perda com 2 janelas fixas locais."
+    ],
+    "de": [
+      "Roter-Tag-Börsenangst & Chart-Checking-Detox",
+      "Heute 40-mal ins Depot geschaut? Durchbrich myopische Verlustaversion lokal mit der 2-Zeitfenster-Regel."
+    ],
+    "fr": [
+      "Reset Anxiété Journée Rouge & Obsession des Graphiques",
+      "Vous vérifiez votre portefeuille 40 fois par jour ? Installez un cadre calme de 2 créneaux fixes."
+    ],
+    "id": [
+      "Reset Cemas Hari Merah & Kebiasaan Cek Grafik 40x",
+      "Bolak-balik buka aplikasi aset hari ini? Terapkan batas cek 2 waktu tetap secara lokal."
+    ],
+    "tr": [
+      "Kırmızı Gün Portföy Kaygısı ve Grafik Kontrolü Detoksu",
+      "Günde 40 kez grafik kontrol etmeyi bırakın; günde 2 sabit kontrol penceresi oluşturun."
+    ],
+    "hi": [
+      "पोर्टफोलियो रेड-डे चिंता और चार्ट-चेकिंग रीसेट",
+      "दिन में 40 बार चार्ट देखने की आदत छोड़ें और 2 फिक्स्ड चेक विंडो लोकल सेट करें।"
+    ],
+    "ru": [
+      "Снятие тревоги в «красный день» и зависимости от графиков",
+      "Открываете котировки 40 раз в день? Установите спокойное правило 2 проверок в сутки."
+    ]
+  },
+  "situationship-mixed-signals-reality-check": {
+    "cat": "relationships",
+    "emoji": "💔",
+    "en": [
+      "Situationship, Mixed Signals & Breadcrumbing Reality Decoder",
+      "Warm and intense one night, then cold and vague for 4 days? Decode intermittent reinforcement vs genuine busyness and copy a calm, dignified clarity script locally."
+    ],
+    "ko": [
+      "썸·어장·밀당(Mixed Signals) 현실 판독기 & 정리 멘트",
+      "냉온탕 연락과 브레드크럼빙의 간헐적 보상 중독을 판독하고 품위 있는 선 긋기 멘트를 생성합니다."
+    ],
+    "zh": [
+      "暧昧推拉与“面包屑”情感信号现实解码器",
+      "忽冷忽热让你焦虑上瘾？本地识别间歇性强化陷阱并生成体面清晰的边界话术。"
+    ],
+    "ja": [
+      "曖昧な関係・脈あり脈なし現実チェッカー＆境界フレーズ",
+      "急に冷たくなる駆け引き（間欠強化）を見抜き、品よく距離を整えるメッセージを作成します。"
+    ],
+    "es": [
+      "Detector de Señales Mixtas, Situationship y Breadcrumbing",
+      "¿Cariñoso un día y frío cuatro? Detecta el refuerzo intermitente y copia un mensaje digno y claro."
+    ],
+    "pt": [
+      "Decodificador de Sinais Mistos, Situationship e Breadcrumbing",
+      "Quente num dia e frio no outro? Identifique reforço intermitente e copie um limite digno."
+    ],
+    "de": [
+      "Situationship, Mixed Signals & Breadcrumbing Realitäts-Check",
+      "Mal warm, dann tagelang kalt? Entlarve intermittierende Verstärkung und kopiere klare Grenzen."
+    ],
+    "fr": [
+      "Décodeur Situationship, Signaux Mixtes & Breadcrumbing",
+      "Chaud un soir, distant 4 jours ? Repérez le renforcement intermittent et copiez une réponse digne."
+    ],
+    "id": [
+      "Dekoder Situationship, Sinyal Campuran & Breadcrumbing",
+      "Hangat semalam lalu dingin 4 hari? Kenali pola intermittent reinforcement & salin batas tegas."
+    ],
+    "tr": [
+      "Situationship, Karışık Sinyaller ve Breadcrumbing Testi",
+      "Bir gün sıcak bir gün soğuk mu? Aralıklı pekiştirme döngüsünü fark edin ve net sınır mesajı alın."
+    ],
+    "hi": [
+      "सिचुएशनशिप, मिक्स्ड सिग्नल्स और ब्रेडक्रंबिंग रियलिटी चेक",
+      "गर्म-ठंडे व्यवहार के पैटर्न को पहचानें और सम्मानजनक स्पष्टता स्क्रिप्ट लोकल पाएं।"
+    ],
+    "ru": [
+      "Детектор смешанных сигналов, situationship и бредкрамбинга",
+      "То тепло, то холод 4 дня? Распознайте прерывистое подкрепление и выберите достойный ответ."
+    ]
+  },
+  "ex-partner-1am-texting-orbiting-shield": {
+    "cat": "relationships",
+    "emoji": "📱",
+    "en": [
+      "Ex-Partner 1 AM Texting & Social-Stalking Impulse Shield",
+      "Hovering over your ex’s Instagram Story or drafting a 1 AM \"just checking in\" text? Interrupt breakup withdrawal cravings in 5 minutes and protect your morning dignity locally."
+    ],
+    "ko": [
+      "전 애인 새벽 1시 연락·인스타 염탐 충동 5분 차단 방패",
+      "이별 금단 파도가 치는 새벽에 카톡 전송·프로필 염탐을 막고 내일 오전 10시까지 자존감을 지킵니다."
+    ],
+    "zh": [
+      "凌晨1点联系前任与偷看动态冲动拦截盾",
+      "忍住发消息和刷前任主页的戒断冲动，5分钟本地平复情绪守住体面。"
+    ],
+    "ja": [
+      "深夜1時の元恋人への連絡・SNS監視ストッパー",
+      "別れ直後の連絡衝動とSNSチェックを5分で鎮め、翌朝の自分の誇りを守ります。"
+    ],
+    "es": [
+      "Escudo 1 AM: Evita Escribir o Espiar a tu Ex",
+      "Frena el impulso nocturno de romper el contacto cero en 5 minutos de forma 100 % privada."
+    ],
+    "pt": [
+      "Escudo 1h da Manhã: Não Mandar Mensagem ao Ex",
+      "Interrompa o impulso noturno de stalkear ou chamar o ex em 5 minutos sem sair do navegador."
+    ],
+    "de": [
+      "1-Uhr-Nachts-Ex-Texting & Stalking-Schutzschild",
+      "Stoppe nächtliche Rückfall-Impulse beim Kontaktabbruch lokal in 5 Minuten ohne Reue am Morgen."
+    ],
+    "fr": [
+      "Bouclier 1h du Matin : Ne Pas Écrire ni Stalker son Ex",
+      "Coupez l’envie nocturne de briser le silence radio en 5 minutes, 100 % en local."
+    ],
+    "id": [
+      "Perisai Jam 1 Pagi: Tahan Chat & Stalking Mantan",
+      "Redam dorongan larut malam melanggar no-contact dalam 5 menit secara 100% privat."
+    ],
+    "tr": [
+      "Gece 1 Eski Sevgiliye Yazma ve Stalk Kalkanı",
+      "Gece yarısı iletişimsizliği bozma dürtüsünü 5 dakikada yerel olarak durdurun."
+    ],
+    "hi": [
+      "रात 1 बजे एक्स को मैसेज/स्टॉक करने से रोकने का शील्ड",
+      "ब्रेकअप के बाद रात की तलब को 5 मिनट में शांत करें और सुबह का सुकून बचाएं।"
+    ],
+    "ru": [
+      "Щит в час ночи: не писать бывшим и не проверять соцсети",
+      "Остановите ночной порыв сорвать тишину за 5 минут и сохраните спокойствие к утру."
+    ]
+  },
+  "retroactive-jealousy-partner-phone-calm": {
+    "cat": "relationships",
+    "emoji": "🔥",
+    "en": [
+      "Jealousy, Retroactive Comparison & \"Online Status\" Spiral Breaker",
+      "Obsessing over a partner’s past, social likes, or \"Last Seen\" timestamp? Calm anxious jealousy loops locally before sending an accusatory text you regret."
+    ],
+    "ko": [
+      "질투·과거 연애 비교(소급 질투)·접속중 불안 진정 랩",
+      "연인의 과거·좋아요·마지막 접속 시간에 흔들리는 질투 루프를 멈추고 공격 없는 안심 요청 문장을 만듭니다."
+    ],
+    "zh": [
+      "嫉妒、过去比较与“在线状态”焦虑平复器",
+      "总忍不住查伴侣点赞或上线时间？用CBT打破嫉妒循环并生成温和沟通话术。"
+    ],
+    "ja": [
+      "嫉妬・過去比較・最終ログイン確認ループ鎮静ラボ",
+      "パートナーの過去やSNSいいねへの不安をCBTで整理し、責めずに安心を伝える言葉を作ります。"
+    ],
+    "es": [
+      "Freno de Celos Retroactivos y Obsesión por \"En Línea\"",
+      "Calma los bucles de celos y comparación con el pasado antes de enviar un mensaje impulsivo."
+    ],
+    "pt": [
+      "Freio de Ciúme Retroativo e Ansiedade de \"Online\"",
+      "Acalme espirais de ciúme e comparação com o passado com scripts seguros de diálogo local."
+    ],
+    "de": [
+      "Eifersucht, Retroaktiver Vergleich & „Zuletzt online“-Stopper",
+      "Beruhige Eifersuchtsschleifen und Social-Media-Checks lokal mit ruhigen Ich-Botschaften."
+    ],
+    "fr": [
+      "Coupe-Circuit Jalousie Rétroactive & Statut « En Ligne »",
+      "Apaisez les boucles de jalousie et de comparaison au passé avant un message impulsif."
+    ],
+    "id": [
+      "Pemutus Cemburu Masa Lalu & Cemas Status \"Online\"",
+      "Tenangkan spiral cemburu dan dorongan cek media sosial pasangan dengan skrip komunikasi aman."
+    ],
+    "tr": [
+      "Geçmiş Kıskançlığı ve \"Son Görülme\" Kaygısı Kırıcı",
+      "Kıskançlık ve sosyal medya kontrol döngüsünü durdurun, suçlamasız güvenli ifade oluşturun."
+    ],
+    "hi": [
+      "ईर्ष्या, अतीत की तुलना और \"ऑनलाइन स्टेटस\" स्पाइरल ब्रेकर",
+      "पार्टनर के अतीत या लास्ट सीन की चिंता शांत करें और शांत संवाद स्क्रिप्ट पाएं।"
+    ],
+    "ru": [
+      "Стоп-кран для ревности к прошлому и проверки «в сети»",
+      "Остановите навязчивую ревность и сравнение, выбрав спокойную фразу без упрёков."
+    ]
+  },
+  "shortform-2am-scroll-trance-breaker": {
+    "cat": "focus",
+    "emoji": "📲",
+    "en": [
+      "Short-Form (Reels/TikTok/Shorts) 2 AM Scroll-Trance Breaker",
+      "Said \"just one more video\" 45 minutes ago and now your thumb won’t stop? Break the variable-reward dopamine trance in 90 seconds with a physical exit cue locally."
+    ],
+    "ko": [
+      "새벽 2시 릴스·쇼츠·틱톡 숏폼 트랜스 90초 탈출기",
+      "\"딱 하나만 더\" 하다 1시간을 날리는 숏폼 무한 스크롤 최면을 90초 물리적 인터럽트로 끊어 냅니다."
+    ],
+    "zh": [
+      "凌晨2点短视频刷屏催眠90秒逃脱器",
+      "说了“最后一个视频”却停不下来？用90秒物理中断法打破变比率多巴胺循环。"
+    ],
+    "ja": [
+      "深夜2時のショート動画無限スクロール90秒脱出機",
+      "「あと1本だけ」が止まらない夜に、物理的パターン遮断で90秒でスマホを置くプロトコル。"
+    ],
+    "es": [
+      "Rompe-Trance de Reels/TikTok a las 2 AM (90s)",
+      "¿Dijiste \"solo un video más\" hace 45 minutos? Corta el bucle de dopamina en 90 segundos."
+    ],
+    "pt": [
+      "Quebra-Transe de Reels/TikTok às 2h da Manhã (90s)",
+      "Disse \"só mais um vídeo\" há 45 minutos? Interrompa o loop de dopamina em 90 segundos."
+    ],
+    "de": [
+      "2-Uhr-Kurzvideo-Scroll-Trance-Stopper (90s)",
+      "„Nur noch ein Reel“ vor 45 Minuten? Durchbrich die Dopamin-Schleife lokal in 90 Sekunden."
+    ],
+    "fr": [
+      "Coupe-Transe Reels/TikTok 2h du Matin (90s)",
+      "« Encore une dernière vidéo » il y a 45 minutes ? Brisez la transe dopaminergique en 90 secondes."
+    ],
+    "id": [
+      "Pemutus Trans Scroll Reels/TikTok Jam 2 Pagi (90d)",
+      "Bilang \"satu video lagi\" sejak 45 menit lalu? Putus jebakan dopamin dalam 90 detik."
+    ],
+    "tr": [
+      "Gece 2 Reels/TikTok Kaydırma Transı 90sn Kırıcı",
+      "45 dakika önce \"son bir video\" dediniz mi? 90 saniyelik fiziksel kesintiyle ekranı kapatın."
+    ],
+    "hi": [
+      "रात 2 बजे रील्स/शॉर्ट्स स्क्रॉल-ट्रांस 90-सेकंड ब्रेकर",
+      "\"बस एक और वीडियो\" लूप को 90 सेकंड के फिजिकल इंटरप्ट से लोकल तोड़ें।"
+    ],
+    "ru": [
+      "Выход из транса Reels/TikTok в 2 часа ночи за 90с",
+      "«Ещё одно видео» длится уже 45 минут? Прервите дофаминовую петлю физическим сбросом."
+    ]
+  },
+  "social-flex-ragebait-envy-detox": {
+    "cat": "burnout",
+    "emoji": "⚡",
+    "en": [
+      "Luxury Flex Envy & Algorithm Rage-Bait 3-Min Mood Detox",
+      "Watched one 15-second wealth-flex or outrage clip and suddenly feel angry, behind in life, or inadequate? Disarm algorithmic emotional hijacking in 3 minutes locally."
+    ],
+    "ko": [
+      "SNS 재력 과시 박탈감 & 분노유발(Rage-Bait) 3분 해독기",
+      "15초 과시·갈라치기 숏폼을 보고 무너진 기분과 상대적 박탈감을 3분 현실 필터로 해독합니다."
+    ],
+    "zh": [
+      "炫富嫉妒与算法引战内容3分钟情绪解毒器",
+      "刷到炫富或引战短视频突然烦躁焦虑？3分钟本地拆解算法情绪劫持，找回平静。"
+    ],
+    "ja": [
+      "SNS自慢嫉妬＆炎上・怒り誘発（レイジベイト）3分解毒ラボ",
+      "派手な成功自慢や煽り投稿で乱れた気分を、3分の現実フィルターで落ち着かせます。"
+    ],
+    "es": [
+      "Detox 3 Min de Envidia de Lujo y Rage-Bait Algorítmico",
+      "Desactiva la ira y la comparación provocadas por videos virales en 3 minutos en local."
+    ],
+    "pt": [
+      "Detox 3 Min de Inveja de Ostentação e Rage-Bait",
+      "Desarme o sequestro emocional de vídeos de ostentação e raiva algorítmica em 3 minutos."
+    ],
+    "de": [
+      "3-Min-Detox gegen Luxus-Neid & Algorithmus-Rage-Bait",
+      "Entschärfe Neid und künstliche Empörung durch virale Clips lokal in 3 Minuten."
+    ],
+    "fr": [
+      "Détox 3 Min Envie de Luxe & Rage-Bait Algorithmique",
+      "Désamorcez la colère et la comparaison déclenchées par les vidéos virales en 3 minutes."
+    ],
+    "id": [
+      "Detoks 3 Menit Iri Flexing & Rage-Bait Algoritma",
+      "Netralisir rasa tertinggal dan amarah akibat klip viral secara lokal dalam 3 menit."
+    ],
+    "tr": [
+      "Gösteriş Kıskançlığı ve Algoritma Öfke Tuzağı 3dk Detoksu",
+      "Viral gösteriş ve öfke videolarının bozduğu ruh halini 3 dakikada yerel olarak sıfırlayın."
+    ],
+    "hi": [
+      "सोशल फ्लेक्स ईर्ष्या और एल्गोरिदम रेज-बेट 3-मिनट डिटॉक्स",
+      "वायरल दिखावे और गुस्से वाले वीडियो से बिगड़े मूड को 3 मिनट में शांत करें।"
+    ],
+    "ru": [
+      "3-минутный детокс от зависти к «успешному успеху» и рейджбейта",
+      "Сбросьте навязанное алгоритмами раздражение и сравнение за 3 минуты локально."
+    ]
   }
 }

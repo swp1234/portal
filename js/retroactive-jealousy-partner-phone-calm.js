@@ -1,0 +1,351 @@
+/* Jealousy, Retroactive Comparison & "Online Status" Spiral Breaker
+ * 100% browser-local, deterministic, XSS-safe (textContent only), privacy-safe, 12 languages.
+ */
+(function () {
+  'use strict';
+
+  var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
+  var UI = {
+  "en": {
+    "title": "Jealousy, Retroactive Comparison & \"Online Status\" Spiral Breaker | DopaBrain",
+    "metaDesc": "Obsessing over a partner’s past, social likes, or \"Last Seen\" timestamp? Calm anxious jealousy loops locally before sending an accusatory text you regret.",
+    "kicker": "RELATIONSHIP CALM • JEALOUSY & COMPARISON SPIRAL BREAKER",
+    "heroTitle": "Jealousy, Retroactive Comparison & \"Online Status\" Spiral Breaker",
+    "heroLead": "Obsessing over a partner’s past, social likes, or \"Last Seen\" timestamp? Calm anxious jealousy loops locally before sending an accusatory text you regret.",
+    "chip1": "5 Jealousy Loops",
+    "chip2": "Calm Ask Script",
+    "chip3": "100% Private (Local)",
+    "step1Badge": "STEP 1 • CHECK YOUR JEALOUSY & CHECKING SIGNALS RIGHT NOW (1 = SECURE, 5 = SPIRALING)",
+    "step1Title": "What is triggering relationship insecurity or comparison right now?",
+    "step1Sub": "Your answers stay 100% private in your local browser—zero personal details are ever sent anywhere.",
+    "inputLabel": "Optional: One concrete fact showing my partner cares right now (counters imagination, 100% local):",
+    "ctaBtn": "Calm My Jealousy Spiral Now",
+    "resultBadge": "STEP 2 • YOUR SECURE CONNECTION & CALM-ASK PROTOCOL",
+    "noteTitle": "My Grounded Reality Fact",
+    "meterLabel": "Relationship Groundedness Index",
+    "scriptTitle": "Vulnerable, Non-Accusatory Script (Builds Closeness Instead of Conflict)",
+    "stepsTitle": "3 CBT Moves to Stop Jealousy Compulsions Before They Hurt Trust",
+    "stickyTitle": "Explore whether anxious attachment is fueling relationship worry",
+    "stickySub": "Take the free Attachment Style Test",
+    "stickyBtn": "Attachment Style →",
+    "skip": "Skip to Tool",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Language:",
+    "resetBtn": "Reset",
+    "storyBtn": "Save 1080×1920 Summary Card (PNG)",
+    "copyBtn": "Copy Script",
+    "shareBtn": "Share Tool",
+    "faqTitle": "Frequently Asked Questions",
+    "refTitle": "Psychological Frameworks & References",
+    "discTitle": "Editorial Self-Reflection Disclaimer:",
+    "discText": "This interactive workspace is an educational behavioral-psychology self-reflection tool, not financial advice, clinical diagnosis, or medical treatment.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "copied": "Plan script copied!",
+    "shared": "Tool link copied!",
+    "savedCard": "1080×1920 PNG Summary Card saved!"
+  },
+  "ko": {
+    "title": "질투·과거 연애 비교(소급 질투)·접속중 불안 진정 랩 | DopaBrain",
+    "metaDesc": "연인의 과거·좋아요·마지막 접속 시간에 흔들리는 질투 루프를 멈추고 공격 없는 안심 요청 문장을 만듭니다.",
+    "kicker": "연애 안정 · 질투·과거 비교(Retroactive Jealousy)·접속중 불안 진정 랩",
+    "heroTitle": "질투·과거 연애 비교(소급 질투)·접속중 불안 진정 랩",
+    "heroLead": "연인의 과거·좋아요·마지막 접속 시간에 흔들리는 질투 루프를 멈추고 공격 없는 안심 요청 문장을 만듭니다.",
+    "chip1": "5가지 질투 루프",
+    "chip2": "공격 없는 안심 요청",
+    "chip3": "100% 로컬 비공개",
+    "step1Badge": "1단계 • 지금 올라오는 질투·확인 충동 점검 (1 = 편안함, 5 = 과몰입)",
+    "step1Title": "지금 연인에 대한 불안·질투·비교 생각을 가장 강하게 자극하는 것은?",
+    "step1Sub": "모든 답변과 메모는 내 브라우저 안에만 저장되며 외부 서버로 전송되지 않습니다.",
+    "inputLabel": "선택: 상상이 아닌, 상대가 나를 아낀다는 현실 증거 1가지 (100% 로컬):",
+    "ctaBtn": "질투·불안 루프 진정 플랜 보기",
+    "resultBadge": "2단계 • 공격 대신 신뢰를 지키는 안정 대화 프로토콜",
+    "noteTitle": "상상을 깨는 현실 증거",
+    "meterLabel": "관계 안정감 지수",
+    "scriptTitle": "따지지 않고 따뜻하게 안심을 요청하는 1문장",
+    "stepsTitle": "신뢰를 해치기 전 질투 강박을 멈추는 3단계 CBT 루틴",
+    "stickyTitle": "연애 속 불안과 질투가 불안형 애착에서 오는지 확인해 볼까요?",
+    "stickySub": "무료 애착유형 테스트 바로가기",
+    "stickyBtn": "애착유형 테스트 →",
+    "skip": "도구 본문으로 이동",
+    "back": "← 멘탈 웰니스 랩",
+    "langLabel": "언어:",
+    "resetBtn": "초기화",
+    "storyBtn": "1080×1920 요약 카드 저장 (PNG)",
+    "copyBtn": "문장 복사",
+    "shareBtn": "도구 공유",
+    "faqTitle": "자주 묻는 질문",
+    "refTitle": "심리학적 프레임워크 및 참고문헌",
+    "discTitle": "편집 및 자기성찰 안내:",
+    "discText": "본 인터랙티브 도구는 교육용 행동심리 자기성찰 도구이며 투자 자문, 임상 진단 또는 의학적 치료가 아닙니다.",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "copied": "맞춤 문장을 복사했습니다!",
+    "shared": "도구 링크를 복사했습니다!",
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+  },
+  "zh": {
+    "title": "嫉妒、过去比较与“在线状态”焦虑平复器 | DopaBrain",
+    "heroTitle": "嫉妒、过去比较与“在线状态”焦虑平复器",
+    "heroLead": "总忍不住查伴侣点赞或上线时间？用CBT打破嫉妒循环并生成温和沟通话术。",
+    "back": "← Wellness Lab"
+  },
+  "ja": {
+    "title": "嫉妬・過去比較・最終ログイン確認ループ鎮静ラボ | DopaBrain",
+    "heroTitle": "嫉妬・過去比較・最終ログイン確認ループ鎮静ラボ",
+    "heroLead": "パートナーの過去やSNSいいねへの不安をCBTで整理し、責めずに安心を伝える言葉を作ります。",
+    "back": "← Wellness Lab"
+  },
+  "es": {
+    "title": "Freno de Celos Retroactivos y Obsesión por \"En Línea\" | DopaBrain",
+    "heroTitle": "Freno de Celos Retroactivos y Obsesión por \"En Línea\"",
+    "heroLead": "Calma los bucles de celos y comparación con el pasado antes de enviar un mensaje impulsivo.",
+    "back": "← Wellness Lab"
+  },
+  "pt": {
+    "title": "Freio de Ciúme Retroativo e Ansiedade de \"Online\" | DopaBrain",
+    "heroTitle": "Freio de Ciúme Retroativo e Ansiedade de \"Online\"",
+    "heroLead": "Acalme espirais de ciúme e comparação com o passado com scripts seguros de diálogo local.",
+    "back": "← Wellness Lab"
+  },
+  "de": {
+    "title": "Eifersucht, Retroaktiver Vergleich & „Zuletzt online“-Stopper | DopaBrain",
+    "heroTitle": "Eifersucht, Retroaktiver Vergleich & „Zuletzt online“-Stopper",
+    "heroLead": "Beruhige Eifersuchtsschleifen und Social-Media-Checks lokal mit ruhigen Ich-Botschaften.",
+    "back": "← Wellness Lab"
+  },
+  "fr": {
+    "title": "Coupe-Circuit Jalousie Rétroactive & Statut « En Ligne » | DopaBrain",
+    "heroTitle": "Coupe-Circuit Jalousie Rétroactive & Statut « En Ligne »",
+    "heroLead": "Apaisez les boucles de jalousie et de comparaison au passé avant un message impulsif.",
+    "back": "← Wellness Lab"
+  },
+  "ru": {
+    "title": "Стоп-кран для ревности к прошлому и проверки «в сети» | DopaBrain",
+    "heroTitle": "Стоп-кран для ревности к прошлому и проверки «в сети»",
+    "heroLead": "Остановите навязчивую ревность и сравнение, выбрав спокойную фразу без упрёков.",
+    "back": "← Wellness Lab"
+  },
+  "hi": {
+    "title": "ईर्ष्या, अतीत की तुलना और \"ऑनलाइन स्टेटस\" स्पाइरल ब्रेकर | DopaBrain",
+    "heroTitle": "ईर्ष्या, अतीत की तुलना और \"ऑनलाइन स्टेटस\" स्पाइरल ब्रेकर",
+    "heroLead": "पार्टनर के अतीत या लास्ट सीन की चिंता शांत करें और शांत संवाद स्क्रिप्ट पाएं।",
+    "back": "← Wellness Lab"
+  },
+  "id": {
+    "title": "Pemutus Cemburu Masa Lalu & Cemas Status \"Online\" | DopaBrain",
+    "heroTitle": "Pemutus Cemburu Masa Lalu & Cemas Status \"Online\"",
+    "heroLead": "Tenangkan spiral cemburu dan dorongan cek media sosial pasangan dengan skrip komunikasi aman.",
+    "back": "← Wellness Lab"
+  },
+  "tr": {
+    "title": "Geçmiş Kıskançlığı ve \"Son Görülme\" Kaygısı Kırıcı | DopaBrain",
+    "heroTitle": "Geçmiş Kıskançlığı ve \"Son Görülme\" Kaygısı Kırıcı",
+    "heroLead": "Kıskançlık ve sosyal medya kontrol döngüsünü durdurun, suçlamasız güvenli ifade oluşturun.",
+    "back": "← Wellness Lab"
+  }
+};
+  var AXES = [
+  {
+    "id": "digital_detective",
+    "en": "Digital Detective Urge — Scanning likes, followers, or \"Active 5m ago\" timestamps for threats",
+    "ko": "디지털 탐정 충동 — 팔로워·좋아요·마지막 접속 시간을 샅샅이 뒤지며 단서를 찾음"
+  },
+  {
+    "id": "past_movie_loop",
+    "en": "Retroactive Past Loop — Replaying mental movies about their past relationships or exes",
+    "ko": "과거 연애 비교(소급 질투) — 연인의 과거 연애나 전 애인을 머릿속으로 반복 재생함"
+  },
+  {
+    "id": "reassurance_interrogation",
+    "en": "Interrogation Trap — Asking sharp, testing questions that make your partner defensive",
+    "ko": "심문형 확인 — 불안해서 날 선 질문이나 떠보기를 해 오히려 갈등을 만듦"
+  },
+  {
+    "id": "self_comparison",
+    "en": "Not-Enough Comparison — Comparing your looks, status, or charm to strangers online",
+    "ko": "자존감 비교 — SNS 속 타인이나 과거 인연과 나를 비교하며 위축됨"
+  },
+  {
+    "id": "mind_reading_worst",
+    "en": "Catastrophic Mind-Reading — Turning a 2-hour delayed reply into \"they are losing interest\"",
+    "ko": "최악의 독심술 — 답장이 2시간 늦어지면 \"마음이 식었다\"고 즉각 단정함"
+  }
+];
+  var TIERS = {
+  "low": {
+    "enT": "High Jealousy Spiral — Stop Checking Clues & Name the Vulnerable Need Directly",
+    "koT": "강한 질투·확인 루프 — 단서 추적을 멈추고 공격 대신 속마음을 부드럽게 말하세요",
+    "enD": "Checking likes or interrogating about the past gives 2 minutes of relief followed by 2 hours of stronger doubt. Naming your need warmly (\"I’m feeling a bit tender today\") invites real reassurance.",
+    "koD": "SNS 염탐과 과거 캐묻기는 2분 안심 뒤 2시간의 더 큰 의심을 부릅니다. 떠보기 대신 \"오늘 내가 조금 예민하고 안심받고 싶어\"라고 솔직히 말하면 오히려 관계가 깊어집니다.",
+    "enS": "\"Hey, my brain is running a little anxious story today—nothing you did wrong. Could we have a quick 5-minute hug or call later to reconnect?\"",
+    "koS": "\"네가 잘못한 건 전혀 아닌데 오늘 내 머릿속이 조금 불안한 상상을 하네. 이따 잠깐 통화하거나 안아 주면 금방 풀릴 것 같아.\"",
+    "enL": [
+      "Stop digital detective scrolling immediately—checking fuels obsession, never peace.",
+      "Separate fact (\"delayed reply 2 hours\") from story (\"losing interest\").",
+      "Wait 20 minutes before sending any charged text; choose a warm \"I-statement\" instead."
+    ],
+    "koL": [
+      "좋아요·접속시간 확인을 지금 당장 멈추세요(확인은 평화가 아니라 강박을 키웁니다).",
+      "사실(\"답장 2시간 지연\")과 상상(\"마음이 식음\")을 종이에 분리해 적어 보세요.",
+      "감정이 격한 카톡은 20분 보류하고, 비난 없는 \"나 전달법\" 1문장으로 바꿔 보내세요."
+    ]
+  },
+  "mid": {
+    "enT": "Mild Insecurity Wave — Anchor One Present Fact & Drop Comparison",
+    "koT": "가벼운 불안 파도 — 현재의 현실 증거 1개에 닻을 내리고 비교를 놓으세요",
+    "enD": "Jealousy is often just a smoke alarm signaling \"I value this connection and feel tired today.\"",
+    "koD": "질투는 대개 \"이 관계가 소중하고 오늘 내가 좀 지쳤다\"는 신호일 뿐입니다.",
+    "enS": "\"The past is closed; the person choosing to be with me today is right here.\"",
+    "koS": "\"과거는 끝난 페이지이고, 오늘 나를 선택해 곁에 있는 현실만 진짜다.\"",
+    "enL": [
+      "Mute comparison-triggering social profiles.",
+      "Spend 10 minutes on something that builds your own confidence.",
+      "Share one warm appreciation with your partner tonight."
+    ],
+    "koL": [
+      "비교를 부르는 SNS 계정을 과감히 숨기세요.",
+      "내 자존감과 즐거움을 채우는 나만의 활동에 10분 투자하세요.",
+      "오늘 밤 연인에게 고마웠던 점 1가지를 먼저 따뜻하게 전해 보세요."
+    ]
+  },
+  "high": {
+    "enT": "Secure Relationship Composure — Trust Without Surveillance",
+    "koT": "안정적인 관계 신뢰 — 감시 없이 편안한 친밀감",
+    "enD": "You handle normal relationship uncertainty without letting anxious checking erode connection.",
+    "koD": "불필요한 확인 강박 없이 건강한 신뢰와 자기 확신을 잘 지키고 있습니다.",
+    "enS": "\"Real security grows from self-trust and open warmth, not control.\"",
+    "koS": "\"진짜 안정감은 통제가 아니라 자기 신뢰와 솔직한 온기에서 자란다.\"",
+    "enL": [
+      "Keep open, blame-free check-ins as a normal habit.",
+      "Protect individual friendships and hobbies.",
+      "Notice that calm communication strengthens attraction."
+    ],
+    "koL": [
+      "비난 없는 솔직한 대화를 일상 습관으로 유지하세요.",
+      "연애 밖의 친구·취미 세계도 균형 있게 지키세요.",
+      "차분한 소통이 매력을 오래 지켜 준다는 걸 기억하세요."
+    ]
+  }
+};
+  var STORAGE_KEY = "dopabrain_jealousy_calm_v1";
+  var state = { lang: 'en', vals: {}, note: '' };
+  AXES.forEach(function (a) { state.vals[a.id] = 3; });
+
+  function detectLang() {
+    var p = new URLSearchParams(window.location.search).get('lang');
+    if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+  function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
+  function sendSafeEvent(band) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', "jealousy_calm_complete", { tool_slug: "retroactive-jealousy-partner-phone-calm", result_band: band, locale: state.lang });
+    }
+  }
+  function buildAxes() {
+    var wrap = document.getElementById('axisList');
+    if (!wrap) return;
+    wrap.textContent = '';
+    AXES.forEach(function (ax) {
+      var row = document.createElement('div'); row.className = 'axis-row';
+      var head = document.createElement('div'); head.className = 'axis-head';
+      var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
+      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
+      head.appendChild(lbl); head.appendChild(val);
+      var inp = document.createElement('input');
+      inp.type = 'range'; inp.min = '1'; inp.max = '5'; inp.value = String(state.vals[ax.id]);
+      inp.id = 'ax-' + ax.id; inp.className = 'axis-range';
+      inp.addEventListener('input', function () { state.vals[ax.id] = Number(inp.value); val.textContent = inp.value + ' / 5'; saveLocal(); });
+      row.appendChild(head); row.appendChild(inp); wrap.appendChild(row);
+    });
+  }
+  function compute() {
+    var sum = 0; AXES.forEach(function (a) { sum += Number(state.vals[a.id]) || 3; });
+    var pct = Math.round(((25 - sum) / 20) * 100);
+    var band = pct < 38 ? 'low' : pct < 70 ? 'mid' : 'high';
+    return { pct: pct, band: band, tier: TIERS[band] };
+  }
+  function renderResult(emit) {
+    var inp = document.getElementById('noteInput');
+    state.note = inp ? inp.value.trim() : '';
+    var res = compute(); var isKo = state.lang === 'ko';
+    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
+    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('pctOut').textContent = res.pct + '%';
+    document.getElementById('pctBar').style.width = res.pct + '%';
+    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
+    if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
+    var ul = document.getElementById('actionList'); ul.textContent = '';
+    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    document.getElementById('resultCard').hidden = false;
+    saveLocal();
+    if (emit) sendSafeEvent(res.band);
+  }
+  function saveLocal() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ vals: state.vals, note: state.note })); } catch (_) {} }
+  function loadLocal() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY); if (!raw) return;
+      var p = JSON.parse(raw);
+      if (p.vals && typeof p.vals === 'object') state.vals = Object.assign(state.vals, p.vals);
+      if (typeof p.note === 'string') state.note = p.note;
+    } catch (_) {}
+  }
+  function applyI18n() {
+    document.documentElement.lang = state.lang; document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var val = t(el.getAttribute('data-i18n')); if (!val) return;
+      if (el.tagName === 'META') el.setAttribute('content', val); else el.textContent = val;
+    });
+    var back = document.getElementById('backLink');
+    if (back) back.href = state.lang === 'en' ? '/portal/tools/wellness-lab.html' : '/portal/tools/wellness-lab.html?lang=' + state.lang;
+    buildAxes();
+    if (!document.getElementById('resultCard').hidden) renderResult(false);
+  }
+  function showToast(msg) { var toast = document.getElementById('statusToast'); if (toast) toast.textContent = msg; }
+  function init() {
+    state.lang = detectLang(); loadLocal();
+    var select = document.getElementById('langSelect');
+    if (select) {
+      select.value = state.lang;
+      select.addEventListener('change', function () {
+        state.lang = select.value;
+        var u = new URL(window.location.href); u.searchParams.set('lang', state.lang);
+        window.history.replaceState({}, '', u.toString()); applyI18n();
+      });
+    }
+    var ni = document.getElementById('noteInput'); if (ni && state.note) ni.value = state.note;
+    document.getElementById('runBtn').addEventListener('click', function () { renderResult(true); });
+    document.getElementById('resetBtn').addEventListener('click', function () {
+      AXES.forEach(function (a) { state.vals[a.id] = 3; }); state.note = ''; if (ni) ni.value = '';
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      document.getElementById('resultCard').hidden = true; buildAxes();
+    });
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      var txt = document.getElementById('scriptOut').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
+    });
+    document.getElementById('shareBtn').addEventListener('click', function () {
+      var shareUrl = "https://dopabrain.com/portal/tools/retroactive-jealousy-partner-phone-calm.html" + (state.lang === 'en' ? '' : '?lang=' + state.lang);
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(shareUrl).then(function () { showToast(t('shared')); }).catch(function () {});
+    });
+    document.getElementById('storyCardBtn').addEventListener('click', function () {
+      if (!window.DopaBrainStoryCard) return;
+      var res = compute(); var isKo = state.lang === 'ko';
+      window.DopaBrainStoryCard.downloadStoryCard({
+        slug: "retroactive-jealousy-partner-phone-calm", filename: "dopabrain-retroactive-jealousy-partner-phone-calm-card.png",
+        badge: "RELATIONSHIP CALM • JEALOUSY & COMPARISON SPIRAL BREAKER", headline: isKo ? res.tier.koT : res.tier.enT,
+        subtitle: t('meterLabel') + ': ' + res.pct + '%',
+        metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
+        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#f43f5e", accent2: "#6366f1"
+      });
+      showToast(t('savedCard'));
+    });
+    window.i18n = { getLanguage: function () { return state.lang; }, setLanguage: function (l) { if (SUPPORTED.indexOf(l) !== -1) { state.lang = l; applyI18n(); } }, t: t };
+    applyI18n();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
