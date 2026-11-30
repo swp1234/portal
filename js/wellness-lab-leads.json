@@ -8838,5 +8838,681 @@
       "Сброс тревоги из-за оценок трекера сна (ортосомния)",
       "Остановите перфекционизм вокруг баллов часов 7-дневным тестом доверия телу."
     ]
+  },
+  "year-end-quiet-burnout-decompression": {
+    "cat": "burnout",
+    "emoji": "🕯️",
+    "en": [
+      "2026 Year-End Quiet Burnout & Decompression Reset",
+      "Physically online for Q4 wrap-up yet emotionally checked out? Audit 5 quiet-burnout leaks and build a 7-day December decompression ramp locally."
+    ],
+    "ko": [
+      "2026 연말 조용한 번아웃 & 디컴프레션 리셋",
+      "겉으로는 일하지만 속이 텅 빈 12월 조용한 번아웃을 점검하고 7일 연말 회복 램프를 설계합니다."
+    ],
+    "zh": [
+      "2026年末隐性倦怠与减压重启计划",
+      "识别“人在工位心已掏空”的年末隐性倦怠，本地定制7天十二月减压缓冲方案。"
+    ],
+    "ja": [
+      "2026年末・静かなバーンアウト回復リセット",
+      "表向きはこなせても心が乾く年末の静かな燃え尽きを点検し、7日間の休息ランプを作ります。"
+    ],
+    "es": [
+      "Reset de Burnout Silencioso Fin de Año 2026",
+      "Evalúa 5 fugas de agotamiento silencioso en diciembre y diseña un plan local de 7 días."
+    ],
+    "pt": [
+      "Reset de Burnout Silencioso Fim de Ano 2026",
+      "Identifique o esgotamento silencioso de dezembro e monte uma rampa local de 7 dias de pausa."
+    ],
+    "de": [
+      "2026 Jahresend-Quiet-Burnout & Erholungs-Reset",
+      "Erkenne stilles Ausbrennen im Dezember und baue lokal einen 7-Tage-Entlastungsplan."
+    ],
+    "fr": [
+      "Reset Burn-out Silencieux Fin d’Année 2026",
+      "Repérez l’épuisement silencieux de décembre et créez une rampe locale de récupération sur 7 jours."
+    ],
+    "id": [
+      "Reset Quiet Burnout Akhir Tahun 2026",
+      "Kenali kelelahan senyap Desember dan susun rencana pemulihan 7 hari secara lokal."
+    ],
+    "tr": [
+      "2026 Yıl Sonu Sessiz Tükenmişlik Sıfırlama",
+      "Aralık ayındaki gizli yorgunluğu ölçün ve yerel 7 günlük dinlenme planı oluşturun."
+    ],
+    "hi": [
+      "2026 साल के अंत का साइलेंट बर्नआउट रीसेट",
+      "दिसंबर की छिपी मानसिक थकान जांचें और 7-दिन का शांत रिकवरी प्लान लोकल बनाएं।"
+    ],
+    "ru": [
+      "Перезагрузка тихого выгорания в конце 2026",
+      "Проверьте 5 признаков скрытой усталости декабря и соберите 7-дневный план восстановления."
+    ]
+  },
+  "new-year-2027-anti-resolution-builder": {
+    "cat": "focus",
+    "emoji": "🧭",
+    "en": [
+      "2027 Anti-Resolution & Identity Habit Architect",
+      "Tired of January resolutions dying by week three? Replace willpower goals with 1 identity anchor, an If-Then cue, and a \"Bad-Day\" Minimum Viable Habit locally."
+    ],
+    "ko": [
+      "2027 안티-결심 & 최소 실행 습관(MVH) 설계기",
+      "작심삼일 대신 정체성 문장·If-Then 트리거·지친 날 2분 최소 습관으로 2027 루틴을 설계합니다."
+    ],
+    "zh": [
+      "2027反新年决心与最小可行习惯架构师",
+      "告别三分钟热度，用身份锚点、If-Then触发器和“低电量2分钟习惯”稳步开启2027。"
+    ],
+    "ja": [
+      "2027アンチ新年の抱負＆最小習慣アーキテクト",
+      "三日坊主を防ぎ、アイデンティティ・If-Then計画・疲れた日の2分最小習慣を設計します。"
+    ],
+    "es": [
+      "Arquitecto de Anti-Propósitos y Hábitos 2027",
+      "Sustituye metas frágiles por identidad, reglas Si-Entonces y un hábito mínimo de 2 minutos."
+    ],
+    "pt": [
+      "Arquiteto de Anti-Resoluções e Hábitos 2027",
+      "Troque promessas frágeis por identidade, gatilho Se-Então e hábito mínimo de 2 minutos."
+    ],
+    "de": [
+      "2027 Anti-Vorsatz & Minimal-Gewohnheits-Architekt",
+      "Ersetze Neujahrsvorsätze durch Identität, Wenn-Dann-Pläne und 2-Minuten-Schlechttag-Habits."
+    ],
+    "fr": [
+      "Architecte Anti-Résolutions & Habitudes 2027",
+      "Remplacez la volonté fragile par l’identité, le plan Si-Alors et une micro-habitude de 2 min."
+    ],
+    "id": [
+      "Arsitek Anti-Resolusi & Kebiasaan Mini 2027",
+      "Ganti resolusi rapuh dengan identitas, pemicu Jika-Maka, dan kebiasaan minimal 2 menit."
+    ],
+    "tr": [
+      "2027 Anti-Karar ve Mini Alışkanlık Mimarı",
+      "Kırılgan yılbaşı kararlarını kimlik, Eğer-O Zaman planı ve 2 dakikalık mini alışkanlıkla değiştirin."
+    ],
+    "hi": [
+      "2027 एंटी-रेज़ोल्यूशन व मिनी-हैबिट आर्किटेक्ट",
+      "कमज़ोर संकल्पों की जगह पहचान, If-Then ट्रिगर और 2-मिनट की न्यूनतम आदत लोकल बनाएं।"
+    ],
+    "ru": [
+      "Архитектор анти-обещаний и микропривычек 2027",
+      "Замените хрупкие цели на идентичность, триггер «Если–То» и 2-минутную привычку для сложных дней."
+    ]
+  },
+  "quitters-day-january-habit-rescue": {
+    "cat": "focus",
+    "emoji": "🛟",
+    "en": [
+      "Quitter’s Day (Jan 10) Habit Slump Rescue Kit",
+      "Did your 2027 New Year routine already slip in week two? Diagnose the exact friction point without shame and restart with a 2-minute Non-Zero Day rescue plan."
+    ],
+    "ko": [
+      "작심삼일·퀴터스 데이(1월 둘째 주) 습관 복구 키트",
+      "1월 둘째 주에 흔들린 2027 새해 습관을 자책 없이 진단하고 2분 비제로 데이로 즉시 복구합니다."
+    ],
+    "zh": [
+      "一月“放弃日”习惯低谷救援工具包",
+      "2027新年计划第二周卡壳了？无自责定位摩擦点，用2分钟重启法找回节奏。"
+    ],
+    "ja": [
+      "1月「挫折の日」三日坊主レスキューキット",
+      "1月第2週に止まった2027年の習慣を責めずに見直し、2分最小ステップで再起動します。"
+    ],
+    "es": [
+      "Kit de Rescate del Día del Abandono (Enero 2027)",
+      "¿Falló tu hábito en la semana 2? Detecta la fricción sin culpa y reinicia con 2 minutos hoy."
+    ],
+    "pt": [
+      "Kit de Resgate do Dia da Desistência (Janeiro 2027)",
+      "Seu hábito de 2027 travou na 2ª semana? Elimine a culpa e recomece com 2 minutos hoje."
+    ],
+    "de": [
+      "Quitter’s Day (Januar) Gewohnheits-Rettungskit",
+      "Neujahrsvorsatz in Woche 2 gestockt? Finde die Reibung ohne Scham und starte mit 2 Minuten neu."
+    ],
+    "fr": [
+      "Kit Sauvetage du « Quitter’s Day » (Janvier 2027)",
+      "Habitude en panne en semaine 2 ? Repérez la friction sans culpabilité et relancez en 2 min."
+    ],
+    "id": [
+      "Kit Penyelamat Quitter’s Day (Januari 2027)",
+      "Resolusi 2027 macet di minggu kedua? Temukan hambatannya tanpa rasa bersalah & mulai 2 menit."
+    ],
+    "tr": [
+      "Ocak Pes Etme Günü Alışkanlık Kurtarma Kiti",
+      "2. haftada aksayan 2027 alışkanlığını suçluluk duymadan 2 dakikalık adımla yeniden başlatın."
+    ],
+    "hi": [
+      "जनवरी क्विटर्स डे हैबिट रेस्क्यू किट (2027)",
+      "दूसरे हफ्ते में टूटी आदत को बिना अपराधबोध के 2-मिनट प्लान से फिर शुरू करें।"
+    ],
+    "ru": [
+      "Спасатель привычек «Дня отказов» (январь 2027)",
+      "Январская привычка сорвалась на 2-й неделе? Снимите стыд и вернитесь через шаг в 2 минуты."
+    ]
+  },
+  "popcorn-brain-2027-dopamine-reset": {
+    "cat": "focus",
+    "emoji": "🍿",
+    "en": [
+      "Popcorn Brain & Short-Form 2027 Dopamine Reset",
+      "Struggling to read 3 pages or watch a movie without grabbing your phone? Measure short-form attention fragmentation and build a 7-day 2027 analog focus reset locally."
+    ],
+    "ko": [
+      "팝콘 브레인 & 2027 숏폼 도파민 리셋",
+      "숏폼 자극으로 흩어진 주의력을 점검하고 타임락·아날로그 7일 집중 회복 프로토콜을 만듭니다."
+    ],
+    "zh": [
+      "爆米花大脑与2027短视频多巴胺重启",
+      "评估短视频导致的注意力碎片化，本地生成7天模拟专注恢复方案。"
+    ],
+    "ja": [
+      "ポップコーン脳＆2027ショート動画ドーパミンリセット",
+      "ショート動画による注意散漫を点検し、7日間のアナログ集中回復プランを作成します。"
+    ],
+    "es": [
+      "Cerebro Palomita y Reset de Dopamina 2027",
+      "Mide la fragmentación por videos cortos y crea un plan analógico de 7 días para recuperar tu foco."
+    ],
+    "pt": [
+      "Cérebro Pipoca e Reset de Dopamina 2027",
+      "Meça a dispersão por vídeos curtos e monte um plano analógico de 7 dias de foco profundo."
+    ],
+    "de": [
+      "Popcorn-Brain & Kurzvideo-Dopamin-Reset 2027",
+      "Prüfe deine Kurzvideo-Zerstreuung und erstelle lokal einen 7-Tage-Analog-Fokusplan."
+    ],
+    "fr": [
+      "Cerveau Pop-Corn & Reset Dopamine 2027",
+      "Mesurez la fragmentation liée aux vidéos courtes et créez un protocole analogique de 7 jours."
+    ],
+    "id": [
+      "Popcorn Brain & Reset Dopamin Video Pendek 2027",
+      "Ukur distraksi video pendek dan susun protokol fokus analog 7 hari secara lokal."
+    ],
+    "tr": [
+      "Patlamış Mısır Beyni ve 2027 Dopamin Sıfırlama",
+      "Kısa video kaynaklı dikkat dağınıklığını ölçün ve 7 günlük analog odak planı oluşturun."
+    ],
+    "hi": [
+      "पॉपकॉर्न ब्रेन और 2027 डोपामिन रीसेट",
+      "शॉर्ट-वीडियो ध्यान भटकाव जांचें और 7-दिन का शांत एनालॉग फोकस प्लान बनाएं।"
+    ],
+    "ru": [
+      "«Попкорн-мозг» и дофаминовый ресет 2027",
+      "Оцените клиповую фрагментацию внимания и соберите 7-дневный аналоговый план фокуса."
+    ]
+  },
+  "agentic-ai-2027-career-calm-audit": {
+    "cat": "burnout",
+    "emoji": "🤖",
+    "en": [
+      "2027 AI-Era Career Anxiety & Human Edge Audit",
+      "Overwhelmed by 2027 Agentic AI headlines and skill-obsolescence dread? Separate headline hype from grounded adaptation and map 3 irreplaceable human strengths locally."
+    ],
+    "ko": [
+      "2027 AI 시대 커리어 불안 점검 & 인간 강점 맵",
+      "에이전트 AI 뉴스로 커진 도태 불안을 현실적으로 정리하고 2027년 인간 고유 강점 3가지를 설계합니다."
+    ],
+    "zh": [
+      "2027 AI时代职业焦虑与人类优势自查",
+      "过滤AI取代恐慌新闻，本地梳理3项不可替代的人类判断力与稳健适应计划。"
+    ],
+    "ja": [
+      "2027 AI時代のキャリア不安＆人間強み監査",
+      "AIニュースの焦りを整理し、2027年に活きる3つの人間ならではの強みと実践計画を作ります。"
+    ],
+    "es": [
+      "Auditoría de Ansiedad Laboral IA 2027",
+      "Separa el ruido alarmista de la adaptación real y mapea 3 fortalezas humanas clave para 2027."
+    ],
+    "pt": [
+      "Auditoria de Ansiedade de Carreira IA 2027",
+      "Filtre o pânico das manchetes de IA e mapeie 3 forças humanas insubstituíveis para 2027."
+    ],
+    "de": [
+      "2027 KI-Karriereangst & Stärken-Audit",
+      "Trenne KI-Hype von ruhiger Anpassung und plane 3 menschliche Kernstärken für 2027 lokal."
+    ],
+    "fr": [
+      "Audit Anxiété Carrière IA 2027 & Atouts Humains",
+      "Filtrez les titres anxiogènes sur l’IA et cartographiez 3 forces humaines clés pour 2027."
+    ],
+    "id": [
+      "Audit Kecemasan Karier Era AI 2027",
+      "Pisahkan kepanikan berita AI dari adaptasi tenang & petakan 3 keunggulan manusia untuk 2027."
+    ],
+    "tr": [
+      "2027 Yapay Zeka Kariyer Kaygısı ve İnsan Gücü Denetimi",
+      "Yapay zeka başlık stresini filtreleyin ve 2027 için 3 insani güçlü yönünüzü belirleyin."
+    ],
+    "hi": [
+      "2027 AI करियर चिंता और ह्यूमन एज ऑडिट",
+      "AI खबरों के डर को शांत करें और 2027 के लिए 3 मुख्य मानवीय कौशल लोकल मैप करें।"
+    ],
+    "ru": [
+      "Аудит карьерной тревоги из-за ИИ в 2027",
+      "Отделите панику заголовков от реальной адаптации и наметьте 3 сильные стороны человека."
+    ]
+  },
+  "holiday-spending-financial-calm-reset": {
+    "cat": "anxiety",
+    "emoji": "💳",
+    "en": [
+      "Year-End Spending Guilt & 2027 Money Calm Triage",
+      "Feeling December gift pressure, inflation fatigue, or January credit-card dread? Triage 5 money-anxiety loops and draft a calm 3-bucket 2027 financial boundary plan locally."
+    ],
+    "ko": [
+      "연말 지출 죄책감 & 2027 재정 안정(머니 캘름) 트리아지",
+      "12월 선물·물가 압박과 1월 카드값 불안을 10분 스냅샷과 3버킷 경계선으로 차분히 정리합니다."
+    ],
+    "zh": [
+      "年末消费愧疚与2027财务减压分诊器",
+      "缓解年底送礼压力与一月账单焦虑，本地制定无羞耻的三桶2027财务边界计划。"
+    ],
+    "ja": [
+      "年末の出費ストレス＆2027マネー安心トリアージ",
+      "年末の交際費や1月のカード請求不安を整理し、3バケットの安心予算プランを作ります。"
+    ],
+    "es": [
+      "Calma Financiera Fin de Año y Presupuesto 2027",
+      "Reduce la culpa por gastos navideños y organiza un plan tranquilo de 3 bloques para 2027."
+    ],
+    "pt": [
+      "Calma Financeira Fim de Ano e Plano 2027",
+      "Alivie a ansiedade dos gastos de dezembro e crie um plano local de 3 blocos para 2027."
+    ],
+    "de": [
+      "Jahresend-Ausgabenstress & 2027 Finanz-Ruhe-Check",
+      "Löse Dezember-Geschenkdruck und Januar-Kontostress mit einem ruhigen 3-Töpfe-Plan lokal."
+    ],
+    "fr": [
+      "Apaisement Dépenses Fêtes & Budget Calme 2027",
+      "Calmez la pression des cadeaux et des factures de janvier avec un plan local en 3 enveloppes."
+    ],
+    "id": [
+      "Triase Stres Pengeluaran Akhir Tahun & Tenang 2027",
+      "Redakan tekanan belanja Desember & susun rencana keuangan 3 pos yang tenang untuk 2027."
+    ],
+    "tr": [
+      "Yıl Sonu Harcama Kaygısı ve 2027 Finansal Sakinlik",
+      "Aralık harcama stresini ve Ocak fatura kaygısını 3 bölmeli sakin planla azaltın."
+    ],
+    "hi": [
+      "साल के अंत का खर्च तनाव और 2027 मनी काम प्लान",
+      "दिसंबर के खर्च और जनवरी के बिल तनाव को 3-बकेट बजट से शांत करें।"
+    ],
+    "ru": [
+      "Финансовое спокойствие: итоги 2026 и план 2027",
+      "Снимите тревогу из-за декабрьских трат и соберите спокойный план из 3 корзин на 2027 год."
+    ]
+  },
+  "december-social-fatigue-rsvp-filter": {
+    "cat": "relationships",
+    "emoji": "🥂",
+    "en": [
+      "December Party Fatigue & Polite RSVP Decline Filter",
+      "Stretched thin by office parties, reunions, and holiday dinners? Score any invite against your social battery and copy warm, guilt-free decline or 60-min cameo scripts locally."
+    ],
+    "ko": [
+      "송년회·연말 모임 피로 점검 & 정중한 RSVP 거절 필터",
+      "연말연시 모임 초대를 소셜 배터리 기준으로 점검하고 죄책감 없는 거절·60분 참석 멘트를 복사합니다."
+    ],
+    "zh": [
+      "十二月聚会疲劳与礼貌婉拒过滤器",
+      "对照社交电量评估年底聚会邀请，本地生成得体无愧疚的婉拒或短留话术。"
+    ],
+    "ja": [
+      "忘年会・年末パーティ疲れ＆丁寧な断り方フィルター",
+      "年末の誘いをソーシャルバッテリーで判定し、角の立たない辞退・60分参加フレーズを作成します。"
+    ],
+    "es": [
+      "Filtro de Fatiga Social de Diciembre y RSVP Amable",
+      "Evalúa invitaciones festivas según tu batería social y copia respuestas cálidas sin culpa."
+    ],
+    "pt": [
+      "Filtro de Fadiga Social de Dezembro e RSVP Educado",
+      "Avalie convites de fim de ano pela sua bateria social e copie recusas gentis sem culpa."
+    ],
+    "de": [
+      "Dezember-Party-Müdigkeit & Höflicher Absage-Filter",
+      "Prüfe Weihnachtsfeiern anhand deiner Sozial-Batterie und kopiere warme Absage-Skripte lokal."
+    ],
+    "fr": [
+      "Filtre Fatigue Sociale de Décembre & Refus Poli",
+      "Évaluez les invitations de fin d’année selon votre batterie sociale et copiez un refus doux."
+    ],
+    "id": [
+      "Filter Lelah Pesta Desember & Skrip Tolak Sopan",
+      "Nilai undangan akhir tahun sesuai baterai sosial dan salin skrip penolakan hangat tanpa rasa bersalah."
+    ],
+    "tr": [
+      "Aralık Parti Yorgunluğu ve Nazik Davet Filtresi",
+      "Yıl sonu davetlerini sosyal pilinize göre ölçün ve suçluluk duymadan nazik yanıt kopyalayın."
+    ],
+    "hi": [
+      "दिसंबर पार्टी थकान और विनम्र RSVP फ़िल्टर",
+      "सोशल बैटरी के हिसाब से निमंत्रण जांचें और बिना अपराधबोध के विनम्र स्क्रिप्ट कॉपी करें।"
+    ],
+    "ru": [
+      "Фильтр декабрьской усталости от вечеринок и вежливый отказ",
+      "Оцените приглашения по запасу сил и скопируйте тёплые фразы отказа без чувства вины."
+    ]
+  },
+  "winter-solstice-circadian-energy-plan": {
+    "cat": "sleep",
+    "emoji": "🌅",
+    "en": [
+      "Dark Winter Mornings & January Blue Monday Energy Plan",
+      "Waking up sluggish in pitch-dark December mornings or dreading January’s Blue Monday slump? Audit 5 circadian winter drains and build a morning light + energy protocol locally."
+    ],
+    "ko": [
+      "어두운 겨울 아침 & 1월 블루 먼데이 생체리듬 에너지 플랜",
+      "짧은 일조량과 겨울 아침 무기력·1월 침체를 아침 빛 앵커와 일주기 루틴으로 회복합니다."
+    ],
+    "zh": [
+      "冬日暗晨与一月蓝色星期一节律能量计划",
+      "应对12月至1月日照不足与起床困难，本地定制晨光锚点与昼夜节律恢复方案。"
+    ],
+    "ja": [
+      "暗い冬の朝＆1月ブルーマンデー体内時計エネルギー計画",
+      "日照不足による朝の重だるさと1月の気力低下を、朝の光アンカーで整えます。"
+    ],
+    "es": [
+      "Plan de Energía Invernal y Blue Monday 2027",
+      "Combate las mañanas oscuras de invierno y el bajón de enero con anclajes de luz circadiana."
+    ],
+    "pt": [
+      "Plano de Energia de Inverno e Blue Monday 2027",
+      "Supere manhãs escuras e a queda de humor de janeiro com âncoras de luz circadiana locais."
+    ],
+    "de": [
+      "Dunkle Wintermorgen & Blue-Monday-Energieplan 2027",
+      "Begegne Wintermüdigkeit und Januar-Tief lokal mit Morgenlicht-Ankern und Schlafrhythmus."
+    ],
+    "fr": [
+      "Matins Sombres d’Hiver & Plan Énergie Blue Monday 2027",
+      "Contrez la fatigue hivernale et la baisse de janvier grâce aux ancrages lumineux circadiens."
+    ],
+    "id": [
+      "Rencana Energi Musim Dingin & Blue Monday 2027",
+      "Atasi lesu pagi gelap & penurunan mood Januari dengan jangkar cahaya sirkadian lokal."
+    ],
+    "tr": [
+      "Karanlık Kış Sabahları ve Blue Monday 2027 Enerji Planı",
+      "Kış yorgunluğu ve Ocak düşüşünü sabah ışığı ve sirkadiyen rutinle dengeleyin."
+    ],
+    "hi": [
+      "सर्दियों की सुबह और ब्लू मंडे 2027 एनर्जी प्लान",
+      "कम धूप और जनवरी की सुस्ती को मॉर्निंग लाइट और सर्कैडियन रूटीन से दूर करें।"
+    ],
+    "ru": [
+      "Энергия тёмных зимних утр и план против Blue Monday 2027",
+      "Справьтесь с зимней сонливостью декабря–января с помощью утреннего света и циркадных якорей."
+    ]
+  },
+  "dry-january-urge-surf-companion": {
+    "cat": "anxiety",
+    "emoji": "🫧",
+    "en": [
+      "Dry January & 2027 Habit-Break 10-Min Urge Surfer",
+      "Doing Dry January, Sugar-Free January, or a No-Scroll reset in 2027? Spot 5 evening craving triggers and ride out the 10-minute wave with a proven urge-surfing script locally."
+    ],
+    "ko": [
+      "드라이 재뉴어리 & 2027 습관 교정 10분 충동 서핑",
+      "1월 금주·금당·야식·스마트폰 절제 중 올라오는 저녁 충동을 10분 충동 서핑으로 안전하게 넘깁니다."
+    ],
+    "zh": [
+      "一月戒断与2027习惯重塑10分钟冲动冲浪器",
+      "识别晚间饮酒、甜食或刷手机诱因，用10分钟正念冲动冲浪法平稳度过波峰。"
+    ],
+    "ja": [
+      "ドライジャニュアリー＆2027習慣リセット10分衝動サーフィン",
+      "1月の禁酒・間食・スマホ断ちで起きる夜の衝動を10分間のアージサーフィンで乗り切ります。"
+    ],
+    "es": [
+      "Dry January y Surf de Impulsos de 10 Min (2027)",
+      "Supera antojos nocturnos de alcohol, azúcar o pantallas con un guion probado de 10 minutos."
+    ],
+    "pt": [
+      "Dry January e Surf de Impulsos 10 Min (2027)",
+      "Atravesse vontades noturnas de álcool, açúcar ou telas com a técnica local de 10 minutos."
+    ],
+    "de": [
+      "Dry January & 10-Min-Urge-Surfing-Begleiter 2027",
+      "Überstehe abendliche Gewohnheits-Impulse (Alkohol, Zucker, Handy) lokal mit der 10-Minuten-Welle."
+    ],
+    "fr": [
+      "Dry January & Compagnon Urge-Surfing 10 Min (2027)",
+      "Traversez les envies du soir (alcool, sucre, écrans) en local grâce à la vague de 10 minutes."
+    ],
+    "id": [
+      "Pendamping Dry January & Urge Surfing 10 Menit 2027",
+      "Lewati gelombang keinginan malam (gula, scroll, alkohol) dengan teknik urge surfing 10 menit."
+    ],
+    "tr": [
+      "Dry January ve 2027 10 Dakikalık Dürtü Sörfü",
+      "Akşam alışkanlık dürtülerini 10 dakikalık farkındalık dalgasıyla sakin biçimde aşın."
+    ],
+    "hi": [
+      "ड्राई जनवरी और 2027 10-मिनट अर्ज सर्फर",
+      "शाम की आदतों की तलब को 10-मिनट अर्ज सर्फिंग स्क्रिप्ट से शांतिपूर्वक पार करें।"
+    ],
+    "ru": [
+      "«Сухой январь» и 10-минутный сёрфинг тяги 2027",
+      "Переживите вечернюю волну тяги к алкоголю, сладкому или ленте с 10-минутной техникой."
+    ]
+  },
+  "future-self-2027-quarterly-compass": {
+    "cat": "sleep",
+    "emoji": "🗺️",
+    "en": [
+      "2027 Future-Self Quarterly Compass & Energy Map",
+      "Overwhelmed by blank 12-month planners? Bridge temporal discounting by choosing 1 calm Q1–Q4 2027 theme, 3 Stop-Doing boundaries, and one weekly anchor locally."
+    ],
+    "ko": [
+      "2027 미래의 나 분기별 나침반 & 에너지 맵",
+      "12개월 과잉 계획 대신 1분기 테마 1개·안 할 일 3가지·미래의 나 편지로 2027년을 설계합니다."
+    ],
+    "zh": [
+      "2027未来自我季度指南针与能量地图",
+      "告别空泛年度计划，本地设定Q1主题词、3项停止清单与未来自我书信。"
+    ],
+    "ja": [
+      "2027未来の自分・四半期コンパス＆エネルギーマップ",
+      "1年詰め込み計画をやめ、Q1テーマ1つと「やらないこと3つ」で2027年を軽やかに設計します。"
+    ],
+    "es": [
+      "Brújula Trimestral del Yo Futuro 2027",
+      "Reemplaza planes anuales agotadores por un tema de Q1 y 3 límites de “Dejar de Hacer” para 2027."
+    ],
+    "pt": [
+      "Bússola Trimestral do Eu Futuro 2027",
+      "Troque planos anuais pesados por 1 tema de Q1 e 3 limites “Parar de Fazer” para 2027."
+    ],
+    "de": [
+      "2027 Zukunfts-Ich Quartalskompass & Energieplan",
+      "Plane 2027 ohne Burnout: 1 Q1-Fokusthema, 3 Stop-Doing-Grenzen und ein ruhiger Wochenanker."
+    ],
+    "fr": [
+      "Boussole Trimestrielle du Moi Futur 2027",
+      "Remplacez les plans annuels rigides par 1 thème T1 et 3 limites « À arrêter » pour 2027."
+    ],
+    "id": [
+      "Kompas Kuartalan Diri Masa Depan 2027",
+      "Ganti rencana tahunan yang melelahkan dengan 1 tema Q1 & 3 daftar Stop-Doing untuk 2027."
+    ],
+    "tr": [
+      "2027 Gelecek Ben Çeyrek Pusulası ve Enerji Haritası",
+      "Yorucu yıllık planlar yerine 1. çeyrek teması ve 3 \"Yapmayı Bırak\" sınırı belirleyin."
+    ],
+    "hi": [
+      "2027 फ्यूचर-सेल्फ क्वार्टरली कंपास और एनर्जी मैप",
+      "बिना बर्नआउट 2027 की योजना बनाएं: 1 Q1 थीम और 3 स्टॉप-डूइंग सीमाएं लोकल तय करें।"
+    ],
+    "ru": [
+      "Квартальный компас «Будущего Я» на 2027 год",
+      "Замените перегруженный годовой план одной темой Q1 и списком из 3 дел «перестать делать»."
+    ]
+  },
+  "year-end-loneliness-gentle-connection-plan": {
+    "cat": "relationships",
+    "emoji": "🫂",
+    "en": [
+      "Year-End & Holiday Loneliness Gentle Connection Plan",
+      "Feeling isolated while social feeds showcase curated holiday parties? Ease December/New Year loneliness with 3 low-pressure micro-connection steps and warm solo rituals locally."
+    ],
+    "ko": [
+      "연말연시 외로움 완화 & 따뜻한 마이크로 연결 플랜",
+      "SNS 비교로 쓸쓸해지는 12월·새해 전야를 부담 없는 1줄 안부와 포근한 의식으로 돌봅니다."
+    ],
+    "zh": [
+      "年末节日孤独感舒缓与温暖微连接计划",
+      "远离社交媒体对比焦虑，用零压力问候与温暖独处仪式温柔度过岁末年初。"
+    ],
+    "ja": [
+      "年末年始の孤独感ケア＆やさしいマイクロ接続プラン",
+      "SNS比較による寂しさを和らげ、負担のない一言連絡と心地よい年越し儀式を作ります。"
+    ],
+    "es": [
+      "Plan de Conexión Suave ante la Soledad de Fin de Año",
+      "Alivia el aislamiento decembrino con micro-conexiones sin presión y rituales cálidos."
+    ],
+    "pt": [
+      "Plano de Conexão Gentil para Solidão de Fim de Ano",
+      "Suavize a solidão das festas com micro-conexões sem pressão e rituais acolhedores locais."
+    ],
+    "de": [
+      "Jahresend-Einsamkeit & Sanfter Verbindungsplan",
+      "Löse Feiertags-Vergleichsstress mit leichten Mikro-Kontakten und wohltuenden Solo-Ritualen."
+    ],
+    "fr": [
+      "Solitude des Fêtes & Plan de Connexion Douce",
+      "Apaisez la solitude de fin d’année avec des micro-liens sans pression et des rituels chaleureux."
+    ],
+    "id": [
+      "Rencana Koneksi Hangat Atasi Kesepian Akhir Tahun",
+      "Redakan kesepian Desember tanpa tekanan lewat sapaan ringan dan ritual nyaman lokal."
+    ],
+    "tr": [
+      "Yıl Sonu Yalnızlığı ve Nazik Bağlantı Planı",
+      "Sosyal medya kıyaslamasını bırakın, baskısız mikro bağlantılar ve sıcak ritüeller kurun."
+    ],
+    "hi": [
+      "साल के अंत का अकेलापन और कोमल जुड़ाव प्लान",
+      "सोशल मीडिया तुलना कम करें और हल्के माइक्रो-कनेक्शन से मन को गर्माहट दें।"
+    ],
+    "ru": [
+      "План мягкой связи при новогоднем одиночестве",
+      "Смягчите декабрьскую тоску без давления с помощью тёплых микро-контактов и уютных ритуалов."
+    ]
+  },
+  "january-back-to-work-sunday-reset": {
+    "cat": "burnout",
+    "emoji": "📆",
+    "en": [
+      "First Monday of 2027 Back-to-Work Calm Re-Entry Plan",
+      "Dreading the first January workday, 300 unread emails, and post-holiday shock? Use a 2-hour Day-1 triage ramp and Sunday night calm anchor locally."
+    ],
+    "ko": [
+      "2027 새해 첫 출근·복귀 증후군 완화 & 2시간 트리아지 플랜",
+      "연휴 뒤 300개 미확인 메일과 첫 월요일 부담을 2시간 최신순 트리아지와 일요일 앵커로 진정시킵니다."
+    ],
+    "zh": [
+      "2027节后首个周一复工减压与2小时清箱计划",
+      "缓解元旦假期后复工焦虑与未读邮件堆压，本地定制温和第一周重启节奏。"
+    ],
+    "ja": [
+      "2027年仕事始め・休み明けブルー緩和＆2時間整理プラン",
+      "正月休み明けのメール山積みと初出社の重さを、2時間トリアージで穏やかに整えます。"
+    ],
+    "es": [
+      "Plan de Regreso Calmo al Trabajo — Primer Lunes 2027",
+      "Supera el choque posvacacional y la bandeja llena con un triaje de 2 horas y ritmo sostenible."
+    ],
+    "pt": [
+      "Volta ao Trabalho Calma — Primeira Segunda de 2027",
+      "Vença o choque pós-feriado e a caixa cheia com triagem de 2 horas e ritmo leve na semana 1."
+    ],
+    "de": [
+      "Ruhiger Arbeitsstart 2027 & Postfach-Triage-Plan",
+      "Starte nach den Feiertagen ohne Panik mit 2-Stunden-Triage und ruhigem Neujahrsmontag."
+    ],
+    "fr": [
+      "Reprise Sereine du Travail — Premier Lundi 2027",
+      "Surmontez le choc de rentrée et les e-mails accumulés avec un triage local de 2 heures."
+    ],
+    "id": [
+      "Rencana Kembali Kerja Tenang — Senin Pertama 2027",
+      "Atasi stres masuk kerja pascalibur & inbox menumpuk dengan triase 2 jam secara lokal."
+    ],
+    "tr": [
+      "2027 İlk İş Günü Sakin Dönüş ve 2 Saatlik Triyaj Planı",
+      "Tatil sonrası e-posta yığınını ve ilk hafta stresini 2 saatlik sakin planla yönetin."
+    ],
+    "hi": [
+      "2027 का पहला वर्किंग मंडे शांत री-एंट्री प्लान",
+      "छुट्टियों के बाद के इनबॉक्स और काम के तनाव को 2-घंटे के ट्राइएज से शांत करें।"
+    ],
+    "ru": [
+      "Спокойный выход на работу — первый понедельник 2027",
+      "Смягчите шок после праздников с 2-часовой разборкой почты и плавным ритмом первой недели."
+    ]
+  },
+  "sleep-schedule-reset-2027-new-year": {
+    "cat": "sleep",
+    "emoji": "🛌",
+    "en": [
+      "2027 New Year Sleep-Clock & Post-Holiday Rhythm Reset",
+      "Stayed up past 2 AM all holiday week and now staring at the ceiling before 2027 workdays? Shift your sleep clock back gently in 3–5 days without forcing sleepless tossing locally."
+    ],
+    "ko": [
+      "2027 신년 수면 시계 & 연휴 뒤바뀐 밤낮 5일 복구 플랜",
+      "연말연시 새벽 2시 취침으로 밀린 수면 시계를 억지 취침 없이 매일 30분씩 부드럽게 복구합니다."
+    ],
+    "zh": [
+      "2027新年睡眠生物钟与节后作息5天重置",
+      "假期熬夜到凌晨两点？无需硬熬通宵，每天提前30分钟温和校准2027睡眠节律。"
+    ],
+    "ja": [
+      "2027新年・連休明け睡眠リズム5日間リセット",
+      "年末年始の夜更かしでズレた体内時計を、無理な早寝なしで毎日30分ずつ戻します。"
+    ],
+    "es": [
+      "Reset de Horario de Sueño 2027 en 5 Días",
+      "¿Trasnochaste todas las fiestas? Reajusta tu reloj biológico en pasos suaves de 30 minutos."
+    ],
+    "pt": [
+      "Reset do Relógio do Sono 2027 em 5 Dias",
+      "Dormiu tarde nas festas? Puxe seu ciclo circadiano de volta suavemente em passos de 30 minutos."
+    ],
+    "de": [
+      "2027 Neujahrs-Schlafrhythmus 5-Tage-Reset",
+      "Feiertags-Jetlag sanft beheben: Schiebe deine innere Uhr lokal in 30-Minuten-Schritten zurück."
+    ],
+    "fr": [
+      "Reset Horloge du Sommeil Nouvel An 2027 (5 Jours)",
+      "Couché tard pendant les fêtes ? Recalez votre rythme circadien en douceur par paliers de 30 min."
+    ],
+    "id": [
+      "Reset Jam Tidur Tahun Baru 2027 (5 Hari)",
+      "Jam tidur berantakan saat liburan? Geser ulang ritme sirkadian perlahan 30 menit per hari."
+    ],
+    "tr": [
+      "2027 Yeni Yıl Uyku Saati 5 Günlük Sıfırlama",
+      "Tatil sonrası bozulan uyku düzenini zorlamadan günde 30 dakikalık adımlarla düzeltin."
+    ],
+    "hi": [
+      "2027 न्यू ईयर स्लीप क्लॉक 5-दिन रीसेट प्लान",
+      "छुट्टियों में बिगड़े सोने के समय को रोज़ 30 मिनट के शांत बदलाव से ठीक करें।"
+    ],
+    "ru": [
+      "Восстановление режима сна 2027 за 5 дней",
+      "Сбили сон на праздниках? Мягко сдвиньте биологические часы назад по 30 минут в день без стресса."
+    ]
   }
 }

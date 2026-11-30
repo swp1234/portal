@@ -1,0 +1,440 @@
+/* 2027 New Year Sleep-Clock & Post-Holiday Rhythm Reset
+ * 100% browser-local, deterministic, XSS-safe (textContent only), privacy-safe, 12 languages.
+ */
+(function () {
+  'use strict';
+
+  var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
+  var UI = {
+  "en": {
+    "title": "2027 New Year Sleep-Clock & Post-Holiday Rhythm Reset | DopaBrain",
+    "metaDesc": "Stayed up past 2 AM all holiday week and now staring at the ceiling before 2027 workdays? Shift your sleep clock back gently in 3–5 days without forcing sleepless tossing locally.",
+    "kicker": "2027 NEW YEAR SLEEP • POST-HOLIDAY SLEEP-CLOCK RESET",
+    "heroTitle": "2027 New Year Sleep-Clock & Post-Holiday Rhythm Reset",
+    "heroLead": "Stayed up past 2 AM all holiday week and now staring at the ceiling before 2027 workdays? Shift your sleep clock back gently in 3–5 days without forcing sleepless tossing locally.",
+    "chip1": "5 Clock Drifters",
+    "chip2": "30-Min Step Shift",
+    "chip3": "100% Private (Local)",
+    "step1Badge": "STEP 1 • CHECK YOUR POST-HOLIDAY SLEEP DRIFT SIGNALS (1 = ALIGNED, 5 = SHIFTED)",
+    "step1Title": "How far did your bedtime and wake clock drift over the holidays?",
+    "step1Sub": "Your answers stay 100% private in your local browser—zero personal details are ever sent anywhere.",
+    "inputLabel": "Optional: My target steady wake-up time for January 2027 (100% local):",
+    "ctaBtn": "Build My 5-Day Sleep Clock Reset",
+    "resultBadge": "STEP 2 • YOUR GENTLE 2027 CIRCADIAN SHIFT PROTOCOL",
+    "noteTitle": "My January Anchor Wake Time",
+    "meterLabel": "Sleep Clock Alignment Index",
+    "scriptTitle": "Anti-Insomnia Rule (Anchor Wake Time, Never Force Early Sleep)",
+    "stepsTitle": "3 Science-Backed Moves to Pull Your Sleep Clock Back Smoothly",
+    "stickyTitle": "Wind down faster tonight with soothing sleep soundscapes",
+    "stickySub": "Open free White Noise & Rain Sounds",
+    "stickyBtn": "White Noise →",
+    "skip": "Skip to Tool",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Language:",
+    "resetBtn": "Reset",
+    "storyBtn": "Save 1080×1920 Summary Card (PNG)",
+    "copyBtn": "Copy Script",
+    "shareBtn": "Share Tool",
+    "faqTitle": "Frequently Asked Questions",
+    "refTitle": "Psychological Frameworks & References",
+    "discTitle": "Editorial Self-Reflection Disclaimer:",
+    "discText": "This interactive workspace is an educational self-reflection tool, not clinical diagnosis or medical treatment.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "copied": "Plan script copied!",
+    "shared": "Tool link copied!",
+    "savedCard": "1080×1920 PNG Summary Card saved!"
+  },
+  "ko": {
+    "title": "2027 신년 수면 시계 & 연휴 뒤바뀐 밤낮 5일 복구 플랜 | DopaBrain",
+    "metaDesc": "연말연시 새벽 2시 취침으로 밀린 수면 시계를 억지 취침 없이 매일 30분씩 부드럽게 복구합니다.",
+    "kicker": "2027 신년 수면 · 연말연시 뒤바뀐 밤낮·수면 시계 5일 복구 플랜",
+    "heroTitle": "2027 신년 수면 시계 & 연휴 뒤바뀐 밤낮 5일 복구 플랜",
+    "heroLead": "연말연시 새벽 2시 취침으로 밀린 수면 시계를 억지 취침 없이 매일 30분씩 부드럽게 복구합니다.",
+    "chip1": "5가지 수면 지연 요인",
+    "chip2": "매일 30분 단계 복구",
+    "chip3": "100% 로컬 비공개",
+    "step1Badge": "1단계 • 연말연시 수면 리듬 밀림 신호 점검 (1 = 규칙적, 5 = 크게 밀림)",
+    "step1Title": "연말 모임과 휴일 동안 수면 시간이 얼마나 밀려 있나요?",
+    "step1Sub": "모든 답변과 메모는 내 브라우저 안에만 저장되며 외부 서버로 전송되지 않습니다.",
+    "inputLabel": "선택: 2027년 1월에 고정할 나의 목표 기상 시간 (100% 로컬):",
+    "ctaBtn": "내 5일 수면 시계 복구 플랜 보기",
+    "resultBadge": "2단계 • 무리 없는 2027 수면 시계 5일 복구 프로토콜",
+    "noteTitle": "내 1월 고정 기상 목표",
+    "meterLabel": "수면 시계 정렬 지수",
+    "scriptTitle": "억지로 눕지 않고 기상 시간으로 수면을 당기는 1문장 원칙",
+    "stepsTitle": "뒤바뀐 수면 시계를 5일 만에 부드럽게 되돌리는 3단계",
+    "stickyTitle": "오늘 밤 수면 리듬을 편안한 빗소리·백색소음과 함께 맞춰 볼까요?",
+    "stickySub": "무료 백색소음·수면 사운드 열기",
+    "stickyBtn": "백색소음 →",
+    "skip": "도구 본문으로 이동",
+    "back": "← 멘탈 웰니스 랩",
+    "langLabel": "언어:",
+    "resetBtn": "초기화",
+    "storyBtn": "1080×1920 요약 카드 저장 (PNG)",
+    "copyBtn": "문장 복사",
+    "shareBtn": "도구 공유",
+    "faqTitle": "자주 묻는 질문",
+    "refTitle": "심리학적 프레임워크 및 참고문헌",
+    "discTitle": "편집 및 자기성찰 안내:",
+    "discText": "본 인터랙티브 도구는 교육용 자기성찰 도구이며 임상 진단이나 의학적 치료가 아닙니다.",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "copied": "맞춤 문장을 복사했습니다!",
+    "shared": "도구 링크를 복사했습니다!",
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+  },
+  "zh": {
+    "title": "2027新年睡眠生物钟与节后作息5天重置 | DopaBrain",
+    "heroTitle": "2027新年睡眠生物钟与节后作息5天重置",
+    "heroLead": "假期熬夜到凌晨两点？无需硬熬通宵，每天提前30分钟温和校准2027睡眠节律。",
+    "back": "← Wellness Lab"
+  },
+  "ja": {
+    "title": "2027新年・連休明け睡眠リズム5日間リセット | DopaBrain",
+    "heroTitle": "2027新年・連休明け睡眠リズム5日間リセット",
+    "heroLead": "年末年始の夜更かしでズレた体内時計を、無理な早寝なしで毎日30分ずつ戻します。",
+    "back": "← Wellness Lab"
+  },
+  "es": {
+    "title": "Reset de Horario de Sueño 2027 en 5 Días | DopaBrain",
+    "heroTitle": "Reset de Horario de Sueño 2027 en 5 Días",
+    "heroLead": "¿Trasnochaste todas las fiestas? Reajusta tu reloj biológico en pasos suaves de 30 minutos.",
+    "back": "← Wellness Lab"
+  },
+  "pt": {
+    "title": "Reset do Relógio do Sono 2027 em 5 Dias | DopaBrain",
+    "heroTitle": "Reset do Relógio do Sono 2027 em 5 Dias",
+    "heroLead": "Dormiu tarde nas festas? Puxe seu ciclo circadiano de volta suavemente em passos de 30 minutos.",
+    "back": "← Wellness Lab"
+  },
+  "de": {
+    "title": "2027 Neujahrs-Schlafrhythmus 5-Tage-Reset | DopaBrain",
+    "heroTitle": "2027 Neujahrs-Schlafrhythmus 5-Tage-Reset",
+    "heroLead": "Feiertags-Jetlag sanft beheben: Schiebe deine innere Uhr lokal in 30-Minuten-Schritten zurück.",
+    "back": "← Wellness Lab"
+  },
+  "fr": {
+    "title": "Reset Horloge du Sommeil Nouvel An 2027 (5 Jours) | DopaBrain",
+    "heroTitle": "Reset Horloge du Sommeil Nouvel An 2027 (5 Jours)",
+    "heroLead": "Couché tard pendant les fêtes ? Recalez votre rythme circadien en douceur par paliers de 30 min.",
+    "back": "← Wellness Lab"
+  },
+  "ru": {
+    "title": "Восстановление режима сна 2027 за 5 дней | DopaBrain",
+    "heroTitle": "Восстановление режима сна 2027 за 5 дней",
+    "heroLead": "Сбили сон на праздниках? Мягко сдвиньте биологические часы назад по 30 минут в день без стресса.",
+    "back": "← Wellness Lab"
+  },
+  "hi": {
+    "title": "2027 न्यू ईयर स्लीप क्लॉक 5-दिन रीसेट प्लान | DopaBrain",
+    "heroTitle": "2027 न्यू ईयर स्लीप क्लॉक 5-दिन रीसेट प्लान",
+    "heroLead": "छुट्टियों में बिगड़े सोने के समय को रोज़ 30 मिनट के शांत बदलाव से ठीक करें।",
+    "back": "← Wellness Lab"
+  },
+  "id": {
+    "title": "Reset Jam Tidur Tahun Baru 2027 (5 Hari) | DopaBrain",
+    "heroTitle": "Reset Jam Tidur Tahun Baru 2027 (5 Hari)",
+    "heroLead": "Jam tidur berantakan saat liburan? Geser ulang ritme sirkadian perlahan 30 menit per hari.",
+    "back": "← Wellness Lab"
+  },
+  "tr": {
+    "title": "2027 Yeni Yıl Uyku Saati 5 Günlük Sıfırlama | DopaBrain",
+    "heroTitle": "2027 Yeni Yıl Uyku Saati 5 Günlük Sıfırlama",
+    "heroLead": "Tatil sonrası bozulan uyku düzenini zorlamadan günde 30 dakikalık adımlarla düzeltin.",
+    "back": "← Wellness Lab"
+  }
+};
+  var AXES = [
+  {
+    "id": "late_wake_drift",
+    "en": "2+ Hour Wake-Time Drift — Sleeping in past 10 AM on holiday mornings",
+    "ko": "기상 시간 2시간 이상 지연 — 휴일마다 오전 10시 넘어 일어나 밤잠이 밀림"
+  },
+  {
+    "id": "forced_early_bed",
+    "en": "Forced Early Bedtime Trap — Lying in bed wide awake at 10 PM and getting frustrated",
+    "ko": "억지 조기 취침 함정 — 졸리지도 않은데 밤 10시에 누워 천장만 보며 초조해짐"
+  },
+  {
+    "id": "late_holiday_meals",
+    "en": "Late-Night Eating & Drinks — Heavy dinners or drinks within 2 hours of bedtime",
+    "ko": "늦은 야식·음주 — 취침 2시간 이내 식사나 음주로 깊은 수면이 깨짐"
+  },
+  {
+    "id": "bedroom_scrolling",
+    "en": "Midnight Revenge Scrolling — Using bright feeds to stretch holiday freedom past 1 AM",
+    "ko": "새벽 보복성 스크롤 — 휴일이 끝나는 게 아쉬워 새벽 1시 넘어까지 폰을 봄"
+  },
+  {
+    "id": "long_afternoon_nap",
+    "en": "Long Afternoon Naps — 60+ minute late naps erasing nighttime sleep pressure",
+    "ko": "긴 오후 낮잠 — 오후 늦게 1시간 이상 자서 밤 수면 압력이 사라짐"
+  }
+];
+  var TIERS = {
+  "low": {
+    "enT": "Major Clock Drift — Anchor Wake Time First & Shift 30 Minutes Per Day",
+    "koT": "수면 시계 크게 밀림 — 억지 취침 대신 기상 시간을 매일 30분씩 앞당기세요",
+    "enD": "Trying to jump from a 2 AM bedtime straight to 10 PM in one night triggers conditioned wakefulness. Anchoring morning wake-up + light pulls sleepiness earlier automatically in 3–5 days.",
+    "koD": "새벽 2시에 자다 갑자기 밤 10시에 억지로 누우면 오히려 불면 각성이 생깁니다. 기상 시간과 아침 빛을 매일 30분씩 당기면 3~5일 만에 졸음이 자연스럽게 앞당겨집니다.",
+    "enS": "\"I cannot force sleep at 10 PM, so I will anchor my wake-up time + bright morning light first and get into bed only when my eyelids feel genuinely heavy.\"",
+    "koS": "\"잠은 억지로 부를 수 없으므로, 내일 기상 시간과 아침 빛부터 고정하고 밤에는 정말 졸릴 때만 침대에 눕겠다.\"",
+    "enL": [
+      "Move your wake-up alarm 30 minutes earlier each morning until hitting your January target.",
+      "Get 10 minutes of bright light + light breakfast within 30 minutes of waking.",
+      "Skip naps after 2 PM (or cap at 20 minutes) to rebuild strong nighttime sleep drive."
+    ],
+    "koL": [
+      "목표 기상 시간에 닿을 때까지 매일 아침 알람을 30분씩만 앞당기세요.",
+      "기상 30분 내 밝은 빛 노출과 가벼운 물·아침으로 체내 시계를 깨우세요.",
+      "오후 2시 이후 낮잠을 피하고(필요시 20분 이내) 밤 수면 압력을 쌓으세요."
+    ]
+  },
+  "mid": {
+    "enT": "Moderate Shift — Lock a 45-Min Dim-Light Buffer & Fixed Wake Anchor",
+    "koT": "가벼운 리듬 밀림 — 취침 45분 전 조도 낮추기와 고정 기상만 챙기세요",
+    "enD": "You are just 1–2 hours off target; dimming overhead lights and parking screens 45 minutes before bed restores your rhythm within 3 nights.",
+    "koD": "목표와 1~2시간 차이뿐입니다. 취침 45분 전 조명 낮추기와 스크린 종료만 지켜도 3일 안에 복구됩니다.",
+    "enS": "\"Dim lights at 10 PM tell my brain the holiday marathon is over and deep rest can begin.\"",
+    "koS": "\"밤 10시 따뜻한 간접 조명이 뇌에 하루가 끝났다는 평온한 수면 신호를 보낸다.\"",
+    "enL": [
+      "Switch off overhead bright lights 45 minutes before target sleep.",
+      "Charge your phone across the room starting tonight.",
+      "Keep wake time steady for 5 consecutive days."
+    ],
+    "koL": [
+      "목표 취침 45분 전 천장 등을 끄고 따뜻한 간접 조명만 켜세요.",
+      "오늘 밤부터 스마트폰은 손이 닿지 않는 곳에서 충전하세요.",
+      "5일 연속 일정한 기상 시간을 지켜 생체 시계를 고정하세요."
+    ]
+  },
+  "high": {
+    "enT": "Steady 2027 Sleep Anchor — Restorative Rhythm Intact",
+    "koT": "탄탄한 2027 수면 시계 — 회복력 있는 리듬이 잘 유지되고 있습니다",
+    "enD": "Your sleep foundation is strong—the single highest-leverage habit for mood, focus, and energy all year.",
+    "koD": "한 해의 집중력·기분·체력을 지탱하는 가장 강력한 수면 기반이 탄탄합니다.",
+    "enS": "\"Protecting my sleep anchor makes every other 2027 habit twice as easy.\"",
+    "koS": "\"수면 앵커를 지키면 2027년의 다른 모든 습관이 두 배는 쉬워진다.\"",
+    "enL": [
+      "Guard your caffeine cutoff window.",
+      "Keep weekend wake times within 60 minutes of weekdays.",
+      "Enjoy calm audio or reading for your last 15 minutes at night."
+    ],
+    "koL": [
+      "오후 카페인 컷오프 시간을 꾸준히 지키세요.",
+      "주말 기상 시간도 평일과 1시간 이내 차이를 유지하세요.",
+      "잠들기 전 15분은 편안한 오디오나 독서로 마무리하세요."
+    ]
+  }
+};
+  var STORAGE_KEY = "dopabrain_sleep_reset_2027_v1";
+  var state = { lang: 'en', vals: {}, note: '' };
+  AXES.forEach(function (a) { state.vals[a.id] = 3; });
+
+  function detectLang() {
+    var p = new URLSearchParams(window.location.search).get('lang');
+    if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function t(key) {
+    return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function sendSafeEvent(band) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', "sleep_reset_2027_complete", {
+        tool_slug: "sleep-schedule-reset-2027-new-year",
+        result_band: band,
+        locale: state.lang
+      });
+    }
+  }
+
+  function buildAxes() {
+    var wrap = document.getElementById('axisList');
+    if (!wrap) return;
+    wrap.textContent = '';
+    AXES.forEach(function (ax) {
+      var row = document.createElement('div');
+      row.className = 'axis-row';
+      var head = document.createElement('div');
+      head.className = 'axis-head';
+      var lbl = document.createElement('label');
+      lbl.setAttribute('for', 'ax-' + ax.id);
+      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var val = document.createElement('span');
+      val.className = 'axis-val';
+      val.textContent = state.vals[ax.id] + ' / 5';
+      head.appendChild(lbl);
+      head.appendChild(val);
+
+      var inp = document.createElement('input');
+      inp.type = 'range';
+      inp.min = '1';
+      inp.max = '5';
+      inp.value = String(state.vals[ax.id]);
+      inp.id = 'ax-' + ax.id;
+      inp.className = 'axis-range';
+      inp.addEventListener('input', function () {
+        state.vals[ax.id] = Number(inp.value);
+        val.textContent = inp.value + ' / 5';
+        saveLocal();
+      });
+      row.appendChild(head);
+      row.appendChild(inp);
+      wrap.appendChild(row);
+    });
+  }
+
+  function compute() {
+    var sum = 0;
+    AXES.forEach(function (a) { sum += Number(state.vals[a.id]) || 3; });
+    var pct = Math.round(((25 - sum) / 20) * 100);
+    var band = pct < 38 ? 'low' : pct < 70 ? 'mid' : 'high';
+    return { pct: pct, band: band, tier: TIERS[band] };
+  }
+
+  function renderResult(emit) {
+    var inp = document.getElementById('noteInput');
+    state.note = inp ? inp.value.trim() : '';
+    var res = compute();
+    var isKo = state.lang === 'ko';
+
+    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
+    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('pctOut').textContent = res.pct + '%';
+    document.getElementById('pctBar').style.width = res.pct + '%';
+    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+
+    var nb = document.getElementById('noteBox');
+    var no = document.getElementById('noteOut');
+    if (state.note) {
+      no.textContent = state.note;
+      nb.hidden = false;
+    } else {
+      no.textContent = '';
+      nb.hidden = true;
+    }
+
+    var ul = document.getElementById('actionList');
+    ul.textContent = '';
+    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+      var li = document.createElement('li');
+      li.textContent = item;
+      ul.appendChild(li);
+    });
+
+    document.getElementById('resultCard').hidden = false;
+    saveLocal();
+    if (emit) sendSafeEvent(res.band);
+  }
+
+  function saveLocal() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ vals: state.vals, note: state.note })); } catch (_) {}
+  }
+
+  function loadLocal() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var p = JSON.parse(raw);
+      if (p.vals && typeof p.vals === 'object') state.vals = Object.assign(state.vals, p.vals);
+      if (typeof p.note === 'string') state.note = p.note;
+    } catch (_) {}
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = state.lang;
+    document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var val = t(key);
+      if (!val) return;
+      if (el.tagName === 'META') el.setAttribute('content', val);
+      else el.textContent = val;
+    });
+    var back = document.getElementById('backLink');
+    if (back) back.href = state.lang === 'en' ? '/portal/tools/wellness-lab.html' : '/portal/tools/wellness-lab.html?lang=' + state.lang;
+    buildAxes();
+    if (!document.getElementById('resultCard').hidden) renderResult(false);
+  }
+
+  function showToast(msg) {
+    var toast = document.getElementById('statusToast');
+    if (toast) toast.textContent = msg;
+  }
+
+  function init() {
+    state.lang = detectLang();
+    loadLocal();
+    var select = document.getElementById('langSelect');
+    if (select) {
+      select.value = state.lang;
+      select.addEventListener('change', function () {
+        state.lang = select.value;
+        var u = new URL(window.location.href);
+        u.searchParams.set('lang', state.lang);
+        window.history.replaceState({}, '', u.toString());
+        applyI18n();
+      });
+    }
+    var ni = document.getElementById('noteInput');
+    if (ni && state.note) ni.value = state.note;
+
+    document.getElementById('runBtn').addEventListener('click', function () { renderResult(true); });
+    document.getElementById('resetBtn').addEventListener('click', function () {
+      AXES.forEach(function (a) { state.vals[a.id] = 3; });
+      state.note = '';
+      if (ni) ni.value = '';
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      document.getElementById('resultCard').hidden = true;
+      buildAxes();
+    });
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      var txt = document.getElementById('scriptOut').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
+      }
+    });
+    document.getElementById('shareBtn').addEventListener('click', function () {
+      var shareUrl = "https://dopabrain.com/portal/tools/sleep-schedule-reset-2027-new-year.html" + (state.lang === 'en' ? '' : '?lang=' + state.lang);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(function () { showToast(t('shared')); }).catch(function () {});
+      }
+    });
+    document.getElementById('storyCardBtn').addEventListener('click', function () {
+      if (!window.DopaBrainStoryCard) return;
+      var res = compute();
+      var isKo = state.lang === 'ko';
+      window.DopaBrainStoryCard.downloadStoryCard({
+        slug: "sleep-schedule-reset-2027-new-year",
+        filename: "dopabrain-sleep-schedule-reset-2027-new-year-card.png",
+        badge: "2027 NEW YEAR SLEEP • POST-HOLIDAY SLEEP-CLOCK RESET",
+        headline: isKo ? res.tier.koT : res.tier.enT,
+        subtitle: t('meterLabel') + ': ' + res.pct + '%',
+        metrics: [
+          { label: 'Index', value: res.pct + '%' },
+          { label: 'Mode', value: res.band.toUpperCase() }
+        ],
+        quote: isKo ? res.tier.koS : res.tier.enS,
+        accent: "#6366f1",
+        accent2: "#8b5cf6"
+      });
+      showToast(t('savedCard'));
+    });
+
+    window.i18n = {
+      getLanguage: function () { return state.lang; },
+      setLanguage: function (l) { if (SUPPORTED.indexOf(l) !== -1) { state.lang = l; applyI18n(); } },
+      t: t
+    };
+
+    applyI18n();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

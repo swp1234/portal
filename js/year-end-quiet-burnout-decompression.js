@@ -1,0 +1,440 @@
+/* 2026 Year-End Quiet Burnout & Decompression Reset
+ * 100% browser-local, deterministic, XSS-safe (textContent only), privacy-safe, 12 languages.
+ */
+(function () {
+  'use strict';
+
+  var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
+  var UI = {
+  "en": {
+    "title": "2026 Year-End Quiet Burnout & Decompression Reset | DopaBrain",
+    "metaDesc": "Physically online for Q4 wrap-up yet emotionally checked out? Audit 5 quiet-burnout leaks and build a 7-day December decompression ramp locally.",
+    "kicker": "2026 YEAR-END RESET • QUIET BURNOUT & DECOMPRESSION",
+    "heroTitle": "2026 Year-End Quiet Burnout & Decompression Reset",
+    "heroLead": "Physically online for Q4 wrap-up yet emotionally checked out? Audit 5 quiet-burnout leaks and build a 7-day December decompression ramp locally.",
+    "chip1": "5 Quiet-Burnout Leaks",
+    "chip2": "7-Day December Ramp",
+    "chip3": "100% Private (Local)",
+    "step1Badge": "STEP 1 • CHECK YOUR 2026 YEAR-END QUIET BURNOUT SIGNALS (1 = STEADY, 5 = DRAINED)",
+    "step1Title": "Where is cumulative 2026 fatigue hiding right now?",
+    "step1Sub": "Your answers stay 100% private in your local browser—zero personal details are ever sent anywhere.",
+    "inputLabel": "Optional: One non-essential December obligation I can pause or defer to January (100% local):",
+    "ctaBtn": "Build My December Decompression Plan",
+    "resultBadge": "STEP 2 • YOUR 2026 YEAR-END DECOMPRESSION PROTOCOL",
+    "noteTitle": "My December Pause Boundary",
+    "meterLabel": "Year-End Recovery Reserve",
+    "scriptTitle": "Warm Boundary Script for Year-End Overload",
+    "stepsTitle": "3 Moves to Exit 2026 Without Dragging Exhaustion Into 2027",
+    "stickyTitle": "Want to check your full 2026 burnout & exhaustion profile?",
+    "stickySub": "Take the free 2-Min Burnout Test",
+    "stickyBtn": "Burnout Test →",
+    "skip": "Skip to Tool",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Language:",
+    "resetBtn": "Reset",
+    "storyBtn": "Save 1080×1920 Summary Card (PNG)",
+    "copyBtn": "Copy Script",
+    "shareBtn": "Share Tool",
+    "faqTitle": "Frequently Asked Questions",
+    "refTitle": "Psychological Frameworks & References",
+    "discTitle": "Editorial Self-Reflection Disclaimer:",
+    "discText": "This interactive workspace is an educational self-reflection tool, not clinical diagnosis or medical treatment.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "copied": "Plan script copied!",
+    "shared": "Tool link copied!",
+    "savedCard": "1080×1920 PNG Summary Card saved!"
+  },
+  "ko": {
+    "title": "2026 연말 조용한 번아웃 & 디컴프레션 리셋 | DopaBrain",
+    "metaDesc": "겉으로는 일하지만 속이 텅 빈 12월 조용한 번아웃을 점검하고 7일 연말 회복 램프를 설계합니다.",
+    "kicker": "2026 연말 리셋 · 조용한 번아웃 & 디컴프레션 회복",
+    "heroTitle": "2026 연말 조용한 번아웃 & 디컴프레션 리셋",
+    "heroLead": "겉으로는 일하지만 속이 텅 빈 12월 조용한 번아웃을 점검하고 7일 연말 회복 램프를 설계합니다.",
+    "chip1": "5가지 조용한 탈진",
+    "chip2": "7일 연말 회복 램프",
+    "chip3": "100% 로컬 비공개",
+    "step1Badge": "1단계 • 2026 연말 조용한 번아웃 신호 점검 (1 = 여유, 5 = 매우 소진)",
+    "step1Title": "한 해 동안 쌓인 피로가 지금 어디서 가장 크게 새고 있나요?",
+    "step1Sub": "모든 답변과 메모는 내 브라우저 안에만 저장되며 외부 서버로 전송되지 않습니다.",
+    "inputLabel": "선택: 12월에 꼭 하지 않고 1월로 미루거나 멈출 일 1가지 (100% 로컬):",
+    "ctaBtn": "내 12월 회복 램프 만들기",
+    "resultBadge": "2단계 • 2026 연말 조용한 번아웃 회복 프로토콜",
+    "noteTitle": "12월에 멈출 1가지",
+    "meterLabel": "연말 회복 여력 지수",
+    "scriptTitle": "연말 업무·약속 과부하를 정중히 조절하는 1문장",
+    "stepsTitle": "2026년 피로를 2027년으로 넘기지 않는 3단계 회복법",
+    "stickyTitle": "2026년 누적 번아웃·탈진 수준을 전체적으로 점검해 볼까요?",
+    "stickySub": "무료 2분 번아웃 테스트 바로가기",
+    "stickyBtn": "번아웃 테스트 →",
+    "skip": "도구 본문으로 이동",
+    "back": "← 멘탈 웰니스 랩",
+    "langLabel": "언어:",
+    "resetBtn": "초기화",
+    "storyBtn": "1080×1920 요약 카드 저장 (PNG)",
+    "copyBtn": "문장 복사",
+    "shareBtn": "도구 공유",
+    "faqTitle": "자주 묻는 질문",
+    "refTitle": "심리학적 프레임워크 및 참고문헌",
+    "discTitle": "편집 및 자기성찰 안내:",
+    "discText": "본 인터랙티브 도구는 교육용 자기성찰 도구이며 임상 진단이나 의학적 치료가 아닙니다.",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "copied": "맞춤 문장을 복사했습니다!",
+    "shared": "도구 링크를 복사했습니다!",
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+  },
+  "zh": {
+    "title": "2026年末隐性倦怠与减压重启计划 | DopaBrain",
+    "heroTitle": "2026年末隐性倦怠与减压重启计划",
+    "heroLead": "识别“人在工位心已掏空”的年末隐性倦怠，本地定制7天十二月减压缓冲方案。",
+    "back": "← Wellness Lab"
+  },
+  "ja": {
+    "title": "2026年末・静かなバーンアウト回復リセット | DopaBrain",
+    "heroTitle": "2026年末・静かなバーンアウト回復リセット",
+    "heroLead": "表向きはこなせても心が乾く年末の静かな燃え尽きを点検し、7日間の休息ランプを作ります。",
+    "back": "← Wellness Lab"
+  },
+  "es": {
+    "title": "Reset de Burnout Silencioso Fin de Año 2026 | DopaBrain",
+    "heroTitle": "Reset de Burnout Silencioso Fin de Año 2026",
+    "heroLead": "Evalúa 5 fugas de agotamiento silencioso en diciembre y diseña un plan local de 7 días.",
+    "back": "← Wellness Lab"
+  },
+  "pt": {
+    "title": "Reset de Burnout Silencioso Fim de Ano 2026 | DopaBrain",
+    "heroTitle": "Reset de Burnout Silencioso Fim de Ano 2026",
+    "heroLead": "Identifique o esgotamento silencioso de dezembro e monte uma rampa local de 7 dias de pausa.",
+    "back": "← Wellness Lab"
+  },
+  "de": {
+    "title": "2026 Jahresend-Quiet-Burnout & Erholungs-Reset | DopaBrain",
+    "heroTitle": "2026 Jahresend-Quiet-Burnout & Erholungs-Reset",
+    "heroLead": "Erkenne stilles Ausbrennen im Dezember und baue lokal einen 7-Tage-Entlastungsplan.",
+    "back": "← Wellness Lab"
+  },
+  "fr": {
+    "title": "Reset Burn-out Silencieux Fin d’Année 2026 | DopaBrain",
+    "heroTitle": "Reset Burn-out Silencieux Fin d’Année 2026",
+    "heroLead": "Repérez l’épuisement silencieux de décembre et créez une rampe locale de récupération sur 7 jours.",
+    "back": "← Wellness Lab"
+  },
+  "ru": {
+    "title": "Перезагрузка тихого выгорания в конце 2026 | DopaBrain",
+    "heroTitle": "Перезагрузка тихого выгорания в конце 2026",
+    "heroLead": "Проверьте 5 признаков скрытой усталости декабря и соберите 7-дневный план восстановления.",
+    "back": "← Wellness Lab"
+  },
+  "hi": {
+    "title": "2026 साल के अंत का साइलेंट बर्नआउट रीसेट | DopaBrain",
+    "heroTitle": "2026 साल के अंत का साइलेंट बर्नआउट रीसेट",
+    "heroLead": "दिसंबर की छिपी मानसिक थकान जांचें और 7-दिन का शांत रिकवरी प्लान लोकल बनाएं।",
+    "back": "← Wellness Lab"
+  },
+  "id": {
+    "title": "Reset Quiet Burnout Akhir Tahun 2026 | DopaBrain",
+    "heroTitle": "Reset Quiet Burnout Akhir Tahun 2026",
+    "heroLead": "Kenali kelelahan senyap Desember dan susun rencana pemulihan 7 hari secara lokal.",
+    "back": "← Wellness Lab"
+  },
+  "tr": {
+    "title": "2026 Yıl Sonu Sessiz Tükenmişlik Sıfırlama | DopaBrain",
+    "heroTitle": "2026 Yıl Sonu Sessiz Tükenmişlik Sıfırlama",
+    "heroLead": "Aralık ayındaki gizli yorgunluğu ölçün ve yerel 7 günlük dinlenme planı oluşturun.",
+    "back": "← Wellness Lab"
+  }
+};
+  var AXES = [
+  {
+    "id": "emotional_numbness",
+    "en": "Quiet Detachment — Going through meetings and messages on autopilot without caring",
+    "ko": "조용한 정서적 이탈 — 겉으로는 출근·응답하지만 속으로는 텅 빈 오토파일럿 상태"
+  },
+  {
+    "id": "always_on_q4",
+    "en": "Always-On December Sprint — Feeling pressure to close every loop before Dec 31",
+    "ko": "12월 강박 스프린트 — 12월 31일 전에 모든 일을 끝내야 한다는 숨 막히는 압박"
+  },
+  {
+    "id": "rest_guilt",
+    "en": "Rest Guilt — Feeling lazy or anxious whenever you sit down without a screen or checklist",
+    "ko": "휴식 죄책감 — 아무것도 안 하고 쉬면 뒤처지는 것 같아 편히 쉬지 못함"
+  },
+  {
+    "id": "cognitive_fog",
+    "en": "Decision Sluggishness — Even tiny choices (dinner, replies) feel disproportionately heavy",
+    "ko": "결정 피로와 뇌 피로 — 저녁 메뉴나 짧은 답장 같은 사소한 선택도 버거움"
+  },
+  {
+    "id": "deferred_recovery",
+    "en": "Missing Transition Buffer — Planning to jump straight from Dec 31 exhaustion into Jan 1 goals",
+    "ko": "전환 버퍼 부재 — 12월 탈진 상태에서 회복 없이 바로 1월 새해 목표를 밀어붙이려 함"
+  }
+];
+  var TIERS = {
+  "low": {
+    "enT": "Deep Quiet Burnout — Declare a 7-Day Year-End Decompression Buffer First",
+    "koT": "깊은 조용한 번아웃 — 새해 목표보다 7일 연말 디컴프레션 버퍼가 먼저입니다",
+    "enD": "Trying to design ambitious 2027 goals on an empty nervous system backfires. Shrink December to 3 must-do closures and schedule true zero-output rest first.",
+    "koD": "배터리가 바닥난 신경계로 2027년 계획을 세우면 작심삼일과 자책만 커집니다. 12월은 필수 마감 3개만 남기고 무자극 휴식부터 확보하세요.",
+    "enS": "\"To finish Q4 cleanly without dropping quality, I am deferring non-urgent items until January 6 and focusing strictly on our top two year-end deliverables.\"",
+    "koS": "\"연말 핵심 마무리의 완성도를 지키기 위해, 시급하지 않은 안건은 1월 첫째 주로 순연하고 최우선 과제 2건에 집중하겠습니다.\"",
+    "enL": [
+      "Move every non-critical task onto a \"Review Jan 8\" parking list today.",
+      "Protect 48 consecutive hours in late December with work chat notifications fully off.",
+      "Delay 2027 goal planning until after 3 nights of steady sleep."
+    ],
+    "koL": [
+      "비핵심 업무와 개인 할 일을 오늘 바로 \"1월 8일 재검토\" 보류함으로 옮기세요.",
+      "12월 말 최소 48시간은 업무 메신저 알림을 완전히 끄고 회복하세요.",
+      "2027년 신년 계획은 충분히 3일 이상 숙면한 뒤에 세우세요."
+    ]
+  },
+  "mid": {
+    "enT": "Moderate Q4 Strain — Trim 20% of December Noise & Add Daily Exhale Anchors",
+    "koT": "중간 수준 연말 피로 — 12월 일정 20%를 덜어내고 매일 15분 이완을 고정하세요",
+    "enD": "You are still functioning well, but silent fatigue is accumulating. Cutting one optional obligation per week protects your January momentum.",
+    "koD": "아직 일상 기능은 유지되지만 조용한 탈진이 쌓이고 있습니다. 매주 선택 일정 1개씩만 비워도 1월 컨디션이 확연히 달라집니다.",
+    "enS": "\"December is a bit packed on my end—can we catch up properly in mid-January when we both have breathing room?\"",
+    "koS": "\"12월 일정이 다소 빠듯해서, 서로 여유가 생기는 1월 중순에 편하게 다시 뵈어도 괜찮을까요?\"",
+    "enL": [
+      "Write a 3-item \"Done Enough for 2026\" list and celebrate what you survived.",
+      "Swap 15 minutes of evening news/scroll for warm light and zero-input rest.",
+      "Block a 2-hour buffer day before returning to full 2027 cadence."
+    ],
+    "koL": [
+      "\"2026년 이만하면 충분했다\" 완료 목록 3줄을 적고 한 해를 닫으세요.",
+      "저녁 뉴스·숏폼 15분을 따뜻한 조명 아래 무자극 휴식으로 바꾸세요.",
+      "2027년 첫 주 전에 최소 반나절의 전환 버퍼 시간을 미리 비워 두세요."
+    ]
+  },
+  "high": {
+    "enT": "Balanced Year-End Reserve — Close 2026 Gently & Enter 2027 Clear-Headed",
+    "koT": "안정적 연말 컨디션 — 2026년을 차분히 닫고 맑은 머리로 2027년을 맞으세요",
+    "enD": "Your energy boundaries are holding steady. Use a gentle closure review to lock in what worked in 2026.",
+    "koD": "연말 에너지 경계가 잘 지켜지고 있습니다. 가벼운 회고로 2026년에 잘 맞았던 루틴만 2027년으로 가져가세요.",
+    "enS": "\"Rest is part of finishing the year well, not a reward I have to earn.\"",
+    "koS": "\"휴식은 연말을 잘 마무리하는 필수 과정이지, 다 끝내야 받는 보상이 아니다.\"",
+    "enL": [
+      "List 3 things that gave you energy in 2026.",
+      "Pick 1 habit to leave behind in December.",
+      "Keep your first week of January intentionally 20% lighter."
+    ],
+    "koL": [
+      "2026년에 내 에너지를 채워 준 3가지를 기록하세요.",
+      "12월에 내려놓고 갈 습관 1가지를 고르세요.",
+      "1월 첫 주는 의도적으로 일정을 20% 가볍게 시작하세요."
+    ]
+  }
+};
+  var STORAGE_KEY = "dopabrain_quiet_burnout_2026_v1";
+  var state = { lang: 'en', vals: {}, note: '' };
+  AXES.forEach(function (a) { state.vals[a.id] = 3; });
+
+  function detectLang() {
+    var p = new URLSearchParams(window.location.search).get('lang');
+    if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function t(key) {
+    return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function sendSafeEvent(band) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', "quiet_burnout_2026_complete", {
+        tool_slug: "year-end-quiet-burnout-decompression",
+        result_band: band,
+        locale: state.lang
+      });
+    }
+  }
+
+  function buildAxes() {
+    var wrap = document.getElementById('axisList');
+    if (!wrap) return;
+    wrap.textContent = '';
+    AXES.forEach(function (ax) {
+      var row = document.createElement('div');
+      row.className = 'axis-row';
+      var head = document.createElement('div');
+      head.className = 'axis-head';
+      var lbl = document.createElement('label');
+      lbl.setAttribute('for', 'ax-' + ax.id);
+      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var val = document.createElement('span');
+      val.className = 'axis-val';
+      val.textContent = state.vals[ax.id] + ' / 5';
+      head.appendChild(lbl);
+      head.appendChild(val);
+
+      var inp = document.createElement('input');
+      inp.type = 'range';
+      inp.min = '1';
+      inp.max = '5';
+      inp.value = String(state.vals[ax.id]);
+      inp.id = 'ax-' + ax.id;
+      inp.className = 'axis-range';
+      inp.addEventListener('input', function () {
+        state.vals[ax.id] = Number(inp.value);
+        val.textContent = inp.value + ' / 5';
+        saveLocal();
+      });
+      row.appendChild(head);
+      row.appendChild(inp);
+      wrap.appendChild(row);
+    });
+  }
+
+  function compute() {
+    var sum = 0;
+    AXES.forEach(function (a) { sum += Number(state.vals[a.id]) || 3; });
+    var pct = Math.round(((25 - sum) / 20) * 100);
+    var band = pct < 38 ? 'low' : pct < 70 ? 'mid' : 'high';
+    return { pct: pct, band: band, tier: TIERS[band] };
+  }
+
+  function renderResult(emit) {
+    var inp = document.getElementById('noteInput');
+    state.note = inp ? inp.value.trim() : '';
+    var res = compute();
+    var isKo = state.lang === 'ko';
+
+    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
+    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('pctOut').textContent = res.pct + '%';
+    document.getElementById('pctBar').style.width = res.pct + '%';
+    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+
+    var nb = document.getElementById('noteBox');
+    var no = document.getElementById('noteOut');
+    if (state.note) {
+      no.textContent = state.note;
+      nb.hidden = false;
+    } else {
+      no.textContent = '';
+      nb.hidden = true;
+    }
+
+    var ul = document.getElementById('actionList');
+    ul.textContent = '';
+    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+      var li = document.createElement('li');
+      li.textContent = item;
+      ul.appendChild(li);
+    });
+
+    document.getElementById('resultCard').hidden = false;
+    saveLocal();
+    if (emit) sendSafeEvent(res.band);
+  }
+
+  function saveLocal() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ vals: state.vals, note: state.note })); } catch (_) {}
+  }
+
+  function loadLocal() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var p = JSON.parse(raw);
+      if (p.vals && typeof p.vals === 'object') state.vals = Object.assign(state.vals, p.vals);
+      if (typeof p.note === 'string') state.note = p.note;
+    } catch (_) {}
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = state.lang;
+    document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var val = t(key);
+      if (!val) return;
+      if (el.tagName === 'META') el.setAttribute('content', val);
+      else el.textContent = val;
+    });
+    var back = document.getElementById('backLink');
+    if (back) back.href = state.lang === 'en' ? '/portal/tools/wellness-lab.html' : '/portal/tools/wellness-lab.html?lang=' + state.lang;
+    buildAxes();
+    if (!document.getElementById('resultCard').hidden) renderResult(false);
+  }
+
+  function showToast(msg) {
+    var toast = document.getElementById('statusToast');
+    if (toast) toast.textContent = msg;
+  }
+
+  function init() {
+    state.lang = detectLang();
+    loadLocal();
+    var select = document.getElementById('langSelect');
+    if (select) {
+      select.value = state.lang;
+      select.addEventListener('change', function () {
+        state.lang = select.value;
+        var u = new URL(window.location.href);
+        u.searchParams.set('lang', state.lang);
+        window.history.replaceState({}, '', u.toString());
+        applyI18n();
+      });
+    }
+    var ni = document.getElementById('noteInput');
+    if (ni && state.note) ni.value = state.note;
+
+    document.getElementById('runBtn').addEventListener('click', function () { renderResult(true); });
+    document.getElementById('resetBtn').addEventListener('click', function () {
+      AXES.forEach(function (a) { state.vals[a.id] = 3; });
+      state.note = '';
+      if (ni) ni.value = '';
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      document.getElementById('resultCard').hidden = true;
+      buildAxes();
+    });
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      var txt = document.getElementById('scriptOut').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
+      }
+    });
+    document.getElementById('shareBtn').addEventListener('click', function () {
+      var shareUrl = "https://dopabrain.com/portal/tools/year-end-quiet-burnout-decompression.html" + (state.lang === 'en' ? '' : '?lang=' + state.lang);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(function () { showToast(t('shared')); }).catch(function () {});
+      }
+    });
+    document.getElementById('storyCardBtn').addEventListener('click', function () {
+      if (!window.DopaBrainStoryCard) return;
+      var res = compute();
+      var isKo = state.lang === 'ko';
+      window.DopaBrainStoryCard.downloadStoryCard({
+        slug: "year-end-quiet-burnout-decompression",
+        filename: "dopabrain-year-end-quiet-burnout-decompression-card.png",
+        badge: "2026 YEAR-END RESET • QUIET BURNOUT & DECOMPRESSION",
+        headline: isKo ? res.tier.koT : res.tier.enT,
+        subtitle: t('meterLabel') + ': ' + res.pct + '%',
+        metrics: [
+          { label: 'Index', value: res.pct + '%' },
+          { label: 'Mode', value: res.band.toUpperCase() }
+        ],
+        quote: isKo ? res.tier.koS : res.tier.enS,
+        accent: "#6366f1",
+        accent2: "#0ea5e9"
+      });
+      showToast(t('savedCard'));
+    });
+
+    window.i18n = {
+      getLanguage: function () { return state.lang; },
+      setLanguage: function (l) { if (SUPPORTED.indexOf(l) !== -1) { state.lang = l; applyI18n(); } },
+      t: t
+    };
+
+    applyI18n();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

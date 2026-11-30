@@ -1,0 +1,440 @@
+/* 2027 AI-Era Career Anxiety & Human Edge Audit
+ * 100% browser-local, deterministic, XSS-safe (textContent only), privacy-safe, 12 languages.
+ */
+(function () {
+  'use strict';
+
+  var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
+  var UI = {
+  "en": {
+    "title": "2027 AI-Era Career Anxiety & Human Edge Audit | DopaBrain",
+    "metaDesc": "Overwhelmed by 2027 Agentic AI headlines and skill-obsolescence dread? Separate headline hype from grounded adaptation and map 3 irreplaceable human strengths locally.",
+    "kicker": "2027 CAREER RESILIENCE • AI-ERA ANXIETY & HUMAN EDGE AUDIT",
+    "heroTitle": "2027 AI-Era Career Anxiety & Human Edge Audit",
+    "heroLead": "Overwhelmed by 2027 Agentic AI headlines and skill-obsolescence dread? Separate headline hype from grounded adaptation and map 3 irreplaceable human strengths locally.",
+    "chip1": "5 AI-Anxiety Loops",
+    "chip2": "3 Human-Edge Moves",
+    "chip3": "100% Private (Local)",
+    "step1Badge": "STEP 1 • CHECK YOUR 2027 AI & TECH-PACE ANXIETY SIGNALS (1 = GROUNDED, 5 = SPIRALING)",
+    "step1Title": "How is rapid AI change affecting your career calm right now?",
+    "step1Sub": "Your answers stay 100% private in your local browser—zero personal details are ever sent anywhere.",
+    "inputLabel": "Optional: One high-trust human skill (judgment, empathy, taste, domain context) I will sharpen in Q1 2027 (100% local):",
+    "ctaBtn": "Build My 2027 Human-Edge Calm Plan",
+    "resultBadge": "STEP 2 • YOUR 2027 AI-ERA COMPOSURE & AGENCY BLUEPRINT",
+    "noteTitle": "My Q1 2027 Human Edge",
+    "meterLabel": "Career Agency & Calm Index",
+    "scriptTitle": "Grounded Reframe Against AI Doom-Headlines",
+    "stepsTitle": "3 Practical Moves to Stay Calm & High-Leverage in 2027",
+    "stickyTitle": "Discover your natural human work-style leverage for 2027",
+    "stickySub": "Take the free Work Style Assessment",
+    "stickyBtn": "Work Style →",
+    "skip": "Skip to Tool",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Language:",
+    "resetBtn": "Reset",
+    "storyBtn": "Save 1080×1920 Summary Card (PNG)",
+    "copyBtn": "Copy Script",
+    "shareBtn": "Share Tool",
+    "faqTitle": "Frequently Asked Questions",
+    "refTitle": "Psychological Frameworks & References",
+    "discTitle": "Editorial Self-Reflection Disclaimer:",
+    "discText": "This interactive workspace is an educational self-reflection tool, not clinical diagnosis or medical treatment.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "copied": "Plan script copied!",
+    "shared": "Tool link copied!",
+    "savedCard": "1080×1920 PNG Summary Card saved!"
+  },
+  "ko": {
+    "title": "2027 AI 시대 커리어 불안 점검 & 인간 강점 맵 | DopaBrain",
+    "metaDesc": "에이전트 AI 뉴스로 커진 도태 불안을 현실적으로 정리하고 2027년 인간 고유 강점 3가지를 설계합니다.",
+    "kicker": "2027 커리어 회복력 · AI 시대 직업 불안 점검 & 인간 강점 맵",
+    "heroTitle": "2027 AI 시대 커리어 불안 점검 & 인간 강점 맵",
+    "heroLead": "에이전트 AI 뉴스로 커진 도태 불안을 현실적으로 정리하고 2027년 인간 고유 강점 3가지를 설계합니다.",
+    "chip1": "5가지 AI 불안 루프",
+    "chip2": "3가지 인간 강점 전략",
+    "chip3": "100% 로컬 비공개",
+    "step1Badge": "1단계 • 2027 AI 변화·도태 불안 신호 점검 (1 = 차분함, 5 = 매우 불안)",
+    "step1Title": "빠르게 쏟아지는 AI 뉴스와 변화가 지금 커리어 불안을 얼마나 자극하나요?",
+    "step1Sub": "모든 답변과 메모는 내 브라우저 안에만 저장되며 외부 서버로 전송되지 않습니다.",
+    "inputLabel": "선택: 2027년 1분기에 키울 나만의 인간 강점(판단력·신뢰·현장 맥락 등) 1가지 (100% 로컬):",
+    "ctaBtn": "내 2027 AI 시대 커리어 안정 플랜 보기",
+    "resultBadge": "2단계 • 2027 AI 시대 커리어 안정 및 인간 주도권 청사진",
+    "noteTitle": "2027 1분기 핵심 인간 강점",
+    "meterLabel": "커리어 주도권·안정 지수",
+    "scriptTitle": "AI 위협 헤드라인에 흔들리지 않는 현실 리프레임 1문장",
+    "stepsTitle": "2027년 AI 시대에 흔들리지 않고 가치를 높이는 3단계 실행법",
+    "stickyTitle": "2027년 AI 시대에 빛나는 나의 고유한 업무 스타일을 확인해 볼까요?",
+    "stickySub": "무료 업무 스타일 테스트 바로가기",
+    "stickyBtn": "업무 스타일 →",
+    "skip": "도구 본문으로 이동",
+    "back": "← 멘탈 웰니스 랩",
+    "langLabel": "언어:",
+    "resetBtn": "초기화",
+    "storyBtn": "1080×1920 요약 카드 저장 (PNG)",
+    "copyBtn": "문장 복사",
+    "shareBtn": "도구 공유",
+    "faqTitle": "자주 묻는 질문",
+    "refTitle": "심리학적 프레임워크 및 참고문헌",
+    "discTitle": "편집 및 자기성찰 안내:",
+    "discText": "본 인터랙티브 도구는 교육용 자기성찰 도구이며 임상 진단이나 의학적 치료가 아닙니다.",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "copied": "맞춤 문장을 복사했습니다!",
+    "shared": "도구 링크를 복사했습니다!",
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+  },
+  "zh": {
+    "title": "2027 AI时代职业焦虑与人类优势自查 | DopaBrain",
+    "heroTitle": "2027 AI时代职业焦虑与人类优势自查",
+    "heroLead": "过滤AI取代恐慌新闻，本地梳理3项不可替代的人类判断力与稳健适应计划。",
+    "back": "← Wellness Lab"
+  },
+  "ja": {
+    "title": "2027 AI時代のキャリア不安＆人間強み監査 | DopaBrain",
+    "heroTitle": "2027 AI時代のキャリア不安＆人間強み監査",
+    "heroLead": "AIニュースの焦りを整理し、2027年に活きる3つの人間ならではの強みと実践計画を作ります。",
+    "back": "← Wellness Lab"
+  },
+  "es": {
+    "title": "Auditoría de Ansiedad Laboral IA 2027 | DopaBrain",
+    "heroTitle": "Auditoría de Ansiedad Laboral IA 2027",
+    "heroLead": "Separa el ruido alarmista de la adaptación real y mapea 3 fortalezas humanas clave para 2027.",
+    "back": "← Wellness Lab"
+  },
+  "pt": {
+    "title": "Auditoria de Ansiedade de Carreira IA 2027 | DopaBrain",
+    "heroTitle": "Auditoria de Ansiedade de Carreira IA 2027",
+    "heroLead": "Filtre o pânico das manchetes de IA e mapeie 3 forças humanas insubstituíveis para 2027.",
+    "back": "← Wellness Lab"
+  },
+  "de": {
+    "title": "2027 KI-Karriereangst & Stärken-Audit | DopaBrain",
+    "heroTitle": "2027 KI-Karriereangst & Stärken-Audit",
+    "heroLead": "Trenne KI-Hype von ruhiger Anpassung und plane 3 menschliche Kernstärken für 2027 lokal.",
+    "back": "← Wellness Lab"
+  },
+  "fr": {
+    "title": "Audit Anxiété Carrière IA 2027 & Atouts Humains | DopaBrain",
+    "heroTitle": "Audit Anxiété Carrière IA 2027 & Atouts Humains",
+    "heroLead": "Filtrez les titres anxiogènes sur l’IA et cartographiez 3 forces humaines clés pour 2027.",
+    "back": "← Wellness Lab"
+  },
+  "ru": {
+    "title": "Аудит карьерной тревоги из-за ИИ в 2027 | DopaBrain",
+    "heroTitle": "Аудит карьерной тревоги из-за ИИ в 2027",
+    "heroLead": "Отделите панику заголовков от реальной адаптации и наметьте 3 сильные стороны человека.",
+    "back": "← Wellness Lab"
+  },
+  "hi": {
+    "title": "2027 AI करियर चिंता और ह्यूमन एज ऑडिट | DopaBrain",
+    "heroTitle": "2027 AI करियर चिंता और ह्यूमन एज ऑडिट",
+    "heroLead": "AI खबरों के डर को शांत करें और 2027 के लिए 3 मुख्य मानवीय कौशल लोकल मैप करें।",
+    "back": "← Wellness Lab"
+  },
+  "id": {
+    "title": "Audit Kecemasan Karier Era AI 2027 | DopaBrain",
+    "heroTitle": "Audit Kecemasan Karier Era AI 2027",
+    "heroLead": "Pisahkan kepanikan berita AI dari adaptasi tenang & petakan 3 keunggulan manusia untuk 2027.",
+    "back": "← Wellness Lab"
+  },
+  "tr": {
+    "title": "2027 Yapay Zeka Kariyer Kaygısı ve İnsan Gücü Denetimi | DopaBrain",
+    "heroTitle": "2027 Yapay Zeka Kariyer Kaygısı ve İnsan Gücü Denetimi",
+    "heroLead": "Yapay zeka başlık stresini filtreleyin ve 2027 için 3 insani güçlü yönünüzü belirleyin.",
+    "back": "← Wellness Lab"
+  }
+};
+  var AXES = [
+  {
+    "id": "fomo_tool_fatigue",
+    "en": "Tool-Release FOMO — Feeling instantly behind every week a new AI agent drops",
+    "ko": "신규 툴 FOMO — 매주 새 AI 에이전트가 나올 때마다 나만 뒤처진다는 압박감"
+  },
+  {
+    "id": "replacement_dread",
+    "en": "Catastrophic Replacement Spiral — Assuming automation erases your entire role overnight",
+    "ko": "대체 파국화 사고 — 자동화가 하루아침에 내 직무 전체를 없앨 것 같은 두려움"
+  },
+  {
+    "id": "headline_doomscroll",
+    "en": "AI Doom-Feed Consumption — Reading alarmist social threads late at night instead of resting",
+    "ko": "AI 불안 피드 소비 — 밤늦게 자극적인 대체 전망 글을 보며 불안을 키움"
+  },
+  {
+    "id": "identity_erosion",
+    "en": "Craft Identity Doubt — Wondering if your hard-won skills still matter",
+    "ko": "전문성 정체성 흔들림 — 그동안 쌓아 온 실력과 경험이 무의미해질까 걱정됨"
+  },
+  {
+    "id": "passive_freeze",
+    "en": "Learning Paralysis — Feeling too overwhelmed by 100 tools to calmly test just 1 workflow",
+    "ko": "학습 마비 — 툴이 너무 많아 오히려 단 1개도 차분히 써 보지 못하고 얼어붙음"
+  }
+];
+  var TIERS = {
+  "low": {
+    "enT": "High AI-Headline Overload — Mute Hype Feeds & Anchor One Weekly Workflow Experiment",
+    "koT": "AI 뉴스 과부하 상태 — 자극적 피드를 차단하고 주 1회 30분 실습으로 주도권을 되찾으세요",
+    "enD": "Passive headline reading spikes cortisol while teaching zero real skills. Cutting hype feeds and running one tiny real-world workflow experiment per week turns dread into agency.",
+    "koD": "불안한 뉴스를 수동적으로 읽으면 스트레스만 커질 뿐 역량은 늘지 않습니다. 피드를 줄이고 매주 30분 실제 업무 1개에 적용해 보면 불안이 주도권으로 바뀝니다.",
+    "enS": "\"I do not need to chase every weekly AI demo. My value combines domain judgment, human accountability, and calm orchestration of 2 reliable tools.\"",
+    "koS": "\"매주 쏟아지는 모든 AI 데모를 쫓을 필요는 없다. 내 가치는 현장 맥락의 판단력, 책임감, 그리고 검증된 도구 2개를 차분히 다루는 주도권에 있다.\"",
+    "enL": [
+      "Mute alarmist AI hype accounts for 14 days; read 1 calm weekly digest instead.",
+      "Pick ONE repetitive weekly task and test 1 stable AI workflow for 30 minutes.",
+      "Write down 3 parts of your job requiring human trust, ethics, or context judgment."
+    ],
+    "koL": [
+      "14일간 자극적인 AI 위협 계정을 뮤트하고 차분한 주간 요약 1곳만 보세요.",
+      "반복 업무 1가지를 골라 매주 30분씩 안정적인 AI 워크플로 1개만 실험하세요.",
+      "내 일에서 인간 신뢰·윤리·맥락 판단이 필수인 영역 3가지를 적어 두세요."
+    ]
+  },
+  "mid": {
+    "enT": "Balanced Curiosity — Convert Info Intake Into Calm Skill Leverage",
+    "koT": "건강한 경계심 — 정보 소비를 차분한 실무 레버리지로 전환하세요",
+    "enD": "You are alert to 2027 shifts; structuring a single 45-minute Friday sandbox keeps you ahead without stress.",
+    "koD": "2027년 변화를 잘 감지하고 있습니다. 금요일 45분 샌드박스 시간만 고정해도 스트레스 없이 앞서갈 수 있습니다.",
+    "enS": "\"Automation handles drafts; human judgment, relationships, and taste own the final outcome.\"",
+    "koS": "\"초안은 도구가 돕고, 최종 판단·관계·안목은 인간이 책임진다.\"",
+    "enL": [
+      "Set a 1-in-1-out rule: learn only tools that solve a current bottleneck.",
+      "Invest equally in human communication and domain depth.",
+      "Document 1 time-saving win each month in your brag sheet."
+    ],
+    "koL": [
+      "현재 내 병목을 해결하는 도구만 배우는 1-in-1-out 원칙을 쓰세요.",
+      "기술 학습만큼 인간 소통·설득·도메인 깊이에도 균형 있게 투자하세요.",
+      "매달 업무 효율을 높인 사례 1줄을 커리어 로그에 남기세요."
+    ]
+  },
+  "high": {
+    "enT": "Grounded AI-Era Agency — Calm Orchestrator Mindset",
+    "koT": "단단한 AI 시대 주도권 — 도구를 지휘하는 안정적 마인드셋",
+    "enD": "You pair calm technological adaptability with clear human judgment and boundaries.",
+    "koD": "기술 적응력과 인간 고유의 판단력·경계선을 균형 있게 지키고 있습니다.",
+    "enS": "\"Tools evolve fast; clear thinking and trusted relationships compound forever.\"",
+    "koS": "\"도구는 빠르게 바뀌지만, 명료한 사고와 신뢰 관계는 복리로 쌓인다.\"",
+    "enL": [
+      "Share one practical workflow tip with a teammate this week.",
+      "Protect screen-free deep thinking blocks.",
+      "Review your core craft skills quarterly."
+    ],
+    "koL": [
+      "이번 주 동료와 실용적인 업무 팁 1가지를 나눠 보세요.",
+      "스크린 없는 깊은 사색 블록을 매주 보호하세요.",
+      "분기마다 핵심 전문성 자산을 차분히 점검하세요."
+    ]
+  }
+};
+  var STORAGE_KEY = "dopabrain_ai_career_2027_v1";
+  var state = { lang: 'en', vals: {}, note: '' };
+  AXES.forEach(function (a) { state.vals[a.id] = 3; });
+
+  function detectLang() {
+    var p = new URLSearchParams(window.location.search).get('lang');
+    if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function t(key) {
+    return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function sendSafeEvent(band) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', "ai_career_2027_complete", {
+        tool_slug: "agentic-ai-2027-career-calm-audit",
+        result_band: band,
+        locale: state.lang
+      });
+    }
+  }
+
+  function buildAxes() {
+    var wrap = document.getElementById('axisList');
+    if (!wrap) return;
+    wrap.textContent = '';
+    AXES.forEach(function (ax) {
+      var row = document.createElement('div');
+      row.className = 'axis-row';
+      var head = document.createElement('div');
+      head.className = 'axis-head';
+      var lbl = document.createElement('label');
+      lbl.setAttribute('for', 'ax-' + ax.id);
+      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var val = document.createElement('span');
+      val.className = 'axis-val';
+      val.textContent = state.vals[ax.id] + ' / 5';
+      head.appendChild(lbl);
+      head.appendChild(val);
+
+      var inp = document.createElement('input');
+      inp.type = 'range';
+      inp.min = '1';
+      inp.max = '5';
+      inp.value = String(state.vals[ax.id]);
+      inp.id = 'ax-' + ax.id;
+      inp.className = 'axis-range';
+      inp.addEventListener('input', function () {
+        state.vals[ax.id] = Number(inp.value);
+        val.textContent = inp.value + ' / 5';
+        saveLocal();
+      });
+      row.appendChild(head);
+      row.appendChild(inp);
+      wrap.appendChild(row);
+    });
+  }
+
+  function compute() {
+    var sum = 0;
+    AXES.forEach(function (a) { sum += Number(state.vals[a.id]) || 3; });
+    var pct = Math.round(((25 - sum) / 20) * 100);
+    var band = pct < 38 ? 'low' : pct < 70 ? 'mid' : 'high';
+    return { pct: pct, band: band, tier: TIERS[band] };
+  }
+
+  function renderResult(emit) {
+    var inp = document.getElementById('noteInput');
+    state.note = inp ? inp.value.trim() : '';
+    var res = compute();
+    var isKo = state.lang === 'ko';
+
+    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
+    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('pctOut').textContent = res.pct + '%';
+    document.getElementById('pctBar').style.width = res.pct + '%';
+    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+
+    var nb = document.getElementById('noteBox');
+    var no = document.getElementById('noteOut');
+    if (state.note) {
+      no.textContent = state.note;
+      nb.hidden = false;
+    } else {
+      no.textContent = '';
+      nb.hidden = true;
+    }
+
+    var ul = document.getElementById('actionList');
+    ul.textContent = '';
+    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+      var li = document.createElement('li');
+      li.textContent = item;
+      ul.appendChild(li);
+    });
+
+    document.getElementById('resultCard').hidden = false;
+    saveLocal();
+    if (emit) sendSafeEvent(res.band);
+  }
+
+  function saveLocal() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ vals: state.vals, note: state.note })); } catch (_) {}
+  }
+
+  function loadLocal() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var p = JSON.parse(raw);
+      if (p.vals && typeof p.vals === 'object') state.vals = Object.assign(state.vals, p.vals);
+      if (typeof p.note === 'string') state.note = p.note;
+    } catch (_) {}
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = state.lang;
+    document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var val = t(key);
+      if (!val) return;
+      if (el.tagName === 'META') el.setAttribute('content', val);
+      else el.textContent = val;
+    });
+    var back = document.getElementById('backLink');
+    if (back) back.href = state.lang === 'en' ? '/portal/tools/wellness-lab.html' : '/portal/tools/wellness-lab.html?lang=' + state.lang;
+    buildAxes();
+    if (!document.getElementById('resultCard').hidden) renderResult(false);
+  }
+
+  function showToast(msg) {
+    var toast = document.getElementById('statusToast');
+    if (toast) toast.textContent = msg;
+  }
+
+  function init() {
+    state.lang = detectLang();
+    loadLocal();
+    var select = document.getElementById('langSelect');
+    if (select) {
+      select.value = state.lang;
+      select.addEventListener('change', function () {
+        state.lang = select.value;
+        var u = new URL(window.location.href);
+        u.searchParams.set('lang', state.lang);
+        window.history.replaceState({}, '', u.toString());
+        applyI18n();
+      });
+    }
+    var ni = document.getElementById('noteInput');
+    if (ni && state.note) ni.value = state.note;
+
+    document.getElementById('runBtn').addEventListener('click', function () { renderResult(true); });
+    document.getElementById('resetBtn').addEventListener('click', function () {
+      AXES.forEach(function (a) { state.vals[a.id] = 3; });
+      state.note = '';
+      if (ni) ni.value = '';
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      document.getElementById('resultCard').hidden = true;
+      buildAxes();
+    });
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      var txt = document.getElementById('scriptOut').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
+      }
+    });
+    document.getElementById('shareBtn').addEventListener('click', function () {
+      var shareUrl = "https://dopabrain.com/portal/tools/agentic-ai-2027-career-calm-audit.html" + (state.lang === 'en' ? '' : '?lang=' + state.lang);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(function () { showToast(t('shared')); }).catch(function () {});
+      }
+    });
+    document.getElementById('storyCardBtn').addEventListener('click', function () {
+      if (!window.DopaBrainStoryCard) return;
+      var res = compute();
+      var isKo = state.lang === 'ko';
+      window.DopaBrainStoryCard.downloadStoryCard({
+        slug: "agentic-ai-2027-career-calm-audit",
+        filename: "dopabrain-agentic-ai-2027-career-calm-audit-card.png",
+        badge: "2027 CAREER RESILIENCE • AI-ERA ANXIETY & HUMAN EDGE AUDIT",
+        headline: isKo ? res.tier.koT : res.tier.enT,
+        subtitle: t('meterLabel') + ': ' + res.pct + '%',
+        metrics: [
+          { label: 'Index', value: res.pct + '%' },
+          { label: 'Mode', value: res.band.toUpperCase() }
+        ],
+        quote: isKo ? res.tier.koS : res.tier.enS,
+        accent: "#38bdf8",
+        accent2: "#6366f1"
+      });
+      showToast(t('savedCard'));
+    });
+
+    window.i18n = {
+      getLanguage: function () { return state.lang; },
+      setLanguage: function (l) { if (SUPPORTED.indexOf(l) !== -1) { state.lang = l; applyI18n(); } },
+      t: t
+    };
+
+    applyI18n();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

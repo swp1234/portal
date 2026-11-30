@@ -1,0 +1,440 @@
+/* Quitter’s Day (Jan 10) Habit Slump Rescue Kit
+ * 100% browser-local, deterministic, XSS-safe (textContent only), privacy-safe, 12 languages.
+ */
+(function () {
+  'use strict';
+
+  var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
+  var UI = {
+  "en": {
+    "title": "Quitter’s Day (Jan 10) Habit Slump Rescue Kit | DopaBrain",
+    "metaDesc": "Did your 2027 New Year routine already slip in week two? Diagnose the exact friction point without shame and restart with a 2-minute Non-Zero Day rescue plan.",
+    "kicker": "2027 JANUARY RESCUE • QUITTER’S DAY HABIT SLUMP KIT",
+    "heroTitle": "Quitter’s Day (Jan 10) Habit Slump Rescue Kit",
+    "heroLead": "Did your 2027 New Year routine already slip in week two? Diagnose the exact friction point without shame and restart with a 2-minute Non-Zero Day rescue plan.",
+    "chip1": "5 Slip Triggers",
+    "chip2": "Zero-Shame Restart",
+    "chip3": "100% Private (Local)",
+    "step1Badge": "STEP 1 • IDENTIFY WHY YOUR JANUARY ROUTINE STALLED (1 = LOW, 5 = MAIN BLOCKER)",
+    "step1Title": "What tripped up your routine this week?",
+    "step1Sub": "Your answers stay 100% private in your local browser—zero personal details are ever sent anywhere.",
+    "inputLabel": "Optional: The 1 stalled habit I want to shrink and rescue today (100% local):",
+    "ctaBtn": "Rescue My January Habit Now",
+    "resultBadge": "STEP 2 • YOUR ZERO-SHAME HABIT RESCUE PROTOCOL",
+    "noteTitle": "Habit Being Rescued Today",
+    "meterLabel": "Restart Readiness Index",
+    "scriptTitle": "Anti-Shame Self-Talk to Beat the \"What-the-Hell Effect\"",
+    "stepsTitle": "3 Steps to Turn a Missed Week Into a 2027 Comeback",
+    "stickyTitle": "Ready to rebuild a gentle, zero-guilt daily streak?",
+    "stickySub": "Open the free local Habit Tracker",
+    "stickyBtn": "Habit Tracker →",
+    "skip": "Skip to Tool",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Language:",
+    "resetBtn": "Reset",
+    "storyBtn": "Save 1080×1920 Summary Card (PNG)",
+    "copyBtn": "Copy Script",
+    "shareBtn": "Share Tool",
+    "faqTitle": "Frequently Asked Questions",
+    "refTitle": "Psychological Frameworks & References",
+    "discTitle": "Editorial Self-Reflection Disclaimer:",
+    "discText": "This interactive workspace is an educational self-reflection tool, not clinical diagnosis or medical treatment.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "copied": "Plan script copied!",
+    "shared": "Tool link copied!",
+    "savedCard": "1080×1920 PNG Summary Card saved!"
+  },
+  "ko": {
+    "title": "작심삼일·퀴터스 데이(1월 둘째 주) 습관 복구 키트 | DopaBrain",
+    "metaDesc": "1월 둘째 주에 흔들린 2027 새해 습관을 자책 없이 진단하고 2분 비제로 데이로 즉시 복구합니다.",
+    "kicker": "2027 1월 구출 · 작심삼일·퀴터스 데이(1월 둘째 주) 습관 복구 키트",
+    "heroTitle": "작심삼일·퀴터스 데이(1월 둘째 주) 습관 복구 키트",
+    "heroLead": "1월 둘째 주에 흔들린 2027 새해 습관을 자책 없이 진단하고 2분 비제로 데이로 즉시 복구합니다.",
+    "chip1": "5가지 이탈 원인",
+    "chip2": "자책 없는 재시작",
+    "chip3": "100% 로컬 비공개",
+    "step1Badge": "1단계 • 1월 루틴이 멈춘 진짜 마찰 지점 찾기 (1 = 낮음, 5 = 주원인)",
+    "step1Title": "이번 주 새해 루틴의 흐름을 끊은 가장 큰 요인은 무엇인가요?",
+    "step1Sub": "모든 답변과 메모는 내 브라우저 안에만 저장되며 외부 서버로 전송되지 않습니다.",
+    "inputLabel": "선택: 오늘 2분 버전으로 줄여서 되살릴 습관 1가지 (100% 로컬):",
+    "ctaBtn": "내 1월 습관 구출 플랜 보기",
+    "resultBadge": "2단계 • 자책 없는 1월 습관 복구 프로토콜",
+    "noteTitle": "오늘 복구할 습관",
+    "meterLabel": "재시작 탄력성 지수",
+    "scriptTitle": "포기 충동(\"이미 망했어\")을 끊는 자기 대화 1문장",
+    "stepsTitle": "끊긴 흐름을 2027년 반등으로 바꾸는 3단계 복구법",
+    "stickyTitle": "자책 없이 오늘부터 2분 루틴을 다시 기록해 볼까요?",
+    "stickySub": "무료 로컬 습관 트래커 열기",
+    "stickyBtn": "습관 트래커 →",
+    "skip": "도구 본문으로 이동",
+    "back": "← 멘탈 웰니스 랩",
+    "langLabel": "언어:",
+    "resetBtn": "초기화",
+    "storyBtn": "1080×1920 요약 카드 저장 (PNG)",
+    "copyBtn": "문장 복사",
+    "shareBtn": "도구 공유",
+    "faqTitle": "자주 묻는 질문",
+    "refTitle": "심리학적 프레임워크 및 참고문헌",
+    "discTitle": "편집 및 자기성찰 안내:",
+    "discText": "본 인터랙티브 도구는 교육용 자기성찰 도구이며 임상 진단이나 의학적 치료가 아닙니다.",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "copied": "맞춤 문장을 복사했습니다!",
+    "shared": "도구 링크를 복사했습니다!",
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+  },
+  "zh": {
+    "title": "一月“放弃日”习惯低谷救援工具包 | DopaBrain",
+    "heroTitle": "一月“放弃日”习惯低谷救援工具包",
+    "heroLead": "2027新年计划第二周卡壳了？无自责定位摩擦点，用2分钟重启法找回节奏。",
+    "back": "← Wellness Lab"
+  },
+  "ja": {
+    "title": "1月「挫折の日」三日坊主レスキューキット | DopaBrain",
+    "heroTitle": "1月「挫折の日」三日坊主レスキューキット",
+    "heroLead": "1月第2週に止まった2027年の習慣を責めずに見直し、2分最小ステップで再起動します。",
+    "back": "← Wellness Lab"
+  },
+  "es": {
+    "title": "Kit de Rescate del Día del Abandono (Enero 2027) | DopaBrain",
+    "heroTitle": "Kit de Rescate del Día del Abandono (Enero 2027)",
+    "heroLead": "¿Falló tu hábito en la semana 2? Detecta la fricción sin culpa y reinicia con 2 minutos hoy.",
+    "back": "← Wellness Lab"
+  },
+  "pt": {
+    "title": "Kit de Resgate do Dia da Desistência (Janeiro 2027) | DopaBrain",
+    "heroTitle": "Kit de Resgate do Dia da Desistência (Janeiro 2027)",
+    "heroLead": "Seu hábito de 2027 travou na 2ª semana? Elimine a culpa e recomece com 2 minutos hoje.",
+    "back": "← Wellness Lab"
+  },
+  "de": {
+    "title": "Quitter’s Day (Januar) Gewohnheits-Rettungskit | DopaBrain",
+    "heroTitle": "Quitter’s Day (Januar) Gewohnheits-Rettungskit",
+    "heroLead": "Neujahrsvorsatz in Woche 2 gestockt? Finde die Reibung ohne Scham und starte mit 2 Minuten neu.",
+    "back": "← Wellness Lab"
+  },
+  "fr": {
+    "title": "Kit Sauvetage du « Quitter’s Day » (Janvier 2027) | DopaBrain",
+    "heroTitle": "Kit Sauvetage du « Quitter’s Day » (Janvier 2027)",
+    "heroLead": "Habitude en panne en semaine 2 ? Repérez la friction sans culpabilité et relancez en 2 min.",
+    "back": "← Wellness Lab"
+  },
+  "ru": {
+    "title": "Спасатель привычек «Дня отказов» (январь 2027) | DopaBrain",
+    "heroTitle": "Спасатель привычек «Дня отказов» (январь 2027)",
+    "heroLead": "Январская привычка сорвалась на 2-й неделе? Снимите стыд и вернитесь через шаг в 2 минуты.",
+    "back": "← Wellness Lab"
+  },
+  "hi": {
+    "title": "जनवरी क्विटर्स डे हैबिट रेस्क्यू किट (2027) | DopaBrain",
+    "heroTitle": "जनवरी क्विटर्स डे हैबिट रेस्क्यू किट (2027)",
+    "heroLead": "दूसरे हफ्ते में टूटी आदत को बिना अपराधबोध के 2-मिनट प्लान से फिर शुरू करें।",
+    "back": "← Wellness Lab"
+  },
+  "id": {
+    "title": "Kit Penyelamat Quitter’s Day (Januari 2027) | DopaBrain",
+    "heroTitle": "Kit Penyelamat Quitter’s Day (Januari 2027)",
+    "heroLead": "Resolusi 2027 macet di minggu kedua? Temukan hambatannya tanpa rasa bersalah & mulai 2 menit.",
+    "back": "← Wellness Lab"
+  },
+  "tr": {
+    "title": "Ocak Pes Etme Günü Alışkanlık Kurtarma Kiti | DopaBrain",
+    "heroTitle": "Ocak Pes Etme Günü Alışkanlık Kurtarma Kiti",
+    "heroLead": "2. haftada aksayan 2027 alışkanlığını suçluluk duymadan 2 dakikalık adımla yeniden başlatın.",
+    "back": "← Wellness Lab"
+  }
+};
+  var AXES = [
+  {
+    "id": "shame_spiral",
+    "en": "What-the-Hell Effect — Thinking \"I missed 3 days so January is ruined anyway\"",
+    "ko": "포기 연쇄 효과 — \"3일 빠졌으니 이번 달은 이미 망했다\"며 통째로 놓아 버림"
+  },
+  {
+    "id": "oversized_scope",
+    "en": "Oversized Daily Scope — The target takes 45–60 min and clashes with real weekday schedules",
+    "ko": "과도한 일일 분량 — 45~60분이 필요해 평일 현실 일정과 계속 충돌함"
+  },
+  {
+    "id": "high_start_friction",
+    "en": "Setup Friction — Too many steps, commutes, or apps required before starting",
+    "ko": "시작 마찰 과다 — 준비물·이동·앱 세팅 단계가 많아 시작 전부터 지침"
+  },
+  {
+    "id": "evening_depletion",
+    "en": "Late-Day Scheduling — Saving the hardest habit for 9 PM when willpower is empty",
+    "ko": "밤 시간 배치 — 의지력이 바닥난 밤 9시에 가장 어려운 습관을 배치함"
+  },
+  {
+    "id": "invisible_progress",
+    "en": "Zero Early Reward — Feeling bored because visible results take 6+ weeks",
+    "ko": "초기 보상 부재 — 눈에 띄는 변화까지 시간이 걸려 2주차에 지루해짐"
+  }
+];
+  var TIERS = {
+  "low": {
+    "enT": "Slump Alert — Shrink Scope by 80% & Log One 2-Minute Win Today",
+    "koT": "이탈 위기 — 목표 분량을 80% 줄이고 오늘 2분 성공 1회만 기록하세요",
+    "enD": "Research shows self-criticism after a slip predicts quitting, whereas cutting scope and restarting immediately predicts long-term success.",
+    "koD": "연구에 따르면 실수 후 자책은 완전 포기로 이어지지만, 분량을 과감히 줄여 당일 재시작하면 장기 유지율이 크게 올라갑니다.",
+    "enS": "\"A missed week is data about system friction, not a verdict on my character. Today I am logging a 2-minute comeback rep.\"",
+    "koS": "\"며칠 빠진 것은 내 의지 부족이 아니라 시스템 마찰 데이터일 뿐이다. 오늘은 2분짜리 복귀 1회만 기록한다.\"",
+    "enL": [
+      "Cut the habit duration by 80% for the next 7 days (e.g., 50 min -> 10 min).",
+      "Move the cue earlier in the day before evening decision fatigue hits.",
+      "Do a 2-minute version right now to break the zero-day streak."
+    ],
+    "koL": [
+      "앞으로 7일간 습관 분량을 80% 줄이세요(예: 50분 → 10분).",
+      "저녁 결정 피로가 오기 전 오전·점심 트리거로 시간대를 앞당기세요.",
+      "지금 당장 2분 버전을 실행해 공백 일수를 오늘 끊으세요."
+    ]
+  },
+  "mid": {
+    "enT": "Recoverable Dip — Remove One Friction Step & Apply Never-Miss-Twice",
+    "koT": "충분히 복구 가능 — 시작 마찰 1개만 제거하고 이틀 연속 공백만 막으세요",
+    "enD": "You do not need a Monday reset—just lower the setup barrier and restart on the very next cue.",
+    "koD": "다음 월요일을 기다릴 필요 없습니다. 준비 단계 1개만 줄이고 바로 다음 루틴 신호에 이어 가세요.",
+    "enS": "\"I don’t need a perfect streak; I just need to restart faster than last year.\"",
+    "koS": "\"완벽한 연속 기록은 필요 없다. 작년보다 더 빠르게 다시 시작하면 된다.\"",
+    "enL": [
+      "Eliminate 1 prep obstacle tonight (lay out gear or open the tab).",
+      "Pair the habit with a pleasant cue (favorite playlist or tea).",
+      "Celebrate the restart itself—restarting is the real skill."
+    ],
+    "koL": [
+      "오늘 밤 준비 장애물 1가지를 미리 치워 두세요.",
+      "좋아하는 음악·차 한 잔 같은 즉각적 보상과 습관을 묶으세요.",
+      "완벽함보다 \"다시 시작한 행동 자체\"를 기록하고 칭찬하세요."
+    ]
+  },
+  "high": {
+    "enT": "Resilient Momentum — Flexible Consistency Beats Rigid Perfection",
+    "koT": "유연한 지속력 — 완벽주의보다 유연한 회복력이 2027년을 지킵니다",
+    "enD": "You already know how to adjust scope instead of quitting. Keep your weekly check-in light.",
+    "koD": "포기 대신 강도를 조율할 줄 아는 상태입니다. 가벼운 주간 점검만 유지하세요.",
+    "enS": "\"Consistency is a dial I can turn from 10 to 2, never an on/off switch.\"",
+    "koS": "\"꾸준함은 켜고 끄는 스위치가 아니라, 10에서 2로 조절하는 다이얼이다.\"",
+    "enL": [
+      "Define a 1–10 dial for your key habit.",
+      "Log one weekly reflection on what felt effortless.",
+      "Protect sleep first whenever energy dips."
+    ],
+    "koL": [
+      "핵심 습관의 강도를 1~10 다이얼로 정해 두세요.",
+      "매주 가장 수월했던 요인을 1줄 기록하세요.",
+      "에너지가 떨어지는 날엔 습관보다 수면을 최우선으로 지키세요."
+    ]
+  }
+};
+  var STORAGE_KEY = "dopabrain_quitters_day_2027_v1";
+  var state = { lang: 'en', vals: {}, note: '' };
+  AXES.forEach(function (a) { state.vals[a.id] = 3; });
+
+  function detectLang() {
+    var p = new URLSearchParams(window.location.search).get('lang');
+    if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function t(key) {
+    return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function sendSafeEvent(band) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', "quitters_day_2027_complete", {
+        tool_slug: "quitters-day-january-habit-rescue",
+        result_band: band,
+        locale: state.lang
+      });
+    }
+  }
+
+  function buildAxes() {
+    var wrap = document.getElementById('axisList');
+    if (!wrap) return;
+    wrap.textContent = '';
+    AXES.forEach(function (ax) {
+      var row = document.createElement('div');
+      row.className = 'axis-row';
+      var head = document.createElement('div');
+      head.className = 'axis-head';
+      var lbl = document.createElement('label');
+      lbl.setAttribute('for', 'ax-' + ax.id);
+      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var val = document.createElement('span');
+      val.className = 'axis-val';
+      val.textContent = state.vals[ax.id] + ' / 5';
+      head.appendChild(lbl);
+      head.appendChild(val);
+
+      var inp = document.createElement('input');
+      inp.type = 'range';
+      inp.min = '1';
+      inp.max = '5';
+      inp.value = String(state.vals[ax.id]);
+      inp.id = 'ax-' + ax.id;
+      inp.className = 'axis-range';
+      inp.addEventListener('input', function () {
+        state.vals[ax.id] = Number(inp.value);
+        val.textContent = inp.value + ' / 5';
+        saveLocal();
+      });
+      row.appendChild(head);
+      row.appendChild(inp);
+      wrap.appendChild(row);
+    });
+  }
+
+  function compute() {
+    var sum = 0;
+    AXES.forEach(function (a) { sum += Number(state.vals[a.id]) || 3; });
+    var pct = Math.round(((25 - sum) / 20) * 100);
+    var band = pct < 38 ? 'low' : pct < 70 ? 'mid' : 'high';
+    return { pct: pct, band: band, tier: TIERS[band] };
+  }
+
+  function renderResult(emit) {
+    var inp = document.getElementById('noteInput');
+    state.note = inp ? inp.value.trim() : '';
+    var res = compute();
+    var isKo = state.lang === 'ko';
+
+    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
+    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('pctOut').textContent = res.pct + '%';
+    document.getElementById('pctBar').style.width = res.pct + '%';
+    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+
+    var nb = document.getElementById('noteBox');
+    var no = document.getElementById('noteOut');
+    if (state.note) {
+      no.textContent = state.note;
+      nb.hidden = false;
+    } else {
+      no.textContent = '';
+      nb.hidden = true;
+    }
+
+    var ul = document.getElementById('actionList');
+    ul.textContent = '';
+    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+      var li = document.createElement('li');
+      li.textContent = item;
+      ul.appendChild(li);
+    });
+
+    document.getElementById('resultCard').hidden = false;
+    saveLocal();
+    if (emit) sendSafeEvent(res.band);
+  }
+
+  function saveLocal() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ vals: state.vals, note: state.note })); } catch (_) {}
+  }
+
+  function loadLocal() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var p = JSON.parse(raw);
+      if (p.vals && typeof p.vals === 'object') state.vals = Object.assign(state.vals, p.vals);
+      if (typeof p.note === 'string') state.note = p.note;
+    } catch (_) {}
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = state.lang;
+    document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var val = t(key);
+      if (!val) return;
+      if (el.tagName === 'META') el.setAttribute('content', val);
+      else el.textContent = val;
+    });
+    var back = document.getElementById('backLink');
+    if (back) back.href = state.lang === 'en' ? '/portal/tools/wellness-lab.html' : '/portal/tools/wellness-lab.html?lang=' + state.lang;
+    buildAxes();
+    if (!document.getElementById('resultCard').hidden) renderResult(false);
+  }
+
+  function showToast(msg) {
+    var toast = document.getElementById('statusToast');
+    if (toast) toast.textContent = msg;
+  }
+
+  function init() {
+    state.lang = detectLang();
+    loadLocal();
+    var select = document.getElementById('langSelect');
+    if (select) {
+      select.value = state.lang;
+      select.addEventListener('change', function () {
+        state.lang = select.value;
+        var u = new URL(window.location.href);
+        u.searchParams.set('lang', state.lang);
+        window.history.replaceState({}, '', u.toString());
+        applyI18n();
+      });
+    }
+    var ni = document.getElementById('noteInput');
+    if (ni && state.note) ni.value = state.note;
+
+    document.getElementById('runBtn').addEventListener('click', function () { renderResult(true); });
+    document.getElementById('resetBtn').addEventListener('click', function () {
+      AXES.forEach(function (a) { state.vals[a.id] = 3; });
+      state.note = '';
+      if (ni) ni.value = '';
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      document.getElementById('resultCard').hidden = true;
+      buildAxes();
+    });
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      var txt = document.getElementById('scriptOut').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
+      }
+    });
+    document.getElementById('shareBtn').addEventListener('click', function () {
+      var shareUrl = "https://dopabrain.com/portal/tools/quitters-day-january-habit-rescue.html" + (state.lang === 'en' ? '' : '?lang=' + state.lang);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(function () { showToast(t('shared')); }).catch(function () {});
+      }
+    });
+    document.getElementById('storyCardBtn').addEventListener('click', function () {
+      if (!window.DopaBrainStoryCard) return;
+      var res = compute();
+      var isKo = state.lang === 'ko';
+      window.DopaBrainStoryCard.downloadStoryCard({
+        slug: "quitters-day-january-habit-rescue",
+        filename: "dopabrain-quitters-day-january-habit-rescue-card.png",
+        badge: "2027 JANUARY RESCUE • QUITTER’S DAY HABIT SLUMP KIT",
+        headline: isKo ? res.tier.koT : res.tier.enT,
+        subtitle: t('meterLabel') + ': ' + res.pct + '%',
+        metrics: [
+          { label: 'Index', value: res.pct + '%' },
+          { label: 'Mode', value: res.band.toUpperCase() }
+        ],
+        quote: isKo ? res.tier.koS : res.tier.enS,
+        accent: "#0ea5e9",
+        accent2: "#6366f1"
+      });
+      showToast(t('savedCard'));
+    });
+
+    window.i18n = {
+      getLanguage: function () { return state.lang; },
+      setLanguage: function (l) { if (SUPPORTED.indexOf(l) !== -1) { state.lang = l; applyI18n(); } },
+      t: t
+    };
+
+    applyI18n();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
