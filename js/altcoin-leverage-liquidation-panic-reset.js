@@ -439,27 +439,47 @@
   {
     "id": "revenge_deposit",
     "en": "Revenge-Deposit Urge — Feeling compelled to transfer fresh cash right now to win it back",
-    "ko": "복구 입금 충동 — 지금 바로 계좌에서 돈을 더 넣어 오늘 안에 만회하고 싶음"
+    "ko": "복구 입금 충동 — 지금 바로 계좌에서 돈을 더 넣어 오늘 안에 만회하고 싶음",
+    "zh": "报复性补仓充值 — 亏完立刻想从银行卡再转钱回本",
+    "ja": "取り返し入金衝動 — 損失直後に銀行から追加入金したくなる",
+    "de": "Rache-Einzahlung — Sofort frisches Geld nachschießen wollen",
+    "fr": "Dépôt de revanche — Envie de virer encore de l’argent pour se refaire"
   },
   {
     "id": "somatic_shock",
     "en": "Physical Adrenaline Spike — Tight chest, shallow breathing, or shaky hands staring at red PnL",
-    "ko": "신체 쇼크 반응 — 빨간 손익창을 보며 가슴이 답답하고 숨이 얕아지며 손이 떨림"
+    "ko": "신체 쇼크 반응 — 빨간 손익창을 보며 가슴이 답답하고 숨이 얕아지며 손이 떨림",
+    "zh": "躯体应激反应 — 盯着红色亏损失衡，胸口发闷、呼吸急促手发抖",
+    "ja": "身体のショック反応 — 胸の締め付け・浅い呼吸・手の震えがある",
+    "de": "Körperlicher Schock — Enge Brust, flacher Atem oder zittrige Hände",
+    "fr": "Choc physique — Poitrine serrée, souffle court ou mains qui tremblent"
   },
   {
     "id": "leverage_escalation",
     "en": "Leverage Escalation — Thinking higher leverage is the only shortcut back to break-even",
-    "ko": "배율 상승 유혹 — 원금 회복을 위해 배율을 더 높여야 할 것 같은 위험한 조급함"
+    "ko": "배율 상승 유혹 — 원금 회복을 위해 배율을 더 높여야 할 것 같은 위험한 조급함",
+    "zh": "加倍杠杆诱惑 — 觉得只有拉高倍数才能快速回到成本价",
+    "ja": "ハイレバ誘惑 — 倍率を上げないと元本回復できない気がする",
+    "de": "Hebel-Eskalation — Glauben, nur höherer Hebel rette den Break-Even",
+    "fr": "Escalade du levier — Croire qu’un levier plus fort est la seule issue"
   },
   {
     "id": "shame_isolation",
     "en": "Secrecy & Shame Spiral — Hiding the screen and spiraling alone instead of stepping outside",
-    "ko": "고립·자책 루프 — 아무에게도 말하지 못하고 어두운 방에서 혼자 화면만 노려봄"
+    "ko": "고립·자책 루프 — 아무에게도 말하지 못하고 어두운 방에서 혼자 화면만 노려봄",
+    "zh": "隐瞒与自责孤立 — 不敢告诉任何人，独自躲在暗处死盯屏幕",
+    "ja": "孤立と自責ループ — 誰にも言えず暗い部屋で画面だけ睨み続ける",
+    "de": "Scham & Isolation — Allein im Dunkeln vor dem Bildschirm grübeln",
+    "fr": "Honte et isolement — Cacher l’écran et ruminer seul dans le noir"
   },
   {
     "id": "sleep_destruction",
     "en": "Overnight Watch — Sacrificing sleep to stare at 24/7 funding rates and liquidation levels",
-    "ko": "밤샘 차트 감시 — 잠을 포기하고 새벽 내내 펀딩비와 청산가만 계산함"
+    "ko": "밤샘 차트 감시 — 잠을 포기하고 새벽 내내 펀딩비와 청산가만 계산함",
+    "zh": "通宵盯盘煎熬 — 牺牲睡眠整夜盯着 24 小时强平线与资金费率",
+    "ja": "徹夜チャート監視 — 睡眠を削り深夜も清算価格と金利を見続ける",
+    "de": "Schlafraub — Nachts wachbleiben wegen Liquidations- und Funding-Werten",
+    "fr": "Nuit blanche — Sacrifier son sommeil pour surveiller la liquidation"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "지금 당장 거래소 입금 앱을 24시간 닫고 이체 충동을 차단하세요.",
       "화면에서 벗어나 찬물로 세수하고 스마트폰 없이 10분간 걸으세요.",
       "따뜻한 식사와 7시간 숙면 후 내일 밝은 낮에 차분히 돌아보세요."
+    ],
+    "zhT": "急性交感神经休克 — 立刻锁死交易所 24 小时，优先保住现金",
+    "zhD": "神经经济学证明：大额亏损休克后数小时内，前额叶风险计算能力几乎停摆。此刻最高价值的决定是零转账、离开屏幕、先恢复生理平稳。",
+    "zhS": "“今天的损失已经止步于此。我绝不让被肾上腺素劫持的 1 小时，偷走下个月的平静与生活费。”",
+    "zhL": [
+      "立刻暂停银行向交易所的所有转账 24 小时。",
+      "离开屏幕，冷水洗脸，不带手机出门散步 10 分钟。",
+      "好好吃一顿热饭并睡满 7 小时，明天阳光下再复盘。"
+    ],
+    "jaT": "急性の交感神経ショック — 取引所を24時間閉じ、まず現金を守ってください",
+    "jaD": "神経経済学では大きな損失ショック直後の数時間、前頭前野のリスク判断力は大きく低下します。今最善の行動は追加入金ゼロと画面終了です。",
+    "jaS": "「今日の損失はここで止める。アドレナリンに奪われた1時間に、来月の平穏まで渡さない。」",
+    "jaL": [
+      "今すぐ銀行から取引所への送金を24時間ロックしてください。",
+      "画面から離れて冷水で顔を洗い、スマホを持たず10分歩きましょう。",
+      "温かい食事と7時間以上の睡眠をとり、明日の昼に落ち着いて見直します。"
+    ],
+    "deT": "Akuter Schockzustand — Börse 24 Stunden schließen & Cash schützen",
+    "deD": "Neuroökonomie zeigt: Nach akutem Verlustschock fällt rationale Risikobewertung stundenlang aus. Null Einzahlungen und Abstand sind jetzt der klügste Schritt.",
+    "deS": "„Der heutige Verlust endet genau hier. Keine einzige Adrenalin-Stunde darf mir den Frieden nächsten Monat rauben.“",
+    "deL": [
+      "Sperre sofort für 24 Stunden jede Bank-Überweisung zur Börse.",
+      "Geh vom Bildschirm weg, kaltes Wasser ins Gesicht, 10 Minuten ohne Handy gehen.",
+      "Iss etwas Warmes und schlafe 7+ Stunden vor jeder weiteren Überlegung."
+    ],
+    "frT": "Choc sympathique aigu — Fermez la plateforme 24h et protégez votre cash",
+    "frD": "La neuroéconomie montre qu’après une perte brutale, le jugement du risque s’effondre plusieurs heures. Zéro virement et distance physique sont la priorité.",
+    "frS": "« La perte d’aujourd’hui s’arrête ici. Je refuse qu’une heure sous adrénaline vole la paix du mois prochain. »",
+    "frL": [
+      "Bloquez tout virement bancaire vers la plateforme pendant 24 heures.",
+      "Quittez l’écran, eau fraîche sur le visage, marchez 10 minutes sans téléphone.",
+      "Mangez un vrai repas et dormez 7h+ avant de réexaminer quoi que ce soit."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "오늘 밤 시세 급등락 알림과 자극적 리딩·커뮤니티 방을 뮤트하세요.",
       "앱을 다시 열기 전 생리적 한숨 호흡을 5회 진행하세요.",
       "참고: 본 도구는 행동심리 자기성찰 도구이며 투자 자문이 아닙니다."
+    ],
+    "zhT": "波动压力偏高 — 远离 1 分钟实时跳动，降低感官刺激",
+    "zhD": "你仍有自控力，但高频红绿盈亏正在快速耗空认知电量。",
+    "zhS": "“没有任何一根 K 线能定义我的一年。冷静胜过通宵盯盘。”",
+    "zhL": [
+      "今晚静音爆仓播报机器人与喊单群。",
+      "做 5 次缓慢的生理性叹息呼吸。",
+      "提示：本工具仅为行为心理学自我反思，不构成投资建议。"
+    ],
+    "jaT": "変動ストレス上昇 — 1分足から離れ刺激を下げましょう",
+    "jaD": "制御は保てていますが、激しい損益表示が集中力を消耗させています。",
+    "jaS": "「たった1本のローソク足が自分の1年を決めるわけではない。」",
+    "jaL": [
+      "今夜は清算アラートBotや煽りグループをミュートします。",
+      "アプリに触る前に生理的ため息呼吸を5回行いましょう。",
+      "注記：行動心理の自己振り返りツールであり投資助言ではありません。"
+    ],
+    "deT": "Erhöhter Volatilitäts-Stress — Weg vom Live-Tick & Reize senken",
+    "deD": "Du hast noch Kontrolle, aber schnelle PnL-Sprünge erschöpfen deine Urteilskraft.",
+    "deS": "„Keine einzelne Kerze definiert mein Jahr. Ruhe schlägt Dauer-Starren.“",
+    "deL": [
+      "Schalte Liquidations-Bots und Hype-Gruppen heute Abend stumm.",
+      "Mache 5 ruhige physiologische Seufzer.",
+      "Hinweis: Bildungsorientierte Verhaltensreflexion, keine Finanzberatung."
+    ],
+    "frT": "Stress de volatilité élevé — Éloignez-vous des ticks et baissez la stimulation",
+    "frD": "Vous gardez la main, mais les variations rapides épuisent votre lucidité.",
+    "frS": "« Aucune bougie ne définit mon année. Le calme bat le temps d’écran. »",
+    "frL": [
+      "Mettez en sourdine les bots d’alerte et groupes bruyants ce soir.",
+      "Faites 5 soupirs physiologiques lents.",
+      "Rappel : outil éducatif de psychologie comportementale, pas de conseil financier."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "밤 10시 이후 차트 오프라인 원칙을 계속 유지하세요.",
       "오늘 20분간 화면 없는 산책이나 가벼운 운동으로 환기하세요.",
       "충분히 쉰 맑은 상태에서만 중요한 계획을 점검하세요."
+    ],
+    "zhT": "情绪平稳笃定 — 守住了清醒与生活边界",
+    "zhD": "你能把剧烈波动关在门外，稳稳守护好睡眠与日常节奏。",
+    "zhS": "“我内心的平静与清醒判断，才是最值钱的资产。”",
+    "zhL": [
+      "坚持晚 10 点后彻底远离盘面。",
+      "今天花 20 分钟做无屏幕户外散步或运动。",
+      "只在休息充分、情绪平和时复盘计划。"
+    ],
+    "jaT": "落ち着いた平常心 — 感情と生活の境界をしっかり守れています",
+    "jaD": "相場の喧騒と距離を保ち、睡眠と日常リズムを大切にできています。",
+    "jaS": "「穏やかな日常と判断力こそが、最も大切な資産。」",
+    "jaL": [
+      "22時以降のオフライン原則を続けましょう。",
+      "今日20分間画面を見ない散歩や運動でリフレッシュします。",
+      "十分に休んだ明るい時間帯にだけ計画を確認しましょう。"
+    ],
+    "deT": "Geerdete Gelassenheit — Kopf & Grenzen im Griff",
+    "deD": "Du hältst gesunden Abstand vom Marktlärm und schützt Schlaf und Alltag.",
+    "deS": "„Mein innerer Frieden ist mein wertvollstes Gut.“",
+    "deL": [
+      "Halte deine Offline-Grenze nach 22 Uhr bei.",
+      "Verbringe heute 20 Minuten aktiv ohne Bildschirm.",
+      "Triff Pläne nur ausgeruht und ruhig."
+    ],
+    "frT": "Sang-froid solide — Esprit et limites protégés",
+    "frD": "Vous gardez une distance saine face au bruit des marchés et protégez votre sommeil.",
+    "frS": "« Ma paix d’esprit est mon actif le plus précieux. »",
+    "frL": [
+      "Maintenez vos horaires hors écran après 22h.",
+      "Offrez-vous 20 minutes d’activité physique sans téléphone.",
+      "Faites le point uniquement reposé et lucide."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "altcoin-leverage-liquidation-panic-reset", filename: "dopabrain-altcoin-leverage-liquidation-panic-reset-card.png",
-        badge: "BEHAVIORAL FINANCE PSYCHOLOGY • LIQUIDATION & MARGIN-SHOCK GROUNDING", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "BEHAVIORAL FINANCE PSYCHOLOGY • LIQUIDATION & MARGIN-SHOCK GROUNDING", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#f59e0b", accent2: "#ef4444"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#f59e0b", accent2: "#ef4444"
       });
       showToast(t('savedCard'));
     });

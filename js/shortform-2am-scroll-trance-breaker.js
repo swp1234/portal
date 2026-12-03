@@ -439,27 +439,47 @@
   {
     "id": "slot_machine_next",
     "en": "Slot-Machine Anticipation — Swiping past 6 mediocre clips chasing 1 great dopamine hit",
-    "ko": "슬롯머신 기대감 — 별로인 영상 6개를 넘기며 \"다음엔 대박 재밌는 거\"를 계속 찾음"
+    "ko": "슬롯머신 기대감 — 별로인 영상 6개를 넘기며 \"다음엔 대박 재밌는 거\"를 계속 찾음",
+    "zh": "老虎机式下滑 — 总觉得“下一条肯定更精彩”而停不下来",
+    "ja": "スロット式スワイプ — 「次の1本はもっと面白いはず」と指が止まらない",
+    "de": "Spielautomaten-Swipe — Glauben, der nächste Clip sei der Treffer",
+    "fr": "Swipe machine à sous — Croire que le prochain clip sera enfin le bon"
   },
   {
     "id": "revenge_me_time",
     "en": "Revenge Bedtime Freedom — Refusing to sleep because daytime felt controlled by obligations",
-    "ko": "보복성 자유 시간 — 낮에 내 시간이 없었던 억울함에 잠을 미루며 폰을 놓지 못함"
+    "ko": "보복성 자유 시간 — 낮에 내 시간이 없었던 억울함에 잠을 미루며 폰을 놓지 못함",
+    "zh": "报复性熬夜补偿 — 觉得只有凌晨刷视频的时间才真正属于自己",
+    "ja": "リベンジ自由時間 — 深夜のスクロールだけが自分の時間に思えてしまう",
+    "de": "Rache-Me-Time — Gefühl, nur nachts gehöre dir die Zeit wirklich",
+    "fr": "Temps libre vengeur — Sentir que seule la nuit vous appartient vraiment"
   },
   {
     "id": "zombie_numbness",
     "en": "Zombie Dissociation — Not even enjoying the clips anymore, just numbing exhaustion",
-    "ko": "좀비 멍때리기 — 솔직히 재미도 없는데 끄고 자는 전환 자체가 귀찮아서 계속 넘김"
+    "ko": "좀비 멍때리기 — 솔직히 재미도 없는데 끄고 자는 전환 자체가 귀찮아서 계속 넘김",
+    "zh": "僵尸麻木滑屏 — 视频其实早已无聊，却没有力气按退出键",
+    "ja": "ゾンビ視聴 — もう面白くないのにアプリを閉じる気力すら出ない",
+    "de": "Zombie-Scrollen — Clips machen keinen Spaß mehr, aber du kannst nicht stoppen",
+    "fr": "Scroll zombie — Les vidéos ne vous plaisent plus, mais impossible de fermer"
   },
   {
     "id": "cliffhanger_hook",
     "en": "3-Second Hook Trap — Getting pulled into Part 2 drama, rankings, or shocking endings",
-    "ko": "3초 훅·2편 낚시 — 자극적인 도입부나 결말 궁금증에 계속 붙잡힘"
+    "ko": "3초 훅·2편 낚시 — 자극적인 도입부나 결말 궁금증에 계속 붙잡힘",
+    "zh": "自动连播悬念钩子 — 刚想退出就被下一条前 2 秒的强刺激钩住",
+    "ja": "自動再生フック — 閉じようとした瞬間に次の冒頭2秒に引き込まれる",
+    "de": "Autoplay-Haken — Die ersten 2 Sekunden des nächsten Clips fangen dich sofort",
+    "fr": "Piège lecture auto — Accroché par les 2 premières secondes du clip suivant"
   },
   {
     "id": "hand_proximity",
     "en": "Pillow-Edge Reach — Phone sitting 10 cm from your face in pitch darkness",
-    "ko": "침대 위 초근접 — 어두운 방에서 스마트폰이 얼굴 10cm 앞에 놓여 있음"
+    "ko": "침대 위 초근접 — 어두운 방에서 스마트폰이 얼굴 10cm 앞에 놓여 있음",
+    "zh": "枕边零距离 — 手机就在黑暗枕边，翻个身手指就自动解锁",
+    "ja": "枕元ゼロ距離 — 暗い部屋で手が届く位置にスマホがある",
+    "de": "Handy am Kissen — In Griffweite im Dunkeln direkt neben dem Kopf",
+    "fr": "Téléphone sur l’oreiller — À portée de main dans le noir"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "속으로 5-4-3-2-1을 세고 잠금 버튼을 누른 뒤 팔이 닿지 않는 곳에 뒤집어 두세요.",
       "지금 바로 흑백 모드(수면 집중 모드)를 켜서 화면의 시각적 유혹을 없애세요.",
       "불을 끄고 길게 3번 내쉬며 눈을 감으세요—내일 아침 컨디션이 지금 결정됩니다."
+    ],
+    "zhT": "深度自动连播催眠 — 立刻执行 5-4-3-2-1 物理打断把手机面朝下放下",
+    "zhD": "亚当·奥尔特与安娜·伦布克的研究表明，无限短视频刻意移除了“停止信号”。别和算法拼意志力——靠站起、锁屏、放远 2 米用物理动作 90 秒破局。",
+    "zhS": "“算法永远不会替我喊停，我来做那个按下停止键的人。倒数 5-4-3-2-1，锁屏，面朝下放下。”",
+    "zhL": [
+      "大声或默念 5-4-3-2-1，立刻按侧边电源键锁屏并屏幕朝下。",
+      "起身喝两口水，把充电器插在离床 2 米远的地方。",
+      "若嫌太安静，只开 15 分钟闭眼听的雨声/白噪音助眠。"
+    ],
+    "jaT": "深い自動再生トランス — 5-4-3-2-1の物理動作で今すぐ画面を伏せてください",
+    "jaD": "無限ショート動画は意図的に「終了合図」を消しています。意志力ではなく、電源ボタン→伏せる→2m離すの物理スイッチが90秒で効きます。",
+    "jaS": "「アルゴリズムは永遠に止めてくれない。自分で止める。5・4・3・2・1、ロックして画面を伏せる。」",
+    "jaL": [
+      "5-4-3-2-1と数えて電源ボタンで画面をロックし、裏返して置きます。",
+      "一度立ち上がって水を飲み、スマホをベッドから2m離して充電しましょう。",
+      "静かすぎる時は目を閉じて聴ける雨音・ホワイトノイズ15分タイマーに切替えます。"
+    ],
+    "deT": "Tiefe Autoplay-Trance — Sofort 5-4-3-2-1 physischer Stopp & Bildschirm umdrehen",
+    "deD": "Endlos-Feeds entfernen gezielt jedes Stoppsignal (Adam Alter). Nicht Willenskraft, sondern ein physischer Musterbruch beendet die Trance in 90 Sekunden.",
+    "deS": "„Der Feed wird niemals für mich aufhören – ich bin der Stopp-Knopf. 5-4-3-2-1, Sperrtaste, Display nach unten.“",
+    "deL": [
+      "Zähle 5-4-3-2-1, drücke sofort die Sperrtaste und drehe das Handy um.",
+      "Stehe kurz auf, trinke Wasser und lade das Handy 2 Meter vom Bett entfernt.",
+      "Wechsle bei Bedarf auf geschlossene Augen + 15 Min Regen-/White-Noise-Audio."
+    ],
+    "frT": "Transe de défilement profonde — Coupure physique 5-4-3-2-1 immédiate",
+    "frD": "Les flux infinis suppriment volontairement tout signal d’arrêt (Adam Alter). Seul un geste physique net brise la transe en 90 secondes.",
+    "frS": "« L’algorithme ne s’arrêtera jamais pour moi — c’est moi le bouton stop. 5-4-3-2-1, je verrouille et je retourne l’écran. »",
+    "frL": [
+      "Comptez 5-4-3-2-1, verrouillez l’écran et posez le téléphone face cachée.",
+      "Levez-vous boire de l’eau et branchez le chargeur à 2 mètres du lit.",
+      "Si besoin, passez à un bruit de pluie yeux fermés (minuteur 15 min)."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "숏폼 앱에 15분 자동 시간 제한을 걸어 두세요.",
       "취침 전 마지막 10분은 화면 없는 오디오나 종이책으로 바꾸세요.",
       "오늘 밤 충전기를 침대에서 2걸음 떨어진 곳에 꽂으세요."
+    ],
+    "zhT": "中度惯性刷屏 — 开启黑白灰度模式，瞬间降低屏幕多巴胺诱惑",
+    "zhD": "你已经察觉自己在消耗时间，只需加一道小小摩擦就能轻松停下。",
+    "zhS": "“最后一条之后永远还有下一条，现在停下就赢回了明天的精力。”",
+    "zhL": [
+      "打开手机“颜色滤镜/黑白灰度”模式，让短视频立刻失去色彩刺激。",
+      "给短视频 App 设置晚上 11 点自动限额锁。",
+      "伸展双肩 30 秒，直接准备洗漱入睡。"
+    ],
+    "jaT": "中程度の惰性スクロール — 画面をグレースケールにして刺激を下げましょう",
+    "jaD": "気づけた時点で抜け出せます。小さな物理摩擦を1つ足すだけで止まりやすくなります。",
+    "jaS": "「あと1本の次は永遠にある。今閉じるだけで明日の元気を1時間取り戻せる。」",
+    "jaL": [
+      "スマホのカラーフィルタ（白黒モード）をオンにして視覚刺激を落とします。",
+      "ショート動画アプリに23時の自動時間制限をかけましょう。",
+      "肩を30秒伸ばしてそのまま就寝準備に入ります。"
+    ],
+    "deT": "Moderates Weiterwischen — Graustufen aktivieren & Reibung erhöhen",
+    "deD": "Du hast es früh gemerkt – eine kleine Barriere reicht jetzt, um entspannt auszusteigen.",
+    "deS": "„Nach dem letzten Clip kommt immer noch einer – jetzt aufzuhören schenkt mir morgen Energie.“",
+    "deL": [
+      "Aktiviere Graustufen / Schlafmodus am Handy.",
+      "Setze ein automatisches 23-Uhr-App-Limit für Kurzvideos.",
+      "Strecke deine Schultern 30 Sekunden und geh entspannt schlafen."
+    ],
+    "frT": "Défilement modéré — Passez en niveaux de gris pour couper l’attrait visuel",
+    "frD": "Vous avez repéré la boucle tôt : une petite friction suffit pour fermer sans effort.",
+    "frS": "« Après le dernier clip il y en a toujours un autre : fermer maintenant m’offre de l’énergie demain. »",
+    "frL": [
+      "Activez le mode niveaux de gris dès 23h.",
+      "Fixez une limite quotidienne automatique sur les apps de vidéos courtes.",
+      "Étirez vos épaules 30 secondes et préparez-vous à dormir."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "침실 밖 충전 경계를 꾸준히 유지하세요.",
       "무작위 피드 대신 내가 고른 긴 호흡의 콘텐츠를 즐기세요.",
       "개운하게 깨어나는 아침을 스스로 칭찬하세요."
+    ],
+    "zhT": "清醒掌控注意力 — 算法拉不走你的睡眠",
+    "zhD": "你能有意识地决定何时看、何时停，牢牢守住了大脑多巴胺基线与夜间休息。",
+    "zhS": "“我的注意力和睡眠由我自己掌舵。”",
+    "zhL": [
+      "保持床头无手机的黄金习惯。",
+      "睡前 20 分钟优先阅读纸质书或听轻音乐。",
+      "安心睡个好觉，迎接神清气爽的明天。"
+    ],
+    "jaT": "主導権を握れています — アルゴリズムに睡眠を奪われていません",
+    "jaD": "見る時間と終わる時間を自分で選べています。この心地よいペースを守りましょう。",
+    "jaS": "「自分の注意力と睡眠は自分で舵を握る。」",
+    "jaL": [
+      "枕元にスマホを置かない習慣を続けましょう。",
+      "寝る前20分は紙の本や静かな音で過ごします。",
+      "ぐっすり眠って爽やかな朝を迎えてください。"
+    ],
+    "deT": "Klare Aufmerksamkeits-Kontrolle — Dein Schlaf gehört dir",
+    "deD": "Du bestimmst bewusst, wann du zuschaust und wann Schluss ist.",
+    "deS": "„Meine Aufmerksamkeit und mein Schlaf gehören mir.“",
+    "deL": [
+      "Behalte das handyfreie Schlafzimmer bei.",
+      "Genieße ruhige 20 Minuten ohne Bildschirm vor dem Schlafen.",
+      "Starte morgen erholt und klar in den Tag."
+    ],
+    "frT": "Maîtrise sereine de l’attention — Votre sommeil reste protégé",
+    "frD": "Vous décidez consciemment quand regarder et quand fermer l’écran.",
+    "frS": "« Mon attention et mon sommeil m’appartiennent. »",
+    "frL": [
+      "Gardez le téléphone hors du lit.",
+      "Savourez 20 minutes calmes sans écran avant de dormir.",
+      "Profitez d’une vraie nuit réparatrice."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "shortform-2am-scroll-trance-breaker", filename: "dopabrain-shortform-2am-scroll-trance-breaker-card.png",
-        badge: "DIGITAL DOPAMINE RESET • 2 AM SHORT-FORM TRANCE BREAKER", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "DIGITAL DOPAMINE RESET • 2 AM SHORT-FORM TRANCE BREAKER", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#0ea5e9", accent2: "#8b5cf6"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#0ea5e9", accent2: "#8b5cf6"
       });
       showToast(t('savedCard'));
     });

@@ -439,27 +439,47 @@
   {
     "id": "green_candle_fomo",
     "en": "Green-Candle FOMO — Feeling panicked that everyone else is getting rich right now if you don’t jump in",
-    "ko": "급등 추격 포모(FOMO) — 지금 안 사면 나만 벼락거지 될 것 같은 극심한 조급함"
+    "ko": "급등 추격 포모(FOMO) — 지금 안 사면 나만 벼락거지 될 것 같은 극심한 조급함",
+    "zh": "暴涨踏空焦虑（FOMO）— 感觉不立刻追高就要错过暴富机会",
+    "ja": "急騰飛びつきFOMO — 今買わないと自分だけ取り残される焦り",
+    "de": "Grüne-Kerzen-FOMO — Panik, eine Rallye zu verpassen, wenn man nicht sofort kauft",
+    "fr": "FOMO bougie verte — Panique de rater une hausse si vous n’achetez pas à la seconde"
   },
   {
     "id": "revenge_loss_chase",
     "en": "Revenge-Trading Urge — Wanting to immediately double risk to win back today’s red-day loss",
-    "ko": "복구매매 충동 — 방금 본 손실을 오늘 안에 바로 만회하려고 레버리지·비중을 키우고 싶음"
+    "ko": "복구매매 충동 — 방금 본 손실을 오늘 안에 바로 만회하려고 레버리지·비중을 키우고 싶음",
+    "zh": "报复性回本冲动 — 亏损后想立刻加大仓位或杠杆当天翻盘",
+    "ja": "リベンジ売買衝動 — 今日の損失をすぐ取り返そうとリスクを上げたくなる",
+    "de": "Revenge-Trading-Drang — Nach Verlusten sofort Risiko verdoppeln wollen",
+    "fr": "Revenge trading — Envie de doubler la mise pour effacer une perte du jour"
   },
   {
     "id": "one_min_chart_glued",
     "en": "1-Minute Chart Trance — Staring at live ticks and feeling your heart race on every 0.5% wiggle",
-    "ko": "1분봉 중독 — 실시간 호가창에서 눈을 떼지 못하고 작은 등락마다 심장이 뜀"
+    "ko": "1분봉 중독 — 실시간 호가창에서 눈을 떼지 못하고 작은 등락마다 심장이 뜀",
+    "zh": "1 分钟 K 线盯盘催眠 — 死盯实时波动，每跳动 0.5% 心率飙升",
+    "ja": "1分足チャート依存 — リアルタイム値動きから目が離せず動悸がする",
+    "de": "1-Minuten-Chart-Trance — Auf jeden Tick starren bei rasendem Puls",
+    "fr": "Transe du graphique 1 min — Yeux collés aux ticks avec cœur qui s’emballe"
   },
   {
     "id": "social_hype_trigger",
     "en": "Social-Feed Hype — Acting on a viral X/YouTube/Telegram screenshot instead of your own thesis",
-    "ko": "커뮤니티·숏폼 선동 — 수익 인증샷이나 자극적 썸네일을 보고 충동적으로 흔들림"
+    "ko": "커뮤니티·숏폼 선동 — 수익 인증샷이나 자극적 썸네일을 보고 충동적으로 흔들림",
+    "zh": "社区晒单与喊单诱导 — 被 X / YouTube / 群里的盈利截图牵着鼻子走",
+    "ja": "SNS煽り・爆益スクショ反応 — 自分の根拠より煽り投稿に揺さぶられる",
+    "de": "Social-Hype-Trigger — Auf virale Gewinn-Screenshots statt eigenen Plan reagieren",
+    "fr": "Hype réseaux sociaux — Réagir à des captures de gains plutôt qu’à votre plan"
   },
   {
     "id": "sleep_deprived_trade",
     "en": "Late-Night Fatigue — Making money decisions past midnight when prefrontal impulse control is lowest",
-    "ko": "심야 피로 매매 — 전전두엽 판단력이 바닥난 밤 11시 이후에 큰 결정을 내리려 함"
+    "ko": "심야 피로 매매 — 전전두엽 판단력이 바닥난 밤 11시 이후에 큰 결정을 내리려 함",
+    "zh": "深夜疲惫决策 — 晚上 11 点后前额叶自控力耗尽时仍想做资金决定",
+    "ja": "深夜の疲労判断 — 判断力が落ちた23時以降に大きな売買をしようとする",
+    "de": "Spätabend-Müdigkeit — Nach 23 Uhr bei erschöpfter Selbstkontrolle handeln",
+    "fr": "Fatigue nocturne — Prendre des décisions financières après 23h en étant épuisé"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "지금 바로 1분봉·호가창을 닫고 15분간 스마트폰을 다른 방에 두세요.",
       "찬물 한 잔을 마시고 생리적 한숨 호흡(짧게 두 번 들이마시고 길게 내쉬기)을 3회 하세요.",
       "앱을 다시 열기 전, 진입 근거와 감당 가능한 최대 손실을 종이에 3줄 적어 보세요."
+    ],
+    "zhT": "高情绪失控（Tilt）— 立刻关闭交易 App 15 分钟，先让手离开屏幕",
+    "zhD": "卡尼曼与特沃斯基的前景理论证明：亏损痛苦约为同等收益快乐的 2.25 倍，会瞬间劫持理性风控。现在离开屏幕 15 分钟比任何指标都更能保护本金。",
+    "zhS": "“市场 15 分钟后依然开着。我绝不在心跳加速或刚亏损的激动状态下点击下单。”",
+    "zhL": [
+      "立刻关闭 1 分钟 K 线，把手机放到另一个房间静置满 15 分钟。",
+      "喝一杯冷水并做 3 次生理性叹息呼吸（短吸两次，长呼一次）。",
+      "在重新打开 App 前，先用纸写下你的客观逻辑与可承受最大波动。"
+    ],
+    "jaT": "強い感情ティルト — 今すぐアプリを15分閉じ、注文ボタンから手を離してください",
+    "jaD": "カーネマンのプロスペクト理論では損失の痛みは利益の約2.25倍強く脳を揺さぶります。今15分画面から離れることが最良の防御です。",
+    "jaS": "「相場は15分後も開いている。心拍が高い時や損失直後の興奮状態では絶対に注文しない。」",
+    "jaL": [
+      "今すぐ1分足チャートを閉じ、スマホを別室に15分間置いてください。",
+      "冷たい水を1杯飲み、生理的ため息呼吸を3回ゆっくり行います。",
+      "再開する前に、根拠と許容できる最大変動を紙に3行書き出しましょう。"
+    ],
+    "deT": "Starker emotionaler Tilt — App sofort für 15 Minuten schließen & Hände weg",
+    "deD": "Laut Kahnemans Prospect Theory schmerzen Verluste ~2,25x stärker als gleiche Gewinne. 15 Minuten Abstand schützen dich jetzt besser als jeder Indikator.",
+    "deS": "„Der Markt ist auch in 15 Minuten noch offen. Ich platziere niemals eine Order mit erhöhtem Puls oder direkt nach einem Verlust.“",
+    "deL": [
+      "Schließe den 1-Minuten-Chart und lege dein Handy für 15 Minuten in ein anderes Zimmer.",
+      "Trinke ein Glas kaltes Wasser und mache 3 ruhige physiologische Seufzer.",
+      "Schreibe deine nüchterne These auf Papier, bevor du die App je wieder öffnest."
+    ],
+    "frT": "Tilt émotionnel fort — Fermez l’app 15 minutes avant de toucher un ordre",
+    "frD": "La théorie des perspectives de Kahneman montre que la perte fait ~2,25x plus mal qu’un gain équivalent. 15 minutes de pause protègent mieux que n’importe quel indicateur.",
+    "frS": "« Le marché sera encore ouvert dans 15 minutes. Je ne passe jamais d’ordre le cœur battant ou juste après une perte. »",
+    "frL": [
+      "Fermez le graphique 1 minute et laissez le téléphone dans une autre pièce 15 minutes.",
+      "Buvez un verre d’eau fraîche et faites 3 soupirs physiologiques lents.",
+      "Notez votre thèse calme sur papier avant de rouvrir l’application."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "오늘 바로 실시간 가격 급등락 푸시 알림을 끄세요.",
       "분봉 대신 일봉·주봉 단위로만 시야를 넓혀 보세요.",
       "밤 10시 이후엔 절대 매매 버튼을 누르지 않는 원칙을 고정하세요."
+    ],
+    "zhT": "市场噪音偏高 — 切回日线/周线视角并静音煽动信息流",
+    "zhD": "目前仍在可控范围，但高频推送和短周期波动正在制造虚假的紧迫感。",
+    "zhS": "“噪音按分钟拉扯情绪，提前写好的冷静规则按年守护自己。”",
+    "zhL": [
+      "今天立刻关闭实时涨跌幅推送提醒。",
+      "把 5 分钟图切回日线或周线视角。",
+      "固定一条底线：晚上 10 点后不做任何资金操作。"
+    ],
+    "jaT": "相場ノイズ過多 — 日足・週足に引き、煽りタイムラインを閉じてください",
+    "jaD": "まだ制御可能ですが、リアルタイム通知とSNSノイズが偽の緊急感を作っています。",
+    "jaS": "「ノイズは分単位で心を揺らすが、事前に書いたルールは年単位で自分を守る。」",
+    "jaL": [
+      "今日すぐリアルタイム価格アラート通知をオフにしましょう。",
+      "短期足ではなく日足・週足の広い視点に切り替えます。",
+      "22時以降は一切の売買操作をしないルールを固定しましょう。"
+    ],
+    "deT": "Erhöhtes Marktrauschen — Auf Tages-/Wochenchart zoomen & Hype stummschalten",
+    "deD": "Dein Impuls ist steuerbar, doch Live-Alerts und Social-Hype erzeugen künstliche Dringlichkeit.",
+    "deS": "„Lärm bewegt Kurse im Minutentakt; ruhige schriftliche Regeln schützen mich übers Jahr.“",
+    "deL": [
+      "Schalte heute alle Echtzeit-Preis-Push-Alerts aus.",
+      "Wechsle vom 5-Minuten-Chart auf Tages- oder Wochenansicht.",
+      "Halte fest: keine Finanzentscheidungen nach 22 Uhr."
+    ],
+    "frT": "Bruit de marché élevé — Passez en vue jour/semaine et coupez le hype",
+    "frD": "Vos impulsions restent gérables, mais les alertes en direct créent une fausse urgence.",
+    "frS": "« Le bruit agite les prix à la minute ; les règles écrites à froid protègent sur l’année. »",
+    "frL": [
+      "Désactivez dès aujourd’hui les alertes push de prix en temps réel.",
+      "Passez des bougies 5 min à une vue journalière ou hebdomadaire.",
+      "Fixez une règle simple : aucune décision financière après 22h."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "오늘 충동을 참고 지킨 원칙 1줄을 기록해 두세요.",
       "시세 확인은 하루 최대 2회 정해진 시간으로만 유지하세요.",
       "참고: 본 도구는 행동심리 자기성찰 도구이며 투자 자문이 아닙니다."
+    ],
+    "zhT": "冷静行为纪律 — 遵循规则而非肾上腺素",
+    "zhD": "你正以平稳客观的距离观察波动，没有被短线狂热或恐慌牵着走。",
+    "zhS": "“主动跳过一次冲动操作，本身就是一次漂亮的胜利。”",
+    "zhL": [
+      "记录 1 次今天成功克制冲动的冷静决定。",
+      "保持每天最多 2 次固定查看窗口。",
+      "提示：本工具仅为行为心理学自我反思，不构成任何投资建议。"
+    ],
+    "jaT": "冷静な行動規律 — アドレナリンよりルールを優先できています",
+    "jaD": "値動きに振り回されず、落ち着いた距離感を保てています。",
+    "jaS": "「衝動的な売買を見送れた一日も、立派な勝利である。」",
+    "jaL": [
+      "今日衝動を抑えられた冷静な判断を1行記録しておきましょう。",
+      "相場確認は1日2回の固定時間枠を維持してください。",
+      "注記：本ツールは行動心理セルフチェックであり投資助言ではありません。"
+    ],
+    "deT": "Ruhige Verhaltensdisziplin — Prozess statt Adrenalin",
+    "deD": "Du beobachtest Schwankungen mit klarer emotionaler Distanz statt impulsiv hinterherzujagen.",
+    "deS": "„Einen impulsiven Trade auszulassen ist ebenfalls eine gewinnende Entscheidung.“",
+    "deL": [
+      "Notiere eine ruhige Nicht-Handlung, auf die du stolz bist.",
+      "Behalte maximal 2 feste Check-Zeitfenster pro Tag bei.",
+      "Hinweis: Bildungsorientierte Verhaltensreflexion, keine Finanzberatung."
+    ],
+    "frT": "Discipline calme — Processus plutôt qu’adrénaline",
+    "frD": "Vous observez la volatilité avec recul sans céder à la poursuite impulsive.",
+    "frS": "« Éviter un ordre impulsif est déjà une excellente décision. »",
+    "frL": [
+      "Notez une décision calme dont vous êtes fier aujourd’hui.",
+      "Gardez 2 créneaux de consultation fixes maximum par jour.",
+      "Rappel : outil éducatif de psychologie comportementale, pas un conseil financier."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "crypto-fomo-revenge-trading-breaker", filename: "dopabrain-crypto-fomo-revenge-trading-breaker-card.png",
-        badge: "BEHAVIORAL FINANCE PSYCHOLOGY • FOMO & REVENGE-TRADING BREAKER", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "BEHAVIORAL FINANCE PSYCHOLOGY • FOMO & REVENGE-TRADING BREAKER", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#f59e0b", accent2: "#6366f1"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#f59e0b", accent2: "#6366f1"
       });
       showToast(t('savedCard'));
     });

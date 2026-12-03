@@ -439,27 +439,47 @@
   {
     "id": "4pm_drop",
     "en": "4 PM Mood Drop — Feeling a sudden heaviness as daylight fades on Sunday afternoon",
-    "ko": "오후 4시 기분 급락 — 일요일 해가 기울기 시작하면 갑자기 명치가 답답해짐"
+    "ko": "오후 4시 기분 급락 — 일요일 해가 기울기 시작하면 갑자기 명치가 답답해짐",
+    "zh": "周日下午 4 点情绪骤降 — 太阳一落山胸口就开始莫名发闷",
+    "ja": "日曜16時の気分急落 — 夕方になると急に胸が重くなる",
+    "de": "16-Uhr-Stimmungstief — Am späten Sonntagnachmittag wird die Brust eng",
+    "fr": "Chute de 16h le dimanche — Poids sur la poitrine dès que le jour baisse"
   },
   {
     "id": "inbox_fear",
     "en": "Unopened-Inbox Dread — Worrying about vague Monday tasks without having them written down",
-    "ko": "미확인 업무 불안 — 구체적으로 적지 않은 월요일 할 일들이 머릿속에서 거대하게 부풀어 오름"
+    "ko": "미확인 업무 불안 — 구체적으로 적지 않은 월요일 할 일들이 머릿속에서 거대하게 부풀어 오름",
+    "zh": "未打开收件箱恐惧 — 没写下来的周一待办在脑中无限膨胀",
+    "ja": "未確認タスク不安 — 書き出していない月曜の仕事が頭の中で巨大化する",
+    "de": "Posteingang-Furcht — Unklare Montagsaufgaben blähen sich im Kopf riesig auf",
+    "fr": "Peur de la boîte mail — Tâches floues du lundi qui gonflent dans la tête"
   },
   {
     "id": "weekend_guilt",
     "en": "\"Wasted Weekend\" Guilt — Feeling stressed that you didn’t rest or accomplish \"enough\"",
-    "ko": "주말 허무감 — \"주말에 제대로 쉬지도, 생산적으로 보내지도 못했다\"는 자책감"
+    "ko": "주말 허무감 — \"주말에 제대로 쉬지도, 생산적으로 보내지도 못했다\"는 자책감",
+    "zh": "“周末虚度”内疚 — 总觉得既没好好休息又没搞出什么成果",
+    "ja": "「週末を無駄にした」罪悪感 — 十分休めず成果もなかったと責めてしまう",
+    "de": "„Verschwendetes Wochenende“-Schuld — Gefühl, nicht genug erholt oder geschafft zu haben",
+    "fr": "Culpabilité du week-end — Impression de ne pas avoir assez profité ou reposé"
   },
   {
     "id": "sunday_insomnia",
     "en": "Sunday Night Insomnia — Tossing and turning specifically on Sunday night before the alarm",
-    "ko": "일요일 불면 — 평일엔 잘 자다가 유독 일요일 밤에만 잠이 안 오고 새벽에 깸"
+    "ko": "일요일 불면 — 평일엔 잘 자다가 유독 일요일 밤에만 잠이 안 오고 새벽에 깸",
+    "zh": "周日专属失眠 — 平时睡得不错，偏偏周日晚上翻来覆去睡不着",
+    "ja": "日曜限定の不眠 — 平日は眠れるのに日曜夜だけ寝つけず早朝に起きる",
+    "de": "Sonntags-Schlaflosigkeit — Ausgerechnet vor Montag lange wachliegen",
+    "fr": "Insomnie du dimanche — Tourner dans le lit uniquement la veille du lundi"
   },
   {
     "id": "monday_cliff",
     "en": "Zero Monday Pleasure — Treating Monday as pure punishment with nothing small to look forward to",
-    "ko": "월요일 즐거움 0% — 월요일에 기대할 작은 보상 하나 없이 순수한 고행으로만 느껴짐"
+    "ko": "월요일 즐거움 0% — 월요일에 기대할 작은 보상 하나 없이 순수한 고행으로만 느껴짐",
+    "zh": "周一快乐值为零 — 把周一当成纯粹受罚，没有任何小盼头",
+    "ja": "月曜の楽しみゼロ — 月曜に小さなご褒美がなく苦行にしか思えない",
+    "de": "Null Montagsfreude — Montag wirkt wie reine Pflicht ohne kleinen Lichtblick",
+    "fr": "Zéro plaisir le lundi — Voir le lundi comme une punition sans rien à attendre"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "종이에 월요일 오전 첫 10분 행동 1줄만 적어 두고 업무 메일 확인을 금지하세요.",
       "월요일에 즐길 작은 보상 1개(좋아하는 커피·점심·플레이리스트)를 미리 예약하세요.",
       "일요일 불면을 막기 위해 따뜻한 샤워 후 평소보다 45분 일찍 조명을 낮추세요."
+    ],
+    "zhT": "明显周一恐惧症 — 只写 1 行“周一首个 10 分钟微任务”立刻夺回周日晚",
+    "zhD": "预期焦虑飙升是因为大脑试图在周日晚上的卧室里一口气解决模糊的整个周一。在纸上只写“周一早 9 点第 1 个 10 分钟小动作”，立刻关闭蔡格尼克未完成焦虑。",
+    "zhS": "“周一交给明天睡饱的我，从 1 个 10 分钟微任务轻松开局。今晚百分之百依然属于我的周日。”",
+    "zhL": [
+      "在纸上只写周一上午第一个 10 分钟开场小动作——随后禁止查看工作邮件。",
+      "提前给明天周一安排 1 件小确幸（喜欢的拿铁、暖心午餐或歌单）。",
+      "洗个热水澡，比平时提前 45 分钟调暗灯光预防周日失眠。"
+    ],
+    "jaT": "強いサザエさん症候群 — 「月曜最初の10分タスク」1行だけ紙に出し日曜夜を取り戻しましょう",
+    "jaD": "予期不安は曖昧な月曜全体を頭の中で抱え込むツァイガルニク効果で膨らみます。最初の10分行動を1行書くだけで脳の緊張は一気に下がります。",
+    "jaS": "「月曜は明日よく眠った自分が最初の10分タスクから始める。今夜はまだ100%私の日曜日。」",
+    "jaL": [
+      "紙に月曜9時の最初の10分行動だけ1行書き、仕事メール確認は禁止します。",
+      "月曜に楽しむ小さなご褒美（お気に入りのコーヒー・ランチ・音楽）を1つ予約しましょう。",
+      "日曜不眠を防ぐため温かいシャワーのあと普段より45分早く照明を落とします。"
+    ],
+    "deT": "Starke Sunday Scaries — Nur 1 Montags-Startaufgabe (10 Min) notieren & Abend zurückholen",
+    "deD": "Der Zeigarnik-Effekt hält undefinierte Montags-Sorgen aktiv. Sobald du exakt EINE 10-Minuten-Startaufgabe auf Papier parkst, entspannt das Gehirn spürbar.",
+    "deS": "„Montag löst morgen mein ausgeruhtes Ich mit einer 10-Minuten-Aufgabe. Heute Abend gehört noch zu 100 % dem Sonntag.“",
+    "deL": [
+      "Schreibe NUR deine erste 10-Minuten-Aufgabe für Montag 9 Uhr auf – dann keine Job-Mails mehr.",
+      "Plane für Montag eine kleine Freude ein (Lieblingskaffee, gutes Mittagessen, Playlist).",
+      "Dusche warm und dimme das Licht 45 Minuten früher gegen Sonntags-Schlaflosigkeit."
+    ],
+    "frT": "Fort blues du dimanche soir — Notez 1 micro-tâche de 10 min et reprenez votre soirée",
+    "frD": "L’effet Zeigarnik fait tourner un lundi flou en boucle. Écrire sur papier la TOUTE PREMIÈRE tâche de 10 minutes ferme la boucle et libère votre soirée.",
+    "frS": "« Lundi sera géré demain par un moi reposé avec une tâche de 10 minutes. Ce soir appartient encore à 100 % au dimanche. »",
+    "frL": [
+      "Notez UNIQUEMENT votre première action de 10 minutes à 9h lundi — zéro mail pro ensuite.",
+      "Prévoyez un petit plaisir lundi (café favori, bon déjeuner ou playlist).",
+      "Prenez une douche chaude et tamisez les lumières 45 min plus tôt."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "내일 입을 옷·가방·커피 준비만 5분 만에 끝내 두세요.",
       "차 한 잔·좋아하는 영화 등 일요일 밤만의 포근한 루틴을 즐기세요.",
       "가능하다면 월요일 첫 1시간은 가벼운 워밍업으로 시작하세요."
+    ],
+    "zhT": "中度周日紧绷 — 用 15 分钟轻柔准备抹平周一早高峰摩擦",
+    "zhD": "一点周日晚上的紧绷很正常，花 15 分钟备好衣物钥匙就能消除明早皮质醇飙升。",
+    "zhS": "“15 分钟轻松准备，同时换来安稳的周日晚和丝滑的周一早。”",
+    "zhL": [
+      "5 分钟备好明天衣服、包或咖啡器具。",
+      "享受一个真正温暖治愈的周日晚仪式（好茶、电影或拉伸）。",
+      "尽量让周一第一小时保持低会议、轻启动节奏。"
+    ],
+    "jaT": "中程度の日曜緊張 — 15分の軽い準備で月曜朝の摩擦を減らしましょう",
+    "jaD": "少しの緊張は自然です。服や鍵だけ15分で整えておくと月曜朝の急なストレスを防げます。",
+    "jaS": "「15分の穏やかな準備が、心地よい日曜夜と滑らかな月曜朝を両方くれる。」",
+    "jaL": [
+      "明日の服・バッグ・コーヒー準備だけ5分で済ませておきます。",
+      "温かいお茶や映画など日曜夜らしいほっとする時間を楽しんでください。",
+      "可能なら月曜の最初の1時間は軽めのウォームアップにしましょう。"
+    ],
+    "deT": "Moderate Sonntags-Anspannung — 15-Min-Vorbereitung für einen weichen Start",
+    "deD": "Ein wenig Spannung ist normal. 15 Minuten Vorbereitung nehmen dem Montagmorgen die Schärfe.",
+    "deS": "„15 ruhige Minuten Vorbereitung schenken mir einen friedlichen Abend und leichten Start.“",
+    "deL": [
+      "Lege Kleidung, Tasche oder Kaffee-Setup in 5 Minuten bereit.",
+      "Genieße ein gemütliches Sonntagsritual (Tee, Film, kurzes Dehnen).",
+      "Halte die erste Montagsstunde wenn möglich meeting-leicht."
+    ],
+    "frT": "Tension modérée — 15 minutes de préparation douce pour lisser lundi matin",
+    "frD": "Une légère appréhension est normale : préparer l’essentiel en 15 min évite le rush du matin.",
+    "frS": "« 15 minutes de préparation calme m’offrent une belle soirée et un lundi fluide. »",
+    "frL": [
+      "Préparez tenue, sac ou café en 5 minutes.",
+      "Savourez un vrai rituel cocon ce dimanche soir (thé, film, étirements).",
+      "Gardez si possible la première heure de lundi légère en réunions."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "남은 일요일 저녁을 죄책감 없이 온전히 만끽하세요.",
       "월요일 아침 물 한 잔·햇빛·첫 10분 과제로 부드럽게 시작하세요.",
       "수요일 저녁에도 작은 나만의 휴식 시간을 미리 확보해 두세요."
+    ],
+    "zhT": "安稳松弛的周日能量 — 休整到位，从容启程",
+    "zhD": "你已清晰隔开周末修复与工作日压力，带着这份平稳节奏迎接新一周吧。",
+    "zhS": "“我以休息充分、头脑清透的状态，一步一步从容开启新一周。”",
+    "zhL": [
+      "毫无愧疚地尽情享受剩余的周日晚时光。",
+      "明早从一杯水、阳光与第一件 10 分钟小事开始。",
+      "周三晚上也提前给自己留一小块轻松喘息时间。"
+    ],
+    "jaT": "穏やかな日曜エネルギー — しっかり休んで自分のペースで迎えています",
+    "jaD": "週末の回復と平日のプレッシャーを上手に分けられています。このまま穏やかに月曜へ進みましょう。",
+    "jaS": "「よく休んだ澄んだ心で、一歩ずつ落ち着いて一週間を開く。」",
+    "jaL": [
+      "残りの日曜夜を罪悪感なく存分に楽しんでください。",
+      "月曜朝は水・朝日・最初の10分タスクから軽やかに始めましょう。",
+      "水曜夜にも小さな自分の休息枠を予約しておくと安心です。"
+    ],
+    "deT": "Friedliche Sonntagsenergie — Ausgeruht & gelassen bereit",
+    "deD": "Du trennst Erholung und Arbeitsdruck sauber – nimm diesen ruhigen Rhythmus mit in den Montag.",
+    "deS": "„Ich starte ausgeruht, klar und Schritt für Schritt in die neue Woche.“",
+    "deL": [
+      "Genieße den Rest deines Sonntagabends ohne schlechtes Gewissen.",
+      "Starte Montag mit Wasser, Tageslicht und deiner 10-Min-Startaufgabe.",
+      "Schütze dir auch zur Wochenmitte einen kleinen ruhigen Abend."
+    ],
+    "frT": "Énergie sereine du dimanche — Reposé et prêt à votre rythme",
+    "frD": "Vous séparez sainement repos du week-end et semaine à venir.",
+    "frS": "« J’aborde la semaine reposé, lucide et un pas calme après l’autre. »",
+    "frL": [
+      "Savourez la fin de votre dimanche soir sans culpabilité.",
+      "Commencez lundi par eau, lumière du jour et votre micro-tâche.",
+      "Réservez aussi une petite pause calme en milieu de semaine."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "sunday-night-dread-monday-cortisol-reset", filename: "dopabrain-sunday-night-dread-monday-cortisol-reset-card.png",
-        badge: "WEEKLY ANTICIPATORY ANXIETY • SUNDAY SCARIES 5-MIN RESET", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "WEEKLY ANTICIPATORY ANXIETY • SUNDAY SCARIES 5-MIN RESET", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#38bdf8", accent2: "#818cf8"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#38bdf8", accent2: "#818cf8"
       });
       showToast(t('savedCard'));
     });

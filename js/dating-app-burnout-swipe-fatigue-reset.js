@@ -439,27 +439,47 @@
   {
     "id": "choice_overload",
     "en": "Paradox of Choice Numbness — Treating real humans like interchangeable shopping profiles",
-    "ko": "선택 과부하 마비 — 수백 명의 프로필을 넘기며 사람을 쇼핑몰 상품처럼 느끼게 됨"
+    "ko": "선택 과부하 마비 — 수백 명의 프로필을 넘기며 사람을 쇼핑몰 상품처럼 느끼게 됨",
+    "zh": "选择过载麻木 — 像逛电商目录一样机械左滑右滑真实的人",
+    "ja": "選択過多の麻痺 — 人のプロフィールを通販商品のように機械的に流している",
+    "de": "Auswahl-Überforderung — Echte Menschen wie Shopping-Artikel wegwischen",
+    "fr": "Surcharge de choix — Faire défiler des humains comme un catalogue en ligne"
   },
   {
     "id": "validation_swipe",
     "en": "Boredom / Ego Swiping — Opening apps at night just for a match dopamine ping, not a real date",
-    "ko": "심심풀이·자존감 스와이프 — 실제 만남보다 매칭 알림 도파민을 확인하려고 밤에 앱을 켬"
+    "ko": "심심풀이·자존감 스와이프 — 실제 만남보다 매칭 알림 도파민을 확인하려고 밤에 앱을 켬",
+    "zh": "无聊/求赞滑屏 — 深夜打开只为配对多巴胺提示，并没打算真见面",
+    "ja": "暇つぶしスワイプ — 会う気よりマッチ通知の承認刺激を求めて開く",
+    "de": "Langeweile-Swipen — Nachts nur für den Match-Kick wischen ohne Date-Lust",
+    "fr": "Swipe validation — Ouvrir l’app le soir juste pour un match, sans envie de date"
   },
   {
     "id": "smalltalk_dread",
     "en": "Small-Talk Exhaustion — Dreading repeating the same \"How was your weekend?\" script 12 times",
-    "ko": "스몰톡 탈진 — 매번 똑같은 자기소개와 \"주말 잘 보내셨어요?\"를 반복하는 게 너무 지겨움"
+    "ko": "스몰톡 탈진 — 매번 똑같은 자기소개와 \"주말 잘 보내셨어요?\"를 반복하는 게 너무 지겨움",
+    "zh": "寒暄聊天气竭 — 一想到又要重复第 12 遍“周末干嘛了”就头皮发麻",
+    "ja": "スモールトーク疲労 — 同じ自己紹介と週末トークの繰り返しにうんざり",
+    "de": "Smalltalk-Erschöpfung — Keine Kraft mehr für die zwölfte „Wie war dein Wochenende?“-Runde",
+    "fr": "Épuisement du small talk — Ras-le-bol de répéter la même présentation 12 fois"
   },
   {
     "id": "cynicism_creep",
     "en": "Rising Cynicism — Assuming every new match will flake or disappoint before meeting",
-    "ko": "냉소주의 상승 — 만나기도 전에 \"어차피 또 흐지부지되겠지\"라고 미리 방어벽을 침"
+    "ko": "냉소주의 상승 — 만나기도 전에 \"어차피 또 흐지부지되겠지\"라고 미리 방어벽을 침",
+    "zh": "冷漠防备上升 — 还没见面就默认对方肯定会放鸽子或敷衍",
+    "ja": "冷笑主義の上昇 — 会う前から「どうせまた自然消滅する」と構えてしまう",
+    "de": "Wachsender Zynismus — Schon vor dem Treffen Enttäuschung erwarten",
+    "fr": "Cynisme grandissant — Supposer d’avance que chaque match va décevoir"
   },
   {
     "id": "algorithm_worth",
     "en": "Algorithm Self-Esteem — Letting match counts dictate how attractive or worthy you feel",
-    "ko": "알고리즘 자존감 — 매칭 수와 좋아요 개수로 나의 매력을 무의식중에 평가함"
+    "ko": "알고리즘 자존감 — 매칭 수와 좋아요 개수로 나의 매력을 무의식중에 평가함",
+    "zh": "算法绑架自尊 — 用匹配数量和点赞数暗自给自己的魅力打分",
+    "ja": "アルゴリズム自尊心 — マッチ数やいいね数で自分の価値を測ってしまう",
+    "de": "Algorithmus-Selbstwert — Match-Zahlen bestimmen dein Attraktivitätsgefühl",
+    "fr": "Estime algorithmique — Laisser le nombre de matchs définir votre valeur"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "오늘 밤 모든 소개팅 앱을 7일간 휴면(숨김) 모드로 전환하세요.",
       "침대에서 스와이프하던 30분을 온전히 숙면과 휴식으로 돌려주세요.",
       "이번 주 연애 목적 없이 순수하게 즐거운 오프라인 취미나 친구 모임에 1번 나가세요."
+    ],
+    "zhT": "重度交友软件倦怠 — 立刻把所有资料静默暂停 7 天",
+    "zhD": "巴里·施瓦茨的“选择悖论”证明：无限选项反而拉低满意度并催生冷漠。精疲力竭时遇到对的人也会错过——7 天完全暂停能快速恢复温度。",
+    "zhS": "“暂停 7 天不是放弃爱情，而是把我的热情与温柔留给真正值得的人。”",
+    "zhL": [
+      "今晚把所有交友 App 切换为暂停/隐藏模式满 7 天。",
+      "把床上刷软件的 30 分钟全部还给睡眠。",
+      "本周去参加 1 次纯粹好玩的线下兴趣活动或朋友聚会，零相亲压力。"
+    ],
+    "jaT": "完全なアプリ疲れ — 7日間すべてのプロフィールを休止（非表示）にしましょう",
+    "jaD": "バリー・シュワルツの「選択のパラドックス」の通り、無限の選択肢は満足度を下げ冷笑を生みます。まず7日間の休息で温かさを回復しましょう。",
+    "jaS": "「7日間アプリを休むのは諦めではなく、素敵な人を見抜く感性を守る時間。」",
+    "jaL": [
+      "今夜すべてのマッチングアプリを7日間休止・非表示モードにします。",
+      "ベッドでスワイプしていた30分をそのまま睡眠へ戻しましょう。",
+      "今週は恋愛目的ゼロで純粋に楽しい趣味や友人の集まりに1回参加します。"
+    ],
+    "deT": "Voller Dating-App-Burnout — Alle Profile für 7 volle Tage pausieren",
+    "deD": "Das Paradoxon der Wahl (Barry Schwartz) zeigt: Endlose Optionen senken Zufriedenheit und fördern Zynismus. 7 Tage Pause stellen deine echte Wärme wieder her.",
+    "deS": "„7 Tage App-Pause sind kein Aufgeben – sie schützen meine Wärme für jemand Echtes.“",
+    "deL": [
+      "Aktiviere heute Abend bei allen Dating-Apps den Pause-/Snooze-Modus für 7 Tage.",
+      "Schenke dir die 30 Minuten Bett-Swipen als echten Schlaf zurück.",
+      "Besuche diese Woche 1 entspanntes Offline-Hobby oder Freundetreffen ohne Dating-Druck."
+    ],
+    "frT": "Burn-out complet des apps — Mettez tous les profils en pause 7 jours",
+    "frD": "Le paradoxe du choix (Barry Schwartz) montre que l’abondance infinie nourrit le cynisme. 7 jours de pause restaurent votre vraie curiosité.",
+    "frS": "« Faire une pause de 7 jours n’est pas renoncer à l’amour, c’est préserver ma chaleur pour une vraie rencontre. »",
+    "frL": [
+      "Activez le mode Pause sur chaque app de rencontre pour 7 jours dès ce soir.",
+      "Récupérez ces 30 minutes de swipe au lit pour vraiment dormir.",
+      "Faites 1 sortie ou activité hors ligne cette semaine sans aucune pression romantique."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "앱 접속을 주 2회(수·일) 10분으로만 제한하세요.",
       "동시에 이어가는 대화는 최대 2명으로 상한을 두세요.",
       "끝없는 카톡 피로를 막기 위해 대화 5일 이내에 가벼운 45분 커피 만남을 제안해 보세요."
+    ],
+    "zhT": "划屏疲劳累积 — 切换到“最多同时聊 2 人”低耗能法则",
+    "zhD": "同时应付 8 段半温不火的对话只会掏空好奇心，设上限立刻让交流回归人情味。",
+    "zhS": "“两段真诚有趣的对话，胜过二十个走过场的匹配。”",
+    "zhL": [
+      "每周只固定两次（如周三、周日）各滑 10 分钟。",
+      "同时保持活跃聊天不超过 2 人。",
+      "聊得来就在 5 天内约一杯轻松的 45 分钟咖啡，告别无休止网聊。"
+    ],
+    "jaT": "スワイプ疲労蓄積 — 「同時チャット最大2人」の低消耗ルールへ切替えましょう",
+    "jaD": "中途半端な8人とのやり取りは好奇心を枯らします。上限を2人にするだけで会話が人間らしく戻ります。",
+    "jaS": "「20人の薄いマッチより、2人との誠実な会話の方がずっと豊か。」",
+    "jaL": [
+      "アプリを開くのは週2回（水・日）各10分だけに限定します。",
+      "同時に続けるメッセージは最大2人までに絞りましょう。",
+      "5日以内に軽い45分のお茶を提案して無限メッセージ疲れを防ぎます。"
+    ],
+    "deT": "Steigende Swipe-Müdigkeit — Wechsel zur „Maximal 2 aktive Chats“-Regel",
+    "deD": "8 lauwarme Chats gleichzeitig rauben Neugier. Ein Limit von 2 Gesprächen macht Dating wieder menschlich.",
+    "deS": "„Zwei echte Gespräche schlagen zwanzig halbherzige Matches.“",
+    "deL": [
+      "Begrenze Swipen auf 2 feste 10-Minuten-Fenster pro Woche.",
+      "Halte maximal 2 aktive Chats gleichzeitig.",
+      "Schlage innerhalb von 5 Tagen einen lockeren 45-Min-Kaffee vor."
+    ],
+    "frT": "Fatigue du swipe — Passez à la règle « 2 discussions actives max »",
+    "frD": "Jongler avec 8 conversations tièdes épuise votre curiosité. Limiter à 2 redonne du sens aux échanges.",
+    "frS": "« Deux vraies conversations valent mieux que vingt matchs sans suite. »",
+    "frL": [
+      "Limitez le swipe à deux créneaux de 10 minutes par semaine.",
+      "Ne gardez que 2 discussions actives à la fois.",
+      "Proposez un café simple de 45 min sous 5 jours pour éviter les échanges sans fin."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "알림을 꺼 두고 내가 여유로울 때만 확인하는 습관을 유지하세요.",
       "주말의 절반은 온전히 나만의 취미와 휴식으로 남겨 두세요.",
       "편안함과 일관성 같은 초반 그린 플래그를 신뢰하세요."
+    ],
+    "zhT": "松弛健康的交友节奏 — 保持好奇但不内耗",
+    "zhD": "你把软件当成一扇小门，同时牢牢拥有丰盈快乐的现实生活。",
+    "zhS": "“我的生活本身已经很精彩，只是敞开门欢迎能增添温暖的人。”",
+    "zhL": [
+      "继续关闭软件推送，按自己的节奏查看。",
+      "保护好属于朋友与爱好的周末时光。",
+      "优先看重轻松感与行为一致性等早期绿旗。"
+    ],
+    "jaT": "健全で余裕あるペース — 疲れずに好奇心を保てています",
+    "jaD": "アプリを生活の一部に留め、オフラインの充実をしっかり守れています。",
+    "jaS": "「自分の毎日はすでに満たされていて、そこに温かさを足してくれる人を気楽に待つ。」",
+    "jaL": [
+      "通知オフのまま自分のタイミングで開く習慣を続けましょう。",
+      "週末の半分は趣味や休養にしっかり残してください。",
+      "安心感や一貫性などの初期グリーンフラッグを大切にしましょう。"
+    ],
+    "deT": "Gesundes Tempo — Neugierig ohne auszubrennen",
+    "deD": "Du nutzt Apps als kleine Option neben einem erfüllten echten Leben.",
+    "deS": "„Mein Leben ist bereits reich – ich bin einfach offen für echte Wärme.“",
+    "deL": [
+      "Lass Benachrichtigungen aus und schau nur nach eigener Lust rein.",
+      "Schütze deine dating-freien Hobbys und Wochenenden.",
+      "Achte früh auf Verlässlichkeit und Leichtigkeit."
+    ],
+    "frT": "Rythme sain et posé — Curieux sans vous épuiser",
+    "frD": "Vous gardez les apps à leur juste place tout en vivant un quotidien épanoui.",
+    "frS": "« Ma vie est déjà riche ; je suis simplement ouvert à quelqu’un qui y ajoute de la chaleur. »",
+    "frL": [
+      "Gardez les notifications coupées pour consulter à votre rythme.",
+      "Préservez vos week-ends et loisirs personnels.",
+      "Fiez-vous aux drapeaux verts de constance et de simplicité."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "dating-app-burnout-swipe-fatigue-reset", filename: "dopabrain-dating-app-burnout-swipe-fatigue-reset-card.png",
-        badge: "MODERN DATING WELLBEING • SWIPE FATIGUE & APP BURNOUT RESET", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "MODERN DATING WELLBEING • SWIPE FATIGUE & APP BURNOUT RESET", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#f43f5e", accent2: "#ec4899"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#f43f5e", accent2: "#ec4899"
       });
       showToast(t('savedCard'));
     });

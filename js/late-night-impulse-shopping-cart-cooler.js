@@ -439,27 +439,47 @@
   {
     "id": "midnight_fatigue",
     "en": "Post-10 PM Decision Fatigue — Shopping from bed when self-control is drained",
-    "ko": "심야 판단력 고갈 — 밤 10시 이후 침대에 누워 피곤한 상태로 쇼핑 앱을 켬"
+    "ko": "심야 판단력 고갈 — 밤 10시 이후 침대에 누워 피곤한 상태로 쇼핑 앱을 켬",
+    "zh": "晚 10 点后决策疲劳 — 躺在床上昏昏欲睡时刷购物 App",
+    "ja": "22時以降の判断疲れ — ベッドの中で疲れたまま通販アプリを開いている",
+    "de": "Entscheidungsmüdigkeit nach 22 Uhr — Müde im Bett online shoppen",
+    "fr": "Fatigue après 22h — Faire du shopping en ligne au lit, épuisé"
   },
   {
     "id": "stress_soothing",
     "en": "Emotional Retail Therapy — Buying to reward a rough day or distract from loneliness/stress",
-    "ko": "감정 보상 결제 — 힘든 하루를 위로하거나 지루함·불안을 달래려 장바구니를 채움"
+    "ko": "감정 보상 결제 — 힘든 하루를 위로하거나 지루함·불안을 달래려 장바구니를 채움",
+    "zh": "情绪补偿式消费 — 想靠买东西安抚白天的委屈、孤单或压力",
+    "ja": "感情の穴埋め買い — ストレスや寂しさを買い物で紛らわせたい",
+    "de": "Emotionales Frust-Shopping — Kaufen, um Stress oder Müdigkeit zu betäuben",
+    "fr": "Shopping émotionnel — Acheter pour apaiser une journée stressante ou solitaire"
   },
   {
     "id": "fake_scarcity",
     "en": "Countdown / \"Only 2 Left\" Panic — Feeling rushed by flash sales, live commerce, or coupons",
-    "ko": "타임세일·마감 압박 — \"오늘만 특가\", \"품절 임박\" 문구에 쫓겨 급히 결제하려 함"
+    "ko": "타임세일·마감 압박 — \"오늘만 특가\", \"품절 임박\" 문구에 쫓겨 급히 결제하려 함",
+    "zh": "限时倒计时恐慌 — 被“仅剩 2 件”“今晚截单”或直播倒计时催着下单",
+    "ja": "偽の希少性焦り — 「残りわずか」「本日限定」に急かされている",
+    "de": "Künstliche Knappheit — Countdown-Timer oder „Nur noch 2 Stück“ erzeugen Druck",
+    "fr": "Fausse urgence — Pressé par un compte à rebours ou « Plus que 2 en stock »"
   },
   {
     "id": "bnpl_illusion",
     "en": "Installment / 1-Click Numbness — Treating split payments or stored cards as \"painless\" money",
-    "ko": "무이자 할부·원클릭 착시 — 분할 결제라 실제 지출 고통이 작아 보임"
+    "ko": "무이자 할부·원클릭 착시 — 분할 결제라 실제 지출 고통이 작아 보임",
+    "zh": "分期/免密无痛错觉 — 觉得先享后付或一键免密扣款“没什么痛感”",
+    "ja": "後払い・1クリック錯覚 — 分割払いや登録カードで支出の痛みが麻痺している",
+    "de": "Raten-/1-Klick-Betäubung — Gespeicherte Karten oder Raten fühlen sich schmerzfrei an",
+    "fr": "Illusion paiement en 4x — Le 1-clic anesthésie la douleur réelle de la dépense"
   },
   {
     "id": "hours_worked",
     "en": "Unchecked Work-Hour Cost — Not converting the price into actual hours of your life/labor",
-    "ko": "노동시간 미환산 — 이 금액을 벌기 위해 일해야 할 시간을 계산해 보지 않음"
+    "ko": "노동시간 미환산 — 이 금액을 벌기 위해 일해야 할 시간을 계산해 보지 않음",
+    "zh": "未换算工时成本 — 没算过这笔钱需要自己税后工作多少小时",
+    "ja": "労働時間未換算 — この金額を稼ぐための労働時間を計算していない",
+    "de": "Ungeprüfte Arbeitsstunden — Preis nicht in echte Lebensarbeitszeit umgerechnet",
+    "fr": "Heures de travail oubliées — Prix non converti en heures de travail réelles"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "지금 바로 장바구니에서 찜 목록으로 옮기고 쇼핑 앱을 완전히 종료하세요.",
       "원클릭 간편결제 자동저장을 해제해 물리적 마찰을 1단계 추가하세요.",
       "이 가격을 내 세후 시급으로 나눠 \"몇 시간 일해야 하는지\" 계산해 보세요."
+    ],
+    "zhT": "强烈深夜多巴胺购物峰 — 立刻关闭页面，放进 24 小时冷静箱",
+    "zhD": "脑科学表明购物多巴胺在“下单前浏览瞬间”达到顶峰，而不是拆快递时。把商品静置 24 小时能零成本化解 80% 的深夜后悔消费。",
+    "zhS": "“如果它真的配得上我的工作小时，明天下午 6 点阳光下看依然值得买。”",
+    "zhL": [
+      "立刻移入收藏夹并完全关闭购物 App。",
+      "删除一键免密自动填充，为冲动结账增加 1 步物理摩擦。",
+      "把标价除以你的税后时薪，算一算它等于几小时的人生时间。"
+    ],
+    "jaT": "強い深夜ドーパミン購買波 — 今すぐタブを閉じ24時間保留してください",
+    "jaD": "購買ドーパミンは開封時ではなく「注文直前の探索中」にピークに達します。24時間寝かせるだけで深夜の衝動買いの80%は消えます。",
+    "jaS": "「本当に自分の労働時間に見合うなら、明日18時の明るい時間に見ても欲しいはず。」",
+    "jaL": [
+      "カートからお気に入りへ移し、通販アプリを完全に閉じましょう。",
+      "ワンクリック決済の自動入力を外し、物理的なワンクッションを作ります。",
+      "価格を手取り時給で割り「何時間分の労働か」換算してみてください。"
+    ],
+    "deT": "Starker Mitternachts-Kaufimpuls — Tab schließen & 24 Stunden kühlen",
+    "deD": "Vorfreude-Dopamin erreicht seinen Höhepunkt VOR dem Klick – nicht beim Auspacken. 24 Stunden Wartezeit lösen ~80 % aller Impulskäufe kostenlos auf.",
+    "deS": "„Wenn es meine Arbeitsstunden wirklich wert ist, ist es das morgen um 18 Uhr bei Tageslicht auch noch.“",
+    "deL": [
+      "Verschiebe den Artikel auf die Merkliste und schließe die Shopping-App sofort.",
+      "Lösche gespeicherte 1-Klick-Karten für eine kleine gesunde Hürde.",
+      "Rechne den Preis in echte Netto-Arbeitsstunden um."
+    ],
+    "frT": "Pic d’achat impulsif nocturne — Fermez l’onglet et attendez 24 heures",
+    "frD": "La dopamine culmine AVANT le clic « Acheter », pas à l’ouverture du colis. Attendre 24h dissout ~80 % des achats regrettés gratuitement.",
+    "frS": "« Si cet objet vaut vraiment mes heures de travail, il les vaudra encore demain à 18h au grand jour. »",
+    "frL": [
+      "Placez l’article en favoris et fermez l’application immédiatement.",
+      "Supprimez la carte enregistrée en 1 clic pour ajouter une friction utile.",
+      "Convertissez le prix en heures réelles de travail net."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "집에 이미 80% 이상 대체 가능한 물건이 있는지 떠올려 보세요.",
       "하룻밤 자고 내일 오후에 다시 봤을 때도 필요하면 그때 결정하세요.",
       "오늘 밤 쇼핑 앱 푸시 알림 3개를 바로 끄세요."
+    ],
+    "zhT": "模糊需求区间 — 套用“睡一觉明天下午再看”检验法",
+    "zhD": "可能确实有用，但促销倒计时正在加速你的判断，过一晚就能看清真实价值。",
+    "zhS": "“促销每个月都有，停下来守住的现金一直属于我。”",
+    "zhL": [
+      "先检查家里是否已有能满足 80% 用途的物品。",
+      "睡一觉后明天下午再看一次购物车。",
+      "今晚立刻关闭 3 个购物促销推送通知。"
+    ],
+    "jaT": "判断が揺れる境界 — 「明日の午後まで一晩置く」テストを適用しましょう",
+    "jaD": "役立つ可能性はありますが、セール文言が判断を急がせています。一晩置けば本質が見えます。",
+    "jaS": "「セールは毎月来る。立ち止まって守った現金は確実に自分の手元に残る。」",
+    "jaL": [
+      "すでに家で8割代用できるものがないか確認しましょう。",
+      "一晩寝て明日の午後にもう一度だけカートを見直します。",
+      "今夜ショッピングアプリの販促通知を3つオフにしましょう。"
+    ],
+    "deT": "Grenzfall — „Bis morgen Nachmittag warten“-Test anwenden",
+    "deD": "Vielleicht nützlich, aber Rabatt-Druck treibt zur Eile. Eine Nacht Schlaf klärt den echten Wert.",
+    "deS": "„Rabatte kommen jeden Monat wieder; mein ruhiges Budget bleibt, wenn ich pausiere.“",
+    "deL": [
+      "Prüfe, ob du bereits etwas besitzt, das 80 % davon abdeckt.",
+      "Schlafe eine Nacht darüber und schau morgen Nachmittag noch einmal.",
+      "Deaktiviere heute Abend 3 Werbe-Benachrichtigungen."
+    ],
+    "frT": "Zone grise — Appliquez le test « attendre demain après-midi »",
+    "frD": "L’objet peut être utile, mais la promo presse votre jugement. Une nuit suffit pour y voir clair.",
+    "frS": "« Les promos reviennent chaque mois ; mon calme budgétaire reste quand je fais une pause. »",
+    "frL": [
+      "Vérifiez si vous possédez déjà un équivalent à 80 %.",
+      "Dormez dessus et revérifiez demain après-midi.",
+      "Coupez 3 notifications promotionnelles dès ce soir."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "이번 달 예산 메모에 깔끔하게 기록해 두세요.",
       "예고 없는 특가 상품에는 계속 24시간 룰을 유지하세요.",
       "무료배송 맞추기용 불필요한 추가 품목 없이 깔끔히 마무리하세요."
+    ],
+    "zhT": "清晰计划内消费 — 理性从容、安心享受",
+    "zhD": "这笔消费规划清晰、预算可控，不受深夜紧迫感摆布。",
+    "zhS": "“计划内的需要大方购买，计划外的冲动从容暂停。”",
+    "zhL": [
+      "记入本月预算账单保持透明。",
+      "对临时促销继续保留 24 小时冷静习惯。",
+      "跳过凑单免运费的多余小商品，利落结账。"
+    ],
+    "jaT": "計画的な納得購入 — 感情ではなく必要に基づく良い判断",
+    "jaD": "衝動や深夜の焦りはなく、予算内で納得して選ばれています。",
+    "jaS": "「計画した買い物には心地よく使い、予定外の衝動には軽く止まる。」",
+    "jaL": [
+      "今月の予算メモにすっきり記録しておきましょう。",
+      "予定外のタイムセールには引き続き24時間ルールを活用します。",
+      "送料無料合わせの不要な買い足しなしで気持ちよく完了しましょう。"
+    ],
+    "deT": "Bewusster, geplanter Kauf — Klar & im Budget",
+    "deD": "Das wirkt gut überlegt, budgetiert und frei von nächtlichen Druck-Fallen.",
+    "deS": "„Für Geplantes gebe ich gern aus, bei Ungeplantem pausiere ich entspannt.“",
+    "deL": [
+      "Trage den Kauf kurz in dein Monatsbudget ein.",
+      "Behalte die 24h-Regel für spontane Angebote bei.",
+      "Verzichte an der Kasse auf unnötige Füllartikel."
+    ],
+    "frT": "Achat réfléchi et planifié — Serein et maîtrisé",
+    "frD": "Cet achat semble prévu, budgété et libre de toute urgence nocturne.",
+    "frS": "« Je dépense sereinement pour ce qui est prévu, et je temporise pour le reste. »",
+    "frL": [
+      "Notez-le tranquillement dans votre suivi mensuel.",
+      "Gardez la règle des 24h pour les offres imprévues.",
+      "Évitez les ajouts inutiles au panier juste pour la livraison."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "late-night-impulse-shopping-cart-cooler", filename: "dopabrain-late-night-impulse-shopping-cart-cooler-card.png",
-        badge: "BEHAVIORAL SPENDING PSYCHOLOGY • 1 AM IMPULSE CART COOLER", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "BEHAVIORAL SPENDING PSYCHOLOGY • 1 AM IMPULSE CART COOLER", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#ec4899", accent2: "#f59e0b"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#ec4899", accent2: "#f59e0b"
       });
       showToast(t('savedCard'));
     });

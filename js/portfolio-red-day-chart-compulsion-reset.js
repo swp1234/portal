@@ -439,27 +439,47 @@
   {
     "id": "refresh_reflex",
     "en": "40x Refresh Reflex — Unlocking brokerage/crypto apps between tasks without even noticing",
-    "ko": "무의식적 새로고침 — 일하다가·신호 대기마다 반사적으로 증권·코인 앱을 켬"
+    "ko": "무의식적 새로고침 — 일하다가·신호 대기마다 반사적으로 증권·코인 앱을 켬",
+    "zh": "肌肉记忆式刷新 — 每天无意识点开行情 App 超过 15～40 次",
+    "ja": "反射的リフレッシュ — 1日15〜40回以上無意識に相場アプリを開いてしまう",
+    "de": "Reflexartiges Aktualisieren — Kurs-App 15–40x täglich automatisch öffnen",
+    "fr": "Réflexe d’actualisation — Ouvrir l’app bourse/crypto 15 à 40 fois par jour"
   },
   {
     "id": "mood_tethered",
     "en": "P&L Mood Tether — Daily happiness rising and crashing strictly with unrealized percentage swings",
-    "ko": "수익률 기분 종속 — 미실현 손익 색깔에 따라 하루 기분과 대인관계가 완전히 흔들림"
+    "ko": "수익률 기분 종속 — 미실현 손익 색깔에 따라 하루 기분과 대인관계가 완전히 흔들림",
+    "zh": "情绪绑定红绿涨跌 — 当天红绿直接决定对家人朋友和工作的耐心",
+    "ja": "損益と気分の直結 — 相場の赤緑でその日の機嫌や集中力が左右される",
+    "de": "Stimmung am Depot gekoppelt — Rote Zahlen verderben den ganzen Tag",
+    "fr": "Humeur liée au portefeuille — Le rouge ou le vert dicte toute votre journée"
   },
   {
     "id": "bedtime_candles",
     "en": "Midnight Candle Watching — Checking global/crypto prices in bed and wrecking deep sleep",
-    "ko": "침대 속 심야 시세 확인 — 밤에 미국장·코인 시세를 보다 수면 리듬이 망가짐"
+    "ko": "침대 속 심야 시세 확인 — 밤에 미국장·코인 시세를 보다 수면 리듬이 망가짐",
+    "zh": "睡前与醒后第一眼盯盘 — 刚睁眼或关灯前先看 24 小时盘面",
+    "ja": "寝起き・就寝前の盤面チェック — 朝一番や消灯前にチャートを見てしまう",
+    "de": "Kerzen im Bett — Direkt beim Aufwachen oder vor dem Einschlafen Kurse checken",
+    "fr": "Graphiques au lit — Vérifier les cours dès le réveil ou avant de dormir"
   },
   {
     "id": "doomsday_threads",
     "en": "Crash-Thread Spiraling — Reading panicked comment sections that amplify fear 10x",
-    "ko": "종목토론방·공포글 탐색 — 하락장마다 공포 댓글을 읽으며 불안을 10배 키움"
+    "ko": "종목토론방·공포글 탐색 — 하락장마다 공포 댓글을 읽으며 불안을 10배 키움",
+    "zh": "暴跌恐慌信息流 — 越跌越刷末日崩盘分析贴停不下来",
+    "ja": "暴落不安スレ巡回 — 下落するほど悲観ニュースを読み漁ってしまう",
+    "de": "Weltuntergangs-Threads — Bei roten Tagen endlos Panik-Kommentare lesen",
+    "fr": "Fils catastrophistes — Lire des prédictions de krach en boucle les jours rouges"
   },
   {
     "id": "mental_accounting",
     "en": "Paper-Loss Catastrophizing — Treating normal volatility like permanent personal ruin",
-    "ko": "평가손실 파국화 — 일상적 변동성을 인생 전체의 실패처럼 느끼며 위축됨"
+    "ko": "평가손실 파국화 — 일상적 변동성을 인생 전체의 실패처럼 느끼며 위축됨",
+    "zh": "实时换算实物痛苦 — 把浮亏换算成几个月的房租、手机或旅行",
+    "ja": "含み損の実物換算 — 評価損を家賃や旅行費に換算して苦しくなる",
+    "de": "Mentale Buchführung — Buchverluste in Mieten oder Urlaube umrechnen",
+    "fr": "Comptabilité mentale — Convertir une baisse latente en loyers ou voyages"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "잠금화면·홈화면에서 시세 위젯을 즉시 삭제하고 앱을 폴더 깊숙이 옮기세요.",
       "가격 급등락 푸시 알림과 자극적 종목토론방 알림을 모두 끄세요.",
       "하락장으로 가슴이 답답할 땐 폰을 두고 15분 바깥을 걸으며 신경계를 식히세요."
+    ],
+    "zhT": "高频盯盘强迫 — 立刻切换到“每日 2 次固定窗口”并移除首屏图标",
+    "zhD": "诺贝尔奖得主塞勒的“近视损失厌恶”研究证明：即使长期回报相同，每小时盯盘者感受到的亏损痛苦也是按月查看者的两倍以上。",
+    "zhS": "“再多刷新 40 次行情，也不会让图表多涨 1%；但我能立刻拿回今天的平静与睡眠。”",
+    "zhL": [
+      "把行情与钱包 App 移出手机首屏并关闭所有价格小组件。",
+      "只保留每天 2 个固定 3 分钟查看窗口（如中午 12 点、晚 7 点）。",
+      "晚上 9 点后绝不看盘，把睡眠从 24 小时波动中彻底解绑。"
+    ],
+    "jaT": "強迫的チャート確認 — 「1日2回固定枠」に切り替え、ホーム画面から外してください",
+    "jaD": "リチャード・セイラーの近視眼的損失回避研究では、確認頻度が高いほど同じ結果でも損失の痛みが倍増することが示されています。",
+    "jaS": "「あと40回リロードしても相場は1%も上がらない。でも今アプリを閉じれば今日の平穏と睡眠は取り戻せる。」",
+    "jaL": [
+      "相場アプリをホーム画面から2ページ目以降のフォルダへ移動しウィジェットを削除します。",
+      "確認は1日2回・各3分（例：12時と19時）だけに固定してください。",
+      "21時以降のチェックを禁止し、睡眠を値動きから切り離しましょう。"
+    ],
+    "deT": "Starker Check-Zwang — Sofort auf 2 feste Zeitfenster wechseln & Icon vom Homescreen entfernen",
+    "deD": "Benartzi & Thalers Forschung zur myopischen Verlustaversion zeigt: Wer stündlich prüft, erlebt doppelt so viele gefühlte Verluste bei gleicher Rendite.",
+    "deS": "„40 weitere Refreshes ändern keinen Kurs um 1 % — aber das Schließen der App gibt mir sofort meinen Tag zurück.“",
+    "deL": [
+      "Verschiebe Kurs-Apps vom Homescreen und lösche Preis-Widgets.",
+      "Erlaube maximal 2 feste 3-Minuten-Fenster pro Tag (z. B. 12:00 & 19:00).",
+      "Keine Kurse nach 21 Uhr – schütze deinen Schlaf konsequent."
+    ],
+    "frT": "Compulsion de suivi — Passez à 2 créneaux fixes et retirez l’icône de l’écran d’accueil",
+    "frD": "Les travaux de Benartzi & Thaler sur l’aversion myope à la perte prouvent que vérifier chaque heure double la douleur ressentie pour un rendement identique.",
+    "frS": "« Actualiser 40 fois de plus ne fera pas monter le cours de 1 %, mais fermer l’app me rend ma journée dès maintenant. »",
+    "frL": [
+      "Retirez les apps de bourse/crypto de l’écran d’accueil et supprimez les widgets.",
+      "Limitez-vous à 2 créneaux fixes de 3 minutes par jour (ex. 12h et 19h).",
+      "Zéro graphique après 21h pour protéger votre sommeil."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "밤 9시 이후 시세·뉴스 확인 컷오프를 고정하세요.",
       "기상 직후 시세 앱 대신 물 한 잔과 햇빛 10분을 먼저 챙기세요.",
       "자산 점검은 시간 단위가 아니라 월 1회 차분히 진행하세요."
+    ],
+    "zhT": "中度看盘噪音 — 关闭红点推送，让注意力回到现实生活",
+    "zhD": "日常节奏尚可，但暴跌日的情绪波动正在悄悄消耗你的专注力。",
+    "zhS": "“我看重长期过程，而不是屏幕上一分钟的红绿闪烁。”",
+    "zhL": [
+      "关掉所有非紧急的价格波动推送。",
+      "行情低迷时去散步 10 分钟替代刷评论区。",
+      "每天只在非工作、非睡前时段查看一次。"
+    ],
+    "jaT": "中程度の相場ノイズ — 通知を切り、現実の集中を取り戻しましょう",
+    "jaD": "大きく崩れてはいませんが、下落日の細かなノイズが集中力を削っています。",
+    "jaS": "「1分ごとの点滅ではなく、落ち着いた日常の積み上げを大切にする。」",
+    "jaL": [
+      "価格急変プッシュ通知をすべてオフにします。",
+      "下落日にSNSを見る代わりに10分間歩きましょう。",
+      "確認は仕事中と就寝前を避けた1日1〜2回に絞ります。"
+    ],
+    "deT": "Moderates Chart-Rauschen — Push-Alerts deaktivieren & Fokus zurückholen",
+    "deD": "Dein Alltag steht, aber rote Tage ziehen unnötig Konzentration ab.",
+    "deS": "„Ich schütze meinen Fokus statt jeder Minutenkerze hinterherzuschauen.“",
+    "deL": [
+      "Deaktiviere alle Preis-Push-Benachrichtigungen.",
+      "Ersetze Krisen-Threads an roten Tagen durch 10 Minuten Spaziergang.",
+      "Prüfe Kurse nur außerhalb von Arbeits- und Schlafzeiten."
+    ],
+    "frT": "Bruit modéré — Coupez les alertes push et reprenez votre concentration",
+    "frD": "Votre routine tient, mais les journées rouges grignotent votre attention.",
+    "frS": "« Je protège ma concentration plutôt que de suivre chaque bougie minute. »",
+    "frL": [
+      "Désactivez les notifications push de variation de prix.",
+      "Remplacez les fils anxiogènes par 10 minutes de marche.",
+      "Consultez les cours uniquement hors travail et hors coucher."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "잠금화면 무위젯 원칙을 유지하세요.",
       "정기 점검 주기를 꾸준히 지키세요.",
       "본 도구는 심리 자기성찰용이며 투자 조언이 아닙니다."
+    ],
+    "zhT": "平稳投资心态 — 情绪与短线波动健康分离",
+    "zhD": "你的情绪与日常节奏完全独立于盘面红绿，这是最稀缺的心理优势。",
+    "zhS": "“真正让我富足的是平静的生活与清晰的判断。”",
+    "zhL": [
+      "继续保持固定的低频查看习惯。",
+      "把省下的注意力投入健康、技能与人际关系。",
+      "提示：本工具仅供行为心理学自我反思，不构成金融建议。"
+    ],
+    "jaT": "穏やかなメンタル距離 — 値動きと感情を健全に切り離せています",
+    "jaD": "相場の色と日常の幸福感をしっかり分けられている理想的な状態です。",
+    "jaS": "「穏やかな日常とクリアな判断力こそが最大の資産。」",
+    "jaL": [
+      "今の低頻度チェック習慣をそのまま維持しましょう。",
+      "浮いた時間と集中力を仕事や健康・趣味に注ぎましょう。",
+      "注記：行動心理の自己振り返りツールであり投資助言ではありません。"
+    ],
+    "deT": "Gelassene Distanz — Stimmung sauber von Kursen entkoppelt",
+    "deD": "Dein Alltag und Schlaf bleiben unabhängig von roten oder grünen Tagen stabil.",
+    "deS": "„Meine innere Ruhe hängt nicht vom Tageschart ab.“",
+    "deL": [
+      "Behalte deine festen, seltenen Check-Fenster bei.",
+      "Investiere die gewonnene Zeit in Gesundheit und echte Projekte.",
+      "Hinweis: Reine Verhaltensreflexion, keine Anlageberatung."
+    ],
+    "frT": "Calme solide — Humeur détachée de la volatilité quotidienne",
+    "frD": "Votre quotidien et votre sommeil restent stables quelles que soient les variations.",
+    "frS": "« Ma sérénité ne dépend pas de la couleur du graphique du jour. »",
+    "frL": [
+      "Conservez votre rythme calme et peu fréquent.",
+      "Réinvestissez l’énergie gagnée dans votre santé et vos projets.",
+      "Rappel : outil de psychologie comportementale, pas de conseil en investissement."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "portfolio-red-day-chart-compulsion-reset", filename: "dopabrain-portfolio-red-day-chart-compulsion-reset-card.png",
-        badge: "BEHAVIORAL FINANCE CALM • RED-DAY & CHART-CHECKING DETOX", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "BEHAVIORAL FINANCE CALM • RED-DAY & CHART-CHECKING DETOX", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#ef4444", accent2: "#6366f1"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#ef4444", accent2: "#6366f1"
       });
       showToast(t('savedCard'));
     });

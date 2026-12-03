@@ -439,27 +439,47 @@
   {
     "id": "wealth_flex_sting",
     "en": "Wealth & Success Flex — Seeing \"23-year-old retired millionaire\" clips and feeling suddenly behind",
-    "ko": "재력·성공 과시 박탈감 — \"20대 수십억 달성\" 같은 과시 숏폼을 보고 갑자기 초라해짐"
+    "ko": "재력·성공 과시 박탈감 — \"20대 수십억 달성\" 같은 과시 숏폼을 보고 갑자기 초라해짐",
+    "zh": "炫富短片刺痛 — 刷到同龄人豪车豪宅或轻松月入十万瞬间觉得自己落后",
+    "ja": "成功・富裕自慢の刺さり — 同世代の贅沢投稿を見て自分が小さく感じる",
+    "de": "Luxus-Flex-Stich — Nach Reichtums-Clips fühlst du dich plötzlich abgehängt",
+    "fr": "Piqûre du flex de luxe — Vous sentir en retard après des vidéos de richesse"
   },
   {
     "id": "rage_bait_heat",
     "en": "Rage-Bait Outrage — Reading deliberately provocative takes or comment wars that spike blood pressure",
-    "ko": "분노유발(Rage-Bait) 갈등 — 일부러 싸움을 붙이는 혐오·갈라치기 글에 혈압이 오름"
+    "ko": "분노유발(Rage-Bait) 갈등 — 일부러 싸움을 붙이는 혐오·갈라치기 글에 혈압이 오름",
+    "zh": "引战愤怒上头 — 明知是刻意挑起对立的帖子却气得血压升高",
+    "ja": "怒り誘発（レイジベイト）反応 — わざと煽る投稿と知りつつ腹が立つ",
+    "de": "Rage-Bait-Hitze — Polarierende Empörungs-Clips machen dich sofort wütend",
+    "fr": "Chaleur rage-bait — Bouillir devant des vidéos conçues pour provoquer la colère"
   },
   {
     "id": "looks_lifestyle_envy",
     "en": "Curated Looks & Travel Envy — Comparing your normal Tuesday to filtered luxury highlight reels",
-    "ko": "외모·여행 하이라이트 비교 — 필터와 연출이 가득한 남의 하이라이트와 내 평범한 화요일을 비교함"
+    "ko": "외모·여행 하이라이트 비교 — 필터와 연출이 가득한 남의 하이라이트와 내 평범한 화요일을 비교함",
+    "zh": "精致滤镜自卑 — 把别人精心剪辑的 15 秒高光拿来对比自己的普通日常",
+    "ja": "加工ハイライト比較 — 他人の15秒の演出と自分の普段の生活を比べてしまう",
+    "de": "Highlight-Reel-Neid — Kuratierte 15-Sek-Clips mit deinem Alltag vergleichen",
+    "fr": "Envie de vitrine — Comparer 15s de décor mis en scène à votre vrai quotidien"
   },
   {
     "id": "comment_war_pull",
     "en": "Comment-Section Quicksand — Spending 20 minutes reading angry strangers argue in replies",
-    "ko": "댓글창 늪 — 얼굴도 모르는 사람들의 싸움 댓글을 20분째 읽으며 감정이 상함"
+    "ko": "댓글창 늪 — 얼굴도 모르는 사람들의 싸움 댓글을 20분째 읽으며 감정이 상함",
+    "zh": "评论区拉扯冲动 — 忍不住点开争吵评论区越看心情越糟",
+    "ja": "荒れたコメント欄巡り — 攻撃的なコメントを読んで気分まで曇る",
+    "de": "Kommentar-Sog — Toxische Kommentarspalten öffnen und Energie verlieren",
+    "fr": "Aspiration des commentaires — Lire des débats toxiques qui gâchent votre humeur"
   },
   {
     "id": "post_scroll_emptiness",
     "en": "Post-Scroll Mood Drop — Closing the app feeling noticeably heavier than before opening it",
-    "ko": "시청 후 기분 급락 — 앱을 열기 전보다 닫은 뒤에 훨씬 무겁고 지친 기분이 듦"
+    "ko": "시청 후 기분 급락 — 앱을 열기 전보다 닫은 뒤에 훨씬 무겁고 지친 기분이 듦",
+    "zh": "刷完后的空虚焦躁 — 明明想放松 10 分钟，关掉 App 后反而更累更焦虑",
+    "ja": "視聴後の虚無感 — 休憩のはずが閉じた後にかえって疲れている",
+    "de": "Leere nach dem Scrollen — Nach 10 Min Pause gestresster als vorher",
+    "fr": "Vide après le scroll — Plus tendu et vidé qu’avant d’ouvrir l’application"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "박탈감·분노를 가장 자주 유발하는 계정 3곳에 지금 \"관심 없음 / 숨기기\"를 누르세요.",
       "자극적인 게시물의 댓글창을 절대 열지 마세요(댓글창에서 분노 호르몬이 2배 치솟습니다).",
       "화면에서 눈을 떼고 지금 내 방·주변의 진짜 현실 자산 3가지를 떠올려 보세요."
+    ],
+    "zhT": "信息流情绪过载 — 立刻启用 3 分钟现实滤镜并大清洗 5 个触发账号",
+    "zhD": "布雷迪等人的研究（Science Advances）证实：平台算法刻意放大“羡慕与愤怒”以延长停留。你的失落和怒火正是算法最想收割的产品。",
+    "zhS": "“我看到的不是真实人生，而是经过剪辑、租赁和算法筛选的 15 秒商业广告。我拒绝把今天的好心情免费送给流量生意。”",
+    "zhL": [
+      "立刻取关或静音今天让你感到嫉妒、自卑或暴躁的 5 个账号。",
+      "看到引战贴绝不点赞、不点踩、不评论——直接滑过并点“不感兴趣”。",
+      "放下手机看一看身边 3 件真实、踏实、属于你自己生活的美好事物。"
+    ],
+    "jaT": "アルゴリズム感情汚染 — 3分現実フィルターを起動し5アカウントをミュートしましょう",
+    "jaD": "Science Advancesの研究が示す通り、プラットフォームは滞在時間を伸ばすため羨望と怒りを意図的に増幅します。",
+    "jaS": "「見ているのは他人の現実ではなく、滞在時間を稼ぐために編集された15秒の広告だ。自分の今日の機嫌は渡さない。」",
+    "jaL": [
+      "今日モヤモヤや怒りを感じたアカウントを今すぐ5つミュート・解除します。",
+      "煽り投稿には反応もコメントもせず「興味なし」を押して素通りしましょう。",
+      "スマホを置き、自分の現実の暮らしにある心地よい事実を3つ確認します。"
+    ],
+    "deT": "Algorithmus-Überlastung — 3-Min-Realitätsfilter starten & 5 Trigger-Accounts stummschalten",
+    "deD": "Studien (Science Advances) zeigen: Algorithmen verstärken gezielt Neid und Empörung für mehr Verweildauer. Deine Laune ist das Geschäftsmodell.",
+    "deS": "„Was ich sehe, ist kein echtes Leben, sondern ein 15-Sekunden-Skript für Klicks. Meine Ruhe gebe ich dafür nicht her.“",
+    "deL": [
+      "Entfolge oder mute sofort 5 Accounts, die heute Neid oder Wut ausgelöst haben.",
+      "Nicht kommentieren oder diskutieren – sofort auf „Kein Interesse“ tippen.",
+      "Schau vom Bildschirm hoch und benenne 3 echte, gute Dinge in deinem realen Leben."
+    ],
+    "frT": "Surcharge algorithmique — Activez le filtre réalité 3 min et mutez 5 comptes",
+    "frD": "Les études (Science Advances) montrent que les algorithmes amplifient envie et colère pour capter votre temps. Votre humeur est le produit.",
+    "frS": "« Je ne regarde pas une vraie vie, mais un script de 15 secondes fait pour les clics. Je garde ma paix pour moi. »",
+    "frL": [
+      "Mettez en sourdine ou désabonnez-vous de 5 comptes anxiogènes dès maintenant.",
+      "Ne commentez jamais un rage-bait : touchez « Pas intéressé » et passez.",
+      "Levez les yeux de l’écran et notez 3 réalités concrètes dont vous êtes reconnaissant."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "볼 때마다 기분이 가라앉는 계정을 2분만 투자해 정리하세요.",
       "피곤하거나 배고플 땐 SNS 피드를 열지 마세요.",
       "15초 과시 영상 뒤에 숨은 빚·불안·평범함은 아무도 올리지 않는다는 사실을 기억하세요."
+    ],
+    "zhT": "轻度比较疲劳 — 重新训练推荐流，少看“晒结果”多看“学技能”",
+    "zhD": "你能识破部分滤镜，但零星炫耀和争论仍在悄悄拉低日常幸福感。",
+    "zhS": "“我只允许让我平静、开心或学到东西的内容留在我的信息流里。”",
+    "zhL": [
+      "把容易引发比较的社交 App 放到手机第二页。",
+      "有意识地多点赞 5 条自然、科普或技能类内容洗刷算法。",
+      "每天留出一段无社交媒体的安静散步或阅读时间。"
+    ],
+    "jaT": "中程度の比較疲れ — おすすめ欄を学び・癒やし系へ再学習させましょう",
+    "jaD": "冷静に気づけていますが、断片的な自慢投稿が少しずつ気分を削っています。",
+    "jaS": "「自分を穏やかにしてくれるか、学びがある情報だけをタイムラインに残す。」",
+    "jaL": [
+      "比較しやすいSNSアプリをホーム画面から外します。",
+      "自然・学び・料理など心が落ち着く投稿を5ついいねして推薦を整えましょう。",
+      "毎日少しだけSNSを見ない静かな時間を確保してください。"
+    ],
+    "deT": "Moderate Vergleichsmüdigkeit — Trainiere deinen Feed neu auf Ruhe & Wissen",
+    "deD": "Du durchschaust vieles, aber einzelne Flex-Clips ziehen dennoch still an deiner Stimmung.",
+    "deS": "„In meinem Feed bleiben nur Inhalte, die mich ruhiger oder klüger machen.“",
+    "deL": [
+      "Verschiebe Vergleichs-Apps vom ersten Bildschirm.",
+      "Like bewusst 5 ruhige Lern- oder Natur-Beiträge, um den Feed zu reinigen.",
+      "Plane täglich eine kurze social-media-freie Pause ein."
+    ],
+    "frT": "Fatigue comparative modérée — Réentraînez votre fil vers le calme et l’utile",
+    "frD": "Vous gardez du recul, mais quelques clips de vitrine grignotent votre sérénité.",
+    "frS": "« Je ne garde dans mon fil que ce qui m’apaise ou m’apprend quelque chose. »",
+    "frL": [
+      "Déplacez les apps de comparaison hors de l’écran principal.",
+      "Aimez volontairement 5 contenus calmes ou éducatifs pour purifier l’algorithme.",
+      "Gardez un moment quotidien sans réseaux sociaux."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "과열된 논쟁 글의 댓글창은 닫아 두는 습관을 유지하세요.",
       "SNS를 수동 비교가 아니라 기록·진짜 친구 소통 도구로만 쓰세요.",
       "분기마다 남이 아닌 \"어제의 나\"와만 비교해 보세요."
+    ],
+    "zhT": "高度算法免疫力 — 不为滤镜焦虑，不为引战买单",
+    "zhD": "你能一眼看穿流量剧本，把真实精力留给现实生活与自我成长。",
+    "zhS": "“真实踏实的人生，不需要在别人的 15 秒镜头里找存在感。”",
+    "zhL": [
+      "继续保持干净克制的关注列表。",
+      "专注打磨自己的真实节奏与长期目标。",
+      "把好心态传递给身边的真实朋友。"
+    ],
+    "jaT": "高いアルゴリズム耐性 — 演出や煽りに惑わされない確かな軸",
+    "jaD": "SNSの裏側を冷静に見抜き、自分の現実の幸福に集中できています。",
+    "jaS": "「自分の確かな暮らしは、誰かの15秒動画と比べる必要がない。」",
+    "jaL": [
+      "厳選された心地よいフォローリストを維持しましょう。",
+      "自分自身のペースと目標に集中し続けてください。",
+      "リアルな人との穏やかな時間を大切にしましょう。"
+    ],
+    "deT": "Hohe Algorithmus-Immunität — Frei von Neid- & Wut-Ködern",
+    "deD": "Du erkennst inszenierte Clips sofort und bleibst klar bei deinen eigenen Werten.",
+    "deS": "„Mein echtes Leben braucht keinen Vergleich mit 15-Sekunden-Inszenierungen.“",
+    "deL": [
+      "Halte deine ruhige, kuratierte Abo-Liste bei.",
+      "Bleibe bei deinen eigenen langfristigen Zielen.",
+      "Pflege echte Gespräche abseits des Feeds."
+    ],
+    "frT": "Forte immunité algorithmique — Insensible aux pièges d’envie et de colère",
+    "frD": "Vous repérez instantanément la mise en scène et restez centré sur votre vraie vie.",
+    "frS": "« Ma vraie vie n’a rien à prouver face à une mise en scène de 15 secondes. »",
+    "frL": [
+      "Conservez votre sélection d’abonnements apaisante.",
+      "Poursuivez vos propres objectifs à votre rythme.",
+      "Savourez des liens authentiques hors ligne."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "social-flex-ragebait-envy-detox", filename: "dopabrain-social-flex-ragebait-envy-detox-card.png",
-        badge: "ALGORITHMIC IMMUNITY • FLEX ENVY & RAGE-BAIT DETOX", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "ALGORITHMIC IMMUNITY • FLEX ENVY & RAGE-BAIT DETOX", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#f97316", accent2: "#6366f1"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#f97316", accent2: "#6366f1"
       });
       showToast(t('savedCard'));
     });

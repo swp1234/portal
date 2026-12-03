@@ -439,27 +439,47 @@
   {
     "id": "premature_soulmate",
     "en": "Premature \"Soulmate\" Rush — Intense future-faking or exclusivity pressure within days",
-    "ko": "초고속 운명론 — 만난 지 며칠 만에 영원·결혼·운명 같은 과도한 미래 약속을 쏟아냄"
+    "ko": "초고속 운명론 — 만난 지 며칠 만에 영원·결혼·운명 같은 과도한 미래 약속을 쏟아냄",
+    "zh": "超速灵魂伴侣宣言 — 刚认识几天就疯狂许诺永远、结婚或排他",
+    "ja": "超速ソウルメイト宣言 — 出会って数日で運命・結婚・独占を急ぐ",
+    "de": "Sofort-Seelenverwandter — Nach wenigen Tagen Zukunftsversprechen & Druck",
+    "fr": "Âme sœur express — Promesses de futur et exclusivité en quelques jours"
   },
   {
     "id": "boundary_guilt",
     "en": "Guilt When You Say \"Slow Down\" — Sulking, withdrawing, or acting hurt when you take normal space",
-    "ko": "속도 조절 시 죄책감 유발 — \"오늘 쉬고 싶어\"라고 하면 서운해하거나 차갑게 돌변함"
+    "ko": "속도 조절 시 죄책감 유발 — \"오늘 쉬고 싶어\"라고 하면 서운해하거나 차갑게 돌변함",
+    "zh": "放慢节奏就引发愧疚 — 一说“今天想独处”对方就委屈、冷战或施压",
+    "ja": "ペース調整への罪悪感 — 「今日は休みたい」と言うと不機嫌や冷淡に変わる",
+    "de": "Schuld bei „Langsamer“ — Schmollen oder Kälte, sobald du Raum brauchst",
+    "fr": "Culpabilisation des limites — Bouderie ou froideur dès que vous demandez de l’espace"
   },
   {
     "id": "text_monopoly",
     "en": "Attention Monopoly — Expecting instant 24/7 replies and subtly crowding out friends/hobbies",
-    "ko": "시간·관심 독점 — 24시간 즉답을 은근히 기대하며 친구·취미 시간을 줄이게 만듦"
+    "ko": "시간·관심 독점 — 24시간 즉답을 은근히 기대하며 친구·취미 시간을 줄이게 만듦",
+    "zh": "注意力垄断 — 隐约要求 24 小时秒回，悄悄挤压你的朋友与爱好时间",
+    "ja": "時間と関心の独占 — 即レスを期待し友人や趣味の時間をじわじわ奪う",
+    "de": "Aufmerksamkeits-Monopol — 24/7-Sofortantworten erwarten & Freunde verdrängen",
+    "fr": "Monopole d’attention — Attente de réponses 24h/24 qui grignote amis et loisirs"
   },
   {
     "id": "flattery_vs_curiosity",
     "en": "Grand Flattery Over Real Curiosity — Idolizing an idealized version of you instead of learning the real you",
-    "ko": "과장된 찬사 vs 진짜 호기심 — 실제 내 생각보다 \"완벽한 이상형\" 프레임에 나를 끼워 맞춤"
+    "ko": "과장된 찬사 vs 진짜 호기심 — 실제 내 생각보다 \"완벽한 이상형\" 프레임에 나를 끼워 맞춤",
+    "zh": "浮夸捧杀多于真实了解 — 把你供在“完美神坛”却不关心真实的你",
+    "ja": "過剰な賞賛 vs 本物の関心 — 理想像を持ち上げるが素の自分に関心が薄い",
+    "de": "Übertriebenes Schmeicheln statt echtem Interesse an dir als echtem Menschen",
+    "fr": "Flatterie excessive plutôt que vraie curiosité pour qui vous êtes vraiment"
   },
   {
     "id": "gut_unease",
     "en": "Nervous-System Overwhelm — Feeling swept off balance or subtly pressured rather than safely warm",
-    "ko": "직감적 숨막힘 — 편안한 설렘보다 뭔가 급하고 압도되는 불편한 긴장감이 스침"
+    "ko": "직감적 숨막힘 — 편안한 설렘보다 뭔가 급하고 압도되는 불편한 긴장감이 스침",
+    "zh": "直觉隐隐喘不过气 — 相比踏实温暖，更多是被裹挟、被催促的紧绷感",
+    "ja": "直感的な息苦しさ — 安心感より急かされる圧迫感や違和感がよぎる",
+    "de": "Bauchgefühl-Unruhe — Eher überrollt und gedrängt statt ruhig und sicher",
+    "fr": "Malaise intuitif — Sensation d’être bousculé plutôt que sereinement en sécurité"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "정중하게 작은 \"오늘은 쉴게요\"를 말한 뒤 48시간 동안 상대의 태도를 관찰하세요.",
       "만난 지 몇 주 된 사람 때문에 오래된 친구·수면·일상을 포기하지 마세요.",
       "첫 주의 화려한 말이 아니라 90일간의 일관된 존중을 기준으로 판단하세요."
+    ],
+    "zhT": "明显爱情轰炸信号 — 立刻放慢速度，用一个温和的“小拒绝”测出反应",
+    "zhD": "真诚的喜欢会尊重你的边界，而控制型爱情轰炸会惩罚你的边界。对一个小约定礼貌说“今天想休息”，观察对方 48 小时的反应就是最准的试金石。",
+    "zhS": "“我很开心认识你！不过我习惯一边保留平时的朋友和独处节奏，一边慢慢加深了解。今晚我先休息，周末再开开心心见吧！”",
+    "zhL": [
+      "给出 1 次温和礼貌的小拒绝，冷静观察对方接下来 48 小时的态度。",
+      "绝不为刚认识几周的人取消老友聚会、睡眠或核心工作。",
+      "只相信 90 天的稳定尊重，不轻信第一周的华丽誓言。"
+    ],
+    "jaT": "強いラブボミング兆候 — 今すぐペースを落とし小さな「NO」の反応を見てください",
+    "jaD": "本物の好意は境界線を喜び尊重しますが、支配的ラブボミングは小さな境界に不機嫌や罪悪感で返します。穏やかな小さな断り1回が最速の判定法です。",
+    "jaS": "「仲良くなれて嬉しいです！ただ普段の自分のリズムや友人の時間も大切にしながらゆっくり進みたいので、今夜は休んで週末に会いましょうね。」",
+    "jaL": [
+      "丁寧に1回だけ小さな予定を断り、48時間の相手の態度を観察しましょう。",
+      "知り合って数週間の相手のために大切な友人・睡眠・仕事を削らないでください。",
+      "第1週の甘い言葉ではなく、90日間の一貫した尊重で判断しましょう。"
+    ],
+    "deT": "Deutliche Love-Bombing-Signale — Tempo sofort drosseln & ein kleines „Nein“ testen",
+    "deD": "Echtes Interesse respektiert deine Grenzen; Manipulation bestraft sie. Ein kleines, freundliches „Heute brauche ich Zeit für mich“ ist der schnellste Realitätscheck.",
+    "deS": "„Ich lerne dich wirklich gern kennen, mag aber ein ruhiges Tempo neben meiner normalen Routine. Lass uns heute pausieren und am Wochenende entspannt sehen!“",
+    "deL": [
+      "Gib ein freundliches kleines „Nein“ und beobachte die Reaktion über 48 Stunden.",
+      "Sage niemals enge Freunde, Schlaf oder Fokus für jemanden ab, den du erst kurz kennst.",
+      "Vertraue 90 Tagen stabilem Respekt – nicht Versprechen aus Woche 1."
+    ],
+    "frT": "Signaux nets de love-bombing — Ralentissez et testez un petit « non » poli",
+    "frD": "L’intérêt sincère respecte vos limites ; le contrôle les punit. Un petit « non » courtois révèle la réalité en 48 heures sans drame.",
+    "frS": "« J’aime beaucoup apprendre à te connaître, et je préfère avancer tranquillement en gardant mon rythme habituel. Repos ce soir et on se voit ce week-end ! »",
+    "frL": [
+      "Posez un petit refus poli et observez la réaction sur 48 heures.",
+      "Ne sacrifiez ni vos amis, ni votre sommeil pour une rencontre récente.",
+      "Jugez sur 90 jours de respect constant, pas sur les promesses de la semaine 1."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "일주일에 2~3일은 온전히 나만의 루틴과 휴식으로 유지하세요.",
       "상대가 과장된 칭찬 외에 나의 평범한 일상에도 진심으로 귀 기울이는지 보세요.",
       "만나고 돌아온 날 마음이 편안하고 충만한지 점검하세요."
+    ],
+    "zhT": "前期热度较快 — 温和稳住自己的节奏并继续观察",
+    "zhD": "有时只是单纯热情冲动，温柔表明节奏后若对方能欣然配合，便是健康信号。",
+    "zhS": "“很喜欢我们聊天的氛围，不着急，我们一步一步慢慢了解吧。”",
+    "zhL": [
+      "每周保留 2～3 个完全属于自己的日常夜晚。",
+      "留意对方除了夸赞之外，是否真正好奇你的普通生活。",
+      "每次见面回来后问自己：我是更踏实放松，还是更疲惫紧绷？"
+    ],
+    "jaT": "初期ペースがやや速め — 穏やかに自分のリズムを保って観察しましょう",
+    "jaD": "純粋な高揚感のこともあります。優しくペースを整えた時に安心して合わせてくれるかが鍵です。",
+    "jaS": "「すごく楽しいね。焦らず一歩ずつゆっくりお互いを知っていこう。」",
+    "jaL": [
+      "週2〜3日は自分のルーティンや休養のためにしっかり確保します。",
+      "過剰な褒め言葉だけでなく普段のあなたの話にも耳を傾けるか見ましょう。",
+      "会った後に心が穏やかで満ちているかチェックしてください。"
+    ],
+    "deT": "Hohes Anfangstempo — Eigenen Rhythmus sanft halten & beobachten",
+    "deD": "Manchmal steckt echte Begeisterung dahinter. Ein sanftes Tempo zeigt rasch, ob ruhige Selbstregulation möglich ist.",
+    "deS": "„Ich mag unsere Energie – lass es uns ganz entspannt Schritt für Schritt genießen.“",
+    "deL": [
+      "Reserviere 2–3 Abende pro Woche fest für deine eigene Routine.",
+      "Achte darauf, ob echtes Interesse an deinem normalen Alltag da ist.",
+      "Prüfe nach Treffen, ob du dich erholt und geerdet fühlst."
+    ],
+    "frT": "Intensité rapide au début — Gardez doucement votre rythme et observez",
+    "frD": "Parfois c’est un simple enthousiasme. Poser un tempo calme montre vite si l’autre sait le respecter.",
+    "frS": "« J’aime beaucoup notre énergie, prenons le temps de nous découvrir étape par étape. »",
+    "frL": [
+      "Gardez 2 à 3 soirées par semaine pour votre propre équilibre.",
+      "Observez si l’autre pose de vraies questions sur votre quotidien.",
+      "Vérifiez si vous rentrez apaisé après vos rendez-vous."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "시간을 두고 자연스럽게 신뢰를 쌓아 가세요.",
       "앞으로도 편안하게 서로의 속도와 필요를 나누세요.",
       "불안 없이 따뜻한 상호 존중의 감각을 즐기세요."
+    ],
+    "zhT": "温暖且尊重边界的节奏 — 健康的绿旗信号",
+    "zhD": "热情与对朋友、时间、边界的尊重并行，这正是成熟健康的吸引力。",
+    "zhS": "“真诚的关心总是稳重、体贴且不催促。”",
+    "zhL": [
+      "按自然节奏慢慢累积真实信任。",
+      "继续坦诚舒适地沟通彼此需求。",
+      "享受这份没有焦虑的互相尊重。"
+    ],
+    "jaT": "温かく尊重あるペース — 健全なグリーンフラッグの好意",
+    "jaD": "積極的な好意と境界線・友人・時間への尊重がバランスよく両立しています。",
+    "jaS": "「本物の思いやりは急かさず、穏やかで安心感がある。」",
+    "jaL": [
+      "時間をかけて自然な信頼を育てていきましょう。",
+      "これからも率直にお互いのペースを話し合ってください。",
+      "不安のない温かな尊重を心地よく味わいましょう。"
+    ],
+    "deT": "Warmes, respektvolles Tempo — Echte Green-Flag-Energie",
+    "deD": "Begeisterung geht Hand in Hand mit echtem Respekt für deine Grenzen und deinen Raum.",
+    "deS": "„Echte Zuneigung fühlt sich ruhig, respektvoll und unaufgeregt an.“",
+    "deL": [
+      "Genieße das natürliche Wachsen von Vertrauen.",
+      "Kommuniziere deine Bedürfnisse weiterhin offen.",
+      "Schätze das ruhige Gefühl gegenseitigen Respekts."
+    ],
+    "frT": "Rythme chaleureux et respectueux — Vrai drapeau vert",
+    "frD": "L’enthousiasme s’accompagne d’un réel respect pour vos limites et votre temps.",
+    "frS": "« L’attention sincère est douce, respectueuse et sans pression. »",
+    "frL": [
+      "Laissez la confiance grandir naturellement.",
+      "Continuez à exprimer vos besoins simplement.",
+      "Savourez cette sérénité partagée."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "love-bombing-red-flag-reality-scanner", filename: "dopabrain-love-bombing-red-flag-reality-scanner-card.png",
-        badge: "RELATIONSHIP SAFETY & PACING • LOVE-BOMBING REALITY SCANNER", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "RELATIONSHIP SAFETY & PACING • LOVE-BOMBING REALITY SCANNER", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#ef4444", accent2: "#f59e0b"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#ef4444", accent2: "#f59e0b"
       });
       showToast(t('savedCard'));
     });

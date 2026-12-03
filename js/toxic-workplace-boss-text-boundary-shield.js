@@ -439,27 +439,47 @@
   {
     "id": "instant_reply_reflex",
     "en": "Instant-Reply Panic — Feeling guilty if you don’t answer a 9 PM message within 3 minutes",
-    "ko": "즉답 강박 — 밤 9시 연락에 3분 안에 답하지 않으면 큰일이 날 것 같은 죄책감"
+    "ko": "즉답 강박 — 밤 9시 연락에 3분 안에 답하지 않으면 큰일이 날 것 같은 죄책감",
+    "zh": "秒回内疚反射 — 晚 9 点收到工作消息，3 分钟不回就焦虑自责",
+    "ja": "即レス強迫 — 21時の連絡に3分以内に返さないと罪悪感が湧く",
+    "de": "Sofort-Antwort-Reflex — Schuldgefühle, wenn man um 21 Uhr nicht sofort antwortet",
+    "fr": "Réflexe de réponse immédiate — Culpabilité si vous ne répondez pas à 21h"
   },
   {
     "id": "vague_dread",
     "en": "Vague-Message Catastrophizing — Spinning worst-case scenarios over \"Can we sync tomorrow?\"",
-    "ko": "애매한 말 확대해석 — \"내일 잠깐 얘기하자\" 한 줄에 최악의 시나리오를 밤새 돌림"
+    "ko": "애매한 말 확대해석 — \"내일 잠깐 얘기하자\" 한 줄에 최악의 시나리오를 밤새 돌림",
+    "zh": "模糊消息灾难化 — 一句“明天聊一下”就能在脑中演完最坏剧本",
+    "ja": "曖昧メッセージの拡大解釈 — 「明日少し話そう」で最悪の想像を巡らせる",
+    "de": "Vage-Nachricht-Kopfkino — „Wir müssen morgen reden“ erzeugt Katastrophenfilme",
+    "fr": "Catastrophisme flou — Un « On se parle demain » déclenche le pire scénario"
   },
   {
     "id": "passive_tone",
     "en": "Passive-Aggressive Sting — Replaying a curt \"Per my last email\" or cold tone for hours",
-    "ko": "차가운 말투 곱씹기 — 무례하거나 비꼬는 뉘앙스의 메시지를 몇 시간씩 되새김질함"
+    "ko": "차가운 말투 곱씹기 — 무례하거나 비꼬는 뉘앙스의 메시지를 몇 시간씩 되새김질함",
+    "zh": "阴阳语气反复反刍 — 对方生硬或带刺的一句话在脑中循环几小时",
+    "ja": "冷たい口調の反芻 — 突き放すような文面を何時間も頭の中で繰り返す",
+    "de": "Passiv-aggressiver Nachhall — Kurzer, kalter Ton beschäftigt dich stundenlang",
+    "fr": "Rumination du ton sec — Rejouer un message passif-agressif pendant des heures"
   },
   {
     "id": "weekend_intrusion",
     "en": "Always-On Vigilance — Checking Slack/work chat on weekends \"just in case\"",
-    "ko": "주말 상시 대기 — 쉬는 날에도 \"혹시 급한 일 있나\" 싶어 업무 메신저를 계속 켬"
+    "ko": "주말 상시 대기 — 쉬는 날에도 \"혹시 급한 일 있나\" 싶어 업무 메신저를 계속 켬",
+    "zh": "周末隐形待命 — 休息日也忍不住点开工作群“以防万一”",
+    "ja": "週末の常時待機 — 休日も「念のため」と仕事チャットを開いてしまう",
+    "de": "Wochenend-Wachsamkeit — Auch samstags „zur Sicherheit“ Slack/Mail prüfen",
+    "fr": "Vigilance week-end — Vérifier Slack ou ses mails le week-end « au cas où »"
   },
   {
     "id": "sleep_hijack",
     "en": "Work-Dream Sleep Loss — Rehearsing defensive speeches in bed instead of resting",
-    "ko": "수면 침탈 — 침대에 누워서도 내일 회의 변명·반박 시뮬레이션을 하느라 잠을 설침"
+    "ko": "수면 침탈 — 침대에 누워서도 내일 회의 변명·반박 시뮬레이션을 하느라 잠을 설침",
+    "zh": "睡前辩解排练 — 躺在床上还在反复演练明天怎么解释或反驳",
+    "ja": "布団での会議リハーサル — 寝る前に明日の言い訳や反論を脳内練習する",
+    "de": "Schlafraub-Proben — Im Bett schon Verteidigungsreden für morgen üben",
+    "fr": "Répétitions au lit — Préparer des justifications mentales au lieu de dormir"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "업무 메신저 알림을 오후 7시~오전 8시 30분 자동 방해금지로 영구 설정하세요.",
       "내일 아침 보낼 사실 중심 답장 1줄만 메모하고 업무 앱을 닫으세요.",
       "60초간 길게 내쉬는 호흡으로 몸의 긴장 모드를 먼저 해제하세요."
+    ],
+    "zhT": "强烈职场威胁劫持 — 今晚绝不秒回，预约明早 9:05 体面回复",
+    "zhD": "组织心理学证明：晚 10 点秒回只会训练出“全天候待命”预期并加速倦怠；明早 9 点准时、清晰、专业的答复反而更显稳重可靠。",
+    "zhS": "“收到，感谢同步！目前下班后正处理个人安排，明早 9:00 到岗后我第一时间优先核对并立即向您反馈进度。”",
+    "zhL": [
+      "把工作软件永久设置为晚 7 点至早 8:30 自动免打扰。",
+      "只记下 1 句明早要发的事实回复，立刻关闭工作 App。",
+      "做 60 秒长呼气放松，把身体从职场戒备模式切回休息模式。"
+    ],
+    "jaT": "強い職場アラーム — 今夜は即レスせず翌朝9:05のプロ返信を予約しましょう",
+    "jaD": "組織心理学では夜22時の即レスは「24時間待機」を学習させ燃え尽きを招きます。翌朝9時ちょうどに明快に返す方がプロとしての信頼は高まります。",
+    "jaS": "「ご連絡ありがとうございます。現在退勤後のため、明朝9:00に最優先で確認してすぐにご報告いたします。」",
+    "jaL": [
+      "仕事チャットの通知を19:00〜8:30の自動おやすみモードに設定します。",
+      "明朝送る事実ベースの1文だけメモして仕事アプリを閉じましょう。",
+      "60秒長く息を吐き、体の緊張モードをオフにします。"
+    ],
+    "deT": "Starker Arbeits-Alarm — Heute NICHT antworten; 9:05 Uhr professionell reagieren",
+    "deD": "Organisationspsychologie zeigt: Antworten um 22 Uhr trainieren 24/7-Erwartungen. Eine klare, ruhige Antwort um 9 Uhr wirkt deutlich souveräner.",
+    "deS": "„Danke für den Hinweis! Ich bin für heute im Feierabend und schaue mir das morgen direkt um 9:00 Uhr als Erstes an.“",
+    "deL": [
+      "Aktiviere dauerhafte Ruhezeiten für Slack/Mail von 19:00 bis 8:30 Uhr.",
+      "Notiere einen sachlichen Satz für morgen früh und schließe die Job-App.",
+      "Mache 60s langes Ausatmen, um aus dem Bedrohungsmodus zu wechseln."
+    ],
+    "frT": "Alerte pro intense — Ne répondez PAS ce soir ; réponse pro à 9h05 demain",
+    "frD": "La psychologie du travail montre que répondre à 22h installe une disponibilité 24h/24. Une réponse nette à 9h renforce bien plus votre crédibilité.",
+    "frS": "« Merci pour ce point ! Je suis déconnecté pour la soirée et je regarde cela dès 9h00 demain matin en priorité. »",
+    "frL": [
+      "Programmez le mode Ne Pas Déranger pro de 19h à 8h30.",
+      "Notez une phrase factuelle pour demain matin et fermez l’application.",
+      "Prenez 60s d’expirations longues pour sortir du mode alerte."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "답장을 미리 써 두더라도 오전 9시 예약 전송을 활용하세요.",
       "업무 앱은 스마트폰 첫 화면에서 빼서 두 번째 폴더로 옮기세요.",
       "바쁜 상대의 짧은 말투를 개인적 공격으로 확대해석하지 마세요."
+    ],
+    "zhT": "职场边界轻微渗透 — 区分真正紧急与习惯性打扰，守住晚间恢复",
+    "zhD": "你的专业度很强，但零星下班消息正在悄悄模糊工作与生活的分界线。",
+    "zhS": "“明白！我已排进明天上午 9:30 的第一优先级时段处理。”",
+    "zhL": [
+      "哪怕提前写好回复，也用明早 9:00 定时发送。",
+      "把工作软件移出手机首屏放进二级文件夹。",
+      "把对方忙碌时的简短语气与针对你个人分开看待。"
+    ],
+    "jaT": "境界のじわじわ侵食 — 緊急度を分け夜の回復を守りましょう",
+    "jaD": "仕事はしっかりできていますが、時々の時間外連絡が休養の質を削っています。",
+    "jaS": "「承知しました！明朝9:30の最優先枠に入れて対応いたします。」",
+    "jaL": [
+      "下書きを書いても翌朝9:00の予約送信を活用しましょう。",
+      "仕事アプリはホーム画面から外し2ページ目のフォルダへ移します。",
+      "忙しい相手の短い文面を個人攻撃と受け取らないよう切り分けましょう。"
+    ],
+    "deT": "Schleichende Grenzverschiebung — Dringlichkeit klären & Abend schützen",
+    "deD": "Du arbeitest zuverlässig, doch gelegentliche Abend-Pings verwischen Feierabend und Job.",
+    "deS": "„Verstanden – ich plane das direkt für meinen 9:30-Uhr-Fokusblock morgen ein.“",
+    "deL": [
+      "Nutze „Später senden“ für 9:00 Uhr statt nachts zu antworten.",
+      "Verschiebe Arbeits-Apps vom ersten Bildschirm.",
+      "Trenne kurze hektische Tonalität von persönlichen Angriffen."
+    ],
+    "frT": "Glissement de frontière — Clarifiez l’urgence et protégez vos soirées",
+    "frD": "Vous assurez au travail, mais quelques pings tardifs brouillent votre récupération.",
+    "frS": "« Bien noté, je le place dans mon créneau prioritaire demain à 9h30. »",
+    "frL": [
+      "Utilisez l’envoi programmé à 9h00 plutôt que de répondre le soir.",
+      "Sortez les apps pro de votre écran d’accueil.",
+      "Séparez un ton pressé d’une critique personnelle."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "유지 중인 방해금지 시간표를 계속 지켜 주세요.",
       "급하지 않은 연락은 업무시간에 보내는 건강한 문화를 이어가세요.",
       "오늘 저녁은 온전히 나만의 시간으로 편안히 쉬세요."
+    ],
+    "zhT": "稳健的职业边界 — 休息充分且受人尊重",
+    "zhD": "你能坦然守护下班恢复时间，这也让你在工作时段保持更锋利的高效状态。",
+    "zhS": "“充分休息后的清醒 8 小时，远胜筋疲力尽的 24 小时待命。”",
+    "zhL": [
+      "保持现有的定时免打扰习惯。",
+      "在团队里示范非紧急事项工作时段沟通的健康节奏。",
+      "心无旁骛地享受今晚完全属于自己的时光。"
+    ],
+    "jaT": "確かなプロフェッショナル境界 — 休みと成果を両立できています",
+    "jaD": "罪悪感なくオフ時間を守り、仕事時間の高いパフォーマンスを支えています。",
+    "jaS": "「疲弊した24時間待機より、しっかり休んだ明快な8時間が最大の成果を生む。」",
+    "jaL": [
+      "今の通知オフ時間割をそのまま守りましょう。",
+      "急ぎでない連絡は勤務時間内に行う健全な文化を続けてください。",
+      "今夜は完全にオフとして心地よく休みましょう。"
+    ],
+    "deT": "Starke berufliche Grenzen — Erholt & respektiert",
+    "deD": "Du schützt deine Erholung ohne Schuldgefühle und bleibst genau dadurch leistungsstark.",
+    "deS": "„Ausgeruhte Grenzen liefern bessere Arbeit als erschöpfte Dauererreichbarkeit.“",
+    "deL": [
+      "Halte deine festen Ruhezeiten zuverlässig bei.",
+      "Lebe gesunde asynchrone Kommunikation im Team vor.",
+      "Genieße deinen Feierabend vollständig offline."
+    ],
+    "frT": "Frontières pro solides — Reposé et respecté",
+    "frD": "Vous préservez votre déconnexion sans culpabilité, ce qui nourrit votre efficacité.",
+    "frS": "« Des limites reposées produisent un meilleur travail qu’une disponibilité épuisée. »",
+    "frL": [
+      "Maintenez vos plages silencieuses actives.",
+      "Montrez l’exemple d’une communication asynchrone saine.",
+      "Profitez pleinement de votre soirée hors ligne."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "toxic-workplace-boss-text-boundary-shield", filename: "dopabrain-toxic-workplace-boss-text-boundary-shield-card.png",
-        badge: "WORKPLACE BOUNDARIES • LATE-NIGHT BOSS TEXT & SLACK SHIELD", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "WORKPLACE BOUNDARIES • LATE-NIGHT BOSS TEXT & SLACK SHIELD", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#6366f1", accent2: "#0ea5e9"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#6366f1", accent2: "#0ea5e9"
       });
       showToast(t('savedCard'));
     });

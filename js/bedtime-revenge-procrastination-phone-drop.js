@@ -439,27 +439,47 @@
   {
     "id": "daytime_autonomy_deficit",
     "en": "Zero Daytime Freedom — Feeling like work/chores owned your entire day until 11 PM",
-    "ko": "낮 자율성 결핍 — 하루 종일 일·공부·눈치에 치여 밤 11시가 되어서야 비로소 내 시간 같음"
+    "ko": "낮 자율성 결핍 — 하루 종일 일·공부·눈치에 치여 밤 11시가 되어서야 비로소 내 시간 같음",
+    "zh": "白天自由度归零 — 一整天都在应付工作琐事，只有晚上 11 点后才像自己",
+    "ja": "昼の自由不足 — 一日中仕事や用事に追われ23時以降だけが自分の時間に感じる",
+    "de": "Null Tages-Autonomie — Gefühl, erst ab 23 Uhr gehöre dir endlich deine Zeit",
+    "fr": "Zéro liberté le jour — L’impression que la journée ne vous appartient qu’à 23h"
   },
   {
     "id": "five_more_minutes",
     "en": "\"5 More Minutes\" Loop — Promising to sleep at 11:30, then suddenly noticing it’s 1:45 AM",
-    "ko": "\"딱 5분만 더\" 무한반복 — 11시 반에 잔다고 해놓고 정신 차리면 새벽 1시 45분임"
+    "ko": "\"딱 5분만 더\" 무한반복 — 11시 반에 잔다고 해놓고 정신 차리면 새벽 1시 45분임",
+    "zh": "“再玩 5 分钟”死循环 — 说好 11:30 睡，一抬头已是凌晨 1:45",
+    "ja": "「あと5分」無限ループ — 23時半に寝るつもりが気づけば深夜1時45分",
+    "de": "„Noch 5 Minuten“-Schleife — 23:30 geplant, plötzlich ist es 1:45 Uhr",
+    "fr": "Boucle « encore 5 minutes » — Prévu de dormir à 23h30, déjà 1h45"
   },
   {
     "id": "tomorrow_dread",
     "en": "Delaying Tomorrow — Feeling like falling asleep fast-forwards you straight back to the alarm",
-    "ko": "내일 출근·등교 미루기 — 지금 눈을 감으면 눈 뜨자마자 또 바쁜 아침이 올 것 같아 버팀"
+    "ko": "내일 출근·등교 미루기 — 지금 눈을 감으면 눈 뜨자마자 또 바쁜 아침이 올 것 같아 버팀",
+    "zh": "拖延明天到来 — 总觉得一闭眼就立刻快进到明早刺耳闹钟",
+    "ja": "明日を先延ばし — 目を閉じたらすぐ朝の目覚ましに飛ぶ気がして起きてしまう",
+    "de": "Morgen hinauszögern — Gefühl, Einschlafen spult direkt zum Wecker vor",
+    "fr": "Retarder demain — Impression que fermer les yeux fait sonner le réveil aussitôt"
   },
   {
     "id": "low_energy_scroll",
     "en": "Zombie Scrolling — Not even enjoying the videos anymore, just too drained to close the app",
-    "ko": "좀비 스크롤 — 영상이 재미있지도 않은데 앱을 끄고 자러 갈 에너지조차 없음"
+    "ko": "좀비 스크롤 — 영상이 재미있지도 않은데 앱을 끄고 자러 갈 에너지조차 없음",
+    "zh": "疲惫僵尸刷屏 — 早已没有乐趣，只是累到懒得放下手机关灯",
+    "ja": "ゾンビ視聴 — 楽しくもないのにスマホを置いて寝る気力が出ない",
+    "de": "Zombie-Scrollen — Kein Spaß mehr, aber zu erschöpft zum Ausschalten",
+    "fr": "Scroll épuisé — Plus aucun plaisir, juste trop vidé pour poser le téléphone"
   },
   {
     "id": "charger_in_bed",
     "en": "Pillow-Side Charger — Phone stays within arm’s reach in the dark",
-    "ko": "베개 옆 충전기 — 불을 꺼도 팔 뻗으면 닿는 거리에 스마트폰이 있음"
+    "ko": "베개 옆 충전기 — 불을 꺼도 팔 뻗으면 닿는 거리에 스마트폰이 있음",
+    "zh": "枕边充电器 — 关了灯手机依然在伸手就能拿到的距离",
+    "ja": "枕元の充電器 — 電気を消しても手が届く場所にスマホがある",
+    "de": "Ladekabel am Bett — Handy liegt im Dunkeln direkt in Griffweite",
+    "fr": "Chargeur sur l’oreiller — Téléphone à portée de main dans le noir"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "지금 당장 화면을 뒤집어 침대에서 팔이 안 닿는 거리에 충전기를 꽂으세요.",
       "밝은 영상 대신 빗소리·백색소음 20분 타이머를 틀고 눈만 감아 보세요.",
       "내일 낮에 15분만큼은 온전한 내 자유시간을 확보해 밤의 보상 심리를 줄이세요."
+    ],
+    "zhT": "典型报复性熬夜循环 — 给明天白天预约 15 分钟自由，现在切“闭眼音频”",
+    "zhD": "睡眠心理学家 Floor Kroese 指出：熬夜并非懒惰，而是白天自主感饥饿。硬逼自己盯天花板很难，立刻从发光屏幕切换到闭眼雨声/白噪音是最温柔的过渡桥。",
+    "zhS": "“我既值得今晚安稳入睡，也值得明天白天 15 分钟毫无愧疚的自由。放下手机是疼爱自己，不是惩罚。”",
+    "zhL": [
+      "现在把手机面朝下插在离床 2 米远的充电口。",
+      "把刺眼视频换成 20 分钟定时关闭的雨声或白噪音，闭眼聆听。",
+      "明天白天务必雷打不动抢回 15 分钟纯属自己的快乐时光。"
+    ],
+    "jaT": "強いリベンジ夜更かし — 明日の昼15分を予約し今すぐ「目を閉じる音」へ切替えましょう",
+    "jaD": "睡眠心理学者クローゼの研究通り、夜更かしは怠慢ではなく昼の自律性不足です。画面から目を閉じる雨音・ホワイトノイズへ移るのが最も優しい着地です。",
+    "jaS": "「今夜ぐっすり眠る権利も、明日昼に15分自由に休む権利もある。スマホを置くのは我慢ではなく自分への優しさ。」",
+    "jaL": [
+      "今すぐ画面を伏せ、ベッドから2m離れた場所で充電しましょう。",
+      "明るい動画を閉じ、20分タイマーの雨音・ホワイトノイズを目を閉じて聴きます。",
+      "明日の昼間に15分だけ自分のための自由時間を確保しましょう。"
+    ],
+    "deT": "Starke Revenge-Bedtime-Schleife — 15 Min Tages-Freiheit sichern & auf Audio wechseln",
+    "deD": "Schlafforscherin Floor Kroese zeigt: Schlaf-Prokrastination entsteht aus fehlender Tages-Autonomie. Der Wechsel von Licht-Screen zu Augen-zu-Audio macht das Abschalten sanft.",
+    "deS": "„Ich verdiene heute Nacht echten Schlaf UND morgen 15 Minuten freie Ich-Zeit am Tag. Handy ablegen ist Fürsorge, keine Strafe.“",
+    "deL": [
+      "Stecke das Handy 2 Meter vom Bett entfernt an – Display nach unten.",
+      "Wechsle von Video zu 20 Min Regen- oder White-Noise-Audio mit geschlossenen Augen.",
+      "Reserviere dir morgen tagsüber fest 15 Minuten echte Ich-Zeit."
+    ],
+    "frT": "Forte procrastination du sommeil — Réclamez 15 min le jour et passez à l’audio",
+    "frD": "La chercheuse Floor Kroese montre que l’on vole la nuit quand la journée manque de liberté. Passer de l’écran lumineux à un audio yeux fermés adoucit le décrochage.",
+    "frS": "« Je mérite un vrai sommeil cette nuit ET 15 minutes de liberté demain en plein jour. Poser le téléphone est un cadeau, pas une punition. »",
+    "frL": [
+      "Branchez le téléphone à 2 mètres du lit, écran retourné.",
+      "Passez de la vidéo à un bruit blanc ou de pluie (minuteur 20 min) yeux fermés.",
+      "Protégez 15 minutes rien qu’à vous demain en journée."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "밤 10시 30분 자동 흑백 모드·야간 모드를 예약해 두세요.",
       "종이책 2쪽 읽기나 2분 어깨 스트레칭으로 부드럽게 착륙하세요.",
       "내일 할 일 3줄을 종이에 적어 두고 머릿속을 비우세요."
+    ],
+    "zhT": "轻度入睡拖延 — 搭一条 10 分钟无屏幕降落跑道",
+    "zhD": "你是想睡的，只是从高速信息流直接跳进黑暗枕头反差太大。",
+    "zhS": "“睡前 10 分钟离线空白，换来明天多出两小时清爽精力。”",
+    "zhL": [
+      "设置晚 10:30 自动开启护眼/黑白模式。",
+      "读 2 页纸质书或拉伸肩颈 2 分钟温和着陆。",
+      "把明天待办写 3 行在纸上，让大脑放心交班。"
+    ],
+    "jaT": "軽い就寝遅れ — 寝る前10分のアナログ着陸ルーティンを作りましょう",
+    "jaD": "高速フィードから急に真っ暗な布団へ移ると脳が切り替わりにくくなります。",
+    "jaS": "「画面を閉じた静かな10分が、明日の2時間分の元気を生む。」",
+    "jaL": [
+      "22:30に自動で白黒・夜間モードになるよう設定します。",
+      "紙の本を2ページ読むか2分肩を伸ばして着陸しましょう。",
+      "明日の用事を紙に3行書き出して頭を空っぽにします。"
+    ],
+    "deT": "Leichtes Schlaf-Driften — 10-Minuten-Analog-Landebahn bauen",
+    "deD": "Der Sprung vom schnellen Feed ins dunkle Kissen ist oft zu abrupt.",
+    "deS": "„Zehn ruhige Minuten ohne Bildschirm schenken mir morgen zwei Stunden Klarheit.“",
+    "deL": [
+      "Aktiviere automatische Graustufen ab 22:30 Uhr.",
+      "Lies 2 Seiten Papierbuch oder dehne 2 Minuten deine Schultern.",
+      "Parke morgige Aufgaben auf Papier statt im Kopf."
+    ],
+    "frT": "Léger glissement du coucher — Créez une piste d’atterrissage analogique de 10 min",
+    "frD": "Passer d’un flux rapide au silence noir est souvent trop brusque pour le cerveau.",
+    "frS": "« Dix minutes calmes sans écran m’offrent deux heures d’énergie demain. »",
+    "frL": [
+      "Activez les niveaux de gris automatiquement à 22h30.",
+      "Lisez 2 pages papier ou étirez vos épaules 2 minutes.",
+      "Posez vos tâches de demain sur papier pour libérer votre esprit."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "현재의 규칙적인 취침·기상 앵커를 유지하세요.",
       "오늘 밤도 화면 없는 편안한 마지막 15분을 즐기세요.",
       "잘 쉰 아침의 개운함을 기쁘게 느껴 보세요."
+    ],
+    "zhT": "滋养型睡眠节律 — 守护好明天的清透头脑",
+    "zhD": "你平衡好了白天的自由愉悦与夜晚的修复休息，不靠透支睡眠找补。",
+    "zhS": "“优质睡眠是我最安静的超能力。”",
+    "zhL": [
+      "继续保持规律的就寝与起床锚点。",
+      "享受今晚最后 15 分钟无屏幕的松弛感。",
+      "明早醒来为善待自己的夜晚点个赞。"
+    ],
+    "jaT": "心地よい睡眠リズム — 明日のクリアな頭を守れています",
+    "jaD": "昼の楽しみと夜の休養をバランスよく大切にできています。",
+    "jaS": "「良い睡眠こそ、明日を軽やかにする静かな超能力。」",
+    "jaL": [
+      "今の安定した就寝・起床リズムを維持しましょう。",
+      "今夜も寝る前15分の穏やかなオフライン時間を味わってください。",
+      "よく眠れた朝の爽快感を楽しみましょう。"
+    ],
+    "deT": "Erholsamer Schlafrhythmus — Klarheit für morgen geschützt",
+    "deD": "Du achtest auf Freude am Tag und echte Erholung in der Nacht.",
+    "deS": "„Guter Schlaf ist meine leiseste Superkraft.“",
+    "deL": [
+      "Halte deinen stabilen Schlaf-Wach-Anker bei.",
+      "Genieße ruhige 15 Minuten ohne Bildschirm.",
+      "Starte morgen stolz und ausgeruht."
+    ],
+    "frT": "Rythme de sommeil réparateur — Clarté de demain protégée",
+    "frD": "Vous équilibrez plaisir en journée et vrai repos la nuit sans dette.",
+    "frS": "« Un bon sommeil est mon super-pouvoir le plus discret. »",
+    "frL": [
+      "Gardez votre ancre régulière de coucher et lever.",
+      "Savourez 15 minutes calmes sans écran ce soir.",
+      "Profitez d’un réveil clair et reposé."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "bedtime-revenge-procrastination-phone-drop", filename: "dopabrain-bedtime-revenge-procrastination-phone-drop-card.png",
-        badge: "SLEEP PSYCHOLOGY • REVENGE BEDTIME PROCRASTINATION BREAKER", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "SLEEP PSYCHOLOGY • REVENGE BEDTIME PROCRASTINATION BREAKER", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#818cf8", accent2: "#06b6d4"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#818cf8", accent2: "#06b6d4"
       });
       showToast(t('savedCard'));
     });

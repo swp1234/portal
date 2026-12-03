@@ -439,27 +439,47 @@
   {
     "id": "chat_refresh",
     "en": "Chat-App Refreshing — Reopening the thread every 5 minutes to check typing/online status",
-    "ko": "대화창 반복 새로고침 — 5분마다 들어갔다 나오며 읽음 표시나 프로필 변화를 확인함"
+    "ko": "대화창 반복 새로고침 — 5분마다 들어갔다 나오며 읽음 표시나 프로필 변화를 확인함",
+    "zh": "高频刷新聊天框 — 每 5 分钟点开一次看有没有已读或正在输入",
+    "ja": "トーク画面の反復更新 — 5分おきに既読やオンライン状態を確認してしまう",
+    "de": "Chat-Dauerrefresh — Alle 5 Minuten prüfen, ob jemand tippt oder online ist",
+    "fr": "Actualisation compulsive — Rouvrir le chat toutes les 5 min pour voir le statut"
   },
   {
     "id": "catastrophic_story",
     "en": "Self-Blame Storymaking — Re-reading your last message 10 times hunting for a tiny \"mistake\"",
-    "ko": "자기검열 스토리 — 내가 보낸 마지막 문장을 10번씩 다시 읽으며 잘못한 걸 찾음"
+    "ko": "자기검열 스토리 — 내가 보낸 마지막 문장을 10번씩 다시 읽으며 잘못한 걸 찾음",
+    "zh": "自我审查脑补 — 把最后发出的那句话反复重读 10 遍找自己的错",
+    "ja": "自己検閲ストーリー — 最後に送った文を10回読み返してミスを探してしまう",
+    "de": "Selbstvorwurf-Kopfkino — Die letzte Nachricht 10x lesen und Fehler suchen",
+    "fr": "Auto-culpabilisation — Relire votre dernier message 10 fois en cherchant une faute"
   },
   {
     "id": "double_text_itch",
     "en": "Frantic Double-Text Urge — Wanting to send \"?\", \"Did I say something wrong?\", or a test meme",
-    "ko": "연속 카톡 충동 — \"바빠?\", \"내가 뭐 실수했어?\", 물음표 하나를 보내고 싶어 손이 근질거림"
+    "ko": "연속 카톡 충동 — \"바빠?\", \"내가 뭐 실수했어?\", 물음표 하나를 보내고 싶어 손이 근질거림",
+    "zh": "连发追问冲动 — 手指痒到想发“？”、“在忙吗”或试探表情包",
+    "ja": "追いLINE衝動 — 「？」「忙しい？」と確認メッセージを送りたくなる",
+    "de": "Doppel-Text-Drang — Panisch „?“ oder „Habe ich etwas falsch gemacht?“ schreiben wollen",
+    "fr": "Envie de double-texte — Vouloir envoyer « ? » ou « Tu es fâché ? » sous stress"
   },
   {
     "id": "physical_drop",
     "en": "Stomach-Drop Rejection Pain — Feeling a heavy chest or nausea from social-pain activation",
-    "ko": "신체적 거절 통증 — 사회적 거절 회로가 켜져 명치가 묵직하고 손에 일이 안 잡힘"
+    "ko": "신체적 거절 통증 — 사회적 거절 회로가 켜져 명치가 묵직하고 손에 일이 안 잡힘",
+    "zh": "胃部下坠的被拒痛感 — 胸口发沉、注意力涣散难以工作",
+    "ja": "身体的な拒絶痛 — 胸が重くなり仕事や日常が手につかない",
+    "de": "Körperlicher Ablehnungsschmerz — Schwerer Magen oder Druck in der Brust",
+    "fr": "Douleur physique du rejet — Estomac noué et incapacité à se concentrer"
   },
   {
     "id": "worth_collapse",
     "en": "Self-Worth Collapse — Treating one person’s communication style as a verdict on your value",
-    "ko": "자존감 흔들림 — 상대의 미성숙한 침묵을 \"내가 부족해서\"라는 결론으로 연결함"
+    "ko": "자존감 흔들림 — 상대의 미성숙한 침묵을 \"내가 부족해서\"라는 결론으로 연결함",
+    "zh": "自我价值崩塌 — 把对方不成熟的沉默等同于“我不够好”",
+    "ja": "自尊心の揺らぎ — 相手の未熟な沈黙を自分の価値不足と結びつけてしまう",
+    "de": "Selbstwert-Knick — Das Schweigen eines anderen als Urteil über deinen Wert sehen",
+    "fr": "Chute d’estime — Confondre le silence maladroit de l’autre avec votre valeur"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "지금 대화방 알림을 끄고 48시간 동안 채팅 목록에서 숨겨 두세요.",
       "\"?\", \"화났어?\" 같은 확인 카톡을 보내지 말고 상대의 행동을 그대로 두세요.",
       "10분간 몸을 움직이거나 편안한 친구와 통화해 코르티솔을 배출하세요."
+    ],
+    "zhT": "急性被拒警报 — 立刻静音该对话，今天绝不连发追问",
+    "zhD": "艾森伯格的 fMRI 研究证明：模糊的社交冷落会点亮与身体疼痛相同的脑区。焦虑追问换不来真心尊重——沉默本身就是最清晰的答案。",
+    "zhS": "“沉默本身就是一种明确的沟通。对方不愿清晰回应反映的是他的能力，绝不是我的价值。”",
+    "zhL": [
+      "把该聊天窗口静音并折叠隐藏 48 小时。",
+      "绝不发“？”或“你生气了吗”——让对方的行为自己说话。",
+      "起身活动 10 分钟或给靠谱朋友打个电话排解皮质醇。"
+    ],
+    "jaT": "急性の拒絶アラーム — トークをミュートし今日は絶対に追いLINEしないでください",
+    "jaD": "アイゼンバーガーのfMRI研究では、社会的排除は身体の痛みと同じ脳領域を刺激します。不安からの連投は誠意を生みません。",
+    "jaS": "「返事がない沈黙そのものが明確な答え。相手の未熟な対応は相手の限界であり、私の価値ではない。」",
+    "jaL": [
+      "今すぐトーク通知をオフにし48時間一覧から非表示にします。",
+      "「？」「怒ってる？」などの確認メッセージは送らずそのまま置きましょう。",
+      "10分体を動かすか安心できる友人と話してストレスホルモンを流しましょう。"
+    ],
+    "deT": "Akuter Ablehnungs-Alarm — Chat stummschalten & heute KEIN Doppel-Text",
+    "deD": "Eisenbergers fMRI-Forschung zeigt: Soziale Ausgrenzung aktiviert das körperliche Schmerzzentrum. Panisches Nachhaken erzeugt keinen Respekt – Schweigen ist bereits Antwort genug.",
+    "deS": "„Schweigen ist eine Antwort. Unklare Kommunikation zeigt die Kapazität des anderen – niemals meinen Wert.“",
+    "deL": [
+      "Schalte den Chat stumm und archiviere ihn für 48 Stunden.",
+      "Kein „?“ oder „Alles gut?“ schicken – lass Taten sprechen.",
+      "Bewege dich 10 Minuten oder rufe einen guten Freund an, um Cortisol abzubauen."
+    ],
+    "frT": "Alarme de rejet aiguë — Mettez le fil en sourdine et ZÉRO double-texte",
+    "frD": "Les études IRMf d’Eisenberger montrent que l’exclusion sociale active la douleur physique. Relancer sous angoisse ne crée pas de respect : le silence parle déjà.",
+    "frS": "« Le silence est une réponse. L’incapacité de l’autre à communiquer reflète ses limites, jamais ma valeur. »",
+    "frL": [
+      "Mettez la conversation en sourdine et archivez-la 48 heures.",
+      "Zéro « ? » ou « J’ai dit un truc de mal ? » — laissez ses actes parler.",
+      "Bougez 10 minutes ou appelez un ami sûr pour faire retomber le cortisol."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "3시간 타이머를 맞추고 그전까지 메신저 앱을 열지 마세요.",
       "지금 1시간을 내가 좋아하는 취미나 밀린 일에 온전히 쓰세요.",
       "72시간 이상 아무 설명 없이 침묵한다면 미련 없이 신호를 받아들이세요."
+    ],
+    "zhT": "模糊等待区间 — 夺回今天下午的时间，让 48 小时自然给答案",
+    "zhD": "对方可能真的在忙，但死盯屏幕会把普通几小时变成煎熬。",
+    "zhS": "“我的生活不会因为等待一条弹窗通知而按下暂停键。”",
+    "zhL": [
+      "定一个 3 小时倒计时，期间绝不点开聊天软件。",
+      "把接下来 1 小时投入自己喜欢的事或正事。",
+      "若超过 72 小时无任何解释，干脆利落地收下信号继续前行。"
+    ],
+    "jaT": "曖昧な待機ゾーン — 午後の時間を取り戻し48時間後に判断しましょう",
+    "jaD": "本当に忙しい数時間かもしれませんが、画面を見続けると普通の時間が苦痛に変わります。",
+    "jaS": "「誰かの通知1つを待つために、自分の大切な一日を止めない。」",
+    "jaL": [
+      "3時間タイマーをセットし、鳴るまでチャットアプリを開かないようにします。",
+      "今の1時間を自分の好きな趣味や作業に集中しましょう。",
+      "72時間以上説明なく沈黙が続くなら、潔くサインを受け取って前へ進みましょう。"
+    ],
+    "deT": "Wartezone — Hol dir deinen Nachmittag zurück & lass 48h entscheiden",
+    "deD": "Manchmal steckt echter Alltagsstress dahinter, doch Starren aufs Display macht jede Stunde zur Qual.",
+    "deS": "„Mein Leben pausiert nicht, während ich auf eine Nachricht warte.“",
+    "deL": [
+      "Stelle einen 3-Stunden-Timer und öffne den Chat bis dahin nicht.",
+      "Nutze die nächste Stunde für etwas, das dir wirklich Spaß macht.",
+      "Nach 72h ohne Erklärung das Signal klar annehmen und weitergehen."
+    ],
+    "frT": "Zone d’attente — Reprenez votre après-midi et laissez 48h décider",
+    "frD": "Quelqu’un peut être réellement occupé quelques heures, mais fixer l’écran transforme l’attente en torture.",
+    "frS": "« Ma vie ne se met pas en pause en attendant une notification. »",
+    "frL": [
+      "Lancez un minuteur de 3 heures sans ouvrir la messagerie.",
+      "Consacrez l’heure qui vient à une vraie activité plaisante.",
+      "Passé 72h sans nouvelle, prenez le signal clairement et avancez."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "내 일상의 리듬과 즐거움을 계속 중심에 두세요.",
       "안정적인 속도감이 주는 편안함을 기억하세요.",
       "따뜻함이 상호적으로 오가는 관계에 에너지를 집중하세요."
+    ],
+    "zhT": "笃定自重 — 不被回复速度牵着鼻子走",
+    "zhD": "你把聊天软件当成沟通工具而非情绪生命线，这种松弛感极具吸引力。",
+    "zhS": "“对的人会让沟通轻松自然，而不是像解谜考试。”",
+    "zhL": [
+      "继续享受充实的线下日常。",
+      "记住稳定沟通带来的舒适体验。",
+      "把精力优先投入双向温暖的关系。"
+    ],
+    "jaT": "ぶれない自尊心 — 返信速度に振り回されない余裕",
+    "jaD": "メッセージを感情の命綱ではなく便利な連絡手段として扱えています。",
+    "jaS": "「相性の良い相手との連絡は、駆け引きではなく心地よい会話になる。」",
+    "jaL": [
+      "充実したオフラインの予定を引き続き楽しんでください。",
+      "穏やかなペースの心地よさを覚えておきましょう。",
+      "温かさが相互に通う関係へエネルギーを注ぎましょう。"
+    ],
+    "deT": "Geerdeter Selbstrespekt — Gelassen bei Antwortzeiten",
+    "deD": "Du nutzt Chats als praktisches Werkzeug statt als emotionalen Lebensretter.",
+    "deS": "„Mit den richtigen Menschen fühlt sich Kommunikation leicht an.“",
+    "deL": [
+      "Genieße weiter deinen vollen Offline-Alltag.",
+      "Schätze das gute Gefühl entspannter Gegenseitigkeit.",
+      "Investiere Energie dorthin, wo Wärme zurückkommt."
+    ],
+    "frT": "Respect de soi solide — Serein face aux délais de réponse",
+    "frD": "Vous traitez les messages comme un outil pratique et non une bouée émotionnelle.",
+    "frS": "« Avec les bonnes personnes, communiquer est fluide et simple. »",
+    "frL": [
+      "Continuez à savourer un quotidien riche hors écran.",
+      "Appréciez ce rythme apaisé.",
+      "Investissez votre énergie là où la chaleur est réciproque."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "ghosting-unread-message-spiral-breaker", filename: "dopabrain-ghosting-unread-message-spiral-breaker-card.png",
-        badge: "MODERN DATING PSYCHOLOGY • GHOSTING & LEFT-ON-READ SPIRAL BREAKER", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "MODERN DATING PSYCHOLOGY • GHOSTING & LEFT-ON-READ SPIRAL BREAKER", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#a855f7", accent2: "#38bdf8"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#a855f7", accent2: "#38bdf8"
       });
       showToast(t('savedCard'));
     });

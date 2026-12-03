@@ -439,27 +439,47 @@
   {
     "id": "hot_cold_whiplash",
     "en": "Hot-and-Cold Whiplash — Intense affection followed by sudden 3–5 day dry spells",
-    "ko": "냉온탕 온도차 — 밤엔 다정하다가 며칠간 갑자기 차갑고 무성의해짐"
+    "ko": "냉온탕 온도차 — 밤엔 다정하다가 며칠간 갑자기 차갑고 무성의해짐",
+    "zh": "忽冷忽热过山车 — 一晚无比亲密，随后连续 3～5 天冷淡敷衍",
+    "ja": "温度差のジェットコースター — 昨夜は優しかったのに急に3〜5日冷たくなる",
+    "de": "Heiß-Kalt-Schleudertrauma — Erst intensiv nah, dann 3–5 Tage Funkstille",
+    "fr": "Chaud-froid brutal — Intense un soir, puis distant pendant 3 à 5 jours"
   },
   {
     "id": "late_night_only",
     "en": "Convenience-Only Effort — Reaching out mostly late at night or last-minute when bored",
-    "ko": "편의성 연락 — 미리 약속 잡기보다 심심하거나 늦은 밤에만 갑작스럽게 연락함"
+    "ko": "편의성 연락 — 미리 약속 잡기보다 심심하거나 늦은 밤에만 갑작스럽게 연락함",
+    "zh": "便利型联系 — 很少提前正式约会，大多在深夜或无聊时临时找你",
+    "ja": "都合のいい連絡 — 事前予定は組まず深夜や暇な時だけ急に連絡が来る",
+    "de": "Bequemlichkeits-Kontakt — Meldet sich meist nur spät nachts oder spontan",
+    "fr": "Effort de convenance — Écrit surtout tard le soir ou à la dernière minute"
   },
   {
     "id": "label_allergy",
     "en": "Clarity Avoidance — Changing the subject or getting vague whenever you ask what you are",
-    "ko": "관계 정의 회피 — 서로의 방향을 물으면 농담으로 넘기거나 모호하게 얼버무림"
+    "ko": "관계 정의 회피 — 서로의 방향을 물으면 농담으로 넘기거나 모호하게 얼버무림",
+    "zh": "回避关系定义 — 一问彼此方向就开玩笑岔开话题或含糊其辞",
+    "ja": "関係性の定義回避 — 二人の方向を聞くと冗談ではぐらかされる",
+    "de": "Klarheits-Allergie — Weicht aus, sobald du fragst, woran ihr seid",
+    "fr": "Allergie à la clarté — Élude dès que vous demandez où va la relation"
   },
   {
     "id": "breadcrumb_timing",
     "en": "Breadcrumb Timing — Sending just one tiny emoji or Story like right as you start moving on",
-    "ko": "떡밥(브레드크럼빙) 타이밍 — 내가 마음을 접으려 할 때쯤 스토리 좋아요·안부 1줄을 던짐"
+    "ko": "떡밥(브레드크럼빙) 타이밍 — 내가 마음을 접으려 할 때쯤 스토리 좋아요·안부 1줄을 던짐",
+    "zh": "精准投喂“面包屑” — 每当你准备放下时，刚好发个表情或点赞动态",
+    "ja": "絶妙なパンくず（思わせぶり） — 諦めかけた頃にスタンプやいいねが来る",
+    "de": "Breadcrumb-Timing — Ein kleines Emoji oder Story-Like genau dann, wenn du loslässt",
+    "fr": "Timing breadcrumbing — Un petit like ou message juste quand vous passez à autre chose"
   },
   {
     "id": "anxiety_as_chemistry",
     "en": "Confusion Mistaken for Spark — Spending hours decoding text timestamps with friends",
-    "ko": "불안을 설렘으로 착각 — 답장 시간과 말투를 해석하느라 하루 에너지를 다 쏟음"
+    "ko": "불안을 설렘으로 착각 — 답장 시간과 말투를 해석하느라 하루 에너지를 다 쏟음",
+    "zh": "把焦虑误当心动 — 花几小时和朋友逐字分析回复时间与语气",
+    "ja": "不安をときめきと錯覚 — 返信時間や文面の深読みで1日の体力を消耗する",
+    "de": "Verwirrung als Chemie — Stundenlang Zeitstempel und Nachrichten analysieren",
+    "fr": "Confusion prise pour alchimie — Passer des heures à décoder les temps de réponse"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "예외적인 다정한 카톡 1개 해석을 멈추고, 최근 3주의 일관된 행동만 객관적으로 보세요.",
       "차분하게 딱 한 번 방향을 묻고, 또 애매한 답이 돌아오면 그것을 명확한 거절로 받아들이세요.",
       "마음을 정리하는 14일간 상대 SNS 스토리를 뮤트해 떡밥에 흔들리지 마세요."
+    ],
+    "zhT": "明显忽冷忽热 / 面包屑模式 — 停止猜谜，选择清晰与体面",
+    "zhD": "斯金纳的“间歇性强化”表明，不可预测的忽冷忽热就像老虎机一样刺激多巴胺渴求——你此刻感受到的强烈执念往往是神经焦虑，而非灵魂契合。",
+    "zhS": "“和你相处过得很愉快，但我期待的是稳定投入、不需要反复猜测的关系。如果你现在不在同一个节奏上，没关系，我就体面退后，祝你一切顺利。”",
+    "zhL": [
+      "停止反复重读某一条甜蜜聊天，只用近 3 周的行为一致性做判断。",
+      "温和清晰地确认一次方向，任何模糊推脱都直接视为明确的“不”。",
+      "静音对方动态 14 天，别让零星点赞不断重置你的戒断进度。"
+    ],
+    "jaT": "明確な間欠強化（思わせぶり）パターン — 推測をやめ、品よく明確さを選んでください",
+    "jaD": "予測不能な優しさと放置の繰り返しはスロットマシンのような「間欠強化」を生み、不安を強い恋心と錯覚させます。",
+    "jaS": "「一緒に過ごす時間は楽しかったです。ただ私は、迷わず安定して向き合える関係を望んでいます。今そのタイミングでないなら無理なく一歩引きますね。」",
+    "jaL": [
+      "たった1通の甘い言葉ではなく、直近3週間の行動の一貫性だけで見てください。",
+      "穏やかに一度だけ方向を確認し、曖昧な返答は明確なNOとして受け止めましょう。",
+      "14日間SNSストーリーをミュートし、思わせぶりな反応で心が揺れないようにしましょう。"
+    ],
+    "deT": "Klares Mixed-Signals- / Breadcrumbing-Muster — Wähle Klarheit statt Rätselraten",
+    "deD": "Unberechenbare Heiß-Kalt-Aufmerksamkeit wirkt wie ein Spielautomat (intermittierende Verstärkung) und tarnt Nervensystem-Stress als große Chemie.",
+    "deS": "„Ich habe die Zeit mit dir genossen, suche aber verlässliches Interesse und klare Richtung. Wenn das für dich gerade nicht passt, kein Problem – ich ziehe mich respektvoll zurück.“",
+    "deL": [
+      "Bewerte nicht einzelne süße Nachrichten, sondern 3 Wochen echtes Verhalten.",
+      "Frage einmal ruhig nach Klarheit und akzeptiere vage Antworten als klares Nein.",
+      "Schalte Storys für 14 Tage stumm, damit Breadcrumbs dich nicht zurückwerfen."
+    ],
+    "frT": "Schéma fort de signaux mixtes / breadcrumbing — Choisissez la clarté",
+    "frD": "L’attention imprévisible fonctionne comme une machine à sous (renforcement intermittent) et fait passer l’anxiété pour de la passion.",
+    "frS": "« J’ai apprécié nos moments, mais je recherche un engagement cohérent et clair. Si ce n’est pas ton moment, sans rancune, je préfère prendre du recul. »",
+    "frL": [
+      "Jugez uniquement sur 3 semaines de constance, pas sur un seul message doux.",
+      "Demandez une fois calmement et traitez toute réponse floue comme un non.",
+      "Mettez ses stories en sourdine 14 jours pour couper les miettes d’attention."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "미리 날짜를 잡는 구체적 약속을 1번 제안하고 상대가 성의를 보이는지 관찰하세요.",
       "상대 연락을 기다리며 내 취미·친구·수면 루틴을 멈추지 마세요.",
       "진짜 호감은 불안하고 복잡하지 않고, 담백하고 편안합니다."
+    ],
+    "zhT": "关系模糊试探期 — 用一次温暖具体的正式邀约测试诚意",
+    "zhD": "有时对方是真的忙碌，但靠猜永远没有答案。一次落落大方的具体邀约就能看清对方是否愿意双向奔赴。",
+    "zhS": "“和你聊天挺开心的，与其每次临时碰运气，不如这周提前定个时间一起吃顿晚饭吧？”",
+    "zhL": [
+      "提出 1 次提前约好的具体计划，观察对方是否认真回应。",
+      "保持自己的运动、朋友与睡眠节奏不被等待打乱。",
+      "记住：真诚的喜欢让人安心舒展，而不是整天猜忌。"
+    ],
+    "jaT": "曖昧な探索ゾーン — 駆け引きではなく温かい具体的な誘い1回で確かめましょう",
+    "jaD": "本当に忙しいだけかどうかも、一度だけ素直に具体的な予定を提案すれば行動が答えを教えてくれます。",
+    "jaS": "「一緒にいる時間が好きなので、急な予定より今週どこかで落ち着いて食事でもしませんか？」",
+    "jaL": [
+      "事前に日時を決める具体的な誘いを1回だけ提案して反応を見ましょう。",
+      "連絡待ちで自分の趣味や友人との予定を止めないでください。",
+      "本物の好意は不安ではなく穏やかな安心感を連れてきます。"
+    ],
+    "deT": "Unklare Phase — Teste Verlässlichkeit mit einer warmen, konkreten Einladung",
+    "deD": "Manchmal steckt echter Stress dahinter. Ein klarer, entspannter Vorschlag zeigt sofort, ob echtes Interesse da ist.",
+    "deS": "„Ich verbringe gern Zeit mit dir – lass uns diese Woche einfach fest ein Abendessen oder Kaffee einplanen statt spontan zu schauen.“",
+    "deL": [
+      "Schlage ein konkretes Treffen im Voraus vor und beobachte die Initiative.",
+      "Halte deine eigenen Hobbys, Freunde und deinen Schlaf intakt.",
+      "Echtes Interesse fühlt sich ruhig und klar an, nicht verwirrend."
+    ],
+    "frT": "Phase floue — Testez la constance avec une proposition simple et chaleureuse",
+    "frD": "Parfois un emploi du temps chargé brouille les pistes. Une invitation claire et posée révèle vite l’effort réel.",
+    "frS": "« J’aime bien nos moments : on se cale un vrai dîner ou café cette semaine plutôt que de voir au dernier moment ? »",
+    "frL": [
+      "Proposez un rendez-vous planifié et observez la réciprocité.",
+      "Gardez intactes vos sorties, amitiés et heures de sommeil.",
+      "Un intérêt sincère apaise plus qu’il n’inquiète."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "일관된 사람 옆에서 내 신경계가 얼마나 편안한지 느껴 보세요.",
       "고마운 배려가 느껴질 때 솔직하게 표현해 주세요.",
       "가까워질수록 서로의 개인 시간과 경계도 건강히 지켜 주세요."
+    ],
+    "zhT": "稳定双向奔赴 — 踏实舒适的健康好感",
+    "zhD": "言行一致、没有心理拉扯与猜谜游戏，安心享受彼此了解的过程。",
+    "zhS": "“持续而稳定的一致性，是最安静也最清晰的绿旗。”",
+    "zhL": [
+      "感受与稳定的人相处时神经系统的松弛感。",
+      "对方用心付出时大方表达欣赏与感谢。",
+      "随着关系升温继续保持各自的独立空间。"
+    ],
+    "jaT": "安定した相互努力 — 不安のない健全な好意の流れ",
+    "jaD": "言葉と行動が一致し駆け引きがありません。落ち着いたペースで関係を楽しめます。",
+    "jaS": "「一貫した誠実さこそ、一番静かで確実なグリーンフラッグ。」",
+    "jaL": [
+      "安定した相手といる時の安心感を味わってください。",
+      "嬉しい気遣いを感じた時は素直に感謝を伝えましょう。",
+      "距離が近づいてもお互いの個人時間を大切に保ちましょう。"
+    ],
+    "deT": "Verlässliches gegenseitiges Interesse — Geerdete Verbindung",
+    "deD": "Worte und Taten stimmen überein, ganz ohne Spielchen. Genieße das entspannte Kennenlernen.",
+    "deS": "„Beständigkeit ist die leiseste und klarste Green Flag.“",
+    "deL": [
+      "Spüre, wie ruhig sich dein Nervensystem bei klaren Menschen anfühlt.",
+      "Zeige Wertschätzung offen, wenn Einsatz gut tut.",
+      "Bewahre gesunde persönliche Grenzen beim Näherkommen."
+    ],
+    "frT": "Effort mutuel constant — Connexion saine et sereine",
+    "frD": "Les actes suivent les mots sans jeux de devinettes. Profitez de cette dynamique apaisée.",
+    "frS": "« La constance est le drapeau vert le plus discret et le plus sûr. »",
+    "frL": [
+      "Savourez le calme ressenti face à quelqu’un de cohérent.",
+      "Exprimez votre appréciation simplement.",
+      "Gardez un bel équilibre personnel au fil du lien."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "situationship-mixed-signals-reality-check", filename: "dopabrain-situationship-mixed-signals-reality-check-card.png",
-        badge: "DATING & ATTACHMENT PSYCHOLOGY • MIXED SIGNALS REALITY DECODER", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "DATING & ATTACHMENT PSYCHOLOGY • MIXED SIGNALS REALITY DECODER", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#ec4899", accent2: "#a855f7"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#ec4899", accent2: "#a855f7"
       });
       showToast(t('savedCard'));
     });

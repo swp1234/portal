@@ -439,27 +439,47 @@
   {
     "id": "someone_wrong",
     "en": "\"Someone Is Wrong on the Internet\" Itch — Feeling physically unable to let a bad take stand",
-    "ko": "\"저 틀린 말을 그냥 둘 수 없어\" 충동 — 황당한 댓글을 반박하지 않으면 속이 터질 것 같음"
+    "ko": "\"저 틀린 말을 그냥 둘 수 없어\" 충동 — 황당한 댓글을 반박하지 않으면 속이 터질 것 같음",
+    "zh": "“网上有人说错了”执念 — 看到离谱观点不反驳就浑身难受",
+    "ja": "「間違った意見を放置できない」衝動 — 反論しないと気が済まない",
+    "de": "„Jemand irrt im Internet“-Reflex — Schlechte Takes nicht stehen lassen können",
+    "fr": "« Quelqu’un a tort sur Internet » — Impossible de laisser passer un mauvais avis"
   },
   {
     "id": "draft_rewriting",
     "en": "Mental Debate Loop — Drafting sharp comebacks in the shower or while trying to work",
-    "ko": "머릿속 키배 루프 — 샤워하거나 일하면서도 더 통쾌한 반박 논리를 계속 짜고 있음"
+    "ko": "머릿속 키배 루프 — 샤워하거나 일하면서도 더 통쾌한 반박 논리를 계속 짜고 있음",
+    "zh": "脑内吵架排练 — 洗澡或工作时还在构思更犀利的回怼金句",
+    "ja": "頭の中の論破ループ — 仕事中やシャワー中も反論を組み立ててしまう",
+    "de": "Mentale Debatte — Unter der Dusche noch schärfere Konter formulieren",
+    "fr": "Débat mental — Préparer des répliques cinglantes sous la douche ou au travail"
   },
   {
     "id": "notification_spike",
     "en": "Reply-Alert Adrenaline — Heart jumping every time the red notification dot lights up",
-    "ko": "대댓글 알림 아드레날린 — 빨간 알림 배지가 뜰 때마다 심장이 쿵쾅거림"
+    "ko": "대댓글 알림 아드레날린 — 빨간 알림 배지가 뜰 때마다 심장이 쿵쾅거림",
+    "zh": "红点回复肾上腺素 — 每次弹出回复小红点心率瞬间飙升",
+    "ja": "返信通知アドレナリン — 赤い通知バッジが点くたび心臓が跳ねる",
+    "de": "Antwort-Adrenalin — Herzschlag schnellt bei jedem roten Benachrichtigungspunkt hoch",
+    "fr": "Adrénaline de notification — Cœur qui saute à chaque pastille rouge de réponse"
   },
   {
     "id": "bot_or_troll",
     "en": "Zero-Faith Opponent — Suspect it’s a troll, engagement farmer, or bot who thrives on your anger",
-    "ko": "어그로·봇 의심 — 대화 의지가 전혀 없고 일부러 화나게 하려는 어그로·분노 낚시꾼 같음"
+    "ko": "어그로·봇 의심 — 대화 의지가 전혀 없고 일부러 화나게 하려는 어그로·분노 낚시꾼 같음",
+    "zh": "疑似杠精/引战水军 — 对方根本不想沟通，纯靠激怒你赚互动流量",
+    "ja": "荒らし・煽りアカウント疑い — 対話ではなく怒りを引き出す目的の相手",
+    "de": "Troll- oder Bot-Verdacht — Gegner sucht Streit und Reichweite statt Dialog",
+    "fr": "Soupçon de troll ou bot — Profil qui cherche l’engagement par la colère, pas le dialogue"
   },
   {
     "id": "real_life_spill",
     "en": "Mood Spillover — Feeling tense toward real family, friends, or tasks after closing the app",
-    "ko": "현실 기분 오염 — 앱을 닫고 나서도 가족·친구·내 일에 괜히 날카로워짐"
+    "ko": "현실 기분 오염 — 앱을 닫고 나서도 가족·친구·내 일에 괜히 날카로워짐",
+    "zh": "现实心情污染 — 关掉 App 后对身边家人朋友或工作莫名烦躁",
+    "ja": "現実への気分汚染 — アプリを閉じた後も身近な人や仕事にイライラが残る",
+    "de": "Alltags-Überschwappen — Nach dem Schließen gereizt gegen echte Menschen sein",
+    "fr": "Débordement réel — Rester tendu envers vos proches après avoir fermé l’app"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "지금 작성 중인 댓글을 지우고 해당 글의 알림을 즉시 끄세요.",
       "자리에서 일어나 기지개를 켜고 천천히 3번 길게 숨을 내쉬세요.",
       "아낀 15분을 내 현실의 소중한 사람이나 목표에 투자하세요."
+    ],
+    "zhT": "已被愤怒算法捕获 — 立刻点“放弃草稿”、静音通知、拿回好心情",
+    "zhD": "PNAS 研究证明：每多一个愤怒词，帖子扩散率提升 20%，因为算法奖励冲突而非真相。删掉草稿关掉页面，才是你唯一真正赢下这一局的方式。",
+    "zhS": "“我绝不把宝贵的专注力和血压免费捐给陌生杠精和愤怒算法。关掉这个标签页，我赢了。”",
+    "zhL": [
+      "现在就删掉还没发出的反驳草稿，并静音该帖通知。",
+      "站起来伸个懒腰，缓慢长呼气 3 次。",
+      "把省下来的 15 分钟留给现实里真正重要的人或事。"
+    ],
+    "jaT": "怒りアルゴリズムに捕獲 — 今すぐ「下書き破棄」＆通知ミュートで勝ち逃げしましょう",
+    "jaD": "PNAS研究が示す通りSNSは真実より怒りや対立を拡散します。下書きを消して閉じる瞬間、煽りではなくあなたが勝利します。",
+    "jaS": "「見知らぬ相手と怒りアルゴリズムに、自分の時間と血圧を無料寄付しない。タブを閉じた今、私の勝ち。」",
+    "jaL": [
+      "書きかけの反論を今すぐ削除し、そのスレッドの通知をミュートします。",
+      "立ち上がって背伸びをし、ゆっくり3回長く息を吐きましょう。",
+      "取り戻した15分を現実の大切な人や目標に使いましょう。"
+    ],
+    "deT": "Vom Empörungs-Algorithmus geködert — „Entwurf verwerfen“ & Ruhe behalten",
+    "deD": "PNAS-Studien zeigen: Empörung verbreitet sich 20 % schneller pro Wutwort, weil Algorithmen Hitze belohnen. Den Entwurf zu löschen ist der einzige echte Sieg.",
+    "deS": "„Ich spende Fremden und Empörungs-Algorithmen weder meinen Blutdruck noch meine Lebenszeit. Tab schließen = gewonnen.“",
+    "deL": [
+      "Lösche die ungesendete Antwort sofort und schalte den Thread stumm.",
+      "Stehe auf, strecke dich und atme 3x langsam aus.",
+      "Schenke die nächsten 15 Minuten einem echten Menschen oder deinem eigenen Projekt."
+    ],
+    "frT": "Capturé par le rage-bait — Supprimez le brouillon et gardez votre paix",
+    "frD": "Des études PNAS montrent que l’indignation se propage 20 % plus vite par mot colérique. Effacer le brouillon et fermer l’onglet est la seule vraie victoire.",
+    "frS": "« Je ne fais pas don gratuit de ma tension ni de mon temps à des inconnus ou aux algorithmes. Fermer l’onglet, c’est gagner. »",
+    "frL": [
+      "Effacez la réponse non envoyée et coupez les notifications du fil.",
+      "Levez-vous, étirez-vous et faites 3 longues expirations.",
+      "Consacrez les 15 prochaines minutes à un proche ou un projet réel."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "반박 댓글은 물론 인용·반응도 남기지 말고 그대로 지나치세요.",
       "\"관심 없음\"을 눌러 추천 알고리즘을 차분하게 재학습시키세요.",
       "물 한 잔 마시고 내 원래 작업 화면으로 돌아오세요."
+    ],
+    "zhT": "情绪升温临界点 — 套用“48 小时后还重要吗？”过滤器",
+    "zhD": "你在浪费 1 小时之前及时刹住了车，不留任何互动直接滑走才是最强降维打击。",
+    "zhS": "“网上不是每一句错话，都需要我亲自到场批改。”",
+    "zhL": [
+      "不评论、不转发、不停留——直接滑过。",
+      "点一下“不感兴趣”重新训练推荐流。",
+      "喝口水切回自己原本专注的页面。"
+    ],
+    "jaT": "イライラ上昇ゾーン — 「48時間後も重要か？」フィルターをかけましょう",
+    "jaD": "1時間を失う前に気づけました。無反応でスルーするのがアルゴリズムへの最強の対策です。",
+    "jaS": "「ネット上のすべての間違いに、自分が出席して訂正する必要はない。」",
+    "jaL": [
+      "コメントも引用もせず、そのままスクロールして通り過ぎます。",
+      "「興味なし」を押しておすすめ欄を整えましょう。",
+      "水をひと口飲んで自分の作業へ戻ります。"
+    ],
+    "deT": "Steigende Reizung — „Zählt das in 48 Stunden noch?“-Filter nutzen",
+    "deD": "Früh erkannt, bevor eine Stunde weg ist. Ohne Reaktion weiterscrollen hungert Rage-Bait aus.",
+    "deS": "„Nicht jede schlechte Meinung im Internet braucht meine Anwesenheit.“",
+    "deL": [
+      "Weder kommentieren noch zitieren – einfach weiterscrollen.",
+      "Auf „Kein Interesse“ tippen, um den Feed umzutrainieren.",
+      "Ein Glas Wasser trinken und zum eigenen Fokus zurückkehren."
+    ],
+    "frT": "Irritation montante — Appliquez le filtre « Est-ce important dans 48h ? »",
+    "frD": "Vous avez vu le piège avant de perdre une heure. Passer sans interagir coupe l’élan du rage-bait.",
+    "frS": "« Toutes les mauvaises opinions d’Internet n’exigent pas ma présence. »",
+    "frL": [
+      "Ne commentez ni ne citez — passez simplement.",
+      "Touchez « Pas intéressé » pour rééduquer le fil.",
+      "Buvez un verre d’eau et revenez à vos vraies tâches."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "유익하고 차분한 피드 큐레이션을 계속 유지하세요.",
       "분노 유발 키워드는 아예 뮤트 목록에 넣어 두세요.",
       "매주 수 시간의 맑은 정신을 지켜내고 있음을 자축하세요."
+    ],
+    "zhT": "稳如磐石的数字定力 — 免疫引战流量陷阱",
+    "zhD": "你把认知带宽看得比黄金还珍贵，只把精力留给有价值的真实对话。",
+    "zhS": "“我的注意力属于我的生活，绝不属于流量饵料。”",
+    "zhL": [
+      "继续维护高质量、低噪音的关注列表。",
+      "把高频引战关键词直接加入屏蔽词。",
+      "欣喜于自己每周省下的数小时好心情。"
+    ],
+    "jaT": "揺るがないデジタル平常心 — 煽り投稿に完全耐性あり",
+    "jaD": "自分の集中力を大切に守り、本当に価値ある対話にだけ時間を使えています。",
+    "jaS": "「自分の注意力は煽り投稿ではなく、自分の人生のもの。」",
+    "jaL": [
+      "落ち着いた有益なタイムラインを保ちましょう。",
+      "怒りを煽るキーワードはミュート設定に入れておきます。",
+      "毎週何時間もの平穏を守れていることを誇ってください。"
+    ],
+    "deT": "Feste digitale Ruhe — Immun gegen Empörungs-Köder",
+    "deD": "Du schützt deine geistige Energie klug und investierst sie nur in echte Gespräche.",
+    "deS": "„Meine Aufmerksamkeit gehört meinem Leben, nicht dem Engagement-Köder.“",
+    "deL": [
+      "Pflege weiter ruhige, gehaltvolle Feeds.",
+      "Stummschalten für typische Wut-Schlagwörter beibehalten.",
+      "Genieße die gewonnene geistige Klarheit."
+    ],
+    "frT": "Calme numérique solide — Immunisé contre le rage-bait",
+    "frD": "Vous protégez votre bande passante mentale comme de l’or.",
+    "frS": "« Mon attention appartient à ma vie, pas aux appâts à colère. »",
+    "frL": [
+      "Continuez à curater des fils apaisants et utiles.",
+      "Gardez les mots-clés anxiogènes en sourdine.",
+      "Savourez des heures de clarté gagnées chaque semaine."
     ]
   }
 };
@@ -528,6 +644,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
@@ -542,7 +659,7 @@
       var row = document.createElement('div'); row.className = 'axis-row';
       var head = document.createElement('div'); head.className = 'axis-head';
       var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
       head.appendChild(lbl); head.appendChild(val);
       var inp = document.createElement('input');
@@ -561,16 +678,16 @@
   function renderResult(emit) {
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
-    var res = compute(); var isKo = state.lang === 'ko';
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    var res = compute(); var lk = locKey();
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
     var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
     if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
     var ul = document.getElementById('actionList'); ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
     document.getElementById('resultCard').hidden = false;
     saveLocal();
     if (emit) sendSafeEvent(res.band);
@@ -624,13 +741,13 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var res = compute(); var isKo = state.lang === 'ko';
+      var res = compute(); var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "comment-section-argument-rage-exit", filename: "dopabrain-comment-section-argument-rage-exit-card.png",
-        badge: "DIGITAL ATTENTION PROTECTION • COMMENT-SECTION RAGE EXIT", headline: isKo ? res.tier.koT : res.tier.enT,
+        badge: "DIGITAL ATTENTION PROTECTION • COMMENT-SECTION RAGE EXIT", headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
-        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#f97316", accent2: "#ef4444"
+        quote: res.tier[lk + 'S'] || res.tier.enS, accent: "#f97316", accent2: "#ef4444"
       });
       showToast(t('savedCard'));
     });
