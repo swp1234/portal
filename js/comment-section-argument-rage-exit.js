@@ -1,0 +1,351 @@
+/* Online Comment-Section Argument & Keyboard-Warrior Rage Exit
+ * 100% browser-local, deterministic, XSS-safe (textContent only), privacy-safe, 12 languages.
+ */
+(function () {
+  'use strict';
+
+  var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
+  var UI = {
+  "en": {
+    "title": "Online Comment-Section Argument & Keyboard-Warrior Rage Exit | DopaBrain",
+    "metaDesc": "Halfway through typing a furious 4-paragraph reply to an anonymous stranger on X, Reddit, YouTube, or Threads? Save your blood pressure and 45 minutes of focus in 60 seconds.",
+    "kicker": "DIGITAL ATTENTION PROTECTION • COMMENT-SECTION RAGE EXIT",
+    "heroTitle": "Online Comment-Section Argument & Keyboard-Warrior Rage Exit",
+    "heroLead": "Halfway through typing a furious 4-paragraph reply to an anonymous stranger on X, Reddit, YouTube, or Threads? Save your blood pressure and 45 minutes of focus in 60 seconds.",
+    "chip1": "5 Outrage Hooks",
+    "chip2": "Discard-Draft Rule",
+    "chip3": "100% Private (Local)",
+    "step1Badge": "STEP 1 • CHECK IF AN ALGORITHM JUST BAITED YOUR ATTENTION (1 = UNBOTHERED, 5 = FURIOUS)",
+    "step1Title": "Will arguing with this stranger actually change their mind—or just harvest your mood?",
+    "step1Sub": "Your answers stay 100% private in your local browser—zero personal details are ever sent anywhere.",
+    "inputLabel": "Optional: Vent the angry reply here instead of posting it online (stays 100% local, zero drama):",
+    "ctaBtn": "Activate My 60-Second Rage Exit",
+    "resultBadge": "STEP 2 • YOUR ATTENTION-SOVEREIGNTY EXIT PROTOCOL",
+    "noteTitle": "Safely Discarded Draft (Never Posted)",
+    "meterLabel": "Attention Sovereignty",
+    "scriptTitle": "The Zero-Engagement Victory Line (Starve the Algorithm)",
+    "stepsTitle": "3 Research-Backed Facts That Instantly Kill the Urge to Reply",
+    "stickyTitle": "Notice how online outrage silently inflates your daily stress",
+    "stickySub": "Check your 5-axis Stress Profile",
+    "stickyBtn": "Stress Check →",
+    "skip": "Skip to Tool",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Language:",
+    "resetBtn": "Reset",
+    "storyBtn": "Save 1080×1920 Summary Card (PNG)",
+    "copyBtn": "Copy Script",
+    "shareBtn": "Share Tool",
+    "faqTitle": "Frequently Asked Questions",
+    "refTitle": "Psychological Frameworks & References",
+    "discTitle": "Editorial Self-Reflection Disclaimer:",
+    "discText": "This interactive workspace is an educational behavioral-psychology self-reflection tool, not financial advice, clinical diagnosis, or medical treatment.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "copied": "Plan script copied!",
+    "shared": "Tool link copied!",
+    "savedCard": "1080×1920 PNG Summary Card saved!"
+  },
+  "ko": {
+    "title": "악플·댓글 싸움 & 키보드 배틀 60초 탈출기 | DopaBrain",
+    "metaDesc": "익명의 댓글에 화가 나서 반박 글을 쓰려 할 때 분노 알고리즘의 낚시를 끊고 60초 만에 평정심을 되찾습니다.",
+    "kicker": "디지털 집중 보호 · 악플·댓글 싸움 & 키보드 배틀 60초 탈출기",
+    "heroTitle": "악플·댓글 싸움 & 키보드 배틀 60초 탈출기",
+    "heroLead": "익명의 댓글에 화가 나서 반박 글을 쓰려 할 때 분노 알고리즘의 낚시를 끊고 60초 만에 평정심을 되찾습니다.",
+    "chip1": "5가지 분노 낚시",
+    "chip2": "초안 삭제 룰",
+    "chip3": "100% 로컬 비공개",
+    "step1Badge": "1단계 • 댓글 전송 전 내가 알고리즘 분노 낚시에 물렸는지 점검 (1 = 무심, 5 = 분노 폭발)",
+    "step1Title": "지금 이 익명의 댓글에 반박하면 상대가 바뀔까요, 내 기분과 1시간만 털릴까요?",
+    "step1Sub": "모든 답변과 메모는 내 브라우저 안에만 저장되며 외부 서버로 전송되지 않습니다.",
+    "inputLabel": "선택: 댓글창에 올리는 대신 여기에 속마음만 적고 버리세요 (100% 로컬, 어디에도 안 올라감):",
+    "ctaBtn": "60초 댓글 싸움 탈출하기",
+    "resultBadge": "2단계 • 내 시간과 혈압을 지키는 댓글 탈출 프로토콜",
+    "noteTitle": "안전하게 비워 낸 미게시 초안",
+    "meterLabel": "주의력·평정심 방어력",
+    "scriptTitle": "분노 알고리즘에게 먹이를 주지 않는 승리 선언 1문장",
+    "stepsTitle": "댓글 반박 충동을 즉각 식혀 주는 3가지 팩트",
+    "stickyTitle": "온라인 댓글 싸움이 일상 스트레스까지 끌어올리고 있나요?",
+    "stickySub": "무료 2분 5영역 스트레스 체크",
+    "stickyBtn": "스트레스 체크 →",
+    "skip": "도구 본문으로 이동",
+    "back": "← 멘탈 웰니스 랩",
+    "langLabel": "언어:",
+    "resetBtn": "초기화",
+    "storyBtn": "1080×1920 요약 카드 저장 (PNG)",
+    "copyBtn": "문장 복사",
+    "shareBtn": "도구 공유",
+    "faqTitle": "자주 묻는 질문",
+    "refTitle": "심리학적 프레임워크 및 참고문헌",
+    "discTitle": "편집 및 자기성찰 안내:",
+    "discText": "본 인터랙티브 도구는 교육용 행동심리 자기성찰 도구이며 투자 자문, 임상 진단 또는 의학적 치료가 아닙니다.",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "copied": "맞춤 문장을 복사했습니다!",
+    "shared": "도구 링크를 복사했습니다!",
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+  },
+  "zh": {
+    "title": "评论区吵架与键盘侠愤怒 60 秒退出器 | DopaBrain",
+    "heroTitle": "评论区吵架与键盘侠愤怒 60 秒退出器",
+    "heroLead": "正准备打四段话反驳陌生杠精？本地发泄草稿、看清愤怒算法陷阱，60 秒保住好心情。",
+    "back": "← Wellness Lab"
+  },
+  "ja": {
+    "title": "SNSコメント欄の論争・怒り返信60秒エグジットツール | DopaBrain",
+    "heroTitle": "SNSコメント欄の論争・怒り返信60秒エグジットツール",
+    "heroLead": "見知らぬ相手への長文反論を打つ前に、怒りアルゴリズムの罠を見抜き60秒で平穏を守ります。",
+    "back": "← Wellness Lab"
+  },
+  "es": {
+    "title": "Salida Rápida de 60s para Peleas en Comentarios Online | DopaBrain",
+    "heroTitle": "Salida Rápida de 60s para Peleas en Comentarios Online",
+    "heroLead": "Descarta la respuesta furiosa a desconocidos y protege tu paz mental del rage-bait localmente.",
+    "back": "← Wellness Lab"
+  },
+  "pt": {
+    "title": "Saída de 60s para Brigas em Comentários Online | DopaBrain",
+    "heroTitle": "Saída de 60s para Brigas em Comentários Online",
+    "heroLead": "Largue o textão raivoso para estranhos e proteja seu foco do algoritmo de indignação.",
+    "back": "← Wellness Lab"
+  },
+  "de": {
+    "title": "60-Sek-Ausstieg aus Kommentar-Streit & Online-Wut | DopaBrain",
+    "heroTitle": "60-Sek-Ausstieg aus Kommentar-Streit & Online-Wut",
+    "heroLead": "Verwirf wütende Antworten an Fremde und schütze deine Nerven vor Empörungs-Algorithmen.",
+    "back": "← Wellness Lab"
+  },
+  "fr": {
+    "title": "Sortie Rapide 60s Anti-Disputes en Commentaires | DopaBrain",
+    "heroTitle": "Sortie Rapide 60s Anti-Disputes en Commentaires",
+    "heroLead": "Effacez la réponse furieuse à un inconnu et privez l’algorithme de rage-bait de votre temps.",
+    "back": "← Wellness Lab"
+  },
+  "ru": {
+    "title": "Выход из споров в комментариях за 60 секунд | DopaBrain",
+    "heroTitle": "Выход из споров в комментариях за 60 секунд",
+    "heroLead": "Остановите гневный ответ незнакомцу и защитите фокус от алгоритмов возмущения локально.",
+    "back": "← Wellness Lab"
+  },
+  "hi": {
+    "title": "कमेंट-सेक्शन बहस और ऑनलाइन गुस्सा 60-सेकंड एग्जिट | DopaBrain",
+    "heroTitle": "कमेंट-सेक्शन बहस और ऑनलाइन गुस्सा 60-सेकंड एग्जिट",
+    "heroLead": "अजनबियों से बहस का ड्राफ्ट छोड़ें और 60 सेकंड में अपनी शांति और समय बचाएं।",
+    "back": "← Wellness Lab"
+  },
+  "id": {
+    "title": "Keluar 60 Detik dari Debat Komentar & Emosi Online | DopaBrain",
+    "heroTitle": "Keluar 60 Detik dari Debat Komentar & Emosi Online",
+    "heroLead": "Hapus draf balasan marah ke orang asing dan lindungi ketenangan dari algoritma rage-bait.",
+    "back": "← Wellness Lab"
+  },
+  "tr": {
+    "title": "Yorum Kavgası ve Klavye Öfkesinden 60 Sn Çıkış | DopaBrain",
+    "heroTitle": "Yorum Kavgası ve Klavye Öfkesinden 60 Sn Çıkış",
+    "heroLead": "Tanımadığınız kişilere öfkeli cevap yazmayı bırakın ve 60 saniyede sakinliğinizi koruyun.",
+    "back": "← Wellness Lab"
+  }
+};
+  var AXES = [
+  {
+    "id": "someone_wrong",
+    "en": "\"Someone Is Wrong on the Internet\" Itch — Feeling physically unable to let a bad take stand",
+    "ko": "\"저 틀린 말을 그냥 둘 수 없어\" 충동 — 황당한 댓글을 반박하지 않으면 속이 터질 것 같음"
+  },
+  {
+    "id": "draft_rewriting",
+    "en": "Mental Debate Loop — Drafting sharp comebacks in the shower or while trying to work",
+    "ko": "머릿속 키배 루프 — 샤워하거나 일하면서도 더 통쾌한 반박 논리를 계속 짜고 있음"
+  },
+  {
+    "id": "notification_spike",
+    "en": "Reply-Alert Adrenaline — Heart jumping every time the red notification dot lights up",
+    "ko": "대댓글 알림 아드레날린 — 빨간 알림 배지가 뜰 때마다 심장이 쿵쾅거림"
+  },
+  {
+    "id": "bot_or_troll",
+    "en": "Zero-Faith Opponent — Suspect it’s a troll, engagement farmer, or bot who thrives on your anger",
+    "ko": "어그로·봇 의심 — 대화 의지가 전혀 없고 일부러 화나게 하려는 어그로·분노 낚시꾼 같음"
+  },
+  {
+    "id": "real_life_spill",
+    "en": "Mood Spillover — Feeling tense toward real family, friends, or tasks after closing the app",
+    "ko": "현실 기분 오염 — 앱을 닫고 나서도 가족·친구·내 일에 괜히 날카로워짐"
+  }
+];
+  var TIERS = {
+  "low": {
+    "enT": "Algorithm Hooked — Hit \"Discard Draft\", Mute Replies & Keep Your Peace",
+    "koT": "분노 알고리즘 포획 — 지금 \"작성 취소\" 누르고 내 시간과 혈압을 회수하세요",
+    "enD": "Research by Brady et al. (Science Advances) shows moral outrage spreads 20% faster per angry word because engagement algorithms reward heat, not truth. Deleting your draft is the only way you actually win.",
+    "koD": "브래디 박사 연구(Science Advances)에 따르면 온라인 플랫폼은 진실보다 분노·갈등 단어가 포함된 댓글을 훨씬 빠르게 확산시킵니다. 초안을 삭제하고 닫는 순간, 어그로가 아니라 당신이 이깁니다.",
+    "enS": "\"I do not donate free emotional labor and cortisol to strangers or outrage algorithms. Closing this tab is my victory.\"",
+    "koS": "\"나는 얼굴도 모르는 익명의 어그로와 분노 알고리즘에게 내 소중한 시간과 혈압을 무료로 기부하지 않는다. 탭을 닫는 지금 내가 이겼다.\"",
+    "enL": [
+      "Delete the unsent reply right now and tap \"Mute notifications\" on the thread.",
+      "Stand up, stretch your arms overhead, and take 3 slow exhales.",
+      "Redirect the next 15 minutes to a real person or project that actually matters to your life."
+    ],
+    "koL": [
+      "지금 작성 중인 댓글을 지우고 해당 글의 알림을 즉시 끄세요.",
+      "자리에서 일어나 기지개를 켜고 천천히 3번 길게 숨을 내쉬세요.",
+      "아낀 15분을 내 현실의 소중한 사람이나 목표에 투자하세요."
+    ]
+  },
+  "mid": {
+    "enT": "Elevated Irritation — Apply the \"Will This Matter in 48 Hours?\" Filter",
+    "koT": "짜증 상승 구간 — \"48시간 뒤에도 이게 중요할까?\" 필터를 적용하세요",
+    "enD": "You caught the hook early before losing an hour. Scroll past without commenting so the feed stops serving you rage bait.",
+    "koD": "1시간을 날리기 전에 낚시를 일찍 알아챘습니다. 댓글·싫어요조차 누르지 않고 지나가야 알고리즘이 비슷한 글을 멈춥니다.",
+    "enS": "\"Not every bad opinion on the internet requires my attendance.\"",
+    "koS": "\"인터넷의 모든 틀린 의견에 내가 출석 체크할 필요는 없다.\"",
+    "enL": [
+      "Do not comment, quote-repost, or even hover—scroll straight past.",
+      "Tap \"Not interested\" to retrain your recommendation feed.",
+      "Drink a glass of water and switch back to your own focus tab."
+    ],
+    "koL": [
+      "반박 댓글은 물론 인용·반응도 남기지 말고 그대로 지나치세요.",
+      "\"관심 없음\"을 눌러 추천 알고리즘을 차분하게 재학습시키세요.",
+      "물 한 잔 마시고 내 원래 작업 화면으로 돌아오세요."
+    ]
+  },
+  "high": {
+    "enT": "Unshakeable Digital Calm — Immune to Outrage Farming",
+    "koT": "흔들리지 않는 디지털 평정심 — 분노 낚시에 면역된 상태",
+    "enD": "You protect your cognitive bandwidth like gold and spend energy only where real dialogue exists.",
+    "koD": "나의 인지 에너지를 금처럼 아끼며 진짜 의미 있는 대화에만 집중하고 있습니다.",
+    "enS": "\"My attention belongs to my life, not to engagement bait.\"",
+    "koS": "\"나의 주의력은 분노 낚시가 아니라 내 삶에 속한다.\"",
+    "enL": [
+      "Keep curating calm, high-signal feeds.",
+      "Mute rage-heavy keywords permanently.",
+      "Celebrate saving hours of mental clarity every week."
+    ],
+    "koL": [
+      "유익하고 차분한 피드 큐레이션을 계속 유지하세요.",
+      "분노 유발 키워드는 아예 뮤트 목록에 넣어 두세요.",
+      "매주 수 시간의 맑은 정신을 지켜내고 있음을 자축하세요."
+    ]
+  }
+};
+  var STORAGE_KEY = "dopabrain_comment_rage_v1";
+  var state = { lang: 'en', vals: {}, note: '' };
+  AXES.forEach(function (a) { state.vals[a.id] = 3; });
+
+  function detectLang() {
+    var p = new URLSearchParams(window.location.search).get('lang');
+    if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+  function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
+  function sendSafeEvent(band) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', "comment_rage_exit_complete", { tool_slug: "comment-section-argument-rage-exit", result_band: band, locale: state.lang });
+    }
+  }
+  function buildAxes() {
+    var wrap = document.getElementById('axisList');
+    if (!wrap) return;
+    wrap.textContent = '';
+    AXES.forEach(function (ax) {
+      var row = document.createElement('div'); row.className = 'axis-row';
+      var head = document.createElement('div'); head.className = 'axis-head';
+      var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
+      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
+      head.appendChild(lbl); head.appendChild(val);
+      var inp = document.createElement('input');
+      inp.type = 'range'; inp.min = '1'; inp.max = '5'; inp.value = String(state.vals[ax.id]);
+      inp.id = 'ax-' + ax.id; inp.className = 'axis-range';
+      inp.addEventListener('input', function () { state.vals[ax.id] = Number(inp.value); val.textContent = inp.value + ' / 5'; saveLocal(); });
+      row.appendChild(head); row.appendChild(inp); wrap.appendChild(row);
+    });
+  }
+  function compute() {
+    var sum = 0; AXES.forEach(function (a) { sum += Number(state.vals[a.id]) || 3; });
+    var pct = Math.round(((25 - sum) / 20) * 100);
+    var band = pct < 38 ? 'low' : pct < 70 ? 'mid' : 'high';
+    return { pct: pct, band: band, tier: TIERS[band] };
+  }
+  function renderResult(emit) {
+    var inp = document.getElementById('noteInput');
+    state.note = inp ? inp.value.trim() : '';
+    var res = compute(); var isKo = state.lang === 'ko';
+    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
+    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('pctOut').textContent = res.pct + '%';
+    document.getElementById('pctBar').style.width = res.pct + '%';
+    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
+    if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
+    var ul = document.getElementById('actionList'); ul.textContent = '';
+    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    document.getElementById('resultCard').hidden = false;
+    saveLocal();
+    if (emit) sendSafeEvent(res.band);
+  }
+  function saveLocal() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ vals: state.vals, note: state.note })); } catch (_) {} }
+  function loadLocal() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY); if (!raw) return;
+      var p = JSON.parse(raw);
+      if (p.vals && typeof p.vals === 'object') state.vals = Object.assign(state.vals, p.vals);
+      if (typeof p.note === 'string') state.note = p.note;
+    } catch (_) {}
+  }
+  function applyI18n() {
+    document.documentElement.lang = state.lang; document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var val = t(el.getAttribute('data-i18n')); if (!val) return;
+      if (el.tagName === 'META') el.setAttribute('content', val); else el.textContent = val;
+    });
+    var back = document.getElementById('backLink');
+    if (back) back.href = state.lang === 'en' ? '/portal/tools/wellness-lab.html' : '/portal/tools/wellness-lab.html?lang=' + state.lang;
+    buildAxes();
+    if (!document.getElementById('resultCard').hidden) renderResult(false);
+  }
+  function showToast(msg) { var toast = document.getElementById('statusToast'); if (toast) toast.textContent = msg; }
+  function init() {
+    state.lang = detectLang(); loadLocal();
+    var select = document.getElementById('langSelect');
+    if (select) {
+      select.value = state.lang;
+      select.addEventListener('change', function () {
+        state.lang = select.value;
+        var u = new URL(window.location.href); u.searchParams.set('lang', state.lang);
+        window.history.replaceState({}, '', u.toString()); applyI18n();
+      });
+    }
+    var ni = document.getElementById('noteInput'); if (ni && state.note) ni.value = state.note;
+    document.getElementById('runBtn').addEventListener('click', function () { renderResult(true); });
+    document.getElementById('resetBtn').addEventListener('click', function () {
+      AXES.forEach(function (a) { state.vals[a.id] = 3; }); state.note = ''; if (ni) ni.value = '';
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      document.getElementById('resultCard').hidden = true; buildAxes();
+    });
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      var txt = document.getElementById('scriptOut').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
+    });
+    document.getElementById('shareBtn').addEventListener('click', function () {
+      var shareUrl = "https://dopabrain.com/portal/tools/comment-section-argument-rage-exit.html" + (state.lang === 'en' ? '' : '?lang=' + state.lang);
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(shareUrl).then(function () { showToast(t('shared')); }).catch(function () {});
+    });
+    document.getElementById('storyCardBtn').addEventListener('click', function () {
+      if (!window.DopaBrainStoryCard) return;
+      var res = compute(); var isKo = state.lang === 'ko';
+      window.DopaBrainStoryCard.downloadStoryCard({
+        slug: "comment-section-argument-rage-exit", filename: "dopabrain-comment-section-argument-rage-exit-card.png",
+        badge: "DIGITAL ATTENTION PROTECTION • COMMENT-SECTION RAGE EXIT", headline: isKo ? res.tier.koT : res.tier.enT,
+        subtitle: t('meterLabel') + ': ' + res.pct + '%',
+        metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
+        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#f97316", accent2: "#ef4444"
+      });
+      showToast(t('savedCard'));
+    });
+    window.i18n = { getLanguage: function () { return state.lang; }, setLanguage: function (l) { if (SUPPORTED.indexOf(l) !== -1) { state.lang = l; applyI18n(); } }, t: t };
+    applyI18n();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();

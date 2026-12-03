@@ -1,0 +1,351 @@
+/* Revenge Bedtime Procrastination & "5 More Minutes" Phone-Drop Protocol
+ * 100% browser-local, deterministic, XSS-safe (textContent only), privacy-safe, 12 languages.
+ */
+(function () {
+  'use strict';
+
+  var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
+  var UI = {
+  "en": {
+    "title": "Revenge Bedtime Procrastination & \"5 More Minutes\" Phone-Drop Protocol | DopaBrain",
+    "metaDesc": "Exhausted all day yet stubbornly refusing to sleep at 1:30 AM because midnight is the only hour that feels truly yours? Break the autonomy-revenge loop and drop your phone gently.",
+    "kicker": "SLEEP PSYCHOLOGY • REVENGE BEDTIME PROCRASTINATION BREAKER",
+    "heroTitle": "Revenge Bedtime Procrastination & \"5 More Minutes\" Phone-Drop Protocol",
+    "heroLead": "Exhausted all day yet stubbornly refusing to sleep at 1:30 AM because midnight is the only hour that feels truly yours? Break the autonomy-revenge loop and drop your phone gently.",
+    "chip1": "5 Autonomy Loops",
+    "chip2": "90s Phone-Drop",
+    "chip3": "100% Private (Local)",
+    "step1Badge": "STEP 1 • CHECK WHY YOU ARE RESISTING SLEEP TONIGHT (1 = READY TO SLEEP, 5 = WIDE AWAKE IN BED)",
+    "step1Title": "Are you staying up because you aren’t tired—or because daytime gave you zero freedom?",
+    "step1Sub": "Your answers stay 100% private in your local browser—zero personal details are ever sent anywhere.",
+    "inputLabel": "Optional: One 15-minute guilt-free \"me-time\" pocket I will claim during daylight tomorrow (100% local):",
+    "ctaBtn": "Run My Gentle Phone-Drop Protocol",
+    "resultBadge": "STEP 2 • YOUR GENTLE PHONE-DROP & AUTONOMY RESET",
+    "noteTitle": "Tomorrow’s Protected Me-Time",
+    "meterLabel": "Sleep Readiness & Autonomy",
+    "scriptTitle": "Kind Bedtime Permission Script (Reclaim Tomorrow Instead of Borrowing From Tonight)",
+    "stepsTitle": "3 Gentle Steps to Put the Phone Down in 90 Seconds",
+    "stickyTitle": "Swap bright screen scrolling for soothing rain or brown noise",
+    "stickySub": "Open Free White Noise Player",
+    "stickyBtn": "White Noise →",
+    "skip": "Skip to Tool",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Language:",
+    "resetBtn": "Reset",
+    "storyBtn": "Save 1080×1920 Summary Card (PNG)",
+    "copyBtn": "Copy Script",
+    "shareBtn": "Share Tool",
+    "faqTitle": "Frequently Asked Questions",
+    "refTitle": "Psychological Frameworks & References",
+    "discTitle": "Editorial Self-Reflection Disclaimer:",
+    "discText": "This interactive workspace is an educational behavioral-psychology self-reflection tool, not financial advice, clinical diagnosis, or medical treatment.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "copied": "Plan script copied!",
+    "shared": "Tool link copied!",
+    "savedCard": "1080×1920 PNG Summary Card saved!"
+  },
+  "ko": {
+    "title": "보복성 취침 미루기 & \"딱 5분만 더\" 폰 내려놓기 프로토콜 | DopaBrain",
+    "metaDesc": "낮에 빼앗긴 내 시간을 밤에 보상받느라 잠을 미루는 루프를 90초 만에 부드럽게 해제합니다.",
+    "kicker": "수면 행동심리 · 보복성 취침 미루기 & \"딱 5분만 더\" 스마트폰 내려놓기 프로토콜",
+    "heroTitle": "보복성 취침 미루기 & \"딱 5분만 더\" 폰 내려놓기 프로토콜",
+    "heroLead": "낮에 빼앗긴 내 시간을 밤에 보상받느라 잠을 미루는 루프를 90초 만에 부드럽게 해제합니다.",
+    "chip1": "5가지 취침 미루기",
+    "chip2": "90초 폰 내려놓기",
+    "chip3": "100% 로컬 비공개",
+    "step1Badge": "1단계 • 피곤한데도 잠들기 싫은 진짜 이유 점검 (1 = 수면 준비, 5 = 버티는 중)",
+    "step1Title": "잠이 안 와서 깨어 있는 걸까요, 낮에 내 시간이 없어서 밤에 보복하듯 버티는 걸까요?",
+    "step1Sub": "모든 답변과 메모는 내 브라우저 안에만 저장되며 외부 서버로 전송되지 않습니다.",
+    "inputLabel": "선택: 내일 낮에 당당히 확보할 나만의 15분 자유시간 1가지 (100% 로컬):",
+    "ctaBtn": "보복성 취침 미루기 해제하기",
+    "resultBadge": "2단계 • 죄책감 없이 스마트폰을 내려놓는 수면 프로토콜",
+    "noteTitle": "내일 낮 예약된 내 자유시간",
+    "meterLabel": "수면 전환 준비도",
+    "scriptTitle": "오늘 밤을 갉아먹지 않고 편안히 눈 감는 1문장",
+    "stepsTitle": "90초 안에 부드럽게 폰을 내려놓는 3단계 루틴",
+    "stickyTitle": "밝은 스마트폰 화면 대신 빗소리·백색소음으로 5분 만에 잠들어 볼까요?",
+    "stickySub": "무료 백색소음·수면 사운드 열기",
+    "stickyBtn": "백색소음 →",
+    "skip": "도구 본문으로 이동",
+    "back": "← 멘탈 웰니스 랩",
+    "langLabel": "언어:",
+    "resetBtn": "초기화",
+    "storyBtn": "1080×1920 요약 카드 저장 (PNG)",
+    "copyBtn": "문장 복사",
+    "shareBtn": "도구 공유",
+    "faqTitle": "자주 묻는 질문",
+    "refTitle": "심리학적 프레임워크 및 참고문헌",
+    "discTitle": "편집 및 자기성찰 안내:",
+    "discText": "본 인터랙티브 도구는 교육용 행동심리 자기성찰 도구이며 투자 자문, 임상 진단 또는 의학적 치료가 아닙니다.",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "copied": "맞춤 문장을 복사했습니다!",
+    "shared": "도구 링크를 복사했습니다!",
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+  },
+  "zh": {
+    "title": "报复性熬夜与“再刷5分钟”放下手机协议 | DopaBrain",
+    "heroTitle": "报复性熬夜与“再刷5分钟”放下手机协议",
+    "heroLead": "白天没自由所以凌晨舍不得睡？90 秒打破熬夜补偿循环，温和切换音频入睡。",
+    "back": "← Wellness Lab"
+  },
+  "ja": {
+    "title": "リベンジ夜更かし＆「あと5分」スマホ手放しプロトコル | DopaBrain",
+    "heroTitle": "リベンジ夜更かし＆「あと5分」スマホ手放しプロトコル",
+    "heroLead": "昼間の自由不足から深夜まで起きてしまう心理を解き、90秒で優しく入眠モードへ切り替えます。",
+    "back": "← Wellness Lab"
+  },
+  "es": {
+    "title": "Protocolo para Procrastinación Vengativa del Sueño | DopaBrain",
+    "heroTitle": "Protocolo para Procrastinación Vengativa del Sueño",
+    "heroLead": "Rompe el bucle de \"5 minutos más\" a la 1 AM y deja el móvil suavemente en 90 segundos.",
+    "back": "← Wellness Lab"
+  },
+  "pt": {
+    "title": "Protocolo contra Procrastinação por Vingança na Hora de Dormir | DopaBrain",
+    "heroTitle": "Protocolo contra Procrastinação por Vingança na Hora de Dormir",
+    "heroLead": "Quebre o ciclo do \"só mais 5 minutos\" à 1h da manhã e largue o celular em 90s.",
+    "back": "← Wellness Lab"
+  },
+  "de": {
+    "title": "Revenge-Bedtime-Procrastination & Handy-Ablege-Protokoll | DopaBrain",
+    "heroTitle": "Revenge-Bedtime-Procrastination & Handy-Ablege-Protokoll",
+    "heroLead": "Durchbrich die „noch 5 Minuten“-Schleife um 1 Uhr nachts sanft in 90 Sekunden.",
+    "back": "← Wellness Lab"
+  },
+  "fr": {
+    "title": "Protocole Anti-Procrastination Vengeresse du Sommeil | DopaBrain",
+    "heroTitle": "Protocole Anti-Procrastination Vengeresse du Sommeil",
+    "heroLead": "Cassez la boucle « encore 5 minutes » à 1h du matin et posez le téléphone en 90s.",
+    "back": "← Wellness Lab"
+  },
+  "ru": {
+    "title": "Протокол против «отложенного сна из мести» за 90 сек | DopaBrain",
+    "heroTitle": "Протокол против «отложенного сна из мести» за 90 сек",
+    "heroLead": "Прервите цикл «ещё 5 минут» в час ночи и спокойно отложите телефон локально.",
+    "back": "← Wellness Lab"
+  },
+  "hi": {
+    "title": "रिवेंज बेडटाइम प्रोक्रेस्टिनेशन 90-सेकंड फोन-ड्रॉप प्रोटोकॉल | DopaBrain",
+    "heroTitle": "रिवेंज बेडटाइम प्रोक्रेस्टिनेशन 90-सेकंड फोन-ड्रॉप प्रोटोकॉल",
+    "heroLead": "रात 1 बजे \"बस 5 मिनट और\" की आदत को कोमलता से तोड़ें और आराम से सोएं।",
+    "back": "← Wellness Lab"
+  },
+  "id": {
+    "title": "Protokol 90 Detik Letakkan HP & Atasi Revenge Bedtime | DopaBrain",
+    "heroTitle": "Protokol 90 Detik Letakkan HP & Atasi Revenge Bedtime",
+    "heroLead": "Putus kebiasaan \"5 menit lagi\" jam 1 pagi dan alihkan otak ke mode tidur tenang.",
+    "back": "← Wellness Lab"
+  },
+  "tr": {
+    "title": "İntikam Uyku Ertelemesi & 90 Sn Telefon Bırakma Protokolü | DopaBrain",
+    "heroTitle": "İntikam Uyku Ertelemesi & 90 Sn Telefon Bırakma Protokolü",
+    "heroLead": "Gece 1’deki \"5 dakika daha\" döngüsünü nazikçe kırın ve uykuya geçiş yapın.",
+    "back": "← Wellness Lab"
+  }
+};
+  var AXES = [
+  {
+    "id": "daytime_autonomy_deficit",
+    "en": "Zero Daytime Freedom — Feeling like work/chores owned your entire day until 11 PM",
+    "ko": "낮 자율성 결핍 — 하루 종일 일·공부·눈치에 치여 밤 11시가 되어서야 비로소 내 시간 같음"
+  },
+  {
+    "id": "five_more_minutes",
+    "en": "\"5 More Minutes\" Loop — Promising to sleep at 11:30, then suddenly noticing it’s 1:45 AM",
+    "ko": "\"딱 5분만 더\" 무한반복 — 11시 반에 잔다고 해놓고 정신 차리면 새벽 1시 45분임"
+  },
+  {
+    "id": "tomorrow_dread",
+    "en": "Delaying Tomorrow — Feeling like falling asleep fast-forwards you straight back to the alarm",
+    "ko": "내일 출근·등교 미루기 — 지금 눈을 감으면 눈 뜨자마자 또 바쁜 아침이 올 것 같아 버팀"
+  },
+  {
+    "id": "low_energy_scroll",
+    "en": "Zombie Scrolling — Not even enjoying the videos anymore, just too drained to close the app",
+    "ko": "좀비 스크롤 — 영상이 재미있지도 않은데 앱을 끄고 자러 갈 에너지조차 없음"
+  },
+  {
+    "id": "charger_in_bed",
+    "en": "Pillow-Side Charger — Phone stays within arm’s reach in the dark",
+    "ko": "베개 옆 충전기 — 불을 꺼도 팔 뻗으면 닿는 거리에 스마트폰이 있음"
+  }
+];
+  var TIERS = {
+  "low": {
+    "enT": "Strong Revenge-Bedtime Loop — Claim Tomorrow’s 15 Min & Switch to Audio Only",
+    "koT": "강한 보복성 취침 미루기 — 내일 낮 15분을 예약하고 지금 \"소리 모드\"로 전환하세요",
+    "enD": "Sleep researcher Floor Kroese coined bedtime procrastination: when daytime autonomy is starved, we steal leisure from sleep. Switching from bright video to eyes-closed audio gives your brain comfort without blue-light hijacking.",
+    "koD": "수면 심리학자 플로어 크로제가 명명한 \"취침 미루기\"는 의지력 부족이 아니라 낮의 자율성 고갈 때문입니다. 갑자기 화면을 끄기 힘들다면 눈을 감고 듣는 백색소음·오디오로 전환하는 것이 가장 부드러운 탈출구입니다.",
+    "enS": "\"I deserve real rest tonight AND 15 minutes of guilt-free freedom in daylight tomorrow. Putting my phone down is an act of care, not punishment.\"",
+    "koS": "\"나는 오늘 밤 푹 쉴 권리도, 내일 낮에 당당히 15분 쉴 권리도 있다. 폰을 내려놓는 건 참는 게 아니라 내일의 나를 아껴 주는 선물이다.\"",
+    "enL": [
+      "Plug your phone in 2 meters away from bed—start with screen face-down right now.",
+      "Switch from glowing video to soothing rain/white noise with a 20-minute sleep timer.",
+      "Protect 15 uninterrupted minutes of \"just for me\" time during daylight tomorrow so midnight stops feeling scarce."
+    ],
+    "koL": [
+      "지금 당장 화면을 뒤집어 침대에서 팔이 안 닿는 거리에 충전기를 꽂으세요.",
+      "밝은 영상 대신 빗소리·백색소음 20분 타이머를 틀고 눈만 감아 보세요.",
+      "내일 낮에 15분만큼은 온전한 내 자유시간을 확보해 밤의 보상 심리를 줄이세요."
+    ]
+  },
+  "mid": {
+    "enT": "Mild Sleep Drift — Create a 10-Minute Analog Landing Strip",
+    "koT": "가벼운 취침 지연 — 자기 전 10분 아날로그 착륙 루틴을 만드세요",
+    "enD": "You want sleep, but jumping straight from high-speed feeds to a silent pillow feels jarring.",
+    "koD": "자고 싶지만 빠른 영상 피드에서 곧장 어두운 침대로 넘어가려니 뇌가 어색해하고 있습니다.",
+    "enS": "\"Ten quiet minutes off-screen buys me two extra hours of energy tomorrow.\"",
+    "koS": "\"화면 끄고 보내는 10분의 여백이 내일의 2시간 활력을 만들어 준다.\"",
+    "enL": [
+      "Enable grayscale/Night Shift automatically at 10:30 PM.",
+      "Read 2 pages of a paper book or stretch your shoulders for 2 minutes.",
+      "Leave tomorrow’s to-dos on paper so your brain stops holding them."
+    ],
+    "koL": [
+      "밤 10시 30분 자동 흑백 모드·야간 모드를 예약해 두세요.",
+      "종이책 2쪽 읽기나 2분 어깨 스트레칭으로 부드럽게 착륙하세요.",
+      "내일 할 일 3줄을 종이에 적어 두고 머릿속을 비우세요."
+    ]
+  },
+  "high": {
+    "enT": "Restorative Sleep Rhythm — Protecting Tomorrow’s Clarity",
+    "koT": "건강한 수면 리듬 — 내일의 맑은 정신을 잘 지키고 있습니다",
+    "enD": "You honor your need for both daytime joy and nighttime rest without borrowing from sleep.",
+    "koD": "낮의 작은 즐거움과 밤의 회복을 균형 있게 지키며 건강한 수면 습관을 유지하고 있습니다.",
+    "enS": "\"Good sleep is my quiet superpower.\"",
+    "koS": "\"충분한 잠이 내일 하루를 가장 가볍게 만드는 조용한 초능력이다.\"",
+    "enL": [
+      "Keep your consistent wake/sleep anchor.",
+      "Enjoy a calm screen-free last 15 minutes tonight.",
+      "Wake up proud of giving yourself real rest."
+    ],
+    "koL": [
+      "현재의 규칙적인 취침·기상 앵커를 유지하세요.",
+      "오늘 밤도 화면 없는 편안한 마지막 15분을 즐기세요.",
+      "잘 쉰 아침의 개운함을 기쁘게 느껴 보세요."
+    ]
+  }
+};
+  var STORAGE_KEY = "dopabrain_revenge_bedtime_v1";
+  var state = { lang: 'en', vals: {}, note: '' };
+  AXES.forEach(function (a) { state.vals[a.id] = 3; });
+
+  function detectLang() {
+    var p = new URLSearchParams(window.location.search).get('lang');
+    if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+  function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
+  function sendSafeEvent(band) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', "revenge_bedtime_complete", { tool_slug: "bedtime-revenge-procrastination-phone-drop", result_band: band, locale: state.lang });
+    }
+  }
+  function buildAxes() {
+    var wrap = document.getElementById('axisList');
+    if (!wrap) return;
+    wrap.textContent = '';
+    AXES.forEach(function (ax) {
+      var row = document.createElement('div'); row.className = 'axis-row';
+      var head = document.createElement('div'); head.className = 'axis-head';
+      var lbl = document.createElement('label'); lbl.setAttribute('for', 'ax-' + ax.id);
+      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var val = document.createElement('span'); val.className = 'axis-val'; val.textContent = state.vals[ax.id] + ' / 5';
+      head.appendChild(lbl); head.appendChild(val);
+      var inp = document.createElement('input');
+      inp.type = 'range'; inp.min = '1'; inp.max = '5'; inp.value = String(state.vals[ax.id]);
+      inp.id = 'ax-' + ax.id; inp.className = 'axis-range';
+      inp.addEventListener('input', function () { state.vals[ax.id] = Number(inp.value); val.textContent = inp.value + ' / 5'; saveLocal(); });
+      row.appendChild(head); row.appendChild(inp); wrap.appendChild(row);
+    });
+  }
+  function compute() {
+    var sum = 0; AXES.forEach(function (a) { sum += Number(state.vals[a.id]) || 3; });
+    var pct = Math.round(((25 - sum) / 20) * 100);
+    var band = pct < 38 ? 'low' : pct < 70 ? 'mid' : 'high';
+    return { pct: pct, band: band, tier: TIERS[band] };
+  }
+  function renderResult(emit) {
+    var inp = document.getElementById('noteInput');
+    state.note = inp ? inp.value.trim() : '';
+    var res = compute(); var isKo = state.lang === 'ko';
+    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
+    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('pctOut').textContent = res.pct + '%';
+    document.getElementById('pctBar').style.width = res.pct + '%';
+    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    var nb = document.getElementById('noteBox'), no = document.getElementById('noteOut');
+    if (state.note) { no.textContent = state.note; nb.hidden = false; } else { no.textContent = ''; nb.hidden = true; }
+    var ul = document.getElementById('actionList'); ul.textContent = '';
+    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) { var li = document.createElement('li'); li.textContent = item; ul.appendChild(li); });
+    document.getElementById('resultCard').hidden = false;
+    saveLocal();
+    if (emit) sendSafeEvent(res.band);
+  }
+  function saveLocal() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ vals: state.vals, note: state.note })); } catch (_) {} }
+  function loadLocal() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY); if (!raw) return;
+      var p = JSON.parse(raw);
+      if (p.vals && typeof p.vals === 'object') state.vals = Object.assign(state.vals, p.vals);
+      if (typeof p.note === 'string') state.note = p.note;
+    } catch (_) {}
+  }
+  function applyI18n() {
+    document.documentElement.lang = state.lang; document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var val = t(el.getAttribute('data-i18n')); if (!val) return;
+      if (el.tagName === 'META') el.setAttribute('content', val); else el.textContent = val;
+    });
+    var back = document.getElementById('backLink');
+    if (back) back.href = state.lang === 'en' ? '/portal/tools/wellness-lab.html' : '/portal/tools/wellness-lab.html?lang=' + state.lang;
+    buildAxes();
+    if (!document.getElementById('resultCard').hidden) renderResult(false);
+  }
+  function showToast(msg) { var toast = document.getElementById('statusToast'); if (toast) toast.textContent = msg; }
+  function init() {
+    state.lang = detectLang(); loadLocal();
+    var select = document.getElementById('langSelect');
+    if (select) {
+      select.value = state.lang;
+      select.addEventListener('change', function () {
+        state.lang = select.value;
+        var u = new URL(window.location.href); u.searchParams.set('lang', state.lang);
+        window.history.replaceState({}, '', u.toString()); applyI18n();
+      });
+    }
+    var ni = document.getElementById('noteInput'); if (ni && state.note) ni.value = state.note;
+    document.getElementById('runBtn').addEventListener('click', function () { renderResult(true); });
+    document.getElementById('resetBtn').addEventListener('click', function () {
+      AXES.forEach(function (a) { state.vals[a.id] = 3; }); state.note = ''; if (ni) ni.value = '';
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      document.getElementById('resultCard').hidden = true; buildAxes();
+    });
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      var txt = document.getElementById('scriptOut').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
+    });
+    document.getElementById('shareBtn').addEventListener('click', function () {
+      var shareUrl = "https://dopabrain.com/portal/tools/bedtime-revenge-procrastination-phone-drop.html" + (state.lang === 'en' ? '' : '?lang=' + state.lang);
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(shareUrl).then(function () { showToast(t('shared')); }).catch(function () {});
+    });
+    document.getElementById('storyCardBtn').addEventListener('click', function () {
+      if (!window.DopaBrainStoryCard) return;
+      var res = compute(); var isKo = state.lang === 'ko';
+      window.DopaBrainStoryCard.downloadStoryCard({
+        slug: "bedtime-revenge-procrastination-phone-drop", filename: "dopabrain-bedtime-revenge-procrastination-phone-drop-card.png",
+        badge: "SLEEP PSYCHOLOGY • REVENGE BEDTIME PROCRASTINATION BREAKER", headline: isKo ? res.tier.koT : res.tier.enT,
+        subtitle: t('meterLabel') + ': ' + res.pct + '%',
+        metrics: [{ label: 'Index', value: res.pct + '%' }, { label: 'Mode', value: res.band.toUpperCase() }],
+        quote: isKo ? res.tier.koS : res.tier.enS, accent: "#818cf8", accent2: "#06b6d4"
+      });
+      showToast(t('savedCard'));
+    });
+    window.i18n = { getLanguage: function () { return state.lang; }, setLanguage: function (l) { if (SUPPORTED.indexOf(l) !== -1) { state.lang = l; applyI18n(); } }, t: t };
+    applyI18n();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
