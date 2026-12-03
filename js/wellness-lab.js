@@ -2435,10 +2435,14 @@
   var RECENT_KEY = 'db_wl_recent';
 
   var MOOD_PRESETS = [
+    { id: 'impulse', slugs: ["crypto-fomo-revenge-trading-breaker","portfolio-red-day-chart-compulsion-reset","situationship-mixed-signals-reality-check","ex-partner-1am-texting-orbiting-shield","retroactive-jealousy-partner-phone-calm","shortform-2am-scroll-trance-breaker","social-flex-ragebait-envy-detox","altcoin-leverage-liquidation-panic-reset","late-night-impulse-shopping-cart-cooler","payday-lifestyle-creep-money-envy-check","ghosting-unread-message-spiral-breaker","dating-app-burnout-swipe-fatigue-reset","love-bombing-red-flag-reality-scanner","toxic-workplace-boss-text-boundary-shield","bedtime-revenge-procrastination-phone-drop","comment-section-argument-rage-exit","sunday-night-dread-monday-cortisol-reset"],
+      labels: { en: '🔥 Money, Love & Scroll', ko: '🔥 투자·연애·숏폼 심리', zh: '🔥 投资·恋爱·短视频', ja: '🔥 投資・恋愛・ショート動画', es: '🔥 Dinero, Amor y Scroll', pt: '🔥 Dinheiro, Amor e Scroll', de: '🔥 Geld, Liebe & Scroll', fr: '🔥 Argent, Amour & Scroll', id: '🔥 Uang, Cinta & Scroll', tr: '🔥 Para, Aşk ve Kaydırma', hi: '🔥 पैसा, प्यार और स्क्रॉल', ru: '🔥 Деньги, любовь и лента' } },
+    { id: 'year2027', slugs: ["year-end-quiet-burnout-decompression","new-year-2027-anti-resolution-builder","quitters-day-january-habit-rescue","popcorn-brain-2027-dopamine-reset","agentic-ai-2027-career-calm-audit","holiday-spending-financial-calm-reset","december-social-fatigue-rsvp-filter","winter-solstice-circadian-energy-plan","dry-january-urge-surf-companion","future-self-2027-quarterly-compass","year-end-loneliness-gentle-connection-plan","january-back-to-work-sunday-reset","sleep-schedule-reset-2027-new-year"],
+      labels: { en: '✨ 2026→2027 Reset', ko: '✨ 2026연말·2027신년', zh: '✨ 2026年末·2027新年', ja: '✨ 2026年末・2027新年', es: '✨ Reset 2026→2027', pt: '✨ Reset 2026→2027', de: '✨ 2026/2027 Neustart', fr: '✨ Cap 2026→2027', id: '✨ Reset 2026→2027', tr: '✨ 2026→2027 Sıfırlama', hi: '✨ 2026→2027 रीसेट', ru: '✨ Перезагрузка 2026→2027' } },
     { id: 'panic', slugs: ['anxiety-vs-panic-reset', 'grounding-exercise', 'vagal-nervous-system-reset', 'somatic-tension-body-map', 'hypervigilance-safety-reset', 'emotional-flashback-grounding', 'sensory-overload-calm-kit'],
       labels: { en: '😰 Panic & Calm', ko: '😰 공황·불안 진정', zh: '😰 惊恐与冷静', ja: '😰 パニック・鎮静', es: '😰 Pánico y Calma', pt: '😰 Pânico e Calma', de: '😰 Panik & Ruhe', fr: '😰 Panique & Calme', id: '😰 Panik & Tenang', tr: '😰 Panik & Sakinlik', hi: '😰 घबराहट व शांति', ru: '😰 Паника и покой' } },
     { id: 'burnout', slugs: ['burnout-stress-differential', 'emotional-exhaustion-recovery', 'emotional-energy-audit', 'workplace-stress-triage', 'sunday-scaries-week-reset', 'functional-freeze-thaw-planner', 'social-battery-recharge-planner'],
-      labels: { en: '🔥 Burnout & Reset', ko: '🔥 번아웃·회복', zh: '🔥 倦怠与恢复', ja: '🔥 燃え尽き回復', es: '🔥 Burnout y Reset', pt: '🔥 Burnout e Reset', de: '🔥 Burnout & Reset', fr: '🔥 Burn-out & Reset', id: '🔥 Burnout & Pulih', tr: '🔥 Tükenmişlik', hi: '🔥 बर्नआउट व रीसेट', ru: '🔥 Выгорание' } },
+      labels: { en: '🔋 Burnout & Reset', ko: '🔋 번아웃·회복', zh: '🔋 倦怠与恢复', ja: '🔋 燃え尽き回復', es: '🔋 Burnout y Reset', pt: '🔋 Burnout e Reset', de: '🔋 Burnout & Reset', fr: '🔋 Burn-out & Reset', id: '🔋 Burnout & Pulih', tr: '🔋 Tükenmişlik', hi: '🔋 बर्नआउट व रीसेट', ru: '🔋 Выгорание' } },
     { id: 'boundaries', slugs: ['boundary-script-builder', 'people-pleasing-fawn-decoder', 'guilt-vs-responsibility-filter', 'codependency-reset-audit', 'gaslighting-reality-check', 'nvc-conflict-script-builder', 'anger-cooldown-deescalator'],
       labels: { en: '🛡️ Boundaries & Anger', ko: '🛡️ 경계선·분노·죄책감', zh: '🛡️ 边界与情绪降温', ja: '🛡️ 境界線・怒りケア', es: '🛡️ Límites e Ira', pt: '🛡️ Limites e Raiva', de: '🛡️ Grenzen & Wut', fr: '🛡️ Limites & Colère', id: '🛡️ Batasan & Amarah', tr: '🛡️ Sınırlar & Öfke', hi: '🛡️ सीमाएँ व गुस्सा', ru: '🛡️ Границы и гнев' } },
     { id: 'attachment', slugs: ['attachment-trigger-decoder', 'abandonment-anxiety-soother', 'avoidant-attachment-thaw-lab', 'rsd-coping-audit', 'relationship-green-flag-audit', 'loneliness-micro-connection-plan', 'inner-child-need-decoder'],
@@ -2446,11 +2450,7 @@
     { id: 'focus', slugs: ['overthinking-rumination-breaker', 'adhd-focus-friction-audit', 'procrastination-root-decoder', 'perfectionism-loop-decoder', 'decision-fatigue-declutter', 'doomscrolling-circuit-breaker', 'cognitive-load-calculator'],
       labels: { en: '🌀 Overthinking & ADHD', ko: '🌀 과사고·ADHD·미루기', zh: '🌀 过度思考与专注', ja: '🌀 考えすぎ・集中', es: '🌀 Rumiación y TDAH', pt: '🌀 Foco e TDAH', de: '🌀 Grübeln & ADHS', fr: '🌀 Rumination & TDAH', id: '🌀 Overthinking & Fokus', tr: '🌀 Odak & Aşırı Düşünme', hi: '🌀 ओवरथिंकिंग व फोकस', ru: '🌀 Фокус и накручивание' } },
     { id: 'sleep', slugs: ['sleep-chronotype-reset', 'morning-energy-architect', 'inner-critic-compassion-lab', 'self-worth-evidence-builder', 'imposter-syndrome-audit', 'emotional-validation-reframer', 'grief-loss-wave-companion'],
-      labels: { en: '🌙 Sleep & Self-Worth', ko: '🌙 수면·자존감·치유', zh: '🌙 睡眠与自我价值', ja: '🌙 睡眠・自己肯定', es: '🌙 Sueño y Autoestima', pt: '🌙 Sono e Autoestima', de: '🌙 Schlaf & Selbstwert', fr: '🌙 Sommeil & Estime', id: '🌙 Tidur & Harga Diri', tr: '🌙 Uyku & Özdeğer', hi: '🌙 नींद व आत्म-सम्मान', ru: '🌙 Сон и самооценка' } },
-    { id: 'year2027', slugs: ["year-end-quiet-burnout-decompression","new-year-2027-anti-resolution-builder","quitters-day-january-habit-rescue","popcorn-brain-2027-dopamine-reset","agentic-ai-2027-career-calm-audit","holiday-spending-financial-calm-reset","december-social-fatigue-rsvp-filter","winter-solstice-circadian-energy-plan","dry-january-urge-surf-companion","future-self-2027-quarterly-compass","year-end-loneliness-gentle-connection-plan","january-back-to-work-sunday-reset","sleep-schedule-reset-2027-new-year"],
-      labels: { en: '✨ 2026→2027 Reset', ko: '✨ 2026연말·2027신년', zh: '✨ 2026年末·2027新年', ja: '✨ 2026年末・2027新年', es: '✨ Reset 2026→2027', pt: '✨ Reset 2026→2027', de: '✨ 2026/2027 Neustart', fr: '✨ Cap 2026→2027', id: '✨ Reset 2026→2027', tr: '✨ 2026→2027 Sıfırlama', hi: '✨ 2026→2027 रीसेट', ru: '✨ Перезагрузка 2026→2027' } },
-    { id: 'impulse', slugs: ["crypto-fomo-revenge-trading-breaker","portfolio-red-day-chart-compulsion-reset","situationship-mixed-signals-reality-check","ex-partner-1am-texting-orbiting-shield","retroactive-jealousy-partner-phone-calm","shortform-2am-scroll-trance-breaker","social-flex-ragebait-envy-detox","altcoin-leverage-liquidation-panic-reset","late-night-impulse-shopping-cart-cooler","payday-lifestyle-creep-money-envy-check","ghosting-unread-message-spiral-breaker","dating-app-burnout-swipe-fatigue-reset","love-bombing-red-flag-reality-scanner","toxic-workplace-boss-text-boundary-shield","bedtime-revenge-procrastination-phone-drop","comment-section-argument-rage-exit","sunday-night-dread-monday-cortisol-reset"],
-      labels: { en: '🔥 Money, Love & Scroll', ko: '🔥 투자·연애·숏폼 심리', zh: '🔥 投资·恋爱·短视频', ja: '🔥 投資・恋愛・ショート動画', es: '🔥 Dinero, Amor y Scroll', pt: '🔥 Dinheiro, Amor e Scroll', de: '🔥 Geld, Liebe & Scroll', fr: '🔥 Argent, Amour & Scroll', id: '🔥 Uang, Cinta & Scroll', tr: '🔥 Para, Aşk ve Kaydırma', hi: '🔥 पैसा, प्यार और स्क्रॉल', ru: '🔥 Деньги, любовь и лента' } }
+      labels: { en: '🌙 Sleep & Self-Worth', ko: '🌙 수면·자존감·치유', zh: '🌙 睡眠与自我价值', ja: '🌙 睡眠・自己肯定', es: '🌙 Sueño y Autoestima', pt: '🌙 Sono e Autoestima', de: '🌙 Schlaf & Selbstwert', fr: '🌙 Sommeil & Estime', id: '🌙 Tidur & Harga Diri', tr: '🌙 Uyku & Özdeğer', hi: '🌙 नींद व आत्म-सम्मान', ru: '🌙 Сон и самооценка' } }
   ];
 
   var EXTRA_UI = {
@@ -2518,6 +2518,11 @@
       btn.textContent = preset.labels[currentLang] || preset.labels.en;
       btn.addEventListener('click', function () {
         currentMood = currentMood === preset.id ? '' : preset.id;
+        try {
+          var u = new URL(window.location.href);
+          if (currentMood) u.searchParams.set('mood', currentMood); else u.searchParams.delete('mood');
+          window.history.replaceState({}, '', u.toString());
+        } catch (_) {}
         if (currentMood) {
           currentCat = 'all';
           document.querySelectorAll('.filter-pill').forEach(function (b) {
@@ -2700,6 +2705,23 @@
 
   function init() {
     currentLang = detectLang();
+    var initParams = new URLSearchParams(window.location.search);
+    var urlMood = (initParams.get('mood') || '').trim().toLowerCase();
+    if (urlMood && MOOD_PRESETS.some(function (m) { return m.id === urlMood; })) {
+      currentMood = urlMood;
+      currentCat = 'all';
+    }
+    var urlCat = (initParams.get('cat') || '').trim().toLowerCase();
+    if (!currentMood && ['anxiety', 'burnout', 'relationships', 'focus', 'sleep'].indexOf(urlCat) !== -1) {
+      currentCat = urlCat;
+      document.querySelectorAll('.filter-pill').forEach(function (b) {
+        var active = b.getAttribute('data-cat') === currentCat;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+    }
+    var urlQuery = (initParams.get('q') || '').trim().slice(0, 60);
+    if (urlQuery) currentQuery = urlQuery;
     var select = document.getElementById('langSelect');
     if (select) {
       select.value = currentLang;
@@ -2715,6 +2737,7 @@
 
     var searchEl = document.getElementById('labSearch');
     if (searchEl) {
+      if (currentQuery) searchEl.value = currentQuery;
       searchEl.addEventListener('input', function () {
         currentQuery = (searchEl.value || '').trim();
         renderGrid();
