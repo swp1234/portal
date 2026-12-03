@@ -439,27 +439,47 @@
   {
     "id": "late_wake_drift",
     "en": "2+ Hour Wake-Time Drift — Sleeping in past 10 AM on holiday mornings",
-    "ko": "기상 시간 2시간 이상 지연 — 휴일마다 오전 10시 넘어 일어나 밤잠이 밀림"
+    "ko": "기상 시간 2시간 이상 지연 — 휴일마다 오전 10시 넘어 일어나 밤잠이 밀림",
+    "zh": "起床时间后移 2 小时以上 — 假期每天睡到上午 10 点后，夜眠彻底推迟",
+    "ja": "起床時刻が2時間以上後ろ倒し — 休日に朝10時過ぎまで寝て夜の眠気が消える",
+    "de": "2+ Stunden Aufwach-Drift — An Feiertagen bis nach 10 Uhr ausschlafen",
+    "fr": "Décalage du réveil de 2h+ — Se lever après 10h durant les congés et repousser la nuit"
   },
   {
     "id": "forced_early_bed",
     "en": "Forced Early Bedtime Trap — Lying in bed wide awake at 10 PM and getting frustrated",
-    "ko": "억지 조기 취침 함정 — 졸리지도 않은데 밤 10시에 누워 천장만 보며 초조해짐"
+    "ko": "억지 조기 취침 함정 — 졸리지도 않은데 밤 10시에 누워 천장만 보며 초조해짐",
+    "zh": "硬逼早睡陷阱 — 晚上 10 点毫无睡意却硬躺床上越瞪眼越焦躁",
+    "ja": "無理な早寝トラップ — 眠くないのに22時に布団に入り天井を見て焦る",
+    "de": "Erzwungene Früh-Schlafenszeit — Um 22 Uhr hellwach im Bett liegen und frustriert werden",
+    "fr": "Piège du coucher forcé — Rester éveillé au lit à 22h et s’agacer de ne pas dormir"
   },
   {
     "id": "late_holiday_meals",
     "en": "Late-Night Eating & Drinks — Heavy dinners or drinks within 2 hours of bedtime",
-    "ko": "늦은 야식·음주 — 취침 2시간 이내 식사나 음주로 깊은 수면이 깨짐"
+    "ko": "늦은 야식·음주 — 취침 2시간 이내 식사나 음주로 깊은 수면이 깨짐",
+    "zh": "深夜聚餐与饮酒 — 睡前 2 小时内进食油腻晚餐或饮酒打碎深睡",
+    "ja": "遅い夜食・飲酒 — 就寝2時間以内の重い食事やお酒で深い睡眠が分断される",
+    "de": "Spätes Essen & Drinks — Schwere Mahlzeiten oder Alkohol binnen 2 Std. vor dem Schlafen",
+    "fr": "Repas tardifs et alcool — Dîners lourds ou verres moins de 2h avant le coucher"
   },
   {
     "id": "bedroom_scrolling",
     "en": "Midnight Revenge Scrolling — Using bright feeds to stretch holiday freedom past 1 AM",
-    "ko": "새벽 보복성 스크롤 — 휴일이 끝나는 게 아쉬워 새벽 1시 넘어까지 폰을 봄"
+    "ko": "새벽 보복성 스크롤 — 휴일이 끝나는 게 아쉬워 새벽 1시 넘어까지 폰을 봄",
+    "zh": "午夜报复性刷屏 — 舍不得假期结束，凌晨 1 点后仍盯着亮屏刷信息流",
+    "ja": "深夜のリベンジ夜更かし — 休日の自由を惜しんで午前1時過ぎまで画面を見続ける",
+    "de": "Mitternachts-Revenge-Scrolling — Helle Feeds nach 1 Uhr, um das Urlaubsgefühl zu strecken",
+    "fr": "Scroll de revanche nocturne — Rester sur un écran lumineux après 1h pour prolonger les vacances"
   },
   {
     "id": "long_afternoon_nap",
     "en": "Long Afternoon Naps — 60+ minute late naps erasing nighttime sleep pressure",
-    "ko": "긴 오후 낮잠 — 오후 늦게 1시간 이상 자서 밤 수면 압력이 사라짐"
+    "ko": "긴 오후 낮잠 — 오후 늦게 1시간 이상 자서 밤 수면 압력이 사라짐",
+    "zh": "午后超长补觉 — 下午晚些时候午睡 1 小时以上，把夜间睡眠压力清零",
+    "ja": "長い午後の昼寝 — 夕方近い60分以上の昼寝で夜の睡眠圧が消える",
+    "de": "Langer Nachmittagsschlaf — 60+ Minuten spätes Nickerchen löscht den Schlafdruck am Abend",
+    "fr": "Longue sieste tardive — Sieste de 60+ minutes l’après-midi qui efface le besoin de dormir le soir"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "목표 기상 시간에 닿을 때까지 매일 아침 알람을 30분씩만 앞당기세요.",
       "기상 30분 내 밝은 빛 노출과 가벼운 물·아침으로 체내 시계를 깨우세요.",
       "오후 2시 이후 낮잠을 피하고(필요시 20분 이내) 밤 수면 압력을 쌓으세요."
+    ],
+    "zhT": "睡眠生物钟显著后移 — 先固定起床时间，每天只提前 30 分钟",
+    "zhD": "试图一晚从凌晨 2 点强跳到晚上 10 点只会触发条件性失眠。固定清晨起床 + 强光照射并每天前移 30 分钟，3–5 天内困意会自动提前到来。",
+    "zhS": "“晚上 10 点无法强迫入睡，所以我先锚定明早起床时间与明亮晨光，晚上只等眼皮真正发沉再躺下。”",
+    "zhL": [
+      "每天把闹钟仅提前 30 分钟，稳步回到一月目标起床时间。",
+      "起床 30 分钟内接受 10 分钟强光照射并喝水吃点清淡早餐。",
+      "下午 2 点后不午睡（确需小憩控制在 20 分钟内），把夜间睡眠驱动力攒足。"
+    ],
+    "jaT": "睡眠時計が大きくズレ — 無理な早寝をやめ起床時刻を毎日30分ずつ前倒し",
+    "jaD": "午前2時就寝から一夜で22時へ戻そうとすると覚醒条件づけが起きます。朝の起床と光を毎日30分ずつ早めれば3〜5日で自然に眠気が前倒しになります。",
+    "jaS": "「22時に無理やり眠ることはできない。明朝の起床時刻と強い光をまず固定し、夜は本当に眠い時だけベッドに入ろう。」",
+    "jaL": [
+      "目標時刻に届くまで毎朝アラームを30分ずつ前倒しする。",
+      "起床30分以内に10分の強い光と水分・軽い朝食で体内時計を起動する。",
+      "午後2時以降の昼寝を避け（必要なら20分以内）、夜の睡眠圧をためる。"
+    ],
+    "deT": "Starke Uhr-Verschiebung — Erst Aufstehzeit verankern & täglich 30 Min. vorziehen",
+    "deD": "Ein Sprung von 2 Uhr auf 22 Uhr in einer Nacht erzeugt Wach-Konditionierung. Feste Aufstehzeit + Morgenlicht ziehen die Müdigkeit in 3–5 Tagen automatisch vor.",
+    "deS": "„Ich kann Schlaf um 22 Uhr nicht erzwingen – also verankere ich zuerst Aufstehzeit + helles Morgenlicht und gehe erst bei echter Müdigkeit ins Bett.“",
+    "deL": [
+      "Wecker jeden Morgen um genau 30 Minuten vorziehen bis zur Januar-Zielzeit.",
+      "Binnen 30 Minuten nach dem Aufstehen 10 Min. helles Licht + leichtes Frühstück holen.",
+      "Nach 14 Uhr keinen Mittagsschlaf mehr (oder max. 20 Min.), um Schlafdruck aufzubauen."
+    ],
+    "frT": "Décalage d’horloge fort — Ancrez d’abord l’heure de lever et avancez de 30 min/jour",
+    "frD": "Passer de 2h du matin à 22h en une nuit déclenche une hypervigilance. Avancer le réveil + la lumière matinale de 30 minutes par jour ramène le sommeil naturellement en 3 à 5 jours.",
+    "frS": "« Je ne peux pas forcer le sommeil à 22h : j’ancre mon lever et la lumière vive du matin, et je me couche seulement quand mes paupières pèsent. »",
+    "frL": [
+      "Avancez votre réveil de 30 minutes chaque matin jusqu’à votre heure cible.",
+      "Prenez 10 minutes de lumière vive + un léger petit-déjeuner dans les 30 minutes.",
+      "Évitez toute sieste après 14h (ou 20 min max) pour reconstruire la pression de sommeil."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "목표 취침 45분 전 천장 등을 끄고 따뜻한 간접 조명만 켜세요.",
       "오늘 밤부터 스마트폰은 손이 닿지 않는 곳에서 충전하세요.",
       "5일 연속 일정한 기상 시간을 지켜 생체 시계를 고정하세요."
+    ],
+    "zhT": "中度节律偏移 — 锁住睡前 45 分钟暗光缓冲与固定起床锚点",
+    "zhD": "离目标只差 1–2 小时；睡前 45 分钟关掉明亮顶灯并放下屏幕，3 晚内即可恢复节奏。",
+    "zhS": "“晚上 10 点调暗灯光，告诉大脑假期马拉松结束了，深度修复可以开始了。”",
+    "zhL": [
+      "目标入睡前 45 分钟关闭刺眼顶灯，只留暖色弱光。",
+      "今晚起把手机放到房间另一头充电。",
+      "连续 5 天保持固定起床时间以锁牢生物钟。"
+    ],
+    "jaT": "中程度のズレ — 就寝45分前の減光バッファと固定起床だけで3日復帰",
+    "jaD": "目標との差は1〜2時間だけです。就寝45分前の減光と画面オフだけで3晩以内に戻ります。",
+    "jaS": "「夜10時の温かい間接照明が、脳に休日の終わりと深い休息の合図を送る。」",
+    "jaL": [
+      "目標就寝の45分前に天井灯を消し、暖色の間接照明へ切り替える。",
+      "今夜からスマホはベッドから離れた場所で充電する。",
+      "5日連続で同じ時刻に起き、体内時計を固定する。"
+    ],
+    "deT": "Moderater Versatz — 45-Min-Dimmlicht-Puffer & feste Aufstehzeit sichern",
+    "deD": "Du liegst nur 1–2 Stunden daneben; Deckenlicht dimmen und Screens 45 Minuten vor dem Schlafen parken bringt den Takt in 3 Nächten zurück.",
+    "deS": "„Gedimmtes Licht um 22 Uhr signalisiert meinem Gehirn, dass der Feiertagsmarathon vorbei ist.“",
+    "deL": [
+      "45 Minuten vor Ziel-Schlafenszeit helles Deckenlicht ausschalten.",
+      "Das Handy ab heute Nacht außer Reichweite laden.",
+      "Aufstehzeit 5 Tage in Folge konstant halten."
+    ],
+    "frT": "Décalage modéré — Verrouillez 45 min de lumière tamisée et un réveil fixe",
+    "frD": "Vous n’avez qu’1 à 2 heures de décalage : tamiser les lumières et poser les écrans 45 minutes avant le lit remet le rythme en 3 nuits.",
+    "frS": "« Tamiser la lumière à 22h indique à mon cerveau que le marathon des fêtes est fini. »",
+    "frL": [
+      "Éteignez les plafonniers vifs 45 minutes avant l’heure cible de sommeil.",
+      "Chargez votre téléphone à l’autre bout de la pièce dès ce soir.",
+      "Maintenez une heure de réveil constante 5 jours de suite."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "오후 카페인 컷오프 시간을 꾸준히 지키세요.",
       "주말 기상 시간도 평일과 1시간 이내 차이를 유지하세요.",
       "잠들기 전 15분은 편안한 오디오나 독서로 마무리하세요."
+    ],
+    "zhT": "稳固的 2027 睡眠锚点 — 修复节律完好在线",
+    "zhD": "你的睡眠地基非常牢固——这是全年提升情绪、专注力与精力杠杆率最高的习惯。",
+    "zhS": "“守住睡眠锚点，2027 年其他所有好习惯都会轻松一倍。”",
+    "zhL": [
+      "继续守好下午咖啡因截止时间。",
+      "周末起床时间与工作日保持在 60 分钟以内。",
+      "睡前最后 15 分钟留给舒缓音频或纸质阅读。"
+    ],
+    "jaT": "盤石な2027睡眠アンカー — 回復力の高いリズムが機能中",
+    "jaD": "1年の気分・集中力・体力を支える最強の睡眠土台がしっかり整っています。",
+    "jaS": "「睡眠アンカーを守れば、2027年の他の習慣はすべて2倍ラクになる。」",
+    "jaL": [
+      "午後のカフェイン・カットオフ時間を維持する。",
+      "休日の起床ズレを平日比60分以内に保つ。",
+      "就寝前15分は穏やかな音声や読書で締めくくる。"
+    ],
+    "deT": "Starker 2027-Schlafanker — Erholsamer Rhythmus intakt",
+    "deD": "Dein Schlaffundament steht – der stärkste Hebel für Stimmung, Fokus und Energie im ganzen Jahr.",
+    "deS": "„Meinen Schlafanker zu schützen macht jede andere 2027-Gewohnheit doppelt so leicht.“",
+    "deL": [
+      "Deinen Koffein-Cut-off am Nachmittag weiter schützen.",
+      "Wochenend-Aufstehzeiten innerhalb von 60 Minuten zur Woche halten.",
+      "Die letzten 15 Minuten abends mit ruhigem Audio oder Lesen genießen."
+    ],
+    "frT": "Ancrage de sommeil 2027 solide — Rythme réparateur intact",
+    "frD": "Votre socle de sommeil est fort : c’est le meilleur levier de toute l’année pour l’humeur, le focus et l’énergie.",
+    "frS": "« Protéger mon ancrage de sommeil rend toutes mes autres habitudes 2027 deux fois plus faciles. »",
+    "frL": [
+      "Préservez votre heure limite de caféine l’après-midi.",
+      "Gardez vos réveils de week-end à moins de 60 minutes de la semaine.",
+      "Savourez un audio calme ou de la lecture lors des 15 dernières minutes."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "sleep-schedule-reset-2027-new-year",
         filename: "dopabrain-sleep-schedule-reset-2027-new-year-card.png",
         badge: "2027 NEW YEAR SLEEP • POST-HOLIDAY SLEEP-CLOCK RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#6366f1",
         accent2: "#8b5cf6"
       });

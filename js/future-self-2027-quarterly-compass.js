@@ -439,27 +439,47 @@
   {
     "id": "twelve_month_overload",
     "en": "12-Month Over-Scheduling — Trying to predict and lock all 12 months at once",
-    "ko": "12개월 과잉 설계 — 1년 전체를 한꺼번에 완벽히 계획하려다 지쳐 버림"
+    "ko": "12개월 과잉 설계 — 1년 전체를 한꺼번에 완벽히 계획하려다 지쳐 버림",
+    "zh": "12 个月过度排期 — 试图一次性预测并锁死全年所有计划",
+    "ja": "12か月過剰計画 — 1年すべてを一度に完璧に設計しようとして燃え尽きる",
+    "de": "12-Monats-Überplanung — Versuch, ein ganzes Jahr im Voraus starr durchzutakten",
+    "fr": "Surcharge sur 12 mois — Vouloir prédire et verrouiller toute l’année d’un seul coup"
   },
   {
     "id": "no_stop_doing",
     "en": "Missing Stop-Doing List — Adding new 2027 commitments without dropping old drains",
-    "ko": "안 할 일 목록 부재 — 기존 소모 일정을 비우지 않고 새 목표만 계속 덧붙임"
+    "ko": "안 할 일 목록 부재 — 기존 소모 일정을 비우지 않고 새 목표만 계속 덧붙임",
+    "zh": "缺少“停止清单” — 只不断叠加 2027 新目标，却没砍掉旧消耗",
+    "ja": "やめることリスト不在 — 古い消耗を手放さず新しい目標だけを増やし続ける",
+    "de": "Fehlende Stop-Doing-Liste — Neue 2027-Ziele stapeln ohne alte Energieräuber zu streichen",
+    "fr": "Absence de liste Stop-Doing — Ajouter des objectifs 2027 sans supprimer les vieux drains"
   },
   {
     "id": "comparison_goals",
     "en": "Borrowed Goals — Chasing milestones that look impressive online rather than feeling good",
-    "ko": "빌려 온 목표 — 내 진짜 욕구가 아니라 남들 보기에 그럴듯한 목표를 적음"
+    "ko": "빌려 온 목표 — 내 진짜 욕구가 아니라 남들 보기에 그럴듯한 목표를 적음",
+    "zh": "借来的目标 — 追逐在社交网络上看起来体面的里程碑，而非内心真实渴望",
+    "ja": "借り物の目標 — 自分の本音ではなくSNSで見栄えのする目標ばかり並べる",
+    "de": "Geliehene Ziele — Meilensteine jagen, die online gut aussehen statt sich gut anzufühlen",
+    "fr": "Objectifs empruntés — Viser ce qui impressionne en ligne plutôt que ce qui vous fait du bien"
   },
   {
     "id": "future_stranger",
     "en": "Temporal Disconnection — Feeling distant from your December 2027 self and procrastinating",
-    "ko": "미래의 나 단절감 — 2027년 말의 내가 남처럼 느껴져 오늘의 선택이 흔들림"
+    "ko": "미래의 나 단절감 — 2027년 말의 내가 남처럼 느껴져 오늘의 선택이 흔들림",
+    "zh": "未来自我断联感 — 觉得 2027 年底的自己像陌生人，因而拖延当下的选择",
+    "ja": "未来の自分との断絶 — 2027年末の自分が他人のように思え今日の選択がぶれる",
+    "de": "Zeitliche Distanz — Sich vom Dezember-2027-Ich fremd fühlen und deshalb aufschieben",
+    "fr": "Déconnexion du soi futur — Sentir votre moi de décembre 2027 distant et procrastiner"
   },
   {
     "id": "energy_ignored",
     "en": "Energy-Blind Calendar — Planning ambitious projects without seasonal rest cycles",
-    "ko": "에너지 무시 일정 — 계절별 체력과 휴식 주기를 빼고 목표만 채워 넣음"
+    "ko": "에너지 무시 일정 — 계절별 체력과 휴식 주기를 빼고 목표만 채워 넣음",
+    "zh": "无视精力的日程 — 堆满宏大项目却完全不给季节性休息留白",
+    "ja": "エネルギー無視の予定 — 季節ごとの体力や休息サイクルを省いて目標だけ詰める",
+    "de": "Energieblinder Kalender — Große Projekte planen ohne saisonale Erholungsphasen",
+    "fr": "Calendrier sourd à l’énergie — Planifier gros sans intégrer de cycles de repos saisonniers"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "1~3월(1분기)만 구체적으로 잡고 2~4분기는 한 단어 계절 테마로만 비워 두세요.",
       "새 목표를 쓰기 전에 2027년에 \"그만둘 일(Stop-Doing)\" 3가지를 먼저 적으세요.",
       "매주 일요일 15분 미래의 나와 체크인하는 작은 의식을 고정하세요."
+    ],
+    "zhT": "计划迷雾 — 只聚焦第一季度，先写 3 条“2027 停止清单”",
+    "zhD": "12 个月的宏大蓝图大多撑不过三月。只围绕一个清晰的精力主题设计未来 90 天，并删掉 3 个消耗源，立刻重获轻松与动力。",
+    "zhS": "“谢谢你在 2027 第一季度选择沉着聚焦而非焦虑瞎忙。砍掉那三件消耗品，给了我们全年最好的精力。”",
+    "zhL": [
+      "只详细规划 Q1（2027 年 1–3 月）；Q2–Q4 仅留一个季节关键词。",
+      "添加任何新目标前，先写下 2027 年明确不再做的 3 件事。",
+      "每周日固定 15 分钟，与“未来的自己”做一次轻盈对话。"
+    ],
+    "jaT": "計画の霧 — 第1四半期だけに絞り「2027年にやめること3つ」を先に書く",
+    "jaD": "12か月計画は3月前に崩れます。次の90日間（Q1）のテーマ1つと手放す消耗3つだけ決めると、一気に視界が開けます。",
+    "jaS": "「2027年Q1に焦った忙しさより落ち着いた集中を選んでくれてありがとう。3つの消耗を手放して正解だった。」",
+    "jaL": [
+      "Q1（1〜3月）だけ具体化し、Q2〜Q4は季節のひと言テーマにとどめる。",
+      "新目標を書く前に2027年に「やめること」を3つ先に書き出す。",
+      "毎週日曜15分、未来の自分とチェックインする小さな習慣を固定する。"
+    ],
+    "deT": "Planungsnebel — Nur Q1 fokussieren & eine 3-Punkte-Stop-Doing-Liste schreiben",
+    "deD": "12-Monats-Pläne zerbrechen meist vor März. Nur die nächsten 90 Tage rund um ein Energiethema zu gestalten – und 3 Energieräuber zu streichen – schafft sofort Klarheit.",
+    "deS": "„Danke, dass du in Q1 2027 ruhigen Fokus statt hektischer Geschäftigkeit gewählt hast. Das Streichen dieser drei Belastungen gab uns die beste Energie.“",
+    "deL": [
+      "Nur Q1 (Jan–März 2027) detailliert planen; Q2–Q4 als Ein-Wort-Saisons belassen.",
+      "Vor jedem neuen Ziel 3 Dinge notieren, die du 2027 bewusst beendest.",
+      "Ein 15-Minuten-Sonntagsritual zum Check-in mit deinem Zukunfts-Ich einplanen."
+    ],
+    "frT": "Brouillard de planification — Zoomez sur T1 seul et écrivez 3 « Stop-Doing 2027 »",
+    "frD": "Les plans sur 12 mois cassent avant mars. Dessiner uniquement les 90 prochains jours autour d’un thème clair — en coupant 3 drains — libère immédiatement votre élan.",
+    "frS": "« Merci d’avoir choisi un focus calme au T1 2027 plutôt que la frénésie. Couper ces trois drains a sauvé notre énergie. »",
+    "frL": [
+      "Planifiez uniquement T1 (janv.–mars 2027) en détail ; laissez T2–T4 en un mot par saison.",
+      "Listez 3 choses précises à ARRÊTER en 2027 avant d’ajouter un objectif.",
+      "Fixez un rituel de 15 minutes le dimanche pour échanger avec votre moi futur."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "1분기 핵심 프로젝트 1개, 건강 최소 기준 1개, 즐거움 의식 1개만 고르세요.",
       "3월 31일 20분 분기 회고 일정을 캘린더에 미리 넣어 두세요.",
       "아래 1080×1920 나침반 카드를 저장해 1월 배경화면으로 활용해 보세요."
+    ],
+    "zhT": "清晰度浮现 — 把 Q1 主题与 1 条可衡量的精力边界绑定",
+    "zhD": "你对 2027 的直觉很准；先守住每周的恢复节律，关键大事才会稳步推进。",
+    "zhS": "“2027 年我用稳定精力和内心一致来衡量成功，而不是塞满的日历。”",
+    "zhL": [
+      "第一季度只选 1 个核心项目、1 条健康底线、1 个愉悦仪式。",
+      "现在就在日历 3 月 31 日预约 20 分钟，从容规划 Q2。",
+      "保存下方 1080×1920 指南针卡片设为手机一月锁屏提醒。"
+    ],
+    "jaT": "輪郭が明確に — Q1テーマに「エネルギー保護の境界線1つ」を組み合わせる",
+    "jaD": "2027年の方向感覚は良好です。週次の回復リズムを先に守れば、重要な目標は自然と進みます。",
+    "jaS": "「2027年の成功基準は過密な予定表ではなく、安定したエネルギーと自分らしい整い。」",
+    "jaL": [
+      "Q1は主軸プロジェクト1つ・健康の最低ライン1つ・喜び習慣1つだけ選ぶ。",
+      "3月31日に20分のQ2設計レビューを今からカレンダー登録する。",
+      "1080×1920コンパスカードを保存し1月のロック画面にする。"
+    ],
+    "deT": "Wachsende Klarheit — Q1-Thema mit einer klaren Energiegrenze koppeln",
+    "deD": "Dein Gespür für 2027 stimmt; dein wöchentlicher Erholungsrhythmus sorgt dafür, dass die großen Themen wirklich vorankommen.",
+    "deS": "„2027 messe ich Erfolg an stabiler Energie und echter Stimmigkeit, nicht an einem übervollen Kalender.“",
+    "deL": [
+      "Für Q1 genau 1 Ankerprojekt, 1 Gesundheits-Minimum und 1 Freuderitual wählen.",
+      "Am 31. März 20 Minuten für die ruhige Q2-Planung eintragen.",
+      "Die 1080×1920-Kompasskarte als Sperrbildschirm für Januar speichern."
+    ],
+    "frT": "Clarté émergente — Associez votre thème T1 à une limite d’énergie mesurable",
+    "frD": "Vos intuitions pour 2027 sont justes ; protéger votre repos hebdomadaire permet aux grands projets d’avancer réellement.",
+    "frS": "« En 2027, je mesure ma réussite à mon énergie stable et mon alignement, pas à un agenda saturé. »",
+    "frL": [
+      "Choisissez pour T1 : 1 projet phare, 1 socle santé et 1 rituel plaisir.",
+      "Bloquez 20 minutes le 31 mars pour préparer T2 sereinement.",
+      "Enregistrez la carte boussole 1080×1920 en fond d’écran de janvier."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "분기별 안 할 일 목록을 눈에 보이는 곳에 두세요.",
       "매 계절 첫 주마다 미래의 나 편지를 다시 읽어 보세요.",
       "믿을 수 있는 친구 한 명과 2027년 1분기 테마 단어를 나눠 보세요."
+    ],
+    "zhT": "清晰的 2027 北极星 — 有意、有节奏、可持续",
+    "zhD": "你的 2027 愿景既尊重了雄心，也温柔照顾了神经系统。",
+    "zhS": "“2027 年 12 月的自己，由每一个平静踏实的普通周二累积而成。”",
+    "zhL": [
+      "把每季度的“停止清单”放在随时看得见的地方。",
+      "每个新季度第一周重读一次写给未来自己的信。",
+      "把 Q1 主题词分享给一位信任的朋友。"
+    ],
+    "jaT": "澄んだ2027の北極星 — 意図的で持続可能なペース設計",
+    "jaD": "成長意欲と神経系の余白をどちらも大切にした健全な2027年設計です。",
+    "jaS": "「2027年12月の自分は、穏やかで誠実な普通の火曜日の積み重ねでつくられる。」",
+    "jaL": [
+      "四半期ごとの「やめることリスト」を目に入る場所へ置く。",
+      "季節の変わり目ごとに未来の自分への手紙を読み返す。",
+      "信頼できる友人1人にQ1のテーマワードをシェアする。"
+    ],
+    "deT": "Klarer 2027-Nordstern — Bewusst, getaktet & nachhaltig",
+    "deD": "Deine 2027-Vision respektiert sowohl deine Ambitionen als auch dein Nervensystem.",
+    "deS": "„Mein Dezember-2027-Ich entsteht an ganz normalen, ruhigen Dienstagen.“",
+    "deL": [
+      "Die quartalsweise Stop-Doing-Liste sichtbar aufhängen.",
+      "Den Zukunfts-Brief zu Beginn jeder Jahreszeit erneut lesen.",
+      "Dein Q1-Thema mit einer vertrauten Person teilen."
+    ],
+    "frT": "Étoile polaire 2027 limpide — Intentionnelle, rythmée et durable",
+    "frD": "Votre vision 2027 respecte à la fois vos ambitions et votre système nerveux.",
+    "frS": "« Mon moi de décembre 2027 se construit un mardi calme et sincère à la fois. »",
+    "frL": [
+      "Gardez votre liste Stop-Doing trimestrielle bien visible.",
+      "Relisez votre lettre au soi futur au début de chaque saison.",
+      "Partagez votre mot-thème de T1 avec un proche de confiance."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "future-self-2027-quarterly-compass",
         filename: "dopabrain-future-self-2027-quarterly-compass-card.png",
         badge: "2027 NEW YEAR PLANNING • FUTURE-SELF QUARTERLY COMPASS",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#6366f1",
         accent2: "#a855f7"
       });

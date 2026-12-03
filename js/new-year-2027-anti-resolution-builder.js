@@ -439,27 +439,47 @@
   {
     "id": "too_many_goals",
     "en": "Resolution Overload — Trying to overhaul sleep, gym, diet, money & reading all on Jan 1",
-    "ko": "목표 과적 — 1월 1일부터 운동·독서·저축·수면을 한꺼번에 5개씩 바꾸려 함"
+    "ko": "목표 과적 — 1월 1일부터 운동·독서·저축·수면을 한꺼번에 5개씩 바꾸려 함",
+    "zh": "一次立太多 Flag — 同时列了 5～10 个宏大新年目标",
+    "ja": "目標の盛りすぎ — 新年の抱負を5〜10個同時に立ててしまっている",
+    "de": "Zu viele Ziele gleichzeitig — 5–10 große Neujahrsvorsätze auf einmal",
+    "fr": "Trop d’objectifs à la fois — Empiler 5 à 10 grandes résolutions en janvier"
   },
   {
     "id": "best_day_only",
     "en": "Best-Day-Only Design — Routine requires 60 minutes of peak energy and collapses on busy days",
-    "ko": "최상 컨디션 전용 설계 — 여유로운 날에만 가능한 1시간 루틴이라 바쁜 날 바로 무너짐"
+    "ko": "최상 컨디션 전용 설계 — 여유로운 날에만 가능한 1시간 루틴이라 바쁜 날 바로 무너짐",
+    "zh": "只按精力满分日设计 — 计划前提是“每天都精力充沛且毫不加班”",
+    "ja": "絶好調の日前提 — 疲れも残業もない理想の1日基準で計画している",
+    "de": "Nur für Bestform-Tage geplant — Keine Version für müde oder stressige Tage",
+    "fr": "Pensé pour les jours parfaits — Zéro version pour les jours fatigués"
   },
   {
     "id": "all_or_nothing",
     "en": "All-or-Nothing Streak Guilt — Missing 1 day feels like failure and triggers quitting the whole month",
-    "ko": "전부 아니면 전무 사고 — 하루 빠지면 실패했다고 느껴 한 달 전체를 포기함"
+    "ko": "전부 아니면 전무 사고 — 하루 빠지면 실패했다고 느껴 한 달 전체를 포기함",
+    "zh": "全或无完美主义 — 只要漏做一天就觉得前功尽弃干脆放弃",
+    "ja": "完璧主義（0か100か） — 1日抜けただけで全部ダメだと投げ出しやすい",
+    "de": "Alles-oder-Nichts — Ein verpasster Tag fühlt sich wie komplettes Scheitern an",
+    "fr": "Tout ou rien — Un seul jour manqué donne envie de tout abandonner"
   },
   {
     "id": "no_anchor_cue",
     "en": "Vague Timing — Saying \"I will exercise more\" without tying it to an existing daily cue",
-    "ko": "모호한 시간 트리거 — \"더 자주 하기\"만 적고 기존 일상 행동(커피·퇴근)에 묶지 않음"
+    "ko": "모호한 시간 트리거 — \"더 자주 하기\"만 적고 기존 일상 행동(커피·퇴근)에 묶지 않음",
+    "zh": "缺少触发锚点 — 只说“多运动/多读书”，没绑定具体时间地点",
+    "ja": "トリガー不在 — 「運動する」だけで具体的な時間やきっかけが決まっていない",
+    "de": "Kein fester Auslöser — Vages Ziel ohne konkreten „Nach X mache ich Y“-Anker",
+    "fr": "Aucun déclencheur précis — Objectif flou sans ancre « Après X, je fais Y »"
   },
   {
     "id": "outcome_only",
     "en": "Outcome Obsession — Focusing on a distant metric instead of a daily identity vote",
-    "ko": "결과 수치 집착 — 오늘의 작은 정체성 행동보다 멀리 있는 최종 숫자만 바라봄"
+    "ko": "결과 수치 집착 — 오늘의 작은 정체성 행동보다 멀리 있는 최종 숫자만 바라봄",
+    "zh": "只盯远期数字 — 眼里只有减重/存款结果，忘了每天享受的小身份感",
+    "ja": "結果数字のみ — 数値目標ばかり追って日々の小さなアイデンティティがない",
+    "de": "Nur Ergebniszahlen — Fokus auf Endziel statt täglicher Identität",
+    "fr": "Uniquement le résultat — Obsédé par le chiffre final sans identité quotidienne"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "새해 목표 5개 중 4개는 4월로 보류하고 1분기 핵심 습관 딱 1개만 남기세요.",
       "컨디션 좋은 날 버전(20분)과 지친 날 바닥 버전(2분)을 둘 다 적어 두세요.",
       "성공/실패 O·X 대신 2페이지·5분 같은 정량 마이크로 기록으로 연속성을 지키세요."
+    ],
+    "zhT": "易碎型旧决心 — 立刻精简为 1 个身份标签 + “累瘫日 2 分钟最低习惯（MVH）”",
+    "zhD": "BJ Fogg 微习惯研究证实：决定 2027 成败的不是元旦那天的激情，而是你加班累瘫那天依然能轻松完成的 2 分钟底线动作。",
+    "zhS": "“2027 年我不靠完美打卡，我只守住一个 2 分钟最低可行习惯——就算今天累垮也能轻松赢下一局。”",
+    "zhL": [
+      "把 10 个目标砍到只剩 1 个核心身份方向（如“每天动一动的人”）。",
+      "写下“累瘫日 2 分钟保底版”（如换上运动鞋走 2 分钟 / 读 1 页书）。",
+      "直接挂靠在已有习惯之后：“早晨倒完咖啡后，立刻做这 2 分钟”。"
+    ],
+    "jaT": "折れやすい旧来の抱負 — 1つの軸＋「疲れた日の2分最小習慣」へ作り替えましょう",
+    "jaD": "BJフォッグ博士の習慣研究通り、継続を決めるのは元日の気合ではなく疲れた日でもできる「2分の最低ライン」です。",
+    "jaS": "「2027年は完璧主義を捨て、どんなに疲れた日でも達成できる2分最小習慣を1つだけ守る。」",
+    "jaL": [
+      "目標を1つだけのアイデンティティ軸に絞り込みます。",
+      "最悪に疲れた日用の「2分版（本を1ページ・靴を履いて2分歩く）」を決めます。",
+      "既存の習慣に直結させましょう（例：朝のコーヒーを淹れたらすぐ2分）。"
+    ],
+    "deT": "Fragile Neujahrsvorsätze — Auf 1 Identitäts-Anker + 2-Minuten-Minimum reduzieren",
+    "deD": "BJ Foggs Tiny-Habits-Forschung zeigt: Nicht Neujahrs-Euphorie entscheidet über 2027, sondern die winzige 2-Minuten-Version für müde Tage.",
+    "deS": "„2027 verlasse ich mich nicht auf Perfektion, sondern auf eine 2-Minuten-Gewohnheit, die selbst an miesen Tagen klappt.“",
+    "deL": [
+      "Streiche alle Nebenziele und wähle genau 1 Identitäts-Fokus für Q1.",
+      "Definiere deine 2-Minuten-Schlechtwetter-Version (z. B. 1 Seite lesen).",
+      "Verknüpfe sie mit einem festen Anker: „Nach dem Morgenkaffee mache ich 2 Minuten…“"
+    ],
+    "frT": "Résolutions fragiles — Passez à 1 identité + 1 micro-habitude de 2 minutes",
+    "frD": "Les recherches Tiny Habits de BJ Fogg prouvent que 2027 se joue sur la version de 2 minutes faisable même les jours épuisés.",
+    "frS": "« En 2027, je remplace les résolutions rigides par une micro-habitude de 2 minutes imbattable même les mauvais jours. »",
+    "frL": [
+      "Réduisez votre liste à 1 seul axe d’identité pour le trimestre.",
+      "Définissez votre version « jour épuisé » de 2 minutes (1 page, 2 min de marche).",
+      "Ancrez-la après un geste existant : « Après mon café du matin, je fais 2 min… »"
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "전날 밤 환경 마찰을 없애 두세요(운동화 현관 배치, 책 베개 옆).",
       "바쁜 날 하루 쉬었다면 자책 대신 \"이틀 연속은 안 쉰다\" 규칙만 적용하세요.",
       "매주 일요일 3분만 투자해 난이도를 현실적으로 조율하세요."
+    ],
+    "zhT": "框架不错 — 再补 1 个“最差天气 2 分钟底线”就稳了",
+    "zhD": "你的方向很清晰，只需提前设计好忙碌日不中断的极简底线。",
+    "zhS": "“好状态时多做一点，累的时候守住 2 分钟就算赢。”",
+    "zhL": [
+      "给当前习惯配一个具体的时间/地点锚点。",
+      "提前约定“绝不连续断档两天”的温和重启法则。",
+      "把工具放到触手可及的位置降低启动阻力。"
+    ],
+    "jaT": "良い設計 — 「忙しい日の2分底線」を足せば2027年は磐石です",
+    "jaD": "方向は明確です。忙しい日でも途切れない極小ラインだけ添えておきましょう。",
+    "jaS": "「元気な日はたっぷり、疲れた日は2分やれば大成功。」",
+    "jaL": [
+      "今の習慣に具体的な実行タイミングのアンカーを1つ付けます。",
+      "「2日連続では休まない」穏やかなルールを決めておきましょう。",
+      "道具を視界に入る場所へ置いて開始の摩擦を減らします。"
+    ],
+    "deT": "Gute Basis — Ergänze noch deine 2-Minuten-Notfallversion",
+    "deD": "Deine Richtung stimmt; eine winzige Version für volle Tage macht sie kugelsicher.",
+    "deS": "„An guten Tagen mehr, an vollen Tagen reichen 2 Minuten für den Sieg.“",
+    "deL": [
+      "Verbinde die Gewohnheit mit einem festen Tages-Anker.",
+      "Halte die „Nie zweimal hintereinander auslassen“-Regel fest.",
+      "Lege alles sichtbar bereit, um Startreibung zu senken."
+    ],
+    "frT": "Bonne base — Ajoutez juste votre plancher de 2 minutes pour les jours chargés",
+    "frD": "La direction est bonne ; une version minimale pour les journées chargées la rendra durable.",
+    "frS": "« Plus les bons jours, et 2 minutes les jours chargés suffisent pour gagner. »",
+    "frL": [
+      "Associez l’habitude à un moment précis déjà ancré.",
+      "Adoptez la règle bienveillante « ne jamais manquer deux jours de suite ».",
+      "Préparez votre matériel en évidence pour réduire la friction."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "주간 루틴 목록에 의도적인 \"무자극 휴식 루틴\"도 1개 포함하세요.",
       "첫 14일 연속 비제로(Non-Zero) 기록을 스스로 축하하세요.",
       "30일간 무리 없이 정착된 뒤에만 강도를 높이세요."
+    ],
+    "zhT": "高韧性反决心架构 — 真正能陪你走完 2027 的习惯系统",
+    "zhD": "轻盈、具体、兼容疲惫日——这正是长跑型习惯系统的黄金设计。",
+    "zhS": "“微小且持续的每一天，终会在 2027 年底复利成惊人的改变。”",
+    "zhL": [
+      "立刻在今天完成第一次 2 分钟启动。",
+      "每月底只需回看一次节奏，无需焦虑比较。",
+      "享受慢慢变成理想自己的过程。"
+    ],
+    "jaT": "折れない習慣設計 — 2027年を軽やかに走り抜けるシステム完成",
+    "jaD": "軽くて具体的で疲れの日にも対応した理想的な設計です。",
+    "jaS": "「小さく続く毎日が、2027年末に大きな複利を生む。」",
+    "jaL": [
+      "今日すぐ最初の2分アクションを完了させましょう。",
+      "月末に1度だけ軽く振り返り、無理なく微調整します。",
+      "理想の自分に少しずつ近づく過程を楽しんでください。"
+    ],
+    "deT": "Widerstandsfähiges Anti-Vorsatz-System — Bereit für ganz 2027",
+    "deD": "Klein, klar verankert und alltagstauglich – genau so halten Gewohnheiten dauerhaft.",
+    "deS": "„Kleine, beständige Schritte tragen mich entspannt durch 2027.“",
+    "deL": [
+      "Starte noch heute deine ersten 2 Minuten.",
+      "Überprüfe einmal pro Monat ruhig dein Tempo.",
+      "Genieße die Leichtigkeit echter Kontinuität."
+    ],
+    "frT": "Système anti-résolutions robuste — Prêt pour toute l’année 2027",
+    "frD": "Simple, ancré et réaliste même les jours chargés : la formule qui dure.",
+    "frS": "« De petits gestes réguliers construisent une année 2027 solide. »",
+    "frL": [
+      "Faites vos 2 premières minutes dès aujourd’hui.",
+      "Faites un point mensuel calme sans jugement.",
+      "Savourez le plaisir d’une constance sans pression."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "new-year-2027-anti-resolution-builder",
         filename: "dopabrain-new-year-2027-anti-resolution-builder-card.png",
         badge: "2027 NEW YEAR TREND • ANTI-RESOLUTION HABIT ARCHITECT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#6366f1",
         accent2: "#38bdf8"
       });

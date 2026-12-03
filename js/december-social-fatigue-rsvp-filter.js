@@ -439,27 +439,47 @@
   {
     "id": "back_to_back",
     "en": "Back-to-Back Nights — Two or more social evenings in the same week with zero recovery night",
-    "ko": "연속 약속 피로 — 회복할 저녁 없이 일주일에 2번 이상 모임이 겹쳐 있음"
+    "ko": "연속 약속 피로 — 회복할 저녁 없이 일주일에 2번 이상 모임이 겹쳐 있음",
+    "zh": "聚会连轴排满 — 连续几晚应酬聚餐，毫无喘息缓冲",
+    "ja": "忘年会・集まりの連戦 — 連日の予定で休む隙間がない",
+    "de": "Termine Schlag auf Schlag — Keine Erholungspuffer zwischen Weihnachtsfeiern",
+    "fr": "Sorties enchaînées — Dîners et fêtes sans aucune soirée de récupération"
   },
   {
     "id": "obligation_yes",
     "en": "Guilt-Driven Yes — Attending out of fear of disappointing someone rather than genuine desire",
-    "ko": "의무감 수락 — 가고 싶어서가 아니라 서운해할까 봐 억지로 참석하려 함"
+    "ko": "의무감 수락 — 가고 싶어서가 아니라 서운해할까 봐 억지로 참석하려 함",
+    "zh": "人情勉强答应 — 心里很累却怕扫兴而不好意思婉拒",
+    "ja": "義理での無理な承諾 — 疲れているのに断りづらくてOKしてしまう",
+    "de": "Pflicht-Ja — Zusagen aus schlechtem Gewissen statt echter Lust",
+    "fr": "Oui par obligation — Accepter par culpabilité alors que vous êtes épuisé"
   },
   {
     "id": "noise_sensory",
     "en": "Loud Venue Dread — Crowded restaurants, bright lights, or heavy drinking settings drain you fast",
-    "ko": "소음·감각 과부하 — 시끄러운 술자리·밝은 조명·인파 자체가 큰 에너지를 소모함"
+    "ko": "소음·감각 과부하 — 시끄러운 술자리·밝은 조명·인파 자체가 큰 에너지를 소모함",
+    "zh": "高噪音感官过载 — 餐厅喧闹、灯光与寒暄让你不到 1 小时就头痛",
+    "ja": "騒音・感覚過負荷 — 賑やかな会場や大人数の会話ですぐ消耗する",
+    "de": "Lärm- & Reizüberflutung — Laute Räume und Smalltalk rauben rasch Kraft",
+    "fr": "Surcharge sensorielle — Bruit, foule et small talk qui vident en une heure"
   },
   {
     "id": "masking_load",
     "en": "High Masking Effort — Feeling you have to perform upbeat small talk for 3+ hours",
-    "ko": "가면 피로 — 3시간 넘게 억지로 밝은 스몰토크를 이어가야 한다는 부담"
+    "ko": "가면 피로 — 3시간 넘게 억지로 밝은 스몰토크를 이어가야 한다는 부담",
+    "zh": "强颜欢笑伪装 — 整晚都要维持热情开朗的面具非常耗电",
+    "ja": "笑顔のマスキング疲労 — ずっと明るく振る舞い続けるのがしんどい",
+    "de": "Masking-Last — Den ganzen Abend gute Laune spielen erschöpft massiv",
+    "fr": "Charge de masque social — Jouer l’enthousiasme toute la soirée vous épuise"
   },
   {
     "id": "next_day_crash",
     "en": "Next-Day Crash Cost — Losing your whole weekend or sleep rhythm to recover afterward",
-    "ko": "다음 날 회복 비용 — 모임 한 번 다녀오면 주말 전체와 수면 리듬이 무너짐"
+    "ko": "다음 날 회복 비용 — 모임 한 번 다녀오면 주말 전체와 수면 리듬이 무너짐",
+    "zh": "次日社交宿醉 — 聚会结束后第二天整个人彻底瘫痪不想说话",
+    "ja": "翌日の社交二日酔い — 翌日は誰とも話せないほどぐったりする",
+    "de": "Sozialer Kater — Am nächsten Tag völlig erschöpft und reizbar",
+    "fr": "Gueule de bois sociale — Complètement vidé et silencieux le lendemain"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "긴 변명(JADE) 없이 감사 + 간단한 불참 의사만 따뜻하게 전하세요.",
       "진짜 보고 싶은 분께만 1월 1:1 커피 같은 가벼운 대안을 제안하세요.",
       "12월 매주 최소 2일 저녁은 어떤 약속도 잡지 않는 회복일로 고정하세요."
+    ],
+    "zhT": "社交电量严重告急 — 立刻温和婉拒 2 场低能量局，守住恢复夜晚",
+    "zhD": "勉强赴约只会消耗真心也享受不到相聚。一句温暖简短、不过度解释的礼貌婉拒，反而赢得更多尊重。",
+    "zhS": "“非常感谢邀请！十二月日程排得太满了，这次为了好好休整就不参加啦，祝大家玩得开心，一月有空我们单独喝杯咖啡！”",
+    "zhL": [
+      "从日程里划掉 2 场“纯粹人情局”，发送上方温暖简短的婉拒话术。",
+      "在每场大型聚会后强制预留 1 个彻底安静的恢复夜晚。",
+      "参加必须去的聚会时提前设定“90 分钟温柔离场”时间。"
+    ],
+    "jaT": "社交バッテリー限界 — 義務感の予定を2つ丁寧に断り回復夜を守りましょう",
+    "jaD": "無理をして参加しても心から楽しめません。言い訳を重ねない温かく短いお断りの方が、ずっと好印象で関係も良好に保てます。",
+    "jaS": "「お誘いありがとうございます！12月は少し予定が詰まっていて今回は体調を整えるため見送りますね。また1月にゆっくりお茶しましょう！」",
+    "jaL": [
+      "義務感だけの予定を2つ選び、上の温かな一言で丁寧に辞退します。",
+      "大人数の集まりの翌日は必ず「完全オフの回復夜」をブロックしましょう。",
+      "参加する会も「90分で笑顔で帰る」事前ルールを決めると楽になります。"
+    ],
+    "deT": "Sozial-Akku im roten Bereich — 2 Pflicht-Termine freundlich absagen",
+    "deD": "Erschöpftes Erscheinen schadet dir und der Stimmung. Eine warme, kurze Absage ohne lange Rechtfertigung wird fast immer respektvoll aufgenommen.",
+    "deS": "„Danke dir für die liebe Einladung! Mein Dezember ist gerade sehr voll und ich brauche eine ruhige Pause – habt einen tollen Abend, lass uns im Januar entspannt auf einen Kaffee treffen!“",
+    "deL": [
+      "Sage heute 2 reine Pflicht-Termine kurz und herzlich ab.",
+      "Blocke nach jeder größeren Feier einen ruhigen Erholungsabend.",
+      "Setze dir bei Pflicht-Events ein freundliches 90-Minuten-Zeitlimit."
+    ],
+    "frT": "Batterie sociale à plat — Déclinez gentiment 2 invitations par obligation",
+    "frD": "Venir épuisé ne profite à personne. Un refus chaleureux, court et sans sur-justification est toujours bien reçu.",
+    "frS": "« Merci beaucoup pour ton invitation ! Mon mois de décembre est très chargé et j’ai besoin de souffler — passez une belle soirée, on se fait un café au calme en janvier ! »",
+    "frL": [
+      "Déclinez aujourd’hui 2 sorties d’obligation avec ce message simple.",
+      "Bloquez une soirée calme après chaque grand rassemblement.",
+      "Fixez-vous une règle douce de 90 minutes pour les événements incontournables."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "도착하자마자 가볍게 귀가 예정 시간을 알려 두면 퇴장이 훨씬 자연스럽습니다.",
       "원할 때 바로 귀가할 수 있도록 단독 이동 수단을 확보하세요.",
       "귀가 직후 20분 조용한 이완 루틴을 미리 마련해 두세요."
+    ],
+    "zhT": "电量偏低 — 改用“早到早退”策略，少拼场多深聊",
+    "zhD": "你还愿意和喜欢的人见面，只需把时间控短就能保住好心情。",
+    "zhS": "“我待会儿九点半得先撤，能过来见见大家已经特别开心了！”",
+    "zhL": [
+      "入场前先自然预告离场时间，走的时候毫无尴尬。",
+      "派对中允许自己去阳台或走廊安静透透气 5 分钟。",
+      "优先把精力留给 1 对 1 或 3～4 人的温暖小聚。"
+    ],
+    "jaT": "バッテリー残量少なめ — 「早め参加・早め帰宅」で心地よく楽しみましょう",
+    "jaD": "会いたい気持ちはある状態です。滞在時間を短く区切るだけで疲れが激減します。",
+    "jaS": "「今日は21時には失礼するけど、顔を見られて本当に嬉しかった！」",
+    "jaL": [
+      "最初にさりげなく帰宅時間を伝えておくと気まずくありません。",
+      "途中で5分だけ静かな場所へ出て深呼吸する小休止を入れましょう。",
+      "大人数より1対1や少人数の心地よい時間を優先してください。"
+    ],
+    "deT": "Akku halb leer — Früh kommen, freundlich früh gehen",
+    "deD": "Du hast Lust auf liebe Menschen, brauchst aber kürzere Dosen.",
+    "deS": "„Ich kann heute bis 21 Uhr bleiben und freue mich riesig, euch kurz zu sehen!“",
+    "deL": [
+      "Kündige deine Gehzeit locker zu Beginn an – das nimmt jeden Druck.",
+      "Gönne dir zwischendurch 5 Minuten frische Luft allein.",
+      "Bevorzuge kleine, ruhige Treffen gegenüber lauten Großpartys."
+    ],
+    "frT": "Batterie moyenne — Arrivez tôt, partez sereinement tôt",
+    "frD": "Vous avez envie de voir vos proches, mais en doses plus courtes et douces.",
+    "frS": "« Je reste jusqu’à 21h aujourd’hui, je suis ravi de vous voir un moment ! »",
+    "frL": [
+      "Annoncez simplement votre heure de départ dès l’arrivée.",
+      "Prenez une pause de 5 minutes au calme au milieu de la soirée.",
+      "Privilégiez les petits comités chaleureux aux foules bruyantes."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "큰 모임에서도 마음이 통하는 1:1 대화에 집중해 보세요.",
       "실내가 시끄러워지면 잠깐 바깥 공기를 3분 쐬고 돌아오세요.",
       "모임 다음 날 아침은 여유 있게 비워 두세요."
+    ],
+    "zhT": "松弛自在的社交节奏 — 既享温暖又不内耗",
+    "zhD": "你清楚自己的电量边界，只赴真正滋养自己的相聚。",
+    "zhS": "“高质量的小聚，比赶十场热闹更让我充满电。”",
+    "zhL": [
+      "安心享受精心挑选的年末相聚。",
+      "继续在聚会之间保留安静的缓冲日。",
+      "把这份真诚轻松的状态延续到 2027。"
+    ],
+    "jaT": "心地よい社交バランス — 温かさと回復を両立できています",
+    "jaD": "自分のペースを大切にしながら本当に嬉しい集まりを選べています。",
+    "jaS": "「心から会いたい人との温かな時間が、一番のエネルギー源。」",
+    "jaL": [
+      "選んだ大切な集まりを心ゆくまで楽しんでください。",
+      "予定の合間の静かな余白を引き続き守りましょう。",
+      "この心地よい境界感を2027年も続けてください。"
+    ],
+    "deT": "Gesunde soziale Balance — Warm verbunden & gut geschützt",
+    "deD": "Du wählst bewusst die Treffen aus, die dir wirklich guttun.",
+    "deS": "„Echte Nähe entsteht in der Qualität, nicht in der Menge der Termine.“",
+    "deL": [
+      "Genieße deine ausgewählten Treffen ganz entspannt.",
+      "Halte deine ruhigen Puffertage dazwischen frei.",
+      "Nimm diese klare Balance mit ins neue Jahr."
+    ],
+    "frT": "Équilibre social serein — Chaleur sans épuisement",
+    "frD": "Vous choisissez les moments qui vous nourrissent vraiment tout en vous respectant.",
+    "frS": "« La qualité des rencontres compte bien plus que leur nombre. »",
+    "frL": [
+      "Profitez pleinement des moments choisis.",
+      "Gardez vos respirations calmes entre deux sorties.",
+      "Poursuivez cet équilibre lumineux en 2027."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "december-social-fatigue-rsvp-filter",
         filename: "dopabrain-december-social-fatigue-rsvp-filter-card.png",
         badge: "2026 YEAR-END BOUNDARIES • SOCIAL FATIGUE & RSVP FILTER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#ec4899",
         accent2: "#6366f1"
       });

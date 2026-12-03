@@ -439,27 +439,47 @@
   {
     "id": "shortform_reflex",
     "en": "Micro-Boredom Reflex — Reaching for Reels/Shorts/TikTok within 5 seconds of waiting",
-    "ko": "5초 지루함 반사 — 엘리베이터·신호등·로딩 5초만 비어도 무의식적으로 숏폼을 켬"
+    "ko": "5초 지루함 반사 — 엘리베이터·신호등·로딩 5초만 비어도 무의식적으로 숏폼을 켬",
+    "zh": "10 秒无聊即摸手机 — 等电梯或加载 3 秒就反射性刷短视频",
+    "ja": "10秒の退屈でスマホ反射 — エレベーターや待ち時間で即ショート動画を開く",
+    "de": "10-Sekunden-Reflex — Schon bei kurzer Wartezeit automatisch Kurzvideos öffnen",
+    "fr": "Réflexe des 10 secondes — Sortir le téléphone dès la moindre attente"
   },
   {
     "id": "dual_screening",
     "en": "Second-Screen Compulsion — Unable to watch a show or eat a meal without scrolling simultaneously",
-    "ko": "투스크린 습관 — 영상 시청이나 식사 중에도 손에서 스마트폰을 놓지 못함"
+    "ko": "투스크린 습관 — 영상 시청이나 식사 중에도 손에서 스마트폰을 놓지 못함",
+    "zh": "双屏分心成瘾 — 看剧、吃饭或开会时必须同时刷另一块屏幕",
+    "ja": "ながら二重画面 — 動画や食事中も必ず別画面のスマホを触ってしまう",
+    "de": "Dual-Screening — Beim Film oder Essen zwingend nebenbei am Handy sein",
+    "fr": "Double écran constant — Impossible de manger ou regarder un film sans scroller"
   },
   {
     "id": "reading_drop",
     "en": "Long-Form Impatience — Skimming articles or abandoning books after 2 paragraphs",
-    "ko": "긴 글 인내심 저하 — 책이나 긴 글을 두 문단만 읽어도 답답해서 훑고 넘김"
+    "ko": "긴 글 인내심 저하 — 책이나 긴 글을 두 문단만 읽어도 답답해서 훑고 넘김",
+    "zh": "长文阅读耐力下降 — 看超过 3 段长文或纸质书就坐立不安",
+    "ja": "長文読解の耐性低下 — 3段落以上の文章や本を落ち着いて読めない",
+    "de": "Lesedauer geschrumpft — Nach 3 Absätzen oder Buchseiten sofort unruhig",
+    "fr": "Endurance de lecture en baisse — Impatient après 3 paragraphes ou pages"
   },
   {
     "id": "phantom_buzz",
     "en": "Notification Vigilance — Checking apps repeatedly even when no alert sounded",
-    "ko": "알림 과각성 — 진동이 울리지 않았는데도 습관적으로 잠금을 풀어 확인함"
+    "ko": "알림 과각성 — 진동이 울리지 않았는데도 습관적으로 잠금을 풀어 확인함",
+    "zh": "幻听震动与高频切换 — 几分钟内反复在 4 个 App 之间来回点",
+    "ja": "アプリ反復巡回 — 数分おきにSNS・チャット・動画を無意識に往復する",
+    "de": "App-Pingpong — Alle paar Minuten reflexhaft zwischen 4 Apps wechseln",
+    "fr": "Ping-pong d’apps — Alterner machinalement entre 4 applis toutes les 2 minutes"
   },
   {
     "id": "morning_spike",
     "en": "First-10-Min Feed Spike — Scrolling high-arousal feeds before getting out of bed",
-    "ko": "기상 직후 도파민 스파이크 — 눈 뜨자마자 침대에서 10분 이상 알고리즘 피드를 소비함"
+    "ko": "기상 직후 도파민 스파이크 — 눈 뜨자마자 침대에서 10분 이상 알고리즘 피드를 소비함",
+    "zh": "睁眼 60 秒即高多巴胺 — 醒来第一件事就是在被窝刷高刺激信息流",
+    "ja": "起床60秒の高刺激 — 目覚めてすぐ布団の中でSNSや動画を浴びている",
+    "de": "Morgen-Dopamin-Spitze — Erste Minute nach dem Aufwachen direkt im Feed",
+    "fr": "Pic matinal — Premières 60 secondes au réveil directement dans les flux"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "평일 오전 동안 스마트폰 화면을 흑백 모드로 전환하세요.",
       "기상 후 최소 30분 동안은 SNS·숏폼 앱을 열지 마세요.",
       "하루 10분 오디오 없이 종이책 읽기나 산책으로 뇌의 속도를 낮추세요."
+    ],
+    "zhT": "重度“爆米花大脑” — 启动 7 天低刺激晨间与 10 分钟单任务锚点",
+    "zhD": "注意力研究（Gloria Mark）显示频繁上下文切换让大脑习惯高频微刺激、排斥深度平静。不需要彻底断网——只需每天前 30 分钟零短视频 + 10 分钟纯单任务，一周即可明显修复。",
+    "zhS": "“我允许大脑重新爱上安静、缓慢和专注。今天早起前 30 分钟绝不碰短视频。”",
+    "zhL": [
+      "连续 7 天醒来前 30 分钟不刷任何短视频或热搜，先喝水晒日光。",
+      "每天安排 1 个 10 分钟“单屏幕”时段（只看纸质书或只吃饭不看手机）。",
+      "给高频切换的 App 启用屏幕时间灰阶与每日限额。"
+    ],
+    "jaT": "強いポップコーン脳 — 朝の30分ノーショート＆1日10分の単一タスクから修復",
+    "jaD": "頻繁な画面切替に慣れると静かな集中に耐えにくくなります。朝の30分だけ高刺激を避け、1日10分のシングルタスクを7日続けると集中力が戻ります。",
+    "jaS": "「静かでゆっくりした集中の心地よさを脳に思い出させる。今朝30分はショート動画を開かない。」",
+    "jaL": [
+      "7日間、起床後30分はSNS・ショート動画を見ずに水と朝日だけで始めます。",
+      "毎日10分だけ「スマホを別室に置いて1つのことだけする」時間を作りましょう。",
+      "刺激の強いアプリをホーム画面から外し白黒モードを活用します。"
+    ],
+    "deT": "Ausgeprägtes Popcorn-Brain — 30 Min ruhiger Morgen & 10 Min Fokus-Anker starten",
+    "deD": "Aufmerksamkeitsforschung (Gloria Mark) zeigt: Ständiges Umschalten entwöhnt das Gehirn von ruhiger Tiefe. 30 Minuten ohne Kurzvideos morgens plus 10 Minuten Monotasking wirken in 7 Tagen.",
+    "deS": "„Ich trainiere mein Gehirn zurück in ruhige Tiefe – die ersten 30 Minuten am Morgen bleiben feed-frei.“",
+    "deL": [
+      "7 Tage lang morgens 30 Minuten ohne Kurzvideos oder News-Feeds starten.",
+      "Täglich 10 Minuten echtes Monotasking (Essen oder Papierbuch ohne Handy).",
+      "Schalte Graustufen und App-Limits für schnelle Endlos-Feeds ein."
+    ],
+    "frT": "Cerveau pop-corn marqué — Lancez 30 min calmes le matin + 10 min mono-tâche",
+    "frD": "Les travaux de Gloria Mark montrent que le zapping constant déshabitue le cerveau du calme profond. 30 min sans vidéos courtes le matin + 10 min mono-tâche réparent la focalisation en 7 jours.",
+    "frS": "« Je réapprends à mon cerveau le plaisir du calme : mes 30 premières minutes du matin restent sans flux infinis. »",
+    "frL": [
+      "7 jours de suite, zéro vidéo courte ni réseau social durant les 30 premières minutes.",
+      "Offrez-vous 10 minutes de vrai mono-tâche par jour (repas ou livre papier sans téléphone).",
+      "Activez niveaux de gris et limites quotidiennes sur les flux rapides."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "숏폼·SNS 아이콘을 첫 화면에서 빼서 폴더 깊숙이 옮기세요.",
       "하루 한 끼는 화면 없이 오롯이 식사에만 집중하세요.",
       "저녁 영상을 켜기 전 종이책 5쪽을 먼저 읽으세요."
+    ],
+    "zhT": "轻度碎片化疲劳 — 每天留出 1 段无双屏沉浸时间",
+    "zhD": "你依然保留着深度专注能力，减少双屏分心就能迅速找回清晰感。",
+    "zhS": "“一次只专注一件事，比同时开五个窗口轻松两倍。”",
+    "zhL": [
+      "看电影或吃饭时把手机放到另一张桌子上。",
+      "等电梯排队时试着静静呼吸 30 秒不掏手机。",
+      "每晚睡前读 5 页纸质书重建长文本耐力。"
+    ],
+    "jaT": "中程度の断片化疲れ — 1日1回「ながら見ゼロ」の時間を作りましょう",
+    "jaD": "集中力は十分残っています。二重画面を減らすだけで頭がすっと軽くなります。",
+    "jaS": "「1回に1つのことに向き合う方が、ながら見よりずっと心地よい。」",
+    "jaL": [
+      "食事中や映画視聴中はスマホを別のテーブルへ置きます。",
+      "ちょっとした待ち時間30秒はスマホを出さず深呼吸してみましょう。",
+      "寝る前に紙の本を5ページ読む習慣で読書体力を戻します。"
+    ],
+    "deT": "Moderate Zersplitterung — Täglich 1 bildschirmfreie Insel ohne Dual-Screening",
+    "deD": "Deine Fokus-Fähigkeit ist intakt; weniger Nebenbei-Scrollen bringt rasch Ruhe zurück.",
+    "deS": "„Eine Sache zur Zeit fühlt sich doppelt so leicht an wie fünf Tabs zugleich.“",
+    "deL": [
+      "Lege das Handy beim Essen oder Film außer Reichweite.",
+      "Halte 30 Sekunden Wartezeit bewusst ohne Griff zum Handy aus.",
+      "Lies abends 5 Seiten in einem echten Buch."
+    ],
+    "frT": "Fragmentation modérée — Créez 1 bulle quotidienne sans double écran",
+    "frD": "Votre capacité de concentration est là : réduire le double écran clarifie vite l’esprit.",
+    "frS": "« Faire une seule chose à la fois repose deux fois plus que cinq onglets ouverts. »",
+    "frL": [
+      "Posez le téléphone hors de portée pendant les repas ou un film.",
+      "Accueillez 30 secondes d’attente sans sortir l’écran.",
+      "Lisez 5 pages papier le soir pour muscler l’attention longue."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "일주일에 반나절은 아날로그(서점·산책·필사) 시간으로 지키세요.",
       "한 달에 한 번 불필요한 앱 알림을 일괄 정리하세요.",
       "매주 긴 호흡의 책이나 영화를 끊김 없이 완주해 보세요."
+    ],
+    "zhT": "沉静清透的深度专注力 — 2027 年最稀缺的竞争优势",
+    "zhD": "在人人碎片化的时代，你保持着难得的单任务定力与多巴胺平衡。",
+    "zhS": "“深度专注是 2027 年最安静也最强大的超能力。”",
+    "zhL": [
+      "继续守护无屏幕晨间与专注块。",
+      "定期享受长篇阅读与户外放空。",
+      "保持对高频推送的严格克制。"
+    ],
+    "jaT": "澄んだ深い集中力 — 2027年で最も希少な強みを保てています",
+    "jaD": "SNSの騒音に流されず、落ち着いた単一集中を保てている理想的な状態です。",
+    "jaS": "「静かな深い集中力こそ、2027年の最大の強み。」",
+    "jaL": [
+      "朝のオフライン習慣と集中ブロックをそのまま守ってください。",
+      "長編読書や自然散歩の余白を定期的に味わいましょう。",
+      "不要なプッシュ通知は引き続きオフのまま維持します。"
+    ],
+    "deT": "Klare tiefe Konzentration — Deine seltenste Stärke für 2027",
+    "deD": "Du hältst ruhige Tiefe und eine gesunde Dopamin-Balance mitten im digitalen Lärm.",
+    "deS": "„Tiefe Aufmerksamkeit ist meine ruhigste Superkraft für 2027.“",
+    "deL": [
+      "Schütze weiter deinen ruhigen Start in den Tag.",
+      "Pflege langes Lesen und analoge Pausen.",
+      "Bleibe konsequent bei stummen Push-Benachrichtigungen."
+    ],
+    "frT": "Attention profonde préservée — Votre atout rare pour 2027",
+    "frD": "Vous gardez un vrai calme mental et un équilibre dopaminergique sain.",
+    "frS": "« La concentration profonde est mon super-pouvoir discret pour 2027. »",
+    "frL": [
+      "Continuez à protéger vos matins calmes.",
+      "Cultivez la lecture longue et les pauses sans écran.",
+      "Gardez les notifications non essentielles coupées."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "popcorn-brain-2027-dopamine-reset",
         filename: "dopabrain-popcorn-brain-2027-dopamine-reset-card.png",
         badge: "2026–2027 DIGITAL WELLBEING • POPCORN BRAIN DOPAMINE RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#8b5cf6",
         accent2: "#38bdf8"
       });

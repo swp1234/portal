@@ -439,27 +439,47 @@
   {
     "id": "feed_comparison",
     "en": "Highlight-Reel Comparison — Scrolling curated family and party photos and feeling left out",
-    "ko": "SNS 비교 외로움 — 화려한 연말 파티·가족 사진 피드를 보며 나만 동떨어진 기분"
+    "ko": "SNS 비교 외로움 — 화려한 연말 파티·가족 사진 피드를 보며 나만 동떨어진 기분",
+    "zh": "高光动态对比 — 刷着精心修饰的年末聚会和家庭照，觉得唯独自己被落下",
+    "ja": "SNSハイライト比較 — 華やかな年末パーティーや家族写真を見て取り残された気分になる",
+    "de": "Highlight-Reel-Vergleich — Beim Scrollen kuratierter Festtagsfotos das Gefühl, außen vor zu sein",
+    "fr": "Comparaison aux réseaux — Défiler des photos de fêtes parfaites et se sentir mis à l’écart"
   },
   {
     "id": "eve_pressure",
     "en": "Dec 31 Countdown Dread — Feeling like spending New Year’s Eve quietly means something is wrong",
-    "ko": "연말 카운트다운 압박 — 조용히 혼자 보내는 12월 31일이 초라하게 느껴짐"
+    "ko": "연말 카운트다운 압박 — 조용히 혼자 보내는 12월 31일이 초라하게 느껴짐",
+    "zh": "跨年倒计时压迫 — 觉得安静独处度过 12 月 31 日好像哪里不对劲",
+    "ja": "大晦日カウントダウン圧迫 — 静かに一人で過ごす12月31日が寂しく思えてしまう",
+    "de": "Silvester-Druck — Das Gefühl, ein ruhiger 31. Dezember allein sei irgendwie „falsch“",
+    "fr": "Pression du 31 décembre — Croire qu’un réveillon calme en solo signifie que quelque chose cloche"
   },
   {
     "id": "reach_out_hesitation",
     "en": "Reach-Out Hesitation — Assuming friends are too busy and holding back from sending a simple hello",
-    "ko": "연락 망설임 — 다들 바쁠 거라 미리 짐작하고 가벼운 안부조차 보내지 못함"
+    "ko": "연락 망설임 — 다들 바쁠 거라 미리 짐작하고 가벼운 안부조차 보내지 못함",
+    "zh": "主动联系犹豫 — 预设朋友都很忙，连一句简单问候都不敢发",
+    "ja": "連絡のためらい — みんな忙しいはずと決めつけ、軽い挨拶すら送れない",
+    "de": "Zögern beim Melden — Annehmen, alle seien zu beschäftigt, und kein einfaches Hallo senden",
+    "fr": "Hésitation à écrire — Présumer que vos amis sont trop occupés pour un simple bonjour"
   },
   {
     "id": "missing_third_place",
     "en": "Zero Ambient Presence — Spending multiple winter days completely indoors without casual human faces",
-    "ko": "일상 접촉 공백 — 며칠씩 집에만 머물러 카페·서점 같은 가벼운 사람 온기조차 없음"
+    "ko": "일상 접촉 공백 — 며칠씩 집에만 머물러 카페·서점 같은 가벼운 사람 온기조차 없음",
+    "zh": "日常烟火气断档 — 连续几天窝在家里，连咖啡馆或书店里温和的人气都没接触",
+    "ja": "日常の人の気配不足 — 何日も家から出ず、カフェや書店の穏やかな温もりすらない",
+    "de": "Fehlender Dritter Ort — Mehrere Wintertage völlig drinnen ohne beiläufige menschliche Nähe",
+    "fr": "Manque de tiers-lieu — Passer plusieurs jours chez soi sans présence humaine apaisante"
   },
   {
     "id": "grief_anniversary",
     "en": "Seasonal Missing — Year-end amplifying memories of people, chapters, or versions of life you miss",
-    "ko": "연말 그리움 증폭 — 한 해가 바뀔 때 떠나간 사람이나 지난 시절이 유독 크게 떠오름"
+    "ko": "연말 그리움 증폭 — 한 해가 바뀔 때 떠나간 사람이나 지난 시절이 유독 크게 떠오름",
+    "zh": "岁末思念放大 — 换年时刻特别容易勾起对逝去之人或过往章节的怀念",
+    "ja": "年末の喪失感・懐かしさ — 年の瀬に大切な人や過ぎた日々の記憶が大きく浮かぶ",
+    "de": "Saisonales Vermissen — Das Jahresende verstärkt Erinnerungen an vermisste Menschen oder Kapitel",
+    "fr": "Nostalgie de fin d’année — Le passage d’année ravive le manque de proches ou d’anciens chapitres"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "12월 24~25일, 31일~1월 1일에는 비교를 부르는 SNS 앱 알림을 잠시 꺼 두세요.",
       "동네 서점·도서관·카페에서 25분간 부드러운 일상의 온기를 느껴 보세요.",
       "그냥 흘려보내기보다 좋아하는 음식·영화·반신욕으로 나만의 근사한 연말 의식을 예약하세요."
+    ],
+    "zhT": "较深岁末孤独感 — 先静音比较型动态，建立 1 个温暖微连接",
+    "zhD": "研究表明节日孤独感最大的放大器是被动的社交媒体比较。走进书店或咖啡馆感受 25 分钟柔和烟火气，并发出一条零压力问候，神经系统很快会松弛下来。",
+    "zhS": "“不用急着回消息——刚好看到一个小东西想起你，祝你 2026 年底温柔顺心！”",
+    "zhL": [
+      "在 12 月 24–25 日及 12 月 31 日–1 月 1 日暂时静音或退出视觉类社交软件。",
+      "去社区书店、图书馆或烘焙店待 25 分钟，感受轻松不打扰的人间烟火。",
+      "主动为自己安排 1 个专属治愈仪式（心仪美食、经典电影、热水澡），而非被动等待。"
+    ],
+    "jaT": "深い年末の孤独感 — SNS比較フィードを閉じ、温かいミニ接点を1つ作る",
+    "jaD": "研究では年末年始の孤独感はSNSの受動的比較で最も増幅されます。カフェや書店で25分穏やかな空気を感じ、気負わない一言を送るだけで心が和らぎます。",
+    "jaS": "「返信はいつでも大丈夫！ふと思い出して、2026年の年末を穏やかに過ごせますようにと挨拶だけ送るね。」",
+    "jaL": [
+      "12月24〜25日・31日〜1月1日は比較を招くSNSアプリ通知を一時オフにする。",
+      "近所の書店・図書館・カフェで25分間、穏やかな日常の温もりを感じる。",
+      "受け身で待つ代わりに、好きな食事・映画・入浴で自分だけの心地よい儀式を予約する。"
+    ],
+    "deT": "Starke saisonale Einsamkeit — Vergleichs-Feeds stumm schalten & 1 warmen Mikrokontakt setzen",
+    "deD": "Studien zeigen: Feiertags-Einsamkeit wächst vor allem durch passives Social-Media-Vergleichen. 25 Minuten an einem gemütlichen Dritten Ort und eine druckfreie Nachricht beruhigen rasch.",
+    "deS": "„Kein Stress mit dem Antworten – ich musste gerade an dich denken und wünsche dir einen sanften Ausklang für 2026!“",
+    "deL": [
+      "Visuelle Social-Media-Feeds am 24.–25. Dez. und 31. Dez.–1. Jan. stummschalten.",
+      "25 Minuten in einem gemütlichen Café, einer Buchhandlung oder Bibliothek verbringen.",
+      "Ein bewusstes Solo-Wohlfühlritual planen (Lieblingsessen, Film, warmes Bad) statt abzuwarten."
+    ],
+    "frT": "Solitude saisonnière marquée — Coupez les réseaux de comparaison et créez 1 micro-lien doux",
+    "frD": "La solitude des fêtes s’amplifie surtout via la comparaison passive sur les réseaux. Passer 25 minutes dans un tiers-lieu chaleureux et envoyer un message sans pression apaise vite.",
+    "frS": "« Pas besoin de répondre tout de suite : quelque chose m’a fait penser à toi et je te souhaite une douce fin 2026 ! »",
+    "frL": [
+      "Coupez les réseaux visuels les 24–25 déc. et 31 déc.–1er janv.",
+      "Passez 25 minutes dans une librairie, bibliothèque ou café chaleureux.",
+      "Planifiez un vrai rituel réconfort en solo (plat préféré, film, bain chaud) plutôt que de subir."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "이번 주 가벼운 1줄 안부를 딱 2명에게 보내 보세요.",
       "1월 초 가벼운 만남 1개를 미리 잡아 기대감을 만들어 두세요.",
       "2026년 한 해 동안 애쓴 나에게 따뜻한 말 1줄을 적어 주세요."
+    ],
+    "zhT": "柔软敏感季 — 把温馨独处与 2 条轻盈问候结合起来",
+    "zhD": "一条极简的问候往往会带来惊喜——其实十二月里悄悄感到孤单、期待一句寒暄的人远比想象中多。",
+    "zhS": "“一月初有空轻松散步 30 分钟或者喝杯咖啡吗？”",
+    "zhL": [
+      "本周给 2 个人各发一条“刚想起你”的一句话问候。",
+      "提前约好 1 个一月初的轻松小聚，给自己留一份温暖期待。",
+      "写下 1 件你在 2026 年很欣赏自己的温柔小事。"
+    ],
+    "jaT": "心が繊細になる時期 — 心地よい一人時間と軽い挨拶2通を組み合わせる",
+    "jaD": "小さな一歩が意外な温かさを呼びます——12月に静かに寂しさを感じ、短い挨拶を待っている人は多いものです。",
+    "jaS": "「1月初めに気軽に30分くらいお茶か散歩でもどう？」",
+    "jaL": [
+      "今週、2人だけに1行の気軽な近況メッセージを送ってみる。",
+      "1月初めの気負わない予定を1つ入れ、温かい楽しみを作る。",
+      "2026年に頑張った自分をねぎらう一言を1つ書き留める。"
+    ],
+    "deT": "Feinfühlige Jahreszeit — Gemütliches Alleinsein mit 2 leichten Grüßen verbinden",
+    "deD": "Ein kurzer Gruß überrascht oft positiv – viele Menschen fühlen sich im Dezember leise einsam und freuen sich über ein einfaches Zeichen.",
+    "deS": "„Lust auf einen entspannten 30-Minuten-Kaffee oder Spaziergang Anfang Januar?“",
+    "deL": [
+      "Diese Woche 2 kurze „Ich denk an dich“-Nachrichten senden.",
+      "Ein lockeres Treffen für Anfang Januar vereinbaren als warmen Lichtblick.",
+      "Eine freundliche Sache aufschreiben, die du 2026 an dir geschätzt hast."
+    ],
+    "frT": "Saison sensible — Mêlez solitude douce et 2 petits messages légers",
+    "frD": "Un simple signe surprend souvent : beaucoup de gens se sentent discrètement seuls en décembre et accueillent volontiers un mot gentil.",
+    "frS": "« Ça te dirait un café ou une balade tranquille de 30 minutes début janvier ? »",
+    "frL": [
+      "Envoyez 2 courts messages « je pense à toi » cette semaine.",
+      "Prévoyez une petite rencontre sans pression début janvier pour avoir un horizon chaleureux.",
+      "Notez une chose bienveillante que vous appréciez chez vous en 2026."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "조용한 연말을 보내고 있을 친구 한 명에게 먼저 안부를 건네 보세요.",
       "나만의 포근한 겨울 산책·독서 루틴을 이어가세요.",
       "2027년에도 매주 1명 안부 묻기 습관을 가볍게 가져가 보세요."
+    ],
+    "zhT": "踏实的内在暖意 — 联结与独处皆感自在",
+    "zhD": "无需喧闹派对的认证，你也能安稳守住内心的温度与真诚联结。",
+    "zhS": "“安静而真诚的暖意，胜过喧嚣浮华的表演式庆祝。”",
+    "zhL": [
+      "主动问候一位可能正在安静过节的朋友。",
+      "延续你专属的冬日阅读或散步小习惯。",
+      "把每周问候 1 位朋友的轻习惯带进 2027。"
+    ],
+    "jaT": "落ち着いた心の温もり — つながりも一人の時間も心地よく楽しめる状態",
+    "jaD": "騒がしいパーティーがなくても、自分らしい温かさと大切な縁を健やかに保てています。",
+    "jaS": "「派手なお祝いより、静かで誠実な温もりの方が心を深く満たす。」",
+    "jaL": [
+      "静かな年末を過ごしていそうな友人1人に声をかけてみる。",
+      "お気に入りの冬の読書・散歩習慣を続ける。",
+      "2027年も週1回の軽い挨拶習慣を続けてみる。"
+    ],
+    "deT": "Geerdete Wärme — Wohlfühlen in Verbindung wie im Alleinsein",
+    "deD": "Du trägst ruhige Wärme in dir, ohne laute Partys zur Bestätigung der Saison zu brauchen.",
+    "deS": "„Ruhige, ehrliche Wärme schlägt laute, inszenierte Feiern.“",
+    "deL": [
+      "Dich bei einer Person melden, die ruhige Feiertage verbringt.",
+      "Deine gemütliche Winter-Lese- oder Gehroutine beibehalten.",
+      "Eine leichte wöchentliche Melde-Gewohnheit mit nach 2027 nehmen."
+    ],
+    "frT": "Chaleur ancrée — À l’aise autant dans le lien que dans la solitude",
+    "frD": "Vous entretenez une chaleur stable sans avoir besoin de foules bruyantes pour valider la saison.",
+    "frS": "« Une chaleur calme et sincère vaut mieux qu’une célébration bruyante. »",
+    "frL": [
+      "Prenez des nouvelles d’un proche qui passe peut-être des fêtes calmes.",
+      "Poursuivez votre rituel hivernal de lecture ou de marche.",
+      "Emportez en 2027 l’habitude d’un petit message doux par semaine."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "year-end-loneliness-gentle-connection-plan",
         filename: "dopabrain-year-end-loneliness-gentle-connection-plan-card.png",
         badge: "2026–2027 GENTLE CARE • HOLIDAY LONELINESS & WARM CONNECTION",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#a855f7",
         accent2: "#38bdf8"
       });

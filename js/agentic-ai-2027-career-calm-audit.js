@@ -439,27 +439,47 @@
   {
     "id": "fomo_tool_fatigue",
     "en": "Tool-Release FOMO — Feeling instantly behind every week a new AI agent drops",
-    "ko": "신규 툴 FOMO — 매주 새 AI 에이전트가 나올 때마다 나만 뒤처진다는 압박감"
+    "ko": "신규 툴 FOMO — 매주 새 AI 에이전트가 나올 때마다 나만 뒤처진다는 압박감",
+    "zh": "AI 工具更新 FOMO — 每天都有新模型新代理，感觉学不完就落伍",
+    "ja": "AIツール追い疲れ — 毎日の新モデル・新ツールに追いつけない焦り",
+    "de": "AI-Tool-FOMO — Jeden Tag neue Modelle, Gefühl ständig hinterherzuhinken",
+    "fr": "FOMO des outils IA — Nouveaux modèles chaque jour, peur d’être dépassé"
   },
   {
     "id": "replacement_dread",
     "en": "Catastrophic Replacement Spiral — Assuming automation erases your entire role overnight",
-    "ko": "대체 파국화 사고 — 자동화가 하루아침에 내 직무 전체를 없앨 것 같은 두려움"
+    "ko": "대체 파국화 사고 — 자동화가 하루아침에 내 직무 전체를 없앨 것 같은 두려움",
+    "zh": "被替代恐慌 — 隐约担心自己的核心岗位在 2027 会被自动化取代",
+    "ja": "代替への不安 — 自分の仕事が2027年に自動化されるのではと不安になる",
+    "de": "Ersetzungsangst — Sorge, dass der eigene Beruf durch Agenten automatisiert wird",
+    "fr": "Peur d’être remplacé — Crainte que votre métier soit automatisé en 2027"
   },
   {
     "id": "headline_doomscroll",
     "en": "AI Doom-Feed Consumption — Reading alarmist social threads late at night instead of resting",
-    "ko": "AI 불안 피드 소비 — 밤늦게 자극적인 대체 전망 글을 보며 불안을 키움"
+    "ko": "AI 불안 피드 소비 — 밤늦게 자극적인 대체 전망 글을 보며 불안을 키움",
+    "zh": "末日标题焦虑 — 频繁刷裁员与“AI 淘汰人类”爆款贴越看越慌",
+    "ja": "不安ニュース巡回 — 「AIが仕事を奪う」系の煽り記事を読み続けて疲れる",
+    "de": "KI-Doomscrolling — Endlos Schlagzeilen über Jobverlust und Umbruch lesen",
+    "fr": "Doomscrolling IA — Lire sans fin des titres alarmistes sur l’emploi"
   },
   {
     "id": "identity_erosion",
     "en": "Craft Identity Doubt — Wondering if your hard-won skills still matter",
-    "ko": "전문성 정체성 흔들림 — 그동안 쌓아 온 실력과 경험이 무의미해질까 걱정됨"
+    "ko": "전문성 정체성 흔들림 — 그동안 쌓아 온 실력과 경험이 무의미해질까 걱정됨",
+    "zh": "价值感迷茫 — 不确定除执行速度和写代码/文案外自己不可替代在哪",
+    "ja": "自分の強み迷子 — 作業スピード以外に自分の人間的価値がどこにあるか迷う",
+    "de": "Identitäts-Zweifel — Unsicher, was jenseits reiner Ausführungsgeschwindigkeit zählt",
+    "fr": "Doute de valeur — Incertain de votre avantage humain au-delà de l’exécution rapide"
   },
   {
     "id": "passive_freeze",
     "en": "Learning Paralysis — Feeling too overwhelmed by 100 tools to calmly test just 1 workflow",
-    "ko": "학습 마비 — 툴이 너무 많아 오히려 단 1개도 차분히 써 보지 못하고 얼어붙음"
+    "ko": "학습 마비 — 툴이 너무 많아 오히려 단 1개도 차분히 써 보지 못하고 얼어붙음",
+    "zh": "焦虑性僵住 — 越担心越不敢动手实践，陷入观望与内耗",
+    "ja": "不安フリーズ — 焦るほど手が止まり、試す前に疲れてしまう",
+    "de": "Lähmung durch Sorge — Vor lauter Angst gar nicht erst spielerisch ausprobieren",
+    "fr": "Paralysie anxieuse — Trop inquiet pour expérimenter concrètement"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "14일간 자극적인 AI 위협 계정을 뮤트하고 차분한 주간 요약 1곳만 보세요.",
       "반복 업무 1가지를 골라 매주 30분씩 안정적인 AI 워크플로 1개만 실험하세요.",
       "내 일에서 인간 신뢰·윤리·맥락 판단이 필수인 영역 3가지를 적어 두세요."
+    ],
+    "zhT": "高 AI 职场焦虑 — 立刻戒掉末日标题，聚焦 1 个小实验 + 3 项人类护城河",
+    "zhD": "MIT 经济学家 David Autor 的研究表明：技术自动化的是“孤立任务”，而非完整责任、跨人信任与复杂情境判断。与其追 20 个新工具，不如用 1 个工具省下每周 2 小时，同时深耕不可替代的人类判断力。",
+    "zhS": "“我不追逐每天刷屏的 AI 炒作；我每周用 1 个小实践省时间，同时深耕判断力、信任与共情。”",
+    "zhL": [
+      "把制造焦虑的 AI 末日营销号全部取关，每周只看 1 份精选周报。",
+      "写下 3 项你工作中 AI 无法承担的“人类优势”（责任担当、复杂沟通、品位判断）。",
+      "本周挑 1 件枯燥重复的小事，轻松用 1 个成熟 AI 工具试着提效 20 分钟。"
+    ],
+    "jaT": "強いAIキャリア不安 — 煽りニュースを断ち「1つの実験＋3つの人間強み」へ",
+    "jaD": "MITのデビッド・オーター教授の研究通り、自動化されるのは個別作業であり、責任・信頼・文脈判断ではありません。週1回の小さな実践で不安は自信へ変わります。",
+    "jaS": "「毎日のAI煽りには振り回されない。週1つの実務実験と、人間にしかできない信頼・判断を磨く。」",
+    "jaL": [
+      "不安を煽るAI系アカウントを外し、情報収集は週1回のまとめだけに絞ります。",
+      "自分の仕事でAIが代替できない「人間強み（信頼・合意形成・審美眼）」を3つ書き出します。",
+      "今週1つだけ面倒な定型作業をAIで20分時短する小さな実験をしてみましょう。"
+    ],
+    "deT": "Hohe KI-Karriereangst — Weg von Panik-Headlines, hin zu 1 Praxis-Test + 3 Menschen-Stärken",
+    "deD": "MIT-Ökonom David Autor zeigt: Automatisiert werden Einzelaufgaben, nicht Verantwortung, Vertrauen und Kontext-Urteil. 1 praktischer Mini-Test pro Woche ersetzt Angst durch Souveränität.",
+    "deS": "„Ich ignoriere täglichen KI-Hype, spare mit 1 echten Workflow Zeit und stärke Urteilskraft, Vertrauen und Empathie.“",
+    "deL": [
+      "Entfolge alarmistischen KI-Doom-Accounts; 1 ruhiges Wochen-Briefing reicht.",
+      "Notiere 3 menschliche Stärken deines Jobs (Verantwortung, Vertrauen, Geschmack).",
+      "Automatisiere diese Woche spielerisch 1 kleine nervige Routineaufgabe (20 Min)."
+    ],
+    "frT": "Forte anxiété IA — Coupez les titres alarmistes et misez sur 1 test + 3 forces humaines",
+    "frD": "L’économiste David Autor (MIT) montre que l’IA automatise des tâches isolées, pas la responsabilité, la confiance ni le jugement complexe. 1 petit test concret par semaine rend le contrôle.",
+    "frS": "« Je laisse de côté le bruit quotidien sur l’IA : je fais 1 test concret par semaine et je cultive jugement et confiance. »",
+    "frL": [
+      "Coupez les comptes alarmistes sur l’IA ; gardez 1 veille calme par semaine.",
+      "Notez 3 atouts humains irremplaçables dans votre rôle (confiance, arbitrage, lien).",
+      "Testez tranquillement 1 outil mature sur 1 tâche répétitive de 20 min cette semaine."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "현재 내 병목을 해결하는 도구만 배우는 1-in-1-out 원칙을 쓰세요.",
       "기술 학습만큼 인간 소통·설득·도메인 깊이에도 균형 있게 투자하세요.",
       "매달 업무 효율을 높인 사례 1줄을 커리어 로그에 남기세요."
+    ],
+    "zhT": "轻度适应期紧绷 — 把信息摄入减半，把动手实验翻倍",
+    "zhD": "你对趋势很敏锐，只需减少被动刷资讯、增加亲手试错就能从容驾驭 2027。",
+    "zhS": "“安静上手试 30 分钟，胜过焦虑刷 3 小时评测贴。”",
+    "zhL": [
+      "只固定深入掌握 1～2 个与你工作直接相关的工具。",
+      "在团队里分享 1 个实用的小提效经验建立影响力。",
+      "持续投资人际沟通与领域深度知识。"
+    ],
+    "jaT": "適応期の軽い緊張 — 情報収集を半分にし、手を動かす時間を増やしましょう",
+    "jaD": "変化への感度は高い状態です。読む量を減らし小さく試すだけで落ち着きが増します。",
+    "jaS": "「3時間ニュースを読むより、30分実際に触る方がずっと安心できる。」",
+    "jaL": [
+      "自分の業務に直結する1〜2ツールだけに絞って習熟します。",
+      "小さな時短の工夫を同僚へ1つ共有して信頼を広げましょう。",
+      "対話力と専門領域の深い文脈理解を引き続き磨きます。"
+    ],
+    "deT": "Normale Anpassungs-Spannung — Weniger lesen, mehr entspannt ausprobieren",
+    "deD": "Du bist wachsam; weniger News-Konsum und mehr eigene Mini-Tests geben dir Ruhe.",
+    "deS": "„30 Minuten selbst testen beruhigt mehr als 3 Stunden Hype-Artikel lesen.“",
+    "deL": [
+      "Bleibe tief bei 1–2 Tools, die wirklich zu deiner Arbeit passen.",
+      "Teile 1 nützlichen Mini-Workflow im Team.",
+      "Investiere weiter in echte Beziehungen und Fach-Urteil."
+    ],
+    "frT": "Tension d’adaptation normale — Moins de veille, plus de pratique sereine",
+    "frD": "Vous êtes attentif : lire moins de bruit et tester tranquillement redonne confiance.",
+    "frS": "« 30 minutes de test concret apaisent mieux que 3 heures d’articles anxiogènes. »",
+    "frL": [
+      "Approfondissez seulement 1 à 2 outils vraiment utiles à votre métier.",
+      "Partagez 1 petite astuce pratique avec vos collègues.",
+      "Continuez à investir dans vos relations et votre expertise métier."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "이번 주 동료와 실용적인 업무 팁 1가지를 나눠 보세요.",
       "스크린 없는 깊은 사색 블록을 매주 보호하세요.",
       "분기마다 핵심 전문성 자산을 차분히 점검하세요."
+    ],
+    "zhT": "从容的 2027 AI 时代掌舵者 — 工具为你所用，优势清晰",
+    "zhD": "你清楚自己的核心人类价值，把 AI 当成顺手杠杆而非情绪威胁。",
+    "zhS": "“工具在进化，而我的判断力、品位与担当始终是核心。”",
+    "zhL": [
+      "保持每季度更新一次工具箱的克制节奏。",
+      "多花时间在深度思考与真实客户/伙伴关系上。",
+      "把这份笃定分享给身边焦虑的同行。"
+    ],
+    "jaT": "頼もしい2027年キャリア軸 — AIを道具として冷静に活かせています",
+    "jaD": "自分の人間的強みが明確で、新技術を落ち着いて味方にできています。",
+    "jaS": "「道具は進化しても、判断力と信頼を築く力は自分の核であり続ける。」",
+    "jaL": [
+      "四半期ごとにツールを見直す落ち着いたペースを続けましょう。",
+      "深い思考とリアルな信頼関係に時間を投資してください。",
+      "その落ち着いた視点を周囲にも分かち合いましょう。"
+    ],
+    "deT": "Souveräner 2027-Kurs — KI als Hebel, Menschlichkeit als Kern",
+    "deD": "Du kennst deinen echten Wert und nutzt KI gelassen als Werkzeug statt Stressquelle.",
+    "deS": "„Werkzeuge entwickeln sich weiter – Urteilskraft, Vertrauen und Haltung bleiben mein Kern.“",
+    "deL": [
+      "Halte deinen ruhigen Quartals-Check für neue Workflows bei.",
+      "Investiere Zeit in tiefes Denken und echte Partnerschaften.",
+      "Teile deine Gelassenheit mit unsicheren Kollegen."
+    ],
+    "frT": "Cap serein pour 2027 — L’IA comme levier, l’humain au centre",
+    "frD": "Vous connaissez vos forces et utilisez l’IA avec recul et clarté.",
+    "frS": "« Les outils évoluent ; mon jugement, ma créativité et la confiance restent au cœur. »",
+    "frL": [
+      "Gardez une révision trimestrielle calme de vos outils.",
+      "Misez votre temps sur la réflexion profonde et les relations humaines.",
+      "Partagez votre sérénité autour de vous."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "agentic-ai-2027-career-calm-audit",
         filename: "dopabrain-agentic-ai-2027-career-calm-audit-card.png",
         badge: "2027 CAREER RESILIENCE • AI-ERA ANXIETY & HUMAN EDGE AUDIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#38bdf8",
         accent2: "#6366f1"
       });

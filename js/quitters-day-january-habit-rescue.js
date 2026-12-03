@@ -439,27 +439,47 @@
   {
     "id": "shame_spiral",
     "en": "What-the-Hell Effect — Thinking \"I missed 3 days so January is ruined anyway\"",
-    "ko": "포기 연쇄 효과 — \"3일 빠졌으니 이번 달은 이미 망했다\"며 통째로 놓아 버림"
+    "ko": "포기 연쇄 효과 — \"3일 빠졌으니 이번 달은 이미 망했다\"며 통째로 놓아 버림",
+    "zh": "断签自责螺旋 — 漏做几天后满脑子都是“我果然坚持不了”",
+    "ja": "挫折の自己嫌悪 — 数日空いただけで「やっぱり自分は続かない」と責める",
+    "de": "Scham-Spirale — Nach ein paar Lücken denken „Ich schaffe es eh nie“",
+    "fr": "Spirale de honte — Après 2 jours manqués, croire que vous êtes incapable de tenir"
   },
   {
     "id": "oversized_scope",
     "en": "Oversized Daily Scope — The target takes 45–60 min and clashes with real weekday schedules",
-    "ko": "과도한 일일 분량 — 45~60분이 필요해 평일 현실 일정과 계속 충돌함"
+    "ko": "과도한 일일 분량 — 45~60분이 필요해 평일 현실 일정과 계속 충돌함",
+    "zh": "目标步子太大 — 一开始把每日标准定成了专业运动员级别",
+    "ja": "負荷が大きすぎ — 最初から高すぎる毎日ノルマを課してしまった",
+    "de": "Zu groß gestartet — Das tägliche Pensum war von Anfang an überdimensioniert",
+    "fr": "Objectif surdimensionné — Barre placée trop haut dès le 1er janvier"
   },
   {
     "id": "high_start_friction",
     "en": "Setup Friction — Too many steps, commutes, or apps required before starting",
-    "ko": "시작 마찰 과다 — 준비물·이동·앱 세팅 단계가 많아 시작 전부터 지침"
+    "ko": "시작 마찰 과다 — 준비물·이동·앱 세팅 단계가 많아 시작 전부터 지침",
+    "zh": "启动阻力过高 — 每次开始前都要准备、通勤或纠结半小时",
+    "ja": "開始のハードル過多 — 始める前の準備や移動が重すぎる",
+    "de": "Hohe Startreibung — Zu viele Vorbereitungsschritte vor dem eigentlichen Tun",
+    "fr": "Trop de friction — Trop d’étapes préparatoires avant même de commencer"
   },
   {
     "id": "evening_depletion",
     "en": "Late-Day Scheduling — Saving the hardest habit for 9 PM when willpower is empty",
-    "ko": "밤 시간 배치 — 의지력이 바닥난 밤 9시에 가장 어려운 습관을 배치함"
+    "ko": "밤 시간 배치 — 의지력이 바닥난 밤 9시에 가장 어려운 습관을 배치함",
+    "zh": "留在精力归零的晚上 — 总把习惯拖到精疲力尽的晚 10 点",
+    "ja": "夜遅くの枯渇 — 一番疲れた22時以降に習慣を回してしまっている",
+    "de": "Abendliche Erschöpfung — Gewohnheit erst um 22 Uhr bei leerem Akku geplant",
+    "fr": "Épuisement du soir — Habitude repoussée à 22h quand la batterie est vide"
   },
   {
     "id": "invisible_progress",
     "en": "Zero Early Reward — Feeling bored because visible results take 6+ weeks",
-    "ko": "초기 보상 부재 — 눈에 띄는 변화까지 시간이 걸려 2주차에 지루해짐"
+    "ko": "초기 보상 부재 — 눈에 띄는 변화까지 시간이 걸려 2주차에 지루해짐",
+    "zh": "看不到反馈感 — 做了好几天觉得毫无变化，动力迅速降温",
+    "ja": "手応えが見えない — 変化がすぐ見えずモチベーションが落ちている",
+    "de": "Unsichtbarer Fortschritt — Kein schnelles Feedback, Motivation sinkt",
+    "fr": "Progrès invisible — Impression que rien ne change, motivation en baisse"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "앞으로 7일간 습관 분량을 80% 줄이세요(예: 50분 → 10분).",
       "저녁 결정 피로가 오기 전 오전·점심 트리거로 시간대를 앞당기세요.",
       "지금 당장 2분 버전을 실행해 공백 일수를 오늘 끊으세요."
+    ],
+    "zhT": "放弃日红色预警 — 绝不弃坑！今天把难度砍半再砍半，只做 60 秒重启",
+    "zhD": "UCL 习惯养成研究证明：偶尔漏做一两次几乎不影响长期习惯形成——真正毁掉习惯的是断签后的羞耻弃坑。今天 60 秒重启你就重新回到赛道。",
+    "zhS": "“漏掉两天只是数据，不是失败。我遵守‘永不连断两天’法则，今天用 60 秒轻松重启。”",
+    "zhL": [
+      "把原目标缩减到 10% 迷你版（60 秒～2 分钟），今天立刻勾掉这一笔。",
+      "把执行时间从晚上提前到早晨或午休后。",
+      "用中性视角看断签：是设计阻力太高，不是你不够自律。"
+    ],
+    "jaT": "挫折日アラート — 投げ出さずに負荷を1/4に下げ、今日60秒で再起動しましょう",
+    "jaD": "ロンドン大学（UCL）の研究では1〜2日の抜けは習慣形成にほぼ影響しません。邪魔をするのは自己嫌悪だけです。今日60秒で十分再起できます。",
+    "jaS": "「休んだのは失敗ではなく調整データ。今日60秒の超ミニ版で軽やかに再開する。」",
+    "jaL": [
+      "目標を元の10%（60秒〜2分）へ縮小し、今日すぐ1回達成します。",
+      "実行時間帯を疲れた夜から朝または昼休みへ移しましょう。",
+      "自分を責めず「準備の摩擦を1つ減らす」設計変更を1つ行います。"
+    ],
+    "deT": "Quitter’s-Day-Alarm — Nicht aufgeben! Pensum vierteln & heute in 60s neu starten",
+    "deD": "UCL-Forschung (Lally et al.) zeigt: Einzelne verpasste Tage zerstören keine Gewohnheit – nur das Aufgeben aus Scham tut es. 60 Sekunden heute bringen dich zurück.",
+    "deS": "„Ein paar Lücken sind Daten, kein Scheitern. Ich starte heute mit einer winzigen 60-Sekunden-Version neu.“",
+    "deL": [
+      "Schrumpfe deine Gewohnheit heute auf 10 % (60 Sekunden) und hake sie sofort ab.",
+      "Verschiebe sie vom müden Abend auf den Morgen oder die Mittagspause.",
+      "Entferne eine praktische Hürde statt an deiner Willenskraft zu zweifeln."
+    ],
+    "frT": "Alerte Quitter’s Day — Ne lâchez pas ! Divisez l’effort et relancez en 60s",
+    "frD": "Les recherches de l’UCL (Lally et al.) montrent qu’un ou deux jours manqués ne brisent pas une habitude : seule la culpabilité le fait. 60 secondes suffisent aujourd’hui.",
+    "frS": "« Quelques jours manqués sont un ajustement, pas un échec. Je relance aujourd’hui avec 60 secondes simples. »",
+    "frL": [
+      "Réduisez la taille à 10 % (60 secondes) et validez tout de suite.",
+      "Déplacez le créneau du soir épuisé vers le matin ou midi.",
+      "Supprimez 1 obstacle pratique plutôt que de vous blâmer."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "오늘 밤 준비 장애물 1가지를 미리 치워 두세요.",
       "좋아하는 음악·차 한 잔 같은 즉각적 보상과 습관을 묶으세요.",
       "완벽함보다 \"다시 시작한 행동 자체\"를 기록하고 칭찬하세요."
+    ],
+    "zhT": "习惯轻微摇晃 — 减掉 1 步启动阻力，立刻稳住节奏",
+    "zhD": "你依然在路上，只需提前摆好装备并缩小单次门槛就能轻松过关。",
+    "zhS": "“降低门槛不是偷懒，而是让坚持变得毫不费力。”",
+    "zhL": [
+      "今晚把明天需要的东西直接摆在桌面上。",
+      "在日历上打一个醒目的小勾获得即时成就感。",
+      "一周完成 4～5 次就已经是极其优秀的节奏。"
+    ],
+    "jaT": "やや揺らぎ中 — 開始の手間を1つ削るだけで安定します",
+    "jaD": "まだ十分軌道上にいます。環境を1つ整えるだけで楽に続きます。",
+    "jaS": "「ハードルを下げるのは甘えではなく、続けるための賢い設計。」",
+    "jaL": [
+      "今夜のうちに明日使う道具を机の上へ出しておきます。",
+      "カレンダーに丸を付けて目に見える達成感を作りましょう。",
+      "週4〜5回できれば大成功と認めてください。"
+    ],
+    "deT": "Leichtes Wackeln — 1 Start-Hürde abbauen & stabil weiterlaufen",
+    "deD": "Du bist noch voll im Rennen – ein kleiner Umwelt-Trick hält den Schwung mühelos.",
+    "deS": "„Hürden senken ist kein Aufgeben, sondern kluges Design.“",
+    "deL": [
+      "Lege heute Abend alles für morgen sichtbar bereit.",
+      "Markiere erledigte Tage sichtbar für direktes Feedback.",
+      "4–5 Tage pro Woche sind ein starker Erfolg."
+    ],
+    "frT": "Léger flottement — Enlevez 1 friction de démarrage pour stabiliser",
+    "frD": "Vous êtes toujours sur la bonne voie ; un petit ajustement d’environnement suffit.",
+    "frS": "« Baisser la barrière n’est pas tricher, c’est concevoir pour durer. »",
+    "frL": [
+      "Préparez ce dont vous avez besoin en vue dès ce soir.",
+      "Cochez vos jours réussis pour voir l’élan grandir.",
+      "4 à 5 fois par semaine est déjà une vraie réussite."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "핵심 습관의 강도를 1~10 다이얼로 정해 두세요.",
       "매주 가장 수월했던 요인을 1줄 기록하세요.",
       "에너지가 떨어지는 날엔 습관보다 수면을 최우선으로 지키세요."
+    ],
+    "zhT": "高韧性重启心态 — 已免疫一月放弃日魔咒",
+    "zhD": "你把习惯看作长期练习而非完美考卷，一月中旬根本拦不住你。",
+    "zhS": "“比永不断签更厉害的，是每次停顿后都能笑着温和重启。”",
+    "zhL": [
+      "继续保持弹性且轻盈的习惯尺度。",
+      "庆祝自己跨过一月中旬的坚持里程碑。",
+      "等它彻底稳固 30 天后再考虑微调升级。"
+    ],
+    "jaT": "強い継続マインド — 1月の挫折の壁を軽々越えています",
+    "jaD": "完璧主義ではなく柔軟に続けられている素晴らしい状態です。",
+    "jaS": "「一度も休まないことより、休んでも笑顔で再開できることが最強。」",
+    "jaL": [
+      "今の心地よいペースをそのまま維持しましょう。",
+      "1月中旬を越えられた自分をしっかり褒めてください。",
+      "30日安定するまでは無理に負荷を上げずに続けます。"
+    ],
+    "deT": "Starke Resilienz — Immun gegen den Quitter’s-Day-Knick",
+    "deD": "Du behandelst Gewohnheiten als langfristige Praxis statt als Perfektions-Prüfung.",
+    "deS": "„Wichtiger als fehlerfreie Serien ist ruhiges Weitermachen.“",
+    "deL": [
+      "Halte dein leichtes, verlässliches Tempo bei.",
+      "Feiere bewusst, dass du Mitte Januar noch dran bist.",
+      "Steigere erst nach 30 stabilen Tagen ganz behutsam."
+    ],
+    "frT": "Forte résilience — Immunisé contre l’abandon de janvier",
+    "frD": "Vous voyez l’habitude comme une pratique vivante, pas un examen parfait.",
+    "frS": "« Mieux qu’une série parfaite : savoir reprendre calmement à chaque fois. »",
+    "frL": [
+      "Gardez ce rythme souple et réaliste.",
+      "Célébrez le cap de la mi-janvier déjà franchi.",
+      "Attendez 30 jours stables avant d’augmenter quoi que ce soit."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "quitters-day-january-habit-rescue",
         filename: "dopabrain-quitters-day-january-habit-rescue-card.png",
         badge: "2027 JANUARY RESCUE • QUITTER’S DAY HABIT SLUMP KIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#0ea5e9",
         accent2: "#6366f1"
       });

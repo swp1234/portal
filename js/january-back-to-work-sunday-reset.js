@@ -439,27 +439,47 @@
   {
     "id": "inbox_avalanche",
     "en": "Inbox Avalanche Dread — Imagining hundreds of holiday messages demanding instant replies",
-    "ko": "받은편지함 폭주 공포 — 연휴 동안 쌓인 메시지에 즉시 답해야 할 것 같은 압박"
+    "ko": "받은편지함 폭주 공포 — 연휴 동안 쌓인 메시지에 즉시 답해야 할 것 같은 압박",
+    "zh": "收件箱雪崩恐惧 — 脑补假期堆积的几百条消息全都等着秒回",
+    "ja": "受信トレイ雪崩恐怖 — 連休中に溜まった大量の連絡へ即返信せねばと焦る",
+    "de": "Postfach-Lawinenangst — Hunderte Feiertagsnachrichten im Kopf, die sofortige Antworten fordern",
+    "fr": "Angoisse de l’avalanche d’e-mails — Imaginer des centaines de messages exigeant une réponse immédiate"
   },
   {
     "id": "sleep_shift_shock",
     "en": "Holiday Sleep Shift — Staying up 2 hours later during the break and fearing the 7 AM alarm",
-    "ko": "연휴 수면 시차 — 늦게 자고 늦게 일어나다 첫날 7시 알람이 두려움"
+    "ko": "연휴 수면 시차 — 늦게 자고 늦게 일어나다 첫날 7시 알람이 두려움",
+    "zh": "假期睡眠时差冲击 — 放假晚睡两小时，一想到周一早七点闹钟就发怵",
+    "ja": "連休の睡眠時差ショック — 2時間夜更かしが続いた後の朝7時アラームが怖い",
+    "de": "Feiertags-Schlafversatz — Zwei Stunden später geschlafen und Angst vor dem 7-Uhr-Wecker",
+    "fr": "Choc de décalage de sommeil — Couchers tardifs des vacances et peur du réveil à 7h"
   },
   {
     "id": "jan_mega_expectations",
     "en": "Week-1 Hero Syndrome — Expecting yourself to operate at 110% output on Day 1",
-    "ko": "첫 주 완벽주의 — 첫 출근 날부터 110% 최대 효율을 내야 한다는 부담"
+    "ko": "첫 주 완벽주의 — 첫 출근 날부터 110% 최대 효율을 내야 한다는 부담",
+    "zh": "首周英雄综合征 — 要求自己开工第一天就拿出 110% 满格输出",
+    "ja": "初週ヒーロー症候群 — 仕事始め初日から110%の最高効率を出さねばと思う",
+    "de": "Woche-1-Heldensyndrom — Erwartung, am allerersten Tag sofort 110 % Leistung zu liefern",
+    "fr": "Syndrome du héros semaine 1 — Vouloir tourner à 110 % dès le tout premier jour"
   },
   {
     "id": "meeting_pack",
     "en": "Wall-to-Wall Kickoffs — Calendar packed with Q1 kickoff meetings leaving zero catch-up time",
-    "ko": "킥오프 회의 과밀 — 1분기 회의가 빼곡해 정작 정리할 시간이 없음"
+    "ko": "킥오프 회의 과밀 — 1분기 회의가 빼곡해 정작 정리할 시간이 없음",
+    "zh": "连环启动会轰炸 — 日历被 Q1 启动会塞满，根本没空整理工作",
+    "ja": "キックオフ会議詰め込み — Q1会議だらけで肝心の整理時間がゼロ",
+    "de": "Dichte Kickoff-Wand — Kalender voller Q1-Meetings ohne eine Minute zum Aufholen",
+    "fr": "Tunnel de réunions de rentrée — Agenda saturé de kickoffs T1 sans créneau de tri"
   },
   {
     "id": "sunday_dread_spike",
     "en": "First-Sunday Scaries — Tight chest on Sunday afternoon before the year officially starts",
-    "ko": "새해 첫 일요일 블루 — 출근 전날 오후부터 가슴이 답답하고 잠이 안 옴"
+    "ko": "새해 첫 일요일 블루 — 출근 전날 오후부터 가슴이 답답하고 잠이 안 옴",
+    "zh": "新年首个周日焦虑 — 周日下午起胸口发紧，想到新一年正式开工就失眠",
+    "ja": "新年初のサザエさん症候群 — 日曜午後から胸が重く眠れなくなる",
+    "de": "Erster Sonntags-Blues — Enge in der Brust am Sonntagnachmittag vor dem Jahresstart",
+    "fr": "Blues du premier dimanche — Poitrine serrée dimanche après-midi avant la reprise officielle"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "첫날 오전 9~11시를 캘린더에 \"1분기 우선순위 정리\"로 먼저 잠가 두세요.",
       "이메일·메신저는 오래된 글이 아니라 \"최신순\"으로 읽으세요(옛 스레드 절반은 이미 해결됐습니다).",
       "일요일 오후에 월요일 3줄 메모와 준비물만 챙기고 저녁엔 업무 생각을 완전히 닫으세요."
+    ],
+    "zhT": "复工冲击高 — 先锁定上午 2 小时私密分拣时段，首日按 70% 节奏启动",
+    "zhD": "想在首日中午前清空两周积累的消息，会在第一天就把一月电量烧光。锁住 2 小时按“最新优先”分拣，把周一当作温柔预热坡道。",
+    "zhS": "“新年好！今天上午我正按优先级梳理假期消息，非紧急事项会在周三前逐一详复。”",
+    "zhL": [
+      "在回复任何消息前，先把日历上午 9:00–11:00 锁为“Q1 优先级分拣”。",
+      "邮件与消息按“最新优先”倒序看（旧对话里一半问题其实已经自行解决）。",
+      "周日下午备好衣物和 3 行周一备忘，随后彻底关闭工作思绪。"
+    ],
+    "jaT": "復帰ショック大 — 初日午前2時間の整理ブロックを死守し70%運転で始動",
+    "jaD": "初日午前中に2週間分の連絡を全処理しようとすると1月の体力が初日で尽きます。新着順2時間のトリアージ枠をロックし、月曜は助走日にしましょう。",
+    "jaS": "「あけましておめでとうございます！本日午前は休暇中の案件を優先度整理しており、急ぎ以外の件は水曜までに順次お返事します。」",
+    "jaL": [
+      "返信を始める前に初日9:00〜11:00を「Q1トリアージ」としてカレンダー確保する。",
+      "メールやチャットは古い順ではなく「新着順」で読む（古い話題の半分は解決済み）。",
+      "日曜午後に月曜の3行メモと持ち物だけ整え、夜は仕事思考を完全に閉じる。"
+    ],
+    "deT": "Hoher Wiedereinstiegsschock — 2-Stunden-Triage blocken & Tag 1 mit 70 % Tempo fahren",
+    "deD": "Zwei Wochen Nachrichten bis mittags abarbeiten zu wollen, brennt deine Januar-Batterie an Tag 1 leer. Schütze 2 Stunden Neueste-zuerst-Triage und behandle Montag als Aufwärmrampe.",
+    "deS": "„Frohes neues Jahr! Ich sortiere heute Vormittag die Feiertagsnachrichten und melde mich zu nicht dringenden Punkten bis Mittwoch ausführlich.“",
+    "deL": [
+      "9:00–11:00 Uhr als „Q1-Triage“ im Kalender blocken, bevor du irgendetwas beantwortest.",
+      "Postfach NEUESTE-ZUERST lesen (die Hälfte älterer Threads hat sich längst erledigt).",
+      "Sonntagnachmittag Kleidung, Tasche und 3-Zeilen-Notiz richten – dann komplett abschalten."
+    ],
+    "frT": "Choc de reprise élevé — Bloquez 2h de tri privé et visez 70 % d’allure lundi",
+    "frD": "Vouloir vider deux semaines de messages avant midi grille votre batterie de janvier dès le jour 1. Protégez un bloc de tri de 2h en commençant par les plus récents.",
+    "frS": "« Bonne année ! Je trie les messages de fin d’année ce matin et je vous répondrai en détail sur les sujets non urgents d’ici mercredi. »",
+    "frL": [
+      "Bloquez 9h–11h en « Tri T1 » dans votre agenda avant toute réponse.",
+      "Lisez votre boîte des PLUS RÉCENTS aux plus anciens (la moitié des vieux fils est déjà réglée).",
+      "Préparez tenue, sac et 3 priorités dimanche après-midi, puis fermez le dossier travail."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "전날 밤 취침 준비만 30분 앞당겨 주세요.",
       "첫날 점심 전에 끝낼 수 있는 작은 완료 과제 1개를 먼저 처리하세요.",
       "첫 출근 저녁은 야근 없이 가볍고 편안한 휴식으로 마무리하세요."
+    ],
+    "zhT": "正常过渡微紧张 — 提前 30 分钟准备入睡，周一上限只留 3 件要事",
+    "zhD": "周日晚的温和放松加上精简的周一三项清单，能把首周紧张转化为平稳节律。",
+    "zhS": "“周一是校准方向与热身的日子，不是 8 小时内解决整个第一季度的日子。”",
+    "zhL": [
+      "复工前一晚提前 30 分钟启动睡前放松。",
+      "第一天挑 1 件午饭前就能完成的小胜任务先拿下。",
+      "周一晚上坚决不加班，吃顿舒服的晚餐轻盈收尾。"
+    ],
+    "jaT": "自然な復帰前の緊張 — 就寝準備を30分早め月曜の核心を3件に絞る",
+    "jaD": "日曜夜の穏やかなクールダウンと月曜3項目の絞り込みで、初週の緊張が安定したリズムへ変わります。",
+    "jaS": "「月曜はQ1すべてを終える日ではなく、向きを整えてエンジンを温める日。」",
+    "jaL": [
+      "前夜の就寝ルーティンを30分だけ前倒しする。",
+      "初日の昼前に完了できる小さな達成タスクを1つ選ぶ。",
+      "月曜の夜は残業ゼロで温かい食事と軽い休息に充てる。"
+    ],
+    "deT": "Normale Übergangsnervosität — 30 Min. früher abschalten & Montag auf 3 Punkte deckeln",
+    "deD": "Ein sanfter Sonntagabend und eine kurze 3-Punkte-Liste verwandeln Startnervosität in ruhigen Takt.",
+    "deS": "„Montag dient der Orientierung – nicht dazu, ganz Q1 in 8 Stunden zu lösen.“",
+    "deL": [
+      "Am Vorabend 30 Minuten früher mit dem Abschalten beginnen.",
+      "Einen kleinen Erfolg wählen, den du an Tag 1 vor dem Mittag abschließt.",
+      "Montagabend leicht halten – gemütliches Essen, keine Überstunden."
+    ],
+    "frT": "Tracas de transition normaux — Couchez-vous 30 min plus tôt et limitez lundi à 3 priorités",
+    "frD": "Un dimanche soir apaisé et une liste de 3 priorités transforment le stress de rentrée en rythme fluide.",
+    "frS": "« Lundi sert à s’orienter et lancer la machine, pas à boucler tout le T1 en 8 heures. »",
+    "frL": [
+      "Démarrez votre sas de détente 30 minutes plus tôt la veille.",
+      "Choisissez une petite victoire faisable avant le déjeuner du jour 1.",
+      "Gardez lundi soir léger, sans heures supplémentaires."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "첫 주 캘린더에 집중 블록 2개를 미리 확보하세요.",
       "무사히 리듬에 올라탄 자신을 가볍게 격려하세요.",
       "수요일 오후에 체력 게이지를 한 번 점검하세요."
+    ],
+    "zhT": "丝滑开启 2027 — 从容配速与清晰的首周边界",
+    "zhD": "你对首周有务实的预期。随着 Q1 提速，继续护好你的深度专注时段。",
+    "zhS": "“稳步提速胜过慌乱冲刺——这就是我 2027 全年的配速方式。”",
+    "zhL": [
+      "在首周日历上预先保留 2 个深度专注区块。",
+      "轻快庆祝自己顺利进入工作心流。",
+      "周三下午回头检查一次自己的精力槽。"
+    ],
+    "jaT": "滑らかな2027スタート — 余裕あるペースと明確な初週の境界線",
+    "jaD": "初週への現実的な見通しが整っています。Q1が加速しても集中ブロックを守り続けましょう。",
+    "jaS": "「焦る全力疾走より安定した加速が2027年全体を制する。」",
+    "jaL": [
+      "初週のカレンダーに集中ブロックを2つ確保しておく。",
+      "スムーズに流れへ乗れた自分を軽くねぎらう。",
+      "水曜午後にエネルギー残量を一度点検する。"
+    ],
+    "deT": "Sanfter 2027-Start — Ruhiges Tempo & klare Grenzen in Woche 1",
+    "deD": "Du hast realistische Erwartungen an Woche 1. Schütze deine Fokusblöcke, wenn Q1 anzieht.",
+    "deS": "„Stetiges Hochfahren schlägt hektischen Sprint – so takte ich mein ganzes 2027.“",
+    "deL": [
+      "Zwei Fokusblöcke für Woche 1 im Kalender sichern.",
+      "Den glatten Wiedereinstieg kurz würdigen.",
+      "Am Mittwochnachmittag kurz das eigene Energielevel prüfen."
+    ],
+    "frT": "Lancement 2027 fluide — Allure sereine et limites claires dès la semaine 1",
+    "frD": "Vos attentes pour la semaine 1 sont réalistes. Continuez de protéger vos créneaux de concentration.",
+    "frS": "« Une montée en puissance régulière bat toujours le sprint paniqué. »",
+    "frL": [
+      "Protégez 2 blocs de concentration dans votre agenda cette semaine.",
+      "Savourez cette reprise en douceur.",
+      "Faites un point sur votre niveau d’énergie mercredi après-midi."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "january-back-to-work-sunday-reset",
         filename: "dopabrain-january-back-to-work-sunday-reset-card.png",
         badge: "2027 JANUARY RE-ENTRY • FIRST MONDAY BACK-TO-WORK CALM PLAN",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#0ea5e9",
         accent2: "#14b8a6"
       });

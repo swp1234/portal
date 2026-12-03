@@ -439,27 +439,47 @@
   {
     "id": "emotional_numbness",
     "en": "Quiet Detachment — Going through meetings and messages on autopilot without caring",
-    "ko": "조용한 정서적 이탈 — 겉으로는 출근·응답하지만 속으로는 텅 빈 오토파일럿 상태"
+    "ko": "조용한 정서적 이탈 — 겉으로는 출근·응답하지만 속으로는 텅 빈 오토파일럿 상태",
+    "zh": "情绪麻木空心感 — 表面照常打卡运转，内心却毫无波澜",
+    "ja": "感情の麻痺感 — 普通にこなしているのに心が空っぽに感じる",
+    "de": "Emotionale Taubheit — Äußerlich funktional, innerlich völlig leer",
+    "fr": "Engourdissement émotionnel — Fonctionnel en surface mais vidé à l’intérieur"
   },
   {
     "id": "always_on_q4",
     "en": "Always-On December Sprint — Feeling pressure to close every loop before Dec 31",
-    "ko": "12월 강박 스프린트 — 12월 31일 전에 모든 일을 끝내야 한다는 숨 막히는 압박"
+    "ko": "12월 강박 스프린트 — 12월 31일 전에 모든 일을 끝내야 한다는 숨 막히는 압박",
+    "zh": "年末收尾连轴转 — 即使下班脑子里仍在跑 Q4 待办与汇报",
+    "ja": "年末タスク常時稼働 — 退勤後も締め業務が頭から離れない",
+    "de": "Q4-Dauerbetrieb — Auch nach Feierabend laufen Jahresend-To-dos weiter",
+    "fr": "Mode continu fin d’année — Tâches de bouclage en boucle même le soir"
   },
   {
     "id": "rest_guilt",
     "en": "Rest Guilt — Feeling lazy or anxious whenever you sit down without a screen or checklist",
-    "ko": "휴식 죄책감 — 아무것도 안 하고 쉬면 뒤처지는 것 같아 편히 쉬지 못함"
+    "ko": "휴식 죄책감 — 아무것도 안 하고 쉬면 뒤처지는 것 같아 편히 쉬지 못함",
+    "zh": "休息内疚感 — 一坐下来发呆就觉得自己在浪费时间",
+    "ja": "休む罪悪感 — 何もしないで休むと怠けている気がして落ち着かない",
+    "de": "Schuldgefühle beim Ausruhen — Nichtstun fühlt sich wie Zeitverschwendung an",
+    "fr": "Culpabilité du repos — Impression de perdre son temps dès que vous soufflez"
   },
   {
     "id": "cognitive_fog",
     "en": "Decision Sluggishness — Even tiny choices (dinner, replies) feel disproportionately heavy",
-    "ko": "결정 피로와 뇌 피로 — 저녁 메뉴나 짧은 답장 같은 사소한 선택도 버거움"
+    "ko": "결정 피로와 뇌 피로 — 저녁 메뉴나 짧은 답장 같은 사소한 선택도 버거움",
+    "zh": "年末脑雾卡顿 — 读一封普通邮件也要反复看三遍才能看懂",
+    "ja": "年末ブレインフォグ — 短いメールを読むのにも頭が重く時間がかかる",
+    "de": "Jahresend-Nebel — Selbst einfache E-Mails kosten doppelte Konzentration",
+    "fr": "Brouillard cognitif — Même un simple e-mail demande un effort démesuré"
   },
   {
     "id": "deferred_recovery",
     "en": "Missing Transition Buffer — Planning to jump straight from Dec 31 exhaustion into Jan 1 goals",
-    "ko": "전환 버퍼 부재 — 12월 탈진 상태에서 회복 없이 바로 1월 새해 목표를 밀어붙이려 함"
+    "ko": "전환 버퍼 부재 — 12월 탈진 상태에서 회복 없이 바로 1월 새해 목표를 밀어붙이려 함",
+    "zh": "透支式延后恢复 — 一直哄自己“忙完这周/跨完年再好好睡”",
+    "ja": "回復の先送り — 「今年さえ乗り切れば休める」と限界を先延ばししている",
+    "de": "Aufgeschobene Erholung — Ständig sagen „nach dem Jahreswechsel ruhe ich mich aus“",
+    "fr": "Repos sans cesse reporté — Se promettre de récupérer seulement après les fêtes"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "비핵심 업무와 개인 할 일을 오늘 바로 \"1월 8일 재검토\" 보류함으로 옮기세요.",
       "12월 말 최소 48시간은 업무 메신저 알림을 완전히 끄고 회복하세요.",
       "2027년 신년 계획은 충분히 3일 이상 숙면한 뒤에 세우세요."
+    ],
+    "zhT": "重度年末静默倦怠 — 立刻启动 7 天低耗能减压坡道",
+    "zhD": "隐性倦怠最危险的地方在于你看起来仍在正常运转，直到跨年后彻底垮掉。现在砍掉 30% 非必要年末负担，才能轻装走进 2027。",
+    "zhS": "“十二月我只守住最核心的 2 件事，其余全部安心推迟到明年一月中旬。”",
+    "zhL": [
+      "今天立刻取消或推迟 2 项非必须的十二月社交或低价值任务。",
+      "连续 7 天每晚固定提前 30 分钟关掉工作与信息流。",
+      "每天安排 20 分钟毫无产出目的的散步、发呆或泡澡。"
+    ],
+    "jaT": "強い年末サイレント・バーンアウト — 今すぐ7日間の低負荷リカバリーを開始",
+    "jaD": "静かなバーンアウトは普段通り動けてしまうため気づきにくく、年明けに一気に崩れます。今すぐ非必須タスクを3割手放しましょう。",
+    "jaS": "「12月は本当に大事な2つだけを守り、残りは安心して1月中旬へ送る。」",
+    "jaL": [
+      "今日すぐ不要な年末予定や低優先タスクを2つキャンセル・延期します。",
+      "7日間連続で就寝30分前に仕事・SNSを完全終了しましょう。",
+      "毎日20分、成果を求めない散歩やぼーっとする時間を確保します。"
+    ],
+    "deT": "Starker stiller Jahresend-Burnout — Sofort 7-Tage-Entlastungsrampe starten",
+    "deD": "Stiller Burnout fällt kaum auf, weil du weiter funktionierst – bis im Januar gar nichts mehr geht. Streiche jetzt 30 % unnötiger Dezember-Pflichten.",
+    "deS": "„Im Dezember schütze ich nur meine 2 wichtigsten Dinge; alles andere darf ruhig bis Mitte Januar warten.“",
+    "deL": [
+      "Sage oder verschiebe heute 2 unwichtige Dezember-Verpflichtungen.",
+      "Schalte 7 Abende in Folge 30 Minuten früher komplett offline.",
+      "Plane täglich 20 Minuten absichtslose Ruhe ohne Produktivitätsdruck ein."
+    ],
+    "frT": "Burn-out silencieux intense — Lancez une rampe de décompression de 7 jours",
+    "frD": "Le burn-out silencieux se cache derrière une façade efficace avant l’effondrement de janvier. Allégez dès maintenant 30 % de votre charge de décembre.",
+    "frS": "« En décembre, je protège uniquement mes 2 priorités ; tout le reste peut attendre mi-janvier sans culpabilité. »",
+    "frL": [
+      "Annulez ou reportez aujourd’hui 2 obligations non essentielles de décembre.",
+      "Coupez travail et écrans 30 minutes plus tôt pendant 7 soirs.",
+      "Offrez-vous 20 minutes par jour de vrai calme sans objectif productif."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "\"2026년 이만하면 충분했다\" 완료 목록 3줄을 적고 한 해를 닫으세요.",
       "저녁 뉴스·숏폼 15분을 따뜻한 조명 아래 무자극 휴식으로 바꾸세요.",
       "2027년 첫 주 전에 최소 반나절의 전환 버퍼 시간을 미리 비워 두세요."
+    ],
+    "zhT": "中度年末能量漏水 — 守住底线睡眠并清理 1 项消耗源",
+    "zhD": "还能稳住局面，但十二月琐事正在悄悄透支开年精力。",
+    "zhS": "“我选择带着余电跨入 2027，而不是把电量榨干到 0%。”",
+    "zhL": [
+      "把十二月待办清单直接划掉三分之一。",
+      "周末至少留出半天彻底远离手机通知。",
+      "睡前喝温水、做 3 分钟肩颈拉伸卸下疲劳。"
+    ],
+    "jaT": "中程度の年末消耗 — 睡眠と1つの境界を守って余力を残しましょう",
+    "jaD": "大きく崩れてはいませんが、細かな年末用事がじわじわ体力を削っています。",
+    "jaS": "「バッテリー0%ではなく、余裕を残した状態で2027年を迎える。」",
+    "jaL": [
+      "12月のやる事リストから3分の1を思い切って削ります。",
+      "週末の半日は通知オフの静かな時間を確保しましょう。",
+      "寝る前3分の肩回しと温かい飲み物で1日を閉じます。"
+    ],
+    "deT": "Moderate Jahresend-Erschöpfung — Puffer schützen & 1 Energieräuber streichen",
+    "deD": "Du hältst den Kurs, aber Dezember-Kleinkram zehrt still an deinen Reserven.",
+    "deS": "„Ich starte mit Restenergie ins Jahr 2027 – nicht bei 0 %.“",
+    "deL": [
+      "Streiche ein Drittel deiner Dezember-To-do-Liste.",
+      "Halte mindestens einen halben Wochenendtag komplett ohne Push-Alarme frei.",
+      "Löse abends mit 3 Minuten Dehnen die Tagesanspannung."
+    ],
+    "frT": "Fatigue modérée de fin d’année — Protégez votre réserve d’énergie",
+    "frD": "Vous tenez bon, mais les micro-obligations de décembre grignotent votre réserve.",
+    "frS": "« Je choisis d’entrer en 2027 avec de l’énergie en réserve, pas à 0 %. »",
+    "frL": [
+      "Rayez un tiers de votre liste de décembre.",
+      "Gardez une demi-journée de week-end sans aucune notification.",
+      "Relâchez les tensions avec 3 minutes d’étirements le soir."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "2026년에 내 에너지를 채워 준 3가지를 기록하세요.",
       "12월에 내려놓고 갈 습관 1가지를 고르세요.",
       "1월 첫 주는 의도적으로 일정을 20% 가볍게 시작하세요."
+    ],
+    "zhT": "从容稳健的年末节奏 — 轻盈蓄力迎接 2027",
+    "zhD": "你很好地平衡了收尾与休养，正以充沛清透的状态迎接新年。",
+    "zhS": "“温柔收尾，就是给 2027 最好的开场白。”",
+    "zhL": [
+      "记录 3 件今年让你感到骄傲的小事。",
+      "继续守护规律作息与轻松社交边界。",
+      "安然享受年末慢下来的温度。"
+    ],
+    "jaT": "健やかな年末ペース — 軽やかに2027年へ進めています",
+    "jaD": "締めくくりと休息のバランスが良く、心地よく新年を迎えられそうです。",
+    "jaS": "「穏やかな締めくくりこそ、2027年への最高のスタート。」",
+    "jaL": [
+      "今年自分を褒めたい小さな出来事を3つ書き留めましょう。",
+      "心地よい睡眠と社交の境界をそのまま保ってください。",
+      "年末ならではの静かな余白をゆっくり楽しみましょう。"
+    ],
+    "deT": "Geerdeter Jahresausklang — Erholt bereit für 2027",
+    "deD": "Du balancierst Abschluss und Erholung hervorragend und gehst klar ins neue Jahr.",
+    "deS": "„Ein ruhiger Abschluss ist der beste Start in 2027.“",
+    "deL": [
+      "Notiere 3 kleine Dinge aus 2026, auf die du stolz bist.",
+      "Behalte deine gesunden Schlaf- und Freizeitgrenzen bei.",
+      "Genieße bewusste, entschleunigte Jahresendtage."
+    ],
+    "frT": "Fin d’année apaisée — Prêt pour 2027 en douceur",
+    "frD": "Vous équilibrez parfaitement clôture et récupération pour aborder la nouvelle année.",
+    "frS": "« Terminer l’année sereinement est le plus bel élan pour 2027. »",
+    "frL": [
+      "Notez 3 petites victoires de 2026 qui vous rendent fier.",
+      "Maintenez ce beau rythme de repos et de limites claires.",
+      "Savourez le calme de cette transition."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "year-end-quiet-burnout-decompression",
         filename: "dopabrain-year-end-quiet-burnout-decompression-card.png",
         badge: "2026 YEAR-END RESET • QUIET BURNOUT & DECOMPRESSION",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#6366f1",
         accent2: "#0ea5e9"
       });

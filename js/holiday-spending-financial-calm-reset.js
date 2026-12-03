@@ -439,27 +439,47 @@
   {
     "id": "statement_avoidance",
     "en": "Ostrich Avoidance — Avoiding opening your banking app because you fear the December total",
-    "ko": "명세서 회피(타조 효과) — 12월 합계 보기 두려워 은행·카드 앱을 열지 못함"
+    "ko": "명세서 회피(타조 효과) — 12월 합계 보기 두려워 은행·카드 앱을 열지 못함",
+    "zh": "账单鸵鸟效应 — 年末花完不敢点开银行和信用卡账单",
+    "ja": "明細ダチョウ効果 — 年末の出費が怖くてカード明細を開けない",
+    "de": "Kontoauszug-Vermeidung — Angst, nach den Feiertagen den Kontostand zu öffnen",
+    "fr": "Effet autruche bancaire — Peur d’ouvrir le relevé de carte après les fêtes"
   },
   {
     "id": "gift_comparison",
     "en": "Gift & Gathering Pressure — Overspending to match others’ holiday generosity or expectations",
-    "ko": "선물·모임 체면 지출 — 주변 기대치에 맞추려 예산 밖 지출을 감행함"
+    "ko": "선물·모임 체면 지출 — 주변 기대치에 맞추려 예산 밖 지출을 감행함",
+    "zh": "送礼面子攀比 — 怕显得小气而超出预算买礼物或请客",
+    "ja": "ギフト・交際費の見栄 — ケチに見られたくなくて予算を超えてしまう",
+    "de": "Geschenk-Vergleich — Aus Höflichkeit mehr ausgeben als geplant",
+    "fr": "Pression des cadeaux — Dépasser son budget par peur de paraître radin"
   },
   {
     "id": "inflation_fatigue",
     "en": "Living-Cost Squeeze — Constant background tension about groceries, rent, and 2027 prices",
-    "ko": "물가 피로감 — 식비·주거비와 2027년 생활비 전망에 대한 만성 긴장"
+    "ko": "물가 피로감 — 식비·주거비와 2027년 생활비 전망에 대한 만성 긴장",
+    "zh": "物价疲惫感 — 感觉今年过节样样更贵，心里隐隐发慌",
+    "ja": "物価高疲れ — 例年より何でも高く感じ、漠然とした焦りがある",
+    "de": "Preis-Erschöpfung — Gefühl, alles sei spürbar teurer geworden",
+    "fr": "Fatigue inflation — Impression que tout coûte plus cher, tension sourde"
   },
   {
     "id": "late_night_spiral",
     "en": "2 AM Money Rumination — Running worst-case math in your head instead of on paper",
-    "ko": "새벽 재정 반추 — 종이에 정리하지 않고 머릿속으로만 최악의 계산을 반복함"
+    "ko": "새벽 재정 반추 — 종이에 정리하지 않고 머릿속으로만 최악의 계산을 반복함",
+    "zh": "深夜算账焦虑 — 躺床上脑补一月账单压力越想越睡不着",
+    "ja": "深夜のお金不安 — 布団の中で1月の引き落としを想像して眠れない",
+    "de": "Nächtliches Geldgrübeln — Im Bett über Januar-Rechnungen wachliegen",
+    "fr": "Angoisse nocturne — Ruminer les factures de janvier au lit"
   },
   {
     "id": "post_purchase_guilt",
     "en": "Spending Guilt Hangover — Beating yourself up over past purchases instead of planning forward",
-    "ko": "지출 후 자책 — 이미 쓴 돈을 곱씹으며 1월 회복 계획을 미룸"
+    "ko": "지출 후 자책 — 이미 쓴 돈을 곱씹으며 1월 회복 계획을 미룸",
+    "zh": "消费后强烈自责 — 买完本该开心的东西却被愧疚感淹没",
+    "ja": "購入後の強い罪悪感 — 楽しいはずの出費のあとに自己嫌悪が押し寄せる",
+    "de": "Kaufreue & Schuld — Selbstvorwürfe statt Freude nach Feiertagsausgaben",
+    "fr": "Culpabilité post-achat — Regrets lourds après des dépenses festives"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "밤이 아닌 낮 시간에 딱 10분 앱을 열어 정확한 숫자를 종이에 적으세요.",
       "안 쓰는 정기구독 2개를 지금 바로 해지해 즉각적인 2027년 여유 현금을 만드세요.",
       "1월 예산을 필수·비상금/상환·죄책감 없는 소확행 3버킷으로 단순화하세요."
+    ],
+    "zhT": "高财务回避压力 — 5 分钟无羞耻看清总数，把模糊恐惧变成 1 张一月计划",
+    "zhD": "行为经济学中的“鸵鸟效应”显示：逃避看账单会让想象中的恐惧膨胀两倍。白天花 5 分钟平静记下真实数字，焦虑立刻下降一半（本工具仅作行为心理反思，非理财建议）。",
+    "zhS": "“账单数字只是中性事实，不是对我人品的审判。看清事实，我就立刻拿回了主动权。”",
+    "zhL": [
+      "选明天白天泡杯热茶，花 5 分钟看清实际总额并写在一张纸上。",
+      "一月前两周安排轻松有趣的“低消费清冰箱/居家周”平稳回血。",
+      "立刻取消 2 个年底不再需要的自动续费订阅。"
+    ],
+    "jaT": "強いお金の回避ストレス — 5分で事実だけ見て漠然不安を1月プランへ変えましょう",
+    "jaD": "行動経済学の「ダチョウ効果」では、明細を見ないほど想像の不安が膨らみます。明るい昼に5分数字を見るだけで心の重荷は半分になります（投資・金融助言ではありません）。",
+    "jaS": "「数字は自分を責める採点表ではなく、ただの事実。事実を見た瞬間に主導権は自分へ戻る。」",
+    "jaL": [
+      "明日の昼に温かい飲み物を用意し、5分だけ明細を確認して紙にメモします。",
+      "1月前半はゲーム感覚で楽しむ「軽めの節約・自炊ウィーク」を1週だけ設定しましょう。",
+      "不要な定期課金を今日2つ解約して固定費を軽くします。"
+    ],
+    "deT": "Hoher Geld-Vermeidungsstress — 5-Min-Klarheit ohne Scham statt Kopf-Panik",
+    "deD": "Der „Ostrich Effect“ zeigt: Wegschauen verdoppelt die gefühlte Angst. Ein ruhiger 5-Minuten-Blick bei Tageslicht halbiert den Druck sofort (keine Finanzberatung).",
+    "deS": "„Zahlen sind neutrale Fakten, kein Urteil über mich. Sobald ich klar hinsehe, habe ich wieder die Kontrolle.“",
+    "deL": [
+      "Schau morgen bei Tageslicht 5 Minuten ruhig auf die Gesamtsumme – ohne Selbstvorwürfe.",
+      "Plane im Januar eine entspannte „Low-Spend-Woche“ zum gemütlichen Ausgleich.",
+      "Kündige heute 2 ungenutzte Abos als sofortigen Rückenwind."
+    ],
+    "frT": "Forte évitement financier — 5 minutes de clarté sans honte pour reprendre la main",
+    "frD": "L’effet autruche montre qu’éviter le relevé double l’angoisse imaginée. Un coup d’œil posé de 5 minutes en journée divise le stress par deux (hors conseil financier).",
+    "frS": "« Les chiffres sont des faits neutres, pas un jugement sur ma valeur. Voir clair me rend aussitôt le pouvoir d’agir. »",
+    "frL": [
+      "Regardez calmement le total demain en journée pendant 5 minutes avec une boisson chaude.",
+      "Prévoyez une « semaine douce petit budget » en janvier pour rééquilibrer sereinement.",
+      "Coupez 2 abonnements dormants dès aujourd’hui."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "비필수 온라인 장바구니는 24시간 보류 규칙을 적용하세요.",
       "매주 일요일 15분 재정 점검 루틴을 고정하세요.",
       "1월 2일부터 아주 작은 금액이라도 자동이체를 걸어 추진력을 만드세요."
+    ],
+    "zhT": "轻度节后紧绷 — 一周轻松简朴节奏即可平滑回正",
+    "zhD": "情况完全可控，设定清晰的 1 月小额缓冲就能轻松安心。",
+    "zhS": "“温柔调整两周，就能清爽开启 2027。”",
+    "zhL": [
+      "为剩下来的节日送礼定一个温和透明的上限。",
+      "把 1 月前 10 天设为无冲动网购缓冲期。",
+      "记住：真正珍贵的回忆往往不靠贵重标价。"
+    ],
+    "jaT": "中程度の年末引き締め — 1月の軽い調整で十分整います",
+    "jaD": "十分コントロール可能です。少しのルール調整で安心して年を越せます。",
+    "jaS": "「1月の穏やかな2週間調整で、2027年を気持ちよく整える。」",
+    "jaL": [
+      "残りの年末年始出費にシンプルな上限を1つ決めます。",
+      "1月最初の10日間はネット衝動買いお休み期間にしましょう。",
+      "大切な思い出は金額の大小ではないことを思い出してください。"
+    ],
+    "deT": "Leichte Feiertags-Spannung — Mit einer ruhigen Januar-Woche entspannt ausgleichen",
+    "deD": "Alles ist steuerbar; ein kleiner Januar-Puffer bringt rasch Ruhe zurück.",
+    "deS": "„Zwei entspannte, bewusste Wochen reichen für einen klaren Start in 2027.“",
+    "deL": [
+      "Setze für restliche Einkäufe eine klare, freundliche Obergrenze.",
+      "Gönne dir 10 Tage ohne spontanes Online-Shopping Anfang Januar.",
+      "Erinnere dich: Echte Wärme entsteht durch Zeit, nicht Preisschilder."
+    ],
+    "frT": "Légère tension post-fêtes — Une semaine simple en janvier suffit à rééquilibrer",
+    "frD": "La situation reste maîtrisée ; un petit tampon calme en janvier suffira.",
+    "frS": "« Deux semaines conscientes et simples suffisent pour bien lancer 2027. »",
+    "frL": [
+      "Fixez un plafond clair et serein pour les derniers achats.",
+      "Offrez-vous 10 jours sans achats impulsifs début janvier.",
+      "Souvenez-vous : les meilleurs souvenirs ne dépendent pas du prix."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "12월 31일 전 연간 자동결제 항목을 한 번 점검하세요.",
       "1월에 죄책감 없이 즐길 작은 여가 예산을 따로 배정하세요.",
       "분기마다 2027 비상금 버퍼를 가볍게 확인하세요."
+    ],
+    "zhT": "平静透明的金钱边界 — 安心享受年末温暖",
+    "zhD": "你的预算清晰、心态平和，没有被消费内疚或攀比绑架。",
+    "zhS": "“清晰的边界让我既能大方分享，也能安稳入眠。”",
+    "zhL": [
+      "保持当前轻松愉快的消费节奏。",
+      "把年末预算的小心得记下来明年直接复用。",
+      "无愧疚地享受每一份真心准备的温暖。"
+    ],
+    "jaT": "穏やかで明確なお金の境界 — 安心して年末年始を楽しめています",
+    "jaD": "見栄や罪悪感に振り回されず、納得感のある良いバランスです。",
+    "jaS": "「明確な境界があるからこそ、心から贈り物も休息も楽しめる。」",
+    "jaL": [
+      "今の落ち着いた管理リズムをそのまま保ちましょう。",
+      "うまくいった工夫を来年用に1行メモしておきます。",
+      "罪悪感なく年末年始の温かな時間を味わってください。"
+    ],
+    "deT": "Ruhige finanzielle Klarheit — Entspannt durch die Feiertage",
+    "deD": "Du bleibst klar in deinen Grenzen und genießt die Zeit ohne Reue.",
+    "deS": "„Klare Grenzen erlauben mir Großzügigkeit und ruhigen Schlaf zugleich.“",
+    "deL": [
+      "Behalte deinen ruhigen, klaren Überblick bei.",
+      "Notiere kurz, was dieses Jahr gut funktioniert hat.",
+      "Genieße die Feiertage ganz ohne schlechtes Gewissen."
+    ],
+    "frT": "Sérénité financière claire — Fêtes vécues sans culpabilité",
+    "frD": "Vos limites sont claires et vous profitez pleinement sans pression.",
+    "frS": "« Des limites claires me permettent d’offrir avec joie et de dormir en paix. »",
+    "frL": [
+      "Conservez votre suivi simple et apaisé.",
+      "Notez une astuce réussie à réutiliser l’an prochain.",
+      "Profitez de chaque moment chaleureux l’esprit léger."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "holiday-spending-financial-calm-reset",
         filename: "dopabrain-holiday-spending-financial-calm-reset-card.png",
         badge: "2026–2027 FINANCIAL WELLNESS • SPENDING GUILT & MONEY CALM",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#10b981",
         accent2: "#0ea5e9"
       });

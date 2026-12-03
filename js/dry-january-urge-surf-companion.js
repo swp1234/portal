@@ -439,27 +439,47 @@
   {
     "id": "five_pm_transition",
     "en": "5 PM Decompression Reflex — Reaching for a drink, snack, or scroll to mark \"work is over\"",
-    "ko": "퇴근 전환 반사 — \"하루 끝났다\"는 신호로 술·야식·숏폼을 자동적으로 찾음"
+    "ko": "퇴근 전환 반사 — \"하루 끝났다\"는 신호로 술·야식·숏폼을 자동적으로 찾음",
+    "zh": "下午五点下班切换反射 — 习惯用酒、夜宵或刷屏标记“今天结束了”",
+    "ja": "夕方5時の退勤反射 — 「一日終わり」の合図としてお酒・間食・SNSに手が伸びる",
+    "de": "17-Uhr-Feierabend-Reflex — Automatischer Griff zu Drink, Snack oder Feed als Abschluss-Signal",
+    "fr": "Réflexe de décompression à 17h — Verre, grignotage ou scroll pour marquer la fin de journée"
   },
   {
     "id": "halt_load",
     "en": "HALT Overload — Hungry, Angry, Lonely, or Tired amplifying an ordinary habit cue",
-    "ko": "HALT 누적 — 배고픔·화남·외로움·피로가 겹쳐 충동이 평소보다 2배 강해짐"
+    "ko": "HALT 누적 — 배고픔·화남·외로움·피로가 겹쳐 충동이 평소보다 2배 강해짐",
+    "zh": "HALT 负荷叠加 — 饥饿、烦躁、孤独或疲惫把普通习惯触发放大两倍",
+    "ja": "HALT負荷の蓄積 — 空腹・怒り・孤独・疲労が重なり衝動が通常の2倍になる",
+    "de": "HALT-Überlastung — Hunger, Ärger, Einsamkeit oder Müdigkeit verstärken jeden Reiz",
+    "fr": "Surcharge HALT — Faim, colère, solitude ou fatigue qui doublent l’intensité de l’envie"
   },
   {
     "id": "social_mirroring",
     "en": "Social Mirroring — Feeling awkward holding an empty hand when others drink or snack",
-    "ko": "모임 동조 압박 — 주변 사람들이 마시거나 먹을 때 빈손이 어색함"
+    "ko": "모임 동조 압박 — 주변 사람들이 마시거나 먹을 때 빈손이 어색함",
+    "zh": "社交镜像压力 — 别人在喝或在吃时，空手坐着觉得尴尬",
+    "ja": "周囲への同調プレッシャー — 周りが飲んだり食べたりする中、手持ち無沙汰で気まずい",
+    "de": "Soziales Spiegeln — Unbehagen mit leeren Händen, wenn andere trinken oder snacken",
+    "fr": "Effet miroir social — Malaise d’avoir les mains vides quand les autres boivent ou grignotent"
   },
   {
     "id": "emotional_numbing",
     "en": "Stress Numbing Pull — Wanting instant off-switch relief from an annoying day",
-    "ko": "감정 마비 욕구 — 짜증 나고 고단한 하루를 즉각 덮어 줄 자극을 원함"
+    "ko": "감정 마비 욕구 — 짜증 나고 고단한 하루를 즉각 덮어 줄 자극을 원함",
+    "zh": "情绪麻痹拉力 — 烦躁劳累后渴望立刻按下“一键关机”的即时刺激",
+    "ja": "感情マヒへの欲求 — つらい一日を即座に忘れさせる強い刺激を欲しがる",
+    "de": "Stress-Betäubungszug — Wunsch nach einem sofortigen Aus-Schalter nach einem nervigen Tag",
+    "fr": "Envie d’anesthésie émotionnelle — Chercher un bouton off immédiat après une journée pénible"
   },
   {
     "id": "forever_pressure",
     "en": "\"30 Days Feels Too Long\" — Thinking about the whole month instead of just tonight",
-    "ko": "한 달 전체 압박 — 오늘 밤 하루가 아니라 남은 30일 전체를 떠올리며 지침"
+    "ko": "한 달 전체 압박 — 오늘 밤 하루가 아니라 남은 30일 전체를 떠올리며 지침",
+    "zh": "“30 天太漫长”压迫感 — 总想着整个月而非只过好今晚",
+    "ja": "「30日は長すぎる」圧迫感 — 今夜一日ではなく残り1か月全体を想像して疲れる",
+    "de": "„30 Tage sind zu lang“-Druck — An den ganzen Monat statt nur an heute Abend denken",
+    "fr": "Pression du « 30 jours, c’est trop long » — Penser à tout le mois au lieu de ce soir seulement"
   }
 ];
   var TIERS = {
@@ -479,6 +499,38 @@
       "지금 HALT(배고픔·피로)를 먼저 점검하고 물 한 잔이나 가벼운 식사로 허기를 채우세요.",
       "\"평생 참기\" 대신 \"딱 10분 뒤에 다시 결정하기\" 타이머를 켜세요.",
       "방을 옮기거나 찬물로 세수해 자동 습관 고리를 물리적으로 끊으세요."
+    ],
+    "zhT": "冲动浪峰顶点 — 先延迟 10 分钟、切换感官，静待浪头自然回落",
+    "zhD": "心理学家 Alan Marlatt 的“冲动冲浪”研究表明：不硬抗、仅观察并更换感官刺激，急性冲动通常在 10–15 分钟内自行见顶回落。",
+    "zhS": "“我不必和这股冲动硬碰硬。它只是一道 10 分钟的神经浪潮——现在喝一杯冰气泡水，10 分钟后再决定。”",
+    "zhL": [
+      "先检查 HALT（饿/累），喝一大杯水或吃点正经食物压下生理缺口。",
+      "别想“坚持一辈子”，只开启一个“10 分钟后再决定”的倒计时。",
+      "立刻换个房间或用冷水洗把脸，从物理上打断自动驾驶回路。"
+    ],
+    "jaT": "衝動の波のピーク — まず10分だけ先延ばしし、感覚を切り替えて波をやり過ごす",
+    "jaD": "アラン・マーラットの「アージ・サーフィン」研究では、衝動と戦わず10〜15分観察し別刺激を与えると、波のように自然に引くことが示されています。",
+    "jaS": "「衝動と戦わなくていい。ただの10分間の波だ——今すぐ冷たい炭酸水を飲み、10分後に決め直そう。」",
+    "jaL": [
+      "まずHALT（空腹・疲労）を確認し、水や軽い食事で身体の不足を満たす。",
+      "「一生我慢」ではなく「10分後に再判断」タイマーをセットする。",
+      "部屋を移動するか冷水で顔を洗い、自動習慣ループを物理的に断ち切る。"
+    ],
+    "deT": "Verlangens-Spitze — 10 Minuten verzögern, Sinneseindruck wechseln & Welle absurfend abwarten",
+    "deD": "Alan Marlatts Urge-Surfing-Forschung zeigt: Akute Impulse erreichen ihren Gipfel und flauen in 10–15 Minuten von selbst ab, wenn man sie ohne Handeln beobachtet.",
+    "deS": "„Ich muss nicht gegen diesen Impuls kämpfen. Es ist nur eine 10-Minuten-Welle – ich trinke jetzt kaltes Sprudelwasser und entscheide in 10 Minuten neu.“",
+    "deL": [
+      "Zuerst HALT (Hunger/Müdigkeit) prüfen und ein großes Glas Wasser oder echten Snack nehmen.",
+      "Statt „für immer“ nur einen 10-Minuten-Aufschub-Timer starten.",
+      "Kurz den Raum wechseln oder kaltes Wasser ins Gesicht spritzen, um den Autopilot zu stoppen."
+    ],
+    "frT": "Pic de la vague d’envie — Différez 10 minutes, changez de sensation et laissez la crête retomber",
+    "frD": "Les recherches d’Alan Marlatt montrent qu’une envie aiguë culmine puis retombe naturellement en 10 à 15 minutes si on l’observe sans céder.",
+    "frS": "« Je n’ai pas à combattre cette envie. C’est une vague de 10 minutes : je bois une boisson fraîche et je réévalue ensuite. »",
+    "frL": [
+      "Vérifiez d’abord HALT (faim/fatigue) avec un grand verre d’eau ou une collation réelle.",
+      "Lancez un simple minuteur de 10 minutes au lieu de penser à « pour toujours ».",
+      "Changez de pièce ou passez de l’eau fraîche sur le visage pour casser le pilote automatique."
     ]
   },
   "mid": {
@@ -497,6 +549,38 @@
       "좋아하는 무알코올 음료·탄산수·허브티를 가장 눈에 띄는 곳에 준비해 두세요.",
       "12시간 뒤 내일 아침 7시의 상쾌한 기분을 10초만 먼저 상상해 보세요.",
       "30일 전체를 세지 말고 \"딱 오늘 밤 하루만\"에 집중하세요."
+    ],
+    "zhT": "可控拉力 — 在下午五点提前备好你的替代切换仪式",
+    "zhD": "一月大多数破戒都发生在下班到晚饭间的 30 分钟过渡窗。手里提前备好可触碰的替代品，就无需硬拼意志力。",
+    "zhS": "“今晚我不是在剥夺自己，而是用 10 分钟的刺激，换明天清晨清醒通透的自己。”",
+    "zhL": [
+      "把你最喜欢的无酒精饮品、气泡水或花茶冰镇放在一眼可见之处。",
+      "把画面快进 12 小时：想象明天早上 7 点神清气爽的感觉。",
+      "只专注“就今晚这一晚”，不要去倒数剩下的 30 天。"
+    ],
+    "jaT": "コントロール可能な引き — 夕方5時の代替リチュアルを先に準備しておく",
+    "jaD": "1月の挫折の大半は退勤直後の30分間に起きます。手に持てる代替ルーティンを先に用意すれば意志力を使わずに越えられます。",
+    "jaS": "「今夜我慢しているのではなく、10分の刺激と引き換えに明朝の澄んだコンディションを選んでいる。」",
+    "jaL": [
+      "お気に入りのノンアル飲料や炭酸水・ハーブティーを一番目立つ場所に冷やしておく。",
+      "12時間後の明朝7時の爽快な目覚めを10秒だけ先に想像する。",
+      "30日全体を数えず「今夜だけ」に集中する。"
+    ],
+    "deT": "Gut steuerbarer Zug — Halte dein 17-Uhr-Ersatzritual griffbereit",
+    "deD": "Die meisten Januar-Ausrutscher passieren im 30-Minuten-Übergang nach Feierabend. Ein vorbereiteter haptischer Ersatz spart Willenskraft.",
+    "deS": "„Ich verzichte heute nicht – ich tausche einen 10-Minuten-Kick gegen einen klaren Kopf morgen früh.“",
+    "deL": [
+      "Lieblings-Zero-Proof-Drink, Sprudel oder Kräutertee sichtbar kaltstellen.",
+      "Den Film 12 Stunden vorspulen: Wie fühlt sich morgen früh 7 Uhr an?",
+      "Nur auf heute Abend fokussieren statt 30 Tage herunterzuzählen."
+    ],
+    "frT": "Tension gérable — Préparez votre rituel de remplacement dès 17h",
+    "frD": "La majorité des écarts de janvier surviennent dans les 30 minutes entre le travail et le dîner. Un substitut prêt d’avance évite d’épuiser la volonté.",
+    "frS": "« Je ne me prive pas ce soir : j’échange 10 minutes de soulagement contre un réveil clair demain matin. »",
+    "frL": [
+      "Gardez une boisson sans alcool ou infusion fraîche bien en vue.",
+      "Avancez mentalement de 12 heures pour ressentir votre forme demain à 7h.",
+      "Concentrez-vous uniquement sur « juste ce soir » plutôt que sur 30 jours."
     ]
   },
   "high": {
@@ -515,6 +599,38 @@
       "이번 주 느낀 수면·컨디션 변화 1가지를 메모해 두세요.",
       "절약한 비용으로 나를 위한 건강한 경험 1가지를 선물하세요.",
       "심한 금단 증상이 있다면 반드시 의료 전문가와 상담하세요."
+    ],
+    "zhT": "稳健重置势头 — 新的平静奖励回路正在扎根",
+    "zhD": "大脑正在学会把安稳夜晚、深度睡眠和清晨活力识别为更有价值的新奖励。",
+    "zhS": "“每一个清醒的清晨，都是 2027 新节律正在奏效的铁证。”",
+    "zhL": [
+      "记录本周感受到的 1 个睡眠或精力升级细节。",
+      "把省下来的花费投入到 1 次真正愉悦健康的体验里。",
+      "如出现明显躯体戒断反应，请务必咨询专业医生。"
+    ],
+    "jaT": "安定したリセット軌道 — 新しい報酬ループが定着しつつあります",
+    "jaD": "脳が刺激の代わりに深い睡眠と爽やかな朝を新しい報酬として学習しています。",
+    "jaS": "「すっきり目覚める毎朝が、2027年の新しいリズムが機能している証拠だ。」",
+    "jaL": [
+      "今週感じた睡眠や体調のプラス変化を1つメモする。",
+      "節約できた分を自分のための心地よい体験に投資する。",
+      "強い離脱症状がある場合は必ず医療機関へ相談する。"
+    ],
+    "deT": "Stabiler Reset-Schwung — Neue Belohnungsschleife greift",
+    "deD": "Dein Gehirn lernt gerade, dass ruhigere Abende besseren Schlaf und mehr Morgenenergie liefern.",
+    "deS": "„Jeder klare Morgen beweist, dass mein neuer 2027-Rhythmus funktioniert.“",
+    "deL": [
+      "Ein konkretes Schlaf- oder Energie-Upgrade dieser Woche notieren.",
+      "Gespartes Geld in ein echtes Wohlfühl-Erlebnis investieren.",
+      "Bei körperlichen Entzugssymptomen immer ärztliche Hilfe hinzuziehen."
+    ],
+    "frT": "Élan de reset stable — Une nouvelle boucle de récompense s’installe",
+    "frD": "Votre cerveau apprend que des soirées calmes offrent un sommeil profond et une énergie matinale supérieure.",
+    "frS": "« Chaque matin clair prouve que mon nouveau rythme 2027 fonctionne. »",
+    "frL": [
+      "Notez une amélioration concrète de sommeil ou d’énergie cette semaine.",
+      "Réinvestissez l’argent économisé dans une expérience saine et joyeuse.",
+      "En cas de symptômes physiques de sevrage, consultez toujours un médecin."
     ]
   }
 };
@@ -529,6 +645,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -554,7 +671,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -591,13 +708,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -611,7 +728,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -698,18 +815,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "dry-january-urge-surf-companion",
         filename: "dopabrain-dry-january-urge-surf-companion-card.png",
         badge: "2027 JANUARY RESET • DRY JANUARY & 10-MIN URGE SURFER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#14b8a6",
         accent2: "#6366f1"
       });
