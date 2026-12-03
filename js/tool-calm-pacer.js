@@ -397,7 +397,17 @@
     'bedtime-revenge-procrastination-phone-drop': 90,
     'social-flex-ragebait-envy-detox': 180,
     'comment-section-argument-rage-exit': 90,
-    'sunday-night-dread-monday-cortisol-reset': 300
+    'sunday-night-dread-monday-cortisol-reset': 300,
+    'meme-coin-rugpull-sunk-cost-exit': 600,
+    'stock-earnings-gamble-fomo-pause': 600,
+    'crypto-whale-alert-doomcheck-stopper': 300,
+    'breadcrumbing-mixed-signals-truth-check': 300,
+    'stalking-ex-social-media-detox-lock': 300,
+    'jealousy-partner-phone-check-pause': 300,
+    'reels-tiktok-comparison-body-money-reset': 180,
+    'late-night-food-delivery-dopamine-pause': 300,
+    'gacha-lootbox-one-more-pull-stopper': 300,
+    'burnout-rage-quit-email-cooldown': 600
   };
 
   var COOLDOWN_I18N = {

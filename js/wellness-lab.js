@@ -2048,7 +2048,7 @@
       ru: ["Конструктор мирных правил для соседей по квартире","Договоритесь о посуде, тишине и гостях доброжелательно и без пассивной агрессии."] },
     { slug: 'group-chat-drama-mute-boundary', cat: 'relationships', emoji: '🔇', tag: 'Chat Calm',
       en: ["Overwhelming Group-Chat Noise & Mute Boundary Plan","Silence 150-message group chaos politely with permanent mute, the Last-5-Lines rule, and DM cues."],
-      ko: ["시끄러운 단톡방 피로 완화 & 무음 경계 플래너","밀린 200개 단톡 알림 피로를 영구 무음·마지막 5줄 규칙·정중한 안내 문구로 해결하세요."],
+      ko: ["시끄러운 단톡방 피로 완화 & 무음 경계 플래너","밀린 210개 단톡 알림 피로를 영구 무음·마지막 5줄 규칙·정중한 안내 문구로 해결하세요."],
       ja: ["グループLINE・チャット疲れ緩和＆ミュート境界プラン","大量通知の疲労を常時ミュート・最後5行ルール・丁寧な一言で穏やかに整えます。"],
       zh: ["群聊轰炸疲惫缓解与礼貌静音边界计划","用永久免打扰、只看最后5条法则与温和说明，摆脱上百条未读群消息压力。"],
       es: ["Plan de Calma y Silencio para Grupos de Chat Abrumadores","Silencia grupos ruidosos sin culpa con la regla de los últimos 5 mensajes y aviso amable."],
@@ -2244,21 +2244,31 @@
     {"slug":"toxic-workplace-boss-text-boundary-shield","cat":"burnout","emoji":"💼","tag":"Boss Text Shield","en":["Late-Night Boss Text & Passive-Aggressive Slack Boundary Shield","Stomach knotted by a 9:40 PM \"Quick question...\" Slack or vague \"We need to talk tomorrow\" text? Cool threat-rumination fast and copy a polite, rock-solid boundary reply locally."],"ko":["퇴근 후 상사 카톡·압박 슬랙 불안 진정 & 정중한 선 긋기 멘트","밤늦은 업무 메시지와 애매한 압박 말투로 인한 불안을 진정시키고 프로페셔널한 경계 답장을 제공합니다."],"ja":["退勤後の上司連絡・夜間チャット不安リセット＆丁寧な境界フレーズ","夜間の業務連絡による動悸や考えすぎを鎮め、感じよく線引きする返信文を作成します。"],"zh":["下班后老板微信与工作群消息焦虑缓冲器","晚上9点收到“明天聊一下”心慌？本地平息职场反刍焦虑并复制体面边界回复。"],"es":["Escudo para Mensajes Nocturnos del Jefe y Límites en Slack","Calma la ansiedad laboral fuera de horario y copia una respuesta profesional y firme localmente."],"pt":["Escudo contra Mensagens Noturnas do Chefe e Limites no Slack","Alivie a ansiedade fora do expediente e copie uma resposta educada e firme localmente."],"de":["Feierabend-Schutzschild gegen späte Chef-Nachrichten & Slack","Stoppe Arbeitsgrübeln am Abend und kopiere eine höfliche, klare Antwort 100 % lokal."],"fr":["Bouclier Messages Tardifs du Boss & Droit à la Déconnexion","Calmez le stress professionnel du soir et copiez une réponse polie et ferme en local."],"id":["Perisai Chat Bos Larut Malam & Batasan Kerja Sehat","Redakan cemas pesan kerja di luar jam kantor dan salin balasan sopan yang tegas secara lokal."],"tr":["Mesai Dışı Patron Mesajı & Slack Sınır Kalkanı","Akşam gelen iş mesajlarının kaygısını azaltın ve nazik, net bir yanıt şablonu alın."],"hi":["देर रात बॉस मैसेज और ऑफिस स्लैक बाउंड्री शील्ड","ऑफिस के बाद आने वाले मैसेज की घबराहट शांत करें और विनम्र प्रोफेशनल जवाब पाएं।"],"ru":["Защита от вечерних сообщений начальника и выгорания","Успокойте тревогу от рабочих чатов после смены и скопируйте вежливый ответ локально."]},
     {"slug":"bedtime-revenge-procrastination-phone-drop","cat":"sleep","emoji":"🌙","tag":"Revenge Bedtime","en":["Revenge Bedtime Procrastination & \"5 More Minutes\" Phone-Drop Protocol","Exhausted all day yet stubbornly refusing to sleep at 1:30 AM because midnight is the only hour that feels truly yours? Break the autonomy-revenge loop and drop your phone gently."],"ko":["보복성 취침 미루기 & \"딱 5분만 더\" 폰 내려놓기 프로토콜","낮에 빼앗긴 내 시간을 밤에 보상받느라 잠을 미루는 루프를 90초 만에 부드럽게 해제합니다."],"ja":["リベンジ夜更かし＆「あと5分」スマホ手放しプロトコル","昼間の自由不足から深夜まで起きてしまう心理を解き、90秒で優しく入眠モードへ切り替えます。"],"zh":["报复性熬夜与“再刷5分钟”放下手机协议","白天没自由所以凌晨舍不得睡？90 秒打破熬夜补偿循环，温和切换音频入睡。"],"es":["Protocolo para Procrastinación Vengativa del Sueño","Rompe el bucle de \"5 minutos más\" a la 1 AM y deja el móvil suavemente en 90 segundos."],"pt":["Protocolo contra Procrastinação por Vingança na Hora de Dormir","Quebre o ciclo do \"só mais 5 minutos\" à 1h da manhã e largue o celular em 90s."],"de":["Revenge-Bedtime-Procrastination & Handy-Ablege-Protokoll","Durchbrich die „noch 5 Minuten“-Schleife um 1 Uhr nachts sanft in 90 Sekunden."],"fr":["Protocole Anti-Procrastination Vengeresse du Sommeil","Cassez la boucle « encore 5 minutes » à 1h du matin et posez le téléphone en 90s."],"id":["Protokol 90 Detik Letakkan HP & Atasi Revenge Bedtime","Putus kebiasaan \"5 menit lagi\" jam 1 pagi dan alihkan otak ke mode tidur tenang."],"tr":["İntikam Uyku Ertelemesi & 90 Sn Telefon Bırakma Protokolü","Gece 1’deki \"5 dakika daha\" döngüsünü nazikçe kırın ve uykuya geçiş yapın."],"hi":["रिवेंज बेडटाइम प्रोक्रेस्टिनेशन 90-सेकंड फोन-ड्रॉप प्रोटोकॉल","रात 1 बजे \"बस 5 मिनट और\" की आदत को कोमलता से तोड़ें और आराम से सोएं।"],"ru":["Протокол против «отложенного сна из мести» за 90 сек","Прервите цикл «ещё 5 минут» в час ночи и спокойно отложите телефон локально."]},
     {"slug":"comment-section-argument-rage-exit","cat":"focus","emoji":"🔥","tag":"Comment Rage Exit","en":["Online Comment-Section Argument & Keyboard-Warrior Rage Exit","Halfway through typing a furious 4-paragraph reply to an anonymous stranger on X, Reddit, YouTube, or Threads? Save your blood pressure and 45 minutes of focus in 60 seconds."],"ko":["악플·댓글 싸움 & 키보드 배틀 60초 탈출기","익명의 댓글에 화가 나서 반박 글을 쓰려 할 때 분노 알고리즘의 낚시를 끊고 60초 만에 평정심을 되찾습니다."],"ja":["SNSコメント欄の論争・怒り返信60秒エグジットツール","見知らぬ相手への長文反論を打つ前に、怒りアルゴリズムの罠を見抜き60秒で平穏を守ります。"],"zh":["评论区吵架与键盘侠愤怒 60 秒退出器","正准备打四段话反驳陌生杠精？本地发泄草稿、看清愤怒算法陷阱，60 秒保住好心情。"],"es":["Salida Rápida de 60s para Peleas en Comentarios Online","Descarta la respuesta furiosa a desconocidos y protege tu paz mental del rage-bait localmente."],"pt":["Saída de 60s para Brigas em Comentários Online","Largue o textão raivoso para estranhos e proteja seu foco do algoritmo de indignação."],"de":["60-Sek-Ausstieg aus Kommentar-Streit & Online-Wut","Verwirf wütende Antworten an Fremde und schütze deine Nerven vor Empörungs-Algorithmen."],"fr":["Sortie Rapide 60s Anti-Disputes en Commentaires","Effacez la réponse furieuse à un inconnu et privez l’algorithme de rage-bait de votre temps."],"id":["Keluar 60 Detik dari Debat Komentar & Emosi Online","Hapus draf balasan marah ke orang asing dan lindungi ketenangan dari algoritma rage-bait."],"tr":["Yorum Kavgası ve Klavye Öfkesinden 60 Sn Çıkış","Tanımadığınız kişilere öfkeli cevap yazmayı bırakın ve 60 saniyede sakinliğinizi koruyun."],"hi":["कमेंट-सेक्शन बहस और ऑनलाइन गुस्सा 60-सेकंड एग्जिट","अजनबियों से बहस का ड्राफ्ट छोड़ें और 60 सेकंड में अपनी शांति और समय बचाएं।"],"ru":["Выход из споров в комментариях за 60 секунд","Остановите гневный ответ незнакомцу и защитите фокус от алгоритмов возмущения локально."]},
-    {"slug":"sunday-night-dread-monday-cortisol-reset","cat":"anxiety","emoji":"🌅","tag":"Sunday Scaries","en":["Sunday Scaries & Monday Morning Cortisol 5-Min Reset","Chest tightening at 4 PM Sunday as weekend freedom fades and Monday meetings loom? Offload anticipatory anxiety into 1 tiny Monday opener and reclaim your Sunday night locally."],"ko":["일요일 밤 월요병(Sunday Scaries) & 코르티솔 5분 리셋","일요일 오후부터 치밀어 오르는 월요병 예기불안을 첫 10분 앵커와 5분 루틴으로 부드럽게 녹입니다."],"ja":["サザエさん症候群（日曜夜の憂鬱）＆月曜コルチゾール5分リセット","日曜夕方からの予期不安を「月曜朝の最初の10分タスク」で鎮め、日曜夜の休息を取り戻します。"],"zh":["周日晚间“周一恐惧症”与皮质醇 5 分钟重置","周日下午就开始焦虑周一工作？用“周一首个10分钟任务”关闭未完成焦虑，找回周日平静。"],"es":["Reset de 5 Min para la Ansiedad del Domingo (Sunday Scaries)","Disuelve el agobio anticipatorio del lunes con una micro-tarea de 10 minutos localmente."],"pt":["Reset de 5 Min para a Ansiedade de Domingo à Noite","Desarme o aperto no peito pré-segunda com uma tarefa de abertura de 10 minutos localmente."],"de":["5-Min-Reset gegen Sunday Scaries & Montags-Cortisol","Löse sonntägliche Vorab-Anspannung mit einer kleinen 10-Minuten-Montagsaufgabe lokal."],"fr":["Reset 5 Min Anti-Blues du Dimanche Soir (Sunday Scaries)","Apaisez l’angoisse du lundi avec une micro-tâche d’ouverture de 10 minutes en local."],"id":["Reset 5 Menit Sunday Scaries & Cemas Hari Senin","Redakan cemas Minggu malam dengan satu tugas pembuka 10 menit secara lokal."],"tr":["Pazar Sendromu & Pazartesi Kortizolü 5 Dk Reset","Pazar akşamı kaygısını tek bir 10 dakikalık Pazartesi açılış göreviyle yerel olarak azaltın."],"hi":["संडे स्केरीज़ और मंडे कॉर्टिसोल 5-मिनट रीसेट","रविवार शाम की घबराहट को सोमवार के पहले 10-मिनट कार्य के साथ लोकल शांत करें।"],"ru":["5-минутный сброс воскресной тревоги перед понедельником","Снимите предвкушающий стресс воскресного вечера с помощью одной 10-минутной задачи локально."]}
+    {"slug":"sunday-night-dread-monday-cortisol-reset","cat":"anxiety","emoji":"🌅","tag":"Sunday Scaries","en":["Sunday Scaries & Monday Morning Cortisol 5-Min Reset","Chest tightening at 4 PM Sunday as weekend freedom fades and Monday meetings loom? Offload anticipatory anxiety into 1 tiny Monday opener and reclaim your Sunday night locally."],"ko":["일요일 밤 월요병(Sunday Scaries) & 코르티솔 5분 리셋","일요일 오후부터 치밀어 오르는 월요병 예기불안을 첫 10분 앵커와 5분 루틴으로 부드럽게 녹입니다."],"ja":["サザエさん症候群（日曜夜の憂鬱）＆月曜コルチゾール5分リセット","日曜夕方からの予期不安を「月曜朝の最初の10分タスク」で鎮め、日曜夜の休息を取り戻します。"],"zh":["周日晚间“周一恐惧症”与皮质醇 5 分钟重置","周日下午就开始焦虑周一工作？用“周一首个10分钟任务”关闭未完成焦虑，找回周日平静。"],"es":["Reset de 5 Min para la Ansiedad del Domingo (Sunday Scaries)","Disuelve el agobio anticipatorio del lunes con una micro-tarea de 10 minutos localmente."],"pt":["Reset de 5 Min para a Ansiedade de Domingo à Noite","Desarme o aperto no peito pré-segunda com uma tarefa de abertura de 10 minutos localmente."],"de":["5-Min-Reset gegen Sunday Scaries & Montags-Cortisol","Löse sonntägliche Vorab-Anspannung mit einer kleinen 10-Minuten-Montagsaufgabe lokal."],"fr":["Reset 5 Min Anti-Blues du Dimanche Soir (Sunday Scaries)","Apaisez l’angoisse du lundi avec une micro-tâche d’ouverture de 10 minutes en local."],"id":["Reset 5 Menit Sunday Scaries & Cemas Hari Senin","Redakan cemas Minggu malam dengan satu tugas pembuka 10 menit secara lokal."],"tr":["Pazar Sendromu & Pazartesi Kortizolü 5 Dk Reset","Pazar akşamı kaygısını tek bir 10 dakikalık Pazartesi açılış göreviyle yerel olarak azaltın."],"hi":["संडे स्केरीज़ और मंडे कॉर्टिसोल 5-मिनट रीसेट","रविवार शाम की घबराहट को सोमवार के पहले 10-मिनट कार्य के साथ लोकल शांत करें।"],"ru":["5-минутный сброс воскресной тревоги перед понедельником","Снимите предвкушающий стресс воскресного вечера с помощью одной 10-минутной задачи локально."]},
+    {"slug":"meme-coin-rugpull-sunk-cost-exit","cat":"anxiety","emoji":"📉","tag":"Sunk Cost","en":["Meme Coin & Bag-Holding Sunk-Cost Bias Reality Check","Staring at a -70% altcoin or meme-coin bag wondering whether to double down just to break even? Separate sunk-cost illusion from rational boundaries locally."],"ko":["밈코인·물타기 매몰비용 현실 점검","-70% 하락한 종목을 본전 심리로 계속 물타기하기 전, 매몰비용 편향과 감정적 배팅 신호를 점검합니다."],"ja":["ミームコイン塩漬け・サンクコスト現実チェック","元本回復への執着でナンピン買いを続ける前に、サンクコストバイアスを冷静に点検します。"],"zh":["迷因币补仓与沉没成本偏误自检","在“回本就走”的执念驱使下继续加仓前，识别沉没成本错觉与情绪化摊平冲动。"],"es":["Chequeo de Sesgo de Costo Hundido en Cripto","Separa la ilusión de recuperar lo perdido de tus límites racionales antes de promediar a la baja."],"pt":["Checagem de Viés de Custo Afundado em Cripto","Separe a ilusão do empate dos seus limites racionais antes de aportar mais por impulso."],"de":["Meme-Coin- & Sunk-Cost-Realitätscheck","Trenne die Break-even-Illusion von klaren Grenzen, bevor du emotional nachkaufst."],"fr":["Bilan Biais des Coûts Irrécupérables Crypto","Distinguez l’illusion du point mort de vos limites rationnelles avant de moyenner à la baisse."],"id":["Cek Bias Sunk-Cost Koin Meme","Pisahkan ilusi balik modal dari batas rasional sebelum menambah dana secara emosional."],"tr":["Meme Coin Batık Maliyet Yanılgısı Kontrolü","Duygusal ortalama düşürmeden önce başa baş yanılsamasını net sınırlardan ayırın."],"hi":["मीम कॉइन संक-कॉस्ट बायस रियलिटी चेक","भावनात्मक एवरेजिंग से पहले ब्रेक-ईवन भ्रम और स्पष्ट सीमाओं में अंतर करें।"],"ru":["Проверка ловушки невозвратных затрат в крипте","Отделите иллюзию «выйти в ноль» от трезвых границ до импульсивного усреднения."]},
+    {"slug":"stock-earnings-gamble-fomo-pause","cat":"anxiety","emoji":"🎰","tag":"Earnings FOMO","en":["Stock Earnings & Options Gamble Impulse Pause","Tempted to place a last-minute earnings lottery bet or short-dated options gamble before market close? Separate entertainment adrenaline from calm decision-making locally."],"ko":["실적발표·옵션 도박 충동 멈춤기","장 마감 직전 실적 베팅·단기 옵션 스릴에 휩쓸리기 전, 도파민 도박 심리와 10분 쿨다운을 점검합니다."],"ja":["決算ギャンブル・オプション衝動ポーズ","引け直前の決算ギャンブルや短期オプション衝動を、ドーパミン心理の観点からクールダウンします。"],"zh":["财报赌博与期权冲动暂停器","在收盘前押注财报彩票或末日期权前，识别刺激成瘾信号并启动冷静缓冲。"],"es":["Pausa de Impulso en Apuestas de Resultados","Separa la adrenalina de lotería de tus decisiones tranquilas antes del cierre del mercado."],"pt":["Pausa de Impulso em Apostas de Balanço","Separe a adrenalina de loteria das decisões calmas antes do fechamento do mercado."],"de":["Earnings- & Options-Zock-Impulspause","Trenne Lotterie-Adrenalin von klarem Denken vor dem Börsenschluss."],"fr":["Pause Impulsion Paris de Résultats & Options","Séparez l’adrénaline de loterie de votre lucidité avant la clôture du marché."],"id":["Jeda Impuls Taruhan Laporan Laba Saham","Bedakan adrenalin lotre dari keputusan tenang sebelum pasar tutup."],"tr":["Bilanço ve Opsiyon Kumarı Dürtü Molası","Piyasa kapanmadan piyango adrenalinini sakin kararlıktan ayırın."],"hi":["अर्निंग्स व ऑप्शंस गैंबल इम्पल्स पॉज़","बाज़ार बंद होने से पहले लॉटरी एड्रेनालिन और शांत निर्णय को अलग करें।"],"ru":["Пауза импульса ставок на отчётность","Отделите азартный адреналин от трезвого выбора до закрытия рынка."]},
+    {"slug":"crypto-whale-alert-doomcheck-stopper","cat":"focus","emoji":"📲","tag":"24/7 Ticker","en":["24/7 Crypto Ticker & Whale-Alert Doomcheck Stopper","Unlocking your phone every 6 minutes to check 24/7 price tickers, funding rates, and whale alerts? Quantify your attention tax and build a calm check-in schedule locally."],"ko":["24시간 시세·고래 알림 중독 끊기","6분마다 시세 앱과 고래 알림을 열어보는 주의력 분산을 진단하고 하루 1~2회 확인 루틴으로 전환합니다."],"ja":["24時間チャート・クジラ通知チェック依存ストッパー","数分おきに価格アプリを開く注意力コストを可視化し、1日1〜2回の確認習慣へ整えます。"],"zh":["24小时行情与巨鲸提醒刷屏戒断器","量化每隔几分钟刷一次价格与推送的注意力损耗，建立每天固定时段查看边界。"],"es":["Freno de Revisión Compulsiva de Precios 24/7","Cuantifica la pérdida de enfoque por alertas constantes y fija horarios sanos de consulta."],"pt":["Freio de Checagem Compulsiva de Cotações 24/7","Meça o custo mental de alertas constantes e crie janelas calmas de consulta."],"de":["24/7-Ticker- & Whale-Alert-Check-Stopper","Messe deinen Fokusverlust durch Dauer-Kurschecks und plane ruhige Prüffenster."],"fr":["Coupe-Circuit Consultation 24/7 des Cours & Alertes","Mesurez la taxe attentionnelle des alertes continues et fixez des créneaux calmes."],"id":["Penghenti Cek Harga & Alert 24/7","Ukur beban fokus akibat cek grafik terus-menerus dan atur jadwal tenang harian."],"tr":["7/24 Fiyat ve Balina Uyarısı Kontrol Durdurucu","Sürekli grafik bakmanın dikkat maliyetini ölçün ve sakin kontrol saatleri belirleyin."],"hi":["24/7 टिकर व व्हेल-अलर्ट चेक स्टॉपर","बार-बार भाव देखने की ध्यान-क्षति मापें और शांत समय-सीमा तय करें।"],"ru":["Стоп-кран проверок котировок и алертов 24/7","Оцените потерю фокуса от постоянных уведомлений и задайте спокойное расписание."]},
+    {"slug":"breadcrumbing-mixed-signals-truth-check","cat":"relationships","emoji":"🍞","tag":"Breadcrumbing","en":["Breadcrumbing & Intermittent-Reward Reality Check","Getting random \"hey stranger\" texts or story likes with zero real plans? Decode intermittent reinforcement hooks and build a clear self-respect boundary locally."],"ko":["어장관리·희망고문 패턴 팩트체크","약속 없이 가끔 오는 안부·스토리 좋아요의 간헐적 강화 심리를 해독하고 품위 있는 경계 문장을 만듭니다."],"ja":["キープ・思わせぶり（ブレッドクラミング）現実チェック","約束のない気まぐれ連絡による間欠強化を見抜き、自分を守る境界フレーズを作成します。"],"zh":["暧昧吊胃口与间歇性奖励现实核查","识别只给甜头不给承诺的“面包屑”套路，摆脱间歇强化消耗并生成体面边界话术。"],"es":["Chequeo de Breadcrumbing y Señales Mixtas","Identifica el refuerzo intermitente sin compromiso real y define límites con dignidad."],"pt":["Checagem de Breadcrumbing e Migalhas Afetivas","Decodifique o reforço intermitente e crie limites claros de autorrespeito."],"de":["Breadcrumbing- & Mixed-Signals-Realitätscheck","Erkenne intermittierende Verstärkung ohne echte Taten und formuliere klare Grenzen."],"fr":["Bilan Breadcrumbing & Signaux Contradictoires","Décodez le renforcement intermittent sans actes concrets et posez des limites claires."],"id":["Cek Realitas Breadcrumbing & Sinyal Campuran","Kenali pola perhatian sepotong-sepotong tanpa komitmen nyata dan susun batas tegas."],"tr":["Breadcrumbing ve Karışık Sinyal Gerçeklik Kontrolü","Aralıklı ilgi tuzağını fark edin ve kendinize saygılı net bir sınır oluşturun."],"hi":["ब्रेडक्रंबिंग व मिक्स्ड सिग्नल्स रियलिटी चेक","रुक-रुक कर मिलने वाले ध्यान के जाल को समझें और स्पष्ट सीमा तय करें।"],"ru":["Проверка «хлебных крошек» в отношениях","Распознайте ловушку переменного внимания без реальных шагов и задайте границы."]},
+    {"slug":"stalking-ex-social-media-detox-lock","cat":"relationships","emoji":"🕵️","tag":"Ex-Stalking","en":["Ex-Partner Social Media Stalking Detox Lock","Urge to check an ex’s Instagram stories, follower count, or mutual friends’ tags? Break the self-hurting surveillance loop and protect your healing streak locally."],"ko":["전애인 인스타·SNS 염탐 차단 락","스토리·팔로워·공통 지인 태그를 몰래 확인하며 상처를 덧내는 루프를 끊고 5분 쿨다운과 회복 스크립트를 제공합니다."],"ja":["元恋人のSNS監視（ストーキング）デトックスロック","ストーリーやフォロワー変化を覗いて傷を広げるループを断ち、回復ストリークを守ります。"],"zh":["前任社交动态窥屏戒断锁","打断半夜偷看前任动态、粉丝列表与点赞记录的自伤循环，守护分手复原进度。"],"es":["Bloqueo Detox para Dejar de Revisar Redes de tu Ex","Detén el impulso de revisar historias o seguidores y protege tu proceso de sanación."],"pt":["Trava Detox para Parar de Stalkear Ex nas Redes","Quebre o ciclo de checar stories e seguidores e proteja sua paz emocional."],"de":["Ex-Social-Media-Stalking-Detox-Lock","Stoppe den Drang, Storys und Follower zu prüfen, und schütze deinen Heilungsprozess."],"fr":["Verrou Détox anti-Stalking Réseaux de son Ex","Brisez le réflexe de surveiller stories ou abonnés et protégez votre guérison."],"id":["Kunci Detoks Berhenti Stalking Medsos Mantan","Putus dorongan mengecek story atau pengikut mantan demi ketenangan hati."],"tr":["Eski Sevgili Sosyal Medya Stalk Detoks Kilidi","Hikaye ve takipçi bakma dürtüsünü kırın ve iyileşme sürecinizi koruyun."],"hi":["एक्स सोशल मीडिया स्टॉकिंग डिटॉक्स लॉक","स्टोरी व फॉलोअर्स देखने की आदत तोड़ें और अपनी मानसिक शांति बचाएं।"],"ru":["Детокс-замок от слежки за бывшим в соцсетях","Остановите порыв проверять сторис и подписки, чтобы не ранить себя снова."]},
+    {"slug":"jealousy-partner-phone-check-pause","cat":"relationships","emoji":"🔐","tag":"Trust Impulse","en":["Partner Phone-Check & Jealousy Impulse Pause","Feeling a sudden spike to snoop on your partner’s phone, messages, or location? Cool acute attachment alarm and choose honest direct communication over secret checking locally."],"ko":["연인 폰 몰래보기·의심 충동 브레이커","불안감 때문에 연인의 휴대폰·메시지를 확인하려는 충동을 5분 멈추고, 신뢰를 지키는 솔직한 표현 문장으로 전환합니다."],"ja":["恋人のスマホチェック・嫉妬衝動ポーズ","不安からパートナーの携帯を覗きたくなる衝動を5分止め、信頼を守る素直な伝え方へ切り替えます。"],"zh":["查伴侣手机冲动与嫉妒暂停器","在不安驱使下想偷看伴侣手机或定位前冷静 5 分钟，区分依恋警报与事实并生成坦诚沟通话术。"],"es":["Pausa de Impulso de Revisar el Teléfono de tu Pareja","Calma la alarma ansiosa antes de espiar y elige una conversación honesta y respetuosa."],"pt":["Pausa de Impulso para Não Mexer no Celular do Parceiro","Acalme o alarme de ciúme antes de espionar e escolha diálogo honesto."],"de":["Partner-Handy-Check- & Eifersuchts-Pause","Beruhige den Bindungsalarm vor dem Schnüffeln und wähle offene, ruhige Kommunikation."],"fr":["Pause Impulsion Fouille de Téléphone & Jalousie","Calmez l’alarme anxieuse avant de fouiller et préférez une parole directe et sereine."],"id":["Jeda Impuls Cek HP Pasangan & Cemburu","Tenangkan alarm kecemasan sebelum mengintip dan pilih komunikasi jujur."],"tr":["Partner Telefonu Bakma ve Kıskançlık Molası","Gizlice bakmadan önce kaygı alarmını yatıştırın ve açık iletişimi seçin."],"hi":["पार्टनर फ़ोन-चेक व जलन इम्पल्स पॉज़","चुपके से फ़ोन देखने से पहले चिंता शांत करें और ईमानदार संवाद चुनें।"],"ru":["Пауза порыва проверить телефон партнёра","Успокойте тревогу ревности до скрытой проверки и выберите честный разговор."]},
+    {"slug":"reels-tiktok-comparison-body-money-reset","cat":"burnout","emoji":"🪞","tag":"Feed Envy","en":["Reels & TikTok Looks/Wealth Comparison Reality Reset","Feeling sudden inadequacy after 20 minutes of filtered looks, luxury travel, and viral income reels? Deconstruct algorithmic highlight-reel distortion in 90 seconds locally."],"ko":["릴스·틱톡 외모·재력 비교 현타 리셋","필터 외모와 과시성 재력 릴스를 본 직후 밀려오는 상대적 박탈감의 알고리즘 왜곡을 90초 만에 해독합니다."],"ja":["リール・TikTok外見・資産比較リセット","加工された容姿や豪華な暮らしのショート動画で落ち込んだ心を90秒で現実へ戻します。"],"zh":["短视频外貌与财富攀比落差重置","刷完精修颜值与炫富短视频后突感焦虑？90秒拆解算法滤镜扭曲，找回真实配速。"],"es":["Reset de Comparación en Reels y TikTok","Desmonta la distorsión algorítmica de riqueza y apariencia en 90 segundos en local."],"pt":["Reset de Comparação em Reels e TikTok","Desmonte a distorção algorítmica de aparência e dinheiro em 90 segundos."],"de":["Reels- & TikTok-Vergleichs-Realitätsreset","Entlarve in 90 Sekunden die algorithmische Filter- und Luxus-Verzerrung."],"fr":["Reset Comparaison Physique & Richesse Reels/TikTok","Déconstruisez en 90 secondes la distorsion algorithmique des filtres et du luxe."],"id":["Reset Perbandingan Fisik & Harta Reels/TikTok","Bongkar ilusi algoritma pamer kekayaan dan filter dalam 90 detik secara lokal."],"tr":["Reels ve TikTok Görünüm/Gelir Kıyaslama Sıfırlama","90 saniyede algoritmik filtre ve lüks yanılsamasını çözüp gerçekliğe dönün."],"hi":["रील्स व टिकटॉक तुलना रियलिटी रीसेट","90 सेकंड में एल्गोरिद्म के फ़िल्टर और दिखावे के भ्रम से बाहर निकलें।"],"ru":["Сброс сравнения внешности и дохода в Reels/TikTok","Разберите алгоритмическую иллюзию роскоши и фильтров за 90 секунд локально."]},
+    {"slug":"late-night-food-delivery-dopamine-pause","cat":"sleep","emoji":"🍔","tag":"Midnight Order","en":["Midnight Food Delivery & Late-Night Craving Pause","Hovering over the checkout button on a food-delivery app at 11:30 PM? Distinguish true physical hunger from stressed-out dopamine reward-seeking in 60 seconds locally."],"ko":["새벽 배달앱·야식 도파민 브레이커","밤 11시 반 결제 버튼 직전, 진짜 허기와 스트레스성 보상 갈망을 구분하고 5분 쿨다운과 대체 루틴을 제안합니다."],"ja":["深夜デリバリー・夜食ドーパミンポーズ","夜23時半の注文ボタン直前に、本当の空腹とストレス報酬欲求を60秒で見分けます。"],"zh":["深夜外卖与夜宵多巴胺暂停器","深夜十一点半手指悬在下单键上？60秒区分真实饥饿与压力慰藉冲动，守护次日好睡眠。"],"es":["Pausa de Impulso de Comida a Domicilio Nocturna","Distingue hambre real de búsqueda de dopamina por estrés antes de pedir a medianoche."],"pt":["Pausa de Impulso de Delivery na Madrugada","Diferencie fome física real de busca por dopamina antes de fechar o pedido tarde."],"de":["Mitternachts-Lieferdienst-Impulspause","Unterscheide echten Hunger von Stress-Dopamin, bevor du um 23:30 Uhr bestellst."],"fr":["Pause Impulsion Livraison Nocturne & Grignotage","Distinguez la vraie faim du besoin de réconfort dopaminergique avant de commander tard."],"id":["Jeda Impuls Pesan Makanan Tengah Malam","Bedakan lapar fisik nyata dari dorongan dopamin stres sebelum checkout larut malam."],"tr":["Gece Yemek Siparişi Dopamin Molası","Gece yarısı sipariş vermeden gerçek açlığı stres kaynaklı dopamin isteğinden ayırın."],"hi":["मिडनाइट फ़ूड डिलीवरी इम्पल्स पॉज़","देर रात ऑर्डर करने से पहले असली भूख और तनाव-डोपामाइन में अंतर पहचानें।"],"ru":["Пауза ночного импульса доставки еды","Отличите настоящий голод от стрессового дофамина до ночного заказа."]},
+    {"slug":"gacha-lootbox-one-more-pull-stopper","cat":"focus","emoji":"🎲","tag":"Near-Miss","en":["Gacha & Lootbox \"One More Pull\" Sunk-Cost Stopper","Chasing pity timers, limited banners, or \"just one more pull\" top-ups? Decode near-miss variable-ratio design traps and lock your budget boundary in 60 seconds locally."],"ko":["가챠·뽑기 ‘한 번만 더’ 충동 브레이커","한정 배너 카운트다운과 천장 스택이 유발하는 매몰비용·근접실패 심리를 해독하고 추가 결제를 멈춥니다."],"ja":["ガチャ「あと1回だけ」天井衝動ストッパー","限定バナーや天井カウントが引き起こすサンクコストとニアミス心理を解読し追加課金を止めます。"],"zh":["抽卡盲盒“再抽一发”保底冲动刹车器","拆解限时卡池、保底进度条与差一点机制的沉没成本陷阱，60秒锁住预算边界。"],"es":["Freno de Impulso Gacha \"Solo un Tiro Más\"","Desarma el sesgo de costo hundido de banners limitados y protege tu presupuesto."],"pt":["Freio de Impulso Gacha \"Só Mais Uma Tentativa\"","Desarme armadilhas de banners limitados e proteja seu orçamento em 60 segundos."],"de":["Gacha- & Lootbox-„Noch ein Pull“-Stopper","Entlarve Pity-Timer- und Near-Miss-Fallen, bevor du erneut auflädst."],"fr":["Coupe-Circuit Gacha & Lootbox « Un dernier tirage »","Décodez les pièges de bannières limitées et de compteur de pitié avant de recharger."],"id":["Penghenti Impuls Gacha \"Sekali Lagi\"","Bongkar jebakan banner terbatas dan pity timer sebelum top-up impulsif."],"tr":["Gacha ve Kutu \"Bir Çekiliş Daha\" Durdurucu","Süreli afiş ve sayaç tuzaklarını fark edip bütçe sınırınızı koruyun."],"hi":["गैचा व लूटबॉक्स \"वन मोर पुल\" स्टॉपर","सीमित बैनर और पिटी-टाइमर जाल समझें और अपना बजट सुरक्षित रखें।"],"ru":["Стоп-кран гача-импульса «Ещё одна крутка»","Разберите ловушку гаранта и лимитированных баннеров до нового доната."]},
+    {"slug":"burnout-rage-quit-email-cooldown","cat":"burnout","emoji":"📨","tag":"Rage-Quit Lock","en":["Burnout Rage-Quit & Angry Message Cooldown Lock","Typing a furious Slack reply or resignation email right after an unfair meeting? Lock the Send button for 10 minutes and turn raw adrenaline into strategic leverage locally."],"ko":["퇴사 충동·분노 메일 발송 10분 잠금","불합리한 회의 직후 분노 슬랙·사직서를 충동 발송하기 전 10분 쿨다운과 내 이익을 지키는 전략 문장으로 바꿉니다."],"ja":["衝動退職・怒りのメール送信10分ロック","理不尽な会議直後の勢い任せな返信や退職連絡を10分止め、自分の利益を守る冷静な文章へ整えます。"],"zh":["倦怠冲动辞职与愤怒邮件 10 分钟冷静锁","刚开完憋屈会议想立刻发飙或裸辞？锁定发送键 10 分钟，把情绪化输出转为保护自身利益的策略表达。"],"es":["Bloqueo de 10 Minutos para Correos de Ira o Renuncia Impulsiva","Enfría la adrenalina laboral antes de enviar y protege tu posición estratégica."],"pt":["Trava de 10 Minutos contra E-mail de Raiva ou Demissão Impulsiva","Esfrie a adrenalina do trabalho antes de enviar e proteja sua estratégia."],"de":["Burnout-Rage-Quit- & Wut-Mail-Cooldown-Lock","Sperre den Senden-Button 10 Minuten und verwandle Wut in strategische Klarheit."],"fr":["Verrou Anti-Démission Impulsive & E-mail de Colère","Bloquez l’envoi 10 minutes et transformez l’adrénaline en levier stratégique calme."],"id":["Kunci Pendinginan Email Marah & Resign Impulsif","Tahan tombol Kirim 10 menit dan ubah amarah kerja menjadi strategi tenang."],"tr":["Öfkeli E-posta ve Ani İstifa 10 Dakika Kilidi","Gönder tuşunu 10 dakika kilitleyip öfkeyi stratejik sakinliğe dönüştürün."],"hi":["बर्नआउट रेज-क्विट व एंग्री ईमेल कूलडाउन लॉक","सेंड बटन 10 मिनट रोकें और गुस्से को रणनीतिक शांत कदम में बदलें।"],"ru":["10-минутный замок от гневных писем и импульсивного увольнения","Остудите рабочий адреналин до нажатия «Отправить» и защитите свои интересы."]}
   ];
 
   var UI = {
     en: {
-      title: 'Interactive Mental Wellness Lab — 200 Free CBT, Somatic & Self-Regulation Tools | DopaBrain',
-      metaDesc: 'Explore 200 free, 100% private interactive psychology tools for anxiety, overthinking, burnout, gaslighting clarity, codependency, perfectionism, ADHD focus, boundaries, and sleep reset in 12 languages.',
-      skip: 'Skip to Mental Wellness Lab', back: '← All 242 Tools', langLabel: 'Language:',
-      pill: '🧠 200 FREE INTERACTIVE LABS · 100% PRIVATE',
+      title: 'Interactive Mental Wellness Lab — 210 Free CBT, Somatic & Self-Regulation Tools | DopaBrain',
+      metaDesc: 'Explore 210 free, 100% private interactive psychology tools for anxiety, overthinking, burnout, gaslighting clarity, codependency, perfectionism, ADHD focus, boundaries, and sleep reset in 12 languages.',
+      skip: 'Skip to Mental Wellness Lab', back: '← All 252 Tools', langLabel: 'Language:',
+      pill: '🧠 210 FREE INTERACTIVE LABS · 100% PRIVATE',
       heroTitle: 'Interactive Mental Wellness Lab',
       heroSub: 'Evidence-informed CBT reframing, somatic unwinding, burnout audits, boundary scripts, ADHD focus tools, and sleep reset planners—100% private in your browser, with downloadable 1080×1920 summary cards.',
       triageTitle: 'Not sure which tool fits right now?',
-      triageDesc: 'Rate your energy, physical tension, and mental fog in 60 seconds and get an instant personalized prescription from all 200 labs.',
+      triageDesc: 'Rate your energy, physical tension, and mental fog in 60 seconds and get an instant personalized prescription from all 210 labs.',
       triageCta: 'Start 60-Second Check-In →',
-      catAll: '✨ All (200)', catAnxiety: '🌊 Anxiety & Overthinking', catBurnout: '🔋 Burnout & Energy',
+      catAll: '✨ All (210)', catAnxiety: '🌊 Anxiety & Overthinking', catBurnout: '🔋 Burnout & Energy',
       catRel: '🛡️ Boundaries & Self', catFocus: '🎯 ADHD & Focus', catSleep: '🌙 Sleep & Confidence',
       showing: 'Showing {n} interactive mental wellness tools', openTool: 'Open Free Tool →',
       trust1T: '🔒 100% Browser-Local', trust1D: 'Your reflections, scores, and check-ins stay strictly on your device—zero account required.',
@@ -2274,25 +2284,25 @@
       faq2A: 'Yes. Every tool in the DopaBrain Mental Wellness Lab runs 100% locally inside your browser. Zero personal reflections, ratings, or story cards are ever transmitted to external servers.',
       faq3Q: 'Are these interactive tools a replacement for clinical therapy?',
       faq3A: 'No. These tools translate well-known CBT, somatic grounding, and self-regulation frameworks into free self-guided exercises for daily reflection, not medical diagnosis or crisis care.',
-      faq4Q: 'Do all 200 tools support my language and mobile devices?',
+      faq4Q: 'Do all 210 tools support my language and mobile devices?',
       faq4A: 'Yes. The hub and flagship tools support 12 languages, preserve your ?lang= setting across every link, work on 390px mobile screens with zero horizontal scrolling, and let you export crisp 1080×1920 PNG summary cards.',
       moreTitle: 'Explore More DopaBrain Hubs',
       hubTestsT: '🧪 Interactive Psychology Tests', hubTestsD: 'Burnout, HSP, EQ, Attachment, Stress & Trauma assessments',
-      hubBlogT: '📖 Evidence-Informed Guides', hubBlogD: '1,200+ practical articles across 12 languages',
+      hubBlogT: '📖 Evidence-Informed Guides', hubBlogD: '1,210+ practical articles across 12 languages',
       hubMbtiT: '🧬 16 MBTI Profiles', hubMbtiD: 'Type-matched coping strategies & energy habits',
       stickyCta: '🧠 Need a 60s prescription? Open Daily Mind Check-In →'
     },
     ko: {
-      title: '인터랙티브 멘탈 웰니스 랩 — 무료 CBT·신체이완·자기조절 도구 200선 | DopaBrain',
-      metaDesc: '불안, 생각 과부하, 번아웃, 가스라이팅 점검, 공동의존, 완벽주의, ADHD 집중, 경계선 대화, 수면 리셋까지 브라우저에서 100% 비공개로 사용하는 200가지 무료 심리 도구를 만나보세요.',
-      skip: '멘탈 웰니스 랩 바로가기', back: '← 전체 242개 도구', langLabel: '언어:',
-      pill: '🧠 무료 인터랙티브 심리 랩 200선 · 100% 비공개',
+      title: '인터랙티브 멘탈 웰니스 랩 — 무료 CBT·신체이완·자기조절 도구 210선 | DopaBrain',
+      metaDesc: '불안, 생각 과부하, 번아웃, 가스라이팅 점검, 공동의존, 완벽주의, ADHD 집중, 경계선 대화, 수면 리셋까지 브라우저에서 100% 비공개로 사용하는 210가지 무료 심리 도구를 만나보세요.',
+      skip: '멘탈 웰니스 랩 바로가기', back: '← 전체 252개 도구', langLabel: '언어:',
+      pill: '🧠 무료 인터랙티브 심리 랩 210선 · 100% 비공개',
       heroTitle: '인터랙티브 멘탈 웰니스 랩',
       heroSub: 'CBT 인지 재구성, 신체 긴장 이완, 번아웃 감별, 경계선 스크립트, ADHD 집중 도구, 수면 리셋까지—회원가입 없이 브라우저에서 100% 비공개로 바로 실행하고 1080×1920 요약 카드를 저장하세요.',
       triageTitle: '지금 어떤 도구부터 시작할지 모르겠다면?',
-      triageDesc: '60초 동안 에너지·신체 긴장·브레인포그를 체크하면 200개 랩 중 지금 딱 맞는 도구를 바로 처방해 드립니다.',
+      triageDesc: '60초 동안 에너지·신체 긴장·브레인포그를 체크하면 210개 랩 중 지금 딱 맞는 도구를 바로 처방해 드립니다.',
       triageCta: '60초 마음 체크인 시작 →',
-      catAll: '✨ 전체 (200)', catAnxiety: '🌊 불안 · 생각 과부하', catBurnout: '🔋 번아웃 · 에너지',
+      catAll: '✨ 전체 (210)', catAnxiety: '🌊 불안 · 생각 과부하', catBurnout: '🔋 번아웃 · 에너지',
       catRel: '🛡️ 경계선 · 인간관계', catFocus: '🎯 ADHD · 집중력', catSleep: '🌙 수면 · 자신감',
       showing: '총 {n}개의 인터랙티브 멘탈 웰니스 도구 표시 중', openTool: '무료 도구 열기 →',
       trust1T: '🔒 100% 로컬 비공개', trust1D: '작성한 고민과 점수는 내 기기 안에서만 처리되며 서버로 전송되지 않습니다.',
@@ -2302,7 +2312,7 @@
       booksDesc: 'CBT, 신경계 회복, 경계선 설정, 습관 설계의 대표 참고 도서입니다.',
       booksDisclosure: '이 링크는 Amazon 제휴 링크를 포함하며, 구매 시 추가 비용 없이 DopaBrain 운영에 도움이 됩니다.',
       faqTitle: '자주 묻는 질문',
-      faq1Q: '200개 도구 중 무엇부터 해보는 게 좋을까요?',
+      faq1Q: '210개 도구 중 무엇부터 해보는 게 좋을까요?',
       faq1A: '고민된다면 60초 데일리 마음 체크인부터 시작하세요. 에너지·긴장·집중 상태를 1분 만에 평가하면 지금 상태에 가장 잘 맞는 도구를 자동으로 연결해 드립니다.',
       faq2Q: '내가 입력한 내용이나 점수가 저장되나요?',
       faq2A: '모든 도구는 브라우저 로컬에서만 작동합니다. 개인 응답, 메모, 요약 카드는 외부 서버로 일절 전송되지 않습니다.',
@@ -2312,116 +2322,116 @@
       faq4A: '네. 모든 도구는 390px 모바일 화면에서 가로 스크롤 없이 작동하며, 12개 언어와 1080×1920 요약 카드 저장을 지원합니다.',
       moreTitle: 'DopaBrain 다른 허브 둘러보기',
       hubTestsT: '🧪 인터랙티브 심리 테스트', hubTestsD: '번아웃·HSP·EQ·애착·스트레스 정밀 테스트',
-      hubBlogT: '📖 심리 회복 가이드 블로그', hubBlogD: '12개 언어 1,200편 이상의 실전 회복 아티클',
+      hubBlogT: '📖 심리 회복 가이드 블로그', hubBlogD: '12개 언어 1,210편 이상의 실전 회복 아티클',
       hubMbtiT: '🧬 16가지 MBTI 프로필', hubMbtiD: '유형별 스트레스 대처와 에너지 충전 전략',
       stickyCta: '🧠 지금 60초 맞춤 처방 받기 →'
     },
     ja: {
-      title: 'インタラクティブ・メンタルウェルネスラボ — 無料CBT・身体緩和ツール200選 | DopaBrain',
-      metaDesc: '不安・考えすぎ・燃え尽き・境界線・ADHD集中・睡眠リセットをブラウザ完結・完全プライベートで整える200の無料心理ツール。',
-      back: '← 全242ツール', langLabel: '言語:', pill: '🧠 無料インタラクティブツール200選 · 完全プライベート',
+      title: 'インタラクティブ・メンタルウェルネスラボ — 無料CBT・身体緩和ツール210選 | DopaBrain',
+      metaDesc: '不安・考えすぎ・燃え尽き・境界線・ADHD集中・睡眠リセットをブラウザ完結・完全プライベートで整える210の無料心理ツール。',
+      back: '← 全252ツール', langLabel: '言語:', pill: '🧠 無料インタラクティブツール210選 · 完全プライベート',
       heroTitle: 'インタラクティブ・メンタルウェルネスラボ',
       heroSub: 'CBTリフレーミング、身体緊張の緩和、バーンアウト診断、境界線スクリプト、集中・睡眠リセットまで登録不要で今すぐ使えます。',
-      triageTitle: 'どのツールから始めるか迷ったら？', triageDesc: '60秒のチェックインで200ツールの中から今の状態に最適なツールを自動提案します。',
+      triageTitle: 'どのツールから始めるか迷ったら？', triageDesc: '60秒のチェックインで210ツールの中から今の状態に最適なツールを自動提案します。',
       triageCta: '60秒チェックインを開始 →',
-      catAll: '✨ すべて (200)', catAnxiety: '🌊 不安・考えすぎ', catBurnout: '🔋 疲労・エネルギー',
+      catAll: '✨ すべて (210)', catAnxiety: '🌊 不安・考えすぎ', catBurnout: '🔋 疲労・エネルギー',
       catRel: '🛡️ 境界線・対人関係', catFocus: '🎯 ADHD・集中', catSleep: '🌙 睡眠・自信',
       showing: '{n}個のインタラクティブ・ウェルネスツールを表示中', openTool: '無料ツールを開く →',
       booksTitle: '📚 関連する信頼の心理学書籍', stickyCta: '🧠 60秒マインドチェックインを開く →'
     },
     zh: {
-      title: '互动心理健康实验室 — 200款免费CBT、躯体放松与自我调节工具 | DopaBrain',
-      metaDesc: '200款100%浏览器本地隐私的免费心理工具，覆盖焦虑反刍、职业倦怠、社交电量、健康边界、ADHD专注力与睡眠节律重置。',
-      back: '← 全部242款工具', langLabel: '语言:', pill: '🧠 200款免费互动工具 · 100%本地隐私',
+      title: '互动心理健康实验室 — 210款免费CBT、躯体放松与自我调节工具 | DopaBrain',
+      metaDesc: '210款100%浏览器本地隐私的免费心理工具，覆盖焦虑反刍、职业倦怠、社交电量、健康边界、ADHD专注力与睡眠节律重置。',
+      back: '← 全部252款工具', langLabel: '语言:', pill: '🧠 210款免费互动工具 · 100%本地隐私',
       heroTitle: '互动心理健康实验室',
       heroSub: '涵盖CBT认知重构、躯体放松、倦怠自查、边界话术、ADHD专注与睡眠重置——无需注册，数据不离设备，支持导出1080×1920总结卡。',
-      triageTitle: '不确定先用哪一款工具？', triageDesc: '花60秒评估精力、紧张感与脑雾，即刻获得200款工具中的专属匹配推荐。',
+      triageTitle: '不确定先用哪一款工具？', triageDesc: '花60秒评估精力、紧张感与脑雾，即刻获得210款工具中的专属匹配推荐。',
       triageCta: '开始60秒情绪自检 →',
-      catAll: '✨ 全部 (200)', catAnxiety: '🌊 焦虑与过度思考', catBurnout: '🔋 倦怠与能量',
+      catAll: '✨ 全部 (210)', catAnxiety: '🌊 焦虑与过度思考', catBurnout: '🔋 倦怠与能量',
       catRel: '🛡️ 边界与人际', catFocus: '🎯 ADHD与专注', catSleep: '🌙 睡眠与自信',
       showing: '正在显示 {n} 款互动心理健康工具', openTool: '打开免费工具 →',
       booksTitle: '📚 实验室背后的循证心理学书籍', stickyCta: '🧠 开启60秒每日情绪自检 →'
     },
     es: {
-      back: '← Todas las 242 herramientas', title: 'Laboratorio Interactivo de Bienestar Mental — 200 Herramientas Gratuitas CBT y Somáticas | DopaBrain',
-      pill: '🧠 200 HERRAMIENTAS INTERACTIVAS · 100% PRIVADO',
+      back: '← Todas las 252 herramientas', title: 'Laboratorio Interactivo de Bienestar Mental — 210 Herramientas Gratuitas CBT y Somáticas | DopaBrain',
+      pill: '🧠 210 HERRAMIENTAS INTERACTIVAS · 100% PRIVADO',
       heroTitle: 'Laboratorio Interactivo de Bienestar Mental',
       heroSub: 'Herramientas gratuitas de TCC, calma somática, límites sanos, enfoque TDAH y sueño—100% privadas en tu navegador con tarjetas 1080×1920.',
-      triageDesc: 'Evalúa tu energía, tensión y claridad en 60 segundos para recibir una recomendación exacta entre las 200 herramientas.',
+      triageDesc: 'Evalúa tu energía, tensión y claridad en 60 segundos para recibir una recomendación exacta entre las 210 herramientas.',
       booksTitle: '📚 Libros Basados en Evidencia Detrás de Estas Herramientas',
       triageTitle: '¿No sabes por cuál empezar?', triageCta: 'Iniciar check-in de 60s →',
-      catAll: '✨ Todas (200)', catAnxiety: '🌊 Ansiedad y Pensamientos', catBurnout: '🔋 Agotamiento y Energía',
+      catAll: '✨ Todas (210)', catAnxiety: '🌊 Ansiedad y Pensamientos', catBurnout: '🔋 Agotamiento y Energía',
       catRel: '🛡️ Límites y Relaciones', catFocus: '🎯 TDAH y Enfoque', catSleep: '🌙 Sueño y Confianza',
       showing: 'Mostrando {n} herramientas interactivas de bienestar', openTool: 'Abrir herramienta →',
       stickyCta: '🧠 ¿Receta en 60s? Abrir Check-In Diario →'
     },
     pt: {
-      back: '← Todas as 242 ferramentas', title: 'Laboratório Interativo de Bem-Estar Mental — 200 Ferramentas Gratuitas TCC e Somáticas | DopaBrain',
-      pill: '🧠 200 FERRAMENTAS INTERATIVAS · 100% PRIVADO',
+      back: '← Todas as 252 ferramentas', title: 'Laboratório Interativo de Bem-Estar Mental — 210 Ferramentas Gratuitas TCC e Somáticas | DopaBrain',
+      pill: '🧠 210 FERRAMENTAS INTERATIVAS · 100% PRIVADO',
       heroTitle: 'Laboratório Interativo de Bem-Estar Mental',
       heroSub: 'Ferramentas gratuitas de TCC, alívio somático, limites, foco TDAH e sono—100% privadas no navegador com cartões 1080×1920.',
-      triageDesc: 'Avalie energia, tensão e clareza em 60 segundos para receber uma recomendação personalizada entre as 200 ferramentas.',
+      triageDesc: 'Avalie energia, tensão e clareza em 60 segundos para receber uma recomendação personalizada entre as 210 ferramentas.',
       booksTitle: '📚 Livros Baseados em Evidências Por Trás Destas Ferramentas',
       triageTitle: 'Não sabe por onde começar?', triageCta: 'Iniciar check-in de 60s →',
-      catAll: '✨ Todas (200)', catAnxiety: '🌊 Ansiedade e Mente Cheia', catBurnout: '🔋 Burnout e Energia',
+      catAll: '✨ Todas (210)', catAnxiety: '🌊 Ansiedade e Mente Cheia', catBurnout: '🔋 Burnout e Energia',
       catRel: '🛡️ Limites e Relações', catFocus: '🎯 TDAH e Foco', catSleep: '🌙 Sono e Confiança',
       showing: 'Mostrando {n} ferramentas interativas de bem-estar', openTool: 'Abrir ferramenta →',
       stickyCta: '🧠 Check-in de 60s para recomendação →'
     },
     de: {
-      back: '← Alle 242 Tools', title: 'Interaktives Mental-Wellness-Labor — 200 Kostenlose CBT- & Somatik-Tools | DopaBrain',
-      pill: '🧠 200 KOSTENLOSE INTERAKTIVE LABS · 100% PRIVAT',
+      back: '← Alle 252 Tools', title: 'Interaktives Mental-Wellness-Labor — 210 Kostenlose CBT- & Somatik-Tools | DopaBrain',
+      pill: '🧠 210 KOSTENLOSE INTERAKTIVE LABS · 100% PRIVAT',
       heroTitle: 'Interaktives Mental-Wellness-Labor',
       heroSub: 'Evidenzbasierte CBT-Übungen, somatisches Grounding, Burnout-Checks, Grenz-Skripte & Schlaf-Planer—100% lokal im Browser mit 1080×1920 Karten.',
-      triageDesc: 'Bewerte Energie, Anspannung und Brain Fog in 60 Sekunden für deine perfekte Auswahl aus allen 200 Labs.',
+      triageDesc: 'Bewerte Energie, Anspannung und Brain Fog in 60 Sekunden für deine perfekte Auswahl aus allen 210 Labs.',
       booksTitle: '📚 Evidenzbasierte Bücher hinter diesen Labs',
       triageTitle: 'Unsicher, welches Tool jetzt passt?', triageCta: '60-Sekunden-Check-in starten →',
-      catAll: '✨ Alle (200)', catAnxiety: '🌊 Angst & Grübeln', catBurnout: '🔋 Burnout & Energie',
+      catAll: '✨ Alle (210)', catAnxiety: '🌊 Angst & Grübeln', catBurnout: '🔋 Burnout & Energie',
       catRel: '🛡️ Grenzen & Beziehungen', catFocus: '🎯 ADHS & Fokus', catSleep: '🌙 Schlaf & Selbstvertrauen',
       showing: '{n} interaktive Mental-Wellness-Tools angezeigt', openTool: 'Tool öffnen →',
       stickyCta: '🧠 60-Sekunden-Check-in öffnen →'
     },
     fr: {
-      back: '← Tous les 242 outils', title: 'Laboratoire Interactif de Bien-Être Mental — 200 Outils Gratuits TCC & Somatiques | DopaBrain',
-      pill: '🧠 200 OUTILS INTERACTIFS GRATUITS · 100% PRIVÉ',
+      back: '← Tous les 252 outils', title: 'Laboratoire Interactif de Bien-Être Mental — 210 Outils Gratuits TCC & Somatiques | DopaBrain',
+      pill: '🧠 210 OUTILS INTERACTIFS GRATUITS · 100% PRIVÉ',
       heroTitle: 'Laboratoire Interactif de Bien-Être Mental',
       heroSub: 'Outils gratuits de TCC, apaisement somatique, limites saines, focus TDAH et sommeil—100% privés dans votre navigateur avec cartes 1080×1920.',
-      triageDesc: 'Évaluez votre énergie, tension et clarté en 60 secondes pour obtenir votre sélection idéale parmi nos 200 outils.',
+      triageDesc: 'Évaluez votre énergie, tension et clarté en 60 secondes pour obtenir votre sélection idéale parmi nos 210 outils.',
       booksTitle: '📚 Livres Fondés sur les Preuves Derrière Ces Outils',
       triageTitle: 'Vous ne savez pas par où commencer ?', triageCta: 'Lancer le bilan de 60s →',
-      catAll: '✨ Tous (200)', catAnxiety: '🌊 Anxiété & Rumination', catBurnout: '🔋 Burn-out & Énergie',
+      catAll: '✨ Tous (210)', catAnxiety: '🌊 Anxiété & Rumination', catBurnout: '🔋 Burn-out & Énergie',
       catRel: '🛡️ Limites & Relations', catFocus: '🎯 TDAH & Focus', catSleep: '🌙 Sommeil & Confiance',
       showing: 'Affichage de {n} outils interactifs de bien-être', openTool: 'Ouvrir l’outil →',
       stickyCta: '🧠 Bilan rapide en 60s →'
     },
     id: {
-      back: '← Semua 242 Alat', heroTitle: 'Lab Kesehatan Mental Interaktif',
+      back: '← Semua 252 Alat', heroTitle: 'Lab Kesehatan Mental Interaktif',
       triageTitle: 'Bingung mulai dari alat yang mana?', triageCta: 'Mulai Check-In 60 Detik →',
-      catAll: '✨ Semua (200)', catAnxiety: '🌊 Cemas & Overthinking', catBurnout: '🔋 Burnout & Energi',
+      catAll: '✨ Semua (210)', catAnxiety: '🌊 Cemas & Overthinking', catBurnout: '🔋 Burnout & Energi',
       catRel: '🛡️ Batasan & Relasi', catFocus: '🎯 ADHD & Fokus', catSleep: '🌙 Tidur & Percaya Diri',
       showing: 'Menampilkan {n} alat kesehatan mental interaktif', openTool: 'Buka Alat Gratis →',
       stickyCta: '🧠 Buka Check-In 60 Detik →'
     },
     tr: {
-      back: '← Tüm 242 Araç', heroTitle: 'Etkileşimli Zihinsel Sağlık Laboratuvarı',
+      back: '← Tüm 252 Araç', heroTitle: 'Etkileşimli Zihinsel Sağlık Laboratuvarı',
       triageTitle: 'Hangisinden başlayacağınızdan emin değil misiniz?', triageCta: '60 Saniyelik Kontrolü Başlat →',
-      catAll: '✨ Tümü (200)', catAnxiety: '🌊 Kaygı ve Aşırı Düşünme', catBurnout: '🔋 Tükenmişlik ve Enerji',
+      catAll: '✨ Tümü (210)', catAnxiety: '🌊 Kaygı ve Aşırı Düşünme', catBurnout: '🔋 Tükenmişlik ve Enerji',
       catRel: '🛡️ Sınırlar ve İlişkiler', catFocus: '🎯 DEHB ve Odak', catSleep: '🌙 Uyku ve Özgüven',
       showing: '{n} etkileşimli zihinsel sağlık aracı gösteriliyor', openTool: 'Aracı Aç →',
       stickyCta: '🧠 60 Saniyelik Kontrolü Aç →'
     },
     hi: {
-      back: '← सभी 242 टूल', heroTitle: 'इंटरैक्टिव मेंटल वेलनेस लैब',
+      back: '← सभी 252 टूल', heroTitle: 'इंटरैक्टिव मेंटल वेलनेस लैब',
       triageTitle: 'समझ नहीं आ रहा कहाँ से शुरू करें?', triageCta: '60-सेकंड चेक-इन शुरू करें →',
-      catAll: '✨ सभी (200)', catAnxiety: '🌊 चिंता व ओवरथिंकिंग', catBurnout: '🔋 बर्नआउट व ऊर्जा',
+      catAll: '✨ सभी (210)', catAnxiety: '🌊 चिंता व ओवरथिंकिंग', catBurnout: '🔋 बर्नआउट व ऊर्जा',
       catRel: '🛡️ सीमाएँ व रिश्ते', catFocus: '🎯 ADHD व फोकस', catSleep: '🌙 नींद व आत्मविश्वास',
       showing: '{n} इंटरैक्टिव मेंटल वेलनेस टूल दिखाए जा रहे हैं', openTool: 'टूल खोलें →',
       stickyCta: '🧠 60-सेकंड माइंड चेक-इन खोलें →'
     },
     ru: {
-      back: '← Все 242 инструмента', heroTitle: 'Интерактивная лаборатория ментального здоровья',
+      back: '← Все 252 инструмента', heroTitle: 'Интерактивная лаборатория ментального здоровья',
       triageTitle: 'Не знаете, с какого инструмента начать?', triageCta: 'Начать 60-секундный чек-ин →',
-      catAll: '✨ Все (200)', catAnxiety: '🌊 Тревога и накручивание', catBurnout: '🔋 Выгорание и энергия',
+      catAll: '✨ Все (210)', catAnxiety: '🌊 Тревога и накручивание', catBurnout: '🔋 Выгорание и энергия',
       catRel: '🛡️ Границы и отношения', catFocus: '🎯 СДВГ и фокус', catSleep: '🌙 Сон и уверенность',
       showing: 'Показано {n} интерактивных инструментов', openTool: 'Открыть инструмент →',
       stickyCta: '🧠 Открыть 60-секундный чек-ин →'
@@ -2435,7 +2445,7 @@
   var RECENT_KEY = 'db_wl_recent';
 
   var MOOD_PRESETS = [
-    { id: 'impulse', slugs: ["crypto-fomo-revenge-trading-breaker","portfolio-red-day-chart-compulsion-reset","situationship-mixed-signals-reality-check","ex-partner-1am-texting-orbiting-shield","retroactive-jealousy-partner-phone-calm","shortform-2am-scroll-trance-breaker","social-flex-ragebait-envy-detox","altcoin-leverage-liquidation-panic-reset","late-night-impulse-shopping-cart-cooler","payday-lifestyle-creep-money-envy-check","ghosting-unread-message-spiral-breaker","dating-app-burnout-swipe-fatigue-reset","love-bombing-red-flag-reality-scanner","toxic-workplace-boss-text-boundary-shield","bedtime-revenge-procrastination-phone-drop","comment-section-argument-rage-exit","sunday-night-dread-monday-cortisol-reset"],
+    { id: 'impulse', slugs: ["crypto-fomo-revenge-trading-breaker","portfolio-red-day-chart-compulsion-reset","situationship-mixed-signals-reality-check","ex-partner-1am-texting-orbiting-shield","retroactive-jealousy-partner-phone-calm","shortform-2am-scroll-trance-breaker","social-flex-ragebait-envy-detox","altcoin-leverage-liquidation-panic-reset","late-night-impulse-shopping-cart-cooler","payday-lifestyle-creep-money-envy-check","ghosting-unread-message-spiral-breaker","dating-app-burnout-swipe-fatigue-reset","love-bombing-red-flag-reality-scanner","toxic-workplace-boss-text-boundary-shield","bedtime-revenge-procrastination-phone-drop","comment-section-argument-rage-exit","sunday-night-dread-monday-cortisol-reset","meme-coin-rugpull-sunk-cost-exit","stock-earnings-gamble-fomo-pause","crypto-whale-alert-doomcheck-stopper","breadcrumbing-mixed-signals-truth-check","stalking-ex-social-media-detox-lock","jealousy-partner-phone-check-pause","reels-tiktok-comparison-body-money-reset","late-night-food-delivery-dopamine-pause","gacha-lootbox-one-more-pull-stopper","burnout-rage-quit-email-cooldown"],
       labels: { en: '🔥 Money, Love & Scroll', ko: '🔥 투자·연애·숏폼 심리', zh: '🔥 投资·恋爱·短视频', ja: '🔥 投資・恋愛・ショート動画', es: '🔥 Dinero, Amor y Scroll', pt: '🔥 Dinheiro, Amor e Scroll', de: '🔥 Geld, Liebe & Scroll', fr: '🔥 Argent, Amour & Scroll', id: '🔥 Uang, Cinta & Scroll', tr: '🔥 Para, Aşk ve Kaydırma', hi: '🔥 पैसा, प्यार और स्क्रॉल', ru: '🔥 Деньги, любовь и лента' } },
     { id: 'year2027', slugs: ["year-end-quiet-burnout-decompression","new-year-2027-anti-resolution-builder","quitters-day-january-habit-rescue","popcorn-brain-2027-dopamine-reset","agentic-ai-2027-career-calm-audit","holiday-spending-financial-calm-reset","december-social-fatigue-rsvp-filter","winter-solstice-circadian-energy-plan","dry-january-urge-surf-companion","future-self-2027-quarterly-compass","year-end-loneliness-gentle-connection-plan","january-back-to-work-sunday-reset","sleep-schedule-reset-2027-new-year"],
       labels: { en: '✨ 2026→2027 Reset', ko: '✨ 2026연말·2027신년', zh: '✨ 2026年末·2027新年', ja: '✨ 2026年末・2027新年', es: '✨ Reset 2026→2027', pt: '✨ Reset 2026→2027', de: '✨ 2026/2027 Neustart', fr: '✨ Cap 2026→2027', id: '✨ Reset 2026→2027', tr: '✨ 2026→2027 Sıfırlama', hi: '✨ 2026→2027 रीसेट', ru: '✨ Перезагрузка 2026→2027' } },
@@ -2454,21 +2464,120 @@
   ];
 
   var EXTRA_UI = {
-    en: { moodLabel: 'Quick Pick:', recentTitle: 'Continue Where You Left Off', emptyMsg: 'No labs matched that filter.', resetFilter: 'Show All 200 Labs' },
-    ko: { moodLabel: '지금 기분:', recentTitle: '최근 열어본 웰니스 랩', emptyMsg: '조건에 맞는 도구가 없습니다.', resetFilter: '200개 도구 모두 보기' },
-    zh: { moodLabel: '快速直达：', recentTitle: '继续上次使用的工具', emptyMsg: '未找到匹配的工具。', resetFilter: '查看全部 200 个工具' },
-    ja: { moodLabel: '今の気分：', recentTitle: '最近開いたラボを続ける', emptyMsg: '該当するツールが見つかりません。', resetFilter: '200ツールをすべて表示' },
-    es: { moodLabel: 'Acceso rápido:', recentTitle: 'Continuar donde lo dejaste', emptyMsg: 'No se encontraron herramientas.', resetFilter: 'Ver los 200 laboratorios' },
-    pt: { moodLabel: 'Acesso rápido:', recentTitle: 'Continuar de onde parou', emptyMsg: 'Nenhuma ferramenta encontrada.', resetFilter: 'Ver todos os 200 laboratórios' },
-    de: { moodLabel: 'Schnellwahl:', recentTitle: 'Zuletzt geöffnete Labs', emptyMsg: 'Keine passenden Tools gefunden.', resetFilter: 'Alle 200 Labs anzeigen' },
-    fr: { moodLabel: 'Accès rapide :', recentTitle: 'Reprendre vos derniers labos', emptyMsg: 'Aucun outil trouvé.', resetFilter: 'Afficher les 200 labos' },
-    id: { moodLabel: 'Pilih cepat:', recentTitle: 'Lanjutkan Lab Terakhir', emptyMsg: 'Tidak ada alat yang cocok.', resetFilter: 'Tampilkan Semua 200 Lab' },
-    tr: { moodLabel: 'Hızlı seçim:', recentTitle: 'Son Açtığınız Lablar', emptyMsg: 'Eşleşen araç bulunamadı.', resetFilter: 'Tüm 200 Labı Göster' },
-    hi: { moodLabel: 'त्वरित चुनें:', recentTitle: 'हाल ही में खोले गए लैब', emptyMsg: 'कोई मेल खाने वाला टूल नहीं मिला।', resetFilter: 'सभी 200 लैब दिखाएँ' },
-    ru: { moodLabel: 'Быстрый выбор:', recentTitle: 'Недавно открытые практики', emptyMsg: 'Ничего не найдено.', resetFilter: 'Показать все 200 практик' }
+    en: { moodLabel: 'Quick Pick:', recentTitle: 'Continue Where You Left Off', emptyMsg: 'No labs matched that filter.', resetFilter: 'Show All 210 Labs' },
+    ko: { moodLabel: '지금 기분:', recentTitle: '최근 열어본 웰니스 랩', emptyMsg: '조건에 맞는 도구가 없습니다.', resetFilter: '210개 도구 모두 보기' },
+    zh: { moodLabel: '快速直达：', recentTitle: '继续上次使用的工具', emptyMsg: '未找到匹配的工具。', resetFilter: '查看全部 210 个工具' },
+    ja: { moodLabel: '今の気分：', recentTitle: '最近開いたラボを続ける', emptyMsg: '該当するツールが見つかりません。', resetFilter: '210ツールをすべて表示' },
+    es: { moodLabel: 'Acceso rápido:', recentTitle: 'Continuar donde lo dejaste', emptyMsg: 'No se encontraron herramientas.', resetFilter: 'Ver los 210 laboratorios' },
+    pt: { moodLabel: 'Acesso rápido:', recentTitle: 'Continuar de onde parou', emptyMsg: 'Nenhuma ferramenta encontrada.', resetFilter: 'Ver todos os 210 laboratórios' },
+    de: { moodLabel: 'Schnellwahl:', recentTitle: 'Zuletzt geöffnete Labs', emptyMsg: 'Keine passenden Tools gefunden.', resetFilter: 'Alle 210 Labs anzeigen' },
+    fr: { moodLabel: 'Accès rapide :', recentTitle: 'Reprendre vos derniers labos', emptyMsg: 'Aucun outil trouvé.', resetFilter: 'Afficher les 210 labos' },
+    id: { moodLabel: 'Pilih cepat:', recentTitle: 'Lanjutkan Lab Terakhir', emptyMsg: 'Tidak ada alat yang cocok.', resetFilter: 'Tampilkan Semua 210 Lab' },
+    tr: { moodLabel: 'Hızlı seçim:', recentTitle: 'Son Açtığınız Lablar', emptyMsg: 'Eşleşen araç bulunamadı.', resetFilter: 'Tüm 210 Labı Göster' },
+    hi: { moodLabel: 'त्वरित चुनें:', recentTitle: 'हाल ही में खोले गए लैब', emptyMsg: 'कोई मेल खाने वाला टूल नहीं मिला।', resetFilter: 'सभी 210 लैब दिखाएँ' },
+    ru: { moodLabel: 'Быстрый выбор:', recentTitle: 'Недавно открытые практики', emptyMsg: 'Ничего не найдено.', resetFilter: 'Показать все 210 практик' }
   };
 
   function extraT(k) { return (EXTRA_UI[currentLang] && EXTRA_UI[currentLang][k]) || EXTRA_UI.en[k] || ''; }
+
+  var INSTANT_TRIAGE = {
+    en: {
+      kicker: '⚡ 15-SECOND INSTANT TRIAGE · ZERO CHOICE PARALYSIS',
+      title: 'What is pulling your nerves right now?',
+      items: [
+        { emoji: '📈', slug: 'crypto-fomo-revenge-trading-breaker', t: 'Crypto / Stock FOMO & Revenge Trade', d: '90s–15m cool-off lock + impulse check' },
+        { emoji: '💔', slug: 'ex-partner-1am-texting-orbiting-shield', t: 'Ghosting / 1 AM Ex-Text Urge', d: 'Pause before texting or orbiting' },
+        { emoji: '📱', slug: 'shortform-2am-scroll-trance-breaker', t: '2 AM Reels / TikTok Scroll Trance', d: 'Break endless short-form autopilot' },
+        { emoji: '🗓️', slug: 'year-end-quiet-burnout-decompression', t: '2026→2027 Quiet Burnout Reset', d: '7-day low-drain decompression ramp' }
+      ]
+    },
+    ko: {
+      kicker: '⚡ 15초 즉각 트리아지 · 고민 없이 바로 시작',
+      title: '지금 이 순간 가장 신경을 자극하는 충동은?',
+      items: [
+        { emoji: '📈', slug: 'crypto-fomo-revenge-trading-breaker', t: '코인·주식 FOMO & 복수매매 충동', d: '90초~15분 쿨오프 락 + 즉각 진단' },
+        { emoji: '💔', slug: 'ex-partner-1am-texting-orbiting-shield', t: '읽씹·고스팅·새벽 전애인 연락 충동', d: '보내기 전 10분 안전 방패' },
+        { emoji: '📱', slug: 'shortform-2am-scroll-trance-breaker', t: '새벽 2시 숏폼·릴스 무한 스크롤', d: '자동 스크롤 트랜스 즉시 차단' },
+        { emoji: '🗓️', slug: 'year-end-quiet-burnout-decompression', t: '2026→2027 조용한 번아웃 리셋', d: '7일 저부하 회복 플랜 설계' }
+      ]
+    },
+    zh: {
+      kicker: '⚡ 15秒极速分诊 · 零选择困难',
+      title: '此刻最牵动你神经的是哪股冲动？',
+      items: [
+        { emoji: '📈', slug: 'crypto-fomo-revenge-trading-breaker', t: '币圈/股市 FOMO 与报复性交易', d: '90秒–15分钟冷静锁 + 冲动评估' },
+        { emoji: '💔', slug: 'ex-partner-1am-texting-orbiting-shield', t: '已读不回 / 凌晨想给前任发消息', d: '发出前的 10 分钟理性护盾' },
+        { emoji: '📱', slug: 'shortform-2am-scroll-trance-breaker', t: '凌晨两点刷短视频停不下来', d: '立刻打断无意识滑动循环' },
+        { emoji: '🗓️', slug: 'year-end-quiet-burnout-decompression', t: '2026→2027 静默倦怠年末减压', d: '7 天低耗能恢复坡道' }
+      ]
+    },
+    ja: {
+      kicker: '⚡ 15秒クイック診断 · 迷わず即スタート',
+      title: '今いちばん神経を刺激している衝動は？',
+      items: [
+        { emoji: '📈', slug: 'crypto-fomo-revenge-trading-breaker', t: '暗号資産・株のFOMO／リベンジ売買', d: '90秒〜15分クールダウンロック付き' },
+        { emoji: '💔', slug: 'ex-partner-1am-texting-orbiting-shield', t: '既読スルー・深夜の元恋人への連絡衝動', d: '送信前の10分セーフティシールド' },
+        { emoji: '📱', slug: 'shortform-2am-scroll-trance-breaker', t: '深夜2時のショート動画・無限スクロール', d: '無意識ループを今すぐ遮断' },
+        { emoji: '🗓️', slug: 'year-end-quiet-burnout-decompression', t: '2026→2027 静かなバーンアウト回復', d: '7日間の低負荷リカバリー設計' }
+      ]
+    },
+    de: {
+      kicker: '⚡ 15-SEKUNDEN-SOFORTSTART · KEINE AUSWAHLSTARRE',
+      title: 'Welcher Impuls zieht gerade an deinen Nerven?',
+      items: [
+        { emoji: '📈', slug: 'crypto-fomo-revenge-trading-breaker', t: 'Krypto-/Aktien-FOMO & Rache-Trading', d: '90s–15m Abkühl-Lock + Impuls-Check' },
+        { emoji: '💔', slug: 'ex-partner-1am-texting-orbiting-shield', t: 'Ghosting / 1-Uhr-Ex-Nachricht-Impuls', d: 'Sicherheits-Pause vor dem Absenden' },
+        { emoji: '📱', slug: 'shortform-2am-scroll-trance-breaker', t: '2-Uhr-Reels- & TikTok-Scroll-Trance', d: 'Endlos-Autopilot sofort stoppen' },
+        { emoji: '🗓️', slug: 'year-end-quiet-burnout-decompression', t: '2026→2027 Stiller-Burnout-Reset', d: '7-Tage-Entlastungsrampe' }
+      ]
+    },
+    fr: {
+      kicker: '⚡ TRIAGE INSTANTANÉ 15s · ZÉRO HÉSITATION',
+      title: 'Quelle impulsion tire sur vos nerfs en ce moment ?',
+      items: [
+        { emoji: '📈', slug: 'crypto-fomo-revenge-trading-breaker', t: 'FOMO Crypto/Bourse & Revenge Trading', d: 'Verrou 90s–15m + diagnostic rapide' },
+        { emoji: '💔', slug: 'ex-partner-1am-texting-orbiting-shield', t: 'Ghosting / Envie d’écrire à un ex à 1h', d: 'Bouclier anti-message impulsif' },
+        { emoji: '📱', slug: 'shortform-2am-scroll-trance-breaker', t: 'Transe Reels / TikTok à 2h du matin', d: 'Coupez le scroll automatique' },
+        { emoji: '🗓️', slug: 'year-end-quiet-burnout-decompression', t: 'Reset Burn-out Silencieux 2026→2027', d: 'Rampe douce de récupération 7 jours' }
+      ]
+    }
+  };
+
+  function renderInstantTriage() {
+    var grid = document.getElementById('instantTriageGrid');
+    if (!grid) return;
+    var pack = INSTANT_TRIAGE[currentLang] || INSTANT_TRIAGE.en;
+    var kEl = document.getElementById('instantTriageKicker');
+    var tEl = document.getElementById('instantTriageTitle');
+    if (kEl) kEl.textContent = pack.kicker;
+    if (tEl) tEl.textContent = pack.title;
+    grid.textContent = '';
+    pack.items.forEach(function (it) {
+      var a = document.createElement('a');
+      a.className = 'instant-triage-card';
+      a.href = withLang('/portal/tools/' + it.slug + '.html');
+      a.dataset.triageSlug = it.slug;
+      var em = document.createElement('span');
+      em.className = 'instant-triage-emoji';
+      em.setAttribute('aria-hidden', 'true');
+      em.textContent = it.emoji;
+      var copy = document.createElement('span');
+      copy.className = 'instant-triage-copy';
+      var st = document.createElement('strong');
+      st.textContent = it.t;
+      var sp = document.createElement('span');
+      sp.textContent = it.d;
+      copy.appendChild(st);
+      copy.appendChild(sp);
+      a.appendChild(em);
+      a.appendChild(copy);
+      a.addEventListener('click', function () {
+        saveRecent(it.slug);
+        track('wellness_instant_triage_click', { tool_slug: it.slug, lang: currentLang });
+      });
+      grid.appendChild(a);
+    });
+  }
 
   function saveRecent(slug) {
     try {
@@ -2538,7 +2647,7 @@
       box.appendChild(btn);
     });
   }
-  var SEARCH_PH = { en: 'Search 200 tools by feeling or topic (panic, sleep, burnout, boundaries)...', ko: '지금 느끼는 감정·고민으로 200개 도구 검색 (불안, 수면, 번아웃, 경계선)...', ja: '200ツールを気分や悩みで検索（不安・睡眠・燃え尽き・境界線）...', zh: '按情绪或主题搜索 200 款免费工具（焦虑、睡眠、倦怠、边界）...', es: 'Buscar entre 200 herramientas (ansiedad, sueño, burnout, límites)...', pt: 'Buscar entre 200 ferramentas (ansiedade, sono, burnout, limites)...', de: '200 Tools nach Gefühl oder Thema durchsuchen (Angst, Schlaf, Burnout)...', fr: 'Rechercher parmi 200 outils (anxiété, sommeil, burn-out, limites)...', id: 'Cari 200 alat sesuai perasaan (cemas, tidur, burnout, batasan)...', tr: '200 araç içinde ara (kaygı, uyku, tükenmişlik, sınırlar)...', hi: '200 टूल खोजें (चिंता, नींद, बर्नआउट, सीमाएँ)...', ru: 'Поиск среди 200 инструментов (тревога, сон, выгорание, границы)...' };
+  var SEARCH_PH = { en: 'Search 210 tools by feeling or topic (panic, sleep, burnout, boundaries)...', ko: '지금 느끼는 감정·고민으로 210개 도구 검색 (불안, 수면, 번아웃, 경계선)...', ja: '210ツールを気分や悩みで検索（不安・睡眠・燃え尽き・境界線）...', zh: '按情绪或主题搜索 210 款免费工具（焦虑、睡眠、倦怠、边界）...', es: 'Buscar entre 210 herramientas (ansiedad, sueño, burnout, límites)...', pt: 'Buscar entre 210 ferramentas (ansiedade, sono, burnout, limites)...', de: '210 Tools nach Gefühl oder Thema durchsuchen (Angst, Schlaf, Burnout)...', fr: 'Rechercher parmi 210 outils (anxiété, sommeil, burn-out, limites)...', id: 'Cari 210 alat sesuai perasaan (cemas, tidur, burnout, batasan)...', tr: '210 araç içinde ara (kaygı, uyku, tükenmişlik, sınırlar)...', hi: '210 टूल खोजें (चिंता, नींद, बर्नआउट, सीमाएँ)...', ru: 'Поиск среди 210 инструментов (тревога, сон, выгорание, границы)...' };
 
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');
@@ -2698,6 +2807,7 @@
       var cnt = TOOLS.filter(function (x) { return x.cat === cat; }).length;
       if (btn.textContent.indexOf('(') === -1) btn.textContent = btn.textContent + ' (' + cnt + ')';
     });
+    renderInstantTriage();
     renderRecent();
     renderMoodChips();
     renderGrid();

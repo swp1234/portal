@@ -234,9 +234,10 @@
             (function(widget) {
                 var topic = widget.getAttribute('data-bm-topic') || 'general';
                 var items = widget.querySelectorAll('button.bm-qc-item[role="checkbox"]');
+                var nativeInputs = !items.length ? widget.querySelectorAll('label.bm-qc-item input[type="checkbox"]') : [];
                 var countEl = widget.querySelector('.bm-qc-count');
                 var verdictEl = widget.querySelector('.bm-qc-verdict');
-                if (!items.length || !countEl || !verdictEl) return;
+                if ((!items.length && !nativeInputs.length) || !countEl || !verdictEl) return;
 
                 var interacted = false;
                 var msg0 = widget.getAttribute('data-msg-0') || verdictEl.textContent || '';
@@ -246,16 +247,29 @@
 
                 function update() {
                     var checked = 0;
-                    for (var i = 0; i < items.length; i++) {
-                        var isOn = items[i].getAttribute('aria-checked') === 'true';
-                        if (isOn) {
-                            checked++;
-                            items[i].classList.add('is-checked');
-                        } else {
-                            items[i].classList.remove('is-checked');
+                    var total = items.length || nativeInputs.length;
+                    if (items.length) {
+                        for (var i = 0; i < items.length; i++) {
+                            var isOn = items[i].getAttribute('aria-checked') === 'true';
+                            if (isOn) {
+                                checked++;
+                                items[i].classList.add('is-checked');
+                            } else {
+                                items[i].classList.remove('is-checked');
+                            }
+                        }
+                    } else {
+                        for (var j = 0; j < nativeInputs.length; j++) {
+                            var lbl = nativeInputs[j].closest('.bm-qc-item');
+                            if (nativeInputs[j].checked) {
+                                checked++;
+                                if (lbl) lbl.classList.add('is-checked');
+                            } else if (lbl) {
+                                lbl.classList.remove('is-checked');
+                            }
                         }
                     }
-                    countEl.textContent = checked + ' / ' + items.length;
+                    countEl.textContent = checked + ' / ' + total;
                     if (checked === 0) verdictEl.textContent = msg0;
                     else if (checked === 1) verdictEl.textContent = msgLow;
                     else if (checked <= 2) verdictEl.textContent = msgMid;
@@ -280,23 +294,26 @@
                         });
                     })(items[i]);
                 }
+                for (var k = 0; k < nativeInputs.length; k++) {
+                    nativeInputs[k].addEventListener('change', update);
+                }
             })(widgets[w]);
         }
     }
 
     var BRIDGE_APP_I18N = {
-        en: { badge: '200 FREE WELLNESS LABS', cta: 'Open Free Lab →' },
-        ko: { badge: '200개 무료 웰니스 랩', cta: '무료 랩 열기 →' },
-        zh: { badge: '200个免费心理实验室', cta: '打开免费工具 →' },
-        ja: { badge: '無料200ウェルネスラボ', cta: '無料ラボを開く →' },
-        es: { badge: '200 LABOS DE BIENESTAR GRATIS', cta: 'Abrir Labo Gratis →' },
-        pt: { badge: '200 LABOS DE BEM-ESTAR GRÁTIS', cta: 'Abrir Labo Grátis →' },
-        de: { badge: '200 GRATIS WELLNESS-LABS', cta: 'Gratis-Lab öffnen →' },
-        fr: { badge: '200 LABOS BIEN-ÊTRE GRATUITS', cta: 'Ouvrir le Labo →' },
-        id: { badge: '200 LAB WELLNESS GRATIS', cta: 'Buka Lab Gratis →' },
-        tr: { badge: '200 ÜCRETSİZ WELLNESS LABI', cta: 'Ücretsiz Labı Aç →' },
-        hi: { badge: '200 मुफ़्त वेलनेस लैब', cta: 'मुफ़्त लैब खोलें →' },
-        ru: { badge: '200 БЕСПЛАТНЫХ ПРАКТИК', cta: 'Открыть практику →' }
+        en: { badge: '210 FREE WELLNESS LABS', cta: 'Open Free Lab →' },
+        ko: { badge: '210개 무료 웰니스 랩', cta: '무료 랩 열기 →' },
+        zh: { badge: '210个免费心理实验室', cta: '打开免费工具 →' },
+        ja: { badge: '無料210ウェルネスラボ', cta: '無料ラボを開く →' },
+        es: { badge: '210 LABOS DE BIENESTAR GRATIS', cta: 'Abrir Labo Gratis →' },
+        pt: { badge: '210 LABOS DE BEM-ESTAR GRÁTIS', cta: 'Abrir Labo Grátis →' },
+        de: { badge: '210 GRATIS WELLNESS-LABS', cta: 'Gratis-Lab öffnen →' },
+        fr: { badge: '210 LABOS BIEN-ÊTRE GRATUITS', cta: 'Ouvrir le Labo →' },
+        id: { badge: '210 LAB WELLNESS GRATIS', cta: 'Buka Lab Gratis →' },
+        tr: { badge: '210 ÜCRETSİZ WELLNESS LABI', cta: 'Ücretsiz Labı Aç →' },
+        hi: { badge: '210 मुफ़्त वेलनेस लैब', cta: 'मुफ़्त लैब खोलें →' },
+        ru: { badge: '210 БЕСПЛАТНЫХ ПРАКТИК', cta: 'Открыть практику →' }
     };
 
     function syncBridgeLocale(bridge, cta) {
@@ -407,7 +424,7 @@
             '.db-next-chain{margin:18px 0 0;padding:16px;border-radius:16px;border:1px solid rgba(129,140,248,0.28);background:rgba(15,23,42,0.58);box-sizing:border-box;max-width:100%;overflow:hidden}',
             '.db-next-kicker{font-size:0.72rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#a5b4fc;margin:0 0 4px}',
             '.db-next-title{font-size:0.98rem;font-weight:800;color:#f8fafc;margin:0 0 12px;line-height:1.35}',
-            '.db-next-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}',
+            '.db-next-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}',
             '.db-next-card{display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-height:44px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.035);color:#f8fafc;text-decoration:none;box-sizing:border-box;transition:border-color 0.16s ease,background 0.16s ease}',
             '.db-next-card:hover{border-color:rgba(45,212,191,0.55);background:rgba(20,184,166,0.09)}',
             '.db-next-card strong{font-size:0.88rem;line-height:1.35;color:#f8fafc}',
@@ -579,18 +596,18 @@
     }
 
     var MID_JUMP_I18N = {
-        en: { kicker: 'FREE INTERACTIVE COMPANION', lab: '200 Free Labs →' },
-        ko: { kicker: '무료 인터랙티브 실습 도구', lab: '200개 무료 랩 →' },
-        zh: { kicker: '免费互动配套工具', lab: '200个免费工具 →' },
-        ja: { kicker: '無料インタラクティブツール', lab: '無料200ラボ →' },
-        es: { kicker: 'HERRAMIENTA INTERACTIVA GRATIS', lab: '200 Labos Gratis →' },
-        pt: { kicker: 'FERRAMENTA INTERATIVA GRÁTIS', lab: '200 Labos Grátis →' },
-        de: { kicker: 'KOSTENLOSES INTERAKTIVES TOOL', lab: '200 Gratis-Labs →' },
-        fr: { kicker: 'OUTIL INTERACTIF GRATUIT', lab: '200 Labos Gratuits →' },
-        id: { kicker: 'ALAT INTERAKTIF GRATIS', lab: '200 Lab Gratis →' },
-        tr: { kicker: 'ÜCRETSİZ ETKİLEŞİMLİ ARAÇ', lab: '200 Ücretsiz Lab →' },
-        hi: { kicker: 'मुफ़्त इंटरैक्टिव टूल', lab: '200 मुफ़्त लैब →' },
-        ru: { kicker: 'БЕСПЛАТНЫЙ ИНТЕРАКТИВНЫЙ ИНСТРУМЕНТ', lab: '200 практик →' }
+        en: { kicker: 'FREE INTERACTIVE COMPANION', lab: '210 Free Labs →' },
+        ko: { kicker: '무료 인터랙티브 실습 도구', lab: '210개 무료 랩 →' },
+        zh: { kicker: '免费互动配套工具', lab: '210个免费工具 →' },
+        ja: { kicker: '無料インタラクティブツール', lab: '無料210ラボ →' },
+        es: { kicker: 'HERRAMIENTA INTERACTIVA GRATIS', lab: '210 Labos Gratis →' },
+        pt: { kicker: 'FERRAMENTA INTERATIVA GRÁTIS', lab: '210 Labos Grátis →' },
+        de: { kicker: 'KOSTENLOSES INTERAKTIVES TOOL', lab: '210 Gratis-Labs →' },
+        fr: { kicker: 'OUTIL INTERACTIF GRATUIT', lab: '210 Labos Gratuits →' },
+        id: { kicker: 'ALAT INTERAKTIF GRATIS', lab: '210 Lab Gratis →' },
+        tr: { kicker: 'ÜCRETSİZ ETKİLEŞİMLİ ARAÇ', lab: '210 Ücretsiz Lab →' },
+        hi: { kicker: 'मुफ़्त इंटरैक्टिव टूल', lab: '210 मुफ़्त लैब →' },
+        ru: { kicker: 'БЕСПЛАТНЫЙ ИНТЕРАКТИВНЫЙ ИНСТРУМЕНТ', lab: '210 практик →' }
     };
 
     function initMidArticleToolJump() {

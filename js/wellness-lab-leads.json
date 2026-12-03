@@ -10398,5 +10398,525 @@
       "5-минутный сброс воскресной тревоги перед понедельником",
       "Снимите предвкушающий стресс воскресного вечера с помощью одной 10-минутной задачи локально."
     ]
+  },
+  "meme-coin-rugpull-sunk-cost-exit": {
+    "cat": "anxiety",
+    "emoji": "📉",
+    "en": [
+      "Meme Coin & Bag-Holding Sunk-Cost Bias Reality Check",
+      "Staring at a -70% altcoin or meme-coin bag wondering whether to double down just to break even? Separate sunk-cost illusion from rational boundaries locally."
+    ],
+    "ko": [
+      "밈코인·물타기 매몰비용 현실 점검",
+      "-70% 하락한 종목을 본전 심리로 계속 물타기하기 전, 매몰비용 편향과 감정적 배팅 신호를 점검합니다."
+    ],
+    "zh": [
+      "迷因币补仓与沉没成本偏误自检",
+      "在“回本就走”的执念驱使下继续加仓前，识别沉没成本错觉与情绪化摊平冲动。"
+    ],
+    "ja": [
+      "ミームコイン塩漬け・サンクコスト現実チェック",
+      "元本回復への執着でナンピン買いを続ける前に、サンクコストバイアスを冷静に点検します。"
+    ],
+    "es": [
+      "Chequeo de Sesgo de Costo Hundido en Cripto",
+      "Separa la ilusión de recuperar lo perdido de tus límites racionales antes de promediar a la baja."
+    ],
+    "pt": [
+      "Checagem de Viés de Custo Afundado em Cripto",
+      "Separe a ilusão do empate dos seus limites racionais antes de aportar mais por impulso."
+    ],
+    "de": [
+      "Meme-Coin- & Sunk-Cost-Realitätscheck",
+      "Trenne die Break-even-Illusion von klaren Grenzen, bevor du emotional nachkaufst."
+    ],
+    "fr": [
+      "Bilan Biais des Coûts Irrécupérables Crypto",
+      "Distinguez l’illusion du point mort de vos limites rationnelles avant de moyenner à la baisse."
+    ],
+    "id": [
+      "Cek Bias Sunk-Cost Koin Meme",
+      "Pisahkan ilusi balik modal dari batas rasional sebelum menambah dana secara emosional."
+    ],
+    "tr": [
+      "Meme Coin Batık Maliyet Yanılgısı Kontrolü",
+      "Duygusal ortalama düşürmeden önce başa baş yanılsamasını net sınırlardan ayırın."
+    ],
+    "hi": [
+      "मीम कॉइन संक-कॉस्ट बायस रियलिटी चेक",
+      "भावनात्मक एवरेजिंग से पहले ब्रेक-ईवन भ्रम और स्पष्ट सीमाओं में अंतर करें।"
+    ],
+    "ru": [
+      "Проверка ловушки невозвратных затрат в крипте",
+      "Отделите иллюзию «выйти в ноль» от трезвых границ до импульсивного усреднения."
+    ]
+  },
+  "stock-earnings-gamble-fomo-pause": {
+    "cat": "anxiety",
+    "emoji": "🎰",
+    "en": [
+      "Stock Earnings & Options Gamble Impulse Pause",
+      "Tempted to place a last-minute earnings lottery bet or short-dated options gamble before market close? Separate entertainment adrenaline from calm decision-making locally."
+    ],
+    "ko": [
+      "실적발표·옵션 도박 충동 멈춤기",
+      "장 마감 직전 실적 베팅·단기 옵션 스릴에 휩쓸리기 전, 도파민 도박 심리와 10분 쿨다운을 점검합니다."
+    ],
+    "zh": [
+      "财报赌博与期权冲动暂停器",
+      "在收盘前押注财报彩票或末日期权前，识别刺激成瘾信号并启动冷静缓冲。"
+    ],
+    "ja": [
+      "決算ギャンブル・オプション衝動ポーズ",
+      "引け直前の決算ギャンブルや短期オプション衝動を、ドーパミン心理の観点からクールダウンします。"
+    ],
+    "es": [
+      "Pausa de Impulso en Apuestas de Resultados",
+      "Separa la adrenalina de lotería de tus decisiones tranquilas antes del cierre del mercado."
+    ],
+    "pt": [
+      "Pausa de Impulso em Apostas de Balanço",
+      "Separe a adrenalina de loteria das decisões calmas antes do fechamento do mercado."
+    ],
+    "de": [
+      "Earnings- & Options-Zock-Impulspause",
+      "Trenne Lotterie-Adrenalin von klarem Denken vor dem Börsenschluss."
+    ],
+    "fr": [
+      "Pause Impulsion Paris de Résultats & Options",
+      "Séparez l’adrénaline de loterie de votre lucidité avant la clôture du marché."
+    ],
+    "id": [
+      "Jeda Impuls Taruhan Laporan Laba Saham",
+      "Bedakan adrenalin lotre dari keputusan tenang sebelum pasar tutup."
+    ],
+    "tr": [
+      "Bilanço ve Opsiyon Kumarı Dürtü Molası",
+      "Piyasa kapanmadan piyango adrenalinini sakin kararlıktan ayırın."
+    ],
+    "hi": [
+      "अर्निंग्स व ऑप्शंस गैंबल इम्पल्स पॉज़",
+      "बाज़ार बंद होने से पहले लॉटरी एड्रेनालिन और शांत निर्णय को अलग करें।"
+    ],
+    "ru": [
+      "Пауза импульса ставок на отчётность",
+      "Отделите азартный адреналин от трезвого выбора до закрытия рынка."
+    ]
+  },
+  "crypto-whale-alert-doomcheck-stopper": {
+    "cat": "focus",
+    "emoji": "📲",
+    "en": [
+      "24/7 Crypto Ticker & Whale-Alert Doomcheck Stopper",
+      "Unlocking your phone every 6 minutes to check 24/7 price tickers, funding rates, and whale alerts? Quantify your attention tax and build a calm check-in schedule locally."
+    ],
+    "ko": [
+      "24시간 시세·고래 알림 중독 끊기",
+      "6분마다 시세 앱과 고래 알림을 열어보는 주의력 분산을 진단하고 하루 1~2회 확인 루틴으로 전환합니다."
+    ],
+    "zh": [
+      "24小时行情与巨鲸提醒刷屏戒断器",
+      "量化每隔几分钟刷一次价格与推送的注意力损耗，建立每天固定时段查看边界。"
+    ],
+    "ja": [
+      "24時間チャート・クジラ通知チェック依存ストッパー",
+      "数分おきに価格アプリを開く注意力コストを可視化し、1日1〜2回の確認習慣へ整えます。"
+    ],
+    "es": [
+      "Freno de Revisión Compulsiva de Precios 24/7",
+      "Cuantifica la pérdida de enfoque por alertas constantes y fija horarios sanos de consulta."
+    ],
+    "pt": [
+      "Freio de Checagem Compulsiva de Cotações 24/7",
+      "Meça o custo mental de alertas constantes e crie janelas calmas de consulta."
+    ],
+    "de": [
+      "24/7-Ticker- & Whale-Alert-Check-Stopper",
+      "Messe deinen Fokusverlust durch Dauer-Kurschecks und plane ruhige Prüffenster."
+    ],
+    "fr": [
+      "Coupe-Circuit Consultation 24/7 des Cours & Alertes",
+      "Mesurez la taxe attentionnelle des alertes continues et fixez des créneaux calmes."
+    ],
+    "id": [
+      "Penghenti Cek Harga & Alert 24/7",
+      "Ukur beban fokus akibat cek grafik terus-menerus dan atur jadwal tenang harian."
+    ],
+    "tr": [
+      "7/24 Fiyat ve Balina Uyarısı Kontrol Durdurucu",
+      "Sürekli grafik bakmanın dikkat maliyetini ölçün ve sakin kontrol saatleri belirleyin."
+    ],
+    "hi": [
+      "24/7 टिकर व व्हेल-अलर्ट चेक स्टॉपर",
+      "बार-बार भाव देखने की ध्यान-क्षति मापें और शांत समय-सीमा तय करें।"
+    ],
+    "ru": [
+      "Стоп-кран проверок котировок и алертов 24/7",
+      "Оцените потерю фокуса от постоянных уведомлений и задайте спокойное расписание."
+    ]
+  },
+  "breadcrumbing-mixed-signals-truth-check": {
+    "cat": "relationships",
+    "emoji": "🍞",
+    "en": [
+      "Breadcrumbing & Intermittent-Reward Reality Check",
+      "Getting random \"hey stranger\" texts or story likes with zero real plans? Decode intermittent reinforcement hooks and build a clear self-respect boundary locally."
+    ],
+    "ko": [
+      "어장관리·희망고문 패턴 팩트체크",
+      "약속 없이 가끔 오는 안부·스토리 좋아요의 간헐적 강화 심리를 해독하고 품위 있는 경계 문장을 만듭니다."
+    ],
+    "zh": [
+      "暧昧吊胃口与间歇性奖励现实核查",
+      "识别只给甜头不给承诺的“面包屑”套路，摆脱间歇强化消耗并生成体面边界话术。"
+    ],
+    "ja": [
+      "キープ・思わせぶり（ブレッドクラミング）現実チェック",
+      "約束のない気まぐれ連絡による間欠強化を見抜き、自分を守る境界フレーズを作成します。"
+    ],
+    "es": [
+      "Chequeo de Breadcrumbing y Señales Mixtas",
+      "Identifica el refuerzo intermitente sin compromiso real y define límites con dignidad."
+    ],
+    "pt": [
+      "Checagem de Breadcrumbing e Migalhas Afetivas",
+      "Decodifique o reforço intermitente e crie limites claros de autorrespeito."
+    ],
+    "de": [
+      "Breadcrumbing- & Mixed-Signals-Realitätscheck",
+      "Erkenne intermittierende Verstärkung ohne echte Taten und formuliere klare Grenzen."
+    ],
+    "fr": [
+      "Bilan Breadcrumbing & Signaux Contradictoires",
+      "Décodez le renforcement intermittent sans actes concrets et posez des limites claires."
+    ],
+    "id": [
+      "Cek Realitas Breadcrumbing & Sinyal Campuran",
+      "Kenali pola perhatian sepotong-sepotong tanpa komitmen nyata dan susun batas tegas."
+    ],
+    "tr": [
+      "Breadcrumbing ve Karışık Sinyal Gerçeklik Kontrolü",
+      "Aralıklı ilgi tuzağını fark edin ve kendinize saygılı net bir sınır oluşturun."
+    ],
+    "hi": [
+      "ब्रेडक्रंबिंग व मिक्स्ड सिग्नल्स रियलिटी चेक",
+      "रुक-रुक कर मिलने वाले ध्यान के जाल को समझें और स्पष्ट सीमा तय करें।"
+    ],
+    "ru": [
+      "Проверка «хлебных крошек» в отношениях",
+      "Распознайте ловушку переменного внимания без реальных шагов и задайте границы."
+    ]
+  },
+  "stalking-ex-social-media-detox-lock": {
+    "cat": "relationships",
+    "emoji": "🕵️",
+    "en": [
+      "Ex-Partner Social Media Stalking Detox Lock",
+      "Urge to check an ex’s Instagram stories, follower count, or mutual friends’ tags? Break the self-hurting surveillance loop and protect your healing streak locally."
+    ],
+    "ko": [
+      "전애인 인스타·SNS 염탐 차단 락",
+      "스토리·팔로워·공통 지인 태그를 몰래 확인하며 상처를 덧내는 루프를 끊고 5분 쿨다운과 회복 스크립트를 제공합니다."
+    ],
+    "zh": [
+      "前任社交动态窥屏戒断锁",
+      "打断半夜偷看前任动态、粉丝列表与点赞记录的自伤循环，守护分手复原进度。"
+    ],
+    "ja": [
+      "元恋人のSNS監視（ストーキング）デトックスロック",
+      "ストーリーやフォロワー変化を覗いて傷を広げるループを断ち、回復ストリークを守ります。"
+    ],
+    "es": [
+      "Bloqueo Detox para Dejar de Revisar Redes de tu Ex",
+      "Detén el impulso de revisar historias o seguidores y protege tu proceso de sanación."
+    ],
+    "pt": [
+      "Trava Detox para Parar de Stalkear Ex nas Redes",
+      "Quebre o ciclo de checar stories e seguidores e proteja sua paz emocional."
+    ],
+    "de": [
+      "Ex-Social-Media-Stalking-Detox-Lock",
+      "Stoppe den Drang, Storys und Follower zu prüfen, und schütze deinen Heilungsprozess."
+    ],
+    "fr": [
+      "Verrou Détox anti-Stalking Réseaux de son Ex",
+      "Brisez le réflexe de surveiller stories ou abonnés et protégez votre guérison."
+    ],
+    "id": [
+      "Kunci Detoks Berhenti Stalking Medsos Mantan",
+      "Putus dorongan mengecek story atau pengikut mantan demi ketenangan hati."
+    ],
+    "tr": [
+      "Eski Sevgili Sosyal Medya Stalk Detoks Kilidi",
+      "Hikaye ve takipçi bakma dürtüsünü kırın ve iyileşme sürecinizi koruyun."
+    ],
+    "hi": [
+      "एक्स सोशल मीडिया स्टॉकिंग डिटॉक्स लॉक",
+      "स्टोरी व फॉलोअर्स देखने की आदत तोड़ें और अपनी मानसिक शांति बचाएं।"
+    ],
+    "ru": [
+      "Детокс-замок от слежки за бывшим в соцсетях",
+      "Остановите порыв проверять сторис и подписки, чтобы не ранить себя снова."
+    ]
+  },
+  "jealousy-partner-phone-check-pause": {
+    "cat": "relationships",
+    "emoji": "🔐",
+    "en": [
+      "Partner Phone-Check & Jealousy Impulse Pause",
+      "Feeling a sudden spike to snoop on your partner’s phone, messages, or location? Cool acute attachment alarm and choose honest direct communication over secret checking locally."
+    ],
+    "ko": [
+      "연인 폰 몰래보기·의심 충동 브레이커",
+      "불안감 때문에 연인의 휴대폰·메시지를 확인하려는 충동을 5분 멈추고, 신뢰를 지키는 솔직한 표현 문장으로 전환합니다."
+    ],
+    "zh": [
+      "查伴侣手机冲动与嫉妒暂停器",
+      "在不安驱使下想偷看伴侣手机或定位前冷静 5 分钟，区分依恋警报与事实并生成坦诚沟通话术。"
+    ],
+    "ja": [
+      "恋人のスマホチェック・嫉妬衝動ポーズ",
+      "不安からパートナーの携帯を覗きたくなる衝動を5分止め、信頼を守る素直な伝え方へ切り替えます。"
+    ],
+    "es": [
+      "Pausa de Impulso de Revisar el Teléfono de tu Pareja",
+      "Calma la alarma ansiosa antes de espiar y elige una conversación honesta y respetuosa."
+    ],
+    "pt": [
+      "Pausa de Impulso para Não Mexer no Celular do Parceiro",
+      "Acalme o alarme de ciúme antes de espionar e escolha diálogo honesto."
+    ],
+    "de": [
+      "Partner-Handy-Check- & Eifersuchts-Pause",
+      "Beruhige den Bindungsalarm vor dem Schnüffeln und wähle offene, ruhige Kommunikation."
+    ],
+    "fr": [
+      "Pause Impulsion Fouille de Téléphone & Jalousie",
+      "Calmez l’alarme anxieuse avant de fouiller et préférez une parole directe et sereine."
+    ],
+    "id": [
+      "Jeda Impuls Cek HP Pasangan & Cemburu",
+      "Tenangkan alarm kecemasan sebelum mengintip dan pilih komunikasi jujur."
+    ],
+    "tr": [
+      "Partner Telefonu Bakma ve Kıskançlık Molası",
+      "Gizlice bakmadan önce kaygı alarmını yatıştırın ve açık iletişimi seçin."
+    ],
+    "hi": [
+      "पार्टनर फ़ोन-चेक व जलन इम्पल्स पॉज़",
+      "चुपके से फ़ोन देखने से पहले चिंता शांत करें और ईमानदार संवाद चुनें।"
+    ],
+    "ru": [
+      "Пауза порыва проверить телефон партнёра",
+      "Успокойте тревогу ревности до скрытой проверки и выберите честный разговор."
+    ]
+  },
+  "reels-tiktok-comparison-body-money-reset": {
+    "cat": "burnout",
+    "emoji": "🪞",
+    "en": [
+      "Reels & TikTok Looks/Wealth Comparison Reality Reset",
+      "Feeling sudden inadequacy after 20 minutes of filtered looks, luxury travel, and viral income reels? Deconstruct algorithmic highlight-reel distortion in 90 seconds locally."
+    ],
+    "ko": [
+      "릴스·틱톡 외모·재력 비교 현타 리셋",
+      "필터 외모와 과시성 재력 릴스를 본 직후 밀려오는 상대적 박탈감의 알고리즘 왜곡을 90초 만에 해독합니다."
+    ],
+    "zh": [
+      "短视频外貌与财富攀比落差重置",
+      "刷完精修颜值与炫富短视频后突感焦虑？90秒拆解算法滤镜扭曲，找回真实配速。"
+    ],
+    "ja": [
+      "リール・TikTok外見・資産比較リセット",
+      "加工された容姿や豪華な暮らしのショート動画で落ち込んだ心を90秒で現実へ戻します。"
+    ],
+    "es": [
+      "Reset de Comparación en Reels y TikTok",
+      "Desmonta la distorsión algorítmica de riqueza y apariencia en 90 segundos en local."
+    ],
+    "pt": [
+      "Reset de Comparação em Reels e TikTok",
+      "Desmonte a distorção algorítmica de aparência e dinheiro em 90 segundos."
+    ],
+    "de": [
+      "Reels- & TikTok-Vergleichs-Realitätsreset",
+      "Entlarve in 90 Sekunden die algorithmische Filter- und Luxus-Verzerrung."
+    ],
+    "fr": [
+      "Reset Comparaison Physique & Richesse Reels/TikTok",
+      "Déconstruisez en 90 secondes la distorsion algorithmique des filtres et du luxe."
+    ],
+    "id": [
+      "Reset Perbandingan Fisik & Harta Reels/TikTok",
+      "Bongkar ilusi algoritma pamer kekayaan dan filter dalam 90 detik secara lokal."
+    ],
+    "tr": [
+      "Reels ve TikTok Görünüm/Gelir Kıyaslama Sıfırlama",
+      "90 saniyede algoritmik filtre ve lüks yanılsamasını çözüp gerçekliğe dönün."
+    ],
+    "hi": [
+      "रील्स व टिकटॉक तुलना रियलिटी रीसेट",
+      "90 सेकंड में एल्गोरिद्म के फ़िल्टर और दिखावे के भ्रम से बाहर निकलें।"
+    ],
+    "ru": [
+      "Сброс сравнения внешности и дохода в Reels/TikTok",
+      "Разберите алгоритмическую иллюзию роскоши и фильтров за 90 секунд локально."
+    ]
+  },
+  "late-night-food-delivery-dopamine-pause": {
+    "cat": "sleep",
+    "emoji": "🍔",
+    "en": [
+      "Midnight Food Delivery & Late-Night Craving Pause",
+      "Hovering over the checkout button on a food-delivery app at 11:30 PM? Distinguish true physical hunger from stressed-out dopamine reward-seeking in 60 seconds locally."
+    ],
+    "ko": [
+      "새벽 배달앱·야식 도파민 브레이커",
+      "밤 11시 반 결제 버튼 직전, 진짜 허기와 스트레스성 보상 갈망을 구분하고 5분 쿨다운과 대체 루틴을 제안합니다."
+    ],
+    "zh": [
+      "深夜外卖与夜宵多巴胺暂停器",
+      "深夜十一点半手指悬在下单键上？60秒区分真实饥饿与压力慰藉冲动，守护次日好睡眠。"
+    ],
+    "ja": [
+      "深夜デリバリー・夜食ドーパミンポーズ",
+      "夜23時半の注文ボタン直前に、本当の空腹とストレス報酬欲求を60秒で見分けます。"
+    ],
+    "es": [
+      "Pausa de Impulso de Comida a Domicilio Nocturna",
+      "Distingue hambre real de búsqueda de dopamina por estrés antes de pedir a medianoche."
+    ],
+    "pt": [
+      "Pausa de Impulso de Delivery na Madrugada",
+      "Diferencie fome física real de busca por dopamina antes de fechar o pedido tarde."
+    ],
+    "de": [
+      "Mitternachts-Lieferdienst-Impulspause",
+      "Unterscheide echten Hunger von Stress-Dopamin, bevor du um 23:30 Uhr bestellst."
+    ],
+    "fr": [
+      "Pause Impulsion Livraison Nocturne & Grignotage",
+      "Distinguez la vraie faim du besoin de réconfort dopaminergique avant de commander tard."
+    ],
+    "id": [
+      "Jeda Impuls Pesan Makanan Tengah Malam",
+      "Bedakan lapar fisik nyata dari dorongan dopamin stres sebelum checkout larut malam."
+    ],
+    "tr": [
+      "Gece Yemek Siparişi Dopamin Molası",
+      "Gece yarısı sipariş vermeden gerçek açlığı stres kaynaklı dopamin isteğinden ayırın."
+    ],
+    "hi": [
+      "मिडनाइट फ़ूड डिलीवरी इम्पल्स पॉज़",
+      "देर रात ऑर्डर करने से पहले असली भूख और तनाव-डोपामाइन में अंतर पहचानें।"
+    ],
+    "ru": [
+      "Пауза ночного импульса доставки еды",
+      "Отличите настоящий голод от стрессового дофамина до ночного заказа."
+    ]
+  },
+  "gacha-lootbox-one-more-pull-stopper": {
+    "cat": "focus",
+    "emoji": "🎲",
+    "en": [
+      "Gacha & Lootbox \"One More Pull\" Sunk-Cost Stopper",
+      "Chasing pity timers, limited banners, or \"just one more pull\" top-ups? Decode near-miss variable-ratio design traps and lock your budget boundary in 60 seconds locally."
+    ],
+    "ko": [
+      "가챠·뽑기 ‘한 번만 더’ 충동 브레이커",
+      "한정 배너 카운트다운과 천장 스택이 유발하는 매몰비용·근접실패 심리를 해독하고 추가 결제를 멈춥니다."
+    ],
+    "zh": [
+      "抽卡盲盒“再抽一发”保底冲动刹车器",
+      "拆解限时卡池、保底进度条与差一点机制的沉没成本陷阱，60秒锁住预算边界。"
+    ],
+    "ja": [
+      "ガチャ「あと1回だけ」天井衝動ストッパー",
+      "限定バナーや天井カウントが引き起こすサンクコストとニアミス心理を解読し追加課金を止めます。"
+    ],
+    "es": [
+      "Freno de Impulso Gacha \"Solo un Tiro Más\"",
+      "Desarma el sesgo de costo hundido de banners limitados y protege tu presupuesto."
+    ],
+    "pt": [
+      "Freio de Impulso Gacha \"Só Mais Uma Tentativa\"",
+      "Desarme armadilhas de banners limitados e proteja seu orçamento em 60 segundos."
+    ],
+    "de": [
+      "Gacha- & Lootbox-„Noch ein Pull“-Stopper",
+      "Entlarve Pity-Timer- und Near-Miss-Fallen, bevor du erneut auflädst."
+    ],
+    "fr": [
+      "Coupe-Circuit Gacha & Lootbox « Un dernier tirage »",
+      "Décodez les pièges de bannières limitées et de compteur de pitié avant de recharger."
+    ],
+    "id": [
+      "Penghenti Impuls Gacha \"Sekali Lagi\"",
+      "Bongkar jebakan banner terbatas dan pity timer sebelum top-up impulsif."
+    ],
+    "tr": [
+      "Gacha ve Kutu \"Bir Çekiliş Daha\" Durdurucu",
+      "Süreli afiş ve sayaç tuzaklarını fark edip bütçe sınırınızı koruyun."
+    ],
+    "hi": [
+      "गैचा व लूटबॉक्स \"वन मोर पुल\" स्टॉपर",
+      "सीमित बैनर और पिटी-टाइमर जाल समझें और अपना बजट सुरक्षित रखें।"
+    ],
+    "ru": [
+      "Стоп-кран гача-импульса «Ещё одна крутка»",
+      "Разберите ловушку гаранта и лимитированных баннеров до нового доната."
+    ]
+  },
+  "burnout-rage-quit-email-cooldown": {
+    "cat": "burnout",
+    "emoji": "📨",
+    "en": [
+      "Burnout Rage-Quit & Angry Message Cooldown Lock",
+      "Typing a furious Slack reply or resignation email right after an unfair meeting? Lock the Send button for 10 minutes and turn raw adrenaline into strategic leverage locally."
+    ],
+    "ko": [
+      "퇴사 충동·분노 메일 발송 10분 잠금",
+      "불합리한 회의 직후 분노 슬랙·사직서를 충동 발송하기 전 10분 쿨다운과 내 이익을 지키는 전략 문장으로 바꿉니다."
+    ],
+    "zh": [
+      "倦怠冲动辞职与愤怒邮件 10 分钟冷静锁",
+      "刚开完憋屈会议想立刻发飙或裸辞？锁定发送键 10 分钟，把情绪化输出转为保护自身利益的策略表达。"
+    ],
+    "ja": [
+      "衝動退職・怒りのメール送信10分ロック",
+      "理不尽な会議直後の勢い任せな返信や退職連絡を10分止め、自分の利益を守る冷静な文章へ整えます。"
+    ],
+    "es": [
+      "Bloqueo de 10 Minutos para Correos de Ira o Renuncia Impulsiva",
+      "Enfría la adrenalina laboral antes de enviar y protege tu posición estratégica."
+    ],
+    "pt": [
+      "Trava de 10 Minutos contra E-mail de Raiva ou Demissão Impulsiva",
+      "Esfrie a adrenalina do trabalho antes de enviar e proteja sua estratégia."
+    ],
+    "de": [
+      "Burnout-Rage-Quit- & Wut-Mail-Cooldown-Lock",
+      "Sperre den Senden-Button 10 Minuten und verwandle Wut in strategische Klarheit."
+    ],
+    "fr": [
+      "Verrou Anti-Démission Impulsive & E-mail de Colère",
+      "Bloquez l’envoi 10 minutes et transformez l’adrénaline en levier stratégique calme."
+    ],
+    "id": [
+      "Kunci Pendinginan Email Marah & Resign Impulsif",
+      "Tahan tombol Kirim 10 menit dan ubah amarah kerja menjadi strategi tenang."
+    ],
+    "tr": [
+      "Öfkeli E-posta ve Ani İstifa 10 Dakika Kilidi",
+      "Gönder tuşunu 10 dakika kilitleyip öfkeyi stratejik sakinliğe dönüştürün."
+    ],
+    "hi": [
+      "बर्नआउट रेज-क्विट व एंग्री ईमेल कूलडाउन लॉक",
+      "सेंड बटन 10 मिनट रोकें और गुस्से को रणनीतिक शांत कदम में बदलें।"
+    ],
+    "ru": [
+      "10-минутный замок от гневных писем и импульсивного увольнения",
+      "Остудите рабочий адреналин до нажатия «Отправить» и защитите свои интересы."
+    ]
   }
 }
