@@ -4,8 +4,9 @@
 (function() {
     'use strict';
 
-    var VERSION = '2026-11-19-sg-scan-and-spam-ref-guard';
+    var VERSION = '2026-12-05-direct-blog-bounce-and-sg-guard';
     var SCAN_GUARD_DELAY_MS = 8000;
+    var DIRECT_BLOG_DELAY_MS = 3000;
     var SPAM_REFERRER_HOSTS = ['aocr.org', 'gipkd.com'];
     var CLIENT_ID = 'ca-pub-3600813755953882';
     var ADSENSE_SRC = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + CLIENT_ID;
@@ -92,6 +93,11 @@
             !document.referrer;
     }
 
+    function isDirectBlogBounceRisk() {
+        var path = window.location.pathname;
+        return path.indexOf('/portal/blog/') === 0 && !document.referrer;
+    }
+
     function requestAdsense(reason) {
         var state = window.__dopabrainAdsenseLoadState;
         if (state.requested || state.loaded) return;
@@ -156,25 +162,41 @@
         return;
     }
 
-    if (!isScanRisk()) {
-        requestAdsense('immediate');
+    if (isScanRisk()) {
+        window.__dopabrainAdsenseLoadState.delayed = true;
+        window.__dopabrainAdsenseLoadState.delayReason = 'sg_desktop_direct_blog';
+
+        document.addEventListener('click', function() {
+            requestAdsense('engagement_click');
+        }, { once: true, passive: true });
+        document.addEventListener('keydown', function() {
+            requestAdsense('engagement_key');
+        }, { once: true, passive: true });
+        document.addEventListener('touchstart', function() {
+            requestAdsense('engagement_touch');
+        }, { once: true, passive: true });
+
+        window.setTimeout(function() {
+            requestWhenVisible('delayed_visible_8000');
+        }, SCAN_GUARD_DELAY_MS);
         return;
     }
 
-    window.__dopabrainAdsenseLoadState.delayed = true;
-    window.__dopabrainAdsenseLoadState.delayReason = 'sg_desktop_direct_blog';
+    if (isDirectBlogBounceRisk()) {
+        window.__dopabrainAdsenseLoadState.delayed = true;
+        window.__dopabrainAdsenseLoadState.delayReason = 'direct_blog_bounce_guard';
 
-    document.addEventListener('click', function() {
-        requestAdsense('engagement_click');
-    }, { once: true, passive: true });
-    document.addEventListener('keydown', function() {
-        requestAdsense('engagement_key');
-    }, { once: true, passive: true });
-    document.addEventListener('touchstart', function() {
-        requestAdsense('engagement_touch');
-    }, { once: true, passive: true });
+        ['scroll', 'click', 'keydown', 'touchstart', 'pointerdown'].forEach(function(evtName) {
+            document.addEventListener(evtName, function() {
+                requestAdsense('direct_blog_interaction_' + evtName);
+            }, { once: true, passive: true });
+        });
 
-    window.setTimeout(function() {
-        requestWhenVisible('delayed_visible_8000');
-    }, SCAN_GUARD_DELAY_MS);
+        window.setTimeout(function() {
+            requestWhenVisible('direct_blog_visible_3000');
+        }, DIRECT_BLOG_DELAY_MS);
+        return;
+    }
+
+    requestAdsense('immediate');
 })();

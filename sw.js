@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v18-harmony';
+const CACHE_NAME = 'dopabrain-portal-v19-ok-guard';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
@@ -35,7 +35,7 @@ self.addEventListener('activate', (event) => {
     );
 });
 
-// Fetch - Network first, fallback to cache
+// Fetch - Network first, fallback to cache (only cache ok basic same-origin GET responses)
 self.addEventListener('fetch', (event) => {
     if (event.request.method !== 'GET') {
         return;
@@ -60,10 +60,12 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
         fetch(event.request)
             .then(response => {
-                const clone = response.clone();
-                caches.open(CACHE_NAME).then(cache => {
-                    cache.put(event.request, clone);
-                });
+                if (response && response.ok && response.type === 'basic') {
+                    const clone = response.clone();
+                    caches.open(CACHE_NAME).then(cache => {
+                        cache.put(event.request, clone);
+                    });
+                }
                 return response;
             })
             .catch(() => caches.match(event.request))
