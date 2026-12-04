@@ -151,27 +151,47 @@
   {
     "id": "engulf_fear",
     "en": "Closeness Claustrophobia — Feeling suddenly trapped right after deep intimacy or big plans",
-    "ko": "친밀감 답답함 — 즐겁고 가까워진 직후 오히려 자유를 잃을 것 같은 압박감이 밀려옴"
+    "ko": "친밀감 답답함 — 즐겁고 가까워진 직후 오히려 자유를 잃을 것 같은 압박감이 밀려옴",
+    "zh": "亲密窒息感 — 刚度过愉快的亲密时光，转头就突然觉得失去自由、喘不过气",
+    "ja": "親密感への息苦しさ — 楽しい時間を過ごした直後に自由を奪われる圧迫感が出る",
+    "de": "Nähe-Klaustrophobie — Plötzliches Eingeengtsein direkt nach tiefer Nähe oder Plänen",
+    "fr": "Claustrophobie affective — Sentiment soudain d’étouffer juste après un moment proche"
   },
   {
     "id": "flaw_lens",
     "en": "Sudden Flaw-Finding — Zooming in on tiny habits or minor imperfections to justify pulling back",
-    "ko": "급작스런 단점 확대 — 멀어질 명분을 찾듯 상대의 사소한 버릇이 갑자기 크게 거슬림"
+    "ko": "급작스런 단점 확대 — 멀어질 명분을 찾듯 상대의 사소한 버릇이 갑자기 크게 거슬림",
+    "zh": "突然放大缺点 — 像寻找抽离借口一样，突然对伴侣的小习惯格外挑剔",
+    "ja": "急な欠点探し — 距離を置く理由を探すように相手の些細な癖が急に気になる",
+    "de": "Plötzliche Fehlersuche — Kleine Macken vergrößern, um den Rückzug zu rechtfertigen",
+    "fr": "Loupe à défauts — Zoomer soudain sur des détails mineurs pour justifier le retrait"
   },
   {
     "id": "silent_cave",
     "en": "Silent Cave Urge — Leaving messages unread for days rather than saying \"I need a quiet night\"",
-    "ko": "침묵 동굴 충동 — \"오늘 혼자 쉬고 싶어\" 한마디 대신 읽씹·잠수로 거리를 벌리고 싶음"
+    "ko": "침묵 동굴 충동 — \"오늘 혼자 쉬고 싶어\" 한마디 대신 읽씹·잠수로 거리를 벌리고 싶음",
+    "zh": "沉默洞穴冲动 — 宁愿几天已读不回，也说不出一句“今晚我想独处充电”",
+    "ja": "沈黙の洞窟衝動 — 「今夜は一人で休みたい」の代わりに未読・既読スルーしたくなる",
+    "de": "Schweige-Höhlen-Impuls — Nachrichten tagelang ignorieren statt „Ich brauche Ruhe“ zu sagen",
+    "fr": "Réflexe de la grotte — Laisser sans réponse plutôt que dire « j’ai besoin d’une soirée calme »"
   },
   {
     "id": "hyper_indep",
     "en": "Hyper-Independence — Feeling uncomfortable asking for help or letting someone see stress",
-    "ko": "과잉 독립심 — 힘든 모습이나 부탁을 꺼내는 게 약점 잡히는 것처럼 불편함"
+    "ko": "과잉 독립심 — 힘든 모습이나 부탁을 꺼내는 게 약점 잡히는 것처럼 불편함",
+    "zh": "过度独立防御 — 觉得开口求助或流露压力就像暴露软肋一样浑身不自在",
+    "ja": "過剰な自立防御 — 助けを求めたり弱音を見せたりすることが弱みを見せるようで苦しい",
+    "de": "Hyper-Unabhängigkeit — Unbehagen, um Hilfe zu bitten oder Stress sichtbar zu machen",
+    "fr": "Hyper-indépendance — Malaise à demander de l’aide ou à montrer votre fatigue"
   },
   {
     "id": "conflict_exit",
     "en": "Emotional Flood Exit — Shutting down blankly when a partner expresses strong emotion",
-    "ko": "감정 과부하 차단 — 상대가 감정을 강하게 표현하면 머리가 하얘지며 대화를 끝내고 싶음"
+    "ko": "감정 과부하 차단 — 상대가 감정을 강하게 표현하면 머리가 하얘지며 대화를 끝내고 싶음",
+    "zh": "情绪洪流关机 — 对方情绪强烈时大脑一片空白，只想立刻结束对话逃离",
+    "ja": "感情過負荷シャットダウン — 相手の強い感情に頭が真っ白になり会話を打ち切りたくなる",
+    "de": "Emotionsflut-Abschaltung — Inneres Abschalten, sobald der Partner starke Gefühle zeigt",
+    "fr": "Coupure sous charge émotionnelle — Se fermer net dès que l’autre exprime une forte émotion"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "알림을 끄기 전에 먼저 \"돌아올 시각\"이 포함된 2문장을 보내고 편하게 쉬세요.",
       "갑자기 상대 단점이 크게 보일 때는 이별 결론 대신 \"신경계 방어 중\"이라 메모하고 48시간만 유예하세요.",
       "약속한 복귀 시각에 짧은 안부라도 꼭 먼저 연락하세요—이 일관성이 최고의 신뢰를 만듭니다."
+    ],
+    "zhT": "强回避关闭浪潮 — 明确告知“独处 + 回归时间”（绝不无声消失）",
+    "zhD": "你的神经系统把情感贴近误判为失去自由。需要独处完全合理——真正保护关系免受伤害的唯一习惯，是在静音前先说清“什么时候回来联系”。",
+    "zhS": "“我很在意我们，但我现在电量真的有点过载了。我需要今晚一个人安静充电——明晚 7 点左右状态稳下来后我一定会主动联系你。”",
+    "zhL": [
+      "在静音通知之前，先把带具体回归时间的 2 句话发出去。",
+      "把突然冒出的“挑剔缺点”看作神经防御信号而非分手结论，重大决定先延迟 48 小时。",
+      "准时在你承诺的回归时间发一条问候，这份可预期性会轻松建立深层信任。"
+    ],
+    "jaT": "強い回避シャットダウン波 — 音信不通にせず「戻る時刻つき」で一人の時間を伝える",
+    "jaD": "神経系が親密さを自由の喪失と誤認しています。一人で休む権利は当然です。関係を守る鍵は「いつ戻るか」を一言だけ伝えることです。",
+    "jaS": "「二人の関係を大切に思っているけれど、今かなりエネルギーが過負荷なんだ。今夜は一人で静かに充電して、明日の19時ごろ必ず連絡するね。」",
+    "jaL": [
+      "通知をオフにする前に「戻る時刻」を含めた2文を送る。",
+      "急な欠点探しは別れの結論ではなく防衛反応と気づき、大事な決断は48時間待つ。",
+      "約束した時刻に必ず短い連絡を入れることで圧倒的な信頼が育つ。"
+    ],
+    "deT": "Starke Rückzugs-Welle — Klar um Raum bitten (mit Rückkehrzeit, nie abtauchen)",
+    "deD": "Dein Nervensystem verwechselt emotionale Nähe gerade mit Freiheitsverlust. Alleinzeit ist völlig legitim – entscheidend ist, vorab klar zu sagen, wann du dich wieder meldest.",
+    "deS": "„Du bist mir wirklich wichtig, aber meine Batterie ist gerade überreizt. Ich brauche heute Abend ruhige Zeit für mich – morgen gegen 19 Uhr melde ich mich verlässlich wieder.“",
+    "deL": [
+      "Die 2-Satz-Nachricht mit Rückkehrzeit senden, BEVOR du Benachrichtigungen stumm schaltest.",
+      "Plötzliche Fehlersuche als Schutzreflex erkennen und 48 Stunden vor großen Entscheidungen warten.",
+      "Die zugesagte Rückkehrzeit zuverlässig einhalten – Verlässlichkeit baut tiefes Vertrauen."
+    ],
+    "frT": "Forte vague de désactivation — Demandez de l’espace avec une heure de retour (sans disparaître)",
+    "frD": "Votre système nerveux confond intensité affective et perte de liberté. Prendre du temps seul est légitime ; le seul réflexe clé est d’annoncer quand vous revenez.",
+    "frS": "« Je tiens vraiment à nous, et ma batterie est saturée ce soir. J’ai besoin d’une soirée calme seul(e) pour recharger : je t’écris demain vers 19h. »",
+    "frL": [
+      "Envoyez ce message court avec heure de retour AVANT de couper les notifications.",
+      "Reconnaissez la loupe à défauts comme une défense nerveuse et attendez 48h avant toute décision.",
+      "Honorez l’heure promise : la fiabilité crée une sécurité immédiate."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "괜찮은 척 대신 \"오늘 좀 피곤해서 말이 줄어드네\"처럼 작은 솔직함 1가지를 나눠보세요.",
       "매주 혼자 쉬는 시간을 미리 자연스럽게 일정에 넣어두면 친밀감이 압박으로 느껴지지 않습니다.",
       "감정 대화가 나올 때 곧바로 해결책으로 끊지 말고 2분만 함께 머물러 보세요."
+    ],
+    "zhT": "中度自主权摩擦 — 在憋到窒息前练习微透明沟通",
+    "zhD": "你渴望真诚联结同时也珍视独立空间。在压迫感爆发前提前轻描淡写地说出充电需求，双方都会轻松自在。",
+    "zhS": "“一起度过的时光特别开心——明天上午我打算一个人慢慢放空充电，下午再开开心心找你聊。”",
+    "zhL": [
+      "试着分享 1 句轻度真实感受（“今天有点累话变少了”），不必硬装一切正常。",
+      "每周提前把固定独处时间排进日程，让亲密感不再像牢笼。",
+      "当轻微情绪对话出现时多停留 2 分钟，不要立刻切回理性解决。"
+    ],
+    "jaT": "中程度の自律性摩擦 — 息苦しくなる前に小さな本音を共有する練習を",
+    "jaD": "温かいつながりと独立の両方を大切にしています。限界まで我慢せず余裕があるうちに一人の時間を自然に分かち合いましょう。",
+    "jaS": "「一緒に過ごせてすごく楽しかった。明日の午前中は一人でゆっくり充電して、午後にまた楽しく話そうね。」",
+    "jaL": [
+      "平気なふりの代わりに「今日は少し疲れて口数が減ってる」と小さな本音を1つ共有する。",
+      "毎週あらかじめ一人の充電時間を予定に入れ、親密さが檻に感じないようにする。",
+      "感情の話が出たとき即座に解決策へ切り替えず、2分だけ一緒に留まってみる。"
+    ],
+    "deT": "Mittlere Autonomie-Reibung — Frühe Mikro-Transparenz üben",
+    "deD": "Du willst echte Nähe und schätzt gleichzeitig Freiheit. Wenn du Ruhebedarf früh benennst, bleiben beide Seiten entspannt.",
+    "deS": "„Es war richtig schön mit dir – morgen Vormittag nehme ich mir ein paar ruhige Stunden für mich und freue mich auf später.“",
+    "deL": [
+      "Ein kleines ehrliches Gefühl teilen („Ich bin heute etwas dünnhäutig“).",
+      "Feste Solo-Erholungszeit pro Woche vorab einplanen.",
+      "Bei sanften Emotionen 2 Minuten länger präsent bleiben statt sofort in Lösungen zu wechseln."
+    ],
+    "frT": "Friction d’autonomie modérée — Pratiquez la micro-transparence tôt",
+    "frD": "Vous voulez une vraie connexion tout en chérissant votre indépendance. Nommer votre besoin de calme tôt détend les deux partenaires.",
+    "frS": "« J’ai passé un super moment avec toi — demain matin je prends quelques heures en solo pour souffler et j’ai hâte qu’on se retrouve après. »",
+    "frL": [
+      "Partagez un petit ressenti honnête (« Je suis un peu fatigué aujourd’hui »).",
+      "Planifiez chaque semaine votre temps solo protégé.",
+      "Restez présent 2 minutes de plus lors d’un échange émotionnel avant de passer en mode logique."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "충전이 필요할 때 미리 따뜻하게 알리는 좋은 습관을 계속 지켜주세요.",
       "솔직하게 마음을 열었을 때 오히려 편안해진 경험을 기억해 두세요.",
       "이사·이직 같은 큰 변화 시기에 가볍게 서로의 공간 리듬을 맞춰보세요."
+    ],
+    "zhT": "成熟安全型平衡 — 自由与温暖和谐共存",
+    "zhD": "你能够体面表达独处需求而不消失，也能在不丢失自我的前提下温暖回归——这正是习得性安全依恋的模样。",
+    "zhS": "“我很喜欢我们既能安心享受各自充电的时间，又始终感到稳稳相连。”",
+    "zhL": [
+      "继续温柔而提前地沟通彼此的充电节奏。",
+      "记住那些坦诚敞开反而带来轻松感的时刻。",
+      "在工作变动或搬家等大节点时轻松对齐彼此的空间需要。"
+    ],
+    "jaT": "成熟した安定バランス — 自由と温かさが心地よく共存中",
+    "jaD": "音信不通にならず一人の時間を伝え、自分を見失わずに温かく戻れる成熟した安定バランスです。",
+    "jaS": "「お互いの充電時間を尊重しながら、いつでも安心してつながれる関係が好き。」",
+    "jaL": [
+      "充電が必要な時は温かく早めに伝える習慣を続ける。",
+      "素直に心を開いて楽になった経験を大切にする。",
+      "環境の変化がある時期は空間リズムを軽く擦り合わせる。"
+    ],
+    "deT": "Erworbene sichere Balance — Freiheit und Wärme im Einklang",
+    "deD": "Du kannst klar um Raum bitten, ohne abzutauchen, und warm zurückkehren, ohne dich selbst zu verlieren.",
+    "deS": "„Ich schätze es, dass wir beide unsere Ruhezeit genießen und uns trotzdem tief verbunden fühlen.“",
+    "deL": [
+      "Erholungsbedürfnisse weiter freundlich und früh ansprechen.",
+      "Momente festhalten, in denen Offenheit Erleichterung brachte.",
+      "Bei großen Lebensphasen kurz den gemeinsamen Raum-Rhythmus abstimmen."
+    ],
+    "frT": "Équilibre sécure acquis — Liberté et chaleur coexistent sainement",
+    "frD": "Vous demandez de l’espace clairement sans fuir et revenez chaleureusement sans vous perdre.",
+    "frS": "« J’aime que nous puissions chacun recharger nos batteries tout en restant profondément connectés. »",
+    "frL": [
+      "Continuez à communiquer vos besoins de recharge avec douceur.",
+      "Célébrez les moments où la vulnérabilité a apporté du soulagement.",
+      "Ajustez simplement vos rythmes lors des grandes transitions de vie."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "avoidant-attachment-thaw-lab",
         filename: 'dopabrain-avoidant-attachment-thaw-lab-card.png',
         badge: "AUTONOMY + CONNECTION • ZERO GHOSTING",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#6366f1",
         accent2: "#14b8a6"
       });

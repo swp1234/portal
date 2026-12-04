@@ -151,27 +151,47 @@
   {
     "id": "no_guilt",
     "en": "Boundary Guilt — Feeling \"selfish\" simply for declining an extra favor or request",
-    "ko": "거절 죄책감 — 정중히 거절했을 뿐인데 이기적인 사람이 된 기분이 듦"
+    "ko": "거절 죄책감 — 정중히 거절했을 뿐인데 이기적인 사람이 된 기분이 듦",
+    "zh": "拒绝内疚感 — 仅仅因为礼貌推掉额外请求就觉得自己“很自私”",
+    "ja": "断る罪悪感 — 丁寧に断っただけなのに自分が冷たい・わがままだと感じる",
+    "de": "Grenzen-Schuldgefühl — Sich „egoistisch“ fühlen, nur weil man eine Bitte ablehnt",
+    "fr": "Culpabilité de dire non — Se sentir « égoïste » simplement pour avoir refusé un service"
   },
   {
     "id": "rest_guilt",
     "en": "Rest & Recovery Guilt — Feeling anxious or undeserving whenever you sit still and recharge",
-    "ko": "휴식 죄책감 — 아무것도 안 하고 쉬는 시간에도 뭔가 해야 할 것 같아 불안함"
+    "ko": "휴식 죄책감 — 아무것도 안 하고 쉬는 시간에도 뭔가 해야 할 것 같아 불안함",
+    "zh": "休息内疚感 — 只要坐下来放松充电就焦虑不安，觉得自己不配休息",
+    "ja": "休む罪悪感 — 何もせず休んでいると怠けている気がして落ち着かない",
+    "de": "Ruhe-Schuldgefühl — Unruhe oder schlechtes Gewissen beim Ausruhen",
+    "fr": "Culpabilité du repos — Anxiété dès que vous vous posez pour récupérer"
   },
   {
     "id": "mood_guilt",
     "en": "Others’ Emotion Guilt — Feeling at fault when another adult is disappointed or stressed",
-    "ko": "타인 기분 죄책감 — 다른 성인이 실망하거나 스트레스받으면 내 탓처럼 느껴짐"
+    "ko": "타인 기분 죄책감 — 다른 성인이 실망하거나 스트레스받으면 내 탓처럼 느껴짐",
+    "zh": "他人情绪包揽 — 另一个成年人失望或压力大时，自动觉得是自己的错",
+    "ja": "他人の機嫌への罪悪感 — 他の大人が不機嫌や落ち込みを見せると自分のせいに思える",
+    "de": "Schuld für fremde Stimmung — Sich schuldig fühlen, wenn ein anderer Erwachsener enttäuscht ist",
+    "fr": "Culpabilité face à l’humeur d’autrui — Vous sentir en faute dès qu’un autre adulte est déçu"
   },
   {
     "id": "hindsight",
     "en": "Unfair Hindsight Guilt — Blaming your past self using knowledge you did not have back then",
-    "ko": "과거 후견지명 자책 — 당시엔 몰랐던 정보로 과거의 나를 가혹하게 심판함"
+    "ko": "과거 후견지명 자책 — 당시엔 몰랐던 정보로 과거의 나를 가혹하게 심판함",
+    "zh": "事后诸葛自责 — 拿着今天才有的信息去严厉审判当年不知情的自己",
+    "ja": "後知恵での自己批判 — 当時は知らなかった情報で過去の自分を厳しく責める",
+    "de": "Unfaire Rückblick-Schuld — Das frühere Ich mit heutigem Wissen hart verurteilen",
+    "fr": "Culpabilité rétrospective — Juger votre passé avec des informations que vous n’aviez pas"
   },
   {
     "id": "outgrow",
     "en": "Outgrowing Guilt — Feeling guilty for changing priorities, habits, or energy limits",
-    "ko": "변화 죄책감 — 예전 역할이나 기대와 달라진 지금의 나를 미안해함"
+    "ko": "변화 죄책감 — 예전 역할이나 기대와 달라진 지금의 나를 미안해함",
+    "zh": "成长变化内疚 — 因为优先级、习惯或精力边界改变而对旧期待感到抱歉",
+    "ja": "変化への罪悪感 — 優先順位や体力限界が変わった今の自分を申し訳なく思う",
+    "de": "Entwicklungs-Schuld — Sich schuldig fühlen, weil sich Prioritäten oder Grenzen geändert haben",
+    "fr": "Culpabilité d’évoluer — Vous sentir coupable que vos priorités ou limites aient changé"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "두 가지만 물어보세요: (1) 의도적으로 해를 끼쳤는가? (2) 실제 사과·복구가 필요한가? 둘 다 아니라면 \"거짓 죄책감\"이라 이름 붙이세요.",
       "불편한 죄책감이 스쳐 지나가더라도 방금 세운 경계를 취소하지 말고 10분만 견뎌 보세요.",
       "가장 친한 친구의 과거 선택에 건넬 관대함을 똑같이 과거의 나에게 적용해 보세요."
+    ],
+    "zhT": "重度虚假内疚超载 — 立刻使用“双问诚信测试”卸下不公平包袱",
+    "zhD": "你正在偿还一笔从未真正欠下的情绪债。让别人略有失望不等于伤害别人——允许正常的人类边界存在，不再自我惩罚。",
+    "zhS": "“我怀有恶意或违背承诺了吗？没有——我只是尊重了合理的人类极限。失望是可以承受的，我不必因有需求而惩罚自己。”",
+    "zhL": [
+      "只问两个事实问题：(1) 我故意伤害了谁吗？(2) 有需要实际修补的错吗？若都是否，就贴上“虚假内疚”标签。",
+      "允许不舒服的内疚感在背景停留 10 分钟，但绝不撤销刚设好的健康边界。",
+      "把你会给挚友的宽容，原封不动地给曾经尽力了的自己。"
+    ],
+    "jaT": "強い「偽の罪悪感」過負荷 — 2つの事実テストで不要な荷を下ろす",
+    "jaD": "実際には負っていない心の借金を1人で返し続けています。相手の期待に100%応えられないことは相手を傷つけることではありません。",
+    "jaS": "「悪意を持ったり約束を破ったか？いいえ、人間として自然な限界を守っただけ。相手の落胆は私が罰を受けるべき罪ではない。」",
+    "jaL": [
+      "2つの事実を問う：(1) 意図的に傷つけたか？ (2) 実際に修復が必要か？ 両方ノーなら「偽の罪悪感」と名付ける。",
+      "居心地の悪い罪悪感が浮かんでも、立てた境界を引っ込めず10分そのままやり過ごす。",
+      "親友の過去の選択にかける優しさを、そのまま過去の自分にも向ける。"
+    ],
+    "deT": "Starke falsche Schuldlast — Den Zwei-Fragen-Integritätstest anwenden",
+    "deD": "Du zahlst emotionale Schulden ab, die du nie gemacht hast. Jemanden zu enttäuschen ist NICHT dasselbe wie ihm zu schaden.",
+    "deS": "„Habe ich böswillig gehandelt oder ein Versprechen gebrochen? Nein – ich habe nur eine normale menschliche Grenze gewahrt.“",
+    "deL": [
+      "Zwei Fakten prüfen: (1) Habe ich absichtlich geschadet? (2) Braucht es eine echte Wiedergutmachung? Wenn zweimal Nein: „Falsche Schuld“.",
+      "Das unangenehme Gefühl 10 Minuten aushalten, OHNE deine Grenze zurückzunehmen.",
+      "Deinem früheren Ich dieselbe Nachsicht schenken wie einem guten Freund."
+    ],
+    "frT": "Surcharge de fausse culpabilité — Appliquez le test d’intégrité en 2 questions",
+    "frD": "Vous remboursez une dette émotionnelle que vous n’avez jamais contractée. Décevoir une attente n’est pas faire du mal.",
+    "frS": "« Ai-je agi avec cruauté ou brisé une promesse ? Non : j’ai simplement honoré une limite humaine raisonnable. »",
+    "frL": [
+      "Posez 2 questions factuelles : (1) Ai-je nui volontairement ? (2) Une réparation réelle s’impose-t-elle ? Sinon, étiquetez « Fausse culpabilité ».",
+      "Laissez l’inconfort passer 10 minutes SANS annuler votre limite.",
+      "Offrez à votre passé la même bienveillance qu’à un ami proche."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "실제 작은 실수가 있었다면 깔끔하게 1번 사과·보완하고 마음속 사건을 종결하세요.",
       "이번 주 죄책감 없는 30분 휴식을 \"신경계 유지보수\"로 일정에 넣어보세요.",
       "불편한 죄책감이 사실은 새로운 건강한 습관이 낯설어서 생기는 감각임을 기억하세요."
+    ],
+    "zhT": "混合内疚信号 — 把干脆的修复与过度揽责拆开",
+    "zhD": "一部分不适源于你的体贴与责任感。妥善处理真正属于你的 10%，干脆放下其余 90% 的反复自责。",
+    "zhS": "“属于我的那部分我坦荡负责——但我不再替别人管理他们对我健康边界的情绪反应。”",
+    "zhL": [
+      "若确有小失误，干脆利落修复一次就合上档案，不再反刍。",
+      "本周特意安排 30 分钟零内疚休息，视作神经系统例行保养。",
+      "觉察到很多“内疚”其实只是还不习惯新的健康边界。"
+    ],
+    "jaT": "混合罪悪感ゾーン — すっきりした修復と過剰責任を切り分ける",
+    "jaD": "思いやりと責任感の強さゆえの違和感です。本当に必要な10%だけ整え、残り90%の自責は手放しましょう。",
+    "jaS": "「自分の分は誠実に引き受ける。でも私の健全な境界に対する他人の感情までは背負わない。」",
+    "jaL": [
+      "実際の小さなミスがあれば1度すっきり謝罪・修正し心の案件を閉じる。",
+      "今週、罪悪感なしの30分休息を「神経メンテナンス」として予定に入れる。",
+      "違和感の正体は悪さではなく、新しい健全習慣への不慣れだと気づく。"
+    ],
+    "deT": "Gemischte Schuldsignale — Saubere Klärung von Überverantwortung trennen",
+    "deD": "Ein Teil des Unbehagens zeigt deine Fürsorge. Kläre die echten 10 % sauber und lass die übrigen 90 % Grübeln los.",
+    "deS": "„Ich übernehme meinen Anteil sauber – aber nicht die Verantwortung für fremde Gefühle zu meinen Grenzen.“",
+    "deL": [
+      "Bei einem kleinen echten Fehler einmal klar reparieren und abschließen.",
+      "Diese Woche 30 Minuten schuldfreie Ruhe als Wartung einplanen.",
+      "Erkennen, dass „Schuld“ oft nur ungewohnte gesunde Selbstfürsorge ist."
+    ],
+    "frT": "Signaux mitigés — Séparez réparation propre et sur-responsabilité",
+    "frD": "Une part de cet inconfort vient de votre bienveillance. Gérez proprement les 10 % qui vous reviennent et lâchez les 90 % d’auto-reproche.",
+    "frS": "« J’assume ma part avec intégrité, et je laisse aux autres la gestion de leurs émotions face à mes limites. »",
+    "frL": [
+      "Si une petite erreur existe, réparez simplement une fois et refermez le dossier.",
+      "Planifiez 30 minutes de repos sans culpabilité cette semaine.",
+      "Remarquez quand la « culpabilité » n’est que le signe d’une nouvelle habitude saine."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "오래된 죄책감 습관이 스멀스멀 올라올 때 사실 2문항으로 가볍게 정리하세요.",
       "주변 사람들에게도 죄책감 없이 쉬고 경계를 지키는 건강한 본보기를 보여주세요.",
       "불안한 과잉 변명 대신 담백하고 정직한 선택을 계속 신뢰하세요."
+    ],
+    "zhT": "澄明责任感 — 有原则而不自我惩罚",
+    "zhD": "你能清晰区分真正的价值担当与被强加的虚假内疚，因此既能温暖待人又能稳稳守住能量。",
+    "zhS": "“我珍视诚信与担当，而尊重自己的休息与边界正是我保持长久可靠的方式。”",
+    "zhL": [
+      "每当旧的内疚习惯冒头时，用双问事实核对快速归位。",
+      "用大方无愧的休息为身边人示范健康边界。",
+      "继续信赖坦诚简洁的选择，取代焦虑的过度解释。"
+    ],
+    "jaT": "澄んだ責任感 — 自己処罰のない健やかな誠実さ",
+    "jaD": "本来の価値観に基づく責任と不要な罪悪感をクリアに区別できており、疲れず温かさを保てています。",
+    "jaS": "「私は誠実さを大切にしており、自分の休息と境界を守ることが長く信頼される土台だ。」",
+    "jaL": [
+      "古い罪悪感が出た時は2問の事実チェックで軽く整える。",
+      "周囲にも罪悪感なく休む健全な姿を見せていく。",
+      "過剰な言い訳ではなくシンプルで誠実な選択を信頼し続ける。"
+    ],
+    "deT": "Klare Verantwortung — Integrität ohne Selbstbestrafung",
+    "deD": "Du trennst echte Werte-Verantwortung sauber von manipulativer oder anerzogener Schuld.",
+    "deS": "„Mir ist Integrität wichtig – und Ruhe wie klare Grenzen halten mich langfristig verlässlich.“",
+    "deL": [
+      "Bei alten Schuld-Gedanken kurz den Fakten-Check nutzen.",
+      "Schuldfreie Erholung im Alltag vorleben.",
+      "Weiter auf klare, ruhige Entscheidungen statt Rechtfertigungen setzen."
+    ],
+    "frT": "Responsabilité lucide — Intégrité sans auto-punition",
+    "frD": "Vous distinguez nettement vraie responsabilité et culpabilité héritée, restant chaleureux sans vous épuiser.",
+    "frS": "« Je tiens à mon intégrité, et honorer mon repos comme mes limites me rend fiable dans la durée. »",
+    "frL": [
+      "Gardez le réflexe rapide des 2 questions factuelles.",
+      "Incarnez un repos serein et des limites claires autour de vous.",
+      "Faites confiance aux choix simples et honnêtes plutôt qu’aux longues excuses."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "guilt-vs-responsibility-filter",
         filename: 'dopabrain-guilt-vs-responsibility-filter-card.png',
         badge: "DROP FALSE GUILT • KEEP CLEAN INTEGRITY",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#a855f7",
         accent2: "#06b6d4"
       });

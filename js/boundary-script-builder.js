@@ -152,16 +152,296 @@
       bridgeAttachTitle: '애착 안전 스크립트', bridgeAttachDesc: '친밀감과 자율성의 균형을 지키는 관계 대화 문장.',
       stickyTitle: '시간을 지키고 스트레스 낮추기', stickySub: '경계선 설정과 7일 스트레스 리셋 플랜 함께 쓰기', stickyBtn: '스트레스 스크립트 →',
       privacy: '개인정보처리방침', terms: '이용약관'
+    },
+    zh: {
+      title: '拒绝讨好与健康边界话术生成器 | DopaBrain',
+      metaDesc: '免费 12 语言健康边界话术生成器：覆盖职场、家庭、朋友 6 大压力场景 × 3 种温和坚定语气，本地一键复制。',
+      skip: '跳到边界生成器', back: '← 工具目录', langLabel: '语言：',
+      kicker: '清晰温和的边界工作台', heroTitle: '拒绝讨好与健康边界话术生成器',
+      heroLead: '无需长篇借口与内疚，体面说“不”并守住关系。选择压力场景和坚定程度，本地生成即用边界话术。',
+      chip1: '6 大压力场景', chip2: '3 种坚定语气', chip3: '100% 本地私密',
+      step1Badge: '第 1 步 • 选择让你透支的压力场景', step1Title: '哪类请求正在消耗你的精力？', step1Sub: '选出你平时最容易因讨好而勉强答应的情境。',
+      step2Badge: '第 2 步 • 选择边界语气', step2Title: '这次拒绝需要多坚定？', step2Sub: '初次请求选温和型，反复消耗选坚定型，遇到死缠烂打选平静复读型。',
+      detailLabel: '选填私密备注（仅保留在本浏览器）：', placeholder: '例：周六临时加班 / 周末顺手帮忙',
+      buildBtn: '生成无内疚拒绝话术', resetBtn: '重置',
+      resultBadge: '第 3 步 • 你的即用型边界话术', scriptTitle: '可直接发送的边界话术', reframeTitle: '反内疚心态锚点',
+      storyBtn: '保存 1080×1920 故事卡 (PNG)', copyBtn: '复制话术', shareBtn: '分享工具',
+      copied: '边界话术已复制！', cardSaved: '1080×1920 故事卡已下载！',
+      prefix: '关于：',
+      scenarios: {
+        overtime: ['💼 临时加班 / 下班后工作消息', '超出工作时间或现有负荷的临时安排。'],
+        family: ['🏠 家庭内疚感与人情绑架', '让你精疲力竭却不好推辞的聚会或期待。'],
+        friend_favor: ['🤝 单方面反复求助', '再次被要求替别人临时救场或兜底。'],
+        last_minute: ['⏱️ 临时突袭邀约', '好不容易留出休息时间却突然被约出门。'],
+        advice: ['🗣️ 未经请求的说教与指点', '别人对你的生活、职业或身材指手画脚。'],
+        venting: ['🌧️ 无预告的情绪垃圾倾倒', '对方未确认你的精力状态便持续高强度倒苦水。']
+      },
+      tones: {
+        warm: ['🌿 温和协作型', '礼貌体贴、边界清晰，不过度辩解。'],
+        firm: ['🛡️ 坚定直接型', '干脆尊重，不留被道德绑架的缝隙。'],
+        broken_record: ['🔁 平静复读型', '面对越界追问时的简短稳定重复句式。']
+      },
+      anchors: {
+        warm: '对超出负荷的请求说“不”，才能守住每一次“好”的质量。',
+        firm: '让对方短暂失望，远比自己憋出数周怨恨更健康。',
+        broken_record: '你的边界不需要别人批准才生效——保持平静重复一次即可。'
+      },
+      scripts: {
+        overtime: {
+          warm: '“谢谢你的信任。我今天排期已满，下班后无法承接这项任务——我可以在[某天]处理，或帮你重新排序优先级。”',
+          firm: '“我下班后不处理工作，今晚无法接手。明天工作时间我们再一起看优先级。”',
+          broken_record: '“我理解这件事挺紧急，但我的答复不变，今晚确实无法承接。我会在[时间]上线处理。”'
+        },
+        family: {
+          warm: '“很感谢邀请也很惦记大家。我这个周末需要安静充电，这次就先不参加了，下周我们再聚。”',
+          firm: '“这次安排对我来说不合适，我就不出席了，谢谢理解。”',
+          broken_record: '“我知道你会有点失望，但我这次确实无法参加。”'
+        },
+        friend_favor: {
+          warm: '“真希望能帮上忙，但我最近精力实在见底了，祝你顺利搞定！”',
+          firm: '“这件事我现在接不了，你可能得另做安排了。”',
+          broken_record: '“我很在意你，但这次我确实腾不出空来兜底。”'
+        },
+        last_minute: {
+          warm: '“听起来很不错！不过今晚我早就答应自己好好休息了，这次先跳过，下周提前约吧。”',
+          firm: '“今天临时约不了，下次提前说一声我们再约。”',
+          broken_record: '“谢谢再次邀请，不过我今晚还是决定在家休息。”'
+        },
+        advice: {
+          warm: '“谢谢你的关心——我现在只是想倾诉一下，暂时还不需要解决方案。”',
+          firm: '“这件事我心里已经有打算了，暂时不需要建议。”',
+          broken_record: '“谢谢分享你的看法，不过我还是会按自己的方式处理。”'
+        },
+        venting: {
+          warm: '“我很关心你现在的处境，但我现在只有 10 分钟精力——要不先说重点，或者明天我状态更好时认真听你说？”',
+          firm: '“我现在没有足够的情绪余量承接这么重的倾诉，我们先暂停，改天再聊。”',
+          broken_record: '“我能听出你压力很大，但我今天确实需要先暂停这个话题。”'
+        }
+      },
+      bridgeStressTitle: '压力沟通话术生成器', bridgeStressDesc: '起草清晰的工作量与排期协商表达。',
+      bridgeRsdTitle: '拒绝敏感度 (RSD) 自查', bridgeRsdDesc: '用 90 秒舒缓害怕让别人失望的紧绷感。',
+      bridgeAttachTitle: '亲密关系安全话术', bridgeAttachDesc: '在亲密与自主之间找到从容平衡。',
+      stickyTitle: '守住时间并降低日常压力', stickySub: '结合 7 天压力重置计划一起使用', stickyBtn: '压力话术 →',
+      privacy: '隐私政策', terms: '使用条款'
+    },
+    ja: {
+      title: '罪悪感なく断る境界線スクリプト作成 | DopaBrain',
+      metaDesc: '無料12言語対応。職場・家族・友人の6つの圧力シーン×3つのトーンで、関係を壊さず穏やかに断るフレーズを作成します。',
+      skip: '境界線ビルダーへ', back: '← ツール一覧', langLabel: '言語:',
+      kicker: 'アサーティブ境界線ワークスペース', heroTitle: '罪悪感なく断る境界線スクリプト作成',
+      heroLead: '長い言い訳や罪悪感なしで穏やかに「ノー」を伝えましょう。場面とトーンを選ぶだけでそのまま送れる文章を生成します。',
+      chip1: '6つの圧力シーン', chip2: '3段階のトーン', chip3: '100%ローカル完結',
+      step1Badge: 'STEP 1 • 消耗している場面を選ぶ', step1Title: 'どんな頼みごとが負担になっていますか？', step1Sub: 'つい空気を読んで引き受けてしまう状況を選んでください。',
+      step2Badge: 'STEP 2 • 伝え方のトーンを選ぶ', step2Title: 'どれくらいはっきり伝えますか？', step2Sub: '初回は温かく、繰り返しなら毅然と、押しが強い相手には静かな反復法を使います。',
+      detailLabel: '任意のローカルメモ（ブラウザ内のみ）：', placeholder: '例：土曜日の急な残業 / 週末の頼みごと',
+      buildBtn: '境界線スクリプトを作成', resetBtn: 'リセット',
+      resultBadge: 'STEP 3 • そのまま送れる境界線フレーズ', scriptTitle: 'そのまま使える境界線スクリプト', reframeTitle: '罪悪感を手放す視点アンカー',
+      storyBtn: '1080×1920カードを保存 (PNG)', copyBtn: 'フレーズをコピー', shareBtn: 'ツールを共有',
+      copied: 'スクリプトをコピーしました！', cardSaved: '1080×1920カードを保存しました！',
+      prefix: '件名：',
+      scenarios: {
+        overtime: ['💼 残業・時間外の急な依頼', '業務時間外やキャパ超過の追加タスク。'],
+        family: ['🏠 家族の期待や義理のプレッシャー', '気が進まず疲弊する集まりや要求。'],
+        friend_favor: ['🤝 一方的な頼みごと', '相手の段取り不足を何度も尻拭いする状況。'],
+        last_minute: ['⏱️ 直前の急な誘い', '休養を確保していた日に届く突然の誘い。'],
+        advice: ['🗣️ 頼んでいない助言・批評', '生き方や仕事に口を出される場面。'],
+        venting: ['🌧️ 予告なしの重い愚痴', 'こちらの余裕を確認せず延々とぶつけられる愚痴。']
+      },
+      tones: {
+        warm: ['🌿 温かく協力的', '感謝を添えつつ言い訳せず線引き。'],
+        firm: ['🛡️ 毅然とストレート', '丁寧かつ簡潔に、付け入る隙を作らない。'],
+        broken_record: ['🔁 静かな反復（ブロークンレコード）', '押し切ろうとする相手に同じ結論を穏やかに繰り返す。']
+      },
+      anchors: {
+        warm: '無理な依頼にノーと言うことが、あなたのイエスの誠実さを守ります。',
+        firm: '相手を一瞬がっかりさせる方が、何週間も恨みを溜めるよりずっと健全です。',
+        broken_record: '境界線に相手の許可は不要です。落ち着いて一度だけ同じ答えを繰り返しましょう。'
+      },
+      scripts: {
+        overtime: {
+          warm: '「頼っていただきありがとうございます。今日は手一杯で時間外対応が難しいため、[曜日]に確認するか優先順位を調整しましょう。」',
+          firm: '「業務時間外はオフラインのため今夜は対応できません。明日、就業時間内に優先順位を確認しましょう。」',
+          broken_record: '「お急ぎなのは理解していますが、今夜は対応できません。[時刻]から対応可能です。」'
+        },
+        family: {
+          warm: '「誘ってくれてありがとう。今週末はゆっくり充電が必要なので今回は見送るね。また来週ゆっくり話そう。」',
+          firm: '「今回は都合が合わないため参加できません。理解してもらえると助かります。」',
+          broken_record: '「残念に思う気持ちはわかるけれど、今回はやはり参加できません。」'
+        },
+        friend_favor: {
+          warm: '「力になりたい気持ちはあるけれど今は余裕がなくてごめんね。うまくいくよう応援してるよ！」',
+          firm: '「今の状況では引き受けられないので、別の方法を検討してもらえますか。」',
+          broken_record: '「大切な友人だからこそ正直に伝えるね。今回は対応できないんだ。」'
+        },
+        last_minute: {
+          warm: '「楽しそう！ただ今夜は休むと決めていたので今回はパスするね。来週事前に予定を合わせよう。」',
+          firm: '「当日の急な予定は難しいです。また事前に声をかけてもらえると嬉しいです。」',
+          broken_record: '「もう一度誘ってくれてありがとう。でも今夜は家でゆっくりします。」'
+        },
+        advice: {
+          warm: '「気にかけてくれてありがとう。今は解決策より、ただ話を聞いてもらえると嬉しいな。」',
+          firm: '「自分なりに方針を決めているので、今はアドバイスは大丈夫です。」',
+          broken_record: '「意見ありがとう。ただ今回は自分のやり方で進めるね。」'
+        },
+        venting: {
+          warm: '「大変だったね。ただ今ちょうど10分しか余裕がなくて、要点だけ聞くか明日ゆっくり聞くかどっちがいい？」',
+          firm: '「今は重い相談を受け止める心の余裕がありません。また別の日に話しましょう。」',
+          broken_record: '「とてもつらいのは伝わってくるよ。でも今日はここで一度区切らせてね。」'
+        }
+      },
+      bridgeStressTitle: 'ストレス交渉スクリプト', bridgeStressDesc: '業務量や締切を冷静に相談する文面を作成。',
+      bridgeRsdTitle: '拒絶過敏性（RSD）チェック', bridgeRsdDesc: '期待を裏切る不安を90秒で和らげます。',
+      bridgeAttachTitle: '愛着セーフスクリプト', bridgeAttachDesc: '親密さと自律のバランスを守る伝え方。',
+      stickyTitle: '時間と心の余白を守る', stickySub: '7日間ストレスリセット計画と併用', stickyBtn: 'ストレス診断 →',
+      privacy: 'プライバシーポリシー', terms: '利用規約'
+    },
+    de: {
+      title: 'Grenzen-setzen-Skript-Generator | DopaBrain',
+      metaDesc: 'Kostenloser Generator für gesunde Abgrenzungs-Skripte bei Job, Familie und Freunden – 6 Drucksituationen × 3 ruhige Töne lokal im Browser.',
+      skip: 'Zum Skript-Generator', back: '← Tool-Katalog', langLabel: 'Sprache:',
+      kicker: 'KLARE ABGRENZUNGS-WERKSTATT', heroTitle: 'Grenzen-setzen-Skript-Generator',
+      heroLead: 'Sage klar Nein – ohne Schuldgefühle, lange Ausreden oder verbrannte Brücken. Wähle Drucksituation und Tonfall für ein sofort versandfertiges Skript lokal.',
+      chip1: '6 Drucksituationen', chip2: '3 klare Töne', chip3: '100 % lokal & privat',
+      step1Badge: 'SCHRITT 1 • DRUCKSITUATION WÄHLEN', step1Title: 'Wo wird deine Energie gerade überdehnt?', step1Sub: 'Wähle die Situation, in der People-Pleasing dich meist Ja sagen lässt.',
+      step2Badge: 'SCHRITT 2 • DEINEN TONFALL WÄHLEN', step2Title: 'Wie klar muss diese Grenze sein?', step2Sub: 'Warm bei ersten Bitten, bestimmt bei Wiederholung, Schallplatte bei beharrlichem Drängen.',
+      detailLabel: 'Optionaler privater Kontext (bleibt streng lokal):', placeholder: 'Beispiel: Samstags-Überstunden / Wochenend-Gefallen',
+      buildBtn: 'Skript ohne Schuldgefühle erstellen', resetBtn: 'Zurücksetzen',
+      resultBadge: 'SCHRITT 3 • DEINE VERSANDFERTIGE GRENZE', scriptTitle: 'Sofort nutzbares Abgrenzungs-Skript', reframeTitle: 'Anti-Schuld-Anker',
+      storyBtn: '1080×1920 Karte speichern (PNG)', copyBtn: 'Skript kopieren', shareBtn: 'Tool teilen',
+      copied: 'Skript kopiert!', cardSaved: '1080×1920 Story-Karte heruntergeladen!',
+      prefix: 'Betr.: ',
+      scenarios: {
+        overtime: ['💼 Überstunden / Feierabend-Anfrage', 'Ungeplante Aufgaben außerhalb deiner Kapazität oder Arbeitszeit.'],
+        family: ['🏠 Familiäre Pflicht oder Schuldgefühle', 'Druck, Treffen oder Erwartungen zu erfüllen, die dich auslaugen.'],
+        friend_favor: ['🤝 Einseitiger Gefallen', 'Wieder einmal die Planungs-Lücke einer anderen Person ausbügeln.'],
+        last_minute: ['⏱️ Spontane Last-Minute-Pläne', 'Plötzliche Einladungen in deiner geschützten Erholungszeit.'],
+        advice: ['🗣️ Ungebetene Ratschläge / Kritik', 'Andere erklären dir ungefragt, wie du dein Leben führen sollst.'],
+        venting: ['🌧️ Ungefiltertes Abladen', 'Jemand lädt massiven Frust ab, ohne deine Kapazität zu prüfen.']
+      },
+      tones: {
+        warm: ['🌿 Warm & kooperativ', 'Höflich, wertschätzend, klares Limit ohne Über-Erklären.'],
+        firm: ['🛡️ Bestimmt & direkt', 'Knappes, respektvolles Nein ohne Spielraum für Druck.'],
+        broken_record: ['🔁 Ruhige Schallplatte', 'Kurzer wiederholbarer Satz bei hartnäckigem Nachbohren.']
+      },
+      anchors: {
+        warm: 'Ein Nein zu Überlastung schützt die Qualität deiner echten Jas.',
+        firm: 'Jemanden kurz zu enttäuschen ist gesünder, als wochenlang Groll zu tragen.',
+        broken_record: 'Deine Grenze braucht keine Erlaubnis – bleib ruhig und wiederhole sie einmal.'
+      },
+      scripts: {
+        overtime: {
+          warm: '„Danke für dein Vertrauen. Mein Tag ist voll, daher schaffe ich das nach Feierabend nicht – ich kann es mir am [Tag] ansehen oder wir priorisieren neu.“',
+          firm: '„Nach Feierabend bin ich offline und kann das heute nicht übernehmen. Lass uns morgen in der Arbeitszeit priorisieren.“',
+          broken_record: '„Ich verstehe, dass es dringend wirkt, und es bleibt dabei, dass ich es heute Abend nicht übernehme. Ab [Uhrzeit] bin ich wieder da.“'
+        },
+        family: {
+          warm: '„Danke für die Einladung! Ich brauche dieses Wochenende dringend ruhige Erholung und setze diesmal aus – lass uns nächste Woche in Ruhe sprechen.“',
+          firm: '„Das passt für mich diesmal nicht, daher bin ich nicht dabei. Danke für euer Verständnis.“',
+          broken_record: '„Ich höre, dass du enttäuscht bist, und ich kann diesmal trotzdem nicht kommen.“'
+        },
+        friend_favor: {
+          warm: '„Ich würde gern helfen, habe aber gerade keine Kapazität frei. Ich drücke die Daumen, dass es gut klappt!“',
+          firm: '„Das kann ich gerade nicht übernehmen, du müsstest bitte eine andere Lösung organisieren.“',
+          broken_record: '„Du bist mir wichtig, und ich bin trotzdem diesmal nicht verfügbar.“'
+        },
+        last_minute: {
+          warm: '„Klingt toll! Heute Abend habe ich mir fest Ruhe versprochen, daher passe ich – lass uns nächste Woche vorab planen.“',
+          firm: '„Spontane Pläne klappen bei mir heute nicht. Gern ein anderes Mal mit etwas Vorlauf.“',
+          broken_record: '„Danke fürs Nachfragen, ich bleibe heute Abend trotzdem zu Hause.“'
+        },
+        advice: {
+          warm: '„Danke, dass du dir Gedanken machst – gerade brauche ich eher ein offenes Ohr als Lösungsvorschläge.“',
+          firm: '„Ich habe meinen Ansatz klar im Griff und suche dazu gerade keinen Rat.“',
+          broken_record: '„Danke für deine Sicht, ich löse das trotzdem auf meine eigene Weise.“'
+        },
+        venting: {
+          warm: '„Mir ist wichtig, was dich belastet. Ich habe gerade nur 10 Minuten Kopf frei – Kurzfassung jetzt oder morgen in Ruhe?“',
+          firm: '„Ich habe gerade nicht die emotionale Bandbreite für intensives Dampfablassen. Lass uns das auf einen anderen Tag legen.“',
+          broken_record: '„Ich höre, wie stressig das ist, und ich muss das Gespräch für heute trotzdem pausieren.“'
+        }
+      },
+      bridgeStressTitle: 'Stress-Anfrage-Skripte', bridgeStressDesc: 'Strukturierte Skripte für Workload- und Termin-Gespräche.',
+      bridgeRsdTitle: 'RSD-Sensibilitäts-Audit', bridgeRsdDesc: 'Beruhige Angst vor Enttäuschung mit 90s-Cooldown.',
+      bridgeAttachTitle: 'Bindungs-Skripte', bridgeAttachDesc: 'Nähe und Autonomie in Beziehungen balancieren.',
+      stickyTitle: 'Zeit schützen & Stress senken', stickySub: 'Kombiniere Grenzen mit dem 7-Tage-Stress-Reset', stickyBtn: 'Stress-Skripte →',
+      privacy: 'Datenschutz', terms: 'Nutzungsbedingungen'
+    },
+    fr: {
+      title: 'Générateur de Scripts de Limites Saines | DopaBrain',
+      metaDesc: 'Générateur gratuit de scripts pour dire non sans culpabilité (travail, famille, amis) — 6 scénarios × 3 tons calmes en local.',
+      skip: 'Aller au générateur', back: '← Catalogue d’outils', langLabel: 'Langue :',
+      kicker: 'ATELIER DE LIMITES ASSERTIVES', heroTitle: 'Générateur de Scripts de Limites Saines',
+      heroLead: 'Dites non clairement sans culpabilité, longues excuses ni conflit inutile. Choisissez votre scénario et votre ton pour créer un message prêt à envoyer en local.',
+      chip1: '6 scénarios de pression', chip2: '3 tons assertifs', chip3: '100 % local & privé',
+      step1Badge: 'ÉTAPE 1 • CHOISIR LE SCÉNARIO DE PRESSION', step1Title: 'Où votre énergie est-elle trop sollicitée ?', step1Sub: 'Sélectionnez la situation où la peur de déplaire vous fait dire oui.',
+      step2Badge: 'ÉTAPE 2 • CHOISIR VOTRE TON ASSERTIF', step2Title: 'Quel niveau de fermeté faut-il ?', step2Sub: 'Chaleureux au début, ferme en cas de répétition, disque rayé face à l’insistance.',
+      detailLabel: 'Contexte privé facultatif (reste 100 % local) :', placeholder: 'Ex. : Heures sup samedi / service de dernière minute',
+      buildBtn: 'Créer un script sans culpabilité', resetBtn: 'Réinitialiser',
+      resultBadge: 'ÉTAPE 3 • VOTRE LIMITE PRÊTE À ENVOYER', scriptTitle: 'Script de limite prêt à copier', reframeTitle: 'Ancrage anti-culpabilité',
+      storyBtn: 'Enregistrer la carte 1080×1920 (PNG)', copyBtn: 'Copier le script', shareBtn: 'Partager l’outil',
+      copied: 'Script copié !', cardSaved: 'Carte 1080×1920 téléchargée !',
+      prefix: 'Objet : ',
+      scenarios: {
+        overtime: ['💼 Travail en plus / hors horaires', 'Tâches imprévues hors de votre capacité ou de vos horaires.'],
+        family: ['🏠 Obligation ou culpabilité familiale', 'Pression d’assister à des événements ou attentes épuisantes.'],
+        friend_favor: ['🤝 Service à sens unique', 'Être encore sollicité pour rattraper le manque d’organisation d’autrui.'],
+        last_minute: ['⏱️ Plans de dernière minute', 'Invitations soudaines alors que vous aviez protégé votre repos.'],
+        advice: ['🗣️ Conseils non sollicités / critiques', 'Autres personnes dictant comment gérer votre vie ou carrière.'],
+        venting: ['🌧️ Déversement émotionnel sans filtre', 'Quelqu’un qui vide son sac sans vérifier votre disponibilité mentale.']
+      },
+      tones: {
+        warm: ['🌿 Chaleureux & collaboratif', 'Poli, bienveillant, limite claire sans sur-justifier.'],
+        firm: ['🛡️ Ferme & direct', 'Non net et respectueux sans prise pour la culpabilisation.'],
+        broken_record: ['🔁 Disque rayé calme', 'Phrase courte à répéter calmement si l’autre insiste.']
+      },
+      anchors: {
+        warm: 'Dire non à une demande de trop protège la qualité de vos vrais oui.',
+        firm: 'Décevoir un instant vaut mieux que nourrir du ressentiment pendant des semaines.',
+        broken_record: 'Votre limite n’a pas besoin de validation : restez calme et répétez une fois.'
+      },
+      scripts: {
+        overtime: {
+          warm: '« Merci pour ta confiance. Ma journée est complète, je ne peux pas prendre cela après les horaires : je peux regarder [jour] ou reprioriser ensemble. »',
+          firm: '« Je suis hors ligne après le travail et je ne pourrai pas traiter cela ce soir. Revoyons les priorités demain aux heures ouvrées. »',
+          broken_record: '« Je comprends que cela semble urgent, et ma réponse reste non pour ce soir. Je serai disponible à [heure]. »'
+        },
+        family: {
+          warm: '« Merci pour l’invitation ! J’ai vraiment besoin d’un week-end calme pour recharger, je passe mon tour cette fois — on se voit la semaine prochaine. »',
+          firm: '« Cela ne me convient pas cette fois, je ne serai donc pas présent(e). Merci de votre compréhension. »',
+          broken_record: '« J’entends ta déception, et je ne pourrai quand même pas venir cette fois. »'
+        },
+        friend_favor: {
+          warm: '« J’aimerais pouvoir aider, mais je n’ai pas la bande passante en ce moment. Bon courage pour organiser ça ! »',
+          firm: '« Je ne peux pas prendre cela en charge maintenant, il faudra prévoir une autre solution. »',
+          broken_record: '« Tu comptes pour moi, et je ne suis malgré tout pas disponible pour couvrir ça. »'
+        },
+        last_minute: {
+          warm: '« Chouette idée ! Je me suis promis une soirée repos aujourd’hui donc je décline, planifions la semaine prochaine. »',
+          firm: '« Je ne peux pas faire de dernière minute aujourd’hui. Volontiers une prochaine fois avec un peu d’avance. »',
+          broken_record: '« Merci de redemander, je reste tout de même tranquille chez moi ce soir. »'
+        },
+        advice: {
+          warm: '« Merci de ton attention — là j’ai surtout besoin d’être écouté(e) plutôt que de chercher des solutions. »',
+          firm: '« J’ai déjà ma façon de gérer ce sujet, je ne cherche pas de conseils pour le moment. »',
+          broken_record: '« Merci pour ton avis, je vais malgré tout gérer cela à ma manière. »'
+        },
+        venting: {
+          warm: '« Ce que tu vis compte pour moi. J’ai seulement 10 minutes disponibles là : résumé rapide maintenant ou vrai échange demain ? »',
+          firm: '« Je n’ai pas l’énergie émotionnelle pour absorber une grosse décharge ce soir. Faisons une pause et reparlons-en un autre jour. »',
+          broken_record: '« J’entends à quel point c’est lourd, et j’ai quand même besoin de mettre cette discussion en pause aujourd’hui. »'
+        }
+      },
+      bridgeStressTitle: 'Scripts Charge & Stress', bridgeStressDesc: 'Structurez vos demandes de délai et de charge au travail.',
+      bridgeRsdTitle: 'Audit Sensibilité au Rejet', bridgeRsdDesc: 'Calmez la peur de décevoir en 90 secondes.',
+      bridgeAttachTitle: 'Scripts d’Attachement', bridgeAttachDesc: 'Équilibrez proximité et autonomie dans vos relations.',
+      stickyTitle: 'Protégez votre temps & calme', stickySub: 'Associez vos limites au plan Reset Stress 7 jours', stickyBtn: 'Scripts Stress →',
+      privacy: 'Confidentialité', terms: 'Conditions'
     }
   };
 
-  ['zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) { T[loc] = Object.assign({}, T.en); });
-  T.zh.heroTitle = '拒绝讨好与健康边界话术生成器'; T.zh.buildBtn = '生成无内疚拒绝话术'; T.zh.back = '← 工具目录';
-  T.ja.heroTitle = '罪悪感なく断る境界線スクリプト作成'; T.ja.buildBtn = '境界線スクリプトを作成'; T.ja.back = '← ツール一覧';
+  ['zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) { if (!T[loc]) T[loc] = Object.assign({}, T.en); });
   T.es.heroTitle = 'Generador de Guiones de Límites Sanos'; T.es.buildBtn = 'Generar Guion Sin Culpa'; T.es.back = '← Catálogo de herramientas';
   T.pt.heroTitle = 'Gerador de Scripts de Limites Saudáveis'; T.pt.buildBtn = 'Gerar Script Sem Culpa'; T.pt.back = '← Catálogo de Ferramentas';
-  T.de.heroTitle = 'Grenzen-setzen-Skript-Generator'; T.de.buildBtn = 'Skript ohne Schuldgefühle erstellen'; T.de.back = '← Tool-Katalog';
-  T.fr.heroTitle = 'Générateur de Scripts de Limites Saines'; T.fr.buildBtn = 'Créer un Script Sans Culpabilité'; T.fr.back = '← Catalogue d’outils';
   T.ru.heroTitle = 'Генератор скриптов здоровых границ'; T.ru.buildBtn = 'Создать скрипт отказа'; T.ru.back = '← Каталог инструментов';
   T.hi.heroTitle = 'स्वस्थ सीमा और बिना अपराधबोध ‘न’ कहने की स्क्रिप्ट'; T.hi.buildBtn = 'स्क्रिप्ट बनाएं'; T.hi.back = '← टूल कैटलॉग';
   T.id.heroTitle = 'Pembuat Skrip Batasan Sehat Tanpa Rasa Bersalah'; T.id.buildBtn = 'Buat Skrip Batasan'; T.id.back = '← Katalog Alat';

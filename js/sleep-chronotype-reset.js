@@ -129,16 +129,74 @@
       bridgeGroundTitle: '5-4-3-2-1 感官着陆', bridgeGroundDesc: '用生理叹息呼吸快速放缓睡前焦虑。',
       stickyTitle: '今晚更快进入深度放松', stickySub: '打开免费雨声与棕噪音助眠播放器', stickyBtn: '白噪音 →',
       privacy: '隐私政策', terms: '使用条款'
+    },
+    de: {
+      title: 'Schlafzyklus- & Zirkadianer Reset-Rechner | DopaBrain',
+      metaDesc: 'Kostenloser 90-Minuten-Schlafzyklus- und Biorhythmus-Rechner. Berechne optimale Schlafenszeiten, Koffein-Cut-off und digitalen Sonnenuntergang lokal im Browser.',
+      skip: 'Zum Schlafrechner springen', back: '← Tool-Katalog', langLabel: 'Sprache:',
+      kicker: 'ULTRADIANER SCHLAF- & BIORHYTHMUS-PLANER', heroTitle: 'Schlafzyklus- & Zirkadianer Reset',
+      heroLead: 'Wache erfrischt zwischen 90-Minuten-Schlafzyklen auf. Berechne deine idealen Zubettgehzeiten, Koffein-Grenze, digitalen Sonnenuntergang und Anker-Signale lokal.',
+      chip1: '90-Min-Schlafzyklen', chip2: 'Koffein- & Screen-Cut-offs', chip3: '100 % lokal & privat',
+      step1Badge: 'SCHRITT 1 • AUFWACHZIEL & EINSCHLAFDAUER', step1Title: 'Wann möchtest du aufwachen?', step1Sub: 'Stelle deine gewünschte Aufwachzeit und durchschnittliche Einschlafzeit ein.',
+      wakeLabel: 'Ziel-Aufwachzeit:', latencyLabel: 'Einschlafzeit:',
+      step2Badge: 'SCHRITT 2 • ABENDLICHE SCHLAF-REIBUNG PRÜFEN', step2Sub: 'Markiere Gewohnheiten, die dein abendliches Abschalten stören:',
+      calcBtn: 'Zirkadianen Schlafplan berechnen', resetBtn: 'Zurücksetzen',
+      resultBadge: 'DEIN PERSÖNLICHER SCHLAF-BAUPLAN',
+      meterAlign: 'Zirkadiane Ausrichtung', meterCutoff: 'Koffein- / Screen-Cut-off',
+      protocolTitle: 'Dein Schlafarchitektur-Protokoll für heute Nacht',
+      storyBtn: '1080×1920 Karte speichern (PNG)', copyBtn: 'Schlafplan kopieren', shareBtn: 'Tool teilen',
+      copied: 'Schlafplan in die Zwischenablage kopiert!', cardSaved: '1080×1920 Story-Karte heruntergeladen!',
+      c6: '6 Zyklen (9 Std. Tiefenerholung)', c5: '5 Zyklen (7,5 Std. Optimal ★)', c4: '4 Zyklen (6 Std. Minimum)',
+      verdictGood: 'Starkes zirkadianes Fundament', verdictMid: 'Moderater Abend-Versatz', verdictHigh: 'Hohe Schlafarchitektur-Reibung',
+      habits: {
+        caffeine: ['☕ Koffein nach 14 Uhr', 'Später Kaffee, Tee oder Energy-Drinks blockieren Adenosin-Rezeptoren.'],
+        screens: ['📱 Helle Bildschirme im Bett', 'Kurzwelliges Blaulicht & Feeds verzögern die Melatonin-Ausschüttung.'],
+        late_meal: ['🍽️ Schwere Mahlzeit binnen 3 Std.', 'Erhöhte Körperkerntemperatur bremst den Tiefschlaf-Beginn.'],
+        irregular_wake: ['⏰ Stark schwankende Wochenend-Aufstehzeit', 'Sozialer Jetlag verschiebt deine innere Uhr um 90+ Minuten.']
+      },
+      bridgeNoiseTitle: 'Weißes-Rauschen-Player', bridgeNoiseDesc: 'Überdecke Nachtgeräusche mit Regen, Brown Noise und ruhigen Klangwelten.',
+      bridgeStressTitle: 'Stress-Check', bridgeStressDesc: 'Prüfe, ob abendliche Unruhe von erhöhter Tages-Stresslast kommt.',
+      bridgeGroundTitle: '5-4-3-2-1 Grounding', bridgeGroundDesc: 'Beruhige kreisende Gedanken vor dem Schlaf mit geführtem Seufzen.',
+      stickyTitle: 'Heute Abend schneller abschalten', stickySub: 'Öffne unseren kostenlosen Regen- & Brown-Noise-Player', stickyBtn: 'White Noise →',
+      privacy: 'Datenschutz', terms: 'Nutzungsbedingungen'
+    },
+    fr: {
+      title: 'Calculateur de Cycles de Sommeil & Rythme Circadien | DopaBrain',
+      metaDesc: 'Calculateur gratuit de cycles de sommeil de 90 minutes et de rythme circadien. Calculez vos heures de coucher idéales, coupure caféine et coucher numérique en local.',
+      skip: 'Aller au calculateur de sommeil', back: '← Catalogue d’outils', langLabel: 'Langue :',
+      kicker: 'PLANIFICATEUR DE SOMMEIL & RYTHME CIRCADIEN', heroTitle: 'Cycles de Sommeil & Reset Circadien',
+      heroLead: 'Réveillez-vous en forme entre deux cycles de 90 minutes. Calculez vos horaires de coucher optimaux, l’heure limite de caféine et votre coucher numérique en local.',
+      chip1: 'Cycles de 90 min', chip2: 'Seuils caféine & écrans', chip3: '100 % local & privé',
+      step1Badge: 'ÉTAPE 1 • HEURE DE RÉVEIL & ENDORMISSEMENT', step1Title: 'À quelle heure souhaitez-vous vous réveiller ?', step1Sub: 'Réglez votre heure cible de réveil et votre temps moyen d’endormissement.',
+      wakeLabel: 'Heure de réveil cible :', latencyLabel: 'Temps d’endormissement :',
+      step2Badge: 'ÉTAPE 2 • FRICTIONS DU SOIR', step2Sub: 'Cochez les habitudes qui perturbent votre endormissement :',
+      calcBtn: 'Calculer mon plan circadien', resetBtn: 'Réinitialiser',
+      resultBadge: 'VOTRE PLAN CIRCADIEN PERSONNALISÉ',
+      meterAlign: 'Alignement circadien', meterCutoff: 'Seuil caféine / écrans',
+      protocolTitle: 'Votre protocole d’architecture du sommeil ce soir',
+      storyBtn: 'Enregistrer la carte 1080×1920 (PNG)', copyBtn: 'Copier le planning', shareBtn: 'Partager l’outil',
+      copied: 'Planning de sommeil copié !', cardSaved: 'Carte 1080×1920 téléchargée !',
+      c6: '6 cycles (9h récupération profonde)', c5: '5 cycles (7h30 optimal ★)', c4: '4 cycles (6h minimum)',
+      verdictGood: 'Socle circadien solide', verdictMid: 'Dérive du soir modérée', verdictHigh: 'Forte friction du sommeil',
+      habits: {
+        caffeine: ['☕ Caféine après 14h', 'Café, thé ou boisson énergisante tardifs bloquant l’adénosine.'],
+        screens: ['📱 Écrans lumineux au lit', 'Lumière bleue et scroll retardant la sécrétion de mélatonine.'],
+        late_meal: ['🍽️ Repas copieux moins de 3h avant', 'Température corporelle élevée freinant le sommeil profond.'],
+        irregular_wake: ['⏰ Réveil très décalé le week-end', 'Jet-lag social décalant votre horloge interne de 90+ minutes.']
+      },
+      bridgeNoiseTitle: 'Lecteur Bruit Blanc', bridgeNoiseDesc: 'Masquez les bruits nocturnes avec pluie, bruit brun et sons apaisants.',
+      bridgeStressTitle: 'Bilan Stress', bridgeStressDesc: 'Vérifiez si l’hypervigilance nocturne vient d’une charge de stress diurne.',
+      bridgeGroundTitle: 'Ancrage 5-4-3-2-1', bridgeGroundDesc: 'Ralentissez les pensées du coucher par le soupir physiologique.',
+      stickyTitle: 'S’endormir plus sereinement ce soir', stickySub: 'Ouvrez notre lecteur gratuit de bruit brun et pluie', stickyBtn: 'Bruit Blanc →',
+      privacy: 'Confidentialité', terms: 'Conditions'
     }
   };
 
   ['es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) {
-    T[loc] = Object.assign({}, T.en);
+    if (!T[loc]) T[loc] = Object.assign({}, T.en);
   });
   T.es.heroTitle = 'Calculadora de Ciclos de Sueño y Ritmo Circadiano'; T.es.calcBtn = 'Calcular Plan Circadiano'; T.es.back = '← Catálogo de herramientas';
   T.pt.heroTitle = 'Calculadora de Ciclos de Sono e Ritmo Circadiano'; T.pt.calcBtn = 'Calcular Plano Circadiano'; T.pt.back = '← Catálogo de Ferramentas';
-  T.de.heroTitle = 'Schlafzyklus- & Zirkadianer Reset-Rechner'; T.de.calcBtn = 'Schlafplan berechnen'; T.de.back = '← Tool-Katalog';
-  T.fr.heroTitle = 'Calculateur de Cycles de Sommeil & Rythme Circadien'; T.fr.calcBtn = 'Calculer Mon Plan Sommeil'; T.fr.back = '← Catalogue d’outils';
   T.ru.heroTitle = 'Калькулятор циклов сна и циркадного ритма'; T.ru.calcBtn = 'Рассчитать график сна'; T.ru.back = '← Каталог инструментов';
   T.hi.heroTitle = 'नींद चक्र और सर्कैडियन रीसेट कैलकुलेटर'; T.hi.calcBtn = 'नींद योजना बनाएं'; T.hi.back = '← टूल कैटलॉग';
   T.id.heroTitle = 'Kalkulator Siklus Tidur & Reset Sirkadian'; T.id.calcBtn = 'Hitung Jadwal Tidur'; T.id.back = '← Katalog Alat';

@@ -83,16 +83,160 @@
       bridgeProcTitle: '미루기 디코더 & 5분 스프린트', bridgeProcDesc: '완벽주의 착수 마비를 엉성한 5분 초안 타이머로 깨뜨립니다.',
       stickyTitle: '나의 진짜 업무 강점 발견하기', stickySub: '25문항 직장인 업무 스타일 테스트 시작', stickyBtn: '업무 스타일 테스트 →',
       privacy: '개인정보처리방침', terms: '이용약관'
+    },
+    zh: {
+      title: '冒充者综合征自测与成就证据库 | DopaBrain',
+      metaDesc: '免费 12 语言冒充者综合征 5 大类型自我反思评估，附带 100% 本地私密成就证据库（Proof Vault）。',
+      skip: '跳到冒充者评估', back: '← 工具目录', langLabel: '语言：',
+      kicker: '自我价值与胜任力审计', heroTitle: '冒充者综合征自测与成就证据库',
+      heroLead: '优秀的人常把实力归功于运气。识别驱动你自我怀疑的 5 类冒充者规则，并在本地建立你的专属成就证据库。',
+      chip1: '5 大冒充者类型', chip2: '私密成就证据库', chip3: '100% 本地私密',
+      step1Badge: '第 1 步 • 5 大胜任力模式自查', step1Title: '以下念头有多常出现？', step1Sub: '从“很少”到“总是”如实选择，所有数据仅保存在本地浏览器。',
+      calcBtn: '识别我的冒充者类型', resetBtn: '重置',
+      resultBadge: '第 2 步 • 你的核心冒充者规则',
+      meterIntensity: '冒充者内耗负荷', meterProof: '已记录证据锚点',
+      reframeTitle: '客观胜任力重构', vaultTitle: '私密成就证据库（仅本地保存）',
+      vaultSub: '记录 1–3 条客观事实（攻克的难题、掌握的技能或真诚好评），随时对冲自我怀疑：',
+      addProofBtn: '添加证据', placeholder: '例：在高压下按时交付了 Q3 方案并获得团队认可',
+      storyBtn: '保存 1080×1920 故事卡 (PNG)', copyBtn: '复制摘要', shareBtn: '分享工具',
+      copied: '摘要已复制到剪贴板！', cardSaved: '1080×1920 故事卡已下载！',
+      opts: ['很少 (0)', '偶尔 (1)', '经常 (2)', '总是 (3)'],
+      qs: [
+        '1. 完美主义者规则：即使拿到 98 分，只要发现一处小瑕疵，就觉得整个结果像失败。',
+        '2. 专家规则：除非事先掌握 100% 细节，否则不敢发言或投递申请。',
+        '3. 天生天才规则：如果某件事需要反复练习和摸索，就怀疑自己其实缺乏真才实学。',
+        '4. 独行侠规则：觉得向人求助等于承认自己是个“水货”，必须一个人硬扛到底。',
+        '5. 超人规则：为了证明自己配得上当前位置，在每个角色里都拼命过度付出。'
+      ],
+      archetypes: {
+        perfectionist: ['🎯 完美主义者型', '把胜任力等同于零失误，把正常迭代中的小瑕疵当成露馅。', '“卓越来自持续迭代——一处微瑕从不会否定我的真实能力。”'],
+        expert: ['📚 专家型', '认为提前知道一切才算合格，常因不停考证准备而推迟行动。', '“真正专业的人擅长实时解决问题，知道去哪里找答案本身就是实力。”'],
+        genius: ['⚡ 天生天才型', '期待一次上手毫不费力，把正常的学习阻力误读为不够聪明。', '“摸索与卡顿正是神经通路强化的过程，努力是成长的证据而非伪装。”'],
+        soloist: ['🧭 独行侠型', '觉得必须完全靠自己才算本事，把协作当成软弱。', '“善用反馈与团队协作是资深专业度的重要标志。”'],
+        superperson: ['🔥 超人型', '用永不停歇的加班与高产掩盖内心不安，把自我价值绑定在透支上。', '“持久影响力来自聚焦与边界，而不是靠耗尽自己来证明资格。”']
+      },
+      bridgeWorkTitle: '职场工作风格测试', bridgeWorkDesc: '探索 5 种团队原型中你最自然的工作优势。',
+      bridgeCbtTitle: 'CBT 认知扭曲重构器', bridgeCbtDesc: '快速识别“贬低正面成就”与“非黑即白”思维陷阱。',
+      bridgeProcTitle: '拖延解码与 5 分钟冲刺', bridgeProcDesc: '用粗糙 5 分钟草稿打破完美主义启动瘫痪。',
+      stickyTitle: '发现你真实的职场核心优势', stickySub: '体验 25 题职场工作风格测评', stickyBtn: '工作风格测试 →',
+      privacy: '隐私政策', terms: '使用条款'
+    },
+    ja: {
+      title: 'インポスター症候群診断＆実績証拠ボックス | DopaBrain',
+      metaDesc: '無料12言語対応。ヴァレリー・ヤング博士の5つのインポスター類型を分析し、ローカル専用の実績証拠ボックスを作成します。',
+      skip: '診断へスキップ', back: '← ツール一覧', langLabel: '言語:',
+      kicker: '自己効力感・有能感セルフチェック', heroTitle: 'インポスター症候群診断＆実績証拠ボックス',
+      heroLead: '実力で得た成果を「たまたま運が良かっただけ」と片付けていませんか？5類型から自分の思考ルールを特定し、ローカル専用の証拠ボックスに事実を蓄えましょう。',
+      chip1: '5つのインポスター類型', chip2: '非公開・実績証拠ボックス', chip3: '100%ローカル完結',
+      step1Badge: 'STEP 1 • 5類型の思考ルールチェック', step1Title: '次の考えはどれくらい浮かびますか？', step1Sub: '「ほとんどない」〜「常にある」で回答してください。すべてブラウザ内完結です。',
+      calcBtn: '自分のタイプを分析する', resetBtn: 'リセット',
+      resultBadge: 'STEP 2 • あなたの主なインポスター思考ルール',
+      meterIntensity: 'インポスター負荷度', meterProof: '記録した実績証拠',
+      reframeTitle: '現実ベースのリフレーム', vaultTitle: '非公開・実績証拠ボックス（ローカル保存）',
+      vaultSub: '自己懐疑が出たとき見返す客観的事実を1〜3件メモしておきましょう：',
+      addProofBtn: '証拠を追加', placeholder: '例：厳しい締切の中でQ3資料をやり切り感謝された',
+      storyBtn: '1080×1920カードを保存 (PNG)', copyBtn: '要約をコピー', shareBtn: 'ツールを共有',
+      copied: '要約をコピーしました！', cardSaved: '1080×1920カードを保存しました！',
+      opts: ['ほとんどない (0)', 'ときどき (1)', 'よくある (2)', '常にある (3)'],
+      qs: [
+        '1. 完璧主義者ルール：98点でも小さな欠点が1つ見つかると失敗した気分になる。',
+        '2. 専門家ルール：細部を100%理解するまで発言や応募をためらってしまう。',
+        '3. 生まれつきの天才ルール：スムーズにできず努力が必要だと才能不足だと思い込む。',
+        '4. 一匹狼ルール：助けを求めると実力不足がバレる気がして1人で抱え込む。',
+        '5. スーパーパーソンルール：居場所を証明するため全役割で過剰に頑張り続けてしまう。'
+      ],
+      archetypes: {
+        perfectionist: ['🎯 完璧主義者タイプ', 'ミスゼロを実力の条件にし、通常の改善点まで欠格の証拠と捉えがちです。', '「優れた仕事は反復改善から生まれる。小さな欠点が私の実力を消すことはない。」'],
+        expert: ['📚 専門家タイプ', '事前に全てを知っていないと資格がないと感じ、準備段階で足踏みしがちです。', '「本当のプロは全部暗記している人ではなく、現場で答えを探し解決できる人だ。」'],
+        genius: ['⚡ 天才肌プレッシャータイプ', '初回から楽にできて当然と思い、通常の学習負荷を無能の証拠と誤解します。', '「つまずきは神経回路が伸びる過程であり、努力は偽物ではなく成長の証だ。」'],
+        soloist: ['🧭 ソロイスト（独力）タイプ', '誰の力も借りずに達成してこそ本物と考え、協力を弱さと見なしがちです。', '「適切なフィードバックと連携を活かせる力こそ熟練の証だ。」'],
+        superperson: ['🔥 スーパーパーソンタイプ', '内面の不安を覆い隠すため、絶え間ない過剰労働で価値を証明しようとします。', '「持続可能な成果は燃え尽きではなく、健全な境界と集中から生まれる。」']
+      },
+      bridgeWorkTitle: 'ワークスタイル診断', bridgeWorkDesc: '5つのチーム類型からあなたの自然な仕事の強みを発見。',
+      bridgeCbtTitle: 'CBT認知の歪みリフレーマー', bridgeCbtDesc: '「ポジティブの過小評価」や白黒思考を60秒で整えます。',
+      bridgeProcTitle: '先延ばし5分スプリント', bridgeProcDesc: '完璧主義のフリーズを雑な5分下書きタイマーで突破。',
+      stickyTitle: '本来の仕事の強みを発見する', stickySub: '25問ワークスタイル性格診断へ', stickyBtn: 'ワークスタイル診断 →',
+      privacy: 'プライバシーポリシー', terms: '利用規約'
+    },
+    de: {
+      title: 'Hochstapler-Syndrom-Audit & Erfolgs-Tresor | DopaBrain',
+      metaDesc: 'Kostenloses Hochstapler-Syndrom-Audit nach Dr. Valerie Youngs 5 Archetypen mit privatem lokalem Beweis-Tresor.',
+      skip: 'Zum Audit springen', back: '← Tool-Katalog', langLabel: 'Sprache:',
+      kicker: 'SELBSTWERT- & KOMPETENZ-AUDIT', heroTitle: 'Hochstapler-Syndrom-Audit & Erfolgs-Tresor',
+      heroLead: 'Leistungsstarke Menschen schreiben echtes Können oft dem Zufall zu. Erkenne deinen Haupt-Archetyp unter den 5 Mustern und baue dir einen privaten lokalen Beweis-Tresor auf.',
+      chip1: '5 Hochstapler-Archetypen', chip2: 'Privater Beweis-Tresor', chip3: '100 % lokal & privat',
+      step1Badge: 'SCHRITT 1 • 5-ARCHETYPEN-MUSTERCHECK', step1Title: 'Wie oft tauchen diese Kompetenz-Gedanken auf?', step1Sub: 'Bewerte ehrlich von Selten bis Ständig. Alles bleibt 100 % lokal in deinem Browser.',
+      calcBtn: 'Mein Muster analysieren', resetBtn: 'Zurücksetzen',
+      resultBadge: 'SCHRITT 2 • DEINE HAUPT-HOCHSTAPLER-REGEL',
+      meterIntensity: 'Hochstapler-Reibungslast', meterProof: 'Gespeicherte Beweise',
+      reframeTitle: 'Realistisches Kompetenz-Reframing', vaultTitle: 'Privater Beweis-Tresor (nur lokal)',
+      vaultSub: 'Notiere 1–3 konkrete Fakten (gelöstes Problem, gelernte Fähigkeit, echtes Lob) gegen Selbstzweifel:',
+      addProofBtn: 'Beweis hinzufügen', placeholder: 'Beispiel: Q3-Präsentation unter Zeitdruck sauber abgeliefert',
+      storyBtn: '1080×1920 Karte speichern (PNG)', copyBtn: 'Zusammenfassung kopieren', shareBtn: 'Tool teilen',
+      copied: 'Zusammenfassung kopiert!', cardSaved: '1080×1920 Story-Karte heruntergeladen!',
+      opts: ['Selten (0)', 'Manchmal (1)', 'Oft (2)', 'Ständig (3)'],
+      qs: [
+        '1. Perfektionist-Regel: Selbst 98 % fühlen sich wie Versagen an, sobald ein kleiner Fehler auftaucht.',
+        '2. Experten-Regel: Ich zögere mich zu melden oder zu bewerben, solange ich nicht 100 % aller Details kenne.',
+        '3. Naturtalent-Regel: Wenn etwas Übung und Mühe kostet, nehme ich an, dass mir echtes Talent fehlt.',
+        '4. Einzelkämpfer-Regel: Um Hilfe zu bitten fühlt sich an wie das Eingeständnis, ein Betrüger zu sein.',
+        '5. Supermensch-Regel: Ich überarbeite mich in jeder Rolle, um zu beweisen, dass ich dazugehöre.'
+      ],
+      archetypes: {
+        perfectionist: ['🎯 Der Perfektionist', 'Du setzt Kompetenz mit Null Fehlern gleich – normale Nachbesserungen fühlen sich wie Entlarvung an.', '„Exzellenz entsteht durch Iteration – ein kleiner Makel entwertet niemals mein Können.“'],
+        expert: ['📚 Der Experte', 'Du misst deinen Wert daran, vorab alles zu wissen, und verschiebst Handeln für endlose Vorbereitung.', '„Kompetente Profis lernen in Echtzeit – zu wissen, wie man Antworten findet, ist wahre Stärke.“'],
+        genius: ['⚡ Das Naturtalent', 'Du erwartest mühelose Meisterschaft beim ersten Versuch und deutest Lernreibung als Schwäche.', '„Anstrengung baut neuronale Stärke auf – Mühe ist Beweis für Wachstum, nicht für Täuschung.“'],
+        soloist: ['🧭 Der Einzelkämpfer', 'Du glaubst, echte Leistung zählt nur ganz allein, und wertest Zusammenarbeit ab.', '„Feedback und Teamarbeit gezielt zu nutzen ist ein Zeichen reifer Professionalität.“'],
+        superperson: ['🔥 Der Supermensch', 'Du kompensierst innere Zweifel durch Dauer-Überleistung auf Kosten deiner Erholung.', '„Nachhaltige Wirkung entsteht durch klare Grenzen, nicht durch Ausbrennen.“']
+      },
+      bridgeWorkTitle: 'Arbeitsstil-Test', bridgeWorkDesc: 'Entdecke deine authentische Teamrolle unter 5 Archetypen.',
+      bridgeCbtTitle: 'CBT-Verzerrungs-Reframer', bridgeCbtDesc: 'Entlarve „Positives abwerten“ und Schwarz-Weiß-Denken.',
+      bridgeProcTitle: 'Prokrastinations-5-Min-Sprint', bridgeProcDesc: 'Durchbrich Perfektionismus-Starre mit einem rohen 5-Min-Entwurf.',
+      stickyTitle: 'Deine echten Stärken entdecken', stickySub: 'Starte den 25-Fragen-Arbeitsstil-Test', stickyBtn: 'Arbeitsstil-Test →',
+      privacy: 'Datenschutz', terms: 'Nutzungsbedingungen'
+    },
+    fr: {
+      title: 'Audit Syndrome de l’Imposteur & Coffre de Preuves | DopaBrain',
+      metaDesc: 'Auto-évaluation gratuite des 5 archétypes du syndrome de l’imposteur (Dr Valerie Young) avec coffre de preuves 100 % privé en local.',
+      skip: 'Aller à l’audit', back: '← Catalogue d’outils', langLabel: 'Langue :',
+      kicker: 'AUDIT ESTIME & COMPÉTENCE', heroTitle: 'Audit Syndrome de l’Imposteur & Coffre de Preuves',
+      heroLead: 'Les personnes compétentes attribuent souvent leur réussite à la chance. Identifiez laquelle des 5 règles nourrit vos doutes et construisez votre coffre de preuves local.',
+      chip1: '5 archétypes', chip2: 'Coffre de preuves privé', chip3: '100 % local & privé',
+      step1Badge: 'ÉTAPE 1 • BILAN DES 5 ARCHÉTYPES', step1Title: 'À quelle fréquence ces pensées reviennent-elles ?', step1Sub: 'Répondez honnêtement de Rarement à Constamment. Tout reste 100 % dans votre navigateur.',
+      calcBtn: 'Identifier mon archétype', resetBtn: 'Réinitialiser',
+      resultBadge: 'ÉTAPE 2 • VOTRE RÈGLE PRINCIPALE D’IMPOSTEUR',
+      meterIntensity: 'Charge de friction imposteur', meterProof: 'Preuves enregistrées',
+      reframeTitle: 'Recadrage réaliste de compétence', vaultTitle: 'Coffre de Preuves Privé (local uniquement)',
+      vaultSub: 'Notez 1 à 3 faits objectifs (problème résolu, compétence acquise, retour positif) pour contrer le doute :',
+      addProofBtn: 'Ajouter une preuve', placeholder: 'Ex. : Présentation T3 livrée à temps sous forte pression',
+      storyBtn: 'Enregistrer la carte 1080×1920 (PNG)', copyBtn: 'Copier le résumé', shareBtn: 'Partager l’outil',
+      copied: 'Résumé copié !', cardSaved: 'Carte 1080×1920 téléchargée !',
+      opts: ['Rarement (0)', 'Parfois (1)', 'Souvent (2)', 'Constamment (3)'],
+      qs: [
+        '1. Règle du Perfectionniste : Même 98 % ressemble à un échec dès qu’un petit défaut apparaît.',
+        '2. Règle de l’Expert : J’hésite à parler ou postuler tant que je ne maîtrise pas 100 % des détails.',
+        '3. Règle du Génie Naturel : Si quelque chose demande des efforts prolongés, je crois manquer de talent.',
+        '4. Règle du Soliste : Demander de l’aide me donne l’impression d’avouer une imposture.',
+        '5. Règle du Super-Héros : Je me surmène dans chaque rôle pour prouver que je mérite ma place.'
+      ],
+      archetypes: {
+        perfectionist: ['🎯 Le Perfectionniste', 'Vous assimilez compétence et zéro erreur : la moindre retouche ressemble à une défaillance.', '« L’excellence se construit par itérations : une imperfection n’annule jamais mes capacités. »'],
+        expert: ['📚 L’Expert', 'Vous mesurez votre valeur à tout savoir d’avance et repoussez l’action pour accumuler des preuves.', '« Les vrais pros apprennent en temps réel : savoir trouver les réponses est une vraie maîtrise. »'],
+        genius: ['⚡ Le Génie Naturel', 'Vous attendez une réussite fluide dès le 1er essai et prenez l’effort normal pour de l’insuffisance.', '« L’effort renforce le cerveau : persévérer prouve votre progression, pas une imposture. »'],
+        soloist: ['🧭 Le Soliste', 'Vous pensez que réussir ne compte qu’en solo et voyez la collaboration comme une faiblesse.', '« S’appuyer sur les retours et l’équipe est la marque d’un jugement senior. »'],
+        superperson: ['🔥 Le Super-Héros', 'Vous compensez vos doutes par un surinvestissement permanent au risque de l’épuisement.', '« L’impact durable vient de limites saines, jamais du burn-out pour justifier sa place. »']
+      },
+      bridgeWorkTitle: 'Test Style de Travail', bridgeWorkDesc: 'Découvrez votre rôle naturel parmi 5 archétypes d’équipe.',
+      bridgeCbtTitle: 'Recadrage Distorsions TCC', bridgeCbtDesc: 'Repérez la disqualification du positif et la pensée tout-ou-rien.',
+      bridgeProcTitle: 'Sprint 5 Min Anti-Procrastination', bridgeProcDesc: 'Brisez la paralysie perfectionniste par un brouillon brut de 5 min.',
+      stickyTitle: 'Découvrez vos vraies forces pro', stickySub: 'Faites le test Style de Travail en 25 scénarios', stickyBtn: 'Test Travail →',
+      privacy: 'Confidentialité', terms: 'Conditions'
     }
   };
 
-  ['zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) { T[loc] = Object.assign({}, T.en); });
-  T.zh.heroTitle = '冒充者综合征自测与成就证据库'; T.zh.calcBtn = '识别我的冒充者类型'; T.zh.back = '← 工具目录';
-  T.ja.heroTitle = 'インポスター症候群診断＆実績証拠ボックス'; T.ja.calcBtn = '自分のタイプを分析する'; T.ja.back = '← ツール一覧';
+  ['zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) { if (!T[loc]) T[loc] = Object.assign({}, T.en); });
   T.es.heroTitle = 'Auditoría del Síndrome del Impostor y Bóveda de Logros'; T.es.calcBtn = 'Identificar Mi Arquetipo'; T.es.back = '← Catálogo de herramientas';
   T.pt.heroTitle = 'Auditoria da Síndrome do Impostor e Cofre de Provas'; T.pt.calcBtn = 'Identificar Meu Arquétipo'; T.pt.back = '← Catálogo de Ferramentas';
-  T.de.heroTitle = 'Hochstapler-Syndrom-Audit & Erfolgs-Tresor'; T.de.calcBtn = 'Mein Muster analysieren'; T.de.back = '← Tool-Katalog';
-  T.fr.heroTitle = 'Audit Syndrome de l’Imposteur & Coffre de Preuves'; T.fr.calcBtn = 'Identifier Mon Archétype'; T.fr.back = '← Catalogue d’outils';
   T.ru.heroTitle = 'Аудит синдрома самозванца и хранилище фактов'; T.ru.calcBtn = 'Определить мой архетип'; T.ru.back = '← Каталог инструментов';
   T.hi.heroTitle = 'इम्पोस्टर सिंड्रोम ऑडिट और प्रमाण वॉल्ट'; T.hi.calcBtn = 'मेरा पैटर्न पहचानें'; T.hi.back = '← टूल कैटलॉग';
   T.id.heroTitle = 'Audit Sindrom Penipu & Brankas Bukti Diri'; T.id.calcBtn = 'Identifikasi Pola Saya'; T.id.back = '← Katalog Alat';
