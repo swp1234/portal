@@ -151,27 +151,47 @@
   {
     "id": "sound_noise",
     "en": "Auditory Clutter — Overlapping chatter, background TV, traffic, or notification pings",
-    "ko": "청각 과부하 — 겹치는 대화 소리, 배경 소음, 잦은 알림음에 머리가 울림"
+    "ko": "청각 과부하 — 겹치는 대화 소리, 배경 소음, 잦은 알림음에 머리가 울림",
+    "zh": "听觉杂音超载 — 交谈声、背景电视、车流或手机提示音同时轰炸",
+    "ja": "聴覚ノイズ過多 — 会話・テレビ・交通音・通知音が重なり続ける",
+    "de": "Akustische Reizflut — Stimmengewirr, TV, Verkehr oder dauernde Pings",
+    "fr": "Saturation sonore — Voix croisées, TV, trafic ou notifications continues"
   },
   {
     "id": "visual_glare",
     "en": "Visual Glare & Screens — Harsh overhead lighting, cluttered tabs, or rapid motion",
-    "ko": "시각 피로 — 눈부신 조명, 복잡한 화면·창, 빠른 움직임에 눈과 머리가 아픔"
+    "ko": "시각 피로 — 눈부신 조명, 복잡한 화면·창, 빠른 움직임에 눈과 머리가 아픔",
+    "zh": "视觉眩光与亮屏 — 刺眼顶灯、杂乱标签页或快速闪烁画面",
+    "ja": "視覚グレアと画面 — 強い照明・大量のタブ・速い映像刺激",
+    "de": "Visuelle Blendung — Grelles Deckenlicht, volle Tabs oder schnelle Bewegungen",
+    "fr": "Éblouissement visuel — Plafonniers vifs, onglets saturés ou mouvements rapides"
   },
   {
     "id": "crowd_pace",
     "en": "Crowds & Multitasking — Being rushed or pulled in 3 directions simultaneously",
-    "ko": "인파·멀티태스킹 — 사람이 많거나 여러 요청이 동시에 쏟아져 사고가 멈춤"
+    "ko": "인파·멀티태스킹 — 사람이 많거나 여러 요청이 동시에 쏟아져 사고가 멈춤",
+    "zh": "拥挤与多线程 — 同时被三件事催促拉扯，完全喘不过气",
+    "ja": "人混み・マルチタスク — 3方向から同時に急かされ余裕がない",
+    "de": "Menschenmenge & Multitasking — Gleichzeitig in 3 Richtungen gezogen werden",
+    "fr": "Foule & multitâche — Tiré dans 3 directions à la fois dans l’urgence"
   },
   {
     "id": "emo_sponge",
     "en": "Emotional Contagion — Absorbing tension, frustration, or sadness from people nearby",
-    "ko": "감정 흡수 — 주변 사람의 짜증·불안·무거운 분위기가 그대로 내 것처럼 스며듦"
+    "ko": "감정 흡수 — 주변 사람의 짜증·불안·무거운 분위기가 그대로 내 것처럼 스며듦",
+    "zh": "情绪海绵效应 — 不自觉吸收周围人的紧张、烦躁或低落",
+    "ja": "感情スポンジ状態 — 周囲の人のイライラや緊張を無意識に吸い込む",
+    "de": "Emotionaler Schwamm — Anspannung und Frust anderer sofort mitaufnehmen",
+    "fr": "Éponge émotionnelle — Absorber la tension ou la contrariété des gens autour"
   },
   {
     "id": "tactile_body",
     "en": "Physical & Tactile Friction — Tight clothes, temperature discomfort, hunger, or caffeine jitters",
-    "ko": "신체·촉각 마찰 — 불편한 옷감, 더위/추위, 공복, 카페인 과다로 몸이 예민함"
+    "ko": "신체·촉각 마찰 — 불편한 옷감, 더위/추위, 공복, 카페인 과다로 몸이 예민함",
+    "zh": "躯体与触觉摩擦 — 紧身衣物、闷热寒冷、饥饿或咖啡因心悸",
+    "ja": "身体・触覚の不快感 — きつい服・温度差・空腹・カフェインのざわつき",
+    "de": "Körperliche Reibung — Enge Kleidung, Hitze/Kälte, Hunger oder Koffein-Unruhe",
+    "fr": "Friction corporelle — Vêtements serrés, inconfort thermique, faim ou caféine"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "두 가지 자극을 동시에 끄세요: 이어폰/귀마개로 소리를 줄이고 3분간 조명을 낮추거나 눈을 감으세요.",
       "시원한 물을 한 잔 마시고 목·손목·어깨의 답답한 긴장을 풀어주세요.",
       "쉬는 5분 동안 폰을 보지 마세요—화면은 휴식이 아니라 시각 자극을 더합니다."
+    ],
+    "zhT": "感官红线爆表 — 立刻进入 5 分钟安静暗室缓冲",
+    "zhD": "你的感官缓存已满溢。此时强撑社交或做复杂决定只会引发关机或暴躁——先抽身安静待 5 分钟。",
+    "zhS": "“请容我离开 5 分钟——我需要一小段安静时间调整一下专注度，马上回来。”",
+    "zhL": [
+      "同时切断 2 个输入源：手机静音/戴耳塞，并调暗灯光或闭眼 180 秒。",
+      "喝几口凉水，松开任何紧绷束缚（领口、手表、僵硬坐姿）。",
+      "休息时千万别刷手机——屏幕只会增加视觉噪音而非真正恢复。"
+    ],
+    "jaT": "感覚レッドライン — 今すぐ5分間、静かで暗い空間へ退避する",
+    "jaD": "感覚バッファが溢れています。このまま会話や判断を続けるとシャットダウンや強い苛立ちが起きるため、まず5分静かに抜けましょう。",
+    "jaS": "「5分だけ失礼します。集中を整えるために少し静かな場所で一息ついてすぐ戻ります。」",
+    "jaL": [
+      "2つの刺激を同時に遮断：通知オフ／耳栓＋照明を落とすか180秒目を閉じる。",
+      "冷たい水を飲み、首元や時計・姿勢の締め付けを緩める。",
+      "休憩中にスマホを見ない（画面は休息ではなく視覚ノイズ追加）。"
+    ],
+    "deT": "Sensorische rote Linie — Sofort 5 Minuten in eine dunkle, ruhige Pause gehen",
+    "deD": "Dein Sinnespuffer läuft über. Jetzt weiterzureden oder zu entscheiden führt zu Shutdown oder Gereiztheit – zieh dich zuerst 5 Minuten still zurück.",
+    "deS": "„Entschuldigt mich für 5 Minuten – ich brauche kurz eine ruhige Pause zum Reset und bin gleich zurück.“",
+    "deL": [
+      "2 Reize gleichzeitig kappen: Handy stumm/Ohrstöpsel UND Licht dimmen oder 180s Augen schließen.",
+      "Kühles Wasser trinken und alles Enge (Kragen, Uhr, Haltung) lockern.",
+      "In der Pause nicht scrollen – Screens liefern neuen visuellen Lärm statt Ruhe."
+    ],
+    "frT": "Ligne rouge sensorielle — Passez 5 minutes au calme et dans la pénombre immédiatement",
+    "frD": "Votre tampon sensoriel déborde. Continuer à socialiser ou décider maintenant mène à la saturation : isolez-vous d’abord 5 minutes.",
+    "frS": "« Excusez-moi 5 minutes : j’ai besoin d’une courte pause au calme pour retrouver mon focus, je reviens tout de suite. »",
+    "frL": [
+      "Coupez 2 entrées à la fois : téléphone silencieux/bouchons ET lumière tamisée ou yeux fermés 180s.",
+      "Buvez de l’eau fraîche et desserrez ce qui comprime (col, montre, posture).",
+      "Évitez de scroller pendant la pause : l’écran ajoute du bruit visuel."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "열어둔 불필요한 탭을 닫고 화면 밝기를 부드러운 난색으로 낮추세요.",
       "불규칙한 소음을 가리기 위해 잔잔한 브라운/핑크 노이즈나 완전한 정적을 활용하세요.",
       "퇴근이나 모임 직후 15분간 혼자만의 조용한 전환 시간을 미리 비워두세요."
+    ],
+    "zhT": "感官负荷偏高 — 趁彻底耗竭前先清理背景摩擦",
+    "zhD": "目前仍有稳健余量，但背景噪音和视觉杂乱正悄悄消耗神经。现在微调环境就能保住今晚状态。",
+    "zhS": "“我们可以换个稍微安静点的地方，或者一件一件来聊吗？这样我能全神贯注听你说。”",
+    "zhL": [
+      "关掉多余浏览器标签页，把屏幕调成柔和低亮度暖色。",
+      "播放温和稳定的棕噪音/粉噪音或享受静音，遮蔽突发人声。",
+      "下班或聚会结束后留出 15 分钟独处减压缓冲。"
+    ],
+    "jaT": "感覚負荷やや高め — 枯渇する前に背景の摩擦を減らす",
+    "jaD": "まだ余裕はありますが背景ノイズと視覚情報が神経を削っています。今の小さな環境調整で今夜を守れます。",
+    "jaS": "「もう少し静かな場所へ移るか、一つずつ整理して話せますか？しっかり集中して向き合いたいです。」",
+    "jaL": [
+      "不要なブラウザタブを閉じ、画面を暖色・低輝度にする。",
+      "穏やかなブラウンノイズや静寂で不規則な話し声を遮る。",
+      "仕事や外出の直後に15分の一人クールダウン枠を置く。"
+    ],
+    "deT": "Erhöhte Sinneslast — Hintergrund-Reibung vor der Erschöpfung senken",
+    "deD": "Noch hast du Reserve, aber Hintergrundlärm und Bildschirmflut zehren leise. Kleine Anpassungen jetzt retten deinen Abend.",
+    "deS": "„Können wir kurz an einen ruhigeren Ort wechseln oder das Schritt für Schritt klären, damit ich ganz bei dir bin?“",
+    "deL": [
+      "Überflüssige Browser-Tabs schließen und Bildschirm warm & dunkler stellen.",
+      "Sanftes Brown/Pink Noise oder Stille gegen unruhige Nebengeräusche nutzen.",
+      "15 Minuten Solo-Übergang direkt nach Arbeit oder Treffen einplanen."
+    ],
+    "frT": "Charge sensorielle élevée — Allégez les frictions de fond avant épuisement",
+    "frD": "Vous gardez de la marge, mais bruit de fond et surcharge visuelle fatiguent vos nerfs. De petits réglages protègent votre soirée.",
+    "frS": "« Pourrait-on passer dans un endroit plus calme ou avancer point par point afin que je sois pleinement attentif(ve) ? »",
+    "frL": [
+      "Fermez les onglets superflus et passez l’écran en lumière chaude douce.",
+      "Utilisez un bruit brun léger ou le silence pour masquer le brouhaha.",
+      "Gardez 15 minutes de sas solo après le travail ou une sortie."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "혼잡한 이동이나 카페에 가기 전 예방용으로 이어폰·귀마개를 챙기는 습관을 유지하세요.",
       "취침 전 1시간 저자극 환경을 꾸준히 지켜주세요.",
       "깊은 몰입이 필요할 때 부드러운 화이트/브라운 노이즈를 활용해 보세요."
+    ],
+    "zhT": "感官缓冲平衡 — 专注通透且敏锐细腻",
+    "zhD": "当刺激节奏温和可控时，高敏感度就是洞察细节、共情与创造力的超能力。守护好你的安静锚点。",
+    "zhS": "“今天我的环境平静平衡——留住小小的安静间隙让我保持最佳状态。”",
+    "zhL": [
+      "在拥挤通勤或咖啡馆前随身备好耳塞或降噪耳机作为预防护盾。",
+      "睡前守住 1 小时低刺激时段。",
+      "需要深度专注时善用温和白噪音或棕噪音。"
+    ],
+    "jaT": "安定した感覚バッファ — 澄んだ集中と繊細な強みが発揮中",
+    "jaD": "刺激ペースが整っている時、感受性は創造性や気づきの大きな強みになります。静かなアンカーを守りましょう。",
+    "jaS": "「今日の環境は穏やかで整っている——小さな静寂の休憩が最高の自分を支えてくれる。」",
+    "jaL": [
+      "混雑した移動やカフェの前に耳栓・イヤホンを予防的に携行する。",
+      "就寝前1時間の低刺激タイムを守る。",
+      "深い集中時は穏やかなホワイト／ブラウンノイズを活用する。"
+    ],
+    "deT": "Ausgeglichener Sinnespuffer — Klarer Fokus & feine Wahrnehmung",
+    "deD": "Bei gut dosierter Stimulation wird Sensibilität zur Stärke für Kreativität und Tiefe. Schütze deine ruhigen Anker.",
+    "deS": "„Meine Umgebung fühlt sich ruhig an – kleine leise Pausen halten mich in Bestform.“",
+    "deL": [
+      "Ohrstöpsel oder Kopfhörer präventiv für volle Bahnen und Cafés dabeihaben.",
+      "Eine reizarme Stunde vor dem Schlafen schützen.",
+      "Sanftes Brown Noise gezielt für Tiefenarbeit nutzen."
+    ],
+    "frT": "Tampon sensoriel équilibré — Focus clair et finesse perceptive",
+    "frD": "Lorsque la stimulation est dosée, votre sensibilité devient un atout majeur de créativité et d’empathie.",
+    "frS": "« Mon environnement est apaisé aujourd’hui : préserver de courtes pauses silencieuses me garde au meilleur niveau. »",
+    "frL": [
+      "Gardez bouchons ou écouteurs à portée avant transports ou cafés animés.",
+      "Protégez une heure basse stimulation avant le coucher.",
+      "Utilisez doucement le bruit brun lors des sessions de concentration."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "sensory-overload-calm-kit",
         filename: 'dopabrain-sensory-overload-calm-kit-card.png',
         badge: "HSP & SENSORY OVERLOAD RECOVERY",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#8b5cf6",
         accent2: "#14b8a6"
       });

@@ -302,18 +302,18 @@
     }
 
     var BRIDGE_APP_I18N = {
-        en: { badge: '210 FREE WELLNESS LABS', cta: 'Open Free Lab →' },
-        ko: { badge: '210개 무료 웰니스 랩', cta: '무료 랩 열기 →' },
-        zh: { badge: '210个免费心理实验室', cta: '打开免费工具 →' },
-        ja: { badge: '無料210ウェルネスラボ', cta: '無料ラボを開く →' },
-        es: { badge: '210 LABOS DE BIENESTAR GRATIS', cta: 'Abrir Labo Gratis →' },
-        pt: { badge: '210 LABOS DE BEM-ESTAR GRÁTIS', cta: 'Abrir Labo Grátis →' },
-        de: { badge: '210 GRATIS WELLNESS-LABS', cta: 'Gratis-Lab öffnen →' },
-        fr: { badge: '210 LABOS BIEN-ÊTRE GRATUITS', cta: 'Ouvrir le Labo →' },
-        id: { badge: '210 LAB WELLNESS GRATIS', cta: 'Buka Lab Gratis →' },
-        tr: { badge: '210 ÜCRETSİZ WELLNESS LABI', cta: 'Ücretsiz Labı Aç →' },
-        hi: { badge: '210 मुफ़्त वेलनेस लैब', cta: 'मुफ़्त लैब खोलें →' },
-        ru: { badge: '210 БЕСПЛАТНЫХ ПРАКТИК', cta: 'Открыть практику →' }
+        en: { badge: '220 FREE WELLNESS LABS', cta: 'Open Free Lab →' },
+        ko: { badge: '220개 무료 웰니스 랩', cta: '무료 랩 열기 →' },
+        zh: { badge: '220个免费心理实验室', cta: '打开免费工具 →' },
+        ja: { badge: '無料220ウェルネスラボ', cta: '無料ラボを開く →' },
+        es: { badge: '220 LABOS DE BIENESTAR GRATIS', cta: 'Abrir Labo Gratis →' },
+        pt: { badge: '220 LABOS DE BEM-ESTAR GRÁTIS', cta: 'Abrir Labo Grátis →' },
+        de: { badge: '220 GRATIS WELLNESS-LABS', cta: 'Gratis-Lab öffnen →' },
+        fr: { badge: '220 LABOS BIEN-ÊTRE GRATUITS', cta: 'Ouvrir le Labo →' },
+        id: { badge: '220 LAB WELLNESS GRATIS', cta: 'Buka Lab Gratis →' },
+        tr: { badge: '220 ÜCRETSİZ WELLNESS LABI', cta: 'Ücretsiz Labı Aç →' },
+        hi: { badge: '220 मुफ़्त वेलनेस लैब', cta: 'मुफ़्त लैब खोलें →' },
+        ru: { badge: '220 БЕСПЛАТНЫХ ПРАКТИК', cta: 'Открыть практику →' }
     };
 
     function syncBridgeLocale(bridge, cta) {
@@ -424,7 +424,7 @@
             '.db-next-chain{margin:18px 0 0;padding:16px;border-radius:16px;border:1px solid rgba(129,140,248,0.28);background:rgba(15,23,42,0.58);box-sizing:border-box;max-width:100%;overflow:hidden}',
             '.db-next-kicker{font-size:0.72rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#a5b4fc;margin:0 0 4px}',
             '.db-next-title{font-size:0.98rem;font-weight:800;color:#f8fafc;margin:0 0 12px;line-height:1.35}',
-            '.db-next-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}',
+            '.db-next-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}',
             '.db-next-card{display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-height:44px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.035);color:#f8fafc;text-decoration:none;box-sizing:border-box;transition:border-color 0.16s ease,background 0.16s ease}',
             '.db-next-card:hover{border-color:rgba(45,212,191,0.55);background:rgba(20,184,166,0.09)}',
             '.db-next-card strong{font-size:0.88rem;line-height:1.35;color:#f8fafc}',
@@ -596,18 +596,18 @@
     }
 
     var MID_JUMP_I18N = {
-        en: { kicker: 'FREE INTERACTIVE COMPANION', lab: '210 Free Labs →' },
-        ko: { kicker: '무료 인터랙티브 실습 도구', lab: '210개 무료 랩 →' },
-        zh: { kicker: '免费互动配套工具', lab: '210个免费工具 →' },
-        ja: { kicker: '無料インタラクティブツール', lab: '無料210ラボ →' },
-        es: { kicker: 'HERRAMIENTA INTERACTIVA GRATIS', lab: '210 Labos Gratis →' },
-        pt: { kicker: 'FERRAMENTA INTERATIVA GRÁTIS', lab: '210 Labos Grátis →' },
-        de: { kicker: 'KOSTENLOSES INTERAKTIVES TOOL', lab: '210 Gratis-Labs →' },
-        fr: { kicker: 'OUTIL INTERACTIF GRATUIT', lab: '210 Labos Gratuits →' },
-        id: { kicker: 'ALAT INTERAKTIF GRATIS', lab: '210 Lab Gratis →' },
-        tr: { kicker: 'ÜCRETSİZ ETKİLEŞİMLİ ARAÇ', lab: '210 Ücretsiz Lab →' },
-        hi: { kicker: 'मुफ़्त इंटरैक्टिव टूल', lab: '210 मुफ़्त लैब →' },
-        ru: { kicker: 'БЕСПЛАТНЫЙ ИНТЕРАКТИВНЫЙ ИНСТРУМЕНТ', lab: '210 практик →' }
+        en: { kicker: 'FREE INTERACTIVE COMPANION', lab: '220 Free Labs →' },
+        ko: { kicker: '무료 인터랙티브 실습 도구', lab: '220개 무료 랩 →' },
+        zh: { kicker: '免费互动配套工具', lab: '220个免费工具 →' },
+        ja: { kicker: '無料インタラクティブツール', lab: '無料220ラボ →' },
+        es: { kicker: 'HERRAMIENTA INTERACTIVA GRATIS', lab: '220 Labos Gratis →' },
+        pt: { kicker: 'FERRAMENTA INTERATIVA GRÁTIS', lab: '220 Labos Grátis →' },
+        de: { kicker: 'KOSTENLOSES INTERAKTIVES TOOL', lab: '220 Gratis-Labs →' },
+        fr: { kicker: 'OUTIL INTERACTIF GRATUIT', lab: '220 Labos Gratuits →' },
+        id: { kicker: 'ALAT INTERAKTIF GRATIS', lab: '220 Lab Gratis →' },
+        tr: { kicker: 'ÜCRETSİZ ETKİLEŞİMLİ ARAÇ', lab: '220 Ücretsiz Lab →' },
+        hi: { kicker: 'मुफ़्त इंटरैक्टिव टूल', lab: '220 मुफ़्त लैब →' },
+        ru: { kicker: 'БЕСПЛАТНЫЙ ИНТЕРАКТИВНЫЙ ИНСТРУМЕНТ', lab: '220 практик →' }
     };
 
     function initMidArticleToolJump() {

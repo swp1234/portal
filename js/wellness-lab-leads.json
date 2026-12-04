@@ -10918,5 +10918,525 @@
       "10-минутный замок от гневных писем и импульсивного увольнения",
       "Остудите рабочий адреналин до нажатия «Отправить» и защитите свои интересы."
     ]
+  },
+  "crypto-airdrop-scam-fomo-pause": {
+    "cat": "anxiety",
+    "emoji": "🪂",
+    "en": [
+      "Crypto Airdrop & Presale Urgency FOMO Pause",
+      "Rushing to connect a wallet or join a \"limited 10-minute\" presale or airdrop link? Slow down artificial scarcity panic and verify safety calmly locally."
+    ],
+    "ko": [
+      "에어드랍·프리세일 FOMO 멈춤기",
+      "선착순 마감·지갑 연결 재촉에 휩쓸리기 전 인위적 희소성 심리와 5분 냉각 체크를 실행합니다."
+    ],
+    "zh": [
+      "空投与预售限时 FOMO 冷静暂停器",
+      "在“限时十分钟”空投或预售催促连接钱包前，识破人为紧迫感陷阱并冷静核查。"
+    ],
+    "ja": [
+      "エアドロップ・プレセール焦りFOMOポーズ",
+      "「今だけ限定」の焦りやウォレット接続の衝動を5分止め、冷静な安全確認へ戻します。"
+    ],
+    "es": [
+      "Pausa FOMO de Airdrops y Preventas Cripto",
+      "Frena la urgencia artificial antes de conectar tu billetera o actuar por prisa."
+    ],
+    "pt": [
+      "Pausa FOMO de Airdrops e Pré-Vendas Cripto",
+      "Desacelere o pânico de escassez artificial antes de clicar por impulso."
+    ],
+    "de": [
+      "Krypto-Airdrop- & Presale-FOMO-Pause",
+      "Stoppe künstlichen Countdown-Druck, bevor du überstürzt klickst oder handelst."
+    ],
+    "fr": [
+      "Pause FOMO Airdrops & Préventes Crypto",
+      "Freinez la panique de rareté artificielle avant de cliquer sous adrénaline."
+    ],
+    "id": [
+      "Jeda FOMO Airdrop & Presale Kripto",
+      "Redakan kepanikan hitung mundur palsu sebelum mengambil tindakan tergesa-gesa."
+    ],
+    "tr": [
+      "Kripto Airdrop ve Ön Satış FOMO Molası",
+      "Yapay aciliyet baskısını 5 dakika durdurup sakin güvenlik kontrolü yapın."
+    ],
+    "hi": [
+      "क्रिप्टो एयरड्रॉप व प्रीसेल FOMO पॉज़",
+      "जल्दबाज़ी के दबाव को 5 मिनट रोकें और शांत जांच करें।"
+    ],
+    "ru": [
+      "Пауза FOMO эйрдропов и пресейлов",
+      "Остановите искусственную спешку до поспешного клика или подключения."
+    ]
+  },
+  "credit-card-bnpl-installment-trap-check": {
+    "cat": "anxiety",
+    "emoji": "💳",
+    "en": [
+      "BNPL & Credit-Card Installment Pain-of-Paying Check",
+      "Tempted by \"Only 4 easy payments of $39\"? Restore the real full-price awareness that Buy-Now-Pay-Later buttons deliberately numb before checkout locally."
+    ],
+    "ko": [
+      "할부·BNPL 결제 착시 브레이커",
+      "“월 3만 원만 내면 된다”는 쪼개기 결제가 뇌의 지출 고통을 마비시키는 착시를 깨고 24시간 쿨다운을 돕습니다."
+    ],
+    "zh": [
+      "分期与先买后付（BNPL）消费错觉刹车",
+      "拆穿“每期只需一点点”麻痹支付痛感的行为经济学套路，结账前找回全款体感。"
+    ],
+    "ja": [
+      "分割払い・後払い（BNPL）錯覚ストッパー",
+      "「月々わずか数千円」が支払いの痛みを麻痺させる心理を解読し、総額感覚を取り戻します。"
+    ],
+    "es": [
+      "Chequeo de Ilusión de Pagos en Cuotas y BNPL",
+      "Recupera la conciencia del precio total antes de sumar otra cuota mensual impulsiva."
+    ],
+    "pt": [
+      "Checagem de Armadilha de Parcelamento e BNPL",
+      "Recupere a noção do valor total antes de empilhar mais parcelas mensais."
+    ],
+    "de": [
+      "Ratenzahlungs- & BNPL-Illusions-Check",
+      "Hol dir vor dem Klick das echte Gesamtpreis-Gefühl zurück statt „nur 4 kleine Raten“."
+    ],
+    "fr": [
+      "Bilan Piège Paiement Fractionné & BNPL",
+      "Retrouvez la perception du vrai prix total avant d’empiler un nouveau paiement en 4 fois."
+    ],
+    "id": [
+      "Cek Ilusi Cicilan PayLater & Kartu Kredit",
+      "Kembalikan kesadaran harga penuh sebelum menumpuk cicilan bulanan baru."
+    ],
+    "tr": [
+      "Taksit ve Şimdi Al Sonra Öde Yanılsama Kontrolü",
+      "Ödeme acısını gizleyen küçük taksit yanılsamasını sepetteyken fark edin."
+    ],
+    "hi": [
+      "BNPL व ईएमआई इल्यूजन चेक",
+      "छोटी किस्त के भ्रम से बाहर निकलकर पूरी कीमत का शांत आकलन करें।"
+    ],
+    "ru": [
+      "Проверка иллюзии рассрочки и BNPL",
+      "Верните ощущение полной стоимости покупки до оформления очередной рассрочки."
+    ]
+  },
+  "housing-rent-salary-comparison-spiral": {
+    "cat": "burnout",
+    "emoji": "🏙️",
+    "en": [
+      "Housing, Rent & Wealth-Gap Comparison Anxiety Reset",
+      "Doom-browsing real-estate listings, rent calculators, or peer net-worth threads at midnight? Cool macro-economic comparison overwhelm and reclaim calm agency locally."
+    ],
+    "ko": [
+      "부동산·월세·자산 격차 비교 불안 리셋",
+      "집값 앱과 또래 연봉·자산 글을 보며 느끼는 상대적 박탈감을 진정시키고 내가 통제 가능한 다음 1걸음에 집중합니다."
+    ],
+    "zh": [
+      "房价租金与财富落差焦虑重置器",
+      "半夜刷房价、房租和同龄人净资产帖子越看越窒息？平复宏观比较焦虑，聚焦可掌控的一步。"
+    ],
+    "ja": [
+      "住宅費・家賃・資産格差比較リセット",
+      "深夜に不動産アプリや同世代資産投稿を見て焦る心を鎮め、自分のペースと次の1歩へ戻します。"
+    ],
+    "es": [
+      "Reset de Ansiedad por Vivienda y Brecha Salarial",
+      "Calma la comparación económica nocturna y enfócate en tu propio ritmo controlable."
+    ],
+    "pt": [
+      "Reset de Ansiedade por Moradia e Comparação Salarial",
+      "Acalme a sensação de atraso financeiro e recupere foco no que você controla."
+    ],
+    "de": [
+      "Wohnungs-, Miet- & Vermögensvergleich-Reset",
+      "Beruhige nächtlichen Immobilien- und Gehaltsvergleich und finde zurück zu deinem Tempo."
+    ],
+    "fr": [
+      "Reset Anxiété Logement, Loyer & Écart de Revenus",
+      "Apaisez la comparaison économique nocturne et reprenez la main sur votre propre rythme."
+    ],
+    "id": [
+      "Reset Cemas Harga Rumah & Perbandingan Gaji",
+      "Redakan tekanan membandingkan aset dan fokus pada langkah nyata yang bisa dikontrol."
+    ],
+    "tr": [
+      "Konut, Kira ve Gelir Kıyaslama Kaygısı Sıfırlama",
+      "Gece emlak ve maaş kıyaslama bunaltısını yatıştırıp kendi hızınıza dönün."
+    ],
+    "hi": [
+      "हाउसिंग व सैलरी तुलना चिंता रीसेट",
+      "आर्थिक तुलना का तनाव शांत करें और अपने नियंत्रण वाले कदम पर लौटें।"
+    ],
+    "ru": [
+      "Сброс тревоги о жилье и сравнении доходов",
+      "Успокойте ночное сравнение зарплат и цен на жильё и верните опору."
+    ]
+  },
+  "texting-anxiety-typing-dots-spiral-calm": {
+    "cat": "relationships",
+    "emoji": "💬",
+    "en": [
+      "Typing-Dots & Reply-Wait Texting Anxiety Calm",
+      "Staring at disappearing \"...\" typing bubbles, online status green dots, or a 3-hour reply delay? Break chat-screen hypervigilance and put your phone down calmly locally."
+    ],
+    "ko": [
+      "‘입력 중…’ 답장 대기 초조함 진정기",
+      "사라진 입력 중 표시·초록불·답장 지연에 시선이 묶이는 메신저 과각성을 5분 만에 풀어냅니다."
+    ],
+    "zh": [
+      "“对方正在输入”与等回复焦虑平复器",
+      "盯着闪烁又消失的“正在输入”或在线状态心慌？5分钟打破聊天框过度警觉，轻松放下手机。"
+    ],
+    "ja": [
+      "「入力中…」返信待ちそわそわ鎮静ラボ",
+      "消えた入力中マークやオンライン表示への過覚醒を5分で解き、自分の時間へ戻ります。"
+    ],
+    "es": [
+      "Calma para Ansiedad de \"Escribiendo...\" y Espera de Respuesta",
+      "Rompe la hipervigilancia del chat y suelta el teléfono con serenidad."
+    ],
+    "pt": [
+      "Calma para Ansiedade do \"Digitando...\" e Espera de Resposta",
+      "Quebre a hipervigilância do chat e volte ao seu foco com tranquilidade."
+    ],
+    "de": [
+      "„Tippt…“- & Antwort-Warte-Angst-Beruhiger",
+      "Durchbrich Chat-Hypervigilanz bei Online-Status und verzögerten Antworten in 5 Minuten."
+    ],
+    "fr": [
+      "Apaisement Anxiété « En train d’écrire… » & Attente de Réponse",
+      "Coupez l’hypervigilance sur le statut en ligne et reposez votre téléphone sereinement."
+    ],
+    "id": [
+      "Penenang Cemas Menunggu Balasan & \"Mengetik...\"",
+      "Hentikan ketegangan menatap layar chat dan kembalikan fokus Anda."
+    ],
+    "tr": [
+      "\"Yazıyor...\" ve Cevap Bekleme Kaygısı Yatıştırıcı",
+      "Sohbet ekranı aşırı tetikte olma halini 5 dakikada sakinleştirin."
+    ],
+    "hi": [
+      "टाइपिंग-डॉट्स व रिप्लाई-वेट चिंता शांतक",
+      "चैट स्क्रीन की बेचैनी 5 मिनट में शांत करें और ध्यान वापस पाएं।"
+    ],
+    "ru": [
+      "Успокоение тревоги «Печатает…» и ожидания ответа",
+      "Снимите гипербдительность к статусу «в сети» и спокойно отложите телефон."
+    ]
+  },
+  "toxic-ex-hoovering-comeback-reality-check": {
+    "cat": "relationships",
+    "emoji": "🪝",
+    "en": [
+      "Ex \"Hey Stranger\" Hoovering & Nostalgia Reality Check",
+      "Just received a sudden \"I miss you\" or \"thinking of you\" text from an unhealthy ex? Separate rosy nostalgia from real behavioral change before replying locally."
+    ],
+    "ko": [
+      "전애인 ‘잘 지내?’ 후버링 현실 점검기",
+      "마음이 겨우 정리될 때쯤 오는 전애인의 연락이 진짜 변화인지 감정 낚시(후버링)인지 냉정히 감별합니다."
+    ],
+    "zh": [
+      "前任突然“还好吗”回吸（Hoovering）现实核查",
+      "刚走出来就收到前任深夜问候？冷静区分真实改变与空虚试探，回消息前先看清事实。"
+    ],
+    "ja": [
+      "元恋人の「元気？」引き戻し（フーバリング）現実チェック",
+      "立ち直りかけた頃に届く連絡が本気の誠実さか寂しさの試し行動かを冷静に見極めます。"
+    ],
+    "es": [
+      "Chequeo de Realidad ante el Regreso (Hoovering) de un Ex",
+      "Separa la nostalgia idealizada de cambios reales antes de responder a ese mensaje repentino."
+    ],
+    "pt": [
+      "Checagem de Realidade contra Hoovering de Ex",
+      "Separe nostalgia idealizada de mudança concreta antes de responder a um \"oi, sumido\"."
+    ],
+    "de": [
+      "Ex-Hoovering- & Nostalgie-Realitätscheck",
+      "Trenne rosarote Nostalgie von echter Veränderung, bevor du auf „Wie geht’s?“ antwortest."
+    ],
+    "fr": [
+      "Bilan Réalité Hoovering d’un Ex & Nostalgie",
+      "Distinguez la nostalgie idéalisée d’un vrai changement concret avant de répondre."
+    ],
+    "id": [
+      "Cek Realitas Hoovering Mantan & Nostalgia",
+      "Bedakan nostalgia sesaat dari perubahan nyata sebelum membalas pesan mendadak mantan."
+    ],
+    "tr": [
+      "Eski Sevgili Hoovering ve Nostalji Gerçeklik Kontrolü",
+      "Aniden gelen \"Nasılsın?\" mesajına dönmeden önce gerçek değişimi nostaljiden ayırın."
+    ],
+    "hi": [
+      "एक्स हूवरिंग व नॉस्टैल्जिया रियलिटी चेक",
+      "अचानक आए एक्स के मैसेज का जवाब देने से पहले असली बदलाव और भावनात्मक जाल पहचानें।"
+    ],
+    "ru": [
+      "Проверка реальности «хуверинга» от бывшего",
+      "Отделите ностальгию от реальных перемен до ответа на внезапное «Привет, как ты?»."
+    ]
+  },
+  "one-sided-friendship-energy-drain-audit": {
+    "cat": "relationships",
+    "emoji": "🪫",
+    "en": [
+      "One-Sided Friendship & Emotional-Dumping Drain Audit",
+      "Always the listener, planner, and crisis hotline while they disappear whenever you need support? Audit reciprocity objectively and set calm energy boundaries locally."
+    ],
+    "ko": [
+      "일방적 인간관계·감정 소모 점검기",
+      "항상 먼저 연락하고 하소연만 들어주다 방전되는 일방적 관계의 균형을 진단하고 부드러운 거리두기 문장을 만듭니다."
+    ],
+    "zh": [
+      "单向友谊与情绪垃圾桶耗能审计",
+      "永远是你在倾听救场，轮到你需要支持时对方却消失？客观评估互惠度并生成温和边界。"
+    ],
+    "ja": [
+      "一方的な友人関係・感情消耗バランス診断",
+      "いつも聞き役や相談窓口ばかりで疲弊していませんか？相互バランスを客観視し穏やかな距離の取り方を設計します。"
+    ],
+    "es": [
+      "Auditoría de Amistad Unilateral y Desgaste Emocional",
+      "Evalúa la reciprocidad real y define límites serenos para proteger tu energía."
+    ],
+    "pt": [
+      "Auditoria de Amizade Unilateral e Dreno Emocional",
+      "Avalie a reciprocidade real e crie limites calmos para proteger sua bateria."
+    ],
+    "de": [
+      "Einseitige-Freundschaft- & Energie-Audit",
+      "Prüfe echte Gegenseitigkeit objektiv und setze ruhige Grenzen gegen Dauer-Auslaugen."
+    ],
+    "fr": [
+      "Audit Amitié à Sens Unique & Drainage Émotionnel",
+      "Évaluez la réciprocité réelle et posez des limites sereines pour protéger votre énergie."
+    ],
+    "id": [
+      "Audit Pertemanan Satu Arah & Kuras Energi",
+      "Ukur keseimbangan timbal balik secara objektif dan susun batas energi yang tenang."
+    ],
+    "tr": [
+      "Tek Taraflı Arkadaşlık ve Enerji Tüketimi Denetimi",
+      "Karşılıklılığı objektif ölçün ve duygusal yük sınırınızı sakinleştirin."
+    ],
+    "hi": [
+      "एकतरफ़ा दोस्ती व एनर्जी-ड्रेन ऑडिट",
+      "सच्चे आपसी संतुलन को जांचें और शांत ऊर्जा सीमा तय करें।"
+    ],
+    "ru": [
+      "Аудит односторонней дружбы и утечки энергии",
+      "Оцените взаимность объективно и выстройте мягкие личные границы."
+    ]
+  },
+  "youtube-shorts-autoplay-binge-eject": {
+    "cat": "focus",
+    "emoji": "▶️",
+    "en": [
+      "YouTube Shorts & Autoplay 3-Hour Binge Ejector",
+      "Came to look up one 2-minute tutorial and woke up 90 minutes deep in Shorts and autoplay? Break passive video trance and regain intentional momentum in 90 seconds locally."
+    ],
+    "ko": [
+      "유튜브 쇼츠·자동재생 3시간 늪 탈출기",
+      "2분 정보 찾으러 들어갔다가 자동재생·쇼츠에 2시간 빼앗기는 수동 트랜스를 90초 만에 끊어냅니다."
+    ],
+    "zh": [
+      "短视频与自动连播 3 小时黑洞弹射器",
+      "本来只想查一个 2 分钟教程，回过神却连刷两小时？90秒切断自动播放麻木循环。"
+    ],
+    "ja": [
+      "YouTubeショート・自動再生3時間ループ脱出器",
+      "2分の検索のつもりが自動再生で何時間も溶けてしまう受動トランスを90秒で遮断します。"
+    ],
+    "es": [
+      "Eyector de Maratón de YouTube Shorts y Autoplay",
+      "Sal del trance pasivo de reproducción automática en 90 segundos y recupera tu enfoque."
+    ],
+    "pt": [
+      "Ejetor de Maratona de YouTube Shorts e Autoplay",
+      "Saia do transe de reprodução automática em 90 segundos e recupere o controle."
+    ],
+    "de": [
+      "YouTube-Shorts- & Autoplay-Binge-Ejektor",
+      "Durchbrich die passive Autoplay-Trance in 90 Sekunden und hol deinen Fokus zurück."
+    ],
+    "fr": [
+      "Éjecteur de Binge YouTube Shorts & Lecture Automatique",
+      "Sortez en 90 secondes de la transe de lecture automatique et reprenez la main."
+    ],
+    "id": [
+      "Pemutus Binge YouTube Shorts & Autoplay",
+      "Keluar dari jebakan putar otomatis dalam 90 detik secara lokal."
+    ],
+    "tr": [
+      "YouTube Shorts ve Otomatik Oynatma Çıkış Aracı",
+      "90 saniyede pasif otomatik oynatma döngüsünden çıkıp odağınızı geri alın."
+    ],
+    "hi": [
+      "यूट्यूब शॉर्ट्स व ऑटोप्ले बिंज इजेक्टर",
+      "90 सेकंड में ऑटोप्ले लूप तोड़ें और असली फोकस वापस पाएं।"
+    ],
+    "ru": [
+      "Выход из 3-часовой воронки YouTube Shorts и автоплея",
+      "Разорвите пассивный транс автовоспроизведения за 90 секунд локально."
+    ]
+  },
+  "news-doom-war-economy-cortisol-detox": {
+    "cat": "focus",
+    "emoji": "📰",
+    "en": [
+      "Breaking Crisis-News & Doom-Headline Cortisol Detox",
+      "Refreshing breaking crisis headlines, recession warnings, and outrage threads 20 times a day? Separate staying informed from chronic helplessness cortisol locally."
+    ],
+    "ko": [
+      "자극적 뉴스·위기 둠스크롤 해독기",
+      "실시간 속보와 경제·국제 위기 헤드라인에 휩쓸리는 부정성 편향을 진단하고 하루 1회 차분한 뉴스 루틴을 설계합니다."
+    ],
+    "zh": [
+      "危机新闻与负面头条皮质醇排毒器",
+      "一天刷二十次突发危机与衰退警报越看越无力？区分理性知情与焦虑刷屏，重建清净阅读窗。"
+    ],
+    "ja": [
+      "危機ニュース・破滅ヘッドライン解毒ラボ",
+      "速報や不況ニュースの無限チェックによるコルチゾール疲れを整え、1日1回の落ち着いた情報習慣へ切り替えます。"
+    ],
+    "es": [
+      "Detox de Cortisol por Noticias de Crisis y Doomscrolling",
+      "Distingue estar informado de la sobrecarga ansiosa y fija una ventana sana de noticias."
+    ],
+    "pt": [
+      "Detox de Cortisol por Notícias de Crise e Manchetes",
+      "Separe informar-se de entrar em pânico contínuo com uma rotina calma de leitura."
+    ],
+    "de": [
+      "Krisen-News- & Doom-Headlines-Cortisol-Detox",
+      "Trenne informiert sein von Dauer-Alarmismus und richte ein ruhiges News-Fenster ein."
+    ],
+    "fr": [
+      "Détox Cortisol Actualités de Crise & Doomscrolling",
+      "Distinguez rester informé de la surcharge anxieuse et fixez un créneau calme."
+    ],
+    "id": [
+      "Detoks Kortisol Berita Krisis & Doomscrolling",
+      "Pisahkan tetap terinformasi dari kepanikan berita dan atur jam baca yang tenang."
+    ],
+    "tr": [
+      "Kriz Haberleri ve Doomscrolling Kortizol Detoksu",
+      "Bilgilenmek ile kaygı döngüsünü ayırın ve günde 1 sakin haber penceresi belirleyin."
+    ],
+    "hi": [
+      "क्राइसिस-न्यूज़ व डूम-हेडलाइन कॉर्टिसोल डिटॉक्स",
+      "जानकारी रखने और घबराहट वाले न्यूज़ लूप में अंतर कर शांत नियम बनाएं।"
+    ],
+    "ru": [
+      "Детокс кортизола от тревожных новостей и думскроллинга",
+      "Отделите информированность от бессильной тревоги и задайте спокойное окно чтения."
+    ]
+  },
+  "ai-job-replacement-midnight-panic-reset": {
+    "cat": "burnout",
+    "emoji": "🤖",
+    "en": [
+      "AI Job-Replacement Midnight Panic Grounding Reset",
+      "Staring at viral AI demo threads at 1 AM worrying your skills are obsolete overnight? Separate sensational tech hype from durable human leverage and calm action locally."
+    ],
+    "ko": [
+      "AI 대체·실직 공포 새벽 불안 진정기",
+      "밤마다 쏟아지는 AI 데모와 공포 기사를 현실적 인간 역량 관점으로 재정렬하고 차분한 1주일 적응 루틴을 만듭니다."
+    ],
+    "zh": [
+      "AI 替代失业深夜恐慌平复器",
+      "凌晨刷 AI 演示帖担心技能一夜作废？剥离流量渲染焦虑，聚焦真正稀缺的人类判断与行动。"
+    ],
+    "ja": [
+      "AI代替・失業パニック深夜リセット",
+      "深夜のAIデモ動画でキャリア不安が膨らむ心を落ち着かせ、人間に残る強みと1週間の実行計画へ整えます。"
+    ],
+    "es": [
+      "Reset Nocturno de Pánico por Reemplazo Laboral de IA",
+      "Separa el ruido viral de las demos de tu valor humano real y define un plan tranquilo."
+    ],
+    "pt": [
+      "Reset Noturno de Pânico sobre IA Substituir Seu Trabalho",
+      "Separe hype viral de demos da sua vantagem humana real com um plano calmo."
+    ],
+    "de": [
+      "KI-Jobangst-Mitternachts-Reset",
+      "Trenne viralen Demo-Hype von echter menschlicher Stärke und finde einen ruhigen Schritt."
+    ],
+    "fr": [
+      "Reset Panique Nocturne Remplacement par l’IA",
+      "Séparez le buzz viral des démos de votre vraie valeur humaine et passez à l’action calme."
+    ],
+    "id": [
+      "Reset Panik Tengah Malam Soal AI Gantikan Pekerjaan",
+      "Pisahkan sensasi demo viral dari keunggulan manusia nyata Anda."
+    ],
+    "tr": [
+      "Yapay Zeka İş Kaygısı Gece Sıfırlama",
+      "Viral demo abartısını gerçek insani becerilerinizden ayırıp sakin bir adım planlayın."
+    ],
+    "hi": [
+      "एआई जॉब-पैनिक मिडनाइट रीसेट",
+      "वायरल डेमो के डर को शांत कर अपनी असली मानवीय क्षमता पर ध्यान दें।"
+    ],
+    "ru": [
+      "Ночной сброс паники из-за замены работы ИИ",
+      "Отделите вирусный хайп демо-роликов от вашей реальной ценности и спокойного плана."
+    ]
+  },
+  "perfectionist-all-or-nothing-diet-habit-reset": {
+    "cat": "sleep",
+    "emoji": "🔄",
+    "en": [
+      "\"What-the-Hell Effect\" All-or-Nothing Habit Slip Rescue",
+      "Had one off-plan snack, missed one workout, or broke a streak and now tempted to throw away the whole week? Stop perfectionist collapse and bounce back in 60 seconds locally."
+    ],
+    "ko": [
+      "‘오늘 망했으니 내일부터’ 습관 포기 방지기",
+      "간식 1번·운동 1회 결석으로 일주일 전체를 포기하는 “에라 모르겠다 효과”를 60초 만에 끊고 다음 선택으로 복귀합니다."
+    ],
+    "zh": [
+      "“破罐破摔效应”全有或全无习惯止损器",
+      "破戒一口或漏练一次就想干脆放弃整周？60秒拆解完美主义崩塌，用下一个微小选择立刻回轨。"
+    ],
+    "ja": [
+      "「どうにでもなれ効果」オールオアナッシング習慣レスキュー",
+      "1回の失敗で「今日はもうダメ、月曜からやり直そう」と全放棄する罠を60秒で止め即リカバリーします。"
+    ],
+    "es": [
+      "Rescate del Efecto \"Al Diablo Todo\" en Hábitos",
+      "Frena el colapso perfeccionista tras un pequeño tropiezo y retoma tu ritmo hoy mismo."
+    ],
+    "pt": [
+      "Resgate do Efeito \"Já Que Estraguei Tudo\" nos Hábitos",
+      "Pare o colapso perfeccionista após um deslize e volte ao trilho na próxima escolha."
+    ],
+    "de": [
+      "„Jetzt-ist-eh-egal“-Effekt Gewohnheits-Retter",
+      "Stoppe den Perfektionismus-Abbruch nach einem kleinen Ausrutscher in 60 Sekunden."
+    ],
+    "fr": [
+      "Sauvetage Effet « Tant Pis » & Habitudes Tout-ou-Rien",
+      "Brisez l’effondrement perfectionniste après un écart mineur et reprenez dès le prochain choix."
+    ],
+    "id": [
+      "Penyelamat Kebiasaan Efek \"Sekalian Rusak\"",
+      "Hentikan jebakan perfeksionis pasca satu selip kecil dan kembali ke ritme hari ini."
+    ],
+    "tr": [
+      "\"Nasıl Olsa Bozuldu\" Ya Hep Ya Hiç Alışkanlık Kurtarıcı",
+      "Küçük bir aksaklığın tüm haftayı bozmasını 60 saniyede durdurun."
+    ],
+    "hi": [
+      "ऑल-ऑर-नथिंग हैबिट स्लिप रेस्क्यू",
+      "एक छोटी चूक के बाद पूरा सप्ताह छोड़ने की आदत 60 सेकंड में तोड़ें।"
+    ],
+    "ru": [
+      "Спасение привычек от эффекта «сгорел сарай — гори и хата»",
+      "Остановите перфекционистский срыв после одной ошибки за 60 секунд локально."
+    ]
   }
 }

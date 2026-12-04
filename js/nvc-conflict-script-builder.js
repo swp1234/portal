@@ -151,27 +151,47 @@
   {
     "id": "defensive",
     "en": "High Defensiveness Risk — They tend to shut down or counter-attack quickly",
-    "ko": "방어적 반응 우려 — 이야기를 꺼내면 곧바로 반박하거나 닫혀버림"
+    "ko": "방어적 반응 우려 — 이야기를 꺼내면 곧바로 반박하거나 닫혀버림",
+    "zh": "高防御风险 — 对方容易立刻关机退缩或反击",
+    "ja": "防衛反応リスク高 — 相手がすぐ殻にこもるか反撃しやすい",
+    "de": "Hohes Abwehr-Risiko — Gegenüber schaltet rasch ab oder greift an",
+    "fr": "Risque défensif élevé — L’autre se ferme ou contre-attaque vite"
   },
   {
     "id": "resentment",
     "en": "Built-Up Resentment — I have stayed silent too long and feel close to snapping",
-    "ko": "누적된 서운함 — 너무 오래 참아서 말하다 감정이 폭발할 것 같음"
+    "ko": "누적된 서운함 — 너무 오래 참아서 말하다 감정이 폭발할 것 같음",
+    "zh": "积压已久的怨气 — 忍耐太久，随时快要情绪爆发",
+    "ja": "蓄積した不満 — 我慢しすぎて爆発寸前に感じている",
+    "de": "Aufgestauter Groll — Zu lange geschwiegen und kurz vorm Platzen",
+    "fr": "Ressentiment accumulé — Trop longtemps silencieux, près d’exploser"
   },
   {
     "id": "blame_words",
     "en": "\"Always / Never\" Framing — Tempted to bring up past mistakes during the talk",
-    "ko": "과거·일반화 유혹 — \"맨날\", \"절대\" 같은 단어나 옛날 일이 자꾸 떠오름"
+    "ko": "과거·일반화 유혹 — \"맨날\", \"절대\" 같은 단어나 옛날 일이 자꾸 떠오름",
+    "zh": "“总是/从不”归咎词 — 忍不住想在谈话里翻旧账",
+    "ja": "「いつも・絶対」表現 — 過去の失敗まで持ち出したくなる",
+    "de": "„Immer / Nie“-Vorwürfe — Versuchung, alte Fehler aufzuwärmen",
+    "fr": "Piège du « toujours/jamais » — Tentation de ressortir de vieux reproches"
   },
   {
     "id": "unclear_ask",
     "en": "Vague Request — I know I am frustrated, but unsure what concrete change to ask for",
-    "ko": "모호한 요구 — 답답한 건 알겠는데 구체적으로 뭘 부탁해야 할지 막막함"
+    "ko": "모호한 요구 — 답답한 건 알겠는데 구체적으로 뭘 부탁해야 할지 막막함",
+    "zh": "请求模糊不清 — 知道自己委屈，却说不清希望对方具体怎么改",
+    "ja": "曖昧な要望 — 苛立ちはあるが具体的な変更依頼が決まっていない",
+    "de": "Unklare Bitte — Frust ist da, aber kein konkreter Veränderungswunsch",
+    "fr": "Demande floue — Frustration nette mais changement souhaité imprécis"
   },
   {
     "id": "high_stakes",
     "en": "High Relationship/Work Stakes — Preserving trust matters as much as the issue",
-    "ko": "높은 관계 중요도 — 문제 해결만큼 관계와 신뢰를 지키는 것도 중요함"
+    "ko": "높은 관계 중요도 — 문제 해결만큼 관계와 신뢰를 지키는 것도 중요함",
+    "zh": "高关系/职场权重 — 守住信任和解决问题同样重要",
+    "ja": "高い関係・業務重要度 — 課題解決と同じくらい信頼維持が大切",
+    "de": "Hoher Beziehungs-/Job-Einsatz — Vertrauen zählt genauso wie die Sache",
+    "fr": "Enjeu relationnel/pro fort — Préserver la confiance compte autant que le sujet"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "\"맨날\", \"일부러\" 같은 추측을 빼고 CCTV에 찍힐 객관적 사실만 말하세요.",
       "상대가 방어벽을 치지 않도록 첫 발언은 3문장 이내로 차분히 끝내세요.",
       "목소리가 커지면 15분 쉬었다 다시 이야기하자고 시작 전에 합의하세요."
+    ],
+    "zhT": "情绪热度过高 — 先降温，再用客观摄像头事实开场",
+    "zhD": "火气正旺时贴标签只会立刻触发防御。先用一条不带评判的客观事实，配上一个清晰可执行的小请求。",
+    "zhS": "“当[不带评判的具体事实发生]时，我感到很有压力，因为我非常看重清晰和互相尊重。你愿意试试[具体下一步]吗？”",
+    "zhL": [
+      "删掉“总是”“从不”和动机猜测——只描述摄像头能拍到的事实。",
+      "放慢语速，开场控制在 3 句话以内让对方听得进去。",
+      "提前约定：只要语气升高就先暂停 15 分钟再聊。"
+    ],
+    "jaT": "感情ヒートアップ中 — まず冷却し、カメラ目線の事実だけで切り出す",
+    "jaD": "熱量が高い状態で決めつけを言うと即座に防衛反応が起きます。評価抜きの事実1つと実行可能な依頼1つから始めましょう。",
+    "jaS": "「[評価抜きの具体事実]が起きた時、私は明確さと互いの尊重を大切にしているため負担を感じました。[具体的な次の一歩]を試してもらえますか？」",
+    "jaL": [
+      "「いつも」「絶対」や意図の推測を外し、カメラに映る事実だけ語る。",
+      "ゆっくり話し、冒頭は3文以内に収めて相手が受け取れるようにする。",
+      "声が大きくなったら15分休むルールを先に合意しておく。"
+    ],
+    "deT": "Hohe emotionale Ladung — Erst abkühlen, dann reine Fakten nutzen",
+    "deD": "Bei hoher Hitze lösen Etiketten sofort Abwehr aus. Beginne mit einer neutralen Kamera-Beobachtung und einer machbaren Bitte.",
+    "deS": "„Als [konkretes Ereignis ohne Bewertung] passierte, fühlte ich mich überfordert, weil mir Klarheit und Respekt wichtig sind. Wärst du bereit für [konkreter Schritt]?“",
+    "deL": [
+      "„Immer“, „nie“ und Unterstellungen streichen – nur beschreiben, was eine Kamera filmt.",
+      "Langsam sprechen und den Einstieg unter 3 Sätzen halten.",
+      "Vorab eine 15-Minuten-Pause vereinbaren, falls Stimmen lauter werden."
+    ],
+    "frT": "Charge émotionnelle forte — Refroidissez puis ouvrez sur des faits neutres",
+    "frD": "À chaud, les étiquettes braquent instantanément. Commencez par une observation factuelle sans jugement et une demande simple.",
+    "frS": "« Quand [fait précis sans jugement] s’est produit, je me suis senti(e) dépassé(e) car je tiens à la clarté et au respect mutuel. Serais-tu d’accord pour [action concrète] ? »",
+    "frL": [
+      "Supprimez « toujours », « jamais » et les procès d’intention : décrivez uniquement ce qu’une caméra verrait.",
+      "Parlez lentement en limitant l’ouverture à 3 phrases.",
+      "Convenez d’avance d’une pause de 15 minutes si le ton monte."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "\"하지 마\" 대신 \"오후 5시까지 짧게 공유해 줘\"처럼 원하는 행동으로 부탁하세요.",
       "말을 마친 뒤 \"네 생각은 어때?\"라고 물어 쌍방향 대화로 여세요.",
       "한 번의 대화에서는 딱 1가지 주제만 다루세요."
+    ],
+    "zhT": "可控张力 — 经典非暴力沟通四步法（OFNR）打开对话",
+    "zhD": "你的情绪足够平稳，可以展开建设性交流。用真诚的“我感到”搭配具体正向请求，邀请对方合作。",
+    "zhS": "“我希望我们站在同一队。最近[客观观察]时，我感到有点透支，因为可靠感对我很重要。这周我们可以试试[具体请求]吗？”",
+    "zhL": [
+      "说出你“想要什么”（如“下午 5 点前发个简短消息”），而不是你不要什么。",
+      "提出请求后停顿并问：“你听下来觉得怎么样？”",
+      "一次谈话只聊 1 件事，不要叠加三件旧账。"
+    ],
+    "jaT": "バランスある緊張 — 基本の4ステップ（観察・感情・ニーズ・依頼）で対話を開く",
+    "jaD": "建設的に話せる落ち着きがあります。「私はこう感じた」と前向きな具体依頼で協力を促しましょう。",
+    "jaS": "「同じチームで進めたいと思っています。最近[観察事実]の時、信頼性を大切にしているため少し負担を感じました。今週[具体依頼]を試してみませんか？」",
+    "jaL": [
+      "してほしくない事ではなく「してほしい事（17時までに一言など）」で頼む。",
+      "伝えた後に間を取り「これについてどう感じますか？」と聞く。",
+      "1回の会話は1テーマに絞り、過去の不満を積み上げない。"
+    ],
+    "deT": "Ausgeglichene Spannung — Klassisches 4-Schritte-GFK öffnet das Gespräch",
+    "deD": "Du bist ruhig genug für echten Dialog. Eine ehrliche Ich-Aussage plus konkrete positive Bitte lädt zur Zusammenarbeit ein.",
+    "deS": "„Ich möchte, dass wir im selben Team sind. Wenn [Beobachtung], fühle ich mich angespannt, weil Verlässlichkeit mir wichtig ist. Können wir diese Woche [Bitte] testen?“",
+    "deL": [
+      "Sag klar, was du WILLST („kurze Nachricht bis 17 Uhr“), statt was du nicht willst.",
+      "Nach deiner Bitte kurz pausieren und fragen: „Wie kommt das bei dir an?“",
+      "Bei einem Thema pro Gespräch bleiben – keine alten Vorwürfe stapeln."
+    ],
+    "frT": "Tension maîtrisable — Les 4 étapes CNV (OSBD) ouvrent le dialogue",
+    "frD": "Vous avez assez de calme pour rester constructif. Associer un ressenti honnête à une demande positive invite à coopérer.",
+    "frS": "« Je veux qu’on fasse équipe. Récemment quand [observation], je me sens tendu(e) car la fiabilité compte pour moi. Pourrait-on essayer [demande précise] cette semaine ? »",
+    "frL": [
+      "Formulez ce que vous VOULEZ (« un court message avant 17h ») plutôt que ce que vous ne voulez pas.",
+      "Après la demande, demandez : « Comment cela résonne pour toi ? »",
+      "Traitez un seul sujet par discussion sans empiler d’anciens griefs."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "대화에 응해 준 것에 짧은 감사로 부드럽게 시작하세요.",
       "대화가 끝나면 합의된 다음 행동을 한 문장으로 깔끔히 확인하세요.",
       "내가 약속한 부분도 일관되게 지켜 신뢰를 쌓으세요."
+    ],
+    "zhT": "平静建设状态 — 清晰温和的合作邀请",
+    "zhD": "你的情绪稳健是极大优势。保持请求温暖、简短、彼此尊重即可。",
+    "zhS": "“谢谢你抽空聊聊。为了把这件事做好，我需要清晰的预期——[具体请求]对我们双方都方便吗？”",
+    "zhL": [
+      "用真诚感谢对方时间或合作作为开场。",
+      "结束时用一句话确认双方达成的下一步。",
+      "稳稳兑现属于你自己的那部分约定。"
+    ],
+    "jaT": "穏やかで建設的な準備完了 — 明確で協力的な依頼へ",
+    "jaD": "今の落ち着きは大きな強みです。温かく簡潔に互いを尊重した提案を伝えましょう。",
+    "jaS": "「時間を作ってくれてありがとう。ベストを尽くすために期待値を揃えたいのですが、[具体依頼]はお互いにとって進めやすいでしょうか？」",
+    "jaL": [
+      "時間や協力への素直な感謝から会話を開く。",
+      "最後に合意した次のステップを一文で確認する。",
+      "自分側の約束を一貫して誠実に実行する。"
+    ],
+    "deT": "Ruhige Gesprächsbereitschaft — Klare, kollegiale Bitte",
+    "deD": "Deine emotionale Ruhe ist eine Stärke. Halte deine Bitte warm, knapp und respektvoll.",
+    "deS": "„Danke für deine Zeit. Damit ich hier mein Bestes geben kann, helfen klare Absprachen – passt [konkrete Bitte] gut für uns beide?“",
+    "deL": [
+      "Mit echter Wertschätzung für Zeit oder Zusammenarbeit starten.",
+      "Den vereinbarten nächsten Schritt am Ende in einem Satz bestätigen.",
+      "Deinen eigenen Teil der Abmachung verlässlich einhalten."
+    ],
+    "frT": "Calme constructif — Demande collaborative claire",
+    "frD": "Votre stabilité émotionnelle est un atout. Gardez votre demande chaleureuse, brève et respectueuse.",
+    "frS": "« Merci d’avoir pris ce temps. Pour donner le meilleur ici, j’ai besoin d’attentes claires : [demande précise] fonctionnerait-il bien pour nous deux ? »",
+    "frL": [
+      "Commencez par un remerciement sincère pour le temps accordé.",
+      "Confirmez la prochaine étape en une phrase claire à la fin.",
+      "Respectez avec constance votre propre part de l’accord."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "nvc-conflict-script-builder",
         filename: 'dopabrain-nvc-conflict-script-builder-card.png',
         badge: "MARSHALL ROSENBERG OFNR · CONFLICT CLARITY",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#14b8a6",
         accent2: "#3b82f6"
       });

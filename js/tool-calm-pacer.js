@@ -407,7 +407,17 @@
     'reels-tiktok-comparison-body-money-reset': 180,
     'late-night-food-delivery-dopamine-pause': 300,
     'gacha-lootbox-one-more-pull-stopper': 300,
-    'burnout-rage-quit-email-cooldown': 600
+    'burnout-rage-quit-email-cooldown': 600,
+    'crypto-airdrop-scam-fomo-pause': 300,
+    'credit-card-bnpl-installment-trap-check': 600,
+    'housing-rent-salary-comparison-spiral': 180,
+    'texting-anxiety-typing-dots-spiral-calm': 300,
+    'toxic-ex-hoovering-comeback-reality-check': 600,
+    'one-sided-friendship-energy-drain-audit': 300,
+    'youtube-shorts-autoplay-binge-eject': 90,
+    'news-doom-war-economy-cortisol-detox': 180,
+    'ai-job-replacement-midnight-panic-reset': 300,
+    'perfectionist-all-or-nothing-diet-habit-reset': 180
   };
 
   var COOLDOWN_I18N = {

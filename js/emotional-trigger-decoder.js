@@ -151,27 +151,47 @@
   {
     "id": "unheard",
     "en": "Feeling Dismissed or Unheard — Being talked over, brushed off, or minimized",
-    "ko": "무시·경청 부재 — 내 말이 끊기거나 대수롭지 않게 넘겨진 느낌"
+    "ko": "무시·경청 부재 — 내 말이 끊기거나 대수롭지 않게 넘겨진 느낌",
+    "zh": "被忽视或打断 — 说话被插嘴、敷衍或轻描淡写打发",
+    "ja": "軽視・無視された感覚 — 話を遮られたり軽く扱われたりした",
+    "de": "Überhört oder abgetan — Unterbrochen, abgewimmelt oder kleingeredet werden",
+    "fr": "Sentiment d’être ignoré — Interrompu, balayé d’un revers ou minimisé"
   },
   {
     "id": "criticized",
     "en": "Sharp Criticism / Shame Alarm — Sensing disapproval, blame, or \"not good enough\"",
-    "ko": "비판·수치심 경보 — 질책이나 실망의 기색에 즉각 위축되거나 방어적이 됨"
+    "ko": "비판·수치심 경보 — 질책이나 실망의 기색에 즉각 위축되거나 방어적이 됨",
+    "zh": "尖锐批评与羞耻警报 — 感到指责、否定或“我不够好”",
+    "ja": "鋭い批判・恥アラーム — 責められている・十分でないという強い痛み",
+    "de": "Scharfe Kritik / Schamalarm — Vorwurf, Missbilligung oder „nicht gut genug“",
+    "fr": "Critique vive / alarme de honte — Ressentir blâme ou « pas assez bien »"
   },
   {
     "id": "controlled",
     "en": "Loss of Autonomy — Feeling cornered, micromanaged, or forced to comply",
-    "ko": "통제감 상실 — 선택권 없이 밀리거나 간섭받는 느낌에 반발심이 치솟음"
+    "ko": "통제감 상실 — 선택권 없이 밀리거나 간섭받는 느낌에 반발심이 치솟음",
+    "zh": "失去自主权 — 感到被逼到墙角、微观控制或被迫服从",
+    "ja": "自律性の喪失 — 追い詰められたり細かく管理・強制されたりする感覚",
+    "de": "Autonomieverlust — Eingeengt, mikrogemanagt oder zum Nachgeben gedrängt",
+    "fr": "Perte d’autonomie — Se sentir coincé, micro-managé ou forcé d’obéir"
   },
   {
     "id": "abandoned",
     "en": "Disconnection / Coldness — Sudden silence, distance, or feeling left out",
-    "ko": "단절·소외 경보 — 갑작스러운 냉랭함이나 거리감에 버려질 것 같은 불안"
+    "ko": "단절·소외 경보 — 갑작스러운 냉랭함이나 거리감에 버려질 것 같은 불안",
+    "zh": "疏离与冷漠 — 突然沉默、拉远距离或被排除在外",
+    "ja": "断絶・冷たさ — 急な沈黙・距離・仲間外れの感覚",
+    "de": "Distanz / Kälte — Plötzliches Schweigen, Rückzug oder Ausgrenzung",
+    "fr": "Déconnexion / froideur — Silence soudain, distance ou sentiment d’exclusion"
   },
   {
     "id": "overloaded",
     "en": "Sensory & Demand Overload — Too many requests hitting an already depleted brain",
-    "ko": "과부하 폭발 — 이미 지친 상태에서 추가 요구가 들어와 인내심이 끊어짐"
+    "ko": "과부하 폭발 — 이미 지친 상태에서 추가 요구가 들어와 인내심이 끊어짐",
+    "zh": "感官与要求过载 — 本就电量告急的大脑又涌入过多需求",
+    "ja": "感覚と要求の過負荷 — すでに疲れた脳へ次々要求が押し寄せる",
+    "de": "Reiz- & Anforderungsflut — Zu viele Bitten treffen ein erschöpftes Gehirn",
+    "fr": "Surcharge de demandes — Trop de requêtes sur un cerveau déjà vidé"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "어깨와 턱 힘을 풀고 코로 두 번 들이마신 뒤 길게 내쉬는 호흡을 3회 반복하세요.",
       "당장 하고 싶은 말은 전송하지 말고 개인 메모장에만 적어 감정을 배출하세요.",
       "\"지금 반응의 10%는 현재 사건이고, 90%는 과거 상처가 아닐까?\" 스스로 물어보세요."
+    ],
+    "zhT": "高强度情绪触发浪峰 — 所有回复强制延迟 20 分钟",
+    "zhD": "你的神经系统正处于全面防卫模式。在肾上腺素高峰发出的消息几乎都会加剧后悔。先让 90 秒化学浪潮自然褪去。",
+    "zhS": "“我希望深思熟虑后再回应，而不是在气头上冲动反应。给我 20 分钟整理思绪，马上回复你。”",
+    "zhL": [
+      "沉下双肩、松开牙关，做 3 次双吸长呼生理叹息。",
+      "把未经修饰的原始情绪写进私人离线备忘录——绝不点发送。",
+      "问自己：“这股情绪里，哪 10% 属于今天，哪 90% 是旧记忆回响？”"
+    ],
+    "jaT": "強いトリガー急上昇 — すべての返信を20分間保留する",
+    "jaD": "神経系が完全防衛モードです。アドレナリンの波で送る言葉は後悔を広げます。まず90秒の化学的ピークをやり過ごしましょう。",
+    "jaS": "「勢いで反応せず丁寧に返したいので、気持ちを整理する時間を20分だけもらえるかな。落ち着いたらすぐ連絡するね。」",
+    "jaL": [
+      "肩を落とし顎を緩め、2回吸って長く吐く生理的ため息を3回行う。",
+      "生の感情は自分だけのメモに書き出し、絶対に送信しない。",
+      "「今日の事実は10%、昔の記憶の反応は90%では？」と静かに問いかける。"
+    ],
+    "deT": "Starker Trigger-Anstieg — Jede Antwort 20 Minuten verzögern",
+    "deD": "Dein Nervensystem ist im Voll-Abwehrmodus. Nachrichten im Adrenalin-Peak erhöhen fast immer Reue. Lass erst die 90-Sekunden-Welle abklingen.",
+    "deS": "„Ich möchte überlegt antworten statt aus dem Impuls zu reagieren. Gib mir 20 Minuten zum Sortieren, dann melde ich mich.“",
+    "deL": [
+      "Schultern senken, Kiefer lösen und 3 tiefe physiologische Seufzer machen.",
+      "Die ungefilterte Reaktion privat notieren – NICHT absenden.",
+      "Fragen: „Was sind 10 % heutige Realität und was 90 % alte Erinnerung?“"
+    ],
+    "frT": "Poussée intense de déclencheur — Différez toute réponse de 20 minutes",
+    "frD": "Votre système nerveux est en défense totale. Répondre sous adrénaline crée presque toujours des regrets. Laissez retomber la vague de 90s.",
+    "frS": "« Je préfère te répondre posément plutôt qu’à chaud. Donne-moi 20 minutes pour clarifier mes idées et je reviens vers toi. »",
+    "frL": [
+      "Relâchez épaules et mâchoire, puis faites 3 soupirs physiologiques doubles.",
+      "Écrivez votre réaction brute dans une note privée sans l’envoyer.",
+      "Demandez : « Quelle part (10 %) appartient à aujourd’hui, et quelle part (90 %) à un ancien souvenir ? »"
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "\"넌 항상 그래\" 대신 \"내가 방금 무시당한 느낌이 들었어\"처럼 내 감정 두 단어로 이름 붙이세요.",
       "차가운 물을 한 모금 마시거나 자세를 바꿔 몸의 긴장을 먼저 낮추세요.",
       "과거 잘못을 따지기보다 앞으로 원하는 구체적 행동 1가지만 요청하세요."
+    ],
+    "zhT": "活跃触发涟漪 — 开口前先点出核心需求",
+    "zhD": "你感到明显刺痛，但前额叶仍足够清明，可以暂停一下，说出真正需求（尊重、清晰、喘息空间）并提出 1 个干净请求。",
+    "zhS": "“刚才那件事发生时，我察觉自己一下紧绷起来，因为我在这里很看重清晰沟通。我们能放慢一分钟对齐一下吗？”",
+    "zhL": [
+      "用简短词命名情绪（说“我感到被忽视”，而非“你从不听我说话”）。",
+      "喝口凉水或换个坐姿，向身体发出安全信号。",
+      "提出 1 个面向下一步的具体请求，不翻旧账。"
+    ],
+    "jaT": "中程度のトリガー波 — 話す前に核心のニーズを言葉にする",
+    "jaD": "チクリと反応していますが冷静さも保っています。根底のニーズ（尊重・明確さ・余白）を特定し1つだけ要望を伝えましょう。",
+    "jaS": "「先ほどの場面で少し緊張してしまったんだ。ここでは明確さを大事にしたいから、1分だけゆっくり認識を合わせられるかな？」",
+    "jaL": [
+      "「いつも聞いてくれない」ではなく「軽く扱われたと感じた」と自分の感情を短く言語化する。",
+      "冷たい水を飲むか姿勢を変えて身体に安全信号を送る。",
+      "過去の採点ではなく次の一歩に向けた具体的お願いを1つ伝える。"
+    ],
+    "deT": "Aktive Trigger-Welle — Vor dem Sprechen das Kernbedürfnis benennen",
+    "deD": "Es sticht spürbar, doch du hast genug Klarheit für eine kurze Pause und eine saubere Bitte um Respekt, Klarheit oder Luft.",
+    "deS": "„Als das gerade passierte, merkte ich, wie ich anspannte, weil mir Klarheit wichtig ist. Können wir kurz langsamer machen und uns abstimmen?“",
+    "deL": [
+      "Gefühl kurz benennen („Ich fühle mich überhört“ statt „Du hörst nie zu“).",
+      "Kaltes Wasser trinken oder Haltung wechseln für körperliche Ruhe.",
+      "Eine konkrete Bitte für den nächsten Schritt stellen statt alte Rechnungen aufzumachen."
+    ],
+    "frT": "Onde active de déclencheur — Nommez le besoin clé avant de parler",
+    "frD": "La piqûre est réelle, mais vous gardez assez de recul pour nommer votre besoin (respect, clarté, espace) et formuler une demande propre.",
+    "frS": "« Quand cela s’est produit, j’ai senti la tension monter car je tiens à la clarté ici. On peut ralentir une minute pour s’aligner ? »",
+    "frL": [
+      "Nommez l’émotion en peu de mots (« Je me sens ignoré(e) » plutôt que « Tu n’écoutes jamais »).",
+      "Buvez de l’eau fraîche ou changez de posture pour apaiser le corps.",
+      "Formulez une demande concrète tournée vers la suite, sans ressortir le passé."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "감정 추측 없이 관찰된 사실 중심으로 담백하게 소통하세요.",
       "어깨나 호흡이 얕아지는 미세 신호를 일찍 알아차리는 습관을 유지하세요.",
       "수면과 여유 시간을 지켜 감정 내성 한계선을 탄탄하게 유지하세요."
+    ],
+    "zhT": "安稳耐受窗口 — 高清明度与稳健自我引领",
+    "zhD": "你的神经系统足够平稳，能够准确读懂局势而不被劫持。记下今天帮你稳住的小方法，留到更棘手的日子复用。",
+    "zhS": "“谢谢你分享你的视角——让我消化一下，也和你同步一下我这边最顺畅的方式。”",
+    "zhL": [
+      "用平静、可观察的事实直接回应。",
+      "留意身体最早出现的细微紧绷，趁早微调。",
+      "继续守护睡眠与生活留白，保持情绪缓冲韧性。"
+    ],
+    "jaT": "安定した耐性領域 — 高い明晰さと落ち着いた自己リーダーシップ",
+    "jaD": "感情に飲み込まれず状況を正確に読める状態です。今日落ち着きを保てたコツを覚えておきましょう。",
+    "jaS": "「視点を共有してくれてありがとう。一度受け止めた上で、私側で進めやすい形も共有するね。」",
+    "jaL": [
+      "落ち着いた事実ベースで率直に応答する。",
+      "身体のわずかな力みを初期段階でキャッチする。",
+      "睡眠と余白を守りトリガー耐性を保ち続ける。"
+    ],
+    "deT": "Stabil im Toleranzfenster — Hohe Klarheit & ruhige Selbstführung",
+    "deD": "Dein Nervensystem bleibt ruhig genug, um klar zu urteilen. Merk dir, was dich heute stabil gehalten hat.",
+    "deS": "„Danke für deine Perspektive – ich lasse das kurz wirken und teile dann gern, was für meine Seite gut passt.“",
+    "deL": [
+      "Direkt und ruhig mit beobachtbaren Fakten antworten.",
+      "Feine Körperspannung früh bemerken, bevor sie wächst.",
+      "Schlaf und Puffer schützen, damit deine Ruhe-Schwelle stabil bleibt."
+    ],
+    "frT": "Fenêtre ancrée — Grande clarté et maîtrise de soi",
+    "frD": "Votre système nerveux reste assez stable pour lire la situation avec justesse sans emballement.",
+    "frS": "« Merci pour ton point de vue : je prends un instant pour y réfléchir et je te partage ce qui fonctionne le mieux de mon côté. »",
+    "frL": [
+      "Répondez directement avec des faits calmes et observables.",
+      "Repérez tôt les légères tensions corporelles.",
+      "Continuez à protéger sommeil et marges pour garder ce seuil résilient."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "emotional-trigger-decoder",
         filename: 'dopabrain-emotional-trigger-decoder-card.png',
         badge: "TRIGGER CLARITY & 60-SECOND PAUSE",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#f43f5e",
         accent2: "#8b5cf6"
       });

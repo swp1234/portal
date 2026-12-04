@@ -151,27 +151,47 @@
   {
     "id": "empathy_numb",
     "en": "Emotional Numbness — Struggling to feel excited or moved by good news",
-    "ko": "감정 둔화 — 좋은 소식을 들어도 기쁘거나 와닿지 않음"
+    "ko": "감정 둔화 — 좋은 소식을 들어도 기쁘거나 와닿지 않음",
+    "zh": "情绪麻木钝化 — 听到好消息也很难提得起兴致或感动",
+    "ja": "感情の麻痺 — 良いニュースを聞いても嬉しさや実感が湧きにくい",
+    "de": "Emotionale Taubheit — Selbst gute Nachrichten lösen kaum Freude aus",
+    "fr": "Engourdissement émotionnel — Peine à ressentir de la joie même face aux bonnes nouvelles"
   },
   {
     "id": "irritability",
     "en": "Short Fuse — Small requests or noises trigger instant exhaustion",
-    "ko": "예민함 급증 — 사소한 부탁이나 소음에도 즉각 지치고 짜증이 남"
+    "ko": "예민함 급증 — 사소한 부탁이나 소음에도 즉각 지치고 짜증이 남",
+    "zh": "易燃易耗 — 一点小请求或小声响就瞬间感到精疲力竭",
+    "ja": "短気・過敏 — 小さな頼みごとや物音で一気に疲れが吹き出す",
+    "de": "Kurze Zündschnur — Kleine Bitten oder Geräusche erschöpfen sofort",
+    "fr": "Mèche courte — La moindre sollicitation ou bruit vous vide aussitôt"
   },
   {
     "id": "caregiver_drain",
     "en": "Caregiver / Helper Fatigue — Tired of holding space for everyone else",
-    "ko": "돌봄 피로 — 주변 사람 감정을 받아주고 챙기는 역할에 탈진함"
+    "ko": "돌봄 피로 — 주변 사람 감정을 받아주고 챙기는 역할에 탈진함",
+    "zh": "照护者/倾听者透支 — 替所有人托住情绪已经累到极点",
+    "ja": "ケア・支え疲れ — 周囲全員の気持ちを受け止め続けることに限界を感じる",
+    "de": "Helfer-Erschöpfung — Müde davon, ständig für alle anderen stark zu sein",
+    "fr": "Fatigue de soutien — Épuisé d’absorber les besoins de tout le monde"
   },
   {
     "id": "dread_morning",
     "en": "Heavy Morning Dread — Waking up already tired before the day starts",
-    "ko": "아침 무기력 — 하루를 시작하기도 전부터 이미 기운이 바닥남"
+    "ko": "아침 무기력 — 하루를 시작하기도 전부터 이미 기운이 바닥남",
+    "zh": "晨起沉重倦意 — 一睁眼还没开始一天就已经觉得透支",
+    "ja": "朝の重い疲労感 — 目覚めた瞬間からすでに疲れ切っている",
+    "de": "Schwere Morgen-Unlust — Schon vor Beginn des Tages völlig ausgelaugt aufwachen",
+    "fr": "Lourdeur matinale — Se réveiller déjà vidé avant même le début de journée"
   },
   {
     "id": "cynicism",
     "en": "Detached Cynicism — Pulling away from friends to avoid pretending you are fine",
-    "ko": "냉소·거리두기 — 괜찮은 척하기 힘들어 연락과 만남을 피하게 됨"
+    "ko": "냉소·거리두기 — 괜찮은 척하기 힘들어 연락과 만남을 피하게 됨",
+    "zh": "疏离防卫 — 刻意躲开朋友，因为连假装“我很好”的力气都没了",
+    "ja": "距離と皮肉 — 元気なふりをする気力もなく友人から遠ざかっている",
+    "de": "Distanziertes Abschotten — Freunde meiden, um nicht „mir geht’s gut“ spielen zu müssen",
+    "fr": "Retrait cynique — Éviter vos proches faute d’énergie pour faire semblant"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "필수가 아닌 모임·상담 역할 1가지를 지금 바로 다음 주로 미루세요.",
       "폰 스크롤 대신 따뜻한 샤워·산책·일찍 자기 같은 무자극 휴식을 선택하세요.",
       "48시간 동안 자극적인 뉴스와 타인의 갈등 소식을 잠시 차단하세요."
+    ],
+    "zhT": "共情电量告急 — 立刻进入 48 小时保护性深度休整",
+    "zhD": "你的情绪油箱几乎见底。空杯无法继续倒水——接下来 48 小时把情绪劳动压缩到绝对最低限度。",
+    "zhS": "“我很在意你，但我这个周末精力真的见底了。周一等我充好电，我们再好好聊好吗？”",
+    "zhL": [
+      "现在就取消或推迟 1 项非必须的社交或帮忙承诺。",
+      "选择零表现压力的被动恢复（热水澡、安静散步、早睡），别靠刷屏硬撑。",
+      "稳稳补充蛋白质与水分，未来 48 小时远离情绪激烈的新闻与八卦。"
+    ],
+    "jaT": "共感エネルギー枯渇 — 今すぐ48時間の保護休息モードへ",
+    "jaD": "心のタンクがほぼ空です。空のコップからは注げません。48時間は感情労働を最小限に減らしましょう。",
+    "jaS": "「あなたのことは大切に思っているけれど、今週末は本当に余裕が限界なんだ。月曜に充電できたらまたゆっくり話せるかな？」",
+    "jaL": [
+      "不要な予定や手助けの約束を今すぐ1件キャンセル・延期する。",
+      "スマホスクロールではなく温かい入浴・静かな散歩・早寝を選ぶ。",
+      "タンパク質と水分を摂り、48時間は刺激の強いニュースから離れる。"
+    ],
+    "deT": "Kritische Empathie-Erschöpfung — 48 Stunden geschützte Erholung starten",
+    "deD": "Dein emotionaler Tank ist fast leer. Reduziere emotionale Arbeit für 48 Stunden auf das absolute Minimum.",
+    "deS": "„Du bist mir sehr wichtig, aber meine Akkus sind dieses Wochenende wirklich leer. Lass uns Montag sprechen, wenn ich aufgetankt habe.“",
+    "deL": [
+      "Eine nicht notwendige Verpflichtung sofort absagen oder verschieben.",
+      "Passive, leistungsfreie Ruhe wählen (warmes Bad, ruhiger Gang, früher Schlaf) statt Scrollen.",
+      "Gut essen, Wasser trinken und 48 Stunden intensive Nachrichten/Drama meiden."
+    ],
+    "frT": "Épuisement émotionnel critique — Entrez en repos protégé de 48 heures",
+    "frD": "Votre réservoir est presque vide. Réduisez votre charge émotionnelle au strict minimum pendant 48 heures.",
+    "frS": "« Tu comptes beaucoup pour moi, mais ma batterie est vraiment à plat ce week-end. On se rappelle lundi quand j’aurai rechargé ? »",
+    "frL": [
+      "Annulez ou reportez maintenant une obligation sociale ou d’aide non essentielle.",
+      "Choisissez un repos passif sans écran (douche chaude, marche calme, coucher tôt).",
+      "Mangez équilibré, hydratez-vous et coupez les actualités anxiogènes 48h."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "48시간 안에 \"아무도 내게 아무것도 요구하지 않는 90분\"을 달력에 잠그세요.",
       "속으로 쌓인 서운함 1가지를 부드러운 경계 문장으로 미리 정리하세요.",
       "남의 문제를 해결해 주려 하지 말고 \"정말 힘들었겠다\" 한 마디로만 공감하세요."
+    ],
+    "zhT": "中度情绪透支 — 趁彻底倦怠前先回血充电",
+    "zhD": "预警灯正在闪烁。接下来 48 小时特意留出两段独处与低要求休息，就能稳稳拦住更深下滑。",
+    "zhS": "“我很乐意帮忙，不过我现在只有 15 分钟精力——我们抓重点简短聊，这样我能全心听你说。”",
+    "zhL": [
+      "未来 48 小时锁定 1 段 90 分钟“谁也别找我”的专属清净窗。",
+      "说出一件闷在心里的委屈并设下温和边界，防止继续发酵。",
+      "把替别人解决难题，换成一句温暖的“听起来真的好辛苦”。"
+    ],
+    "jaT": "中程度の感情疲労 — 本格的な燃え尽き前に小休止を挟む",
+    "jaD": "警告ランプが点いています。48時間以内に意図的な一人時間を2回入れることで深い崩れを防げます。",
+    "jaS": "「力になりたいけれど今15分しか余力がなくて——要点だけ短く聞かせてもらえると集中できるよ。」",
+    "jaL": [
+      "48時間以内に「誰からも呼ばれない90分枠」を1つブロックする。",
+      "溜め込んだ小さな不満を1つ穏やかな境界線で言葉にする。",
+      "相手の問題を解決する代わりに「それは本当につらかったね」と共感だけ返す。"
+    ],
+    "deT": "Mittlere emotionale Belastung — Vor echtem Burnout auftanken",
+    "deD": "Warnlampen blinken. Zwei bewusste Inseln für Alleinzeit in den nächsten 48 Stunden verhindern einen tiefen Absturz.",
+    "deS": "„Ich helfe gern, habe aber gerade nur 15 Minuten Energie – halten wir es kurz, damit ich wirklich präsent bin.“",
+    "deL": [
+      "Ein 90-Minuten-Fenster „niemand braucht etwas von mir“ in den nächsten 48h blocken.",
+      "Einen unausgesprochenen Groll sanft mit einer Grenze klären.",
+      "Statt Probleme anderer zu lösen einfach sagen: „Das klingt wirklich anstrengend.“"
+    ],
+    "frT": "Tension émotionnelle modérée — Rechargez avant le burn-out",
+    "frD": "Les voyants clignotent. Deux créneaux calmes en solo sur 48h empêchent une chute plus profonde.",
+    "frS": "« J’aimerais aider, mais je n’ai que 15 minutes d’énergie là : allons à l’essentiel pour que je reste vraiment présent(e). »",
+    "frL": [
+      "Bloquez un créneau de 90 minutes « personne n’a besoin de moi » sous 48h.",
+      "Posez une limite douce sur un ressentiment silencieux.",
+      "Remplacez le mode sauveur par un simple « Ça a l’air vraiment difficile »."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "퇴근 후 15분 화면 없는 전환 시간을 매일 유지하세요.",
       "예민함이 올라오는 순간을 \"더 버틸 때\"가 아니라 \"쉴 신호\"로 읽으세요.",
       "주 1회 감정 에너지 균형을 가볍게 점검하세요."
+    ],
+    "zhT": "健康情绪储备 — 守住可持续节奏",
+    "zhD": "你的情绪油箱储备稳健。继续在忙碌高峰到来前护好日常微恢复。",
+    "zhS": "“很高兴陪在你身边——今晚我也会好好保护自己的休息，好让整周都稳稳在线。”",
+    "zhL": [
+      "保持每天下班后 15 分钟无屏幕过渡。",
+      "把早期的轻微烦躁当成休息邀请，而非逼自己硬撑的信号。",
+      "每周做一次简短的精力余额盘点。"
+    ],
+    "jaT": "健やかな感情リザーブ — 持続可能なリズムを維持中",
+    "jaD": "心の余力がしっかり残っています。繁忙期が来る前に小さな回復習慣を守り続けましょう。",
+    "jaS": "「力になれて嬉しいよ。そして今週ずっと安定していられるよう今夜の休息も大切にするね。」",
+    "jaL": [
+      "退勤後15分のスマホなし切替を毎日続ける。",
+      "小さなイライラを頑張る合図ではなく休息サインとして受け取る。",
+      "週1回エネルギー残量を軽く振り返る。"
+    ],
+    "deT": "Gesunde emotionale Reserve — Nachhaltigen Takt halten",
+    "deD": "Dein emotionaler Speicher ist gut gefüllt. Halte deine Mikropausen vor vollen Wochen stabil.",
+    "deS": "„Ich bin gern für dich da – und schütze heute Abend auch meine Ruhe, damit ich stabil bleibe.“",
+    "deL": [
+      "Täglich 15 Minuten bildschirmfreien Übergang nach Feierabend halten.",
+      "Frühe Gereiztheit als Ruhe-Signal statt als Antreiber lesen.",
+      "Einmal pro Woche kurz die Energiebilanz prüfen."
+    ],
+    "frT": "Réserve émotionnelle saine — Préservez votre rythme durable",
+    "frD": "Votre jauge émotionnelle reste solide. Gardez vos micro-récupérations avant les pics d’activité.",
+    "frS": "« Heureux(se) d’être là pour toi — et je protège aussi mon repos ce soir pour rester stable toute la semaine. »",
+    "frL": [
+      "Gardez 15 minutes sans écran chaque soir après le travail.",
+      "Lisez l’agacement précoce comme un signal de repos.",
+      "Vérifiez votre équilibre d’énergie une fois par semaine."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "emotional-exhaustion-recovery",
         filename: 'dopabrain-emotional-exhaustion-recovery-card.png',
         badge: "EMPATHY DEPLETION & 48-HOUR RECOVERY",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#f43f5e",
         accent2: "#f59e0b"
       });

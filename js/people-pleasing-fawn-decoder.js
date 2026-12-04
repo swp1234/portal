@@ -151,27 +151,47 @@
   {
     "id": "auto_yes",
     "en": "Autopilot \"Yes\" Reflex — Agreeing to favors before checking your real energy or calendar",
-    "ko": "자동 승낙 반사 — 내 일정과 체력을 확인하기도 전에 일단 \"네!\"부터 나옴"
+    "ko": "자동 승낙 반사 — 내 일정과 체력을 확인하기도 전에 일단 \"네!\"부터 나옴",
+    "zh": "自动答应反射 — 还没看日程和精力余额就脱口而出“好的没问题”",
+    "ja": "自動イエス反射 — 自分の予定や余力を確認する前に反射で引き受ける",
+    "de": "Autopilot-„Ja“-Reflex — Zusagen, bevor du Kalender oder Energie geprüft hast",
+    "fr": "Réflexe du « oui » automatique — Accepter avant même de vérifier votre énergie"
   },
   {
     "id": "mood_radar",
     "en": "Room Mood Scanning — Constantly tracking subtle sighs or tone shifts to keep everyone happy",
-    "ko": "실시간 기분 레이더 — 상대의 작은 한숨이나 말투 변화에 촉각을 곤두세움"
+    "ko": "실시간 기분 레이더 — 상대의 작은 한숨이나 말투 변화에 촉각을 곤두세움",
+    "zh": "全场情绪扫描 — 时刻紧盯别人微弱叹气或语气变化，生怕谁不开心",
+    "ja": "場の空気レーダー — 周囲のため息や声色に過敏に反応し全員の機嫌を取る",
+    "de": "Raum-Stimmungs-Radar — Jedes Seufzen verfolgen, um alle bei Laune zu halten",
+    "fr": "Radar d’ambiance — Guetter chaque soupir pour garder tout le monde content"
   },
   {
     "id": "over_apology",
     "en": "Over-Apologizing — Saying \"sorry\" for taking up space, asking questions, or having needs",
-    "ko": "과잉 사과 습관 — 잘못한 일이 없는데도 부탁하거나 의견을 낼 때 \"죄송해요\"가 먼저 나옴"
+    "ko": "과잉 사과 습관 — 잘못한 일이 없는데도 부탁하거나 의견을 낼 때 \"죄송해요\"가 먼저 나옴",
+    "zh": "过度道歉习惯 — 连正常提需求、提问或占据空间都要先说“不好意思”",
+    "ja": "過剰な謝罪癖 — 質問や当然の要望を伝えるだけで「すみません」を繰り返す",
+    "de": "Über-Entschuldigen — „Sorry“ sagen für Fragen, Raum oder normale Bedürfnisse",
+    "fr": "Excuses excessives — Dire « désolé » pour poser une question ou avoir un besoin"
   },
   {
     "id": "conflict_dread",
     "en": "Disappointment Dread — Feeling physical panic if someone seems mildly inconvenienced by you",
-    "ko": "실망 공포 — 누군가 나 때문에 조금이라도 불편해 보이면 가슴이 철렁 내려앉음"
+    "ko": "실망 공포 — 누군가 나 때문에 조금이라도 불편해 보이면 가슴이 철렁 내려앉음",
+    "zh": "害怕让人失望 — 别人只要露出一丝不便，你身体就瞬间恐慌紧绷",
+    "ja": "落胆への恐怖 — 相手に少し不便をかけるだけで強い身体緊張が出る",
+    "de": "Enttäuschungs-Panik — Körperlicher Stress, sobald jemand leicht genervt wirkt",
+    "fr": "Peur de décevoir — Panique physique dès que quelqu’un semble légèrement gêné"
   },
   {
     "id": "quiet_resent",
     "en": "Silent Resentment — Feeling unseen or drained after over-giving without ever voicing your limit",
-    "ko": "조용한 서운함 — 말없이 다 맞춰주다 혼자 지치고 억울함이 쌓임"
+    "ko": "조용한 서운함 — 말없이 다 맞춰주다 혼자 지치고 억울함이 쌓임",
+    "zh": "无声积怨 — 从未表达底线却不断透支付出，事后委屈觉得没人看见你",
+    "ja": "静かな不満の蓄積 — 限界を言えず尽くし続け、後で報われない気持ちになる",
+    "de": "Stiller Groll — Übergeben ohne Grenze und sich danach ausgelaugt und unsichtbar fühlen",
+    "fr": "Ressentiment silencieux — Trop donner sans limite puis se sentir vidé et incompris"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "오늘 \"죄송한데요\" 1번을 \"기다려 주셔서 감사합니다\"로 바꿔 말해 보세요.",
       "급하지 않은 부탁은 최소 2시간 뒤에 내 컨디션을 확인하고 답장하세요.",
       "상대가 잠깐 아쉬워하더라도 바로 해결해 주려 뛰어들지 말고 5분만 견뎌 보세요."
+    ],
+    "zhT": "高频讨好自动驾驶 — 今天起立刻启用“24 小时缓冲原则”",
+    "zhD": "你的神经系统曾学到“让别人高兴＝安全”。不必一步跳到生硬拒绝——先做到 24 小时内绝不当场秒答应。",
+    "zhS": "“谢谢你想到我！我现在养成了一个新习惯，答应前先核对一下精力日程——明天下午再给你答复好吗？”",
+    "zhL": [
+      "今天把 1 句“不好意思打扰了”换成“谢谢你的耐心”。",
+      "对所有非紧急请求至少延迟 2 小时再回复决定。",
+      "允许别人在 5 分钟里有一点点小失望，克制立刻冲上去补救的冲动。"
+    ],
+    "jaT": "強い迎合（フォーン）自動運転 — 今日から「24時間保留ルール」を導入",
+    "jaD": "神経系が「相手を喜ばせる＝安全」と学習しています。急に強く断らなくて大丈夫——まず即答でイエスと言わないことから始めましょう。",
+    "jaS": "「声をかけてくれてありがとう！最近は予定と余力を確認してからお返事するようにしているので、明日の午後までにお返事するね。」",
+    "jaL": [
+      "今日「ごめんね／すみません」を1回「待ってくれてありがとう」に言い換える。",
+      "急ぎ以外の頼みごとは最低2時間置いてから返事する。",
+      "相手の軽い落胆を5分間そのまま見守り、即座に埋め合わせしない練習をする。"
+    ],
+    "deT": "Starker Fawn-Autopilot — Ab heute die 24-Stunden-Pausenregel einbauen",
+    "deD": "Dein Nervensystem verknüpft Harmonie mit Sicherheit. Du musst nicht schroff Nein sagen – hör einfach auf, sofort Ja zu sagen.",
+    "deS": "„Danke fürs Fragen! Ich habe mir angewöhnt, erst meine Kapazität zu prüfen – ich melde mich morgen Nachmittag bei dir.“",
+    "deL": [
+      "Heute einmal „Sorry für die Störung“ durch „Danke für deine Geduld“ ersetzen.",
+      "Jede nicht dringende Bitte mindestens 2 Stunden sacken lassen.",
+      "Jemanden 5 Minuten leicht enttäuscht sein lassen, ohne sofort zu retten."
+    ],
+    "frT": "Pilote automatique de soumission élevé — Activez la règle des 24 heures",
+    "frD": "Votre système nerveux associe plaire aux autres à la sécurité. Pas besoin d’un non brutal : cessez simplement de dire oui sur le champ.",
+    "frS": "« Merci d’avoir pensé à moi ! J’ai pris l’habitude de vérifier ma disponibilité avant de m’engager, je te réponds demain après-midi. »",
+    "frL": [
+      "Remplacez aujourd’hui un « Désolé de déranger » par « Merci pour ta patience ».",
+      "Différez d’au moins 2 heures toute réponse à un service non urgent.",
+      "Laissez quelqu’un vivre une légère déception 5 minutes sans voler à son secours."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "메뉴나 시간처럼 사소한 선택 1가지에서 내 취향을 먼저 말해 보세요.",
       "배가 뭉치거나 숨이 막히는 감각을 \"억지 승낙 직전 신호\"로 알아차리세요.",
       "거절할 때 변명을 길게 붙이지 말고 2문장 이내로 담백하게 마무리하세요."
+    ],
+    "zhT": "情境型讨好 — 针对高消耗关系收紧一道边界",
+    "zhD": "在安全关系里你已经敢于表达，只是遇到特定高压人物仍会退回过度顺从。本周练习说出一个小偏好。",
+    "zhS": "“我很想帮忙，不过这周我只能承担其中较小的一部分——这样对你来说可以吗？”",
+    "zhL": [
+      "在问大家意见前，先坦然说出 1 个你的真实小偏好（吃什么、几点见）。",
+      "把胃部发紧当作即将说出“违心答应”的早期预警。",
+      "拒绝理由控制在 2 句话以内——过度解释只会引来讨价还价。"
+    ],
+    "jaT": "場面限定の迎合傾向 — 消耗しやすい相手への境界線を1段強める",
+    "jaD": "安心できる場では意見が言えますが、特定の人に対して無理しがちです。今週は小さな好みを1つ先に伝えてみましょう。",
+    "jaS": "「力になりたいけれど今週は小さい部分だけなら対応できるよ。それでも大丈夫かな？」",
+    "jaL": [
+      "みんなに聞く前に、食事や時間など小さな希望を1つ先に口にする。",
+      "胃のキュッとする感覚を「本心でないイエス」の早期警報とみなす。",
+      "断る言葉は2文以内に留める（言い訳が増えるほど交渉を招く）。"
+    ],
+    "deT": "Situatives People-Pleasing — Grenze bei Energieräubern schärfen",
+    "deD": "In sicheren Räumen sprichst du klar, nur bestimmte Druck-Kontakte ziehen dich ins Übergeben. Übe diese Woche eine kleine ehrliche Präferenz.",
+    "deS": "„Ich helfe gern, habe diese Woche aber nur Raum für den kleineren Teil – passt das trotzdem für dich?“",
+    "deL": [
+      "Eine kleine ehrliche Vorliebe (Essen, Uhrzeit) aussprechen, bevor du alle fragst.",
+      "Bauch-Enge als Frühsignal für ein unechtes Ja bemerken.",
+      "Deine Absage unter 2 Sätzen halten – Über-Erklären lädt zum Verhandeln ein."
+    ],
+    "frT": "Complaisance situationnelle — Resserrez votre limite face aux relations énergivores",
+    "frD": "Vous savez vous exprimer en confiance, mais certains interlocuteurs vous tirent encore vers le sur-don.",
+    "frS": "« J’aimerais aider, mais je n’ai de la place que pour la petite partie cette semaine : est-ce que ça te convient quand même ? »",
+    "frL": [
+      "Exprimez une petite préférence sincère (repas, horaire) avant de demander aux autres.",
+      "Repérez la tension au ventre comme alerte d’un faux oui imminent.",
+      "Gardez votre refus sous 2 phrases : trop justifier invite à négocier."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "신나는 제안이라도 큰 약속 전엔 잠깐 일정을 확인하는 여유를 유지하세요.",
       "솔직한 경계가 오히려 관계를 더 편하게 만든 순간을 기억해 두세요.",
       "명절·마감 시즌처럼 압박이 커질 때 가볍게 과잉순응 신호를 점검하세요."
+    ],
+    "zhT": "稳健自我倡导 — 温柔善良而不自我抹除",
+    "zhD": "你的慷慨来自真心选择而非害怕被拒。继续守护真诚的“好”，让温暖长久且无怨气。",
+    "zhS": "“有余量时我很乐意帮忙，排满时我也会坦诚告诉你。”",
+    "zhL": [
+      "即使很兴奋，接下大承诺前也先停顿片刻核对精力。",
+      "珍惜那些坦诚表达反而加深彼此尊重的时刻。",
+      "在节假日或工作高压季重新盘点一次精力余额。"
+    ],
+    "jaT": "健やかな自己主張 — 自分を消さない本当の優しさ",
+    "jaD": "拒絶への恐れではなく自由な選択から親切にできています。誠実なイエスを守り続けましょう。",
+    "jaS": "「余裕がある時は喜んで手伝うし、手一杯の時は正直に伝えるね。」",
+    "jaL": [
+      "ワクワクする依頼でも大きな約束の前は一呼吸置いて確認する。",
+      "正直さが互いの敬意を深めた瞬間をしっかり記憶する。",
+      "繁忙期や帰省シーズンにエネルギー残量を再点検する。"
+    ],
+    "deT": "Geerdete Selbstvertretung — Freundlichkeit ohne Selbstaufgabe",
+    "deD": "Deine Großzügigkeit kommt aus freier Wahl statt Angst. So bleibt deine Wärme echt und grollfrei.",
+    "deS": "„Ich helfe gern, wenn ich wirklich Raum habe – und sage ebenso ehrlich Bescheid, wenn ich voll bin.“",
+    "deL": [
+      "Auch bei spannenden Zusagen kurz pausieren.",
+      "Momente feiern, in denen Ehrlichkeit Respekt gestärkt hat.",
+      "In stressigen Familien- oder Jobphasen kurz nachjustieren."
+    ],
+    "frT": "Affirmation sereine — Bienveillance sans effacement de soi",
+    "frD": "Votre générosité naît d’un choix libre plutôt que de la peur du rejet.",
+    "frS": "« Je suis ravi(e) d’aider quand j’ai vraiment de l’espace, et je te dis aussi franchement quand mon agenda est plein. »",
+    "frL": [
+      "Continuez à faire une brève pause avant tout grand engagement.",
+      "Célébrez les moments où votre franchise a renforcé le respect mutuel.",
+      "Refaites un bilan lors des périodes familiales ou professionnelles chargées."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "people-pleasing-fawn-decoder",
         filename: 'dopabrain-people-pleasing-fawn-decoder-card.png',
         badge: "FAWN RESPONSE & 24-HOUR PAUSE",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#ec4899",
         accent2: "#8b5cf6"
       });

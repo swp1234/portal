@@ -151,27 +151,47 @@
   {
     "id": "room_scan",
     "en": "Exit & Sound Scanning — Tracking footsteps, doors, or sudden noises automatically",
-    "ko": "공간·소리 감시 — 발소리, 문 열림, 작은 소음에도 신경이 즉각 쏠림"
+    "ko": "공간·소리 감시 — 발소리, 문 열림, 작은 소음에도 신경이 즉각 쏠림",
+    "zh": "出口与声响扫描 — 自动追踪脚步声、门响或突然的动静",
+    "ja": "出口・物音スキャン — 足音やドア音、急な物音を無意識に追い続ける",
+    "de": "Raum- & Geräusch-Scan — Schritte, Türen oder plötzliche Geräusche automatisch verfolgen",
+    "fr": "Scan des sorties et bruits — Suivre machinalement pas, portes ou sons soudains"
   },
   {
     "id": "tone_radar",
     "en": "Micro-Tone Decoding — Replaying brief texts or facial expressions to predict anger",
-    "ko": "말투·표정 과해석 — 짧은 답장이나 무표정에서 화난 기색을 먼저 찾게 됨"
+    "ko": "말투·표정 과해석 — 짧은 답장이나 무표정에서 화난 기색을 먼저 찾게 됨",
+    "zh": "微语气解码 — 反复琢磨简短消息或表情，预判对方是否生气",
+    "ja": "微細な口調レーダー — 短い返信や表情から怒りの兆候を予測し続ける",
+    "de": "Mikro-Ton-Radar — Kurze Texte oder Blicke abspielen, um Ärger vorauszuahnen",
+    "fr": "Radar micro-ton — Rejouer un message bref ou un regard pour anticiper la colère"
   },
   {
     "id": "body_brace",
     "en": "Chronic Muscle Bracing — Unconsciously clenching jaw, stomach, or raised shoulders",
-    "ko": "지속적 근육 긴장 — 나도 모르게 턱을 악물거나 어깨와 배에 힘이 들어가 있음"
+    "ko": "지속적 근육 긴장 — 나도 모르게 턱을 악물거나 어깨와 배에 힘이 들어가 있음",
+    "zh": "慢性肌肉紧绷 — 不自觉咬紧牙关、收紧腹部或耸起双肩",
+    "ja": "慢性の身体のこわばり — 無意識に歯を食いしばり肩やお腹に力が入る",
+    "de": "Chronische Muskelspannung — Unbewusst Kiefer, Bauch oder Schultern anspannen",
+    "fr": "Tension musculaire chronique — Mâchoire serrée, ventre contracté ou épaules hautes"
   },
   {
     "id": "startle",
     "en": "High Startle Reflex — Jumping sharply at phone pings, knocks, or unexpected movement",
-    "ko": "예민한 놀람 반사 — 알림음이나 갑작스러운 움직임에 심장이 크게 뜀"
+    "ko": "예민한 놀람 반사 — 알림음이나 갑작스러운 움직임에 심장이 크게 뜀",
+    "zh": "高惊跳反射 — 手机提示音、敲门声或突然动作会让你猛地一震",
+    "ja": "強い驚愕反射 — 通知音やノック、急な動きにビクッと強く反応する",
+    "de": "Hoher Schreckreflex — Starkes Zusammenzucken bei Pings, Klopfen oder Bewegung",
+    "fr": "Réflexe de sursaut élevé — Sursauter vivement au moindre ping ou mouvement"
   },
   {
     "id": "rest_unease",
     "en": "Unease When Quiet — Feeling weirdly exposed or waiting for \"the other shoe to drop\" when calm",
-    "ko": "고요함의 어색함 — 조용하고 평온하면 오히려 무슨 일이 터질 것 같아 불안함"
+    "ko": "고요함의 어색함 — 조용하고 평온하면 오히려 무슨 일이 터질 것 같아 불안함",
+    "zh": "安静时反而不安 — 一旦平静就觉得莫名暴露，总在等“坏事发生”",
+    "ja": "静けさへの違和感 — 落ち着くとかえって無防備に感じ次の不測を身構える",
+    "de": "Unruhe bei Stille — In ruhigen Momenten seltsam ungeschützt auf das nächste Problem warten",
+    "fr": "Malaise dans le calme — Se sentir exposé et attendre la mauvaise nouvelle dès que tout se calme"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "고개를 좌우와 어깨 너머로 천천히 돌리며 방 안의 평범한 사물 3곳에 시선을 머무르세요.",
       "어금니 사이를 2mm 띄우고 혀 힘을 뺀 뒤, 들이마시는 숨보다 2배 길게 내쉬세요.",
       "의자와 바닥이 내 등과 발을 단단히 받치고 있는 무게감을 30초간 느껴보세요."
+    ],
+    "zhT": "高度警戒防卫模式 — 先做 3 分钟视觉定向扫描",
+    "zhD": "你的威胁侦测系统正在超负荷保护你。硬对自己说“别紧张”往往无效——缓慢转动脖颈与视线，亲眼向大脑证明此刻房间安全。",
+    "zhS": "“谢谢你努力保护我，神经系统。我已经环顾过房间——此时此刻，这里没有任何紧急危险。”",
+    "zhL": [
+      "缓慢向左、向右、越过肩头看身后——让视线在 3 件中性日常物品上停留片刻。",
+      "把下颌松开 2 毫米，舌尖离开上颚，呼气时长拉到吸气的两倍。",
+      "花 30 秒专注感受背部与双脚稳稳靠在椅背和地面上的实感。"
+    ],
+    "jaT": "高警戒ガードモード — まず3分間の視覚オリエンテーションを実行",
+    "jaD": "脅威検知システムがあなたを守るためフル稼働しています。「リラックスして」と唱えるより、首と目でゆっくり部屋を見渡し安全を脳に伝えましょう。",
+    "jaS": "「守ろうとしてくれてありがとう、私の神経系。部屋を見渡したよ——今ここには緊急事態はない。」",
+    "jaL": [
+      "ゆっくり左・右・肩越しに振り返り、中立な日常の物3つに視線を留める。",
+      "顎の力を2ミリ抜き、舌を上顎から離して吸う2倍の長さで吐く。",
+      "椅子と床に支えられた背中・足裏の重みを30秒間じっくり感じる。"
+    ],
+    "deT": "Hochalarm-Schutzmodus — Zuerst 3 Minuten visuell orientieren",
+    "deD": "Dein Gefahrensystem macht Überstunden, um dich zu schützen. „Entspann dich“ hilft selten – zeige Augen und Nacken langsam, dass der Raum sicher ist.",
+    "deS": "„Danke, dass du mich schützen willst, Nervensystem. Ich habe den Raum geprüft – hier und jetzt gibt es keinen Notfall.“",
+    "deL": [
+      "Kopf langsam links, rechts und über die Schulter drehen – Blick auf 3 neutralen Objekten ruhen lassen.",
+      "Kiefer 2 mm lösen, Zunge vom Gaumen nehmen und doppelt so lang aus- wie einatmen.",
+      "30 Sekunden bewusst das Gewicht von Rücken und Füßen auf Stuhl und Boden spüren."
+    ],
+    "frT": "Mode vigie haute alerte — Faites d’abord 3 minutes d’orientation visuelle",
+    "frD": "Votre détecteur de danger tourne à plein régime pour vous protéger. Montrez doucement à vos yeux et votre nuque que la pièce est sûre ici et maintenant.",
+    "frS": "« Merci de chercher à me protéger, système nerveux. J’ai regardé autour de moi : ici et maintenant, il n’y a aucune urgence. »",
+    "frL": [
+      "Tournez lentement la tête à gauche, à droite et derrière vous en posant le regard sur 3 objets neutres.",
+      "Relâchez la mâchoire de 2 mm, décollez la langue du palais et expirez deux fois plus longtemps.",
+      "Ressentez 30 secondes le poids solide de votre dos et de vos pieds soutenus."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "좁은 화면에서 시선을 떼어 방 양쪽 끝까지 넓게 바라보세요(주변 시야는 편도체를 진정시킵니다).",
       "어깨를 3초간 귀 쪽으로 올렸다가 긴 한숨과 함께 툭 떨어뜨리세요.",
       "앞으로 2시간 동안 비필수 알림 소리를 무음으로 전환하세요."
+    ],
+    "zhT": "背景雷达偏高 — 趁疲劳袭来前先松开隐性紧绷",
+    "zhD": "你运转良好，但低强度紧绷正悄悄耗光下午精力。做两次 60 秒松肩与拓宽视野就能明显回血。",
+    "zhS": "“现在我不需要预测每个人的情绪——我可以安稳待在自己的呼吸里。”",
+    "zhL": [
+      "把视线从狭窄屏幕拓宽到房间四角（周边视野会直接安抚杏仁核）。",
+      "双肩向上提紧 3 秒，再随着一声长叹彻底松落。",
+      "接下来的 2 小时静音所有非必要提示音。"
+    ],
+    "jaT": "背景レーダーやや高め — 疲れが溜まる前に隠れた力みを緩める",
+    "jaD": "普段通り動けていますが微細な緊張が午後の体力を削っています。60秒の肩と視野リセット2回で大きく軽くなります。",
+    "jaS": "「今全員の機嫌を予測しなくていい——自分の穏やかな呼吸にとどまろう。」",
+    "jaL": [
+      "狭い画面から部屋の四隅へ視野を広げる（周辺視野が扁桃体を落ち着かせる）。",
+      "肩を3秒上げてから長いため息とともにストンと落とす。",
+      "次の2時間は不要な通知音をオフにする。"
+    ],
+    "deT": "Erhöhtes Hintergrund-Radar — Grundspannung früh lösen",
+    "deD": "Du funktionierst gut, doch leise Daueranspannung zieht Energie. Zwei 60-Sekunden-Schulter-und-Blick-Resets helfen spürbar.",
+    "deS": "„Ich muss gerade niemandes Stimmung vorhersagen – ich bleibe bei meinem ruhigen Atem.“",
+    "deL": [
+      "Blick vom engen Bildschirm in die Raumränder weiten (peripheres Sehen beruhigt die Amygdala).",
+      "Schultern 3 Sekunden hochziehen und mit langem Seufzer komplett fallen lassen.",
+      "Unwichtige Benachrichtigungstöne für 2 Stunden stummschalten."
+    ],
+    "frT": "Radar de fond élevé — Relâchez la tension avant la fatigue",
+    "frD": "Vous gérez bien, mais une crispation discrète draine votre après-midi. Deux resets de 60s restaurent vite votre calme.",
+    "frS": "« Je n’ai pas besoin d’anticiper l’humeur de chacun maintenant : je reste ancré(e) dans mon souffle. »",
+    "frL": [
+      "Élargissez votre regard de l’écran vers les bords de la pièce (la vision périphérique apaise l’amygdale).",
+      "Montez les épaules 3 secondes puis relâchez-les totalement sur un long soupir.",
+      "Coupez les sons de notifications non essentiels pour 2 heures."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "지금 편안하게 내려온 어깨와 부드러운 호흡의 감각을 몸에 기억해 두세요.",
       "잠들기 전 조용한 진정 루틴을 꾸준히 지켜주세요.",
       "시끄럽거나 사람이 많았던 날 저녁엔 2분 오리엔팅으로 깔끔히 정리하세요."
+    ],
+    "zhT": "安稳安全基线 — 放松休息与敞开临在",
+    "zhD": "你的神经系统此刻真切感知到了安全。停留体会 20 秒，让大脑把这份平静存成忙碌日子的参考锚点。",
+    "zhS": "“平静是安全的。我可以安心享受这一刻安静，不必扫描接下来会出什么事。”",
+    "zhL": [
+      "此刻静静感受放松的双肩与顺畅的呼吸在身体里的触感。",
+      "继续守护规律的睡前放松仪式。",
+      "在嘈杂拥挤的日子后简短做一次体感核对。"
+    ],
+    "jaT": "落ち着いた安全ベースライン — 穏やかな休息と開かれた今",
+    "jaD": "神経系がいま確かな安全を受け取っています。20秒味わって忙しい日の基準点として記憶しましょう。",
+    "jaS": "「静けさは安全だ。次に何が起きるか探らず、この穏やかな瞬間を楽しんでいい。」",
+    "jaL": [
+      "今の緩んだ肩と楽な呼吸の感覚を身体で20秒味わう。",
+      "就寝前の一貫したクールダウン習慣を守る。",
+      "騒がしい日の後に短いチェックインを続ける。"
+    ],
+    "deT": "Gesicherte Ruhe-Basis — Entspannte Präsenz",
+    "deD": "Dein Nervensystem spürt gerade echte Sicherheit. Genieße es 20 Sekunden bewusst als Anker für vollere Tage.",
+    "deS": "„Ruhe ist sicher. Ich darf diesen stillen Moment genießen, ohne nach Problemen zu suchen.“",
+    "deL": [
+      "Bewusst spüren, wie entspannte Schultern und freier Atem sich anfühlen.",
+      "Abendliche Ruhe-Rituale konstant schützen.",
+      "Nach lauten Tagen kurz bei dir einchecken."
+    ],
+    "frT": "Socle de sécurité apaisé — Présence calme et ouverte",
+    "frD": "Votre système nerveux enregistre une vraie sécurité en ce moment. Savourez 20 secondes ce repère de calme.",
+    "frS": "« Le calme est sûr. Je peux savourer cet instant tranquille sans guetter ce qui pourrait mal tourner. »",
+    "frL": [
+      "Remarquez 20 secondes la sensation d’épaules relâchées et de souffle fluide.",
+      "Protégez vos rituels réguliers d’apaisement avant le sommeil.",
+      "Faites un bref point après les journées bruyantes ou denses."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "hypervigilance-safety-reset",
         filename: 'dopabrain-hypervigilance-safety-reset-card.png',
         badge: "STAND DOWN THE ALARM • 3-MIN ORIENTING",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#14b8a6",
         accent2: "#0ea5e9"
       });

@@ -151,27 +151,47 @@
   {
     "id": "reply_panic",
     "en": "Reply-Delay Spiral — Checking \"last seen\" or read receipts repeatedly",
-    "ko": "답장 지연 불안 — 읽음 표시나 접속 시간을 반복해서 확인하게 됨"
+    "ko": "답장 지연 불안 — 읽음 표시나 접속 시간을 반복해서 확인하게 됨",
+    "zh": "回复延迟恐慌 — 反复点开聊天框盯“最后上线”或已读回执",
+    "ja": "返信遅延パニック — 既読や最終ログインを何度も確認してしまう",
+    "de": "Antwort-Verzögerungs-Panik — Ständig „zuletzt online“ oder Lesebestätigungen prüfen",
+    "fr": "Panique du délai de réponse — Vérifier sans cesse « vu » ou la dernière connexion"
   },
   {
     "id": "mind_read",
     "en": "Negative Tone Mind-Reading — Interpreting brief texts as coldness or rejection",
-    "ko": "말투 과해석 — 짧은 답장을 마음이 식었거나 화난 신호로 단정함"
+    "ko": "말투 과해석 — 짧은 답장을 마음이 식었거나 화난 신호로 단정함",
+    "zh": "负面语气读心 — 把一条简短回复自动解读成冷淡或嫌弃",
+    "ja": "ネガティブ深読み — 短い返信を冷たさや拒絶だと解釈してしまう",
+    "de": "Negatives Gedankenlesen — Kurze Antworten sofort als Kälte oder Ablehnung deuten",
+    "fr": "Lecture négative — Interpréter un message court comme de la froideur ou du rejet"
   },
   {
     "id": "protest_urge",
     "en": "Urgent Need to Fix Now — Strong impulse to double-text or demand reassurance",
-    "ko": "즉각 확인 충동 — 당장 연달아 연락하거나 마음을 확인받고 싶음"
+    "ko": "즉각 확인 충동 — 당장 연달아 연락하거나 마음을 확인받고 싶음",
+    "zh": "立刻修补冲动 — 强烈想连发消息追问或立刻索要确认",
+    "ja": "即座の修復衝動 — 追いメッセージや安心の確認を今すぐ送りたくなる",
+    "de": "Sofort-Klärungsdrang — Starker Impuls zu doppelt schreiben oder Bestätigung einzufordern",
+    "fr": "Pulsion de relance — Forte envie de doubler les messages ou réclamer une preuve"
   },
   {
     "id": "body_drop",
     "en": "Chest Drop / Pit in Stomach — Sudden somatic panic when plans change",
-    "ko": "신체적 철렁함 — 약속이 바뀌면 가슴이 쿵 내려앉고 불안이 급증함"
+    "ko": "신체적 철렁함 — 약속이 바뀌면 가슴이 쿵 내려앉고 불안이 급증함",
+    "zh": "胸口下坠感 — 计划稍有变动就瞬间胃部发紧、一阵生理恐慌",
+    "ja": "胸の落ち込み・胃の緊張 — 予定変更で急に身体がざわつく",
+    "de": "Magengruben-Sturz — Plötzlicher körperlicher Schreck bei Planänderungen",
+    "fr": "Chute dans l’estomac — Panique physique soudaine dès qu’un plan change"
   },
   {
     "id": "self_blame",
     "en": "Instant Self-Blame — Assuming \"I must have said something wrong\"",
-    "ko": "즉각 자기비난 — \"내가 또 뭔가 실수해서 질렸나 보다\"로 결론 내림"
+    "ko": "즉각 자기비난 — \"내가 또 뭔가 실수해서 질렸나 보다\"로 결론 내림",
+    "zh": "瞬间自责归因 — 第一反应就是“我刚才一定说错话惹对方烦了”",
+    "ja": "即座の自己非難 — 「自分が何か悪いことを言ったはず」と即座に思い込む",
+    "de": "Sofort-Selbstschuld — Automatisch denken „Ich habe bestimmt etwas Falsches gesagt“",
+    "fr": "Auto-culpabilité immédiate — Supposer tout de suite « j’ai dû dire quelque chose de mal »"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "휴대폰을 다른 방에 20분간 두고 읽음·접속 확인을 잠시 멈추세요.",
       "가슴에 손을 얹고 5번 길게 내쉬며 \"침묵이 곧 거절의 증거는 아니다\"라고 되뇌세요.",
       "상대에게 집중된 시선을 내 일상(산책·음악·간식·다른 친구 연락)으로 돌리세요."
+    ],
+    "zhT": "高强度被抛弃警报 — 行动前先强制暂停 20 分钟",
+    "zhD": "你的依恋警报正把一次普通联系间隙当成紧急危机。先把手机放到另一个房间 20 分钟安抚身体——绝不在恐慌状态下谈关系。",
+    "zhS": "“嗨，希望你今天一切顺利——完全不急，今晚或明天有空时再聊聊就好。”",
+    "zhL": [
+      "把手机倒扣放到另一个房间 20 分钟——彻底不看已读回执。",
+      "一只手放胸口做 5 次长呼气，告诉自己：“沉默不等于被拒绝。”",
+      "回复前先做 1 件属于你自己生活的小事（散步、听歌、吃点心、联系朋友）。"
+    ],
+    "jaT": "強い見捨てられ不安アラーム — 行動前にまず20分ポーズを置く",
+    "jaD": "愛着アラームが連絡の隙間を緊急事態と誤認しています。まず20分スマホを別室へ置き身体を落ち着けましょう。パニック状態で関係交渉をしないことが鍵です。",
+    "jaS": "「今日もお疲れさま。全然急がないから、今夜か明日余裕のある時にまた話せたら嬉しいな。」",
+    "jaL": [
+      "スマホを伏せて20分間別室へ置き、既読チェックを完全に止める。",
+      "胸に手を当て5回長く吐き「沈黙は拒絶の証拠ではない」と唱える。",
+      "返信前に自分の生活に根ざした行動（散歩・音楽・友人連絡）を1つ行う。"
+    ],
+    "deT": "Starker Verlustangst-Alarm — 20 Minuten pausieren vor jeder Nachricht",
+    "deD": "Dein Bindungsalarm behandelt eine normale Kontaktpause wie einen Notfall. Leg das Handy 20 Minuten weg und beruhige erst deinen Körper.",
+    "deS": "„Hey, hoffe dein Tag läuft gut – überhaupt kein Stress, wir hören uns gern heute Abend oder morgen, wenn es passt.“",
+    "deL": [
+      "Handy 20 Minuten umgedreht ins Nebenzimmer legen – keine Lesebestätigungen prüfen.",
+      "Eine Hand auf die Brust, 5 lange Ausatmungen: „Stille ist kein Beweis für Ablehnung.“",
+      "Vor dem Antworten eine Sache für DEIN Leben tun (Spaziergang, Musik, Freund anrufen)."
+    ],
+    "frT": "Forte alarme d’abandon — Pause de 20 minutes avant d’agir",
+    "frD": "Votre alarme d’attachement traite un silence normal comme une urgence. Posez le téléphone 20 min ailleurs et apaisez votre corps avant de répondre.",
+    "frS": "« Coucou, j’espère que ta journée se passe bien — aucune urgence, on se parle ce soir ou demain quand tu as un moment. »",
+    "frL": [
+      "Posez le téléphone face cachée dans une autre pièce 20 min, sans vérifier les accusés.",
+      "Main sur la poitrine, 5 longues expirations : « Le silence n’est pas une preuve de rejet. »",
+      "Faites une activité ancrée dans VOTRE vie (marche, musique, ami) avant d’écrire."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "최근 나를 아끼고 지지해 준 일상의 증거 3가지를 떠올려 보세요.",
       "떠보거나 서운함을 숨기기보다 원하는 바를 담백하게 한 문장으로 전하세요.",
       "답장 여부와 상관없이 오늘 저녁 내 계획을 그대로 즐기세요."
+    ],
+    "zhT": "中度依恋触发 — 锚定事实，而非恐惧猜测",
+    "zhD": "不确定感在拉扯旧剧本，但你仍有空间做出安全型回应。把可观察事实与焦虑预言分开。",
+    "zhS": "“计划变动后我察觉自己有点小失落——我很珍惜我们相处的时间，你有空时我们再约个时间吧。”",
+    "zhL": [
+      "列出 3 个近期你在更广阔生活里被珍视、被善待的具体证据。",
+      "直接坦诚说出一次你的期待——不暗示、不试探、不冷战。",
+      "无论消息何时到达，都照常享受你原本的晚间安排。"
+    ],
+    "jaT": "中程度の愛着トリガー — 恐れではなく事実にアンカーを置く",
+    "jaD": "不確かさが昔の記憶を刺激していますが、安心型の返答を選ぶ余白があります。事実と不安予測を切り分けましょう。",
+    "jaS": "「予定が変わって少し寂しさを感じたんだ。一緒の時間を大切にしているから、また空いている時に調整できたら嬉しいな。」",
+    "jaL": [
+      "最近の生活の中で自分が大切にされている具体的証拠を3つ挙げる。",
+      "試したり黙り込んだりせず、望みを一度だけ素直に伝える。",
+      "返信タイミングに関わらず今夜の自分の予定をそのまま楽しむ。"
+    ],
+    "deT": "Moderater Bindungs-Trigger — In Fakten statt Angst ankern",
+    "deD": "Unsicherheit zupft an alten Geschichten, doch du hast Spielraum für eine sichere Antwort. Trenne Fakten von Angst-Prognosen.",
+    "deS": "„Mir fiel auf, dass ich mich nach der Planänderung kurz etwas getrennt fühlte – ich schätze unsere Zeit und freue mich auf einen neuen Termin.“",
+    "deL": [
+      "3 konkrete Zeichen aus deinem weiteren Leben notieren, dass du geschätzt bist.",
+      "Einmal klar äußern, was du dir wünschst – statt anzudeuten oder zu testen.",
+      "Deine eigenen Abendpläne unabhängig von der Nachricht beibehalten."
+    ],
+    "frT": "Déclencheur d’attachement modéré — Ancrez-vous dans les faits, pas la peur",
+    "frD": "L’incertitude tire sur d’anciens récits, mais vous gardez la main pour choisir une réponse sécure.",
+    "frS": "« J’ai senti un petit pincement après le changement de plan — j’aime nos moments ensemble, on recale ça quand tu es libre. »",
+    "frL": [
+      "Listez 3 signes concrets récents montrant que vous êtes apprécié(e) dans votre vie.",
+      "Exprimez clairement votre souhait une fois, sans sous-entendus ni test.",
+      "Maintenez votre soirée intacte quelle que soit l’heure de réponse."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "외부의 즉각적인 확인 없이도 평온을 유지한 스스로를 인정해 주세요.",
       "한 관계에만 기대지 않고 취미·우정·나만의 리듬을 풍성하게 유지하세요.",
       "피곤한 날 불안이 올라오면 언제든 20분 멈춤 규칙을 꺼내 쓰세요."
+    ],
+    "zhT": "稳固安全感 — 稳定自信在线",
+    "zhD": "你的依恋系统相对安稳。继续滋养独立快乐与清晰直接的沟通。",
+    "zhS": "“今天慢慢忙就好——我正在享受安静的晚上，等我们双方都方便时再开心聊。”",
+    "zhL": [
+      "肯定自己无需不断索要外部确认也能稳住内心。",
+      "继续把热情投入单一关系之外的爱好与友谊。",
+      "每当疲惫拉低情绪缓冲时，随时回来使用这份暂停锚点。"
+    ],
+    "jaT": "安定した安心ベース — 穏やかな自己信頼が機能中",
+    "jaD": "愛着システムが落ち着いています。自分自身の楽しみと率直な会話を引き続き育てましょう。",
+    "jaS": "「今日はゆっくり過ごしてね。私も穏やかな夜を楽しんでいるから、お互い都合の良い時にまた話そう。」",
+    "jaL": [
+      "外の保証を求めずに落ち着けている自分をねぎらう。",
+      "一つの関係以外にも趣味や友人関係へエネルギーを注ぎ続ける。",
+      "疲れて余裕が減った時はいつでもこの20分アンカーを思い出す。"
+    ],
+    "deT": "Geerdete Bindungs-Sicherheit — Stabiles Selbstvertrauen aktiv",
+    "deD": "Dein Bindungssystem ist ruhig. Pflege weiterhin eigene Freude und direkte Kommunikation.",
+    "deS": "„Lass dir heute ruhig Zeit – ich genieße einen entspannten Abend und freue mich, wenn es für beide passt.“",
+    "deL": [
+      "Würdigen, wie ruhig du ohne ständige Bestätigung bleibst.",
+      "Weiter in eigene Hobbys und Freundschaften investieren.",
+      "Diesen Pausenanker bei Müdigkeit einfach wieder nutzen."
+    ],
+    "frT": "Stabilité sécure ancrée — Confiance sereine active",
+    "frD": "Votre système d’attachement est apaisé. Continuez à cultiver joie personnelle et parole directe.",
+    "frS": "« Prends ton temps aujourd’hui : je profite d’une soirée calme et on se retrouve avec plaisir quand ça nous convient. »",
+    "frL": [
+      "Savourez votre calme sans besoin constant de réassurance extérieure.",
+      "Continuez à investir dans vos passions et amitiés propres.",
+      "Revenez à cette pause dès que la fatigue réduit votre marge émotionnelle."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "abandonment-anxiety-soother",
         filename: 'dopabrain-abandonment-anxiety-soother-card.png',
         badge: "SECURE SELF-SOOTHING & PAUSE ANCHOR",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#ec4899",
         accent2: "#6366f1"
       });

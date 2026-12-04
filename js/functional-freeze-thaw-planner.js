@@ -151,27 +151,47 @@
   {
     "id": "autopilot",
     "en": "Autopilot Numbness — Doing bare-minimum tasks while feeling detached or foggy inside",
-    "ko": "자동조종 멍함 — 겉으로는 일상을 해내지만 속은 텅 비거나 남의 일처럼 느껴짐"
+    "ko": "자동조종 멍함 — 겉으로는 일상을 해내지만 속은 텅 비거나 남의 일처럼 느껴짐",
+    "zh": "自动驾驶麻木 — 勉强完成最低限度任务，内心却像隔了一层雾",
+    "ja": "自動操縦の麻痺 — 最低限の用事だけこなし内側は霧がかかったよう",
+    "de": "Autopilot-Taubheit — Minimalprogramm abspulen, innerlich wie im Nebel",
+    "fr": "Pilote automatique figé — Faire le strict minimum en se sentant détaché et embrumé"
   },
   {
     "id": "couch_lock",
     "en": "Body Heaviness / Couch Lock — Knowing what to do yet feeling glued in place",
-    "ko": "몸의 납덩이감 — 할 일이 머리에 있는데 손가락 하나 까딱하기가 너무 무거움"
+    "ko": "몸의 납덩이감 — 할 일이 머리에 있는데 손가락 하나 까딱하기가 너무 무거움",
+    "zh": "身体沉重定身 — 脑子知道该做什么，身体却像被胶水粘在原地",
+    "ja": "身体の重さ・動けなさ — やるべきことは分かるのにソファから動けない",
+    "de": "Körperliche Schwere / Couch-Lock — Wissen was ansteht, aber wie festgeklebt",
+    "fr": "Lourdeur corporelle — Savoir quoi faire tout en se sentant collé sur place"
   },
   {
     "id": "scroll_trance",
     "en": "Numbed Scroll Trance — Losing 1–2 hours to feeds without actually enjoying them",
-    "ko": "무감각 스크롤 — 재미도 없는데 화면을 내리며 1~2시간이 멍하게 사라짐"
+    "ko": "무감각 스크롤 — 재미도 없는데 화면을 내리며 1~2시간이 멍하게 사라짐",
+    "zh": "麻木刷屏出神 — 毫无乐趣地刷掉 1–2 小时信息流却停不下来",
+    "ja": "無感覚スクロール — 楽しくもないのにSNSで1〜2時間溶けてしまう",
+    "de": "Taube Scroll-Trance — 1–2 Stunden im Feed verlieren ohne echten Spaß",
+    "fr": "Transe de scroll anesthésiée — Perdre 1 à 2h sur les fils sans même aimer ça"
   },
   {
     "id": "time_fog",
     "en": "Time & Sensory Fuzziness — Feeling slightly outside the room or losing track of hours",
-    "ko": "시간·감각 흐림 — 방 안이 약간 멀게 느껴지거나 몇 시인지 감각이 흐려짐"
+    "ko": "시간·감각 흐림 — 방 안이 약간 멀게 느껴지거나 몇 시인지 감각이 흐려짐",
+    "zh": "时间与感官失焦 — 像轻微游离在房间之外，不知不觉几个小时滑过",
+    "ja": "時間と感覚のぼやけ — 現実感が薄く気づくと数時間経っている",
+    "de": "Zeit- & Sinnes-Nebel — Leicht entrückt wirken und Stunden verlieren",
+    "fr": "Flou temporel et sensoriel — Se sentir légèrement ailleurs et perdre la notion des heures"
   },
   {
     "id": "shame_loop",
     "en": "Self-Shame Spiral — Calling yourself \"lazy\" which only deepens the shutdown",
-    "ko": "자책 악순환 — \"왜 이렇게 게으르지\" 자책할수록 몸이 더 굳어버림"
+    "ko": "자책 악순환 — \"왜 이렇게 게으르지\" 자책할수록 몸이 더 굳어버림",
+    "zh": "自责羞耻循环 — 骂自己“太懒”，结果把冻结关机推得更深",
+    "ja": "自己嫌悪ループ — 自分を「怠け者」と責めるほど余計に動けなくなる",
+    "de": "Selbstscham-Spirale — Sich „faul“ nennen, was den Freeze nur vertieft",
+    "fr": "Spirale de honte — Se traiter de « paresseux », ce qui aggrave le figement"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "앉은 채로 발가락과 손목을 20초간 아주 천천히 꼼지락거려 몸의 감각을 깨우세요.",
       "고개를 천천히 돌려 방 안의 색깔 3가지를 눈으로 확인하며 현재 공간을 인식하세요.",
       "따뜻한 컵을 쥐거나 손목에 시원한 물을 적신 뒤, 1시간 동안 큰 할 일 목록은 덮어두세요."
+    ],
+    "zhT": "深度背侧冻结 — 只做微感官解冻（绝不强推大任务）",
+    "zhD": "深度冻结时硬逼效率只会反噬，因为神经系统正在过载后强制节能。先从温热触感、轻柔眼动和一个极小动作开始。",
+    "zhS": "“身体拉下断路器是为了保护我免于过载——我既没坏也不懒。此刻一个温和的 60 秒微动作就够了。”",
+    "zhL": [
+      "坐着不动也可以：慢慢勾动脚趾、轻轻转动手腕 20 秒。",
+      "缓慢环顾房间，在心里说出 3 种颜色或纹理，把意识带回当下安全感。",
+      "捧一杯温水或用凉水轻拍手腕——未来 1 小时先彻底放过宏大待办。"
+    ],
+    "jaT": "深いフリーズ状態 — 微細な感覚解凍だけ行う（大きな作業は禁止）",
+    "jaD": "過負荷から身を守るため神経系が省エネモードに入っています。生産性を無理強いせず、温かさ・視線・極小の動きから始めましょう。",
+    "jaS": "「体が過負荷から守るためブレーカーを落としただけ。壊れても怠けてもいない。今は60秒の優しい動きだけで十分。」",
+    "jaL": [
+      "座ったまま20秒間、足の指を動かし手首をゆっくり回す。",
+      "部屋をゆっくり見渡し3つの色や質感を言葉にして今ここに戻る。",
+      "温かい飲み物を両手で持つか手首を冷やし、次の1時間は大きなタスクを忘れる。"
+    ],
+    "deT": "Tiefer Freeze-Zustand — Nur Mikro-Sinnes-Auftauen (keine großen Aufgaben)",
+    "deD": "Produktivität im Freeze zu erzwingen schlägt fehl, weil dein Nervensystem Energie schützt. Beginne mit Wärme, Blickbewegung und einer winzigen Geste.",
+    "deS": "„Mein Körper hat die Sicherung gezogen, um mich vor Überlast zu schützen – ich bin nicht faul. Eine sanfte 60-Sekunden-Bewegung genügt jetzt.“",
+    "deL": [
+      "Im Sitzen 20 Sekunden langsam Zehen bewegen und Handgelenke kreisen.",
+      "Langsam umsehen und 3 Farben oder Texturen im Raum benennen.",
+      "Eine warme Tasse halten oder kühles Wasser an die Handgelenke lassen – große Listen 1 Stunde parken."
+    ],
+    "frT": "Figement profond — Dégel micro-sensoriel uniquement (zéro grosse tâche)",
+    "frD": "Forcer la productivité en figement échoue car votre système nerveux économise son énergie après surcharge. Commencez par chaleur et micro-mouvements.",
+    "frS": "« Mon corps a fait sauter le disjoncteur pour me protéger de la surcharge : je ne suis ni cassé(e) ni paresseux(se). Un doux mouvement de 60s suffit. »",
+    "frL": [
+      "Assis, bougez doucement les orteils et tournez les poignets 20 secondes.",
+      "Regardez lentement la pièce et nommez 3 couleurs ou textures.",
+      "Tenez une tasse chaude ou passez de l’eau fraîche sur les poignets ; oubliez la grande to-do 1 heure."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "좋아하는 음악 1곡을 틀고 곡이 끝날 때까지만 일어나 가볍게 기지개를 켜세요.",
       "물 한 잔을 천천히 마시고 창문이나 커튼을 열어 자연광과 공기를 들이세요.",
       "가장 어려운 일 말고 2분 만에 끝나는 기분 좋은 작은 일 1개만 먼저 움직여 보세요."
+    ],
+    "zhT": "轻中度功能冻结 — 5 分钟温和激活阶梯",
+    "zhD": "只要第一步小到轻松甚至带点愉悦，你完全有精力从麻木切换回轻盈行动。",
+    "zhS": "“今天不必做完所有事——我只温和活动身体 5 分钟，再看看感觉如何。”",
+    "zhL": [
+      "放 1 首熟悉轻快或温暖的歌，站起来跟着伸展完这一首歌。",
+      "喝满一大杯水，拉开窗帘或开窗迎接自然光与空气。",
+      "挑 1 件只需 2 分钟的小整理或舒适步骤（而非最难任务）启动惯性。"
+    ],
+    "jaT": "部分的な機能フリーズ — 5分間のやさしい起動ラダー",
+    "jaD": "最初の一歩が拍子抜けするほど小さく心地よければ、麻痺から穏やかな動きへ切り替える余力があります。",
+    "jaS": "「今日全部終わらせなくていい——まず5分だけ優しく体を動かして様子を見よう。」",
+    "jaL": [
+      "好きな明るい曲を1曲流し、その間だけ立ってストレッチする。",
+      "コップ1杯の水を飲み、カーテンや窓を開けて自然光を入れる。",
+      "一番難しい仕事ではなく2分で終わる心地よい小片付けを1つ選ぶ。"
+    ],
+    "deT": "Teilweiser Freeze — Sanfte 5-Minuten-Aktivierungsleiter",
+    "deD": "Du hast genug Kraft für leichte Bewegung, wenn der erste Schritt winzig und angenehm bleibt.",
+    "deS": "„Ich muss heute nicht alles schaffen – ich bewege mich einfach 5 sanfte Minuten und schaue dann weiter.“",
+    "deL": [
+      "Einen vertrauten, warmen Song anmachen und währenddessen aufstehen & dehnen.",
+      "Ein volles Glas Wasser trinken und Vorhänge oder Fenster für Tageslicht öffnen.",
+      "Einen winzigen 2-Minuten-Schritt (nicht die schwerste Pflicht) wählen."
+    ],
+    "frT": "Figement fonctionnel partiel — Échelle douce d’activation (5 minutes)",
+    "frD": "Vous avez assez d’énergie pour relancer le mouvement si le premier geste reste minuscule et agréable.",
+    "frS": "« Je n’ai pas à tout finir aujourd’hui : je bouge simplement 5 minutes en douceur et j’avise ensuite. »",
+    "frL": [
+      "Lancez une chanson familière agréable et étirez-vous debout le temps du morceau.",
+      "Buvez un grand verre d’eau et ouvrez volets ou fenêtre pour la lumière naturelle.",
+      "Choisissez une micro-action de 2 minutes plaisante plutôt que la tâche la plus dure."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "90분마다 3분씩 일어나 기지개와 창밖 보기로 신경계를 환기하세요.",
       "살짝 멍해지는 초기 신호를 \"더 버틸 때\"가 아니라 \"잠깐 쉴 때\"로 읽으세요.",
       "저녁 화면 자극을 줄여 수면 중에 진짜 에너지가 채워지도록 도우세요."
+    ],
+    "zhT": "连通且灵活 — 趁过载前守住温和配速",
+    "zhD": "你的神经系统此刻在线且松弛，无需启动关机保护。保持简短感官喘息，不让疲惫再次逼出冻结。",
+    "zhS": "“我通过匀速配速保持稳定，而不是冲刺到崩溃。”",
+    "zhL": [
+      "每 90 分钟做 3 分钟体态舒展与望向窗外日光。",
+      "把早期的轻微发呆视为休息提示，而非硬撑命令。",
+      "保持晚间柔和低屏幕摩擦，让睡眠真正回血。"
+    ],
+    "jaT": "つながりと動きが回復 — 過負荷前に穏やかなペースを守る",
+    "jaD": "神経系が今ここにつながっています。短い感覚休憩を挟んで再フリーズを防ぎましょう。",
+    "jaS": "「燃え尽きるまで走るのではなく、ペース配分で安定して進める。」",
+    "jaL": [
+      "90分ごとに3分の姿勢リセットと自然光ブレイクを入れる。",
+      "ぼーっとし始めた初期サインを「休む合図」として扱う。",
+      "夜の画面刺激を穏やかに保ち深い睡眠を守る。"
+    ],
+    "deT": "Verbunden & beweglich — Sanftes Tempo vor Überlast schützen",
+    "deD": "Dein Nervensystem ist präsent ohne Schutz-Shutdown. Kurze Sinnespausen halten diesen Zustand stabil.",
+    "deS": "„Ich bleibe stabil, indem ich meine Energie einteile statt bis zum Absturz zu sprinten.“",
+    "deL": [
+      "Alle 90 Minuten 3 Minuten Haltung & Tageslicht tanken.",
+      "Frühes Wegdriften als Pause-Signal ernst nehmen.",
+      "Abendliche Bildschirmzeit sanft halten für echte Regeneration."
+    ],
+    "frT": "Connecté et mobile — Protégez un rythme doux avant surcharge",
+    "frD": "Votre système nerveux est présent et fluide. De courtes pauses sensorielles maintiennent cet équilibre.",
+    "frS": "« Je reste stable en dosant mon énergie plutôt qu’en sprintant jusqu’à l’épuisement. »",
+    "frL": [
+      "Prenez 3 minutes de posture et lumière naturelle toutes les 90 minutes.",
+      "Accueillez les premiers signes d’absence comme un signal de pause.",
+      "Gardez des soirées douces sans écran pour restaurer votre énergie."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "functional-freeze-thaw-planner",
         filename: 'dopabrain-functional-freeze-thaw-planner-card.png',
         badge: "ZERO-SHAME SOMATIC THAW LADDER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#38bdf8",
         accent2: "#6366f1"
       });

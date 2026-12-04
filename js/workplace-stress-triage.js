@@ -151,27 +151,47 @@
   {
     "id": "urgency_pings",
     "en": "Constant Context Switching — Slack, email & ad-hoc \"quick\" pings breaking deep focus",
-    "ko": "끊임없는 알림 전환 — 메신저·메일·갑작스런 요청으로 깊은 몰입이 계속 끊김"
+    "ko": "끊임없는 알림 전환 — 메신저·메일·갑작스런 요청으로 깊은 몰입이 계속 끊김",
+    "zh": "持续上下文切换 — 聊天、邮件和“顺便问一下”不断打碎深度专注",
+    "ja": "絶え間ない割り込み — チャット・メール・「ちょっと相談」が集中を分断",
+    "de": "Dauer-Kontextwechsel — Slack, E-Mails & „kurze“ Pings zerreißen den Fokus",
+    "fr": "Changements de contexte incessants — Slack, e-mails et pings qui brisent le focus"
   },
   {
     "id": "scope_fog",
     "en": "Unclear Priorities — Everything labeled high priority with no clear trade-off",
-    "ko": "모호한 우선순위 — 무엇을 먼저 버려야 할지 기준 없이 모든 일이 급함"
+    "ko": "모호한 우선순위 — 무엇을 먼저 버려야 할지 기준 없이 모든 일이 급함",
+    "zh": "优先级迷雾 — 件事都标着最高优先级，却没人说清该延后哪件",
+    "ja": "優先順位の霧 — 全部が最優先とされトレードオフが不明確",
+    "de": "Unklare Prioritäten — Alles gilt als dringend ohne klare Abwägung",
+    "fr": "Priorités floues — Tout est marqué urgent sans arbitrage clair"
   },
   {
     "id": "boundary_bleed",
     "en": "After-Hours Spillover — Checking messages late or replaying work talks at night",
-    "ko": "퇴근 경계 붕괴 — 저녁·주말에도 업무 알림을 보거나 머릿속으로 계속 복기함"
+    "ko": "퇴근 경계 붕괴 — 저녁·주말에도 업무 알림을 보거나 머릿속으로 계속 복기함",
+    "zh": "下班后渗漏 — 深夜还在刷工作消息或在脑中反复回放会议",
+    "ja": "業務時間外への流出 — 夜遅くまで連絡確認や会議の反省を繰り返す",
+    "de": "Feierabend-Überlauf — Spät noch Nachrichten prüfen oder Gespräche wälzen",
+    "fr": "Débordement hors horaires — Vérifier les messages tard ou rejouer les réunions"
   },
   {
     "id": "control_gap",
     "en": "High Responsibility, Low Control — Tight deadlines without matching authority or support",
-    "ko": "높은 책임·낮은 통제권 — 권한이나 지원은 부족한데 마감 압박만 큼"
+    "ko": "높은 책임·낮은 통제권 — 권한이나 지원은 부족한데 마감 압박만 큼",
+    "zh": "高责任低掌控 — 死线极紧却缺少匹配的权限或资源支持",
+    "ja": "高責任・低裁量 — 厳しい締切に対して権限やサポートが不足",
+    "de": "Hohe Verantwortung, wenig Kontrolle — Enge Fristen ohne passenden Spielraum",
+    "fr": "Forte responsabilité, faible marge — Délais serrés sans soutien adapté"
   },
   {
     "id": "recovery_debt",
     "en": "Skipped Micro-Breaks — Working straight through lunch with stiff shoulders & shallow breath",
-    "ko": "휴식 부채 누적 — 점심·쉬는 시간 없이 내리 달려 어깨 결림과 두통이 쌓임"
+    "ko": "휴식 부채 누적 — 점심·쉬는 시간 없이 내리 달려 어깨 결림과 두통이 쌓임",
+    "zh": "跳过微休息 — 连午饭都在工位硬扛，双肩僵硬、呼吸浅短",
+    "ja": "小休憩スキップ — 昼休みも働き続け肩が固まり呼吸が浅い",
+    "de": "Ausgelassene Mikropausen — Ohne Pause durcharbeiten mit steifen Schultern",
+    "fr": "Micro-pauses sautées — Travailler d’une traite épaules tendues et souffle court"
   }
 ];
   var TIERS = {
@@ -191,6 +211,38 @@
       "60분간 비필수 알림을 끄고 눈에 보이는 핵심 마일스톤 단 1개만 끝내세요.",
       "퇴근 시 내일 할 핵심 2가지를 종이에 적은 뒤 노트북을 덮고 10분간 바깥 공기를 쐬세요.",
       "집 모드에 들어가기 전 60초간 어깨 이완과 긴 날숨 호흡으로 업무 모드를 종료하세요."
+    ],
+    "zhT": "红区过载 — 今天立刻砍范围，并走完 10 分钟生理下班收尾",
+    "zhD": "在红区继续硬冲只会拉低质量并加速倦怠。今天必须明确优先级置换，并做一次 10 分钟躯体下班切换。",
+    "zhS": "“为了在周五前高质量交付[项目 A]，我需要把[任务 B]挪到下周初——请问哪一项作为首要优先级？”",
+    "zhL": [
+      "静音非关键通知 60 分钟，今天只先拿下 1 个可见里程碑。",
+      "下班时在纸上写好明天最核心的 2 件事，合上电脑出门走 10 分钟。",
+      "切入居家模式前花 60 秒松沉双肩并长呼气。"
+    ],
+    "jaT": "レッドゾーン過負荷 — 今日すぐ範囲を絞り10分の退勤儀式で区切る",
+    "jaD": "限界負荷で無理に走ると品質が落ち燃え尽きが加速します。優先順位のトレードオフを明確にし、身体から仕事を閉じましょう。",
+    "jaS": "「金曜までに[案件A]を高品質で仕上げるため、[タスクB]は来週頭へ移す必要があります。どちらを最優先にしましょうか？」",
+    "jaL": [
+      "重要以外の通知を60分オフにし、見える節目1つだけ完了させる。",
+      "退勤時に明日の重要2件を紙に書いてPCを閉じ、外を10分歩く。",
+      "帰宅モード前に60秒肩を下ろし長く息を吐く。"
+    ],
+    "deT": "Rotbereich-Überlastung — Umfang heute kürzen & Stresszyklus schließen",
+    "deD": "Im roten Bereich noch schneller zu sprinten senkt die Qualität und fördert Burnout. Kläre heute einen echten Trade-off und schließe körperlich ab.",
+    "deS": "„Um [Projekt A] bis Freitag in hoher Qualität zu liefern, müsste ich [Aufgabe B] auf Anfang nächster Woche verschieben – welche Priorität führt?“",
+    "deL": [
+      "Unwichtige Pings 60 Minuten stummen und NUR 1 sichtbaren Meilenstein beenden.",
+      "Zum Feierabend die Top-2 für morgen notieren, Laptop schließen, 10 Min. rausgehen.",
+      "60 Sekunden Schultern fallen lassen + lang ausatmen vor dem Privatmodus."
+    ],
+    "frT": "Surcharge zone rouge — Réduisez le périmètre aujourd’hui et clôturez le stress",
+    "frD": "Accélérer en zone rouge dégrade la qualité et mène au burn-out. Arbitrez clairement aujourd’hui et faites un rituel physique de sortie de 10 min.",
+    "frS": "« Pour livrer [Projet A] à haut niveau d’ici vendredi, il faudra déplacer [Tâche B] en début de semaine prochaine : quelle priorité passe en premier ? »",
+    "frL": [
+      "Coupez les notifications non critiques 60 min et bouclez UN seul jalon visible.",
+      "En fin de journée, notez vos 2 priorités de demain, fermez l’ordi et marchez 10 min.",
+      "Relâchez les épaules 60s avec de longues expirations avant la soirée."
     ]
   },
   "mid": {
@@ -209,6 +261,38 @@
       "오후 중반 자리를 떠나 화면 없이 10분간 진짜 휴식을 취하세요.",
       "자잘한 행정·답변 업무는 하루 말미 25분 블록에 한 번에 몰아서 처리하세요.",
       "오늘 업무 종료 시각을 미리 정하고 알람이 울리면 깔끔하게 마무리하세요."
+    ],
+    "zhT": "黄区摩擦 — 批量处理消息并守住 1 个 90 分钟深度块",
+    "zhD": "只要停掉碎片打断，当前工作量完全可控。把消息收口到每天 2–3 个时段，认知疲劳立刻减半。",
+    "zhS": "“下午 2:30 前我在深度专注块收尾草稿——结束后第一时间统一回复消息。”",
+    "zhL": [
+      "下午安排一次真正离开工位、远离屏幕的 10 分钟休息。",
+      "把琐碎行政杂事打包进下班前 25 分钟一次清完。",
+      "现在定下今晚准确停工时间并严格遵守。"
+    ],
+    "jaT": "イエローゾーン摩擦 — 連絡をまとめ90分集中ブロックを1つ死守",
+    "jaD": "分断を止めれば十分回せる業務量です。連絡確認を1日2〜3回にまとめるだけで脳疲労が半減します。",
+    "jaS": "「14:30まで資料仕上げの集中ブロックに入ります。終了後すぐにまとめて返信します。」",
+    "jaL": [
+      "午後にデスクと画面から離れる本物の10分休憩をとる。",
+      "細かい事務作業は終業前25分にまとめて片付ける。",
+      "今日の終了時刻を今決めてそのまま守る。"
+    ],
+    "deT": "Gelbbereich-Reibung — Pings bündeln & einen 90-Min-Block schützen",
+    "deD": "Dein Pensum ist machbar, sobald die Zerfaserung endet. Kommunikation in 2–3 Fenster bündeln halbiert mentale Erschöpfung.",
+    "deS": "„Ich bin bis 14:30 Uhr im Fokusblock für den Entwurf – danach melde ich mich direkt zurück.“",
+    "deL": [
+      "Nachmittags eine echte 10-Minuten-Pause ohne Bildschirm weg vom Schreibtisch machen.",
+      "Kleine Admin-Aufgaben in einen 25-Minuten-Sprint am Tagesende packen.",
+      "Deine exakte Feierabendzeit heute festlegen und einhalten."
+    ],
+    "frT": "Friction zone jaune — Groupez les messages et protégez un bloc de 90 min",
+    "frD": "Votre charge reste gérable une fois la fragmentation stoppée. Grouper vos messages sur 2–3 créneaux divise vite la fatigue par deux.",
+    "frS": "« Je suis en bloc de concentration jusqu’à 14h30 pour boucler le brouillon, je réponds juste après. »",
+    "frL": [
+      "Prenez une vraie pause de 10 minutes sans écran loin du bureau l’après-midi.",
+      "Regroupez les petites tâches admin en un sprint de 25 min en fin de journée.",
+      "Fixez votre heure exacte de fin aujourd’hui et tenez-la."
     ]
   },
   "high": {
@@ -227,6 +311,38 @@
       "메일함 열기 전 오전 핵심 집중 블록 1개를 계속 지켜주세요.",
       "업무와 개인 시간 사이 5분 물리적 전환 습관을 유지하세요.",
       "작은 업무 확장이 쌓이기 전에 주 1회 부하를 가볍게 점검하세요."
+    ],
+    "zhT": "绿区可持续配速 — 锁牢你的高效好习惯",
+    "zhD": "你的工作边界与节奏正在支撑稳定输出且无倦怠溢出，继续保持微休息与清晰收尾。",
+    "zhS": "“我这边有余量稳妥支持这项任务——我们先对齐清楚交付标准和时间节点。”",
+    "zhL": [
+      "继续在查看收件箱前守住早晨 1 个深度专注块。",
+      "保持工作与生活间 5 分钟的物理切换动作。",
+      "每周复盘一次，在范围蔓延扩大前及时对齐。"
+    ],
+    "jaT": "グリーンゾーン持続ペース — 好調な習慣をしっかり固定",
+    "jaD": "業務境界とペース配分が機能し、燃え尽きなく成果を出せています。小休憩と終了合図を保ちましょう。",
+    "jaS": "「しっかり対応できる余力があります。最初に成果物とスケジュールを明確に揃えましょう。」",
+    "jaL": [
+      "朝のメール確認前に深い集中ブロックを1つ守り続ける。",
+      "仕事と私生活の5分切替ルーティンを維持する。",
+      "小さな範囲膨張が積もる前に週1回軽く点検する。"
+    ],
+    "deT": "Grünbereich-Tempo — Deine starken Gewohnheiten halten",
+    "deD": "Deine Grenzen und dein Takt tragen saubere Leistung ohne Burnout-Überlauf.",
+    "deS": "„Ich habe Kapazität dafür – lass uns kurz das genaue Ergebnis und den Zeitplan festzurren.“",
+    "deL": [
+      "Morgens weiter einen Fokusblock vor dem Postfach schützen.",
+      "Den 5-Minuten-Übergang zwischen Job und Freizeit pflegen.",
+      "Wöchentlich kurz prüfen, bevor Scope Creep anwächst."
+    ],
+    "frT": "Rythme durable zone verte — Verrouillez vos bonnes habitudes",
+    "frD": "Vos limites et votre allure soutiennent une exécution claire sans débordement.",
+    "frS": "« J’ai la marge pour bien accompagner cela : confirmons d’emblée le livrable et l’échéance. »",
+    "frL": [
+      "Protégez chaque matin un bloc de travail profond avant vos e-mails.",
+      "Maintenez votre sas physique de 5 minutes en fin de journée.",
+      "Faites un point hebdomadaire avant que le périmètre ne dérive."
     ]
   }
 };
@@ -241,6 +357,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
+  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }
@@ -266,7 +383,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      var lk = locKey(); lbl.textContent = ax[lk] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +420,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var lk = locKey();
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = res.tier[lk + 'T'] || res.tier.enT;
+    document.getElementById('verdictDesc').textContent = res.tier[lk + 'D'] || res.tier.enD;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = res.tier[lk + 'S'] || res.tier.enS;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +440,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (res.tier[lk + 'L'] || res.tier.enL).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +527,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var lk = locKey();
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "workplace-stress-triage",
         filename: 'dopabrain-workplace-stress-triage-card.png',
         badge: "WORKDAY PRESSURE & 10-MINUTE RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: res.tier[lk + 'T'] || res.tier.enT,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: res.tier[lk + 'S'] || res.tier.enS,
         accent: "#0ea5e9",
         accent2: "#14b8a6"
       });
