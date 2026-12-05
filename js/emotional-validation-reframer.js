@@ -89,14 +89,76 @@
   "zh": {
     "title": "有毒积极思维与情绪接纳重构器 | DopaBrain",
     "heroTitle": "有毒积极与情绪接纳重构",
-    "ctaBtn": "生成真实情绪接纳句",
-    "back": "← Wellness Lab"
+    "ctaBtn": "生成扎实的自我确认重塑语",
+    "back": "← 心理健康实验室",
+    "skip": "跳至工具",
+    "langLabel": "语言：",
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有输入与评分 100% 仅保存在本地浏览器中。",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡 (PNG)",
+    "copyBtn": "复制内容",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "自我觉察说明：",
+    "discText": "本互动工具仅供日常自我觉察与科普参考，不构成临床诊断或医疗建议。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "kicker": "情绪灵活度 • 诚实接纳与自我确认",
+    "chip1": "5 大自我否定陷阱",
+    "chip2": "诚实情绪确认",
+    "step1Badge": "第 1 步 • 检视“强迫正能量/否定感受”习惯（1 = 极少，5 = 经常）",
+    "step1Title": "你有多常强迫自己用“保持积极”去盖住真实感受？",
+    "inputLabel": "可选：今天我允许自己如实命名的一种困难情绪（100% 本地）：",
+    "resultBadge": "第 2 步 • 你的诚实情绪锚点",
+    "noteTitle": "今天我允许自己感受的真实情绪",
+    "meterLabel": "情绪允许度评分",
+    "scriptTitle": "不强行鸡汤的自我确认陈述",
+    "stepsTitle": "今天就能练习的 3 个情绪灵活性转变",
+    "stickyTitle": "内心批评的声音一直在评判你的情绪吗？",
+    "stickySub": "去“内心批评家转化实验室”温柔重塑对话",
+    "stickyBtn": "自我关怀 →",
+    "copied": "已复制确认语！",
+    "shared": "已复制链接！",
+    "savedCard": "已保存 1080×1920 总结卡 (PNG)！"
   },
   "ja": {
     "title": "トキシック・ポジティビティ解除＆感情受容ツール | DopaBrain",
     "heroTitle": "無理なポジティブ解除・感情受容",
-    "ctaBtn": "誠実な受容リフレームを作成",
-    "back": "← Wellness Lab"
+    "ctaBtn": "地に足のついた承認フレーズを作成",
+    "back": "← ウェルネスラボ",
+    "skip": "ツールへ移動",
+    "langLabel": "言語：",
+    "chip3": "100% ローカル完結",
+    "step1Sub": "入力内容と評価は 100% ブラウザ内にのみ保存されます。",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カードを保存 (PNG)",
+    "copyBtn": "コピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワークと参考文献",
+    "discTitle": "セルフケアに関するご案内：",
+    "discText": "本ツールは日常のセルフチェック用であり、医学的診断や治療に代わるものではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "kicker": "感情のしなやかさ • 誠実な自己承認リフレーマー",
+    "chip1": "5つの感情否定ワナ",
+    "chip2": "誠実な承認フレーズ",
+    "step1Badge": "ステップ 1 • 感情の抑圧パターンを確認（1 = まれ、5 = よくある）",
+    "step1Title": "本音を隠して「前向きでいなきゃ」と自分を急かすことはどれくらいありますか？",
+    "inputLabel": "任意：今日そのまま認めてあげたいしんどい感情を1つ（100%ローカル）：",
+    "resultBadge": "ステップ 2 • あなたのための誠実な感情アンカー",
+    "noteTitle": "今日そのまま許可する素直な感情",
+    "meterLabel": "感情の許可スコア",
+    "scriptTitle": "無理なポジティブ押し付けのない承認文",
+    "stepsTitle": "今日できる3つの感情アジリティ・シフト",
+    "stickyTitle": "内なる厳しい声があなたの感情を責めていませんか？",
+    "stickySub": "インナー・クリティック思いやりラボを試す",
+    "stickyBtn": "思いやりラボ →",
+    "copied": "承認文をコピーしました！",
+    "shared": "URLをコピーしました！",
+    "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
     "title": "Reencuadre de Positividad Tóxica y Validación | DopaBrain",
@@ -113,14 +175,76 @@
   "de": {
     "title": "Toxische Positivität & Emotionale Validierung | DopaBrain",
     "heroTitle": "Toxische Positivität Reframer",
-    "ctaBtn": "Ehrliche Validierung erstellen",
-    "back": "← Wellness Lab"
+    "ctaBtn": "Geerdete Validierung erstellen",
+    "back": "← Mental-Wellness-Labor",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "chip3": "100% Privat (Lokal)",
+    "step1Sub": "Deine Angaben bleiben zu 100% lokal in deinem Browser.",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Grundlagen & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Tool dient der eigenen Reflexion im Alltag und ersetzt keine klinische Diagnose oder Therapie.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "kicker": "EMOTIONALE AGILITÄT & EHRLICHE VALIDIERUNG",
+    "chip1": "5 Abwertungs-Fallen",
+    "chip2": "Ehrliche Validierung",
+    "step1Badge": "SCHRITT 1 • SELBST-ABWERTUNG PRÜFEN (1 = SELTEN, 5 = OFT)",
+    "step1Title": "Wie oft setzt du dich unter Druck, trotz echter Gefühle „positiv zu bleiben“?",
+    "inputLabel": "Optional: Ein schwieriges Gefühl, das ich heute ehrlich benennen darf (100% lokal):",
+    "resultBadge": "SCHRITT 2 • DEIN EHRLICHER EMOTIONS-ANKER",
+    "noteTitle": "Das ehrliche Gefühl, das ich heute zulasse",
+    "meterLabel": "Emotionale Erlaubnis-Punktzahl",
+    "scriptTitle": "Geerdeter Validierungssatz (ohne Zwangs-Positivität)",
+    "stepsTitle": "3 Schritte zu mehr emotionaler Agilität heute",
+    "stickyTitle": "Urteilt eine harte innere Stimme über deine Gefühle?",
+    "stickySub": "Im Inner-Critic-Mitgefühlslabor sanft umformulieren",
+    "stickyBtn": "Mitgefühlslabor →",
+    "copied": "Validierung kopiert!",
+    "shared": "Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!"
   },
   "fr": {
     "title": "Recadrage Positivité Toxique & Validation | DopaBrain",
     "heroTitle": "Positivité Toxique & Validation",
-    "ctaBtn": "Générer ma validation",
-    "back": "← Wellness Lab"
+    "ctaBtn": "Générer ma validation sincère",
+    "back": "← Labo Bien-Être Mental",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "chip3": "100% Privé (Local)",
+    "step1Sub": "Vos réponses restent 100% locales dans votre navigateur.",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier",
+    "shareBtn": "Partager",
+    "faqTitle": "Questions Fréquentes",
+    "refTitle": "Cadres Psychologiques et Références",
+    "discTitle": "Note d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif de réflexion personnelle, et non un diagnostic clinique ou traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "kicker": "AGILITÉ ÉMOTIONNELLE & VALIDATION SINCÈRE",
+    "chip1": "5 pièges de déni",
+    "chip2": "Validation honnête",
+    "step1Badge": "ÉTAPE 1 • REPÉRER L’AUTO-INVALIDATION (1 = RARE, 5 = SOUVENT)",
+    "step1Title": "À quelle fréquence vous forcez-vous à « rester positif » sur une vraie peine ?",
+    "inputLabel": "Optionnel : 1 émotion difficile que je m’autorise à nommer aujourd’hui (100% local) :",
+    "resultBadge": "ÉTAPE 2 • VOTRE ANCRE DE VALIDATION ÉMOTIONNELLE",
+    "noteTitle": "L’émotion honnête que j’accueille aujourd’hui",
+    "meterLabel": "Indice de permission émotionnelle",
+    "scriptTitle": "Phrase de validation sans positivité forcée",
+    "stepsTitle": "3 ajustements d’agilité émotionnelle pour aujourd’hui",
+    "stickyTitle": "Une voix intérieure sévère juge vos émotions ?",
+    "stickySub": "Transformez l’autocritique dans notre Labo Compassion",
+    "stickyBtn": "Labo Compassion →",
+    "copied": "Phrase copiée !",
+    "shared": "Lien copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !"
   },
   "ru": {
     "title": "Рефреймер токсичного позитива и валидации | DopaBrain",
@@ -151,27 +275,47 @@
   {
     "id": "minimize",
     "en": "Comparative Minimizing — \"Other people have it worse, I should not complain\"",
-    "ko": "비교 축소 — \"나보다 힘든 사람도 많은데 투정 부리면 안 돼\""
+    "ko": "비교 축소 — \"나보다 힘든 사람도 많은데 투정 부리면 안 돼\"",
+    "zh": "比较式贬低 — “别人比我惨多了，我没资格抱怨”",
+    "ja": "比較による過小評価 — 「もっと大変な人もいるのに弱音を吐いてはいけない」",
+    "de": "Vergleichendes Kleinreden — „Anderen geht es schlechter, ich darf nicht klagen“",
+    "fr": "Minimisation par comparaison — « D’autres ont pire, je ne devrais pas me plaindre »"
   },
   {
     "id": "silver_lining",
     "en": "Premature Silver Lining — Rushing to find a \"lesson\" before feeling hurt",
-    "ko": "성급한 교훈 찾기 — 아픔을 느끼기도 전에 \"다 배움이야\"로 덮음"
+    "ko": "성급한 교훈 찾기 — 아픔을 느끼기도 전에 \"다 배움이야\"로 덮음",
+    "zh": "过早找意义 — 还没来得及难过，就急着强迫自己“从中吸取教训”",
+    "ja": "早すぎるポジティブ変換 — 傷つきを感じる前に無理やり「学び」を探してしまう",
+    "de": "Voreiliger Silberstreif — Sofort eine „Lektion“ suchen, bevor man Schmerz fühlen darf",
+    "fr": "Positivité précipitée — Chercher vite « la leçon » avant même de ressentir la peine"
   },
   {
     "id": "hide_mask",
     "en": "Smiling Mask — Saying \"I am fine!\" automatically even when overwhelmed",
-    "ko": "괜찮은 척 가면 — 무너질 것 같아도 습관적으로 \"나 괜찮아\"라고 말함"
+    "ko": "괜찮은 척 가면 — 무너질 것 같아도 습관적으로 \"나 괜찮아\"라고 말함",
+    "zh": "微笑面具 — 明明快崩溃了，嘴上还是脱口而出“我没事！”",
+    "ja": "笑顔の仮面 — 限界に近いときでも反射的に「大丈夫！」と答えてしまう",
+    "de": "Lächel-Maske — Automatisch „Mir geht’s gut!“ sagen, obwohl alles zu viel ist",
+    "fr": "Masque souriant — Répondre « Ça va ! » par automatisme alors qu’on est submergé"
   },
   {
     "id": "guilt_sad",
     "en": "Guilt Over Negative Moods — Treating sadness or anger as personal weakness",
-    "ko": "부정 감정 죄책감 — 슬픔·분노를 나약함이나 실패로 취급함"
+    "ko": "부정 감정 죄책감 — 슬픔·분노를 나약함이나 실패로 취급함",
+    "zh": "因负面情绪愧疚 — 把难过、生气或疲惫当成个人软弱",
+    "ja": "ネガティブ感情への罪悪感 — 悲しみや怒りを自分の弱さ・欠点のように感じる",
+    "de": "Schuld bei schweren Gefühlen — Traurigkeit oder Wut als persönliche Schwäche werten",
+    "fr": "Culpabilité d’émotions négatives — Voir la tristesse ou la colère comme une faiblesse"
   },
   {
     "id": "numb_out",
     "en": "Emotional Numbing — Pushing feelings down until everything feels flat",
-    "ko": "감정 마비 — 불편한 감정을 계속 누르다 결국 기쁨까지 무뎌짐"
+    "ko": "감정 마비 — 불편한 감정을 계속 누르다 결국 기쁨까지 무뎌짐",
+    "zh": "情绪麻木 — 反复把真实感受压下去，直到整个人变得空洞麻木",
+    "ja": "感情の麻痺 — 気持ちを押し込め続けた結果、何も感じにくくなっている",
+    "de": "Gefühlstaubheit — Gefühle so lange wegdrücken, bis alles nur noch flach wirkt",
+    "fr": "Engourdissement — Refouler ses ressentis jusqu’à ne plus rien sentir de net"
   }
 ];
   var TIERS = {
@@ -191,6 +335,38 @@
       "\"그래도 다행히...\" 대신 \"지금 이건 진짜 버겁고, 이렇게 느끼는 게 당연해\"로 바꿔 말하세요.",
       "\"기분 별로\" 대신 구체적 감정 이름(서운함·허탈함·외로움)을 붙여 주세요.",
       "5분 동안 감정을 고치려 들지 말고 그대로 느껴지도록 두세요."
+    ],
+    "zhT": "强迫正能量压力较高 — 先安全地摘下面具",
+    "jaT": "強いポジティブ強制のプレッシャー — 安心して仮面を下ろそう",
+    "deT": "Hoher Druck zur Zwangs-Positivität — Maske sicher abnehmen",
+    "frT": "Forte pression à la positivité — Déposer le masque en sécurité",
+    "zhD": "压抑痛苦情绪需要耗费巨大心理能量，反而更容易走向麻木。如实说出“这里很痛”不是悲观，而是情绪真正得以消化的方式。",
+    "jaD": "つらい感情を抑え込むには膨大なエネルギーが必要で、無感覚につながります。痛みを言葉にすることは後ろ向きではなく、感情が自然に消化されるプロセスです。",
+    "deD": "Schwierige Gefühle zu unterdrücken kostet enorm viel Kraft. Schmerz ehrlich zu benennen ist kein Pessimismus – so verstoffwechselt sich Emotion.",
+    "frD": "Réprimer les émotions difficiles épuise et mène à l’engourdissement. Nommer la peine honnêtement n’est pas du pessimisme : c’est ainsi qu’elle se digère.",
+    "zhS": "“这件事现在真的很让人难受，我今天不需要硬把它包装成好事。悲伤和希望可以同时存在。”",
+    "jaS": "「今は本当にしんどい。今日のうちに無理やり『良いこと』に言い換えなくていい。悲しみと希望は同居していい。」",
+    "deS": "„Das tut gerade wirklich weh, und ich muss heute keinen Silberstreif daraus drehen. Trauer und Hoffnung dürfen nebeneinander stehen.“",
+    "frS": "« Cela fait vraiment mal en ce moment, et je n’ai pas besoin d’en tirer du positif aujourd’hui. Peine et espoir peuvent coexister. »",
+    "zhL": [
+      "把“至少……”换成“这件事此刻确实很难，我有这种感觉很正常”。",
+      "用更精准的词汇命名感受（失落、委屈、精疲力竭——不只是“心情差”）。",
+      "给自己 5 分钟只如实感受，不急着解决、辩论或哄自己开心。"
+    ],
+    "jaL": [
+      "「少なくとも…」を「今は本当につらい、そう感じるのは自然だ」に言い換える。",
+      "「嫌だ」だけでなく「がっかり・孤独・消耗している」など感情に正確な名前をつける。",
+      "解決や励ましを急がず、ただ5分間そのままの感情に寄り添う。"
+    ],
+    "deL": [
+      "„Wenigstens…“ ersetzen durch „Das ist gerade echt schwer, und mein Gefühl ergibt Sinn.“",
+      "Das genaue Gefühl benennen (enttäuscht, einsam, ausgelaugt – nicht nur „schlecht“).",
+      "5 Minuten ehrlich fühlen lassen, ohne sofort zu reparieren oder schönzureden."
+    ],
+    "frL": [
+      "Remplacez « Au moins… » par « C’est vraiment dur ici, et mon ressenti a du sens. »",
+      "Nommez l’émotion précisément (déçu, seul, vidé — pas juste « mal »).",
+      "Accordez 5 minutes d’accueil honnête sans chercher à réparer ni consoler de force."
     ]
   },
   "mid": {
@@ -209,6 +385,38 @@
       "\"이러면 안 되는데\"가 나올 때 \"지금 내 안에 이런 감정이 올라왔구나\"로 관찰자 시점을 쓰세요.",
       "신뢰하는 사람 1명에게 \"괜찮아\" 대신 오늘의 솔직한 1줄을 전해 보세요.",
       "감정을 고쳐야 할 결함이 아니라 상태를 알려주는 날씨 데이터로 대하세요."
+    ],
+    "zhT": "情绪接纳摇摆期 — 练习“既……又……”的双重诚实",
+    "jaT": "感情受容のゆらぎ — 「〜であり、かつ〜でもある」誠実さを練習",
+    "deT": "Gemischte Gewohnheit — „Sowohl-als-auch“-Ehrlichkeit üben",
+    "frT": "Habitude mixte — Pratiquer l’honnêteté du « et en même temps »",
+    "zhD": "你在理智上接纳情绪，但压力大时仍催促自己赶快好起来。把“但是”换成“而且”，能立刻打开情绪弹性。",
+    "jaD": "頭では感情を受け入れつつも、忙しいと早く立ち直るよう自分を急かしがちです。「でも」を「そして」に変えると心が柔軟になります。",
+    "deD": "Theoretisch akzeptieren Sie Gefühle, drängen sich bei Stress aber zur schnellen Besserung. „Und“ statt „Aber“ öffnet emotionale Agilität.",
+    "frD": "Vous acceptez vos émotions en théorie, tout en vous pressant d’aller mieux. Remplacer « mais » par « et » libère l’agilité émotionnelle.",
+    "zhS": "“我感谢生活里顺遂的部分，同时也对眼下艰难的部分感到疲惫——这两件事都是真的。”",
+    "jaS": "「うまくいっていることへの感謝と、今のしんどさへの疲れは、両方とも本当で同時に存在していい。」",
+    "deS": "„Ich bin dankbar für das, was läuft, UND erschöpft von dem, was gerade schwer ist. Beides stimmt.“",
+    "frS": "« Je suis reconnaissant pour ce qui va ET épuisé par ce qui pèse en ce moment. Les deux sont vrais. »",
+    "zhL": [
+      "一旦冒出“我不该这么想”，立刻改口为“我注意到自己正在感到……”。",
+      "向一位值得信任的朋友说出不加滤镜的真话，而不是敷衍“我挺好”。",
+      "把情绪当成有用的天气数据，而不是命令或人格缺陷。"
+    ],
+    "jaL": [
+      "「こう感じるべきじゃない」と浮かんだら「今こう感じているな」と言い換える。",
+      "信頼できる友人1人に「大丈夫」ではなく飾らない本音を話してみる。",
+      "感情を命令や欠陥ではなく、今の天気予報データとして受け止める。"
+    ],
+    "deL": [
+      "„Ich sollte nicht so fühlen“ umwandeln in „Ich merke, dass ich gerade … fühle.“",
+      "Einer vertrauten Person einmal ehrlich antworten statt automatisch „Alles gut“.",
+      "Gefühle als nützliche Wetterdaten betrachten, nie als Befehl oder Charakterfehler."
+    ],
+    "frL": [
+      "Remplacez « Je ne devrais pas ressentir ça » par « Je remarque que je ressens… »",
+      "Confiez la vraie réponse à un proche de confiance au lieu de « Ça va ».",
+      "Traitez les émotions comme une météo utile, jamais comme un ordre ou un défaut."
     ]
   },
   "high": {
@@ -227,6 +435,38 @@
       "복합적인 감정을 \"그리고\" 문장으로 부드럽게 품는 습관을 유지하세요.",
       "주변이 힘들 때도 조언 대신 \"정말 속상했겠다\"로 먼저 타당화해 주세요.",
       "큰 변화가 올 때 예상치 못한 감정도 반갑게 맞아 주세요."
+    ],
+    "zhT": "强大的情绪灵活度 — 诚实而稳固的自我接纳",
+    "jaT": "高い感情アジリティ — 誠実で地に足のついた自己肯定ができています",
+    "deT": "Starke emotionale Agilität — Ehrliche, geerdete Selbstvalidierung",
+    "frT": "Belle agilité émotionnelle — Auto-validation sincère et posée",
+    "zhD": "你允许困难情绪自然存在，不靠强颜欢笑掩饰。请继续为自己和身边人保留这份真实的空间。",
+    "jaD": "つらい感情にも無理に笑顔をかぶせず、そのまま存在を認められています。ご自身と周囲へのその誠実な空間を大切にしてください。",
+    "deD": "Sie lassen schwere Gefühle da sein, ohne künstlichen Optimismus zu erzwingen. Bewahren Sie diesen ehrlichen Raum.",
+    "frD": "Vous laissez les émotions difficiles exister sans optimisme forcé. Gardez cet espace sincère.",
+    "zhS": "“每一种情绪都带着信息，但不会决定我的全部未来。我可以诚实感受并继续前行。”",
+    "jaS": "「どの感情も大切な情報を持っているだけで、私の未来すべてを決めはしない。正直に感じながら前へ進める。」",
+    "deS": "„Jedes Gefühl trägt eine Information, ohne meine ganze Zukunft festzulegen. Ich kann es ehrlich spüren und weitergehen.“",
+    "frS": "« Chaque émotion porte une information sans définir tout mon avenir. Je peux la ressentir honnêtement et avancer. »",
+    "zhL": [
+      "继续用“既……又……”语句平稳容纳复杂感受。",
+      "为朋友示范真诚倾听（“这真的很难受，我陪着你”）。",
+      "生活发生重大变化时，给意外涌出的悲喜留出一点消化时间。"
+    ],
+    "jaL": [
+      "複雑な気持ちを「〜かつ〜」の言葉で落ち着いて抱える習慣を続ける。",
+      "友人にも「それは本当につらかったね」と誠実な共感を示す。",
+      "大きな転機のときに湧く意外な寂しさや安堵にも少し時間を用意する。"
+    ],
+    "deL": [
+      "Weiterhin „Und“-Aussagen nutzen, um komplexe Gefühle ruhig zu halten.",
+      "Ehrliche Validierung im Freundeskreis vorleben („Das klingt echt schwer – ich bin da“).",
+      "Bei großen Lebensänderungen gemischten Gefühlen bewusst Raum geben."
+    ],
+    "frL": [
+      "Continuez les formulations « et » pour accueillir les émotions complexes.",
+      "Offrez cette écoute honnête à vos proches (« C’est vraiment dur, je suis là »).",
+      "Accordez un court temps d’accueil lors des grands changements de vie."
     ]
   }
 };
@@ -239,6 +479,10 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -266,7 +510,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = ax[state.lang] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +547,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +566,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +653,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "emotional-validation-reframer",
         filename: 'dopabrain-emotional-validation-reframer-card.png',
         badge: "EMOTIONAL AGILITY & HONEST VALIDATION",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#a855f7",
         accent2: "#ec4899"
       });

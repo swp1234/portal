@@ -834,6 +834,143 @@
         }
     }
 
+    var NEXT_GUIDES_I18N = {
+        en: { kicker: 'KEEP EXPLORING', title: 'Related Guides in This Series', read: 'Read Guide →' },
+        ko: { kicker: '이어서 읽기', title: '같은 주제 추천 가이드', read: '가이드 읽기 →' },
+        zh: { kicker: '延伸阅读', title: '同主题深度指南推荐', read: '阅读指南 →' },
+        ja: { kicker: 'あわせて読む', title: '関連テーマのおすすめガイド', read: 'ガイドを読む →' },
+        es: { kicker: 'SIGUE LEYENDO', title: 'Guías Relacionadas en Español', read: 'Leer guía →' },
+        pt: { kicker: 'CONTINUE LENDO', title: 'Guias Relacionados em Português', read: 'Ler guia →' },
+        de: { kicker: 'WEITERLESEN', title: 'Passende Guides auf Deutsch', read: 'Guide lesen →' },
+        fr: { kicker: 'POUR ALLER PLUS LOIN', title: 'Guides Associés en Français', read: 'Lire le guide →' },
+        id: { kicker: 'BACAAN LANJUTAN', title: 'Panduan Terkait Lainnya', read: 'Baca Panduan →' },
+        tr: { kicker: 'OKUMAYA DEVAM ET', title: 'İlgili Rehberler', read: 'Rehbere Git →' },
+        hi: { kicker: 'आगे पढ़ें', title: 'इसी विषय से जुड़े अन्य गाइड', read: 'गाइड पढ़ें →' },
+        ru: { kicker: 'ЧИТАТЬ ДАЛЬШЕ', title: 'Похожие руководства по теме', read: 'Открыть разбор →' }
+    };
+
+    var guidesIndexPromise = null;
+
+    function initNextGuides() {
+        var pathName = window.location.pathname || '';
+        if (!/^\/portal\/blog\//i.test(pathName)) return;
+        if (/\/(?:index\.html)?$/i.test(pathName)) return;
+        if (document.querySelector('[data-bm-next-guides="1"]')) return;
+        if (typeof window.fetch !== 'function') return;
+
+        var curRel = pathName.replace(/^\/portal\/blog\//i, '');
+        var loc = getLocale();
+        var pack = NEXT_GUIDES_I18N[loc] || NEXT_GUIDES_I18N.en;
+
+        if (!guidesIndexPromise) {
+            guidesIndexPromise = window.fetch('/portal/js/focused-guides-index.json')
+                .then(function(r) { return r.ok ? r.json() : null; })
+                .catch(function() { return null; });
+        }
+
+        guidesIndexPromise.then(function(list) {
+            if (!Array.isArray(list) || !list.length) return;
+            if (document.querySelector('[data-bm-next-guides="1"]')) return;
+
+            var curItem = null;
+            for (var i = 0; i < list.length; i++) {
+                if (list[i] && list[i].u === curRel) {
+                    curItem = list[i];
+                    break;
+                }
+            }
+            var curGroup = curItem ? curItem.g : '';
+            var sameLoc = [];
+            var enFallback = [];
+            for (var j = 0; j < list.length; j++) {
+                var item = list[j];
+                if (!item || item.u === curRel) continue;
+                if (item.l === loc) sameLoc.push(item);
+                else if (item.l === 'en') enFallback.push(item);
+            }
+
+            var picks = [];
+            var seen = {};
+            function addFrom(arr, matchGroup) {
+                for (var k = 0; k < arr.length && picks.length < 3; k++) {
+                    var it = arr[k];
+                    if (seen[it.u]) continue;
+                    if (matchGroup && curGroup && it.g !== curGroup) continue;
+                    seen[it.u] = 1;
+                    picks.push(it);
+                }
+            }
+            addFrom(sameLoc, true);
+            addFrom(sameLoc, false);
+            if (picks.length < 3) addFrom(enFallback, true);
+            if (picks.length < 3) addFrom(enFallback, false);
+            if (!picks.length) return;
+
+            var sec = document.createElement('section');
+            sec.id = 'bmNextGuides';
+            sec.className = 'bm-next-guides';
+            sec.setAttribute('data-bm-next-guides', '1');
+            sec.setAttribute('aria-label', pack.title);
+
+            var kickerEl = document.createElement('span');
+            kickerEl.className = 'bm-ng-kicker';
+            kickerEl.textContent = pack.kicker;
+            var titleEl = document.createElement('h3');
+            titleEl.className = 'bm-ng-title';
+            titleEl.textContent = pack.title;
+
+            var grid = document.createElement('div');
+            grid.className = 'bm-ng-grid';
+
+            for (var p = 0; p < picks.length; p++) {
+                var gItem = picks[p];
+                var a = document.createElement('a');
+                a.className = 'bm-ng-card';
+                a.href = '/portal/blog/' + gItem.u;
+                a.setAttribute('data-ng-path', gItem.u);
+
+                var ct = document.createElement('span');
+                ct.className = 'bm-ng-card-title';
+                ct.textContent = gItem.t;
+
+                var cc = document.createElement('span');
+                cc.className = 'bm-ng-card-cta';
+                cc.textContent = pack.read;
+
+                a.appendChild(ct);
+                a.appendChild(cc);
+                (function(targetItem) {
+                    a.addEventListener('click', function() {
+                        sendEvent('blog_related_guide_click', {
+                            event_category: 'engagement',
+                            to_path: targetItem.u,
+                            topic_group: targetItem.g,
+                            surface: 'blog_next_guides'
+                        });
+                    });
+                })(gItem);
+                grid.appendChild(a);
+            }
+
+            sec.appendChild(kickerEl);
+            sec.appendChild(titleEl);
+            sec.appendChild(grid);
+
+            var shareBar = document.getElementById('bmShareBar');
+            if (shareBar && shareBar.parentNode) {
+                shareBar.parentNode.insertBefore(sec, shareBar.nextSibling);
+                return;
+            }
+            var anchor = document.querySelector('.curated-resources-card[data-bm-curated="1"]') || document.querySelector('footer');
+            if (anchor && anchor.parentNode) {
+                anchor.parentNode.insertBefore(sec, anchor);
+            } else {
+                var host = document.querySelector('article') || document.querySelector('main') || document.body;
+                if (host) host.appendChild(sec);
+            }
+        });
+    }
+
     function boot() {
         initCuratedCard();
         initStickyCta();
@@ -841,6 +978,7 @@
         initToolBridge();
         initMidArticleToolJump();
         initShareBar();
+        initNextGuides();
         initToolChromeI18n();
         initToolCalmPacer();
     }

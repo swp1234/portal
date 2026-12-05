@@ -88,13 +88,77 @@
     "title": "健康焦虑与症状搜索循环终结器 | DopaBrain",
     "heroTitle": "健康焦虑与症状搜索循环终结器",
     "heroLead": "识别5大熬夜搜症状陷阱，用温和CBT不确定性练习打破越查越慌的循环。",
-    "back": "← Wellness Lab"
+    "back": "← 心理健康实验室",
+    "skip": "跳至工具",
+    "langLabel": "语言：",
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有输入与评分 100% 仅保存在本地浏览器中。",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡 (PNG)",
+    "copyBtn": "复制内容",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "自我觉察说明：",
+    "discText": "本互动工具仅供日常自我觉察与科普参考，不构成临床诊断或医疗建议。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "kicker": "症状搜索循环 • 温和不确定性练习",
+    "chip1": "5 大求安心陷阱",
+    "chip2": "温和暂停方案",
+    "step1Badge": "第 1 步 • 评估近期搜索与反复求证频率（1 = 平静，5 = 难以停下）",
+    "step1Title": "此刻哪些习惯正在放大你的健康担忧螺旋？",
+    "inputLabel": "可选：接下来 20 分钟用什么现实活动替代搜症状（100% 本地保存）：",
+    "ctaBtn": "生成停止搜索方案",
+    "resultBadge": "第 2 步 • 你的健康焦虑降温与现实行动方案",
+    "noteTitle": "我的 20 分钟远离搜索锚点",
+    "meterLabel": "冷静视角余量",
+    "scriptTitle": "CBT 现实稳定提醒语",
+    "stepsTitle": "走出“越搜越慌”循环的 3 个实用步骤",
+    "stickyTitle": "想了解你的整体焦虑应对模式吗？",
+    "stickySub": "免费 2 分钟焦虑类型自测 • 私密即时",
+    "stickyBtn": "焦虑类型 →",
+    "copied": "已复制脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 总结卡 (PNG)！"
   },
   "ja": {
     "title": "健康不安・症状検索ループ解消 | DopaBrain",
     "heroTitle": "健康不安・症状検索ループ解消",
     "heroLead": "夜の症状検索や過剰な確認癖を落ち着かせ、穏やかな対処基準を整えます。",
-    "back": "← Wellness Lab"
+    "back": "← ウェルネスラボ",
+    "skip": "ツールへ移動",
+    "langLabel": "言語：",
+    "chip3": "100% ローカル完結",
+    "step1Sub": "入力内容と評価は 100% ブラウザ内にのみ保存されます。",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カードを保存 (PNG)",
+    "copyBtn": "コピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワークと参考文献",
+    "discTitle": "セルフケアに関するご案内：",
+    "discText": "本ツールは日常のセルフチェック用であり、医学的診断や治療に代わるものではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "kicker": "症状検索ループ • 穏やかな現実視点",
+    "chip1": "5つの再確認ワナ",
+    "chip2": "検索ストップ計画",
+    "step1Badge": "ステップ 1 • 検索・再確認サインを確認（1 = 穏やか，5 = 止まらない）",
+    "step1Title": "今、健康への不安スパイラルを強めている習慣はどれですか？",
+    "inputLabel": "任意：検索の代わりに次の20分間行う現実の行動 1つ（100%ローカル）：",
+    "ctaBtn": "検索ループ解消プランを作成",
+    "resultBadge": "ステップ 2 • あなた専用の安心バランスプラン",
+    "noteTitle": "私の20分間オフ検索アンカー",
+    "meterLabel": "穏やかな現実視点の余裕度",
+    "scriptTitle": "不安を落ち着かせる CBT 現実フレーズ",
+    "stepsTitle": "症状検索ループを抜ける3つの実践ステップ",
+    "stickyTitle": "ご自身の全体的な不安パターンも確認しませんか？",
+    "stickySub": "無料2分・不安タイプ診断 • 登録不要",
+    "stickyBtn": "不安タイプへ →",
+    "copied": "フレーズをコピーしました！",
+    "shared": "ツールURLをコピーしました！",
+    "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
     "title": "Freno de Ansiedad por Salud y Búsquedas | DopaBrain",
@@ -112,13 +176,77 @@
     "title": "Gesundheitsangst- & Such-Loop-Stopper | DopaBrain",
     "heroTitle": "Gesundheitsangst- & Such-Loop-Stopper",
     "heroLead": "Beende nächtliches Symptom-Googeln mit einem ruhigen, klaren KVT-Plan.",
-    "back": "← Wellness Lab"
+    "back": "← Mental-Wellness-Labor",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "chip3": "100% Privat (Lokal)",
+    "step1Sub": "Deine Angaben bleiben zu 100% lokal in deinem Browser.",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Grundlagen & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Tool dient der eigenen Reflexion im Alltag und ersetzt keine klinische Diagnose oder Therapie.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "kicker": "SYMPTOM-SUCHSCHLEIFE • RUHIGER REALITÄTSCHECK",
+    "chip1": "5 Rückversicherungs-Fallen",
+    "chip2": "Such-Stopp-Plan",
+    "step1Badge": "SCHRITT 1 • RÜCKVERSICHERUNGSSIGNALE PRÜFEN (1 = RUHIG, 5 = ZWANGHAFT)",
+    "step1Title": "Welche Muster nähren deine Gesundheitssorgen gerade am stärksten?",
+    "inputLabel": "Optional: Eine konkrete Aktivität ohne Suche für die nächsten 20 Min. (100% lokal):",
+    "ctaBtn": "Suchschleife durchbrechen",
+    "resultBadge": "SCHRITT 2 • DEIN RUHIGER UNSICHERHEITS- & AKTIONSPLAN",
+    "noteTitle": "Mein 20-Minuten-Anker ohne Suche",
+    "meterLabel": "Ruhiger Perspektiv-Spielraum",
+    "scriptTitle": "Geerdeter CBT-Perspektivsatz",
+    "stepsTitle": "3 bewährte Schritte raus aus der Cyberchondrie",
+    "stickyTitle": "Wie arbeitet dein allgemeines Angst-Muster?",
+    "stickySub": "Kostenloser 2-Min.-Angsttyp-Check • Privat & sofort",
+    "stickyBtn": "Angsttyp-Test →",
+    "copied": "Plan-Skript kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!"
   },
   "fr": {
     "title": "Coupe-Circuit Anxiété Santé & Recherche | DopaBrain",
     "heroTitle": "Coupe-Circuit Anxiété Santé & Recherche",
     "heroLead": "Stoppez les recherches nocturnes de symptômes grâce à un plan TCC apaisé.",
-    "back": "← Wellness Lab"
+    "back": "← Labo Bien-Être Mental",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "chip3": "100% Privé (Local)",
+    "step1Sub": "Vos réponses restent 100% locales dans votre navigateur.",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier",
+    "shareBtn": "Partager",
+    "faqTitle": "Questions Fréquentes",
+    "refTitle": "Cadres Psychologiques et Références",
+    "discTitle": "Note d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif de réflexion personnelle, et non un diagnostic clinique ou traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "kicker": "BOUCLE DE RECHERCHE • CALME FACE À L’INCERTITUDE",
+    "chip1": "5 pièges de réassurance",
+    "chip2": "Plan pause calme",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER VOS RÉFLEXES DE RECHERCHE (1 = CALME, 5 = COMPULSIF)",
+    "step1Title": "Quels réflexes alimentent la spirale d’inquiétude en ce moment ?",
+    "inputLabel": "Optionnel : 1 activité concrète sans recherche pour les 20 prochaines minutes (100% local) :",
+    "ctaBtn": "Couper la boucle de recherche",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN CALME ET RÉALISTE",
+    "noteTitle": "Mon ancre de 20 minutes hors-ligne",
+    "meterLabel": "Marge de recul apaisée",
+    "scriptTitle": "Phrase d’ancrage TCC réaliste",
+    "stepsTitle": "3 gestes concrets pour sortir de la cybercondrie",
+    "stickyTitle": "Comprendre votre profil global face à l’anxiété ?",
+    "stickySub": "Réflexion Type d’Anxiété 2 min • Gratuit & privé",
+    "stickyBtn": "Type d’anxiété →",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !"
   },
   "ru": {
     "title": "Стоп-кран для ипохондрии и поиска симптомов | DopaBrain",
@@ -149,27 +277,47 @@
   {
     "id": "symptom_search",
     "en": "Worst-Case Searching — Typing normal body sensations into search engines and reading rare outcomes",
-    "ko": "최악 검색 습관 — 사소한 신체 감각을 검색해 희귀·중증 사례까지 읽음"
+    "ko": "최악 검색 습관 — 사소한 신체 감각을 검색해 희귀·중증 사례까지 읽음",
+    "zh": "最坏情况搜索 — 把普通身体感觉输入搜索引擎并反复浏览罕见重症案例",
+    "ja": "最悪ケース検索 — 些細な体調変化を検索し、稀な重い病気の記事ばかり読んでしまう",
+    "de": "Worst-Case-Googeln — Normale Körperempfindungen googeln und bei seltenen Extremfällen hängen bleiben",
+    "fr": "Recherche du pire scénario — Taper une sensation banale en ligne et lire les cas graves rares"
   },
   {
     "id": "body_scanning",
     "en": "Hyper-Scanning — Repeatedly checking pulse, symmetry, or sensations every few minutes",
-    "ko": "반복 신체 스캔 — 맥박·통증·느낌을 몇 분 간격으로 계속 확인"
+    "ko": "반복 신체 스캔 — 맥박·통증·느낌을 몇 분 간격으로 계속 확인",
+    "zh": "高频身体扫描 — 每隔几分钟就反复检查脉搏、左右对称或细微不适",
+    "ja": "過剰ボディスキャン — 数分おきに脈拍や違和感、左右差を何度も確かめてしまう",
+    "de": "Dauer-Body-Scanning — Puls, Symmetrie oder kleinste Missempfindungen alle paar Minuten prüfen",
+    "fr": "Surveillance corporelle — Vérifier pouls, symétrie ou tensions toutes les quelques minutes"
   },
   {
     "id": "reassurance_ask",
     "en": "Reassurance Seeking — Asking friends or AI the same question hoping for 100% certainty",
-    "ko": "반복 안심 요청 — 100% 확신을 얻으려 주변이나 AI에 같은 질문을 반복"
+    "ko": "반복 안심 요청 — 100% 확신을 얻으려 주변이나 AI에 같은 질문을 반복",
+    "zh": "反复求证安心 — 不断向亲友或 AI 追问同一个问题以求 100% 确定",
+    "ja": "繰り返しの安心確認 — 100%の保証を求めて家族やAIに同じ質問を何度もしてしまう",
+    "de": "Rückversicherungs-Drang — Freunde oder KI immer wieder dasselbe fragen für 100% Sicherheit",
+    "fr": "Quête de réassurance — Poser la même question à ses proches ou à une IA pour 100% de certitude"
   },
   {
     "id": "sensations_equal_danger",
     "en": "Sensation = Danger Reflex — Interpreting benign stress cues (tension, heart rate) as catastrophe",
-    "ko": "감각=위험 자동 해석 — 피로·긴장으로 생긴 흔한 신체 반응을 심각한 이상으로 해석"
+    "ko": "감각=위험 자동 해석 — 피로·긴장으로 생긴 흔한 신체 반응을 심각한 이상으로 해석",
+    "zh": "感觉=危险反射 — 把压力导致的正常心跳加快或紧绷解读成重大隐患",
+    "ja": "感覚＝危険の即断 — ストレスや疲労による一般的な反応を重大な危機と解釈してしまう",
+    "de": "Empfindung = Gefahr — Harmlose Stresssignale (Anspannung, Puls) sofort als Katastrophe deuten",
+    "fr": "Sensation = danger — Interpréter une tension ou un pouls lié au stress comme une catastrophe"
   },
   {
     "id": "night_amplification",
     "en": "Late-Night Spiral — Worry escalating when tired and alone in quiet rooms",
-    "ko": "심야 증폭 — 피곤하고 조용한 밤 시간대에 걱정이 눈덩이처럼 불어남"
+    "ko": "심야 증폭 — 피곤하고 조용한 밤 시간대에 걱정이 눈덩이처럼 불어남",
+    "zh": "深夜担忧放大 — 疲劳且独处安静房间时，担忧瞬间呈滚雪球式扩大",
+    "ja": "深夜の不安増幅 — 疲れて静かな夜にひとりになると心配が一気に膨らむ",
+    "de": "Nacht-Verstärkung — Sorgen eskalieren, sobald man abends müde und allein im ruhigen Zimmer ist",
+    "fr": "Spirale nocturne — L’inquiétude s’amplifie le soir quand la fatigue et le silence arrivent"
   }
 ];
   var TIERS = {
@@ -189,6 +337,38 @@
       "지금 열린 증상 검색 탭을 모두 닫고 최소 24시간 검색을 보류하세요.",
       "걱정되는 증상은 메모지에 1번만 적고, 며칠 지속되거나 급하면 검색 대신 실제 병원 진료를 예약하세요.",
       "아래 60초 호흡 페이서로 긴장을 낮추세요—불안 아드레날린 자체도 가슴 답답함이나 어지럼을 유발합니다."
+    ],
+    "zhT": "症状搜索螺旋激活 — 先关掉标签页，改用理性观察窗口",
+    "jaT": "症状検索スパイラル活性中 — タブを閉じて現実的な確認枠に切り替えを",
+    "deT": "Aktive Suchschleife — Tabs schließen & ruhiges Check-in-Fenster nutzen",
+    "frT": "Spirale de recherche active — Fermer les onglets et cadrer l’observation",
+    "zhD": "搜索引擎会把耸动的最坏案例排在常见良性解释之前，制造“短暂安心→更恐慌”循环。（注：本工具仅供自我觉察，若出现新发、剧烈或紧急症状，请及时就医。）",
+    "jaD": "検索エンジンは穏やかな説明より衝撃的な最悪例を上位表示しやすく、不安を強めます。（※本ツールは自己整理用です。新規・強い・緊急の症状は必ず医療機関へご相談ください。）",
+    "deD": "Suchmaschinen ranken dramatische Extremfälle höher als harmlose Erklärungen. Hinweis: Dieses Tool dient der Selbstreflexion – klären Sie neue oder starke Beschwerden ärztlich ab.",
+    "frD": "Les moteurs classent les scénarios dramatiques avant les explications bénignes. Note : outil d’auto-réflexion uniquement ; consultez un médecin pour tout symptôme nouveau ou intense.",
+    "zhS": "“再多开十个搜索页也不会给我医学确定性，只会飙升肾上腺素。如果某个症状持续存在，我会在白天预约专业医生，而不是深夜问搜索框。”",
+    "jaS": "「検索タブを10個増やしても医学的確信は得られず、不安だけが増えます。本当に気になる症状なら深夜に検索せず、日中に専門医へ相談します。」",
+    "deS": "„Zehn weitere Tabs geben mir keine medizinische Gewissheit – sie treiben nur Adrenalin hoch. Bei anhaltenden Beschwerden frage ich ruhig eine Ärztin statt die Suchmaschine.“",
+    "frS": "« Ouvrir dix onglets de plus n’apporte aucune certitude médicale, seulement plus d’adrénaline. Si un symptôme persiste, je consulterai calmement un professionnel de santé. »",
+    "zhL": [
+      "现在就关闭所有症状搜索标签页，并约定至少 24 小时内不再搜索。",
+      "把担心在纸上只写 1 遍：若 3 天后仍在意（或属急症），改约线下门诊而非继续搜。",
+      "先用下方呼吸节拍器做 60 秒慢呼气——焦虑肾上腺素本身也会造成胸闷和头晕。"
+    ],
+    "jaL": [
+      "開いている症状検索タブをすべて閉じ、最低24時間は検索を控えてみましょう。",
+      "気になる点だけ紙に1度書き、3日後も続く場合や急を要する場合は検索ではなく受診を予約。",
+      "下の呼吸ペーサーで60秒ゆっくり吐く。不安のアドレナリン自体も胸の重さやめまいを起こします。"
+    ],
+    "deL": [
+      "Alle Symptom-Tabs sofort schließen und mindestens 24 Stunden Suchpause einlegen.",
+      "Sorge einmal auf Papier notieren: Wenn sie in 3 Tagen noch relevant ist, Arzttermin vereinbaren.",
+      "Unten 60 Sekunden ruhig ausatmen – Stress-Adrenalin selbst löst oft harmloses Engegefühl aus."
+    ],
+    "frL": [
+      "Fermez tous les onglets de recherche maintenant et reportez toute recherche de 24 heures.",
+      "Notez l’inquiétude une fois sur papier : si elle persiste à 3 jours, prenez un vrai avis médical.",
+      "Suivez 60 secondes d’expiration lente ci-dessous : l’adrénaline de stress mime souvent les tensions."
     ]
   },
   "mid": {
@@ -207,6 +387,38 @@
       "\"오후 8시 이후 증상 검색 금지\" 원칙을 세워보세요.",
       "신체 감각을 다시 확인하기 전 15분만 기다리며 다른 일에 집중해 보세요.",
       "시선을 몸 안쪽에서 바깥의 기분 좋은 활동·대화·산책으로 옮기세요."
+    ],
+    "zhT": "中度求证冲动 — 设定清晰的“夜间不搜症状”边界",
+    "jaT": "中程度の再確認サイン — 「夜の症状検索オフ」ルールを決めましょう",
+    "deT": "Mittlerer Rückversicherungs-Sog — Klare „Keine Nachtsuche“-Grenze setzen",
+    "frT": "Attrait modéré de réassurance — Fixer une règle « pas de recherche le soir »",
+    "zhD": "你能察觉何时重复检查已无益处。把健康疑问留到白天专业咨询，就能有效阻断午夜焦虑螺旋。",
+    "jaD": "確認が逆効果になる境目に気づけています。健康の疑問は日中の専門相談のみに限定すると深夜の不安を防げます。",
+    "deD": "Sie merken bereits, wann Prüfen nicht mehr hilft. Gesundheitsfragen auf den Tag zu legen verhindert nächtliche Spiralen.",
+    "frD": "Vous repérez quand la vérification n’aide plus. Réserver les questions de santé à la journée évite les spirales nocturnes.",
+    "zhS": "“一过性的身体细微感觉只是正常生理杂音，不是自动警报。”",
+    "jaS": "「一時的な体の違和感の多くは生きている身体の自然なノイズであり、自動的な緊急事態ではない。」",
+    "deS": "„Ein vorübergehendes Körpergefühl ist normales Grundrauschen, kein automatischer Notfall.“",
+    "frS": "« Une sensation corporelle passagère est un bruit physiologique normal, pas une urgence automatique. »",
+    "zhL": [
+      "建立明确规则：晚上 8 点后不再搜索任何身体症状。",
+      "想二次确认某处感觉前先等 15 分钟，观察分散注意力后是否自然减弱。",
+      "把注意力转向轻松对话、散步或阅读。"
+    ],
+    "jaL": [
+      "「夜20時以降は症状を検索しない」という明確なルールを決める。",
+      "もう一度確認したくなったら15分待ち、他のことをして薄れるか観察する。",
+      "会話・散歩・読書など意識を外へ向ける行動に切り替える。"
+    ],
+    "deL": [
+      "Klare Regel setzen: Nach 20 Uhr keine Symptome mehr googeln.",
+      "15 Minuten warten, bevor eine Empfindung erneut geprüft wird – oft verblasst sie bei Ablenkung.",
+      "Aufmerksamkeit nach außen lenken: Gespräch, Spaziergang oder Buch."
+    ],
+    "frL": [
+      "Instaurez une règle claire : aucune recherche de symptômes après 20 h.",
+      "Attendez 15 minutes avant de revérifier une sensation ; observez si elle diminue ailleurs.",
+      "Tournez l’attention vers l’extérieur : marche, discussion ou lecture apaisante."
     ]
   },
   "high": {
@@ -225,6 +437,38 @@
       "즉흥적인 인터넷 검색 대신 정기적인 건강 검진 리듬을 유지하세요.",
       "충분한 수면과 일상 스트레스 관리 습관을 이어가세요.",
       "사람의 몸은 매일 무해한 작은 신호들을 자연스럽게 낸다는 점을 기억하세요."
+    ],
+    "zhT": "理性平衡的健康视角 — 稳健照护而不陷入搜索内耗",
+    "jaT": "安定した健康観 — 検索に振り回されず落ち着いてケアできています",
+    "deT": "Geerdete Gesundheitsperspektive — Ausgewogene Fürsorge ohne Suchspirale",
+    "frT": "Regard posé sur la santé — Soin équilibré sans spirale de recherche",
+    "zhD": "你正在把理性健康管理与日常内心平静很好地结合在一起，不被网络搜索循环消耗精力。",
+    "jaD": "必要な受診と心の平穏のバランスを保ち、検索ループに時間を奪われずに過ごせています。",
+    "deD": "Sie verbinden sinnvolle Gesundheitsvorsorge mit innerer Ruhe, ohne in Suchschleifen abzurutschen.",
+    "frD": "Vous équilibrez suivi médical raisonnable et sérénité sans laisser les recherches dicter votre journée.",
+    "zhS": "“我通过规律体检、充足休息与稳定习惯，从容照护自己的身体。”",
+    "jaS": "「私は不安に振り回されず、定期的なケアと休息、安定した習慣で体を大切にする。」",
+    "deS": "„Ich sorge ruhig für meinen Körper – durch Routine-Checks, Erholung und verlässliche Gewohnheiten.“",
+    "frS": "« Je prends soin de mon corps calmement par des bilans réguliers, du repos et des habitudes stables. »",
+    "zhL": [
+      "坚持信赖的常规体检节奏，而非临时起意的网络搜索。",
+      "继续保持稳定的睡眠与日常减压习惯。",
+      "记住人体每天都会自然产生各种无害的小信号。"
+    ],
+    "jaL": [
+      "思いつきのネット検索ではなく、定期健診や信頼できる相談先を基準にする。",
+      "日々の睡眠とストレスケアのリズムを継続する。",
+      "身体は毎日さまざまな無害な揺らぎを自然に起こすことを心に留める。"
+    ],
+    "deL": [
+      "Bei verlässlichen Routine-Checks bleiben statt spontaner Online-Suche.",
+      "Täglichen Schlaf- und Stressausgleich weiter pflegen.",
+      "Sich erinnern: Körper erzeugen täglich harmlose kleine Signale."
+    ],
+    "frL": [
+      "Appuyez-vous sur des bilans réguliers plutôt que sur des recherches impulsives.",
+      "Maintenez vos habitudes de sommeil et de gestion du stress.",
+      "Gardez en tête que le corps produit chaque jour de petits signaux sans gravité."
     ]
   }
 };
@@ -237,6 +481,10 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +512,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = ax[state.lang] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +549,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +568,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +655,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "health-anxiety-reassurance-breaker",
         filename: 'dopabrain-health-anxiety-reassurance-breaker-card.png',
         badge: "SYMPTOM-SEARCH LOOP • CALM UNCERTAINTY",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#10b981",
         accent2: "#6366f1"
       });

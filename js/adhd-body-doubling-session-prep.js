@@ -88,13 +88,77 @@
     "title": "ADHD陪伴专注(Body Doubling)冲刺规划 | DopaBrain",
     "heroTitle": "ADHD陪伴专注(Body Doubling)冲刺规划",
     "heroLead": "打破独自开工拖延僵局，快速定制25分钟低阻力结伴专注冲刺。",
-    "back": "← Wellness Lab"
+    "back": "← 心理健康实验室",
+    "skip": "跳至工具",
+    "langLabel": "语言：",
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有输入与评分 100% 仅保存在本地浏览器中。",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡 (PNG)",
+    "copyBtn": "复制内容",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "自我觉察说明：",
+    "discText": "本互动工具仅供日常自我觉察与科普参考，不构成临床诊断或医疗建议。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "kicker": "ADHD 专注 • 伴学/共工作（Body Doubling）准备卡",
+    "chip1": "5 大启动卡点",
+    "chip2": "25 分钟冲刺卡",
+    "step1Badge": "第 1 步 • 检视独自开始任务时的阻力（1 = 顺畅，5 = 卡死）",
+    "step1Title": "一个人面对任务时，什么最容易让大脑卡在起跑线？",
+    "inputLabel": "可选：签到时我要宣告的 1 个具体 25 分钟产出目标（100% 本地）：",
+    "ctaBtn": "生成 25 分钟伴学冲刺方案",
+    "resultBadge": "第 2 步 • 你的 25 分钟伴学（Body Doubling）协议",
+    "noteTitle": "我的签到宣告（1 个清晰结果）",
+    "meterLabel": "启动推进势能",
+    "scriptTitle": "两句话共工作签到模板",
+    "stepsTitle": "让伴学效应真正奏效的 3 个关键动作",
+    "stickyTitle": "准备好立刻开启 25 分钟安静冲刺计时器了吗？",
+    "stickySub": "接下来打开免费番茄钟专注计时器",
+    "stickyBtn": "开始 25 分 →",
+    "copied": "已复制签到模板！",
+    "shared": "已复制链接！",
+    "savedCard": "已保存 1080×1920 总结卡 (PNG)！"
   },
   "ja": {
     "title": "ADHDボディダブリング集中セッション準備 | DopaBrain",
     "heroTitle": "ADHDボディダブリング集中セッション準備",
     "heroLead": "一人だと進まない着手の壁を25分並走スプリントで軽やかに突破します。",
-    "back": "← Wellness Lab"
+    "back": "← ウェルネスラボ",
+    "skip": "ツールへ移動",
+    "langLabel": "言語：",
+    "chip3": "100% ローカル完結",
+    "step1Sub": "入力内容と評価は 100% ブラウザ内にのみ保存されます。",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カードを保存 (PNG)",
+    "copyBtn": "コピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワークと参考文献",
+    "discTitle": "セルフケアに関するご案内：",
+    "discText": "本ツールは日常のセルフチェック用であり、医学的診断や治療に代わるものではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "kicker": "ADHD集中 • ボディダブリング開始準備",
+    "chip1": "5つの着手ブレーキ",
+    "chip2": "25分スプリントカード",
+    "step1Badge": "ステップ 1 • ひとり作業での着手摩擦を確認（1 = スムーズ、5 = 動けない）",
+    "step1Title": "ひとりで作業に向き合うとき、何が一番スタートを止めますか？",
+    "inputLabel": "任意：チェックインで宣言する25分の具体目標 1つ（100%ローカル）：",
+    "ctaBtn": "25分スプリント計画を作成",
+    "resultBadge": "ステップ 2 • 25分ボディダブリング手順",
+    "noteTitle": "チェックイン宣言（明確な1ゴール）",
+    "meterLabel": "着手スタート推進力",
+    "scriptTitle": "2行で済むコワーキング宣言文",
+    "stepsTitle": "ボディダブリングを効かせる3つのコツ",
+    "stickyTitle": "今すぐ25分の静かな集中タイマーを始めますか？",
+    "stickySub": "無料のポモドーロ集中タイマーを開く",
+    "stickyBtn": "25分開始 →",
+    "copied": "宣言文をコピーしました！",
+    "shared": "URLをコピーしました！",
+    "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
     "title": "Plan de Sesión Body Doubling (TDAH) | DopaBrain",
@@ -112,13 +176,77 @@
     "title": "ADHS Body-Doubling-Session-Planer | DopaBrain",
     "heroTitle": "ADHS Body-Doubling-Session-Planer",
     "heroLead": "Überwinde Startblockaden allein mit einem klaren 25-Minuten-Co-Working-Sprint.",
-    "back": "← Wellness Lab"
+    "back": "← Mental-Wellness-Labor",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "chip3": "100% Privat (Lokal)",
+    "step1Sub": "Deine Angaben bleiben zu 100% lokal in deinem Browser.",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Grundlagen & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Tool dient der eigenen Reflexion im Alltag und ersetzt keine klinische Diagnose oder Therapie.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "kicker": "ADHS-FOKUS • BODY-DOUBLING SESSION-PREP",
+    "chip1": "5 Start-Blockaden",
+    "chip2": "25-Min-Sprint-Karte",
+    "step1Badge": "SCHRITT 1 • ALLEIN-START-REIBUNG PRÜFEN (1 = LEICHT, 5 = BLOCKIERT)",
+    "step1Title": "Was blockiert deinen Kopf am meisten, wenn du allein arbeitest?",
+    "inputLabel": "Optional: Mein 1 konkretes 25-Minuten-Ziel für den Check-in (100% lokal):",
+    "ctaBtn": "Body-Doubling-Sprintplan erstellen",
+    "resultBadge": "SCHRITT 2 • DEIN 25-MINUTEN BODY-DOUBLING PROTOKOLL",
+    "noteTitle": "Meine Check-in-Ansage (ein klares Ziel)",
+    "meterLabel": "Start-Momentum",
+    "scriptTitle": "2-Zeilen Co-Working Check-in-Skript",
+    "stepsTitle": "3 erprobte Hebel für Body Doubling",
+    "stickyTitle": "Bereit, jetzt sofort einen ruhigen 25-Minuten-Sprint zu starten?",
+    "stickySub": "Kostenlosen Pomodoro-Fokus-Timer öffnen",
+    "stickyBtn": "25m starten →",
+    "copied": "Check-in-Text kopiert!",
+    "shared": "Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!"
   },
   "fr": {
     "title": "Préparateur Session Body Doubling (TDAH) | DopaBrain",
     "heroTitle": "Préparateur Session Body Doubling (TDAH)",
     "heroLead": "Débloquez le démarrage de tâche grâce à un sprint clair de 25 minutes accompagné.",
-    "back": "← Wellness Lab"
+    "back": "← Labo Bien-Être Mental",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "chip3": "100% Privé (Local)",
+    "step1Sub": "Vos réponses restent 100% locales dans votre navigateur.",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier",
+    "shareBtn": "Partager",
+    "faqTitle": "Questions Fréquentes",
+    "refTitle": "Cadres Psychologiques et Références",
+    "discTitle": "Note d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif de réflexion personnelle, et non un diagnostic clinique ou traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "kicker": "FOCUS TDAH • PRÉPARATION SESSION BODY-DOUBLING",
+    "chip1": "5 freins au démarrage",
+    "chip2": "Carte sprint 25 min",
+    "step1Badge": "ÉTAPE 1 • REPÉRER LA FRICTION EN SOLO (1 = FACILE, 5 = FIGÉ)",
+    "step1Title": "Qu’est-ce qui bloque le plus votre cerveau quand vous travaillez seul ?",
+    "inputLabel": "Optionnel : mon objectif concret de 25 minutes à annoncer (100% local) :",
+    "ctaBtn": "Créer mon sprint Body-Doubling",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE BODY-DOUBLING 25 MIN",
+    "noteTitle": "Ma déclaration de départ (1 livrable clair)",
+    "meterLabel": "Élan de démarrage",
+    "scriptTitle": "Message check-in en 2 lignes",
+    "stepsTitle": "3 leviers qui rendent le Body Doubling efficace",
+    "stickyTitle": "Prêt à lancer votre minuteur de 25 minutes maintenant ?",
+    "stickySub": "Ouvrir le minuteur Pomodoro gratuit",
+    "stickyBtn": "Lancer 25m →",
+    "copied": "Message copié !",
+    "shared": "Lien copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !"
   },
   "ru": {
     "title": "Подготовка сессии боди-даблинга (СДВГ) | DopaBrain",
@@ -149,27 +277,47 @@
   {
     "id": "blank_start_wall",
     "en": "Vague Task Wall — Sitting down with \"clean room\" instead of one visible micro-step",
-    "ko": "모호한 목표 장벽 — \"방 정리\"처럼 막연한 과제라 어디서 손댈지 모름"
+    "ko": "모호한 목표 장벽 — \"방 정리\"처럼 막연한 과제라 어디서 손댈지 모름",
+    "zh": "目标过于模糊 — 只写了“收拾房间”而不是一个可见的微步骤",
+    "ja": "曖昧なタスクの壁 — 「部屋を片付ける」など大きすぎて最初の1手が見えない",
+    "de": "Vage Aufgabenwand — „Zimmer aufräumen“ statt eines konkreten Mini-Schritts",
+    "fr": "Tâche trop vague — S’asseoir devant « ranger » au lieu d’une micro-étape claire"
   },
   {
     "id": "time_blindness",
     "en": "Time Blindness — Losing track of 45 minutes scrolling before opening the actual file",
-    "ko": "시간 감각 실종 — 파일 열기 전에 잠깐 딴짓하다 45분이 훌쩍 지나감"
+    "ko": "시간 감각 실종 — 파일 열기 전에 잠깐 딴짓하다 45분이 훌쩍 지나감",
+    "zh": "时间盲区 — 还没点开正事文件，先刷了 45 分钟手机也没察觉",
+    "ja": "時間盲（タイムブラインド） — ファイルを開く前に45分経っているのに気づかない",
+    "de": "Zeitblindheit — 45 Minuten scrollen, bevor die eigentliche Datei überhaupt offen ist",
+    "fr": "Cécité temporelle — Laisser filer 45 minutes avant même d’ouvrir le bon fichier"
   },
   {
     "id": "low_dopamine_chore",
     "en": "Boring Admin Drag — Paperwork, emails, or chores that offer zero immediate reward",
-    "ko": "저자극 행정 피로 — 즉각적 재미가 없는 서류·메일·청소 업무"
+    "ko": "저자극 행정 피로 — 즉각적 재미가 없는 서류·메일·청소 업무",
+    "zh": "枯燥行政阻力 — 表格、邮件或琐事毫无即时成就反馈，极难启动",
+    "ja": "退屈な事務作業の重さ — 書類・メール・雑務など即時報酬がないと動き出せない",
+    "de": "Trockener Papierkram — E-Mails, Formulare oder Routinen ohne direkten Dopamin-Anreiz",
+    "fr": "Corvée sans dopamine — E-mails ou papiers sans récompense immédiate"
   },
   {
     "id": "distraction_drift",
     "en": "Mid-Task Tab Wander — Jumping to unrelated tabs 3 minutes after starting",
-    "ko": "3분 만의 탭 이탈 — 시작하고 3분 만에 무의식적으로 다른 창을 염"
+    "ko": "3분 만의 탭 이탈 — 시작하고 3분 만에 무의식적으로 다른 창을 염",
+    "zh": "中途切走神 — 刚开头 3 分钟就忍不住跳去不相关标签页",
+    "ja": "作業中のタブ脱線 — 始めて3分で別の関係ないタブに飛んでしまう",
+    "de": "Tab-Drift mittendrin — Drei Minuten nach Start schon in fremde Tabs abbiegen",
+    "fr": "Dérive d’onglets — Sauter vers un autre onglet 3 minutes après avoir commencé"
   },
   {
     "id": "isolation_slump",
     "en": "Quiet-Room Isolation — Working alone in silence lowers gentle social accountability",
-    "ko": "단독 고립감 — 아무도 없는 공간이라 가벼운 사회적 앵커가 없음"
+    "ko": "단독 고립감 — 아무도 없는 공간이라 가벼운 사회적 앵커가 없음",
+    "zh": "独处静默低谷 — 一个人闷头坐在安静房间里缺乏温和的外部同伴感",
+    "ja": "ひとり空間の失速 — 静かな部屋で孤独に作業すると適度な緊張感が保てない",
+    "de": "Stille-Allein-Einbruch — Allein im ruhigen Zimmer fehlt ein sanfter sozialer Anker",
+    "fr": "Creux de solitude — Travailler seul en silence prive d’un léger cadre social"
   }
 ];
   var TIERS = {
@@ -189,6 +337,38 @@
       "25분 타이머를 누르기 전에 필요한 문서·탭 딱 1개만 미리 화면에 열어 두세요.",
       "지인 음소거 통화·Study-with-me 영상·카페 테이블 등 가벼운 동반 환경을 세팅하세요.",
       "25분 뒤 완벽히 못 끝냈더라도 착수 장벽을 깼다는 사실 자체를 체크아웃으로 축하하세요."
+    ],
+    "zhT": "单人启动阻力高 — 用“2 分钟签到 + 25 分钟并行”破冰",
+    "jaT": "ひとり着手の摩擦が高い状態 — 「2分宣言＋25分並走」で動かそう",
+    "deT": "Hohe Start-Reibung — 2-Min-Check-in + 25 Min. Parallel-Arbeit nutzen",
+    "frT": "Forte friction solo — Utiliser un check-in 2 min + 25 min en parallèle",
+    "zhD": "“伴学效应（Body Doubling）”通过一个不带评判的温和陪伴感，同时降低启动阻力和时间盲区——无论静音连麦朋友、咖啡馆角落还是线上自习室都有效。",
+    "jaD": "ボディダブリングは、評価されない穏やかな「誰かの存在感」で着手ハードルと時間感覚のズレを和らげます。通話ミュートやカフェ、作業配信でも機能します。",
+    "deD": "Body Doubling liefert einen ruhigen, wertfreien sozialen Anker gegen Start-Blockaden und Zeitblindheit – per Stumm-Call, im Café oder im Co-Working-Stream.",
+    "frD": "Le Body Doubling fournit un repère social doux et sans jugement qui réduit la friction et la perte de notion du temps (appel muet, café, session en ligne).",
+    "zhS": "“嗨！接下来 25 分钟我只做【这 1 件具体小事】。30 分时回来发个完成表情签到！”",
+    "jaS": "「これから25分間、私のゴールは【この具体的な1つ】だけ。終わったら進捗スタンプで戻ってきます！」",
+    "deS": "„Hey! Mein EINZIGES Ziel für die nächsten 25 Min. ist [konkrete Aufgabe]. Um :30 melde ich kurz den Stand!“",
+    "frS": "« Salut ! Pour les 25 prochaines minutes mon UNIQUE objectif est [tâche concrète]. Je fais signe à la fin ! »",
+    "zhL": [
+      "按下 25 分钟计时器前，只打开这 1 件事所需的单个窗口或文档。",
+      "搭配静音连麦伙伴、Study-with-me 直播或咖啡馆座位，借用安静陪伴感稳住专注。",
+      "第 25 分钟准时收尾打卡——哪怕只完成 60%，也已经打破拖延高墙。"
+    ],
+    "jaL": [
+      "25分タイマーを押す前に、必要な1ファイル／1タブだけ開いて他を閉じる。",
+      "ミュート通話の相手、作業配信、またはカフェの席で静かな並走感をつくる。",
+      "25分で必ず一区切りして報告する——60%進んだだけでも先延ばしの壁は突破済み。"
+    ],
+    "deL": [
+      "Vor dem Start des 25-Min-Timers NUR das eine benötigte Dokument bzw. den einen Tab öffnen.",
+      "Mit stummem Partner, Study-Stream oder im Café arbeiten für sanfte Präsenz.",
+      "Nach 25 Min. kurz auschecken – selbst 60% Fortschritt brechen die Aufschiebe-Mauer."
+    ],
+    "frL": [
+      "Avant de lancer le chrono de 25 min, n’ouvrez QUE le document ou l’onglet nécessaire.",
+      "Travaillez avec un binôme en sourdine, un stream d’étude ou dans un café.",
+      "Faites le point à la 25e minute : même 60 % d’avancement brise le blocage."
     ]
   },
   "mid": {
@@ -207,6 +387,38 @@
       "25분 안에 분명히 손에 잡히는 분량으로 목표를 작게 자르세요.",
       "5분 휴식 전까지 스마트폰은 손이 닿지 않는 곳에 두세요.",
       "25분 집중 2세트를 5분 스트레칭을 사이에 두고 이어서 진행하세요."
+    ],
+    "zhT": "轻度中途走神 — 加一个可见倒计时与中点报备",
+    "jaT": "中程度の脱線傾向 — 見えるタイマーと終了メッセージを追加しよう",
+    "deT": "Mittlerer Drift — Sichtbaren Countdown & Kurz-Check ergänzen",
+    "frT": "Dérive modérée — Ajouter un chrono visible et un point rapide",
+    "zhD": "只要目标具体你就能开工；配一个放在视野里的倒计时器，就能防止做到一半跑去刷网页。",
+    "jaD": "ゴールが具体的になれば動き出せます。目に入るタイマーと終了報告で途中のタブ脱線を防げます。",
+    "deD": "Ist das Ziel konkret, kommen Sie ins Rollen; ein sichtbarer Timer verhindert Tab-Abweichungen mittendrin.",
+    "frD": "Une fois l’objectif concret, vous démarrez bien ; un chrono visible évite de dériver en cours de route.",
+    "zhS": "“只开 1 个标签页，25 分钟可见倒计时，响铃时发一句简短报备。”",
+    "jaS": "「タブは1つ、見える25分タイマー、鳴ったら一言チェックアウト。」",
+    "deS": "„Ein offener Tab, 25 sichtbare Minuten, kurzes Zeichen beim Klingeln.“",
+    "frS": "« Un seul onglet, 25 minutes visibles, un mot rapide quand ça sonne. »",
+    "zhL": [
+      "把目标再缩小一点，确保它明显能塞进 25 分钟内。",
+      "把手机放到伸手够不到的位置，直到 5 分钟休息再看。",
+      "连做两个 25 分钟块，中间穿插 5 分钟起身拉伸。"
+    ],
+    "jaL": [
+      "25分以内に余裕で収まるサイズまで目標を小さく削る。",
+      "5分休憩が来るまでスマホは手の届かない場所に置く。",
+      "25分ブロックを2本続け、間に5分のストレッチを挟む。"
+    ],
+    "deL": [
+      "Ziel so klein schneiden, dass es locker in 25 Minuten passt.",
+      "Handy bis zur 5-Minuten-Pause außer Griffweite legen.",
+      "Zwei 25-Minuten-Blöcke mit 5 Min. Dehnen dazwischen koppeln."
+    ],
+    "frL": [
+      "Réduisez la cible pour qu’elle tienne aisément en 25 minutes.",
+      "Posez le téléphone hors de portée jusqu’à la pause de 5 minutes.",
+      "Enchaînez deux blocs de 25 minutes séparés par 5 minutes d’étirements."
     ]
   },
   "high": {
@@ -225,6 +437,38 @@
       "매주 귀찮은 서류·정리는 금요일 1시간 바디 더블링에 몰아 처리하세요.",
       "집중 메이트와 짧은 완료 소감을 나누며 리듬을 즐기세요.",
       "깔끔하게 끝낸 뒤의 홀가분한 저녁을 만끽하세요."
+    ],
+    "zhT": "执行流顺畅 — 把伴学留作枯燥杂务的加速器",
+    "jaT": "安定した実行フロー — 退屈な事務作業日のブーストに活用しよう",
+    "deT": "Starker Umsetzungsflow — Body Doubling als Bonus-Turbo nutzen",
+    "frT": "Bon élan d’exécution — Garder le Body Doubling pour les corvées",
+    "zhD": "你的自我启动肌群很稳健。把伴学冲刺专门留给不想碰的报销、邮件和琐事日，会既轻松又高效。",
+    "jaD": "自力で始める力は安定しています。ボディダブリングは気が乗らない事務作業を軽く片づけるブーストとして使いましょう。",
+    "deD": "Ihre Selbststart-Muskeln sind stabil. Heben Sie sich Body Doubling gezielt für trockene Admin-Tage auf.",
+    "frD": "Votre capacité d’amorçage est solide. Réservez ces sessions aux journées de paperasse pénible.",
+    "zhS": "“温和的同伴在场感，能把枯燥杂务变成轻松的 25 分钟小胜利。”",
+    "jaS": "「静かな並走の場があれば、退屈な雑務も25分の気持ちよい達成に変わる。」",
+    "deS": "„Parallele Präsenz verwandelt trockene Pflichten in leichte 25-Minuten-Siege.“",
+    "frS": "« La présence en parallèle transforme les corvées en victoires faciles de 25 minutes. »",
+    "zhL": [
+      "把每周繁琐账单/文档打包进每周五 1 小时的伴学冲刺。",
+      "和同频伙伴分享小进展，保持轻快节奏。",
+      "做完后享受整洁桌面与毫无心理负担的夜晚。"
+    ],
+    "jaL": [
+      "週次の細かな事務処理は金曜1時間のボディダブリング枠にまとめる。",
+      "仲間と小さな完了を共有して勢いを楽しく保つ。",
+      "終えたあとの片づいた机と気楽な夜を楽しむ。"
+    ],
+    "deL": [
+      "Wöchentlichen Papierkram in einer gemeinsamen Freitags-Stunde bündeln.",
+      "Kleine Etappensiege mit einem Buddy teilen.",
+      "Danach den freien Schreibtisch und ruhigen Abend genießen."
+    ],
+    "frL": [
+      "Regroupez l’administratif hebdomadaire sur un créneau fixe le vendredi.",
+      "Partagez vos petites victoires avec un binôme.",
+      "Profitez ensuite d’un bureau dégagé et d’une soirée libre."
     ]
   }
 };
@@ -237,6 +481,10 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +512,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = ax[state.lang] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +549,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +568,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +655,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "adhd-body-doubling-session-prep",
         filename: 'dopabrain-adhd-body-doubling-session-prep-card.png',
         badge: "ADHD FOCUS • BODY-DOUBLING SESSION PREP",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#8b5cf6",
         accent2: "#06b6d4"
       });

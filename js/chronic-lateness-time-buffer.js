@@ -88,13 +88,77 @@
     "title": "时间盲症与现实出发缓冲时间规划器 | DopaBrain",
     "heroTitle": "时间盲症与现实出发缓冲时间规划器",
     "heroLead": "补齐找钥匙与停车等隐形过渡时间，用倒推闹钟告别总是迟到10分钟。",
-    "back": "← Wellness Lab"
+    "back": "← 心理健康实验室",
+    "skip": "跳至工具",
+    "langLabel": "语言：",
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有输入与评分 100% 仅保存在本地浏览器中。",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡 (PNG)",
+    "copyBtn": "复制内容",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "自我觉察说明：",
+    "discText": "本互动工具仅供日常自我觉察与科普参考，不构成临床诊断或医疗建议。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "kicker": "执行功能 • ADHD 时间盲区与出门倒推缓冲器",
+    "chip1": "5 大时间黑洞",
+    "chip2": "倒推缓冲法则",
+    "step1Badge": "第 1 步 • 检视出门前的隐形时间漏斗（1 = 准时，5 = 总是赶着出门）",
+    "step1Title": "每次出门前，那神秘消失的 12 分钟都漏去哪了？",
+    "inputLabel": "可选：下一次预约时间与真正“穿好鞋出门”的死线（100% 本地）：",
+    "ctaBtn": "生成倒推式出门缓冲方案",
+    "resultBadge": "第 2 步 • 抗“计划谬误”出门安全协议",
+    "noteTitle": "我的硬性“关门出发”时间线",
+    "meterLabel": "赴约从容度",
+    "scriptTitle": "最后 15 分钟零新任务铁律",
+    "stepsTitle": "改善时间盲区与出门匆忙的 3 个快招",
+    "stickyTitle": "需要一个看得见的倒计时时钟让准备时间更直观吗？",
+    "stickySub": "打开免费可视化倒计时器",
+    "stickyBtn": "打开时钟 →",
+    "copied": "已复制铁律！",
+    "shared": "已复制链接！",
+    "savedCard": "已保存 1080×1920 总结卡 (PNG)！"
   },
   "ja": {
     "title": "時間盲・遅刻グセ解消の逆算バッファ設計 | DopaBrain",
     "heroTitle": "時間盲・遅刻グセ解消の逆算バッファ設計",
     "heroLead": "鍵・駐車・移動の見えない15分を逆算し、余裕ある出発リズムを作ります。",
-    "back": "← Wellness Lab"
+    "back": "← ウェルネスラボ",
+    "skip": "ツールへ移動",
+    "langLabel": "言語：",
+    "chip3": "100% ローカル完結",
+    "step1Sub": "入力内容と評価は 100% ブラウザ内にのみ保存されます。",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カードを保存 (PNG)",
+    "copyBtn": "コピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワークと参考文献",
+    "discTitle": "セルフケアに関するご案内：",
+    "discText": "本ツールは日常のセルフチェック用であり、医学的診断や治療に代わるものではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "kicker": "実行機能 • 時間盲と出発バッファ設計",
+    "chip1": "5つの時間ロス",
+    "chip2": "逆算バッファ法",
+    "step1Badge": "ステップ 1 • 出発前の時間漏れを確認（1 = 余裕、5 = 毎回バタバタ）",
+    "step1Title": "出かける直前、消える12分間はどこへ漏れていますか？",
+    "inputLabel": "任意：次の予定と「靴を履いてドアを出る」時刻（100%ローカル）：",
+    "ctaBtn": "逆算出発バッファを作成",
+    "resultBadge": "ステップ 2 • 計画錯誤を防ぐ出発プロトコル",
+    "noteTitle": "絶対の「ドアを出る」デッドライン",
+    "meterLabel": "到着時の心の余裕度",
+    "scriptTitle": "出発15分前の「新タスク禁止」ルール",
+    "stepsTitle": "時間盲とギリギリ出発を直す3つの工夫",
+    "stickyTitle": "残り時間が視覚でわかるタイマーを使いますか？",
+    "stickySub": "無料のビジュアルタイマーを開く",
+    "stickyBtn": "タイマーへ →",
+    "copied": "ルールをコピーしました！",
+    "shared": "URLをコピーしました！",
+    "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
     "title": "Planificador de Margen de Salida contra la Ceguera Temporal | DopaBrain",
@@ -112,13 +176,77 @@
     "title": "Zeitblindheit & Realistischer Abfahrts-Puffer-Planer | DopaBrain",
     "heroTitle": "Zeitblindheit & Realistischer Abfahrts-Puffer-Planer",
     "heroLead": "Beende chronisches Zuspätkommen mit Rückwärts-Planung und +15-Min-Übergangspuffer.",
-    "back": "← Wellness Lab"
+    "back": "← Mental-Wellness-Labor",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "chip3": "100% Privat (Lokal)",
+    "step1Sub": "Deine Angaben bleiben zu 100% lokal in deinem Browser.",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Grundlagen & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Tool dient der eigenen Reflexion im Alltag und ersetzt keine klinische Diagnose oder Therapie.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "kicker": "EXEKUTIVE FUNKTION • ZEITBLINDHEIT & ABFAHRTSPUFFER",
+    "chip1": "5 Zeitfallen",
+    "chip2": "Rückwärts-Puffer",
+    "step1Badge": "SCHRITT 1 • ABFAHRTS-ZEITLECKS PRÜFEN (1 = PÜNKTLICH, 5 = IMMER GEHETZT)",
+    "step1Title": "Wo verschwinden vor dem Losgehen die versteckten 12 Minuten?",
+    "inputLabel": "Optional: Mein nächster Termin & echte „Schuhe-an“-Startzeit (100% lokal):",
+    "ctaBtn": "Rückwärts-Abfahrtspuffer erstellen",
+    "resultBadge": "SCHRITT 2 • DEIN PLANUNGSFEHLER-SICHERES PROTOKOLL",
+    "noteTitle": "Meine harte „Tür-zu“-Zeit",
+    "meterLabel": "Ankunfts-Gelassenheit",
+    "scriptTitle": "Keine-letzte-Aufgabe-Regel",
+    "stepsTitle": "3 schnelle Tricks gegen Zeitblindheit & Hetze",
+    "stickyTitle": "Hilft dir ein gut sichtbarer Countdown beim Vorbereiten?",
+    "stickySub": "Kostenlosen Countdown-Timer öffnen",
+    "stickyBtn": "Timer öffnen →",
+    "copied": "Regel kopiert!",
+    "shared": "Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!"
   },
   "fr": {
     "title": "Planificateur Marge de Départ & Cécité Temporelle | DopaBrain",
     "heroTitle": "Planificateur Marge de Départ & Cécité Temporelle",
     "heroLead": "Stoppez les retards de 10 min en ajoutant les transitions cachées à rebours.",
-    "back": "← Wellness Lab"
+    "back": "← Labo Bien-Être Mental",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "chip3": "100% Privé (Local)",
+    "step1Sub": "Vos réponses restent 100% locales dans votre navigateur.",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier",
+    "shareBtn": "Partager",
+    "faqTitle": "Questions Fréquentes",
+    "refTitle": "Cadres Psychologiques et Références",
+    "discTitle": "Note d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif de réflexion personnelle, et non un diagnostic clinique ou traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "kicker": "FONCTIONS EXÉCUTIVES • CÉCITÉ TEMPORELLE & MARGE DE DÉPART",
+    "chip1": "5 pièges temporels",
+    "chip2": "Marge inversée",
+    "step1Badge": "ÉTAPE 1 • REPÉRER VOS FUITES DE TEMPS (1 = À L’HEURE, 5 = TOUJOURS PRESSÉ)",
+    "step1Title": "Où disparaissent les 12 minutes cachées avant chaque départ ?",
+    "inputLabel": "Optionnel : mon prochain rendez-vous et l’heure réelle de sortie (100% local) :",
+    "ctaBtn": "Calculer ma marge de départ",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE ANTI-RETARD",
+    "noteTitle": "Mon heure limite ferme « porte fermée »",
+    "meterLabel": "Sérénité à l’arrivée",
+    "scriptTitle": "Règle zéro nouvelle tâche à -15 min",
+    "stepsTitle": "3 astuces rapides contre la course de dernière minute",
+    "stickyTitle": "Besoin d’un compte à rebours visuel pendant vos préparatifs ?",
+    "stickySub": "Ouvrir le minuteur visuel gratuit",
+    "stickyBtn": "Minuteur →",
+    "copied": "Règle copiée !",
+    "shared": "Lien copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !"
   },
   "ru": {
     "title": "Планировщик запаса времени выхода при «слепоте ко времени» | DopaBrain",
@@ -149,27 +277,47 @@
   {
     "id": "best_case_commute",
     "en": "Best-Case Traffic Math — Using the fastest-ever 20-min drive instead of real 32-min average",
-    "ko": "최단 기록 기준 계산 — 평소 32분 걸리는 길을 역대 최단 20분으로 계산함"
+    "ko": "최단 기록 기준 계산 — 평소 32분 걸리는 길을 역대 최단 20분으로 계산함",
+    "zh": "按最理想路况估算 — 总拿最快一次 20 分钟算时间，而不是平均 32 分钟",
+    "ja": "最短記録で計算 — 平均32分ではなく、一番早かった20分を基準にしてしまう",
+    "de": "Best-Case-Fahrtzeit — Mit dem Rekordwert von 20 Min. statt realer 32 Min. rechnen",
+    "fr": "Calcul idéal — Compter 20 min de trajet record au lieu des 32 min habituelles"
   },
   {
     "id": "one_more_task_trap",
     "en": "\"Just 2 Minutes\" Trap — Starting dishes or an email 6 minutes before leaving",
-    "ko": "출발 직전 딴짓 — 나가기 6분 전에 갑자기 메일 답장이나 정리를 시작함"
+    "ko": "출발 직전 딴짓 — 나가기 6분 전에 갑자기 메일 답장이나 정리를 시작함",
+    "zh": "“只要 2 分钟”陷阱 — 出门前 6 分钟还要顺手洗碗或回一封邮件",
+    "ja": "「あと2分だけ」の罠 — 出発6分前に洗い物やメール返信を始めてしまう",
+    "de": "„Nur 2 Minuten“-Falle — 6 Min. vor Abfahrt noch schnell abspülen oder mailen",
+    "fr": "Piège du « juste 2 min » — Lancer la vaisselle ou un e-mail 6 min avant de partir"
   },
   {
     "id": "invisible_transitions",
     "en": "Invisible Transition Minutes — Forgetting keys, elevator, parking, and walking to the door",
-    "ko": "전환 시간 누락 — 신발·열쇠·엘리베이터·주차 후 도보 10분을 계산에서 뺌"
+    "ko": "전환 시간 누락 — 신발·열쇠·엘리베이터·주차 후 도보 10분을 계산에서 뺌",
+    "zh": "隐形衔接耗时 — 漏算找钥匙、等电梯、停车和走到门口的时间",
+    "ja": "見えない移動ロス — 鍵探し・エレベーター待ち・駐車・徒歩の分数を抜かす",
+    "de": "Unsichtbare Übergänge — Schlüssel, Aufzug, Parken und Fußweg vergessen",
+    "fr": "Transitions invisibles — Oublier clés, ascenseur, stationnement et marche d’entrée"
   },
   {
     "id": "clock_blind_prep",
     "en": "No Mid-Prep Checkpoint — Getting ready without a 15-minute warning chime",
-    "ko": "중간 알림 부재 — 15분 전 경고음 없이 준비하다 시계 보고 깜짝 놀람"
+    "ko": "중간 알림 부재 — 15분 전 경고음 없이 준비하다 시계 보고 깜짝 놀람",
+    "zh": "缺少中段提醒铃 — 准备过程中没有“提前 15 分钟停手”声音提示",
+    "ja": "準備中のアラーム不在 — 15分前の「作業ストップ通知」なしで支度してしまう",
+    "de": "Ohne Vorwarn-Signal — Sich fertig machen ohne 15-Minuten-Warnton",
+    "fr": "Préparation sans repère — Se préparer sans alarme de rappel à -15 minutes"
   },
   {
     "id": "waiting_boredom_dread",
     "en": "Fear of Arriving Early — Delaying departure to avoid 5 minutes of quiet waiting",
-    "ko": "일찍 도착 거부감 — 5분 먼저 기다리는 게 지루해 일부러 늦게 출발함"
+    "ko": "일찍 도착 거부감 — 5분 먼저 기다리는 게 지루해 일부러 늦게 출발함",
+    "zh": "抗拒早到等待 — 为了不想早到干等 5 分钟，下意识拖延出门",
+    "ja": "早着きへの退屈感 — 5分待つのが退屈で、無意識に出発を遅らせてしまう",
+    "de": "Angst vor dem Warten — Abfahrt verzögern, um nicht 5 Min. ruhig warten zu müssen",
+    "fr": "Peur d’attendre tôt — Retarder le départ pour éviter 5 minutes d’attente calme"
   }
 ];
   var TIERS = {
@@ -189,6 +337,38 @@
       "지도 앱 소요 시간에 신발·주차·도보 전환 버퍼로 무조건 +15분을 더하세요.",
       "알람 2개를 이름으로 고정하세요: \"모든 일 중단·짐 챙기기(-20분)\", \"지금 현관문 통과(-5분)\".",
       "일찍 도착했을 때 즐길 팟캐스트·전자책·커피 루틴을 준비해 10분 여유를 보상으로 바꾸세요."
+    ],
+    "zhT": "明显时间盲区 — 固定加 +15 分钟衔接缓冲与两道闹钟",
+    "jaT": "強い時間盲傾向 — ＋15分の移動バッファと2段階アラームを追加しよう",
+    "deT": "Starke Zeitblindheit — +15 Min. Übergangspuffer & 2 Signaltöne fest einbauen",
+    "frT": "Forte cécité temporelle — Ajouter +15 min de marge et 2 alarmes",
+    "zhD": "卡纳曼与特沃斯基的“计划谬误”研究表明，大脑天然按理想情况估算并忽略衔接摩擦（钥匙、电梯、停车）。从“早到 10 分钟听播客”倒推就能彻底告别赶路焦虑。",
+    "jaD": "カーネマン＆トベルスキーの「計画錯誤」研究では、脳は移行の手間（鍵・エレベーター・駐車）を省いて最短見積もりしがちです。「10分前に着いて音声を聴く」前提で逆算しましょう。",
+    "deD": "Kahneman & Tverskys „Planungsfehlschluss“ zeigt: Unser Gehirn unterschätzt Übergänge (Schlüssel, Parken, Aufzug). Rückwärts planen ab „10 Min. früher da mit Podcast“ nimmt jeden Stress.",
+    "frD": "Le biais de planification (Kahneman & Tversky) fait oublier les frictions (clés, parking, ascenseur). Planifier pour « arriver 10 min tôt avec un podcast » élimine le stress.",
+    "zhS": "“最后 15 分钟严禁开新任务——我宁可早到安静看 8 分钟书，也不要气喘吁吁地一路狂奔。”",
+    "jaS": "「出発前15分は新しいタスク禁止。息を切らして走るより、8分早く着いて落ち着いて過ごす。」",
+    "deS": "„Keine neue Aufgabe in den letzten 15 Minuten – lieber 8 Min. ruhig früher lesen als außer Atem sprinten.“",
+    "frS": "« Zéro nouvelle tâche dans les 15 dernières minutes : je préfère lire 8 min d’avance au calme que courir essoufflé. »",
+    "zhL": [
+      "在所有导航预估通勤时间上直接固定加 +15 分钟（穿鞋、钥匙、停车与进楼）。",
+      "设置 2 个带标签闹钟：“停下所有事打包”（-20 分）和“立刻关门出发”（-5 分）。",
+      "包里带一份早到 10 分钟的小奖励（书、播客或咖啡），让早到变成享受。"
+    ],
+    "jaL": [
+      "ナビの所要時間に一律＋15分（靴・鍵・駐車・徒歩）を上乗せする。",
+      "スマホに2つのラベル付きアラームを設定：「作業終了・支度」（-20分）と「今すぐドアを出る」（-5分）。",
+      "10分早く着いたとき用の楽しみ（本・ポッドキャスト・飲み物）を鞄に入れておく。"
+    ],
+    "deL": [
+      "Auf jede Navi-Fahrtzeit pauschal +15 Min. für Schuhe, Schlüssel, Parken & Weg aufschlagen.",
+      "Zwei beschriftete Handy-Alarme stellen: „Alles stoppen & packen“ (-20 Min.) und „Tür ZU!“ (-5 Min.).",
+      "Eine kleine 10-Minuten-Belohnung für frühes Ankommen einpacken (Buch, Podcast, Kaffee)."
+    ],
+    "frL": [
+      "Ajoutez +15 min fixes à chaque temps GPS (clés, chaussures, parking, marche).",
+      "Réglez 2 alarmes nommées : « Tout stopper & préparer » (-20 min) et « Sortir MAINTENANT » (-5 min).",
+      "Emportez un petit plaisir de 10 min (livre, podcast) pour apprécier d’arriver en avance."
     ]
   },
   "mid": {
@@ -207,6 +387,38 @@
       "지갑·열쇠·이어폰을 현관 앞 트레이 한 곳에 고정하세요.",
       "최단 기록이 아닌 평균 소요 시간으로 출발 시각을 잡으세요.",
       "모든 미팅·외출 앞 10분은 빈 완충 블록으로 비워 두세요."
+    ],
+    "zhT": "偶尔踩点赶路 — 提前放好随身包与 15 分钟提示铃",
+    "jaT": "ときどきギリギリ型 — 前夜の準備と15分前アラームで余裕を",
+    "deT": "Gelegentliche Hektik — Tasche vorpacken & 15-Min-Alarm setzen",
+    "frT": "Course occasionnelle — Préparer le sac et fixer une alarme -15 min",
+    "zhD": "你的时间把握接近准确；只要省去最后 5 分钟翻找钥匙钱包的慌乱，出门就会从容得多。",
+    "jaD": "時間感覚はかなり合っています。直前5分の鍵・財布探しをなくすだけで出発がぐっと楽になります。",
+    "deD": "Ihr Timing passt fast; entfällt das 5-Minuten-Suchen nach Schlüssel/Portemonnaie, wird der Start mühelos.",
+    "frD": "Votre timing est presque bon ; supprimer les 5 min à chercher clés et portefeuille suffit.",
+    "zhS": "“前晚就把包和钥匙放门口；提前 15 分钟停下手头新事。”",
+    "jaS": "「鍵と鞄は前夜に玄関へ。15分前には新しいことを始めない。」",
+    "deS": "„Schlüssel und Tasche abends an die Tür; 15 Minuten vorher nichts Neues starten.“",
+    "frS": "« Clés et sac près de la porte la veille ; aucune nouvelle tâche 15 min avant. »",
+    "zhL": [
+      "在玄关固定放一个托盘集中放钱包、钥匙和耳机。",
+      "用日常真实平均耗时，不要用顺畅特例耗时。",
+      "每次会议或出门前都在日历里多留 10 分钟缓冲。"
+    ],
+    "jaL": [
+      "玄関のトレイ1か所に財布・鍵・イヤホンをまとめる。",
+      "最速タイムではなく普段の平均所要時間で予定を組む。",
+      "予定や外出の前に10分の余白ブロックを入れておく。"
+    ],
+    "deL": [
+      "Portemonnaie, Schlüssel und Ladekabel in einer Schale am Ausgang sammeln.",
+      "Realistische Durchschnitts-Fahrtzeit statt Bestwert verwenden.",
+      "Vor jedem Termin 10 Minuten Kalenderpuffer einplanen."
+    ],
+    "frL": [
+      "Regroupez clés, portefeuille et écouteurs sur un plateau près de l’entrée.",
+      "Basez-vous sur la durée moyenne réelle, jamais sur le meilleur trajet.",
+      "Gardez une marge de 10 min dans l’agenda avant chaque rendez-vous."
     ]
   },
   "high": {
@@ -225,6 +437,38 @@
       "5~10분 먼저 도착하는 기분 좋은 여유를 계속 누리세요.",
       "먼저 도착한 몇 분은 메일 확인 대신 조용한 호흡으로 쓰세요.",
       "여럿이 움직일 때도 넉넉한 전환 버퍼를 자연스럽게 제안해 보세요."
+    ],
+    "zhT": "从容准时节奏 — 留有充裕缓冲时间",
+    "jaT": "穏やかで余裕のあるペース — 心地よい時間マージンを維持",
+    "deT": "Ruhiger, pünktlicher Rhythmus — Großzügiges Zeitpolster",
+    "frT": "Rythme calme et ponctuel — Belle marge de sérénité",
+    "zhD": "不慌不忙地抵达能保护你的神经系统，也为每次会面定下沉稳基调。",
+    "jaD": "余裕を持って到着することで自律神経が守られ、どんな予定も落ち着いて始められます。",
+    "deD": "Ungehetztes Ankommen schützt Ihr Nervensystem und setzt einen ruhigen Ton für jeden Termin.",
+    "frD": "Arriver sans courir protège votre système nerveux et installe un climat calme.",
+    "zhS": "“从容抵达，深呼一口气，清晰开始。”",
+    "jaS": "「落ち着いて着き、ひと呼吸して、クリアに始める。」",
+    "deS": "„Ruhig ankommen, einmal durchatmen, klar beginnen.“",
+    "frS": "« Arriver posé, respirer un instant, commencer avec clarté. »",
+    "zhL": [
+      "继续享受抵达后 5–10 分钟的从容缓冲。",
+      "把早到的几分钟用来安静呼吸，而非焦急刷收件箱。",
+      "组织多人聚会时温柔地带动大家预留合理缓冲。"
+    ],
+    "jaL": [
+      "到着後の5〜10分のゆとり時間を引き続き大切にする。",
+      "早く着いた数分はスマホチェックではなく静かな呼吸に使う。",
+      "友人との待ち合わせでも無理のない時間設定を優しく提案する。"
+    ],
+    "deL": [
+      "Weiterhin 5–10 Minuten ruhige Ankunftszeit genießen.",
+      "Die frühen Minuten zum Durchatmen statt hektischem Mail-Check nutzen.",
+      "Bei Gruppenplänen sanft realistische Puffer vorschlagen."
+    ],
+    "frL": [
+      "Continuez à savourer vos 5–10 min de marge à l’arrivée.",
+      "Utilisez ces minutes calmes pour respirer plutôt que vérifier vos e-mails.",
+      "Partagez gentiment des horaires réalistes lors des sorties de groupe."
     ]
   }
 };
@@ -237,6 +481,10 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +512,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = ax[state.lang] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +549,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +568,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +655,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "chronic-lateness-time-buffer",
         filename: 'dopabrain-chronic-lateness-time-buffer-card.png',
         badge: "EXECUTIVE FUNCTION • ADHD TIME-BLINDNESS & DEPARTURE BUFFER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#8b5cf6",
         accent2: "#f59e0b"
       });

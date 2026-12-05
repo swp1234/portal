@@ -88,13 +88,77 @@
     "title": "报复性熬夜与自由时间找回计划 | DopaBrain",
     "heroTitle": "报复性熬夜与自由时间找回计划",
     "heroLead": "排查白天5大自主感缺失，在晚10点前夺回无负罪感的专属放松时间。",
-    "back": "← Wellness Lab"
+    "back": "← 心理健康实验室",
+    "skip": "跳至工具",
+    "langLabel": "语言：",
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有输入与评分 100% 仅保存在本地浏览器中。",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡 (PNG)",
+    "copyBtn": "复制内容",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "自我觉察说明：",
+    "discText": "本互动工具仅供日常自我觉察与科普参考，不构成临床诊断或医疗建议。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "kicker": "报复性熬夜 • 自主感夺回重塑",
+    "chip1": "5 大自主缺口",
+    "chip2": "白天闲暇置换",
+    "step1Badge": "第 1 步 • 觉察为什么深夜让人舍不得睡（1 = 很少，5 = 每晚如此）",
+    "step1Title": "是什么让你即使困倦也觉得熬夜格外“解压”？",
+    "inputLabel": "可选：明天晚上 10 点前我优先预留的 25 分钟“只属于我”时光（100% 本地）：",
+    "ctaBtn": "生成熬夜夺回计划",
+    "resultBadge": "第 2 步 • 自主感优先的睡前恢复方案",
+    "noteTitle": "我受保护的 22:00 前专属 25 分钟",
+    "meterLabel": "白天自主感与睡眠和谐度",
+    "scriptTitle": "温柔收尾许可语",
+    "stepsTitle": "温和告别报复性熬夜的 3 个动作",
+    "stickyTitle": "想用 15 分钟舒缓助眠音替代无限短视频吗？",
+    "stickySub": "打开免费白噪音与睡眠混音器",
+    "stickyBtn": "助眠混音 →",
+    "copied": "已复制计划！",
+    "shared": "已复制链接！",
+    "savedCard": "已保存 1080×1920 总结卡 (PNG)！"
   },
   "ja": {
     "title": "リベンジ夜更かし＆自由時間リカバリー | DopaBrain",
     "heroTitle": "リベンジ夜更かし＆自由時間リカバリー",
     "heroLead": "日中の5つの自律性不足を整理し、睡眠を削らず22時前に自由時間を取り戻します。",
-    "back": "← Wellness Lab"
+    "back": "← ウェルネスラボ",
+    "skip": "ツールへ移動",
+    "langLabel": "言語：",
+    "chip3": "100% ローカル完結",
+    "step1Sub": "入力内容と評価は 100% ブラウザ内にのみ保存されます。",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カードを保存 (PNG)",
+    "copyBtn": "コピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワークと参考文献",
+    "discTitle": "セルフケアに関するご案内：",
+    "discText": "本ツールは日常のセルフチェック用であり、医学的診断や治療に代わるものではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "kicker": "リベンジ夜更かし • 自律感リセット",
+    "chip1": "5つの自分時間不足",
+    "chip2": "日中の余白シフト",
+    "step1Badge": "ステップ 1 • 深夜を手放せない理由を確認（1 = まれ，5 = 毎晩）",
+    "step1Title": "眠くても夜更かしを手放しにくくしている感覚は何ですか？",
+    "inputLabel": "任意：明日22時より前に確保する「私だけの25分」（100%ローカル）：",
+    "ctaBtn": "夜の自分時間リセットを作成",
+    "resultBadge": "ステップ 2 • 自律感を守る就寝リカバリープラン",
+    "noteTitle": "22時前の確保済み「私だけの25分」",
+    "meterLabel": "日中の自律感と睡眠バランス",
+    "scriptTitle": "一日を優しく閉じる許可フレーズ",
+    "stepsTitle": "リベンジ夜更かしを手放す3つの優しい行動",
+    "stickyTitle": "無限ショートの代わりに15分の穏やかな環境音を試しませんか？",
+    "stickySub": "無料の睡眠サウンドミキサーを開く",
+    "stickyBtn": "睡眠サウンド →",
+    "copied": "プランをコピーしました！",
+    "shared": "URLをコピーしました！",
+    "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
     "title": "Reset de Procrastinación Nocturna | DopaBrain",
@@ -112,13 +176,77 @@
     "title": "Revenge-Bedtime-Procrastination-Reset | DopaBrain",
     "heroTitle": "Revenge-Bedtime-Procrastination-Reset",
     "heroLead": "Erkenne 5 Autonomie-Lücken am Tag und hole dir echte Freizeit vor 22 Uhr zurück.",
-    "back": "← Wellness Lab"
+    "back": "← Mental-Wellness-Labor",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "chip3": "100% Privat (Lokal)",
+    "step1Sub": "Deine Angaben bleiben zu 100% lokal in deinem Browser.",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Grundlagen & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Tool dient der eigenen Reflexion im Alltag und ersetzt keine klinische Diagnose oder Therapie.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "kicker": "REVENGE BEDTIME PROCRASTINATION • AUTONOMIE-RESET",
+    "chip1": "5 Autonomie-Lücken",
+    "chip2": "Freizeit vorverlegen",
+    "step1Badge": "SCHRITT 1 • WARUM DU SPÄTE STUNDEN HÜTEST (1 = SELTEN, 5 = JEDE NACHT)",
+    "step1Title": "Was macht das Wachbleiben trotz Müdigkeit gerade so verlockend?",
+    "inputLabel": "Optional: Ein schuldfreier 25-Min-Block „nur für mich“ VOR 22 Uhr morgen (100% lokal):",
+    "ctaBtn": "Meinen Nacht-Plan erstellen",
+    "resultBadge": "SCHRITT 2 • DEIN AUTONOMIE-ZUERST SCHLAFPLAN",
+    "noteTitle": "Mein geschützter 25-Min-Block vor 22 Uhr",
+    "meterLabel": "Tages-Autonomie & Schlafbalance",
+    "scriptTitle": "Sanfte Nacht-Abschluss-Erlaubnis",
+    "stepsTitle": "3 mitfühlende Schritte gegen Revenge Bedtime Procrastination",
+    "stickyTitle": "Lieber 15 Min. ruhiger Klangteppich statt endloser Clips?",
+    "stickySub": "Kostenlosen White-Noise-Mixer öffnen",
+    "stickyBtn": "Schlaf-Mixer →",
+    "copied": "Plan kopiert!",
+    "shared": "Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!"
   },
   "fr": {
     "title": "Reset Procrastination du Coucher | DopaBrain",
     "heroTitle": "Reset Procrastination du Coucher",
     "heroLead": "Repérez 5 manques d’autonomie diurne et récupérez un vrai temps libre avant 22h.",
-    "back": "← Wellness Lab"
+    "back": "← Labo Bien-Être Mental",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "chip3": "100% Privé (Local)",
+    "step1Sub": "Vos réponses restent 100% locales dans votre navigateur.",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier",
+    "shareBtn": "Partager",
+    "faqTitle": "Questions Fréquentes",
+    "refTitle": "Cadres Psychologiques et Références",
+    "discTitle": "Note d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif de réflexion personnelle, et non un diagnostic clinique ou traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "kicker": "PROCRASTINATION DU COUCHER • RESET D’AUTONOMIE",
+    "chip1": "5 manques d’autonomie",
+    "chip2": "Loisir en journée",
+    "step1Badge": "ÉTAPE 1 • COMPRENDRE VOS VEILLÉES TARDIVES (1 = RARE, 5 = CHAQUE SOIR)",
+    "step1Title": "Qu’est-ce qui rend ces heures tardives si précieuses malgré la fatigue ?",
+    "inputLabel": "Optionnel : 25 min rien que pour moi AVANT 22 h demain (100% local) :",
+    "ctaBtn": "Créer mon plan de récupération",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN SOMMEIL AXÉ AUTONOMIE",
+    "noteTitle": "Mon créneau protégé avant 22 h",
+    "meterLabel": "Harmonie autonomie & sommeil",
+    "scriptTitle": "Phrase douce de fin de journée",
+    "stepsTitle": "3 gestes bienveillants pour arrêter de repousser le sommeil",
+    "stickyTitle": "Envie d’une ambiance sonore de 15 min au lieu des vidéos infinies ?",
+    "stickySub": "Ouvrir le mixeur sonore gratuit",
+    "stickyBtn": "Mixeur dodo →",
+    "copied": "Plan copié !",
+    "shared": "Lien copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !"
   },
   "ru": {
     "title": "Сброс отложенного сна и возврат досуга | DopaBrain",
@@ -149,27 +277,47 @@
   {
     "id": "zero_day_leisure",
     "en": "Zero Daytime Ownership — Every waking hour belongs to work, chores, or other people’s needs",
-    "ko": "낮 자유시간 0분 — 깨어 있는 모든 시간이 일·집안일·타인의 요구로만 채워짐"
+    "ko": "낮 자유시간 0분 — 깨어 있는 모든 시간이 일·집안일·타인의 요구로만 채워짐",
+    "zh": "白天零自主时间 — 清醒时段全被工作、家务或他人需求占满",
+    "ja": "日中の自分時間ゼロ — 起きている時間が仕事・家事・他人の用事で埋まっている",
+    "de": "Null Tages-Autonomie — Jede wache Stunde gehört Arbeit, Haushalt oder anderen",
+    "fr": "Zéro temps à soi le jour — Toute la journée appartient au travail ou aux autres"
   },
   {
     "id": "transition_friction",
     "en": "Bedtime Chore Wall — Avoiding sleep because brushing teeth, skincare, or tidying feels exhausting",
-    "ko": "취침 준비 장벽 — 세안·양치·정리 과정이 귀찮아 소파나 침대 위에서 폰만 붙잡음"
+    "ko": "취침 준비 장벽 — 세안·양치·정리 과정이 귀찮아 소파나 침대 위에서 폰만 붙잡음",
+    "zh": "睡前洗漱阻力 — 一想到刷牙、护肤、收拾就觉得累而故意拖着不去睡",
+    "ja": "就寝準備のハードル — 歯磨きや片付けが億劫でベッドに行くのを先延ばしにする",
+    "de": "Abend-Routine-Hürde — Zähneputzen und Aufräumen fühlen sich abends zu mühsam an",
+    "fr": "Friction du rituel — Repousser le coucher parce que se brosser les dents ou ranger pèse"
   },
   {
     "id": "dread_tomorrow",
     "en": "Delaying Tomorrow — Staying awake so tomorrow morning’s obligations arrive later",
-    "ko": "내일 도착 미루기 — 잠들면 바로 내일 출근·할 일이 시작될 것 같아 오늘을 늘림"
+    "ko": "내일 도착 미루기 — 잠들면 바로 내일 출근·할 일이 시작될 것 같아 오늘을 늘림",
+    "zh": "推迟明天到来 — 潜意识里不想太快迎来明天早上的压力与待办",
+    "ja": "明日を先延ばし — 寝てしまうと明日の朝と予定がすぐ来る気がして起きてしまう",
+    "de": "Morgen hinauszögern — Wach bleiben, damit die Pflichten von morgen später beginnen",
+    "fr": "Retarder demain — Rester éveillé pour repousser l’arrivée des obligations du matin"
   },
   {
     "id": "low_energy_scroll",
     "en": "Passive Dopamine Drift — Too tired for real hobbies, so you default to endless short videos",
-    "ko": "저에너지 수동 스크롤 — 진짜 취미를 할 힘은 없어 숏폼만 무의식적으로 넘김"
+    "ko": "저에너지 수동 스크롤 — 진짜 취미를 할 힘은 없어 숏폼만 무의식적으로 넘김",
+    "zh": "低耗能被动刷屏 — 太累了无力做真实爱好，只能机械划短视频消磨时间",
+    "ja": "低エネルギーの受動スクロール — 本来の趣味をする気力がなく短い動画を見続けてしまう",
+    "de": "Passives Scrollen — Zu erschöpft für echte Hobbys, also endlos kurze Videos schauen",
+    "fr": "Scroll passif par fatigue — Trop épuisé pour un vrai loisir, défilement sans fin"
   },
   {
     "id": "guilty_enjoyment",
     "en": "Guilty Daytime Rest — Feeling you only \"earn\" relaxation once everyone else is asleep",
-    "ko": "낮 휴식 죄책감 — 모두가 잠든 밤이 되어서야 비로소 쉴 자격이 생긴다고 느낌"
+    "ko": "낮 휴식 죄책감 — 모두가 잠든 밤이 되어서야 비로소 쉴 자격이 생긴다고 느낌",
+    "zh": "白天休息负罪感 — 总觉得只有等别人都睡了才“有资格”彻底放松",
+    "ja": "日中の休息への罪悪感 — 周りが寝静まってからでないと休む資格がないと感じる",
+    "de": "Schuldgefühl bei Tagespause — Gefühl, erst entspannen zu dürfen, wenn alle schlafen",
+    "fr": "Culpabilité de se poser le jour — Impression de ne mériter la détente qu’une fois tout le monde couché"
   }
 ];
   var TIERS = {
@@ -189,6 +337,38 @@
       "오후 8~10시 사이에 집안일과 업무를 완전히 멈추는 25분 \"무조건 내 자유시간\"을 먼저 확보하세요.",
       "자고 싶은 시간보다 45분 먼저 양치·세안을 끝내두어 잠자리 전환 장벽을 0으로 낮추세요.",
       "침대 위 무한 숏폼 대신 끝이 있는 즐거움(에피소드 1편·책 1챕터·오디오북 타이머)으로 바꾸세요."
+    ],
+    "zhT": "高自主感饥渴 — 别再和入睡时间硬碰硬，把闲暇往前挪",
+    "jaT": "強い自律感の渇き — 睡眠と戦うのをやめ、自分時間を前倒しにしよう",
+    "deT": "Starker Autonomie-Hunger — Nicht gegen den Schlaf kämpfen, Freizeit vorverlegen",
+    "frT": "Fort besoin d’autonomie — Avancer son temps libre plutôt que lutter contre le sommeil",
+    "zhD": "睡眠学者 Floor Kroese 指出，睡前拖延很少是因为懒惰，而是白天毫无自主权后的心理补偿。晚上 10 点前腾出 25 分钟无愧疚闲暇就能直击根源。",
+    "jaD": "睡眠研究（Floor Kroese）によると、就寝先延ばしは怠惰ではなく日中の自律感不足の反動です。22時前に25分だけ罪悪感のない自分時間を作ると根本から変わります。",
+    "deD": "Schlafforscherin Floor Kroese zeigt: Bedtime Procrastination ist keine Faulheit, sondern Reaktion auf fehlende Tages-Autonomie. 25 Min. freie Zeit vor 22 Uhr lösen die Ursache.",
+    "frD": "Selon Floor Kroese, repousser le coucher n’est pas de la paresse mais un manque d’autonomie diurne. Déplacer 25 min de loisir sans culpabilité avant 22 h règle la cause.",
+    "zhS": "“我值得在清醒、能享受的时候拥有真正属于自己的休闲，而不是从明天的睡眠里透支。”",
+    "jaS": "「私は明日の睡眠から時間を盗むのではなく、ちゃんと楽しめる起きている時間に自分時間を持つ資格がある。」",
+    "deS": "„Ich verdiene echte, entspannte Freizeit im Wachzustand – nicht gestohlen vom Schlaf von morgen.“",
+    "frS": "« Je mérite du vrai temps libre tant que je suis éveillé pour en profiter, sans le voler au sommeil de demain. »",
+    "zhL": [
+      "在晚上 8–10 点之间划出不可挪用的 25 分钟“彻底下班”闲暇，家务立刻停手。",
+      "在想睡前 45 分钟就提前完成刷牙洗漱，把睡前切换阻力降到零。",
+      "把床上无限短视频换成“有终点”的小享受（1 集播客、1 章漫画或舒缓音频）。"
+    ],
+    "jaL": [
+      "20〜22時の間に家事や用事を完全に止める「25分のオフ時間」を先に確保する。",
+      "寝たい時刻の45分前に歯磨き・洗顔を済ませ、布団に入る摩擦をゼロにする。",
+      "ベッドでの無限動画を「終わりがある楽しみ（音声1本・漫画1話）」に置き換える。"
+    ],
+    "deL": [
+      "Zwischen 20 und 22 Uhr einen festen 25-Minuten-Block ohne Pflichten beanspruchen.",
+      "Bad-Routine 45 Min. vor dem Schlaf erledigen, damit der Übergang mühelos wird.",
+      "Endlose Feeds im Bett durch ein begrenztes Ritual ersetzen (1 Podcast-Folge, 1 Kapitel)."
+    ],
+    "frL": [
+      "Bloquez 25 minutes non négociables sans corvées entre 20 h et 22 h.",
+      "Faites la routine salle de bain 45 min avant de dormir pour annuler la friction.",
+      "Remplacez les flux infinis au lit par un plaisir fini (1 épisode audio ou 1 chapitre)."
     ]
   },
   "mid": {
@@ -207,6 +387,38 @@
       "목표 취침 30분 전에 부드러운 \"마무리 알림\"을 설정해 하루 종료 신호를 주세요.",
       "충전기를 침대에서 두 걸음 떨어진 곳에 두고 은은한 무드등으로 조명을 낮추세요.",
       "한 번에 2시간 당기려 하지 말고 이번 주는 딱 15분만 일찍 눕는 것으로 시작하세요."
+    ],
+    "zhT": "轻度夜间拖延 — 建立温暖且“有终点”的收尾仪式",
+    "jaT": "軽度の夜更かし傾向 — 心地よく終わる夜の締めくくり儀式を",
+    "deT": "Abend-Drift — Ein gemütliches, begrenztes Abschlussritual setzen",
+    "frT": "Dérive du soir — Installer un rituel de clôture doux et limité",
+    "zhD": "你白天有一定个人空间，但睡前被动刷屏模糊了一天的终点。一个愉悦且有明确结束点的仪式会让上床变成奖励而非任务。",
+    "jaD": "ある程度の自由時間はありますが、受動的なスクロールが一日の区切りを曖昧にしています。終わりのある心地よい儀式を作ると眠りやすくなります。",
+    "deD": "Sie haben etwas Freiraum, aber passives Scrollen verwischt den Tagesabschluss. Ein schönes, endliches Abendritual macht Schlaf zur Belohnung.",
+    "frD": "Vous avez déjà un peu d’espace, mais le scroll floute la fin de journée. Un rituel plaisant et fini rend le coucher accueillant.",
+    "zhS": "“在舒适的时间结束今天，是送给明天自己的礼物，而不是惩罚。”",
+    "jaS": "「心地よい時間に一日を閉じることは、明日の自分へのご褒美であって我慢ではない。」",
+    "deS": "„Den Tag zu einer guten Stunde zu schließen ist ein Geschenk an mein Morgen-Ich, keine Strafe.“",
+    "frS": "« Clore ma journée à une heure douce est un cadeau pour moi demain, pas une punition. »",
+    "zhL": [
+      "在目标熄灯前 30 分钟设定一个温柔的“收尾提示音”。",
+      "把手机充到离床两米外，改开暖色床头灯。",
+      "本周只需把入睡时间比平时提前 15 分钟，稳步调整即可。"
+    ],
+    "jaL": [
+      "目標就寝の30分前に優しい「クールダウン通知」を鳴らす。",
+      "スマホをベッドから2m離して充電し、暖色の間接照明に切り替える。",
+      "今週は一気に早めず、まず15分だけ前倒しして定着させる。"
+    ],
+    "deL": [
+      "30 Min. vor dem Licht-aus einen sanften „Runterfahren“-Ton setzen.",
+      "Handy 2 Meter vom Bett laden und auf warmes Lampenlicht wechseln.",
+      "Diese Woche die Schlafenszeit nur um 15 Minuten vorverlegen."
+    ],
+    "frL": [
+      "Programmez un carillon doux 30 min avant l’extinction visée.",
+      "Branchez le téléphone à 2 mètres du lit et passez à une lampe chaude.",
+      "Avancez le coucher de 15 minutes seulement cette semaine."
     ]
   },
   "high": {
@@ -225,6 +437,38 @@
       "낮 시간 속 작은 나만의 즐거움 포켓을 계속 우선순위로 지켜 두세요.",
       "충분히 잔 다음 날의 맑은 기분과 여유를 자주 떠올려 보세요.",
       "오늘 밤도 화면 없는 편안한 20분 마무리를 즐기세요."
+    ],
+    "zhT": "自主与睡眠平衡良好 — 继续守护白天的呼吸空间",
+    "jaT": "自律感と睡眠の好バランス — 日中の余白をこれからも大切に",
+    "deT": "Gesunde Autonomie-Schlaf-Balance — Tagesfreiraum weiter schützen",
+    "frT": "Bel équilibre autonomie-sommeil — Protégez votre respiration diurne",
+    "zhD": "你的清醒时段拥有足够自主掌控感，让睡眠回归修复本身而非剥夺。继续守护晚间边界即可。",
+    "jaD": "日中の時間に十分な主体性があるため、睡眠が「奪われるもの」ではなく心地よい回復になっています。",
+    "deD": "Ihre wachen Stunden bieten genug Eigenzeit, sodass Schlaf sich erholsam anfühlt. Halten Sie Ihre Abendgrenze.",
+    "frD": "Votre journée offre assez d’autonomie pour que le sommeil reste un plaisir réparateur.",
+    "zhS": "“因为我在白天留住了小确幸，夜晚就能安心迎接睡眠。”",
+    "jaS": "「昼の間に小さな楽しみを味わえているから、夜は安心して眠りを迎えられる。」",
+    "deS": "„Weil ich mir tagsüber kleine Freuden nehme, kann ich nachts friedlich schlafen.“",
+    "frS": "« Parce que je prends de petits plaisirs le jour, j’accueille la nuit sereinement. »",
+    "zhL": [
+      "继续在白天保护至少一段属于自己的轻松空白时间。",
+      "留意睡足一整晚后第二天更清晰的思考与好脾气。",
+      "今晚放心享受无屏幕的最后 20 分钟。"
+    ],
+    "jaL": [
+      "日中にも1日1回は自分のための小さな余白を守る。",
+      "しっかり眠れた翌朝の頭の冴えと穏やかさを味わう。",
+      "今夜も寝る前20分のスクリーンオフを心地よく過ごす。"
+    ],
+    "deL": [
+      "Tagsüber weiterhin mindestens eine kleine persönliche Ruheinsel schützen.",
+      "Wahrnehmen, wie viel klarer und gelassener der nächste Tag nach gutem Schlaf ist.",
+      "Heute Abend die bildschirmfreien 20 Minuten genießen."
+    ],
+    "frL": [
+      "Continuez à préserver au moins une bulle personnelle en journée.",
+      "Observez la clarté mentale gagnée après une vraie nuit complète.",
+      "Savourez vos 20 minutes sans écran ce soir."
     ]
   }
 };
@@ -237,6 +481,10 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +512,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = ax[state.lang] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +549,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +568,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +655,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "bedtime-revenge-procrastination-reset",
         filename: 'dopabrain-bedtime-revenge-procrastination-reset-card.png',
         badge: "REVENGE BEDTIME PROCRASTINATION • AUTONOMY RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#a855f7",
         accent2: "#38bdf8"
       });

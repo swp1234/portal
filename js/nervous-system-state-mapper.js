@@ -88,13 +88,77 @@
     "title": "自主神经状态图谱与减压指南 | DopaBrain",
     "heroTitle": "自主神经状态图谱与减压指南",
     "heroLead": "评估5项身体信号，区分亢奋与低落并匹配最合适的当下调节步骤。",
-    "back": "← Wellness Lab"
+    "back": "← 心理健康实验室",
+    "skip": "跳至工具",
+    "langLabel": "语言：",
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有输入与评分 100% 仅保存在本地浏览器中。",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡 (PNG)",
+    "copyBtn": "复制内容",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "自我觉察说明：",
+    "discText": "本互动工具仅供日常自我觉察与科普参考，不构成临床诊断或医疗建议。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "kicker": "自主神经即时扫描 • 匹配当前状态的重置",
+    "chip1": "5 大身体信号",
+    "chip2": "状态匹配重置",
+    "step1Badge": "第 1 步 • 觉察此刻身体信号（1 = 平稳，5 = 强烈）",
+    "step1Title": "你的神经系统此刻正在向你发出哪些信号？",
+    "inputLabel": "可选：此刻房间里我能看到的一个中性物体或触感（100% 本地）：",
+    "ctaBtn": "映射当前状态并生成重置",
+    "resultBadge": "第 2 步 • 为此刻身体状态定制的调节菜单",
+    "noteTitle": "我此刻房间里的感官锚点",
+    "meterLabel": "当下平稳安全基准线",
+    "scriptTitle": "躯体定向安抚提醒语",
+    "stepsTitle": "最贴合此刻状态的 3 个身体优先动作",
+    "stickyTitle": "想更全面地了解近期整体压力负荷吗？",
+    "stickySub": "做一次免费 2 分钟压力自测 + 7 天方案",
+    "stickyBtn": "压力检测 →",
+    "copied": "已复制提示语！",
+    "shared": "已复制链接！",
+    "savedCard": "已保存 1080×1920 总结卡 (PNG)！"
   },
   "ja": {
     "title": "自律神経ステート・マッパー | DopaBrain",
     "heroTitle": "自律神経ステート・マッパー",
     "heroLead": "5つの身体サインから今の緊張・低活性を見分け、状態に合う調整法を提案します。",
-    "back": "← Wellness Lab"
+    "back": "← ウェルネスラボ",
+    "skip": "ツールへ移動",
+    "langLabel": "言語：",
+    "chip3": "100% ローカル完結",
+    "step1Sub": "入力内容と評価は 100% ブラウザ内にのみ保存されます。",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カードを保存 (PNG)",
+    "copyBtn": "コピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワークと参考文献",
+    "discTitle": "セルフケアに関するご案内：",
+    "discText": "本ツールは日常のセルフチェック用であり、医学的診断や治療に代わるものではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "kicker": "自律神経チェックイン • 今の状態に合うリセット",
+    "chip1": "5つの身体サイン",
+    "chip2": "状態別リセット",
+    "step1Badge": "ステップ 1 • 今の体のサインを確認（1 = 安定、5 = 強い反応）",
+    "step1Title": "いま自律神経はどんなサインを発信していますか？",
+    "inputLabel": "任意：今この部屋で見える中立的な物や触覚を1つ（100%ローカル）：",
+    "ctaBtn": "今の状態をマップしてリセット",
+    "resultBadge": "ステップ 2 • 今の状態に合わせた調整メニュー",
+    "noteTitle": "今の部屋の感覚アンカー",
+    "meterLabel": "現在の安心ベースライン",
+    "scriptTitle": "身体から整えるオリエンティング言葉",
+    "stepsTitle": "今の状態にぴったりな3つのボディケア",
+    "stickyTitle": "1週間のストレス負荷全体も把握したいですか？",
+    "stickySub": "無料2分ストレスチェック＋7日間プラン",
+    "stickyBtn": "ストレス診断 →",
+    "copied": "フレーズをコピーしました！",
+    "shared": "URLをコピーしました！",
+    "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
     "title": "Mapa del Estado del Sistema Nervioso | DopaBrain",
@@ -112,13 +176,77 @@
     "title": "Nervensystem-Zustands-Mapper & Reset | DopaBrain",
     "heroTitle": "Nervensystem-Zustands-Mapper & Reset",
     "heroLead": "Erkenne 5 Körpersignale und wähle die genau passende somatische Regulation für jetzt.",
-    "back": "← Wellness Lab"
+    "back": "← Mental-Wellness-Labor",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "chip3": "100% Privat (Lokal)",
+    "step1Sub": "Deine Angaben bleiben zu 100% lokal in deinem Browser.",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Grundlagen & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Tool dient der eigenen Reflexion im Alltag und ersetzt keine klinische Diagnose oder Therapie.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "kicker": "AUTONOMES CHECK-IN • ZUSTANDS-RESET",
+    "chip1": "5 Körpersignale",
+    "chip2": "Passender Reset",
+    "step1Badge": "SCHRITT 1 • AKTUELLE KÖRPERSIGNALE PRÜFEN (1 = RUHIG, 5 = STARK)",
+    "step1Title": "Welche Signale sendet dein Nervensystem genau jetzt?",
+    "inputLabel": "Optional: Ein neutraler Gegenstand oder eine Textur im Raum (100% lokal):",
+    "ctaBtn": "Zustand & Reset anzeigen",
+    "resultBadge": "SCHRITT 2 • DEIN PASSENDES REGULATIONS-MENÜ",
+    "noteTitle": "Mein aktueller Raum-Anker",
+    "meterLabel": "Geerdete Sicherheits-Basis",
+    "scriptTitle": "Somatischer Orientierungssatz",
+    "stepsTitle": "3 körperorientierte Schritte passend zu jetzt",
+    "stickyTitle": "Möchtest du deine gesamte Wochen-Stresslast einschätzen?",
+    "stickySub": "Kostenloser 2-Min.-Stress-Check + 7-Tage-Plan",
+    "stickyBtn": "Stress-Check →",
+    "copied": "Satz kopiert!",
+    "shared": "Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!"
   },
   "fr": {
     "title": "Carte d’État du Système Nerveux | DopaBrain",
     "heroTitle": "Carte d’État du Système Nerveux",
     "heroLead": "Repérez 5 signaux corporels pour choisir la régulation somatique adaptée à votre état.",
-    "back": "← Wellness Lab"
+    "back": "← Labo Bien-Être Mental",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "chip3": "100% Privé (Local)",
+    "step1Sub": "Vos réponses restent 100% locales dans votre navigateur.",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier",
+    "shareBtn": "Partager",
+    "faqTitle": "Questions Fréquentes",
+    "refTitle": "Cadres Psychologiques et Références",
+    "discTitle": "Note d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif de réflexion personnelle, et non un diagnostic clinique ou traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "kicker": "BILAN AUTONOME • RESET ADAPTÉ À L’ÉTAT",
+    "chip1": "5 signaux corporels",
+    "chip2": "Reset ciblé",
+    "step1Badge": "ÉTAPE 1 • OBSERVER LES SIGNAUX DU CORPS (1 = CALME, 5 = INTENSE)",
+    "step1Title": "Quels signaux votre système nerveux envoie-t-il en ce moment ?",
+    "inputLabel": "Optionnel : un objet neutre ou une texture observable ici maintenant (100% local) :",
+    "ctaBtn": "Cartographier et réinitialiser",
+    "resultBadge": "ÉTAPE 2 • VOTRE MENU DE RÉGULATION ADAPTÉ",
+    "noteTitle": "Mon ancrage sensoriel présent",
+    "meterLabel": "Niveau de sécurité corporelle",
+    "scriptTitle": "Phrase d’orientation somatique",
+    "stepsTitle": "3 gestes corporels adaptés à cet instant",
+    "stickyTitle": "Envie d’une vue globale de votre charge de stress ?",
+    "stickySub": "Bilan Stress Check gratuit (2 min) + plan 7 jours",
+    "stickyBtn": "Stress Check →",
+    "copied": "Phrase copiée !",
+    "shared": "Lien copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !"
   },
   "ru": {
     "title": "Карта состояния нервной системы | DopaBrain",
@@ -149,27 +277,47 @@
   {
     "id": "breath_shallow",
     "en": "Upper-Chest Breathing — Fast, tight, or unconsciously held breath",
-    "ko": "얕은 흉식 호흡 — 숨이 가쁘거나 무의식적으로 숨을 참고 있음"
+    "ko": "얕은 흉식 호흡 — 숨이 가쁘거나 무의식적으로 숨을 참고 있음",
+    "zh": "胸式浅呼吸 — 呼吸变快变浅，甚至不自觉屏住呼吸",
+    "ja": "浅い胸式呼吸 — 呼吸が速く浅くなったり、無意識に息を止めてしまう",
+    "de": "Flache Brustatmung — Schneller, enger oder unbewusst angehaltener Atem",
+    "fr": "Respiration haute — Souffle rapide, court ou bloqué sans y penser"
   },
   {
     "id": "muscle_bracing",
     "en": "Jaw / Shoulder Bracing — Clenched teeth, raised shoulders, or tight stomach",
-    "ko": "턱·어깨 긴장 — 어금니를 악물거나 어깨·배에 힘이 잔뜩 들어감"
+    "ko": "턱·어깨 긴장 — 어금니를 악물거나 어깨·배에 힘이 잔뜩 들어감",
+    "zh": "下颌/肩颈紧绷 — 咬紧牙关、耸肩或腹部僵硬",
+    "ja": "あご・肩のこわばり — 歯の食いしばり、肩の力み、お腹の張り",
+    "de": "Kiefer- & Schulterspannung — Zusammengebissene Zähne, hochgezogene Schultern",
+    "fr": "Tensions mâchoire/épaules — Dents serrées, épaules haussées ou ventre noué"
   },
   {
     "id": "urgency_surge",
     "en": "Mental Urgency — Feeling rushed, irritable, or scanning for what might go wrong",
-    "ko": "조급함·경계심 — 이유 없이 서두르게 되고 나쁜 일이 생길까 경계됨"
+    "ko": "조급함·경계심 — 이유 없이 서두르게 되고 나쁜 일이 생길까 경계됨",
+    "zh": "紧迫催促感 — 觉得时间不够、烦躁或不断扫描哪里会出错",
+    "ja": "焦燥・切迫感 — 急かされる感覚、イライラ、失敗への警戒が続く",
+    "de": "Innere Dringlichkeit — Gehetztes, gereiztes Gefühl oder ständiges Fehlersuchen",
+    "fr": "Sentiment d’urgence — Sensation d’être pressé, irritable ou en alerte"
   },
   {
     "id": "flat_fog",
     "en": "Heavy Flatness — Feeling spaced-out, heavy-limbed, or disconnected from surroundings",
-    "ko": "무거운 멍함 — 몸이 납처럼 무겁고 주변과 동떨어진 느낌"
+    "ko": "무거운 멍함 — 몸이 납처럼 무겁고 주변과 동떨어진 느낌",
+    "zh": "沉重麻木感 — 发呆放空、四肢沉重或对周围产生疏离感",
+    "ja": "重いぼんやり感 — 頭が霧がかかり体が重く、周囲から切り離された感覚",
+    "de": "Schwere Leere — Benommen, schwere Glieder oder innerlich abgetrennt",
+    "fr": "Lourdeur ou flou — Sensation d’être déconnecté, lourd ou engourdi"
   },
   {
     "id": "sensory_edge",
     "en": "Sensory Edgy-ness — Everyday sounds or notifications feeling jarringly sharp",
-    "ko": "감각 예민화 — 평소 괜찮던 소리나 알림이 날카롭게 거슬림"
+    "ko": "감각 예민화 — 평소 괜찮던 소리나 알림이 날카롭게 거슬림",
+    "zh": "感官刺痛感 — 日常声音或手机提示音突然变得格外刺耳",
+    "ja": "感覚の過敏さ — 普段の生活音や通知音がいつもより刺さるように感じる",
+    "de": "Sensorische Reizbarkeit — Alltagsgeräusche oder Pings wirken schrill und spitz",
+    "fr": "Sensibilité vive — Les bruits banals ou notifications semblent agressifs"
   }
 ];
   var TIERS = {
@@ -189,6 +337,38 @@
       "생리적 한숨 3회(코로 짧게 두 번 들이마시고 입으로 아주 길게 내쉬기)를 실행하세요.",
       "고개를 천천히 좌우로 돌려 눈에 띄는 중립적인 사물 3가지를 이름 불러 보세요.",
       "어깨를 2cm 툭 떨어뜨리고 턱 힘을 뺀 채 두 발이 바닥에 닿는 감각을 느끼세요."
+    ],
+    "zhT": "自主神经高唤醒 — 先安抚身体，再处理念头",
+    "jaT": "自律神経の高覚醒 — 思考より先に身体から安全信号を送ろう",
+    "deT": "Hohe Aktivierung — Zuerst den Körper beruhigen, dann die Gedanken",
+    "frT": "Forte activation — Apaiser le corps d’abord, les pensées ensuite",
+    "zhD": "当身体处于高度戒备或超载冻结时，靠道理硬劝很难冷静。长呼气与缓慢环视房间能直接向神经系统发送“安全”信号。",
+    "jaD": "体が強い警戒や過負荷にあるとき、理屈だけで落ち着くのは困難です。長い呼気とゆっくり部屋を見渡す動きが身体に直接「安全」を伝えます。",
+    "deD": "Bei starker Alarmierung hilft reine Logik selten. Lange Ausatmung und langsames Umsehen im Raum senden direkte physische Sicherheitssignale.",
+    "frD": "En forte alerte, la logique seule suffit rarement. De longues expirations et l’orientation visuelle envoient un signal direct de sécurité.",
+    "zhS": "“我的身体只是在尽职保护我，而此刻在这个房间里，我是安全且可以慢慢呼气的。”",
+    "jaS": "「私の身体は私を守ろうと働いているだけ。今この部屋では安全で、ゆっくり息を吐いて大丈夫。」",
+    "deS": "„Mein Körper schützt mich nach Kräften, und hier in diesem Raum bin ich sicher genug zum langsamen Ausatmen.“",
+    "frS": "« Mon corps essaie simplement de me protéger, et ici dans cette pièce je suis assez en sécurité pour expirer lentement. »",
+    "zhL": [
+      "连续做 3 次“生理性叹息”（用鼻子吸气两小口，用嘴长而慢地呼出）。",
+      "慢慢向左向右转动头部，说出眼前景物中 3 件中性的物品。",
+      "有意识地把双肩放下 2 厘米、松开牙关，感受双脚稳稳踩在地面上。"
+    ],
+    "jaL": [
+      "生理的ため息を3回行う（鼻から2回短く吸い、口から長く細く吐く）。",
+      "頭を左右にゆっくり動かし、部屋にある中立的な物を3つ心の中で名指す。",
+      "肩を2cm下げて奥歯の力を抜き、足裏が床にしっかり着く感覚を確かめる。"
+    ],
+    "deL": [
+      "3 physiologische Seufzer ausführen (zweimal kurz durch die Nase ein, lang durch den Mund aus).",
+      "Kopf langsam links/rechts drehen und 3 neutrale Gegenstände im Raum benennen.",
+      "Schultern 2 cm sinken lassen, Kiefer lösen und beide Füße fest auf dem Boden spüren."
+    ],
+    "frL": [
+      "Faites 3 soupirs physiologiques (deux petites inspirations nasales, longue expiration buccale).",
+      "Tournez doucement la tête à gauche puis à droite en nommant 3 objets neutres.",
+      "Abaissez les épaules de 2 cm, desserrez la mâchoire et sentez vos pieds au sol."
     ]
   },
   "mid": {
@@ -207,6 +387,38 @@
       "6번의 호흡 동안 들숨보다 날숨을 2초 더 길게 내쉬세요.",
       "어깨를 크게 뒤로 돌리고 물 한 모금을 천천히 마시세요.",
       "여러 일을 동시에 붙잡지 말고 단순한 다음 행동 1가지만 선택하세요."
+    ],
+    "zhT": "轻中度紧张叠加 — 2 分钟温和躯体校准",
+    "jaT": "中程度の混合反応 — 2分間の穏やかな身体リセット",
+    "deT": "Gemischte Aktivierung — Sanfte 2-Minuten-Kalibrierung",
+    "frT": "Activation mixte — Recalibrage corporel doux en 2 minutes",
+    "zhD": "你身上带着一定背景紧张，但离平稳基准线非常近，只需 2 分钟就能平滑拉回。",
+    "jaD": "背景に少し緊張は残っていますが、落ち着いた基準線に十分近いので2分でスムーズに整えられます。",
+    "deD": "Sie tragen spürbare Hintergrundspannung, sind aber nah genug an Ihrer ruhigen Basis für einen glatten 2-Minuten-Reset.",
+    "frD": "Une tension de fond est présente, mais vous êtes tout proche de votre base calme pour rééquilibrer en 2 minutes.",
+    "zhS": "“我现在把节奏放慢 15%，同样能完成事情，而且更稳。”",
+    "jaS": "「今ここでペースを15%落としても遅れはしない。むしろ丁寧に進める。」",
+    "deS": "„Ich kann das Tempo jetzt um 15% drosseln, ohne zurückzufallen.“",
+    "frS": "« Je peux ralentir de 15 % maintenant sans prendre de retard. »",
+    "zhL": [
+      "连续做 6 次“呼气比吸气长 2 秒”的从容呼吸。",
+      "向后转动双肩放松，慢慢喝几口温水或凉水。",
+      "暂时放下多线程，只挑 1 个简单的当下动作。"
+    ],
+    "jaL": [
+      "吸う息より2秒長く吐く呼吸を、急がず6回繰り返す。",
+      "肩を後ろに回してほぐし、水や白湯をゆっくり一口飲む。",
+      "マルチタスクを止め、シンプルな次の1手だけを選ぶ。"
+    ],
+    "deL": [
+      "6 ruhige Atemzüge, bei denen die Ausatmung 2 Sekunden länger dauert als die Einatmung.",
+      "Schultern nach hinten rollen und langsam ein Glas Wasser trinken.",
+      "Multitasking stoppen und nur einen einzigen einfachen Schritt wählen."
+    ],
+    "frL": [
+      "Respirez 6 fois calmement avec une expiration 2 secondes plus longue que l’inspiration.",
+      "Roulez les épaules en arrière et buvez doucement une gorgée d’eau.",
+      "Stoppez le multitâche et choisissez une seule petite action simple."
     ]
   },
   "high": {
@@ -225,6 +437,38 @@
       "지금 느껴지는 편안한 신체 신호 2가지(따뜻한 손, 느긋한 호흡 등)를 알아차리세요.",
       "피로가 쌓이기 전에 오늘 오후 짧은 회복 휴식 1회를 미리 예약해 두세요.",
       "이 맑은 에너지를 의미 있는 대화나 몰입 작업에 활용해 보세요."
+    ],
+    "zhT": "平稳落地基准状态 — 细品并锚定这份安定感",
+    "jaT": "落ち着いた安定ベースライン — この感覚を味わって記憶しよう",
+    "deT": "Geerdete & ruhige Basis — Diese Ruhe bewusst verankern",
+    "frT": "Base calme et posée — Savourer et ancrer cette stabilité",
+    "zhD": "你的神经系统目前平稳协调。花 15 秒记住此刻身体的轻松质感，日后紧张时更容易找回这个状态。",
+    "jaD": "自律神経は穏やかに整っています。15秒だけ今の身体の軽さを味わっておくと、緊張した日に戻りやすくなります。",
+    "deD": "Ihr Nervensystem ist stabil reguliert. Sich 15 Sekunden lang diese körperliche Ruhe zu merken erleichtert später die Rückkehr.",
+    "frD": "Votre système nerveux est stable. Prendre 15 secondes pour noter ce calme aide à y revenir plus vite plus tard.",
+    "zhS": "“我记住此刻肩膀、呼吸和下颌放松下来的具体体感。”",
+    "jaS": "「今の肩・呼吸・あごの力が抜けた穏やかな感覚を身体に覚えておこう。」",
+    "deS": "„Ich merke mir genau, wie sich Entspannung gerade in Schultern, Atem und Kiefer anfühlt.“",
+    "frS": "« Je mémorise ce que le calme procure ici dans mes épaules, mon souffle et ma mâchoire. »",
+    "zhL": [
+      "留意身体上两个放松线索（双手温暖、呼吸顺畅或视线柔和）。",
+      "在今天稍后疲劳累积前，主动留出一次短暂停顿。",
+      "趁着清醒平稳的状态，做一件你重视的创作或连接。"
+    ],
+    "jaL": [
+      "安心の身体サインを2つ確かめる（温かい手、深い呼吸、柔らかな視線）。",
+      "今日このあと疲れが溜まる前に、短い小休止を1回予約しておく。",
+      "このクリアな状態で大切な人との対話や創造的な作業を進める。"
+    ],
+    "deL": [
+      "Zwei körperliche Ruhezeichen bemerken (warme Hände, ruhiger Atem, weicher Blick).",
+      "Später heute vor Ermüdung eine kurze Erholungspause einplanen.",
+      "Diesen klaren Zustand für echte Verbindung oder kreatives Arbeiten nutzen."
+    ],
+    "frL": [
+      "Notez deux repères corporels d’aisance (mains tièdes, souffle fluide, regard détendu).",
+      "Prévoyez une courte pause plus tard avant que la fatigue ne monte.",
+      "Profitez de cet état clair pour un échange sincère ou un travail créatif."
     ]
   }
 };
@@ -237,6 +481,10 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +512,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = ax[state.lang] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +549,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +568,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +655,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "nervous-system-state-mapper",
         filename: 'dopabrain-nervous-system-state-mapper-card.png',
         badge: "AUTONOMIC CHECK-IN • STATE-MATCHED RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#0ea5e9",
         accent2: "#8b5cf6"
       });

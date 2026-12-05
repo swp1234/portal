@@ -88,13 +88,77 @@
     "title": "睡眠负债与7天节律恢复计划 | DopaBrain",
     "heroTitle": "睡眠负债与7天节律恢复计划",
     "heroLead": "排查5大熬夜与睡眠债诱因，定制不打乱生物钟的7天温和补觉方案。",
-    "back": "← Wellness Lab"
+    "back": "← 心理健康实验室",
+    "skip": "跳至工具",
+    "langLabel": "语言：",
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有输入与评分 100% 仅保存在本地浏览器中。",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡 (PNG)",
+    "copyBtn": "复制内容",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "自我觉察说明：",
+    "discText": "本互动工具仅供日常自我觉察与科普参考，不构成临床诊断或医疗建议。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "kicker": "昼夜节律修复 • 7 天睡眠债清零计划",
+    "chip1": "5 大睡眠债推手",
+    "chip2": "7 天温和补觉计划",
+    "step1Badge": "第 1 步 • 评估本周睡眠债信号（1 = 精力充沛，5 = 严重透支）",
+    "step1Title": "本周是什么在悄悄累积你的睡眠债？",
+    "inputLabel": "可选：今晚我给自己设定的现实熄灯时间（100% 本地）：",
+    "ctaBtn": "生成 7 天睡眠修复计划",
+    "resultBadge": "第 2 步 • 你的 7 天昼夜节律修复方案",
+    "noteTitle": "今晚现实可行的入睡锚点",
+    "meterLabel": "睡眠恢复指数",
+    "scriptTitle": "晚间关机许可提醒语",
+    "stepsTitle": "温和偿还睡眠债的 3 个科学动作",
+    "stickyTitle": "今晚需要雨声、粉噪或海浪助眠音频吗？",
+    "stickySub": "打开免费白噪音与环境音混音器",
+    "stickyBtn": "白噪音工具 →",
+    "copied": "已复制计划！",
+    "shared": "已复制链接！",
+    "savedCard": "已保存 1080×1920 总结卡 (PNG)！"
   },
   "ja": {
     "title": "睡眠負債・7日間リズム回復プラン | DopaBrain",
     "heroTitle": "睡眠負債・7日間リズム回復プラン",
     "heroLead": "睡眠不足の5要因を整理し、体内時計を崩さず7日間で回復する計画を作成。",
-    "back": "← Wellness Lab"
+    "back": "← ウェルネスラボ",
+    "skip": "ツールへ移動",
+    "langLabel": "言語：",
+    "chip3": "100% ローカル完結",
+    "step1Sub": "入力内容と評価は 100% ブラウザ内にのみ保存されます。",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カードを保存 (PNG)",
+    "copyBtn": "コピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワークと参考文献",
+    "discTitle": "セルフケアに関するご案内：",
+    "discText": "本ツールは日常のセルフチェック用であり、医学的診断や治療に代わるものではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "kicker": "体内時計リカバリー • 7日間睡眠負債リセット",
+    "chip1": "5つの負債要因",
+    "chip2": "7日間回復プラン",
+    "step1Badge": "ステップ 1 • 睡眠負債のサインを確認（1 = 十分、5 = 深刻な不足）",
+    "step1Title": "今週、あなたの睡眠負債を静かに増やしている要因は？",
+    "inputLabel": "任意：今夜の現実的な消灯目標時刻（100%ローカル）：",
+    "ctaBtn": "7日間の睡眠回復プランを作成",
+    "resultBadge": "ステップ 2 • 7日間サーカディアン回復プラン",
+    "noteTitle": "今夜の現実的な就寝アンカー",
+    "meterLabel": "睡眠回復インデックス",
+    "scriptTitle": "夜の休息へ切り替える許可フレーズ",
+    "stepsTitle": "睡眠負債を穏やかに返す3つの実践",
+    "stickyTitle": "今夜、雨音やブラウンノイズでリラックスしませんか？",
+    "stickySub": "無料のホワイトノイズ・環境音ミキサーを開く",
+    "stickyBtn": "ホワイトノイズ →",
+    "copied": "プランをコピーしました！",
+    "shared": "URLをコピーしました！",
+    "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
     "title": "Planificador de Deuda de Sueño (7 Días) | DopaBrain",
@@ -112,13 +176,77 @@
     "title": "Schlafschuld- & 7-Tage-Rhythmus-Planer | DopaBrain",
     "heroTitle": "Schlafschuld- & 7-Tage-Rhythmus-Planer",
     "heroLead": "Prüfe 5 Schlafdefizit-Treiber und erstelle einen sanften 7-Tage-Erholungsplan.",
-    "back": "← Wellness Lab"
+    "back": "← Mental-Wellness-Labor",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "chip3": "100% Privat (Lokal)",
+    "step1Sub": "Deine Angaben bleiben zu 100% lokal in deinem Browser.",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Grundlagen & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Tool dient der eigenen Reflexion im Alltag und ersetzt keine klinische Diagnose oder Therapie.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "kicker": "ZIRKADIANE ERHOLUNG • 7-TAGE-SCHLAF-RESET",
+    "chip1": "5 Schlafschuld-Treiber",
+    "chip2": "7-Tage-Aufholplan",
+    "step1Badge": "SCHRITT 1 • SCHLAFSCHULD-SIGNALE PRÜFEN (1 = AUSGERUHT, 5 = STARK)",
+    "step1Title": "Was baut diese Woche still deine Schlafschuld auf?",
+    "inputLabel": "Optional: Meine realistische Licht-aus-Zeit heute Abend (100% lokal):",
+    "ctaBtn": "7-Tage-Schlafplan erstellen",
+    "resultBadge": "SCHRITT 2 • DEIN 7-TAGE-ERHOLUNGSPLAN",
+    "noteTitle": "Mein realistischer Schlaf-Anker heute",
+    "meterLabel": "Schlaf-Erholungsindex",
+    "scriptTitle": "Abend-Abschalt-Erlaubnis",
+    "stepsTitle": "3 evidenzbasierte Schritte gegen Schlafschuld",
+    "stickyTitle": "Ruhiger Regen, Brown Noise oder Meeresrauschen für heute Nacht?",
+    "stickySub": "Kostenlosen White-Noise-Mixer öffnen",
+    "stickyBtn": "White Noise →",
+    "copied": "Plan kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!"
   },
   "fr": {
     "title": "Planificateur Dette de Sommeil (7 Jours) | DopaBrain",
     "heroTitle": "Planificateur Dette de Sommeil (7 Jours)",
     "heroLead": "Repérez 5 causes de manque de sommeil et créez un rattrapage circadien doux sur 7 jours.",
-    "back": "← Wellness Lab"
+    "back": "← Labo Bien-Être Mental",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "chip3": "100% Privé (Local)",
+    "step1Sub": "Vos réponses restent 100% locales dans votre navigateur.",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier",
+    "shareBtn": "Partager",
+    "faqTitle": "Questions Fréquentes",
+    "refTitle": "Cadres Psychologiques et Références",
+    "discTitle": "Note d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif de réflexion personnelle, et non un diagnostic clinique ou traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "kicker": "RÉCUPÉRATION CIRCADIENNE • RESET SOMMEIL 7 JOURS",
+    "chip1": "5 facteurs de dette",
+    "chip2": "Plan doux sur 7 jours",
+    "step1Badge": "ÉTAPE 1 • REPÉRER VOTRE DETTE DE SOMMEIL (1 = REPOSÉ, 5 = FORTE DETTE)",
+    "step1Title": "Qu’est-ce qui creuse discrètement votre dette de sommeil cette semaine ?",
+    "inputLabel": "Optionnel : mon heure réaliste d’extinction ce soir (100% local) :",
+    "ctaBtn": "Créer mon plan sommeil 7 jours",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN DE RÉCUPÉRATION EN 7 JOURS",
+    "noteTitle": "Mon ancre de coucher réaliste ce soir",
+    "meterLabel": "Indice de récupération",
+    "scriptTitle": "Phrase de permission pour clore la soirée",
+    "stepsTitle": "3 gestes doux pour rembourser sa dette de sommeil",
+    "stickyTitle": "Besoin de pluie douce ou bruit brun pour dormir ce soir ?",
+    "stickySub": "Ouvrir le mixeur Bruit Blanc gratuit",
+    "stickyBtn": "Bruit Blanc →",
+    "copied": "Plan copié !",
+    "shared": "Lien copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !"
   },
   "ru": {
     "title": "План восстановления после недосыпа (7 дней) | DopaBrain",
@@ -149,27 +277,47 @@
   {
     "id": "revenge_bedtime",
     "en": "Revenge Bedtime Scrolling — Staying up past tiredness to reclaim quiet personal time",
-    "ko": "보복성 취침 미루기 — 피곤한데도 내 시간을 보상받으려 늦게까지 스마트폰 시청"
+    "ko": "보복성 취침 미루기 — 피곤한데도 내 시간을 보상받으려 늦게까지 스마트폰 시청",
+    "zh": "报复性熬夜刷屏 — 已经很困却为了夺回安静独处时间硬撑不睡",
+    "ja": "リベンジ夜更かし — 眠いのに静かな自分時間を取り戻したくて起き続けてしまう",
+    "de": "Revenge Bedtime Scrolling — Trotz Müdigkeit wach bleiben für ruhige Ich-Zeit",
+    "fr": "Procrastination du coucher — Rester éveillé par fatigue pour garder un moment à soi"
   },
   {
     "id": "wake_drift",
     "en": "Weekend Social Jetlag — Waking 2+ hours later on weekends than weekdays",
-    "ko": "주말 수면 시차 — 평일보다 주말 기상 시각이 2시간 이상 뒤로 밀림"
+    "ko": "주말 수면 시차 — 평일보다 주말 기상 시각이 2시간 이상 뒤로 밀림",
+    "zh": "周末社交时差 — 周末起床时间比工作日推迟 2 小时以上",
+    "ja": "週末の社会的時差ボケ — 休日の起床時刻が平日より2時間以上遅くなる",
+    "de": "Wochenend-Jetlag — Am Wochenende 2+ Stunden später aufstehen als werktags",
+    "fr": "Décalage du week-end — Se lever 2 h+ plus tard le week-end qu’en semaine"
   },
   {
     "id": "late_caffeine",
     "en": "Late Stimulants — Caffeine, heavy meals, or intense work within 6 hours of bed",
-    "ko": "늦은 각성 자극 — 취침 6시간 이내 카페인·야식·고강도 업무"
+    "ko": "늦은 각성 자극 — 취침 6시간 이내 카페인·야식·고강도 업무",
+    "zh": "睡前晚间刺激 — 睡前 6 小时内摄入咖啡因、大餐或高强度工作",
+    "ja": "就寝前の刺激物 — 就寝6時間以内のカフェイン・重い食事・強い集中作業",
+    "de": "Späte Stimulanzien — Koffein, schweres Essen oder intensive Arbeit unter 6 Std. vor Schlaf",
+    "fr": "Stimulants tardifs — Caféine, repas lourd ou travail intense moins de 6 h avant le coucher"
   },
   {
     "id": "racing_pillow",
     "en": "Pillow Rumination — Mind suddenly replaying to-do lists the moment lights go out",
-    "ko": "베개 위 생각 폭주 — 불만 끄면 내일 할 일과 걱정이 쏟아짐"
+    "ko": "베개 위 생각 폭주 — 불만 끄면 내일 할 일과 걱정이 쏟아짐",
+    "zh": "枕头反刍思维 — 一关灯躺下，大脑就开始回放待办清单与担忧",
+    "ja": "布団での反芻思考 — 電気を消した瞬間に頭の中でToDoや心配事が再生される",
+    "de": "Kissen-Grübeln — Sobald das Licht ausgeht, spult der Kopf To-do-Listen ab",
+    "fr": "Rumination sur l’oreiller — Le cerveau rejoue les tâches dès que la lumière s’éteint"
   },
   {
     "id": "morning_dim",
     "en": "Dim Morning Start — Skipping natural daylight in the first hour after waking",
-    "ko": "어두운 아침 시작 — 기상 후 1시간 이내 자연 채광 노출 부족"
+    "ko": "어두운 아침 시작 — 기상 후 1시간 이내 자연 채광 노출 부족",
+    "zh": "早晨光线不足 — 醒后第一小时几乎没有接触自然户外阳光",
+    "ja": "朝の光不足 — 起床後1時間以内に屋外の自然光をほとんど浴びない",
+    "de": "Dunkler Morgenstart — In der ersten Stunde nach dem Aufwachen kein Tageslicht",
+    "fr": "Matin sans lumière — Pas de lumière naturelle extérieure dans l’heure suivant le réveil"
   }
 ];
   var TIERS = {
@@ -189,6 +337,38 @@
       "무리하게 2시간 당기기보다 오늘 밤 딱 30분만 일찍 눕는 것을 목표로 하세요.",
       "기상 후 1시간 안에 10분간 자연 채광을 쬐어 생체시계를 고정하세요.",
       "충전기를 침대에서 멀리 두고 마지막 20분은 백색소음이나 종이책으로 전환하세요."
+    ],
+    "zhT": "累积型睡眠债 — 用 5–7 晚温和偿还（避免周末一口气补觉 4 小时）",
+    "jaT": "蓄積した睡眠負債 — 週末の寝だめではなく5〜7晩で穏やかに返済を",
+    "deT": "Aufgelaufene Schlafschuld — Sanft über 5–7 Nächte abbauen (kein 4h-Crash)",
+    "frT": "Dette de sommeil accumulée — Rembourser en douceur sur 5–7 nuits",
+    "zhD": "周末猛睡 4 小时只会制造周一“社交时差”。连续 5 晚提前 30–45 分钟入睡配合晨光，恢复精力更稳。",
+    "jaD": "休日の極端な寝だめは月曜の時差ボケを招きます。5晩連続で30〜45分だけ早く寝て朝の光を浴びる方が確実に回復します。",
+    "deD": "Extremes Ausschlafen am Wochenende erzeugt Montags-Jetlag. 30–45 Minuten früher ins Bett über 5 Nächte plus Morgenlicht wirkt viel sanfter.",
+    "frD": "Les grasses matinées extrêmes créent un décalage le lundi. Se coucher 30–45 min plus tôt sur 5 nuits avec lumière matinale rééquilibre bien mieux.",
+    "zhS": "“休息不是浪费时间——今晚提前 30 分钟入睡，是在为明天的情绪、专注和耐心买单。”",
+    "jaS": "「休息は失われる時間ではない。今夜30分早く眠ることは、明日の機嫌と集中力への先行投資だ。」",
+    "deS": "„Erholung ist keine verlorene Zeit – 30 Minuten früher schlafen kauft morgen Ruhe, Fokus und Geduld zurück.“",
+    "frS": "« Le repos n’est pas du temps perdu : me coucher 30 minutes plus tôt achète ma clarté et ma patience de demain. »",
+    "zhL": [
+      "今晚只把目标入睡时间提前 30 分钟，不要强求一下子提前 2 小时。",
+      "醒后 60 分钟内到户外晒 10 分钟自然光，重新校准生物钟。",
+      "把充电器放到床边伸手够不到的位置，睡前 20 分钟改听音频或看纸质书。"
+    ],
+    "jaL": [
+      "今夜はいきなり2時間早めず、まず30分だけ就寝を前倒しする。",
+      "起床後60分以内に10分間だけ屋外の光を浴びて体内時計を合わせる。",
+      "スマホの充電器をベッドから離れた場所に置き、最後の20分は音声か紙の本にする。"
+    ],
+    "deL": [
+      "Schlafenszeit heute nur um 30 Minuten vorziehen statt unrealistischer 2 Stunden.",
+      "Innerhalb von 60 Min. nach dem Aufwachen 10 Min. Tageslicht draußen tanken.",
+      "Handy-Ladegerät außer Reichweite legen und die letzten 20 Min. Audio oder Papier lesen."
+    ],
+    "frL": [
+      "Avancez le coucher de 30 minutes seulement ce soir, sans viser 2 heures d’un coup.",
+      "Prenez 10 minutes de lumière extérieure dans l’heure qui suit le réveil.",
+      "Placez le chargeur hors de portée du lit et terminez par 20 minutes d’audio ou de lecture papier."
     ]
   },
   "mid": {
@@ -207,6 +387,38 @@
       "목표 취침 30분 전에 화면·조명 낮추기 알림을 설정하세요.",
       "깊은 수면을 지키기 위해 카페인은 오후 2시 이전으로 제한해 보세요.",
       "주말 기상도 평일 대비 1시간 이내로 유지하고 피곤하면 이른 오후 20분 낮잠을 활용하세요."
+    ],
+    "zhT": "轻度作息漂移 — 巩固晨光与睡前 30 分钟暗光缓冲区",
+    "jaT": "軽度の睡眠リズムずれ — 朝の光と就寝30分前の減光を習慣に",
+    "deT": "Leichter Schlaf-Drift — Morgenlicht & 30 Min. Abdimmen festigen",
+    "frT": "Légère dérive — Renforcer la lumière du matin et la baisse des écrans",
+    "zhD": "你的作息基础很接近稳定；睡前 30 分钟调暗室内灯光，并将周末起床差控制在 60 分钟内即可明显提神。",
+    "jaD": "土台はかなり安定しています。寝る30分前に照明を落とし、週末の起床差を60分以内に抑えると日中の冴えが戻ります。",
+    "deD": "Ihre Schlafbasis ist fast stabil; gedimmtes Licht 30 Min. vor dem Schlaf und max. 60 Min. Wochenend-Shift schärfen den Tag.",
+    "frD": "Votre base est presque stable : tamiser 30 min avant de dormir et limiter l’écart du week-end à 60 min suffit.",
+    "zhS": "“提前 30 分钟调暗灯光，是在明确告诉大脑：今天的工作已经正式结束。”",
+    "jaS": "「30分早く照明を落とすことは、脳に『今日の仕事は正式に終わった』と伝える優しい合図になる。」",
+    "deS": "„Licht 30 Minuten früher zu dimmen sagt meinem Gehirn klar: Der Arbeitstag ist beendet.“",
+    "frS": "« Tamiser les lumières 30 minutes plus tôt signale clairement à mon cerveau que la journée est terminée. »",
+    "zhL": [
+      "在目标睡前 30 分钟设一个温和的“调暗屏幕与灯光”闹钟。",
+      "下午 2 点前饮用含咖啡因饮品，保护深睡眠比例。",
+      "周末起床与工作日相差不超过 60 分钟，需要时午后小睡 20 分钟即可。"
+    ],
+    "jaL": [
+      "目標就寝の30分前に「画面と照明を落とす」穏やかなアラームを設定する。",
+      "深い徐波睡眠を守るためカフェインは14時までにする。",
+      "休日の起床差を平日の60分以内に保ち、眠気は午後の20分仮眠で補う。"
+    ],
+    "deL": [
+      "30 Min. vor dem Ziel-Schlaf einen ruhigen „Licht & Display dimmen“-Wecker stellen.",
+      "Koffein vor 14 Uhr beenden, um den Tiefschlaf zu schützen.",
+      "Wochenend-Aufstehzeit maximal 60 Min. verschieben; bei Bedarf 20 Min. Powernap."
+    ],
+    "frL": [
+      "Programmez un rappel doux « tamiser lumières et écrans » 30 min avant le coucher.",
+      "Évitez la caféine après 14 h pour protéger votre sommeil profond.",
+      "Gardez l’heure de lever du week-end à 60 min max de la semaine (sieste de 20 min si besoin)."
     ]
   },
   "high": {
@@ -225,6 +437,38 @@
       "아침 자연광과 일정한 기상 시각을 핵심 앵커로 유지하세요.",
       "침실을 시원하고 어두우며 자극이 적은 휴식 공간으로 지키세요.",
       "여행이나 소음이 있는 날엔 백색소음으로 익숙한 수면 신호를 만들어 주세요."
+    ],
+    "zhT": "节律高度同步 — 守护稳定的昼夜节律锚点",
+    "jaT": "整った睡眠リズム — 安定した体内時計のアンカーをそのまま維持",
+    "deT": "Stimmiger Schlafrhythmus — Konstanten zirkadianen Anker schützen",
+    "frT": "Rythme aligné — Préserver votre ancre circadienne régulière",
+    "zhD": "你的入睡节律与恢复习惯配合良好，请继续保持固定起床时间与低刺激睡前过渡。",
+    "jaD": "睡眠タイミングと回復習慣がよく噛み合っています。一定の起床時刻と穏やかな夜の習慣を保ちましょう。",
+    "deD": "Ihr Schlafrhythmus und Ihre Erholung greifen sauber ineinander. Schützen Sie feste Aufstehzeiten und ruhige Abende.",
+    "frD": "Votre rythme et votre récupération fonctionnent de concert. Continuez à protéger votre heure de lever et vos soirées calmes.",
+    "zhS": "“规律睡眠是我保持情绪平稳与思维敏锐的隐形超能力。”",
+    "jaS": "「規則正しい睡眠は、穏やかな気分とクリアな思考を保つ私の静かな強みだ。」",
+    "deS": "„Konstanter Schlaf ist meine stille Superkraft für ruhige Stimmung und klaren Geist.“",
+    "frS": "« Un sommeil régulier est ma ressource discrète pour une humeur calme et un esprit clair. »",
+    "zhL": [
+      "继续把早晨自然光与固定起床时间作为核心锚点。",
+      "保持卧室凉爽、偏暗、低压力的休息氛围。",
+      "出差或环境嘈杂时善用白噪音保持入睡条件反射。"
+    ],
+    "jaL": [
+      "朝の自然光と一定の起床時刻を生活の一番の軸として維持する。",
+      "寝室を涼しく暗く落ち着いた空間に保つ。",
+      "旅行や騒音でリズムが乱れそうな時は穏やかな環境音を活用する。"
+    ],
+    "deL": [
+      "Morgenlicht und konstante Aufstehzeit als Hauptanker behalten.",
+      "Schlafzimmer kühl, dunkel und reizarm halten.",
+      "Auf Reisen ruhigen Ambient-Sound als verlässliches Einschlafsignal nutzen."
+    ],
+    "frL": [
+      "Conservez lumière matinale et heure de lever fixe comme repères centraux.",
+      "Gardez la chambre fraîche, sombre et sans tension.",
+      "Utilisez un fond sonore calme lors des déplacements ou nuits bruyantes."
     ]
   }
 };
@@ -237,6 +481,10 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +512,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = ax[state.lang] || ax.en;
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +549,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +568,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +655,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "sleep-debt-recovery-planner",
         filename: 'dopabrain-sleep-debt-recovery-planner-card.png',
         badge: "CIRCADIAN RECOVERY • 7-DAY SLEEP RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#6366f1",
         accent2: "#38bdf8"
       });
