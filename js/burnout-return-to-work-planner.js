@@ -85,16 +85,82 @@
     "savedCard": "1080×1920 요약 카드를 저장했습니다!"
   },
   "zh": {
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有作答与备注仅保存在你的本地浏览器中，绝不上传至任何服务器。",
+    "skip": "跳至工具正文",
+    "back": "← Wellness Lab",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制话术",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我觉察声明：",
+    "discText": "本交互工作区仅为自我觉察与教育参考工具，不替代临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copied": "已复制定制话术！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 总结卡片！",
     "title": "倦怠后可持续返岗节奏规划器 | DopaBrain",
     "heroTitle": "倦怠后可持续返岗节奏规划器",
     "heroLead": "排查5大复发陷阱，制定循序渐进、守住边界的4周稳健返岗计划。",
-    "back": "← Wellness Lab"
+    "metaDesc": "倦怠或休整后重新回到岗位，害怕再次陷入循环？本地排查5大复发陷阱，制定循序渐进的4周稳健返岗节奏表。",
+    "kicker": "稳健返岗 • 分阶段复工节奏规划",
+    "chip1": "5大复发陷阱",
+    "chip2": "4周稳健坡道",
+    "step1Badge": "第1步 • 检查返岗复发风险（1 = 受保护，5 = 高风险）",
+    "step1Title": "返岗期间，哪些旧有过度劳累习惯正想悄悄卷土重来？",
+    "inputLabel": "可选：返岗期每日绝不妥协的下班关机红线（100% 本地）：",
+    "ctaBtn": "生成我的稳健返岗节奏方案",
+    "resultBadge": "第2步 • 你的倦怠后稳健返岗坡道",
+    "noteTitle": "我的返岗核心红线",
+    "meterLabel": "防复发保护指数",
+    "scriptTitle": "向主管/客户同步节奏的平和话术",
+    "stepsTitle": "前 4 周护航的 3 条节律护栏",
+    "stickyTitle": "想先确认自己当前的倦怠阶段吗？",
+    "stickySub": "体验免费倦怠阶段自测",
+    "stickyBtn": "倦怠测试 →"
   },
   "ja": {
+    "chip3": "100% ローカル非公開",
+    "step1Sub": "回答やメモはお使いのブラウザ内のみに保存され、外部サーバーへ送信されません。",
+    "skip": "ツール本文へ",
+    "back": "← Wellness Lab",
+    "langLabel": "言語：",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 まとめカードを保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワーク・参考文献",
+    "discTitle": "編集および自己理解に関するご案内：",
+    "discText": "本ツールは教育・自己理解のためのセルフケアツールであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 まとめカードを保存しました！",
     "title": "バーンアウト後の職場復帰ペース設計 | DopaBrain",
     "heroTitle": "バーンアウト後の職場復帰ペース設計",
     "heroLead": "再発を招く5つの過労習慣を整理し、持続可能な4週間の復帰プランを作成。",
-    "back": "← Wellness Lab"
+    "metaDesc": "バーンアウトや休養からの職場復帰で再発が不安な方へ。5つの再発トラップを整理し、無理のない4週間ペーシング計画を設計します。",
+    "kicker": "持続可能な復帰 • ペース配分プラン",
+    "chip1": "5つの再発罠",
+    "chip2": "4週間ペース",
+    "step1Badge": "ステップ1 • 復帰時の再発リスクを確認（1 = 保護済み、5 = 高リスク）",
+    "step1Title": "復帰の流れで顔を出しかけている以前の過労パターンはどれですか？",
+    "inputLabel": "任意：復帰期間中に絶対譲らない1日の業務終了ライン（100%ローカル）：",
+    "ctaBtn": "持続可能な復帰プランを作成",
+    "resultBadge": "ステップ2 • バーンアウト再発防止ペーシング案",
+    "noteTitle": "復帰期の絶対ガードレール",
+    "meterLabel": "再発プロテクション指数",
+    "scriptTitle": "上司・取引先への落ち着いた調整フレーズ",
+    "stepsTitle": "復帰後4週間を守る3つのガードレール",
+    "stickyTitle": "現在のバーンアウト段階を確認しておきますか？",
+    "stickySub": "無料のバーンアウト段階チェックへ",
+    "stickyBtn": "バーンアウト診断 →"
   },
   "es": {
     "title": "Plan de Regreso Sostenible Post-Burnout | DopaBrain",
@@ -109,16 +175,82 @@
     "back": "← Wellness Lab"
   },
   "de": {
+    "chip3": "100% Lokal & Privat",
+    "step1Sub": "Alle Antworten und Notizen bleiben zu 100 % lokal in deinem Browser – nichts wird übertragen.",
+    "skip": "Zum Tool springen",
+    "back": "← Wellness Lab",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Skript kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Angebot dient der Selbstreflexion und ersetzt keine ärztliche oder psychotherapeutische Diagnose.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Skript kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
     "title": "Nachhaltiger Wiedereinstiegs-Planer | DopaBrain",
     "heroTitle": "Nachhaltiger Wiedereinstiegs-Planer",
     "heroLead": "Prüfe 5 Burnout-Rückfallfallen und plane deinen gesunden 4-Wochen-Wiedereinstieg.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Nach Burnout oder Auszeit zurück im Job – und Angst vor dem Rückfall? Prüfe 5 alte Überlastungsfallen lokal und baue einen gesunden 4-Wochen-Einstieg.",
+    "kicker": "NACHHALTIGER WIEDEREINSTIEG • 4-WOCHEN-RAMP",
+    "chip1": "5 Rückfallfallen",
+    "chip2": "4-Wochen-Plan",
+    "step1Badge": "SCHRITT 1 • RÜCKFALLRISIKEN PRÜFEN (1 = GESCHÜTZT, 5 = HOHES RISIKO)",
+    "step1Title": "Welche alten Überarbeitsmuster schleichen sich gerade wieder ein?",
+    "inputLabel": "Optional: Meine unantastbare Feierabend-Grenze beim Wiedereinstieg (100 % lokal):",
+    "ctaBtn": "Meinen nachhaltigen Wiedereinstiegsplan bauen",
+    "resultBadge": "SCHRITT 2 • DEIN TEMPOPOLSTER NACH DEM BURNOUT",
+    "noteTitle": "Meine feste Wiedereinstiegs-Leitplanke",
+    "meterLabel": "Rückfallschutz-Index",
+    "scriptTitle": "Ruhiges Abstimmungs-Skript für Führungskräfte/Kunden",
+    "stepsTitle": "3 Leitplanken für die ersten 4 Wochen zurück",
+    "stickyTitle": "Möchtest du deine aktuelle Burnout-Phase einordnen?",
+    "stickySub": "Kostenlosen Burnout-Check starten",
+    "stickyBtn": "Burnout-Test →"
   },
   "fr": {
+    "chip3": "100% Local & Privé",
+    "step1Sub": "Toutes vos réponses et notes restent strictement privées dans votre navigateur.",
+    "skip": "Aller à l’outil",
+    "back": "← Wellness Lab",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques et références",
+    "discTitle": "Avertissement d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif d’auto-réflexion et ne remplace ni un diagnostic clinique ni un avis médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte résumé 1080×1920 PNG enregistrée !",
     "title": "Plan Reprise Durable Post-Burnout | DopaBrain",
     "heroTitle": "Plan Reprise Durable Post-Burnout",
     "heroLead": "Repérez 5 pièges de rechute et bâtissez une reprise progressive sur 4 semaines.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Reprendre le travail après un burn-out ou une pause tout en redoutant la rechute ? Auditez 5 pièges localement pour bâtir une reprise progressive sur 4 semaines.",
+    "kicker": "REPRISE DURABLE • PLAN DE RYTHME 4 SEMAINES",
+    "chip1": "5 Pièges Rechute",
+    "chip2": "Palier 4 Semaines",
+    "step1Badge": "ÉTAPE 1 • RISQUES DE RECHUTE À LA REPRISE (1 = PROTÉGÉ, 5 = ÉLEVÉ)",
+    "step1Title": "Quelles anciennes habitudes de surcharge tentent de revenir ?",
+    "inputLabel": "Optionnel : Ma limite horaire non négociable durant la reprise (100 % local) :",
+    "ctaBtn": "Bâtir mon plan de reprise durable",
+    "resultBadge": "ÉTAPE 2 • VOTRE PALIER POST-BURN-OUT",
+    "noteTitle": "Mon garde-fou de reprise",
+    "meterLabel": "Indice de protection rechute",
+    "scriptTitle": "Script serein de cadrage avec manager ou clients",
+    "stepsTitle": "3 garde-fous pour vos 4 premières semaines",
+    "stickyTitle": "Souhaitez-vous situer votre niveau actuel d’épuisement ?",
+    "stickySub": "Passez le bilan gratuit Burn-out",
+    "stickyBtn": "Test Burn-out →"
   },
   "ru": {
     "title": "План мягкого возвращения после выгорания | DopaBrain",
@@ -149,27 +281,47 @@
   {
     "id": "guilt_overcompensate",
     "en": "Guilt Overcompensation — Trying to work 120% to \"make up for\" time spent resting",
-    "ko": "죄책감 과잉 보상 — 쉬었던 시간을 만회하려 120% 무리해서 일함"
+    "ko": "죄책감 과잉 보상 — 쉬었던 시간을 만회하려 120% 무리해서 일함",
+    "zh": "内疚式加倍补偿 — 觉得自己曾休息过而试图用 120% 的强度去“补回”",
+    "ja": "罪悪感による過剰挽回 — 休んだ分を取り返そうと120%の力で働いてしまう",
+    "de": "Schuld-Überkompensation — 120 % geben wollen, um Auszeit „wettzumachen“",
+    "fr": "Surcompensation par culpabilité — Travailler à 120 % pour « rattraper » l’arrêt"
   },
   {
     "id": "instant_yes",
     "en": "Instant-Yes Reflex — Accepting new requests on the spot before checking capacity",
-    "ko": "즉각 수락 반사 — 여력을 확인하기도 전에 새 업무를 바로 떠안음"
+    "ko": "즉각 수락 반사 — 여력을 확인하기도 전에 새 업무를 바로 떠안음",
+    "zh": "瞬间答应反射 — 连可用余量都没看清就当场接下新请求",
+    "ja": "即答イエス反射 — 余力を確認しないまま新しい依頼をその場で引き受ける",
+    "de": "Sofort-Ja-Reflex — Neue Aufgaben direkt zusagen ohne Kapazitätsprüfung",
+    "fr": "Réflexe du oui immédiat — Accepter de nouvelles demandes sans vérifier sa marge"
   },
   {
     "id": "zero_lunch_break",
     "en": "Skipping Real Breaks — Eating at the desk and skipping midday mental resets",
-    "ko": "점심·휴식 생략 — 자리에서 식사하며 낮 시간 회복 틈을 없앰"
+    "ko": "점심·휴식 생략 — 자리에서 식사하며 낮 시간 회복 틈을 없앰",
+    "zh": "跳过真实午休 — 边看屏幕边吃饭，剥夺日中大脑喘息窗",
+    "ja": "昼休憩の省略 — デスクで食べながら働き日中の回復タイムをなくす",
+    "de": "Pausen weglassen — Am Schreibtisch essen und Mittags-Reset streichen",
+    "fr": "Sauter les vraies pauses — Déjeuner devant l’écran sans coupure à la mi-journée"
   },
   {
     "id": "after_hours_leak",
     "en": "Evening Scope Creep — Checking emails or mentally rehearsing work late at night",
-    "ko": "퇴근 후 업무 침투 — 밤늦게 메일을 확인하거나 업무 걱정을 이어감"
+    "ko": "퇴근 후 업무 침투 — 밤늦게 메일을 확인하거나 업무 걱정을 이어감",
+    "zh": "夜间工作潜入 — 深夜继续刷邮件或在脑海演练工作",
+    "ja": "夜間の仕事侵入 — 夜遅くにメールを見たり仕事のことを考え続ける",
+    "de": "Abendliches Ausfransen — Spätabends Mails checken oder Arbeit grübeln",
+    "fr": "Débordement tardif — Consulter ses e-mails ou ruminer le travail tard le soir"
   },
   {
     "id": "silent_overload",
     "en": "Hiding Early Strain — Waiting until exhaustion returns before flagging priorities",
-    "ko": "초기 과부하 침묵 — 다시 방전될 때까지 우선순위 조정을 요청하지 않음"
+    "ko": "초기 과부하 침묵 — 다시 방전될 때까지 우선순위 조정을 요청하지 않음",
+    "zh": "隐瞒早期疲惫 — 等到再次彻底耗尽才开口协商优先级",
+    "ja": "初期負担の沈黙 — 再び燃え尽きるまで優先順位の調整を言い出さない",
+    "de": "Frühbelastung verschweigen — Warten bis zur nächsten Erschöpfung statt früh zu melden",
+    "fr": "Taire la fatigue précoce — Attendre l’épuisement avant de renégocier les priorités"
   }
 ];
   var TIERS = {
@@ -189,6 +341,38 @@
       "새 요청에는 최소 2시간 여유를 두고 답하세요(\"일정 확인 후 오후 3시까지 회신드릴게요\").",
       "매일 정해진 마감 시간과 자리를 떠나는 20분 점심 휴식을 고정하세요.",
       "금요일마다 5분 에너지 점검을 하고 피로도가 높으면 다음 주 범위를 15% 선제 조정하세요."
+    ],
+    "zhT": "复发暴露风险偏高 — 扩量前先锁死两条硬边界",
+    "jaT": "再発リスク高め — 業務量を増やす前に2つの絶対境界を固定しましょう",
+    "deT": "Hohes Rückfallrisiko — Erst zwei feste Leitplanken verankern, dann steigern",
+    "frT": "Exposition élevée à la rechute — Verrouillez 2 garde-fous avant d’accélérer",
+    "zhD": "内疚驱动的过量补偿是倦怠复发的头号推手。长期稳定的 75–80% 输出节奏，远比短期爆发后再次崩盘更值得信赖。",
+    "jaD": "罪悪感からの過剰努力がバーンアウト再発の最大要因です。短期の無理より、75〜80%ペースで長く安定して走れることの方が信頼を生みます。",
+    "deD": "Schuldgetriebene Überkompensation ist Ursache Nr. 1 für Burnout-Rückfälle. Verlässliche 75–80 % leisten langfristig weit mehr als kurze Sprints mit Absturz.",
+    "frD": "La surcompensation par culpabilité est la cause n° 1 de rechute. Tenir durablement à 75–80 % reste bien plus fiable que des sprints suivis d’un crash.",
+    "zhS": "“为了保持本月交付稳定，我目前先聚焦推进 A 和 B；如果必须加入 C，哪一项调整到下周更合适？”",
+    "jaS": "「今月の品質を安定させるため現在AとBに集中しています。Cを加える場合、どの項目を来週へ調整しましょうか？」",
+    "deS": "„Für konstante Qualität konzentriere ich mich diesen Monat zuerst auf A und B – welchen Punkt verschieben wir in die nächste Woche, falls C dazukommt?“",
+    "frS": "« Pour garder une qualité constante ce mois-ci, je me concentre sur A et B : quel dossier décale-t-on à la semaine prochaine si on ajoute C ? »",
+    "zhL": [
+      "对任何新委托先留出 2 小时缓冲后再回答（“我确认排期后下午 3 点前答复你”）。",
+      "每天守住固定关机下班时间与离开工位的 20 分钟午休。",
+      "每周五花 5 分钟评估能量：若疲劳达到 4/5，下周主动削减 15% 排期范围。"
+    ],
+    "jaL": [
+      "新しい依頼には即答せず2時間置いて回答（「予定を確認し15時までに返答します」）。",
+      "毎日の完全終了時刻と、席を離れる20分間の昼休憩を固定します。",
+      "金曜日に5分チェックを行い、疲れが強ければ翌週の予定を15%前倒し調整します。"
+    ],
+    "deL": [
+      "Vor jeder neuen Zusage 2 Stunden pausieren („Ich prüfe meine Kapazität bis 15 Uhr“).",
+      "Harte Feierabend-Zeit und 20 Min Mittagspause abseits vom Schreibtisch schützen.",
+      "Freitags 5 Min Energie-Check: ab 4/5 Müdigkeit nächste Woche um 15 % entlasten."
+    ],
+    "frL": [
+      "Prenez 2 heures avant d’accepter toute demande (« Je vérifie ma charge et confirme à 15 h »).",
+      "Verrouillez une heure d’arrêt net et 20 min de déjeuner loin de l’écran chaque jour.",
+      "Faites un audit de 5 min le vendredi : si la fatigue atteint 4/5, allégez de 15 %."
     ]
   },
   "mid": {
@@ -207,6 +391,38 @@
       "주간 일정의 25%는 돌발 업무와 회복 여유로 비워두세요.",
       "90분 집중 후에는 화면 없는 5분 휴식을 습관화하세요.",
       "무리한 단기 스퍼트보다 안정적으로 완주한 한 주를 칭찬하세요."
+    ],
+    "zhT": "平稳复工区间 — 尽早把优先级取舍摊开在桌面",
+    "jaT": "安定復帰ゾーン — キャパシティの優先順位交換を早めに見える化しましょう",
+    "deT": "Stabiler Wiedereinstieg — Kapazitäts-Abwägungen früh sichtbar machen",
+    "frT": "Reprise régulière — Rendez les arbitrages de charge visibles tôt",
+    "zhD": "你的恢复边界意识已经很不错。当新任务到来时坦诚同步取舍，就能稳稳走过复工第二个月。",
+    "jaD": "回復への意識がしっかり育っています。新しい依頼が来た時に優先度の調整を自然に共有すれば2か月目も安定します。",
+    "deD": "Ihr Gespür für Erholung ist stark. Wenn Sie Zielkonflikte bei neuen Aufgaben früh ansprechen, bleibt Monat zwei stabil.",
+    "frD": "Votre vigilance est bonne. Formuler tôt les arbitrages dès qu’une nouvelle tâche arrive sécurise les mois suivants.",
+    "zhS": "“我本周还有空间承接两项核心交付，这一项排在下周一上午最顺畅。”",
+    "jaS": "「今週はコア成果物2件に枠を絞っています。こちらは月曜午前の先頭枠に組み込めます。」",
+    "deS": "„Ich habe diese Woche Raum für zwei Kernaufgaben; dieses Thema plane ich gern direkt für Montagmorgen ein.“",
+    "frS": "« J’ai la capacité pour deux livrables clés cette semaine ; je peux placer celui-ci dès lundi matin. »",
+    "zhL": [
+      "每周日程保留 25% 不排满，用于承接突发工作与恢复缓冲。",
+      "每专注 90 分钟离开屏幕休息 5 分钟。",
+      "学会肯定稳步走完的普通一周，而不追求透支式的英雄冲刺。"
+    ],
+    "jaL": [
+      "週間スケジュールの25%は突発対応と回復バッファとして空けておきます。",
+      "90分集中のたびに画面から離れた5分休憩を取ります。",
+      "無理なスパートより安定して走り切った1週間を評価しましょう。"
+    ],
+    "deL": [
+      "25 % des Wochenkalenders ungeplant lassen für Unerwartetes und Erholung.",
+      "Nach jedem 90-Min-Fokusblock 5 Minuten bildschirmfreie Pause.",
+      "Konstante, wiederholbare Wochen statt heroischer Sprints würdigen."
+    ],
+    "frL": [
+      "Gardez 25 % de votre agenda hebdomadaire libre pour les imprévus et la récupération.",
+      "Prenez 5 min sans écran après chaque bloc de 90 minutes.",
+      "Célébrez la régularité plutôt que les sprints épuisants."
     ]
   },
   "high": {
@@ -225,6 +441,38 @@
       "저녁과 주말에는 업무 알림을 꺼 둔 상태를 유지하세요.",
       "매주 월요일 메일함을 열기 전 핵심 우선순위 3가지를 먼저 확정하세요.",
       "주중에도 업무와 무관한 회복 활동 1가지를 꼭 지켜가세요."
+    ],
+    "zhT": "韧性十足的稳健节律 — 维持每月轻度自检习惯",
+    "jaT": "しなやかな持続リズム — 早期警戒チェックの習慣を継続しましょう",
+    "deT": "Belastbarer Rhythmus — Frühwarnsignale weiter regelmäßig prüfen",
+    "frT": "Rythme résilient et durable — Maintenez vos points de vigilance",
+    "zhD": "你现在的边界与配速正有效保护长期精力。只需每月回看一次总体负荷，就能避免日积月累的过载。",
+    "jaD": "健全な境界とペース配分が長期的な体力をしっかり守っています。月1回の仕事量見直しで静かな過負荷だけ予防しましょう。",
+    "deD": "Ihre Grenzen und Ihr Tempo schützen Ihre langfristige Energie gut. Ein monatlicher Workload-Check verhindert schleichende Überlastung.",
+    "frD": "Vos limites et votre rythme protègent efficacement votre endurance. Une revue mensuelle évitera tout glissement progressif.",
+    "zhS": "“稳健可持续的节奏，才是我在全年持续做出好作品的方式。”",
+    "jaS": "「持続可能なペーシングこそ、一年を通して最高の成果を出す私のやり方。」",
+    "deS": "„Nachhaltiges Tempo ist der Weg, wie ich das ganze Jahr über meine beste Arbeit liefere.“",
+    "frS": "« Un rythme durable est ce qui me permet de donner le meilleur toute l’année. »",
+    "zhL": [
+      "保持傍晚与周末关闭工作通知的习惯。",
+      "每周一打开收件箱前，先确定当周前 3 大重点。",
+      "每周中保留一项与工作无关的修复性休闲活动。"
+    ],
+    "jaL": [
+      "夜間と週末の業務通知オフ習慣を維持しましょう。",
+      "毎週月曜にメールを開く前、最重要3項目を先に決めます。",
+      "週の半ばにも仕事と無関係なリフレッシュ活動を1つ守ります。"
+    ],
+    "deL": [
+      "Arbeitsbenachrichtigungen abends und am Wochenende stumm lassen.",
+      "Montags vor dem Posteingang die Top-3-Prioritäten festlegen.",
+      "Mitten in der Woche eine erholsame arbeitsfreie Aktivität schützen."
+    ],
+    "frL": [
+      "Laissez les alertes pro désactivées le soir et le week-end.",
+      "Chaque lundi, fixez vos 3 priorités avant d’ouvrir votre messagerie.",
+      "Protégez une activité ressourçante sans lien avec le travail en milieu de semaine."
     ]
   }
 };
@@ -237,6 +485,14 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function loc(o) {
+    return (o && (o[state.lang] || o.en)) || '';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +520,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +557,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +576,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +663,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "burnout-return-to-work-planner",
         filename: 'dopabrain-burnout-return-to-work-planner-card.png',
         badge: "SUSTAINABLE RE-ENTRY • PACED WORK PLAN",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#22c55e",
         accent2: "#14b8a6"
       });

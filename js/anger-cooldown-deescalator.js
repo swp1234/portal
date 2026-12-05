@@ -87,16 +87,80 @@
     "savedCard": "1080×1920 요약 카드를 저장했습니다!"
   },
   "zh": {
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有作答与备注仅保存在你的本地浏览器中，绝不上传至任何服务器。",
+    "skip": "跳至工具正文",
+    "back": "← Wellness Lab",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制话术",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我觉察声明：",
+    "discText": "本交互工作区仅为自我觉察与教育参考工具，不替代临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copied": "已复制定制话术！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 总结卡片！",
     "title": "愤怒与烦躁90秒降温转化器 | DopaBrain",
     "heroTitle": "愤怒90秒降温转化器",
-    "ctaBtn": "降温并生成坚定话术",
-    "back": "← Wellness Lab"
+    "ctaBtn": "平息火气并生成坚定话术",
+    "metaDesc": "胸口发烫、咬紧牙关，差点发出会后悔的尖锐消息？本地评估愤怒冰山下的5种隐藏信号，快速降温并生成冷静坚定的边界话术。",
+    "kicker": "愤怒冰山解读 • 90秒降温",
+    "chip1": "5种愤怒燃料",
+    "chip2": "无悔坚定话术",
+    "step1Badge": "第1步 • 检查助长火气的隐藏信号（1 = 平静，5 = 沸腾）",
+    "step1Title": "此刻有哪些潜在信号正点燃你的愤怒或烦躁？",
+    "inputLabel": "可选：我的愤怒真正想守护的 1 项边界或需求（100% 本地）：",
+    "resultBadge": "第2步 • 你的冷静坚定降温方案",
+    "noteTitle": "我真正守护的核心需求",
+    "meterLabel": "前额叶冷静余量",
+    "scriptTitle": "不爆发却立场清晰的边界陈述",
+    "stepsTitle": "90 秒内安全疏散体内燥热的 3 个动作",
+    "stickyTitle": "需要套用结构化的 4 步非暴力对话来化解分歧吗？",
+    "stickySub": "使用观察-感受-需要-请求(OFNR)话术生成器",
+    "stickyBtn": "NVC 对话器 →"
   },
   "ja": {
+    "chip3": "100% ローカル非公開",
+    "step1Sub": "回答やメモはお使いのブラウザ内のみに保存され、外部サーバーへ送信されません。",
+    "skip": "ツール本文へ",
+    "back": "← Wellness Lab",
+    "langLabel": "言語：",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 まとめカードを保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワーク・参考文献",
+    "discTitle": "編集および自己理解に関するご案内：",
+    "discText": "本ツールは教育・自己理解のためのセルフケアツールであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 まとめカードを保存しました！",
     "title": "怒り・イライラ90秒クールダウン | DopaBrain",
     "heroTitle": "怒り90秒クールダウン",
-    "ctaBtn": "クールダウンと境界文を作成",
-    "back": "← Wellness Lab"
+    "ctaBtn": "熱を冷まし毅然とした文面を作成",
+    "metaDesc": "胸が熱くなり後悔する返信を送りそうな瞬間。怒りの氷山に隠れた5要因をローカルで点検し、爆発せず毅然と伝える境界フレーズを作成します。",
+    "kicker": "怒りの氷山モデル • 90秒クールダウン",
+    "chip1": "5つの怒り要因",
+    "chip2": "後悔のない毅然さ",
+    "step1Badge": "ステップ1 • 熱さを強めている背景サインを確認（1 = 穏やか、5 = 沸騰寸前）",
+    "step1Title": "いま湧き上がる怒りやイライラの裏に重なっている要因は？",
+    "inputLabel": "任意：この怒りが本当は守ろうとしている境界・ニーズ1つ（100%ローカル）：",
+    "resultBadge": "ステップ2 • 爆発せず伝えるクールダウン計画",
+    "noteTitle": "怒りが守ろうとしていた核心ニーズ",
+    "meterLabel": "理性的クールダウン余力",
+    "scriptTitle": "怒鳴らず明確に線を引く境界ステートメント",
+    "stepsTitle": "90秒で体の熱を安全に逃がす3ステップ",
+    "stickyTitle": "意見の食い違いを落ち着いて解く4段階の対話文が必要ですか？",
+    "stickySub": "NVC（観察・感情・ニーズ・リクエスト）ビルダーへ",
+    "stickyBtn": "NVCビルダー →"
   },
   "es": {
     "title": "Desescalador de Ira y Frustración (90s) | DopaBrain",
@@ -111,16 +175,80 @@
     "back": "← Wellness Lab"
   },
   "de": {
+    "chip3": "100% Lokal & Privat",
+    "step1Sub": "Alle Antworten und Notizen bleiben zu 100 % lokal in deinem Browser – nichts wird übertragen.",
+    "skip": "Zum Tool springen",
+    "back": "← Wellness Lab",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Skript kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Angebot dient der Selbstreflexion und ersetzt keine ärztliche oder psychotherapeutische Diagnose.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Skript kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
     "title": "Wut- & Frust-Cooldown-Deeskalator | DopaBrain",
     "heroTitle": "Wut-Cooldown (90s)",
-    "ctaBtn": "Abkühlen & Grenze formulieren",
-    "back": "← Wellness Lab"
+    "ctaBtn": "Hitze abkühlen & klaren Satz bauen",
+    "metaDesc": "Herz rast und kurz davor, eine scharfe Nachricht abzuschicken? Prüfe 5 verborgene Wut-Auslöser lokal, kühle in 90 Sekunden ab und formuliere eine ruhige, klare Grenze.",
+    "kicker": "WUT-EISBERG & 90-SEKUNDEN-COOLDOWN",
+    "chip1": "5 Wut-Treiber",
+    "chip2": "Klare Grenze",
+    "step1Badge": "SCHRITT 1 • PRÜFEN, WAS DIE HITZE NÄHRT (1 = RUHIG, 5 = KOCHEND)",
+    "step1Title": "Welche verborgenen Signale befeuern gerade deinen Ärger?",
+    "inputLabel": "Optional: Eine Grenze oder ein Bedürfnis, das mein Ärger schützt (100 % lokal):",
+    "resultBadge": "SCHRITT 2 • DEIN RUHIGER, FEST-KLARER DEESKALATIONSPLAN",
+    "noteTitle": "Das geschützte Kernbedürfnis",
+    "meterLabel": "Präfrontale Cooldown-Reserve",
+    "scriptTitle": "Feste, nicht-explosive Grenz-Aussage",
+    "stepsTitle": "3 körperliche Wege, Hitze in 90 s sicher abzubauen",
+    "stickyTitle": "Brauchst du einen strukturierten 4-Schritte-Dialog zur Klärung?",
+    "stickySub": "Beobachtung-Gefühl-Bedürfnis-Bitte (GFK) formulieren",
+    "stickyBtn": "GFK-Builder →"
   },
   "fr": {
+    "chip3": "100% Local & Privé",
+    "step1Sub": "Toutes vos réponses et notes restent strictement privées dans votre navigateur.",
+    "skip": "Aller à l’outil",
+    "back": "← Wellness Lab",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques et références",
+    "discTitle": "Avertissement d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif d’auto-réflexion et ne remplace ni un diagnostic clinique ni un avis médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte résumé 1080×1920 PNG enregistrée !",
     "title": "Désamorceur Colère & Frustration (90s) | DopaBrain",
     "heroTitle": "Désamorceur Colère",
-    "ctaBtn": "Apaiser et poser une limite",
-    "back": "← Wellness Lab"
+    "ctaBtn": "Apaiser la vague et bâtir ma limite",
+    "metaDesc": "La mâchoire se serre et vous êtes à deux doigts d’envoyer un message amer ? Auditez 5 carburants de colère en local pour refroidir la vague en 90 s et poser une limite nette.",
+    "kicker": "ICEBERG DE LA COLÈRE • APAISEMENT 90 S",
+    "chip1": "5 Carburants Colère",
+    "chip2": "Limite Sans Regret",
+    "step1Badge": "ÉTAPE 1 • CE QUI ALIMENTE LA MONTÉE (1 = CALME, 5 = BOUILLANT)",
+    "step1Title": "Quels signaux cachés nourrissent votre colère ou agacement ?",
+    "inputLabel": "Optionnel : La limite précise que cette colère veut protéger (100 % local) :",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN DE DÉSAMORÇAGE CALME",
+    "noteTitle": "Le besoin protégé par ma colère",
+    "meterLabel": "Marge de recul préfrontal",
+    "scriptTitle": "Déclaration ferme sans explosion",
+    "stepsTitle": "3 gestes physiques pour évacuer la pression en 90 s",
+    "stickyTitle": "Besoin d’un dialogue structuré en 4 temps pour régler le désaccord ?",
+    "stickySub": "Construire un message CNV (Observation-Sentiment-Besoin-Demande)",
+    "stickyBtn": "Atelier CNV →"
   },
   "ru": {
     "title": "Охладитель гнева и раздражения (90с) | DopaBrain",
@@ -151,27 +279,47 @@
   {
     "id": "crossed_limit",
     "en": "Crossed Boundary — Someone ignored a clear preference, commitment, or limit",
-    "ko": "경계 침범 — 분명히 말한 기준이나 약속이 무시당해 억울함"
+    "ko": "경계 침범 — 분명히 말한 기준이나 약속이 무시당해 억울함",
+    "zh": "边界被踩踏 — 别人无视了你明确提过的约定、底线或偏好",
+    "ja": "境界の侵害 — 伝えていた約束やルール、基準を軽んじられた",
+    "de": "Überschrittene Grenze — Jemand hat eine klare Absprache oder Grenze ignoriert",
+    "fr": "Limite franchie — Quelqu’un a ignoré une règle ou un accord pourtant clair"
   },
   {
     "id": "stacked_resent",
     "en": "Stacked Unspoken Resentment — Swallowing 5 small annoyances until #6 detonates",
-    "ko": "쌓인 서운함 — 작은 불편함 5번을 참다가 6번째에 한꺼번에 터짐"
+    "ko": "쌓인 서운함 — 작은 불편함 5번을 참다가 6번째에 한꺼번에 터짐",
+    "zh": "压抑委屈累计 — 连续忍下 5 次小不满，终于在第 6 次彻底引爆",
+    "ja": "溜まった不満 — 小さな違和感を5回飲み込み6回目で限界を迎えた",
+    "de": "Angestauter Groll — Fünf kleine Ärger heruntergeschluckt, beim sechsten platzt es",
+    "fr": "Rancœur accumulée — Avoir encaissé 5 petites frustrations avant d’exploser à la 6e"
   },
   {
     "id": "exhausted_fuse",
     "en": "Depleted Physical Fuse — Hungry, sleep-deprived, or overstimulated before this happened",
-    "ko": "체력 방전 — 이미 배고프고 잠이 부족하거나 지쳐 있어 인내심 바닥"
+    "ko": "체력 방전 — 이미 배고프고 잠이 부족하거나 지쳐 있어 인내심 바닥",
+    "zh": "体力缓冲见底 — 此前本就饿着、缺觉或过度消耗，耐心见底",
+    "ja": "体力の消耗 — 空腹・睡眠不足・疲労が重なり余裕のメモリが底をついている",
+    "de": "Leerer Geduldsakku — Hungrig, übermüdet oder schon vorab überreizt",
+    "fr": "Fusible physique épuisé — Faim, manque de sommeil ou surcharge antérieure"
   },
   {
     "id": "disrespect",
     "en": "Feeling Dismissed or Blamed — Sensing condescension, unfair blame, or broken trust",
-    "ko": "무시·억울한 비난 — 깔보는 태도나 부당한 책임 전가에 방어심이 치솟음"
+    "ko": "무시·억울한 비난 — 깔보는 태도나 부당한 책임 전가에 방어심이 치솟음",
+    "zh": "感到被轻视或甩锅 — 察觉到敷衍、居高临下或不公平指责",
+    "ja": "軽視・理不尽な非難 — 見下す態度や不当な責任転嫁への強い防衛反応",
+    "de": "Abwertung oder Schuldzuweisung — Herablassung, unfairer Vorwurf oder Vertrauensbruch",
+    "fr": "Mépris ou reproche injuste — Sensation d’être rabaissé ou accusé à tort"
   },
   {
     "id": "helpless",
     "en": "Loss of Control / Helplessness — Feeling trapped in an unfair situation with no fast fix",
-    "ko": "무력감·통제 상실 — 불공평한 상황에서 바로 해결할 수 없어 답답함이 폭발"
+    "ko": "무력감·통제 상실 — 불공평한 상황에서 바로 해결할 수 없어 답답함이 폭발",
+    "zh": "无力与失控感 — 身处不公平境地却找不到立刻改观的方法",
+    "ja": "無力感・コントロール喪失 — 不公平な状況ですぐ解決できず行き場がない",
+    "de": "Ohnmacht & Kontrollverlust — In einer unfairen Lage ohne schnelle Lösung stecken",
+    "fr": "Impuissance — Sentiment d’être coincé dans une situation injuste sans issue rapide"
   }
 ];
   var TIERS = {
@@ -191,6 +339,38 @@
       "얼굴이나 손목에 찬물을 끼얹어 심박수를 즉각 낮추는 포유류 잠수 반사를 켜세요.",
       "2분 빠른 걷기·벽 밀기·손 털기처럼 넘치는 전투 에너지를 몸으로 먼저 배출하세요.",
       "맥박이 뛰는 동안 쓴 초안은 절대 전송하지 말고 메모장에만 저장해 두세요."
+    ],
+    "zhT": "高热峰值预警 — 立刻暂停一切回复，先释放肾上腺素",
+    "jaT": "高熱ピーク直前 — すべての返信を止め、まずアドレナリンを抜いてください",
+    "deT": "Hohe Adrenalin-Welle — Alle Antworten stoppen & erst körperlich abkühlen",
+    "frT": "Pic d’adrénaline — Stoppez toute réponse et faites baisser la pression d’abord",
+    "zhD": "交感神经此刻充满了战斗能量。现在发出的消息只会削弱你本就合理的立场——先离场 15 分钟，取回冷静且更有分量的权威感。",
+    "jaD": "交感神経が臨戦態勢です。いま送る言葉は正当な主張すら弱めてしまいます。15分だけ席を外して落ち着いた強さを取り戻しましょう。",
+    "deD": "Ihr Sympathikus steht unter Kampfspannung. Antworten aus dieser Hitze schwächen oft Ihren legitimen Standpunkt. 15 Minuten Pause bringen ruhige Stärke zurück.",
+    "frD": "Votre système sympathique est submergé d’énergie de combat. Répondre à chaud dessert votre position légitime ; 15 min de recul rendent votre parole bien plus forte.",
+    "zhS": "“我现在情绪太冲，没法好好沟通，也不想说出不公平伤人的话。我先冷静 20 分钟，稍后回来把事情清楚说完。”",
+    "jaS": "「今は感情が高ぶりすぎて建設的な話が難しく、公平さを欠く言い方をしたくありません。20分落ち着いてから改めてはっきり話し合います。」",
+    "deS": "„Ich bin gerade zu aufgeheizt für ein gutes Gespräch und möchte nichts Unfaires sagen. Ich nehme 20 Minuten Abstand und melde mich danach klar zurück.“",
+    "frS": "« Je suis trop à chaud pour discuter justement et je ne veux pas dire quelque chose que je regretterais. Je prends 20 minutes pour redescendre et je reviens en parler calmement. »",
+    "zhL": [
+      "用冷水轻拍面部或冲手腕，触发“潜水反射”快速降低心率。",
+      "通过身体排出多余肾上腺素：快走 2 分钟、推墙或甩手抖肩。",
+      "心率未降时写的任何草稿只留在备忘录里，绝对不要点发送。"
+    ],
+    "jaL": [
+      "顔や手首を冷水で冷やし、心拍数を下げる生理反射（潜水反射）を使います。",
+      "2分の早歩き・壁押し・手首振りなどで余分な闘争エネルギーを身体から抜きます。",
+      "脈が速いうちに書いた下書きは絶対に送信せず、メモ帳だけに留めます。"
+    ],
+    "deL": [
+      "Kaltes Wasser ins Gesicht oder über Handgelenke (aktiviert Beruhigungsreflex).",
+      "Überschüssige Kampfenergie abbauen: 2 Min zügig gehen, Wanddrücken, Hände ausschütteln.",
+      "Keinen Entwurf absenden, solange der Puls rast – nur in Notizen sichern."
+    ],
+    "frL": [
+      "Passez de l’eau fraîche sur le visage ou les poignets pour ralentir le rythme cardiaque.",
+      "Évacuez le trop-plein physique : 2 min de marche vive, appui contre un mur ou secouer les mains.",
+      "N’envoyez jamais un brouillon rédigé le pouls accéléré : gardez-le en notes privées."
     ]
   },
   "mid": {
@@ -209,6 +389,38 @@
       "지금 당장 말할지 내일 말할지 정하기 전에 배고픔·수면부족·피로(HALT)를 먼저 점검하세요.",
       "말 속도를 평소보다 20% 늦추고 어깨 힘을 빼면 훨씬 묵직한 설득력이 생깁니다.",
       "과거 잘못을 나열하기보다 앞으로 지킬 구체적 기준 1가지에 집중하세요."
+    ],
+    "zhT": "中度火气积聚 — 把烦躁翻译成一句明确的底线陈述",
+    "jaT": "くすぶる苛立ち — トゲのある言葉ではなく明確なルール1文に翻訳を",
+    "deT": "Schwelender Frust — Ärger in eine klare, ruhige Grenze übersetzen",
+    "frT": "Irritation vive — Traduisez la tension en une seule limite nette",
+    "zhD": "你有足够自控力避免正面大爆，同时又不委屈自己。坚定根本不需要提高音量。",
+    "jaD": "爆発を避けながら本当に気になった点を正確に伝えられる良いタイミングです。毅然さは声を荒らげなくても十分に伝わります。",
+    "deD": "Sie haben genug Kontrolle, um sachlich zu bleiben und trotzdem klar Position zu beziehen. Entschiedenheit braucht keine Lautstärke.",
+    "frD": "Vous gardez assez de recul pour éviter l’éclat tout en posant ce qui vous dérange. Être ferme ne demande pas de hausser le ton.",
+    "zhS": "“我想直接跟你说：刚才发生[具体行为]时已经碰到了我的底线。接下来我需要我们按[具体规则]来配合。”",
+    "jaS": "「率直にお伝えします。先ほどの［具体的行動］は私にとって許容範囲を超えていました。今後は［具体的基準］でお願いできますか。」",
+    "deS": "„Ich möchte direkt sein: Als [Verhalten] passiert ist, hat das für mich eine Grenze überschritten. Künftig brauche ich [konkrete Absprache].“",
+    "frS": "« Je préfère te le dire simplement : lorsque [comportement] s’est produit, cela a dépassé ma limite. À l’avenir, j’ai besoin de [règle précise]. »",
+    "zhL": [
+      "决定今晚沟通还是明早再谈前，先检查 HALT（是否饥饿、愤怒、孤独或疲惫）。",
+      "放慢 20% 语速并放下双肩——沉稳表达的分量比急吼大得多。",
+      "聚焦于“今后执行哪一条具体规则”，而非翻旧账争论对错。"
+    ],
+    "jaL": [
+      "今夜話すか明日にするか決める前に、空腹・怒り・孤独・疲労(HALT)を確認します。",
+      "話す速さを2割落とし肩の力を抜くと、落ち着きと説得力が増します。",
+      "過去の追及よりも「これから守る具体的な基準1つ」に焦点を絞ります。"
+    ],
+    "deL": [
+      "Vor der Entscheidung „heute oder morgen klären“ kurz HALT (Hunger, Ärger, Einsamkeit, Müde) prüfen.",
+      "20 % langsamer sprechen und Schultern senken – ruhige Klarheit wirkt stärker.",
+      "Auf 1 konkrete Zukunftsregel fokussieren statt Altes erneut aufzurollen."
+    ],
+    "frL": [
+      "Vérifiez HALT (Faim, Colère, Solitude, Fatigue) avant de décider d’en parler ce soir ou demain.",
+      "Ralentissez votre débit de 20 % et relâchez les épaules pour plus d’impact.",
+      "Concentrez-vous sur 1 règle concrète pour la suite plutôt que de rejuger le passé."
     ]
   },
   "high": {
@@ -227,6 +439,38 @@
       "사소한 경계 침범을 세 번 참기 전에 처음에 담백하게 알리는 습관을 유지하세요.",
       "턱에 힘이 들어가는 초기 신호를 유용한 경계 정보로 활용하세요.",
       "충분한 휴식과 전환 시간을 지켜 평소 인내심 버퍼를 넉넉히 유지하세요."
+    ],
+    "zhT": "冷静且清醒的表达状态 — 坦诚、相互尊重地维护自己",
+    "jaT": "落ち着いて明晰な状態 — 尊重と毅然さが両立する伝え方ができます",
+    "deT": "Kühl & geerdet — Direkte, respektvolle Selbstbehauptung",
+    "frT": "Lucide et posé — Affirmation de soi directe et respectueuse",
+    "zhD": "你的神经系统足够平稳，无需防御或攻击就能清晰立住边界。在小摩擦初现时淡定表达，就能免去日后积怨。",
+    "jaD": "攻撃にも萎縮にも傾かず自分の基準を落ち着いて守れる良い状態です。小さな引っかかりを初期に淡々と伝えれば長期的な不満を防げます。",
+    "deD": "Ihr Nervensystem ist ruhig genug, um Grenzen sachlich zu wahren. Wer kleine Reibungen früh anspricht, verhindert langfristigen Groll.",
+    "frD": "Votre système nerveux est assez posé pour protéger vos limites sans attaque ni repli. Exprimer tôt les petits désaccords évite le ressentiment.",
+    "zhS": "“提前说一声好让我们相处更轻松：如果提前对齐[预期]，我这边协作起来最顺畅。”",
+    "jaS": "「お互いに心地よく進めるため事前にお伝えしますね。［期待基準］を先に共有してもらえるととても助かります。」",
+    "deS": "„Kurzer Hinweis, damit es für uns leicht bleibt: Ich arbeite am besten, wenn wir [Erwartung] vorab kurz abstimmen.“",
+    "frS": "« Petit point simple pour que tout reste fluide entre nous : je fonctionne mieux quand on aligne [attente] à l’avance. »",
+    "zhL": [
+      "在小小越界重复三次前，就保持冷静直接提出来。",
+      "把早期的牙关紧绷当作有用提示，而不是敌人。",
+      "继续守住休息与切换时间，让自己的耐受底盘一直宽厚。"
+    ],
+    "jaL": [
+      "小さな境界のズレを3回我慢する前に、最初の時点でさらっと伝えます。",
+      "顎の力みなど初期サインを敵ではなく役立つデータとして活かします。",
+      "休養と切り替えの時間を確保し、普段の心の余裕を広く保ちましょう。"
+    ],
+    "deL": [
+      "Kleine Grenzverschiebungen ruhig ansprechen, bevor sie sich dreimal wiederholen.",
+      "Frühe Kieferanspannung als nützliches Signal statt als Gegner wahrnehmen.",
+      "Pausen und Übergänge schützen, damit Ihre Grundgelassenheit stabil bleibt."
+    ],
+    "frL": [
+      "Signalez calmement les petits décalages avant qu’ils ne se répètent trois fois.",
+      "Accueillez une mâchoire serrée comme une donnée utile, non une menace.",
+      "Protégez repos et transitions pour garder une bonne marge de patience."
     ]
   }
 };
@@ -239,6 +483,14 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function loc(o) {
+    return (o && (o[state.lang] || o.en)) || '';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -266,7 +518,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +555,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +574,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +661,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "anger-cooldown-deescalator",
         filename: 'dopabrain-anger-cooldown-deescalator-card.png',
         badge: "ANGER ICEBERG & 90-SECOND COOLDOWN",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#ef4444",
         accent2: "#f97316"
       });

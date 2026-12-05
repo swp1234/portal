@@ -85,16 +85,82 @@
     "savedCard": "1080×1920 요약 카드를 저장했습니다!"
   },
   "zh": {
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有作答与备注仅保存在你的本地浏览器中，绝不上传至任何服务器。",
+    "skip": "跳至工具正文",
+    "back": "← Wellness Lab",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制话术",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我觉察声明：",
+    "discText": "本交互工作区仅为自我觉察与教育参考工具，不替代临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copied": "已复制定制话术！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 总结卡片！",
     "title": "慢性压力负荷与每日能量预算器 | DopaBrain",
     "heroTitle": "慢性压力负荷与每日能量预算器",
     "heroLead": "排查5大隐性压力消耗，在耗竭前科学平衡今日精力预算与恢复节奏。",
-    "back": "← Wellness Lab"
+    "metaDesc": "好奇为什么休息过一个周末，做点小事还是觉得累？在本地盘点5大隐性生理心理压力存款，透支前先配平今日能量预算。",
+    "kicker": "稳态负荷 • 每日能量预算管理",
+    "chip1": "5项压力存款",
+    "chip2": "每日预算方案",
+    "step1Badge": "第1步 • 评估今日隐性压力负荷（1 = 轻缓，5 = 沉重）",
+    "step1Title": "今日有哪些看不见的消耗正从你的能量账户悄悄扣款？",
+    "inputLabel": "可选：今天我愿意推迟或简化的 1 件非核心事项（100% 本地）：",
+    "ctaBtn": "计算今日压力能量预算",
+    "resultBadge": "第2步 • 你的每日稳态能量配平方案",
+    "noteTitle": "今日有意识的节能取舍",
+    "meterLabel": "剩余适应储备能量",
+    "scriptTitle": "自我步调调整许可语",
+    "stepsTitle": "降低稳态负荷的 3 个即时动作",
+    "stickyTitle": "想做一个 60 秒完整的压力负荷自画像吗？",
+    "stickySub": "体验免费压力自测并获取定制重置方案",
+    "stickyBtn": "压力检测 →"
   },
   "ja": {
+    "chip3": "100% ローカル非公開",
+    "step1Sub": "回答やメモはお使いのブラウザ内のみに保存され、外部サーバーへ送信されません。",
+    "skip": "ツール本文へ",
+    "back": "← Wellness Lab",
+    "langLabel": "言語：",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 まとめカードを保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワーク・参考文献",
+    "discTitle": "編集および自己理解に関するご案内：",
+    "discText": "本ツールは教育・自己理解のためのセルフケアツールであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 まとめカードを保存しました！",
     "title": "慢性ストレス負荷＆エネルギー予算設計 | DopaBrain",
     "heroTitle": "慢性ストレス負荷＆エネルギー予算設計",
     "heroLead": "隠れた5つのストレス消耗を可視化し、燃え尽き前に今日のエネルギー配分を整えます。",
-    "back": "← Wellness Lab"
+    "metaDesc": "週末休んでも小さなタスクが重く感じる理由。隠れた5つの慢性ストレス負担（アロスタティック負荷）を整理し、ガス欠前に今日のエネルギー予算を組む。",
+    "kicker": "アロスタティック負荷 • デイリーエネルギー予算",
+    "chip1": "5つの蓄積負荷",
+    "chip2": "今日の予算案",
+    "step1Badge": "ステップ1 • 今日の隠れたストレス負荷を点検（1 = 軽い、5 = 非常に重い）",
+    "step1Title": "今日のエネルギー残高を密かに削っている見えない負荷は？",
+    "inputLabel": "任意：今日あえて後回し・簡素化する非コア予定1つ（100%ローカル）：",
+    "ctaBtn": "ストレスエネルギー予算を計算",
+    "resultBadge": "ステップ2 • 今日のアロスタティック負荷調整プラン",
+    "noteTitle": "今日の意識的な省エネ選択",
+    "meterLabel": "残りの適応余力エネルギー",
+    "scriptTitle": "ペースを守る自己許可フレーズ",
+    "stepsTitle": "ストレス負荷を今すぐ下げる3つの行動",
+    "stickyTitle": "60秒で総合的なストレス負荷プロフィールも確認しますか？",
+    "stickySub": "無料ストレスチェックで現在の緊張度を確認",
+    "stickyBtn": "ストレス診断 →"
   },
   "es": {
     "title": "Presupuesto de Carga Alostática y Energía | DopaBrain",
@@ -109,16 +175,82 @@
     "back": "← Wellness Lab"
   },
   "de": {
+    "chip3": "100% Lokal & Privat",
+    "step1Sub": "Alle Antworten und Notizen bleiben zu 100 % lokal in deinem Browser – nichts wird übertragen.",
+    "skip": "Zum Tool springen",
+    "back": "← Wellness Lab",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Skript kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Angebot dient der Selbstreflexion und ersetzt keine ärztliche oder psychotherapeutische Diagnose.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Skript kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
     "title": "Allostatische Stresslast & Energie-Budget | DopaBrain",
     "heroTitle": "Allostatische Stresslast & Energie-Budget",
     "heroLead": "Erfasse 5 versteckte Stressfaktoren und plane dein realistisches Tages-Energiebudget.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Kleine Aufgaben fühlen sich trotz freiem Wochenende schwer an? Erfasse 5 versteckte allostatische Stressposten lokal und gleiche dein heutiges Energiebudget aus.",
+    "kicker": "ALLOSTATISCHE LAST • TAGES-ENERGIEBUDGET",
+    "chip1": "5 Stress-Posten",
+    "chip2": "Tagesbudget-Plan",
+    "step1Badge": "SCHRITT 1 • VERSTECKTE STRESS-EINZAHLUNGEN BEWERTEN (1 = LEICHT, 5 = SCHWER)",
+    "step1Title": "Welche unsichtbaren Lasten zehren heute an deinem Energiekonto?",
+    "inputLabel": "Optional: Eine nicht-essenzielle Pflicht für heute vereinfachen/verschieben (100 % lokal):",
+    "ctaBtn": "Mein Stressbudget berechnen",
+    "resultBadge": "SCHRITT 2 • DEIN ALLOSTATISCHER TAGES-ENERGIEPLAN",
+    "noteTitle": "Mein bewusster Energie-Tausch heute",
+    "meterLabel": "Verbleibende Anpassungsreserve",
+    "scriptTitle": "Selbst-Erlaubnis für realistisches Tempo",
+    "stepsTitle": "3 Sofort-Schritte zur Senkung der Stresslast",
+    "stickyTitle": "Lust auf ein 60-Sekunden-Stress-Profil?",
+    "stickySub": "Kostenlosen Stress-Check mit Reset-Plan machen",
+    "stickyBtn": "Stress-Check →"
   },
   "fr": {
+    "chip3": "100% Local & Privé",
+    "step1Sub": "Toutes vos réponses et notes restent strictement privées dans votre navigateur.",
+    "skip": "Aller à l’outil",
+    "back": "← Wellness Lab",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques et références",
+    "discTitle": "Avertissement d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif d’auto-réflexion et ne remplace ni un diagnostic clinique ni un avis médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte résumé 1080×1920 PNG enregistrée !",
     "title": "Budget Énergie & Charge Allostatique | DopaBrain",
     "heroTitle": "Budget Énergie & Charge Allostatique",
     "heroLead": "Identifiez 5 fuites invisibles de stress cumulé et équilibrez votre budget énergie du jour.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Pourquoi de petites tâches pèsent-elles autant même après un week-end ? Cartographiez 5 dépôts cachés de stress cumulé pour équilibrer votre budget énergie.",
+    "kicker": "CHARGE ALLOSTATIQUE • BUDGET ÉNERGIE DU JOUR",
+    "chip1": "5 Dépôts Stress",
+    "chip2": "Budget du Jour",
+    "step1Badge": "ÉTAPE 1 • ÉVALUEZ VOS CHARGES INVISIBLES (1 = LÉGER, 5 = LOURD)",
+    "step1Title": "Quelles charges silencieuses puisent dans votre budget énergie ?",
+    "inputLabel": "Optionnel : Une obligation secondaire à reporter ou simplifier (100 % local) :",
+    "ctaBtn": "Calculer mon budget stress du jour",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN D’ÉNERGIE QUOTIDIEN",
+    "noteTitle": "Mon arbitrage énergie du jour",
+    "meterLabel": "Réserve d’adaptation restante",
+    "scriptTitle": "Phrase d’autorisation pour ralentir",
+    "stepsTitle": "3 gestes immédiats pour alléger la charge cumulée",
+    "stickyTitle": "Envie d’un bilan complet de votre charge de stress en 60 s ?",
+    "stickySub": "Passez le test Stress gratuit avec plan adapté",
+    "stickyBtn": "Bilan Stress →"
   },
   "ru": {
     "title": "Бюджет энергии и аллостатической нагрузки | DopaBrain",
@@ -149,27 +281,47 @@
   {
     "id": "sleep_deficit",
     "en": "Sleep & Circadian Debt — Running on fragmented or short sleep for 2+ nights",
-    "ko": "수면·리듬 부채 — 이틀 이상 짧거나 끊긴 수면 상태로 버팀"
+    "ko": "수면·리듬 부채 — 이틀 이상 짧거나 끊긴 수면 상태로 버팀",
+    "zh": "睡眠与节律欠债 — 连续两晚以上处于睡眠不足或断断续续状态",
+    "ja": "睡眠・リズム負債 — 2晩以上、短時間睡眠や中途覚醒が続いている",
+    "de": "Schlaf- & Rhythmusdefizit — Zwei oder mehr Nächte zu kurz oder zerstückelt geschlafen",
+    "fr": "Dette de sommeil — Plus de deux nuits écourtées ou hachées d’affilée"
   },
   {
     "id": "emotional_masking",
     "en": "Emotional Masking — Staying upbeat or polite all day while feeling depleted",
-    "ko": "감정 가면 피로 — 지쳐 있는데도 하루 종일 밝고 친절한 태도 유지"
+    "ko": "감정 가면 피로 — 지쳐 있는데도 하루 종일 밝고 친절한 태도 유지",
+    "zh": "情绪面具消耗 — 身心已很疲惫却整天保持笑容与礼貌营业",
+    "ja": "感情マスク疲労 — 疲れているのに一日中明るく礼儀正しく振る舞っている",
+    "de": "Emotionales Maskieren — Den ganzen Tag freundlich und souverän wirken trotz Erschöpfung",
+    "fr": "Masque émotionnel — Rester souriant et disponible toute la journée malgré la fatigue"
   },
   {
     "id": "decision_volume",
     "en": "Micro-Decision Fatigue — Making dozens of small choices with zero templates",
-    "ko": "미세 결정 피로 — 기준 없이 수많은 작은 선택을 계속 처리함"
+    "ko": "미세 결정 피로 — 기준 없이 수많은 작은 선택을 계속 처리함",
+    "zh": "微决策疲劳 — 缺乏固定模板，整天做着几十个琐碎小决定",
+    "ja": "微小な決断疲れ — ルール化されず毎日何十もの小さな選択を繰り返す",
+    "de": "Mikro-Entscheidungsmüdigkeit — Dutzende kleine Entscheidungen ohne Standardroutine",
+    "fr": "Fatigue décisionnelle — Multiplier les petits choix sans routines prêtes"
   },
   {
     "id": "unfinished_admin",
     "en": "Background Life Admin — Bills, forms, or unresolved logistics hovering mentally",
-    "ko": "밀린 생활 행정 — 고지서·서류·연락 등 미처리 일이 머릿속에 맴돔"
+    "ko": "밀린 생활 행정 — 고지서·서류·연락 등 미처리 일이 머릿속에 맴돔",
+    "zh": "悬而未决的生活杂务 — 账单、表格、待回邮件在脑后持续嗡嗡作响",
+    "ja": "未処理の生活事務 — 請求・手続き・返信待ちが頭の片隅にずっと残る",
+    "de": "Offene Alltags-Orga — Rechnungen, Formulare oder ausstehende Antworten schwirren im Kopf",
+    "fr": "Admin en arrière-plan — Factures, démarches ou réponses en attente qui pèsent"
   },
   {
     "id": "sensory_noise",
     "en": "Continuous Sensory Input — Commute noise, bright screens, or zero quiet breaks",
-    "ko": "연속 감각 자극 — 소음·강한 조명·화면 노출로 고요한 틈이 없음"
+    "ko": "연속 감각 자극 — 소음·강한 조명·화면 노출로 고요한 틈이 없음",
+    "zh": "持续感官噪音 — 通勤嘈杂、高亮度屏幕且全天缺乏安静空档",
+    "ja": "連続的な感覚刺激 — 騒音・強い画面光ばかりで静かな余白がゼロ",
+    "de": "Dauerhafter Reizpegel — Pendellärm, helle Bildschirme und keine stillen Pausen",
+    "fr": "Surcharge sensorielle continue — Bruit, écrans vifs et zéro vraie pause calme"
   }
 ];
   var TIERS = {
@@ -189,6 +341,38 @@
       "오늘 반드시 끝낼 일을 딱 1개로 줄이고 선택 일정은 과감히 미루세요.",
       "저녁 식사 전 화면 없는 10분 고요한 휴식을 2회 넣으세요.",
       "오후 8시 이후 추가 결정이 없도록 저녁 메뉴와 취침 루틴을 단순화하세요."
+    ],
+    "zhT": "适应储备接近见底 — 今日请切换至“维持模式”低功耗预算",
+    "jaT": "適応予備力が枯渇寸前 — 今日はメンテナンスモードへ予算を縮小しましょう",
+    "deT": "Reserve fast erschöpft — Heute auf Erhaltungs-Budget umschalten",
+    "frT": "Réserve très basse — Passez en budget de maintenance aujourd’hui",
+    "zhD": "当睡眠、情绪与琐事压力叠加时，很小的一点摩擦也会显得沉重。今天只保留核心必需，并先插入两段安静的回血间隙。",
+    "jaD": "睡眠・感情・雑務の負荷が重なると些細なことも重く感じられます。今日は必須1〜2件だけ残し、静かな回復枠を先に確保してください。",
+    "deD": "Wenn Schlaf-, Emotions- und Orga-Last zusammenkommen, erschöpft selbst Kleines. Reduzieren Sie heute auf Minima und schaffen Sie zwei ruhige Inseln.",
+    "frD": "Quand sommeil, émotions et logistique s’accumulent, la moindre friction pèse lourd. Gardez l’essentiel et placez deux bulles de calme.",
+    "zhS": "“我的精力预算实实在在是有限的。今天主动缩小清单，是为了避免明天陷入多日宕机。”",
+    "jaS": "「私のエネルギー予算は有限。今日あえてリストを絞って守ることが、明日以降の大きな失速を防ぐ最善策。」",
+    "deS": "„Mein Energiebudget ist real, nicht endlos. Eine kleinere Liste heute verhindert morgen den tagelangen Einbruch.“",
+    "frS": "« Mon budget énergie est réel, pas illimité. Réduire la liste aujourd’hui évite la panne durable demain. »",
+    "zhL": [
+      "把今日必做项缩减为 1 项核心产出，其余可选项果断延期。",
+      "晚饭前安排两次各 10 分钟、完全不看屏幕的静息暂停。",
+      "今晚把晚餐与睡前流程极简化，晚上 8 点后不再做多余决定。"
+    ],
+    "jaL": [
+      "今日絶対に終えるタスクを1つだけに絞り、任意予定は迷わず延期します。",
+      "夕食前に画面なしの静かな10分休憩を2回入れます。",
+      "20時以降は追加の決断がいらないよう夕食と就寝準備を簡素化します。"
+    ],
+    "deL": [
+      "Heutige Pflichtliste auf 1 Kernaufgabe kürzen und Optionals verschieben.",
+      "Vor dem Abendessen zweimal 10 Minuten stille Pause ohne Bildschirm einschieben.",
+      "Abendessen und Routine vereinfachen – nach 20 Uhr keine weiteren Entscheidungen mehr."
+    ],
+    "frL": [
+      "Réduisez votre liste du jour à 1 livrable essentiel et reportez le reste.",
+      "Insérez deux pauses calmes de 10 min sans écran avant le dîner.",
+      "Simplifiez repas et coucher pour n’avoir plus aucun choix à faire après 20 h."
     ]
   },
   "mid": {
@@ -207,6 +391,38 @@
       "사소한 생활·업무 메시지는 오후 15분 한 타임에 몰아서 처리하세요.",
       "업무 블록 사이에 5분 산책이나 가벼운 스트레칭을 넣으세요.",
       "수면 회복을 위해 오늘의 명확한 마감 시간을 미리 정해두세요."
+    ],
+    "zhT": "紧平衡预算 — 砍掉一处隐形漏水即可平稳过关",
+    "jaT": "ギリギリ均衡予算 — 隠れた消耗1つを削るだけで今日が安定します",
+    "deT": "Knapp balanciertes Budget — Ein verstecktes Leck schließen genügt",
+    "frT": "Budget tendu mais équilibré — Coupez une fuite cachée pour rester stable",
+    "zhD": "你有足够余力完成重点目标，只要少在低价值多任务切换和勉强答应别人上消耗储备即可。",
+    "jaD": "重要課題を進める余力はあります。価値の低い同時進行や無理な頼まれごとの引き受けを減らせば穏やかに終えられます。",
+    "deD": "Für Kernziele reicht die Kraft gut, solange Sie Reserve nicht an unwichtiges Multitasking und stumme Gefallen verlieren.",
+    "frD": "Vous avez assez de réserve pour l’essentiel, à condition de limiter le multitâche et les faveurs non essentielles.",
+    "zhS": "“我今天不用对所有额外请求说好，也能把最重要的事做好。”",
+    "jaS": "「すべての追加頼みにイエスと言わなくても、今日大事な仕事は十分やり切れる。」",
+    "deS": "„Ich kann heute Wichtiges gut erledigen, ohne zu jedem Extrawunsch Ja zu sagen.“",
+    "frS": "« Je peux avancer sur l’essentiel sans dire oui à chaque demande supplémentaire. »",
+    "zhL": [
+      "把零碎生活消息统一集中在下午某个 15 分钟窗口处理。",
+      "工作块之间起身户外快走或拉伸 5 分钟。",
+      "提前约定今晚停工时刻，守护夜间睡眠恢复。"
+    ],
+    "jaL": [
+      "細かな生活・連絡対応は午後の15分枠にまとめて処理します。",
+      "作業ブロックの合間に5分の外歩きかストレッチを入れます。",
+      "睡眠回復を守るため今夜の明確な終了時刻を先に決めます。"
+    ],
+    "deL": [
+      "Kleine Orga-Nachrichten gesammelt in einem 15-Minuten-Block nachmittags erledigen.",
+      "Zwischen Arbeitsblöcken 5 Minuten draußen gehen oder dehnen.",
+      "Heutigen Arbeitsstopp früh festlegen, um Schlaf zu schützen."
+    ],
+    "frL": [
+      "Regroupez les messages administratifs sur un créneau unique de 15 min l’après-midi.",
+      "Faites 5 min de marche ou d’étirements entre deux blocs.",
+      "Fixez une heure de fin claire ce soir pour protéger le sommeil."
     ]
   },
   "high": {
@@ -225,6 +441,38 @@
       "가장 맑은 60분을 가치 높은 창작·전략 목표에 먼저 투자하세요.",
       "빈 시간마다 일정을 채우지 말고 20% 완충 여유를 남겨두세요.",
       "오늘 컨디션 유지에 가장 도움 된 습관 1가지를 기억해 두세요."
+    ],
+    "zhT": "健康的适应余量 — 善用盈余精力而不超额透支",
+    "jaT": "ゆとりの適応エネルギー — 詰め込みすぎず重要目標に投資を",
+    "deT": "Gesunde Reserve — Überschuss klug nutzen ohne Überbuchung",
+    "frT": "Réserve saine — Investissez ce surplus sans surcharger l’agenda",
+    "zhD": "你的压力与恢复处于优质稳态区间。用这份清爽去推进有意义的目标，同时保住让你状态稳定的睡眠与留白习惯。",
+    "jaD": "ストレス負荷が安定管理されています。意味ある目標へ活かしつつ、今の良い睡眠と休息リズムを壊さないようにしましょう。",
+    "deD": "Ihre Balance befindet sich in einer starken Erholungszone. Nutzen Sie die Klarheit gezielt und bewahren Sie Ihren Schlaf- und Ruherhythmus.",
+    "frD": "Votre équilibre est dans une excellente zone. Mettez cette clarté au service de projets choisis tout en gardant vos habitudes de repos.",
+    "zhS": "“状态好是为了走得稳，而不是把日程表翻倍填满。”",
+    "jaS": "「調子が良い時ほど予定を2倍に詰めず、この良いリズムを淡々と保つ。」",
+    "deS": "„Mich gut zu fühlen ist ein Signal für Kontinuität – nicht für doppeltes Pensum.“",
+    "frS": "« Me sentir en forme est un signal pour rester régulier, pas pour doubler ma charge. »",
+    "zhL": [
+      "把最佳 60 分钟投入一项高价值的创造性或战略目标。",
+      "日历上刻意保留 20% 留白，不要见缝插针塞满。",
+      "记下今天最帮你保持好状态的 1 个习惯，下周复刻。"
+    ],
+    "jaL": [
+      "最も冴えている60分を価値の高い創作や戦略タスクに充てます。",
+      "予定の空きを全部埋めず、カレンダーに20%の余白を残します。",
+      "今日の良い調子を支えた習慣を1つメモし、来週も繰り返しましょう。"
+    ],
+    "deL": [
+      "Die besten 60 Minuten in ein hochwertiges Kreativ- oder Strategieziel stecken.",
+      "20 % Kalenderpuffer bewusst freihalten statt jede Lücke zu füllen.",
+      "Notieren, welche Gewohnheit heute besonders geholfen hat."
+    ],
+    "frL": [
+      "Consacrez vos 60 meilleures minutes à un objectif créatif ou stratégique fort.",
+      "Gardez 20 % de tampon libre dans l’agenda au lieu de remplir chaque trou.",
+      "Notez l’habitude la plus aidante du jour pour la répéter la semaine prochaine."
     ]
   }
 };
@@ -237,6 +485,14 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function loc(o) {
+    return (o && (o[state.lang] || o.en)) || '';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +520,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +557,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +576,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +663,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "allostatic-stress-budgeter",
         filename: 'dopabrain-allostatic-stress-budgeter-card.png',
         badge: "ALLOSTATIC LOAD • DAILY ENERGY BUDGET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#f97316",
         accent2: "#ec4899"
       });

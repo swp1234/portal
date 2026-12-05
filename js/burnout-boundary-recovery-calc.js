@@ -85,16 +85,82 @@
     "savedCard": "1080×1920 요약 카드를 저장했습니다!"
   },
   "zh": {
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有作答与备注仅保存在你的本地浏览器中，绝不上传至任何服务器。",
+    "skip": "跳至工具正文",
+    "back": "← Wellness Lab",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制话术",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我觉察声明：",
+    "discText": "本交互工作区仅为自我觉察与教育参考工具，不替代临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copied": "已复制定制话术！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 总结卡片！",
     "title": "倦怠负荷与恢复容量计算器 | DopaBrain",
     "heroTitle": "倦怠负荷与恢复容量计算器",
     "heroLead": "对比5项每周消耗源与真实恢复余量，生成7天减负与边界计划。",
-    "back": "← Wellness Lab"
+    "metaDesc": "越忙越觉得心里空虚？在本地将5项每周消耗源与真实恢复容量对比，生成切实可行的7天减负与边界计划。",
+    "kicker": "负荷与恢复 • 7天精力再平衡",
+    "chip1": "5项倦怠消耗",
+    "chip2": "7天减负计划",
+    "step1Badge": "第1步 • 评估每周消耗驱动力（1 = 可持续，5 = 临界过载）",
+    "step1Title": "本周哪些消耗正明显超出你的恢复容量？",
+    "inputLabel": "可选：本周我可以暂停、缩小或委派的 1 项非核心义务（100% 本地）：",
+    "ctaBtn": "计算恢复余量与 7 天减负计划",
+    "resultBadge": "第2步 • 你的 7 天恢复与边界方案",
+    "noteTitle": "本周减负 1 项承诺",
+    "meterLabel": "每周恢复余量",
+    "scriptTitle": "清晰的容量边界沟通话术",
+    "stepsTitle": "恢复正余量的 3 个实用行动",
+    "stickyTitle": "想全面了解你的倦怠自我觉察档案吗？",
+    "stickySub": "免费 12 语种倦怠多维测验 • 无需注册",
+    "stickyBtn": "倦怠测验 →"
   },
   "ja": {
+    "chip3": "100% ローカル非公開",
+    "step1Sub": "回答やメモはお使いのブラウザ内のみに保存され、外部サーバーへ送信されません。",
+    "skip": "ツール本文へ",
+    "back": "← Wellness Lab",
+    "langLabel": "言語：",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 まとめカードを保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワーク・参考文献",
+    "discTitle": "編集および自己理解に関するご案内：",
+    "discText": "本ツールは教育・自己理解のためのセルフケアツールであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 まとめカードを保存しました！",
     "title": "バーンアウト負荷 vs 回復容量計算 | DopaBrain",
     "heroTitle": "バーンアウト負荷 vs 回復容量計算",
     "heroLead": "5つの消耗要因と回復余力を比較し、7日間の負荷軽減プランを作成します。",
-    "back": "← Wellness Lab"
+    "metaDesc": "毎週頑張るほど空っぽになる感覚はありませんか？5つの消耗要因と回復余力を比較し、具体的な7日間の負荷削減プランを作成します。",
+    "kicker": "負荷 vs 回復 • 7日間リバランス",
+    "chip1": "5つの消耗要因",
+    "chip2": "7日負荷調整",
+    "step1Badge": "ステップ1 • 週間消耗要因を評価（1 = 持続可能、5 = 限界に近い）",
+    "step1Title": "今週、回復容量を大きく上回っている負担はどこですか？",
+    "inputLabel": "任意：今週やめたり縮小・委任できる非コア義務1つ（100%ローカル）：",
+    "ctaBtn": "回復余力と7日プランを計算",
+    "resultBadge": "ステップ2 • 7日間バーンアウト回復・境界プラン",
+    "noteTitle": "今週手放す1つの負荷",
+    "meterLabel": "週間回復マージン",
+    "scriptTitle": "キャパシティを守る丁寧な境界フレーズ",
+    "stepsTitle": "回復余力をプラスに戻す3つの実践",
+    "stickyTitle": "現在のバーンアウト傾向を詳しくチェックしてみませんか？",
+    "stickySub": "登録不要の無料バーンアウト自己診断",
+    "stickyBtn": "バーンアウト診断 →"
   },
   "es": {
     "title": "Calculadora de Carga Burnout vs. Recuperación | DopaBrain",
@@ -109,16 +175,82 @@
     "back": "← Wellness Lab"
   },
   "de": {
+    "chip3": "100% Lokal & Privat",
+    "step1Sub": "Alle Antworten und Notizen bleiben zu 100 % lokal in deinem Browser – nichts wird übertragen.",
+    "skip": "Zum Tool springen",
+    "back": "← Wellness Lab",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Skript kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Angebot dient der Selbstreflexion und ersetzt keine ärztliche oder psychotherapeutische Diagnose.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Skript kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
     "title": "Burnout-Last vs. Erholungs-Rechner | DopaBrain",
     "heroTitle": "Burnout-Last vs. Erholungs-Rechner",
     "heroLead": "Vergleiche 5 Erschöpfungsfaktoren mit deiner Erholungsreserve für einen 7-Tage-Plan.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Jede Woche mehr Einsatz, doch innerlich leerer? Vergleiche 5 Erschöpfungstreiber mit deiner realen Erholungsreserve für einen konkreten 7-Tage-Entlastungsplan.",
+    "kicker": "LAST VS. ERHOLUNG • 7-TAGE-REBALANCE",
+    "chip1": "5 Burnout-Treiber",
+    "chip2": "7-Tage-Plan",
+    "step1Badge": "SCHRITT 1 • WÖCHENTLICHE BELASTUNGEN BEWERTEN (1 = NACHHALTIG, 5 = KRITISCH)",
+    "step1Title": "Wo übersteigt der Wochen-Output deine Erholungskapazität?",
+    "inputLabel": "Optional: Eine nicht-essenzielle Pflicht zum Pausieren oder Kürzen (100 % lokal):",
+    "ctaBtn": "Erholungsreserve berechnen",
+    "resultBadge": "SCHRITT 2 • DEIN 7-TAGE-ERHOLUNGS- UND GRENZENPLAN",
+    "noteTitle": "Mein Entlastungs-Versprechen diese Woche",
+    "meterLabel": "Wöchentliche Erholungsreserve",
+    "scriptTitle": "Klares Kapazitäts-Grenz-Skript",
+    "stepsTitle": "3 praktische Schritte zurück in ein positives Polster",
+    "stickyTitle": "Möchtest du dein vollständiges Burnout-Profil prüfen?",
+    "stickySub": "Kostenloser Burnout-Selbstcheck ohne Anmeldung",
+    "stickyBtn": "Burnout-Test →"
   },
   "fr": {
+    "chip3": "100% Local & Privé",
+    "step1Sub": "Toutes vos réponses et notes restent strictement privées dans votre navigateur.",
+    "skip": "Aller à l’outil",
+    "back": "← Wellness Lab",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques et références",
+    "discTitle": "Avertissement d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif d’auto-réflexion et ne remplace ni un diagnostic clinique ni un avis médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte résumé 1080×1920 PNG enregistrée !",
     "title": "Calculateur Charge Burn-out vs Récupération | DopaBrain",
     "heroTitle": "Calculateur Charge Burn-out vs Récupération",
     "heroLead": "Comparez 5 facteurs d’épuisement à votre marge réelle pour un plan d’allègement 7 jours.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Travailler plus tout en se sentant plus vide ? Comparez 5 facteurs d’épuisement hebdomadaire à votre marge réelle pour un plan d’allègement sur 7 jours.",
+    "kicker": "CHARGE VS RÉCUPÉRATION • RÉÉQUILIBRAGE 7 JOURS",
+    "chip1": "5 Fuites Burn-out",
+    "chip2": "Plan 7 Jours",
+    "step1Badge": "ÉTAPE 1 • ÉVALUEZ VOS FACTEURS D’ÉPUISEMENT (1 = DURABLE, 5 = CRITIQUE)",
+    "step1Title": "Où la charge hebdomadaire dépasse-t-elle votre capacité de récupération ?",
+    "inputLabel": "Optionnel : Une tâche secondaire à mettre en pause cette semaine (100 % local) :",
+    "ctaBtn": "Calculer ma marge de récupération",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN RÉCUPÉRATION & LIMITES 7 JOURS",
+    "noteTitle": "Mon engagement d’allègement",
+    "meterLabel": "Marge de récupération hebdo",
+    "scriptTitle": "Script clair de limite de capacité",
+    "stepsTitle": "3 actions concrètes pour restaurer une marge positive",
+    "stickyTitle": "Envie d’évaluer votre profil complet de fatigue ?",
+    "stickySub": "Test d’auto-réflexion Burn-out gratuit • Sans inscription",
+    "stickyBtn": "Test Burn-out →"
   },
   "ru": {
     "title": "Калькулятор выгорания и запаса восстановления | DopaBrain",
@@ -149,27 +281,47 @@
   {
     "id": "hours_creep",
     "en": "After-Hours Bleed — Work thoughts or messages spilling into evenings and weekends",
-    "ko": "퇴근 후 침범 — 저녁·주말에도 업무 메시지와 걱정이 계속 이어짐"
+    "ko": "퇴근 후 침범 — 저녁·주말에도 업무 메시지와 걱정이 계속 이어짐",
+    "zh": "下班后思维渗透 — 晚上和周末仍在反复想工作或收消息",
+    "ja": "時間外の侵食 — 夜や週末も仕事の連絡や心配が頭から離れない",
+    "de": "Feierabend-Durchbruch — Arbeitsgedanken und Nachrichten abends und am Wochenende",
+    "fr": "Débordement hors horaires — Travail et messages envahissent soirées et week-ends"
   },
   {
     "id": "cynicism_drop",
     "en": "Detachment & Cynicism — Feeling numb, irritable, or resentful toward tasks you used to care about",
-    "ko": "냉소·거리두기 — 예전엔 보람있던 일에도 무감각하거나 짜증이 앞섬"
+    "ko": "냉소·거리두기 — 예전엔 보람있던 일에도 무감각하거나 짜증이 앞섬",
+    "zh": "抽离与倦怠抵触 — 对原本在意的事情变得麻木、易怒或厌烦",
+    "ja": "シニシズム・距離感 — 以前は大切だった仕事にも無感覚や苛立ちを感じる",
+    "de": "Zynismus & Distanz — Abstumpfung oder Gereiztheit bei früher geschätzten Aufgaben",
+    "fr": "Détachement et cynisme — Sensation de lassitude ou d’irritation face aux tâches habituelles"
   },
   {
     "id": "sleep_unrestored",
     "en": "Unrestorative Rest — Waking up tired even after a full night or weekend off",
-    "ko": "회복 없는 휴식 — 주말을 쉬거나 잠을 자도 피로가 풀리지 않음"
+    "ko": "회복 없는 휴식 — 주말을 쉬거나 잠을 자도 피로가 풀리지 않음",
+    "zh": "休息无法解乏 — 睡整晚或放假回来依然醒来浑身沉重",
+    "ja": "回復しない休息 — 週末や十分な睡眠の後でも疲れが抜けない",
+    "de": "Unerholsame Ruhe — Müde aufwachen selbst nach langer Nacht oder freiem Wochenende",
+    "fr": "Repos non réparateur — Se réveiller fatigué même après une nuit complète ou un week-end"
   },
   {
     "id": "invisible_labor",
     "en": "Unrecognized Invisible Load — Carrying emotional caretaking or uncredited coordination",
-    "ko": "보이지 않는 감정노동 — 티 나지 않는 조율·배려·뒷수습을 혼자 떠안음"
+    "ko": "보이지 않는 감정노동 — 티 나지 않는 조율·배려·뒷수습을 혼자 떠안음",
+    "zh": "隐形情绪与协调负荷 — 默默承担大量不被看见的照顾或收尾工作",
+    "ja": "見えない感情・調整労働 — 評価されない配慮や裏方調整を一人で抱えている",
+    "de": "Unsichtbare Last — Emotionale Fürsorge oder ungedankte Koordination allein schultern",
+    "fr": "Charge invisible — Porter seul la coordination et le soin relationnel non reconnus"
   },
   {
     "id": "autonomy_pinch",
     "en": "Low Control / High Demand — Endless urgent requests with little say over priorities",
-    "ko": "통제권 부족 — 우선순위 결정권 없이 쏟아지는 긴급 요청만 처리"
+    "ko": "통제권 부족 — 우선순위 결정권 없이 쏟아지는 긴급 요청만 처리",
+    "zh": "低自主权高需求 — 无休止的紧急请求却极少有优先级话语权",
+    "ja": "裁量不足・高負荷 — 優先順位を決める裁量がないまま急ぎの依頼だけが続く",
+    "de": "Wenig Kontrolle / Hoher Druck — Endlose Eilaufträge ohne Mitsprache bei Prioritäten",
+    "fr": "Faible contrôle / Forte demande — Demandes urgentes sans marge sur les priorités"
   }
 ];
   var TIERS = {
@@ -189,6 +341,38 @@
       "새 일을 추가하기 전에 이번 주 비핵심 약속·업무 1가지를 반드시 덜어내세요.",
       "5일 연속 업무 알림 완전 종료 시각을 정하고 예외 없이 지키세요.",
       "매일 20분은 아무 목표도 성과도 없는 완전한 수동 휴식으로 비워두세요."
+    ],
+    "zhT": "恢复余量已呈负值 — 先削减负荷，别再叠加“自我照顾任务”",
+    "jaT": "回復マージン赤字 — 新たなセルフケア課題よりまず「負荷を1つ削る」ことが最優先",
+    "deT": "Negatives Polster — Erst Last streichen, nicht noch mehr Self-Care-To-dos",
+    "frT": "Marge négative — Coupez d’abord la charge avant d’ajouter d’autres tâches",
+    "zhD": "处于慢性过载时，靠“多做减压打卡”救不了透支。真正恢复余量的起点，是砍掉一项高频消耗源并锁定夜晚绝对停机时刻。",
+    "jaD": "慢性的な過負荷状態では癒やしのタスクを増やすより、反復する消耗を1つ引き算して夜の終了境界を固定することが先決です。",
+    "deD": "Chronische Überlastung lässt sich nicht mit extra Self-Care-Pflichten lösen. Streichen Sie eine wiederkehrende Last und legen Sie ein hartes Feierabend-Ende fest.",
+    "frD": "On ne sort pas d’une surcharge chronique en ajoutant des corvées de bien-être : retranchez une contrainte récurrente et verrouillez l’heure d’arrêt du soir.",
+    "zhS": "“为了保证核心任务的交付质量，我这周确实没有余力新增这项；如果确属紧急，我们可以把现有哪一项顺延到下周？”",
+    "jaS": "「主要課題の質を守るため今週の新規追加は難しい状況です。緊急でしたら既存項目のどれを来週へ回しましょうか？」",
+    "deS": "„Um die Qualität bei meinen Kernprioritäten zu halten, fehlt mir diese Woche Kapazität – welchen Punkt verschieben wir stattdessen, falls dies dringend ist?“",
+    "frS": "« Pour préserver la qualité de mes priorités actuelles, je n’ai pas de bande passante cette semaine : quel dossier décale-t-on si c’est urgent ? »",
+    "zhL": [
+      "本周在承接任何新事前，先主动删减或延期 1 项非核心义务。",
+      "连续 5 晚严格遵守工作消息断联时间，零例外。",
+      "每天留出 20 分钟彻底“无目的被动休息”（不听播客、不做优化）。"
+    ],
+    "jaL": [
+      "新しいことを増やす前に、今週の非コア予定・業務を1つ必ず外します。",
+      "5日連続で業務通知オフの時刻を決め、例外なく守ります。",
+      "毎日20分は目的もインプットもない完全な受動休息に充てます。"
+    ],
+    "deL": [
+      "Diese Woche 1 nicht-kritische Verpflichtung streichen oder vertagen, bevor Neues dazukommt.",
+      "5 Abende in Folge ein striktes Benachrichtigungs-Ende für Arbeit einhalten.",
+      "Täglich 20 Minuten ziellose, passive Ruhe einplanen (kein Podcast, keine Optimierung)."
+    ],
+    "frL": [
+      "Retirez ou reportez 1 engagement non critique cette semaine avant tout ajout.",
+      "Respectez pendant 5 soirs une heure d’arrêt strict des notifications pro.",
+      "Bloquez 20 min par jour de repos passif sans aucun objectif ni contenu audio."
     ]
   },
   "mid": {
@@ -207,6 +391,38 @@
       "이번 주 최소 이틀 저녁은 밀린 집안일·잔업 없는 회복 시간으로 비우세요.",
       "핵심 우선순위 3가지를 명확히 합의해 끝없는 잔업 확장을 막으세요.",
       "퇴근 직후 15분 빠른 걷기·스트레칭으로 신체 스트레스 회로를 마무리하세요."
+    ],
+    "zhT": "余量偏紧 — 本周抢回两段受保护的恢复窗口",
+    "jaT": "薄氷の回復余力 — 今週「守られた回復タイム」を2枠確保しましょう",
+    "deT": "Knappe Reserve — Zwei geschützte Erholungsfenster diese Woche sichern",
+    "frT": "Marge fine — Protégez deux créneaux de récupération cette semaine",
+    "zhD": "你表面上还能撑住，但哪怕再多一个意外压力就可能滑向透支。现在正是建立缓冲垫的最佳时刻。",
+    "jaD": "表面上は回せていますが、突発の負担が1つ重なると一気に消耗しがちな境界線です。今のうちに小さな緩衝地帯を作りましょう。",
+    "deD": "Oberflächlich läuft alles, doch ein einziger zusätzlicher Stressor könnte kippen. Schaffen Sie jetzt gezielt kleine Puffer.",
+    "frD": "En surface tout tient, mais un imprévu suffirait à faire basculer la balance. Créez dès maintenant de petits tampons.",
+    "zhS": "“等我把当前这一轮工作稳妥收尾，下周二就可以接手这项。”",
+    "jaS": "「現在進行中の区切りを終えた上で、来週火曜日から着手できます。」",
+    "deS": "„Das übernehme ich gern ab nächsten Dienstag, sobald mein aktueller Sprint sauber abgeschlossen ist.“",
+    "frS": "« Je pourrai reprendre ce point mardi prochain une fois mon cycle actuel clôturé proprement. »",
+    "zhL": [
+      "本周守护两个晚上完全不做补班也不做繁重家务。",
+      "与协作方明确前 3 大核心优先级，防止隐形杂活悄然扩张。",
+      "下班后搭配 15 分钟物理减压输出（快走、拉伸或音乐）。"
+    ],
+    "jaL": [
+      "今週は最低2晩、仕事も溜まった家事もしない完全オフ枠を守ります。",
+      "関係者と最優先事項トップ3を明確にし、見えない雑務の膨張を止めます。",
+      "退勤直後に15分の軽い散歩やストレッチで身体の緊張を抜きます。"
+    ],
+    "deL": [
+      "Zwei Abende diese Woche komplett frei von Nachholen und Pflichten halten.",
+      "Top-3-Prioritäten klar abstimmen, damit unsichtbare Nebenarbeit stoppt.",
+      "Nach Feierabend 15 Minuten körperlichen Stress-Ausgleich (Gehen, Dehnen) einbauen."
+    ],
+    "frL": [
+      "Protégez deux soirées sans rattrapage ni corvées cette semaine.",
+      "Clarifiez vos 3 priorités majeures pour stopper l’inflation de petites tâches.",
+      "Ajoutez 15 min de sas corporel après le travail (marche rapide, étirements)."
     ]
   },
   "high": {
@@ -225,6 +441,38 @@
       "매주 금요일 5분 점검: 나를 채운 일과 소진시킨 일을 간단히 기록하세요.",
       "주말 회복 경계와 수면 리듬을 꾸준히 유지하세요.",
       "남는 에너지는 성과와 무관한 즐거운 취미 1가지에 써 보세요."
+    ],
+    "zhT": "可持续的节奏 — 继续守护这套健康的边界系统",
+    "jaT": "持続可能なペース — 今の健康的な境界システムを守り続けましょう",
+    "deT": "Nachhaltiges Tempo — Dein gesundes Grenzsystem weiter pflegen",
+    "frT": "Rythme durable — Préservez votre système sain de limites",
+    "zhD": "你的工作负荷与恢复能力保持着扎实平衡。继续每周小盘点一次，防止工作范围悄悄蔓延吞噬缓冲空间。",
+    "jaD": "負荷と回復容量のバランスが良好です。週1回の軽い見直しで、気づかないうちに余裕が削られるのを防ぎましょう。",
+    "deD": "Belastung und Erholung stehen im guten Gleichgewicht. Prüfen Sie wöchentlich kurz Ihre Zusagen, damit kein schleichender Scope Creep entsteht.",
+    "frD": "Charge et récupération sont bien équilibrées. Faites une brève revue hebdomadaire pour éviter l’érosion silencieuse de votre marge.",
+    "zhS": "“提早温和拒绝，是在为我最看重的工作与人守住最好精力。”",
+    "jaS": "「早めに丁寧に線を引くことで、大切な仕事と人へのエネルギーを守れる。」",
+    "deS": "„Früh Nein zu sagen schützt meine beste Energie für die Arbeit und Menschen, die mir wichtig sind.“",
+    "frS": "« Dire non tôt protège mon énergie pour les projets et les personnes qui comptent vraiment. »",
+    "zhL": [
+      "每周五花 5 分钟复盘：什么让我充能，什么让我消耗？",
+      "持续保持周末恢复边界和规律作息。",
+      "把盈余精力投入 1 项不以变现为目的的快乐爱好。"
+    ],
+    "jaL": [
+      "毎週金曜5分チェック：元気が出たこと・消耗したことを振り返ります。",
+      "週末の回復境界と睡眠リズムを一貫して保ちます。",
+      "余剰エネルギーを成果と無関係な楽しい趣味1つに注ぎます。"
+    ],
+    "deL": [
+      "Jeden Freitag 5 Minuten prüfen: Was gab Energie, was kostete Kraft?",
+      "Wochenend-Erholungsgrenzen konstant wahren.",
+      "Überschüssige Energie in ein zweckfreies, freudvolles Hobby investieren."
+    ],
+    "frL": [
+      "Chaque vendredi (5 min) : qu’est-ce qui m’a rechargé vs vidé ?",
+      "Maintenez vos limites de récupération du week-end.",
+      "Investissez le surplus dans un loisir purement gratuit et joyeux."
     ]
   }
 };
@@ -237,6 +485,14 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function loc(o) {
+    return (o && (o[state.lang] || o.en)) || '';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +520,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +557,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +576,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +663,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "burnout-boundary-recovery-calc",
         filename: 'dopabrain-burnout-boundary-recovery-calc-card.png',
         badge: "LOAD VS. RECOVERY • 7-DAY REBALANCE",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#f43f5e",
         accent2: "#f59e0b"
       });

@@ -85,16 +85,82 @@
     "savedCard": "1080×1920 요약 카드를 저장했습니다!"
   },
   "zh": {
+    "chip3": "100% 本地隐私",
+    "step1Sub": "所有作答与备注仅保存在你的本地浏览器中，绝不上传至任何服务器。",
+    "skip": "跳至工具正文",
+    "back": "← Wellness Lab",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制话术",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我觉察声明：",
+    "discText": "本交互工作区仅为自我觉察与教育参考工具，不替代临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copied": "已复制定制话术！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 总结卡片！",
     "title": "2分钟大脑专注热身与注意力清空器 | DopaBrain",
     "heroTitle": "2分钟大脑专注热身与注意力清空器",
     "heroLead": "120秒清除任务切换残留，快速进入深度专注状态。",
-    "back": "← Wellness Lab"
+    "metaDesc": "从嘈杂消息直接切入深度分析会留下20分钟“注意力残留”。本地排查5项专注漏损，用2分钟清空热身进入专注流。",
+    "kicker": "认知热身 • 2分钟大脑专注启动器",
+    "chip1": "5项专注漏损",
+    "chip2": "2分钟启动",
+    "step1Badge": "第1步 • 检查工作前注意力残留（1 = 已就位，5 = 分散杂乱）",
+    "step1Title": "开始前，是什么正在占用你的工作记忆空间？",
+    "inputLabel": "可选：热身后立刻进入的 1 个核心问题或学习章节（100% 本地）：",
+    "ctaBtn": "生成我的 2 分钟专注热身",
+    "resultBadge": "第2步 • 你的 2 分钟注意力预热协议",
+    "noteTitle": "本轮唯一锁定目标",
+    "meterLabel": "深度专注就绪度",
+    "scriptTitle": "进入专注前的启动提示语",
+    "stepsTitle": "120 秒清空注意力残留的 3 个动作",
+    "stickyTitle": "大脑热身好了？立即开启专注倒计时进入状态",
+    "stickySub": "打开免费番茄钟计时器立刻开始",
+    "stickyBtn": "启动计时器 →"
   },
   "ja": {
+    "chip3": "100% ローカル非公開",
+    "step1Sub": "回答やメモはお使いのブラウザ内のみに保存され、外部サーバーへ送信されません。",
+    "skip": "ツール本文へ",
+    "back": "← Wellness Lab",
+    "langLabel": "言語：",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 まとめカードを保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学的フレームワーク・参考文献",
+    "discTitle": "編集および自己理解に関するご案内：",
+    "discText": "本ツールは教育・自己理解のためのセルフケアツールであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 まとめカードを保存しました！",
     "title": "2分間・脳の集中ウォームアップ＆注意リセット | DopaBrain",
     "heroTitle": "2分間・脳の集中ウォームアップ＆注意リセット",
     "heroLead": "作業前の注意残留を120秒で払い、深い集中モードへ切り替えます。",
-    "back": "← Wellness Lab"
+    "metaDesc": "通知から即座に深い作業へ移ると「注意残留」が20分以上続きます。5つの集中漏れを点検し2分で脳をウォームアップ。",
+    "kicker": "脳のウォームアップ • 2分集中プライマー",
+    "chip1": "5つの集中漏れ",
+    "chip2": "2分プライマー",
+    "step1Badge": "ステップ1 • 作業前の注意残留をチェック（1 = 集中準備完了、5 = 散漫）",
+    "step1Title": "開始直前、頭の作業メモリ(RAM)を奪っているものは何ですか？",
+    "inputLabel": "任意：ウォームアップ後に取り組む1つの課題や章（100%ローカル）：",
+    "ctaBtn": "2分間の集中ルーティンを作成",
+    "resultBadge": "ステップ2 • 2分間コグニティブ・プライマー",
+    "noteTitle": "セッションの単一ターゲット",
+    "meterLabel": "ディープフォーカス準備度",
+    "scriptTitle": "開始スイッチの短い宣言",
+    "stepsTitle": "120秒で注意残留を消す3ステップ",
+    "stickyTitle": "ウォームアップ完了？そのまま集中タイマーを始めましょう",
+    "stickySub": "無料のポモドーロタイマーですぐに没入",
+    "stickyBtn": "タイマー開始 →"
   },
   "es": {
     "title": "Calentamiento Cognitivo de Enfoque en 2 Minutos | DopaBrain",
@@ -109,16 +175,82 @@
     "back": "← Wellness Lab"
   },
   "de": {
+    "chip3": "100% Lokal & Privat",
+    "step1Sub": "Alle Antworten und Notizen bleiben zu 100 % lokal in deinem Browser – nichts wird übertragen.",
+    "skip": "Zum Tool springen",
+    "back": "← Wellness Lab",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Karte speichern (PNG)",
+    "copyBtn": "Skript kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Quellen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieses interaktive Angebot dient der Selbstreflexion und ersetzt keine ärztliche oder psychotherapeutische Diagnose.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Skript kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
     "title": "2-Minuten Kognitives Fokus-Warmup | DopaBrain",
     "heroTitle": "2-Minuten Kognitives Fokus-Warmup",
     "heroLead": "Löse Aufmerksamkeitsreste in 120 Sekunden vor tiefem Arbeiten.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Direkt vom Chat in tiefe Analyse zu springen hinterlässt über 20 Min „Attention Residue“. Prüfe 5 Fokus-Lecks lokal und starte mit einem 2-Min-Warmup.",
+    "kicker": "GEHIRN-WARMUP • 2-MINUTEN-FOKUS-PRIMER",
+    "chip1": "5 Fokus-Lecks",
+    "chip2": "2-Min-Primer",
+    "step1Badge": "SCHRITT 1 • AUFMERKSAMKEITSRESTE PRÜFEN (1 = BEREIT, 5 = ZERSTREUT)",
+    "step1Title": "Was belegt vor dem Start noch Arbeitsspeicher im Kopf?",
+    "inputLabel": "Optional: Das eine Thema oder Kapitel für danach (100 % lokal):",
+    "ctaBtn": "Meinen 2-Min-Fokus-Start bauen",
+    "resultBadge": "SCHRITT 2 • DEIN 2-MINUTEN-FOKUS-PROTOKOLL",
+    "noteTitle": "Klares Session-Ziel",
+    "meterLabel": "Deep-Focus-Bereitschaft",
+    "scriptTitle": "Start-Cue für den Arbeitsblock",
+    "stepsTitle": "3 Schritte gegen Attention Residue in 120 Sekunden",
+    "stickyTitle": "Kopf bereit? Direkt in einen ruhigen Fokus-Timer starten",
+    "stickySub": "Kostenlosen Pomodoro-Timer öffnen",
+    "stickyBtn": "Timer starten →"
   },
   "fr": {
+    "chip3": "100% Local & Privé",
+    "step1Sub": "Toutes vos réponses et notes restent strictement privées dans votre navigateur.",
+    "skip": "Aller à l’outil",
+    "back": "← Wellness Lab",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer la carte 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques et références",
+    "discTitle": "Avertissement d’auto-réflexion :",
+    "discText": "Cet espace interactif est un outil éducatif d’auto-réflexion et ne remplace ni un diagnostic clinique ni un avis médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte résumé 1080×1920 PNG enregistrée !",
     "title": "Échauffement Cognitif & Focus en 2 Minutes | DopaBrain",
     "heroTitle": "Échauffement Cognitif & Focus en 2 Minutes",
     "heroLead": "Évacuez le résidu attentionnel et lancez votre concentration profonde en 120 s.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Passer d’un chat bruyant à l’analyse profonde laisse un « résidu attentionnel » de 20 min. Auditez 5 fuites localement pour un échauffement de 2 min.",
+    "kicker": "ENTRAÎNEMENT • ÉCHAUFFEMENT FOCUS 2 MIN",
+    "chip1": "5 Fuites Focus",
+    "chip2": "Amorce 2 Min",
+    "step1Badge": "ÉTAPE 1 • MESUREZ LE RÉSIDU ATTENTIONNEL (1 = PRÊT, 5 = DISPERSÉ)",
+    "step1Title": "Qu’est-ce qui occupe votre mémoire de travail avant de démarrer ?",
+    "inputLabel": "Optionnel : L’unique problème ou chapitre visé ensuite (100 % local) :",
+    "ctaBtn": "Créer mon échauffement de 2 min",
+    "resultBadge": "ÉTAPE 2 • VOTRE AMORCE DE CONCENTRATION 2 MIN",
+    "noteTitle": "Cible verrouillée de session",
+    "meterLabel": "Disponibilité Deep-Focus",
+    "scriptTitle": "Signal de lancement avant session",
+    "stepsTitle": "3 gestes en 120 s pour vider le résidu attentionnel",
+    "stickyTitle": "Esprit prêt ? Enchaînez directement avec un minuteur focus",
+    "stickySub": "Ouvrir le minuteur Pomodoro gratuit",
+    "stickyBtn": "Lancer Timer →"
   },
   "ru": {
     "title": "2-минутная когнитивная разминка для фокуса | DopaBrain",
@@ -149,27 +281,47 @@
   {
     "id": "unfinished_chat_loop",
     "en": "Open Chat Residue — Mentally replaying an email or message I just read",
-    "ko": "미결 메신저 잔상 — 방금 본 메시지·메일 답장이 머릿속에 맴돔"
+    "ko": "미결 메신저 잔상 — 방금 본 메시지·메일 답장이 머릿속에 맴돔",
+    "zh": "未了消息残影 — 脑海还在回味刚读的邮件或聊天回复",
+    "ja": "未処理チャットの残像 — さっき見た連絡や返信文が頭に残っている",
+    "de": "Offener Chat-Rest — Gedanken kreisen um gerade gelesene Nachrichten",
+    "fr": "Résidu de messagerie — Un message ou e-mail récent tourne encore en tête"
   },
   {
     "id": "visual_desk_clutter",
     "en": "Visual Screen Clutter — 15+ browser tabs and badges competing for eye focus",
-    "ko": "시각적 탭 잡음 — 15개 이상 탭과 빨간 배지가 시야를 분산시킴"
+    "ko": "시각적 탭 잡음 — 15개 이상 탭과 빨간 배지가 시야를 분산시킴",
+    "zh": "屏幕视觉杂音 — 15+ 浏览器标签与红点角标争夺视线",
+    "ja": "画面の視覚ノイズ — 15個以上のタブと通知バッジが視界に入っている",
+    "de": "Visuelles Tab-Chaos — 15+ Tabs und rote Badges konkurrieren um den Blick",
+    "fr": "Encombrement visuel — 15+ onglets et pastilles attirent le regard"
   },
   {
     "id": "undefined_first_move",
     "en": "Fuzzy First Action — Knowing the topic but not the exact first 60-second step",
-    "ko": "첫 동작 모호함 — 주제는 아는데 첫 1분에 무엇부터 칠지 안 정해짐"
+    "ko": "첫 동작 모호함 — 주제는 아는데 첫 1분에 무엇부터 칠지 안 정해짐",
+    "zh": "起手动作模糊 — 知道主题却没想好前 60 秒先敲什么",
+    "ja": "最初の一手が曖昧 — テーマは決まっていても最初の60秒の作業が不明確",
+    "de": "Unklarer erster Zug — Thema bekannt, aber die ersten 60 Sekunden sind vage",
+    "fr": "Premier geste flou — Sujet connu mais les 60 premières secondes restent vagues"
   },
   {
     "id": "jittery_tempo",
     "en": "High-Speed Restlessness — Fast shallow breathing after rushing between tasks",
-    "ko": "조급한 호흡 리듬 — 일정에 쫓겨 호흡이 얕고 마음이 급함"
+    "ko": "조급한 호흡 리듬 — 일정에 쫓겨 호흡이 얕고 마음이 급함",
+    "zh": "急躁浅呼吸节律 — 刚匆忙切换过来，呼吸又浅又快",
+    "ja": "焦りの浅い呼吸 — 慌ただしい切替直後で呼吸が速く落ち着かない",
+    "de": "Gehetztes Tempo — Flache, schnelle Atmung nach hektischem Aufgabenwechsel",
+    "fr": "Rythme agité — Respiration courte et rapide après avoir couru"
   },
   {
     "id": "phone_in_sight",
     "en": "Phone on Desk — Smartphone sitting face-up within peripheral vision",
-    "ko": "시야 안의 스마트폰 — 책상 위 화면이 시야 끝에 계속 걸림"
+    "ko": "시야 안의 스마트폰 — 책상 위 화면이 시야 끝에 계속 걸림",
+    "zh": "手机留在视线内 — 智能手机屏幕朝上放在余光所及之处",
+    "ja": "視界内のスマホ — デスクの上にスマホが表向きで置かれている",
+    "de": "Handy im Sichtfeld — Smartphone liegt griffbereit im peripheren Blick",
+    "fr": "Téléphone visible — Smartphone posé face visible dans le champ visuel"
   }
 ];
   var TIERS = {
@@ -189,6 +341,38 @@
       "신경 쓰이는 잡일은 포스트잇에 1줄 적어 작업기억에서 내려놓으세요.",
       "스마트폰을 시야 밖으로 치우고 작업 창을 전체 화면으로 전환하세요.",
       "한 점을 30초간 조용히 응시하며 천천히 숨을 고른 뒤 첫 줄을 바로 시작하세요."
+    ],
+    "zhT": "注意力残留偏高 — 先完成 2 分钟工作记忆清空再启动",
+    "jaT": "注意残留が高め — 始める前に2分間のRAMクリアで効率が劇的に上がります",
+    "deT": "Hoher Aufmerksamkeitsrest — Erst 2 Min Kopf-RAM leeren, dann starten",
+    "frT": "Résidu attentionnel élevé — Faites d’abord un vidage mental de 2 min",
+    "zhD": "注意力残留研究表明，不先收尾悬而未决的念头就切换任务，会产生明显的认知拖累。花 120 秒通过纸面暂存与全屏切换即可彻底理顺桌面。",
+    "jaD": "ソフィー・ルロイの研究が示す通り、未完了の思考を閉じずに移ると集中力が長く奪われます。2分の書き出しと全画面化で一気に整います。",
+    "deD": "Forschung zu „Attention Residue“ (Sophie Leroy) zeigt: offene Schleifen bremsen den Wechsel stark. 120 Sekunden Aufräumen machen den Arbeitsplatz im Kopf frei.",
+    "frD": "Les travaux sur le résidu attentionnel montrent qu’enchaîner sans clore les boucles ouvertes freine le focus. Cent vingt secondes suffisent pour libérer la mémoire de travail.",
+    "zhS": "“把杂念暂存纸上，收起手机，凝视一点静息 30 秒，然后直接写第一行。”",
+    "jaS": "「雑念をメモに預け、スマホを隠し、一点を30秒見てから最初の一行へ。」",
+    "deS": "„Offene Gedanken kurz notieren, Handy weglegen, 30 s ruhig fixieren und Zeile 1 starten.“",
+    "frS": "« Déposer les pensées sur papier, ranger le téléphone, fixer un point 30 s et écrire la ligne 1. »",
+    "zhL": [
+      "把挂念的琐事写在一张便签上，让工作记忆安心放下复述。",
+      "将手机移出视线，并把主工作窗口切换为全屏模式。",
+      "平稳呼吸并凝视单一视觉锚点 30 秒，随即落下第一笔。"
+    ],
+    "jaL": [
+      "気になる雑用を付箋に1行だけ書き出し、脳の記憶保持を終了します。",
+      "スマホを視界外へ置き、作業ウィンドウを全画面表示に切り替えます。",
+      "ゆっくり呼吸しながら一点を30秒見つめ、そのまま最初の1行を書き始めます。"
+    ],
+    "deL": [
+      "Unerledigte Kleinigkeiten auf einen Zettel parken, damit das Gehirn loslässt.",
+      "Smartphone außer Sichtweite legen und Arbeitsfenster auf Vollbild stellen.",
+      "30 Sekunden ruhig auf einen Punkt blicken, tief atmen und sofort beginnen."
+    ],
+    "frL": [
+      "Notez toute tâche en suspens sur un pense-bête pour libérer la mémoire de travail.",
+      "Éloignez le téléphone de votre vue et passez votre fenêtre en plein écran.",
+      "Fixez un point 30 s en respirant lentement, puis tapez la toute première ligne."
     ]
   },
   "mid": {
@@ -207,6 +391,38 @@
       "다른 창들은 한 번에 최소화해 시야를 비우세요.",
       "처음 2분 안에 할 아주 구체적인 동작 1개를 정하세요.",
       "25~45분 타이머를 켜고 첫 블록을 완주하세요."
+    ],
+    "zhT": "轻度分散 — 60 秒全屏与锁定第一步动作即可进入状态",
+    "jaT": "軽い散漫状態 — 60秒の全画面化＋最初の1手固定で流れに乗れます",
+    "deT": "Leichte Zerstreuung — 60 s Vollbild + exakten ersten Schritt festlegen",
+    "frT": "Légère dispersion — 60 s de plein écran et un premier geste net suffisent",
+    "zhD": "你离深度专注只差一步。收起多余窗口并说出开场两分钟的具体动作，就能顺滑切入状态。",
+    "jaD": "集中の入り口まであと一歩です。余分なタブを隠し、最初の2分でやる具体的な動きを決めればスムーズに入れます。",
+    "deD": "Sie stehen kurz vor dem Flow. Überflüssige Fenster minimieren und die genaue Starthandlung benennen genügt.",
+    "frD": "Vous êtes tout près du flow : masquez les onglets secondaires et nommez l’action des 2 premières minutes.",
+    "zhS": "“一个全屏窗口，一句具体的开头动作。”",
+    "jaS": "「全画面の1ウィンドウ、明確な最初の一手。」",
+    "deS": "„Ein Vollbildfenster, ein konkreter erster Satz.“",
+    "frS": "« Une seule fenêtre plein écran, un tout premier geste précis. »",
+    "zhL": [
+      "将其余浏览器窗口一键最小化。",
+      "写出或默念前 2 分钟要完成的具体微动作。",
+      "开启一个 25–45 分钟的专注计时器。"
+    ],
+    "jaL": [
+      "不要なウィンドウをまとめて最小化し視界を空けます。",
+      "最初の2分で終える具体的な小ステップを1つ決めます。",
+      "25〜45分の集中タイマーをスタートします。"
+    ],
+    "deL": [
+      "Zusätzliche Fenster kompakt minimieren.",
+      "Die exakte erste 2-Minuten-Aktion benennen.",
+      "Einen klaren 25–45-Minuten-Timer starten."
+    ],
+    "frL": [
+      "Réduisez les fenêtres annexes en une fois.",
+      "Nommez précisément la toute première action de 2 minutes.",
+      "Lancez un bloc minuté de 25 à 45 minutes."
     ]
   },
   "high": {
@@ -225,6 +441,38 @@
       "가장 어려운 핵심 부분부터 바로 손을 대세요.",
       "중간에 떠오른 잡일은 메모에만 적고 블록 뒤에 처리하세요.",
       "타이머가 끝나면 화면 없이 5분간 가볍게 움직이세요."
+    ],
+    "zhT": "极佳专注状态 — 现在即可直接进入深度工作",
+    "jaT": "クリアな集中状態 — 準備不要ですぐに深い作業へ入れます",
+    "deT": "Sauberer Fokus-Zustand — Direkt ins Deep Work starten",
+    "frT": "État de concentration net — Entrez directement en travail profond",
+    "zhD": "注意力残留极低，无需多余准备，直接按表推进核心难题吧。",
+    "jaD": "注意漏れはほとんどありません。これ以上整えようとせずタイマーを押して没入しましょう。",
+    "deD": "Kaum Aufmerksamkeitsrest vorhanden. Starten Sie ohne Umwege mit der anspruchsvollsten Aufgabe.",
+    "frD": "Très peu de résidu attentionnel. Démarrez sans sur-préparation.",
+    "zhS": "“现在就开始，并守住接下来的 45 分钟。”",
+    "jaS": "「今すぐ開始し、次の45分間を静かに守り抜く。」",
+    "deS": "„Jetzt starten und die nächsten 45 Minuten schützen.“",
+    "frS": "« Commencer maintenant et protéger les 45 prochaines minutes. »",
+    "zhL": [
+      "直接从最硬核、最核心的那一段下手。",
+      "中途想到的零碎问题先记在纸边，等块结束后统一看。",
+      "计时结束后离开屏幕轻松走动 5 分钟。"
+    ],
+    "jaL": [
+      "いちばん難しく重要な箇所から真っ先に手を付けます。",
+      "途中で浮かんだ雑用はメモだけに留め、終了後に回します。",
+      "タイマー後は画面から離れ5分ほど軽く歩きます。"
+    ],
+    "deL": [
+      "Sofort mit dem anspruchsvollsten Kernstück beginnen.",
+      "Zwischenfragen notieren und erst nach dem Block bearbeiten.",
+      "Nach Ablauf 5 Minuten bildschirmfrei bewegen."
+    ],
+    "frL": [
+      "Attaquez immédiatement par le morceau le plus exigeant.",
+      "Notez les questions annexes pour après le bloc.",
+      "Marchez 5 min sans écran à la fin du minuteur."
     ]
   }
 };
@@ -237,6 +485,14 @@
     if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+  }
+
+  function loc(o) {
+    return (o && (o[state.lang] || o.en)) || '';
+  }
+
+  function pickTier(tier, suffix) {
+    return (tier && (tier[state.lang + suffix] || tier['en' + suffix])) || '';
   }
 
   function t(key) {
@@ -264,7 +520,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +557,12 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = pickTier(res.tier, 'T');
+    document.getElementById('verdictDesc').textContent = pickTier(res.tier, 'D');
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = pickTier(res.tier, 'S');
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +576,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    (pickTier(res.tier, 'L') || []).forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +663,17 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "dual-n-back-focus-warmup",
         filename: 'dopabrain-dual-n-back-focus-warmup-card.png',
         badge: "BRAIN TRAINING • 2-MINUTE COGNITIVE FOCUS WARMUP",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        headline: pickTier(res.tier, 'T'),
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
           { label: 'Index', value: res.pct + '%' },
           { label: 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: pickTier(res.tier, 'S'),
         accent: "#6366f1",
         accent2: "#ec4899"
       });

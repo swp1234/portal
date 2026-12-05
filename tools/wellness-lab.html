@@ -384,9 +384,20 @@
       background: #6366f1; color: #fff; border-color: #6366f1;
       box-shadow: 0 6px 20px rgba(99, 102, 241, 0.34);
     }
-    .lab-count {
-      font-size: 0.88rem; color: var(--muted); margin: 0 0 14px; font-weight: 600;
+    .lab-meta-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      flex-wrap: wrap; margin: 10px 0 14px;
     }
+    .lab-count {
+      font-size: 0.88rem; color: var(--muted); margin: 0; font-weight: 600;
+    }
+    .lab-share-btn {
+      min-height: 44px; min-width: 44px; padding: 8px 14px; border-radius: 999px;
+      border: 1px solid rgba(148,163,184,.32); background: rgba(30,41,59,.75);
+      color: #e2e8f0; font-size: .88rem; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: border-color .16s ease, background .16s ease;
+    }
+    .lab-share-btn:hover { border-color: rgba(99, 102, 241, 0.72); background: rgba(99, 102, 241, 0.18); }
     .lab-grid {
       display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px;
       margin-bottom: 28px;
@@ -524,7 +535,10 @@
         <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="focus" data-i18n="catFocus">🎯 ADHD &amp; Focus</button>
         <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="sleep" data-i18n="catSleep">🌙 Sleep &amp; Confidence</button>
       </div>
-      <p class="lab-count" id="labCount" aria-live="polite">Showing 220 interactive mental wellness tools</p>
+      <div class="lab-meta-row">
+        <p class="lab-count" id="labCount" aria-live="polite">Showing 220 interactive mental wellness tools</p>
+        <button type="button" id="labShareBtn" class="lab-share-btn">🔗 Share Collection</button>
+      </div>
       <div class="lab-grid" id="labGrid"></div>
     </section>
 

@@ -627,6 +627,7 @@
     });
   }
   var SEARCH_PH = { en: 'Search 220 tools by feeling or topic (panic, sleep, burnout, boundaries)...', ko: '지금 느끼는 감정·고민으로 220개 도구 검색 (불안, 수면, 번아웃, 경계선)...', ja: '220ツールを気分や悩みで検索（不安・睡眠・燃え尽き・境界線）...', zh: '按情绪或主题搜索 220 款免费工具（焦虑、睡眠、倦怠、边界）...', es: 'Buscar entre 220 herramientas (ansiedad, sueño, burnout, límites)...', pt: 'Buscar entre 220 ferramentas (ansiedade, sono, burnout, limites)...', de: '220 Tools nach Gefühl oder Thema durchsuchen (Angst, Schlaf, Burnout)...', fr: 'Rechercher parmi 220 outils (anxiété, sommeil, burn-out, limites)...', id: 'Cari 220 alat sesuai perasaan (cemas, tidur, burnout, batasan)...', tr: '220 araç içinde ara (kaygı, uyku, tükenmişlik, sınırlar)...', hi: '220 टूल खोजें (चिंता, नींद, बर्नआउट, सीमाएँ)...', ru: 'Поиск среди 220 инструментов (тревога, сон, выгорание, границы)...' };
+  var SHARE_BTN_COPY = { en: { btn: '🔗 Share Collection', copied: '✓ Link Copied' }, ko: { btn: '🔗 모음 링크 공유', copied: '✓ 복사 완료' }, zh: { btn: '🔗 分享合集链接', copied: '✓ 已复制' }, ja: { btn: '🔗 まとめを共有', copied: '✓ コピー済み' }, es: { btn: '🔗 Compartir colección', copied: '✓ Enlace copiado' }, pt: { btn: '🔗 Compartilhar coleção', copied: '✓ Copiado' }, de: { btn: '🔗 Sammlung teilen', copied: '✓ Link kopiert' }, fr: { btn: '🔗 Partager la sélection', copied: '✓ Lien copié' }, ru: { btn: '🔗 Поделиться подборкой', copied: '✓ Скопировано' }, hi: { btn: '🔗 कलेक्शन साझा करें', copied: '✓ कॉपी हुआ' }, id: { btn: '🔗 Bagikan Koleksi', copied: '✓ Disalin' }, tr: { btn: '🔗 Seçkiyi Paylaş', copied: '✓ Kopyalandı' } };
 
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');
@@ -780,6 +781,8 @@
 
     var sInput = document.getElementById('labSearch');
     if (sInput) sInput.setAttribute('placeholder', SEARCH_PH[currentLang] || SEARCH_PH.en);
+    var shareBtn = document.getElementById('labShareBtn');
+    if (shareBtn) shareBtn.textContent = (SHARE_BTN_COPY[currentLang] || SHARE_BTN_COPY.en).btn;
     document.querySelectorAll('.filter-pill[data-cat]').forEach(function (btn) {
       var cat = btn.getAttribute('data-cat');
       if (!cat || cat === 'all') return;
@@ -847,6 +850,29 @@
       });
     });
 
+    var shareEl = document.getElementById('labShareBtn');
+    if (shareEl) {
+      shareEl.addEventListener('click', function () {
+        var shareUrl = new URL('/portal/tools/wellness-lab.html', window.location.origin);
+        if (currentLang && currentLang !== 'en') shareUrl.searchParams.set('lang', currentLang);
+        if (currentMood) shareUrl.searchParams.set('mood', currentMood);
+        else if (currentCat && currentCat !== 'all') shareUrl.searchParams.set('cat', currentCat);
+        track('wellness_lab_share_click', { mood: currentMood || 'none', category: currentCat || 'all', lang: currentLang });
+        var c = SHARE_BTN_COPY[currentLang] || SHARE_BTN_COPY.en;
+        var flashCopied = function () {
+          shareEl.textContent = c.copied;
+          setTimeout(function () { shareEl.textContent = (SHARE_BTN_COPY[currentLang] || SHARE_BTN_COPY.en).btn; }, 2000);
+        };
+        var urlStr = shareUrl.toString();
+        if (navigator.share) {
+          navigator.share({ title: document.title, url: urlStr }).then(flashCopied).catch(function () {
+            if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(urlStr).then(flashCopied).catch(function () {});
+          });
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(urlStr).then(flashCopied).catch(function () {});
+        }
+      });
+    }
     if (currentLang === 'en') applyI18n();
     else loadLocaleCopy(currentLang).then(applyI18n);
   }

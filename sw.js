@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v21-rss-nextguides';
+const CACHE_NAME = 'dopabrain-portal-v22-waveb-6lang-share';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
