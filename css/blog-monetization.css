@@ -720,3 +720,133 @@ a.blog-card:focus-visible,
         scroll-behavior: auto !important;
     }
 }
+
+/* Answer-First Key Takeaways Box */
+.bm-key-takeaways {
+    max-width: 760px;
+    width: 100%;
+    margin: 22px auto;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(26, 35, 54, 0.96), rgba(17, 24, 39, 0.98));
+    border: 1px solid rgba(99, 102, 241, 0.38);
+    border-left: 4px solid #38bdf8;
+    color: #f1f5f9;
+    box-sizing: border-box;
+    overflow: hidden;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+.bm-key-takeaways .bm-kt-title {
+    display: block;
+    font-size: 15px;
+    font-weight: 800;
+    color: #7dd3fc;
+    margin: 0 0 10px;
+    line-height: 1.4;
+}
+.bm-key-takeaways ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #e2e8f0;
+}
+.bm-key-takeaways li {
+    margin: 0 0 8px;
+    font-size: 14.5px;
+    line-height: 1.6;
+}
+.bm-key-takeaways li:last-child {
+    margin-bottom: 0;
+}
+
+/* 12-Language Viral Share Strip */
+.bm-share-bar {
+    max-width: 760px;
+    width: 100%;
+    margin: 24px auto;
+    padding: 16px 18px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(26, 35, 54, 0.94), rgba(17, 24, 39, 0.96));
+    border: 1px solid #273147;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.bm-share-bar * {
+    box-sizing: border-box;
+}
+.bm-share-copy {
+    flex: 1 1 220px;
+    min-width: 0;
+}
+.bm-share-kicker {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #7dd3fc;
+    margin-bottom: 3px;
+}
+.bm-share-title {
+    display: block;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #f8fafc;
+    line-height: 1.35;
+}
+.bm-share-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+.bm-share-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(129, 140, 248, 0.42);
+    background: rgba(99, 102, 241, 0.18);
+    color: #f8fafc !important;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none !important;
+    cursor: pointer;
+    touch-action: manipulation;
+    white-space: nowrap;
+    transition: background 0.18s ease, border-color 0.18s ease;
+}
+.bm-share-btn:hover,
+.bm-share-btn:focus-visible {
+    background: rgba(99, 102, 241, 0.34);
+    border-color: #818cf8;
+    outline: 2px solid #818cf8;
+    outline-offset: 2px;
+    text-decoration: none !important;
+}
+.bm-share-btn.is-copied {
+    background: rgba(20, 184, 166, 0.25);
+    border-color: #2dd4bf;
+    color: #ccfbf1 !important;
+}
+@media (max-width: 540px) {
+    .bm-share-bar {
+        padding: 14px;
+    }
+    .bm-share-actions {
+        width: 100%;
+    }
+    .bm-share-btn {
+        flex: 1 1 auto;
+    }
+}

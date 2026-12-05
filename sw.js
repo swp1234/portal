@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v19-ok-guard';
+const CACHE_NAME = 'dopabrain-portal-v20-content-share';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

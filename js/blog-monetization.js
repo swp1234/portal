@@ -697,12 +697,150 @@
         });
     }
 
+    var SHARE_BAR_I18N = {
+        en: { kicker: 'SAVE OR SHARE THIS GUIDE', title: 'Found this helpful? Pass it to someone who needs it', copy: 'Copy Link', copied: 'Copied!', share: 'Share', x: 'Share on X' },
+        ko: { kicker: '가이드 저장 · 공유하기', title: '도움이 되었다면 필요한 지인에게 가볍게 공유해 보세요', copy: '링크 복사', copied: '복사됨!', share: '공유하기', x: 'X에 공유' },
+        zh: { kicker: '保存或分享本指南', title: '如果对你有帮助，欢迎分享给有需要的朋友', copy: '复制链接', copied: '已复制!', share: '分享', x: '分享到 X' },
+        ja: { kicker: '保存・シェアする', title: '役に立ったら必要な人にもそっと共有しませんか', copy: 'リンクをコピー', copied: 'コピー済み!', share: '共有する', x: 'Xで共有' },
+        es: { kicker: 'GUARDA O COMPARTE', title: '¿Te resultó útil? Compártelo con alguien que lo necesite', copy: 'Copiar enlace', copied: '¡Copiado!', share: 'Compartir', x: 'Compartir en X' },
+        pt: { kicker: 'SALVE OU COMPARTILHE', title: 'Achou útil? Envie para alguém que possa precisar hoje', copy: 'Copiar link', copied: 'Copiado!', share: 'Compartilhar', x: 'Compartilhar no X' },
+        de: { kicker: 'MERKEN ODER TEILEN', title: 'Hilfreich gefunden? Teile diesen Leitfaden direkt weiter', copy: 'Link kopieren', copied: 'Kopiert!', share: 'Teilen', x: 'Auf X teilen' },
+        fr: { kicker: 'ENREGISTRER OU PARTAGER', title: 'Ce guide vous aide ? Partagez-le à quelqu’un qui en a besoin', copy: 'Copier le lien', copied: 'Copié !', share: 'Partager', x: 'Partager sur X' },
+        id: { kicker: 'SIMPAN ATAU BAGIKAN', title: 'Bermanfaat? Bagikan panduan ini ke teman yang membutuhkan', copy: 'Salin Tautan', copied: 'Tersalin!', share: 'Bagikan', x: 'Bagikan ke X' },
+        tr: { kicker: 'KAYDET VEYA PAYLAŞ', title: 'Faydalı bulduysanız ihtiyacı olan biriyle paylaşın', copy: 'Bağlantıyı Kopyala', copied: 'Kopyalandı!', share: 'Paylaş', x: 'X’te Paylaş' },
+        hi: { kicker: 'सहेजें या साझा करें', title: 'उपयोगी लगा? इसे किसी ऐसे व्यक्ति के साथ साझा करें जिसे इसकी ज़रूरत हो', copy: 'लिंक कॉपी करें', copied: 'कॉपी हो गया!', share: 'शेयर करें', x: 'X पर साझा करें' },
+        ru: { kicker: 'СОХРАНИТЬ ИЛИ ПОДЕЛИТЬСЯ', title: 'Полезный разбор? Отправьте ссылку тому, кому это сейчас важно', copy: 'Копировать ссылку', copied: 'Скопировано!', share: 'Поделиться', x: 'Поделиться в X' }
+    };
+
+    function copyTextSafe(text, onDone) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            navigator.clipboard.writeText(text).then(onDone, function() {
+                fallbackCopy(text, onDone);
+            });
+            return;
+        }
+        fallbackCopy(text, onDone);
+    }
+
+    function fallbackCopy(text, onDone) {
+        try {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.top = '-9999px';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            if (typeof onDone === 'function') onDone();
+        } catch (e) {}
+    }
+
+    function initShareBar() {
+        var pathName = window.location.pathname || '';
+        if (!/^\/portal\/blog\//i.test(pathName)) return;
+        if (/\/(?:index\.html)?$/i.test(pathName)) return;
+        if (document.querySelector('[data-bm-share-bar="1"]')) return;
+
+        var loc = getLocale();
+        var pack = SHARE_BAR_I18N[loc] || SHARE_BAR_I18N.en;
+        var baseUrl = window.location.origin + pathName;
+        var shareUrl = baseUrl + '?utm_source=reader_share&utm_medium=social&utm_campaign=blog_share';
+
+        var bar = document.createElement('section');
+        bar.id = 'bmShareBar';
+        bar.className = 'bm-share-bar';
+        bar.setAttribute('data-bm-share-bar', '1');
+        bar.setAttribute('aria-label', pack.kicker);
+
+        var copyDiv = document.createElement('div');
+        copyDiv.className = 'bm-share-copy';
+        var kicker = document.createElement('span');
+        kicker.className = 'bm-share-kicker';
+        kicker.textContent = pack.kicker;
+        var title = document.createElement('strong');
+        title.className = 'bm-share-title';
+        title.textContent = pack.title;
+        copyDiv.appendChild(kicker);
+        copyDiv.appendChild(title);
+
+        var actions = document.createElement('div');
+        actions.className = 'bm-share-actions';
+
+        var copyBtn = document.createElement('button');
+        copyBtn.type = 'button';
+        copyBtn.className = 'bm-share-btn';
+        copyBtn.textContent = pack.copy;
+        copyBtn.addEventListener('click', function() {
+            copyTextSafe(shareUrl, function() {
+                copyBtn.textContent = pack.copied;
+                copyBtn.classList.add('is-copied');
+                window.setTimeout(function() {
+                    copyBtn.textContent = pack.copy;
+                    copyBtn.classList.remove('is-copied');
+                }, 2200);
+            });
+            sendEvent('blog_share_click', {
+                event_category: 'engagement',
+                share_method: 'copy',
+                surface: 'blog_share_bar'
+            });
+        });
+        actions.appendChild(copyBtn);
+
+        if (typeof navigator.share === 'function') {
+            var nativeBtn = document.createElement('button');
+            nativeBtn.type = 'button';
+            nativeBtn.className = 'bm-share-btn';
+            nativeBtn.textContent = pack.share;
+            nativeBtn.addEventListener('click', function() {
+                try {
+                    navigator.share({ title: document.title || '', url: shareUrl }).catch(function() {});
+                } catch (e) {}
+                sendEvent('blog_share_click', {
+                    event_category: 'engagement',
+                    share_method: 'native',
+                    surface: 'blog_share_bar'
+                });
+            });
+            actions.appendChild(nativeBtn);
+        }
+
+        var xLink = document.createElement('a');
+        xLink.className = 'bm-share-btn';
+        xLink.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(document.title || 'DopaBrain') + '&url=' + encodeURIComponent(shareUrl);
+        xLink.target = '_blank';
+        xLink.rel = 'noopener noreferrer';
+        xLink.textContent = pack.x;
+        xLink.addEventListener('click', function() {
+            sendEvent('blog_share_click', {
+                event_category: 'engagement',
+                share_method: 'x',
+                surface: 'blog_share_bar'
+            });
+        });
+        actions.appendChild(xLink);
+
+        bar.appendChild(copyDiv);
+        bar.appendChild(actions);
+
+        var anchor = document.querySelector('.curated-resources-card[data-bm-curated="1"]') || document.querySelector('footer');
+        if (anchor && anchor.parentNode) {
+            anchor.parentNode.insertBefore(bar, anchor);
+        } else {
+            var host = document.querySelector('article') || document.querySelector('main') || document.body;
+            if (host) host.appendChild(bar);
+        }
+    }
+
     function boot() {
         initCuratedCard();
         initStickyCta();
         initQuickCheck();
         initToolBridge();
         initMidArticleToolJump();
+        initShareBar();
         initToolChromeI18n();
         initToolCalmPacer();
     }
