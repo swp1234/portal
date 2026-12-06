@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "붐비는 대형마트·쇼핑몰 감각 과부하 진정 & 15분 빠른 장보기 키트 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "拥挤超市与商场感官过载镇静工具 | DopaBrain",
-    "heroTitle": "拥挤超市与商场感官过载镇静工具",
-    "heroLead": "缓解刺眼灯光、嘈杂广播与排队焦躁，规划15分钟低耗能采购动线。",
-    "back": "← Wellness Lab"
+    "title": "大型超市与商场嘈杂灯光感官过载稳心包 | DopaBrain",
+    "heroTitle": "拥挤超市与商场感官过载稳心包",
+    "heroLead": "进超市没五分钟就被冷白吊灯、杂音和满墙货架压得头晕烦躁？在本地排查5大卖场过载源，搭起「降噪耳机 + 3区快买清单 + 免浏览退场」省心计划。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "刺眼冷白荧光灯、商场大喇叭广播、40种麦片挑花眼和逼仄结账队让你几分钟就头昏烦躁？在本地制订一份低刺激15分钟快进快出采购方案。",
+    "kicker": "高敏感与感官保护 • 超市与商场过载缓释包",
+    "chip1": "5大卖场刺点",
+    "chip2": "15分钟极简动线",
+    "step1Badge": "第 1 步 • 定位超市或商场里最消耗你的感官来源（1 = 还好，5 = 瞬间压垮）",
+    "step1Title": "在超市或商场里，什么最快把你的神经精力抽干？",
+    "step1Sub": "所有选项和快买清单只存当前浏览器本地，绝无泄露。",
+    "inputLabel": "选填：这次必须买完就撤的3样刚需品清单（100%本地）：",
+    "ctaBtn": "生成我的低感官安全购物方案",
+    "resultBadge": "第 2 步 • 你的低刺激卖场极速采购协议",
+    "noteTitle": "我的极速撤退刚需清单",
+    "meterLabel": "卖场感官缓冲盾",
+    "scriptTitle": "在喧闹货架间送给自己的准许心声",
+    "stepsTitle": "把逛超市疲惫感直接砍掉70%的3个简单防护",
+    "stickyTitle": "想知道强光、噪杂声音与人潮对你日常耗能有多深吗？",
+    "stickySub": "体验免费的2分钟高敏感（HSP）自测",
+    "stickyBtn": "HSP测评 →"
   },
   "ja": {
-    "title": "混雑スーパー・商業施設の感覚過負荷ケアキット | DopaBrain",
-    "heroTitle": "混雑スーパー・商業施設の感覚過負荷ケアキット",
-    "heroLead": "蛍光灯の眩しさや店内騒音、レジ待ちの緊張を和らげる15分買い物プランを作ります。",
-    "back": "← Wellness Lab"
+    "title": "スーパー・ショッピングモールの感覚過負荷リセットキット | DopaBrain",
+    "heroTitle": "混雑スーパー・モールの感覚過負荷対策キット",
+    "heroLead": "店舗に入った数分後から強い照明やBGM・選ぶ疲れでクラッとしませんか？5つの店内刺激をローカル点検し、イヤホン＋ゾーン順リストの15分サッと買いプランを用意。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "ギラギラの蛍光灯・館内放送・40種類の商品棚・狭いレジ待ちですぐクラクラやイライラが来ませんか？15分でサッと抜ける低刺激ショッピング計画をローカル作成。",
+    "kicker": "HSP・感覚ケア • 混雑スーパー＆モール過負荷対策",
+    "chip1": "5つの店内刺激",
+    "chip2": "15分ルート計画",
+    "step1Badge": "STEP 1 • 店内で神経を削る感覚トリガーを確認（1 = 平気、5 = 圧倒される）",
+    "step1Title": "スーパーや商業施設の中で、何が一番早くエネルギーを奪いますか？",
+    "step1Sub": "回答や買い物メモはお使いのブラウザ内のみで処理されます。",
+    "inputLabel": "任意：これだけ買って即退店する今日の必須品3つ（100%ローカル）：",
+    "ctaBtn": "感覚に優しい時短買い物プランを作る",
+    "resultBadge": "STEP 2 • 低刺激ショッピング・プロトコル",
+    "noteTitle": "即退店のための必須アイテム",
+    "meterLabel": "感覚保護バッファ",
+    "scriptTitle": "混雑した売り場の中で自分にかける許可フレーズ",
+    "stepsTitle": "買い物の疲労感を7割減らす3つのシンプル工夫",
+    "stickyTitle": "強い光・音・人混みが日頃どれくらい体力に影響しているか測ってみませんか？",
+    "stickySub": "無料の2分HSP繊細さ診断を受ける",
+    "stickyBtn": "HSP診断 →"
   },
   "es": {
     "title": "Kit Sensorial para Supermercados Llenos | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Supermarkt- & Einkaufszentrum Reizschutz-Kit | DopaBrain",
-    "heroTitle": "Supermarkt- & Einkaufszentrum Reizschutz-Kit",
-    "heroLead": "Reduziere Neonlicht-, Lärm- und Kassenstress mit einem ruhigen 15-Min-Einkaufsplan.",
-    "back": "← Wellness Lab"
+    "title": "Voller Supermarkt & Shoppingcenter: Reiz-Schutzkit | DopaBrain",
+    "heroTitle": "Reiz-Schutzkit für volle Supermärkte & Malls",
+    "heroLead": "Neonlicht, Musik-Wirrwarr und Regalwände überfordern in Minuten? Prüfe 5 Laden-Trigger lokal für einen schnellen, kopfschmerzfreien 15-Min-Rundgang.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Grelles Neonlicht, lautes Ladenradio, 40 Müslisorten und enge Kassen machen dich in Minuten schwindelig? Erstelle lokal einen reizarmen 15-Min-Einkaufsplan.",
+    "kicker": "HSP & SENSORIK • SUPERMARKT- & MALL-RUHEKIT",
+    "chip1": "5 Laden-Trigger",
+    "chip2": "15-Min-Laufplan",
+    "step1Badge": "SCHRITT 1 • LADEN-REIZE PRÜFEN (1 = OKAY, 5 = ZU VIEL)",
+    "step1Title": "Was saugt deinen Akku in Supermärkten am schnellsten leer?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Meine 3 Pflicht-Teile, um sofort wieder rauszukommen (100 % lokal):",
+    "ctaBtn": "Meinen reizarmen Einkaufsplan bauen",
+    "resultBadge": "SCHRITT 2 • DEIN REIZARMES EINKAUFS-PROTOKOLL",
+    "noteTitle": "Meine Schnell-Raus-Liste",
+    "meterLabel": "Sensorischer Einkaufsschutz",
+    "scriptTitle": "Erlaubnis-Satz für volle Gänge",
+    "stepsTitle": "3 einfache Schutz-Tricks für 70 % weniger Laden-Stress",
+    "stickyTitle": "Wie stark beeinflussen grelles Licht, Lärm und Gedränge deinen Alltag?",
+    "stickySub": "Starte den kostenlosen 2-Min-HSP-Test",
+    "stickyBtn": "HSP-Test →"
   },
   "fr": {
-    "title": "Kit Calme Sensoriel Supermarché & Foule | DopaBrain",
-    "heroTitle": "Kit Calme Sensoriel Supermarché & Foule",
-    "heroLead": "Réduisez néons, bruit et pression en caisse grâce à un parcours apaisé de 15 min.",
-    "back": "← Wellness Lab"
+    "title": "Supermarché Bondé & Galerie : Kit Sensoriel Apaisé | DopaBrain",
+    "heroTitle": "Kit Sensoriel Anti-Surcharge en Supermarché",
+    "heroLead": "Néon vif, musique forte et mur de choix vous épuisent en 10 minutes ? Auditez 5 déclencheurs en local et sortez vite avec une liste par zones.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Néons crus, radio du magasin, 40 paquets au choix et files serrées vous donnent le tournis ? Préparez en local un circuit express de 15 min peu stimulant.",
+    "kicker": "HSP & CALME SENSORIEL • KIT HYPERMARCHÉ & GALERIE",
+    "chip1": "5 pics en rayon",
+    "chip2": "Boucle 15 min",
+    "step1Badge": "ÉTAPE 1 • CARTOGRAPHIER VOS DÉCLENCHEURS (1 = OK, 5 = SATURÉ)",
+    "step1Title": "Qu’est-ce qui vide le plus vite votre système nerveux en magasin ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Mes 3 essentiels absolus pour ressortir vite (100 % local) :",
+    "ctaBtn": "Créer mon plan courses sans surcharge",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE MAGASIN BASSE STIMULATION",
+    "noteTitle": "Mes essentiels sortie rapide",
+    "meterLabel": "Bouclier sensoriel en course",
+    "scriptTitle": "Phrase de permission au cœur des rayons bondés",
+    "stepsTitle": "3 réglages simples qui réduisent de 70 % la fatigue des courses",
+    "stickyTitle": "Mesurez à quel point lumières vives, bruits et foule vous fatiguent.",
+    "stickySub": "Faites le test HSP gratuit en 2 minutes",
+    "stickyBtn": "Test HSP →"
   },
   "ru": {
     "title": "Антистресс-кит для шумных супермаркетов | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "fluorescent_glare",
     "en": "Overhead Fluorescent Glare — Bright harsh ceiling lights causing eye strain or mild dizziness",
-    "ko": "천장 형광등 눈부심 — 강한 매장 조명 아래 있으면 금세 눈이 시리고 멍해짐"
+    "ko": "천장 형광등 눈부심 — 강한 매장 조명 아래 있으면 금세 눈이 시리고 멍해짐",
+    "zh": "头顶冷白强光刺眼——刺眼的吊灯照得眼睛酸胀、头重脚轻",
+    "ja": "天井蛍光灯の眩しさ — 強い白色照明で目が疲れ少しクラクラする",
+    "de": "Grelles Deckenlicht — Harte Neonröhren sorgen für Augenstress & Schwindel",
+    "fr": "Éblouissement des néons — Lumières vives au plafond donnant mal aux yeux ou vertige"
   },
   {
     "id": "audio_clutter",
     "en": "Store Radio & Cart Clatter — Overlapping music, PA announcements, beeping scanners, and chatter",
-    "ko": "매장 소음 중첩 — 배경음악·안내 방송·바코드 소리·말소리가 한꺼번에 쏟아짐"
+    "ko": "매장 소음 중첩 — 배경음악·안내 방송·바코드 소리·말소리가 한꺼번에 쏟아짐",
+    "zh": "多声道杂音轰炸——广播促销、背景音乐、推车碰撞和扫码“嘀嘀”声混成一团",
+    "ja": "音の渋滞 — 店内BGM・呼び込みアナウンス・カート音・レジ音が重なり続ける",
+    "de": "Akustik-Chaos — Kaufhaus-Musik, Durchsagen, Wagenklappern & Kassenpiepen",
+    "fr": "Brouhaha sonore — Radio, annonces micro, chariots et bips de caisse superposés"
   },
   {
     "id": "aisle_choice_fatigue",
     "en": "Wall-of-Options Paralysis — Freezing in front of 35 brands trying to pick the \"optimal\" one",
-    "ko": "선택지 과부하 — 비슷한 제품 30개 앞에서 비교하다가 에너지가 방전됨"
+    "ko": "선택지 과부하 — 비슷한 제품 30개 앞에서 비교하다가 에너지가 방전됨",
+    "zh": "货架选择瘫痪——站在35个同类品牌前面想挑个性价比最优的，脑子直接卡死",
+    "ja": "選択肢の壁フリーズ — 35種類の棚の前で「一番良いの」を選ぼうと固まる",
+    "de": "Regal-Auswahl-Lähmung — Vor 35 Marken beim Vergleichen einfrieren",
+    "fr": "Paralysie devant le rayon — Geler face à 35 marques pour choisir la « meilleure »"
   },
   {
     "id": "checkout_trapped_line",
     "en": "Checkout Line Pressure — Feeling rushed or boxed in while bagging groceries with people behind",
-    "ko": "계산대 줄 압박 — 뒷사람 시선 속에서 급하게 물건을 담을 때 심장이 빨라짐"
+    "ko": "계산대 줄 압박 — 뒷사람 시선 속에서 급하게 물건을 담을 때 심장이 빨라짐",
+    "zh": "结账排队压迫——身后站满催促目光，边紧张装袋边觉得被堵死在通道",
+    "ja": "レジ列の閉塞感 — 後ろの列を気にしながら急いで袋詰めするプレッシャー",
+    "de": "Kassen-Schlangen-Druck — Gehetzt einpacken mit Leuten direkt im Rücken",
+    "fr": "Pression en caisse — Se sentir coincé(e) à devoir tout ranger vite sous le regard des autres"
   },
   {
     "id": "peak_weekend_crowds",
     "en": "Weekend Rush Crowds — Navigating tight cart traffic jams on Saturday afternoon",
-    "ko": "주말 피크 인파 — 토요일 오후 카트 정체와 좁은 통로에서 금세 예민해짐"
+    "ko": "주말 피크 인파 — 토요일 오후 카트 정체와 좁은 통로에서 금세 예민해짐",
+    "zh": "周末高峰人潮——周六下午推着车在窄通道里频繁急刹避让",
+    "ja": "週末の混雑ラッシュ — 土曜午後の狭い通路でカート渋滞をすり抜ける疲れ",
+    "de": "Wochenend-Gedränge — Samstag Nachmittag im Einkaufswagen-Stau stecken",
+    "fr": "Foule du week-end — Slalomer entre les caddies dans les allées le samedi après-midi"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Store Sensory Load — Use Earbuds + Ordered List + Off-Peak 15-Min Perimeter Loop",
-    "koT": "매장 과자극 높음 — 이어폰·동선순 메모·비혼잡 시간대 15분 루프를 활용하세요",
-    "enD": "Supermarkets are literally engineered for sensory bombardment. Wearing noise-dampening earbuds, grouping your list by store zone, and shopping off-peak (or using curbside pickup) turns an exhausting ordeal into a calm 15-minute errand.",
-    "koD": "대형마트는 감각 자극이 극대화된 공간입니다. 노이즈캔슬링 이어폰, 코너별 메모, 비혼잡 시간대(또는 픽업/배송)만 써도 지치는 장보기가 15분 만에 편하게 끝납니다.",
-    "enS": "\"I am allowed to wear headphones, skip browsing extra aisles, buy my familiar defaults, or use delivery/pickup on low-energy weeks—that is smart energy care, not laziness.\"",
-    "koS": "\"이어폰을 끼고, 익숙한 기본 제품만 고르고, 컨디션이 낮은 주에는 배송·픽업을 써도 된다. 게으름이 아니라 현명한 에너지 관리다.\"",
-    "enL": [
-      "Pop in noise-canceling earbuds (playing gentle rain or silence) + tinted glasses or a brimmed cap to soften fluorescent glare.",
-      "Group your short list into 3 zones (Produce -> Protein/Dairy -> Checkout) and stick to familiar brand defaults.",
-      "If checkout tension spikes, exhale slowly for 6 counts, grip the cart handle for grounding, and take your time bagging."
-    ],
-    "koL": [
-      "노이즈캔슬링 이어폰(잔잔한 빗소리/무음)과 챙 모자·안경으로 소음과 천장 빛을 부드럽게 줄이세요.",
-      "장보기 메모를 3구역(채소→단백질/유제품→계산대)으로 묶고 평소 쓰던 익숙한 브랜드를 바로 집으세요.",
-      "계산대 줄에서 긴장되면 카트 손잡이를 느끼며 6초 길게 내쉬고 내 속도로 천천히 담으세요."
-    ]
+    "en": {
+      "T": "High Store Sensory Load — Use Earbuds + Ordered List + Off-Peak 15-Min Perimeter Loop",
+      "D": "Supermarkets are literally engineered for sensory bombardment. Wearing noise-dampening earbuds, grouping your list by store zone, and shopping off-peak (or using curbside pickup) turns an exhausting ordeal into a calm 15-minute errand.",
+      "S": "\"I am allowed to wear headphones, skip browsing extra aisles, buy my familiar defaults, or use delivery/pickup on low-energy weeks—that is smart energy care, not laziness.\"",
+      "L": [
+        "Pop in noise-canceling earbuds (playing gentle rain or silence) + tinted glasses or a brimmed cap to soften fluorescent glare.",
+        "Group your short list into 3 zones (Produce -> Protein/Dairy -> Checkout) and stick to familiar brand defaults.",
+        "If checkout tension spikes, exhale slowly for 6 counts, grip the cart handle for grounding, and take your time bagging."
+      ]
+    },
+    "ko": {
+      "T": "매장 과자극 높음 — 이어폰·동선순 메모·비혼잡 시간대 15분 루프를 활용하세요",
+      "D": "대형마트는 감각 자극이 극대화된 공간입니다. 노이즈캔슬링 이어폰, 코너별 메모, 비혼잡 시간대(또는 픽업/배송)만 써도 지치는 장보기가 15분 만에 편하게 끝납니다.",
+      "S": "\"이어폰을 끼고, 익숙한 기본 제품만 고르고, 컨디션이 낮은 주에는 배송·픽업을 써도 된다. 게으름이 아니라 현명한 에너지 관리다.\"",
+      "L": [
+        "노이즈캔슬링 이어폰(잔잔한 빗소리/무음)과 챙 모자·안경으로 소음과 천장 빛을 부드럽게 줄이세요.",
+        "장보기 메모를 3구역(채소→단백질/유제품→계산대)으로 묶고 평소 쓰던 익숙한 브랜드를 바로 집으세요.",
+        "계산대 줄에서 긴장되면 카트 손잡이를 느끼며 6초 길게 내쉬고 내 속도로 천천히 담으세요."
+      ]
+    },
+    "zh": {
+      "T": "高卖场感官负载 — 戴降噪耳机 + 按区排列清单 + 避峰15分钟走外圈快买",
+      "D": "现代商超本就是按强感官轰炸设计的。主动戴上降噪耳机、按货架动线写好清单，并选非高峰时段（或干脆线上下单/门口自提），能把一场虚脱变成轻松15分钟搞定。",
+      "S": "“我完全可以戴着耳机买菜、跳过多余货架只拿习惯品牌，在疲惫周直接下单外送或自提——这是聪明照顾精力，才不是偷懒。”",
+      "L": [
+        "进门前戴好降噪耳机（开着纯降噪或放轻雨声），搭配滤光浅墨镜或鸭舌帽挡住头顶强灯。",
+        "极简清单按3大区排顺序（果蔬 -> 蛋白奶蛋 -> 结账区），默认闭眼拿平时熟悉的牌子。",
+        "结账若有点急躁，手稳稳握住推车扶手借力，慢慢呼气6秒，按自己节奏装袋。"
+      ]
+    },
+    "ja": {
+      "T": "店内感覚負荷高 — ノイキャンイヤホン＋エリア順リスト＋オフピーク15分外周買いへ",
+      "D": "スーパーは感覚を強く刺激して滞在時間を延ばすよう設計されています。イヤホンで音を減らし、売り場順にメモを並べ、空いた時間帯（またはネットスーパー）を使えば15分の気楽な用事に変わります。",
+      "S": "「イヤホンをして、不要な通路を飛ばし、いつもの定番商品だけ買ってもいい。疲れた週は宅配に頼っていい——それは怠けではなく賢い自己管理。」",
+      "L": [
+        "入店前にノイズキャンセリングイヤホン（雨音や無音モード）＋つば付き帽子や薄い色眼鏡で光音を遮断。",
+        "メモを3エリア順（青果→精肉乳製品→レジ）に並べ、比較せずいつもの定番ブランドを取る。",
+        "レジで焦りそうになったらカートハンドルを両手で握り、6秒かけてゆっくり吐きながら落ち着いて袋詰め。"
+      ]
+    },
+    "de": {
+      "T": "Hohe Laden-Reizlast — Kopfhörer + Zonen-Liste + 15-Min-Randrunde außerhalb der Stoßzeit",
+      "D": "Supermärkte sind auf Reizüberflutung gebaut. Geräuschunterdrückung, eine nach Gängen sortierte Liste und ruhigere Randzeiten (oder Abholservice) machen daraus eine leichte 15-Min-Runde.",
+      "S": "„Ich darf Kopfhörer tragen, Gänge auslassen, Gewohntes greifen oder liefern lassen – das ist kluges Energiemanagement, keine Faulheit.“",
+      "L": [
+        "Noise-Canceling-Ohrhörer (Regen oder Stille) + Schirmkappe/leicht getönte Brille gegen Neonlicht nutzen.",
+        "Kurze Liste nach 3 Zonen ordnen (Obst -> Frische -> Kasse) und bei bekannten Marken bleiben.",
+        "An der Kasse 6 Sek. langsam ausatmen, den Wagengriff fest spüren und in Ruhe einpacken."
+      ]
+    },
+    "fr": {
+      "T": "Forte charge en magasin — Écouteurs + liste par zone + boucle de 15 min hors pointe",
+      "D": "Les supermarchés sont conçus pour stimuler tous les sens. Casque antibruit, liste triée par rayons et horaires creux (ou drive) transforment la corvée en course calme de 15 min.",
+      "S": "« J’ai le droit de porter des écouteurs, sauter des rayons, prendre mes marques habituelles ou me faire livrer les semaines chargées — c’est prendre soin de mon énergie. »",
+      "L": [
+        "Mettez vos écouteurs antibruit (pluie douce ou silence) + casquette ou verres teintés contre les néons.",
+        "Classez votre petite liste en 3 zones (Frais -> Protéines/Lait -> Caisse) avec vos valeurs sûres.",
+        "Si la tension monte en caisse, expirez 6 sec, tenez bien la poignée du caddie et rangez à votre rythme."
+      ]
+    }
   },
   "mid": {
-    "enT": "Moderate Sensory Drain — Group Your List by Zone & Wear Light Earbuds",
-    "koT": "중간 감각 피로 — 코너별 메모와 가벼운 이어폰만 챙겨도 훨씬 편해집니다",
-    "enD": "Off-peak mornings and a 5-item default list remove almost all in-store decision fatigue.",
-    "koD": "한산한 오전 시간대와 기본 장보기 목록 5개만 있어도 피로가 절반 이하로 줄어듭니다.",
-    "enS": "\"Short list, calm ears, fast exit.\"",
-    "koS": "\"짧은 메모, 편안한 귀, 빠른 퇴장.\"",
-    "enL": [
-      "Shop weekday mornings or late evenings when aisles are open.",
-      "Eat a small snack beforehand so low blood sugar does not amplify sensory stress.",
-      "Pause 2 minutes in your car/outside to decompress afterward."
-    ],
-    "koL": [
-      "평일 오전이나 늦은 저녁 등 한산한 시간대를 이용하세요.",
-      "공복 저혈당이 예민함을 키우므로 가볍게 먹고 출발하세요.",
-      "장보기 직후 2분만 조용히 숨을 고른 뒤 이동하세요."
-    ]
+    "en": {
+      "T": "Moderate Sensory Drain — Group Your List by Zone & Wear Light Earbuds",
+      "D": "Off-peak mornings and a 5-item default list remove almost all in-store decision fatigue.",
+      "S": "\"Short list, calm ears, fast exit.\"",
+      "L": [
+        "Shop weekday mornings or late evenings when aisles are open.",
+        "Eat a small snack beforehand so low blood sugar does not amplify sensory stress.",
+        "Pause 2 minutes in your car/outside to decompress afterward."
+      ]
+    },
+    "ko": {
+      "T": "중간 감각 피로 — 코너별 메모와 가벼운 이어폰만 챙겨도 훨씬 편해집니다",
+      "D": "한산한 오전 시간대와 기본 장보기 목록 5개만 있어도 피로가 절반 이하로 줄어듭니다.",
+      "S": "\"짧은 메모, 편안한 귀, 빠른 퇴장.\"",
+      "L": [
+        "평일 오전이나 늦은 저녁 등 한산한 시간대를 이용하세요.",
+        "공복 저혈당이 예민함을 키우므로 가볍게 먹고 출발하세요.",
+        "장보기 직후 2분만 조용히 숨을 고른 뒤 이동하세요."
+      ]
+    },
+    "zh": {
+      "T": "中度感官耗能 — 分区写清清单 + 轻便耳机护耳",
+      "D": "避开高峰的清晨加5件日常必买清单，几乎能顺带消除所有店里选择疲劳。",
+      "S": "“短清单、护双耳、快结账。”",
+      "L": [
+        "优先选周中清晨或晚间人少时段采购。",
+        "出门前垫口小点心，别让低血糖放大光噪刺痛感。",
+        "采买完上车或到店外静待2分钟喘口气再赶路。"
+      ]
+    },
+    "ja": {
+      "T": "中程度の消耗 — ゾーン別メモ＆軽いイヤホン保護",
+      "D": "平日朝の空いた時間と定番5品リストがあれば、選択疲れはほぼ消えます。",
+      "S": "「短いリスト、静かな耳、素早い退店。」",
+      "L": [
+        "平日朝か夜遅めなど通路が空いている時間帯を狙う。",
+        "空腹で感覚ストレスが倍増しないよう事前に一口食べてから行く。",
+        "退店後、車内や外で2分深呼吸してから次の移動に移る。"
+      ]
+    },
+    "de": {
+      "T": "Mäßige Reiz-Erschöpfung — Liste nach Zonen & leichte Ohrhörer",
+      "D": "Ruhige Morgenstunden und eine 5-Teile-Standardliste nehmen fast jede Entscheidungs-Müdigkeit.",
+      "S": "„Kurze Liste, ruhige Ohren, zügig raus.“",
+      "L": [
+        "Wochentags früh oder spätabends einkaufen.",
+        "Vorab einen kleinen Snack essen, damit Unterzucker Reize nicht verstärkt.",
+        "Nach dem Einkauf 2 Minuten draußen/im Auto durchatmen."
+      ]
+    },
+    "fr": {
+      "T": "Fatigue modérée — Triez votre liste par rayon et protégez vos oreilles",
+      "D": "Heures creuses du matin et liste de 5 essentiels suppriment presque toute fatigue décisionnelle.",
+      "S": "« Liste courte, oreilles calmes, sortie rapide. »",
+      "L": [
+        "Faites les courses en matinée de semaine ou tard le soir.",
+        "Prenez un petit encas avant pour éviter que la faim n’amplifie la surcharge.",
+        "Soufflez 2 minutes dehors ou dans la voiture après la sortie."
+      ]
+    }
   },
   "high": {
-    "enT": "Comfortable Store Resilience — Calm Errand Flow",
-    "koT": "안정적인 매장 적응력 — 편안한 장보기 흐름",
-    "enD": "You navigate busy retail spaces smoothly while keeping sensory energy intact.",
-    "koD": "복잡한 매장 환경에서도 감각 에너지를 안정적으로 유지하고 있습니다.",
-    "enS": "\"Simple lists keep errands light.\"",
-    "koS": "\"간단한 목록이 일상을 가볍게 만든다.\"",
-    "enL": [
-      "Keep a reusable 10-staples checklist.",
-      "Enjoy calm music on your commute home.",
-      "Pair errands with a pleasant treat."
-    ],
-    "koL": [
-      "자주 사는 필수 10품목 체크리스트를 재사용하세요.",
-      "귀갓길엔 편안한 음악으로 여유를 즐기세요.",
-      "장보기 후 작은 보상을 곁들여 보세요."
-    ]
+    "en": {
+      "T": "Comfortable Store Resilience — Calm Errand Flow",
+      "D": "You navigate busy retail spaces smoothly while keeping sensory energy intact.",
+      "S": "\"Simple lists keep errands light.\"",
+      "L": [
+        "Keep a reusable 10-staples checklist.",
+        "Enjoy calm music on your commute home.",
+        "Pair errands with a pleasant treat."
+      ]
+    },
+    "ko": {
+      "T": "안정적인 매장 적응력 — 편안한 장보기 흐름",
+      "D": "복잡한 매장 환경에서도 감각 에너지를 안정적으로 유지하고 있습니다.",
+      "S": "\"간단한 목록이 일상을 가볍게 만든다.\"",
+      "L": [
+        "자주 사는 필수 10품목 체크리스트를 재사용하세요.",
+        "귀갓길엔 편안한 음악으로 여유를 즐기세요.",
+        "장보기 후 작은 보상을 곁들여 보세요."
+      ]
+    },
+    "zh": {
+      "T": "耐受度舒展 — 从容轻巧的采购节奏",
+      "D": "你在繁忙零售空间里也能游刃有余地保住自己的感官能量。",
+      "S": "“清单简单，跑腿就轻省。”",
+      "L": [
+        "手机里固定存一份可重复使用的10件常备品清单。",
+        "回程路上放首舒心好歌陪自己回家。",
+        "采购顺便给自己带点喜欢的小点心奖赏一下。"
+      ]
+    },
+    "ja": {
+      "T": "快適な耐性 — スムーズな買い物リズム",
+      "D": "賑やかな店舗内でも感覚エネルギーを消耗しすぎず上手にこなせています。",
+      "S": "「シンプルなリストが用事を軽くする。」",
+      "L": [
+        "使い回せる定番10品のチェックリストを持っておく。",
+        "帰り道はお気に入りの音楽でリラックスして帰宅する。",
+        "買い物のついでに自分の小さなご褒美も1つ添える。"
+      ]
+    },
+    "de": {
+      "T": "Starke Reiz-Resilienz — Ruhiger Besorgungs-Flow",
+      "D": "Du erledigst Einkäufe gelassen und mit stabilen Nerven.",
+      "S": "„Klare Listen halten Besorgungen leicht.“",
+      "L": [
+        "Eine wiederverwendbare 10-Basics-Liste nutzen.",
+        "Ruhige Musik für den Heimweg einplanen.",
+        "Besorgungen mit einer kleinen Freude verbinden."
+      ]
+    },
+    "fr": {
+      "T": "Bonne résilience sensorielle — Rythme fluide",
+      "D": "Vous traversez les magasins avec aisance en gardant votre énergie intacte.",
+      "S": "« Une liste simple rend les courses légères. »",
+      "L": [
+        "Gardez une check-list réutilisable de 10 basiques.",
+        "Profitez d’une musique calme sur le trajet retour.",
+        "Associez la sortie à un petit plaisir agréable."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_grocery_sensory_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "crowded-grocery-store-sensory-kit",
-        filename: 'dopabrain-crowded-grocery-store-sensory-kit-card.png',
-        badge: "HSP & SENSORY CALM • CROWDED SUPERMARKET & MALL SENSORY OVERLOAD KIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-crowded-grocery-store-sensory-kit-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#14b8a6",
         accent2: "#0ea5e9"
       });

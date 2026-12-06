@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "커플·가족 보이지 않는 가사·정신적 노동 공정 분담 리셋 맵 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "伴侣隐形家务与心理负担公平重置图 | DopaBrain",
-    "heroTitle": "伴侣隐形家务与心理负担公平重置图",
-    "heroLead": "排查5大隐形家庭管理压力，用无指责对话重新划分完整负责权。",
-    "back": "← Wellness Lab"
+    "title": "伴侣家务与隐形心理负荷公平重构图 | DopaBrain",
+    "heroTitle": "伴侣隐形家务与家庭公平重构图",
+    "heroLead": "总是只有一个人默默记住日用品见底、缴费和预约，心里越来越委屈？在本地审计5大隐形心理负荷，准备一次不翻旧账、20分钟完成“端到端认领”的温和沟通。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "总因为谁先看到牛奶没了、谁记住预约和账单而在心里生闷气？在本地审计5大隐形家务负荷漏斗，备好零指责20分钟完整认领谈话话术。",
+    "kicker": "伴侣公平 • 隐形家务与全流程认领重构",
+    "chip1": "5大隐形负荷",
+    "chip2": "端到端认领",
+    "step1Badge": "第 1 步 • 审计家务中的隐形心理负荷（1 = 均衡，5 = 单方扛完）",
+    "step1Title": "在家务与家庭后勤协作里，哪里最容易攒起默默的委屈？",
+    "step1Sub": "所有评价和想移交的事务名称仅存在你本地浏览器，绝不外泄。",
+    "inputLabel": "选填：我最想彻底移交给对方「发现+规划+执行」的一项日常家务（100%本地）：",
+    "ctaBtn": "生成我们的零指责公平重构计划",
+    "resultBadge": "第 2 步 • 你的端到端完整负责重构方案",
+    "noteTitle": "待完整移交的家务模块",
+    "meterLabel": "家庭协作平衡度",
+    "scriptTitle": "零指责「我们 vs 家务系统」开场白",
+    "stepsTitle": "彻底终结家务拌嘴的3条公平协作法则",
+    "stickyTitle": "想了解你和伴侣在冲突压力下的本能反应差异吗？",
+    "stickySub": "体验免费的依恋与沟通反射自测",
+    "stickyBtn": "依恋测试 →"
   },
   "ja": {
-    "title": "パートナー間の「名もなき家事」公平リセットマップ | DopaBrain",
-    "heroTitle": "パートナー間の「名もなき家事」公平リセットマップ",
-    "heroLead": "見えない家事・管理負担を可視化し、責め合わずに役割を再設計します。",
-    "back": "← Wellness Lab"
+    "title": "カップルの「見えない家事」＆公平分担リセットマップ | DopaBrain",
+    "heroTitle": "パートナー間「見えない家事」公平リセットマップ",
+    "heroLead": "洗剤切れに気づくのも予約も全部自分ばかり…と静かに不満が溜まっていませんか？5つの負担偏りをローカル点検し、責めずに20分で「丸ごと担当制」へ移す会話術を用意。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "日用品の補充・予定管理・支払いなど「名もなき家事」ばかり背負ってモヤモヤしていませんか？5つの不公平パターンをローカル診断し責めない20分話し合い台本を作成。",
+    "kicker": "パートナーシップ • 見えない家事＆完全担当リセット",
+    "chip1": "5つの見えない負担",
+    "chip2": "丸ごと担当制",
+    "step1Badge": "STEP 1 • 見えない家庭内タスク負荷をチェック（1 = 均等、5 = 片寄り大）",
+    "step1Title": "日々の家事や段取りの中で、どこに無言の不満が溜まっていますか？",
+    "step1Sub": "回答やメモはお使いのブラウザ内にのみ保存され、外部へ送信されません。",
+    "inputLabel": "任意：「気づく・段取り・実行」まで丸ごと相手へ渡したい定期タスク1つ（100%ローカル）：",
+    "ctaBtn": "責めない公平リセットプランを作る",
+    "resultBadge": "STEP 2 • 完結型オーナーシップ分担プロトコル",
+    "noteTitle": "丸ごと引き継ぎたい領域",
+    "meterLabel": "パートナー家事バランス",
+    "scriptTitle": "「あなた vs 私」にしない温かい相談スタート文面",
+    "stepsTitle": "家事の言い争いを根本から終わらせる3つのルール",
+    "stickyTitle": "すれ違いや衝突のときにパートナーとどう反応しがちか知ってみませんか？",
+    "stickySub": "無料の愛着スタイル・反応チェックへ",
+    "stickyBtn": "愛着チェック →"
   },
   "es": {
     "title": "Mapa de Equidad de Carga Mental y Tareas en Pareja | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Paar-Mental-Load & Haushalts-Fairness-Reset | DopaBrain",
-    "heroTitle": "Paar-Mental-Load & Haushalts-Fairness-Reset",
-    "heroLead": "Löse unsichtbare Planungs-Last mit einem wertschätzenden 20-Minuten-Reset.",
-    "back": "← Wellness Lab"
+    "title": "Mental Load im Paar-Alltag fair neu aufteilen | DopaBrain",
+    "heroTitle": "Mental-Load- & Aufgaben-Fairness-Reset für Paare",
+    "heroLead": "Immer derselbe Mensch denkt ans Einkaufen, Geschenke und Rechnungen? Analysiere 5 unsichtbare Lasten lokal und führe ein vorwurfsfreies 20-Min-Gespräch.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Stiller Groll, weil nur eine Person leere Milch, Termine und Rechnungen im Blick hat? Prüfe 5 Mental-Load-Lecks lokal und plane ein 20-Min-Reset ohne Vorwürfe.",
+    "kicker": "PARTNERSCHAFT • MENTAL LOAD & HAUSHALTS-RESET",
+    "chip1": "5 Mental-Load-Lecks",
+    "chip2": "Echte Übergabe",
+    "step1Badge": "SCHRITT 1 • UNSICHTBARE HAUSHALTSLAST PRÜFEN (1 = FAIR, 5 = EINSEITIG)",
+    "step1Title": "Wo wächst rund um den Alltag leise Unzufriedenheit?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Eine wiederkehrende Aufgabe, die ich komplett übergeben will (100 % lokal):",
+    "ctaBtn": "Unser faires Reset-Gespräch planen",
+    "resultBadge": "SCHRITT 2 • DEIN PROTOKOLL FÜR VOLLE VERANTWORTUNG",
+    "noteTitle": "Bereich für komplette Übergabe",
+    "meterLabel": "Partnerschafts-Balance",
+    "scriptTitle": "Vorwurfsfreier Gesprächsstart („Wir vs. das System“)",
+    "stepsTitle": "3 Fair-Play-Regeln gegen ewige Haushalts-Streits",
+    "stickyTitle": "Verstehe, wie ihr beide unter Stress im Konflikt reagiert.",
+    "stickySub": "Starte den kostenlosen Bindungs-Check",
+    "stickyBtn": "Bindungs-Check →"
   },
   "fr": {
-    "title": "Carte Charge Mentale & Équité des Tâches en Couple | DopaBrain",
-    "heroTitle": "Carte Charge Mentale & Équité des Tâches en Couple",
-    "heroLead": "Allégez la charge invisible grâce à un partage complet sans reproches.",
-    "back": "← Wellness Lab"
+    "title": "Rééquilibrer la Charge Mentale du Couple Sans Reproches | DopaBrain",
+    "heroTitle": "Carte de Rééquilibrage Charge Mentale & Tâches",
+    "heroLead": "L’impression d’être le seul chef de projet de la maison ? Auditez 5 déséquilibres invisibles en local et lancez un reset de 20 minutes sans procès d’intention.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Rancœur silencieuse à force d’être seul(e) à voir le lait vide, les rendez-vous et les factures ? Auditez 5 fuites de charge mentale en local et préparez un reset de 20 min.",
+    "kicker": "ÉQUITÉ DU COUPLE • RESET CHARGE MENTALE & TÂCHES",
+    "chip1": "5 charges invisibles",
+    "chip2": "Responsabilité totale",
+    "step1Badge": "ÉTAPE 1 • AUDITER LA CHARGE INVISIBLE (1 = ÉQUILIBRÉ, 5 = UNILATÉRAL)",
+    "step1Title": "Où s’accumule la rancœur autour de la logistique du foyer ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Une tâche récurrente à confier de A à Z (prévoir + agir, 100 % local) :",
+    "ctaBtn": "Construire notre reset sans reproches",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE DE DÉLÉGATION COMPLÈTE",
+    "noteTitle": "Tâche prête à être confiée de A à Z",
+    "meterLabel": "Équilibre du partenariat",
+    "scriptTitle": "Ouverture douce « Nous deux contre l’organisation »",
+    "stepsTitle": "3 règles Fair-Play qui stoppent durablement les disputes ménagères",
+    "stickyTitle": "Envie de comprendre vos réactions mutuelles en cas de tension ?",
+    "stickySub": "Faites la réflexion Attachement gratuite",
+    "stickyBtn": "Test attachement →"
   },
   "ru": {
     "title": "Карта справедливого распределения быта и ментальной нагрузки | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "project_manager_burden",
     "en": "Default Project Manager — Having to remind, delegate, and double-check instead of sharing ownership",
-    "ko": "전담 매니저 부담 — 시켜야 움직여 늘 기억하고 지시까지 내가 도맡음"
+    "ko": "전담 매니저 부담 — 시켜야 움직여 늘 기억하고 지시까지 내가 도맡음",
+    "zh": "被迫当项目经理——什么都得靠你提醒、分配和盯着，而不是各自扛起全责",
+    "ja": "家庭の監督負担 — 自発的に任せるのではなく毎回リマインドして指示する疲れ",
+    "de": "Projektmanager-Rolle — Immer erinnern und delegieren müssen statt echter Eigenregie",
+    "fr": "Rôle de chef de projet — Devoir rappeler, déléguer et vérifier sans cesse"
   },
   {
     "id": "invisible_anticipation",
     "en": "Invisible Anticipation — Tracking groceries, gifts, bills, and appointments alone",
-    "ko": "보이지 않는 사전 기획 — 장보기·선물·예약·공과금을 혼자 미리 챙김"
+    "ko": "보이지 않는 사전 기획 — 장보기·선물·예약·공과금을 혼자 미리 챙김",
+    "zh": "隐形预判独占——一个人记住买菜补货、送礼、缴费和各类预约",
+    "ja": "見えない先回り — 買い物・ギフト・支払い・各種予約を1人で抱え込む",
+    "de": "Unsichtbare Planung — Vorräte, Geschenke, Rechnungen & Termine alleine im Kopf haben",
+    "fr": "Anticipation invisible — Penser seul(e) aux courses, cadeaux, factures et rendez-vous"
   },
   {
     "id": "uneven_leisure_gap",
     "en": "Uneven Rest Gap — One partner getting uninterrupted downtime while the other cleans",
-    "ko": "휴식 시간 격차 — 한쪽이 쉬는 동안 다른 쪽만 계속 치우고 정리함"
+    "ko": "휴식 시간 격차 — 한쪽이 쉬는 동안 다른 쪽만 계속 치우고 정리함",
+    "zh": "休息时间不对等——一方能整块放松打游戏/躺平，另一方却一直在收拾",
+    "ja": "自由時間の格差 — 一方がゆっくり休む横で、もう一方が片付け続けている",
+    "de": "Ungleiche Freizeit — Einer ruht ungestört, während die andere Person aufräumt",
+    "fr": "Écart de repos — L’un profite d’un vrai répit pendant que l’autre range encore"
   },
   {
     "id": "mid_fight_negotiation",
     "en": "Fighting Over Dishes — Only bringing up fairness when already exhausted and snappy",
-    "ko": "지친 밤 폭발 — 평소에 참다가 피곤한 밤 설거지 앞에서 터져 버림"
+    "ko": "지친 밤 폭발 — 평소에 참다가 피곤한 밤 설거지 앞에서 터져 버림",
+    "zh": "吵架时才谈分工——非要等到筋疲力尽、端着脏盘子发脾气时才提公平",
+    "ja": "喧嘩中の交渉 — 限界が来てイライラした皿洗いの最中にしか不満を出せない",
+    "de": "Streit am Spülbecken — Fairness erst ansprechen, wenn man völlig genervt ist",
+    "fr": "Négocier en pleine crise — N’évoquer l’équité qu’à bout de nerfs devant l’évier"
   },
   {
     "id": "micromanage_takeback",
     "en": "Standard Friction — Taking tasks back because the other person does them differently",
-    "ko": "방식 충돌 — 내 방식과 달라 답답해서 결국 내가 다시 끌어안아 버림"
+    "ko": "방식 충돌 — 내 방식과 달라 답답해서 결국 내가 다시 끌어안아 버림",
+    "zh": "嫌对方做不好又拿回来——因为对方做法和自己不同，干脆抢回自己全包",
+    "ja": "やり方違いで奪い戻す — 相手の方法に我慢できず自分でやり直してしまう",
+    "de": "Standard-Reibung — Aufgaben zurücknehmen, weil der Partner es anders macht",
+    "fr": "Reprise par perfectionnisme — Reprendre la tâche parce que l’autre fait différemment"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Heavy Invisible Load — Shift From \"Helping\" to Full End-to-End Ownership Cards",
-    "koT": "정신적 노동 편중 — \"도와주기\"를 끝내고 기획·실행 완전 소유권 카드로 재분배하세요",
-    "enD": "Relationship research (Gottman; Rodsky’s Fair Play) shows resentment fades when partners own entire domains end-to-end (Notice -> Plan -> Execute) instead of one person acting as unpaid household manager issuing reminders.",
-    "koD": "관계 심리학 연구에 따르면 \"말하면 도와주는 구조\"에서는 매니저 역할을 맡은 쪽의 소진이 멈추지 않습니다. 인식→계획→실행을 통째로 맡는 완전 소유권 전환이 핵심입니다.",
-    "enS": "\"I love our team, and lately carrying the mental checklist has left me stretched thin. Can we sit down Sunday for 20 minutes with coffee and split full ownership of a few domains so neither of us feels like a manager?\"",
-    "koS": "\"우리 팀을 아끼는데 요즘 살림 체크리스트를 머릿속에 계속 담고 있으려니 많이 지치네. 일요일에 커피 마시며 20분만 몇 가지 영역의 전담을 새로 나눠 볼까?\"",
-    "enL": [
-      "Hold the 20-minute reset on a calm weekend morning—never mid-chore while hungry or tired.",
-      "Assign full CPE ownership (Conceive, Plan, Execute) per recurring domain so zero reminders are needed.",
-      "Agree on a simple \"good enough\" baseline and resist micromanaging how your partner executes their owned domain."
-    ],
-    "koL": [
-      "피곤한 밤 대신 여유로운 주말 오전에 커피와 함께 20분 리셋 미팅을 여세요.",
-      "영역별로 인식·계획·실행을 한 사람이 통째로 맡아 잔소리·리마인드가 필요 없게 만드세요.",
-      "상대가 맡은 영역은 최소 합의 기준만 맞으면 방식에 간섭하지 않고 완전히 믿고 맡기세요."
-    ]
+    "en": {
+      "T": "Heavy Invisible Load — Shift From \"Helping\" to Full End-to-End Ownership Cards",
+      "D": "Relationship research (Gottman; Rodsky’s Fair Play) shows resentment fades when partners own entire domains end-to-end (Notice -> Plan -> Execute) instead of one person acting as unpaid household manager issuing reminders.",
+      "S": "\"I love our team, and lately carrying the mental checklist has left me stretched thin. Can we sit down Sunday for 20 minutes with coffee and split full ownership of a few domains so neither of us feels like a manager?\"",
+      "L": [
+        "Hold the 20-minute reset on a calm weekend morning—never mid-chore while hungry or tired.",
+        "Assign full CPE ownership (Conceive, Plan, Execute) per recurring domain so zero reminders are needed.",
+        "Agree on a simple \"good enough\" baseline and resist micromanaging how your partner executes their owned domain."
+      ]
+    },
+    "ko": {
+      "T": "정신적 노동 편중 — \"도와주기\"를 끝내고 기획·실행 완전 소유권 카드로 재분배하세요",
+      "D": "관계 심리학 연구에 따르면 \"말하면 도와주는 구조\"에서는 매니저 역할을 맡은 쪽의 소진이 멈추지 않습니다. 인식→계획→실행을 통째로 맡는 완전 소유권 전환이 핵심입니다.",
+      "S": "\"우리 팀을 아끼는데 요즘 살림 체크리스트를 머릿속에 계속 담고 있으려니 많이 지치네. 일요일에 커피 마시며 20분만 몇 가지 영역의 전담을 새로 나눠 볼까?\"",
+      "L": [
+        "피곤한 밤 대신 여유로운 주말 오전에 커피와 함께 20분 리셋 미팅을 여세요.",
+        "영역별로 인식·계획·실행을 한 사람이 통째로 맡아 잔소리·리마인드가 필요 없게 만드세요.",
+        "상대가 맡은 영역은 최소 합의 기준만 맞으면 방식에 간섭하지 않고 완전히 믿고 맡기세요."
+      ]
+    },
+    "zh": {
+      "T": "高隐形负荷倾斜 — 从“帮我一下”改成按模块「发现→规划→执行」全权认领",
+      "D": "婚姻心理学（戈特曼；Fair Play）表明：只有当伴侣按块从头到尾认领整件事（留意余量→采购→收尾），不再由一个人当家庭包工头天天催，怨气才会真正消失。",
+      "S": "“我很珍惜我们这个团队，只是最近心里记着一长串家庭清单实在有点透支。这周日早上喝杯咖啡，我们花20分钟重新切分几块各自全权负责的事，好不好？这样谁也不用当监工。”",
+      "L": [
+        "挑一个周末早上吃饱喝足、情绪平稳时花20分钟谈，绝不在累或饿着收拾厨房时开口。",
+        "每项常规家务按完整闭环分配：谁认领谁负责从留意、计划到做完，实现零提醒。",
+        "提前约定一个“够用就好”的标准线，把交出去的模块真正放手让对方按自己节奏完成。"
+      ]
+    },
+    "ja": {
+      "T": "見えない負荷が重い — 「手伝う」から「企画→段取り→実行」丸ごと担当制へ",
+      "D": "ゴットマン博士やフェアプレイ研究が示す通り、片方が指示出し役を続ける限り不満は消えません。領域ごとに最初から最後まで1人が完結担当することで負担は激減します。",
+      "S": "「二人の生活は好きだけど、最近頭の中のチェックリストを抱えすぎて少し限界を感じてるんだ。今度の日曜の朝、コーヒー飲みながら20分だけ“丸ごと担当”を分け直さない？」",
+      "L": [
+        "話し合いは機嫌よく余裕がある週末の朝に20分だけ設定（家事の最中や空腹時は厳禁）。",
+        "タスクごとにCPE（気づく・計画・実行）をセットで1人に割り振りリマインドをゼロにする。",
+        "「これで十分」という合格ラインを共有し、渡した領域のやり方には細かく口を出さない。"
+      ]
+    },
+    "de": {
+      "T": "Hohe unsichtbare Last — Vom „Mithelfen“ zur vollen End-to-End-Verantwortung",
+      "D": "Paarforschung (Gottman; Rodsky) zeigt: Groll schwindet erst, wenn jeder ganze Bereiche komplett übernimmt (Bemerken → Planen → Erledigen), ohne dass einer als unbezahlter Manager erinnert.",
+      "S": "„Ich schätze unser Team sehr, aber die ganze mentale Checkliste macht mich gerade dünnhäutig. Können wir Sonntag 20 Minuten beim Kaffee ein paar Bereiche komplett aufteilen?“",
+      "L": [
+        "Das 20-Min-Gespräch ruhig am Wochenende führen – nie müde oder hungrig mitten beim Abwasch.",
+        "Pro Bereich volle CPE-Verantwortung (Conceive, Plan, Execute) zuweisen für null Erinnerungen.",
+        "Auf einen einfachen „Gut-genug“-Standard einigen und die Methode des anderen loslassen."
+      ]
+    },
+    "fr": {
+      "T": "Lourde charge invisible — Passez du « coup de main » à la responsabilité totale de A à Z",
+      "D": "Les travaux de Gottman et Rodsky montrent que la rancœur cesse quand chacun possède des domaines complets (Prévoir + Planifier + Faire) sans manager qui relance.",
+      "S": "« J’aime notre équipe, mais porter toute la check-list mentale m’épuise ces temps-ci. Dimanche matin autour d’un café, on prend 20 min pour répartir quelques domaines complets ? »",
+      "L": [
+        "Faites ce point de 20 min un matin calme du week-end — jamais fatigué devant la vaisselle.",
+        "Attribuez tout le cycle (Anticiper, Planifier, Exécuter) par domaine pour supprimer les rappels.",
+        "Fixez un seuil simple « assez bien » et résistez à l’envie de micro-gérer sa façon de faire."
+      ]
+    }
   },
   "mid": {
-    "enT": "Mostly Fair — Rebalance 2 Invisible Admin Tasks & Equal Rest Hours",
-    "koT": "대체로 양호 — 보이지 않는 행정 업무 2개와 평등한 개인 휴식 시간만 맞춰 보세요",
-    "enD": "Physical chores are fairly shared; auditing calendar planning and equal guilt-free leisure time makes partnership feel even lighter.",
-    "koD": "눈에 보이는 집안일은 잘 나누고 있습니다. 일정 관리와 각자의 온전한 휴식 시간 균형만 맞춰 보세요.",
-    "enS": "\"Equal guilt-free rest matters just as much as equal chores.\"",
-    "koS": "\"공평한 집안일만큼 공평한 개인 휴식 시간도 중요하다.\"",
-    "enL": [
-      "Trade 1 recurring invisible admin domain (bills, groceries, or bookings) cleanly.",
-      "Compare weekly uninterrupted personal rest hours to keep energy fair.",
-      "Express one specific thank-you each week for owned tasks."
-    ],
-    "koL": [
-      "보이지 않는 관리 업무(장보기·공과금·예약) 1가지를 깔끔히 맞교환해 보세요.",
-      "서로의 방해받지 않는 주간 개인 휴식 시간이 비슷한지 점검하세요.",
-      "매주 상대가 전담해 주는 일에 구체적인 감사 1마디를 건네 보세요."
-    ]
+    "en": {
+      "T": "Mostly Fair — Rebalance 2 Invisible Admin Tasks & Equal Rest Hours",
+      "D": "Physical chores are fairly shared; auditing calendar planning and equal guilt-free leisure time makes partnership feel even lighter.",
+      "S": "\"Equal guilt-free rest matters just as much as equal chores.\"",
+      "L": [
+        "Trade 1 recurring invisible admin domain (bills, groceries, or bookings) cleanly.",
+        "Compare weekly uninterrupted personal rest hours to keep energy fair.",
+        "Express one specific thank-you each week for owned tasks."
+      ]
+    },
+    "ko": {
+      "T": "대체로 양호 — 보이지 않는 행정 업무 2개와 평등한 개인 휴식 시간만 맞춰 보세요",
+      "D": "눈에 보이는 집안일은 잘 나누고 있습니다. 일정 관리와 각자의 온전한 휴식 시간 균형만 맞춰 보세요.",
+      "S": "\"공평한 집안일만큼 공평한 개인 휴식 시간도 중요하다.\"",
+      "L": [
+        "보이지 않는 관리 업무(장보기·공과금·예약) 1가지를 깔끔히 맞교환해 보세요.",
+        "서로의 방해받지 않는 주간 개인 휴식 시간이 비슷한지 점검하세요.",
+        "매주 상대가 전담해 주는 일에 구체적인 감사 1마디를 건네 보세요."
+      ]
+    },
+    "zh": {
+      "T": "大体公平 — 再微调2件隐形琐事并核对双方纯休息时间",
+      "D": "动手类家务已经较为均衡，接下来重点对齐日历统筹与平等的无负罪感休闲时间。",
+      "S": "“平等、不带愧疚的自由休息时间，和平分家务一样重要。”",
+      "L": [
+        "再干脆利落地互换或交接1件隐形行政家务（水电缴费、买菜或预约）。",
+        "对比一下两人每周能完整放松的独处小时数是否相当。",
+        "每周具体夸奖感谢一次对方默默担下的事务。"
+      ]
+    },
+    "ja": {
+      "T": "おおむね公平 — 見えない管理タスク2つと「自由休息時間」を微調整",
+      "D": "身体を使う家事はかなり分担できています。予定管理と罪悪感ゼロの自由時間を揃えましょう。",
+      "S": "「平等に罪悪感なく休める時間も、平等な家事と同じくらい大事。」",
+      "L": [
+        "名もなき管理領域（支払い・買い出し・予約など）を1つきれいに引き継ぐ。",
+        "週ごとの「完全に邪魔されない個人時間」が同じくらいか見比べる。",
+        "相手が担当してくれている領域に週1回具体的な「ありがとう」を伝える。"
+      ]
+    },
+    "de": {
+      "T": "Weitgehend fair — 2 Admin-Posten & gleiche freie Erholungszeit nachjustieren",
+      "D": "Physische Aufgaben passen gut; der Abgleich von Planung und gleicher Freizeit bringt Leichtigkeit.",
+      "S": "„Gleiche schuldfreie Freizeit zählt genauso viel wie geteilte Pflichten.“",
+      "L": [
+        "Eine wiederkehrende Admin-Aufgabe (Rechnungen, Vorräte, Termine) sauber übergeben.",
+        "Wöchentliche ungestörte Erholungsstunden vergleichen.",
+        "Jede Woche für einen übernommenen Bereich konkret danken."
+      ]
+    },
+    "fr": {
+      "T": "Plutôt équilibré — Réajustez 2 tâches invisibles et les heures de répit",
+      "D": "Les corvées visibles sont partagées ; aligner l’administratif et le repos libre allège encore le foyer.",
+      "S": "« Un temps libre égal et sans culpabilité compte autant que les tâches. »",
+      "L": [
+        "Échangez proprement 1 domaine administratif (factures, courses ou rendez-vous).",
+        "Comparez vos heures hebdomadaires de vrai repos sans interruption.",
+        "Remerciez chaque semaine pour un domaine pris en charge."
+      ]
+    }
   },
   "high": {
-    "enT": "High-Trust Partnership — Balanced Ownership & Appreciation",
-    "koT": "건강한 팀워크 — 상호 존중과 균형 잡힌 역할 분담이 이루어지고 있습니다",
-    "enD": "You have built a genuinely collaborative home rhythm. Revisit divisions briefly whenever work seasons or life stages shift.",
-    "koD": "서로의 시간과 에너지를 존중하는 아주 건강한 파트너십입니다. 계절이나 업무 강도가 바뀔 때만 가볍게 재조정하세요.",
-    "enS": "\"We are on the same team against the logistics, never against each other.\"",
-    "koS": "\"우리는 서로가 아니라 집안일 시스템을 함께 푸는 같은 팀이다.\"",
-    "enL": [
-      "Keep quarterly 10-minute seasonal check-ins.",
-      "Protect shared fun time alongside logistics.",
-      "Keep gratitude visible and specific."
-    ],
-    "koL": [
-      "분기마다 10분만 바뀐 일정에 맞춰 역할을 가볍게 조율하세요.",
-      "효율적인 살림만큼 함께 웃는 데이트 시간도 꼭 챙기세요.",
-      "당연해지기 쉬운 일상 기여에 따뜻한 감사를 계속 표현하세요."
-    ]
+    "en": {
+      "T": "High-Trust Partnership — Balanced Ownership & Appreciation",
+      "D": "You have built a genuinely collaborative home rhythm. Revisit divisions briefly whenever work seasons or life stages shift.",
+      "S": "\"We are on the same team against the logistics, never against each other.\"",
+      "L": [
+        "Keep quarterly 10-minute seasonal check-ins.",
+        "Protect shared fun time alongside logistics.",
+        "Keep gratitude visible and specific."
+      ]
+    },
+    "ko": {
+      "T": "건강한 팀워크 — 상호 존중과 균형 잡힌 역할 분담이 이루어지고 있습니다",
+      "D": "서로의 시간과 에너지를 존중하는 아주 건강한 파트너십입니다. 계절이나 업무 강도가 바뀔 때만 가볍게 재조정하세요.",
+      "S": "\"우리는 서로가 아니라 집안일 시스템을 함께 푸는 같은 팀이다.\"",
+      "L": [
+        "분기마다 10분만 바뀐 일정에 맞춰 역할을 가볍게 조율하세요.",
+        "효율적인 살림만큼 함께 웃는 데이트 시간도 꼭 챙기세요.",
+        "당연해지기 쉬운 일상 기여에 따뜻한 감사를 계속 표현하세요."
+      ]
+    },
+    "zh": {
+      "T": "高信任默契搭档 — 权责清晰又懂得彼此体谅",
+      "D": "你们已经跑通了真正协作的家庭节拍，只要在工作忙碌季换挡时略微复盘即可。",
+      "S": "“我们永远站在一边对抗家务琐事，从不站到彼此对立面。”",
+      "L": [
+        "每季度用10分钟随手核对一次节奏微调。",
+        "在后勤效率之外继续守护两人的开心约会时光。",
+        "让具体的感谢话一直留在日常嘴边。"
+      ]
+    },
+    "ja": {
+      "T": "信頼し合うパートナー — 明確な分担と温かい感謝の循環",
+      "D": "協働の家庭リズムがしっかり築けています。仕事や季節の節目に見直すだけで十分です。",
+      "S": "「二人はタスクに立ち向かう同じチーム。相手が敵になることはない。」",
+      "L": [
+        "季節ごとに10分だけのゆるい棚卸しを続ける。",
+        "家事の効率化と同じくらい二人の楽しい時間も守る。",
+        "感謝を言葉にして具体的に伝え合う習慣を大切にする。"
+      ]
+    },
+    "de": {
+      "T": "Starkes Team — Ausgewogene Verantwortung & Wertschätzung",
+      "D": "Ihr habt einen tragfähigen Rhythmus. Bei Jobwechseln einfach kurz nachjustieren.",
+      "S": "„Wir kämpfen gemeinsam gegen den Alltagskram – nie gegeneinander.“",
+      "L": [
+        "Vierteljährlich 10 Minuten locker abgleichen.",
+        "Neben der Orga gemeinsame schöne Zeit schützen.",
+        "Dankbarkeit konkret sichtbar halten."
+      ]
+    },
+    "fr": {
+      "T": "Partenariat de confiance — Responsabilité partagée et gratitude",
+      "D": "Vous avez trouvé un bel équilibre. Réajustez juste brièvement quand vos rythmes pro changent.",
+      "S": "« Nous sommes dans la même équipe face à la logistique, jamais l’un contre l’autre. »",
+      "L": [
+        "Gardez un rapide bilan saisonnier de 10 min par trimestre.",
+        "Protégez vos moments de joie partagée au-delà de l’intendance.",
+        "Exprimez régulièrement votre reconnaissance précise."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_partner_chore_reset_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "partner-chore-fairness-reset",
-        filename: 'dopabrain-partner-chore-fairness-reset-card.png',
-        badge: "PARTNERSHIP FAIRNESS • INVISIBLE MENTAL LOAD & CHORE RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-partner-chore-fairness-reset-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#10b981",
         accent2: "#0ea5e9"
       });

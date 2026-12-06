@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "성인 자녀의 부모님 존중 & 죄책감 없는 경계선 플래너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "成年子女与父母温柔边界规划器 | DopaBrain",
-    "heroTitle": "成年子女与父母温柔边界规划器",
-    "heroLead": "用“爱意+温和界限+转换话题”三步法，在不伤感情的前提下守住独立空间。",
-    "back": "← Wellness Lab"
+    "title": "成年子女与父母：有爱又有边界的对话规划器 | DopaBrain",
+    "heroTitle": "成年子女与父母：有爱又有边界对话器",
+    "heroLead": "深爱父母却总在指点工作、生活方式或电话叹气里被愧疚绑架？在本地识别5大家庭缠结模式，备好既护住孝心又不交出人生主权的成人对话脚本。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "明明深爱父母，却总在面对干涉工作、婚恋、花钱或探视愧疚感时一秒退回14岁？在本地梳理5大缠结触发点，写好温暖坚定的“成年人对成年人”话术。",
+    "kicker": "原生家庭平和 • 成年子女与父母温柔边界方案",
+    "chip1": "5大家庭循环",
+    "chip2": "成人温暖话术",
+    "step1Badge": "第 1 步 • 检视与父母互动时的内疚触发点（1 = 从容，5 = 被愧疚捆绑）",
+    "step1Title": "爱与关心是在哪里悄悄变成内疚感或退回听话小孩模式的？",
+    "step1Sub": "所有评估和个人边界备注只存于当前浏览器本地，绝对私密。",
+    "inputLabel": "选填：我最想在不吵架的前提下温柔守住的一条边界（100%本地）：",
+    "ctaBtn": "生成我的温柔成人边界话术",
+    "resultBadge": "第 2 步 • 你的「成年人对成年人」边界协议",
+    "noteTitle": "我的温柔边界锚点",
+    "meterLabel": "成人心理分化度",
+    "scriptTitle": "不伤感情却又稳住立场的成人边界句",
+    "stepsTitle": "从“愧疚青春期模式”走向“平静成年人”的3个转变",
+    "stickyTitle": "探索早期家庭互动模式如何影响你的成年亲密关系。",
+    "stickySub": "体验免费的2分钟依恋类型测评",
+    "stickyBtn": "依恋测评 →"
   },
   "ja": {
-    "title": "大人の子どもと親の優しい境界線プランナー | DopaBrain",
-    "heroTitle": "大人の子どもと親の優しい境界線プランナー",
-    "heroLead": "感謝＋短い線引き＋話題転換で罪悪感なく自立と親孝行を両立します。",
-    "back": "← Wellness Lab"
+    "title": "親と大人として付き合う「愛と境界線」プランナー | DopaBrain",
+    "heroTitle": "親と「大人同士」で向き合う愛と境界線プランナー",
+    "heroLead": "親を愛しながらも過干渉や罪悪感に飲み込まれていませんか？5つの巻き込まれループをローカル点検し、愛情を保ったまま自立を守る温かい大人フレーズを作成。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "親を大切に思っているのに、お節介な助言や「寂しいため息」を向けられると14歳に戻ったように罪悪感でいっぱいになる？5つの共依存パターンをローカル整理。",
+    "kicker": "家族の平穏 • 大人の子と親の温かい境界線プランナー",
+    "chip1": "5つの親子ループ",
+    "chip2": "大人の温かな言葉",
+    "step1Badge": "STEP 1 • 親との関係で罪悪感が出るポイントを確認（1 = 穏やか、5 = 罪悪感強）",
+    "step1Title": "愛情がいつしか「罪悪感」や「子ども帰り」に変わってしまうのはどの場面ですか？",
+    "step1Sub": "回答はすべてお使いのブラウザ内のみに保存され、外部送信されません。",
+    "inputLabel": "任意：衝突せずに温かく守りたい「たった1つの境界線」（100%ローカル）：",
+    "ctaBtn": "愛ある大人の境界スクリプトを作る",
+    "resultBadge": "STEP 2 • 対等な「大人対大人」バウンダリープロトコル",
+    "noteTitle": "温かく守る境界アンカー",
+    "meterLabel": "大人の自己分化度",
+    "scriptTitle": "優しさと芯を両立する大人同士の境界フレーズ",
+    "stepsTitle": "罪悪感だらけの思春期モードから穏やかな大人へ移る3つの視点",
+    "stickyTitle": "幼少期の家族パターンが現在の人間関係にどう影響しているか見てみましょう。",
+    "stickySub": "無料の2分愛着スタイル診断へ",
+    "stickyBtn": "愛着診断 →"
   },
   "es": {
     "title": "Planificador de Límites Cariñosos entre Hijos Adultos y Padres | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Liebevoller Grenzen-Planer: Erwachsene Kinder & Eltern | DopaBrain",
-    "heroTitle": "Liebevoller Grenzen-Planer: Erwachsene Kinder & Eltern",
-    "heroLead": "Wahre deine Selbstständigkeit ohne Schuldgefühle mit Wärme, klarer Grenze und Themenwechsel.",
-    "back": "← Wellness Lab"
+    "title": "Eltern & erwachsenes Kind: Liebevolle Grenzen planen | DopaBrain",
+    "heroTitle": "Liebevolle Grenzen zwischen erwachsenem Kind & Eltern",
+    "heroLead": "Kaum melden sich die Eltern, fühlst du dich trotz Liebe schuldig oder bevormundet? Analysiere 5 Muster lokal und nutze respektvolle Erwachsenen-Sätze.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Du liebst deine Eltern, fühlst dich bei ungefragten Ratschlägen oder Schuld-Seufzern aber sofort wieder wie 14? Prüfe 5 Verstrickungsmuster lokal mit klaren Sätzen.",
+    "kicker": "FAMILIENFRIEDEN • GRENZEN ZU ELTERN PLANEN",
+    "chip1": "5 Eltern-Muster",
+    "chip2": "Erwachsenen-Skripte",
+    "step1Badge": "SCHRITT 1 • VERSTRICKUNGS-TRIGGER PRÜFEN (1 = RUHIG, 5 = SCHULDGEFÜHL)",
+    "step1Title": "Wo kippt Liebe in Schuldgefühl oder Rückfall ins Kind-Muster?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Eine Grenze, die ich warm halten will, ohne zu explodieren (100 % lokal):",
+    "ctaBtn": "Mein liebevolles Erwachsenen-Skript bauen",
+    "resultBadge": "SCHRITT 2 • DEIN AUGENHÖHE-PROTOKOLL MIT ELTERN",
+    "noteTitle": "Mein warmer Grenz-Anker",
+    "meterLabel": "Erwachsene Abgrenzung",
+    "scriptTitle": "Herzlicher & klarer Satz von Erwachsenem zu Erwachsenem",
+    "stepsTitle": "3 Schritte vom schuldbeladenen Teenie-Modus in ruhige Reife",
+    "stickyTitle": "Sieh, wie frühe Familienmuster heutige Beziehungen prägen.",
+    "stickySub": "Starte den kostenlosen 2-Min-Bindungstest",
+    "stickyBtn": "Bindungstest →"
   },
   "fr": {
-    "title": "Planificateur de Limites Bienveillantes Parents & Enfants Adultes | DopaBrain",
-    "heroTitle": "Planificateur de Limites Bienveillantes Parents & Enfants Adultes",
-    "heroLead": "Préservez votre autonomie sans culpabilité grâce à la formule Amour + Limite + Pivot.",
-    "back": "← Wellness Lab"
+    "title": "Enfant Adulte & Parents : Limites Aimantes et Claires | DopaBrain",
+    "heroTitle": "Limites Aimantes d’Adulte à Adulte avec Vos Parents",
+    "heroLead": "Aimer vos parents tout en suffoquant sous la culpabilité ou les conseils forcés ? Démêlez 5 pièges en local et posez des limites douces mais fermes.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Vous aimez vos parents, mais leurs conseils non sollicités ou soupirs de reproche vous ramènent à 14 ans ? Auditez 5 boucles d’emprise en local avec des scripts d’adulte à adulte.",
+    "kicker": "PAIX FAMILIALE • PLANIFICATEUR DE LIMITES PARENTALES",
+    "chip1": "5 boucles parentales",
+    "chip2": "Scripts d’adulte",
+    "step1Badge": "ÉTAPE 1 • REPÉRER LES PIÈGES DE CULPABILITÉ (1 = CALME, 5 = PIÉGÉ)",
+    "step1Title": "Où l’affection glisse-t-elle vers la culpabilité ou la perte d’autonomie ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : La limite que je veux tenir avec douceur sans exploser (100 % local) :",
+    "ctaBtn": "Créer mon script adulte bienveillant",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE D’ADULTE À ADULTE",
+    "noteTitle": "Mon ancre de limite douce",
+    "meterLabel": "Différenciation adulte",
+    "scriptTitle": "Formule chaleureuse mais ferme d’adulte à adulte",
+    "stepsTitle": "3 bascules pour quitter la culpabilité d’ado vers une sérénité adulte",
+    "stickyTitle": "Découvrez comment les schémas précoces colorent vos liens d’aujourd’hui.",
+    "stickySub": "Faites le test d’attachement gratuit en 2 min",
+    "stickyBtn": "Test attachement →"
   },
   "ru": {
     "title": "План тёплых границ для взрослых детей и родителей | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "unsolicited_life_advice",
     "en": "Unsolicited Advice Avalanches — Feeling critiqued on career, partner, diet, or parenting",
-    "ko": "원치 않는 인생 훈수 — 직장·연애·결혼·육아까지 사사건건 지시를 듣는 느낌"
+    "ko": "원치 않는 인생 훈수 — 직장·연애·결혼·육아까지 사사건건 지시를 듣는 느낌",
+    "zh": "好心指导如潮——对你的职业、伴侣、饮食或育儿不停挑毛病给建议",
+    "ja": "お節介アドバイス嵐 — 仕事・パートナー・食事・育児に次々と口を出される",
+    "de": "Ratschlag-Lawinen — Kritik an Job, Partnerwahl, Ernährung oder Erziehung",
+    "fr": "Avalanche de conseils — Critiques sur le travail, le couple, l’alimentation ou les enfants"
   },
   {
     "id": "guilt_sigh_compliance",
     "en": "Guilt-Sigh Compliance — Rearranging your whole life whenever a parent sounds disappointed",
-    "ko": "한숨·서운함 죄책감 — 부모님이 조금만 서운해하시면 내 일정을 다 접고 맞춰 드림"
+    "ko": "한숨·서운함 죄책감 — 부모님이 조금만 서운해하시면 내 일정을 다 접고 맞춰 드림",
+    "zh": "听见叹气就妥协——父母一表现失落，你就打乱自己全部生活去顺从",
+    "ja": "ため息への屈服 — 親がガッカリした声を出すと自分の予定を全部変えてしまう",
+    "de": "Schuld-Seufzer-Gehorsam — Sobald Eltern enttäuscht klingen, alles umwerfen",
+    "fr": "Soumission au soupir — Tout chambouler dès qu’un parent semble déçu"
   },
   {
     "id": "information_overshare",
     "en": "Oversharing Sensitive Decisions — Telling them undecided plans and inviting anxious feedback",
-    "ko": "미결정 사안 공유 — 아직 결정도 안 된 고민을 미리 말했다가 불안과 간섭을 키움"
+    "ko": "미결정 사안 공유 — 아직 결정도 안 된 고민을 미리 말했다가 불안과 간섭을 키움",
+    "zh": "过早全盘托出——还没想稳的决定也告诉父母，引来一通焦虑干预",
+    "ja": "未確定情報の共有 — まだ決まっていない計画を話し、不安な口出しを呼び込む",
+    "de": "Zu frühes Teilen — Unfertige Pläne erzählen und ängstliches Mitreden einladen",
+    "fr": "Trop tout dire trop tôt — Parler de projets hésitants et attirer leur anxiété"
   },
   {
     "id": "explosive_pushback",
     "en": "Silent Resentment → Blowup — Staying quiet for months until snapping harshly",
-    "ko": "참다 폭발 패턴 — 몇 달을 속으로 참다가 사소한 말에 날카롭게 화를 내고 후회함"
+    "ko": "참다 폭발 패턴 — 몇 달을 속으로 참다가 사소한 말에 날카롭게 화를 내고 후회함",
+    "zh": "忍无可忍大爆发——平时憋着不吭声，攒几个月突然狠狠怼回去又后悔",
+    "ja": "我慢からの爆発 — 何ヶ月も黙って耐えた末にキツく怒鳴って自己嫌悪になる",
+    "de": "Stille Wut → Explosion — Monatelang schlucken, bis man hart platzt",
+    "fr": "Rancœur → explosion — Se taire des mois avant d’éclater sèchement"
   },
   {
     "id": "emotional_caretaker",
     "en": "Parent’s Mood Caretaker — Feeling responsible for fixing their boredom or loneliness",
-    "ko": "감정 책임자 역할 — 부모님의 외로움이나 기분까지 내가 다 해결해야 할 것 같음"
+    "ko": "감정 책임자 역할 — 부모님의 외로움이나 기분까지 내가 다 해결해야 할 것 같음",
+    "zh": "情绪全职保姆——总觉得有责任替父母排解无聊、孤单或焦虑情绪",
+    "ja": "親の気分ケア担当 — 親の退屈や寂しさを自分が解消しなければと思い込む",
+    "de": "Stimmungs-Retter — Sich zuständig fühlen, Langweile oder Einsamkeit der Eltern zu lösen",
+    "fr": "Soignant émotionnel — Se sentir responsable de guérir l’ennui ou la solitude parentale"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Enmeshment Guilt — Use the \"Love + Limit + Pivot\" Formula & Share Decisions After Deciding",
-    "koT": "가족 밀착·죄책감 높음 — \"사랑 표현 + 짧은 선 + 주제 전환\"과 결정 후 공유 원칙을 쓰세요",
-    "enD": "Family systems research (Bowen) calls healthy adulthood \"differentiation\"—staying emotionally connected without letting another person’s anxiety steer your choices. Warm, brief boundaries without long debates preserve love far better than silent resentment.",
-    "koD": "가족체계 이론(Bowen)에서는 연결을 유지하면서도 타인의 불안에 휘둘리지 않는 힘을 \"자아 분화\"라 부릅니다. 긴 설득 대신 \"감사+짧은 선+화제 전환\"으로 따뜻하게 선을 지키면 오히려 관계가 더 건강해집니다.",
-    "enS": "\"I love you and know you care so much about me—[Partner/I] have this decision handled, so let’s not stress about it! Tell me how your garden/trip went this week.\"",
-    "koS": "\"걱정해 주시는 마음 정말 감사해요. 이 부분은 제가 잘 고민해서 결정할 테니까 너무 염려 마세요! 그보다 이번 주에 다녀오신 모임은 즐거우셨어요?\"",
-    "enL": [
-      "Put sensitive topics on a gentle \"Information Diet\"—share big choices AFTER you decide, not while vulnerable.",
-      "Use Love + Limit + Pivot (warm acknowledgment + calm 1-line boundary + cheerful topic change).",
-      "Allow your parent to feel mildly disappointed for a day without rushing to rescue or argue—that is how both adults grow."
-    ],
-    "koL": [
-      "민감한 주제는 \"정보 다이어트\"를 적용해 고민 중일 때가 아니라 결정이 끝난 뒤에 차분히 공유하세요.",
-      "\"감사 표현 + 짧은 경계 + 밝은 화제 전환\" 3박자로 논쟁 없이 부드럽게 넘기세요.",
-      "부모님이 하루쯤 서운해하셔도 즉시 달려가 해명하지 않고 감정을 존중하며 기다려 드리는 연습을 해 보세요."
-    ]
+    "en": {
+      "T": "High Enmeshment Guilt — Use the \"Love + Limit + Pivot\" Formula & Share Decisions After Deciding",
+      "D": "Family systems research (Bowen) calls healthy adulthood \"differentiation\"—staying emotionally connected without letting another person’s anxiety steer your choices. Warm, brief boundaries without long debates preserve love far better than silent resentment.",
+      "S": "\"I love you and know you care so much about me—[Partner/I] have this decision handled, so let’s not stress about it! Tell me how your garden/trip went this week.\"",
+      "L": [
+        "Put sensitive topics on a gentle \"Information Diet\"—share big choices AFTER you decide, not while vulnerable.",
+        "Use Love + Limit + Pivot (warm acknowledgment + calm 1-line boundary + cheerful topic change).",
+        "Allow your parent to feel mildly disappointed for a day without rushing to rescue or argue—that is how both adults grow."
+      ]
+    },
+    "ko": {
+      "T": "가족 밀착·죄책감 높음 — \"사랑 표현 + 짧은 선 + 주제 전환\"과 결정 후 공유 원칙을 쓰세요",
+      "D": "가족체계 이론(Bowen)에서는 연결을 유지하면서도 타인의 불안에 휘둘리지 않는 힘을 \"자아 분화\"라 부릅니다. 긴 설득 대신 \"감사+짧은 선+화제 전환\"으로 따뜻하게 선을 지키면 오히려 관계가 더 건강해집니다.",
+      "S": "\"걱정해 주시는 마음 정말 감사해요. 이 부분은 제가 잘 고민해서 결정할 테니까 너무 염려 마세요! 그보다 이번 주에 다녀오신 모임은 즐거우셨어요?\"",
+      "L": [
+        "민감한 주제는 \"정보 다이어트\"를 적용해 고민 중일 때가 아니라 결정이 끝난 뒤에 차분히 공유하세요.",
+        "\"감사 표현 + 짧은 경계 + 밝은 화제 전환\" 3박자로 논쟁 없이 부드럽게 넘기세요.",
+        "부모님이 하루쯤 서운해하셔도 즉시 달려가 해명하지 않고 감정을 존중하며 기다려 드리는 연습을 해 보세요."
+      ]
+    },
+    "zh": {
+      "T": "高缠结内疚型 — 用「爱意 + 一句边界 + 换话题」公式，重要决定做完再通知",
+      "D": "家庭系统心理学家鲍恩将健康成年定义为「自我分化」：保留亲情连接，但不让他人的焦虑替你拍板。简短温暖而不长篇辩解，比憋到爆发更能守住亲情。",
+      "S": "“爸/妈我知道您特别疼我关心我——这件事我和伴侣/我自己已经拿定主意处理好了，您不用操心啦！对了，这周家里花园/外出玩得怎么样？”",
+      "L": [
+        "对敏感大事实行「温和信息节食」——重大选择等尘埃落定再分享，不在纠结期求认可。",
+        "严格使用「表达爱 + 一句平静边界 + 开心换话题」，绝不陷入辩论。",
+        "允许父母有一两天轻微的小失落，不必急着去哄或争辩——这是双方走向健康成人关系的必经之路。"
+      ]
+    },
+    "ja": {
+      "T": "巻き込まれ・罪悪感強 — 「愛情＋短い境界＋話題転換」＆決定後の事後報告へ",
+      "D": "家族療法（ボーエン）で成熟した大人とは「絆を保ちつつ相手の不安で自分の選択を動かさない力」です。短い温かな線引きが、我慢からの爆発よりずっと愛を守ります。",
+      "S": "「心配してくれる気持ちはすごく嬉しいし大切だよ！この件は私（たち）でもう決めて進めているから安心してね。ところで今週の旅行（お庭）はどうだった？」",
+      "L": [
+        "繊細な相談ほど「情報ダイエット」：迷っている途中ではなく、自分で決めた後に報告する。",
+        "「感謝＋穏やかな1行の線引き＋明るい話題転換」の型を使い、言い訳や議論に持ち込まない。",
+        "親が1日ほど少しガッカリしてもすぐ駆けつけて救おうとせず見守る——それが大人の成長。"
+      ]
+    },
+    "de": {
+      "T": "Starke Verstrickungsschuld — „Liebe + Grenze + Themenwechsel“ & erst danach teilen",
+      "D": "Bowen nennt gesunde Reife „Differenzierung“: verbunden bleiben, ohne dass die Angst anderer deine Entscheidungen lenkt. Knapp und warm grenzt besser ab als späterer Knall.",
+      "S": "„Ich hab euch sehr lieb und weiß, ihr sorgt euch – wir haben das fest im Griff, macht euch keinen Kopf! Erzähl mal, wie war euer Ausflug diese Woche?“",
+      "L": [
+        "Heikle Themen auf „Info-Diät“ setzen: Große Entscheidungen erst teilen, wenn sie stehen.",
+        "Formel Liebe + Grenze + Schwenk (Dank + ruhiger 1-Zeiler + fröhlicher Themenwechsel).",
+        "Eltern kurze Enttäuschung einen Tag lang aushalten lassen, ohne sofort zu retten oder zu streiten."
+      ]
+    },
+    "fr": {
+      "T": "Forte culpabilité fusionnelle — Formule « Amour + Limite + Pivot » & partage après décision",
+      "D": "Bowen appelle l’âge adulte sain la « différenciation » : rester relié sans laisser l’anxiété parentale piloter vos choix. Des limites brèves et douces préservent bien mieux l’amour.",
+      "S": "« Je vous aime et je sais combien vous tenez à moi — on gère très bien cette décision, ne vous inquiétez pas ! Racontez-moi plutôt comment s’est passée votre semaine. »",
+      "L": [
+        "Mettez les sujets sensibles au « régime d’infos » : annoncez vos grands choix une fois tranchés.",
+        "Enchaînez Amour + Limite calme en 1 phrase + changement de sujet joyeux.",
+        "Acceptez qu’un parent soit un peu déçu un jour sans courir le sauver ni argumenter."
+      ]
+    }
   },
   "mid": {
-    "enT": "Growing Adult Independence — Keep Explanations Short & Stay Warm",
-    "koT": "성인 독립 성장 중 — 구구절절한 설득만 줄이고 따뜻함은 유지하세요",
-    "enD": "You hold boundaries well; skipping long justifications prevents old parent-child loops.",
-    "koD": "건강한 경계 감각이 자라고 있습니다. 긴 설득만 덜어내면 훨씬 평온해집니다.",
-    "enS": "\"Warm heart, brief boundary, zero courtroom defense.\"",
-    "koS": "\"마음은 따뜻하게, 선은 짧게, 법정 변론 같은 해명은 생략한다.\"",
-    "enL": [
-      "Set predictable call times you genuinely enjoy.",
-      "Thank them for caring without adopting every suggestion.",
-      "Celebrate calm, drama-free visits."
-    ],
-    "koL": [
-      "내가 진심으로 반갑게 통화할 수 있는 고정 시간을 정해 보세요.",
-      "조언을 다 따르지 않아도 \"생각해 주셔서 감사해요\"로 따뜻하게 받으세요.",
-      "평온하게 마친 만남을 스스로 칭찬해 주세요."
-    ]
+    "en": {
+      "T": "Growing Adult Independence — Keep Explanations Short & Stay Warm",
+      "D": "You hold boundaries well; skipping long justifications prevents old parent-child loops.",
+      "S": "\"Warm heart, brief boundary, zero courtroom defense.\"",
+      "L": [
+        "Set predictable call times you genuinely enjoy.",
+        "Thank them for caring without adopting every suggestion.",
+        "Celebrate calm, drama-free visits."
+      ]
+    },
+    "ko": {
+      "T": "성인 독립 성장 중 — 구구절절한 설득만 줄이고 따뜻함은 유지하세요",
+      "D": "건강한 경계 감각이 자라고 있습니다. 긴 설득만 덜어내면 훨씬 평온해집니다.",
+      "S": "\"마음은 따뜻하게, 선은 짧게, 법정 변론 같은 해명은 생략한다.\"",
+      "L": [
+        "내가 진심으로 반갑게 통화할 수 있는 고정 시간을 정해 보세요.",
+        "조언을 다 따르지 않아도 \"생각해 주셔서 감사해요\"로 따뜻하게 받으세요.",
+        "평온하게 마친 만남을 스스로 칭찬해 주세요."
+      ]
+    },
+    "zh": {
+      "T": "稳步成长的独立期 — 少作长篇解释，保持温暖简短",
+      "D": "你已经能立住多数边界；省去冗长自证，就能彻底告别过去那套亲子拉扯。",
+      "S": "“心里有暖意，表达有分寸，不用像上法庭一样为自己辩护。”",
+      "L": [
+        "约定双方都轻松愉快的固定通话频率。",
+        "感谢关心，但不必照单全收每一条建议。",
+        "肯定每一次平和不内耗的家庭见面。"
+      ]
+    },
+    "ja": {
+      "T": "自立の成長期 — 長い言い訳を省き、短く温かく保つ",
+      "D": "良い境界線が引けています。長い正当化を手放せば古い親子パターンを防げます。",
+      "S": "「心は温かく、線は短く、法廷のような弁明はゼロで。」",
+      "L": [
+        "互いに心地よい頻度・時間帯の通話リズムを保つ。",
+        "心配への感謝は伝えつつ、すべての助言を採用する必要はない。",
+        "トラブルなく穏やかに過ごせた帰省や通話を素直に喜ぶ。"
+      ]
+    },
+    "de": {
+      "T": "Wachsende Eigenständigkeit — Kurz erklären & warm bleiben",
+      "D": "Du hältst Grenzen gut; auf lange Rechtfertigungen zu verzichten verhindert alte Muster.",
+      "S": "„Warmes Herz, kurze Grenze, keine Verteidigungsrede.“",
+      "L": [
+        "Verlässliche Telefonzeiten wählen, auf die du dich wirklich freust.",
+        "Für Anteilnahme danken, ohne jeden Tipp umzusetzen.",
+        "Ruhige Besuche bewusst wertschätzen."
+      ]
+    },
+    "fr": {
+      "T": "Autonomie en croissance — Gardez vos explications courtes et chaleureuses",
+      "D": "Vous posez déjà de bonnes limites ; renoncer aux longues justifications coupe court aux anciens réflexes.",
+      "S": "« Cœur chaud, limite brève, zéro plaidoirie défensive. »",
+      "L": [
+        "Fixez des moments d’appel réguliers qui vous conviennent.",
+        "Remerciez pour leur sollicitude sans adopter chaque conseil.",
+        "Savourez les visites calmes et sereines."
+      ]
+    }
   },
   "high": {
-    "enT": "Healthy Differentiated Adulthood — Connected & Independent",
-    "koT": "성숙한 성인 관계 — 애정과 독립이 아름답게 공존합니다",
-    "enD": "You honor your parents while calmly steering your own adult life.",
-    "koD": "부모님을 존중하면서도 자신의 삶을 주체적으로 잘 이끌고 있습니다.",
-    "enS": "\"Love grows stronger when both adults have room to breathe.\"",
-    "koS": "\"두 어른 모두 숨 쉴 공간이 있을 때 가족의 사랑은 더 단단해진다.\"",
-    "enL": [
-      "Keep nurturing joyful shared moments.",
-      "Maintain clear visit & communication rhythms.",
-      "Model respectful boundaries for the next generation."
-    ],
-    "koL": [
-      "즐거운 추억을 쌓는 대화를 계속 이어 가세요.",
-      "편안한 연락·방문 리듬을 유지하세요.",
-      "건강한 가족 경계의 좋은 본보기가 되어 주세요."
-    ]
+    "en": {
+      "T": "Healthy Differentiated Adulthood — Connected & Independent",
+      "D": "You honor your parents while calmly steering your own adult life.",
+      "S": "\"Love grows stronger when both adults have room to breathe.\"",
+      "L": [
+        "Keep nurturing joyful shared moments.",
+        "Maintain clear visit & communication rhythms.",
+        "Model respectful boundaries for the next generation."
+      ]
+    },
+    "ko": {
+      "T": "성숙한 성인 관계 — 애정과 독립이 아름답게 공존합니다",
+      "D": "부모님을 존중하면서도 자신의 삶을 주체적으로 잘 이끌고 있습니다.",
+      "S": "\"두 어른 모두 숨 쉴 공간이 있을 때 가족의 사랑은 더 단단해진다.\"",
+      "L": [
+        "즐거운 추억을 쌓는 대화를 계속 이어 가세요.",
+        "편안한 연락·방문 리듬을 유지하세요.",
+        "건강한 가족 경계의 좋은 본보기가 되어 주세요."
+      ]
+    },
+    "zh": {
+      "T": "健康分化的成年状态 — 亲厚而不失独立自我",
+      "D": "你既尊重关爱父母，又能平静稳健地掌舵自己的人生。",
+      "S": "“当两个成年人都有呼吸空间时，爱反而长得更深。”",
+      "L": [
+        "继续用心经营愉快的共同回忆。",
+        "维持清晰舒适的探望与沟通节奏。",
+        "也为身边的下一辈树立互相尊重的边界榜样。"
+      ]
+    },
+    "ja": {
+      "T": "健やかに自立した大人関係 — 繋がりと自由の両立",
+      "D": "親を大切にしながら、自分自身の人生をしっかり舵取りできています。",
+      "S": "「大人同士に呼吸の余白があるほど、愛は健やかに育つ。」",
+      "L": [
+        "楽しい共有時間をこれからも温かく育てる。",
+        "心地よい連絡と訪問のペースを保つ。",
+        "尊重し合う健やかな境界線を次の世代への手本にする。"
+      ]
+    },
+    "de": {
+      "T": "Reife, differenzierte Beziehung — Verbunden & eigenständig",
+      "D": "Du achtest deine Eltern und steuerst ruhig dein eigenes Leben.",
+      "S": "„Liebe wächst stärker, wenn beide Erwachsenen Luft zum Atmen haben.“",
+      "L": [
+        "Schöne gemeinsame Momente weiter pflegen.",
+        "Klaren Besuchs- und Telefon-Rhythmus beibehalten.",
+        "Respektvolle Grenzen vorleben."
+      ]
+    },
+    "fr": {
+      "T": "Maturité adulte différenciée — Relié et indépendant",
+      "D": "Vous honorez vos parents tout en menant sereinement votre propre vie.",
+      "S": "« L’affection grandit quand deux adultes gardent de l’espace pour respirer. »",
+      "L": [
+        "Continuez à nourrir de joyeux moments partagés.",
+        "Maintenez des rythmes d’appel et de visite clairs.",
+        "Montrez l’exemple de limites respectueuses."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_parent_boundary_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "parent-adult-child-boundary-plan",
-        filename: 'dopabrain-parent-adult-child-boundary-plan-card.png',
-        badge: "FAMILY PEACE • ADULT CHILD & PARENT LOVING BOUNDARY PLANNER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-parent-adult-child-boundary-plan-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#ec4899",
         accent2: "#8b5cf6"
       });

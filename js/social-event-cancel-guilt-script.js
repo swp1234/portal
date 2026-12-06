@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "모임·약속 직전 취소 충동 점검 & 45분 참석·정중 거절 스크립트 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "聚会临阵退缩自测与45分钟露面/温和婉拒话术 | DopaBrain",
-    "heroTitle": "聚会临阵退缩自测与45分钟露面/温和婉拒话术",
-    "heroLead": "区分真实耗竭与出行前焦虑，一键准备45分钟短留或诚恳改期短信。",
-    "back": "← Wellness Lab"
+    "title": "临行前聚会焦虑与体面回复/取消校准工具 | DopaBrain",
+    "heroTitle": "临行前聚会焦虑与坦诚赴约校准器",
+    "heroLead": "聚会或晚饭前两小时突然只想取消在家躺着？在本地分清真耗竭与常规临门紧张，备好“露面45分钟”或温柔改期的零愧疚短信。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "聚会前两小时突然想全盘放鸽子？在本地分辨是真正耗竭还是常见的临出门怯场，一键复制“只露面45分钟”方案或真诚零愧疚的改期短信。",
+    "kicker": "社交松弛 • 临行前赴约焦虑与坦诚回复校准",
+    "chip1": "5项赴约自查",
+    "chip2": "45分钟露面或改期",
+    "step1Badge": "第 1 步 • 检视临出门前的退缩信号（1 = 轻松，5 = 极度抗拒）",
+    "step1Title": "是什么触发了今晚想临时取消聚会的冲动？",
+    "step1Sub": "所有评估和具体活动备注仅保存在本地浏览器，绝不外泄。",
+    "inputLabel": "选填：聚会名目 + 我坦诚设定的45分钟露面上限 OR 具体改期日（100%本地）：",
+    "ctaBtn": "校准回复并生成零愧疚话术",
+    "resultBadge": "第 2 步 • 你的坦诚赴约或温和改期方案",
+    "noteTitle": "我的今晚清晰方案",
+    "meterLabel": "赴约精力余量",
+    "scriptTitle": "温暖坦诚短信（露面报备 OR 诚恳改期+约下次）",
+    "stepsTitle": "既不内耗自己又不冷落朋友的3条社交守则",
+    "stickyTitle": "看看预期性社交焦虑是如何牵动神经系统的。",
+    "stickySub": "体验免费的2分钟焦虑类型测试",
+    "stickyBtn": "焦虑类型 →"
   },
   "ja": {
-    "title": "直前キャンセル衝動診断＆45分参加・丁寧お断りキット | DopaBrain",
-    "heroTitle": "直前キャンセル衝動診断＆45分参加・丁寧お断りキット",
-    "heroLead": "本当の疲労と予期不安を見分け、45分顔出し案や温かい別日提案文を作成します。",
-    "back": "← Wellness Lab"
+    "title": "ドタキャン罪悪感＆直前の外出億劫を整理する返信キット | DopaBrain",
+    "heroTitle": "予定直前の億劫・正直な返信バランス調整キット",
+    "heroLead": "待ち合わせ2時間前に急に行きたくなくなる？本当の限界か「行く前だけの腰の重さ」かをローカルで見極め、45分参加宣言または温かいリスケ文面を作成。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "食事会やイベントの2時間前になって急に全部キャンセルしたくなる？本当の消耗か一時的な気後れかをローカル診断し「45分だけ顔出し」または誠実なリスケ文を作成。",
+    "kicker": "社交の余裕 • 直前の予定キャンセル罪悪感＆正直返信",
+    "chip1": "5つの不安要因",
+    "chip2": "45分顔出し・リスケ",
+    "step1Badge": "STEP 1 • 直前のキャンセル衝動をチェック（1 = 元気、5 = 消耗中）",
+    "step1Title": "今夜の予定を取りやめたくなる一番の理由は何ですか？",
+    "step1Sub": "回答や予定メモはブラウザ内のみで処理され、外部送信はありません。",
+    "inputLabel": "任意：イベント名＋「45分だけ顔出し」上限または具体的な別日案（100%ローカル）：",
+    "ctaBtn": "返信方針と温かな文面を作る",
+    "resultBadge": "STEP 2 • 罪悪感ゼロの正直な返信プラン",
+    "noteTitle": "今夜のクリアな選択",
+    "meterLabel": "社交エネルギー余力",
+    "scriptTitle": "温かく誠実な連絡（早帰り宣言 OR 別日提案キャンセル）",
+    "stepsTitle": "無理せず友情を温かく保つ3つのルール",
+    "stickyTitle": "予期的な対人不安が自律神経にどう影響しているか確認してみましょう。",
+    "stickySub": "無料の2分不安タイプ診断へ",
+    "stickyBtn": "不安タイプ →"
   },
   "es": {
     "title": "Kit de Ansiedad Pre-Evento y Cancelación Honesta sin Culpa | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Last-Minute-Event-Angst & Ehrliches Absage-Kit | DopaBrain",
-    "heroTitle": "Last-Minute-Event-Angst & Ehrliches Absage-Kit",
-    "heroLead": "Unterscheide Erschöpfung von Lampenfieber: 45-Min-Kurzbesuch oder herzliche Absage.",
-    "back": "← Wellness Lab"
+    "title": "Kurzfristiger Verabredungs-Druck & ehrliche Absage | DopaBrain",
+    "heroTitle": "Lampenfieber vor Treffen & ehrliche Zu-/Absage",
+    "heroLead": "Zwei Stunden vorher willst du plötzlich kneifen? Trenne echte Erschöpfung von normaler Anlauf-Unruhe lokal – mit 45-Min-Option oder ehrlichem Ersatztermin.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "2 Stunden vor der Party plötzlich alles absagen wollen? Unterscheide echte Erschöpfung von normalem Start-Lampenfieber lokal – mit 45-Min-Stippvisite oder warmer Absage.",
+    "kicker": "SOZIALE RUHE • VERABREDUNGS-DRUCK & EHRLICHE ABSAGE",
+    "chip1": "5 Druck-Faktoren",
+    "chip2": "45-Min oder Absage",
+    "step1Badge": "SCHRITT 1 • VORAB-SIGNALE PRÜFEN (1 = BEREIT, 5 = ÜBERFORDERT)",
+    "step1Title": "Was treibt gerade den Impuls, heute Abend abzusagen?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Event + mein 45-Min-Zeitlimit ODER neuer Terminvorschlag (100 % lokal):",
+    "ctaBtn": "Antwort kalibrieren & Text bauen",
+    "resultBadge": "SCHRITT 2 • DEIN SCHULDFREIER ZU-/ABSAGE-PLAN",
+    "noteTitle": "Mein klarer Plan für heute Abend",
+    "meterLabel": "Soziale Energiereserve",
+    "scriptTitle": "Herzliche Nachricht (Kurzbesuch ODER Absage mit neuem Datum)",
+    "stepsTitle": "3 Regeln für warme Freundschaften ohne Selbstüberforderung",
+    "stickyTitle": "Prüfe, wie Erwartungsangst auf dein Nervensystem wirkt.",
+    "stickySub": "Starte den kostenlosen 2-Min-Angsttypen-Test",
+    "stickyBtn": "Angsttyp-Test →"
   },
   "fr": {
-    "title": "Kit Anxiété Avant Sortie & Annulation Bienveillante | DopaBrain",
-    "heroTitle": "Kit Anxiété Avant Sortie & Annulation Bienveillante",
-    "heroLead": "Distinguez vraie fatigue et trac : passage de 45 min ou report chaleureux avec nouvelle date.",
-    "back": "← Wellness Lab"
+    "title": "Anxiété Avant Sortie & Annulation Sans Culpabilité | DopaBrain",
+    "heroTitle": "Gérer le Trac d’Avant-Sortie & Répondre Sans Culpabilité",
+    "heroLead": "Deux heures avant, vous voulez tout annuler ? Triez en local vraie fatigue et appréhension passagère, puis copiez un passage de 45 min ou une annulation aimable.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Envie de tout annuler 2 heures avant un dîner ? Distinguez en local vrai épuisement et trac anticipatoire — avec option passage express de 45 min ou report chaleureux.",
+    "kicker": "AISANCE SOCIALE • ANXIÉTÉ D’AVANT-SOIRÉE & RÉPONSE HONNÊTE",
+    "chip1": "5 signaux clés",
+    "chip2": "45 min ou report",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LES SIGNAUX D’AVANT-SORTIE (1 = PRÊT, 5 = SATURÉ)",
+    "step1Title": "Qu’est-ce qui déclenche l’envie d’annuler votre sortie ce soir ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : L’événement + mon plafond de 45 min OU une date de report (100 % local) :",
+    "ctaBtn": "Calibrer ma réponse sans culpabilité",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN HONNÊTE POUR CE SOIR",
+    "noteTitle": "Mon choix clair ce soir",
+    "meterLabel": "Marge d’énergie sociale",
+    "scriptTitle": "Message chaleureux (prévenir d’un coucou court OU reporter avec une date)",
+    "stepsTitle": "3 règles pour garder des amis proches sans vous vider",
+    "stickyTitle": "Voyez comment l’anxiété d’anticipation agit sur votre système nerveux.",
+    "stickySub": "Faites le test Type d’Anxiété gratuit en 2 min",
+    "stickyBtn": "Test anxiété →"
   },
   "ru": {
     "title": "Кит против тревоги перед встречей и вежливой отмены | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "genuine_physical_exhaustion",
     "en": "True Physical Depletion — Running on <5h sleep, illness, or emotional overload today",
-    "ko": "진짜 체력 고갈 — 수면 부족·컨디션 저하로 물리적 에너지가 바닥난 상태"
+    "ko": "진짜 체력 고갈 — 수면 부족·컨디션 저하로 물리적 에너지가 바닥난 상태",
+    "zh": "真身体耗竭——昨晚睡不足5小时、生病不适或情绪已经彻底透支",
+    "ja": "本当の身体的消耗 — 睡眠5時間未満、体調不良、またはメンタルが完全に枯渇",
+    "de": "Echte körperliche Erschöpfung — Unter 5 Std. Schlaf, kränklich oder emotional leer",
+    "fr": "Vrai épuisement physique — Moins de 5 h de sommeil, fébrile ou saturé aujourd’hui"
   },
   {
     "id": "anticipatory_jitters",
     "en": "Classic 2-Hour Pre-Event Jitters — Feeling dread right before leaving even though you usually enjoy it once there",
-    "ko": "출발 2시간 전 예기 불안 — 막상 가면 괜찮은데 나가기 직전에만 유독 귀찮고 떨림"
+    "ko": "출발 2시간 전 예기 불안 — 막상 가면 괜찮은데 나가기 직전에만 유독 귀찮고 떨림",
+    "zh": "典型两小时前怯场——临出门前很想逃，但以往真到了现场其实都挺开心",
+    "ja": "直前2時間の尻込み — 行く前だけ憂鬱だが、行ってみると意外と楽しいタイプ",
+    "de": "Klassisches Start-Fieber — Unlust kurz vorher, obwohl es vor Ort meist schön wird",
+    "fr": "Trac classique H-2 — Appréhension avant de partir alors qu’une fois sur place tout va bien"
   },
   {
     "id": "all_or_nothing_stay",
     "en": "All-or-Nothing Stay Trap — Thinking \"If I go I must stay 4 hours until midnight\"",
-    "ko": "전부 아니면 전무 — \"한 번 가면 밤 12시까지 끝까지 있어야 한다\"는 압박감"
+    "ko": "전부 아니면 전무 — \"한 번 가면 밤 12시까지 끝까지 있어야 한다\"는 압박감",
+    "zh": "要么不去要么熬通宵——总以为“只要去了就必须撑满4小时到散场”",
+    "ja": "全か無かの罠 — 「行くなら深夜まで4時間フル滞在しなきゃ」と思い込む",
+    "de": "Alles-oder-nichts-Falle — Denken: „Wenn ich gehe, muss ich 4 Std. bleiben“",
+    "fr": "Piège du tout-ou-rien — Croire que venir oblige à rester 4 h jusqu’à la fin"
   },
   {
     "id": "elaborate_fake_excuse",
     "en": "Fake-Excuse Guilt — Inventing dramatic lies instead of a short, warm honest note",
-    "ko": "거짓 핑계 죄책감 — 짧고 솔직한 양해 대신 복잡한 거짓말을 지어내다 더 괴로움"
+    "ko": "거짓 핑계 죄책감 — 짧고 솔직한 양해 대신 복잡한 거짓말을 지어내다 더 괴로움",
+    "zh": "编假借口内疚——硬编戏剧化谎言，反而不敢发一条简短真诚的实话",
+    "ja": "嘘の言い訳への罪悪感 — 短い正直な一言より大げさな作り話を考えて苦しい",
+    "de": "Lügen-Schuld — Dramatische Ausreden erfinden statt knapp ehrlich zu bleiben",
+    "fr": "Culpabilité du faux prétexte — Inventer une grosse excuse au lieu d’un mot simple et vrai"
   },
   {
     "id": "last_minute_ghosting",
     "en": "Waiting Until 15 Min Before — Delaying the text out of guilt, which hurts hosts most",
-    "ko": "임박 통보 — 미안해서 미루다가 15분 전에야 연락해 오히려 더 미안해짐"
+    "ko": "임박 통보 — 미안해서 미루다가 15분 전에야 연락해 오히려 더 미안해짐",
+    "zh": "拖到开场前15分钟才说——因为内疚一直不敢发，反而最耽误组织者",
+    "ja": "15分前までの先延ばし — 罪悪感で連絡が遅れ、一番主催者を困らせてしまう",
+    "de": "Aufschieben bis 15 Min vorher — Aus Schuld warten, was Gastgeber am meisten trifft",
+    "fr": "Attendre 15 min avant — Retarder le SMS par culpabilité, ce qui pénalise l’hôte"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Truly Drained — Cancel Early & Warmly With a Concrete Replacement Date (Zero Fake Excuses)",
-    "koT": "진짜 방전 상태 — 거짓 핑계 없이 일찍·따뜻하게 양해를 구하고 대체 날짜를 먼저 제안하세요",
-    "enD": "When you are genuinely depleted, pushing through builds resentment. Friends rarely mind an honest early heads-up—what preserves trust is warmth, zero elaborate lies, and proposing a specific coffee/call next week.",
-    "koD": "진짜 체력이 바닥났을 때 억지로 가면 서로 피곤해집니다. 거짓말을 길게 늘어놓기보다 일찍 솔직하고 따뜻하게 알리고, 구체적인 다음 만남 날짜를 먼저 제안하면 신뢰가 오히려 단단해집니다.",
-    "enS": "\"Hey [Name], I’m completely wiped out today and wouldn’t be great company—I’m so sorry to miss tonight! Can I treat you to coffee next Thursday or Saturday to catch up properly?\"",
-    "koS": "\"[이름]아, 오늘 컨디션이 너무 떨어져서 도저히 제대로 함께하기 어려울 것 같아 미리 연락해. 정말 미안해! 다음 주 목요일이나 토요일에 내가 커피 살게, 그때 꼭 얼굴 보자!\"",
-    "enL": [
-      "Send the honest text as early as you know—never wait until 10 minutes before start time.",
-      "Skip dramatic fake excuses; \"running on empty today\" is warm, adult, and relatable.",
-      "Always include a concrete follow-up invite so the other person feels valued, not brushed off."
-    ],
-    "koL": [
-      "못 갈 것 같다면 10분 전까지 끌지 말고 결정되는 즉시 일찍 연락하세요.",
-      "복잡한 거짓말은 빼고 \"오늘 체력이 바닥나서\"처럼 담백하고 진솔하게 전하세요.",
-      "상대가 거절당했다고 느끼지 않도록 구체적인 다음 만남 제안 1줄을 꼭 덧붙이세요."
-    ]
+    "en": {
+      "T": "Truly Drained — Cancel Early & Warmly With a Concrete Replacement Date (Zero Fake Excuses)",
+      "D": "When you are genuinely depleted, pushing through builds resentment. Friends rarely mind an honest early heads-up—what preserves trust is warmth, zero elaborate lies, and proposing a specific coffee/call next week.",
+      "S": "\"Hey [Name], I’m completely wiped out today and wouldn’t be great company—I’m so sorry to miss tonight! Can I treat you to coffee next Thursday or Saturday to catch up properly?\"",
+      "L": [
+        "Send the honest text as early as you know—never wait until 10 minutes before start time.",
+        "Skip dramatic fake excuses; \"running on empty today\" is warm, adult, and relatable.",
+        "Always include a concrete follow-up invite so the other person feels valued, not brushed off."
+      ]
+    },
+    "ko": {
+      "T": "진짜 방전 상태 — 거짓 핑계 없이 일찍·따뜻하게 양해를 구하고 대체 날짜를 먼저 제안하세요",
+      "D": "진짜 체력이 바닥났을 때 억지로 가면 서로 피곤해집니다. 거짓말을 길게 늘어놓기보다 일찍 솔직하고 따뜻하게 알리고, 구체적인 다음 만남 날짜를 먼저 제안하면 신뢰가 오히려 단단해집니다.",
+      "S": "\"[이름]아, 오늘 컨디션이 너무 떨어져서 도저히 제대로 함께하기 어려울 것 같아 미리 연락해. 정말 미안해! 다음 주 목요일이나 토요일에 내가 커피 살게, 그때 꼭 얼굴 보자!\"",
+      "L": [
+        "못 갈 것 같다면 10분 전까지 끌지 말고 결정되는 즉시 일찍 연락하세요.",
+        "복잡한 거짓말은 빼고 \"오늘 체력이 바닥나서\"처럼 담백하고 진솔하게 전하세요.",
+        "상대가 거절당했다고 느끼지 않도록 구체적인 다음 만남 제안 1줄을 꼭 덧붙이세요."
+      ]
+    },
+    "zh": {
+      "T": "真实精力枯竭 — 趁早温和取消 + 主动提出具体替代约见日（不编假借口）",
+      "D": "真透支时硬撑只会攒怨气。朋友很少介意提前收到真诚说明——守住信任的关键在于态度温暖、不编复杂谎言，并主动提议下周具体某天喝咖啡或通话。",
+      "S": "“抱歉呀 [名字]！我今天整个人电量彻底耗干了，去了一定迷糊状态不好，实在很可惜今晚缺席！下周四或周六我请你喝咖啡补聊好不好？”",
+      "L": [
+        "一旦确定撑不住就尽早发消息，千万别拖到开场前10分钟。",
+        "省掉夸张借口；“今天实在精力见底”既真实又温和拉近距离。",
+        "一定附带具体的下次邀约日，让对方感到你很重视这段关系而不是敷衍推脱。"
+      ]
+    },
+    "ja": {
+      "T": "本当に消耗状態 — 嘘なしで早めに温かく断り「具体的な代替案」を添える",
+      "D": "完全に限界のときに無理して参加すると不満しか残りません。正直で早めの連絡に加え、具体的な別日を提案すれば信頼は揺らぎません。",
+      "S": "「〇〇ごめん、今日体力が本当に底をついていて全然良い時間になれなさそう…今夜は本当に残念だけどお休みさせて！来週木曜か土曜にお茶ご馳走させてくれない？」",
+      "L": [
+        "無理だと分かった時点で即連絡（開始10分前まで引き延ばさない）。",
+        "作り話は不要。「今日はエネルギー切れで」のほうが誠実で大人らしい。",
+        "「来週の〇日」と具体的な代案をセットにして、相手を大切に思う気持ちを伝える。"
+      ]
+    },
+    "de": {
+      "T": "Echt erschöpft — Früh & herzlich mit konkretem Ersatztermin absagen (keine Ausreden)",
+      "D": "Wer völlig leer hingeht, sammelt nur Groll. Freunde verzeihen frühe, ehrliche Absagen leicht – Vertrauen bleibt durch Wärme und ein konkretes neues Datum.",
+      "S": "„Hey [Name], ich bin heute komplett platt und wäre keine gute Gesellschaft – tut mir so leid für heute Abend! Darf ich dich nächste Woche Donnerstag oder Samstag zum Kaffee einladen?“",
+      "L": [
+        "Ehrlich schreiben, sobald du es merkst – nie erst 10 Minuten vor Start.",
+        "Große Ausreden weglassen; „heute komplett leer“ ist warm und erwachsen.",
+        "Immer einen konkreten Folgetermin vorschlagen, damit Wertschätzung spürbar bleibt."
+      ]
+    },
+    "fr": {
+      "T": "Vraiment à plat — Annulez tôt avec chaleur et une date précise de remplacement",
+      "D": "Se forcer à bout de souffle nourrit la rancœur. Un mot honnête envoyé tôt ne vexe pas si vous montrez de l’affection et proposez un vrai créneau la semaine suivante.",
+      "S": "« Coucou [Prénom], je suis complètement vidé(e) aujourd’hui et je ne serais pas en état de profiter — pardon de manquer ce soir ! Je t’invite au café jeudi ou samedi prochain ? »",
+      "L": [
+        "Prévenez dès que vous le savez — jamais à 10 minutes de l’heure.",
+        "Évitez les romans mensongers : « je suis à plat aujourd’hui » sonne juste et humain.",
+        "Proposez toujours une vraie option de rattrapage pour montrer que l’autre compte."
+      ]
+    }
   },
   "mid": {
-    "enT": "Anticipatory Jitters — Try the 45-Minute Cameo Option (Permission to Leave Early!)",
-    "koT": "예기 불안 구간 — \"45분만 반갑게 들르고 먼저 나오기\" 카메오 전략을 써 보세요",
-    "enD": "Behavioral activation shows pre-event dread peaks 90 minutes before arriving and usually drops within 15 minutes of walking in. Giving yourself explicit permission to stay just 45 minutes removes the trapped feeling.",
-    "koD": "행동활성화 연구에 따르면 모임 전 불안은 출발 90분 전에 정점을 찍고 도착 후 15분이면 대부분 가라앉습니다. \"45분만 인사하고 먼저 나온다\"고 미리 정하면 압박감이 사라집니다.",
-    "enS": "\"So excited to see you tonight! Quick heads-up I have an early morning tomorrow, so I’ll drop by for the first hour to say hi and celebrate!\"",
-    "koS": "\"오늘 너무 기대돼! 내일 아침 일정이 있어서 초반 1시간 정도 반갑게 얼굴 보고 먼저 들어갈 것 같아—이따 보자!\"",
-    "enL": [
-      "Text your early-exit heads-up BEFORE arriving so leaving at minute 45 feels effortless.",
-      "Arrive with 1 friendly question ready to skip awkward openings.",
-      "Re-check your mood at minute 30: stay if energized, leave proudly at 45 if ready."
-    ],
-    "koL": [
-      "도착 전에 \"초반 1시간만 들른다\"고 미리 알리면 45분 뒤 일어설 때 눈치가 전혀 안 보입니다.",
-      "어색한 첫 5분을 넘길 가벼운 안부 질문 1개만 챙겨 가세요.",
-      "30분 뒤 즐겁다면 더 있고, 피곤하면 약속대로 45분에 당당히 귀가하세요."
-    ]
+    "en": {
+      "T": "Anticipatory Jitters — Try the 45-Minute Cameo Option (Permission to Leave Early!)",
+      "D": "Behavioral activation shows pre-event dread peaks 90 minutes before arriving and usually drops within 15 minutes of walking in. Giving yourself explicit permission to stay just 45 minutes removes the trapped feeling.",
+      "S": "\"So excited to see you tonight! Quick heads-up I have an early morning tomorrow, so I’ll drop by for the first hour to say hi and celebrate!\"",
+      "L": [
+        "Text your early-exit heads-up BEFORE arriving so leaving at minute 45 feels effortless.",
+        "Arrive with 1 friendly question ready to skip awkward openings.",
+        "Re-check your mood at minute 30: stay if energized, leave proudly at 45 if ready."
+      ]
+    },
+    "ko": {
+      "T": "예기 불안 구간 — \"45분만 반갑게 들르고 먼저 나오기\" 카메오 전략을 써 보세요",
+      "D": "행동활성화 연구에 따르면 모임 전 불안은 출발 90분 전에 정점을 찍고 도착 후 15분이면 대부분 가라앉습니다. \"45분만 인사하고 먼저 나온다\"고 미리 정하면 압박감이 사라집니다.",
+      "S": "\"오늘 너무 기대돼! 내일 아침 일정이 있어서 초반 1시간 정도 반갑게 얼굴 보고 먼저 들어갈 것 같아—이따 보자!\"",
+      "L": [
+        "도착 전에 \"초반 1시간만 들른다\"고 미리 알리면 45분 뒤 일어설 때 눈치가 전혀 안 보입니다.",
+        "어색한 첫 5분을 넘길 가벼운 안부 질문 1개만 챙겨 가세요.",
+        "30분 뒤 즐겁다면 더 있고, 피곤하면 약속대로 45분에 당당히 귀가하세요."
+      ]
+    },
+    "zh": {
+      "T": "常规临门怯场 — 试试「只露面45分钟」轻盈选项（先给自己准许早退！）",
+      "D": "行为激活研究表明，去聚会前的紧张往往在开场前90分钟达到顶峰，进门15分钟后就会回落。提前允许自己只待45分钟，就能瞬间拿掉“被困住”的压迫感。",
+      "S": "“今晚好开心能见你们！提前打声招呼我明早得早起，所以先过去露个面聊第一个小时哈！”",
+      "L": [
+        "出门前先发“我明早有事只聊前面一小会儿”，到45分钟退场时毫不尴尬。",
+        "心里先备好1个轻巧问候问题，丝滑跳过开场寒暄卡顿。",
+        "第30分钟感受一下状态：越聊越精神就多待，想走了就踏实满45分钟离开。"
+      ]
+    },
+    "ja": {
+      "T": "直前の尻込みモード — 「45分だけ顔出しプラン」を試す（早帰りOK許可！）",
+      "D": "行動活性化研究では、行く前の不安は出発90分前がピークで現地に着いて15分で下がることが多いと知られています。「45分で帰っていい」と決めれば閉塞感が消えます。",
+      "S": "「今日会えるの楽しみ！明日の朝ちょっと早いから最初の45分〜1時間だけ顔出すね！」",
+      "L": [
+        "到着前に「今日は早めに抜けるね」と先送りしておけば45分でスッと帰れる。",
+        "最初の気まずさを越えるための質問ネタを1つだけ頭に用意して入る。",
+        "30分時点で気分を再点検：楽しければ延長、疲れていたら誇らしく45分で帰宅。"
+      ]
+    },
+    "de": {
+      "T": "Anlauf-Lampenfieber — Die „45-Minuten-Stippvisite“ wählen (früh gehen erlaubt!)",
+      "D": "Vorfreude-Unruhe gipfelt 90 Min vor Start und fällt oft 15 Min nach Ankunft ab. Die explizite Erlaubnis, nach 45 Min zu gehen, nimmt das Eingesperrt-Gefühl.",
+      "S": "„Freu mich sehr auf euch heute Abend! Kurze Info vorab: Ich muss morgen früh raus und schaue für die erste dreiviertel Stunde kurz rein!“",
+      "L": [
+        "Die frühe Verabschiedung VORHER per Text ankündigen – dann ist Gehen leicht.",
+        "Mit einer freundlichen Frage im Kopf ankommen.",
+        "Nach 30 Min checken: bei Energie bleiben, sonst zufrieden nach 45 Min heim."
+      ]
+    },
+    "fr": {
+      "T": "Trac d’avant-départ — Tentez l’option « passage de 45 minutes » (droit de partir tôt !)",
+      "D": "L’appréhension culmine 90 min avant et chute souvent 15 min après l’arrivée. S’autoriser d’avance un passage de 45 min enlève tout sentiment d’être piégé.",
+      "S": "« Trop content(e) de vous voir ce soir ! Petit mot d’avance, j’ai un réveil tôt demain donc je passe juste la première heure pour trinquons et papoter ! »",
+      "L": [
+        "Annoncez votre départ anticipé AVANT d’arriver pour partir sans effort à T+45 min.",
+        "Arrivez avec une question simple en tête pour briser la glace.",
+        "Faites un point à 30 min : si ça vous porte, restez ; sinon, partez fier à 45 min."
+      ]
+    }
   },
   "high": {
-    "enT": "Steady Social Margin — Enjoy Connection at Your Own Pace",
-    "koT": "충분한 사교 여유 — 편안한 페이스로 만남을 즐기실 상태입니다",
-    "enD": "Your energy and boundaries are aligned for a relaxed gathering.",
-    "koD": "에너지와 경계가 잘 맞아 편안하게 교류할 수 있는 좋은 컨디션입니다.",
-    "enS": "\"Showing up lightly beats forcing perfection.\"",
-    "koS": "\"완벽하게 어울리려 애쓰지 않고 가볍게 함께하는 것만으로 충분하다.\"",
-    "enL": [
-      "Take a 3-minute quiet breather outside if noise climbs.",
-      "Focus on 1–2 genuine conversations over working the whole room.",
-      "Leave while you still feel good."
-    ],
-    "koL": [
-      "공간이 시끄러우면 잠깐 3분 바깥 공기를 쐬고 들어오세요.",
-      "모두와 친해지려 하기보다 1~2명과 깊은 대화를 나눠 보세요.",
-      "기분이 가장 좋을 때 기분 좋게 마무리하고 귀가하세요."
-    ]
+    "en": {
+      "T": "Steady Social Margin — Enjoy Connection at Your Own Pace",
+      "D": "Your energy and boundaries are aligned for a relaxed gathering.",
+      "S": "\"Showing up lightly beats forcing perfection.\"",
+      "L": [
+        "Take a 3-minute quiet breather outside if noise climbs.",
+        "Focus on 1–2 genuine conversations over working the whole room.",
+        "Leave while you still feel good."
+      ]
+    },
+    "ko": {
+      "T": "충분한 사교 여유 — 편안한 페이스로 만남을 즐기실 상태입니다",
+      "D": "에너지와 경계가 잘 맞아 편안하게 교류할 수 있는 좋은 컨디션입니다.",
+      "S": "\"완벽하게 어울리려 애쓰지 않고 가볍게 함께하는 것만으로 충분하다.\"",
+      "L": [
+        "공간이 시끄러우면 잠깐 3분 바깥 공기를 쐬고 들어오세요.",
+        "모두와 친해지려 하기보다 1~2명과 깊은 대화를 나눠 보세요.",
+        "기분이 가장 좋을 때 기분 좋게 마무리하고 귀가하세요."
+      ]
+    },
+    "zh": {
+      "T": "社交余量稳定 — 按自己的节奏自在享受相聚",
+      "D": "你的精力和边界都很稳当，放松去享受轻松的聚会吧。",
+      "S": "“轻装到场，远胜过硬撑完美表现。”",
+      "L": [
+        "现场有点吵的话随时出去吸3分钟安静空气。",
+        "专注1–2段真诚舒心的深聊，不必满场社交。",
+        "趁兴致还好的时候体面告别回家。"
+      ]
+    },
+    "ja": {
+      "T": "社交マージン安定 — 自分のペースで心地よく楽しむ",
+      "D": "エネルギーと境界線のバランスが良好です。肩の力を抜いてどうぞ。",
+      "S": "「完璧に振る舞うより、軽やかに顔を出せるほうがずっと良い。」",
+      "L": [
+        "会場が賑やかすぎたら3分だけ外で深呼吸する。",
+        "全員と話すより1〜2人との心地よい会話に集中する。",
+        "まだ楽しいと思える余力のあるうちに切り上げる。"
+      ]
+    },
+    "de": {
+      "T": "Stabile Sozial-Reserve — Begegnungen im eigenen Tempo genießen",
+      "D": "Energie und Grenzen sind gut im Einklang.",
+      "S": "„Locker aufzutauchen schlägt verkrampfte Perfektion.“",
+      "L": [
+        "Bei hohem Lärmpegel 3 Min kurz an die frische Luft gehen.",
+        "Auf 1–2 echte Gespräche statt den ganzen Raum konzentrieren.",
+        "Gehen, solange die Stimmung angenehm ist."
+      ]
+    },
+    "fr": {
+      "T": "Marge sociale stable — Savourez la rencontre à votre rythme",
+      "D": "Énergie et limites sont bien alignées pour passer un bon moment.",
+      "S": "« Venir léger vaut mieux que forcer la perfection. »",
+      "L": [
+        "Prenez 3 minutes d’air calme dehors si le bruit monte.",
+        "Privilégiez 1 à 2 vraies discussions plutôt que tout le salon.",
+        "Partez pendant que vous êtes encore bien."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_event_rsvp_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "social-event-cancel-guilt-script",
-        filename: 'dopabrain-social-event-cancel-guilt-script-card.png',
-        badge: "SOCIAL CALM • PRE-EVENT DREAD & HONEST RSVP CALIBRATION KIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-social-event-cancel-guilt-script-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#f97316",
         accent2: "#ec4899"
       });

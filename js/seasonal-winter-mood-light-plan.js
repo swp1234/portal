@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "겨울철 무기력·일조량 부족 아침 빛 & 활력 루틴 플래너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "冬季日照不足与晨光情绪节律规划 | DopaBrain",
-    "heroTitle": "冬季日照不足与晨光情绪节律规划",
-    "heroLead": "排查5大冬季光照缺口，建立阴天也能保持清醒与活力的晨间采光习惯。",
-    "back": "← Wellness Lab"
+    "title": "冬季与少日照季昼夜节律光照提神计划 | DopaBrain",
+    "heroTitle": "冬季与少日照季昼夜节律光照情绪计划",
+    "heroLead": "天短阴沉时一早醒不来、下午四点天黑就想昏睡还总想吃高碳水？在本地梳理5大冬季光照缺口，设置起床后1小时户外日光或亮窗补光锚点。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "天黑得早、阴冷少光的时候总觉得浑身发懒、嗜碳水、早起极度困难？在本地排查5大冬季昼夜节律光照缺口，搭好早间日光与午间节律补光计划。",
+    "kicker": "冬季低落应对 • 昼夜节律光照提神方案",
+    "chip1": "5大日照缺口",
+    "chip2": "晨间光照锚点",
+    "step1Badge": "第 1 步 • 检视近期少日照与冬季低能量信号（1 = 稳定，5 = 犯困发沉）",
+    "step1Title": "暗沉短日照季节的哪些习惯正在拉低你的白日精力？",
+    "step1Sub": "全部评估与晨间户外小计划只存在当前浏览器本地，绝无泄露。",
+    "inputLabel": "选填：我明早起床后15分钟到户外或坐在亮窗边的具体小动作（100%本地）：",
+    "ctaBtn": "生成我的冬季光照与情绪提振计划",
+    "resultBadge": "第 2 步 • 你的少日照季昼夜节律提振方案",
+    "noteTitle": "我的每日晨间采光锚点",
+    "meterLabel": "昼夜光节律对齐度",
+    "scriptTitle": "接纳冬季慢节拍的温柔视角重塑",
+    "stepsTitle": "应对阴冷短昼日的3个循证光照节律招式",
+    "stickyTitle": "想在冬日工作时搭配壁炉炉火或轻雨白噪音陪伴专注吗？",
+    "stickySub": "打开免费温暖声景与白噪音混音器",
+    "stickyBtn": "温暖声音 →"
   },
   "ja": {
-    "title": "冬の日照不足＆朝の光サーカディアン設計 | DopaBrain",
-    "heroTitle": "冬の日照不足＆朝の光サーカディアン設計",
-    "heroLead": "短い日照の5つのリズム乱れを整え、曇りの朝でも活力を守る光習慣を設計。",
-    "back": "← Wellness Lab"
+    "title": "冬の低日照・季節性気分落ち込み対策「朝の光」リズム計画 | DopaBrain",
+    "heroTitle": "冬の低日照 体内時計＆気分リセット計画",
+    "heroLead": "日照時間が短い季節にだるさや朝のだる重さが続く？5つの冬の光不足トリガーをローカル診断し、起床60分以内の屋外光と温かい社会的リズムを整えます。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "日が短く曇りがちになると、朝起きられない・炭水化物が止まらない・夕方16時に眠気が来ませんか？5つの冬の日照ギャップをローカル点検し現実的な朝の光ルーティンを設計。",
+    "kicker": "冬のエネルギー対策 • サーカディアン光ルーティン",
+    "chip1": "5つの日照ギャップ",
+    "chip2": "朝の光ルーティン",
+    "step1Badge": "STEP 1 • 冬・低日照シーズンのエネルギー低下サインを確認（1 = 安定、5 = だるい）",
+    "step1Title": "日が短い季節のどの習慣が一番日中の元気を奪っていますか？",
+    "step1Sub": "回答や計画メモはお使いのブラウザ内のみで処理されます。",
+    "inputLabel": "任意：明朝から始める15分の屋外または明るい窓際アンカー（100%ローカル）：",
+    "ctaBtn": "冬の光＆気分リズムプランを作る",
+    "resultBadge": "STEP 2 • 低日照シーズンの体内時計ブースト計画",
+    "noteTitle": "毎日の朝の光アンカー",
+    "meterLabel": "サーカディアン光同調度",
+    "scriptTitle": "冬のペースを受け入れる優しいリフレーミング",
+    "stepsTitle": "日照の少ない季節を乗り切る研究ベースの3ステップ",
+    "stickyTitle": "冬の集中時間に心地よい焚き火や雨音を流しませんか？",
+    "stickySub": "無料の心地よい環境音・ホワイトノイズを開く",
+    "stickyBtn": "環境音を再生 →"
   },
   "es": {
     "title": "Plan de Luz Matinal y Ánimo en Invierno | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Winterstimmung- & Morgenlicht-Planer | DopaBrain",
-    "heroTitle": "Winterstimmung- & Morgenlicht-Planer",
-    "heroLead": "Prüfe 5 Tageslicht-Lücken im Winter und baue eine belebende Morgenlicht-Routine auf.",
-    "back": "← Wellness Lab"
+    "title": "Winter-Tief & wenig Sonne: Morgenlicht-Plan | DopaBrain",
+    "heroTitle": "Winter-Stimmung & Morgenlicht-Plan bei wenig Sonne",
+    "heroLead": "Graue Tage machen antriebslos und um 16 Uhr müde? Analysiere 5 Winter-Lücken lokal und verankere realistisches Morgenlicht samt Tagesrhythmus.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Wenn die Tage kurz und grau werden: träge, Heißhunger auf Kohlenhydrate und kaum aus dem Bett? Prüfe 5 Winter-Lichtlücken lokal für eine klare Morgenlicht-Routine.",
+    "kicker": "WINTER-ENERGIE • ZIRKADIANE LICHTROUTINE",
+    "chip1": "5 Lichtlücken",
+    "chip2": "Morgenlicht-Plan",
+    "step1Badge": "SCHRITT 1 • WINTER-ENERGIE PRÜFEN (1 = STABIL, 5 = SCHLAPP)",
+    "step1Title": "Welche Gewohnheiten der dunklen Monate drücken deine Tageskraft?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Mein fester 15-Min-Anker draußen oder am hellen Fenster (100 % lokal):",
+    "ctaBtn": "Meinen Winterlicht-Plan bauen",
+    "resultBadge": "SCHRITT 2 • DEIN ZIRKADIANER WINTER-BOOST-PLAN",
+    "noteTitle": "Mein täglicher Morgenlicht-Anker",
+    "meterLabel": "Zirkadiane Licht-Ausrichtung",
+    "scriptTitle": "Entspannter Winter-Rhythmus-Satz",
+    "stepsTitle": "3 erforschte Strategien für kurze, dunkle Tage",
+    "stickyTitle": "Gemütliches Kamin- oder Regenrauschen für den Winterfokus?",
+    "stickySub": "Kostenlosen Sound-Mixer öffnen",
+    "stickyBtn": "Gemütliche Sounds →"
   },
   "fr": {
-    "title": "Plan Lumière Matinale & Moral d’Hiver | DopaBrain",
-    "heroTitle": "Plan Lumière Matinale & Moral d’Hiver",
-    "heroLead": "Repérez 5 manques de lumière hivernaux et créez un rituel circadien énergisant.",
-    "back": "← Wellness Lab"
+    "title": "Hiver & Manque de Lumière : Plan Rythme et Moral | DopaBrain",
+    "heroTitle": "Plan Lumière & Moral pour l’Hiver et les Jours Courts",
+    "heroLead": "Les journées sombres cassent votre élan dès 16 h ? Auditez 5 habitudes hivernales en local et recalez votre horloge interne dès le matin.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Fatigue, envies de glucides et réveil difficile quand les jours raccourcissent ? Auditez 5 déficits de lumière en local et bâtissez une routine matinale lumineuse.",
+    "kicker": "BAISSE HIVERNALE • ROUTINE LUMIÈRE CIRCADIENNE",
+    "chip1": "5 déficits lumière",
+    "chip2": "Plan lumière matin",
+    "step1Badge": "ÉTAPE 1 • MESURER L’IMPACT DES JOURS COURTS (1 = STABLE, 5 = RALENTI)",
+    "step1Title": "Quelles habitudes de saison sombre freinent votre énergie ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Mon ancrage concret de 15 min dehors ou près d’une fenêtre (100 % local) :",
+    "ctaBtn": "Créer mon plan lumière d’hiver",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE CIRCADIEN BASSE LUMINOSITÉ",
+    "noteTitle": "Mon ancrage lumière du matin",
+    "meterLabel": "Alignement lumière circadien",
+    "scriptTitle": "Recadrage doux pour respecter le rythme hivernal",
+    "stepsTitle": "3 gestes validés pour traverser les journées courtes et grises",
+    "stickyTitle": "Envie d’un feu de cheminée doux ou d’une pluie calme pour travailler l’hiver ?",
+    "stickySub": "Ouvrir le mixeur d’Ambiances & Bruit Blanc gratuit",
+    "stickyBtn": "Sons cosy →"
   },
   "ru": {
     "title": "План утреннего света для зимнего тонуса | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "dark_wakeups",
     "en": "Pitch-Dark Wakeups — Rolling out of bed in dim light with zero bright cues until noon",
-    "ko": "어두운 기상 — 정오가 될 때까지 흐릿한 실내등 아래서만 지냄"
+    "ko": "어두운 기상 — 정오가 될 때까지 흐릿한 실내등 아래서만 지냄",
+    "zh": "摸黑起床无亮光——在昏暗室内起床直到中午都没见过像样的强光信号",
+    "ja": "真っ暗な目覚め — 昼頃まで強い光を見ないまま薄暗い室内で過ごしてしまう",
+    "de": "Dunkles Aufwachen — Im Halbdunkel aufstehen ohne helles Licht bis mittags",
+    "fr": "Réveil dans le noir — Rester en lumière tamisée jusqu’à midi sans vrai signal lumineux"
   },
   {
     "id": "indoor_all_day",
     "en": "Zero Outdoor Sky Time — Working indoors from sunrise to sunset without stepping outside",
-    "ko": "야외 자연광 0분 — 출근부터 퇴근까지 실내에만 있어 하늘 빛을 못 봄"
+    "ko": "야외 자연광 0분 — 출근부터 퇴근까지 실내에만 있어 하늘 빛을 못 봄",
+    "zh": "全天憋在室内零天光——从日出到天黑一直在室内，一整天没迈出户外看天",
+    "ja": "終日インドア生活 — 日の出から日没まで室内だけで一度も空の下に出ていない",
+    "de": "Ganztags drinnen — Von Sonnenauf- bis Untergang keinen Schritt ins Freie",
+    "fr": "Intérieur toute la journée — Du lever au coucher du soleil sans sortir voir le ciel"
   },
   {
     "id": "hibernation_sleep",
     "en": "Weekend Oversleep Drift — Sleeping 2–3 hours later on weekends, worsening Monday fog",
-    "ko": "주말 과수면 밀림 — 주말마다 2~3시간 늦게 일어나 월요일 멍함이 심해짐"
+    "ko": "주말 과수면 밀림 — 주말마다 2~3시간 늦게 일어나 월요일 멍함이 심해짐",
+    "zh": "周末暴睡越睡越晕——周末多睡2–3小时，把周一早晨直接变成昏沉时差",
+    "ja": "週末の寝だめ時差ボケ — 土日に2〜3時間遅く起きて月曜のだるさを悪化させる",
+    "de": "Wochenend-Verschiebung — Am Wochenende 2–3 Std. länger schlafen mit Montags-Nebel",
+    "fr": "Décalage du week-end — Dormir 2 à 3 h plus tard le week-end et subir le brouillard du lundi"
   },
   {
     "id": "cozy_isolation",
     "en": "Winter Social Hibernation — Canceling plans because cold dark evenings make leaving home hard",
-    "ko": "겨울 사회적 동면 — 춥고 어두워 약속을 다 미루고 집에만 머무름"
+    "ko": "겨울 사회적 동면 — 춥고 어두워 약속을 다 미루고 집에만 머무름",
+    "zh": "冬日猫冬孤立——天一冷天一黑就取消所有外出见面，宅着宅着情绪往下掉",
+    "ja": "冬の引きこもり孤立 — 寒くて暗い夜を理由に人との予定を全部断り孤立していく",
+    "de": "Winter-Isolation — Abends wegen Kälte und Dunkelheit alle Treffen absagen",
+    "fr": "Repli d’hiver — Annuler toutes les sorties à cause du froid et de la nuit précoce"
   },
   {
     "id": "afternoon_slump",
     "en": "4 PM Sunset Crash — Feeling like bedtime at 5 PM as soon as the sky turns dark",
-    "ko": "오후 5시 방전 — 해가 일찍 지면 오후 5시부터 밤처럼 에너지가 뚝 떨어짐"
+    "ko": "오후 5시 방전 — 해가 일찍 지면 오후 5시부터 밤처럼 에너지가 뚝 떨어짐",
+    "zh": "下午四点天黑断电——刚到傍晚五点天一暗就觉得像深夜该睡觉一样犯困",
+    "ja": "16時日没の失速 — 外が暗くなった途端、夕方17時なのに深夜のような眠気が来る",
+    "de": "16-Uhr-Einbruch — Sobald es dunkel wird, fühlt sich 17 Uhr wie Schlafenszeit an",
+    "fr": "Coup de barre à 16 h — Dès que le ciel noircit, avoir envie de dormir dès 17 h"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Deep Winter Circadian Drift — Anchor Bright Morning Light Within 60 Min of Waking",
-    "koT": "겨울철 리듬 저하 심함 — 기상 1시간 이내 \"밝은 아침 빛\"을 최우선 앵커로 세팅하세요",
-    "enD": "Even an overcast winter sky delivers 5,000–10,000 lux outdoors—over 10× brighter than typical indoor bulbs (~300 lux). Morning light triggers an immediate cortisol-awakening pulse and sets your melatonin timer 14–16 hours later.",
-    "koD": "흐린 겨울 하늘이라도 야외 조도는 5,000~10,000럭스로 일반 실내 조명(300럭스)보다 10배 이상 밝습니다. 기상 1시간 이내 야외 빛 15분만 쬐어도 낮 활력과 밤 숙면 리듬이 뚜렷하게 살아납니다.",
-    "enS": "\"My body isn’t lazy in winter—it’s simply hungry for morning brightness and warm rhythm.\"",
-    "koS": "\"겨울에 처지는 건 게을러서가 아니라 내 생체시계가 아침 햇빛과 따뜻한 리듬을 원하고 있기 때문이야.\"",
-    "enL": [
-      "Step outdoors for 15–20 minutes within an hour of waking (even under clouds) or sit directly beside a bright window.",
-      "Turn on crisp bright overhead/task lights until 2 PM, then shift to warm cozy lamps after sunset.",
-      "Schedule one warm daytime social anchor (lunch walk or coffee) so dark evenings do not isolate you."
-    ],
-    "koL": [
-      "흐린 날이라도 기상 1시간 이내에 15~20분 밖을 걷거나 밝은 창가 바로 옆에 앉으세요.",
-      "오후 2시까지는 실내를 밝게 유지하고 해가 진 뒤에는 따뜻한 간접등으로 전환하세요.",
-      "저녁 외출이 부담스러운 겨울에는 낮 점심 산책이나 커피 약속 1개를 의도적으로 넣으세요."
-    ]
+    "en": {
+      "T": "Deep Winter Circadian Drift — Anchor Bright Morning Light Within 60 Min of Waking",
+      "D": "Even an overcast winter sky delivers 5,000–10,000 lux outdoors—over 10× brighter than typical indoor bulbs (~300 lux). Morning light triggers an immediate cortisol-awakening pulse and sets your melatonin timer 14–16 hours later.",
+      "S": "\"My body isn’t lazy in winter—it’s simply hungry for morning brightness and warm rhythm.\"",
+      "L": [
+        "Step outdoors for 15–20 minutes within an hour of waking (even under clouds) or sit directly beside a bright window.",
+        "Turn on crisp bright overhead/task lights until 2 PM, then shift to warm cozy lamps after sunset.",
+        "Schedule one warm daytime social anchor (lunch walk or coffee) so dark evenings do not isolate you."
+      ]
+    },
+    "ko": {
+      "T": "겨울철 리듬 저하 심함 — 기상 1시간 이내 \"밝은 아침 빛\"을 최우선 앵커로 세팅하세요",
+      "D": "흐린 겨울 하늘이라도 야외 조도는 5,000~10,000럭스로 일반 실내 조명(300럭스)보다 10배 이상 밝습니다. 기상 1시간 이내 야외 빛 15분만 쬐어도 낮 활력과 밤 숙면 리듬이 뚜렷하게 살아납니다.",
+      "S": "\"겨울에 처지는 건 게을러서가 아니라 내 생체시계가 아침 햇빛과 따뜻한 리듬을 원하고 있기 때문이야.\"",
+      "L": [
+        "흐린 날이라도 기상 1시간 이내에 15~20분 밖을 걷거나 밝은 창가 바로 옆에 앉으세요.",
+        "오후 2시까지는 실내를 밝게 유지하고 해가 진 뒤에는 따뜻한 간접등으로 전환하세요.",
+        "저녁 외출이 부담스러운 겨울에는 낮 점심 산책이나 커피 약속 1개를 의도적으로 넣으세요."
+      ]
+    },
+    "zh": {
+      "T": "显著冬季节律漂移 — 醒后60分钟内立即接收晨间明亮自然光",
+      "D": "即便冬季大阴天，户外自然光也高达 5,000–10,000 勒克斯——比普通室内灯光（~300勒克斯）亮10倍以上！晨间照光能立刻触发唤醒皮质醇脉冲，并替今晚14–16小时后的褪黑素定时。",
+      "S": "“冬天身体不是变懒了，只是特别渴望清晨的亮光和温暖规律的节奏。”",
+      "L": [
+        "醒后1小时内到户外待15–20分钟（就算阴天云层厚也完全有效！）或者紧挨着大亮窗边坐下喝水。",
+        "下午2点前放心开亮堂偏清爽的室内工作灯，日落后再切回柔和暖色小夜灯。",
+        "每周故意把一次见朋友约在白天（午休散步或上午喝杯热咖啡），避免天黑让人越宅越孤单。"
+      ]
+    },
+    "ja": {
+      "T": "冬の体内時計ズレ強 — 起床60分以内に「屋外の朝の光」をしっかり浴びる",
+      "D": "冬の曇り空でも屋外には5,000〜10,000ルクスの光量があり、室内照明（約300ルクス）の10倍以上です。朝の光が覚醒のコルチゾールを立ち上げ、14〜16時間後の夜メラトニンタイマーをセットします。",
+      "S": "「冬に身体が重いのは怠けじゃない——ただ朝の明るさと温かなリズムを求めているだけ。」",
+      "L": [
+        "起床から1時間以内に15〜20分外に出る（曇りの日でも絶大な効果があります）か、明るい窓際すぐ横に座る。",
+        "14時までは室内の明るい作業照明をしっかり点け、日没後に暖かい間接照明へ切り替える。",
+        "寒い夜に孤立しないよう、ランチ散歩や昼のコーヒーなど「日中のお誘い」を意識的に入れる。"
+      ]
+    },
+    "de": {
+      "T": "Deutliche Winter-Drift — Binnen 60 Min nach dem Aufwachen helles Morgenlicht tanken",
+      "D": "Selbst ein grauer Winterhimmel liefert draußen 5.000–10.000 Lux – über 10× heller als Innenlampen (~300 Lux). Morgenlicht setzt den wachen Puls und den Melatonin-Timer 14–16 Std. später.",
+      "S": "„Mein Körper ist im Winter nicht faul – er hungert schlicht nach Morgenlicht und warmem Rhythmus.“",
+      "L": [
+        "Innerhalb einer Stunde nach dem Aufwachen 15–20 Min rausgehen (auch bei Wolken!) oder direkt ans helle Fenster setzen.",
+        "Bis 14 Uhr klares helles Arbeitslicht nutzen, nach Sonnenuntergang auf warme Lampen wechseln.",
+        "Einen sozialen Kontakt bewusst auf den Tag legen (Mittags-Spaziergang oder Kaffee), damit dunkle Abende nicht isolieren."
+      ]
+    },
+    "fr": {
+      "T": "Forte dérive hivernale — Prenez une vive lumière matinale dans les 60 min après le réveil",
+      "D": "Même un ciel couvert d’hiver offre 5 000 à 10 000 lux dehors — soit 10× plus que les ampoules d’intérieur (~300 lux). La lumière du matin déclenche l’éveil et règle la mélatonine 14–16 h plus tard.",
+      "S": "« Mon corps n’est pas paresseux en hiver — il a juste faim de lumière matinale et de rythme chaleureux. »",
+      "L": [
+        "Sortez 15–20 min dans l’heure suivant le réveil (même sous les nuages) ou installez-vous juste devant une fenêtre lumineuse.",
+        "Gardez un éclairage vif jusqu’à 14 h puis passez aux lampes chaudes après le coucher du soleil.",
+        "Planifiez un moment social de jour (marche de midi ou café) pour ne pas vous isoler le soir."
+      ]
+    }
   },
   "mid": {
-    "enT": "Mild Seasonal Dip — Protect Morning Light & Midday Movement",
-    "koT": "가벼운 계절 저하 — 오전 자연광과 점심 10분 걷기만 지켜도 활기가 돌아옵니다",
-    "enD": "You handle shorter days reasonably well; pairing midday outdoor light with steady wake times prevents the late-afternoon slump.",
-    "koD": "짧은 해에도 비교적 잘 적응하고 있습니다. 점심시간 10분 야외 산책과 주말 기상 시각 유지(±1시간 이내)만 챙기면 오후 방전을 막을 수 있습니다.",
-    "enS": "\"Ten minutes of winter sky at lunch keeps my whole afternoon brighter.\"",
-    "koS": "\"점심때 10분 겨울 하늘을 보는 것만으로 오후 전체가 훨씬 맑아진다.\"",
-    "enL": [
-      "Keep wake time within 60 minutes on weekends to avoid winter social jet lag.",
-      "Take a brisk 10-minute outdoor loop right around solar noon.",
-      "Create one cozy evening ritual (warm tea, music, blanket) you genuinely enjoy."
-    ],
-    "koL": [
-      "주말 기상 시각을 평일 대비 1시간 이내로 유지해 월요일 시차 피로를 막으세요.",
-      "해가 가장 높은 점심 무렵 10분 야외 산책을 고정 루틴으로 두세요.",
-      "따뜻한 차·음악·조명처럼 어두운 겨울 저녁을 즐기는 나만의 코지 의식을 만드세요."
-    ]
+    "en": {
+      "T": "Mild Seasonal Dip — Protect Morning Light & Midday Movement",
+      "D": "You handle shorter days reasonably well; pairing midday outdoor light with steady wake times prevents the late-afternoon slump.",
+      "S": "\"Ten minutes of winter sky at lunch keeps my whole afternoon brighter.\"",
+      "L": [
+        "Keep wake time within 60 minutes on weekends to avoid winter social jet lag.",
+        "Take a brisk 10-minute outdoor loop right around solar noon.",
+        "Create one cozy evening ritual (warm tea, music, blanket) you genuinely enjoy."
+      ]
+    },
+    "ko": {
+      "T": "가벼운 계절 저하 — 오전 자연광과 점심 10분 걷기만 지켜도 활기가 돌아옵니다",
+      "D": "짧은 해에도 비교적 잘 적응하고 있습니다. 점심시간 10분 야외 산책과 주말 기상 시각 유지(±1시간 이내)만 챙기면 오후 방전을 막을 수 있습니다.",
+      "S": "\"점심때 10분 겨울 하늘을 보는 것만으로 오후 전체가 훨씬 맑아진다.\"",
+      "L": [
+        "주말 기상 시각을 평일 대비 1시간 이내로 유지해 월요일 시차 피로를 막으세요.",
+        "해가 가장 높은 점심 무렵 10분 야외 산책을 고정 루틴으로 두세요.",
+        "따뜻한 차·음악·조명처럼 어두운 겨울 저녁을 즐기는 나만의 코지 의식을 만드세요."
+      ]
+    },
+    "zh": {
+      "T": "轻度季节乏力 — 守住晨间光与中午户外散步",
+      "D": "你对短昼天的适应还算稳；加上午间短时阳光散步与固定起床时间就能挡住傍晚犯困。",
+      "S": "“中午晒10分钟冬日天空，就能照亮我整段下午精神头。”",
+      "L": [
+        "周末起床时间与平时相差控制在60分钟内，避开冬季社交时差。",
+        "正午阳光最好时下楼快走10分钟晒晒日光。",
+        "安排一个每天傍晚期待的小暖仪式（热茶、舒缓音乐、厚毛毯）。"
+      ]
+    },
+    "ja": {
+      "T": "軽い季節の落ち込み — 朝の光＋昼休みの外歩きをキープ",
+      "D": "短い日照への適応力は悪くありません。昼の屋外光と起床リズムの固定で夕方の失速を防げます。",
+      "S": "「ランチ時の10分間の冬の空が、午後全体を明るく保つ。」",
+      "L": [
+        "休日の起床時刻も平日と60分以内の差に収めて冬の時差ボケを防ぐ。",
+        "日差しが一番高い正午前後に10分だけ外を早歩きする。",
+        "夜が来るのが楽しみになる心地よい冬の習慣（温かいお茶・音楽・毛布）を用意する。"
+      ]
+    },
+    "de": {
+      "T": "Leichtes Winter-Tief — Morgenlicht & Mittagsbewegung schützen",
+      "D": "Du kommst ordentlich durch kurze Tage; Mittagslicht und stabile Aufstehzeiten verhindern den Spätnachmittagsknick.",
+      "S": "„Zehn Minuten Winterhimmel mittags halten meinen ganzen Nachmittag hell.“",
+      "L": [
+        "Aufstehzeit am Wochenende binnen 60 Min halten gegen Winter-Jetlag.",
+        "Um die Mittagszeit 10 Min zügig an der frischen Luft drehen.",
+        "Ein schönes Abendritual pflegen (Tee, Musik, Decke)."
+      ]
+    },
+    "fr": {
+      "T": "Léger coup de mou saisonnier — Protégez lumière du matin et marche de midi",
+      "D": "Vous gérez assez bien les jours courts ; un peu de ciel à midi et un réveil stable coupent la baisse de 16 h.",
+      "S": "« Dix minutes de ciel d’hiver à midi éclairent tout mon après-midi. »",
+      "L": [
+        "Gardez le lever du week-end à moins de 60 min d’écart pour éviter le décalage social.",
+        "Marchez 10 min dehors vers midi solaire.",
+        "Créez un rituel cosy du soir (tisane chaude, musique, plaid) vraiment agréable."
+      ]
+    }
   },
   "high": {
-    "enT": "Strong Seasonal Resilience — Balanced Light & Cozy Rhythm",
-    "koT": "탄탄한 계절 회복력 — 밝은 낮과 포근한 밤의 조화가 아주 좋습니다",
-    "enD": "Your light and movement habits keep winter energy remarkably steady. Keep savoring the slower, cozier cadence of the season.",
-    "koD": "빛 노출과 움직임 루틴 덕분에 겨울철에도 에너지가 매우 안정적입니다. 지금의 좋은 리듬을 유지하며 계절 특유의 포근함을 즐기세요.",
-    "enS": "\"Bright mornings and cozy evenings make every season energizing.\"",
-    "koS": "\"밝은 아침과 포근한 저녁이 어떤 계절에도 단단한 활력을 만들어 준다.\"",
-    "enL": [
-      "Keep your morning outdoor light walk active through the darkest weeks.",
-      "Stay connected with friends via warm indoor gatherings or daytime walks.",
-      "Consult a clinician if persistent low mood lasts weeks despite strong light habits."
-    ],
-    "koL": [
-      "해가 가장 짧은 몇 주 동안 아침 야외 빛 루틴을 꾸준히 이어 가세요.",
-      "따뜻한 실내 모임이나 낮 산책으로 사람들과의 온기를 유지하세요.",
-      "만약 생활 습관 개선에도 깊은 우울감이 수주 지속되면 전문가 상담을 받아 보세요."
-    ]
+    "en": {
+      "T": "Strong Seasonal Resilience — Balanced Light & Cozy Rhythm",
+      "D": "Your light and movement habits keep winter energy remarkably steady. Keep savoring the slower, cozier cadence of the season.",
+      "S": "\"Bright mornings and cozy evenings make every season energizing.\"",
+      "L": [
+        "Keep your morning outdoor light walk active through the darkest weeks.",
+        "Stay connected with friends via warm indoor gatherings or daytime walks.",
+        "Consult a clinician if persistent low mood lasts weeks despite strong light habits."
+      ]
+    },
+    "ko": {
+      "T": "탄탄한 계절 회복력 — 밝은 낮과 포근한 밤의 조화가 아주 좋습니다",
+      "D": "빛 노출과 움직임 루틴 덕분에 겨울철에도 에너지가 매우 안정적입니다. 지금의 좋은 리듬을 유지하며 계절 특유의 포근함을 즐기세요.",
+      "S": "\"밝은 아침과 포근한 저녁이 어떤 계절에도 단단한 활력을 만들어 준다.\"",
+      "L": [
+        "해가 가장 짧은 몇 주 동안 아침 야외 빛 루틴을 꾸준히 이어 가세요.",
+        "따뜻한 실내 모임이나 낮 산책으로 사람들과의 온기를 유지하세요.",
+        "만약 생활 습관 개선에도 깊은 우울감이 수주 지속되면 전문가 상담을 받아 보세요."
+      ]
+    },
+    "zh": {
+      "T": "很棒的季节韧性 — 亮光节奏与冬日惬意兼顾",
+      "D": "你的采光与作息习惯把冬日能量守得相当稳健，尽情享受慢下来又暖融融的季节韵律吧。",
+      "S": "“明亮的清晨加上温暖的夜晚，让四季每一天都有滋有味。”",
+      "L": [
+        "在黑夜最长的几周也坚持早晨出门迎光走几步。",
+        "多安排温暖室内小聚或白天散步和好友保持联系。",
+        "若做到位仍连续数周持续情绪极度低落，记得及时找专业医生咨询评估。"
+      ]
+    },
+    "ja": {
+      "T": "強い季節レジリエンス — 光と温もりの良いバランス",
+      "D": "光と運動の習慣が冬のエネルギーを見事に支えています。この季節ならではの穏やかさを味わってください。",
+      "S": "「明るい朝と心地よい夜があれば、どの季節も力になる。」",
+      "L": [
+        "一番日が短い数週間も朝の屋外散歩を途切れさせずに続ける。",
+        "昼の散歩や温かい室内集まりで友人との繋がりを保つ。",
+        "光習慣を続けても数週間以上気分の落ち込みが続く場合は専門医へ相談を。"
+      ]
+    },
+    "de": {
+      "T": "Starke saisonale Resilienz — Gutes Licht & gemütlicher Takt",
+      "D": "Deine Licht- und Bewegungsgewohnheiten halten die Winterkraft erstaunlich stabil.",
+      "S": "„Helle Morgen und gemütliche Abende machen jede Jahreszeit stark.“",
+      "L": [
+        "Morgendliche Frischluft-Runde durch die dunkelsten Wochen beibehalten.",
+        "Mit Freunden bei Tagesspaziergängen oder gemütlichen Treffen vernetzt bleiben.",
+        "Bei anhaltendem Tief über Wochen trotz Lichtroutine ärztlichen Rat einholen."
+      ]
+    },
+    "fr": {
+      "T": "Belle résilience saisonnière — Équilibre lumière et chaleur",
+      "D": "Vos habitudes maintiennent votre énergie hivernale remarquablement stable.",
+      "S": "« Des matins lumineux et des soirées douces nourrissent chaque saison. »",
+      "L": [
+        "Gardez votre marche matinale durant les semaines les plus courtes.",
+        "Restez relié(e) à vos amis par des balades de jour ou goûters chaleureux.",
+        "Consultez un professionnel si une baisse persistante dure des semaines malgré la lumière."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_seasonal_light_plan_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "seasonal-winter-mood-light-plan",
-        filename: 'dopabrain-seasonal-winter-mood-light-plan-card.png',
-        badge: "WINTER ENERGY DIP • CIRCADIAN LIGHT ROUTINE",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-seasonal-winter-mood-light-plan-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#f59e0b",
         accent2: "#38bdf8"
       });

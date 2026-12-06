@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "엘리베이터·MRI·터널 밀폐 공간 답답함 완화 & 안심 프로토콜 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "电梯、隧道与核磁共振密闭空间安抚工具包 | DopaBrain",
-    "heroTitle": "电梯、隧道与核磁共振密闭空间安抚工具包",
-    "heroLead": "用4-6呼气节律、通风请求与倒计时锚点化解密闭空间紧张感。",
-    "back": "← Wellness Lab"
+    "title": "电梯、隧道与核磁共振（MRI）幽闭空间稳心方案 | DopaBrain",
+    "heroTitle": "电梯、隧道与MRI密闭空间稳心方案",
+    "heroLead": "电梯门一关或想到做核磁共振就呼吸发紧？在本地梳理5大被困焦虑循环，备好不尴尬的技师沟通句、闭眼意象和长呼气定心步骤。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "电梯门刚合上或即将进MRI检查舱就觉得胸口发紧？在本地排查5大密闭恐惧循环，准备凉风通气请求、时间报数与长呼气稳心步骤。",
+    "kicker": "情境稳心 • 电梯、隧道与MRI幽闭缓释包",
+    "chip1": "5大密闭恐惧",
+    "chip2": "感官与呼气锚",
+    "step1Badge": "第 1 步 • 检视密闭环境触发焦虑的信号（1 = 稳当，5 = 发慌）",
+    "step1Title": "在狭窄或密闭空间里，哪个瞬间最容易引爆警报？",
+    "step1Sub": "全部评估与舒适度要求备注仅保留在本地浏览器，绝无泄露。",
+    "inputLabel": "选填：近期要面对的密闭场景 + 1项我会主动要求的辅助支持（100%本地）：",
+    "ctaBtn": "生成我的密闭空间稳心协议",
+    "resultBadge": "第 2 步 • 你的着地型密闭场景镇定工具包",
+    "noteTitle": "我的舒适辅助锚点",
+    "meterLabel": "密闭空间稳度",
+    "scriptTitle": "1句话跟技师或同伴提前打招呼（零羞耻感）",
+    "stepsTitle": "快速熄灭“被困住”假警报的3个体感定心锚",
+    "stickyTitle": "想进一步摸清你的核心焦虑触发模式吗？",
+    "stickySub": "体验免费的2分钟焦虑类型测评",
+    "stickyBtn": "焦虑测评 →"
   },
   "ja": {
-    "title": "エレベーター・MRI・トンネル閉所リラックスキット | DopaBrain",
-    "heroTitle": "エレベーター・MRI・トンネル閉所リラックスキット",
-    "heroLead": "閉所の息苦しさを4-6呼吸・送風リクエスト・時間アナウンスで穏やかに整えます。",
-    "back": "← Wellness Lab"
+    "title": "エレベーター・トンネル・MRI閉所不安 鎮静プロトコル | DopaBrain",
+    "heroTitle": "エレベーター・MRIなど閉所不安 鎮静ガイド",
+    "heroLead": "閉まった空間で息が苦しくなる感覚に怯えていませんか？5つの閉所不安ループをローカル点検し、技師への遠慮ゼロの配慮依頼と体感グラウンディング手順を用意。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "エレベーターのドアが閉まった瞬間やMRI検査を思うと胸が苦しくなる？5つの閉所パニックループをローカル整理し、送風依頼・カウント法・長い呼気プロトコルを作成。",
+    "kicker": "状況別カーム • エレベーター・トンネル・MRI安心キット",
+    "chip1": "5つの閉所トリガー",
+    "chip2": "呼吸＆時間アンカー",
+    "step1Badge": "STEP 1 • 閉所でのストレス反応を確認（1 = 安定、5 = パニック気味）",
+    "step1Title": "狭い空間や閉ざされた場所で、一番早くアラームが鳴るのはどの瞬間ですか？",
+    "step1Sub": "回答内容はブラウザ内のみで処理され、外部送信されることはありません。",
+    "inputLabel": "任意：これから予定している閉所場面＋事前に頼む安心サポート1つ（100%ローカル）：",
+    "ctaBtn": "閉所鎮静プロトコルを作る",
+    "resultBadge": "STEP 2 • 落ち着きを保つ閉所対策プロトコル",
+    "noteTitle": "事前の安心リクエスト",
+    "meterLabel": "閉所での落ち着きスコア",
+    "scriptTitle": "技師・同行者へ気負わず伝える1行リクエスト",
+    "stepsTitle": "「閉じ込められた！」の誤報を素早く鎮める3つの体感アンカー",
+    "stickyTitle": "あなたの不安がどのようなパターンで出やすいか確認してみませんか？",
+    "stickySub": "無料の2分不安タイプ診断へ",
+    "stickyBtn": "不安診断 →"
   },
   "es": {
     "title": "Kit de Calma para Ascensores, Túneles y Resonancias (MRI) | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Aufzug-, Tunnel- & MRT-Platzangst Ruhe-Kit | DopaBrain",
-    "heroTitle": "Aufzug-, Tunnel- & MRT-Platzangst Ruhe-Kit",
-    "heroLead": "Beruhige Engegefühle mit 4-6-Ausatmung, Frischluft-Tipps und klarem Praxis-Satz.",
-    "back": "← Wellness Lab"
+    "title": "Aufzug, Tunnel & MRT: Ruhig bei Platzangst bleiben | DopaBrain",
+    "heroTitle": "Ruhe-Protokoll für Aufzug, Tunnel & MRT-Röhre",
+    "heroLead": "Beklemmung sobald Türen schließen? Analysiere 5 Auslöser lokal und packe eine kurze Techniker-Bitte samt ruhigem Ausatem-Anker ein.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Kaum schließt die Aufzugtür oder steht ein MRT an, wird die Brust eng? Prüfe 5 Enge-Schleifen lokal mit Luftstrom-Bitte, Augen-zu-Technik und langem Ausatmen.",
+    "kicker": "SITUATIVE RUHE • AUFZUG, TUNNEL & MRT-KIT",
+    "chip1": "5 Enge-Schleifen",
+    "chip2": "Atem- & Zeitanker",
+    "step1Badge": "SCHRITT 1 • ENGE-SIGNALE PRÜFEN (1 = RUHIG, 5 = PANISCH)",
+    "step1Title": "Was löst in engen Räumen bei dir am schnellsten Alarm aus?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Bevorstehende Situation + eine kleine Hilfe-Bitte (100 % lokal):",
+    "ctaBtn": "Mein Enge-Ruheprotokoll bauen",
+    "resultBadge": "SCHRITT 2 • DEIN GEERDETES ENGE-RUHE-KIT",
+    "noteTitle": "Mein Komfort-Anker vorab",
+    "meterLabel": "Innere Stabilität bei Enge",
+    "scriptTitle": "1-Satz-Bitte an MRT-Personal oder Begleitung",
+    "stepsTitle": "3 körperliche Anker gegen das „Eingeschlossen“-Signal",
+    "stickyTitle": "Willst du dein generelles Angst-Muster besser verstehen?",
+    "stickySub": "Starte den kostenlosen 2-Min-Angsttypen-Test",
+    "stickyBtn": "Angsttyp-Test →"
   },
   "fr": {
-    "title": "Kit Calme Ascenseur, Tunnel & IRM (Claustrophobie) | DopaBrain",
-    "heroTitle": "Kit Calme Ascenseur, Tunnel & IRM (Claustrophobie)",
-    "heroLead": "Apaisez l’oppression en espace clos grâce à l’expiration 4-6 et aux repères temps.",
-    "back": "← Wellness Lab"
+    "title": "Ascenseur, Tunnel & IRM : Protocole Calme Claustrophobie | DopaBrain",
+    "heroTitle": "Protocole Calme pour Ascenseur, Tunnel & IRM",
+    "heroLead": "L’espace clos déclenche vite l’alerte ? Démêlez 5 réflexes de panique en local et préparez une demande simple au manipulateur ainsi que vos ancrages sensoriels.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Poitrine qui se serre dès que l’ascenseur ferme ou avant une IRM ? Auditez 5 boucles en local avec demande de ventilation, repères temporels et longue expiration.",
+    "kicker": "CALME SITUATIONNEL • KIT ASCENSEUR, TUNNEL & IRM",
+    "chip1": "5 boucles d’enfermement",
+    "chip2": "Ancrage souffle & temps",
+    "step1Badge": "ÉTAPE 1 • MESURER LES SIGNAUX D’ESPACE CLOS (1 = POSÉ, 5 = PANIQUÉ)",
+    "step1Title": "Qu’est-ce qui déclenche le plus vite l’alarme en lieu clos ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Prochaine situation close + 1 petit confort à demander (100 % local) :",
+    "ctaBtn": "Créer mon protocole lieu clos",
+    "resultBadge": "ÉTAPE 2 • VOTRE KIT D’ANCRAGE EN ESPACE CLOS",
+    "noteTitle": "Mon repère de confort",
+    "meterLabel": "Stabilité en espace clos",
+    "scriptTitle": "Phrase simple pour le technicien ou votre proche (zéro gêne)",
+    "stepsTitle": "3 ancrages corporels qui désamorcent vite la peur d’être coincé",
+    "stickyTitle": "Envie de connaître votre profil principal face à l’anxiété ?",
+    "stickySub": "Faites le test Type d’Anxiété gratuit en 2 min",
+    "stickyBtn": "Test anxiété →"
   },
   "ru": {
     "title": "Протокол спокойствия в лифте, тоннеле и на МРТ | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "door_close_spike",
     "en": "Door-Latch Spike — Instant adrenaline surge the moment doors click shut",
-    "ko": "문 닫힘 경보 — 문이 닫히거나 벨트가 채워지는 순간 심박이 급상승함"
+    "ko": "문 닫힘 경보 — 문이 닫히거나 벨트가 채워지는 순간 심박이 급상승함",
+    "zh": "门锁合上瞬间飙升——门一“咔哒”关紧就立刻肾上腺素狂飙",
+    "ja": "ドア閉鎖スパイク — 扉がカチッと閉まった瞬間にアドレナリンが急上昇する",
+    "de": "Tür-Klick-Schock — Adrenalinschub exakt beim Einrasten der Tür",
+    "fr": "Pic à la fermeture — Montée d’adrénaline dès le déclic de porte close"
   },
   {
     "id": "air_hunger_myth",
     "en": "Air-Hunger Catastrophizing — Shallow chest breathing feeling like \"there isn’t enough air\"",
-    "ko": "산소 부족 착각 — 얕은 흉식 호흡 때문에 공기가 부족하다고 느끼며 더 헐떡임"
+    "ko": "산소 부족 착각 — 얕은 흉식 호흡 때문에 공기가 부족하다고 느끼며 더 헐떡임",
+    "zh": "假性缺氧错觉——胸口浅快喘气让人错觉“里面空气不够呼吸了”",
+    "ja": "酸欠の錯覚 — 浅く速い呼吸のせいで「空気が足りない」と感じてしまう",
+    "de": "Luftmangel-Mythos — Flaches Brustatmen fühlt sich wie Sauerstoffmangel an",
+    "fr": "Illusion de manque d’air — Respiration haute donnant l’impression d’étouffer"
   },
   {
     "id": "no_time_marker",
     "en": "Time-Distortion Dread — Feeling like 45 seconds or a 10-min scan lasts forever",
-    "ko": "시간 왜곡 공포 — 30초 엘리베이터나 10분 검사가 영원처럼 길게 느껴짐"
+    "ko": "시간 왜곡 공포 — 30초 엘리베이터나 10분 검사가 영원처럼 길게 느껴짐",
+    "zh": "时间拉长恐慌——觉得短短45秒或10分钟扫描像过了永远一样漫长",
+    "ja": "時間感覚の歪み — 45秒の乗車や10分検査が永遠に続くように感じる",
+    "de": "Zeitverzerrungs-Angst — 45 Sek. Fahrt oder 10 Min Scan wirken endlos",
+    "fr": "Distorsion du temps — Impression que 45 secondes ou 10 min durent une éternité"
   },
   {
     "id": "silent_endurance",
     "en": "Hiding Discomfort — Not telling the MRI tech or companion you feel tight beforehand",
-    "ko": "혼자 참기 — 부끄러워서 검사 전 미리 불편함을 말하지 못함"
+    "ko": "혼자 참기 — 부끄러워서 검사 전 미리 불편함을 말하지 못함",
+    "zh": "硬憋不肯说——不好意思提前告诉MRI技师或同伴自己有点紧张",
+    "ja": "我慢して言えない — 技師や同行者に不安を事前共有せず黙って耐える",
+    "de": "Stilles Durchhalten — MRT-Personal oder Begleitung vorab nichts sagen",
+    "fr": "Endurance silencieuse — Cacher son malaise au lieu d’avertir avant l’examen"
   },
   {
     "id": "total_avoidance",
     "en": "Growing Avoidance — Skipping checkups or climbing 12 flights to avoid every lift",
-    "ko": "회피 확대 — 불안 때문에 필요한 검사나 이동을 계속 미루게 됨"
+    "ko": "회피 확대 — 불안 때문에 필요한 검사나 이동을 계속 미루게 됨",
+    "zh": "回避雪球越滚越大——为了躲电梯或检查宁愿爬12层楼或推掉体检",
+    "ja": "回避の拡大 — エレベーターを避けて12階まで歩いたり検診を先延ばしにする",
+    "de": "Wachsende Vermeidung — Lieber 12 Stockwerke laufen oder Vorsorge auslassen",
+    "fr": "Évitement croissant — Grimper 12 étages ou annuler un bilan par crainte"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Enclosed-Space Alarm — Pair Cool Airflow, Closed-Eye Visualization & Timed Check-Ins",
-    "koT": "밀폐 경보 높음 — 시원한 바람·눈 감고 공간 확장 이미지·시간 카운트다운 요청을 결합하세요",
-    "enD": "Anxiety feels like suffocation because rapid chest breaths blow off CO2—not because oxygen is actually low. Elevators and MRI bores are continuously ventilated; requesting cool bore airflow, keeping eyes gently closed before entering, and exhaling slowly for 6 counts settles the alarm.",
-    "koD": "밀폐 공간의 숨막힘은 실제 산소 부족이 아니라 빠른 흉식 호흡으로 인한 과호흡 신호입니다. 엘리베이터와 MRI 기기는 상시 환기되므로, 진입 전 눈을 감고 시원한 송풍·시간 안내·6초 길게 내쉬기를 쓰면 경보가 빠르게 진정됩니다.",
-    "enS": "\"Hi, I get a little claustrophobic in tight spaces—could we turn the bore fan on, hand me the squeeze ball first, and let me know every 3 minutes how much time is left?\"",
-    "koS": "\"안녕하세요, 제가 좁은 공간에서 조금 긴장하는 편이라서요—송풍 바람을 켜 주시고, 중간중간 남은 시간을 3분마다 알려 주실 수 있을까요?\"",
-    "enL": [
-      "Exhale longer than you inhale (4-sec gentle inhale through nose, 6–7 sec soft exhale) to end air-hunger.",
-      "For MRIs: close your eyes BEFORE the table slides in, picture a wide sunny beach or mountain ridge, and keep a hand near the call bulb so agency stays tangible.",
-      "For elevators/tunnels: count floors or seconds down aloud/silently and press feet firmly into the floor."
-    ],
-    "koL": [
-      "숨이 막힐수록 들이마시기보다 \"4초 코로 들이쉬고 6~7초 입으로 천천히 내쉬기\"로 과호흡을 푸세요.",
-      "MRI는 테이블이 들어가기 전 미리 눈을 감고 탁 트인 바다·산을 떠올리며, 비상 호출 버튼을 손에 쥐고 통제감을 유지하세요.",
-      "엘리베이터·터널에서는 층수나 초를 거꾸로 세고 양발바닥을 바닥에 단단히 눌러 접지하세요."
-    ]
+    "en": {
+      "T": "High Enclosed-Space Alarm — Pair Cool Airflow, Closed-Eye Visualization & Timed Check-Ins",
+      "D": "Anxiety feels like suffocation because rapid chest breaths blow off CO2—not because oxygen is actually low. Elevators and MRI bores are continuously ventilated; requesting cool bore airflow, keeping eyes gently closed before entering, and exhaling slowly for 6 counts settles the alarm.",
+      "S": "\"Hi, I get a little claustrophobic in tight spaces—could we turn the bore fan on, hand me the squeeze ball first, and let me know every 3 minutes how much time is left?\"",
+      "L": [
+        "Exhale longer than you inhale (4-sec gentle inhale through nose, 6–7 sec soft exhale) to end air-hunger.",
+        "For MRIs: close your eyes BEFORE the table slides in, picture a wide sunny beach or mountain ridge, and keep a hand near the call bulb so agency stays tangible.",
+        "For elevators/tunnels: count floors or seconds down aloud/silently and press feet firmly into the floor."
+      ]
+    },
+    "ko": {
+      "T": "밀폐 경보 높음 — 시원한 바람·눈 감고 공간 확장 이미지·시간 카운트다운 요청을 결합하세요",
+      "D": "밀폐 공간의 숨막힘은 실제 산소 부족이 아니라 빠른 흉식 호흡으로 인한 과호흡 신호입니다. 엘리베이터와 MRI 기기는 상시 환기되므로, 진입 전 눈을 감고 시원한 송풍·시간 안내·6초 길게 내쉬기를 쓰면 경보가 빠르게 진정됩니다.",
+      "S": "\"안녕하세요, 제가 좁은 공간에서 조금 긴장하는 편이라서요—송풍 바람을 켜 주시고, 중간중간 남은 시간을 3분마다 알려 주실 수 있을까요?\"",
+      "L": [
+        "숨이 막힐수록 들이마시기보다 \"4초 코로 들이쉬고 6~7초 입으로 천천히 내쉬기\"로 과호흡을 푸세요.",
+        "MRI는 테이블이 들어가기 전 미리 눈을 감고 탁 트인 바다·산을 떠올리며, 비상 호출 버튼을 손에 쥐고 통제감을 유지하세요.",
+        "엘리베이터·터널에서는 층수나 초를 거꾸로 세고 양발바닥을 바닥에 단단히 눌러 접지하세요."
+      ]
+    },
+    "zh": {
+      "T": "强密闭警报 — 请求开启凉风循环 + 进舱前先闭眼 + 定时报剩余时间 + 长呼气",
+      "D": "焦虑时觉得窒息并非真的缺氧，而是胸腔快速呼吸把体内CO₂呼走太多引起。电梯和MRI舱体都持续强制通风；开启舱内凉风、进去前先轻轻闭眼并把呼气拉长到6秒，能稳稳平息假警报。",
+      "S": "“您好，我在狭窄空间容易有点紧张，麻烦可以帮我把舱内风扇开大一点、先把呼叫球放我手里，并且每过3分钟告诉我一声还剩多久吗？”",
+      "L": [
+        "呼气比吸气长（鼻子轻吸4秒，嘴巴轻轻吹气6–7秒），迅速消散假缺氧感。",
+        "做MRI时，在检查床滑进去【之前】就轻闭双眼，在脑海画面里置身开阔的海滩或山脊，手轻握紧急呼叫球保持掌控感。",
+        "坐电梯或过隧道时默默或轻声倒数楼层/秒数，双脚稳稳踩实地面借重力着地。"
+      ]
+    },
+    "ja": {
+      "T": "閉所アラーム強 — 送風ON＋事前閉眼＋定期タイム告知＋長めの呼気をセット",
+      "D": "窒息しそうな感覚は酸素不足ではなく、速い胸呼吸でCO2が抜けすぎることによる生理現象です。エレベーターもMRIも常に換気されています。風を当て、入る前に目を閉じ、6秒かけて息を吐くことで警報は鎮まります。",
+      "S": "「少し閉所が苦手なので、検査中の送風をつけていただき、コールボタンを先に手に握らせて、3分ごとに残り時間を教えてもらえますか？」",
+      "L": [
+        "吸うより長く吐く（鼻から優しく4秒吸い、6〜7秒かけて細く吐く）で息苦しさを解除。",
+        "MRIは寝台が中に入る「前」に目を閉じ、広い海辺や草原を思い浮かべながら手元にコール球を握っておく。",
+        "エレベーターやトンネルでは階数・秒数を数え、足裏で床をぎゅっと踏みしめて現実感（グラウンディング）を保つ。"
+      ]
+    },
+    "de": {
+      "T": "Starker Enge-Alarm — Kühler Luftstrom, vorher Augen zu, Zeit-Ansagen & langes Ausatmen",
+      "D": "Beklemmung entsteht durch schnelles Brustatmen (CO2-Verlust), nicht durch Sauerstoffmangel. Aufzüge und MRTs sind dauerbelüftet; kühler Luftstrom, geschlossene Augen vor dem Einfahren und 6-Sek-Ausatmen beruhigen rasch.",
+      "S": "„Hallo, ich bin in engen Räumen etwas angespannt – könnten wir die Lüftung einschalten, mir den Notball in die Hand geben und alle 3 Minuten kurz die Restzeit ansagen?“",
+      "L": [
+        "Länger aus- als einatmen (4 Sek. sanft ein, 6–7 Sek. weich aus) stoppt Lufthunger.",
+        "Beim MRT die Augen schließen BEVOR der Tisch einfährt, einen weiten Strand vorstellen & Klingelball halten.",
+        "Im Aufzug/Tunnel Etagen oder Sekunden zählen und die Füße fest in den Boden drücken."
+      ]
+    },
+    "fr": {
+      "T": "Forte alarme en lieu clos — Air frais, yeux fermés avant l’entrée, points temps & longue expiration",
+      "D": "La sensation d’étouffer vient d’une respiration haute rapide, pas d’un manque d’oxygène : ascenseurs et IRM sont ventilés en continu. Demandez le ventilateur, fermez les yeux avant d’entrer et expirez 6 secondes.",
+      "S": "« Bonjour, je suis un peu claustrophobe — pourriez-vous mettre la ventilation de l’appareil, me confier la poire d’appel et me dire toutes les 3 minutes combien de temps il reste ? »",
+      "L": [
+        "Expirez plus longtemps que vous n’inspirez (4 sec nez / 6–7 sec bouche) pour calmer la soif d’air.",
+        "En IRM, fermez les yeux AVANT que le lit ne rentre, visualisez une vaste plage et gardez la poire en main.",
+        "En ascenseur/tunnel, comptez étages ou secondes et ancrez fermement vos pieds au sol."
+      ]
+    }
   },
   "mid": {
-    "enT": "Moderate Tightness — Pre-Plan Airflow, Music & Countdown Anchors",
-    "koT": "중간 긴장감 — 송풍·음악·남은 시간 안내 3가지만 미리 챙기세요",
-    "enD": "Knowing the exact duration and holding a rhythmic exhale keeps nerves comfortably manageable.",
-    "koD": "정확한 소요 시간과 긴 내쉬기 리듬만 챙겨도 훨씬 수월하게 통과할 수 있습니다.",
-    "enS": "\"Ventilated space, timed minutes, steady long exhales.\"",
-    "koS": "\"공기는 충분하고 시간은 흐르며, 나는 길게 내쉬고 있다.\"",
-    "enL": [
-      "Ask for headphones/music during scans.",
-      "Focus on slow 6-second exhales before doors close.",
-      "Celebrate every calm completed ride or checkup."
-    ],
-    "koL": [
-      "검사 시 헤드폰·음악과 송풍을 편히 요청하세요.",
-      "문이 닫히기 전부터 6초 내쉬기를 미리 시작하세요.",
-      "무사히 통과한 작은 성공을 꼭 스스로 인정해 주세요."
-    ]
+    "en": {
+      "T": "Moderate Tightness — Pre-Plan Airflow, Music & Countdown Anchors",
+      "D": "Knowing the exact duration and holding a rhythmic exhale keeps nerves comfortably manageable.",
+      "S": "\"Ventilated space, timed minutes, steady long exhales.\"",
+      "L": [
+        "Ask for headphones/music during scans.",
+        "Focus on slow 6-second exhales before doors close.",
+        "Celebrate every calm completed ride or checkup."
+      ]
+    },
+    "ko": {
+      "T": "중간 긴장감 — 송풍·음악·남은 시간 안내 3가지만 미리 챙기세요",
+      "D": "정확한 소요 시간과 긴 내쉬기 리듬만 챙겨도 훨씬 수월하게 통과할 수 있습니다.",
+      "S": "\"공기는 충분하고 시간은 흐르며, 나는 길게 내쉬고 있다.\"",
+      "L": [
+        "검사 시 헤드폰·음악과 송풍을 편히 요청하세요.",
+        "문이 닫히기 전부터 6초 내쉬기를 미리 시작하세요.",
+        "무사히 통과한 작은 성공을 꼭 스스로 인정해 주세요."
+      ]
+    },
+    "zh": {
+      "T": "中度紧绷 — 预先备好通风、耳机音乐与倒计时锚点",
+      "D": "明确知道检查时长加上规律长呼气，足以让绝大多数日常密闭情景平稳过关。",
+      "S": "“空间有持续新风、时间精确已知，我在稳稳地长呼气。”",
+      "L": [
+        "检查时主动询问是否可戴播放音乐的降噪耳机。",
+        "关门前先练习两口缓慢的6秒呼气。",
+        "每次顺利搭完或检查完都认真夸赞自己一次。"
+      ]
+    },
+    "ja": {
+      "T": "中程度の緊張 — 送風・音楽・カウントダウンのアンカーを事前準備",
+      "D": "所要時間を把握し一定のリズムで息を吐き続けるだけで、大半の場面は落ち着いて乗り切れます。",
+      "S": "「換気された空間、限られた分数、ゆったりした長い呼吸。」",
+      "L": [
+        "検査中は音楽用ヘッドホンの有無を尋ねてみる。",
+        "扉が閉まる前に6秒かけたのんびり呼気を2回済ませておく。",
+        "落ち着いて乗れた・検査できた経験を毎回しっかりねぎらう。"
+      ]
+    },
+    "de": {
+      "T": "Mäßige Enge — Luftstrom, Musik & Countdown vorab einplanen",
+      "D": "Klare Zeitdauer und langsames Ausatmen halten das Nervensystem ruhig.",
+      "S": "„Belüfteter Raum, feste Minuten, ruhiges langes Ausatmen.“",
+      "L": [
+        "Beim Scan nach Musik-Kopfhörern fragen.",
+        "Vor dem Türschließen zweimal ruhig 6 Sek. ausatmen.",
+        "Jede souverän gemeisterte Fahrt/Prüfung anerkennen."
+      ]
+    },
+    "fr": {
+      "T": "Tension modérée — Prévoyez ventilation, musique et repère de durée",
+      "D": "Connaître le timing exact et garder une expiration rythmée suffisent à rester maître de soi.",
+      "S": "« Espace ventilé, minutes comptées, longues expirations posées. »",
+      "L": [
+        "Demandez un casque avec musique pendant l’examen.",
+        "Faites deux longues expirations de 6 sec avant la fermeture.",
+        "Félicitez-vous après chaque trajet ou bilan réussi."
+      ]
+    }
   },
   "high": {
-    "enT": "Steady & Grounded — Strong Situational Regulation",
-    "koT": "안정적인 조절력 — 좁은 공간에서도 호흡과 감각이 차분합니다",
-    "enD": "Your breath pacing and realistic self-talk keep enclosed situations routine.",
-    "koD": "차분한 호흡과 현실적인 자기 대화가 잘 작동하고 있습니다.",
-    "enS": "\"Uncomfortable is temporary—not unsafe.\"",
-    "koS": "\"잠깐의 불편함은 위험이 아니라 지나가는 감각일 뿐이다.\"",
-    "enL": [
-      "Keep using long exhales on crowded lifts.",
-      "Continue routine health checkups confidently.",
-      "Share calm prep tips with anxious friends."
-    ],
-    "koL": [
-      "붐비는 엘리베이터에서도 긴 내쉬기 습관을 유지하세요.",
-      "정기 건강검진도 편안하게 이어 가세요.",
-      "긴장하는 지인에게도 사전 요청 팁을 나눠 보세요."
-    ]
+    "en": {
+      "T": "Steady & Grounded — Strong Situational Regulation",
+      "D": "Your breath pacing and realistic self-talk keep enclosed situations routine.",
+      "S": "\"Uncomfortable is temporary—not unsafe.\"",
+      "L": [
+        "Keep using long exhales on crowded lifts.",
+        "Continue routine health checkups confidently.",
+        "Share calm prep tips with anxious friends."
+      ]
+    },
+    "ko": {
+      "T": "안정적인 조절력 — 좁은 공간에서도 호흡과 감각이 차분합니다",
+      "D": "차분한 호흡과 현실적인 자기 대화가 잘 작동하고 있습니다.",
+      "S": "\"잠깐의 불편함은 위험이 아니라 지나가는 감각일 뿐이다.\"",
+      "L": [
+        "붐비는 엘리베이터에서도 긴 내쉬기 습관을 유지하세요.",
+        "정기 건강검진도 편안하게 이어 가세요.",
+        "긴장하는 지인에게도 사전 요청 팁을 나눠 보세요."
+      ]
+    },
+    "zh": {
+      "T": "平稳着地 — 强大的情境调节力",
+      "D": "你良好的呼吸节奏和客观自我对话，让电梯与体检保持平常心。",
+      "S": "“一时有点窄闷只是暂时的感觉，并不代表危险。”",
+      "L": [
+        "人多闷热坐电梯时继续随手用长呼气。",
+        "自信按期做好各项日常健康体检。",
+        "把好用的稳心小技巧分享给容易紧张的朋友。"
+      ]
+    },
+    "ja": {
+      "T": "安定・グラウンディング良好 — 強い状況コントロール力",
+      "D": "呼吸ペースと現実的な声かけが、閉所での落ち着きを自然に支えています。",
+      "S": "「少し窮屈なのは一時的な感覚であって、危険のサインではない。」",
+      "L": [
+        "混雑したエレベーターでも長い呼気を習慣として続ける。",
+        "定期健康診断を安心して受診し続ける。",
+        "落ち着くコツを苦手な友人に優しくシェアしてあげる。"
+      ]
+    },
+    "de": {
+      "T": "Ruhig & geerdet — Starke Situations-Regulation",
+      "D": "Atempacing und sachliches Selbstgespräch halten Aufzug und MRT entspannt.",
+      "S": "„Unangenehm ist nur vorübergehend – nicht unsicher.“",
+      "L": [
+        "In vollen Aufzügen weiter ruhig ausatmen.",
+        "Vorsorgetermine souverän wahrnehmen.",
+        "Gute Beruhigungs-Tipps bei Bedarf teilen."
+      ]
+    },
+    "fr": {
+      "T": "Posé(e) et ancré(e) — Excellente régulation en situation",
+      "D": "Votre souffle et votre dialogue intérieur réaliste gardent ces moments ordinaires.",
+      "S": "« Inconfortable est passager — pas dangereux. »",
+      "L": [
+        "Gardez les expirations longues dans les ascenseurs bondés.",
+        "Poursuivez vos examens médicaux de routine avec sérénité.",
+        "Partagez vos astuces calmes à vos proches anxieux."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_enclosed_calm_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "claustrophobia-elevator-mri-calm-kit",
-        filename: 'dopabrain-claustrophobia-elevator-mri-calm-kit-card.png',
-        badge: "SITUATIONAL CALM • ELEVATOR, TUNNEL & MRI ENCLOSED-SPACE KIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-claustrophobia-elevator-mri-calm-kit-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#ef4444",
         accent2: "#f97316"
       });

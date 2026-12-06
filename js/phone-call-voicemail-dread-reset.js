@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "전화 공포증(콜 포비아) 완화 & 3줄 통화 스크립트 키트 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "电话恐惧与语音信箱3行开场工具包 | DopaBrain",
-    "heroTitle": "电话恐惧与语音信箱3行开场工具包",
-    "heroLead": "用3行开场纸条、停顿缓冲语与留言模板，90秒搞定拖延数周的电话。",
-    "back": "← Wellness Lab"
+    "title": "打电话与语音信箱恐惧：3行开场破冰包 | DopaBrain",
+    "heroTitle": "打电话与语音信箱恐惧：3行破冰包",
+    "heroLead": "一个2分钟就能搞定的医院、银行或客服电话硬是拖了三星期？在本地梳理5大拨号僵住循环，备好照着念就行的3行开场与留言脚本。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "为了躲一个只需2分钟的医院预约、银行或客户电话拖了整整三周？在本地排查5大电话焦虑循环，写好现成的3行开场白和语音留言兜底稿。",
+    "kicker": "社交焦虑 • 拨号与留言恐惧3行破冰脚本",
+    "chip1": "5大拨号卡顿",
+    "chip2": "3行照念+留言",
+    "step1Badge": "第 1 步 • 检视按下绿色拨号键前的顾虑（1 = 轻松，5 = 一拖再拖）",
+    "step1Title": "是什么让按下那颗拨号键显得那么沉重？",
+    "step1Sub": "全部评估和待打这通电话的备注仅存本地浏览器，绝无泄露。",
+    "inputLabel": "选填：我拖了很久的那通小电话 + 1句话核心目标（100%本地）：",
+    "ctaBtn": "生成我的3行拨号与留言脚本",
+    "resultBadge": "第 2 步 • 你的零卡壳3行打电话方案",
+    "noteTitle": "我今天的1通目标电话",
+    "meterLabel": "拨号准备度得分",
+    "scriptTitle": "照念即可的3行开场白 + 冷静语音留言模板",
+    "stepsTitle": "把打电话煎熬变成90秒解脱的3个小窍门",
+    "stickyTitle": "想看看社交和预期性焦虑如何影响你的日常生活吗？",
+    "stickySub": "体验免费的2分钟焦虑类型测试",
+    "stickyBtn": "焦虑测试 →"
   },
   "ja": {
-    "title": "電話恐怖（コールフォビア）緩和3行スタートキット | DopaBrain",
-    "heroTitle": "電話恐怖（コールフォビア）緩和3行スタートキット",
-    "heroLead": "先延ばししがちな2分の電話を3行の冒頭メモと留守電テンプレで楽に済ませます。",
-    "back": "← Wellness Lab"
+    "title": "電話恐怖・留守電フリーズを90秒で突破する3行台本 | DopaBrain",
+    "heroTitle": "電話が怖い・留守電で固まる人の3行スタート台本",
+    "heroLead": "たった2分の電話予約を何週間も後回しにして罪悪感を抱えていませんか？5つの不安ブレーキをローカル整理し、そのまま音読できる3行オープニング台本を作成。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "2分で終わる病院・銀行・取引先への電話を3週間も先延ばししていませんか？5つの電話不安ループをローカル診断し、そのまま読める3行開始＆留守電台本を作成。",
+    "kicker": "対人不安ケア • 電話＆留守電フリーズ3行スタートキット",
+    "chip1": "5つの電話不安",
+    "chip2": "3行台本＋留守電",
+    "step1Badge": "STEP 1 • 通話ボタンを押す前のブレーキを確認（1 = 平気、5 = 回避中）",
+    "step1Title": "緑の通話ボタンを押す指が重くなる一番の理由は何ですか？",
+    "step1Sub": "回答や通話メモはお使いのブラウザ内のみで処理されます。",
+    "inputLabel": "任意：ずっと避けている1本の電話＋1行の用件メモ（100%ローカル）：",
+    "ctaBtn": "そのまま読める3行電話台本を作る",
+    "resultBadge": "STEP 2 • フリーズしない3行通話プロトコル",
+    "noteTitle": "今日片付ける1本の電話",
+    "meterLabel": "通話スタンバイ度",
+    "scriptTitle": "そのまま音読できる3行冒頭トーク＋留守電テンプレート",
+    "stepsTitle": "電話の憂鬱を90秒のスッキリに変える3つの小ワザ",
+    "stickyTitle": "社会不安や予期不安が日常でどう出やすいかチェックしてみませんか？",
+    "stickySub": "無料の2分不安タイプ診断へ",
+    "stickyBtn": "不安診断 →"
   },
   "es": {
     "title": "Kit de 3 Líneas contra el Miedo a Llamar por Teléfono | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Telefonangst- & Voicemail-3-Zeilen-Starter-Kit | DopaBrain",
-    "heroTitle": "Telefonangst- & Voicemail-3-Zeilen-Starter-Kit",
-    "heroLead": "Erledige aufgeschobene 2-Minuten-Anrufe entspannt mit 3-Zeilen-Notiz und Pausen-Satz.",
-    "back": "← Wellness Lab"
+    "title": "Telefonangst & Mailbox-Panik: 3-Zeilen-Start-Skript | DopaBrain",
+    "heroTitle": "Telefonangst überwinden: Dein 3-Zeilen-Einstiegsskript",
+    "heroLead": "Ein simpler 2-Min-Anruf liegt seit Wochen schwer im Magen? Prüfe 5 Blockaden lokal und lies einfach deinen vorbereiteten 3-Zeilen-Start vor.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Ein 2-Min-Anruf beim Arzt, Amt oder Kunden seit 3 Wochen aufgeschoben? Analysiere 5 Telefon-Hemmschwellen lokal mit fertigem 3-Zeilen-Einstieg & Mailbox-Text.",
+    "kicker": "SOZIALE ANGST • TELEFON- & MAILBOX-STARTERKIT",
+    "chip1": "5 Telefon-Loops",
+    "chip2": "3-Zeiler + Mailbox",
+    "step1Badge": "SCHRITT 1 • TELEFON-HEMMUNG PRÜFEN (1 = LEICHT, 5 = VERMEIDEND)",
+    "step1Title": "Was macht den Druck auf die grüne Anruftaste so schwer?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Der EINE Anruf + mein 1-Satz-Anliegen (100 % lokal):",
+    "ctaBtn": "Mein 3-Zeilen-Anrufskript bauen",
+    "resultBadge": "SCHRITT 2 • DEIN BLOCKADEFREIES ANRUF-SKRIPT",
+    "noteTitle": "Mein heutiges Anruf-Ziel",
+    "meterLabel": "Anruf-Bereitschaft",
+    "scriptTitle": "Exakter 3-Zeilen-Einstieg + ruhiger Mailbox-Text",
+    "stepsTitle": "3 Tricks für 90 Sekunden Erleichterung statt wochenlangem Druck",
+    "stickyTitle": "Sieh, wie sich soziale & Erwartungsangst über deinen Tag verteilt.",
+    "stickySub": "Starte den kostenlosen 2-Min-Angsttypen-Test",
+    "stickyBtn": "Angsttyp-Test →"
   },
   "fr": {
-    "title": "Kit 3 Lignes contre la Phobie du Téléphone | DopaBrain",
-    "heroTitle": "Kit 3 Lignes contre la Phobie du Téléphone",
-    "heroLead": "Passez enfin vos appels repoussés grâce à une accroche en 3 lignes et phrase tampon.",
-    "back": "← Wellness Lab"
+    "title": "Peur du Téléphone & Répondeur : Kit d’Amorce en 3 Lignes | DopaBrain",
+    "heroTitle": "Dépasser la Peur d’Appeler : Script Prêt en 3 Lignes",
+    "heroLead": "Repousser un coup de fil de 2 minutes depuis des semaines ? Démêlez 5 freins en local et lisez simplement votre amorce en 3 lignes avec filet répondeur.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Un appel de 2 min chez le médecin ou la banque repoussé depuis 3 semaines ? Auditez 5 blocages en local et préparez 3 lignes prêtes à lire + un modèle répondeur.",
+    "kicker": "ANXIÉTÉ SOCIALE • KIT APPEL & RÉPONDEUR EN 3 LIGNES",
+    "chip1": "5 freins d’appel",
+    "chip2": "3 lignes + répondeur",
+    "step1Badge": "ÉTAPE 1 • MESURER L’APPRÉHENSION D’APPELER (1 = AISÉ, 5 = ÉVITÉ)",
+    "step1Title": "Qu’est-ce qui rend si lourd le geste d’appuyer sur Appeler ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : L’UNIQUE appel repoussé + mon objectif en 1 phrase (100 % local) :",
+    "ctaBtn": "Créer mon script appel & répondeur",
+    "resultBadge": "ÉTAPE 2 • VOTRE TRAME ZÉRO BLOCAGE EN 3 LIGNES",
+    "noteTitle": "Mon appel cible du jour",
+    "meterLabel": "Score d’aisance d’appel",
+    "scriptTitle": "Amorce exacte en 3 lignes + message calme de répondeur",
+    "stepsTitle": "3 astuces pour transformer l’angoisse en soulagement en 90 secondes",
+    "stickyTitle": "Envie d’explorer comment l’anxiété sociale teinte vos journées ?",
+    "stickySub": "Faites le test Type d’Anxiété gratuit en 2 min",
+    "stickyBtn": "Test anxiété →"
   },
   "ru": {
     "title": "Набор из 3 строк против страха телефонных звонков | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "mind_blank_fear",
     "en": "Mind-Blank Fear — Worrying I’ll stumble over my name or forget why I called",
-    "ko": "머릿속 백지 공포 — 상대가 받자마자 말이 꼬이거나 용건을 잊을까 봐 두려움"
+    "ko": "머릿속 백지 공포 — 상대가 받자마자 말이 꼬이거나 용건을 잊을까 봐 두려움",
+    "zh": "害怕脑子一片空白——担心一接通连自己名字都结巴或忘了为什么打来",
+    "ja": "頭が真っ白になる恐怖 — 繋がった瞬間に名前を噛んだり用件を忘れそう",
+    "de": "Blackout-Angst — Sorge, beim Namen zu stottern oder den Grund zu vergessen",
+    "fr": "Peur du trou noir — Crainte de bafouiller son nom ou d’oublier la raison de l’appel"
   },
   {
     "id": "surprise_question_dread",
     "en": "Unscripted Curveballs — Fearing they’ll ask for an account number or date I don’t have ready",
-    "ko": "돌발 질문 걱정 — 준비 안 된 예약 번호나 날짜를 갑자기 물어볼까 봐 긴장함"
+    "ko": "돌발 질문 걱정 — 준비 안 된 예약 번호나 날짜를 갑자기 물어볼까 봐 긴장함",
+    "zh": "怕对方突然反问——担心被问到账号、单号或日期而手里刚好没准备",
+    "ja": "予想外の質問への恐怖 — 番号や日付を急に聞かれて手元になかったらと怖い",
+    "de": "Überraschungsfragen — Sorge vor Kundennummern oder Daten, die nicht bereitliegen",
+    "fr": "Peur de la question piège — Crainte qu’on demande un numéro ou une date non préparés"
   },
   {
     "id": "bothering_stranger",
     "en": "\"I’m Bothering Them\" Guilt — Feeling intrusive calling someone whose job is to answer",
-    "ko": "민폐 죄책감 — 응대가 업무인 곳에 전화하면서도 방해하는 기분이 듦"
+    "ko": "민폐 죄책감 — 응대가 업무인 곳에 전화하면서도 방해하는 기분이 듦",
+    "zh": "“怕打扰别人”内疚——哪怕对方本来就是专职接电话，也觉得自己很冒昧",
+    "ja": "「迷惑では」罪悪感 — 電話対応が仕事の相手に対しても申し訳なく感じる",
+    "de": "„Ich störe“-Schuld — Sich aufdringlich fühlen bei Leuten, deren Job das Antworten ist",
+    "fr": "Culpabilité de déranger — Se sentir indiscret envers quelqu’un payé pour répondre"
   },
   {
     "id": "voicemail_freeze",
     "en": "Voicemail Beep Panic — Hanging up awkwardly the moment an automated greeting plays",
-    "ko": "음성사서함 당황 — 자동응답 삐 소리가 나면 당황해서 그냥 끊어 버림"
+    "ko": "음성사서함 당황 — 자동응답 삐 소리가 나면 당황해서 그냥 끊어 버림",
+    "zh": "听见语音信箱“嘀”一声就慌——一听到自动提示音就手忙脚乱直接挂断",
+    "ja": "留守電ビープ音フリーズ — 自動音声が出た瞬間に慌てて切ってしまう",
+    "de": "Mailbox-Beep-Panik — Bei automatischer Ansage reflexartig auflegen",
+    "fr": "Panique du bip répondeur — Raccrocher maladroitement dès la messagerie vocale"
   },
   {
     "id": "weeks_of_micro_dread",
     "en": "3-Week Tax for a 2-Min Call — Carrying daily guilt far heavier than the call itself",
-    "ko": "2분 전화를 3주간 걱정 — 실제 통화보다 미루는 동안의 스트레스가 10배 큼"
+    "ko": "2분 전화를 3주간 걱정 — 실제 통화보다 미루는 동안의 스트레스가 10배 큼",
+    "zh": "为2分钟电话付三周心理税——每天背着比打电话本身重十倍的内疚感",
+    "ja": "2分の電話に3週間の精神コスト — 実際の通話より重い罪悪感を毎日引きずる",
+    "de": "3 Wochen Steuer für 2 Min — Täglich schwerere Schuld als der Anruf selbst",
+    "fr": "3 semaines d’impôt mental — Porter chaque jour une culpabilité pire que l’appel"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Call Avoidance — Write 3 Bullets on Paper, Stand Up & Dial on a 3-2-1 Count",
-    "koT": "통화 회피 높음 — 종이에 3줄 메모를 적고 일어서서 3-2-1 카운트 후 바로 걸어 보세요",
-    "enD": "Phone anxiety thrives on lack of visual cues and fear of blanking out. Writing your exact first sentence, key ID/date, and a calm pause phrase (\"Let me check that for one second!\") on a sticky note eliminates 90% of the freeze.",
-    "koD": "전화 공포는 표정이 보이지 않는 상태에서 말이 막힐까 두려워 생깁니다. 첫 문장·필요한 번호·여유 문구(\"잠시만 확인해 볼게요\") 3줄을 메모지에 적어 두고 읽으면 말 막힘의 90%가 사라집니다.",
-    "enS": "\"Hi, my name is [Name]—I’m calling about [1-line goal]. Could you point me to the right person or help me check [Detail]?\" (Pause phrase: \"Great, give me two seconds to jot that down.\")",
-    "koS": "\"안녕하세요, [이름]입니다. [한 줄 용건] 때문에 연락드렸는데요, 확인 부탁드릴 수 있을까요?\" (여유 멘트: \"네, 잠시만요—메모하면서 들을게요!\")",
-    "enL": [
-      "Jot 3 items before dialing: 1) Your opening line · 2) Account/date info · 3) Pen in hand.",
-      "Stand up or pace slowly while talking—upright posture opens your diaphragm and steadies your voice.",
-      "Count \"3-2-1\" and tap Call before your brain negotiates another delay; reward yourself immediately after hanging up."
-    ],
-    "koL": [
-      "걸기 전 메모지에 ①첫 문장 ②예약/계좌 정보 ③펜 3가지만 미리 준비하세요.",
-      "앉아서 움츠리기보다 서서 천천히 걸으며 통화하면 호흡과 목소리가 훨씬 편안해집니다.",
-      "\"3-2-1\"을 세고 생각이 끼어들기 전에 누른 뒤, 끊자마자 시원한 물 한 잔으로 보상해 주세요."
-    ]
+    "en": {
+      "T": "High Call Avoidance — Write 3 Bullets on Paper, Stand Up & Dial on a 3-2-1 Count",
+      "D": "Phone anxiety thrives on lack of visual cues and fear of blanking out. Writing your exact first sentence, key ID/date, and a calm pause phrase (\"Let me check that for one second!\") on a sticky note eliminates 90% of the freeze.",
+      "S": "\"Hi, my name is [Name]—I’m calling about [1-line goal]. Could you point me to the right person or help me check [Detail]?\" (Pause phrase: \"Great, give me two seconds to jot that down.\")",
+      "L": [
+        "Jot 3 items before dialing: 1) Your opening line · 2) Account/date info · 3) Pen in hand.",
+        "Stand up or pace slowly while talking—upright posture opens your diaphragm and steadies your voice.",
+        "Count \"3-2-1\" and tap Call before your brain negotiates another delay; reward yourself immediately after hanging up."
+      ]
+    },
+    "ko": {
+      "T": "통화 회피 높음 — 종이에 3줄 메모를 적고 일어서서 3-2-1 카운트 후 바로 걸어 보세요",
+      "D": "전화 공포는 표정이 보이지 않는 상태에서 말이 막힐까 두려워 생깁니다. 첫 문장·필요한 번호·여유 문구(\"잠시만 확인해 볼게요\") 3줄을 메모지에 적어 두고 읽으면 말 막힘의 90%가 사라집니다.",
+      "S": "\"안녕하세요, [이름]입니다. [한 줄 용건] 때문에 연락드렸는데요, 확인 부탁드릴 수 있을까요?\" (여유 멘트: \"네, 잠시만요—메모하면서 들을게요!\")",
+      "L": [
+        "걸기 전 메모지에 ①첫 문장 ②예약/계좌 정보 ③펜 3가지만 미리 준비하세요.",
+        "앉아서 움츠리기보다 서서 천천히 걸으며 통화하면 호흡과 목소리가 훨씬 편안해집니다.",
+        "\"3-2-1\"을 세고 생각이 끼어들기 전에 누른 뒤, 끊자마자 시원한 물 한 잔으로 보상해 주세요."
+      ]
+    },
+    "zh": {
+      "T": "重度拖延回避 — 便利贴写3行要点、站起身倒数「3-2-1」直接点拨号",
+      "D": "电话焦虑往往来自缺少视觉表情和害怕卡壳。在手边纸条提前写好第一句话、关键单号以及一句缓冲金句（“请稍等我核对一秒钟！”），就能直接消掉90%的慌张。",
+      "S": "“您好，我叫 [姓名]，这次来电想咨询/办理 [1句话目标]。方便请您帮忙查一下或转接处理吗？”（缓冲金句：“好的没问题，请等我两秒记下来~”）",
+      "L": [
+        "拨号前在纸上备好3样：1) 照念开场第一句 · 2) 身份证/单号/备选日期 · 3) 拿好笔。",
+        "接通时站起来或慢慢踱步——挺直身体能打开横膈膜，声音立刻稳很多。",
+        "默念「3-2-1」不给大脑讨价还价的时间直接按下拨号，挂断立刻奖励自己喝口好喝的！"
+      ]
+    },
+    "ja": {
+      "T": "電話回避レベル高 — 付箋に3行メモ・立ち上がって「3-2-1」で発信ボタンを押す",
+      "D": "電話不安の正体は「表情が見えない」と「言葉に詰まる恐怖」です。最初の1文・会員番号・時間稼ぎフレーズ（「少々お待ちください確認します！」）を紙に書くだけで9割解決します。",
+      "S": "「お忙しいところすみません、[名前]と申します。[1行の用件]の件でお電話しました。担当の方かご確認をお願いできますでしょうか？」（時間稼ぎ：「はい、少しメモしますね」）",
+      "L": [
+        "掛ける前にメモ3点を揃える：1) 冒頭そのまま読む1文 · 2) 番号/予約候補日 · 3) ペン。",
+        "通話中は立ってゆっくり歩く——背筋が伸び横隔膜が開くと声が震えにくくなります。",
+        "脳が言い訳を始める前に「3-2-1」でタップし、切った瞬間に小さなご褒美を自分にあげる。"
+      ]
+    },
+    "de": {
+      "T": "Hohe Anruf-Vermeidung — 3 Stichpunkte notieren, aufstehen & bei 3-2-1 wählen",
+      "D": "Telefonangst entsteht ohne Mimik und aus Blackout-Sorge. Den ersten Satz, wichtige Daten und einen Pausen-Satz („Einen kurzen Moment, ich schaue nach!“) auf Papier lösen 90 % des Freezes.",
+      "S": "„Guten Tag, mein Name ist [Name] – ich rufe an wegen [1-Satz-Ziel]. Könnten Sie mir dazu kurz weiterhelfen?“ (Pausen-Satz: „Geben Sie mir zwei Sekunden zum Mitschreiben.“)",
+      "L": [
+        "Vor dem Wählen 3 Dinge bereit legen: 1) Erster Satz · 2) Nummern/Daten · 3) Stift.",
+        "Beim Sprechen aufstehen – aufrechte Haltung beruhigt Atmung und Stimme.",
+        "„3-2-1“ zählen und tippen, bevor dein Kopf weiter verhandelt; danach direkt belohnen."
+      ]
+    },
+    "fr": {
+      "T": "Fort évitement — Notez 3 points sur papier, levez-vous et appelez au compte « 3-2-1 »",
+      "D": "L’angoisse vient du manque de visuel et de la peur du blanc. Écrire votre toute première phrase, vos numéros et une phrase tampon (« Deux secondes, je vérifie ça ! ») supprime 90 % du blocage.",
+      "S": "« Bonjour, je m’appelle [Prénom] — j’appelle au sujet de [objectif en 1 ligne]. Pourriez-vous m’aider ou m’orienter ? » (Tampon : « Très bien, deux secondes que je note. »)",
+      "L": [
+        "Préparez 3 choses avant d’appeler : 1) Phrase d’ouverture · 2) Numéro/dates · 3) Stylo en main.",
+        "Tenez-vous debout en parlant : la posture ouvre le diaphragme et pose la voix.",
+        "Comptez « 3-2-1 » et lancez l’appel avant que votre cerveau négocie ; récompensez-vous juste après."
+      ]
+    }
   },
   "mid": {
-    "enT": "Mild Phone Nerves — Prep One Sticky Note & Batch 2 Calls Together",
-    "koT": "가벼운 통화 긴장 — 포스트잇 1장 메모로 2통을 한 번에 처리하세요",
-    "enD": "Once call #1 ends smoothly, momentum carries you straight through call #2.",
-    "koD": "첫 통화 1통만 넘기면 긴장이 풀려 두 번째 통화는 훨씬 가볍게 끝납니다.",
-    "enS": "\"Two minutes of awkwardness beats two weeks of nagging guilt.\"",
-    "koS": "\"2분의 어색함이 2주간의 찝찝한 죄책감을 끝낸다.\"",
-    "enL": [
-      "Write your callback number at the top for voicemails.",
-      "Make routine calls right after lunch when energy steadies.",
-      "Remember: a slight stumble sounds completely human."
-    ],
-    "koL": [
-      "부재중 대비 회신 번호를 메모 맨 위에 적어 두세요.",
-      "점심 직후 에너지가 안정될 때 몰아서 처리해 보세요.",
-      "말이 살짝 더듬어져도 상대는 전혀 신경 쓰지 않습니다."
-    ]
+    "en": {
+      "T": "Mild Phone Nerves — Prep One Sticky Note & Batch 2 Calls Together",
+      "D": "Once call #1 ends smoothly, momentum carries you straight through call #2.",
+      "S": "\"Two minutes of awkwardness beats two weeks of nagging guilt.\"",
+      "L": [
+        "Write your callback number at the top for voicemails.",
+        "Make routine calls right after lunch when energy steadies.",
+        "Remember: a slight stumble sounds completely human."
+      ]
+    },
+    "ko": {
+      "T": "가벼운 통화 긴장 — 포스트잇 1장 메모로 2통을 한 번에 처리하세요",
+      "D": "첫 통화 1통만 넘기면 긴장이 풀려 두 번째 통화는 훨씬 가볍게 끝납니다.",
+      "S": "\"2분의 어색함이 2주간의 찝찝한 죄책감을 끝낸다.\"",
+      "L": [
+        "부재중 대비 회신 번호를 메모 맨 위에 적어 두세요.",
+        "점심 직후 에너지가 안정될 때 몰아서 처리해 보세요.",
+        "말이 살짝 더듬어져도 상대는 전혀 신경 쓰지 않습니다."
+      ]
+    },
+    "zh": {
+      "T": "轻度拨号紧张 — 写1张小便利贴，趁热打包连打2通电话",
+      "D": "第一通顺利挂断后的松快顺势，能一口气轻松带你打完第二通。",
+      "S": "“两分钟的小局促，完胜两星期压在心头的琐事债。”",
+      "L": [
+        "便利贴最上面先写好自己手机号，留语音信箱直接照念。",
+        "选在午饭后精力稳、对方也容易接通的时间拨出常规电话。",
+        "记着：哪怕话尾略微结巴一下下，听起来也完全自然有温度。"
+      ]
+    },
+    "ja": {
+      "T": "軽い電話緊張 — 付箋1枚を用意して2本まとめて一気に片付ける",
+      "D": "1本目が無事終わった達成感の勢いで、2本目も驚くほど軽く掛けられます。",
+      "S": "「2分のぎこちなさは、2週間引きずるモヤモヤに必ず勝つ。」",
+      "L": [
+        "留守電用に自分の折り返し番号をメモの一番上に書いておく。",
+        "事務的な電話は気分が安定している昼過ぎにまとめて掛ける。",
+        "少し言葉に詰まっても、人間味があってまったく問題ないと思い出す。"
+      ]
+    },
+    "de": {
+      "T": "Leichtes Telefon-Fieber — 1 Klebezettel nutzen & 2 Anrufe bündeln",
+      "D": "Läuft Anruf Nr. 1 glatt, trägt dich der Schwung mühelos durch Nr. 2.",
+      "S": "„Zwei Minuten Unbehagen schlagen zwei Wochen schlechtes Gewissen.“",
+      "L": [
+        "Eigene Rückrufnummer für Mailboxen ganz nach oben schreiben.",
+        "Routine-Anrufe nach dem Mittagessen bündeln.",
+        "Ein kleiner Hänger klingt völlig normal und menschlich."
+      ]
+    },
+    "fr": {
+      "T": "Léger trac — 1 post-it préparé et 2 appels regroupés à la suite",
+      "D": "Une fois le premier appel passé, l’élan vous porte tout droit pour le second.",
+      "S": "« Deux minutes de gêne valent mieux que deux semaines de culpabilité. »",
+      "L": [
+        "Notez votre numéro de rappel tout en haut pour les répondeurs.",
+        "Passez les appels courants après le déjeuner quand l’énergie est stable.",
+        "Un léger hésitement sonne parfaitement humain."
+      ]
+    }
   },
   "high": {
-    "enT": "Confident Caller — Smooth, Low-Friction Phone Habits",
-    "koT": "여유로운 통화 감각 — 불필요한 미루기 없이 깔끔히 해결합니다",
-    "enD": "You knock out voice admin quickly without letting it pile up.",
-    "koD": "전화 업무를 미루지 않고 가볍게 처리하는 좋은 리듬을 갖고 있습니다.",
-    "enS": "\"Quick clarity beats endless back-and-forth threads.\"",
-    "koS": "\"짧은 통화 한 통이 10통의 문자를 대신한다.\"",
-    "enL": [
-      "Keep jotting key confirmation numbers during calls.",
-      "Batch admin calls into one 15-min weekly slot.",
-      "Enjoy the instant relief of closed loops."
-    ],
-    "koL": [
-      "통화 중 접수 번호·담당자 이름을 짧게 적는 습관을 유지하세요.",
-      "주 1회 15분 행정 통화 슬롯을 활용해 보세요.",
-      "미완료 항목이 사라지는 개운함을 만끽하세요."
-    ]
+    "en": {
+      "T": "Confident Caller — Smooth, Low-Friction Phone Habits",
+      "D": "You knock out voice admin quickly without letting it pile up.",
+      "S": "\"Quick clarity beats endless back-and-forth threads.\"",
+      "L": [
+        "Keep jotting key confirmation numbers during calls.",
+        "Batch admin calls into one 15-min weekly slot.",
+        "Enjoy the instant relief of closed loops."
+      ]
+    },
+    "ko": {
+      "T": "여유로운 통화 감각 — 불필요한 미루기 없이 깔끔히 해결합니다",
+      "D": "전화 업무를 미루지 않고 가볍게 처리하는 좋은 리듬을 갖고 있습니다.",
+      "S": "\"짧은 통화 한 통이 10통의 문자를 대신한다.\"",
+      "L": [
+        "통화 중 접수 번호·담당자 이름을 짧게 적는 습관을 유지하세요.",
+        "주 1회 15분 행정 통화 슬롯을 활용해 보세요.",
+        "미완료 항목이 사라지는 개운함을 만끽하세요."
+      ]
+    },
+    "zh": {
+      "T": "从容拨号达人 — 高效利落的语音沟通习惯",
+      "D": "你习惯把需要通话确认的事干脆清掉，不让它们囤成待办大山。",
+      "S": "“两分钟说清的事，好过十个来回文字拉扯。”",
+      "L": [
+        "通话时顺手记下确认回执号或对方姓氏。",
+        "每周设一个15分钟行政通话批处理时段。",
+        "享受一件件清掉待办事项的爽快解脱感。"
+      ]
+    },
+    "ja": {
+      "T": "スムーズな通話習慣 — 手早く片付く快適ルーティン",
+      "D": "電話案件を溜め込まず、手際よく処理できています。",
+      "S": "「長いチャット往復より、2分の通話のほうがずっと明快。」",
+      "L": [
+        "通話中に確認番号や担当者名を手早くメモする癖を続ける。",
+        "週1回15分の「事務電話まとめタイム」を作る。",
+        "タスクが完了する瞬間のスッキリ感を楽しむ。"
+      ]
+    },
+    "de": {
+      "T": "Souveräner Anrufer — Reibungslose Telefon-Routine",
+      "D": "Du klärst Anliegen zügig direkt am Hörer statt sie aufzustapeln.",
+      "S": "„Kurze Klarheit schlägt endlose Nachrichten-Ketten.“",
+      "L": [
+        "Bestätigungsnummern beim Telefonieren kurz mitschreiben.",
+        "Routine-Anrufe einmal pro Woche in 15 Min bündeln.",
+        "Die schnelle Erleichterung erledigter Punkte genießen."
+      ]
+    },
+    "fr": {
+      "T": "Appel serein — Habitudes fluides et sans friction",
+      "D": "Vous réglez rapidement ce qui doit être appelé sans laisser s’entasser.",
+      "S": "« Deux minutes de clarté valent dix échanges écrits interminables. »",
+      "L": [
+        "Notez les numéros de dossier pendant l’appel.",
+        "Regroupez l’administratif sur un créneau hebdomadaire de 15 min.",
+        "Savourez le soulagement immédiat des boucles bouclées."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_phone_dread_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "phone-call-voicemail-dread-reset",
-        filename: 'dopabrain-phone-call-voicemail-dread-reset-card.png',
-        badge: "SOCIAL ANXIETY • PHONE CALL & VOICEMAIL DREAD STARTER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-phone-call-voicemail-dread-reset-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#f59e0b",
         accent2: "#ef4444"
       });

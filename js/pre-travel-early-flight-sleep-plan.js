@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "새벽 비행기·여행 전날 알람 불안 & 잠 못 드는 밤 안심 플랜 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "早班机与出行前夜失眠安抚计划 | DopaBrain",
-    "heroTitle": "早班机与出行前夜失眠安抚计划",
-    "heroLead": "用晚8点打包完毕、双设备闹钟与合理入睡时间告别怕睡过头的焦虑。",
-    "back": "← Wellness Lab"
+    "title": "早班机前夜防睡过头失眠稳睡计划 | DopaBrain",
+    "heroTitle": "早班机与出行前夜防睡过头稳睡计划",
+    "heroLead": "明早五点要飞，今晚十点半却怕听不见闹钟心跳加快、翻来覆去睡不着？在本地排查5大行前失眠雷区，晚上8点完成行李与双闹钟测试踏实入睡。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "赶凌晨4:30机场班机前夜11点睁眼躺到天亮、生怕手机没电或静音误机？在本地排查5大行前失眠刺客，做好晚上8点打包收口 + 双闹钟保险稳睡方案。",
+    "kicker": "出行睡眠 • 早班机与行前失眠稳心计划",
+    "chip1": "5大行前失眠点",
+    "chip2": "双闹钟防误机",
+    "step1Badge": "第 1 步 • 检视早行前夜的失眠触发点（1 = 踏实，5 = 神经紧绷）",
+    "step1Title": "明早有早班机或早车时，今晚什么最让你睁着眼睡不着？",
+    "step1Sub": "全部评估与打包检查项只存本地浏览器，绝无泄露。",
+    "inputLabel": "选填：晚上8点前收好放在门口的3件出门核心物品（护照/证件、充电器、登机牌——100%本地）：",
+    "ctaBtn": "生成我的早班机踏实安睡计划",
+    "resultBadge": "第 2 步 • 你的零睡过头风险行前稳睡协议",
+    "noteTitle": "我的晚8点门口就绪清单",
+    "meterLabel": "行前入睡踏实度",
+    "scriptTitle": "关闭“怕误机警觉开关”的安心复述句",
+    "stepsTitle": "彻底治好“明早定死闹钟前失眠”的3个实用办法",
+    "stickyTitle": "用稳定的细雨声或客舱褐噪音盖住出行前的兴奋紧绷。",
+    "stickySub": "打开免费白噪音与雨声助眠工具",
+    "stickyBtn": "播放助眠声 →"
   },
   "ja": {
-    "title": "早朝フライト・旅行前夜の不眠＆アラーム不安プラン | DopaBrain",
-    "heroTitle": "早朝フライト・旅行前夜の不眠＆アラーム不安プラン",
-    "heroLead": "20時パッキング完了と二重アラームで早朝出発前夜の寝不足不安を和らげます。",
-    "back": "← Wellness Lab"
+    "title": "早朝フライト・旅行前夜の「寝坊恐怖」安眠プラン | DopaBrain",
+    "heroTitle": "早朝フライト・旅行前夜 寝坊不安安眠プラン",
+    "heroLead": "明朝早い出発に限って「起きられなかったら…」と神経が冴えて眠れない？5つの前夜不眠ループをローカル整理し、20時完了チェックと2重アラームで安心して眠れる状態へ。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "朝4時半起きなのに夜23時まで目が冴え、スマホが鳴らないのではと40分おきに目が覚めていませんか？5つの旅行前不眠要因をローカル点検し20時パッキング＋2重アラーム体制を作成。",
+    "kicker": "トラベル睡眠 • 早朝便・旅行前夜不眠対策",
+    "chip1": "5つの前夜トラップ",
+    "chip2": "2重アラーム保険",
+    "step1Badge": "STEP 1 • 旅行前夜の不眠サインを確認（1 = ぐっすり、5 = 目が冴えている）",
+    "step1Title": "早い出発の前夜、一番眠りを妨げている不安は何ですか？",
+    "step1Sub": "回答や持ち物メモはお使いのブラウザ内のみで処理されます。",
+    "inputLabel": "任意：20時までに玄関へ揃えておく3大必須アイテム（パスポート・充電器等 100%ローカル）：",
+    "ctaBtn": "フライト前夜の安心睡眠プランを作る",
+    "resultBadge": "STEP 2 • 寝坊ゼロ・旅行前夜プロトコル",
+    "noteTitle": "20時玄関スタンバイ3点セット",
+    "meterLabel": "出発前夜の睡眠安心度",
+    "scriptTitle": "寝坊不安スイッチを切る安心セルフトーク",
+    "stepsTitle": "「早朝アラームの日の不眠」をなくす3つのステップ",
+    "stickyTitle": "出発前のソワソワを安定した雨音やブラウンノイズで和らげませんか？",
+    "stickySub": "無料のホワイトノイズ・雨音プレーヤーを開く",
+    "stickyBtn": "睡眠音を流す →"
   },
   "es": {
     "title": "Plan de Calma contra el Insomnio antes de Vuelos Madrugadores | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Frühflug- & Vor-Reise-Schlaflosigkeit Ruhe-Plan | DopaBrain",
-    "heroTitle": "Frühflug- & Vor-Reise-Schlaflosigkeit Ruhe-Plan",
-    "heroLead": "Beende Verschlaf-Angst mit 20-Uhr-Packstopp, Doppel-Wecker und realistischer Bettzeit.",
-    "back": "← Wellness Lab"
+    "title": "Früher Flug & Reise-Vorabend: Ruhig schlafen | DopaBrain",
+    "heroTitle": "Schlafplan für frühe Flüge & nervöse Reise-Vorabende",
+    "heroLead": "Um 4:30 Uhr raus und Angst, den Wecker zu überhören? Analysiere 5 Schlaf-Saboteure lokal mit 20-Uhr-Check und Doppel-Wecker-Sicherheit.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Um 23 Uhr wach vor dem 4:30-Uhr-Wecker aus Angst, ihn zu verschlafen? Prüfe 5 Reise-Schlafblocker lokal mit 20-Uhr-Packen & ausfallsicherem Doppelwecker.",
+    "kicker": "REISESCHLAF • VORABEND- & FRÜHFLUG-RUHEPLAN",
+    "chip1": "5 Vorabend-Fallen",
+    "chip2": "Doppel-Wecker-Schutz",
+    "step1Badge": "SCHRITT 1 • REISE-SCHLAFBLOCKER PRÜFEN (1 = RUHIG, 5 = HELLWACH)",
+    "step1Title": "Was hält dich am Abend vor einer frühen Abreise wach?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Meine 3 „Türfertig“-Teile um 20 Uhr (Pass, Ladegerät, Ticket – 100 % lokal):",
+    "ctaBtn": "Meinen Vor-Flug-Schlafplan bauen",
+    "resultBadge": "SCHRITT 2 • DEIN VERSCHLAF-SICHERES VORABEND-PROTOKOLL",
+    "noteTitle": "Mein 20-Uhr-Türfertig-Check",
+    "meterLabel": "Schlafruhe vor Abreise",
+    "scriptTitle": "Abschalt-Satz gegen die Verschlaf-Angst",
+    "stepsTitle": "3 Schritte gegen schlaflose Nächte vor frühen Weckern",
+    "stickyTitle": "Vor-Reise-Adrenalin mit gleichmäßigem Regen oder Braunrauschen dämpfen?",
+    "stickySub": "Kostenlosen Sound-Player öffnen",
+    "stickyBtn": "Schlaf-Audio →"
   },
   "fr": {
-    "title": "Plan Anti-Insomnie Avant Vol Matinal & Voyage | DopaBrain",
-    "heroTitle": "Plan Anti-Insomnie Avant Vol Matinal & Voyage",
-    "heroLead": "Évitez la peur de rater le réveil avec valise bouclée à 20h et double alarme testée.",
-    "back": "← Wellness Lab"
+    "title": "Vol Tôt & Veille de Voyage : Plan Anti-Insomnie | DopaBrain",
+    "heroTitle": "Bien Dormir la Veille d’un Vol Très Tôt",
+    "heroLead": "Peur de ne pas entendre le réveil à 4 h 30 ? Démêlez 5 pièges en local avec valise bouclée dès 20 h et double alarme testée.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Éveillé(e) à 23 h par peur de rater le réveil de 4 h 30 ? Auditez 5 saboteurs du sommeil en local avec sac bouclé à 20 h et double alarme fiable.",
+    "kicker": "SOMMEIL VOYAGE • KIT VEILLE DE VOL MATINAL",
+    "chip1": "5 pièges veille",
+    "chip2": "Double alarme sûre",
+    "step1Badge": "ÉTAPE 1 • REPÉRER VOS BLOCAGES D’AVANT-DÉPART (1 = CALME, 5 = SURVOLTÉ)",
+    "step1Title": "Qu’est-ce qui vous tient éveillé la veille d’un départ très matinal ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Mes 3 essentiels posés près de la porte à 20 h (passeport, chargeur, billet — 100 % local) :",
+    "ctaBtn": "Créer mon plan nuit calme pré-vol",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE ZÉRO PANNE DE RÉVEIL",
+    "noteTitle": "Ma check-list porte de 20 h",
+    "meterLabel": "Sérénité avant départ",
+    "scriptTitle": "Rassurance coupe-circuit contre la peur d’oublier le réveil",
+    "stepsTitle": "3 réflexes contre l’insomnie du réveil très matinal",
+    "stickyTitle": "Couvrez la fébrilité du départ avec une pluie régulière ou un bruit brun.",
+    "stickySub": "Ouvrir le lecteur Pluie & Bruit Blanc gratuit",
+    "stickyBtn": "Lancer l’audio →"
   },
   "ru": {
     "title": "План спокойного сна перед ранним рейсом и поездкой | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "oversleep_vigilance",
     "en": "Alarm-Watch Vigilance — Waking up every 40 minutes checking if your phone died or muted",
-    "ko": "알람 감시 각성 — 폰이 꺼졌거나 무음일까 봐 40분마다 깨서 시간을 확인함"
+    "ko": "알람 감시 각성 — 폰이 꺼졌거나 무음일까 봐 40분마다 깨서 시간을 확인함",
+    "zh": "盯闹钟高警觉——每40分钟惊醒看一眼手机是不是没电或关静音了",
+    "ja": "アラーム監視覚醒 — 電池切れや消音を恐れて40分おきにスマホを確認してしまう",
+    "de": "Wecker-Wachsamkeit — Alle 40 Min prüfen, ob Handy lädt und laut ist",
+    "fr": "Vigilance alarme — Se réveiller toutes les 40 min vérifier batterie et volume"
   },
   {
     "id": "midnight_packing",
     "en": "11 PM Panic Packing — Folding clothes and searching for your passport 20 minutes before bed",
-    "ko": "밤 11시 막판 짐 싸기 — 잠들기 20분 전까지 여권·충전기를 찾느라 아드레날린이 치솟음"
+    "ko": "밤 11시 막판 짐 싸기 — 잠들기 20분 전까지 여권·충전기를 찾느라 아드레날린이 치솟음",
+    "zh": "晚上11点慌忙收拾——睡前20分钟还在叠衣服、到处翻护照和充电线",
+    "ja": "23時の駆け込み荷造り — 寝る20分前まで服を畳んだりパスポートを探している",
+    "de": "23-Uhr-Panikpacken — 20 Min vor dem Schlaf noch Pass und Kabel suchen",
+    "fr": "Valise à 23 h — Plier ses affaires et chercher passeport/chargeur avant le lit"
   },
   {
     "id": "forced_8pm_bedtime",
     "en": "Forcing Bed 3 Hours Early — Lying tense at 8:30 PM when your circadian clock says \"daytime!\"",
-    "ko": "억지 8시 반 취침 — 생체시계는 낮인데 일찍 자려고 억지로 누웠다가 오히려 깸"
+    "ko": "억지 8시 반 취침 — 생체시계는 낮인데 일찍 자려고 억지로 누웠다가 오히려 깸",
+    "zh": "强行提前3小时上床——晚上8:30生物钟还清醒得像白天，硬躺着干瞪眼",
+    "ja": "3時間早い無理寝 — 体内時計が昼間の20時半に布団へ入り目だけ冴えてしまう",
+    "de": "3 Std. zu früh ins Bett — Um 20:30 Uhr wach liegen, weil die innere Uhr noch Tag meldet",
+    "fr": "Se coucher 3 h trop tôt — Rester tendu à 20 h 30 alors que le corps est en mode jour"
   },
   {
     "id": "unverified_transit",
     "en": "Morning Logistics Doubt — Still unsure about taxi/train timing or terminal gate at bedtime",
-    "ko": "새벽 이동 미확정 — 공항 택시·리무진 시간이나 터미널 확인이 덜 돼 머릿속이 바쁨"
+    "ko": "새벽 이동 미확정 — 공항 택시·리무진 시간이나 터미널 확인이 덜 돼 머릿속이 바쁨",
+    "zh": "清晨交通还没订妥——临睡了还在犹豫去机场打车还是赶早班地铁、几号航站楼",
+    "ja": "朝の移動手段の未確定 — 寝る直前までタクシーや始発電車・ターミナルが曖昧",
+    "de": "Unsichere Anfahrt — Im Bett noch unsicher über Taxi, Bahnzeit oder Terminal",
+    "fr": "Trajet incertain — Hésiter encore au lit sur l’heure de taxi ou le terminal"
   },
   {
     "id": "sleep_catastrophizing",
     "en": "Trip-Ruined Catastrophizing — Telling yourself \"If I only get 4 hours, tomorrow is ruined\"",
-    "ko": "수면 파국화 — \"오늘 4시간밖에 못 자면 여행/출장 다 망칠 거야\"라고 스스로 압박함"
+    "ko": "수면 파국화 — \"오늘 4시간밖에 못 자면 여행/출장 다 망칠 거야\"라고 스스로 압박함",
+    "zh": "“睡不够明天全毁了”灾难化——反复告诉自己“只睡4小时明天肯定完蛋”",
+    "ja": "旅行台無し破局思考 — 「4時間しか寝られなかったら明日1日終わりだ」と焦る",
+    "de": "Schlaf-Katastrophisieren — „Wenn ich nur 4 Std. kriege, ist der ganze Trip ruiniert“",
+    "fr": "Catastrophisme du sommeil — Se dire « avec 4 h seulement, tout mon voyage est fichu »"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Pre-Trip Vigilance — Finish Packing by 8 PM, Set 2 Independent Alarms & Sleep Near Normal Bedtime",
-    "koT": "전날 각성 높음 — 저녁 8시 패킹 마감·서로 다른 기기 2중 알람·평소보다 최대 45분만 앞당겨 누우세요",
-    "enD": "Sleep lab research shows \"anticipated early waking\" spikes stress hormones an hour early AND causes shallow fragmented sleep when you fear missing an alarm. Finishing packing by 8 PM, setting a backup alarm across the room, and aiming for at most 45 min earlier than normal restores real deep sleep.",
-    "koD": "수면 연구에 따르면 새벽 기상 불안이 있으면 뇌가 알람을 감시하느라 깊은 잠에 들지 못합니다. 저녁 8시 패킹 마감, 서로 다른 기기(폰+시계) 2중 알람, 평소보다 최대 45분만 앞당긴 취침이 훨씬 깊은 잠을 보장합니다.",
-    "enS": "\"Bags are zipped, two independent alarms are tested at max volume, and even 4–5 calm hours carry me smoothly onto the plane.\"",
-    "koS": "\"짐도 다 쌌고 두 대의 알람도 소리 테스트를 끝냈다. 오늘 4~5시간만 편하게 자도 내일 일정은 충분히 거뜬히 소화한다.\"",
-    "enL": [
-      "Finish 100% of packing, check-in, and airport transport booking by 8 PM—place bags and outfit visibly by the door.",
-      "Set TWO independent alarms (phone plugged into charger + backup watch/clock/partner 5 min later) and test volume once, then flip clocks face-down.",
-      "Do NOT go to bed 3 hours early (you will just lie awake); aim for 30–45 minutes earlier than normal and let quiet rest count."
-    ],
-    "koL": [
-      "저녁 8시 전에 짐 싸기·모바일 체크인·공항 이동 예약을 100% 끝내고 옷과 가방을 현관에 두세요.",
-      "충전 중인 휴대폰 알람 + 5분 뒤 보조 시계/워치 2중 알람을 소리 테스트 1회 후 시계 화면을 뒤집어 두세요.",
-      "평소보다 3시간 일찍 억지로 눕지 말고 최대 30~45분만 앞당겨 누워 눈 감고 쉬는 시간을 허용하세요."
-    ]
+    "en": {
+      "T": "High Pre-Trip Vigilance — Finish Packing by 8 PM, Set 2 Independent Alarms & Sleep Near Normal Bedtime",
+      "D": "Sleep lab research shows \"anticipated early waking\" spikes stress hormones an hour early AND causes shallow fragmented sleep when you fear missing an alarm. Finishing packing by 8 PM, setting a backup alarm across the room, and aiming for at most 45 min earlier than normal restores real deep sleep.",
+      "S": "\"Bags are zipped, two independent alarms are tested at max volume, and even 4–5 calm hours carry me smoothly onto the plane.\"",
+      "L": [
+        "Finish 100% of packing, check-in, and airport transport booking by 8 PM—place bags and outfit visibly by the door.",
+        "Set TWO independent alarms (phone plugged into charger + backup watch/clock/partner 5 min later) and test volume once, then flip clocks face-down.",
+        "Do NOT go to bed 3 hours early (you will just lie awake); aim for 30–45 minutes earlier than normal and let quiet rest count."
+      ]
+    },
+    "ko": {
+      "T": "전날 각성 높음 — 저녁 8시 패킹 마감·서로 다른 기기 2중 알람·평소보다 최대 45분만 앞당겨 누우세요",
+      "D": "수면 연구에 따르면 새벽 기상 불안이 있으면 뇌가 알람을 감시하느라 깊은 잠에 들지 못합니다. 저녁 8시 패킹 마감, 서로 다른 기기(폰+시계) 2중 알람, 평소보다 최대 45분만 앞당긴 취침이 훨씬 깊은 잠을 보장합니다.",
+      "S": "\"짐도 다 쌌고 두 대의 알람도 소리 테스트를 끝냈다. 오늘 4~5시간만 편하게 자도 내일 일정은 충분히 거뜬히 소화한다.\"",
+      "L": [
+        "저녁 8시 전에 짐 싸기·모바일 체크인·공항 이동 예약을 100% 끝내고 옷과 가방을 현관에 두세요.",
+        "충전 중인 휴대폰 알람 + 5분 뒤 보조 시계/워치 2중 알람을 소리 테스트 1회 후 시계 화면을 뒤집어 두세요.",
+        "평소보다 3시간 일찍 억지로 눕지 말고 최대 30~45분만 앞당겨 누워 눈 감고 쉬는 시간을 허용하세요."
+      ]
+    },
+    "zh": {
+      "T": "高度行前警觉 — 晚8点收完行李、设2台独立最大音量闹钟、按接近平时时间睡",
+      "D": "睡眠实验室研究证实：所谓“预期早醒效应”会让大脑提前1小时释放应激激素，并因害怕错过闹钟使睡眠变浅碎片化。晚8点打包完毕、房间另一头加放备用闹钟、仅比平时早睡最多45分钟，才能真正睡进深睡。",
+      "S": "“行李早已拉上拉链摆在门口，两台独立闹钟都测过最大音量了，哪怕只踏实睡4–5小时也足够支撑我精神满满登机。”",
+      "L": [
+        "晚上8点前100%完成装箱、值机选座和约车/交通确认——把包和明早穿的衣服摆在门边一眼就能看见。",
+        "设【两台独立闹钟】（手机插好充电线 + 另一只手表/床头钟/同伴闹钟晚5分钟响），测一遍响铃音量就把表盘扣朝下不看时间。",
+        "千万别提前3小时上床干熬；比平常入睡只提早30–45分钟躺下，闭眼安静养神就算休息。"
+      ]
+    },
+    "ja": {
+      "T": "前夜の警戒覚醒高 — 20時荷造り完了＋独立2重アラーム＋普段に近い時刻に就寝へ",
+      "D": "睡眠実験で示されている通り「早起きの予定」は起床1時間前からストレスホルモンを増やし眠りを浅くします。20時に支度を終わらせ予備目覚ましを置き、普段より最大45分早めの就寝に留めることで深い睡眠を守れます。",
+      "S": "「荷物はもう閉じて玄関にあるし、2つの独立アラームも最大音量でテスト済み。4〜5時間の穏やかな睡眠があれば十分スムーズに飛行機に乗れる。」",
+      "L": [
+        "20時までに荷造り・オンラインチェックイン・空港への移動確認を100%終え、バッグと服をドア横に並べる。",
+        "「2台の独立アラーム」（充電に繋いだスマホ＋5分後の腕時計/別時計）の音量を確認したら、時計は伏せて時間を見ない。",
+        "3時間早く布団に入らない（眠れず焦るだけ）。普段より30〜45分早い就寝を目安に静かに横になる。"
+      ]
+    },
+    "de": {
+      "T": "Hohe Vorabend-Wachsamkeit — Packen bis 20 Uhr fertig, 2 Wecker stellen & normal zu Bett",
+      "D": "Schlaflabor-Studien zeigen: „Erwartetes Frühaufwachen“ lässt Stresshormone steigen und hält den Schlaf flach. Bis 20 Uhr fertig sein, einen zweiten Wecker platzieren und höchstens 45 Min früher schlafen rettet den Tiefschlaf.",
+      "S": "„Koffer sind zu, zwei unabhängige Wecker laut getestet – selbst 4–5 ruhige Stunden tragen mich locker in den Flieger.“",
+      "L": [
+        "Bis 20 Uhr zu 100 % packen, einchecken und Transfer buchen – Tasche & Outfit sichtbar an die Tür stellen.",
+        "ZWEI unabhängige Wecker stellen (Handy am Kabel + Armbanduhr/Partnerwecker 5 Min später), Lautstärke testen, Zifferblatt umdrehen.",
+        "NICHT 3 Stunden früher ins Bett gehen – maximal 30–45 Min eher als gewohnt."
+      ]
+    },
+    "fr": {
+      "T": "Forte vigilance pré-départ — Bouclez à 20 h, posez 2 réveils et couchez-vous quasi à l’heure",
+      "D": "Les études du sommeil montrent que l’attente d’un réveil très tôt élève les hormones de stress. Finir à 20 h, poser un second réveil et se coucher au plus 45 min plus tôt restaure un vrai sommeil profond.",
+      "S": "« Les sacs sont prêts, deux réveils indépendants ont été testés au max — même 4 à 5 heures calmes me portent sans souci jusqu’à l’avion. »",
+      "L": [
+        "Bouclez 100 % des bagages, enregistrement et transport avant 20 h — posez sac et tenue près de la porte.",
+        "Réglez DEUX réveils séparés (téléphone branché + montre/réveil 5 min après), testez le son puis retournez l’écran.",
+        "Ne vous couchez PAS 3 h trop tôt : visez 30 à 45 min avant votre heure habituelle."
+      ]
+    }
   },
   "mid": {
-    "enT": "Light Pre-Trip Jitters — Verify Double Alarm & Unwind 30 Min Before Bed",
-    "koT": "가벼운 출발 설렘 — 2중 알람 확인과 취침 30분 전 화면 끄기만 챙기세요",
-    "enD": "With bags packed early and two alarms set, your mind can safely let go.",
-    "koD": "일찍 짐을 싸고 2중 알람을 걸어 두면 마음이 한결 편안해집니다.",
-    "enS": "\"Packed early, alarms verified, mind off duty.\"",
-    "koS": "\"준비는 끝났고 알람은 든든하다. 이제 내 뇌는 휴식 모드.\"",
-    "enL": [
-      "Put phone on charger across the nightstand so battery cannot die.",
-      "Skip late alcohol (it fragments early-morning sleep).",
-      "Enjoy a 15-min plane power nap if tired tomorrow."
-    ],
-    "koL": [
-      "배터리 방전 걱정이 없도록 휴대폰을 충전기에 꼭 꽂아 두세요.",
-      "전날 밤 음주는 새벽 각성을 악화시키니 피해 주세요.",
-      "내일 피곤하면 이동 중 15분 짧은 눈 붙이기로 보충하면 충분합니다."
-    ]
+    "en": {
+      "T": "Light Pre-Trip Jitters — Verify Double Alarm & Unwind 30 Min Before Bed",
+      "D": "With bags packed early and two alarms set, your mind can safely let go.",
+      "S": "\"Packed early, alarms verified, mind off duty.\"",
+      "L": [
+        "Put phone on charger across the nightstand so battery cannot die.",
+        "Skip late alcohol (it fragments early-morning sleep).",
+        "Enjoy a 15-min plane power nap if tired tomorrow."
+      ]
+    },
+    "ko": {
+      "T": "가벼운 출발 설렘 — 2중 알람 확인과 취침 30분 전 화면 끄기만 챙기세요",
+      "D": "일찍 짐을 싸고 2중 알람을 걸어 두면 마음이 한결 편안해집니다.",
+      "S": "\"준비는 끝났고 알람은 든든하다. 이제 내 뇌는 휴식 모드.\"",
+      "L": [
+        "배터리 방전 걱정이 없도록 휴대폰을 충전기에 꼭 꽂아 두세요.",
+        "전날 밤 음주는 새벽 각성을 악화시키니 피해 주세요.",
+        "내일 피곤하면 이동 중 15분 짧은 눈 붙이기로 보충하면 충분합니다."
+      ]
+    },
+    "zh": {
+      "T": "轻微行前亢奋 — 核对双闹钟并在睡前30分钟安静滑翔降落",
+      "D": "箱子早早收好、两台闹钟设稳，大脑就能安心交班下线休息。",
+      "S": "“包已收拾妥当、闹钟测过响铃、今晚大脑下班啦。”",
+      "L": [
+        "把手机稳稳插在床头柜充电线上防止夜里关机。",
+        "出发前一晚跳过酒精饮品（它会严重打碎凌晨后半程睡眠）。",
+        "明早要真觉得困，上飞机或高铁后舒舒服服补个15分钟小觉。"
+      ]
+    },
+    "ja": {
+      "T": "軽い出発前ソワソワ — 2重アラーム確認＋就寝30分前のリラックスを",
+      "D": "荷物が早く終わって2つのアラームをセットすれば、頭は安心してオフになれます。",
+      "S": "「荷造り完了、アラーム確認、思考はお休み。」",
+      "L": [
+        "スマホはベッド横の充電器に確実に繋いでおく。",
+        "前夜のお酒は控える（明け方の睡眠が浅く途切れやすくなります）。",
+        "翌日眠かったら機内で15分の仮眠をとればOKと気楽に構える。"
+      ]
+    },
+    "de": {
+      "T": "Leichtes Reisefieber — Doppelwecker prüfen & 30 Min ruhig ausklingen",
+      "D": "Mit gepackten Taschen und zwei Weckern darf der Kopf beruhigt abschalten.",
+      "S": "„Früh gepackt, Wecker geprüft, Kopf im Feierabend.“",
+      "L": [
+        "Handy sicher am Ladegerät anschließen.",
+        "Abends auf Alkohol verzichten (zerstückelt den frühen Morgenschlaf).",
+        "Falls müde, morgen im Flieger 15 Min dösen."
+      ]
+    },
+    "fr": {
+      "T": "Léger trac de veille — Vérifiez la double alarme et relâchez 30 min avant",
+      "D": "Avec le sac prêt tôt et deux réveils calés, votre esprit peut décrocher.",
+      "S": "« Sac bouclé, réveils vérifiés, esprit en repos. »",
+      "L": [
+        "Branchez le téléphone sur secteur toute la nuit.",
+        "Évitez l’alcool le soir (il fragmente fortement le sommeil matinal).",
+        "Accordez-vous une micro-sieste de 15 min dans l’avion si besoin."
+      ]
+    }
   },
   "high": {
-    "enT": "Calm Pre-Travel Pro — Smooth Rest Before Takeoff",
-    "koT": "노련한 여행 수면가 — 출발 전날에도 차분하게 잘 쉬고 있습니다",
-    "enD": "Your logistics checklist keeps bedtime quiet and predictable.",
-    "koD": "체계적인 사전 준비 덕분에 출발 전날 밤도 평온하게 보내고 있습니다.",
-    "enS": "\"Prepared by evening, rested by morning.\"",
-    "koS": "\"저녁에 준비를 끝내고, 가벼운 마음으로 아침을 맞는다.\"",
-    "enL": [
-      "Keep your reusable 8 PM travel checklist.",
-      "Hydrate well on travel day.",
-      "Use morning sunlight at your destination to reset fast."
-    ],
-    "koL": [
-      "저녁 8시 여행 체크리스트 습관을 유지하세요.",
-      "이동 당일 수분을 충분히 섭취해 주세요.",
-      "도착지 아침 햇빛으로 리듬을 빠르게 맞추세요."
-    ]
+    "en": {
+      "T": "Calm Pre-Travel Pro — Smooth Rest Before Takeoff",
+      "D": "Your logistics checklist keeps bedtime quiet and predictable.",
+      "S": "\"Prepared by evening, rested by morning.\"",
+      "L": [
+        "Keep your reusable 8 PM travel checklist.",
+        "Hydrate well on travel day.",
+        "Use morning sunlight at your destination to reset fast."
+      ]
+    },
+    "ko": {
+      "T": "노련한 여행 수면가 — 출발 전날에도 차분하게 잘 쉬고 있습니다",
+      "D": "체계적인 사전 준비 덕분에 출발 전날 밤도 평온하게 보내고 있습니다.",
+      "S": "\"저녁에 준비를 끝내고, 가벼운 마음으로 아침을 맞는다.\"",
+      "L": [
+        "저녁 8시 여행 체크리스트 습관을 유지하세요.",
+        "이동 당일 수분을 충분히 섭취해 주세요.",
+        "도착지 아침 햇빛으로 리듬을 빠르게 맞추세요."
+      ]
+    },
+    "zh": {
+      "T": "淡定出行老手 — 起飞前一夜依然安稳好眠",
+      "D": "你条理清晰的清单让出行前夜保持轻松可预测的好睡眠。",
+      "S": "“夜晚备妥，清晨饱睡出发。”",
+      "L": [
+        "留好这份可反复套用的晚8点行前清单。",
+        "旅途当天注意多喝水补充水分。",
+        "抵达目的地后借清晨阳光快速度过时差/倦意。"
+      ]
+    },
+    "ja": {
+      "T": "落ち着いた旅のプロ — フライト前も安定した良眠",
+      "D": "事前の段取りチェックリストが静かで予測可能な就寝時間を守っています。",
+      "S": "「夜に整え、朝はしっかり休んで出発。」",
+      "L": [
+        "使い回せる「20時旅支度リスト」をこのまま活用する。",
+        "移動日はこまめに水分補給をする。",
+        "現地着後は朝の光を浴びてリズムを整える。"
+      ]
+    },
+    "de": {
+      "T": "Entspannter Reise-Profi — Ruhige Nacht vor dem Start",
+      "D": "Deine Checkliste hält den Abend ruhig und berechenbar.",
+      "S": "„Abends vorbereitet, morgens ausgeruht los.“",
+      "L": [
+        "Deine wiederverwendbare 20-Uhr-Reiseliste beibehalten.",
+        "Am Reisetag gut Wasser trinken.",
+        "Am Ziel direkt Morgenlicht zum Einpendeln nutzen."
+      ]
+    },
+    "fr": {
+      "T": "Pro du départ serein — Nuit calme avant l’embarquement",
+      "D": "Votre check-list logistique garde le coucher paisible et fluide.",
+      "S": "« Préparé le soir, reposé au décollage. »",
+      "L": [
+        "Gardez votre check-list réutilisable de 20 h.",
+        "Hydratez-vous bien le jour du voyage.",
+        "Prenez la lumière du matin à l’arrivée pour vous caler vite."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_early_flight_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "pre-travel-early-flight-sleep-plan",
-        filename: 'dopabrain-pre-travel-early-flight-sleep-plan-card.png',
-        badge: "TRAVEL SLEEP • EARLY-MORNING FLIGHT & PRE-TRAVEL INSOMNIA PLAN",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-pre-travel-early-flight-sleep-plan-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#0ea5e9",
         accent2: "#6366f1"
       });

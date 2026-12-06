@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "만원 지하철·버스 과자극 & 출퇴근 이동 불안 완화 키트 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "拥挤地铁公交感官过载与通勤安抚工具包 | DopaBrain",
-    "heroTitle": "拥挤地铁公交感官过载与通勤安抚工具包",
-    "heroLead": "用首尾车厢策略、提前散热与三感官护盾化解早晚高峰通勤紧张感。",
-    "back": "← Wellness Lab"
+    "title": "早高峰地铁公交拥挤通勤感官稳心包 | DopaBrain",
+    "heroTitle": "挤地铁公交与早高峰通勤感官稳心包",
+    "heroLead": "早高峰人贴人、穿太热加上列车进隧道骤停就发晕心慌？在本地审计5大通勤过载点，备好“凉水降温 + 掩蔽声 + 车尾车厢”防护组合。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "挤进车厢、刺耳刹车声、隧道突然临时停车让你还没到公司就心跳飙升？在本地排查5大通勤感官触发点，搭起三感防护盾。",
+    "kicker": "感官与通勤稳心 • 挤地铁公交减压防护包",
+    "chip1": "5大通勤压力源",
+    "chip2": "三感稳心盾",
+    "step1Badge": "第 1 步 • 检视拥挤通勤中引爆紧张的信号（1 = 平静，5 = 喘不过气）",
+    "step1Title": "在人多拥挤的地铁或公交上，什么最快让你的神经绷紧？",
+    "step1Sub": "全部评估与个人稳心音频备注仅保存在本地浏览器，绝无泄露。",
+    "inputLabel": "选填：我通勤必用的助稳音频/播客 + 优先选的安静车厢位置（100%本地）：",
+    "ctaBtn": "生成我的通勤感官减压方案",
+    "resultBadge": "第 2 步 • 你的三感协同通勤着地协议",
+    "noteTitle": "我的通勤专属锚点",
+    "meterLabel": "通勤神经稳度",
+    "scriptTitle": "隧道临时停车稳心口诀（瞬间止住胡思乱想）",
+    "stepsTitle": "9点前直接把通勤压迫感砍半的3个实用小动作",
+    "stickyTitle": "用平稳的褐噪音或雨声盖住刺耳铁轨声和人群嘈杂。",
+    "stickySub": "打开免费白噪音与雨声播放器",
+    "stickyBtn": "播放掩蔽音 →"
   },
   "ja": {
-    "title": "満員電車・バス過刺激＆通勤リラックスキット | DopaBrain",
-    "heroTitle": "満員電車・バス過刺激＆通勤リラックスキット",
-    "heroLead": "ラッシュ時の息苦しさや途中停車不安を端車両・体温調整・3感覚シールドで和らげます。",
-    "back": "← Wellness Lab"
+    "title": "満員電車・バス通勤の感覚ストレス鎮静キット | DopaBrain",
+    "heroTitle": "満員電車・バス通勤 感覚リカバリーキット",
+    "heroLead": "通勤ラッシュの圧迫感・厚着の熱こもり・駅間停車で息苦しくなる？5つの通勤過負荷をローカル点検し、端車両・体温調整・マスキング音の3重ガードを準備。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "すし詰めの車内・耳障りなブレーキ音・トンネルでの急停車で出勤前から動悸がしませんか？5つの通勤トリガーをローカル整理し五感シールドを構築。",
+    "kicker": "感覚・通勤カーム • 満員電車＆バスストレス対策",
+    "chip1": "5つの通勤負荷",
+    "chip2": "3感覚シールド",
+    "step1Badge": "STEP 1 • 通勤中の神経ストレス反応を確認（1 = 落ち着き、5 = 限界近い）",
+    "step1Title": "混雑した電車やバスの中で、一番神経が高ぶるのはどれですか？",
+    "step1Sub": "回答や車内設定メモはお使いのブラウザ内のみで処理されます。",
+    "inputLabel": "任意：お気に入りの鎮静音声・ポッドキャスト＆定番の乗車位置（100%ローカル）：",
+    "ctaBtn": "通勤ストレス防衛キットを作る",
+    "resultBadge": "STEP 2 • 3感覚で守る満員通勤グラウンディング",
+    "noteTitle": "定番の通勤落ち着きアンカー",
+    "meterLabel": "通勤時の神経安定度",
+    "scriptTitle": "トンネル内・駅間停車時の即席落ち着きフレーズ",
+    "stepsTitle": "朝9時前に通勤ストレスを大幅カットする3つの工夫",
+    "stickyTitle": "電車のきしみ音や周囲のざわめきを安定した雨音やブラウンノイズで和らげませんか？",
+    "stickySub": "無料のホワイトノイズ・雨音プレーヤーを開く",
+    "stickyBtn": "鎮静音を再生 →"
   },
   "es": {
     "title": "Kit de Calma Sensorial para Metro y Transporte Lleno | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Volle U-Bahn-, Bus- & Pendler-Ruhe-Kit | DopaBrain",
-    "heroTitle": "Volle U-Bahn-, Bus- & Pendler-Ruhe-Kit",
-    "heroLead": "Senke Pendler-Stress mit Endwagen-Tipp, Abkühlung und ruhigem Audio-Schutzschild.",
-    "back": "← Wellness Lab"
+    "title": "Volle U-Bahn & Bus: Sensorik-Ruhekit fürs Pendeln | DopaBrain",
+    "heroTitle": "Sensory-Ruhekit für volle Bahnen & Pendelstrecken",
+    "heroLead": "Enge, Hitze im Wintermantel und plötzlicher Tunnel-Halt? Prüfe 5 Auslöser lokal und bau dir ein ruhiges 3-Sinne-Schild für entspanntere Fahrten.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Gequetschte Wagen, kreischende Bremsen und Tunnel-Stopps treiben vor Jobbeginn den Puls hoch? Analysiere 5 Pendel-Trigger lokal mit 3-Sinne-Schutzschild.",
+    "kicker": "SENSORIK & PENDELN • RUHEKIT FÜR U-BAHN & BUS",
+    "chip1": "5 Pendel-Trigger",
+    "chip2": "3-Sinne-Schild",
+    "step1Badge": "SCHRITT 1 • PENDEL-STRESS PRÜFEN (1 = RUHIG, 5 = ÜBERLASTET)",
+    "step1Title": "Was treibt dein Nervensystem beim vollen Pendeln am stärksten hoch?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Mein beruhigender Podcast/Sound + liebster Wagen-Platz (100 % lokal):",
+    "ctaBtn": "Mein Pendel-Ruhekit bauen",
+    "resultBadge": "SCHRITT 2 • DEIN 3-SINNE-PENDLER-PROTOKOLL",
+    "noteTitle": "Mein fester Pendel-Anker",
+    "meterLabel": "Pendel-Gelassenheit",
+    "scriptTitle": "Beruhigungs-Anker bei plötzlichem Tunnel-Stopp",
+    "stepsTitle": "3 Pendler-Kniffe für weniger Stress noch vor 9 Uhr",
+    "stickyTitle": "Dämpfe Schienenquietschen und Gemurmel mit sanftem Regen- oder Braunrauschen.",
+    "stickySub": "Kostenlosen Rausch- & Regen-Player öffnen",
+    "stickyBtn": "Sound starten →"
   },
   "fr": {
-    "title": "Kit Calme Métro Bondé, Bus & Transports en Commun | DopaBrain",
-    "heroTitle": "Kit Calme Métro Bondé, Bus & Transports en Commun",
-    "heroLead": "Apaisez la surcharge aux heures de pointe avec voitures d’extrémité, air frais et audio doux.",
-    "back": "← Wellness Lab"
+    "title": "Métro Bondé & Trajets : Kit Sensoriel Anti-Stress | DopaBrain",
+    "heroTitle": "Kit Sensoriel Apaisant pour Transports Bondés",
+    "heroLead": "Foule serrée, manteau trop chaud et arrêt brutal entre deux stations ? Auditez 5 déclencheurs en local et voyagez avec un vrai bouclier calme.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Rames pleines, freins stridents et arrêts en tunnel font grimper votre pouls avant même d’arriver ? Auditez 5 déclencheurs en local avec votre bouclier 3 sens.",
+    "kicker": "CALME SENSORIEL • KIT MÉTRO, BUS & TRAJETS BONDÉS",
+    "chip1": "5 déclencheurs trajet",
+    "chip2": "Bouclier 3 sens",
+    "step1Badge": "ÉTAPE 1 • MESURER LE STRESS EN TRANSPORT (1 = CALME, 5 = SATURÉ)",
+    "step1Title": "Qu’est-ce qui tend le plus vite votre système nerveux dans la foule ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Mon audio/podcast apaisant + ma voiture/place favorite (100 % local) :",
+    "ctaBtn": "Créer mon kit trajet serein",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE D’ANCRAGE 3 SENS EN TRAJET",
+    "noteTitle": "Mon repère trajet favori",
+    "meterLabel": "Stabilité en transport",
+    "scriptTitle": "Phrase d’ancrage lors d’un arrêt soudain en tunnel",
+    "stepsTitle": "3 réflexes malins pour couper le stress avant 9 heures",
+    "stickyTitle": "Masquez grincements de rails et brouhaha avec une pluie douce ou bruit brun.",
+    "stickySub": "Ouvrir le lecteur gratuit Bruit Blanc & Pluie",
+    "stickyBtn": "Lancer l’audio →"
   },
   "ru": {
     "title": "Набор сенсорного спокойствия в переполненном метро и автобусе | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "packed_shoulder_press",
     "en": "Zero Personal Space — Feeling boxed in shoulder-to-shoulder during rush hour",
-    "ko": "개인 공간 상실 — 출근길 인파에 끼여 몸을 움직이기 어려울 때 답답함이 급상승함"
+    "ko": "개인 공간 상실 — 출근길 인파에 끼여 몸을 움직이기 어려울 때 답답함이 급상승함",
+    "zh": "零个人空间压迫——早晚高峰肩挨肩被夹在车门人群中间动弹不得",
+    "ja": "パーソナルスペースゼロ — ラッシュ時に肩がぶつかり身動きが取れない圧迫感",
+    "de": "Null Freiraum — Schulter an Schulter im Berufsverkehr eingeklemmt",
+    "fr": "Zéro espace vital — Coincé(e) épaule contre épaule aux heures de pointe"
   },
   {
     "id": "unexpected_tunnel_stop",
     "en": "Sudden Between-Station Stops — Heart spiking whenever a train pauses inside a dark tunnel",
-    "ko": "역 사이 갑작스러운 정차 — 터널 안에서 열차가 멈추면 심박이 급격히 빨라짐"
+    "ko": "역 사이 갑작스러운 정차 — 터널 안에서 열차가 멈추면 심박이 급격히 빨라짐",
+    "zh": "站间隧道突然临时停车——列车在漆黑隧道里一顿停心率瞬间飙升",
+    "ja": "トンネル内の急停車 — 暗い駅間で電車が止まった瞬間に心臓が跳ねる",
+    "de": "Tunnel-Stopp — Herzrasen, sobald der Zug im dunklen Tunnel hält",
+    "fr": "Arrêt en tunnel — Cœur qui s’emballe dès que la rame s’immobilise dans le noir"
   },
   {
     "id": "harsh_noise_heat",
     "en": "Harsh Screech & Stuffy Heat — Loud rails, bright LEDs, and warm coat overheating triggering dizziness",
-    "ko": "소음·후텁지근한 열기 — 철로 굉음과 두꺼운 외투 속 답답한 열기가 어지러움을 유발함"
+    "ko": "소음·후텁지근한 열기 — 철로 굉음과 두꺼운 외투 속 답답한 열기가 어지러움을 유발함",
+    "zh": "闷热穿衣与刺耳噪声——厚外套闷出汗、刺眼LED加上刺耳噪声引发头晕",
+    "ja": "騒音と熱こもり — レール音・強い照明・冬コートの蒸れでめまいが起きる",
+    "de": "Lärm & Hitze — Kreischende Gleise, grelle LEDs & Hitzestau im Mantel",
+    "fr": "Bruit strident & chaleur — Crissement des rails, néons vifs et surchauffe sous le manteau"
   },
   {
     "id": "doomscrolling_motion",
     "en": "Standing Feed-Scrolling — Reading stressful news while swaying, doubling motion & cognitive nausea",
-    "ko": "서서 스트레스 뉴스 스크롤 — 흔들리는 차 안에서 자극적인 뉴스를 보며 멀미·긴장을 키움"
+    "ko": "서서 스트레스 뉴스 스크롤 — 흔들리는 차 안에서 자극적인 뉴스를 보며 멀미·긴장을 키움",
+    "zh": "晃动车厢里竖着刷焦虑新闻——视觉晕动和情绪刺激双重夹击引发恶心",
+    "ja": "揺れ車内でのニュース見 — 激しい文字スクロールで酔いと焦りが倍増する",
+    "de": "Scrollen im Stehen — Schaukeln + Stress-News verdoppeln Schwindel",
+    "fr": "Défilement debout — Lire des infos stressantes en tanguant double malaise et vertige"
   },
   {
     "id": "rushed_departure",
     "en": "Sprint-to-Platform Adrenaline — Running onto the train already breathless with high heart rate",
-    "ko": "플랫폼 전력질주 — 지각할까 봐 뛰어 타느라 이미 심박이 130인 상태로 탑승함"
+    "ko": "플랫폼 전력질주 — 지각할까 봐 뛰어 타느라 이미 심박이 130인 상태로 탑승함",
+    "zh": "一路百米冲刺上车——本来就喘着粗气、心率120冲进拥挤车厢",
+    "ja": "駆け込み乗車の余韻 — 心拍数が上がったまま息を切らして満員車内に入る",
+    "de": "Sprint-Adrenalin — Völlig außer Atem mit hohem Puls in den Zug hetzen",
+    "fr": "Sprint jusqu’au quai — Entrer essoufflé et cœur battant dans la rame déjà pleine"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Transit Overload — Unzip Coat Early, Pick End-Car Doorway & Pair Audio + Cool Water + 4-6 Exhales",
-    "koT": "이동 과자극 높음 — 탑승 전 외투 지퍼 열기·끝칸 출입문 자리·차단 오디오+찬물+4-6 호흡을 세팅하세요",
-    "enD": "Overheating + elevated sprint heart rate + harsh acoustic spikes mimic panic sensations inside crowded transit. Pre-cooling your neck/wrists, riding less-crowded end cars, and masking sound with steady audio lowers autonomic arousal fast.",
-    "koD": "만원 전철 속 답답함은 열기(체온 상승)+급하게 뛰어 탄 심박+소음 자극이 겹쳐 공황처럼 느껴지는 경우가 많습니다. 탑승 전 외투를 살짝 열고 한산한 끝칸·차단 사운드·찬물 한 모금을 쓰면 자율신경이 빠르게 진정됩니다.",
-    "enS": "\"Routine signal spacing pause—the train is ventilated, doors open at the next station in 2 minutes, and I am cooling my exhale (4 in / 6 out).\"",
-    "koS": "\"앞 열차 간격 조절용 일상 정차일 뿐이다. 환기는 계속 되고 있고 2분 뒤 다음 역에서 문이 열린다. 지금 4초 들이쉬고 6초 천천히 내쉰다.\"",
-    "enL": [
-      "Board the first or last car (consistently 25–40% less crowded than transfer-stair middle cars) and stand with your back to a wall/divider.",
-      "Unzip your coat BEFORE stepping onto the warm train and carry a small cool water bottle or mint for instant trigeminal cooling.",
-      "Swap stressful news feeds for calming brown noise, rain, or a familiar comfort podcast/audiobook."
-    ],
-    "koL": [
-      "환승 통로와 먼 맨 앞칸·맨 끝칸을 이용하면 혼잡도가 25~40% 낮아지고 벽 쪽에 안정감 있게 기댈 수 있습니다.",
-      "따뜻한 열차에 타기 직전 외투 지퍼를 미리 열고, 시원한 물이나 민트 캔디로 체온·호흡을 즉각 식혀 주세요.",
-      "흔들리는 차 안 뉴스 스크롤 대신 브라운 노이즈·빗소리나 편안한 오디오북으로 청각을 보호하세요."
-    ]
+    "en": {
+      "T": "High Transit Overload — Unzip Coat Early, Pick End-Car Doorway & Pair Audio + Cool Water + 4-6 Exhales",
+      "D": "Overheating + elevated sprint heart rate + harsh acoustic spikes mimic panic sensations inside crowded transit. Pre-cooling your neck/wrists, riding less-crowded end cars, and masking sound with steady audio lowers autonomic arousal fast.",
+      "S": "\"Routine signal spacing pause—the train is ventilated, doors open at the next station in 2 minutes, and I am cooling my exhale (4 in / 6 out).\"",
+      "L": [
+        "Board the first or last car (consistently 25–40% less crowded than transfer-stair middle cars) and stand with your back to a wall/divider.",
+        "Unzip your coat BEFORE stepping onto the warm train and carry a small cool water bottle or mint for instant trigeminal cooling.",
+        "Swap stressful news feeds for calming brown noise, rain, or a familiar comfort podcast/audiobook."
+      ]
+    },
+    "ko": {
+      "T": "이동 과자극 높음 — 탑승 전 외투 지퍼 열기·끝칸 출입문 자리·차단 오디오+찬물+4-6 호흡을 세팅하세요",
+      "D": "만원 전철 속 답답함은 열기(체온 상승)+급하게 뛰어 탄 심박+소음 자극이 겹쳐 공황처럼 느껴지는 경우가 많습니다. 탑승 전 외투를 살짝 열고 한산한 끝칸·차단 사운드·찬물 한 모금을 쓰면 자율신경이 빠르게 진정됩니다.",
+      "S": "\"앞 열차 간격 조절용 일상 정차일 뿐이다. 환기는 계속 되고 있고 2분 뒤 다음 역에서 문이 열린다. 지금 4초 들이쉬고 6초 천천히 내쉰다.\"",
+      "L": [
+        "환승 통로와 먼 맨 앞칸·맨 끝칸을 이용하면 혼잡도가 25~40% 낮아지고 벽 쪽에 안정감 있게 기댈 수 있습니다.",
+        "따뜻한 열차에 타기 직전 외투 지퍼를 미리 열고, 시원한 물이나 민트 캔디로 체온·호흡을 즉각 식혀 주세요.",
+        "흔들리는 차 안 뉴스 스크롤 대신 브라운 노이즈·빗소리나 편안한 오디오북으로 청각을 보호하세요."
+      ]
+    },
+    "zh": {
+      "T": "高通勤感官过载 — 进站先拉松外套、选头尾车厢靠板立定，叠用「音频+凉水+4-6呼气」",
+      "D": "闷热出汗 + 赶车高心率 + 尖锐噪声叠加，会欺骗身体发出类似惊恐发作的警报。提前凉一凉颈腕、选人少25–40%的首尾两节车厢，并用稳定声景掩蔽，交感神经会降得飞快。",
+      "S": "“只是常规的信号间隔待避——车厢一直保持新风通风，最多2分钟就进下一站，我只需要慢慢长呼气（吸4秒 / 呼6秒）。”",
+      "L": [
+        "专选整列地铁最前面或最后面两节车厢（通常比换乘扶梯口中间车厢人少 25–40%），背靠隔板或车门侧壁站稳。",
+        "进站上车【之前】就先拉开厚外套拉链透气，包里常备一小瓶冰凉饮用水或薄荷糖带来即刻三叉神经降温。",
+        "把手机上的刺激新闻流换成舒缓褐噪音、雨声或熟悉轻松的电台/有声书。"
+      ]
+    },
+    "ja": {
+      "T": "通勤過負荷レベル高 — 乗車前に上着を緩め、先頭・最後尾＋涼水＋音遮断＋4-6呼吸",
+      "D": "暑さ＋駆け込み心拍数＋鋭い騒音が重なるとパニックにそっくりな身体反応が起きます。首や手首を冷やし、比較的空いた端車両を選び、一定の音で耳を守ることで自律神経は素早く落ち着きます。",
+      "S": "「これは通常の信号待ち——換気はずっと動いていてあと2分で次の駅に着く。ゆっくり4秒吸って6秒吐けば大丈夫。」",
+      "L": [
+        "階段付近の中央車両を避け、先頭または最後尾車両（通常25〜40%空いています）で壁や仕切りに背中をつけて立つ。",
+        "暖かい車内に乗る「前」にコートの前を開けて熱を逃がし、冷たい水やミントで涼感を確保する。",
+        "ストレスを煽るニュースSNSをやめ、安定したブラウンノイズ・雨音・心地よい朗読に切り替える。"
+      ]
+    },
+    "de": {
+      "T": "Hohe Pendel-Reizlast — Jacke früh öffnen, Endwagen wählen & Sound + Kühles + 4-6-Atmen nutzen",
+      "D": "Hitzestau + Sprint-Puls + Lärm imitieren Panikgefühle. Vorgekühlter Nacken, leerere Endwagen (25–40 % weniger voll) und gleichmäßiges Audio senken die Erregung rasant.",
+      "S": "„Normale Signal-Wartepause – der Wagen ist belüftet, in 2 Minuten öffnet die nächste Tür, ich atme ruhig 4 ein / 6 aus.“",
+      "L": [
+        "Ersten oder letzten Wagen wählen (25–40 % ruhiger als die Umstiegs-Mitte) und mit dem Rücken an einer Trennwand stehen.",
+        "Mantel VOR dem Einsteigen öffnen; kühles Wasser oder Minze für sofortige Frische bereithalten.",
+        "Aufgeregte News-Feeds gegen ruhiges Braunrauschen, Regen oder einen gewohnten Podcast tauschen."
+      ]
+    },
+    "fr": {
+      "T": "Forte surcharge trajet — Ouvrez le manteau avant, filez en bout de rame + audio + eau fraîche + 4-6",
+      "D": "Chaleur + sprint + vacarme miment la panique. Refroidir nuque/poignets, monter aux bouts de rame (25–40 % plus calmes) et masquer le bruit fait vite redescendre l’alerte.",
+      "S": "« Pause normale de régulation — la rame est ventilée, la prochaine station est dans 2 minutes, j’allonge mon souffle (4 in / 6 out). »",
+      "L": [
+        "Choisissez la 1re ou dernière voiture (25 à 40 % moins dense) et adossez-vous à une paroi fixe.",
+        "Dézippez votre manteau AVANT de monter et gardez une petite bouteille d’eau fraîche ou une menthe.",
+        "Remplacez les fils anxiogènes par du bruit brun, de la pluie ou un podcast familier et doux."
+      ]
+    }
   },
   "mid": {
-    "enT": "Manageable Commute Friction — Leave 5 Min Earlier & Upgrade Acoustic Shield",
-    "koT": "조절 가능한 이동 피로 — 5분 여유 출발과 이어폰 사운드 방패만 챙기세요",
-    "enD": "Walking onto the platform calmly instead of sprinting cuts baseline commute heart rate dramatically.",
-    "koD": "뛰어 타지 않고 5분 여유 있게 탑승하는 것만으로도 이동 중 긴장이 절반으로 줄어듭니다.",
-    "enS": "\"Calm platform arrival, cool air, steady soundtrack.\"",
-    "koS": "\"뛰지 않고 차분히 탑승해 나만의 사운드 방패 속으로 들어간다.\"",
-    "enL": [
-      "Aim for one train earlier to avoid sprint adrenaline.",
-      "Keep eyes on a stable horizon point or closed gently.",
-      "Use your commute as a protected music/podcast zone."
-    ],
-    "koL": [
-      "한 대 일찍 타는 5분 여유로 전력질주 심박을 없애세요.",
-      "멀미가 올라올 땐 화면을 끄고 먼 고정점을 보거나 눈을 감으세요.",
-      "출퇴근 시간을 좋아하는 음악·오디오북 전용 존으로 바꿔 보세요."
-    ]
+    "en": {
+      "T": "Manageable Commute Friction — Leave 5 Min Earlier & Upgrade Acoustic Shield",
+      "D": "Walking onto the platform calmly instead of sprinting cuts baseline commute heart rate dramatically.",
+      "S": "\"Calm platform arrival, cool air, steady soundtrack.\"",
+      "L": [
+        "Aim for one train earlier to avoid sprint adrenaline.",
+        "Keep eyes on a stable horizon point or closed gently.",
+        "Use your commute as a protected music/podcast zone."
+      ]
+    },
+    "ko": {
+      "T": "조절 가능한 이동 피로 — 5분 여유 출발과 이어폰 사운드 방패만 챙기세요",
+      "D": "뛰어 타지 않고 5분 여유 있게 탑승하는 것만으로도 이동 중 긴장이 절반으로 줄어듭니다.",
+      "S": "\"뛰지 않고 차분히 탑승해 나만의 사운드 방패 속으로 들어간다.\"",
+      "L": [
+        "한 대 일찍 타는 5분 여유로 전력질주 심박을 없애세요.",
+        "멀미가 올라올 땐 화면을 끄고 먼 고정점을 보거나 눈을 감으세요.",
+        "출퇴근 시간을 좋아하는 음악·오디오북 전용 존으로 바꿔 보세요."
+      ]
+    },
+    "zh": {
+      "T": "可控通勤摩擦 — 早5分钟不跑着赶车，并升级降噪耳塞",
+      "D": "从容走到站台而不是百米冲刺上车，一招就能让整趟通勤心率低一大截。",
+      "S": "“不狂奔进站、吹着凉风、只听稳心歌单。”",
+      "L": [
+        "固定瞄准早一班列车出门，彻底戒掉冲刺肾上腺素。",
+        "站立时目光平视车窗外平稳远处或轻轻闭眼养神。",
+        "把每天通勤变成专属自己的受保护音乐或播客放松时段。"
+      ]
+    },
+    "ja": {
+      "T": "軽い通勤負荷 — 5分早く家を出て走らず乗り、耳のガードを強化",
+      "D": "駆け込まず歩いてホームに着くだけで、乗車中の心拍数は驚くほど下がります。",
+      "S": "「走らず乗車、涼しい空気、心地よいサウンドトラック。」",
+      "L": [
+        "1本前の電車を目標にしてダッシュの興奮を防ぐ。",
+        "遠くの安定した一点を見るか、軽く目を閉じて揺れを受け流す。",
+        "通勤時間を好きな音楽・音声を楽しむ自分の専用ゾーンにする。"
+      ]
+    },
+    "de": {
+      "T": "Überschaubare Reibung — 5 Min früher losgehen & Hörschutz nutzen",
+      "D": "Gemütlich zum Bahnsteig zu schlendern statt zu sprinten halbiert den Basis-Puls.",
+      "S": "„Ruhig ankommen, frische Luft, verlässlicher Soundtrack.“",
+      "L": [
+        "Einen Zug früher anpeilen für entspanntes Einsteigen.",
+        "Blick auf einen ruhigen Horizontpunkt oder Augen sanft schließen.",
+        "Fahrt als geschützte Hörbuch-/Musik-Insel nutzen."
+      ]
+    },
+    "fr": {
+      "T": "Frottement gérable — Partez 5 min plus tôt et soignez l’isolation sonore",
+      "D": "Arriver à quai sans courir réduit nettement le rythme cardiaque de tout le trajet.",
+      "S": "« Quai sans sprint, air frais, bande-son paisible. »",
+      "L": [
+        "Visez un train plus tôt pour éviter le pic d’adrénaline.",
+        "Posez le regard au loin ou fermez doucement les yeux.",
+        "Faites du trajet votre bulle protégée de musique ou de lecture."
+      ]
+    }
   },
   "high": {
-    "enT": "Smooth Commuter Flow — Protected Mental Buffer",
-    "koT": "편안한 출퇴근 리듬 — 이동 시간을 나만의 완충 지대로 활용 중입니다",
-    "enD": "You arrive at work and home with your nervous system intact.",
-    "koD": "출퇴근 이동 중에도 신경계 에너지를 잘 보존하고 있습니다.",
-    "enS": "\"Transit is my quiet bridge between worlds.\"",
-    "koS": "\"이동 시간은 집과 일터를 부드럽게 이어 주는 나만의 고요한 다리다.\"",
-    "enL": [
-      "Keep using calm audio or reading.",
-      "Enjoy a 2-minute stretch upon arriving.",
-      "Share end-car tips with stressed colleagues."
-    ],
-    "koL": [
-      "편안한 오디오·독서 루틴을 계속 유지하세요.",
-      "도착 후 2분 가벼운 어깨 스트레칭으로 전환해 주세요.",
-      "여유로운 출퇴근 팁을 주변에도 나눠 보세요."
-    ]
+    "en": {
+      "T": "Smooth Commuter Flow — Protected Mental Buffer",
+      "D": "You arrive at work and home with your nervous system intact.",
+      "S": "\"Transit is my quiet bridge between worlds.\"",
+      "L": [
+        "Keep using calm audio or reading.",
+        "Enjoy a 2-minute stretch upon arriving.",
+        "Share end-car tips with stressed colleagues."
+      ]
+    },
+    "ko": {
+      "T": "편안한 출퇴근 리듬 — 이동 시간을 나만의 완충 지대로 활용 중입니다",
+      "D": "출퇴근 이동 중에도 신경계 에너지를 잘 보존하고 있습니다.",
+      "S": "\"이동 시간은 집과 일터를 부드럽게 이어 주는 나만의 고요한 다리다.\"",
+      "L": [
+        "편안한 오디오·독서 루틴을 계속 유지하세요.",
+        "도착 후 2분 가벼운 어깨 스트레칭으로 전환해 주세요.",
+        "여유로운 출퇴근 팁을 주변에도 나눠 보세요."
+      ]
+    },
+    "zh": {
+      "T": "丝滑通勤心流 — 护得住精力的缓冲桥段",
+      "D": "你上下班到达时神经系统一直保持着平静完整的余量。",
+      "S": "“通勤路上，是我留给自己在两个世界间换挡的安静走廊。”",
+      "L": [
+        "继续保持安静听书、听轻音乐或放空的好习惯。",
+        "到了公司先做2分钟轻柔伸展再开电脑。",
+        "顺手把头尾车厢秘诀教给紧绷的同事。"
+      ]
+    },
+    "ja": {
+      "T": "快適な通勤フロー — 守られた心のバッファ時間",
+      "D": "職場にも自宅にも、神経をすり減らさず穏やかな状態で到着できています。",
+      "S": "「通勤時間は、オンとオフを繋ぐ静かな架け橋。」",
+      "L": [
+        "穏やかなオーディオや読書の習慣をそのまま楽しむ。",
+        "職場到着後に2分だけ肩を回してリラックスする。",
+        "ストレスを抱えた同僚に「端の車両」のコツを分けてあげる。"
+      ]
+    },
+    "de": {
+      "T": "Entspannter Pendel-Flow — Gut geschützter Puffer",
+      "D": "Du kommst mit ruhigen Nerven bei Arbeit und Zuhause an.",
+      "S": "„Die Fahrt ist meine stille Brücke zwischen zwei Welten.“",
+      "L": [
+        "Ruhiges Audio oder Lesen beibehalten.",
+        "Nach Ankunft 2 Min locker dehnen.",
+        "Endwagen-Tipps gern an gestresste Kollegen weitergeben."
+      ]
+    },
+    "fr": {
+      "T": "Trajet fluide — Un sas mental bien protégé",
+      "D": "Vous arrivez au bureau et chez vous avec votre calme intact.",
+      "S": "« Le trajet est mon pont calme entre deux mondes. »",
+      "L": [
+        "Continuez vos écoutes calmes ou lectures.",
+        "Étirez-vous 2 min en arrivant.",
+        "Partagez l’astuce des bouts de rame aux collègues stressés."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_commute_calm_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "crowded-commute-transit-calm-kit",
-        filename: 'dopabrain-crowded-commute-transit-calm-kit-card.png',
-        badge: "SENSORY & TRANSIT CALM • CROWDED SUBWAY, BUS & COMMUTE RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-crowded-commute-transit-calm-kit-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#ef4444",
         accent2: "#6366f1"
       });

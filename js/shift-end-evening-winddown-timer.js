@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "취침 45분 전 3단계 저녁 다운시프트 & 멜라토닌 버퍼 설계기 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "睡前45分钟三阶段放松缓冲器 | DopaBrain",
-    "heroTitle": "睡前45分钟三阶段放松缓冲器",
-    "heroLead": "用15-15-15调暗灯光、温水降温与无屏放松，平稳过渡到深睡。",
-    "back": "← Wellness Lab"
+    "title": "睡前45分钟三段降速缓冲跑道与褪黑素护航 | DopaBrain",
+    "heroTitle": "睡前45分钟降速与褪黑素入睡缓冲跑道",
+    "heroLead": "合上亮屏电脑或刷完群聊直接上床，大脑却像没踩刹车一样狂转90分钟？在本地排查5大睡前亢奋刹车失灵点，启动三段15分钟柔和降落跑道。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "刚关掉刺眼电脑或激烈聊天就一头倒进被窝，却翻来覆去90分钟大脑还在高速空转？在本地搭起轻柔的45分钟「15-15-15」睡眠降落跑道。",
+    "kicker": "睡眠卫生 • 45分钟睡前降速与褪黑素缓冲",
+    "chip1": "5大入睡刹车点",
+    "chip2": "45分钟三段跑道",
+    "step1Badge": "第 1 步 • 检视临睡前的觉醒习惯（1 = 平缓，5 = 高速空转）",
+    "step1Title": "是什么让大脑直到熄灯前一秒都还停在五档高速上？",
+    "step1Sub": "全部评估与个人关机暗示仅存在当前浏览器本地，绝无泄露。",
+    "inputLabel": "选填：我的目标熄灯时间 + 最喜欢的无屏幕放松助眠小信号（100%本地）：",
+    "ctaBtn": "搭好我的45分钟睡前降落跑道",
+    "resultBadge": "第 2 步 • 你的45分钟睡眠平滑降落跑道",
+    "noteTitle": "我的睡前固定收尾暗号",
+    "meterLabel": "入睡准备就绪度",
+    "scriptTitle": "晚间大脑“换挡降速”口诀",
+    "stepsTitle": "15-15-15 晚间平滑换挡三部曲",
+    "stickyTitle": "在最后15分钟搭配舒缓雨声或褐噪音一起收尾吗？",
+    "stickySub": "打开免费睡眠声景播放器",
+    "stickyBtn": "播放助眠声 →"
   },
   "ja": {
-    "title": "就寝45分前・3段階イブニング着陸バッファ | DopaBrain",
-    "heroTitle": "就寝45分前・3段階イブニング着陸バッファ",
-    "heroLead": "画面から布団へ直行する覚醒習慣を15-15-15の減光・入浴・アナログ休息へ整えます。",
-    "back": "← Wellness Lab"
+    "title": "就寝45分前「15-15-15」クールダウン＆メラトニン保護タイマー | DopaBrain",
+    "heroTitle": "就寝前45分の段階クールダウン＆睡眠滑走路",
+    "heroLead": "直前まで強い光や刺激を見て布団に飛び込み、脳がブレーキをかけられず90分眠れない？5つの覚醒習慣をローカル整理し「15-15-15」着陸プロトコルを用意。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "明るいPC画面や濃いチャットの直後に布団へ入り、90分も頭が冴えたまま眠れずにいませんか？5つの入眠ブレーキをローカル点検し3段階45分の着陸滑走路を作成。",
+    "kicker": "睡眠衛生 • 45分間ナイト・ワインドダウン設計",
+    "chip1": "5つの覚醒ブレーキ",
+    "chip2": "45分3段階滑走路",
+    "step1Badge": "STEP 1 • 寝る直前の覚醒習慣をチェック（1 = 穏やか、5 = フル回転中）",
+    "step1Title": "消灯の瞬間まで脳をトップギアのまま回し続けている原因は何ですか？",
+    "step1Sub": "回答や設定メモはお使いのブラウザ内のみで処理されます。",
+    "inputLabel": "任意：目標の消灯時刻＆お気に入りの低画面リラックス合図（100%ローカル）：",
+    "ctaBtn": "45分間の着陸滑走路を作る",
+    "resultBadge": "STEP 2 • 45分で眠りへ着地するナイト・ランウェイ",
+    "noteTitle": "毎晩繰り返す入眠スイッチ",
+    "meterLabel": "スムーズ入眠準備スコア",
+    "scriptTitle": "夜のブレーキ・マントラ",
+    "stepsTitle": "15-15-15 イブニング・ダウンシフト3ステップ",
+    "stickyTitle": "最後の15分に穏やかな雨音やブラウンノイズを合わせますか？",
+    "stickySub": "無料の睡眠サウンドスケープを開く",
+    "stickyBtn": "睡眠音を聴く →"
   },
   "es": {
     "title": "Buffer Nocturno de 45 Minutos para Dormir Mejor | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "45-Minuten Abend-Wind-Down-Puffer | DopaBrain",
-    "heroTitle": "45-Minuten Abend-Wind-Down-Puffer",
-    "heroLead": "Komm mit dem 15-15-15-Plan aus Lichtdimmung, Wärme und analoger Ruhe sanft zur Ruhe.",
-    "back": "← Wellness Lab"
+    "title": "45-Minuten-Abend-Runway & Melatonin-Puffer | DopaBrain",
+    "heroTitle": "45-Min-Abend-Ausklang & Melatonin-Schutzpuffer",
+    "heroLead": "Vom grellen Display direkt unter die Decke und das Gehirn rast 90 Minuten weiter? Prüfe 5 Wachhalter lokal für deine 3-teilige 45-Min-Landebahn.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Vom hellen Laptop oder wilden Chats direkt ins Bett – und 90 Min lang wach? Prüfe 5 Schlaf-Bremsen lokal und bau dir eine sanfte 15-15-15-Abend-Landebahn.",
+    "kicker": "SCHLAFHYGIENE • 45-MIN-ABEND-RUNWAY",
+    "chip1": "5 Schlaf-Bremsen",
+    "chip2": "45-Min-3-Stufen",
+    "step1Badge": "SCHRITT 1 • ABEND-ERREGBARKEIT PRÜFEN (1 = RUHIG, 5 = HOCHTOURIG)",
+    "step1Title": "Was hält dein Gehirn bis zur Sekunde des Lichtausmachens im 5. Gang?",
+    "step1Sub": "Alle Angaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Meine Ziel-Schlafenszeit & liebstes bildschirmfreies Abend-Signal (100 % lokal):",
+    "ctaBtn": "Meinen 45-Min-Abend-Runway bauen",
+    "resultBadge": "SCHRITT 2 • DEINE 45-MINUTEN-LANDEBAHN IN DEN SCHLAF",
+    "noteTitle": "Mein festes Ausklangs-Signal",
+    "meterLabel": "Einschlaf-Bereitschaft",
+    "scriptTitle": "Abendliches Runterschalt-Mantra",
+    "stepsTitle": "Die 15-15-15-Sequenz zum Runterschalten am Abend",
+    "stickyTitle": "Die letzten 15 Minuten mit ruhigem Regen oder Braunrauschen begleiten?",
+    "stickySub": "Kostenlosen Schlaf-Sound-Player öffnen",
+    "stickyBtn": "Schlafsound →"
   },
   "fr": {
-    "title": "Sas de Décompression du Soir 45 Minutes | DopaBrain",
-    "heroTitle": "Sas de Décompression du Soir 45 Minutes",
-    "heroLead": "Passez des écrans au sommeil grâce au sas 15-15-15 lumière douce, douche tiède et lecture.",
-    "back": "← Wellness Lab"
+    "title": "Sas du Soir de 45 Minutes & Protection Mélatonine | DopaBrain",
+    "heroTitle": "Sas du Soir en 45 Minutes & Piste d’Atterrissage Sommeil",
+    "heroLead": "Sauter de l’écran au lit puis cogiter 90 minutes ? Auditez 5 stimulants du soir en local et lancez une séquence douce en trois temps de 15 minutes.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Passer d’un écran vif ou d’échanges intenses au lit — et rester 90 min les yeux grands ouverts ? Auditez 5 freins au sommeil en local avec la piste 15-15-15.",
+    "kicker": "HYGIÈNE DU SOMMEIL • SAS DE DÉCOMPRESSION 45 MIN",
+    "chip1": "5 freins au coucher",
+    "chip2": "Plan 3×15 min",
+    "step1Badge": "ÉTAPE 1 • MESURER L’ÉVEIL DE FIN DE SOIRÉE (1 = CALME, 5 = SURVOLTÉ)",
+    "step1Title": "Qu’est-ce qui garde votre cerveau en cinquième vitesse jusqu’à l’extinction ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Mon heure d’extinction visée & rituel doux sans écran (100 % local) :",
+    "ctaBtn": "Créer ma piste d’atterrissage 45 min",
+    "resultBadge": "ÉTAPE 2 • VOTRE SÉQUENCE DOUCE VERS LE SOMMEIL",
+    "noteTitle": "Mon signal habituel du soir",
+    "meterLabel": "Préparation à l’endormissement",
+    "scriptTitle": "Mantra du ralentissement du soir",
+    "stepsTitle": "La séquence de descente 15-15-15 en soirée",
+    "stickyTitle": "Accompagner vos 15 dernières minutes d’une pluie douce ou bruit brun ?",
+    "stickySub": "Ouvrir le lecteur gratuit Paysages Sonores",
+    "stickyBtn": "Lancer l’audio →"
   },
   "ru": {
     "title": "45-минутный вечерний буфер перед сном | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "overhead_bright_light",
     "en": "Overhead White LEDs — Keeping bright ceiling lights on until the exact second I get into bed",
-    "ko": "밝은 천장 조명 — 침대 눕기 1분 전까지 대낮 같은 형광등·LED를 켜 둠"
+    "ko": "밝은 천장 조명 — 침대 눕기 1분 전까지 대낮 같은 형광등·LED를 켜 둠",
+    "zh": "头顶冷白强LED照到躺下——一直开着明亮吸顶灯直到钻进被窝前一秒",
+    "ja": "明るい白色天井灯のまま — 布団に入る直前まで煌々と白い照明をつけている",
+    "de": "Grelle Decken-LEDs — Helles Licht bis exakt zur Sekunde des Hinlegens",
+    "fr": "Plafonniers blancs allumés — Lumière crue gardée jusqu’à la seconde du coucher"
   },
   {
     "id": "late_work_chat",
     "en": "Late Work/News Input — Reading emails, debates, or intense news inside the final 60 minutes",
-    "ko": "심야 업무·뉴스 자극 — 자기 전 1시간 안에 업무 메일이나 자극적 뉴스를 봄"
+    "ko": "심야 업무·뉴스 자극 — 자기 전 1시간 안에 업무 메일이나 자극적 뉴스를 봄",
+    "zh": "睡前60分钟刷工作/刺激新闻——临睡还在看邮件、争论或高情绪资讯",
+    "ja": "寝る60分前の仕事・刺激情報 — メールや議論・重いニュースを直前まで読んでいる",
+    "de": "Späte Arbeits-/News-Flut — Mails, Debatten oder News in den letzten 60 Min",
+    "fr": "Travail ou actu tardifs — Lire mails, débats ou infos tendues dans la dernière heure"
   },
   {
     "id": "zero_runway",
     "en": "Zero Landing Buffer — Expecting my brain to switch from 100 mph to asleep in 3 minutes",
-    "ko": "착륙 활주로 없음 — 100km로 달리다 불 끄면 3분 만에 잠들길 기대함"
+    "ko": "착륙 활주로 없음 — 100km로 달리다 불 끄면 3분 만에 잠들길 기대함",
+    "zh": "零着陆缓冲跑道——指望大脑在3分钟内从时速120直接熄火入睡",
+    "ja": "着陸滑走路ゼロ — 時速100kmの頭が3分でそのまま眠りに落ちると思ってしまう",
+    "de": "Keine Landebahn — Vom Vollgas in 3 Min auf Schlaf umschalten wollen",
+    "fr": "Aucune piste d’atterrissage — Exiger du cerveau qu’il passe de 130 km/h au sommeil en 3 min"
   },
   {
     "id": "warm_stuffy_room",
     "en": "Warm Bedroom / Late Heavy Meal — Skipping the core body temperature drop that signals sleep",
-    "ko": "체온 하강 방해 — 더운 실내나 늦은 야식으로 심부 체온 하강을 막음"
+    "ko": "체온 하강 방해 — 더운 실내나 늦은 야식으로 심부 체온 하강을 막음",
+    "zh": "卧室偏闷热或夜宵太晚——缺了帮助触发睡意的核心体温微降",
+    "ja": "暑い寝室・遅い重めの食事 — 入眠スイッチである深部体温の低下を妨げている",
+    "de": "Warmes Zimmer / spätes Essen — Fehlender Abfall der Körperkerntemperatur",
+    "fr": "Chambre trop chaude / repas tardif — Bloquer la baisse de température propice au sommeil"
   },
   {
     "id": "inconsistent_cue",
     "en": "No Repeating Cue — Doing something totally different every night so the brain lacks a sleep trigger",
-    "ko": "고정 수면 신호 부재 — 매일 취침 패턴이 제각각이라 뇌가 잠들 타이밍을 모름"
+    "ko": "고정 수면 신호 부재 — 매일 취침 패턴이 제각각이라 뇌가 잠들 타이밍을 모름",
+    "zh": "没有重复入睡暗号——每晚做法完全随机，大脑学不会“该睡了”的条件反射",
+    "ja": "決まった合図がない — 毎晩やることがバラバラで脳が睡眠モードを覚えられない",
+    "de": "Kein festes Ritual — Jeden Abend etwas anderes ohne wiederholtes Schlaf-Signal",
+    "fr": "Pas de repère récurrent — Des rituels changeants qui n’apprennent rien au cerveau"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Wired at Bedtime — Run the 15-15-15 Runway (Dim + Shower + Analog 15 Min)",
-    "koT": "취침 직전 과각성 — 15분 정리 · 15분 조도/온수 샤워 · 15분 아날로그 착륙을 고정하세요",
-    "enD": "Sleep neuroscience (Walker; Haghayegh et al.) shows dimming overhead light 45–60 minutes before bed plus a warm shower (which triggers a post-shower core temperature drop) cuts sleep-onset latency significantly.",
-    "koD": "수면 신경과학 연구에 따르면 취침 45~60분 전 간접 조명 전환과 따뜻한 샤워(샤워 후 심부 체온 하강 유도)가 멜라토닌 분비와 입면 속도를 뚜렷하게 높여 줍니다.",
-    "enS": "\"Brains don’t have an off switch—they have a 45-minute dimmer switch.\"",
-    "koS": "\"뇌에는 즉시 꺼지는 스위치가 아니라 45분짜리 조도 조절기(디머)가 있다.\"",
-    "enL": [
-      "Min 0–15 (Close Day): Set tomorrow’s clothes/list, plug phone outside reach, switch off ceiling LEDs.",
-      "Min 15–30 (Body Drop): Warm shower or warm washcloth + cool bedroom (~18–20°C / 65–68°F).",
-      "Min 30–45 (Analog Glide): Low-stakes paper book, light stretching, or calm rain audio until eyelids feel heavy."
-    ],
-    "koL": [
-      "0~15분(하루 닫기): 내일 준비·할 일 3줄 정리 후 폰 충전기를 침대 밖으로 두고 천장등 소등.",
-      "15~30분(체온 하강): 따뜻한 샤워나 족욕으로 혈관을 넓힌 뒤 침실을 서늘하게 유지.",
-      "30~45분(아날로그 착륙): 종이책·가벼운 스트레칭·빗소리로 눈꺼풀이 무거워질 때 눕기."
-    ]
+    "en": {
+      "T": "Wired at Bedtime — Run the 15-15-15 Runway (Dim + Shower + Analog 15 Min)",
+      "D": "Sleep neuroscience (Walker; Haghayegh et al.) shows dimming overhead light 45–60 minutes before bed plus a warm shower (which triggers a post-shower core temperature drop) cuts sleep-onset latency significantly.",
+      "S": "\"Brains don’t have an off switch—they have a 45-minute dimmer switch.\"",
+      "L": [
+        "Min 0–15 (Close Day): Set tomorrow’s clothes/list, plug phone outside reach, switch off ceiling LEDs.",
+        "Min 15–30 (Body Drop): Warm shower or warm washcloth + cool bedroom (~18–20°C / 65–68°F).",
+        "Min 30–45 (Analog Glide): Low-stakes paper book, light stretching, or calm rain audio until eyelids feel heavy."
+      ]
+    },
+    "ko": {
+      "T": "취침 직전 과각성 — 15분 정리 · 15분 조도/온수 샤워 · 15분 아날로그 착륙을 고정하세요",
+      "D": "수면 신경과학 연구에 따르면 취침 45~60분 전 간접 조명 전환과 따뜻한 샤워(샤워 후 심부 체온 하강 유도)가 멜라토닌 분비와 입면 속도를 뚜렷하게 높여 줍니다.",
+      "S": "\"뇌에는 즉시 꺼지는 스위치가 아니라 45분짜리 조도 조절기(디머)가 있다.\"",
+      "L": [
+        "0~15분(하루 닫기): 내일 준비·할 일 3줄 정리 후 폰 충전기를 침대 밖으로 두고 천장등 소등.",
+        "15~30분(체온 하강): 따뜻한 샤워나 족욕으로 혈관을 넓힌 뒤 침실을 서늘하게 유지.",
+        "30~45분(아날로그 착륙): 종이책·가벼운 스트레칭·빗소리로 눈꺼풀이 무거워질 때 눕기."
+      ]
+    },
+    "zh": {
+      "T": "睡前高度亢奋 — 今晚启动「15-15-15」降落跑道（调暗 + 温水澡 + 纸质/音频15分钟）",
+      "D": "睡眠神经科学（Walker; Haghayegh 等）发现：睡前45–60分钟调暗顶灯 + 洗个温水澡（出浴后促进核心体温回落）能大幅缩短入睡潜伏期。",
+      "S": "“人类大脑没有一键关机键——它需要一条45分钟平滑调暗的滑翔开关。”",
+      "L": [
+        "0–15分钟（收尾今天）：把明天衣服/包备好、手机放到手臂够不着的地方充电、关掉头顶冷白灯。",
+        "15–30分钟（身体降温）：冲个温水澡或用温毛巾敷颈肩，配合微凉卧室温湿度（约 18–20°C）。",
+        "30–45分钟（离线滑行）：翻几页轻松闲书、轻度伸展或听稳稳的雨声，直到眼皮自然发沉再关灯。"
+      ]
+    },
+    "ja": {
+      "T": "就寝前に頭がフル回転 — 「15-15-15」滑走路を実行（減光＋入浴＋アナログ15分）",
+      "D": "睡眠神経科学（ウォーカーら）が示す通り、45〜60分前に照明を落としぬるめの入浴・シャワーで深部体温を下げる流れを作ると入眠時間は劇的に縮みます。",
+      "S": "「脳に電源オフボタンはない——あるのは45分かけてゆっくり暗くする調光スイッチだ。」",
+      "L": [
+        "0〜15分（今日の終了）：明日の服・メモを整え、スマホを手の届かない場所へ充電し天井の白灯を消す。",
+        "15〜30分（体温ダウン）：温かいシャワー・入浴または蒸しタオル＋少し涼しい寝室環境（18〜20℃目安）。",
+        "30〜45分（アナログ着陸）：刺激の少ない紙の本、軽いストレッチ、または雨音を聴いてまぶたが重くなるのを待つ。"
+      ]
+    },
+    "de": {
+      "T": "Abends noch voll auf Touren — Die 15-15-15-Landebahn (Dimmen + Dusche + Analog)",
+      "D": "Schlafforschung (Walker; Haghayegh) zeigt: Deckenlicht 45–60 Min vorher dimmen plus eine warme Dusche (löst anschließend den Temperaturabfall aus) verkürzt die Einschlafzeit deutlich.",
+      "S": "„Gehirne haben keinen Ausschalter – sie haben einen 45-Minuten-Dimmer.“",
+      "L": [
+        "Min 0–15 (Tag schließen): Kleidung/Liste für morgen hinlegen, Handy außer Reichweite laden, Deckenlicht aus.",
+        "Min 15–30 (Körper-Abstieg): Warme Dusche oder warmes Tuch + kühles Schlafzimmer (ca. 18–20 °C).",
+        "Min 30–45 (Analog gleiten): Entspanntes Papierbuch, leichtes Dehnen oder ruhiger Regen, bis die Lider schwer werden."
+      ]
+    },
+    "fr": {
+      "T": "Cerveau survolté le soir — Lancez la piste 15-15-15 (Tamiser + Douche + Papier/Audio)",
+      "D": "Les neurosciences du sommeil (Walker ; Haghayegh) montrent que baisser la lumière 45–60 min avant et prendre une douche tiède (qui fait ensuite redescendre la température interne) accélère l’endormissement.",
+      "S": "« Le cerveau n’a pas d’interrupteur marche/arrêt — il a un variateur de 45 minutes. »",
+      "L": [
+        "Min 0–15 (Clôturer le jour) : Préparez affaires/liste de demain, branchez le téléphone hors de portée, coupez les plafonniers.",
+        "Min 15–30 (Baisse thermique) : Douche chaude/tiède ou gant tiède + chambre fraîche (18–20 °C).",
+        "Min 30–45 (Glisse sans écran) : Livre papier calme, étirement doux ou bruit de pluie jusqu’aux paupières lourdes."
+      ]
+    }
   },
   "mid": {
-    "enT": "Almost Smooth — Dim Lights 30 Min Earlier & Park Work/News Feeds",
-    "koT": "거의 안정적 — 간접 조명 30분 앞당기기와 심야 뉴스·업무 차단만 더하면 완벽합니다",
-    "enD": "You already have decent sleep instincts; dimming overhead lights is the easiest high-impact lever.",
-    "koD": "기본 수면 리듬이 좋습니다. 천장등을 30분만 일찍 끄고 간접등으로 바꿔도 입면이 훨씬 부드러워집니다.",
-    "enS": "\"Warm lamp on, screens parked, quiet mind.\"",
-    "koS": "\"따뜻한 스탠드 켜기, 화면 내려놓기, 고요한 마무리.\"",
-    "enL": [
-      "Set an automatic 10 PM \"dim lights\" reminder.",
-      "Swap exciting thrillers/news for calm familiar audio or fiction.",
-      "Keep the same 2-step cue every night to train sleepiness."
-    ],
-    "koL": [
-      "매일 취침 45분 전 \"간접등 전환\" 자동 알림을 걸어 두세요.",
-      "자극적인 뉴스·스릴러 대신 익숙한 오디오나 잔잔한 책으로 바꾸세요.",
-      "매일 같은 2단계 신호를 반복해 뇌에 수면 조건반사를 만드세요."
-    ]
+    "en": {
+      "T": "Almost Smooth — Dim Lights 30 Min Earlier & Park Work/News Feeds",
+      "D": "You already have decent sleep instincts; dimming overhead lights is the easiest high-impact lever.",
+      "S": "\"Warm lamp on, screens parked, quiet mind.\"",
+      "L": [
+        "Set an automatic 10 PM \"dim lights\" reminder.",
+        "Swap exciting thrillers/news for calm familiar audio or fiction.",
+        "Keep the same 2-step cue every night to train sleepiness."
+      ]
+    },
+    "ko": {
+      "T": "거의 안정적 — 간접 조명 30분 앞당기기와 심야 뉴스·업무 차단만 더하면 완벽합니다",
+      "D": "기본 수면 리듬이 좋습니다. 천장등을 30분만 일찍 끄고 간접등으로 바꿔도 입면이 훨씬 부드러워집니다.",
+      "S": "\"따뜻한 스탠드 켜기, 화면 내려놓기, 고요한 마무리.\"",
+      "L": [
+        "매일 취침 45분 전 \"간접등 전환\" 자동 알림을 걸어 두세요.",
+        "자극적인 뉴스·스릴러 대신 익숙한 오디오나 잔잔한 책으로 바꾸세요.",
+        "매일 같은 2단계 신호를 반복해 뇌에 수면 조건반사를 만드세요."
+      ]
+    },
+    "zh": {
+      "T": "接近顺畅 — 把调暗灯光提前30分钟，并停刷工作与新闻流",
+      "D": "你本来就有不错的作息直觉；把刺眼白灯早半小时关掉是最省力又最见效的一步。",
+      "S": "“暖灯亮起来、手机靠边站、念头慢下来。”",
+      "L": [
+        "手机设个晚上10点“关大灯换台灯”自动提醒。",
+        "把刺激悬疑剧/热搜换成熟悉的舒缓声音或轻松小说。",
+        "每天坚持同一套2步收尾暗号，帮身体秒懂困意。"
+      ]
+    },
+    "ja": {
+      "T": "ほぼスムーズ — 30分早く減光し仕事・ニュース画面を閉じる",
+      "D": "良い睡眠直感をお持ちです。天井の照明を30分早く消すのが一番効果的で楽なレバーです。",
+      "S": "「暖色ランプON、画面は駐車、心は静かに。」",
+      "L": [
+        "22時に「照明を暗くする」自動リマインダーをセットする。",
+        "刺激的なサスペンスやニュースを穏やかな物語や雨音に変える。",
+        "毎晩同じ2ステップの合図を繰り返して眠気を条件づける。"
+      ]
+    },
+    "de": {
+      "T": "Fast reibungslos — Licht 30 Min früher dimmen & Arbeit/News parken",
+      "D": "Gute Basis; früheres Dimmen ist der leichteste Hebel mit größter Wirkung.",
+      "S": "„Warmes Licht an, Screens geparkt, Kopf ruhig.“",
+      "L": [
+        "Automatische 22-Uhr-Erinnerung zum Lichtdimmen setzen.",
+        "Spannende Thriller/News gegen ruhige Fiktion oder Regen tauschen.",
+        "Dasselbe 2-Schritte-Signal jeden Abend wiederholen."
+      ]
+    },
+    "fr": {
+      "T": "Presque fluide — Tamisez 30 min plus tôt et coupez travail/actualités",
+      "D": "De bons réflexes déjà en place ; baisser la lumière plus tôt reste le levier le plus simple.",
+      "S": "« Lampe douce allumée, écrans posés, esprit calme. »",
+      "L": [
+        "Mettez une alarme douce à 22 h pour passer aux lampes d’appoint.",
+        "Troquez séries tendues ou actus contre une lecture ou un audio paisible.",
+        "Répétez le même petit rituel en 2 gestes chaque soir."
+      ]
+    }
   },
   "high": {
-    "enT": "Restorative Evening Rhythm — Smooth Melatonin Glide Into Sleep",
-    "koT": "이상적인 저녁 리듬 — 부드러운 멜라토닌 착륙을 잘 지키고 있습니다",
-    "enD": "Your pre-sleep buffer protects deep sleep quality night after night.",
-    "koD": "취침 전 착륙 버퍼가 깊은 수면의 질을 안정적으로 지켜 주고 있습니다.",
-    "enS": "\"Protecting my last 45 minutes protects all of tomorrow.\"",
-    "koS": "\"하루의 마지막 45분을 지키는 것이 내일 하루 전체를 지킨다.\"",
-    "enL": [
-      "Keep preserving your dim-light final hour.",
-      "Enjoy unhurried screen-free evenings.",
-      "Keep wake-up time steady for effortless sleep pressure."
-    ],
-    "koL": [
-      "어두운 조명 마지막 1시간 습관을 계속 유지하세요.",
-      "화면 없는 여유로운 저녁 시간을 즐기세요.",
-      "기상 시각을 일정하게 유지해 자연스러운 수면압을 지키세요."
-    ]
+    "en": {
+      "T": "Restorative Evening Rhythm — Smooth Melatonin Glide Into Sleep",
+      "D": "Your pre-sleep buffer protects deep sleep quality night after night.",
+      "S": "\"Protecting my last 45 minutes protects all of tomorrow.\"",
+      "L": [
+        "Keep preserving your dim-light final hour.",
+        "Enjoy unhurried screen-free evenings.",
+        "Keep wake-up time steady for effortless sleep pressure."
+      ]
+    },
+    "ko": {
+      "T": "이상적인 저녁 리듬 — 부드러운 멜라토닌 착륙을 잘 지키고 있습니다",
+      "D": "취침 전 착륙 버퍼가 깊은 수면의 질을 안정적으로 지켜 주고 있습니다.",
+      "S": "\"하루의 마지막 45분을 지키는 것이 내일 하루 전체를 지킨다.\"",
+      "L": [
+        "어두운 조명 마지막 1시간 습관을 계속 유지하세요.",
+        "화면 없는 여유로운 저녁 시간을 즐기세요.",
+        "기상 시각을 일정하게 유지해 자연스러운 수면압을 지키세요."
+      ]
+    },
+    "zh": {
+      "T": "滋养身心的晚间节律 — 平顺步入褪黑素深睡时刻",
+      "D": "你的睡前缓冲仪式一夜夜护住了高质量深度睡眠。",
+      "S": "“护住睡前这45分钟，就是在护住明天的全部精力。”",
+      "L": [
+        "继续保持睡前最后1小时低光照好习惯。",
+        "充分享受无屏打扰的慢节奏夜晚。",
+        "保持起床时间稳定，白天的睡眠驱动力自然充沛。"
+      ]
+    },
+    "ja": {
+      "T": "回復を促す夜のリズム — 自然なメラトニン移行",
+      "D": "就寝前のバッファが毎晩の深い睡眠の質を守っています。",
+      "S": "「夜の最後の45分を守ることは、明日1日全体を守ること。」",
+      "L": [
+        "最後の1時間の控えめな照明リズムを保ち続ける。",
+        "スクリーンに追われないゆったりした夜を味わう。",
+        "起床時刻を一定に保ち、夜の自然な眠気を育てる。"
+      ]
+    },
+    "de": {
+      "T": "Erholsamer Abend-Rhythmus — Sanfter Melatonin-Übergang",
+      "D": "Dein Puffer schützt die Tiefschlaf-Qualität Nacht für Nacht.",
+      "S": "„Meine letzten 45 Min am Abend schützen meinen ganzen morgigen Tag.“",
+      "L": [
+        "Die gedimmte letzte Stunde konsequent beibehalten.",
+        "Entspannte, bildschirmfreie Abende genießen.",
+        "Aufstehzeit stabil halten für natürlichen Schlafdruck."
+      ]
+    },
+    "fr": {
+      "T": "Rythme du soir réparateur — Glisse fluide vers le sommeil",
+      "D": "Votre sas du soir protège la qualité du sommeil profond nuit après nuit.",
+      "S": "« Protéger mes 45 dernières minutes du soir protège toute ma journée de demain. »",
+      "L": [
+        "Conservez cette dernière heure sous lumière douce.",
+        "Profitez de soirées calmes sans écrans.",
+        "Gardez une heure de lever régulière."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_evening_winddown_timer_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "shift-end-evening-winddown-timer",
-        filename: 'dopabrain-shift-end-evening-winddown-timer-card.png',
-        badge: "SLEEP HYGIENE • 45-MINUTE EVENING WIND-DOWN BUFFER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-shift-end-evening-winddown-timer-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#6366f1",
         accent2: "#14b8a6"
       });
