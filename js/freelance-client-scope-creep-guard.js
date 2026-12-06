@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "프리랜서 클라이언트 추가 요청(스코프 크립) 정중한 견적·일정 방어 키트 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "自由职业防需求蔓延与礼貌加价脚本 | DopaBrain",
-    "heroTitle": "自由职业防需求蔓延与礼貌加价脚本",
-    "heroLead": "把“顺手改一下”转化为专业的A/B增项报价与排期确认，不伤客户关系。",
-    "back": "← Wellness Lab"
+    "title": "自由职业甲方“顺便改一下”需求蔓延边界防护器 | DopaBrain",
+    "heroTitle": "自由职业甲方需求蔓延(Scope Creep)边界防护器",
+    "heroLead": "“顺便再微调一个小地方”把固定包价利润啃得所剩无几？本地识别5大无偿加活漏洞，一键生成不伤和气的“可以，方案A收费/方案B延后”回复脚本。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "甲方一句“小改动很快吧”让你一口包价多干了8小时白工？本地排查5大需求蔓延漏斗，复制温和又坚定的增补报价模板。",
+    "kicker": "独立工作 • 自由职业范围蔓延边界与报价保护",
+    "chip1": "5大漏单风险",
+    "chip2": "温和增补话术",
+    "step1Badge": "第 1 步 • 评估接单范围失守程度（1 = 边界清楚，5 = 白干严重）",
+    "step1Title": "无偿额外工作是怎样一步步溜进你当前项目的？",
+    "step1Sub": "全部评估与甲方需求草稿仅存浏览器本地，商业隐私零上传。",
+    "inputLabel": "选填：甲方刚丢来的那个“小附加要求”具体是什么（100%本地）：",
+    "ctaBtn": "生成礼貌不失原则的报价/排期话术",
+    "resultBadge": "第 2 步 • 你的“有温度也有边界”增补变更方案",
+    "noteTitle": "本次超出原约定范围的需求",
+    "meterLabel": "报价范围与利润防护度",
+    "scriptTitle": "不直接说“不”的高情商 A/B 报价选择回复",
+    "stepsTitle": "从此礼貌挡住免费加活还不丢老客户的3个习惯",
+    "stickyTitle": "长期低价超额交付是否正把你推向自由职业倦怠？",
+    "stickySub": "体验免费2分钟职业倦怠速测",
+    "stickyBtn": "倦怠检查 →"
   },
   "ja": {
-    "title": "フリーランス追加依頼（スコープクリープ）防衛キット | DopaBrain",
-    "heroTitle": "フリーランス追加依頼（スコープクリープ）防衛キット",
-    "heroLead": "「ちょっとだけ修正」の無償対応を防ぎ、角を立てずに追加見積・納期調整を提案します。",
-    "back": "← Wellness Lab"
+    "title": "フリーランス「ちょっとだけ追加」スコープ・クリープ防衛キット | DopaBrain",
+    "heroTitle": "フリーランス追加要望・境界防衛＆見積ガイド",
+    "heroLead": "定額案件にいつの間にか無償作業が紛れ込んでいませんか？5つの範囲漏れ要因をローカルで診断し、「はい、A（追加費用）かB（次フェーズ）で承れます」と角を立てずに返す文面を用意。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "「すぐ終わる修正」の一言で無償の8時間残業が増えていませんか？5つの要件膨張パターンを点検し、関係を壊さない追加見積・納期調整文面をローカルで作成します。",
+    "kicker": "フリーランス防衛 • 要件膨張（スコープ・クリープ）対策",
+    "chip1": "5つの範囲漏れ",
+    "chip2": "角が立たない見積文",
+    "step1Badge": "STEP 1 • 要件漏れ・無償対応の度合いを評価（1 = 明確、5 = 過多）",
+    "step1Title": "契約外の無償作業が現在の案件に入り込む主な経路は何ですか？",
+    "step1Sub": "回答やクライアント案件メモはブラウザ内にのみ保存され、外部には送信されません。",
+    "inputLabel": "任意：今まさに届いている「契約外の一言追加」内容（100% ローカル）：",
+    "ctaBtn": "角を立てない追加見積スクリプトを作る",
+    "resultBadge": "STEP 2 • 信頼と利益を同時に守る変更合意プロトコル",
+    "noteTitle": "今回届いた範囲外の追加要望",
+    "meterLabel": "業務範囲・利益防衛スコア",
+    "scriptTitle": "断らずにA/B選択肢を提示するプロフェッショナル返信文",
+    "stepsTitle": "気まずさなしで無償追加を防ぐ3つの実務習慣",
+    "stickyTitle": "報われない過剰サービスがフリーランス燃え尽きに繋がっていませんか？",
+    "stickySub": "無料の2分バーンアウトテストで確認する",
+    "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
     "title": "Escudo Contra Scope Creep Freelance | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Freelance Scope-Creep-Schutz & Zusatzangebot | DopaBrain",
-    "heroTitle": "Freelance Scope-Creep-Schutz & Zusatzangebot",
-    "heroLead": "Wandle unbezahlte „kleine Extras“ höflich in klare Option-A/B-Zusatzangebote um.",
-    "back": "← Wellness Lab"
+    "title": "Freelancer Scope-Creep-Schutz & höfliche Nachberechnung | DopaBrain",
+    "heroTitle": "Freelancer Scope-Creep-Grenze & Änderungs-Skript",
+    "heroLead": "Unbezahlte Zusatzwünsche fressen deine Festpreis-Marge auf? Analysiere 5 typische Umfang-Lecks lokal und antworte wertschätzend mit klarer Option A / Option B.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Hat ein „ganz kleiner Wunsch noch“ still 8 unbezahlte Stunden ans Festpreis-Projekt gehängt? Prüfe 5 Scope-Lecks lokal & kopiere Change-Order-Texte.",
+    "kicker": "FREELANCE-SCHUTZ • SCOPE-CREEP-ABWEHR",
+    "chip1": "5 Umfang-Lecks",
+    "chip2": "Change-Order-Text",
+    "step1Badge": "SCHRITT 1 • SCOPE-VERWÄSSERUNG PRÜFEN (1 = KLAR, 5 = AUSGELAUFEN)",
+    "step1Title": "Wie schleichen sich unbezahlte Extras gerade in dein Projekt?",
+    "step1Sub": "Alle Projektnotizen bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Der konkrete „kleine Zusatzwunsch“, der gerade kam (100 % lokal):",
+    "ctaBtn": "Mein höfliches Scope-Skript bauen",
+    "resultBadge": "SCHRITT 2 • DEIN WERTSCHÄTZENDES CHANGE-ORDER-PROTOKOLL",
+    "noteTitle": "Angefragte Leistung außerhalb des Scopes",
+    "meterLabel": "Umfang- & Margenschutz",
+    "scriptTitle": "Professionelle „Ja, gerne — Option A oder B“-Antwort",
+    "stepsTitle": "3 Gewohnheiten gegen Scope Creep ohne unangenehme Reibung",
+    "stickyTitle": "Treibt unbezahlte Mehrarbeit dich in den Freelancer-Burnout?",
+    "stickySub": "Kostenlosen 2-Min-Burnout-Check machen",
+    "stickyBtn": "Burnout-Test →"
   },
   "fr": {
-    "title": "Bouclier Scope Creep Freelance & Avenant | DopaBrain",
-    "heroTitle": "Bouclier Scope Creep Freelance & Avenant",
-    "heroLead": "Transformez les « petits ajouts gratuits » en options A/B claires et professionnelles.",
-    "back": "← Wellness Lab"
+    "title": "Freelance : Garder ses Limites face au Scope Creep | DopaBrain",
+    "heroTitle": "Bouclier Scope Creep & Devis Complémentaire Freelance",
+    "heroLead": "Les « juste un petit truc en plus » rongent votre marge forfaitaire ? Repérez 5 failles de cadrage en local et répondez avec élégance sans travailler gratuitement.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Une « petite retouche rapide » vous a coûté 8h gratuites sur un forfait ? Auditez 5 fuites de périmètre en local et copiez des réponses A/B professionnelles.",
+    "kicker": "INDÉPENDANTS • PROTECTION PÉRIMÈTRE CLIENT",
+    "chip1": "5 fuites de périmètre",
+    "chip2": "Script Avenant doux",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LES DÉBORDEMENTS (1 = CADRÉ, 5 = DÉBORDÉ)",
+    "step1Title": "Comment les extras non facturés s’infiltrent-ils dans votre mission ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Le « petit ajout » hors forfait demandé en ce moment (100 % local) :",
+    "ctaBtn": "Générer ma réponse cadrée",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE D’AVENANT CONSTRUCTIF",
+    "noteTitle": "Demande hors périmètre repérée",
+    "meterLabel": "Protection marge & périmètre",
+    "scriptTitle": "Réponse chaleureuse « Oui, avec Option A / Option B »",
+    "stepsTitle": "3 réflexes pro pour stopper la dérive sans gêne relationnelle",
+    "stickyTitle": "La sur-livraison non payée vous rapproche-t-elle du burn-out ?",
+    "stickySub": "Faire le test gratuit Burn-out en 2 min",
+    "stickyBtn": "Test Burn-out →"
   },
   "ru": {
     "title": "Защита фрилансера от бесплатных доработок | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "unpriced_quick_favor",
     "en": "\"Quick Favor\" Reflex — Absorbing 2-hour tweaks for free because quoting feels awkward",
-    "ko": "\"잠깐이면 되니까\" 반사 — 견적 말하기 어색해서 2시간짜리 수정을 그냥 해 줌"
+    "ko": "\"잠깐이면 되니까\" 반사 — 견적 말하기 어색해서 2시간짜리 수정을 그냥 해 줌",
+    "zh": "“顺手之劳”心软反射——嫌谈钱尴尬，顺手替客户免费多干两小时活",
+    "ja": "「ちょっとの手間だし」反射——見積もりを出すのが気まずく2時間作業を無償で呑む",
+    "de": "„Kleiner Gefallen“-Reflex: 2-Std.-Änderungen gratis machen, weil Nachfordern unangenehm wirkt",
+    "fr": "Réflexe « petit service » : absorber 2h gratuites par gêne de chiffrer"
   },
   {
     "id": "unlimited_revision_fog",
     "en": "Vague Revision Cap — No written line separating Round 2 polish from brand-new direction",
-    "ko": "수정 횟수 모호 — 단순 보완과 전면 방향 변경의 경계가 문서에 없음"
+    "ko": "수정 횟수 모호 — 단순 보완과 전면 방향 변경의 경계가 문서에 없음",
+    "zh": "改稿次数边界模糊——合同里没写清“微调润色”和“全盘推翻重做”的界线",
+    "ja": "修正範囲の曖昧さ——軽微な調整と方向性変更の線引きが書面にない",
+    "de": "Unklares Korrekturlimit: keine Grenze zwischen Feinschliff und Komplett-Neustart",
+    "fr": "Flou sur les retouches : aucune ligne écrite entre finition et refonte totale"
   },
   {
     "id": "verbal_call_additions",
     "en": "Unlogged Call Requests — Agreeing verbally on Zoom without recapping scope impact in email",
-    "ko": "통화 중 구두 수락 — 미팅에서 즉석 요청을 받고 메일로 범위 변경을 기록하지 않음"
+    "ko": "통화 중 구두 수락 — 미팅에서 즉석 요청을 받고 메일로 범위 변경을 기록하지 않음",
+    "zh": "口头会议满口答应——视频会里顺口答应新需求，事后没发书面变更确认邮件",
+    "ja": "通話中の口頭承諾——MTGで即座に引き受けた追加分をメールで合意記録していない",
+    "de": "Mündliche Call-Zusagen ohne kurze schriftliche Scope-Bestätigung per Mail",
+    "fr": "Accords oraux en visio sans récapitulatif écrit d’impact sur le périmètre"
   },
   {
     "id": "fear_of_losing_client",
     "en": "Client-Loss Anxiety — Over-giving out of fear they will not rehire you if you price add-ons",
-    "ko": "재계약 불안 — 추가 비용을 말하면 다음 프로젝트가 끊길까 봐 과잉 헌신함"
+    "ko": "재계약 불안 — 추가 비용을 말하면 다음 프로젝트가 끊길까 봐 과잉 헌신함",
+    "zh": "丢单恐惧——怕提加钱就会得罪甲方、以后不再找自己续单而一味让步",
+    "ja": "失注への恐れ——追加費用を伝えると次回の発注が途切れると思い過剰奉仕する",
+    "de": "Verlustangst: Zusatzkosten nicht nennen aus Sorge vor ausbleibenden Folgeaufträgen",
+    "fr": "Peur de perdre le client : sur-donner de crainte de ne pas être réembauché"
   },
   {
     "id": "deadline_compression",
     "en": "Unchanged Deadline — Accepting extra deliverables without pushing the delivery date",
-    "ko": "마감일 고정 — 분량은 늘었는데 납기일을 그대로 두어 야근으로 메움"
+    "ko": "마감일 고정 — 분량은 늘었는데 납기일을 그대로 두어 야근으로 메움",
+    "zh": "总量增加却没延后交期——活变多了死扛原定周五交货，只能熬夜填坑",
+    "ja": "納期据え置き——作業量は増えたのに納品日を延ばさず夜作業で穴埋めしている",
+    "de": "Starre Deadline: mehr Lieferumfang akzeptieren, ohne das Enddatum mitzuschieben",
+    "fr": "Délai figé : accepter plus de livrables sans repousser la date de rendu"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Active Scope Creep — Switch to \"Happy to Add That + Option A / Option B\"",
-    "koT": "스코프 누수 진행 중 — \"기꺼이 가능합니다 + A안/B안 선택\" 화법으로 전환하세요",
-    "enD": "Good clients respect clear business boundaries; framing extras as an enthusiastic paid add-on (\"Yes, and...\") protects both trust and your hourly margin.",
-    "koD": "좋은 클라이언트는 명확한 범위 안내를 신뢰합니다. 거절 대신 \"기꺼이 추가 가능합니다 + 일정/비용 옵션\"으로 안내하면 관계와 수익성을 모두 지킵니다.",
-    "enS": "\"Love this idea! Since these extra sections sit outside our Phase 1 agreement, we can either (A) add them as a quick Phase 1B add-on (+$X / +2 days) or (B) ship Phase 1 on schedule Friday and queue these for Phase 2—which do you prefer?\"",
-    "koS": "\"좋은 아이디어입니다! 요청 주신 항목은 1차 계약 범위 외 신규 분량이라, (A) 추가 옵션(+X원 / +2일)으로 바로 포함하거나 (B) 기존 일정대로 1차 납품 후 2차로 진행하는 방법 중 편하신 쪽을 선택해 주시겠어요?\"",
-    "enL": [
-      "Always answer scope additions with warmth first (\"Great idea!\"), then offer Option A (paid add-on) vs Option B (Phase 2).",
-      "Send a 3-bullet email recap after every call listing agreed deliverables and revision rounds.",
-      "Include an explicit \"Additional revisions/features billed at $X/hr\" line in every future proposal."
-    ],
-    "koL": [
-      "추가 요청에는 먼저 긍정(\"좋은 방향입니다!\") 후 A안(추가 견적+일정)과 B안(2차 이월) 중 선택권을 드리세요.",
-      "모든 미팅 직후 합의된 납품 항목과 수정 횟수를 3줄 메일로 기록하세요.",
-      "다음 견적서부터 \"범위 외 추가 항목은 시간/건당 별도 협의\" 문구를 기본 삽입하세요."
-    ]
+    "en": {
+      "T": "Active Scope Creep — Switch to \"Happy to Add That + Option A / Option B\"",
+      "D": "Good clients respect clear business boundaries; framing extras as an enthusiastic paid add-on (\"Yes, and...\") protects both trust and your hourly margin.",
+      "S": "\"Love this idea! Since these extra sections sit outside our Phase 1 agreement, we can either (A) add them as a quick Phase 1B add-on (+$X / +2 days) or (B) ship Phase 1 on schedule Friday and queue these for Phase 2—which do you prefer?\"",
+      "L": [
+        "Always answer scope additions with warmth first (\"Great idea!\"), then offer Option A (paid add-on) vs Option B (Phase 2).",
+        "Send a 3-bullet email recap after every call listing agreed deliverables and revision rounds.",
+        "Include an explicit \"Additional revisions/features billed at $X/hr\" line in every future proposal."
+      ]
+    },
+    "ko": {
+      "T": "스코프 누수 진행 중 — \"기꺼이 가능합니다 + A안/B안 선택\" 화법으로 전환하세요",
+      "D": "좋은 클라이언트는 명확한 범위 안내를 신뢰합니다. 거절 대신 \"기꺼이 추가 가능합니다 + 일정/비용 옵션\"으로 안내하면 관계와 수익성을 모두 지킵니다.",
+      "S": "\"좋은 아이디어입니다! 요청 주신 항목은 1차 계약 범위 외 신규 분량이라, (A) 추가 옵션(+X원 / +2일)으로 바로 포함하거나 (B) 기존 일정대로 1차 납품 후 2차로 진행하는 방법 중 편하신 쪽을 선택해 주시겠어요?\"",
+      "L": [
+        "추가 요청에는 먼저 긍정(\"좋은 방향입니다!\") 후 A안(추가 견적+일정)과 B안(2차 이월) 중 선택권을 드리세요.",
+        "모든 미팅 직후 합의된 납품 항목과 수정 횟수를 3줄 메일로 기록하세요.",
+        "다음 견적서부터 \"범위 외 추가 항목은 시간/건당 별도 협의\" 문구를 기본 삽입하세요."
+      ]
+    },
+    "zh": {
+      "T": "需求蔓延警报——立刻切换“非常乐意加 + 方案A / 方案B”",
+      "D": "真正的好甲方其实尊重清楚的商业规则；用“太棒的主意，我们可以…”的协作口吻列出增补报价，既护住信任又保住时薪利润。",
+      "S": "“很赞的想法！由于新增模块不在我们一期约定范围里，我们可以：(A) 作为一期增补包同步加上（+¥X / 顺延2天），或者 (B) 周五按期交付一期，把这块排入二期清单——您看哪种更方便？”",
+      "L": [
+        "每次遇到超范围需求先真诚肯定点子好，再抛出“方案A立刻付费加 / 方案B排下期”选择题",
+        "每次电话或视频会结束发3行纪要邮件，写明确认交付物与剩余修改轮次",
+        "在今后每一份报价单写明“超出轮次的额外修改/新增功能按 ¥X/小时或单独报价”"
+      ]
+    },
+    "ja": {
+      "T": "範囲膨張が進行中——「喜んで対応します＋A案/B案」へ即切替",
+      "D": "優良なクライアントほど明確なビジネス線引きを信頼します。「良いですね！ただ第1期契約外なのでA案（追加）かB案（次回）か選べます」と返すことで信頼と単価を両立できます。",
+      "S": "「素晴らしいアイデアですね！ただこちらは第1期のお見積範囲外となるため、(A) 第1期の追加オプション（+○円 / +2日）として組み込むか、(B) 金曜日に現行範囲を納品後、第2期として進めるか、どちらがよろしいでしょうか？」",
+      "L": [
+        "追加依頼はまず「良い案ですね」と肯定してから、A案（有償追加）とB案（次回送り）の2択を返す",
+        "通話・MTG後は必ず3行メールで合意範囲と残りの修正回数を記録して送る",
+        "今後の見積書すべてに「想定外の追加修正・機能追加の単価」を1行明記する"
+      ]
+    },
+    "de": {
+      "T": "Akuter Scope Creep — Sofort auf „Sehr gern + Option A / Option B“ wechseln",
+      "D": "Gute Kunden respektieren klare Spielregeln. Zusatzwünsche warm als bezahltes Add-on („Ja, und…“) anzubieten schützt Vertrauen und Stundensatz.",
+      "S": "„Super Idee! Da dies über unseren Phase-1-Vertrag hinausgeht, können wir entweder (A) es als Phase-1B-Add-on (+X € / +2 Tage) direkt ergänzen oder (B) Phase 1 wie geplant Freitag liefern und dies in Phase 2 packen — was passt dir besser?“",
+      "L": [
+        "Zusatzwünsche zuerst freundlich begrüßen, dann Option A (Add-on) vs. Option B (Phase 2) anbieten",
+        "Nach jedem Call 3-Bullet-Recap per Mail zu Lieferumfang und Korrekturrunden senden",
+        "In jedes künftige Angebot explizite Stundensätze für Zusatzrunden aufnehmen"
+      ]
+    },
+    "fr": {
+      "T": "Dérive active du périmètre — Passez au « Avec plaisir + Option A / B »",
+      "D": "Les bons clients respectent des règles commerciales nettes. Proposer les extras en option payante (« Oui, et… ») protège autant la relation que votre taux horaire.",
+      "S": "« Excellente idée ! Comme ces éléments dépassent notre cadre Phase 1, nous pouvons soit (A) les ajouter en option Phase 1B (+X € / +2 j), soit (B) livrer la Phase 1 vendredi comme prévu et planifier cela en Phase 2 — que préférez-vous ? »",
+      "L": [
+        "Accueillir chaque extra avec bienveillance puis offrir le choix Option A (avenant) ou B (Phase 2)",
+        "Envoyer un récapitulatif mail en 3 points après chaque appel (livrables et tours de retouches)",
+        "Inclure une ligne tarifaire claire pour tout ajout ou tour supplémentaire dans chaque futur devis"
+      ]
+    }
   },
   "mid": {
-    "enT": "Occasional Drift — Add a 2-Option Add-On Template to Your Replies",
-    "koT": "간헐적 범위 확대 — A안/B안 선택 템플릿만 답장에 기본 장착하세요",
-    "enD": "A brief Phase 1 vs Phase 2 recap catches 80% of accidental client requests kindly.",
-    "koD": "1차 완료 후 2차 추가 안내 한 줄만으로도 의도치 않은 추가 요청의 80%가 깔끔히 정리됩니다.",
-    "enS": "\"Happy to include this as a small Phase 2 add-on once we wrap Friday’s milestone!\"",
-    "koS": "\"금요일 1차 마감 완료 후 2차 추가 옵션으로 깔끔하게 진행해 드리겠습니다!\"",
-    "enL": [
-      "Log every out-of-scope ask in a visible \"Phase 2 Parking Lot\" list.",
-      "Tie any extra deliverable to a proportional timeline shift.",
-      "Review revision count before starting Round 3."
-    ],
-    "koL": [
-      "범위 외 아이디어는 \"2차 후보 목록\"에 모아 시각화하세요.",
-      "작업량이 늘면 마감일도 반드시 비례 조정하세요.",
-      "2차 수정 완료 시점에 잔여 수정 횟수를 부드럽게 공유하세요."
-    ]
+    "en": {
+      "T": "Occasional Drift — Add a 2-Option Add-On Template to Your Replies",
+      "D": "A brief Phase 1 vs Phase 2 recap catches 80% of accidental client requests kindly.",
+      "S": "\"Happy to include this as a small Phase 2 add-on once we wrap Friday’s milestone!\"",
+      "L": [
+        "Log every out-of-scope ask in a visible \"Phase 2 Parking Lot\" list.",
+        "Tie any extra deliverable to a proportional timeline shift.",
+        "Review revision count before starting Round 3."
+      ]
+    },
+    "ko": {
+      "T": "간헐적 범위 확대 — A안/B안 선택 템플릿만 답장에 기본 장착하세요",
+      "D": "1차 완료 후 2차 추가 안내 한 줄만으로도 의도치 않은 추가 요청의 80%가 깔끔히 정리됩니다.",
+      "S": "\"금요일 1차 마감 완료 후 2차 추가 옵션으로 깔끔하게 진행해 드리겠습니다!\"",
+      "L": [
+        "범위 외 아이디어는 \"2차 후보 목록\"에 모아 시각화하세요.",
+        "작업량이 늘면 마감일도 반드시 비례 조정하세요.",
+        "2차 수정 완료 시점에 잔여 수정 횟수를 부드럽게 공유하세요."
+      ]
+    },
+    "zh": {
+      "T": "偶有偏离——回复里常备一个“二期愿望池”模板就能挡住八成白工",
+      "D": "用好“一期按原约交付、二期单独排期报价”话术，温和又体面地化解大部分顺便请求。",
+      "S": "“很乐意周五大节点交付后，把这项放进二期增补清单里推进！”",
+      "L": [
+        "建立一张共享或私留的“二期优化停靠清单”记录所有超范围好主意",
+        "只要增加新交付物，同步对应顺延交付工作日",
+        "进入第3轮修改前主动和甲方对齐一次剩余额度"
+      ]
+    },
+    "ja": {
+      "T": "軽度のズレ——「第2期リスト」返信テンプレで8割を優しく防げる",
+      "D": "第1期と第2期を分けて提案する一言を用意するだけで、悪気のない追加依頼の大部分を心地よく整理できます。",
+      "S": "「金曜日のマイルストーン完了後、第2期の追加オプションとしてぜひ進めましょう！」",
+      "L": [
+        "範囲外の要望を可視化する「第2期パーキングリスト」へ都度メモする",
+        "成果物が増えるときは必ず比例した納期スライドとセットで案内する",
+        "3回目以降の修正に入る前に見積範囲を再確認する習慣をつける"
+      ]
+    },
+    "de": {
+      "T": "Gelegentliche Abweichung — Eine 2-Optionen-Vorlage fängt 80 % freundlich ab",
+      "D": "Eine kurze Unterscheidung zwischen Phase 1 und Phase 2 klärt die meisten gut gemeinten Kundenideen mühelos.",
+      "S": "„Sehr gern nehmen wir das als kleines Phase-2-Paket gleich nach dem Meilenstein am Freitag auf!“",
+      "L": [
+        "Alle Extra-Ideen sichtbar in einem „Phase-2-Parkplatz“ sammeln",
+        "Jedes zusätzliche Ergebnis konsequent an eine passende Terminverlängerung knüpfen",
+        "Vor Runde 3 kurz den vereinbarten Korrekturrahmen bestätigen"
+      ]
+    },
+    "fr": {
+      "T": "Légère dérive — Un modèle en 2 options filtre aimablement 80 % des extras",
+      "D": "Distinguer simplement Phase 1 et Phase 2 règle avec tact la plupart des demandes spontanées.",
+      "S": "« Avec plaisir pour l’intégrer en petit lot Phase 2 juste après la livraison de vendredi ! »",
+      "L": [
+        "Noter chaque demande hors devis dans une liste visible « Parking Phase 2 »",
+        "Lier tout livrable supplémentaire à un décalage calendaire proportionnel",
+        "Rappeler le cadre avant d’entamer un 3e tour de retouches"
+      ]
+    }
   },
   "high": {
-    "enT": "Clean Scope Governance — Sustainable Independent Margin",
-    "koT": "명확한 범위 관리 — 지속 가능한 프리랜서 수익 구조",
-    "enD": "Clear proposals and calm change-order options keep clients happy and evenings free.",
-    "koD": "명확한 견적 기준과 차분한 옵션 제시로 신뢰와 저녁 시간을 모두 지키고 있습니다.",
-    "enS": "\"Clear scope makes great client partnerships last.\"",
-    "koS": "\"명확한 범위 합의가 오래가는 파트너십을 만든다.\"",
-    "enL": [
-      "Reuse your winning scope-summary header on every quote.",
-      "Keep a standing Phase 2 upsell menu.",
-      "Protect buffer days between client sprints."
-    ],
-    "koL": [
-      "검증된 범위 요약 헤더를 모든 견적서에 재사용하세요.",
-      "2차 고도화 업셀 메뉴를 상시 준비해 두세요.",
-      "프로젝트 사이에 최소 1~2일 버퍼를 확보하세요."
-    ]
+    "en": {
+      "T": "Clean Scope Governance — Sustainable Independent Margin",
+      "D": "Clear proposals and calm change-order options keep clients happy and evenings free.",
+      "S": "\"Clear scope makes great client partnerships last.\"",
+      "L": [
+        "Reuse your winning scope-summary header on every quote.",
+        "Keep a standing Phase 2 upsell menu.",
+        "Protect buffer days between client sprints."
+      ]
+    },
+    "ko": {
+      "T": "명확한 범위 관리 — 지속 가능한 프리랜서 수익 구조",
+      "D": "명확한 견적 기준과 차분한 옵션 제시로 신뢰와 저녁 시간을 모두 지키고 있습니다.",
+      "S": "\"명확한 범위 합의가 오래가는 파트너십을 만든다.\"",
+      "L": [
+        "검증된 범위 요약 헤더를 모든 견적서에 재사용하세요.",
+        "2차 고도화 업셀 메뉴를 상시 준비해 두세요.",
+        "프로젝트 사이에 최소 1~2일 버퍼를 확보하세요."
+      ]
+    },
+    "zh": {
+      "T": "成熟清晰的商业边界——可持续、高利润的独立工作状态",
+      "D": "清楚的初期报价与坦然的变更选项让合作方更信任你的专业度，也保住了你的夜晚自由。",
+      "S": "“清楚的范围约定，才是最长久客户关系的基石。”",
+      "L": [
+        "继续把你行之有效的“交付范围边界栏”放进每份新提案",
+        "常备一张“二期增值服务菜单”变被动加活为主动创收",
+        "在客户冲刺项目之间留出保护性的缓冲间隙日"
+      ]
+    },
+    "ja": {
+      "T": "健全なビジネス境界——持続可能な独立ワーク体制",
+      "D": "明確な提案と落ち着いた変更交渉により、クライアントからの信頼と自分のプライベートの両方をしっかり守れています。",
+      "S": "「明確なスコープ管理こそが、長く続く良いパートナーシップを生む。」",
+      "L": [
+        "成果を出している見積書のスコープ明記フォーマットを使い続ける",
+        "第2期向けアップセルメニューを常に用意しておく",
+        "案件と案件の間に余裕のバッファ日を必ず確保する"
+      ]
+    },
+    "de": {
+      "T": "Saubere Scope-Governance — nachhaltige Solo-Marge gesichert",
+      "D": "Klare Angebote und ruhige Änderungsoptionen halten Kunden zufrieden und deine Feierabende frei.",
+      "S": "„Klare Grenzen machen langfristige Kundenbeziehungen erst richtig stark.“",
+      "L": [
+        "Deinen bewährten Scope-Header weiter in jedem Angebot einsetzen",
+        "Eine kleine Phase-2-Erweiterungsliste griffbereit halten",
+        "Zwischen Kundensprints bewusste Puffertage blocken"
+      ]
+    },
+    "fr": {
+      "T": "Gouvernance saine du périmètre — marge indépendante protégée",
+      "D": "Des devis limpides et des options d’avenant posées assurent la satisfaction client tout en préservant vos soirées.",
+      "S": "« Un périmètre clair rend les partenariats clients durables et sereins. »",
+      "L": [
+        "Réutiliser votre en-tête de périmètre clair sur chaque devis",
+        "Conserver un mini-menu d’options Phase 2 prêt à proposer",
+        "Préserver des jours tampons entre deux sprints clients"
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_scope_creep_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "freelance-client-scope-creep-guard",
-        filename: 'dopabrain-freelance-client-scope-creep-guard-card.png',
-        badge: "INDEPENDENT WORK • FREELANCE CLIENT SCOPE-CREEP BOUNDARY GUARD",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-freelance-client-scope-creep-guard-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#10b981",
         accent2: "#06b6d4"
       });

@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "모임·파티 어색한 스몰톡 탈출 & 자연스러운 대화 이어가기 키트 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "聚会尴尬闲聊破冰与优雅退场话术包 | DopaBrain",
-    "heroTitle": "聚会尴尬闲聊破冰与优雅退场话术包",
-    "heroLead": "提前备好3个轻松好奇开场白、1句近况分享和礼貌告辞话术，轻松应对社交。",
-    "back": "← Wellness Lab"
+    "title": "派对聚会尴尬冷场急救与自然寒暄口袋卡 | DopaBrain",
+    "heroTitle": "派对聚会尴尬冷场急救与自然寒暄口袋卡",
+    "heroLead": "说完“你在哪行高就”就陷入十秒钟死寂？在本地盘点5大寒暄尴尬卡点，提前装好不靠硬搞笑的好奇提问与零愧疚退场话术进兜里。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "怕死节日聚会、行业酒会或电梯尴尬沉默——问完“你是做什么的”后大脑瞬间死机？本地备好3句好奇破冰开场和1句体面退场金句。",
+    "kicker": "社交从容 • 派对寒暄破冰与优雅退场工具包",
+    "chip1": "5大寒暄卡点",
+    "chip2": "3句暖心开场",
+    "step1Badge": "第 1 步 • 评估日常寒暄聚会的紧绷点（1 = 自在，5 = 脚趾抠地）",
+    "step1Title": "轻松派对或交流会里，什么瞬间最抽空你的能量？",
+    "step1Sub": "回答和自备近况梗100%留在本地浏览器，聚会前随手翻一眼即可。",
+    "inputLabel": "选填：被问“最近怎么样”时我能顺口聊的1件轻松近期小事（100%本地）：",
+    "ctaBtn": "生成我的口袋寒暄与优雅退场卡",
+    "resultBadge": "第 2 步 • 你的零压力社交口袋提示卡",
+    "noteTitle": "备好的轻松“最近小事”梗",
+    "meterLabel": "寒暄社交自在度",
+    "scriptTitle": "即拿即用 2 句自然破冰 + 1 句体面开溜金句",
+    "stepsTitle": "不用当话痨也能让人瞬间对你产生好感的3个倾听微习惯",
+    "stickyTitle": "人声嘈杂的聚会是不是比一般人更快耗光你的社交电量？",
+    "stickySub": "测测看你是不是高敏感HSP（免费2分钟）",
+    "stickyBtn": "HSP测试 →"
   },
   "ja": {
-    "title": "パーティー・雑談の気まずさ解消＆会話キット | DopaBrain",
-    "heroTitle": "パーティー・雑談の気まずさ解消＆会話キット",
-    "heroLead": "仕事以外の自然な質問3選・近況1行・角を立てない離脱フレーズをローカル準備。",
-    "back": "← Wellness Lab"
+    "title": "気まずい雑談・立食パーティー脱出＆自然な会話キット | DopaBrain",
+    "heroTitle": "気まずい雑談脱出＆自然な会話ポケットキット",
+    "heroLead": "「お仕事は何を？」の後の沈黙が怖い方へ。5つの雑談つまずきポイントをローカル点検し、面白いことを言おうとせず会話が弾む質問＆スマートな離脱フレーズを手元に用意。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "交流会や忘年会で「普段どんなお仕事を？」の次に頭が真っ白になりませんか？頑張りすぎずに相手が話し出す3つの好奇心質問と、品よく抜ける一言を準備します。",
+    "kicker": "会話の気楽さ • 雑談・パーティー会話キット",
+    "chip1": "5つの会話罠",
+    "chip2": "3つの自然質問",
+    "step1Badge": "STEP 1 • 雑談・パーティーの緊張ポイントを評価（1 = 気楽、5 = 気まずい）",
+    "step1Title": "気軽な集まりで会話や気力を最も消耗させる瞬間は何ですか？",
+    "step1Sub": "回答や近況ネタのメモはブラウザ内にのみ保存され、外部に送信されません。",
+    "inputLabel": "任意：「最近どうですか？」と聞かれた時に返す軽い近況ネタ1つ（100% ローカル）：",
+    "ctaBtn": "ポケット会話カード＆退席フレーズを作る",
+    "resultBadge": "STEP 2 • プレッシャーゼロの雑談ポケットカード",
+    "noteTitle": "準備済みの軽い近況ストーリー",
+    "meterLabel": "雑談の気楽さスコア",
+    "scriptTitle": "そのまま使える質問2選＋角が立たない中座フレーズ",
+    "stepsTitle": "たくさん話さなくても好印象になる3つの聴き方コツ",
+    "stickyTitle": "賑やかな場所だと人より早くソーシャルバッテリーが切れるHSP気質ですか？",
+    "stickySub": "無料の2分HSP繊細さチェックを試す",
+    "stickyBtn": "HSP診断 →"
   },
   "es": {
     "title": "Kit de Calma para Charlas Incómodas y Fiestas | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Small-Talk- & Party-Gesprächs-Ruhe-Kit | DopaBrain",
-    "heroTitle": "Small-Talk- & Party-Gesprächs-Ruhe-Kit",
-    "heroLead": "Nimm 3 lockere Neugier-Fragen und eine charmante Verabschiedung lokal mit.",
-    "back": "← Wellness Lab"
+    "title": "Small-Talk- & Party-Gesprächskit ohne Peinlichkeit | DopaBrain",
+    "heroTitle": "Small-Talk- & Party-Gesprächskit für entspannte Runden",
+    "heroLead": "Grauen vor Stehempfängen und Aufzug-Stille? Analysiere 5 typische Gesprächs-Fallen lokal und nimm 3 entspannte Einstiegsfragen sowie eine charmante Verabschiedung mit.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Nach „Und was machst du beruflich?“ herrscht sofort peinliche Stille? Prüfe 5 Small-Talk-Fallen lokal & speichere 3 lockere Neugier-Fragen plus Ausstiegs-Satz.",
+    "kicker": "SOZIALE LEICHTIGKEIT • SMALL-TALK-POCKET-KIT",
+    "chip1": "5 Gesprächs-Fallen",
+    "chip2": "3 warme Einstiege",
+    "step1Badge": "SCHRITT 1 • SMALL-TALK-BREMSEN PRÜFEN (1 = LOCKER, 5 = VERKRAMPFT)",
+    "step1Title": "Was macht lockere Partys oder Netzwerk-Treffen besonders anstrengend?",
+    "step1Sub": "Alle Eingaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: 1 leichte Sache (Serie, Reise, Essen), falls jemand „Was gibt’s Neues?“ fragt (100 % lokal):",
+    "ctaBtn": "Meine Small-Talk- & Exit-Karte bauen",
+    "resultBadge": "SCHRITT 2 • DEINE DRUCKFREIE POCKET-GESPRÄCHSKARTE",
+    "noteTitle": "Meine bereite „Was gibt’s Neues?“-Story",
+    "meterLabel": "Gesprächs-Entspanntheit",
+    "scriptTitle": "2 leichte Einstiege + 1 eleganter Abschiedssatz",
+    "stepsTitle": "3 Zuhör-Kniffe, die dich mühelos sympathisch wirken lassen",
+    "stickyTitle": "Leeren volle Räume deine soziale Batterie schneller als bei anderen?",
+    "stickySub": "Kostenlosen 2-Min-HSP-Sensibilitätstest machen",
+    "stickyBtn": "HSP-Test →"
   },
   "fr": {
-    "title": "Kit Calme Small-Talk & Conversations de Soirée | DopaBrain",
-    "heroTitle": "Kit Calme Small-Talk & Conversations de Soirée",
-    "heroLead": "Emportez 3 questions naturelles, une brève anecdote et une sortie élégante sans gêne.",
-    "back": "← Wellness Lab"
+    "title": "Kit Anti-Malaise : Small-Talk & Soirées Sans Pression | DopaBrain",
+    "heroTitle": "Kit Small-Talk & Sortie Élégante en Soirée",
+    "heroLead": "Redoutez-vous les silences gênants en cocktail ou dans l’ascenseur ? Repérez 5 pièges en local et gardez en poche 3 ouvertures naturelles ainsi qu’une phrase pour vous éclipser.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Le vide total après « Et tu fais quoi dans la vie ? » en soirée ou entre collègues ? Auditez 5 blocages en local et préparez 3 questions curieuses + 1 sortie élégante.",
+    "kicker": "AISANCE SOCIALE • KIT CONVERSATION LÉGÈRE",
+    "chip1": "5 blocages types",
+    "chip2": "3 ouvertures douces",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LA GÊNE EN CONVERSATION (1 = FACILE, 5 = TENDU)",
+    "step1Title": "Qu’est-ce qui rend les pots ou soirées particulièrement fatigants pour vous ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : 1 petite actu légère (film, plat, sortie) à partager si on demande « Quoi de neuf ? » (100 % local) :",
+    "ctaBtn": "Créer ma carte de poche conversation",
+    "resultBadge": "ÉTAPE 2 • VOTRE FICHE CONVERSATION SANS PRESSION",
+    "noteTitle": "Mon anecdote prête pour « Quoi de neuf ? »",
+    "meterLabel": "Aisance relationnelle",
+    "scriptTitle": "2 amorces fluides + 1 phrase élégante pour changer de cercle",
+    "stepsTitle": "3 astuces d’écoute pour devenir naturellement attachant",
+    "stickyTitle": "Les salles bruyantes vident-elles votre batterie sociale plus vite que la moyenne ?",
+    "stickySub": "Faire le test gratuit Sensibilité HSP en 2 min",
+    "stickyBtn": "Test HSP →"
   },
   "ru": {
     "title": "Набор для лёгкого смол-тока на вечеринках и нетворкинге | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "blank_after_hello",
     "en": "Mind Blank After \"Hello\" — Running out of topics after asking about work or weather",
-    "ko": "인사 직후 정적 — 직업·날씨 물어본 뒤 다음 질문이 안 떠올라 당황함"
+    "ko": "인사 직후 정적 — 직업·날씨 물어본 뒤 다음 질문이 안 떠올라 당황함",
+    "zh": "“你好”之后秒冷场——问完干哪行或今天天气后脑子直接断片接不上话",
+    "ja": "挨拶のあと即フリーズ——仕事や天気を聞いたあとに次の話題が出ず焦る",
+    "de": "Leere nach „Hallo“: nach Job- oder Wetterfrage fällt kein weiteres Thema ein",
+    "fr": "Trou noir après « Bonjour » : plus d’idée après la question sur le métier ou la météo"
   },
   {
     "id": "impress_pressure",
     "en": "Pressure to Sound Interesting — Trying hard to perform instead of simply being curious",
-    "ko": "재미있어야 한다는 압박 — 호기심으로 듣기보다 멋진 말을 해야 한다는 부담이 큼"
+    "ko": "재미있어야 한다는 압박 — 호기심으로 듣기보다 멋진 말을 해야 한다는 부담이 큼",
+    "zh": "想表现得幽默健谈的压力——硬逼自己当个“有趣的人”，忘了只要真心好奇就够了",
+    "ja": "面白く話さねばという重圧——純粋に聴くより「魅力的に話さなきゃ」と力んでしまう",
+    "de": "Druck, originell zu wirken: performen wollen statt einfach neugierig zuzuhören",
+    "fr": "Pression d’avoir l’air brillant au lieu d’être simplement curieux de l’autre"
   },
   {
     "id": "stuck_in_loop",
     "en": "No Graceful Exit Line — Getting trapped in one chat for 40 minutes unsure how to step away",
-    "ko": "마무리 멘트 부재 — 대화를 자연스럽게 끊고 이동할 타이밍을 못 잡음"
+    "ko": "마무리 멘트 부재 — 대화를 자연스럽게 끊고 이동할 타이밍을 못 잡음",
+    "zh": "找不到退场话术——被聊了40分钟不想继续的话题却不知道怎么礼貌抽身去拿杯水",
+    "ja": "抜け出し方が分からない——1人の会話に40分捕まっても自然な切り上げ方が浮かばない",
+    "de": "Kein eleganter Ausstieg: 40 Min. in einem Gespräch feststecken ohne höflichen Übergang",
+    "fr": "Coincé dans un échange : rester 40 min faute de phrase polie pour s’éclipser"
   },
   {
     "id": "whats_new_freeze",
     "en": "Freezing at \"What’s New?\" — Saying \"just busy\" because nothing comes to mind",
-    "ko": "\"요즘 어때?\" 백지화 — 갑자기 물으면 \"그냥 바빠요\" 말고 할 말이 안 떠오름"
+    "ko": "\"요즘 어때?\" 백지화 — 갑자기 물으면 \"그냥 바빠요\" 말고 할 말이 안 떠오름",
+    "zh": "一被问“最近忙啥呢”就僵住——只会干巴巴回一句“就那样、瞎忙”然后陷入沉默",
+    "ja": "「最近どう？」で思考停止——用意がなく「まあ忙しいですね」だけで会話が止まる",
+    "de": "Blockade bei „Was gibt’s Neues?“ — reflexhaft „Ach, viel zu tun“ murmeln",
+    "fr": "Panne sèche à « Quoi de neuf ? » : répondre juste « pas mal débordé »"
   },
   {
     "id": "post_party_replay",
     "en": "Post-Party Replay — Over-analyzing every sentence I said on the ride home",
-    "ko": "귀가 후 이불킥 — 집에 오면서 내가 했던 말 한 마디 한 마디를 검열함"
+    "ko": "귀가 후 이불킥 — 집에 오면서 내가 했던 말 한 마디 한 마디를 검열함",
+    "zh": "回家路上逐帧复盘——聚会散场坐在车里反复审问自己刚才每句话是不是说蠢了",
+    "ja": "帰り道の一人反省会——帰宅途中に自分が言ったひと言を全部検閲して落ち込む",
+    "de": "Heimweg-Grübeln: jeden gesagten Satz auf der Rückfahrt zerlegen",
+    "fr": "Relecture critique au retour : analyser chaque phrase prononcée pendant le trajet"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Small-Talk Tension — Be Interested (Not Interesting) & Carry 2 Openers + 1 Warm Exit",
-    "koT": "스몰톡 긴장 높음 — \"재미있는 사람\" 대신 \"관심 갖는 사람\" 모드로 질문 2개+이동 멘트 1개만 챙기세요",
-    "enD": "Conversation research (Huang et al., Harvard) proved people who ask warm follow-up questions are consistently rated far more likable than people who try to impress with clever stories.",
-    "koD": "하버드 대화 연구(Huang 등)에 따르면 화려한 이야기를 늘어놓는 사람보다 상대의 말에 따뜻한 꼬리 질문을 던지는 사람이 압도적으로 높은 호감을 얻습니다.",
-    "enS": "Openers: \"How do you know the host?\" / \"What’s been the highlight of your week so far?\" · Exit: \"It was so great meeting you—I’m going to grab a fresh drink and say hi to a few folks, enjoy the evening!\"",
-    "koS": "질문: \"주최자분과는 어떻게 알게 되셨어요?\" / \"요즘 제일 빠져 있는 취미나 콘텐츠 있으세요?\" · 이동: \"이야기 정말 반가웠어요! 저는 음료 한 잔 더 챙기고 다른 분께도 인사드려 볼게요, 즐거운 시간 보내세요!\"",
-    "enL": [
-      "Ask one \"shared context\" opener (the food, music, venue, or how they know the host) + one follow-up (\"Oh nice, how did you get into that?\").",
-      "Keep your 1-line \"What’s new?\" pocket story ready so you never freeze when asked.",
-      "Set a calm 60–90 min party cap and use your warm exit line guilt-free whenever your battery dips."
-    ],
-    "koL": [
-      "\"주최자와의 인연·음식·요즘 소소한 즐거움\" 질문 1개와 \"오, 어떻게 시작하게 되셨어요?\" 꼬리 질문 1개만 챙기세요.",
-      "미리 적은 가벼운 근황 1줄을 주머니처럼 꺼내 쓰면 \"요즘 어때?\" 질문에 절대 막히지 않습니다.",
-      "모임 체류 상한선(60~90분)을 미리 정하고 에너지가 떨어지면 따뜻한 이동 멘트로 가볍게 마무리하세요."
-    ]
+    "en": {
+      "T": "High Small-Talk Tension — Be Interested (Not Interesting) & Carry 2 Openers + 1 Warm Exit",
+      "D": "Conversation research (Huang et al., Harvard) proved people who ask warm follow-up questions are consistently rated far more likable than people who try to impress with clever stories.",
+      "S": "Openers: \"How do you know the host?\" / \"What’s been the highlight of your week so far?\" · Exit: \"It was so great meeting you—I’m going to grab a fresh drink and say hi to a few folks, enjoy the evening!\"",
+      "L": [
+        "Ask one \"shared context\" opener (the food, music, venue, or how they know the host) + one follow-up (\"Oh nice, how did you get into that?\").",
+        "Keep your 1-line \"What’s new?\" pocket story ready so you never freeze when asked.",
+        "Set a calm 60–90 min party cap and use your warm exit line guilt-free whenever your battery dips."
+      ]
+    },
+    "ko": {
+      "T": "스몰톡 긴장 높음 — \"재미있는 사람\" 대신 \"관심 갖는 사람\" 모드로 질문 2개+이동 멘트 1개만 챙기세요",
+      "D": "하버드 대화 연구(Huang 등)에 따르면 화려한 이야기를 늘어놓는 사람보다 상대의 말에 따뜻한 꼬리 질문을 던지는 사람이 압도적으로 높은 호감을 얻습니다.",
+      "S": "질문: \"주최자분과는 어떻게 알게 되셨어요?\" / \"요즘 제일 빠져 있는 취미나 콘텐츠 있으세요?\" · 이동: \"이야기 정말 반가웠어요! 저는 음료 한 잔 더 챙기고 다른 분께도 인사드려 볼게요, 즐거운 시간 보내세요!\"",
+      "L": [
+        "\"주최자와의 인연·음식·요즘 소소한 즐거움\" 질문 1개와 \"오, 어떻게 시작하게 되셨어요?\" 꼬리 질문 1개만 챙기세요.",
+        "미리 적은 가벼운 근황 1줄을 주머니처럼 꺼내 쓰면 \"요즘 어때?\" 질문에 절대 막히지 않습니다.",
+        "모임 체류 상한선(60~90분)을 미리 정하고 에너지가 떨어지면 따뜻한 이동 멘트로 가볍게 마무리하세요."
+      ]
+    },
+    "zh": {
+      "T": "高寒暄紧绷感——学会“去好奇而非炫耀”，口袋装2个问句+1句退场",
+      "D": "哈佛大学Huang团队的对话实验证实：真诚提出“温暖追问”的人，好感度远远高于绞尽脑汁讲段子表现自己的人。",
+      "S": "开场：“你跟主人是怎么认识的呀？” / “这周到目前为止最让你开心的一件小事是啥？” · 退场：“认识你超开心——我去加杯水顺便跟另外几位老友打声招呼，今晚玩得愉快呀！”",
+      "L": [
+        "用1句“此时此地共享语境”破冰（夸点心/音乐/场地或问怎么认识的），再顺势追问一句（“真不错，怎么接触到这行的？”）",
+        "提前兜里备好1句轻松的“最近看了一部挺有意思的剧/尝了家店”，彻底不再词穷",
+        "提前给自己设好60–90分钟安心离场闹钟，电量一掉就坦然微笑用退场句告别"
+      ]
+    },
+    "ja": {
+      "T": "雑談ストレス高め——「面白く語る」のをやめ質問2つ＋離脱1つを携える",
+      "D": "ハーバード大学のHuangらの会話研究でも、気の利いた話を披露する人より「温かい深掘り質問」をする人の方が圧倒的に好かれると証明されています。",
+      "S": "質問：「主催の方とはどこで繋がったんですか？」 / 「今週ここまでで一番嬉しかったことは何ですか？」 · 離脱：「お話しできて嬉しかったです！ちょっと飲み物を取ってあちらの方にも挨拶してきますね！」",
+      "L": [
+        "「その場の共通話題」（料理・音楽・会場や主催者との縁）1つ＋深掘り質問1つ（「素敵ですね、何がきっかけで？」）を使う",
+        "「最近どう？」に返す1行の近況メモ（最近ハマった食べ物や本）を1つポケットに用意する",
+        "滞在は60〜90分目安と決め、電池が切れたら罪悪感なく離脱フレーズで微笑んで動く"
+      ]
+    },
+    "de": {
+      "T": "Hohe Small-Talk-Anspannung — Sei interessiert (nicht interessant) + 2 Fragen & 1 Exit",
+      "D": "Gesprächsforschung (Huang et al., Harvard) beweist: Wer warm nachfragt, wirkt deutlich sympathischer als jemand, der mit schlauen Stories beeindrucken will.",
+      "S": "Einstiege: „Woher kennst du die Gastgeber?“ / „Was war bisher das Schönste an deiner Woche?“ · Exit: „So schön, dich kennenzulernen — ich hol mir fix ein frisches Getränk und sag noch ein paar Leuten Hallo, schönen Abend dir!“",
+      "L": [
+        "1 Frage zum gemeinsamen Raum stellen (Essen, Musik, Ort, Gastgeber) + 1 Nachfrage („Wie kamst du dazu?“)",
+        "Deine 1-Zeilen-„Was gibt’s Neues?“-Antwort vorab bereitlegen, damit du nie stammelst",
+        "Ein ruhiges 60–90-Min.-Party-Limit setzen und bei sinkendem Akku schuldlos den Exit-Satz nutzen"
+      ]
+    },
+    "fr": {
+      "T": "Forte tension sociale — Soyez curieux (pas brillant) : 2 amorces + 1 sortie",
+      "D": "Les travaux d’Alison Wood Brooks / Huang (Harvard) prouvent que poser des questions de relance chaleureuses rend bien plus aimable que chercher à impressionner.",
+      "S": "Amorces : « Comment connais-tu les hôtes ? » / « Quel a été le meilleur moment de ta semaine ? » · Sortie : « Ravi d’avoir discuté avec toi — je vais me chercher un verre et saluer deux visages, belle soirée ! »",
+      "L": [
+        "Lancer 1 question liée au contexte partagé (buffet, musique, hôte) + 1 relance (« Génial, comment as-tu découvert ça ? »)",
+        "Préparer en poche 1 mini-réponse simple pour « Quoi de neuf ? » sans vous figer",
+        "Fixer un plafond calme de 60–90 min et utiliser votre phrase de sortie dès que l’énergie baisse"
+      ]
+    }
   },
   "mid": {
-    "enT": "Mostly Comfortable — Add One Warm Follow-Up & A Clean Exit Line",
-    "koT": "무난한 대화 감각 — 꼬리 질문 1개와 깔끔한 자리 이동 멘트만 더하면 완벽합니다",
-    "enD": "You connect well once rolling; having a ready exit phrase removes 90% of mixer fatigue.",
-    "koD": "말문이 트이면 대화를 잘 이어갑니다. 편하게 이동하는 마무리 한 줄만 익혀 두면 피로가 확 줄어듭니다.",
-    "enS": "\"Warm curiosity opens chats; kind honesty closes them.\"",
-    "koS": "\"따뜻한 호기심으로 열고, 다정한 인사로 가볍게 닫는다.\"",
-    "enL": [
-      "Look for fellow solo guests near the snack table—they are happiest to chat!",
-      "Use people’s names once naturally while talking.",
-      "Skip post-party self-critique on the ride home."
-    ],
-    "koL": [
-      "음료·다과 테이블 근처에 혼자 서 있는 분께 먼저 가볍게 말을 걸어 보세요.",
-      "대화 중 상대 이름을 자연스럽게 한 번 불러 주면 금세 친근해집니다.",
-      "귀갓길에는 잘한 순간 1가지만 떠올리고 말실수 복기는 멈추세요."
-    ]
+    "en": {
+      "T": "Mostly Comfortable — Add One Warm Follow-Up & A Clean Exit Line",
+      "D": "You connect well once rolling; having a ready exit phrase removes 90% of mixer fatigue.",
+      "S": "\"Warm curiosity opens chats; kind honesty closes them.\"",
+      "L": [
+        "Look for fellow solo guests near the snack table—they are happiest to chat!",
+        "Use people’s names once naturally while talking.",
+        "Skip post-party self-critique on the ride home."
+      ]
+    },
+    "ko": {
+      "T": "무난한 대화 감각 — 꼬리 질문 1개와 깔끔한 자리 이동 멘트만 더하면 완벽합니다",
+      "D": "말문이 트이면 대화를 잘 이어갑니다. 편하게 이동하는 마무리 한 줄만 익혀 두면 피로가 확 줄어듭니다.",
+      "S": "\"따뜻한 호기심으로 열고, 다정한 인사로 가볍게 닫는다.\"",
+      "L": [
+        "음료·다과 테이블 근처에 혼자 서 있는 분께 먼저 가볍게 말을 걸어 보세요.",
+        "대화 중 상대 이름을 자연스럽게 한 번 불러 주면 금세 친근해집니다.",
+        "귀갓길에는 잘한 순간 1가지만 떠올리고 말실수 복기는 멈추세요."
+      ]
+    },
+    "zh": {
+      "T": "聊开后很自然——加一句温和追问和利落收尾句就完美",
+      "D": "只要度过前两分钟你就能自然聊起来；手里备稳一句体面告别话，就能省下90%应酬疲惫感。",
+      "S": "“温暖的好奇心负责开启对话，坦诚善意地画上句号。”",
+      "L": [
+        "在甜品台或角落找同样独自站着的嘉宾开口——他们其实最盼着有人友善聊几句！",
+        "交谈中顺口自然叫一两次对方的名字瞬间拉近距离",
+        "回家的路上禁止展开“自我言语审判复盘”"
+      ]
+    },
+    "ja": {
+      "T": "話せば自然体——温かい深掘り1つと爽やかな切り上げ文を足すだけ",
+      "D": "軌道に乗れば会話上手なタイプです。いつでも席を離れられる合言葉があるだけでパーティー疲労が9割減ります。",
+      "S": "「温かな好奇心で会話を開き、優しい正直さで心地よく閉じる。」",
+      "L": [
+        "テーブル付近に1人でいる相手に声をかけてみる（相手も話しかけられて安心しやすい）",
+        "会話中に自然なタイミングで相手の名前を1度だけ呼んでみる",
+        "帰り道の「あの発言どうだったかな」自己採点をスッパリやめる"
+      ]
+    },
+    "de": {
+      "T": "Meist entspannt — 1 warmes Nachfragen & 1 sauberen Ausstieg ergänzen",
+      "D": "Läuft das Gespräch erst einmal, klappt es gut. Ein fertiger Exit-Satz nimmt 90 % des Event-Stresses.",
+      "S": "„Warme Neugier öffnet Gespräche; freundliche Ehrlichkeit schließt sie sauber.“",
+      "L": [
+        "Nach anderen Solo-Gästen am Snack-Tisch Ausschau halten — sie freuen sich über ein Hallo",
+        "Im Gespräch einmal ganz natürlich den Namen des Gegenübers verwenden",
+        "Die Heimweg-Selbstkritik bewusst überspringen"
+      ]
+    },
+    "fr": {
+      "T": "Globalement à l’aise — Ajoutez 1 relance curieuse & 1 sortie propre",
+      "D": "Une fois lancé, le courant passe bien ; avoir une phrase de sortie prête élimine 90 % de fatigue.",
+      "S": "« La curiosité chaleureuse ouvre la discussion ; la sincérité aimable la conclut. »",
+      "L": [
+        "Repérer d’autres personnes seules près du buffet : elles sont souvent ravies d’échanger",
+        "Employer le prénom de votre interlocuteur une fois naturellement",
+        "Couper court à l’auto-critique sur le trajet du retour"
+      ]
+    }
   },
   "high": {
-    "enT": "Natural Warm Connector — Easy, Curious & Grounded",
-    "koT": "자연스러운 대화 메이커 — 편안하고 따뜻한 호기심으로 분위기를 이끕니다",
-    "enD": "Your relaxed curiosity puts everyone around you at ease immediately.",
-    "koD": "힘을 뺀 따뜻한 호기심 덕분에 주변 사람들이 금세 편안해집니다.",
-    "enS": "\"Real connection starts with noticing and listening warmly.\"",
-    "koS": "\"진짜 대화는 잘 말하기보다 따뜻하게 귀 기울이는 데서 시작된다.\"",
-    "enL": [
-      "Introduce two quiet guests to each other when you spot a shared interest.",
-      "Protect recharge time after big social weeks.",
-      "Enjoy genuine everyday curiosity."
-    ],
-    "koL": [
-      "공통 관심사가 보이는 두 사람을 자연스럽게 이어 주어 보세요.",
-      "모임이 많은 주간엔 혼자 충전하는 시간도 꼭 챙기세요.",
-      "일상의 가벼운 호기심을 즐겁게 이어 가세요."
-    ]
+    "en": {
+      "T": "Natural Warm Connector — Easy, Curious & Grounded",
+      "D": "Your relaxed curiosity puts everyone around you at ease immediately.",
+      "S": "\"Real connection starts with noticing and listening warmly.\"",
+      "L": [
+        "Introduce two quiet guests to each other when you spot a shared interest.",
+        "Protect recharge time after big social weeks.",
+        "Enjoy genuine everyday curiosity."
+      ]
+    },
+    "ko": {
+      "T": "자연스러운 대화 메이커 — 편안하고 따뜻한 호기심으로 분위기를 이끕니다",
+      "D": "힘을 뺀 따뜻한 호기심 덕분에 주변 사람들이 금세 편안해집니다.",
+      "S": "\"진짜 대화는 잘 말하기보다 따뜻하게 귀 기울이는 데서 시작된다.\"",
+      "L": [
+        "공통 관심사가 보이는 두 사람을 자연스럽게 이어 주어 보세요.",
+        "모임이 많은 주간엔 혼자 충전하는 시간도 꼭 챙기세요.",
+        "일상의 가벼운 호기심을 즐겁게 이어 가세요."
+      ]
+    },
+    "zh": {
+      "T": "天然暖场连接者——轻松、真诚且不费力的好感磁场",
+      "D": "你放松不端着的好奇心能让身边每个人几秒内卸下戒备、感到安心自在。",
+      "S": "“真正美好的连接，永远始于用心地看见和温暖地倾听。”",
+      "L": [
+        "发现两位安静落单的朋友有共同兴趣时，顺手牵线介绍彼此认识",
+        "密集社交周结束记得给自己好好留出独处充电窗口",
+        "继续享受生活里每次不设限的真诚小交流"
+      ]
+    },
+    "ja": {
+      "T": "自然な聞き上手コネクター——気負いのない心地よい存在感",
+      "D": "あなたの肩の力が抜けた好奇心は、周りの人の緊張をすぐ和らげる素敵な力です。",
+      "S": "「本当の繋がりは、相手を温かく見つめて聴くことから始まる。」",
+      "L": [
+        "共通の趣味がありそうな控えめな2人をさりげなく紹介して繋ぐ",
+        "大きな交流のあとの週末はしっかり1人の充電時間を守る",
+        "日常のちょっとした会話の面白さをこれからも楽しむ"
+      ]
+    },
+    "de": {
+      "T": "Natürlicher Warm-Connector — entspannt, neugierig & präsent",
+      "D": "Deine lockere, aufrichtige Neugier sorgt dafür, dass sich fast jeder neben dir sofort wohlfühlt.",
+      "S": "„Echte Verbindung beginnt damit, aufmerksam wahrzunehmen und warm zuzuhören.“",
+      "L": [
+        "Zwei ruhigere Gäste mit gemeinsamen Interessen locker miteinander bekannt machen",
+        "Nach intensiven Event-Wochen gezielt Solo-Erholungszeit schützen",
+        "Alltägliche kleine Gespräche weiter genießen"
+      ]
+    },
+    "fr": {
+      "T": "Connecteur chaleureux naturel — aisance & écoute authentique",
+      "D": "Votre curiosité détendue met immédiatement votre entourage en confiance sans effort.",
+      "S": "« Le vrai lien commence par une attention bienveillante et une écoute sincère. »",
+      "L": [
+        "Mettre discrètement en relation deux invités discrets partageant un intérêt",
+        "Protéger vos plages de recharge calme après les grosses semaines sociales",
+        "Continuer à savourer la curiosité authentique au quotidien"
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_small_talk_icebreaker_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "awkward-small-talk-icebreaker-kit",
-        filename: 'dopabrain-awkward-small-talk-icebreaker-kit-card.png',
-        badge: "SOCIAL EASE • SMALL-TALK & PARTY CONVERSATION CALM KIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-awkward-small-talk-icebreaker-kit-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#f59e0b",
         accent2: "#ec4899"
       });

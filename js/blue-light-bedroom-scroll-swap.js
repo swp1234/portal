@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "침대 위 스마트폰 끊기 & 15분 아날로그 수면 교체 플래너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "床头手机断联与睡前15分钟模拟替代计划 | DopaBrain",
-    "heroTitle": "床头手机断联与睡前15分钟模拟替代计划",
-    "heroLead": "把充电器移出触手范围，用15分钟纸质书或雨声音频告别熬夜刷屏。",
-    "back": "← Wellness Lab"
+    "title": "床头手机断联与睡前15分钟模拟替代规划师 | DopaBrain",
+    "heroTitle": "床头手机断联与 15 分钟睡前替代计划",
+    "heroLead": "每天躺在床上发誓只刷 5 分钟，回过神已经凌晨一点多？本地评估 5 大床头刷屏诱因，靠移走充电线 + 15 分钟纸质书或雨声音频轻松脱瘾。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "躺床上发誓“只刷 5 分钟短视频”，再一抬头已经凌晨 1:20？本地排查 5 大床头刷屏诱因，设计零意志力消耗的充电移位 + 15 分钟模拟替代。",
+    "kicker": "睡眠卫生 • 床外充电与 15 分钟模拟替代",
+    "chip1": "5 大床头陷阱",
+    "chip2": "15 分钟模拟替代",
+    "step1Badge": "第 1 步 • 审计床头看屏幕习惯（1 = 无手机，5 = 熬夜连刷）",
+    "step1Title": "是什么每晚不断把手机重新拽回你的枕边？",
+    "step1Sub": "回答与规划100%保留在本地浏览器，绝不向外发送信息。",
+    "inputLabel": "选填：今晚我准备在睡前享受的 15 分钟模拟活动 + 手机远离床头充电位置（100% 本地）：",
+    "ctaBtn": "生成无手机卧室与 15 分钟替代方案",
+    "resultBadge": "第 2 步 • 你的零意志力床头替换协议",
+    "noteTitle": "今晚我的 15 分钟模拟替代方案",
+    "meterLabel": "卧室安静助眠指数",
+    "scriptTitle": "不空虚顺滑切换的 10 点“停机与替代”口令",
+    "stepsTitle": "不用死磕意志力就能停下熬夜刷屏的 3 个环境招数",
+    "stickyTitle": "开启 30 分钟雨声或棕色白噪音睡眠定时，然后把手机充到房间另一头去。",
+    "stickySub": "打开免费白噪音与雨声助眠播放器",
+    "stickyBtn": "开启睡前白噪音 →"
   },
   "ja": {
-    "title": "寝室スマホ断ち＆就寝15分アナログ置換プランナー | DopaBrain",
-    "heroTitle": "寝室スマホ断ち＆就寝15分アナログ置換プランナー",
-    "heroLead": "枕元充電をやめてベッド外充電＋15分の読書・雨音へ無理なく切り替えます。",
-    "back": "← Wellness Lab"
+    "title": "ベッドスマホ断ち＆就寝15分アナログ置換プランナー | DopaBrain",
+    "heroTitle": "ベッドスマホ断ち＆15分アナログ置換設計",
+    "heroLead": "布団の中で「5分だけ」と思いつつ深夜1時を過ぎていませんか？5つの枕元トラップを整理し、充電器を離す＋15分の読書・雨音への気持ちよい置換を作れます。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "布団で「あと5分だけリール動画」と思いながら午前1時20分になっていますか？5つの枕元スマホ罠を点検し、意志力ゼロで成功する寝床外充電＋15分アナログ習慣を設計します。",
+    "kicker": "睡眠衛生 • ベッド外充電＆15分アナログ置換",
+    "chip1": "5つの枕元罠",
+    "chip2": "15分アナログ置換",
+    "step1Badge": "STEP 1 • 寝室でのスマホ習慣を評価（1 = 快適、5 = 深夜スクロール）",
+    "step1Title": "毎晩枕元にスマホを引き戻してしまう原因は何ですか？",
+    "step1Sub": "回答とメモはブラウザ内のみに保存され、外部には一切送信されません。",
+    "inputLabel": "任意：今夜スマホ代わりに楽しむ15分アナログ習慣＋スマホを置く具体的な充電場所（100% ローカル）：",
+    "ctaBtn": "枕元スマホフリー＆15分置換プラン作成",
+    "resultBadge": "STEP 2 • 意志力ゼロの寝室スマホ置換プロトコル",
+    "noteTitle": "今夜の私の15分アナログ置換",
+    "meterLabel": "寝室の安眠静穏スコア",
+    "scriptTitle": "退屈を作らず手放す22時「充電＆置換」合図",
+    "stepsTitle": "我慢比べなしで深夜スクロールを止める3つの環境ハック",
+    "stickyTitle": "30分の雨音やブラウンノイズ睡眠タイマーを流して、スマホを部屋の反対側へ置こう。",
+    "stickySub": "無料ホワイトノイズ・雨音プレイヤーを開く",
+    "stickyBtn": "睡眠サウンド →"
   },
   "es": {
     "title": "Plan de Carga Fuera de la Cama y Cambio Analógico 15 Min | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Handy-freie Bettzeit & 15-Min-Analog-Tausch-Planer | DopaBrain",
-    "heroTitle": "Handy-freie Bettzeit & 15-Min-Analog-Tausch-Planer",
-    "heroLead": "Beende nächtliches Scrollen mühelos mit Ladegerät außer Reichweite und 15-Min-Ritual.",
-    "back": "← Wellness Lab"
+    "title": "Handy-freies Bett & 15-Min-Analog-Tausch-Planer | DopaBrain",
+    "heroTitle": "Handy-freies Bett & 15-Min-Analog-Planer",
+    "heroLead": "Abends im Bett noch „5 Minuten“ versprechen und plötzlich ist es 1:20 Uhr? Prüfe 5 Nachttisch-Fallen lokal für Ladekabel auf Distanz plus angenehmes 15-Minuten-Analogritual.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Im Bett nur „kurz 5 Minuten Reels“ versprechen und plötzlich 1:20 Uhr nachts? Prüfe 5 Nachttisch-Trigger lokal für sanften 15-Min-Tausch ohne Willenskraft-Kampf.",
+    "kicker": "SCHLAFHYGIENE • 15-MIN-ANALOG-TAUSCH",
+    "chip1": "5 Bett-Trigger",
+    "chip2": "15-Min-Analogtausch",
+    "step1Badge": "SCHRITT 1 • BILDSCHIRM-FALLEN IM BETT PRÜFEN (1 = FREI, 5 = DAUERSCROLLEN)",
+    "step1Title": "Was zieht dein Smartphone jede Nacht zurück aufs Kissen?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Mein 15-Min-Analog-Tausch heute + genauer Ladeplatz fern vom Bett (100 % lokal):",
+    "ctaBtn": "Meinen handyfreien Abendtausch bauen",
+    "resultBadge": "SCHRITT 2 • DEIN ANSTRENGUNGSFREIES NACHTTISCH-PROTOKOLL",
+    "noteTitle": "Mein heutiger 15-Min-Analogtausch",
+    "meterLabel": "Schlafzimmer-Ruhe-Score",
+    "scriptTitle": "22-Uhr-„Andocken & Tauschen“-Satz (ohne öde Leere)",
+    "stepsTitle": "3 Umgebungs-Hebel, die Mitternachts-Scrollen mühelos schlagen",
+    "stickyTitle": "30 Min. Regen oder Brown Noise starten und Handy quer durchs Zimmer legen.",
+    "stickySub": "Kostenlosen White-Noise- & Regen-Player öffnen",
+    "stickyBtn": "Schlafklänge →"
   },
   "fr": {
-    "title": "Plan Téléphone Hors du Lit & Rituel Analogique 15 Min | DopaBrain",
-    "heroTitle": "Plan Téléphone Hors du Lit & Rituel Analogique 15 Min",
-    "heroLead": "Stoppez le scroll nocturne en chargeant à distance avec 15 min de lecture ou pluie douce.",
-    "back": "← Wellness Lab"
+    "title": "Téléphone Hors du Lit & Troc Analogique 15 Min | DopaBrain",
+    "heroTitle": "Téléphone Hors du Lit & Rituel 15 Min",
+    "heroLead": "Dire « juste 5 minutes » au lit puis réaliser qu’il est 1h20 ? Évaluez 5 pièges de chevet en local pour éloigner le chargeur et installer un vrai plaisir analogique de 15 min.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Promettre « juste 5 min de vidéos » au lit et finir à 1h20 du matin ? Auditez 5 pièges de table de chevet en local pour troquer sans effort votre écran contre 15 min apaisantes.",
+    "kicker": "HYGIÈNE DU SOMMEIL • TROC ANALOGIQUE 15 MIN",
+    "chip1": "5 pièges chevet",
+    "chip2": "Troc analogique 15m",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LES PIÈGES AU LIT (1 = LIBRE, 5 = SCROLL TARDIF)",
+    "step1Title": "Qu’est-ce qui ramène encore votre téléphone sur l’oreiller chaque soir ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Mon troc agréable de 15 min + point de charge éloigné ce soir (100 % local) :",
+    "ctaBtn": "Créer mon rituel du soir sans écran",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE CHEVET SANS EFFORT",
+    "noteTitle": "Mon rituel analogique de ce soir",
+    "meterLabel": "Indice calme de la chambre",
+    "scriptTitle": "Signal de 22h « Je branche loin et j’échange »",
+    "stepsTitle": "3 réglages physiques qui battent le scroll sans volonté héroïque",
+    "stickyTitle": "Lancez 30 min de pluie ou bruit brun puis posez le mobile loin du lit.",
+    "stickySub": "Ouvrir le lecteur Bruit Blanc & Pluie gratuit",
+    "stickyBtn": "Son du soir →"
   },
   "ru": {
     "title": "План зарядки телефона вне кровати и 15-мин аналоговой замены | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "arm_reach_charger",
     "en": "Arm’s-Reach Charging Cable — Phone sitting 6 inches from your pillow begging for \"one quick check\"",
-    "ko": "손 닿는 충전기 — 베개 바로 옆에 충전 케이블이 있어 무의식적으로 집어 듦"
+    "ko": "손 닿는 충전기 — 베개 바로 옆에 충전 케이블이 있어 무의식적으로 집어 듦",
+    "zh": "充电线伸手就够到 — 手机就躺在离枕头 15 厘米处勾引你“只看一眼”",
+    "ja": "手が届く充電器 — 枕元15cmにケーブルがあり無意識に「ちょっと確認」してしまう",
+    "de": "Ladekabel in Armreichweite — Handy liegt 15 cm vom Kissen und lockt zum „kurzen Check“",
+    "fr": "Chargeur à portée de main — Téléphone à 15 cm de l’oreiller qui invite au « petit coup d’œil »"
   },
   {
     "id": "phone_as_alarm_excuse",
     "en": "\"It’s My Alarm\" Excuse — Keeping the phone in bed because you have no $10 standalone alarm clock",
-    "ko": "알람 핑계 — 별도 탁상시계가 없어 알람 때문에 폰을 머리맡에 둘 수밖에 없음"
+    "ko": "알람 핑계 — 별도 탁상시계가 없어 알람 때문에 폰을 머리맡에 둘 수밖에 없음",
+    "zh": "拿“要当闹钟”当借口 — 因为舍不得花几十块买独立小闹钟只好放床头",
+    "ja": "目覚まし代わりの言い訳 — 置き時計がないせいで枕元にスマホを置くしかない",
+    "de": "„Es ist mein Wecker“-Ausrede — Kein separater Wecker da, also bleibt das Handy am Bett",
+    "fr": "Excuse du réveil — Garder le téléphone au lit faute d’un simple réveil indépendant"
   },
   {
     "id": "no_cozy_replacement",
     "en": "Trying to Stare at the Ceiling — Dropping the phone with ZERO pleasant analog substitute ready",
-    "ko": "대체 즐길거리 부재 — 폰을 내려놓아도 대신 즐길 책·오디오가 없어 심심해서 다시 켬"
+    "ko": "대체 즐길거리 부재 — 폰을 내려놓아도 대신 즐길 책·오디오가 없어 심심해서 다시 켬",
+    "zh": "干盯着天花板发呆 — 放下手机却没备好舒服替代品，无聊三分钟又拿回来",
+    "ja": "楽しい代替習慣なし — スマホを置いても代わりの本や音声がなく退屈でまた開く",
+    "de": "Kein gemütlicher Ersatz — Handy weglegen, aber aus purer Langeweile sofort wieder holen",
+    "fr": "Aucun substitut apaisant — Poser l’écran face au vide ennuyeux puis le reprendre aussitôt"
   },
   {
     "id": "autoplay_short_video",
     "en": "Infinite Autoplay Feeds — Algorithmic short videos firing fresh dopamine right when melatonin should rise",
-    "ko": "무한 자동재생 쇼츠 — 멜라토닌이 나올 시간에 강한 도파민 자극이 계속 쏟아짐"
+    "ko": "무한 자동재생 쇼츠 — 멜라토닌이 나올 시간에 강한 도파민 자극이 계속 쏟아짐",
+    "zh": "无限连播短视频流 — 该分泌褪黑素的夜晚却持续被高刺激算法投喂多巴胺",
+    "ja": "無限自動再生フィード — メラトニンが出る時間帯に強い刺激動画を浴び続ける",
+    "de": "Endlos-Autoplay — Algorithmus-Clips feuern Dopamin genau dann, wenn Melatonin steigen soll",
+    "fr": "Défilement infini — Les vidéos enchaînées relancent la dopamine à l’heure de la mélatonine"
   },
   {
     "id": "morning_bed_scroll",
     "en": "30-Min Morning Bed Scroll — Starting every day tangled in feeds before your feet hit the floor",
-    "ko": "아침 이불 속 스크롤 — 눈 뜨자마자 30분간 침대에서 피드를 보며 하루를 지쳐서 시작함"
+    "ko": "아침 이불 속 스크롤 — 눈 뜨자마자 30분간 침대에서 피드를 보며 하루를 지쳐서 시작함",
+    "zh": "早上赖床连刷半小时 — 一天还没下地就先在被窝里刷得疲惫麻木",
+    "ja": "朝ベッドで30分閲覧 — 起き上がる前からタイムラインに絡め取られて疲れる",
+    "de": "30 Min. Morgenscroll — Schon vorm Aufstehen im Bett in Feeds verheddern und erschöpfen",
+    "fr": "Scroll matinal de 30 min — Démarrer chaque journée épuisé(e) avant même de poser le pied au sol"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Strong Bedside Scroll Pull — Move the Charger 8 Feet Away & Pre-Place a Cozy 15-Min Swap",
-    "koT": "침대 스크롤 강함 — 충전기를 침대 밖 2m 거리로 옮기고 베개 옆에 포근한 15분 대체 루틴을 미리 두세요",
-    "enD": "Sleep neuroscience (Chang et al.) shows bright interactive screens before bed delay melatonin, shorten REM sleep, and impair next-morning alertness. Environment beats willpower: docking your phone across the room (or using a $10 alarm clock) + placing a cozy paperback or audio timer solves the loop effortlessly.",
-    "koD": "하버드 수면 연구(Chang 등)에 따르면 취침 전 밝은 인터랙티브 화면은 멜라토닌 분비를 지연시키고 REM 수면과 다음 날 각성을 떨어뜨립니다. 의지력 대신 충전기를 침대에서 두 걸음 밖으로 옮기고 종이책·라디오·오디오북을 미리 두면 습관이 자연스럽게 바뀝니다.",
-    "enS": "\"At 10:30 PM my phone goes to bed on the dresser—and I get 15 cozy minutes of dim-light paper reading or calm rain audio.\"",
-    "koS": "\"밤 10시 반이면 휴대폰도 책상 위 충전기에서 재우고, 나는 은은한 조명 아래 15분 종이책이나 잔잔한 빗소리를 즐긴다.\"",
-    "enL": [
-      "Move your charging cable across the room (or outside the bedroom with a cheap standalone alarm clock) tonight—make scrolling require standing up.",
-      "Pre-place ONE genuinely enjoyable analog swap on your nightstand (fiction paperback, e-ink reader on warm dim light, or sleep-timer audiobook/rain).",
-      "Turn on automatic Grayscale + Downtime 45 minutes before bed so feeds look instantly dull."
-    ],
-    "koL": [
-      "오늘 밤 충전 케이블을 침대에서 일어나야 닿는 책상·서랍장 위로 옮기세요(탁상 알람시계를 두면 완벽합니다).",
-      "침대 옆엔 지루한 공백 대신 진짜 즐길 수 있는 1가지(가벼운 소설 종이책·따뜻한 조명의 이북리더·타이머 오디오)를 미리 놓아 두세요.",
-      "취침 45분 전 자동 흑백(그레이스케일) 모드를 예약해 두면 피드 매력이 즉시 반감됩니다."
-    ]
+    "en": {
+      "T": "Strong Bedside Scroll Pull — Move the Charger 8 Feet Away & Pre-Place a Cozy 15-Min Swap",
+      "D": "Sleep neuroscience (Chang et al.) shows bright interactive screens before bed delay melatonin, shorten REM sleep, and impair next-morning alertness. Environment beats willpower: docking your phone across the room (or using a $10 alarm clock) + placing a cozy paperback or audio timer solves the loop effortlessly.",
+      "S": "\"At 10:30 PM my phone goes to bed on the dresser—and I get 15 cozy minutes of dim-light paper reading or calm rain audio.\"",
+      "L": [
+        "Move your charging cable across the room (or outside the bedroom with a cheap standalone alarm clock) tonight—make scrolling require standing up.",
+        "Pre-place ONE genuinely enjoyable analog swap on your nightstand (fiction paperback, e-ink reader on warm dim light, or sleep-timer audiobook/rain).",
+        "Turn on automatic Grayscale + Downtime 45 minutes before bed so feeds look instantly dull."
+      ]
+    },
+    "ko": {
+      "T": "침대 스크롤 강함 — 충전기를 침대 밖 2m 거리로 옮기고 베개 옆에 포근한 15분 대체 루틴을 미리 두세요",
+      "D": "하버드 수면 연구(Chang 등)에 따르면 취침 전 밝은 인터랙티브 화면은 멜라토닌 분비를 지연시키고 REM 수면과 다음 날 각성을 떨어뜨립니다. 의지력 대신 충전기를 침대에서 두 걸음 밖으로 옮기고 종이책·라디오·오디오북을 미리 두면 습관이 자연스럽게 바뀝니다.",
+      "S": "\"밤 10시 반이면 휴대폰도 책상 위 충전기에서 재우고, 나는 은은한 조명 아래 15분 종이책이나 잔잔한 빗소리를 즐긴다.\"",
+      "L": [
+        "오늘 밤 충전 케이블을 침대에서 일어나야 닿는 책상·서랍장 위로 옮기세요(탁상 알람시계를 두면 완벽합니다).",
+        "침대 옆엔 지루한 공백 대신 진짜 즐길 수 있는 1가지(가벼운 소설 종이책·따뜻한 조명의 이북리더·타이머 오디오)를 미리 놓아 두세요.",
+        "취침 45분 전 자동 흑백(그레이스케일) 모드를 예약해 두면 피드 매력이 즉시 반감됩니다."
+      ]
+    },
+    "zh": {
+      "T": "床头手机黏性极强 — 今晚就把充电线移出两米外 + 床头放好舒适 15 分钟替代物",
+      "D": "睡眠神经科学（Chang 等）发现：睡前使用发光交互屏幕会推迟褪黑素、缩短 REM 睡眠并拉低次日清晨敏锐度。靠环境改掉它最省力：把充电器搬到卧室对角（或卧室门外配小闹钟），枕边预先放好纸质小说或助眠音频。",
+      "S": "“晚上 10:30 手机到斗柜上去睡觉，而我享受 15 分钟暖黄小灯下的纸质阅读或淅沥雨声。”",
+      "L": [
+        "今晚立刻把充电线插去卧室另一端或客厅（配合便宜独立闹钟），让刷手机必须下床站起来。",
+        "在床头提前摆好 1 件你真喜欢享受的东西（轻小说、暖光墨水屏，或带睡眠定时的有声书/雨声）。",
+        "睡前 45 分钟让手机自动进入纯黑白色彩 + 停用时间模式，屏幕瞬间索然无味。"
+      ]
+    },
+    "ja": {
+      "T": "枕元スマホ習慣が強い — 今夜ケーブルを2m先へ移し楽しい15分代替を先に置こう",
+      "D": "ハーバード大などの睡眠研究（Changら）では就寝前の明るい画面操作がメラトニン分泌を遅らせ翌朝の覚醒を下げると示されています。我慢ではなく充電場所を部屋の外・離れた机に移し、楽しい紙の本や音声を用意すれば自然に置き換わります。",
+      "S": "「22時30分にスマホは離れた棚の上で眠らせ、私は暖かい間接照明で15分の読書か雨音を楽しむ。」",
+      "L": [
+        "今夜から充電ケーブルをベッドから立ち上がらないと届かない場所（別室や対角の机＋置時計）へ移す。",
+        "枕元に退屈しのぎになる楽しみを1つだけ置く（軽い小説・暖色ライトの電子ペーパー・タイマー付き音声）。",
+        "就寝45分前に自動グレースケール（白黒画面）と休止時間を予約し画面の魅力を落とす。"
+      ]
+    },
+    "de": {
+      "T": "Starker Bett-Scroll-Sog — Ladekabel 2–3 Meter weg & 15-Min-Analogtausch bereitlegen",
+      "D": "Schlafforschung (Chang et al.) zeigt: Helle interaktive Screens vorm Bett verzögern Melatonin und dämpfen die Morgen-Wachheit. Umgebung schlägt Willenskraft: Kabel quer durchs Zimmer legen plus angenehmes Buch oder Audio bereitstellen.",
+      "S": "„Um 22:30 Uhr schläft mein Handy auf der Kommode – und ich genieße 15 ruhige Minuten mit gedimmtem Buch oder Regenklang.“",
+      "L": [
+        "Lege das Ladekabel heute Abend ans andere Zimmerende (mit simplem Wecker), sodass Scrollen Aufstehen erfordert.",
+        "Lege genau EINE wirklich angenehme Alternative bereit (Taschenbuch, warm gedimmter E-Reader oder Sleep-Timer-Audio).",
+        "Aktiviere 45 Min. vor dem Schlafen automatische Graustufen + Auszeit."
+      ]
+    },
+    "fr": {
+      "T": "Forte attraction de l’écran au lit — Éloignez le câble à 2–3 m + préparez un vrai troc",
+      "D": "Les neurosciences du sommeil (Chang et al.) montrent que les écrans lumineux retardent la mélatonine et alourdissent le réveil. Éloigner le chargeur et poser un vrai plaisir calme sur la table de chevet remplace l’habitude sans forcer.",
+      "S": "« À 22h30 mon téléphone dort sur la commode — moi je profite de 15 min douces de lecture papier ou pluie calme. »",
+      "L": [
+        "Déplacez votre chargeur de l’autre côté de la pièce dès ce soir (avec un petit réveil indépendant).",
+        "Posez UN vrai plaisir analogique sur votre table de nuit (roman léger, liseuse lumière chaude ou audio minuté).",
+        "Programmez le passage automatique en niveaux de gris 45 min avant le coucher."
+      ]
+    }
   },
   "mid": {
-    "enT": "Almost Phone-Free — Add Automatic Grayscale & Keep Phone Face-Down Across Room",
-    "koT": "거의 폰 프리 — 자동 흑백 모드와 충전 위치 1m 이동만 더해 주세요",
-    "enD": "Adding tiny physical distance preserves 30+ extra minutes of deep sleep every night.",
-    "koD": "단 1~2m의 물리적 거리만 두어도 매일 밤 30분 이상의 숙면을 되찾을 수 있습니다.",
-    "enS": "\"Out of arm’s reach, out of midnight autopilot.\"",
-    "koS": "\"손 닿지 않는 곳에 두면 새벽 자동 스크롤은 저절로 멈춘다.\"",
-    "enL": [
-      "Switch on Bedtime Grayscale at 10 PM.",
-      "Queue a calm podcast or rain sound BEFORE getting under the covers.",
-      "Enjoy waking up without instant morning feed noise."
-    ],
-    "koL": [
-      "밤 10시 자동 흑백 모드를 켜 두세요.",
-      "이불에 들어가기 전에 편안한 오디오나 빗소리를 미리 재생해 두세요.",
-      "아침에 눈 뜨자마자 피드 대신 상쾌한 공기로 하루를 열어 보세요."
-    ]
+    "en": {
+      "T": "Almost Phone-Free — Add Automatic Grayscale & Keep Phone Face-Down Across Room",
+      "D": "Adding tiny physical distance preserves 30+ extra minutes of deep sleep every night.",
+      "S": "\"Out of arm’s reach, out of midnight autopilot.\"",
+      "L": [
+        "Switch on Bedtime Grayscale at 10 PM.",
+        "Queue a calm podcast or rain sound BEFORE getting under the covers.",
+        "Enjoy waking up without instant morning feed noise."
+      ]
+    },
+    "ko": {
+      "T": "거의 폰 프리 — 자동 흑백 모드와 충전 위치 1m 이동만 더해 주세요",
+      "D": "단 1~2m의 물리적 거리만 두어도 매일 밤 30분 이상의 숙면을 되찾을 수 있습니다.",
+      "S": "\"손 닿지 않는 곳에 두면 새벽 자동 스크롤은 저절로 멈춘다.\"",
+      "L": [
+        "밤 10시 자동 흑백 모드를 켜 두세요.",
+        "이불에 들어가기 전에 편안한 오디오나 빗소리를 미리 재생해 두세요.",
+        "아침에 눈 뜨자마자 피드 대신 상쾌한 공기로 하루를 열어 보세요."
+      ]
+    },
+    "zh": {
+      "T": "接近无手机卧室 — 加上自动黑白屏幕与远距离扣放即可锁死好睡",
+      "D": "哪怕多出短短两米的物理距离，每晚都能稳稳多守住 30 分钟以上深度睡眠。",
+      "S": "“伸手够不着，深夜自动驾驶刷屏也就自动停工。”",
+      "L": [
+        "每天晚上 10 点让屏幕自动切换成灰阶黑白显示。",
+        "钻被窝前先点好平静播客或雨声，省得躺下后再摸黑找。",
+        "享受早上睁眼不被消息噪音突袭的清爽早晨。"
+      ]
+    },
+    "ja": {
+      "T": "ほぼスマホフリー — 自動白黒モードと1〜2mの距離追加で仕上げよう",
+      "D": "ほんの1〜2m離すだけで毎晩30分以上の深い睡眠を取り戻せます。",
+      "S": "「手が届かなければ、深夜の無意識スクロールも自然と止まる。」",
+      "L": [
+        "毎晩22時に画面が自動でグレースケールになるよう設定する。",
+        "布団に入る前に穏やかな音声や雨音を再生し終えてから横になる。",
+        "朝起きた瞬間からSNSノイズに晒されない爽快さを味わう。"
+      ]
+    },
+    "de": {
+      "T": "Fast handyfrei — Automatische Graustufen & Handy außer Reichweite legen",
+      "D": "Schon ein paar Schritte Abstand sichern dir jede Nacht rund 30+ Minuten tieferen Schlaf.",
+      "S": "„Außer Reichweite heißt raus aus dem Mitternachts-Autopilot.“",
+      "L": [
+        "Graustufen-Automatik fest auf 22 Uhr legen.",
+        "Ruhigen Podcast oder Regenklang VOR dem Einkuscheln starten.",
+        "Den ruhigen Morgen ohne sofortigen Feed-Lärm genießen."
+      ]
+    },
+    "fr": {
+      "T": "Presque libéré(e) — Ajoutez les niveaux de gris et posez à distance",
+      "D": "Ajouter quelques pas de distance physique préserve facilement 30 min de sommeil profond par nuit.",
+      "S": "« Hors de portée de main, hors du pilote automatique de minuit. »",
+      "L": [
+        "Activez le mode niveaux de gris automatique à 22h.",
+        "Lancez podcast calme ou pluie AVANT de vous glisser sous les draps.",
+        "Savourez des réveils clairs sans bruit numérique immédiat."
+      ]
+    }
   },
   "high": {
-    "enT": "Sanctuary Bedroom — Restorative Screen-Free Wind-Down",
-    "koT": "완벽한 수면 성소 — 화면 없는 포근한 취침 리듬입니다",
-    "enD": "Your bedroom cues deep sleep immediately every night.",
-    "koD": "침실이 온전한 휴식 공간으로 자리 잡아 매일 밤 깊게 잠들고 있습니다.",
-    "enS": "\"My bed is reserved for sleep and genuine rest.\"",
-    "koS": "\"내 침대는 오직 숙면과 온전한 휴식만을 위한 공간이다.\"",
-    "enL": [
-      "Keep your phone docked outside arm’s reach.",
-      "Keep a favorite light book on your nightstand.",
-      "Enjoy sharper, calmer mornings."
-    ],
-    "koL": [
-      "침대 밖 충전 습관을 계속 지켜 나가세요.",
-      "침대 옆 가벼운 독서 루틴을 이어 가세요.",
-      "한결 맑고 차분한 아침 컨디션을 누리세요."
-    ]
+    "en": {
+      "T": "Sanctuary Bedroom — Restorative Screen-Free Wind-Down",
+      "D": "Your bedroom cues deep sleep immediately every night.",
+      "S": "\"My bed is reserved for sleep and genuine rest.\"",
+      "L": [
+        "Keep your phone docked outside arm’s reach.",
+        "Keep a favorite light book on your nightstand.",
+        "Enjoy sharper, calmer mornings."
+      ]
+    },
+    "ko": {
+      "T": "완벽한 수면 성소 — 화면 없는 포근한 취침 리듬입니다",
+      "D": "침실이 온전한 휴식 공간으로 자리 잡아 매일 밤 깊게 잠들고 있습니다.",
+      "S": "\"내 침대는 오직 숙면과 온전한 휴식만을 위한 공간이다.\"",
+      "L": [
+        "침대 밖 충전 습관을 계속 지켜 나가세요.",
+        "침대 옆 가벼운 독서 루틴을 이어 가세요.",
+        "한결 맑고 차분한 아침 컨디션을 누리세요."
+      ]
+    },
+    "zh": {
+      "T": "纯净睡眠圣地 — 无屏温和的睡前过渡",
+      "D": "你的卧室每晚都在第一时间向大脑发出踏实入睡的信号。",
+      "S": "“我的床铺只留给熟睡与真正的休息。”",
+      "L": [
+        "继续让手机留在伸手够不着的充电处。",
+        "在床头常放一本轻松好看的纸质读物。",
+        "尽情享受更清醒安定的每个早晨。"
+      ]
+    },
+    "ja": {
+      "T": "安眠の聖域 — 画面なしの穏やかな就寝ルーティン",
+      "D": "寝室が毎晩自然と深い眠りの合図を脳に届けられています。",
+      "S": "「私のベッドはただ深い眠りと純粋な休息だけの場所。」",
+      "L": [
+        "スマホは手の届かない場所での充電を続ける。",
+        "枕元に心地よい軽い紙の本を1冊置いておく。",
+        "すっきり整った爽やかな朝を楽しみ続ける。"
+      ]
+    },
+    "de": {
+      "T": "Schlaf-Heiligtum — Erholsames Runterfahren ohne Bildschirm",
+      "D": "Dein Schlafzimmer sendet jeden Abend sofort das klare Signal für tiefen Schlaf.",
+      "S": "„Mein Bett ist ausschließlich für Schlaf und echte Ruhe reserviert.“",
+      "L": [
+        "Handy dauerhaft außerhalb der Reichweite laden lassen.",
+        "Ein angenehmes leichtes Buch am Nachttisch bereithalten.",
+        "Klarere, ruhigere Morgen genießen."
+      ]
+    },
+    "fr": {
+      "T": "Chambre sanctuaire — Transition apaisée sans écran",
+      "D": "Votre chambre envoie chaque soir le signal immédiat d’un sommeil profond et réparateur.",
+      "S": "« Mon lit est réservé au sommeil et au vrai repos. »",
+      "L": [
+        "Gardez le téléphone en charge hors de portée.",
+        "Conservez un livre léger agréable sur la table de chevet.",
+        "Profitez de matins plus nets et sereins."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_bedside_swap_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "blue-light-bedroom-scroll-swap",
-        filename: 'dopabrain-blue-light-bedroom-scroll-swap-card.png',
-        badge: "SLEEP HYGIENE • BEDSIDE PHONE CHARGING & 15-MIN ANALOG SWAP",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-blue-light-bedroom-scroll-swap-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#6366f1",
         accent2: "#14b8a6"
       });
