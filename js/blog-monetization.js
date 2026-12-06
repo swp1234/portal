@@ -971,7 +971,112 @@
         });
     }
 
+    var TOC_I18N = {
+        en: { title: 'Table of Contents', open: 'Show', close: 'Hide' },
+        ko: { title: '목차 (바로가기)', open: '펼치기', close: '접기' },
+        zh: { title: '本文目录', open: '展开', close: '收起' },
+        hi: { title: 'विषय सूची', open: 'दिखाएँ', close: 'छिपाएँ' },
+        ru: { title: 'Содержание статьи', open: 'Открыть', close: 'Скрыть' },
+        ja: { title: '目次（セクション移動）', open: '開く', close: '閉じる' },
+        es: { title: 'Tabla de Contenidos', open: 'Mostrar', close: 'Ocultar' },
+        pt: { title: 'Índice do Artigo', open: 'Mostrar', close: 'Ocultar' },
+        id: { title: 'Daftar Isi', open: 'Tampilkan', close: 'Sembunyikan' },
+        tr: { title: 'İçindekiler', open: 'Göster', close: 'Gizle' },
+        de: { title: 'Inhaltsverzeichnis', open: 'Anzeigen', close: 'Ausblenden' },
+        fr: { title: 'Sommaire de l’article', open: 'Afficher', close: 'Masquer' }
+    };
+
+    function initReadingProgressAndToc() {
+        var pathName = window.location.pathname || '';
+        if (!/^\/portal\/blog\//i.test(pathName) || /\/(?:index\.html)?$/i.test(pathName)) return;
+
+        if (!document.getElementById('bmReadProgress')) {
+            var bar = document.createElement('div');
+            bar.id = 'bmReadProgress';
+            bar.className = 'bm-read-progress';
+            bar.setAttribute('aria-hidden', 'true');
+            if (document.body) document.body.appendChild(bar);
+            var updateProg = function() {
+                var docEl = document.documentElement;
+                var scrollTop = window.scrollY || docEl.scrollTop || 0;
+                var max = (docEl.scrollHeight || 0) - (window.innerHeight || 0);
+                var pct = max > 0 ? Math.max(0, Math.min(100, (scrollTop / max) * 100)) : 0;
+                bar.style.width = pct.toFixed(1) + '%';
+            };
+            window.addEventListener('scroll', updateProg, { passive: true });
+            updateProg();
+        }
+
+        if (document.getElementById('bmToc') || document.querySelector('[data-bm-toc="1"]')) return;
+        var scope = document.querySelector('article') || document.querySelector('main') || document.body;
+        if (!scope) return;
+        var rawH2 = scope.querySelectorAll('h2');
+        var headings = [];
+        for (var i = 0; i < rawH2.length; i++) {
+            var h = rawH2[i];
+            if (h.closest && h.closest('.curated-resources-card, #bmToolBridge, #bmQuickCheck, #bmShareBar, #bmNextGuides, [data-bm-next-guides="1"]')) continue;
+            if ((h.textContent || '').trim()) headings.push(h);
+        }
+        if (headings.length < 3) return;
+
+        var loc = getLocale();
+        var pack = TOC_I18N[loc] || TOC_I18N.en;
+        var nav = document.createElement('nav');
+        nav.id = 'bmToc';
+        nav.className = 'bm-toc';
+        nav.setAttribute('data-bm-toc', '1');
+        nav.setAttribute('aria-label', pack.title);
+
+        var toggle = document.createElement('button');
+        toggle.type = 'button';
+        toggle.className = 'bm-toc-toggle';
+        toggle.setAttribute('aria-expanded', 'true');
+        var tTitle = document.createElement('span');
+        tTitle.textContent = pack.title;
+        var tState = document.createElement('span');
+        tState.className = 'bm-toc-state';
+        tState.textContent = pack.close;
+        toggle.appendChild(tTitle);
+        toggle.appendChild(tState);
+
+        var list = document.createElement('ol');
+        list.className = 'bm-toc-list';
+
+        for (var j = 0; j < headings.length; j++) {
+            (function(hEl, idx) {
+                if (!hEl.id) hEl.id = 'sec-' + (idx + 1);
+                var li = document.createElement('li');
+                var a = document.createElement('a');
+                a.className = 'bm-toc-link';
+                a.href = '#' + hEl.id;
+                a.textContent = (idx + 1) + '. ' + (hEl.textContent || '').trim();
+                a.addEventListener('click', function() {
+                    sendEvent('blog_toc_jump', {
+                        event_category: 'engagement',
+                        locale: loc,
+                        heading_index: idx + 1,
+                        surface: 'blog_toc'
+                    });
+                });
+                li.appendChild(a);
+                list.appendChild(li);
+            })(headings[j], j);
+        }
+
+        toggle.addEventListener('click', function() {
+            var expanded = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+            list.hidden = expanded;
+            tState.textContent = expanded ? pack.open : pack.close;
+        });
+
+        nav.appendChild(toggle);
+        nav.appendChild(list);
+        headings[0].parentNode.insertBefore(nav, headings[0]);
+    }
+
     function boot() {
+        initReadingProgressAndToc();
         initCuratedCard();
         initStickyCta();
         initQuickCheck();

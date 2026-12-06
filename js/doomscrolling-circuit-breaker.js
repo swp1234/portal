@@ -35,7 +35,9 @@
       stickyTitle: 'Late-night scrolling hurting your sleep?',
       stickySub: 'Calculate your exact digital sunset & 90-min sleep cycle window',
       stickyBtn: 'Sleep Reset →',
-      copied: 'Doomscrolling friction protocol copied!', shared: 'Tool link copied!', savedCard: '1080×1920 Reclaim Time Card saved!'
+      copied: 'Doomscrolling friction protocol copied!', shared: 'Tool link copied!', savedCard: '1080×1920 Reclaim Time Card saved!',
+      cardBadge: 'DIGITAL MINIMALISM · FRICTION LOCKS', cardCurLabel: 'Current', cardRecLabel: 'Reclaimed',
+      cardQuoteFallback: 'Charge phone across the room. Protect sleep & attention automatically.'
     },
     ko: {
       title: '둠스크롤링·야간 폰 중독 차단기 & 연간 시간 회수 계산기 | DopaBrain',
@@ -65,14 +67,140 @@
       stickyTitle: '야간 스크롤 때문에 수면 리듬이 무너졌나요?',
       stickySub: '나만의 디지털 일몰 시간과 90분 수면 사이클을 계산해 보세요',
       stickyBtn: '수면 리셋 →',
-      copied: '둠스크롤링 차단 플랜을 복사했습니다!', shared: '도구 링크를 복사했습니다!', savedCard: '1080×1920 시간 회수 카드를 저장했습니다!'
+      copied: '둠스크롤링 차단 플랜을 복사했습니다!', shared: '도구 링크를 복사했습니다!', savedCard: '1080×1920 시간 회수 카드를 저장했습니다!',
+      cardBadge: '디지털 미니멀리즘 · 마찰 설계', cardCurLabel: '현재', cardRecLabel: '회수',
+      cardQuoteFallback: '충전기를 침대에서 3m 떨어뜨려 수면과 집중력을 자동으로 지키세요.'
     },
-    zh: { title: '刷屏停不下来与夜间手机断路器 | DopaBrain', heroTitle: '无意识刷屏断路器', buildBtn: '计算可夺回时间并生成方案', resetBtn: '重置', storyBtn: '保存 1080×1920 卡片 (PNG)', copyBtn: '复制', shareBtn: '分享', back: '← 心理实验室', stickyBtn: '睡眠重置 →' },
-    ja: { title: 'ドゥームスクロール・夜間スマホ遮断ツール | DopaBrain', heroTitle: '夜間スマホ・スクロール遮断', buildBtn: '取り戻せる時間と対策を計算', resetBtn: 'リセット', storyBtn: '1080×1920 カード保存 (PNG)', copyBtn: 'コピー', shareBtn: '共有', back: '← ウェルネスラボ', stickyBtn: '睡眠リセット →' },
+    zh: {
+      title: '刷屏停不下来与夜间手机断路器 | DopaBrain',
+      metaDesc: '免费12语言无意识刷屏断路器。算出刷屏每年吞噬多少清醒天数，叠加4道物理摩擦锁，并在本地设定今晚10分钟离线替代活动。',
+      skip: '跳至刷屏断路器', back: '← 心理健康实验室', langLabel: '语言：',
+      kicker: '数字极简与物理摩擦设计', heroTitle: '无意识刷屏断路器',
+      heroLead: '别再用深夜耗尽的自制力和无限下滑算法硬拼。在本地算出刷屏每年偷走你多少整天时间，叠加4道物理摩擦锁，设定今晚轻松可行的离线替代习惯。',
+      chip1: '年度天数计算器', chip2: '4道物理摩擦锁', chip3: '100% 本地私密',
+      step1Badge: '第 1 步 • 测算每日无意识刷屏时长并挑选摩擦锁',
+      step1Title: '每天有多少分钟不知不觉滑进了信息流？',
+      step1Sub: '请计入睡前刷短视频、无意识刷新闻及社交动态的时间。',
+      minsLabel: '每日无意识刷屏时长：',
+      swapLabel: '可选：今晚代替玩手机的10分钟线下替代活动（100% 本地）：',
+      buildBtn: '计算可夺回时间并生成方案', resetBtn: '重置',
+      resultBadge: '第 2 步 • 你的时间夺回与物理摩擦方案',
+      statHours: '年消耗小时', statDays: '折合16小时清醒天数', statHalf: '减半可省小时',
+      swapBoxTitle: '今晚的10分钟离线替代约定',
+      stepsTitle: '当前启用的物理摩擦阻断方案',
+      storyBtn: '保存 1080×1920 卡片 (PNG)', copyBtn: '复制阻断方案', shareBtn: '分享工具',
+      bridgeDopamineTitle: '多巴胺戒断方案', bridgeDopamineDesc: '规划24小时低刺激重置与线下替代清单。',
+      bridgeSleepTitle: '睡眠节律重置计算器', bridgeSleepDesc: '算出你的精准数字日落与90分钟入睡窗口。',
+      bridgeOverTitle: '过度思考反刍中断器', bridgeOverDesc: '把凌晨1点焦虑刷手机换成90秒认知洗牌。',
+      faqTitle: '常见问题解答', refTitle: '数字健康与行为科学参考',
+      discTitle: '编辑与自我反思声明：',
+      discText: '本屏幕时间测算与习惯摩擦规划器为数字健康教育辅助工具，不替代临床成瘾治疗。',
+      privacy: '隐私政策', terms: '使用条款',
+      stickyTitle: '深夜刷手机正在破坏你的睡眠吗？',
+      stickySub: '测算你的精准数字日落时间与90分钟睡眠周期窗口',
+      stickyBtn: '睡眠重置 →',
+      copied: '已复制防刷屏摩擦方案！', shared: '已复制工具链接！', savedCard: '已保存 1080×1920 夺回时间卡片！',
+      cardBadge: '数字极简 · 物理摩擦锁', cardCurLabel: '当前', cardRecLabel: '夺回',
+      cardQuoteFallback: '把手机放回房间另一端充电，自动守护睡眠与专注力。'
+    },
+    ja: {
+      title: 'ドゥームスクロール・夜間スマホ遮断ツール | DopaBrain',
+      metaDesc: '無意識のショート動画やSNSスクロールが年間何日分の覚醒時間を奪っているか計算し、4つの物理的摩擦ロックと今夜のアナログ代替案をローカル設定。',
+      skip: '夜間スクロール遮断へ', back: '← ウェルネスラボ', langLabel: '言語：',
+      kicker: 'デジタル・ミニマリズム＆摩擦設計', heroTitle: '夜間スマホ・スクロール遮断',
+      heroLead: '夜の残量ゼロの意志力で無限スクロールのアルゴリズムと戦うのは終わりに。1年に奪われる日数を可視化し、4つの物理的摩擦ロックと今夜の10分アナログ習慣をセットします。',
+      chip1: '年間喪失日数計算', chip2: '4つの物理ロック', chip3: '100% ローカル非公開',
+      step1Badge: 'ステップ 1 • 1日の無意識スクロール時間と摩擦ロックを選択',
+      step1Title: '1日何分くらい無意識のスクロールに消えていますか？',
+      step1Sub: 'ベッドでのショート動画、SNSやニュースの反射的な巡回も含めてみてください。',
+      minsLabel: '1日の無意識スクロール時間：',
+      swapLabel: '任意：今夜の10分アナログ代替アクション（100%ローカル）：',
+      buildBtn: '取り戻せる時間と対策を計算', resetBtn: 'リセット',
+      resultBadge: 'ステップ 2 • あなたの時間回復＆摩擦プロトコル',
+      statHours: '年間消費時間', statDays: '16時間覚醒日換算', statHalf: '半減で戻る時間',
+      swapBoxTitle: '今夜の10分アナログ切り替え約束',
+      stepsTitle: '実行する物理的摩擦プロトコル',
+      storyBtn: '1080×1920 カード保存 (PNG)', copyBtn: 'プランをコピー', shareBtn: 'ツールを共有',
+      bridgeDopamineTitle: 'ドーパミン・デトックス計画', bridgeDopamineDesc: '24時間の低刺激リセットとオフライン代替を設計します。',
+      bridgeSleepTitle: '睡眠クロノタイプ・リセット', bridgeSleepDesc: '最適なデジタル日没時刻と90分睡眠サイクルを計算。',
+      bridgeOverTitle: '考えすぎループ・ブレーカー', bridgeOverDesc: '深夜1時の不安スマホを90秒の認知シャッフルに置き換えます。',
+      faqTitle: 'よくある質問', refTitle: 'デジタルウェルビーイング参考文献',
+      discTitle: '編集および自己理解に関するご案内：',
+      discText: '本ツールはデジタル習慣改善のための教育用プランナーであり、臨床的依存症治療ではありません。',
+      privacy: 'プライバシーポリシー', terms: '利用規約',
+      stickyTitle: '夜のスクロールで睡眠リズムが崩れていますか？',
+      stickySub: 'あなた専用のデジタル日没時刻と90分睡眠ウィンドウを計算',
+      stickyBtn: '睡眠リセット →',
+      copied: '摩擦ブロック計画をコピーしました！', shared: 'ツールリンクをコピーしました！', savedCard: '1080×1920 時間回復カードを保存しました！',
+      cardBadge: 'デジタル・ミニマリズム · 摩擦ロック', cardCurLabel: '現状', cardRecLabel: '回復',
+      cardQuoteFallback: 'スマホはベッドから離して充電。睡眠と集中を自動で守る。'
+    },
+    de: {
+      title: 'Doomscrolling- & Nacht-Handy-Schutzschalter | DopaBrain',
+      metaDesc: 'Kostenloser 12-Sprachen-Doomscrolling-Rechner. Berechne, wie viele volle Wachtage pro Jahr im Feed verloren gehen und baue 4 physische Reibungssperren ein.',
+      skip: 'Zum Doomscrolling-Brecher', back: '← Wellness-Lab', langLabel: 'Sprache:',
+      kicker: 'DIGITALER MINIMALISMUS & REIBUNGSDESIGN', heroTitle: 'Doomscrolling-Schutzschalter',
+      heroLead: 'Kämpfe abends nicht mit leerer Willenskraft gegen Endlos-Feeds. Miss, wie viele ganze Tage pro Jahr dir das Scrollen kostet, und aktiviere 4 physische Reibungssperren plus einen analogen Tausch.',
+      chip1: 'Jahrestage-Rechner', chip2: '4 Reibungssperren', chip3: '100% Privat (Lokal)',
+      step1Badge: 'SCHRITT 1 • SCROLLZEIT MESSEN & SPERREN WÄHLEN',
+      step1Title: 'Wie viele Minuten täglich verschwinden in gedankenlosem Scrollen?',
+      step1Sub: 'Zähle Bett-Scrollen, Kurzvideo-Schleifen und reflexhaftes News-/Feed-Checken mit.',
+      minsLabel: 'Tägliche Scrollzeit:',
+      swapLabel: 'Optional: Mein 10-Minuten-Analog-Tausch heute Abend (100% lokal):',
+      buildBtn: 'Zurückgewonnene Zeit berechnen', resetBtn: 'Zurücksetzen',
+      resultBadge: 'SCHRITT 2 • DEIN ZEITGEWINN- & REIBUNGSPROTOKOLL',
+      statHours: 'Stunden / Jahr', statDays: '16h-Wachtage / Jahr', statHalf: 'Ersparnis bei -50%',
+      swapBoxTitle: 'Mein 10-Minuten-Analog-Tausch heute Abend',
+      stepsTitle: 'Dein aktives physisches Reibungsprotokoll',
+      storyBtn: '1080×1920 Karte speichern (PNG)', copyBtn: 'Plan kopieren', shareBtn: 'Tool teilen',
+      bridgeDopamineTitle: 'Dopamin-Detox-Protokoll', bridgeDopamineDesc: 'Plane einen 24-Stunden-Low-Stim-Reset mit Offline-Alternativen.',
+      bridgeSleepTitle: 'Schlaf-Chronotyp-Reset', bridgeSleepDesc: 'Berechne deinen digitalen Sonnenuntergang und dein 90-Min-Schlaffenster.',
+      bridgeOverTitle: 'Grübel-Stopp-Brecher', bridgeOverDesc: 'Ersetze 1-Uhr-Scrollen durch 90s Cognitive Shuffle.',
+      faqTitle: 'Häufig gestellte Fragen', refTitle: 'Digital-Wellbeing- & Verhaltensquellen',
+      discTitle: 'Redaktioneller Selbstreflexions-Hinweis:',
+      discText: 'Dieser Bildschirmzeit-Rechner ist eine pädagogische Planungshilfe für digitales Wohlbefinden, keine klinische Suchttherapie.',
+      privacy: 'Datenschutz', terms: 'Nutzungsbedingungen',
+      stickyTitle: 'Schadet spätes Scrollen deinem Schlaf?',
+      stickySub: 'Berechne deinen digitalen Sonnenuntergang & dein 90-Min-Schlaffenster',
+      stickyBtn: 'Schlaf-Reset →',
+      copied: 'Reibungsprotokoll kopiert!', shared: 'Tool-Link kopiert!', savedCard: '1080×1920 Zeitgewinn-Karte gespeichert!',
+      cardBadge: 'DIGITALER MINIMALISMUS · SPERREN', cardCurLabel: 'Aktuell', cardRecLabel: 'Gewonnen',
+      cardQuoteFallback: 'Handy am anderen Raumende laden. Schlaf und Fokus automatisch schützen.'
+    },
+    fr: {
+      title: 'Coupe-Circuit Doomscrolling & Écran Nocturne | DopaBrain',
+      metaDesc: 'Calculateur gratuit en 12 langues. Mesurez combien de journées entières par an absorbe le défilement passif et empilez 4 verrous de friction physique en local.',
+      skip: 'Aller au coupe-circuit', back: '← Laboratoire', langLabel: 'Langue :',
+      kicker: 'MINIMALISME NUMÉRIQUE & FRICTION PHYSIQUE', heroTitle: 'Coupe-Circuit Doomscrolling',
+      heroLead: 'Cessez de lutter tard le soir avec une volonté épuisée contre les fils infinis. Calculez combien de jours par an disparaissent dans les écrans et empilez 4 frictions physiques efficaces.',
+      chip1: 'Calculateur Jours / An', chip2: '4 Verrous de Friction', chip3: '100% Privé (Local)',
+      step1Badge: 'ÉTAPE 1 • MESURER LE DÉFILEMENT & CHOISIR VOS VERROUS',
+      step1Title: 'Combien de minutes par jour disparaissent dans le défilement passif ?',
+      step1Sub: 'Incluez vidéos courtes au lit et consultations réflexes des réseaux ou actualités.',
+      minsLabel: 'Temps quotidien de défilement passif :',
+      swapLabel: 'Facultatif : mon alternative analogique de 10 min ce soir (100% local) :',
+      buildBtn: 'Calculer le temps récupérable', resetBtn: 'Réinitialiser',
+      resultBadge: 'ÉTAPE 2 • VOTRE PLAN DE TEMPS RÉCUPÉRÉ',
+      statHours: 'Heures / An', statDays: 'Jours d’éveil (16h) / An', statHalf: 'Gagnées à -50 %',
+      swapBoxTitle: 'Mon alternative analogique de 10 min ce soir',
+      stepsTitle: 'Votre Protocole Actif de Friction Physique',
+      storyBtn: 'Enregistrer carte 1080×1920 (PNG)', copyBtn: 'Copier le plan', shareBtn: 'Partager',
+      bridgeDopamineTitle: 'Protocole Détox Dopamine', bridgeDopamineDesc: 'Concevez un reset de 24 h à faible stimulation avec substituts hors ligne.',
+      bridgeSleepTitle: 'Reset Chronotype Sommeil', bridgeSleepDesc: 'Calculez votre coucher numérique et votre fenêtre de cycle de 90 min.',
+      bridgeOverTitle: 'Coupe-Circuit Ruminations', bridgeOverDesc: 'Remplacez le défilement anxieux à 1 h par 90s de brassage cognitif.',
+      faqTitle: 'Questions Fréquentes', refTitle: 'Bien-être Numérique & Références',
+      discTitle: 'Avertissement d’Auto-Réflexion :',
+      discText: 'Ce calculateur est un outil éducatif de bien-être numérique et ne remplace pas un suivi clinique des addictions.',
+      privacy: 'Confidentialité', terms: 'Conditions',
+      stickyTitle: 'Les écrans tardifs nuisent-ils à votre sommeil ?',
+      stickySub: 'Calculez votre heure exacte de déconnexion et vos cycles de 90 min',
+      stickyBtn: 'Reset Sommeil →',
+      copied: 'Protocole de friction copié !', shared: 'Lien copié !', savedCard: 'Carte temps récupéré 1080×1920 enregistrée !',
+      cardBadge: 'MINIMALISME NUMÉRIQUE · FRICTIONS', cardCurLabel: 'Actuel', cardRecLabel: 'Récupéré',
+      cardQuoteFallback: 'Chargez le téléphone à l’autre bout de la pièce pour protéger sommeil et attention.'
+    },
     es: { title: 'Cortacircuitos de Doomscrolling y Pantalla Nocturna | DopaBrain', heroTitle: 'Cortacircuitos de Doomscrolling', buildBtn: 'Calcular tiempo recuperable', resetBtn: 'Reiniciar', storyBtn: 'Guardar tarjeta 1080×1920 (PNG)', copyBtn: 'Copiar', shareBtn: 'Compartir', back: '← Laboratorio', stickyBtn: 'Reset Sueño →' },
     pt: { title: 'Quebrador de Doomscrolling e Tela Noturna | DopaBrain', heroTitle: 'Quebrador de Doomscrolling', buildBtn: 'Calcular tempo recuperado', resetBtn: 'Redefinir', storyBtn: 'Salvar cartão 1080×1920 (PNG)', copyBtn: 'Copiar', shareBtn: 'Compartilhar', back: '← Laboratório', stickyBtn: 'Reset Sono →' },
-    de: { title: 'Doomscrolling- & Nacht-Handy-Schutzschalter | DopaBrain', heroTitle: 'Doomscrolling-Schutzschalter', buildBtn: 'Zurückgewonnene Zeit berechnen', resetBtn: 'Zurücksetzen', storyBtn: '1080×1920 Karte speichern (PNG)', copyBtn: 'Kopieren', shareBtn: 'Teilen', back: '← Wellness-Lab', stickyBtn: 'Schlaf-Reset →' },
-    fr: { title: 'Coupe-Circuit Doomscrolling & Écran Nocturne | DopaBrain', heroTitle: 'Coupe-Circuit Doomscrolling', buildBtn: 'Calculer le temps récupérable', resetBtn: 'Réinitialiser', storyBtn: 'Enregistrer carte 1080×1920 (PNG)', copyBtn: 'Copier', shareBtn: 'Partager', back: '← Laboratoire', stickyBtn: 'Reset Sommeil →' },
     ru: { title: 'Стоп-кран думскроллинга и ночного экрана | DopaBrain', heroTitle: 'Стоп-кран думскроллинга', buildBtn: 'Рассчитать время и план', resetBtn: 'Сбросить', storyBtn: 'Сохранить карточку (PNG)', copyBtn: 'Копировать', shareBtn: 'Поделиться', back: '← Лаборатория', stickyBtn: 'Сброс сна →' },
     hi: { title: 'डूमस्क्रॉलिंग और नाइट स्क्रीन सर्किट ब्रेकर | DopaBrain', heroTitle: 'डूमस्क्रॉलिंग सर्किट ब्रेकर', buildBtn: 'बचा हुआ समय और प्लान बनाएँ', resetBtn: 'रीसेट', storyBtn: '1080×1920 कार्ड सेव करें (PNG)', copyBtn: 'कॉपी करें', shareBtn: 'शेयर करें', back: '← वेलनेस लैब', stickyBtn: 'स्लीप रीसेट →' },
     id: { title: 'Pemutus Siklus Doomscrolling & Layar Malam | DopaBrain', heroTitle: 'Pemutus Siklus Doomscrolling', buildBtn: 'Hitung Waktu & Buat Protokol', resetBtn: 'Reset', storyBtn: 'Simpan Kartu 1080×1920 (PNG)', copyBtn: 'Salin', shareBtn: 'Bagikan', back: '← Lab Kesehatan', stickyBtn: 'Reset Tidur →' },
@@ -80,11 +208,35 @@
   };
 
   var LOCKS = [
-    { id: 'charger', emoji: '🔌', enName: 'Across-the-Room Charger Exile', koName: '침대 밖 충전기 격리', enSub: 'Plug phone 3 meters from bed + use a $10 alarm clock', koSub: '침대에서 3m 떨어진 곳에 충전하고 별도 알람시계 사용' },
-    { id: 'grayscale', emoji: '🌫️', enName: 'Auto Grayscale at 9:30 PM', koName: '밤 9시 30분 자동 흑백 모드', enSub: 'Removes candy-colored notification dopamine immediately', koSub: '화려한 색상 자극을 없애 피드 몰입도를 즉시 절반으로 낮춤' },
-    { id: 'logout', emoji: '🔒', enName: 'Delete 1 Infinite-Feed App (Web Only)', koName: '무한 피드 앱 1개 삭제 (웹만 사용)', enSub: 'Keep account, add 15 seconds of login friction', koSub: '계정은 유지하되 15초 로그인 마찰만 추가해 자동 터치 차단' },
-    { id: 'delay10', emoji: '⏱️', enName: '10-Minute "Drink Water First" Rule', koName: '폰 켜기 전 10분 물 마시기 룰', enSub: 'Never touch feeds during the first 10 waking minutes', koSub: '기상 직후·귀가 직후 10분은 물과 스트레칭 먼저 실행' }
+    {
+      id: 'charger', emoji: '🔌',
+      name: { en: 'Across-the-Room Charger Exile', ko: '침대 밖 충전기 격리', zh: '床外充电物理隔离', ja: 'ベッドから離れた充電ポジション', de: 'Ladegerät ans andere Raumende verbannen', fr: 'Exiler le chargeur à l’autre bout de la pièce' },
+      sub: { en: 'Plug phone 3 meters from bed + use a $10 alarm clock', ko: '침대에서 3m 떨어진 곳에 충전하고 별도 알람시계 사용', zh: '把充电线插在离床3米远处，改用独立闹钟', ja: 'ベッドから3m離れた場所で充電し、別売りの目覚まし時計を使う', de: 'Handy 3 Meter vom Bett laden + einfachen Wecker nutzen', fr: 'Brancher le téléphone à 3 mètres du lit + utiliser un réveil simple' }
+    },
+    {
+      id: 'grayscale', emoji: '🌫️',
+      name: { en: 'Auto Grayscale at 9:30 PM', ko: '밤 9시 30분 자동 흑백 모드', zh: '晚上9:30自动开启黑白灰阶模式', ja: '21:30に自動でグレースケール化', de: 'Ab 21:30 Uhr automatisch Graustufen', fr: 'Niveaux de gris automatiques à 21 h 30' },
+      sub: { en: 'Removes candy-colored notification dopamine immediately', ko: '화려한 색상 자극을 없애 피드 몰입도를 즉시 절반으로 낮춤', zh: '立刻消除糖果色红点与画面带来的多巴胺诱惑', ja: '鮮やかな色のドーパミン刺激を消し、画面への没入を即半減', de: 'Entfernt sofort den bunten Benachrichtigungs-Dopamin-Reiz', fr: 'Supprime aussitôt l’attrait dopaminergique des couleurs vives' }
+    },
+    {
+      id: 'logout', emoji: '🔒',
+      name: { en: 'Delete 1 Infinite-Feed App (Web Only)', ko: '무한 피드 앱 1개 삭제 (웹만 사용)', zh: '卸载1个最费时的无限流App（仅留网页版）', ja: '無限フィードアプリを1つ削除（ブラウザのみ）', de: '1 Endlos-Feed-App löschen (nur Web nutzen)', fr: 'Supprimer 1 app à fil infini (version web seule)' },
+      sub: { en: 'Keep account, add 15 seconds of login friction', ko: '계정은 유지하되 15초 로그인 마찰만 추가해 자동 터치 차단', zh: '保留账号，只靠15秒登录门槛打断下意识点开惯性', ja: 'アカウントは残しつつ、15秒のログイン手間を加えて自動起動を止める', de: 'Konto behalten, aber 15 Sekunden Login-Reibung einbauen', fr: 'Gardez le compte tout en ajoutant 15 secondes de friction de connexion' }
+    },
+    {
+      id: 'delay10', emoji: '⏱️',
+      name: { en: '10-Minute "Drink Water First" Rule', ko: '폰 켜기 전 10분 물 마시기 룰', zh: '开机前先执行10分钟“先喝水”规则', ja: 'スマホを開く前の「まず水と10分」ルール', de: '10-Minuten-„Erst Wasser trinken“-Regel', fr: 'Règle des 10 minutes « Boire de l’eau d’abord »' },
+      sub: { en: 'Never touch feeds during the first 10 waking minutes', ko: '기상 직후·귀가 직후 10분은 물과 스트레칭 먼저 실행', zh: '醒来或下班回家的前10分钟先喝水伸展，绝不碰信息流', ja: '起床後・帰宅後の最初の10分間は水とストレッチを優先', de: 'In den ersten 10 Wachminuten niemals Feeds öffnen', fr: 'Ne touchez jamais aux fils d’actualité durant les 10 premières minutes' }
+    }
   ];
+
+  var UNITS = {
+    hrs: { en: ' hrs', ko: '시간', zh: ' 小时', ja: '時間', de: ' Std.', fr: ' h' },
+    days: { en: ' days', ko: '일', zh: ' 天', ja: '日', de: ' Tage', fr: ' j' },
+    minDay: { en: ' min / day', ko: '분 / 일', zh: ' 分钟/天', ja: '分 / 日', de: ' Min. / Tag', fr: ' min / jour' },
+    minShort: { en: 'm/d', ko: '분/일', zh: '分/天', ja: '分/日', de: 'm/T', fr: 'm/j' },
+    hrYrShort: { en: 'h/yr', ko: '시간/년', zh: '时/年', ja: '時間/年', de: 'h/J', fr: 'h/an' }
+  };
 
   var STORAGE_KEY = 'dopabrain_doomscroll_breaker_v1';
   var state = { lang: 'en', mins: 90, locks: ['charger', 'grayscale'], swap: '' };
@@ -98,6 +250,11 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function pickLang(obj) {
+    if (!obj) return '';
+    return obj[state.lang] || obj.en || '';
   }
 
   function sendSafeEvent(mins) {
@@ -127,10 +284,10 @@
       em.className = 'card-emoji';
       em.textContent = lk.emoji;
       var st = document.createElement('strong');
-      st.textContent = state.lang === 'ko' ? lk.koName : lk.enName;
+      st.textContent = pickLang(lk.name);
       var sub = document.createElement('span');
       sub.className = 'card-sub';
-      sub.textContent = state.lang === 'ko' ? lk.koSub : lk.enSub;
+      sub.textContent = pickLang(lk.sub);
 
       btn.appendChild(em);
       btn.appendChild(st);
@@ -147,24 +304,63 @@
     });
   }
 
+  function formatVerdict(hoursYr, wakingDays, savedHalf) {
+    var savedDays = Math.round(wakingDays / 2);
+    var map = {
+      en: {
+        title: 'Cutting 50% Reclaims ' + savedHalf + ' Hours (' + savedDays + ' Waking Days) / Year',
+        desc: 'At ' + state.mins + ' min/day, infinite feeds absorb ' + hoursYr + ' hours/year (' + wakingDays + ' full 16-hour waking days). Stacking physical friction locks breaks the automatic reflex without needing heroic willpower.',
+        cardHead: 'Reclaiming ' + savedHalf + ' Hours This Year',
+        cardSub: state.locks.length + ' Physical Friction Locks Active'
+      },
+      ko: {
+        title: '절반만 줄여도 1년에 ' + savedHalf + '시간(' + savedDays + '일)을 되찾습니다',
+        desc: '하루 ' + state.mins + '분의 무의식 스크롤은 1년 동안 깨어있는 시간 기준 ' + wakingDays + '일 전체와 같습니다. 오늘 선택한 물리적 마찰 잠금만 켜 두면 의지력 소모 없이 자동으로 사용량이 절반 이하로 줄어듭니다.',
+        cardHead: '올해 ' + savedHalf + '시간 되찾기 플랜',
+        cardSub: '물리 마찰 잠금 ' + state.locks.length + '개 활성화'
+      },
+      zh: {
+        title: '仅减半即可每年夺回 ' + savedHalf + ' 小时（' + savedDays + ' 个清醒整天）',
+        desc: '每天刷屏 ' + state.mins + ' 分钟，一年就会消耗 ' + hoursYr + ' 小时（相当于 ' + wakingDays + ' 个 16 小时清醒整天）。叠加物理摩擦锁能不用意志力就打断自动刷屏反射。',
+        cardHead: '今年夺回 ' + savedHalf + ' 小时',
+        cardSub: '已启用 ' + state.locks.length + ' 道物理摩擦锁'
+      },
+      ja: {
+        title: '半分減らすだけで年間 ' + savedHalf + ' 時間（覚醒 ' + savedDays + ' 日分）が戻ります',
+        desc: '1日 ' + state.mins + ' 分のスクロールは年間 ' + hoursYr + ' 時間（16時間覚醒ベースで ' + wakingDays + ' 日分）に相当します。物理ロックを重ねれば根性に頼らず反射を止められます。',
+        cardHead: '今年 ' + savedHalf + ' 時間を取り戻す',
+        cardSub: state.locks.length + ' 個の物理ロックが有効'
+      },
+      de: {
+        title: '50 % weniger spart ' + savedHalf + ' Stunden (' + savedDays + ' Wachtage) / Jahr',
+        desc: 'Bei ' + state.mins + ' Min./Tag schlucken Feeds ' + hoursYr + ' Stunden/Jahr (' + wakingDays + ' volle 16-Stunden-Wachtage). Physische Reibungssperren stoppen den Reflex ohne eiserne Willenskraft.',
+        cardHead: savedHalf + ' Stunden pro Jahr zurückholen',
+        cardSub: state.locks.length + ' physische Sperren aktiv'
+      },
+      fr: {
+        title: 'Réduire de 50 % libère ' + savedHalf + ' heures (' + savedDays + ' jours d’éveil) / an',
+        desc: 'À ' + state.mins + ' min/jour, les fils absorbent ' + hoursYr + ' h/an (' + wakingDays + ' journées d’éveil de 16 h). Empiler des frictions physiques coupe le réflexe sans épuiser la volonté.',
+        cardHead: 'Récupérer ' + savedHalf + ' heures cette année',
+        cardSub: state.locks.length + ' verrous de friction actifs'
+      }
+    };
+    return map[state.lang] || map.en;
+  }
+
   function renderResult(emit) {
     var inp = document.getElementById('swapInput');
     state.swap = inp ? inp.value.trim() : '';
     var hoursYr = Math.round((state.mins * 365) / 60);
     var wakingDays = Math.round(hoursYr / 16);
     var savedHalf = Math.round(hoursYr / 2);
-    var isKo = state.lang === 'ko';
+    var v = formatVerdict(hoursYr, wakingDays, savedHalf);
 
-    document.getElementById('verdictTitle').textContent = isKo
-      ? '절반만 줄여도 1년에 ' + savedHalf + '시간(' + Math.round(wakingDays / 2) + '일)을 되찾습니다'
-      : 'Cutting 50% Reclaims ' + savedHalf + ' Hours (' + Math.round(wakingDays / 2) + ' Waking Days) / Year';
-    document.getElementById('verdictDesc').textContent = isKo
-      ? '하루 ' + state.mins + '분의 무의식 스크롤은 1년 동안 깨어있는 시간 기준 ' + wakingDays + '일 전체와 같습니다. 오늘 선택한 물리적 마찰 잠금만 켜 두면 의지력 소모 없이 자동으로 사용량이 절반 이하로 줄어듭니다.'
-      : 'At ' + state.mins + ' min/day, infinite feeds absorb ' + hoursYr + ' hours/year (' + wakingDays + ' full 16-hour waking days). Stacking physical friction locks breaks the automatic reflex without needing heroic willpower.';
+    document.getElementById('verdictTitle').textContent = v.title;
+    document.getElementById('verdictDesc').textContent = v.desc;
 
-    document.getElementById('hoursYearOut').textContent = hoursYr + (isKo ? '시간' : ' hrs');
-    document.getElementById('daysYearOut').textContent = wakingDays + (isKo ? '일' : ' days');
-    document.getElementById('savedHalfOut').textContent = savedHalf + (isKo ? '시간' : ' hrs');
+    document.getElementById('hoursYearOut').textContent = hoursYr + pickLang(UNITS.hrs);
+    document.getElementById('daysYearOut').textContent = wakingDays + pickLang(UNITS.days);
+    document.getElementById('savedHalfOut').textContent = savedHalf + pickLang(UNITS.hrs);
 
     var swapBox = document.getElementById('swapBox');
     var swapOut = document.getElementById('swapOut');
@@ -182,7 +378,7 @@
     if (chosen.length === 0) chosen = [LOCKS[0], LOCKS[1]];
     chosen.forEach(function (lk) {
       var li = document.createElement('li');
-      li.textContent = (isKo ? lk.koName + ' — ' + lk.koSub : lk.enName + ' — ' + lk.enSub);
+      li.textContent = pickLang(lk.name) + ' — ' + pickLang(lk.sub);
       ul.appendChild(li);
     });
 
@@ -208,7 +404,7 @@
 
   function updateMinsDisplay() {
     var el = document.getElementById('minsVal');
-    if (el) el.textContent = state.mins + (state.lang === 'ko' ? '분 / 일' : ' min / day');
+    if (el) el.textContent = state.mins + pickLang(UNITS.minDay);
   }
 
   function applyI18n() {
@@ -285,18 +481,21 @@
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
-      var savedHalf = Math.round(((state.mins * 365) / 60) / 2);
+      var hoursYr = Math.round((state.mins * 365) / 60);
+      var wakingDays = Math.round(hoursYr / 16);
+      var savedHalf = Math.round(hoursYr / 2);
+      var v = formatVerdict(hoursYr, wakingDays, savedHalf);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: 'doomscrolling-circuit-breaker',
         filename: 'dopabrain-reclaim-time-card.png',
-        badge: 'DIGITAL MINIMALISM · FRICTION LOCKS',
-        headline: 'Reclaiming ' + savedHalf + ' Hours This Year',
-        subtitle: state.locks.length + ' Physical Friction Locks Active',
+        badge: t('cardBadge'),
+        headline: v.cardHead,
+        subtitle: v.cardSub,
         metrics: [
-          { label: 'Current', value: state.mins + 'm/d' },
-          { label: 'Reclaimed', value: savedHalf + 'h/yr' }
+          { label: t('cardCurLabel'), value: state.mins + pickLang(UNITS.minShort) },
+          { label: t('cardRecLabel'), value: savedHalf + pickLang(UNITS.hrYrShort) }
         ],
-        quote: state.swap || 'Charge phone across the room. Protect sleep & attention automatically.',
+        quote: state.swap || t('cardQuoteFallback'),
         accent: '#8b5cf6',
         accent2: '#ec4899'
       });

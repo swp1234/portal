@@ -628,6 +628,19 @@
   }
   var SEARCH_PH = { en: 'Search 220 tools by feeling or topic (panic, sleep, burnout, boundaries)...', ko: '지금 느끼는 감정·고민으로 220개 도구 검색 (불안, 수면, 번아웃, 경계선)...', ja: '220ツールを気分や悩みで検索（不安・睡眠・燃え尽き・境界線）...', zh: '按情绪或主题搜索 220 款免费工具（焦虑、睡眠、倦怠、边界）...', es: 'Buscar entre 220 herramientas (ansiedad, sueño, burnout, límites)...', pt: 'Buscar entre 220 ferramentas (ansiedade, sono, burnout, limites)...', de: '220 Tools nach Gefühl oder Thema durchsuchen (Angst, Schlaf, Burnout)...', fr: 'Rechercher parmi 220 outils (anxiété, sommeil, burn-out, limites)...', id: 'Cari 220 alat sesuai perasaan (cemas, tidur, burnout, batasan)...', tr: '220 araç içinde ara (kaygı, uyku, tükenmişlik, sınırlar)...', hi: '220 टूल खोजें (चिंता, नींद, बर्नआउट, सीमाएँ)...', ru: 'Поиск среди 220 инструментов (тревога, сон, выгорание, границы)...' };
   var SHARE_BTN_COPY = { en: { btn: '🔗 Share Collection', copied: '✓ Link Copied' }, ko: { btn: '🔗 모음 링크 공유', copied: '✓ 복사 완료' }, zh: { btn: '🔗 分享合集链接', copied: '✓ 已复制' }, ja: { btn: '🔗 まとめを共有', copied: '✓ コピー済み' }, es: { btn: '🔗 Compartir colección', copied: '✓ Enlace copiado' }, pt: { btn: '🔗 Compartilhar coleção', copied: '✓ Copiado' }, de: { btn: '🔗 Sammlung teilen', copied: '✓ Link kopiert' }, fr: { btn: '🔗 Partager la sélection', copied: '✓ Lien copié' }, ru: { btn: '🔗 Поделиться подборкой', copied: '✓ Скопировано' }, hi: { btn: '🔗 कलेक्शन साझा करें', copied: '✓ कॉपी हुआ' }, id: { btn: '🔗 Bagikan Koleksi', copied: '✓ Disalin' }, tr: { btn: '🔗 Seçkiyi Paylaş', copied: '✓ Kopyalandı' } };
+  var SAVED_KEY = 'db_wl_saved_v1';
+  var SAVED_COPY = { en: '★ Saved', ko: '★ 저장됨', zh: '★ 已收藏', ja: '★ 保存済み', es: '★ Guardados', pt: '★ Salvos', de: '★ Gespeichert', fr: '★ Favoris', ru: '★ Сохранённые', hi: '★ सहेजे गए', id: '★ Tersimpan', tr: '★ Kayıtlı' };
+  function getSaved() { try { var r = localStorage.getItem(SAVED_KEY); var a = r ? JSON.parse(r) : []; return Array.isArray(a) ? a : []; } catch (_) { return []; } }
+  function updateSavedChip() { var ch = document.getElementById('labSavedChip'); if (ch) ch.textContent = (SAVED_COPY[currentLang] || SAVED_COPY.en) + ' (' + getSaved().length + ')'; }
+  function toggleSaved(slug) {
+    var arr = getSaved(); var idx = arr.indexOf(slug);
+    var saved = idx === -1;
+    if (saved) arr.unshift(slug); else arr.splice(idx, 1);
+    try { localStorage.setItem(SAVED_KEY, JSON.stringify(arr.slice(0, 60))); } catch (_) {}
+    updateSavedChip();
+    track('wellness_lab_bookmark_toggle', { tool_slug: slug, saved: saved ? '1' : '0', lang: currentLang });
+    return saved;
+  }
 
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');
@@ -664,7 +677,10 @@
     var countEl = document.getElementById('labCount');
     if (!grid) return;
 
-    var items = currentCat === 'all' ? TOOLS : TOOLS.filter(function (x) { return x.cat === currentCat; });
+    var savedSet = getSaved();
+    var items = currentCat === 'saved'
+      ? TOOLS.filter(function (x) { return savedSet.indexOf(x.slug) !== -1; })
+      : (currentCat === 'all' ? TOOLS : TOOLS.filter(function (x) { return x.cat === currentCat; }));
     if (currentMood) {
       var preset = MOOD_PRESETS.find(function (m) { return m.id === currentMood; });
       if (preset) items = items.filter(function (x) { return preset.slugs.indexOf(x.slug) !== -1; });
@@ -738,7 +754,23 @@
       foot.className = 'lab-card-foot';
       var cta = document.createElement('span');
       cta.textContent = openLabel;
+      var sbtn = document.createElement('button');
+      sbtn.type = 'button';
+      sbtn.className = 'lab-save-btn';
+      var isFav = savedSet.indexOf(item.slug) !== -1;
+      sbtn.setAttribute('aria-pressed', isFav ? 'true' : 'false');
+      sbtn.setAttribute('aria-label', copy[0]);
+      sbtn.textContent = isFav ? '★' : '☆';
+      sbtn.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        var nowFav = toggleSaved(item.slug);
+        sbtn.setAttribute('aria-pressed', nowFav ? 'true' : 'false');
+        sbtn.textContent = nowFav ? '★' : '☆';
+        if (currentCat === 'saved') renderGrid();
+      });
       foot.appendChild(cta);
+      foot.appendChild(sbtn);
 
       card.appendChild(top);
       card.appendChild(h3);
@@ -785,10 +817,11 @@
     if (shareBtn) shareBtn.textContent = (SHARE_BTN_COPY[currentLang] || SHARE_BTN_COPY.en).btn;
     document.querySelectorAll('.filter-pill[data-cat]').forEach(function (btn) {
       var cat = btn.getAttribute('data-cat');
-      if (!cat || cat === 'all') return;
+      if (!cat || cat === 'all' || cat === 'saved') return;
       var cnt = TOOLS.filter(function (x) { return x.cat === cat; }).length;
       if (btn.textContent.indexOf('(') === -1) btn.textContent = btn.textContent + ' (' + cnt + ')';
     });
+    updateSavedChip();
     renderInstantTriage();
     renderRecent();
     renderMoodChips();
@@ -833,6 +866,18 @@
       searchEl.addEventListener('input', function () {
         currentQuery = (searchEl.value || '').trim();
         renderGrid();
+      });
+      document.addEventListener('keydown', function (e) {
+        var tag = (document.activeElement && document.activeElement.tagName) || '';
+        if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+          e.preventDefault();
+          searchEl.focus();
+        } else if (e.key === 'Escape' && document.activeElement === searchEl) {
+          searchEl.value = '';
+          currentQuery = '';
+          renderGrid();
+          searchEl.blur();
+        }
       });
     }
     document.querySelectorAll('.filter-pill').forEach(function (btn) {

@@ -33,10 +33,9 @@
       discTitle: 'Safety & Clinical Disclaimer:',
       discText: 'This grounding companion provides gentle self-guided mindfulness reminders and is not clinical trauma therapy or crisis intervention. If you are in acute crisis, please reach out to local emergency or crisis support services.',
       privacy: 'Privacy Policy', terms: 'Terms',
-      stickyTitle: 'Want a guided 60-second somatic exhale?',
-      stickySub: 'Open our Vagal Tone & Physiological Sigh Reset Menu',
-      stickyBtn: 'Vagal Reset →',
-      copied: '6 present-time grounding steps copied!', shared: 'Tool link copied!', savedCard: '1080×1920 Present-Time Safety Card saved!'
+      stickyTitle: 'Want a guided 60-second somatic exhale?', stickySub: 'Open our Vagal Tone & Physiological Sigh Reset Menu', stickyBtn: 'Vagal Reset →',
+      copied: '6 present-time grounding steps copied!', shared: 'Tool link copied!', savedCard: '1080×1920 Present-Time Safety Card saved!',
+      cardBadge: 'PRESENT-TIME SAFETY ANCHOR', cardHeadline: 'You Are Safe in the Present', cardSubSuffix: '/ 6 Grounding Steps Completed', cardStepsLabel: 'Steps', cardPaceLabel: 'Pace', cardPaceVal: 'Gentle'
     },
     ko: {
       title: '감정 플래시백 6단계 현재 시점 그라운딩 컴패니언 | DopaBrain',
@@ -64,17 +63,132 @@
       discTitle: '안전 및 임상 안내:',
       discText: '본 도구는 일상 속 부드러운 마음챙김·그라운딩을 돕기 위한 안내 도구이며 임상 트라우마 치료나 위기 개입이 아닙니다. 급성 위기 시 지역 전문 상담 핫라인이나 의료기관에 연락하세요.',
       privacy: '개인정보처리방침', terms: '이용약관',
-      stickyTitle: '60초 호흡 페이서로 몸의 긴장을 더 풀고 싶나요?',
-      stickySub: '미주신경 리셋과 생리적 한숨 안내 메뉴를 열어보세요',
-      stickyBtn: '신경계 리셋 →',
-      copied: '6단계 그라운딩 문장을 복사했습니다!', shared: '도구 링크를 복사했습니다!', savedCard: '1080×1920 현재 시점 안전 카드를 저장했습니다!'
+      stickyTitle: '60초 호흡 페이서로 몸의 긴장을 더 풀고 싶나요?', stickySub: '미주신경 리셋과 생리적 한숨 안내 메뉴를 열어보세요', stickyBtn: '신경계 리셋 →',
+      copied: '6단계 그라운딩 문장을 복사했습니다!', shared: '도구 링크를 복사했습니다!', savedCard: '1080×1920 현재 시점 안전 카드를 저장했습니다!',
+      cardBadge: '현재 시점 안전 앵커', cardHeadline: '지금 이 현재는 안전합니다', cardSubSuffix: '/ 6 그라운딩 단계 완료', cardStepsLabel: '단계', cardPaceLabel: '속도', cardPaceVal: '부드럽게'
     },
-    zh: { title: '情绪闪回 6 步当下着陆陪伴工具 | DopaBrain', heroTitle: '情绪闪回 6 步当下着陆', completeBtn: '生成当下安全锚定卡', resetBtn: '重置步骤', timerStart: '开始60秒平复', timerPause: '暂停', storyBtn: '保存 1080×1920 卡片 (PNG)', copyBtn: '复制', shareBtn: '分享', back: '← 心理实验室', stickyBtn: '迷走神经重置 →' },
-    ja: { title: '感情フラッシュバック 6ステップ現在地グラウンディング | DopaBrain', heroTitle: '感情フラッシュバック・グラウンディング', completeBtn: '現在地の安心カードを作成', resetBtn: 'リセット', timerStart: '60秒リラックス開始', timerPause: '一時停止', storyBtn: '1080×1920 カード保存 (PNG)', copyBtn: 'コピー', shareBtn: '共有', back: '← ウェルネスラボ', stickyBtn: '神経リセット →' },
+    zh: {
+      title: '情绪闪回 6 步当下着陆陪伴工具 | DopaBrain',
+      metaDesc: '免费12语言情绪闪回6步当下着陆陪伴工具。锚定回到当下年份，使用60秒温和呼吸计时器平复躯体警报，并保存本地安全卡。',
+      skip: '跳至情绪闪回着陆练习', back: '← 心理健康实验室', langLabel: '语言：',
+      kicker: '当下安全感与创伤知情着陆', heroTitle: '情绪闪回 6 步当下着陆',
+      heroLead: '突然被远超当下处境的恐惧、羞愧或无助浪潮击中？按自己的节奏轻点这6个创伤知情的当下着陆步骤——全程100%本地私密。',
+      chip1: '6步安全锚点', chip2: '60秒温和计时器', chip3: '100% 本地私密',
+      step1Badge: '第 1 步 • 依次走过6个当下安全锚点',
+      step1Title: '边读边轻轻呼吸，逐一轻点确认',
+      step1Sub: '不用着急——哪怕只完成2步，也能帮助神经系统逐渐安静下来。',
+      anchorLabel: '可选：此刻房间里我看得见或摸得到的1个安全细节（100% 本地）：',
+      completeBtn: '生成当下安全锚定卡', resetBtn: '重置步骤',
+      resultBadge: '第 2 步 • 你正安全地身处当下',
+      anchorBoxTitle: '此刻房间的感官现实证明',
+      timerTitle: '60秒暂停评判 · 温和呼吸空间',
+      timerSub: '接下来的60秒里你不需要做任何决定——只需让双肩微微放松。',
+      timerStart: '开始60秒平复', timerPause: '暂停计时',
+      gentleTitle: '接下来一小时的温柔提醒',
+      storyBtn: '保存 1080×1920 卡片 (PNG)', copyBtn: '复制6个步骤', shareBtn: '分享工具',
+      bridgeVagalTitle: '迷走神经系统重置', bridgeVagalDesc: '用60秒生理性叹息节拍器轻柔放慢心率。',
+      bridgeInnerTitle: '内在小孩需要解码器', bridgeInnerDesc: '辨认今天正在呼唤温暖与安抚的未满足情绪需求。',
+      bridge543Title: '5-4-3-2-1 感官着陆', bridge543Desc: '调动五感彻底锚定回你周围的真实环境。',
+      faqTitle: '常见问题解答', refTitle: '创伤知情框架与参考文献',
+      discTitle: '安全与临床声明：',
+      discText: '本工具仅提供温和的自我正念着陆提示，不替代临床创伤心理治疗或危机干预。如遇紧急危机，请联系当地急救或危机支持热线。',
+      privacy: '隐私政策', terms: '使用条款',
+      stickyTitle: '需要60秒有引导的躯体长呼气吗？', stickySub: '打开迷走神经与生理叹息重置菜单', stickyBtn: '迷走神经重置 →',
+      copied: '已复制6步当下着陆清单！', shared: '已复制工具链接！', savedCard: '已保存 1080×1920 当下安全卡片！',
+      cardBadge: '当下安全锚点', cardHeadline: '此刻的你身处安全的当下', cardSubSuffix: '/ 6 步着陆练习完成', cardStepsLabel: '完成', cardPaceLabel: '节奏', cardPaceVal: '温和'
+    },
+    ja: {
+      title: '感情フラッシュバック 6ステップ現在地グラウンディング | DopaBrain',
+      metaDesc: '急な恐怖や羞恥心、小さくなる感覚に襲われたとき、6ステップの現在地アンカーと60秒タイマーで「今ここ」の安全へ戻る12言語ツール。',
+      skip: 'グラウンディングへ', back: '← ウェルネスラボ', langLabel: '言語：',
+      kicker: '現在地の安全＆トラウマインフォームド・ケア', heroTitle: '感情フラッシュバック・グラウンディング',
+      heroLead: '今日の出来事以上に大きな恐怖・恥・無力感の波に飲まれそうになったら、自分のペースで6つの現在地アンカーを一つずつ確認して呼吸しましょう。すべてローカル完結です。',
+      chip1: '6つの安心ステップ', chip2: '60秒安心タイマー', chip3: '100% ローカル非公開',
+      step1Badge: 'ステップ 1 • 6つの現在地アンカーをゆっくり確認',
+      step1Title: '一文ずつ読み、ゆっくり息を吐きながらタップしましょう',
+      step1Sub: '全部できなくても大丈夫です—2ステップ終えるだけでも神経のアラームは和らぎます。',
+      anchorLabel: '任意：今この部屋で見える・触れられる安心な感覚 1つ（100%ローカル）：',
+      completeBtn: '現在地の安心カードを作成', resetBtn: 'リセット',
+      resultBadge: 'ステップ 2 • あなたは今ここにいます',
+      anchorBoxTitle: '今この部屋の感覚的な証拠',
+      timerTitle: '60秒 やさしい呼吸のスペース',
+      timerSub: 'これからの60秒は何も決めなくて大丈夫です—肩の力だけ少し抜きましょう。',
+      timerStart: '60秒リラックス開始', timerPause: '一時停止',
+      gentleTitle: 'これから1時間のための優しい約束',
+      storyBtn: '1080×1920 カード保存 (PNG)', copyBtn: '6ステップをコピー', shareBtn: 'ツールを共有',
+      bridgeVagalTitle: '迷走神経リセットメニュー', bridgeVagalDesc: '60秒の生理的ため息で心拍を穏やかに整えます。',
+      bridgeInnerTitle: 'インナーチャイルド欲求デコーダー', bridgeInnerDesc: '今日温もりを求めている未充足の感情ニーズを見つめます。',
+      bridge543Title: '5-4-3-2-1 感覚グラウンディング', bridge543Desc: '五感を順番に確かめ、周囲の空間へしっかり戻ります。',
+      faqTitle: 'よくある質問', refTitle: 'トラウマインフォームド理論・参考文献',
+      discTitle: '安全および臨床上の注意：',
+      discText: '本ツールは日常の穏やかなマインドフルネスを助けるセルフケア支援であり、臨床的トラウマ治療や危機介入ではありません。急性危機の際は地域の相談窓口へご連絡ください。',
+      privacy: 'プライバシーポリシー', terms: '利用規約',
+      stickyTitle: '60秒のガイド付き呼気でさらに落ち着きたいですか？', stickySub: '迷走神経リセット＆生理的ため息メニューを開く', stickyBtn: '神経リセット →',
+      copied: '6ステップをコピーしました！', shared: 'ツールリンクをコピーしました！', savedCard: '1080×1920 安全カードを保存しました！',
+      cardBadge: '現在地の安全アンカー', cardHeadline: '今のあなたは安全な現在にいます', cardSubSuffix: '/ 6 ステップ完了', cardStepsLabel: 'ステップ', cardPaceLabel: 'ペース', cardPaceVal: '穏やか'
+    },
+    de: {
+      title: 'Emotionaler Flashback 6-Schritte-Grounding Begleiter | DopaBrain',
+      metaDesc: 'Kostenloser 12-Sprachen-Begleiter für emotionale Flashbacks. Finde zurück ins heutige Jahr, beruhige den Körperalarm mit dem 60s-Timer und sichere dir eine lokale Sicherheitskarte.',
+      skip: 'Zum Flashback-Grounding springen', back: '← Wellness-Lab', langLabel: 'Sprache:',
+      kicker: 'GEGENWARTS-SICHERHEIT & GROUNDING', heroTitle: 'Emotionaler-Flashback Grounding',
+      heroLead: 'Plötzlich von Angst, Scham oder dem Gefühl, ganz klein zu sein, überrollt? Tippe dich in deinem eigenen Tempo durch 6 ruhige, traumasensible Gegenwarts-Schritte — 100% privat im Browser.',
+      chip1: '6 ruhige Schritte', chip2: '60s Sicherheits-Timer', chip3: '100% Privat (Lokal)',
+      step1Badge: 'SCHRITT 1 • 6 GEGENWARTS-ANKER DURCHGEHEN',
+      step1Title: 'Tippe jeden Schritt sanft an, während du ihn liest und atmest',
+      step1Sub: 'Lass dir Zeit — schon 2 erledigte Schritte helfen, das Nervensystem zu beruhigen.',
+      anchorLabel: 'Optional: 1 sicheres Detail, das ich jetzt hier sehe oder spüre (100% lokal):',
+      completeBtn: 'Sicherheitskarte sichern', resetBtn: 'Zurücksetzen',
+      resultBadge: 'SCHRITT 2 • DU BIST IN DER GEGENWART',
+      anchorBoxTitle: 'Mein Sinnesbeweis aus diesem Raum',
+      timerTitle: '60 Sekunden sanfter Atemraum',
+      timerSub: 'In den nächsten 60 Sekunden sind keine Entscheidungen nötig — lass nur die Schultern weich werden.',
+      timerStart: '60s Ruhe starten', timerPause: 'Pause',
+      gentleTitle: 'Deine sanfte Erinnerung für die nächste Stunde',
+      storyBtn: '1080×1920 Karte speichern (PNG)', copyBtn: 'Schritte kopieren', shareBtn: 'Tool teilen',
+      bridgeVagalTitle: 'Vagusnerv-Reset', bridgeVagalDesc: 'Senke den Puls sanft mit unserem 60s Physiologischen Seufzer.',
+      bridgeInnerTitle: 'Inneres-Kind-Bedürfnis-Check', bridgeInnerDesc: 'Erkenne das unerfüllte emotionale Bedürfnis, das heute Wärme braucht.',
+      bridge543Title: '5-4-3-2-1 Sinnes-Grounding', bridge543Desc: 'Nutze alle fünf Sinne, um ganz im Raum anzukommen.',
+      faqTitle: 'Häufig gestellte Fragen', refTitle: 'Traumasensible Modelle & Quellen',
+      discTitle: 'Sicherheits- und Klinikhinweis:',
+      discText: 'Dieser Begleiter bietet sanfte Achtsamkeitserinnerungen und ersetzt keine klinische Traumatherapie oder Krisenintervention. In akuten Krisen wende dich bitte an lokale Notruf- oder Krisendienste.',
+      privacy: 'Datenschutz', terms: 'Nutzungsbedingungen',
+      stickyTitle: 'Möchtest du ein geführtes 60-Sekunden-Ausatmen?', stickySub: 'Öffne das Vagusnerv- & Seufzer-Reset-Menü', stickyBtn: 'Vagus-Reset →',
+      copied: '6 Gegenwarts-Schritte kopiert!', shared: 'Tool-Link kopiert!', savedCard: '1080×1920 Sicherheitskarte gespeichert!',
+      cardBadge: 'GEGENWARTS-ANKER', cardHeadline: 'Du bist in der Gegenwart sicher', cardSubSuffix: '/ 6 Schritte abgeschlossen', cardStepsLabel: 'Schritte', cardPaceLabel: 'Tempo', cardPaceVal: 'Sanft'
+    },
+    fr: {
+      title: 'Compagnon d’Ancrage Flashback Émotionnel (6 Étapes) | DopaBrain',
+      metaDesc: 'Compagnon gratuit en 12 langues en 6 étapes face aux flashbacks émotionnels. Revenez au présent avec un minuteur doux de 60s et gardez votre carte locale.',
+      skip: 'Aller à l’ancrage', back: '← Laboratoire', langLabel: 'Langue :',
+      kicker: 'SÉCURITÉ AU PRÉSENT & ANCRAGE', heroTitle: 'Ancrage Flashback Émotionnel',
+      heroLead: 'Submergé par une vague soudaine de peur, de honte ou de petitesse sans lien avec aujourd’hui ? Parcourez à votre rythme ces 6 étapes d’ancrage au présent — 100% privé dans votre navigateur.',
+      chip1: '6 Étapes Calmes', chip2: 'Minuteur Doux 60s', chip3: '100% Privé (Local)',
+      step1Badge: 'ÉTAPE 1 • PARCOURIR LES 6 ANCRAGES AU PRÉSENT',
+      step1Title: 'Touchez doucement chaque étape en la lisant et en respirant',
+      step1Sub: 'Prenez votre temps — même 2 étapes suffisent déjà à calmer l’alarme nerveuse.',
+      anchorLabel: 'Facultatif : 1 détail rassurant que je vois ou touche ici maintenant (100% local) :',
+      completeBtn: 'Créer ma carte de sécurité', resetBtn: 'Réinitialiser',
+      resultBadge: 'ÉTAPE 2 • VOUS ÊTES DANS LE PRÉSENT',
+      anchorBoxTitle: 'Preuve sensorielle de ma pièce actuelle',
+      timerTitle: 'Espace de Respiration Douce (60 Secondes)',
+      timerSub: 'Aucune décision à prendre pendant 60 secondes — relâchez simplement les épaules.',
+      timerStart: 'Lancer 60s', timerPause: 'Pause',
+      gentleTitle: 'Votre Rappel Doux pour l’Heure qui Suit',
+      storyBtn: 'Enregistrer carte 1080×1920 (PNG)', copyBtn: 'Copier les 6 étapes', shareBtn: 'Partager',
+      bridgeVagalTitle: 'Reset du Nerf Vague', bridgeVagalDesc: 'Ralentissez doucement le rythme cardiaque avec le soupir physiologique de 60s.',
+      bridgeInnerTitle: 'Besoins de l’Enfant Intérieur', bridgeInnerDesc: 'Identifiez le besoin émotionnel qui demande de la chaleur aujourd’hui.',
+      bridge543Title: 'Ancrage Sensoriel 5-4-3-2-1', bridge543Desc: 'Passez par vos cinq sens pour vous ancrer pleinement dans la pièce.',
+      faqTitle: 'Questions Fréquentes', refTitle: 'Approches & Références',
+      discTitle: 'Avertissement Clinique & Sécurité :',
+      discText: 'Ce compagnon offre de doux rappels de pleine conscience et ne remplace ni une thérapie du trauma ni une aide d’urgence. En cas de détresse aiguë, contactez un service d’écoute ou d’urgence local.',
+      privacy: 'Confidentialité', terms: 'Conditions',
+      stickyTitle: 'Besoin d’une expiration somatique guidée de 60 secondes ?', stickySub: 'Ouvrez notre menu de régulation vagale', stickyBtn: 'Reset Vagal →',
+      copied: 'Les 6 étapes d’ancrage ont été copiées !', shared: 'Lien copié !', savedCard: 'Carte de sécurité 1080×1920 enregistrée !',
+      cardBadge: 'ANCRAGE AU PRÉSENT', cardHeadline: 'Vous êtes en sécurité dans le présent', cardSubSuffix: '/ 6 étapes d’ancrage validées', cardStepsLabel: 'Étapes', cardPaceLabel: 'Rythme', cardPaceVal: 'Doux'
+    },
     es: { title: 'Compañero de Anclaje ante Flashbacks Emocionales (6 Pasos) | DopaBrain', heroTitle: 'Anclaje ante Flashbacks Emocionales', completeBtn: 'Guardar tarjeta de seguridad', resetBtn: 'Reiniciar', timerStart: 'Iniciar 60s', timerPause: 'Pausar', storyBtn: 'Guardar tarjeta 1080×1920 (PNG)', copyBtn: 'Copiar', shareBtn: 'Compartir', back: '← Laboratorio', stickyBtn: 'Reset Vagal →' },
     pt: { title: 'Guia de Aterramento para Flashbacks Emocionais (6 Passos) | DopaBrain', heroTitle: 'Aterramento para Flashback Emocional', completeBtn: 'Fixar cartão de segurança', resetBtn: 'Redefinir', timerStart: 'Iniciar 60s', timerPause: 'Pausar', storyBtn: 'Salvar cartão 1080×1920 (PNG)', copyBtn: 'Copiar', shareBtn: 'Compartilhar', back: '← Laboratório', stickyBtn: 'Reset Vagal →' },
-    de: { title: 'Emotionaler Flashback 6-Schritte-Grounding Begleiter | DopaBrain', heroTitle: 'Emotionaler-Flashback Grounding', completeBtn: 'Sicherheitskarte sichern', resetBtn: 'Zurücksetzen', timerStart: '60s Ruhe starten', timerPause: 'Pause', storyBtn: '1080×1920 Karte speichern (PNG)', copyBtn: 'Kopieren', shareBtn: 'Teilen', back: '← Wellness-Lab', stickyBtn: 'Vagus-Reset →' },
-    fr: { title: 'Compagnon d’Ancrage Flashback Émotionnel (6 Étapes) | DopaBrain', heroTitle: 'Ancrage Flashback Émotionnel', completeBtn: 'Créer ma carte de sécurité', resetBtn: 'Réinitialiser', timerStart: 'Lancer 60s', timerPause: 'Pause', storyBtn: 'Enregistrer carte 1080×1920 (PNG)', copyBtn: 'Copier', shareBtn: 'Partager', back: '← Laboratoire', stickyBtn: 'Reset Vagal →' },
     ru: { title: 'Заземление при эмоциональном флешбэке (6 шагов) | DopaBrain', heroTitle: 'Заземление: эмоциональный флешбэк', completeBtn: 'Закрепить карту безопасности', resetBtn: 'Сбросить', timerStart: 'Старт 60с', timerPause: 'Пауза', storyBtn: 'Сохранить карточку (PNG)', copyBtn: 'Копировать', shareBtn: 'Поделиться', back: '← Лаборатория', stickyBtn: 'Сброс нервов →' },
     hi: { title: 'इमोशनल फ़्लैशबैक 6-स्टेप ग्राउंडिंग साथी | DopaBrain', heroTitle: 'इमोशनल फ़्लैशबैक ग्राउंडिंग', completeBtn: 'सुरक्षा कार्ड बनाएँ', resetBtn: 'रीसेट', timerStart: '60s शांति शुरू करें', timerPause: 'रोकें', storyBtn: '1080×1920 कार्ड सेव करें (PNG)', copyBtn: 'कॉपी करें', shareBtn: 'शेयर करें', back: '← वेलनेस लैब', stickyBtn: 'वैगल रीसेट →' },
     id: { title: 'Pendamping Grounding Flashback Emosional (6 Langkah) | DopaBrain', heroTitle: 'Grounding Flashback Emosional', completeBtn: 'Kunci Kartu Keamanan', resetBtn: 'Reset', timerStart: 'Mulai 60 Detik', timerPause: 'Jeda', storyBtn: 'Simpan Kartu 1080×1920 (PNG)', copyBtn: 'Salin', shareBtn: 'Bagikan', back: '← Lab Kesehatan', stickyBtn: 'Reset Vagal →' },
@@ -82,13 +196,90 @@
   };
 
   var STEPS = [
-    { id: 'name', en: 'Name it softly: "I am having an emotional flashback—this intensity is an old memory echo, not a present emergency."', ko: '부드럽게 이름 붙이기: "지금 감정 플래시백을 겪고 있어. 이 강렬한 감정은 과거 기억의 메아리일 뿐 현재의 위기가 아니야."' },
-    { id: 'year', en: 'Orient to present time: Say today’s year, your adult age, and 2 objects you can physically see in this room.', ko: '현재 시점 확인: 지금의 연도와 어른이 된 내 나이, 그리고 눈앞에 실제로 보이는 물건 2가지를 확인하세요.' },
-    { id: 'body', en: 'Re-inhabit your body: Unclench your jaw, press both feet firmly into the floor, and exhale slowly for 6 seconds.', ko: '몸으로 돌아오기: 어금니 힘을 풀고 양발을 바닥에 단단히 디딘 채 6초간 천천히 숨을 내쉬세요.' },
-    { id: 'critic', en: 'Pause the Inner Critic: Refuse harsh self-blame right now—you do not have to solve your entire life in this moment.', ko: '내면 비판 잠시 멈춤: 지금 당장 나를 탓하거나 인생의 모든 문제를 해결하려 하지 마세요.' },
-    { id: 'choices', en: 'Remember adult choices: Today you have options, boundaries, and allies that your younger self did not have.', ko: '어른의 선택권 기억하기: 오늘의 나에게는 어린 시절엔 없었던 경계선, 이동할 자유, 도움을 요청할 힘이 있습니다.' },
-    { id: 'gentle', en: 'Shrink the next hour: Choose one tiny comfort—warm water, dim light, a blanket, or stepping away from screens.', ko: '다음 1시간만 부드럽게: 따뜻한 물, 은은한 조명, 담요, 화면 끄기 중 아주 작은 위로 1가지만 선택하세요.' }
+    {
+      id: 'name',
+      en: 'Name it softly: "I am having an emotional flashback—this intensity is an old memory echo, not a present emergency."',
+      ko: '부드럽게 이름 붙이기: "지금 감정 플래시백을 겪고 있어. 이 강렬한 감정은 과거 기억의 메아리일 뿐 현재의 위기가 아니야."',
+      zh: '温柔命名：“我正在经历情绪闪回——这份强烈的冲击只是过去记忆的回声，不是当下的紧急危机。”',
+      ja: 'そっと名づける：「今は感情のフラッシュバックが起きているだけ。この強い感覚は過去の記憶の残響であって、今の危機ではない。」',
+      de: 'Sanft benennen: „Ich habe gerade einen emotionalen Flashback — diese Wucht ist ein Echo alter Erinnerungen, kein heutiger Notfall.“',
+      fr: 'Nommer doucement : « Je traverse un flashback émotionnel — cette intensité est l’écho d’un vieux souvenir, pas une urgence actuelle. »'
+    },
+    {
+      id: 'year',
+      en: 'Orient to present time: Say today’s year, your adult age, and 2 objects you can physically see in this room.',
+      ko: '현재 시점 확인: 지금의 연도와 어른이 된 내 나이, 그리고 눈앞에 실제로 보이는 물건 2가지를 확인하세요.',
+      zh: '定位当下时间：轻声说出今天的年份、你成年后的年龄，以及房间里看得见的2件物品。',
+      ja: '現在時刻へ戻る：今年の西暦、大人になった自分の年齢、そして今この部屋に見える物2つを心の中で確認する。',
+      de: 'In der Gegenwart orientieren: Nenne das heutige Jahr, dein Erwachsenenalter und 2 reale Gegenstände im Raum.',
+      fr: 'S’orienter au présent : dites l’année actuelle, votre âge d’adulte et nommez 2 objets visibles dans la pièce.'
+    },
+    {
+      id: 'body',
+      en: 'Re-inhabit your body: Unclench your jaw, press both feet firmly into the floor, and exhale slowly for 6 seconds.',
+      ko: '몸으로 돌아오기: 어금니 힘을 풀고 양발을 바닥에 단단히 디딘 채 6초간 천천히 숨을 내쉬세요.',
+      zh: '回到身体里：松开紧咬的下颌，双脚稳稳踩实地面，缓缓呼气6秒。',
+      ja: '身体に戻る：奥歯の力を抜き、両足を床にしっかりつけて6秒間ゆっくり息を吐く。',
+      de: 'Den Körper wieder spüren: Kiefer lockern, beide Füße fest auf den Boden stellen und 6 Sekunden ruhig ausatmen.',
+      fr: 'Réhabiter votre corps : desserrez la mâchoire, ancrez vos deux pieds au sol et expirez lentement pendant 6 secondes.'
+    },
+    {
+      id: 'critic',
+      en: 'Pause the Inner Critic: Refuse harsh self-blame right now—you do not have to solve your entire life in this moment.',
+      ko: '내면 비판 잠시 멈춤: 지금 당장 나를 탓하거나 인생의 모든 문제를 해결하려 하지 마세요.',
+      zh: '暂停内在批评：此刻拒绝严厉自责——你不必在这一刻解决整个人生的问题。',
+      ja: '内なる批判を一時停止：今すぐ自分を責めたり、人生のすべてを一気に解決しようとしない。',
+      de: 'Inneren Kritiker pausieren: Verweigere harte Selbstvorwürfe — du musst jetzt nicht dein ganzes Leben lösen.',
+      fr: 'Mettre le Critique en pause : refusez l’auto-accusation maintenant — vous n’avez pas à régler toute votre vie à cet instant.'
+    },
+    {
+      id: 'choices',
+      en: 'Remember adult choices: Today you have options, boundaries, and allies that your younger self did not have.',
+      ko: '어른의 선택권 기억하기: 오늘의 나에게는 어린 시절엔 없었던 경계선, 이동할 자유, 도움을 요청할 힘이 있습니다.',
+      zh: '想起成年的选择权：今天的你拥有选择、边界和同盟，这是年少的你当时所没有的资源。',
+      ja: '大人の選択肢を思い出す：今の私には、子どもの頃にはなかった境界線や移動の自由、助けを求める力がある。',
+      de: 'Erwachsene Optionen erinnern: Heute hast du Möglichkeiten, Grenzen und Verbündete, die dir früher fehlten.',
+      fr: 'Rappeler vos choix d’adulte : aujourd’hui vous avez des options, des limites et des alliés que votre jeune moi n’avait pas.'
+    },
+    {
+      id: 'gentle',
+      en: 'Shrink the next hour: Choose one tiny comfort—warm water, dim light, a blanket, or stepping away from screens.',
+      ko: '다음 1시간만 부드럽게: 따뜻한 물, 은은한 조명, 담요, 화면 끄기 중 아주 작은 위로 1가지만 선택하세요.',
+      zh: '缩小照顾范围：只选一个微小安抚——温水、柔和灯光、毛毯或暂时远离屏幕。',
+      ja: '次の1時間だけ小さく保つ：温かい飲み物、控えめな照明、毛布、画面を閉じる中から小さな安心を1つ選ぶ。',
+      de: 'Die nächste Stunde verkleinern: Wähle einen kleinen Trost — warmes Wasser, gedimmtes Licht, eine Decke oder Bildschirmpause.',
+      fr: 'Réduire la prochaine heure : choisissez un petit réconfort — eau tiède, lumière douce, couverture ou pause d’écran.'
+    }
   ];
+
+  var VERDICT = {
+    titlePre: {
+      en: 'Present-Time Anchor Active (', ko: '현재 시점 앵커 완료 (',
+      zh: '当下安全锚点已激活（', ja: '現在地アンカー完了（',
+      de: 'Gegenwarts-Anker aktiv (', fr: 'Ancrage au présent actif ('
+    },
+    titlePost: {
+      en: ' / 6 Steps) — You Are Safe Here', ko: ' / 6단계) — 지금 여기는 안전합니다',
+      zh: ' / 6步）— 此刻这里是安全的', ja: ' / 6ステップ）— 今ここは安全です',
+      de: ' / 6 Schritte) — Du bist hier sicher', fr: ' / 6 étapes) — Vous êtes en sécurité ici'
+    },
+    desc: {
+      en: 'This wave will pass—flashbacks are temporary autonomic echoes. Hold off on major texts or big decisions for the next hour and let your body settle.',
+      ko: '감정의 파도는 반드시 지나갑니다. 지금 당장 어려운 대화를 하거나 큰 결정을 내리지 말고, 앞으로 1시간은 몸을 부드럽게 돌보는 데만 집중하세요.',
+      zh: '情绪浪潮总会退去——闪回只是暂时的自主神经回声。接下来一小时暂缓回复重要消息或做重大决定，让身体慢慢平复。',
+      ja: '感情の波は必ず過ぎていきます。今すぐ重い連絡や大きな決断を下さず、これから1時間は身体を穏やかに落ち着かせることだけに集中しましょう。',
+      de: 'Diese Welle zieht vorbei — Flashbacks sind vorübergehende autonome Echos. Verschiebe wichtige Nachrichten oder große Entscheidungen um eine Stunde.',
+      fr: 'Cette vague va passer — les flashbacks sont des échos autonomes temporaires. Reportez les messages sensibles ou grandes décisions d’une heure et laissez votre corps se poser.'
+    },
+    quote: {
+      en: '"I am in my adult body in the present day. This feeling is passing through, and I am allowed to move gently for the next hour."',
+      ko: '"나는 과거의 무력한 아이가 아니라, 지금 여기 안전하게 숨 쉬고 있는 어른이다. 천천히 지나가도록 두면 된다."',
+      zh: '“我身处当下的成年身体之中。这份感受正在缓缓经过，接下来一小时我允许自己温柔慢行。”',
+      ja: '「私は過去の無力な子どもではなく、今ここで安全に呼吸している大人だ。この波が通り過ぎるのを待っていい。」',
+      de: '„Ich bin heute in meinem erwachsenen Körper. Dieses Gefühl zieht vorüber, und ich darf die nächste Stunde sanft angehen.“',
+      fr: '« Je suis dans mon corps d’adulte aujourd’hui. Cette sensation ne fait que passer, et j’ai le droit d’avancer tout doucement pendant l’heure qui vient. »'
+    }
+  };
 
   var STORAGE_KEY = 'dopabrain_flashback_grounding_v1';
   var state = { lang: 'en', done: ['name', 'year'], anchor: '' };
@@ -104,6 +295,11 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function pickLang(obj) {
+    if (!obj) return '';
+    return obj[state.lang] || obj.en || '';
   }
 
   function sendSafeEvent(doneCount) {
@@ -132,7 +328,7 @@
       num.className = 'step-num';
       num.textContent = active ? '✓' : String(idx + 1);
       var txt = document.createElement('span');
-      txt.textContent = state.lang === 'ko' ? st.ko : st.en;
+      txt.textContent = pickLang(st);
 
       btn.appendChild(num);
       btn.appendChild(txt);
@@ -151,17 +347,10 @@
     var inp = document.getElementById('anchorInput');
     state.anchor = inp ? inp.value.trim() : '';
     var doneCount = state.done.length;
-    var isKo = state.lang === 'ko';
 
-    document.getElementById('verdictTitle').textContent = isKo
-      ? '현재 시점 앵커 완료 (' + doneCount + ' / 6단계) — 지금 여기는 안전합니다'
-      : 'Present-Time Anchor Active (' + doneCount + ' / 6 Steps) — You Are Safe Here';
-    document.getElementById('verdictDesc').textContent = isKo
-      ? '감정의 파도는 반드시 지나갑니다. 지금 당장 어려운 대화를 하거나 큰 결정을 내리지 말고, 앞으로 1시간은 몸을 부드럽게 돌보는 데만 집중하세요.'
-      : 'This wave will pass—flashbacks are temporary autonomic echoes. Hold off on major texts or big decisions for the next hour and let your body settle.';
-    document.getElementById('gentleQuote').textContent = isKo
-      ? '"나는 과거의 무력한 아이가 아니라, 지금 여기 안전하게 숨 쉬고 있는 어른이다. 천천히 지나가도록 두면 된다."'
-      : '"I am in my adult body in the present day. This feeling is passing through, and I am allowed to move gently for the next hour."';
+    document.getElementById('verdictTitle').textContent = pickLang(VERDICT.titlePre) + doneCount + pickLang(VERDICT.titlePost);
+    document.getElementById('verdictDesc').textContent = pickLang(VERDICT.desc);
+    document.getElementById('gentleQuote').textContent = pickLang(VERDICT.quote);
 
     var box = document.getElementById('anchorBox');
     var out = document.getElementById('anchorOut');
@@ -268,8 +457,7 @@
       buildSteps();
     });
     document.getElementById('copyBtn').addEventListener('click', function () {
-      var isKo = state.lang === 'ko';
-      var txt = STEPS.map(function (st, i) { return (i + 1) + '. ' + (isKo ? st.ko : st.en); }).join('\n');
+      var txt = STEPS.map(function (st, i) { return (i + 1) + '. ' + pickLang(st); }).join('\n');
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
       }
@@ -285,12 +473,12 @@
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: 'emotional-flashback-grounding',
         filename: 'dopabrain-present-safety-card.png',
-        badge: 'PRESENT-TIME SAFETY ANCHOR',
-        headline: 'You Are Safe in the Present',
-        subtitle: state.done.length + ' / 6 Grounding Steps Completed',
+        badge: t('cardBadge'),
+        headline: t('cardHeadline'),
+        subtitle: state.done.length + ' ' + t('cardSubSuffix'),
         metrics: [
-          { label: 'Steps', value: state.done.length + '/6' },
-          { label: 'Pace', value: 'Gentle' }
+          { label: t('cardStepsLabel'), value: state.done.length + '/6' },
+          { label: t('cardPaceLabel'), value: t('cardPaceVal') }
         ],
         quote: document.getElementById('gentleQuote').textContent,
         accent: '#2dd4bf',

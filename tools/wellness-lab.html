@@ -9,6 +9,7 @@
   <meta name="keywords" content="interactive mental wellness tools, free cbt tools online, somatic grounding exercises, burnout audit, overthinking breaker, boundary script builder, adhd focus tools, social battery calculator, dopabrain">
   <meta name="dateModified" content="2026-11-30">
   <link rel="canonical" href="https://dopabrain.com/portal/tools/wellness-lab.html">
+  <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
   <link rel="alternate" hreflang="en" href="https://dopabrain.com/portal/tools/wellness-lab.html?lang=en">
   <link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/tools/wellness-lab.html?lang=ko">
   <link rel="alternate" hreflang="zh" href="https://dopabrain.com/portal/tools/wellness-lab.html?lang=zh">
@@ -431,6 +432,12 @@
       margin-top: 6px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06);
       font-size: 0.82rem; font-weight: 700; color: #2dd4bf;
     }
+    .lab-save-btn {
+      min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center;
+      border-radius: 10px; border: 1px solid rgba(148,163,184,.28); background: rgba(15,23,42,.68);
+      color: #cbd5e1; font-size: 1.05rem; cursor: pointer; touch-action: manipulation; flex-shrink: 0;
+    }
+    .lab-save-btn[aria-pressed="true"] { border-color: rgba(251,191,36,.72); color: #fbbf24; background: rgba(251,191,36,.14); }
     .trust-strip {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;
       margin-bottom: 26px;
@@ -534,6 +541,7 @@
         <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="relationships" data-i18n="catRel">🛡️ Boundaries &amp; Self</button>
         <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="focus" data-i18n="catFocus">🎯 ADHD &amp; Focus</button>
         <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="sleep" data-i18n="catSleep">🌙 Sleep &amp; Confidence</button>
+        <button type="button" id="labSavedChip" class="filter-pill" role="tab" aria-selected="false" data-cat="saved">★ Saved (0)</button>
       </div>
       <div class="lab-meta-row">
         <p class="lab-count" id="labCount" aria-live="polite">Showing 220 interactive mental wellness tools</p>
