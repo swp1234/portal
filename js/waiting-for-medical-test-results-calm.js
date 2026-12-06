@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "건강검진·병원 검사 결과 기다릴 때 불안 완화 & 검색 차단 컴패니언 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "等待体检与化验结果焦虑安抚工具 | DopaBrain",
-    "heroTitle": "等待体检与化验结果焦虑安抚工具",
-    "heroLead": "停止反复刷新与深夜查病，用每日2次查看窗口与着陆锚点平稳度过等待期。",
-    "back": "← Wellness Lab"
+    "title": "等待体检与化验报告焦虑缓解 & 停搜指南 | DopaBrain",
+    "heroTitle": "等待体检与化验报告焦虑缓解与停搜指南",
+    "heroLead": "明知道一直刷新并不会让报告出得更快，却管不住手反复点开并瞎搜生僻医学词？本地设定每天两次查报告窗口 + 动手分心锚，安稳度过等待日。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "等医院检查化验单期间每15分钟狂刷一次就医App、深夜疯狂百度/Google最坏病症？本地划好每日2次查报告时间窗与安心落地活动，护住睡眠与定力。",
+    "kicker": "未知期稳心 • 等待化验与体检结果陪护指南",
+    "chip1": "5大等待循环",
+    "chip2": "固定查报窗口",
+    "step1Badge": "第 1 步 • 评估等报告期耗神循环（1 = 踏实，5 = 满脑子占满）",
+    "step1Title": "等待化验结果这几天，什么念头最死死扯紧你的神经？",
+    "step1Sub": "全部评估与个人稳心小活动100%存在本地浏览器，绝对私密安全。",
+    "inputLabel": "选填：等待期里我今天能专心投入1件温柔动手小事（做饭、散步、拼图等，100%本地）：",
+    "ctaBtn": "生成我的报告等待期稳心锚点",
+    "resultBadge": "第 2 步 • 你的未知等待期稳心防护协议",
+    "noteTitle": "今日等待期温柔专注小事",
+    "meterLabel": "不确定期心理稳度",
+    "scriptTitle": "等报告日子里温柔又不失理性的现实现言",
+    "stepsTitle": "官方正式报告到达前保护身心的3条护栏规则",
+    "stickyTitle": "高压力的等报告周是不是已经在身体里攒了一股紧张僵硬感？",
+    "stickySub": "用2分钟测一测当下身心压力水平",
+    "stickyBtn": "压力检查 →"
   },
   "ja": {
-    "title": "検査結果待ちの不安（スキャンザイエティ）ケア | DopaBrain",
-    "heroTitle": "検査結果待ちの不安（スキャンザイエティ）ケア",
-    "heroLead": "結果確認ループや深夜検索を止め、1日2回の確認ルールで穏やかに待つ支えを作ります。",
-    "back": "← Wellness Lab"
+    "title": "健康診断・医療検査の結果待ち不安緩和＆検索ストップ | DopaBrain",
+    "heroTitle": "検査結果待ちの不安緩和＆検索ストップガイド",
+    "heroLead": "何度も確認しても結果は早まらないと頭では分かっているのに手が止まらない時期に。5つの待ちループをローカル整理し、1日2回の確認窓と心を守る手順を作ります。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "病院の検査結果を待つあいだ15分おきにアプリを更新し、夜中に最悪の病名を検索していませんか？1日2回の確認時間枠と現実アンカーで待ち時間の消耗を抑えます。",
+    "kicker": "不確実性のケア • 検査結果待ちの落ち着きコンパニオン",
+    "chip1": "5つの待機ループ",
+    "chip2": "1日2回確認枠",
+    "step1Badge": "STEP 1 • 結果待ちの不安ループを評価（1 = 落ち着き、5 = 頭がいっぱい）",
+    "step1Title": "結果を待つ間、いま神経を最も消耗させている行動は何ですか？",
+    "step1Sub": "回答や過ごし方メモはブラウザ内にのみ保存され、外部へは一切送信されません。",
+    "inputLabel": "任意：結果待ちの今日、手を動かして気持ちを休める穏やかな活動1つ（100% ローカル）：",
+    "ctaBtn": "結果待ちの安心アンカーを作る",
+    "resultBadge": "STEP 2 • 不確実な待機日を守る現実グラウンディング計画",
+    "noteTitle": "今日の穏やかな手仕事・活動アンカー",
+    "meterLabel": "待機期間の心の安定度",
+    "scriptTitle": "待つ日々に添える思いやりと現実のひと言",
+    "stepsTitle": "正式な結果が届くまで心を守る3つのガードレール",
+    "stickyTitle": "結果待ちの週に体へ溜まった緊張ストレスも2分で確かめてみますか？",
+    "stickySub": "無料の2分ストレスチェックを開く",
+    "stickyBtn": "ストレス診断 →"
   },
   "es": {
     "title": "Guía de Calma al Esperar Resultados Médicos | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Warten auf Arzt- & Laborbefunde Ruhe-Kit | DopaBrain",
-    "heroTitle": "Warten auf Arzt- & Laborbefunde Ruhe-Kit",
-    "heroLead": "Stoppe Dauer-Aktualisieren und spätes Googeln mit 2 festen Check-Fenstern pro Tag.",
-    "back": "← Wellness Lab"
+    "title": "Warten auf Labor- & Befundergebnisse: Ruhe-Begleiter | DopaBrain",
+    "heroTitle": "Warten auf Medizin- & Laborbefunde Ruhe-Begleiter",
+    "heroLead": "Die Tage zwischen Test und Ergebnis kosten oft mehr Kraft als der Termin selbst. Analysiere 5 Warte-Schleifen lokal für zwei ruhige Check-Fenster statt Dauer-Grübeln.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Alle 15 Minuten die Patienten-App aktualisieren und nachts Horrorszenarien googeln? Begrenze Checks auf 2 feste Zeitfenster & finde ruhigen Halt bis zum Befund.",
+    "kicker": "UNGEWISSHEITS-RUHE • WARTEN AUF BEFUNDE",
+    "chip1": "5 Warte-Schleifen",
+    "chip2": "2 Check-Fenster/Tag",
+    "step1Badge": "SCHRITT 1 • WARTESTRESS-SCHLEIFEN PRÜFEN (1 = RUHIG, 5 = ÜBERLASTET)",
+    "step1Title": "Was zerrt beim Warten auf den Befund heute am stärksten an deinen Nerven?",
+    "step1Sub": "Alle Notizen bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Eine ruhige, fesselnde Beschäftigung für heute während des Wartens (100 % lokal):",
+    "ctaBtn": "Meinen Wartezeit-Ruheanker bauen",
+    "resultBadge": "SCHRITT 2 • DEIN ERDUNGS-PROTOKOLL FÜR UNGEWISSE TAGE",
+    "noteTitle": "Mein ruhiger Wartezeit-Anker heute",
+    "meterLabel": "Stabilität in der Ungewissheit",
+    "scriptTitle": "Mitfühlender Realitätssatz für Wartetage",
+    "stepsTitle": "3 sanfte Leitplanken bis zum offiziellen Gespräch mit der Ärztin",
+    "stickyTitle": "Spürst du in dieser Wartewoche körperliche Anspannung aufbauen?",
+    "stickySub": "Kostenlosen 2-Min-Stresscheck machen",
+    "stickyBtn": "Stress-Check →"
   },
   "fr": {
-    "title": "Compagnon Calme d’Attente de Résultats Médicaux | DopaBrain",
-    "heroTitle": "Compagnon Calme d’Attente de Résultats Médicaux",
-    "heroLead": "Apaisez l’attente des analyses avec 2 créneaux de vérification et une pause des recherches.",
-    "back": "← Wellness Lab"
+    "title": "Attente de Résultats Médicaux : Guide de Sérénité | DopaBrain",
+    "heroTitle": "Compagnon Calme en Attente de Résultats Médicaux",
+    "heroLead": "L’attente d’un examen épuise souvent plus que l’examen lui-même. Repérez 5 boucles d’anxiété en local pour cadrer les vérifications et retrouver du souffle dès aujourd’hui.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Actualiser votre portail patient toutes les 15 min et chercher le pire sur Google en attendant un bilan ? Limitez à 2 créneaux/jour et posez un ancrage doux en local.",
+    "kicker": "APAISEMENT INCERTITUDE • ATTENTE D’ANALYSES",
+    "chip1": "5 boucles d’attente",
+    "chip2": "2 créneaux/jour",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LES BOUCLES D’ATTENTE (1 = CALME, 5 = ENVAHISSANT)",
+    "step1Title": "Qu’est-ce qui tire le plus sur vos nerfs pendant cette attente aujourd’hui ?",
+    "step1Sub": "Vos pensées restent 100 % privées et locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Une activité douce et absorbante pour m’apaiser aujourd’hui (100 % local) :",
+    "ctaBtn": "Construire mon ancrage d’attente",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE POUR TRAVERSER L’INCERTITUDE",
+    "noteTitle": "Mon ancrage apaisant pour aujourd’hui",
+    "meterLabel": "Stabilité face à l’incertitude",
+    "scriptTitle": "Phrase réaliste et bienveillante pour les jours d’attente",
+    "stepsTitle": "3 garde-fous doux jusqu’à l’arrivée du résultat officiel",
+    "stickyTitle": "Sentez-vous la tension physique monter durant cette semaine d’attente ?",
+    "stickySub": "Faire le test gratuit Stress en 2 min",
+    "stickyBtn": "Test Stress →"
   },
   "ru": {
     "title": "Спокойное ожидание результатов анализов | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "portal_refresh_loop",
     "en": "Portal Refreshing — Checking email or patient portal dozens of times a day for updates",
-    "ko": "결과 앱 반복 확인 — 하루에도 수십 번 병원 앱이나 문자를 새로고침함"
+    "ko": "결과 앱 반복 확인 — 하루에도 수십 번 병원 앱이나 문자를 새로고침함",
+    "zh": "强迫刷新就医电子报告——每天刷新电子病历门户或短信通知几十遍",
+    "ja": "検査アプリ連打更新——1日に何十回も診察アプリやSMS通知を更新し続けている",
+    "de": "Portal-Zwang: Patienten-App oder E-Mails Dutzende Male täglich aktualisieren",
+    "fr": "Actualisation compulsive du dossier patient ou des SMS des dizaines de fois par jour"
   },
   {
     "id": "symptom_search_spiral",
     "en": "Worst-Case Searching — Googling raw lab numbers or rare diagnoses late at night",
-    "ko": "최악 시나리오 검색 — 밤마다 희귀 질환이나 무서운 후기를 찾아봄"
+    "ko": "최악 시나리오 검색 — 밤마다 희귀 질환이나 무서운 후기를 찾아봄",
+    "zh": "深夜按原始数值瞎搜最坏病名——拿着未解读化验缩写去搜罕见病越搜越吓人",
+    "ja": "最悪の病名検索——専門医の説明前の生数値や難病ワードを深夜に検索してしまう",
+    "de": "Horrorsuche im Netz: rohe Labor-Kürzel spätabends nach seltenen Diagnosen googeln",
+    "fr": "Spirale de recherche nocturne : taper des valeurs brutes ou maladies rares sur Google"
   },
   {
     "id": "silence_as_bad_news",
     "en": "Reading Silence as Danger — Assuming \"no call yet\" automatically means bad news",
-    "ko": "침묵=나쁜 소식 해석 — 연락이 늦어질수록 안 좋은 결과일 거라 단정함"
+    "ko": "침묵=나쁜 소식 해석 — 연락이 늦어질수록 안 좋은 결과일 거라 단정함",
+    "zh": "把“还没来电话”直接脑补成坏消息——其实多半只是排期慢，却总默认出了大事",
+    "ja": "沈黙＝悪い知らせと解釈——単に処理待ちなだけなのに連絡が遅いと悪い結果だと決めつける",
+    "de": "Schweigen als Gefahr deuten: „Noch kein Anruf“ automatisch als schlechte Nachricht lesen",
+    "fr": "Prendre le silence pour une mauvaise nouvelle au lieu d’un simple délai administratif"
   },
   {
     "id": "body_hyper_scanning",
     "en": "Body Hyper-Scanning — Monitoring every tiny twinge or heartbeat as \"proof\"",
-    "ko": "신체 과민 관찰 — 평범한 뻐근함이나 심박까지 이상 신호로 과잉 해석함"
+    "ko": "신체 과민 관찰 — 평범한 뻐근함이나 심박까지 이상 신호로 과잉 해석함",
+    "zh": "身体极度放大警觉扫描——稍微一点肌肉跳动或心跳变化都被立刻拿来当“确诊证据”",
+    "ja": "体の過敏スキャン——普段からあるわずかな違和感や鼓動を異常の証拠として見張ってしまう",
+    "de": "Körper-Hyperscanning: jedes harmlose Zwicken oder Herzklopfen als „Beweis“ werten",
+    "fr": "Hyper-surveillance corporelle : interpréter le moindre battement ou tiraillement comme une preuve"
   },
   {
     "id": "holding_life_pause",
     "en": "Putting Today on Hold — Unable to enjoy meals, walks, or friends until the result lands",
-    "ko": "일상 전면 정지 — 결과 전까지 식사·산책·대화조차 전혀 즐기지 못함"
+    "ko": "일상 전면 정지 — 결과 전까지 식사·산책·대화조차 전혀 즐기지 못함",
+    "zh": "在报告落地前先把生活按暂停键——饭也吃不香、散步也不敢放松，仿佛不能开心",
+    "ja": "日常の停止ボタン——結果が出るまで食事や散歩や友人との会話すら楽しんではいけない気がする",
+    "de": "Leben auf Pause stellen: bis zum Befund weder Essen noch Freunde genießen können",
+    "fr": "Mettre sa vie sur pause : impossible de savourer repas ou balades avant le verdict"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Waiting Anxiety — Cap Portal Checks to 2 Times/Day & Pause Medical Searching",
-    "koT": "대기 불안 높음 — 앱 확인을 하루 2회로 제한하고 증상 검색을 잠시 멈추세요",
-    "enD": "Research on waiting uncertainty (Sweeny) shows \"scanxiety\" peaks because humans have zero control during the gap—limiting portal refreshes and engaging in flow activities meaningfully reduces distress without changing outcomes.",
-    "koD": "불확실성 대기 심리 연구(Sweeny)에 따르면 결과를 통제할 수 없는 공백기엔 확인 행동을 줄이고 몰입 활동으로 주의를 옮기는 것이 불안을 가장 효과적으로 낮춥니다.",
-    "enS": "\"Checking the portal 20 times today will not speed up the lab or change the answer. I will check once at 11 AM and once at 4 PM, and let my doctor interpret the actual numbers.\"",
-    "koS": "\"오늘 앱을 20번 새로고침해도 결과가 빨라지거나 바뀌지 않는다. 오전 11시와 오후 4시 딱 두 번만 확인하고, 해석은 전문 의료진에게 맡기겠다.\"",
-    "enL": [
-      "Set two fixed 2-minute portal check windows (e.g., 11 AM & 4 PM) instead of continuous refreshing.",
-      "Agree not to Google raw lab acronyms—write questions on paper for your doctor instead.",
-      "Schedule one absorbing, hands-on activity (cooking, walking with a friend, puzzle, warm shower) to give your mind real relief."
-    ],
-    "koL": [
-      "수시 확인 대신 오전 11시·오후 4시 딱 두 번만 2분간 확인하는 시간창을 정하세요.",
-      "검색창 대신 종이에 의사 선생님께 물어볼 질문 2가지만 적어 두세요.",
-      "요리·산책·퍼즐·따뜻한 샤워처럼 손을 쓰는 편안한 활동 1가지를 오늘 일정에 넣으세요."
-    ]
+    "en": {
+      "T": "High Waiting Anxiety — Cap Portal Checks to 2 Times/Day & Pause Medical Searching",
+      "D": "Research on waiting uncertainty (Sweeny) shows \"scanxiety\" peaks because humans have zero control during the gap—limiting portal refreshes and engaging in flow activities meaningfully reduces distress without changing outcomes.",
+      "S": "\"Checking the portal 20 times today will not speed up the lab or change the answer. I will check once at 11 AM and once at 4 PM, and let my doctor interpret the actual numbers.\"",
+      "L": [
+        "Set two fixed 2-minute portal check windows (e.g., 11 AM & 4 PM) instead of continuous refreshing.",
+        "Agree not to Google raw lab acronyms—write questions on paper for your doctor instead.",
+        "Schedule one absorbing, hands-on activity (cooking, walking with a friend, puzzle, warm shower) to give your mind real relief."
+      ]
+    },
+    "ko": {
+      "T": "대기 불안 높음 — 앱 확인을 하루 2회로 제한하고 증상 검색을 잠시 멈추세요",
+      "D": "불확실성 대기 심리 연구(Sweeny)에 따르면 결과를 통제할 수 없는 공백기엔 확인 행동을 줄이고 몰입 활동으로 주의를 옮기는 것이 불안을 가장 효과적으로 낮춥니다.",
+      "S": "\"오늘 앱을 20번 새로고침해도 결과가 빨라지거나 바뀌지 않는다. 오전 11시와 오후 4시 딱 두 번만 확인하고, 해석은 전문 의료진에게 맡기겠다.\"",
+      "L": [
+        "수시 확인 대신 오전 11시·오후 4시 딱 두 번만 2분간 확인하는 시간창을 정하세요.",
+        "검색창 대신 종이에 의사 선생님께 물어볼 질문 2가지만 적어 두세요.",
+        "요리·산책·퍼즐·따뜻한 샤워처럼 손을 쓰는 편안한 활동 1가지를 오늘 일정에 넣으세요."
+      ]
+    },
+    "zh": {
+      "T": "等待期高焦虑——把查App严格缩为每日2次 + 立即停搜原始数值",
+      "D": "等待不确定性心理学(Sweeny等)发现，“等报告焦虑”(scanxiety)最伤人正因为人处于完全无法干预结果的状态；把刷新次数关进固定时间窗并做点双手投入的事，能实打实减痛而不影响结局。",
+      "S": "“今天狂刷20遍门户网站，既不会让化验室跑更快，也不会改变那张纸的结果。我只在上午11点和下午4点各看1次，专业数值留给医生解读。”",
+      "L": [
+        "用每天固定两次短短2分钟的查询窗口（例如 11:00 与 16:00），彻底取代全天隔几分钟刷一次",
+        "跟自己拉勾绝不自己百度Google化验单缩写——有疑问全部抄进纸本准备当面问主治医生",
+        "安排今天去干1件需要双手专注的治愈小事（做一道菜、陪朋友走走、拼图或洗个长热水澡）救回喘息空间"
+      ]
+    },
+    "ja": {
+      "T": "結果待ち不安が強い状態——アプリ確認は1日2回限定＆深夜の病気検索をストップ",
+      "D": "不確実性待ちの研究(Sweenyら)では、コントロールできない待機期間のストレス（スキャンザイエティ）は、確認回数を制限し手の動く活動へ移るだけで大幅に和らぐと示されています。",
+      "S": "「今日20回ポータルを更新しても検査室のスピードも結果も変わらない。11時と16時の2回だけ見て、数字の解釈は主治医に任せる。」",
+      "L": [
+        "1日中更新し続ける代わりに「11時と16時の各2分だけ確認する窓」を固定する",
+        "生の検査数値や略語を自分で検索しないと決め、気になる質問だけ紙に書いて医師へ持参する",
+        "手と五感を使う没頭できる心地よい予定を今日1つ入れる（料理・友人との散歩・パズル・温かい入浴）"
+      ]
+    },
+    "de": {
+      "T": "Hohe Wartezeit-Angst — Portal-Checks auf 2x täglich begrenzen & Med-Suche stoppen",
+      "D": "Forschung zu Ungewissheits-Stress (Sweeny) zeigt: „Scanxiety“ bremst man durch feste Check-Fenster und fesselnde Tätigkeiten spürbar, ohne dass sich am Laborablauf irgendetwas verschlechtert.",
+      "S": "„Das Portal heute 20-mal zu laden beschleunigt kein Labor und ändert keinen Wert. Ich prüfe um 11 Uhr und 16 Uhr und überlasse die Deutung meiner Ärztin.“",
+      "L": [
+        "Genau 2 feste 2-Minuten-Checkfenster (z. B. 11 & 16 Uhr) statt Dauer-Aktualisieren setzen",
+        "Kein Googeln roher Laborwerte — offene Fragen einfach auf Papier für den Arzttermin sammeln",
+        "Heute eine fesselnde, handfeste Aktivität planen (Kochen, Spaziergang mit Freund, Puzzle, warmes Bad)"
+      ]
+    },
+    "fr": {
+      "T": "Forte anxiété d’attente — Limitez le portail à 2 fois/jour & stoppez les recherches Google",
+      "D": "Les travaux de Kate Sweeny sur l’attente incertaine montrent que borner les vérifications et investir une activité absorbante réduit nettement la détresse sans rien changer au résultat.",
+      "S": "« Actualiser le portail 20 fois aujourd’hui n’accélère pas le labo. Je vérifie à 11h et 16h, et je laisse mon médecin interpréter les chiffres réels. »",
+      "L": [
+        "Fixer deux créneaux brefs de 2 min (11h et 16h) au lieu de rafraîchir sans arrêt",
+        "S’interdire de chercher les acronymes médicaux en ligne — noter ses questions sur papier pour le médecin",
+        "Prévoir une activité manuelle ou apaisante (cuisine, marche avec un proche, puzzle, douche chaude)"
+      ]
+    }
   },
   "mid": {
-    "enT": "Moderate Waiting Nerves — Keep 2 Check Windows & Write Doctor Questions on Paper",
-    "koT": "중간 대기 긴장 — 하루 2회 확인 규칙과 질문 메모로 중심을 지키세요",
-    "enD": "Replacing midnight web searches with a short question list protects sleep while keeping you prepared.",
-    "koD": "밤중 검색 대신 질문 메모 2줄로 바꾸면 수면과 마음의 여유를 함께 지킬 수 있습니다.",
-    "enS": "\"Today I only need to live today—we will handle real facts together when they arrive.\"",
-    "koS": "\"오늘은 오늘의 하루만 살면 된다. 실제 결과가 나오면 그때 사실에 맞게 대처하면 된다.\"",
-    "enL": [
-      "Mute raw health-portal push alerts if they startle you.",
-      "Tell one trusted friend you are in a waiting window for warm company.",
-      "Keep caffeine light and protect bedtime calm."
-    ],
-    "koL": [
-      "갑작스러운 알림이 놀랍다면 푸시 알림을 끄고 정해진 시간에 직접 열어 보세요.",
-      "신뢰하는 지인 1명에게 기다리는 중이라고 가볍게 나누어 보세요.",
-      "카페인을 줄이고 저녁 휴식 루틴을 지켜 주세요."
-    ]
+    "en": {
+      "T": "Moderate Waiting Nerves — Keep 2 Check Windows & Write Doctor Questions on Paper",
+      "D": "Replacing midnight web searches with a short question list protects sleep while keeping you prepared.",
+      "S": "\"Today I only need to live today—we will handle real facts together when they arrive.\"",
+      "L": [
+        "Mute raw health-portal push alerts if they startle you.",
+        "Tell one trusted friend you are in a waiting window for warm company.",
+        "Keep caffeine light and protect bedtime calm."
+      ]
+    },
+    "ko": {
+      "T": "중간 대기 긴장 — 하루 2회 확인 규칙과 질문 메모로 중심을 지키세요",
+      "D": "밤중 검색 대신 질문 메모 2줄로 바꾸면 수면과 마음의 여유를 함께 지킬 수 있습니다.",
+      "S": "\"오늘은 오늘의 하루만 살면 된다. 실제 결과가 나오면 그때 사실에 맞게 대처하면 된다.\"",
+      "L": [
+        "갑작스러운 알림이 놀랍다면 푸시 알림을 끄고 정해진 시간에 직접 열어 보세요.",
+        "신뢰하는 지인 1명에게 기다리는 중이라고 가볍게 나누어 보세요.",
+        "카페인을 줄이고 저녁 휴식 루틴을 지켜 주세요."
+      ]
+    },
+    "zh": {
+      "T": "中度悬念紧张——保留每日两次查看窗口 + 把疑惑写进纸上给医生",
+      "D": "用一张写着问题的纸条替代深夜联网瞎猜，既守住了整晚好觉又能在见医生时问到点子上。",
+      "S": "“今天我只用先过好今天本身——真到了事实出来那天，我们再一起从容应对。”",
+      "L": [
+        "如果电子病历生冷推送容易吓你一跳，先把即刻通知铃声静音",
+        "告诉一位信得过的朋友你正在等报告，找个温暖陪伴聊聊天",
+        "减少过多浓咖啡摄入，好好守护晚上的安静入睡"
+      ]
+    },
+    "ja": {
+      "T": "中程度の待機緊張——確認窓2回＋先生への質問メモで夜の検索を防ぐ",
+      "D": "深夜のネット検索を短い質問メモに置き換えるだけで睡眠と備えの両方を守れます。",
+      "S": "「今日はただ今日を生きるだけでいい。本当の事実が届いたときに一緒に向き合おう。」",
+      "L": [
+        "生の通知音に驚くなら一時的に通知サウンドだけミュートにしておく",
+        "信頼できる友人1人に「今結果待ちなんだ」と伝えて温かい時間をもらう",
+        "カフェインを控えめにして夜の安眠を守る"
+      ]
+    },
+    "de": {
+      "T": "Moderate Warte-Nerven — 2 Check-Fenster & Fragenliste fürs Arztgespräch",
+      "D": "Nächtliches Suchen durch eine kurze Fragenliste zu ersetzen schützt Schlaf und Vorbereitung zugleich.",
+      "S": "„Heute muss ich nur heute leben — mit den echten Fakten gehen wir gemeinsam um, sobald sie da sind.“",
+      "L": [
+        "Push-Töne des Gesundheitsportals vorübergehend stumm schalten, falls sie erschrecken",
+        "Einem vertrauten Menschen kurz Bescheid sagen für entspannte Gesellschaft",
+        "Koffein niedrig halten & die Abendruhe schützen"
+      ]
+    },
+    "fr": {
+      "T": "Tension modérée — Gardez 2 vérifications & notez vos questions pour le médecin",
+      "D": "Remplacer les recherches nocturnes par une liste papier protège le sommeil tout en préparant la consultation.",
+      "S": "« Aujourd’hui j’ai seulement besoin de vivre aujourd’hui : on traitera les faits ensemble quand ils arriveront. »",
+      "L": [
+        "Couper les alertes sonores du portail si elles vous font sursauter",
+        "Prévenir un proche de confiance que vous attendez un résultat pour partager un moment calme",
+        "Modérer la caféine et protéger votre sommeil du soir"
+      ]
+    }
   },
   "high": {
-    "enT": "Steady Uncertainty Tolerance — Grounded Waiting Mindset",
-    "koT": "안정적인 불확실성 대처 — 차분한 대기 태도",
-    "enD": "You are honoring uncertainty with self-kindness rather than compulsive checking.",
-    "koD": "강박적 검색 대신 스스로를 돌보며 기다리는 건강한 태도를 유지하고 있습니다.",
-    "enS": "\"Facts come later; kindness and rest belong right now.\"",
-    "koS": "\"사실 확인은 결과와 함께, 휴식과 다정함은 지금 여기에.\"",
-    "enL": [
-      "Keep normal meal and walk rhythms.",
-      "Prepare 2 clear questions for your follow-up visit.",
-      "Give yourself extra grace this week."
-    ],
-    "koL": [
-      "평소 식사와 가벼운 산책 리듬을 유지하세요.",
-      "진료 시 물어볼 핵심 질문 2가지만 준비해 두세요.",
-      "이번 주는 평소보다 자신에게 더 너그럽게 대해 주세요."
-    ]
+    "en": {
+      "T": "Steady Uncertainty Tolerance — Grounded Waiting Mindset",
+      "D": "You are honoring uncertainty with self-kindness rather than compulsive checking.",
+      "S": "\"Facts come later; kindness and rest belong right now.\"",
+      "L": [
+        "Keep normal meal and walk rhythms.",
+        "Prepare 2 clear questions for your follow-up visit.",
+        "Give yourself extra grace this week."
+      ]
+    },
+    "ko": {
+      "T": "안정적인 불확실성 대처 — 차분한 대기 태도",
+      "D": "강박적 검색 대신 스스로를 돌보며 기다리는 건강한 태도를 유지하고 있습니다.",
+      "S": "\"사실 확인은 결과와 함께, 휴식과 다정함은 지금 여기에.\"",
+      "L": [
+        "평소 식사와 가벼운 산책 리듬을 유지하세요.",
+        "진료 시 물어볼 핵심 질문 2가지만 준비해 두세요.",
+        "이번 주는 평소보다 자신에게 더 너그럽게 대해 주세요."
+      ]
+    },
+    "zh": {
+      "T": "从容平稳接纳不确定性——踏实善待自己的等待心态",
+      "D": "你用温柔善意陪着自己度过未知间隙，而不是靠强迫刷屏折磨神经。",
+      "S": "“确定答案留给以后；此时此刻该给自己的，是温柔善意和好好歇息。”",
+      "L": [
+        "保持平日准点吃好三餐和散步呼吸的新鲜节律",
+        "预先写下2个复诊时想从容询问的好问题",
+        "这几天特意多给自己一点加倍的包容与体谅"
+      ]
+    },
+    "ja": {
+      "T": "落ち着いた待機マインド——不確実性に優しさで向き合えている状態",
+      "D": "強迫的な確認ではなく自己への思いやりをもって待ち時間を過ごせています。",
+      "S": "「事実はあとから届く。今この瞬間に必要なのは優しさと休息。」",
+      "L": [
+        "普段通りの食事と散歩のリズムを保つ",
+        "次の診察で聞く明確な質問を2つメモしておく",
+        "今週は意識して自分にもう少し優しく過ごす"
+      ]
+    },
+    "de": {
+      "T": "Gelassene Ungewissheits-Toleranz — gut geerdete Haltung",
+      "D": "Du begegnest der Wartezeit freundlich zu dir selbst statt mit zwanghaftem Checken.",
+      "S": "„Fakten kommen später; Freundlichkeit und Ruhe gehören ins Jetzt.“",
+      "L": [
+        "Normale Mahlzeiten und Spaziergänge beibehalten",
+        "2 klare Fragen für das nächste Gespräch notieren",
+        "Dir diese Woche bewusst extra Nachsicht schenken"
+      ]
+    },
+    "fr": {
+      "T": "Belle tolérance à l’incertitude — attente posée et bienveillante",
+      "D": "Vous traversez ce moment avec douceur envers vous-même plutôt que par contrôle compulsif.",
+      "S": "« Les faits viendront ensuite ; la douceur et le repos appartiennent à maintenant. »",
+      "L": [
+        "Conserver vos repas et marches habituels",
+        "Préparer 2 questions précises pour le prochain rendez-vous",
+        "Vous accorder un supplément de douceur cette semaine"
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_med_wait_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "waiting-for-medical-test-results-calm",
-        filename: 'dopabrain-waiting-for-medical-test-results-calm-card.png',
-        badge: "UNCERTAINTY CALM • WAITING FOR MEDICAL / LAB TEST RESULTS COMPANION",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-waiting-for-medical-test-results-calm-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#06b6d4",
         accent2: "#6366f1"
       });

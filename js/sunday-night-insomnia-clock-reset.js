@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "일요일 밤 불면증 & 월요일 전 생체시계 리셋 플래너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "周日失眠与周一前生物钟重置规划器 | DopaBrain",
-    "heroTitle": "周日失眠与周一前生物钟重置规划器",
-    "heroLead": "化解周末晚起社会时差与盯表焦虑，找回周日晚上的自然睡意。",
-    "back": "← Wellness Lab"
+    "title": "周日夜失眠与周一前生物钟校准重置器 | DopaBrain",
+    "heroTitle": "周日夜失眠与周一前生物钟校准重置器",
+    "heroLead": "平时都能睡着，偏偏周日晚上瞪着天花板数还剩几小时起床？本地排查5大社会时差与周一焦虑陷阱，用今晚就能起效的睡压恢复法稳住周一状态。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "一到周日深夜12点就精神亢奋、紧盯周一早7点闹钟睡不着？本地查明5大“周日失眠”元凶（周末补觉时差 + 入睡表现焦虑），当晚恢复自然睡压。",
+    "kicker": "睡眠节律 • 周日失眠与社交时差校准重置",
+    "chip1": "5大周日失眠源",
+    "chip2": "社交时差校准",
+    "step1Badge": "第 1 步 • 评估周日晚间入睡阻碍因素（1 = 踏实困倦，5 = 清醒亢奋）",
+    "step1Title": "为什么偏偏每周日晚上感觉怎么也睡不着？",
+    "step1Sub": "回答和明日纸上备忘100%存本地，手机离开床头安心休眠。",
+    "inputLabel": "选填：我提前落到纸上的周一早晨第1小时安排，好让大脑停止夜里彩排（100%本地）：",
+    "ctaBtn": "生成我的周日夜助眠校准方案",
+    "resultBadge": "第 2 步 • 你的从容周日夜入睡协议",
+    "noteTitle": "已安放上纸的周一早1小时安排",
+    "meterLabel": "周日晚入睡准备度",
+    "scriptTitle": "戒掉偷瞄时钟算小时数的“睡眠压力安抚句”",
+    "stepsTitle": "快速破解周日夜晚翻来覆去睡不着的3条睡眠科学法则",
+    "stickyTitle": "想用温柔持续的雨声或棕色白噪音盖过周日晚的杂念吗？",
+    "stickySub": "打开免费白噪音与自然雨声播放器",
+    "stickyBtn": "助眠声效 →"
   },
   "ja": {
-    "title": "日曜夜の不眠＆体内時計リセットプランナー | DopaBrain",
-    "heroTitle": "日曜夜の不眠＆体内時計リセットプランナー",
-    "heroLead": "週末寝だめ時差と時計チェック癖を整え、月曜前の入眠プレッシャーを和らげます。",
-    "back": "← Wellness Lab"
+    "title": "日曜夜の不眠症＆月曜前の体内時計リセットプランナー | DopaBrain",
+    "heroTitle": "日曜夜の不眠対策＆体内時計リセットプラン",
+    "heroLead": "「今寝ればあと何時間…」と時計を見るほど眠れなくなっていませんか？5つの日曜不眠要因をローカルで点検し、自然な眠圧を取り戻す夜の過ごし方を作ります。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "毎週日曜の深夜になると目が冴えて月曜朝7時のアラームに焦りませんか？週末の寝だめ時差（ソーシャル・ジェットラグ）など5つの原因を点検し今夜の眠気を取り戻します。",
+    "kicker": "睡眠リズム • 日曜夜の不眠＆社会的時差ボケ解消",
+    "chip1": "5つの日曜罠",
+    "chip2": "社会的時差計算",
+    "step1Badge": "STEP 1 • 日曜夜の入眠ブロック要因を評価（1 = 穏やか、5 = 目が冴える）",
+    "step1Title": "どうして日曜の夜だけこれほど眠りにつきにくいのでしょうか？",
+    "step1Sub": "回答と月曜朝メモはブラウザ内のみに保存され、外部送信されることはありません。",
+    "inputLabel": "任意：ベッドでの脳内リハーサルを止めるため紙に預けておく月曜最初の1時間計画（100% ローカル）：",
+    "ctaBtn": "日曜夜の睡眠リセット計画を作る",
+    "resultBadge": "STEP 2 • 穏やかに月曜を迎える日曜夜スリープ手順",
+    "noteTitle": "紙へ預けた月曜朝の計画",
+    "meterLabel": "日曜夜の入眠準備度",
+    "scriptTitle": "時計カウント計算を手放すための安心フレーズ",
+    "stepsTitle": "日曜夜の不眠を素早く改善する3つの睡眠科学アプローチ",
+    "stickyTitle": "静かな雨音やブラウンノイズで月曜前の雑念をやさしく包みますか？",
+    "stickySub": "無料のホワイトノイズ・雨音プレイヤーを開く",
+    "stickyBtn": "睡眠サウンド →"
   },
   "es": {
     "title": "Reinicio del Insomnio de Domingo y Reloj de Sueño | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Sonntags-Schlaflosigkeit & Schlafuhr-Reset | DopaBrain",
-    "heroTitle": "Sonntags-Schlaflosigkeit & Schlafuhr-Reset",
-    "heroLead": "Löse das Sonntags-Wachliegen mit Social-Jetlag-Anker und ohne Blick auf die Uhr.",
-    "back": "← Wellness Lab"
+    "title": "Sonntags-Schlaflosigkeit & Schlafuhr-Reset vor Montag | DopaBrain",
+    "heroTitle": "Sonntags-Schlaflosigkeit & Montags-Schlafuhr-Reset",
+    "heroLead": "Sonntagabend starr auf die Uhr schauen und Reststunden zählen? Analysiere 5 klassische Sonntags-Blocker lokal und hole deinen natürlichen Schlafdruck schon heute Abend zurück.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Sonntag um Mitternacht hellwach vor dem 7-Uhr-Montagswecker? Prüfe 5 Sonntags-Schlafräuber (Social Jetlag & Leistungsdruck) lokal für ruhigen Schlafdruck.",
+    "kicker": "SCHLAFRHYTHMUS • SONNTAGS-INSOMNIE & JETLAG-RESET",
+    "chip1": "5 Sonntags-Fallen",
+    "chip2": "Social-Jetlag-Check",
+    "step1Badge": "SCHRITT 1 • SONNTAGS-SCHLAFBLOCKER PRÜFEN (1 = RUHIG, 5 = HELLWACH)",
+    "step1Title": "Warum fühlt sich das Einschlafen gerade am Sonntagabend so zäh an?",
+    "step1Sub": "Alle Eingaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Mein Montagmorgen-Start auf Papier geparkt, damit das Grübeln stoppt (100 % lokal):",
+    "ctaBtn": "Meinen Sonntags-Schlafplan bauen",
+    "resultBadge": "SCHRITT 2 • DEIN RUHIGES SONNTAGS-SCHLAF-PROTOKOLL",
+    "noteTitle": "Mein geparkter Montagsstart",
+    "meterLabel": "Sonntags-Schlafbereitschaft",
+    "scriptTitle": "Entlastungs-Satz gegen nächtliches Stunden-Zählen",
+    "stepsTitle": "3 wissenschaftliche Wege gegen Sonntags-Insomnie",
+    "stickyTitle": "Sanften Regen oder Brown Noise gegen das Montags-Grübeln einschalten?",
+    "stickySub": "Kostenlosen White-Noise- & Regen-Player öffnen",
+    "stickyBtn": "Schlafklang →"
   },
   "fr": {
-    "title": "Reset Insomnie du Dimanche Soir & Horloge Biologique | DopaBrain",
-    "heroTitle": "Reset Insomnie du Dimanche Soir & Horloge Biologique",
-    "heroLead": "Brisez l’insomnie d’avant-lundi en corrigeant le jetlag social et la pression du réveil.",
-    "back": "← Wellness Lab"
+    "title": "Insomnie du Dimanche Soir & Recalage Horloge du Lundi | DopaBrain",
+    "heroTitle": "Insomnie du Dimanche Soir & Recalage Circadien",
+    "heroLead": "Compter les heures restantes dès le dimanche soir entretient l’éveil. Identifiez 5 bloqueurs de pression de sommeil en local et retrouvez un endormissement naturel ce soir.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Grand éveillé dimanche à minuit par peur du réveil de 7h ? Auditez 5 coupables de l’insomnie du dimanche (grasse matinée + pression du lundi) en local.",
+    "kicker": "RYTHME VEILLE-SOMMEIL • RESET DU DIMANCHE SOIR",
+    "chip1": "5 pièges du dimanche",
+    "chip2": "Jetlag social",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LES FREINS AU SOMMEIL (1 = PAISIBLE, 5 = ÉVEILLÉ)",
+    "step1Title": "Pourquoi est-il si difficile de s’endormir précisément le dimanche soir ?",
+    "step1Sub": "Vos notes restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Mon programme de la 1re heure de lundi posé sur papier (100 % local) :",
+    "ctaBtn": "Créer mon protocole de sommeil du dimanche",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE CALME DU DIMANCHE SOIR",
+    "noteTitle": "Mon début de lundi posé par écrit",
+    "meterLabel": "Préparation au sommeil dimanche",
+    "scriptTitle": "Phrase apaisante contre le calcul angoissé de l’heure",
+    "stepsTitle": "3 gestes fondés sur la science du sommeil pour ce soir",
+    "stickyTitle": "Couvrir les pensées du lundi avec une pluie douce ou un bruit brun ?",
+    "stickySub": "Ouvrir notre Lecteur Bruit Blanc & Pluie gratuit",
+    "stickyBtn": "Son sommeil →"
   },
   "ru": {
     "title": "Сброс воскресной бессонницы и биоритмов сна | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "sunday_late_sleepin",
     "en": "3-Hour Sunday Sleep-In — Waking at 10:30 AM and erasing nighttime sleep pressure (social jetlag)",
-    "ko": "일요일 3시간 늦잠 — 오전 10~11시에 일어나 밤 11시 수면 압력이 바닥남"
+    "ko": "일요일 3시간 늦잠 — 오전 10~11시에 일어나 밤 11시 수면 압력이 바닥남",
+    "zh": "周日猛睡懒觉晚起3小时——上午十点半才醒，直接把晚上的睡眠压力彻底耗光（社交时差）",
+    "ja": "日曜の3時間寝だめ——朝10時半起きになり夜23時の眠気（睡眠圧）がゼロになる",
+    "de": "3 Std. Ausschlafen am Sonntag: erst um 10:30 Uhr wach und abends noch keinen Schlafdruck",
+    "fr": "Grasse matinée de 3h dimanche : réveil tardif qui efface la pression de sommeil du soir"
   },
   {
     "id": "early_bed_forcing",
     "en": "Forcing Bed 90 Min Early — Lying in the dark wide awake trying to \"bank sleep\" for Monday",
-    "ko": "억지 조기 취침 — 월요일 대비해 평소보다 일찍 누웠다가 오히려 눈만 말똥함"
+    "ko": "억지 조기 취침 — 월요일 대비해 평소보다 일찍 누웠다가 오히려 눈만 말똥함",
+    "zh": "生怕周一缺觉提早一个半小时硬躺——越早钻被窝越毫无睡意，越躺越清醒挫折感爆棚",
+    "ja": "90分早い無理やり就寝——月曜に備えて早く布団に入り逆に暗い部屋で目が冴えてしまう",
+    "de": "90 Min. zu früh ins Bett zwingen („Schlaf vorsparen“), nur um hellwach im Dunkeln zu liegen",
+    "fr": "Se forcer à se coucher 90 min trop tôt et rester éveillé dans le noir sous pression"
   },
   {
     "id": "clock_countdown_math",
     "en": "Hours-Left Clock Math — Calculating \"If I sleep right now I’ll get 5h 18m...\" every 15 minutes",
-    "ko": "남은 시간 계산 — \"지금 자면 5시간 18분...\" 하며 15분마다 시계를 확인함"
+    "ko": "남은 시간 계산 — \"지금 자면 5시간 18분...\" 하며 15분마다 시계를 확인함",
+    "zh": "每15分钟算一次剩余睡眠时间——反复盯着手机心算“现在马上睡还能睡5小时18分…”",
+    "ja": "残り睡眠時間のカウント計算——15分おきに時計を見て「今寝ればあと5時間18分…」と焦る",
+    "de": "Alle 15 Min. Stunden zählen: „Wenn ich jetzt sofort einschlafe, bleiben noch 5 Std. 18 Min.…“",
+    "fr": "Calculer toutes les 15 min « si je dors maintenant il me reste 5h18… »"
   },
   {
     "id": "monday_mental_rehearsal",
     "en": "Monday Rehearsal Loop — Running through emails and meetings in bed instead of on paper",
-    "ko": "월요일 머릿속 예행연습 — 침대에서 내일 회의와 할 일을 계속 시뮬레이션함"
+    "ko": "월요일 머릿속 예행연습 — 침대에서 내일 회의와 할 일을 계속 시뮬레이션함",
+    "zh": "在被窝里反复预演周一工作——没把想法写上纸，只能在床上逐一彩排明天邮件和汇报",
+    "ja": "布団の中で月曜リハーサル——紙に預けず頭の中で明日のメールや会議をシミュレーションする",
+    "de": "Montags-Probe im Bett: Mails und Meetings mental durchkauen statt aufs Papier auszulagern",
+    "fr": "Répétition mentale du lundi au lit : rejouer e-mails et réunions faute de les avoir écrits"
   },
   {
     "id": "late_sunday_nap_caffeine",
     "en": "Late Sunday Nap or Sugar/Alcohol — Pushing melatonin back right before the workweek",
-    "ko": "일요일 늦은 낮잠·카페인 — 오후 늦은 낮잠이나 음료가 밤 멜라토닌을 밀어냄"
+    "ko": "일요일 늦은 낮잠·카페인 — 오후 늦은 낮잠이나 음료가 밤 멜라토닌을 밀어냄",
+    "zh": "周日下午太晚补小觉或甜食咖啡——傍晚前的咖啡因与午睡把夜晚褪黑素节律向后硬推",
+    "ja": "日曜夕方の昼寝・カフェイン——14時以降の仮眠や糖分が夜のメラトニンを後ろ倒しにする",
+    "de": "Später Sonntags-Nap, Zucker oder Koffein verschieben das abendliche Melatonin nach hinten",
+    "fr": "Sieste tardive ou caféine/sucre en fin de dimanche qui repoussent la mélatonine"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Strong Sunday Insomnia — Hide the Clock, Wait Until Sleepy & Cap Sunday Sleep-In to +60 Min",
-    "koT": "일요 불면 높음 — 시계 숨기기·졸릴 때 눕기·다음 일요일 늦잠 1시간 이내 제한을 적용하세요",
-    "enD": "Sleep medicine calls Sunday insomnia a classic double-whammy of \"social jetlag\" (late weekend wake time shifting your circadian clock 2–3 time zones west) plus sleep-performance pressure. Hiding the clock and waiting until genuine eyelid heaviness restores natural sleep fast.",
-    "koD": "수면의학에서 일요 불면은 주말 늦잠으로 인한 \"사회적 시차(서쪽으로 2~3시간 비행한 효과)\"와 \"월요일 위해 꼭 자야 한다\"는 압박이 겹쳐 생깁니다. 시계를 뒤집어 두고 진짜 졸릴 때 눕는 것만으로도 입면이 훨씬 빨라집니다.",
-    "enS": "\"Resting calmly in the dark still restores my body—I do not need to force sleep, and one shorter night never ruins Monday.\"",
-    "koS": "\"어둠 속에서 편안히 눈 감고 쉬는 것만으로도 몸은 회복된다. 억지로 잠들려 애쓰지 않아도 내일은 충분히 해낼 수 있다.\"",
-    "enL": [
-      "Turn clocks and phones face-down tonight—zero \"hours remaining\" math.",
-      "If awake past 20 minutes, sit in dim light reading a calm paper page (cognitive shuffle) until eyelids droop.",
-      "Next Sunday: wake within 60 minutes of your weekday time and get 10 minutes of bright morning sun to anchor your clock."
-    ],
-    "koL": [
-      "오늘 밤 시계와 휴대폰 화면은 뒤집어 두고 남은 수면 시간 계산을 완전히 멈추세요.",
-      "20분 넘게 잠이 안 오면 침대에서 버티지 말고 어두운 조명 아래 가벼운 종이책을 읽다 눈꺼풀이 무거워질 때 다시 누우세요.",
-      "다음 주 일요일엔 평일 기상 시간 +1시간 이내로 일어나 아침 햇빛을 10분만 쬐어 주세요."
-    ]
+    "en": {
+      "T": "Strong Sunday Insomnia — Hide the Clock, Wait Until Sleepy & Cap Sunday Sleep-In to +60 Min",
+      "D": "Sleep medicine calls Sunday insomnia a classic double-whammy of \"social jetlag\" (late weekend wake time shifting your circadian clock 2–3 time zones west) plus sleep-performance pressure. Hiding the clock and waiting until genuine eyelid heaviness restores natural sleep fast.",
+      "S": "\"Resting calmly in the dark still restores my body—I do not need to force sleep, and one shorter night never ruins Monday.\"",
+      "L": [
+        "Turn clocks and phones face-down tonight—zero \"hours remaining\" math.",
+        "If awake past 20 minutes, sit in dim light reading a calm paper page (cognitive shuffle) until eyelids droop.",
+        "Next Sunday: wake within 60 minutes of your weekday time and get 10 minutes of bright morning sun to anchor your clock."
+      ]
+    },
+    "ko": {
+      "T": "일요 불면 높음 — 시계 숨기기·졸릴 때 눕기·다음 일요일 늦잠 1시간 이내 제한을 적용하세요",
+      "D": "수면의학에서 일요 불면은 주말 늦잠으로 인한 \"사회적 시차(서쪽으로 2~3시간 비행한 효과)\"와 \"월요일 위해 꼭 자야 한다\"는 압박이 겹쳐 생깁니다. 시계를 뒤집어 두고 진짜 졸릴 때 눕는 것만으로도 입면이 훨씬 빨라집니다.",
+      "S": "\"어둠 속에서 편안히 눈 감고 쉬는 것만으로도 몸은 회복된다. 억지로 잠들려 애쓰지 않아도 내일은 충분히 해낼 수 있다.\"",
+      "L": [
+        "오늘 밤 시계와 휴대폰 화면은 뒤집어 두고 남은 수면 시간 계산을 완전히 멈추세요.",
+        "20분 넘게 잠이 안 오면 침대에서 버티지 말고 어두운 조명 아래 가벼운 종이책을 읽다 눈꺼풀이 무거워질 때 다시 누우세요.",
+        "다음 주 일요일엔 평일 기상 시간 +1시간 이내로 일어나 아침 햇빛을 10분만 쬐어 주세요."
+      ]
+    },
+    "zh": {
+      "T": "强烈周日失眠循环——立刻藏起时钟，真困了再躺，下周日起床不晚于平时+60分钟",
+      "D": "睡眠医学将周日失眠视为双重夹击：“社交时差”(周末晚起相当于生物钟向西跨了2–3个时区)叠加“被迫入睡焦虑”。盖住所有时钟、等眼皮真正发沉再躺下，天然睡意很快回来。",
+      "S": "“哪怕只是在黑暗里安静闭眼躺着，身体也已经在深度恢复——我不用逼迫自己秒睡，偶尔少睡一晚也绝不会毁掉周一。”",
+      "L": [
+        "今晚把手机和桌面电子钟统统倒扣——彻夜零次看时间做“还剩几小时”减法",
+        "如果翻来覆去超过20分钟还不困，就坐起来开盏小暗灯读几页平淡纸质书（认知洗牌）直到眼皮发重再躺下",
+        "下个周日起床时间严格控制在工作日起床时间+60分钟以内，并尽快晒10分钟明亮晨光重新锁钟"
+      ]
+    },
+    "ja": {
+      "T": "強い日曜不眠ループ——時計を隠し、眠くなるまで待ち、来週は起床ズレを+60分以内へ",
+      "D": "睡眠医学では、日曜夜の不眠は週末の寝だめによる「社会的時差ボケ」と「月曜のために早く寝なきゃ」というプレッシャーの二重作用と捉えます。時計を伏せるだけで交感神経が落ち着きます。",
+      "S": "「暗闇で静かに目を閉じて横になっているだけでも身体は休まっている。無理に寝ようとしなくていいし、一晩短くても月曜は壊れない。」",
+      "L": [
+        "今夜は時計とスマホの画面を完全に下向きに伏せ、残り時間の引き算を一切しない",
+        "20分以上眠れなければ一度暗い部屋を出て穏やかな紙の本を数ページ読み、まぶたが重くなってから布団へ戻る",
+        "来週日曜は平日起床時刻＋60分以内に起き、朝の明るい光を10分浴びて体内時計を固定する"
+      ]
+    },
+    "de": {
+      "T": "Starke Sonntags-Insomnie — Uhr verdecken, echte Müdigkeit abwarten & max. +60 Min. länger schlafen",
+      "D": "Schlafmedizin beschreibt Sonntags-Insomnie als Kombination aus „Social Jetlag“ (spätes Aufwachen verschiebt deine innere Uhr um 2–3 Zeitzonen) und Schlafdruck-Angst. Uhr weg und auf echte Schwere warten hilft sofort.",
+      "S": "„Ruhig im Dunkeln auszuruhen regeneriert meinen Körper bereits — ich muss Schlaf nicht erzwingen, und eine kürzere Nacht ruiniert keinen Montag.“",
+      "L": [
+        "Alle Uhren und Handys heute Abend mit dem Display nach unten drehen — null Restzeit-Rechnen",
+        "Wenn du nach ~20 Min. noch hellwach bist: bei gedimmtem Licht ein ruhiges Papierbuch lesen, bis die Augen schwer werden",
+        "Nächsten Sonntag maximal 60 Min. später als werktags aufstehen und direkt 10 Min. helles Morgenlicht tanken"
+      ]
+    },
+    "fr": {
+      "T": "Forte insomnie du dimanche — Cachez l’heure, attendez le vrai sommeil & limitez le réveil à +60 min",
+      "D": "La médecine du sommeil décrit l’insomnie du dimanche comme l’addition d’un « jetlag social » et d’une anxiété de performance. Cacher l’horloge et attendre les paupières lourdes rétablit vite l’endormissement.",
+      "S": "« Me reposer calmement dans le noir régénère déjà mon corps : je n’ai pas besoin de forcer le sommeil, une nuit plus courte ne gâche jamais un lundi. »",
+      "L": [
+        "Retourner réveils et téléphones face cachée dès ce soir — zéro calcul d’heures restantes",
+        "Si éveillé au-delà de 20 min, lire quelques pages papier en lumière douce jusqu’à lourdeur des yeux",
+        "Dimanche prochain, se lever à max +60 min de votre horaire de semaine et capter 10 min de lumière du matin"
+      ]
+    }
   },
   "mid": {
-    "enT": "Mild Sunday Drift — Park Monday’s First Task by 7 PM & Dim Screens at 10 PM",
-    "koT": "가벼운 일요 시차 — 저녁 7시 월요일 메모 주차와 밤 10시 조명 낮추기만 챙기세요",
-    "enD": "Offloading Monday logistics before dinner keeps bedtime peaceful and familiar.",
-    "koD": "저녁 전 월요일 첫 1시간만 적어 두어도 침대 위 잡생각이 눈에 띄게 줄어듭니다.",
-    "enS": "\"Monday is written down; tonight belongs to rest.\"",
-    "koS": "\"월요일은 종이에 맡겨 두었다. 오늘 밤은 온전히 휴식의 시간이다.\"",
-    "enL": [
-      "Write 3 Monday morning bullets by 7 PM.",
-      "Skip naps after 2 PM on Sunday.",
-      "Play low rain or brown noise to mask quiet-room thoughts."
-    ],
-    "koL": [
-      "저녁 7시 전에 월요일 오전 할 일 3줄을 종이에 적어 두세요.",
-      "일요일 오후 2시 이후 낮잠은 피해 주세요.",
-      "조용한 방 잡생각은 잔잔한 빗소리·브라운 노이즈로 덮어 보세요."
-    ]
+    "en": {
+      "T": "Mild Sunday Drift — Park Monday’s First Task by 7 PM & Dim Screens at 10 PM",
+      "D": "Offloading Monday logistics before dinner keeps bedtime peaceful and familiar.",
+      "S": "\"Monday is written down; tonight belongs to rest.\"",
+      "L": [
+        "Write 3 Monday morning bullets by 7 PM.",
+        "Skip naps after 2 PM on Sunday.",
+        "Play low rain or brown noise to mask quiet-room thoughts."
+      ]
+    },
+    "ko": {
+      "T": "가벼운 일요 시차 — 저녁 7시 월요일 메모 주차와 밤 10시 조명 낮추기만 챙기세요",
+      "D": "저녁 전 월요일 첫 1시간만 적어 두어도 침대 위 잡생각이 눈에 띄게 줄어듭니다.",
+      "S": "\"월요일은 종이에 맡겨 두었다. 오늘 밤은 온전히 휴식의 시간이다.\"",
+      "L": [
+        "저녁 7시 전에 월요일 오전 할 일 3줄을 종이에 적어 두세요.",
+        "일요일 오후 2시 이후 낮잠은 피해 주세요.",
+        "조용한 방 잡생각은 잔잔한 빗소리·브라운 노이즈로 덮어 보세요."
+      ]
+    },
+    "zh": {
+      "T": "轻度节律后移——晚上7点前纸上写完周一头件事，10点调暗屏幕",
+      "D": "晚饭前就把周一最挂念的几条物流安排落进纸里，临睡前的大脑瞬间安心轻盈得多。",
+      "S": "“周一的事已经在纸上安顿好了；今晚只属于平静休息。”",
+      "L": [
+        "傍晚7点前写完周一早上前3条简短起步备忘",
+        "周日下午2点之后绝不再睡长时间午觉",
+        "放极低音量的白噪音雨声或棕色噪音掩盖静夜杂念"
+      ]
+    },
+    "ja": {
+      "T": "軽度のズレ——19時までに月曜の最初の用事を書き出し22時に画面を暗くする",
+      "D": "夕食前に月曜の段取りを外へ出しておくだけで、布団に入ったときの落ち着きが大きく変わります。",
+      "S": "「月曜の準備は紙に預けた。今夜は純粋に休むためだけの時間。」",
+      "L": [
+        "19時までに月曜朝の最初の3タスクをメモへ書き出しておく",
+        "日曜14時以降の昼寝はやめて夜の眠圧を温存する",
+        "小さな雨音やブラウンノイズを流して静かな夜の思考を和らげる"
+      ]
+    },
+    "de": {
+      "T": "Leicht verschobener Takt — Montags-Start vor 19 Uhr notieren & Screens ab 22 Uhr dimmen",
+      "D": "Montags-Logistik schon vor dem Abendessen aus dem Kopf zu schaffen beruhigt das Einschlafen spürbar.",
+      "S": "„Montag steht auf dem Papier; heute Abend gehört ganz der Ruhe.“",
+      "L": [
+        "Bis 19 Uhr genau 3 kurze Punkte für Montagmorgen aufschreiben",
+        "Sonntags nach 14 Uhr auf Nickerchen verzichten",
+        "Leisen Regen oder Brown Noise gegen abendliches Gedankenkreisen nutzen"
+      ]
+    },
+    "fr": {
+      "T": "Léger décalage — Posez la 1re tâche du lundi avant 19h & tamisez à 22h",
+      "D": "Décharger la logistique du lundi avant le dîner rend le coucher tout de suite plus familier.",
+      "S": "« Le lundi est posé par écrit ; cette soirée appartient entièrement au repos. »",
+      "L": [
+        "Écrire 3 brèves lignes pour lundi matin avant 19h",
+        "Éviter toute sieste après 14h le dimanche",
+        "Lancer une pluie douce ou un bruit brun pour apaiser le calme du soir"
+      ]
+    }
   },
   "high": {
-    "enT": "Anchored Sunday Clock — Smooth Transition Into Monday",
-    "koT": "안정적인 일요일 생체시계 — 가볍게 월요일로 이어집니다",
-    "enD": "Your consistent wake time and calm Sunday evening protect deep sleep.",
-    "koD": "일정한 기상 리듬과 차분한 일요일 저녁 습관이 숙면을 든든히 지켜 줍니다.",
-    "enS": "\"Steady wake times make Sunday sleep effortless.\"",
-    "koS": "\"일정한 기상 시간이 일요일 밤 꿀잠을 자연스럽게 만든다.\"",
-    "enL": [
-      "Keep your 60-minute weekend wake window.",
-      "Keep Sunday evenings cozy and screen-light.",
-      "Enjoy waking refreshed on Monday."
-    ],
-    "koL": [
-      "주말 기상 시간 +1시간 이내 원칙을 계속 유지하세요.",
-      "일요일 밤은 화면 대신 포근한 아날로그 휴식으로 채우세요.",
-      "상쾌한 월요일 아침 리듬을 만끽하세요."
-    ]
+    "en": {
+      "T": "Anchored Sunday Clock — Smooth Transition Into Monday",
+      "D": "Your consistent wake time and calm Sunday evening protect deep sleep.",
+      "S": "\"Steady wake times make Sunday sleep effortless.\"",
+      "L": [
+        "Keep your 60-minute weekend wake window.",
+        "Keep Sunday evenings cozy and screen-light.",
+        "Enjoy waking refreshed on Monday."
+      ]
+    },
+    "ko": {
+      "T": "안정적인 일요일 생체시계 — 가볍게 월요일로 이어집니다",
+      "D": "일정한 기상 리듬과 차분한 일요일 저녁 습관이 숙면을 든든히 지켜 줍니다.",
+      "S": "\"일정한 기상 시간이 일요일 밤 꿀잠을 자연스럽게 만든다.\"",
+      "L": [
+        "주말 기상 시간 +1시간 이내 원칙을 계속 유지하세요.",
+        "일요일 밤은 화면 대신 포근한 아날로그 휴식으로 채우세요.",
+        "상쾌한 월요일 아침 리듬을 만끽하세요."
+      ]
+    },
+    "zh": {
+      "T": "稳固锚定的周日生物钟——从容过渡入清爽周一",
+      "D": "你稳定的周末起床时刻与温柔周日晚间节律正在牢牢守住深度修复性睡眠。",
+      "S": "“稳稳守住起床钟点，周日夜晚就会毫不费力地自然入眠。”",
+      "L": [
+        "继续保持周末起床与平时不差过60分钟的好习惯",
+        "维持周日晚上柔和昏暖、远离屏幕的居家氛围",
+        "享受周一清早神清气爽醒来的踏实感"
+      ]
+    },
+    "ja": {
+      "T": "安定した日曜体内時計——滑らかに月曜日へ移行できる状態",
+      "D": "一定した起床リズムと穏やかな日曜夜の過ごし方が、深い回復睡眠をしっかり守っています。",
+      "S": "「起きる時刻が一定だからこそ、日曜の夜も自然に深く眠れる。」",
+      "L": [
+        "週末の起床ズレ60分以内ルールをそのまま続ける",
+        "日曜夜の温かく画面控えめなリラックス空間を保つ",
+        "すっきり目覚める月曜の朝を心地よく迎える"
+      ]
+    },
+    "de": {
+      "T": "Fest verankerte Sonntags-Uhr — ruhiger Übergang in den Montag",
+      "D": "Deine konstante Aufwachzeit und der ruhige Sonntags-Ausklang schützen den Tiefschlaf optimal.",
+      "S": "„Konstante Aufstehzeiten machen Sonntagsschlaf mühelos.“",
+      "L": [
+        "Dein 60-Minuten-Wochenend-Zeitfenster beibehalten",
+        "Sonntagabende weiter gemütlich & bildschirmarm halten",
+        "Erholt in den Montag starten"
+      ]
+    },
+    "fr": {
+      "T": "Horloge du dimanche bien ancrée — transition sereine vers lundi",
+      "D": "Votre régularité de lever et votre soirée apaisée protègent un sommeil profond et récupérateur.",
+      "S": "« Une heure de lever stable rend l’endormissement du dimanche naturel. »",
+      "L": [
+        "Conserver votre fenêtre de réveil à 60 min max le week-end",
+        "Garder vos dimanches soirs doux et sobres en écrans",
+        "Profiter d’un réveil frais dès le lundi matin"
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_sunday_insomnia_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "sunday-night-insomnia-clock-reset",
-        filename: 'dopabrain-sunday-night-insomnia-clock-reset-card.png',
-        badge: "SLEEP RHYTHM • SUNDAY-NIGHT INSOMNIA & SOCIAL-JETLAG RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-sunday-night-insomnia-clock-reset-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#6366f1",
         accent2: "#38bdf8"
       });

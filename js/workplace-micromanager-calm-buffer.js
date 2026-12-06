@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "마이크로매니징 스트레스 완충 & 선제 보고 3줄 플래너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "微管理压力缓冲与主动三行同步规划器 | DopaBrain",
-    "heroTitle": "微管理压力缓冲与主动三行同步规划器",
-    "heroLead": "用可预期的三行主动汇报与明确验收标准，减少高频催问并赢回专注空间。",
-    "back": "← Wellness Lab"
+    "title": "微管理上司压力缓冲与先发制人3行汇报计划 | DopaBrain",
+    "heroTitle": "微管理上司压力缓冲与先发制人3行汇报计划",
+    "heroLead": "每隔一小时被问一次进度把思路全打碎？本地排查5大掌控权摩擦源，建立提前30分钟发出3行透明进展的节奏，把“盯梢”变成“信任放权”。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "总是被上司时不时的“进度如何”弹窗打断深度工作？本地诊断5大自主权漏斗，用定时先发制的3行进度同步换取大片免打扰专注时间。",
+    "kicker": "职场自主感 • 微管理缓冲与先发3行汇报器",
+    "chip1": "5大盯梢触发点",
+    "chip2": "先发3行同步",
+    "step1Badge": "第 1 步 • 评估微管理摩擦消耗感（1 = 从容，5 = 窒息受控）",
+    "step1Title": "眼下什么最严重地剥夺了你的工作自主感与专注力？",
+    "step1Sub": "回答和汇报草稿100%留在本地浏览器，绝不外泄。",
+    "inputLabel": "选填：我本周最希望干净自主推进的那1个项目（100%本地）：",
+    "ctaBtn": "生成我的自主感缓冲与汇报脚本",
+    "resultBadge": "第 2 步 • 你的职场呼吸感与先发同步协议",
+    "noteTitle": "本周重点守护自主推进的项目",
+    "meterLabel": "工作自主与从容度",
+    "scriptTitle": "跑赢随机打断的“先发3行进展同步话术”",
+    "stepsTitle": "把上级频繁查岗化为放心授权的3步操作",
+    "stickyTitle": "长期缺乏工作自主权是不是正悄悄推高你的倦怠感？",
+    "stickySub": "体验免费2分钟职业倦怠测试",
+    "stickyBtn": "倦怠检查 →"
   },
   "ja": {
-    "title": "マイクロマネジメント緩和＆先回り3行共有プランナー | DopaBrain",
-    "heroTitle": "マイクロマネジメント緩和＆先回り3行共有プランナー",
-    "heroLead": "細かすぎる進捗確認を先回り3行報告と完了基準合意で静かに整えます。",
-    "back": "← Wellness Lab"
+    "title": "マイクロマネジメント緩衛＆先回り3行ステータス共有プラン | DopaBrain",
+    "heroTitle": "マイクロマネジメント緩衛＆先回り3行報告プラン",
+    "heroLead": "1時間おきに進捗を聞かれて深い作業が壊れていませんか？5つの干渉トリガーをローカルで整理し、相手が聞く前に3行で安心させるリズムを整えます。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "上司の「進捗どう？」チャットに集中を何度も切られていませんか？5つの自律性低下ポイントを点検し、確認が来る前に安心を与える3行共有リズムを作ります。",
+    "kicker": "仕事の自律性 • 過剰チェック緩衛＆先回り3行共有",
+    "chip1": "5つの干渉トリガー",
+    "chip2": "先回り3行共有",
+    "step1Badge": "STEP 1 • 自律性の摩擦サインを評価（1 = 穏やか、5 = 息苦しい）",
+    "step1Title": "今あなたの自律性と集中力を一番削っている関わり方は何ですか？",
+    "step1Sub": "入力内容や業務メモはブラウザ内にのみ保存され、外部へ送信されません。",
+    "inputLabel": "任意：今週余計なチェックなしで落ち着いて進めたい案件1つ（100% ローカル）：",
+    "ctaBtn": "自律性バッファ＆先回り台本を作る",
+    "resultBadge": "STEP 2 • 静かな信頼を勝ち取る先回り共有プロトコル",
+    "noteTitle": "自律性を守って進める案件",
+    "meterLabel": "業務自律・安心スコア",
+    "scriptTitle": "確認メッセージが来る前に先手を打つ3行スクリプト",
+    "stepsTitle": "細かい口出しを「任せる信頼」へ変える3つの動き",
+    "stickyTitle": "裁量の乏しさがバーンアウトを早めていないか確認してみませんか？",
+    "stickySub": "無料の2分バーンアウトチェックを試す",
+    "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
     "title": "Planificador de Calma y Autonomía ante Micromanagement | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Mikromanagement-Puffer & Autonomie-Planer | DopaBrain",
-    "heroTitle": "Mikromanagement-Puffer & Autonomie-Planer",
-    "heroLead": "Beruhige ständige Nachfragen mit einem kurzen 3-Zeilen-Update-Rhythmus lokal.",
-    "back": "← Wellness Lab"
+    "title": "Mikromanagement-Stress abfedern: Proaktiver 3-Zeilen-Status | DopaBrain",
+    "heroTitle": "Mikromanagement-Stress & Proaktiver Status-Puffer",
+    "heroLead": "Ständige Kontrolle stiehlt tiefe Arbeitszeit? Analysiere 5 Reibungspunkte lokal und verschaff dir mit einem festen 3-Zeilen-Vorab-Update spürbare Luft zum Arbeiten.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Dauernde „Kurzes Update?“-Pings zerhacken deinen Fokus? Prüfe 5 Autonomie-Lecks lokal und sende einen ruhigen 3-Zeilen-Status, bevor nachgefragt wird.",
+    "kicker": "JOB-AUTONOMIE • MIKROMANAGEMENT-PUFFER",
+    "chip1": "5 Kontroll-Trigger",
+    "chip2": "Vorab-3-Zeiler",
+    "step1Badge": "SCHRITT 1 • AUTONOMIE-REIBUNG PRÜFEN (1 = FREI, 5 = ERDRÜCKT)",
+    "step1Title": "Was raubt dir aktuell am meisten Eigenständigkeit und Fokus?",
+    "step1Sub": "Alle Eingaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Ein Projekt, bei dem ich diese Woche ruhige Autonomie brauche (100 % lokal):",
+    "ctaBtn": "Meinen Autonomie-Puffer & Text bauen",
+    "resultBadge": "SCHRITT 2 • DEIN RUHIGES VORAB-STATUS-PROTOKOLL",
+    "noteTitle": "Mein geschütztes Fokusprojekt",
+    "meterLabel": "Autonomie-Gelassenheit",
+    "scriptTitle": "Vorab-3-Zeilen-Update gegen plötzliche Pings",
+    "stepsTitle": "3 Schritte vom Kontroll-Druck zu echtem Vertrauen",
+    "stickyTitle": "Beschleunigt geringe Autonomie im Job still deinen Burnout?",
+    "stickySub": "Kostenlosen 2-Min-Burnout-Check starten",
+    "stickyBtn": "Burnout-Test →"
   },
   "fr": {
-    "title": "Planificateur d’Autonomie Face au Micromanagement | DopaBrain",
-    "heroTitle": "Planificateur d’Autonomie Face au Micromanagement",
-    "heroLead": "Réduisez les relances incessantes grâce à un point proactif en 3 lignes localement.",
-    "back": "← Wellness Lab"
+    "title": "Gérer le Micromanagement : Tampon & Point Proactif en 3 Lignes | DopaBrain",
+    "heroTitle": "Tampon Stress Micromanagement & Statut en 3 Lignes",
+    "heroLead": "Être surveillé de trop près brise votre concentration ? Identifiez 5 déclencheurs en local et reprenez de l’air grâce à un point proactif régulier en 3 lignes.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Des pings Slack incessants « Où en es-tu ? » coupent votre concentration ? Auditez 5 fuites d’autonomie en local et devancez les demandes avec 3 lignes nettes.",
+    "kicker": "AUTONOMIE PRO • TAMPON ANTI-MICROMANAGEMENT",
+    "chip1": "5 déclencheurs",
+    "chip2": "Point proactif 3 lignes",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LES FRICTIONS D’AUTONOMIE (1 = SEREIN, 5 = ÉTOUFFANT)",
+    "step1Title": "Qu’est-ce qui entame le plus votre marge de manœuvre en ce moment ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Le projet sur lequel je veux travailler avec autonomie cette semaine (100 % local) :",
+    "ctaBtn": "Créer mon tampon d’autonomie",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE DE TRANSPARENCE APAISÉE",
+    "noteTitle": "Mon livrable protégé de la semaine",
+    "meterLabel": "Sérénité & autonomie pro",
+    "scriptTitle": "Script en 3 lignes qui devance les relances anxieuses",
+    "stepsTitle": "3 leviers pour transformer la surveillance en confiance",
+    "stickyTitle": "Le manque d’autonomie accélère-t-il silencieusement votre burn-out ?",
+    "stickySub": "Faire le test gratuit Burn-out en 2 min",
+    "stickyBtn": "Test Burn-out →"
   },
   "ru": {
     "title": "План буфера автономии при микроменеджменте | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "unscheduled_pings",
     "en": "Unpredictable \"Any update?\" Pings — Interrupted mid-deep-work every hour",
-    "ko": "예고 없는 수시 확인 — 깊은 집중 도중 매시간 진행 상황을 물어봄"
+    "ko": "예고 없는 수시 확인 — 깊은 집중 도중 매시간 진행 상황을 물어봄",
+    "zh": "随机突袭式问进度——正沉浸在深度思考里，每隔一小时就被消息打断问进展",
+    "ja": "予告なしの随時確認——深い集中に入っている最中に毎時間「どうなってる？」と割って入られる",
+    "de": "Unplanbare „Schon fertig?“-Pings mitten im Deep Work jede Stunde",
+    "fr": "Pings imprévus « Des nouvelles ? » toutes les heures en plein travail profond"
   },
   {
     "id": "style_over_outcome",
     "en": "Format Nitpicking — Minor font/phrasing edits overshadowing real progress",
-    "ko": "디테일 과다 간섭 — 본질보다 사소한 표현·서식 수정에 에너지가 소모됨"
+    "ko": "디테일 과다 간섭 — 본질보다 사소한 표현·서식 수정에 에너지가 소모됨",
+    "zh": "纠结细枝末节的格式与措辞——反复在字体用词上打转，真正业务推进反而被淹没",
+    "ja": "本質より細かい体裁指摘——フォントや言い回しの微修正ばかりに時間を奪われる",
+    "de": "Stil- statt Ergebnis-Fokus: kleinteilige Format-Korrekturen überschatten echte Fortschritte",
+    "fr": "Pinaillage sur la forme (polices, tournures) qui éclipse les vrais résultats"
   },
   {
     "id": "unclear_done_bar",
     "en": "Moving Goalposts — Ambiguous expectations causing endless rework loops",
-    "ko": "모호한 완료 기준 — 기대치가 불분명해 반복 수정이 발생함"
+    "ko": "모호한 완료 기준 — 기대치가 불분명해 반복 수정이 발생함",
+    "zh": "验收标准像移动的靶子——初期没说清要什么，做完后反复推倒返工",
+    "ja": "ゴールの後出し変更——完了基準が曖昧なまま走り何度も手直しループになる",
+    "de": "Unklare Abnahme-Kriterien: ständiges Nacharbeiten wegen schwammiger Ziele",
+    "fr": "Critères de validation flous qui provoquent des allers-retours sans fin"
   },
   {
     "id": "silent_resentment",
     "en": "Defensive Withdrawal — Sharing fewer updates out of annoyance, which triggers more hovering",
-    "ko": "방어적 침묵 — 귀찮아서 공유를 줄였다가 오히려 확인이 더 잦아짐"
+    "ko": "방어적 침묵 — 귀찮아서 공유를 줄였다가 오히려 확인이 더 잦아짐",
+    "zh": "烦躁后故意少汇报引发恶性循环——觉得烦于是减少同步，结果上司更没安全感盯得更紧",
+    "ja": "反発の沈黙ループ——煩わしくて共有を減らすと相手の不安が増してさらに監視が厳しくなる",
+    "de": "Trotziger Rückzug: aus Genervtheit weniger melden — was prompt noch mehr Kontrolle auslöst",
+    "fr": "Retrait défensif : moins informer par agacement, ce qui déclenche encore plus de contrôle"
   },
   {
     "id": "after_hours_carry",
     "en": "Evening Replaying — Rehearsing frustrated comebacks long after logging off",
-    "ko": "퇴근 후 잔상 — 퇴근 뒤에도 억울한 장면을 머릿속으로 계속 되감음"
+    "ko": "퇴근 후 잔상 — 퇴근 뒤에도 억울한 장면을 머릿속으로 계속 되감음",
+    "zh": "下班仍在脑内模拟吵架——关掉电脑了还在反复预演怎么回怼才解气",
+    "ja": "退勤後の脳内リプレイ——仕事を終えても「言い返したかったセリフ」を何時間も再生する",
+    "de": "Abendliches Grübeln: nach Feierabend noch gereizte Konter im Kopf proben",
+    "fr": "Ruminations du soir : rejouer les échanges frustrants longtemps après la déconnexion"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Autonomy Friction — Beat the Ping With a Scheduled 3-Line Update & Written Done-Criteria",
-    "koT": "간섭 피로 높음 — 상사가 묻기 전 정해진 시간에 3줄 선제 공유와 완료 기준 합의를 고정하세요",
-    "enD": "Organizational psychology shows most micromanagement stems from the manager’s own visibility anxiety. Sending a predictable 3-line bullet update before they ask reduces surprise pings fast while documenting clear scope.",
-    "koD": "조직심리 연구에 따르면 마이크로매니징의 상당수는 상사의 불확실성 불안에서 비롯됩니다. 묻기 전에 정해진 시간에 3줄 요약과 완료 기준을 먼저 보내면 불시 호출이 눈에 띄게 줄어듭니다.",
-    "enS": "\"Quick update on [Project]: 1) Completed X today · 2) Next milestone Y by Thu 2 PM · 3) No blockers—I’ll send the next check-in Thu at 2 PM unless you need anything sooner!\"",
-    "koS": "\"[업무] 짧은 공유드립니다: 1) 오늘 완료: X · 2) 다음 단계: 목요일 오후 2시까지 Y 초안 · 3) 특이 이슈 없음. 별도 요청 없으시면 목요일 2시에 다시 공유드리겠습니다!\"",
-    "enL": [
-      "Send a 3-bullet update 30 minutes BEFORE your manager usually checks in.",
-      "Ask once upfront: \"What does an A+ v1 look like so I nail it on the first pass?\"",
-      "Keep written scope agreements in Slack/email and detach emotionally after 6 PM."
-    ],
-    "koL": [
-      "상사가 보통 확인하는 시간보다 30분 먼저 3줄 진행 요약을 선제 공유하세요.",
-      "착수 전 딱 한 번 \"첫 초안에서 가장 중점적으로 보실 포인트 2가지는 무엇일까요?\"를 확인하세요.",
-      "합의된 기준은 텍스트로 남기고 퇴근 후에는 감정적 되새김을 끊어 내세요."
-    ]
+    "en": {
+      "T": "High Autonomy Friction — Beat the Ping With a Scheduled 3-Line Update & Written Done-Criteria",
+      "D": "Organizational psychology shows most micromanagement stems from the manager’s own visibility anxiety. Sending a predictable 3-line bullet update before they ask reduces surprise pings fast while documenting clear scope.",
+      "S": "\"Quick update on [Project]: 1) Completed X today · 2) Next milestone Y by Thu 2 PM · 3) No blockers—I’ll send the next check-in Thu at 2 PM unless you need anything sooner!\"",
+      "L": [
+        "Send a 3-bullet update 30 minutes BEFORE your manager usually checks in.",
+        "Ask once upfront: \"What does an A+ v1 look like so I nail it on the first pass?\"",
+        "Keep written scope agreements in Slack/email and detach emotionally after 6 PM."
+      ]
+    },
+    "ko": {
+      "T": "간섭 피로 높음 — 상사가 묻기 전 정해진 시간에 3줄 선제 공유와 완료 기준 합의를 고정하세요",
+      "D": "조직심리 연구에 따르면 마이크로매니징의 상당수는 상사의 불확실성 불안에서 비롯됩니다. 묻기 전에 정해진 시간에 3줄 요약과 완료 기준을 먼저 보내면 불시 호출이 눈에 띄게 줄어듭니다.",
+      "S": "\"[업무] 짧은 공유드립니다: 1) 오늘 완료: X · 2) 다음 단계: 목요일 오후 2시까지 Y 초안 · 3) 특이 이슈 없음. 별도 요청 없으시면 목요일 2시에 다시 공유드리겠습니다!\"",
+      "L": [
+        "상사가 보통 확인하는 시간보다 30분 먼저 3줄 진행 요약을 선제 공유하세요.",
+        "착수 전 딱 한 번 \"첫 초안에서 가장 중점적으로 보실 포인트 2가지는 무엇일까요?\"를 확인하세요.",
+        "합의된 기준은 텍스트로 남기고 퇴근 후에는 감정적 되새김을 끊어 내세요."
+      ]
+    },
+    "zh": {
+      "T": "高自主权摩擦——用“定时先发3行摘要 + 事先对齐完成标准”提前化解查岗",
+      "D": "组织心理学表明，多数微管理源于管理者自身的“进度可见性焦虑”。在对方张口前30分钟按固定节奏发一份3行简报，既大幅减少突袭打断又留下清晰书面边界。",
+      "S": "“快速同步[项目]进展：1) 今日已完成X · 2) 下一节点Y将于周四14:00提交 · 3) 暂无卡点——若您不需要提前看，我将在周四14:00准时再同步一次！”",
+      "L": [
+        "赶在主管习惯性来问进展前30分钟主动发出3行状态更新",
+        "领任务一开始就问一句：“做第一版(v1)时满足哪几个点就算很扎实、免得后面大改？”",
+        "把范围共识留在群里或邮件书面记录中，晚上6点后情感彻底剥离不再回想"
+      ]
+    },
+    "ja": {
+      "T": "自律性の摩擦が高い状態——「定時の先回り3行報告＋完了基準の事前合意」へ",
+      "D": "組織心理学では、マイクロマネジメントの多くは上司自身の「見えない不安」から起きるとされます。相手が聞く30分前に3行を送るだけで確認連絡が劇的に減ります。",
+      "S": "「［案件］の簡潔な共有です：1) 本日Xを完了 · 2) 次の節目Yは木曜14時提出予定 · 3) 課題なし。お急ぎでなければ次は木曜14時にまた共有します！」",
+      "L": [
+        "上司がいつも確認してくる時刻の30分前に先回りで3行アップデートを送る",
+        "着手時に「初版（v1）がA判定になる条件はどれですか？」と最初に1回確認する",
+        "合意した範囲はチャットやメールに文章で残し、18時以降は感情を切り離す"
+      ]
+    },
+    "de": {
+      "T": "Starke Autonomie-Reibung — Mit festem 3-Zeilen-Vorab-Update & Zieldefinition kontern",
+      "D": "Meist steckt hinter Mikromanagement die eigene Kontroll-Unsicherheit der Führungskraft. Ein planbares 3-Zeilen-Update VOR ihrer Frage nimmt sofort Druck raus.",
+      "S": "„Kurzer Stand zu [Projekt]: 1) Heute X erledigt · 2) Nächster Meilenstein Y bis Do 14 Uhr · 3) Keine Blocker — nächstes Update kommt Do 14 Uhr, falls vorab nichts nötig ist!“",
+      "L": [
+        "3-Zeilen-Update 30 Min. VOR der typischen Check-in-Zeit deines Leads senden",
+        "Einmal vorab fragen: „Wie sieht eine sehr gute v1 konkret aus, damit es auf Anhieb sitzt?“",
+        "Absprachen schriftlich im Chat/Mail festhalten und ab 18 Uhr innerlich abschalten"
+      ]
+    },
+    "fr": {
+      "T": "Forte friction d’autonomie — Devancez la relance par 3 lignes planifiées & critères écrits",
+      "D": "Le micromanagement naît souvent de l’anxiété de visibilité du manager. Envoyer 3 lignes prévisibles avant même qu’il ne demande réduit vite les interruptions tout en posant un cadre clair.",
+      "S": "« Point rapide sur [Projet] : 1) X bouclé aujourd’hui · 2) Prochain jalon Y prévu jeudi 14h · 3) Aucun blocage — je refais un point jeudi 14h sauf besoin avant ! »",
+      "L": [
+        "Envoyer 3 lignes de statut 30 min AVANT l’heure habituelle de relance de votre manager",
+        "Demander dès le départ : « À quoi ressemble une v1 réussie du premier coup selon toi ? »",
+        "Laisser une trace écrite des accords et couper émotionnellement après 18h"
+      ]
+    }
   },
   "mid": {
-    "enT": "Manageable Friction — Lock Predictable Check-In Cadence & Focus Blocks",
-    "koT": "조절 가능한 마찰 — 예측 가능한 보고 주기와 집중 블록만 고정하세요",
-    "enD": "A fixed daily/twice-weekly check-in rhythm protects your deep work cleanly.",
-    "koD": "기본 호흡이 나쁘지 않습니다. 고정 공유 시간만 잡으면 집중 시간을 안정적으로 확보할 수 있습니다.",
-    "enS": "\"Predictable visibility buys uninterrupted deep work.\"",
-    "koS": "\"예측 가능한 짧은 공유가 방해받지 않는 집중 시간을 사 온다.\"",
-    "enL": [
-      "Batch status updates at 11:30 AM or 4:30 PM.",
-      "Confirm success criteria before starting new tasks.",
-      "Protect 90-min focus blocks on your shared calendar."
-    ],
-    "koL": [
-      "진행 공유는 오전 11시 반 또는 오후 4시 반으로 묶어 보내세요.",
-      "새 업무 시작 전 완료 기준을 2줄로 먼저 확인하세요.",
-      "공유 캘린더에 90분 집중 블록을 명시해 두세요."
-    ]
+    "en": {
+      "T": "Manageable Friction — Lock Predictable Check-In Cadence & Focus Blocks",
+      "D": "A fixed daily/twice-weekly check-in rhythm protects your deep work cleanly.",
+      "S": "\"Predictable visibility buys uninterrupted deep work.\"",
+      "L": [
+        "Batch status updates at 11:30 AM or 4:30 PM.",
+        "Confirm success criteria before starting new tasks.",
+        "Protect 90-min focus blocks on your shared calendar."
+      ]
+    },
+    "ko": {
+      "T": "조절 가능한 마찰 — 예측 가능한 보고 주기와 집중 블록만 고정하세요",
+      "D": "기본 호흡이 나쁘지 않습니다. 고정 공유 시간만 잡으면 집중 시간을 안정적으로 확보할 수 있습니다.",
+      "S": "\"예측 가능한 짧은 공유가 방해받지 않는 집중 시간을 사 온다.\"",
+      "L": [
+        "진행 공유는 오전 11시 반 또는 오후 4시 반으로 묶어 보내세요.",
+        "새 업무 시작 전 완료 기준을 2줄로 먼저 확인하세요.",
+        "공유 캘린더에 90분 집중 블록을 명시해 두세요."
+      ]
+    },
+    "zh": {
+      "T": "摩擦可控——锁死可预期的双边同步频率与专注区块",
+      "D": "固定每天或每周两次简短同步节点，就能漂亮地换来大片不受打扰的深潜时间。",
+      "S": "“用可预期的透明进展，买回不被随意打断的整块深度专注。”",
+      "L": [
+        "把状态更新集中到上午11:30或下午4:30固定发出",
+        "开干任何新任务前先用一句话对齐“做完长什么样”",
+        "在共享日历明确标好每天90分钟的专注工作区块"
+      ]
+    },
+    "ja": {
+      "T": "調整可能な摩擦——固定の共有タイミングと集中ブロックを定着させる",
+      "D": "決まった頻度での短い共有リズムを築くことで、邪魔されない深い作業時間をきれいに確保できます。",
+      "S": "「予測できる透明性が、中断されない深い集中時間を買い戻す。」",
+      "L": [
+        "進捗共有を11:30または16:30などの定時バッチに固定する",
+        "新しいタスクを始める前に成功基準をひと言確認しておく",
+        "共有カレンダーに90分の集中ブロックをはっきり確保する"
+      ]
+    },
+    "de": {
+      "T": "Gut steuerbar — Feste Update-Taktung & Fokusblöcke verankern",
+      "D": "Ein verlässlicher Tages- oder Wochenrhythmus schützt deine Deep-Work-Phasen zuverlässig.",
+      "S": "„Planbare Sichtbarkeit erkauft ungestörte tiefe Arbeit.“",
+      "L": [
+        "Status-Updates gebündelt um 11:30 oder 16:30 Uhr senden",
+        "Erfolgskriterien vor dem Start kurz schriftlich klären",
+        "90-Min-Fokusblöcke sichtbar im geteilten Kalender reservieren"
+      ]
+    },
+    "fr": {
+      "T": "Friction gérable — Verrouillez une cadence fixe de points & vos blocs profonds",
+      "D": "Un rythme stable d’updates protège efficacement votre concentration continue.",
+      "S": "« Une visibilité prévisible achète du vrai travail de fond sans coupures. »",
+      "L": [
+        "Regrouper vos points de statut à 11h30 ou 16h30",
+        "Valider les critères de réussite avant de démarrer une tâche",
+        "Protéger des blocs de 90 min visibles dans votre agenda partagé"
+      ]
+    }
   },
   "high": {
-    "enT": "Healthy Autonomy — Clear Trust & Clean Communication Rhythm",
-    "koT": "건강한 자율성 — 신뢰와 명확한 소통 리듬이 자리 잡았습니다",
-    "enD": "You have strong alignment without hovering overhead.",
-    "koD": "불필요한 간섭 없이 투명하고 안정적인 협업 구조를 유지하고 있습니다.",
-    "enS": "\"Clear expectations keep collaboration light and high-trust.\"",
-    "koS": "\"명확한 기대치가 가볍고 신뢰 높은 협업을 만든다.\"",
-    "enL": [
-      "Maintain crisp milestone updates.",
-      "Keep documenting key decisions briefly.",
-      "Protect end-of-day shutdown boundaries."
-    ],
-    "koL": [
-      "간결한 마일스톤 공유 습관을 유지하세요.",
-      "핵심 결정 사항은 짧게 기록해 두세요.",
-      "퇴근 경계 리듬을 계속 지켜 주세요."
-    ]
+    "en": {
+      "T": "Healthy Autonomy — Clear Trust & Clean Communication Rhythm",
+      "D": "You have strong alignment without hovering overhead.",
+      "S": "\"Clear expectations keep collaboration light and high-trust.\"",
+      "L": [
+        "Maintain crisp milestone updates.",
+        "Keep documenting key decisions briefly.",
+        "Protect end-of-day shutdown boundaries."
+      ]
+    },
+    "ko": {
+      "T": "건강한 자율성 — 신뢰와 명확한 소통 리듬이 자리 잡았습니다",
+      "D": "불필요한 간섭 없이 투명하고 안정적인 협업 구조를 유지하고 있습니다.",
+      "S": "\"명확한 기대치가 가볍고 신뢰 높은 협업을 만든다.\"",
+      "L": [
+        "간결한 마일스톤 공유 습관을 유지하세요.",
+        "핵심 결정 사항은 짧게 기록해 두세요.",
+        "퇴근 경계 리듬을 계속 지켜 주세요."
+      ]
+    },
+    "zh": {
+      "T": "健康的职场信任自治——清晰同步且毫无盯梢压迫感",
+      "D": "你和团队建立了彼此放心的协作契约，既不需要过度解释也没人紧盯过程。",
+      "S": "“目标对齐清晰，彼此协作才会又轻盈又充满高信任感。”",
+      "L": [
+        "继续保持关键里程碑简明同步的职业好习惯",
+        "将关键决策简短记录在可查处方便回溯",
+        "守住每天晚间干净利落的收工断网线"
+      ]
+    },
+    "ja": {
+      "T": "健全な自律と信頼——軽やかでストレスのない連携リズム",
+      "D": "細かな監視なしでもしっかり方向性が揃っている、非常に良好な協力関係です。",
+      "S": "「明確な期待の共有が、軽やかで高信頼な協働を保ってくれる。」",
+      "L": [
+        "簡潔な節目アップデートの習慣を継続する",
+        "重要な決定事項だけは短く文字記録に残し続ける",
+        "1日の終わりのシャットダウン境界をしっかり守る"
+      ]
+    },
+    "de": {
+      "T": "Gesunde Autonomie — klares Vertrauen & ruhige Kommunikation",
+      "D": "Du genießt echte Handlungsfreiheit ohne ständige Kontrolle im Nacken.",
+      "S": "„Klare Erwartungen halten Zusammenarbeit leicht und vertrauensvoll.“",
+      "L": [
+        "Präzise Meilenstein-Updates beibehalten",
+        "Wichtige Beschlüsse knapp schriftlich festhalten",
+        "Feierabend-Grenze konsequent schützen"
+      ]
+    },
+    "fr": {
+      "T": "Saine autonomie — confiance claire et communication fluide",
+      "D": "Vous bénéficiez d’un excellent alignement sans surveillance pesante.",
+      "S": "« Des attentes nettes rendent la collaboration légère et fiable. »",
+      "L": [
+        "Maintenir vos points d’étape concis sur les jalons clés",
+        "Consigner brièvement les décisions importantes",
+        "Préserver votre coupure nette en fin de journée"
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_micromanager_buffer_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "workplace-micromanager-calm-buffer",
-        filename: 'dopabrain-workplace-micromanager-calm-buffer-card.png',
-        badge: "WORKPLACE CALM • MICROMANAGER AUTONOMY BUFFER PLANNER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-workplace-micromanager-calm-buffer-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#6366f1",
         accent2: "#0ea5e9"
       });

@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "스마트워치·수면 앱 점수 강박(오르소솜니아) 해제 & 편안한 수면 리셋 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "智能手表睡眠评分焦虑（完美睡眠强迫）重置 | DopaBrain",
-    "heroTitle": "智能手表睡眠评分焦虑（完美睡眠强迫）重置",
-    "heroLead": "打破低分反安慰剂效应，用7天身体体感优先实验告别睡前数据内耗。",
-    "back": "← Wellness Lab"
+    "title": "睡眠手环分数焦虑(完美睡眠强迫症/Orthosomnia)缓解 | DopaBrain",
+    "heroTitle": "睡眠手环分数焦虑(Orthosomnia)温和重置",
+    "heroLead": "原本精神不错，只因App给了个不及格的深度睡眠分数就立刻陷入疲惫？本地排查5大数据反噬效应，通过7天“起床先看体感不看屏”重建对身体的信任。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "早上醒来本来神清气爽，一看手表显示“昨晚睡眠得分58”瞬间觉得整天要完蛋？用7天身体体感优先重置打破可穿戴完美睡眠焦虑。",
+    "kicker": "睡眠松弛感 • 睡眠手环分数强迫症(Orthosomnia)解除",
+    "chip1": "5大数据反噬",
+    "chip2": "7天免分数实验",
+    "step1Badge": "第 1 步 • 评估睡眠监测数据带来的反向紧绷度（1 = 松弛，5 = 痴迷）",
+    "step1Title": "睡眠手环或App评分是怎么无意中让你睡得反而更累的？",
+    "step1Sub": "回答和自检感受100%保留本地浏览器，摆脱数据打分。",
+    "inputLabel": "选填：我决定早起在看任何手机App之前先自查的1个身体体感信号（100%本地）：",
+    "ctaBtn": "生成我的去分数化睡眠信任方案",
+    "resultBadge": "第 2 步 • 你的身体体感优先睡眠信任协议",
+    "noteTitle": "我的清晨体感优先自查标准",
+    "meterLabel": "免评分睡眠松弛度",
+    "scriptTitle": "关于穿戴设备睡眠打分的科学客观真相",
+    "stepsTitle": "把睡眠从“考卷分数”变回自然修复的3个步调",
+    "stickyTitle": "今晚干脆拿稳稳的白噪音雨声替代盯着手表看睡眠统计好吗？",
+    "stickySub": "打开免费雨声与棕色白噪音播放器",
+    "stickyBtn": "助眠雨声 →"
   },
   "ja": {
-    "title": "睡眠トラッカー点数不安（オルソソムニア）リセット | DopaBrain",
-    "heroTitle": "睡眠トラッカー点数不安（オルソソムニア）リセット",
-    "heroLead": "朝の低い睡眠スコアに振り回される不安を手放し、7日間の体感重視リセットで安眠を取り戻します。",
-    "back": "← Wellness Lab"
+    "title": "スマートウォッチ睡眠スコア強迫（オルソソムニア）解除リセット | DopaBrain",
+    "heroTitle": "睡眠スコア強迫（オルソソムニア）緩和リセット",
+    "heroLead": "手首のスコアを気にしすぎて逆に眠れなくなる「オルソソムニア」に心当たりはありますか？5つのデータ疲れをローカル点検し、アプリより自分の体調を信じる7日間を作ります。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "今朝はスッキリ起きたはずなのに「睡眠スコア58点」を見た瞬間に一日が重く感じませんか？5つのスコア逆効果ループを点検し7日間の身体感覚優先リセットへ。",
+    "kicker": "睡眠の安心感 • ウェアラブル睡眠スコア強迫（オルソソムニア）対策",
+    "chip1": "5つのデータ罠",
+    "chip2": "7日スコア断食",
+    "step1Badge": "STEP 1 • 睡眠データによる逆ストレス度を評価（1 = 気楽、5 = 執着）",
+    "step1Title": "睡眠トラッカーが気づかないうちに睡眠を苦しくさせているパターンは何ですか？",
+    "step1Sub": "回答や朝の感覚チェック基準はブラウザ内のみに保存され外部送信されません。",
+    "inputLabel": "任意：アプリを開く前にまず自分の体で確かめる朝のサイン1つ（100% ローカル）：",
+    "ctaBtn": "スコアに振り回されない睡眠プランを作る",
+    "resultBadge": "STEP 2 • アプリの点数より身体を信じる睡眠信頼プロトコル",
+    "noteTitle": "アプリを見る前の体感チェック基準",
+    "meterLabel": "スコア解放・睡眠平穏度",
+    "scriptTitle": "市販トラッカーの睡眠スコアに関する科学的真実",
+    "stepsTitle": "「テスト採点」ではない自然な眠りを取り戻す3ステップ",
+    "stickyTitle": "今夜はデータ確認をやめて穏やかな雨音・ブラウンノイズで眠ってみませんか？",
+    "stickySub": "無料の雨音＆ブラウンノイズ・ミキサーを開く",
+    "stickyBtn": "雨音を聴く →"
   },
   "es": {
     "title": "Reset de Ansiedad por Puntuación de Sueño (Ortosomnia) | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Schlaftracker-Score-Angst (Orthosomnie) Reset | DopaBrain",
-    "heroTitle": "Schlaftracker-Score-Angst (Orthosomnie) Reset",
-    "heroLead": "Beende den Smartwatch-Schlafnoten-Stress mit einem 7-Tage-Körpergefühl-Reset.",
-    "back": "← Wellness Lab"
+    "title": "Schlaftracker-Perfektionismus (Orthosomnie) ruhig lösen | DopaBrain",
+    "heroTitle": "Schlaftracker-Zahlenangst (Orthosomnie) Reset",
+    "heroLead": "Wenn der Druck auf einen perfekten 90er-Score deinen echten Schlaf sabotiert: Analysiere 5 Daten-Fallen lokal und vertraue im 7-Tage-Experiment wieder deinem eigenen Gefühl.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Morgens eigentlich fit wach — bis die Uhr „Sleep Score: 58“ anzeigt und den Tag verdirbt? Prüfe 5 Tracker-Schleifen lokal für einen 7-Tage-Körpergefühl-Reset.",
+    "kicker": "SCHLAFVERTRAUEN • ORTHOSOMNIE-RESET",
+    "chip1": "5 Tracker-Schleifen",
+    "chip2": "7-Tage-Score-Pause",
+    "step1Badge": "SCHRITT 1 • DATEN-ANSPANNUNG PRÜFEN (1 = ENTSPANNT, 5 = FIXIERT)",
+    "step1Title": "Wie macht das Messen deinen Schlaf unbemerkt schwerer statt erholsamer?",
+    "step1Sub": "Alle Eingaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Ein echtes Körpergefühl-Signal am Morgen VOR dem Blick in die App (100 % lokal):",
+    "ctaBtn": "Meinen Orthosomnie-Reset bauen",
+    "resultBadge": "SCHRITT 2 • DEIN KÖRPER-ZUERST-SCHLAFPROTOKOLL",
+    "noteTitle": "Mein morgendlicher Körper-Check",
+    "meterLabel": "Datenfreie Schlafruhe",
+    "scriptTitle": "Evidenzbasierte Wahrheit über Schlaf-Scores am Handgelenk",
+    "stepsTitle": "3 Schritte zurück zu natürlichem, unbenotetem Schlafvertrauen",
+    "stickyTitle": "Heute Nacht App-Daten checken gegen sanften Regen & Brown Noise tauschen?",
+    "stickySub": "Kostenlosen Regen- & Brown-Noise-Mixer öffnen",
+    "stickyBtn": "Regenklang →"
   },
   "fr": {
-    "title": "Reset Anxiété Score de Sommeil (Orthosomnie) | DopaBrain",
-    "heroTitle": "Reset Anxiété Score de Sommeil (Orthosomnie)",
-    "heroLead": "Sortez du perfectionnisme des montres connectées avec un reset ressenti de 7 jours.",
-    "back": "← Wellness Lab"
+    "title": "Anxiété du Score de Sommeil (Orthosomnie) : Reset Doux | DopaBrain",
+    "heroTitle": "Reset Anxiété du Tracker de Sommeil (Orthosomnie)",
+    "heroLead": "À force de vouloir optimiser votre score nocturne, le sommeil devient une épreuve. Repérez 5 boucles de perfectionnisme chiffré en local et réapprenez à faire confiance à vos sensations.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Réveillé plutôt en forme… jusqu’à ce que votre montre affiche « Score 58 » et plombe votre matinée ? Déjouez 5 pièges en local grâce au défi 7 jours à l’écoute du corps.",
+    "kicker": "CONFIANCE SOMMEIL • RESET ORTHOSOMNIE",
+    "chip1": "5 boucles chiffrées",
+    "chip2": "Détox score 7 jours",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LA PRESSION DES DONNÉES (1 = DÉTENDU, 5 = OBSÉDÉ)",
+    "step1Title": "Comment le suivi chiffré finit-il par alourdir votre propre sommeil ?",
+    "step1Sub": "Vos ressentis restent 100 % locaux dans votre navigateur.",
+    "inputLabel": "Optionnel : Un ressenti corporel du matin à observer AVANT d’ouvrir toute application (100 % local) :",
+    "ctaBtn": "Créer mon reset anti-orthosomnie",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE DE CONFIANCE CORPORELLE",
+    "noteTitle": "Mon repère corporel du matin",
+    "meterLabel": "Sérénité sans capteur",
+    "scriptTitle": "Vérité scientifique sur les scores de sommeil grand public",
+    "stepsTitle": "3 pas pour retrouver confiance dans un sommeil sans note",
+    "stickyTitle": "Troquer les courbes ce soir contre un son doux de pluie ou bruit brun ?",
+    "stickySub": "Ouvrir notre Mixeur Pluie & Bruit Brun gratuit",
+    "stickyBtn": "Son de pluie →"
   },
   "ru": {
     "title": "Сброс тревоги из-за оценок трекера сна (ортосомния) | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "nocebo_morning_score",
     "en": "Morning Score Nocebo — Feeling okay until a low app score instantly makes you feel exhausted",
-    "ko": "아침 점수 노시보 — 멀쩡히 일어났다가 낮은 수면 점수를 보는 순간 갑자기 피곤해짐"
+    "ko": "아침 점수 노시보 — 멀쩡히 일어났다가 낮은 수면 점수를 보는 순간 갑자기 피곤해짐",
+    "zh": "清晨分数“反安慰剂效应”——刚起床觉得还好，扫见App超低分瞬间觉得四肢乏力",
+    "ja": "朝スコアのノシーボ効果——起きた時は平気だったのに低い数値を見た瞬間ぐったり疲れる",
+    "de": "Morgen-Score-Nocebo: eigentlich wach fühlen, bis ein niedriger App-Wert sofort Müdigkeit auslöst",
+    "fr": "Effet nocebo du matin : se sentir bien jusqu’à ce qu’un faible score donne aussitôt un coup de barre"
   },
   {
     "id": "rem_deep_obsession",
     "en": "Stage-Graph Worrying — Stressing over wrist-estimated \"Deep Sleep %\" or \"REM minutes\"",
-    "ko": "REM·깊은잠 그래프 집착 — 손목 추정치인 깊은 수면 분 수에 과도하게 불안해함"
+    "ko": "REM·깊은잠 그래프 집착 — 손목 추정치인 깊은 수면 분 수에 과도하게 불안해함",
+    "zh": "死盯腕表估算的“深睡分钟与REM占比”——盯着估算曲线焦虑整上午",
+    "ja": "REM・深い睡眠グラフへの執着——手首推定値に過ぎない分数の増減に一喜一憂する",
+    "de": "Grübeln über geschätzte Tiefschlaf-% oder REM-Minuten am Handgelenk",
+    "fr": "Obsession des courbes estimées de sommeil profond ou paradoxal au poignet"
   },
   {
     "id": "bedtime_performance",
     "en": "Trying Harder to Score 90 — Lying tense in bed trying to \"optimize\" tonight’s readiness score",
-    "ko": "90점 압박 — 내일 높은 점수를 받으려고 애쓰다 오히려 긴장해서 잠이 안 옴"
+    "ko": "90점 압박 — 내일 높은 점수를 받으려고 애쓰다 오히려 긴장해서 잠이 안 옴",
+    "zh": "为冲击90分躺着较劲——上床后心里暗暗背考分压力，反而越想优化越睡不着",
+    "ja": "「90点取るぞ」と力んで緊張——スコアを上げようとするほど交感神経が張って眠れない",
+    "de": "Leistungsdruck im Bett für eine 90+ Optimierung macht das Einschlafen erst recht zäh",
+    "fr": "Pression de performance au lit pour « scorer 90 » qui empêche justement de dormir"
   },
   {
     "id": "midnight_check_habit",
     "en": "Nighttime Watch Glances — Lighting up your wrist at 2 AM to see how much sleep you logged",
-    "ko": "새벽 워치 확인 — 새벽 2시에 시계 화면을 켜서 지금까지 잔 시간을 확인함"
+    "ko": "새벽 워치 확인 — 새벽 2시에 시계 화면을 켜서 지금까지 잔 시간을 확인함",
+    "zh": "凌晨两三点抬腕亮屏看表——想看“到现在为止我已经睡了几小时”反而刺醒大脑",
+    "ja": "深夜2時の画面チラ見——あと何時間寝ているか時計を光らせて脳を起こしてしまう",
+    "de": "Nachts um 2 Uhr auf die leuchtende Uhr schauen, wie viel Schlaf schon geloggt wurde",
+    "fr": "Allumer la montre à 2h du matin pour vérifier combien d’heures ont déjà été comptées"
   },
   {
     "id": "ignoring_actual_energy",
     "en": "Distrusting Your Own Body — Trusting an opaque algorithm over how clear you actually feel",
-    "ko": "내 몸 감각 불신 — 실제 내 컨디션보다 불투명한 앱 점수를 더 믿어 버림"
+    "ko": "내 몸 감각 불신 — 실제 내 컨디션보다 불투명한 앱 점수를 더 믿어 버림",
+    "zh": "用不透明算法推翻自己真实清醒体感——宁可相信算法打分也不信喝水见光后的状态",
+    "ja": "自分の体感への不信——水と朝の光で冴えた実感覚よりアルゴリズムの点数を信じてしまう",
+    "de": "Dem eigenen Körper misstrauen und einem Algorithmus mehr glauben als deiner wachen Energie",
+    "fr": "Se méfier de son propre ressenti et croire un algorithme plutôt que sa clarté réelle"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Active Orthosomnia — Try a 7-Day \"No-Score Morning\" or Take the Watch Off at Night",
-    "koT": "수면 점수 강박 높음 — 7일간 밤에 워치를 벗거나 아침 점수 확인을 쉬어 보세요",
-    "enD": "Sleep researchers (Baron et al., 2017) coined \"orthosomnia\" for perfectionistic pursuit of ideal wearable sleep scores—wrist devices cannot measure brainwaves (EEG) accurately, and placebo/nocebo studies show a fake low score measurably worsens daytime alertness.",
-    "koD": "수면의학 연구진(Baron et al., 2017)은 완벽한 수면 점수에 집착해 오히려 불면이 심해지는 현상을 \"오르소솜니아(Orthosomnia)\"라 명명했습니다. 손목 기기는 뇌파를 직접 재지 못하며, 낮은 점수를 보는 것 자체가 낮 피로를 키우는 노시보 효과를 일으킵니다.",
-    "enS": "\"My watch guesses sleep from wrist motion; my actual morning clarity after sunlight and water is a far better measure of recovery.\"",
-    "koS": "\"워치는 손목 움직임으로 수면을 추정할 뿐이다. 물 한 잔과 햇빛을 쬔 뒤 내 몸이 느끼는 개운함이 훨씬 정확한 지표다.\"",
-    "enL": [
-      "Try a 7-night experiment: charge your watch on your desk overnight (or turn off morning readiness push alerts).",
-      "Check how your body actually feels 30 minutes after waking (water + daylight) BEFORE ever glancing at an app.",
-      "If you keep tracking, look only at 14-day bedtime consistency trends—never single-night REM/Deep percentages."
-    ],
-    "koL": [
-      "7일만 밤에 워치를 책상 위에서 충전하거나 아침 수면 점수 푸시 알림을 꺼 두세요.",
-      "기상 후 30분(물 한 잔 + 햇빛) 뒤에 내 몸의 실제 컨디션을 먼저 느껴 보세요.",
-      "측정을 유지하더라도 하루치 REM/깊은잠 % 대신 2주 단위 취침 시각 일관성만 가볍게 참고하세요."
-    ]
+    "en": {
+      "T": "Active Orthosomnia — Try a 7-Day \"No-Score Morning\" or Take the Watch Off at Night",
+      "D": "Sleep researchers (Baron et al., 2017) coined \"orthosomnia\" for perfectionistic pursuit of ideal wearable sleep scores—wrist devices cannot measure brainwaves (EEG) accurately, and placebo/nocebo studies show a fake low score measurably worsens daytime alertness.",
+      "S": "\"My watch guesses sleep from wrist motion; my actual morning clarity after sunlight and water is a far better measure of recovery.\"",
+      "L": [
+        "Try a 7-night experiment: charge your watch on your desk overnight (or turn off morning readiness push alerts).",
+        "Check how your body actually feels 30 minutes after waking (water + daylight) BEFORE ever glancing at an app.",
+        "If you keep tracking, look only at 14-day bedtime consistency trends—never single-night REM/Deep percentages."
+      ]
+    },
+    "ko": {
+      "T": "수면 점수 강박 높음 — 7일간 밤에 워치를 벗거나 아침 점수 확인을 쉬어 보세요",
+      "D": "수면의학 연구진(Baron et al., 2017)은 완벽한 수면 점수에 집착해 오히려 불면이 심해지는 현상을 \"오르소솜니아(Orthosomnia)\"라 명명했습니다. 손목 기기는 뇌파를 직접 재지 못하며, 낮은 점수를 보는 것 자체가 낮 피로를 키우는 노시보 효과를 일으킵니다.",
+      "S": "\"워치는 손목 움직임으로 수면을 추정할 뿐이다. 물 한 잔과 햇빛을 쬔 뒤 내 몸이 느끼는 개운함이 훨씬 정확한 지표다.\"",
+      "L": [
+        "7일만 밤에 워치를 책상 위에서 충전하거나 아침 수면 점수 푸시 알림을 꺼 두세요.",
+        "기상 후 30분(물 한 잔 + 햇빛) 뒤에 내 몸의 실제 컨디션을 먼저 느껴 보세요.",
+        "측정을 유지하더라도 하루치 REM/깊은잠 % 대신 2주 단위 취침 시각 일관성만 가볍게 참고하세요."
+      ]
+    },
+    "zh": {
+      "T": "明显完美睡眠强迫症(Orthosomnia)——尝试7晚不戴表或关闭早间评分推送",
+      "D": "睡眠学界(Baron et al., 2017)专门命名了“Orthosomnia”(完美睡眠强迫症)：消费级手环无法精确测脑电波(EEG)，而安慰剂/反安慰剂对照实验已证实“虚假低分”真的会拉垮白天的清醒警觉度。",
+      "S": "“手表只是靠手腕晃动猜睡眠阶段；喝完水见完阳光半小时后我真实的清醒体感，才是最诚实的恢复仪表盘。”",
+      "L": [
+        "试跑7晚无负担实验：睡前把手环放在客厅桌充电（或彻底关掉早间睡眠打分推送）",
+        "每天起床先喝温水、见自然光30分钟，认真感受自己真实状态【之后】再去碰手机",
+        "若实在保留佩戴，只看14天“入睡作息规律度”大趋势，彻底不看单晚深睡/REM百分比"
+      ]
+    },
+    "ja": {
+      "T": "オルソソムニア進行中——7日間の「スコアを見ない朝」または就寝時の外し実験を",
+      "D": "睡眠研究者(Baronら, 2017)はウェアラブルの理想スコアを追い求めて不眠になる現象を「オルソソムニア」と名付けました。手首の測定は脳波(EEG)ではなく推定であり、偽の低スコアを見せただけで日中の集中力が下がることが実験で確認されています。",
+      "S": "「時計は手首の動きから推測しているだけ。水と朝日を浴びた後の実際の体の軽さこそが最も正確な回復の物差し。」",
+      "L": [
+        "7晩だけ時計を寝室外の机で充電してみる（または朝のスコア通知をオフにする）",
+        "朝起きてアプリを開く【前に】、水を飲み朝の光を浴びて30分後の実感覚をまず確かめる",
+        "計測を続ける場合も単日の深い睡眠％ではなく「14日間の就寝リズム安定性」だけを見る"
+      ]
+    },
+    "de": {
+      "T": "Aktive Orthosomnie — 7-Tage-„Kein-Score-am-Morgen“-Test oder Uhr nachts ablegen",
+      "D": "Schlafforscher (Baron et al., 2017) nannten die Fixierung auf perfekte Tracker-Werte „Orthosomnie“. Handgelenks-Sensoren messen kein EEG — und Nocebo-Studien zeigen, dass ein künstlich niedriger Score tagsüber messbar müder macht.",
+      "S": "„Meine Uhr rät aus Handgelenksbewegungen; mein waches Gefühl 30 Minuten nach Wasser und Tageslicht ist der deutlich ehrlichere Maßstab.“",
+      "L": [
+        "7 Nächte testen: Uhr über Nacht auf dem Schreibtisch laden (oder Morgen-Score-Push abschalten)",
+        "30 Min. nach dem Aufstehen mit Wasser & Licht erst deinen echten Zustand spüren, BEVOR du eine App öffnest",
+        "Wenn du trackst, nur noch auf 14-Tage-Bettzeit-Konstanz achten statt auf einzelne REM/Tief-Werte"
+      ]
+    },
+    "fr": {
+      "T": "Orthosomnie active — Tentez 7 matins sans score ou posez la montre la nuit",
+      "D": "Les chercheurs (Baron et al., 2017) ont nommé « orthosomnie » la quête anxieuse d’un score parfait : une montre ne mesure pas l’EEG et un faux score bas dégrade réellement la vigilance diurne par effet nocebo.",
+      "S": "« Ma montre devine à partir du poignet ; ma vraie clarté 30 minutes après eau et lumière du jour mesure bien mieux ma récupération. »",
+      "L": [
+        "Tester 7 nuits avec la montre en charge sur le bureau (ou couper l’alerte score du matin)",
+        "Observer votre état réel 30 min après réveil (eau + jour) AVANT tout regard vers une application",
+        "Si vous gardez le suivi, ne regarder que la régularité sur 14 jours, jamais les % d’une seule nuit"
+      ]
+    }
   },
   "mid": {
-    "enT": "Mild Score Sensitivity — Mute Morning Score Alerts & Look Weekly Instead of Daily",
-    "koT": "가벼운 점수 민감성 — 매일 아침 확인 대신 주 1회 추세만 가볍게 보세요",
-    "enD": "Checking weekly trends removes daily nocebo dips while keeping useful bedtime awareness.",
-    "koD": "매일 점수 대신 주간 리듬만 봐도 아침 기분이 훨씬 가벼워집니다.",
-    "enS": "\"My body decides how rested I feel—not a morning badge.\"",
-    "koS": "\"오늘의 컨디션은 앱 점수가 아니라 내 몸이 결정한다.\"",
-    "enL": [
-      "Disable \"Sleep Score Ready\" morning push notifications.",
-      "Put watch in Theater/Sleep Mode so screen stays dark at night.",
-      "Focus on enjoyable wind-down rather than hitting a numeric target."
-    ],
-    "koL": [
-      "아침 \"수면 점수 도착\" 푸시 알림을 끄세요.",
-      "밤중 화면이 켜지지 않도록 수면/극장 모드를 켜 두세요.",
-      "숫자 목표 대신 편안한 취침 의식 자체에 집중하세요."
-    ]
+    "en": {
+      "T": "Mild Score Sensitivity — Mute Morning Score Alerts & Look Weekly Instead of Daily",
+      "D": "Checking weekly trends removes daily nocebo dips while keeping useful bedtime awareness.",
+      "S": "\"My body decides how rested I feel—not a morning badge.\"",
+      "L": [
+        "Disable \"Sleep Score Ready\" morning push notifications.",
+        "Put watch in Theater/Sleep Mode so screen stays dark at night.",
+        "Focus on enjoyable wind-down rather than hitting a numeric target."
+      ]
+    },
+    "ko": {
+      "T": "가벼운 점수 민감성 — 매일 아침 확인 대신 주 1회 추세만 가볍게 보세요",
+      "D": "매일 점수 대신 주간 리듬만 봐도 아침 기분이 훨씬 가벼워집니다.",
+      "S": "\"오늘의 컨디션은 앱 점수가 아니라 내 몸이 결정한다.\"",
+      "L": [
+        "아침 \"수면 점수 도착\" 푸시 알림을 끄세요.",
+        "밤중 화면이 켜지지 않도록 수면/극장 모드를 켜 두세요.",
+        "숫자 목표 대신 편안한 취침 의식 자체에 집중하세요."
+      ]
+    },
+    "zh": {
+      "T": "轻度分数敏感——关闭早安成绩单提醒，改每周看一次而非每天盯盘",
+      "D": "按周复盘大趋势就能立刻消灭每日波动引起的心理暗示落差，同时留住作息规律参考。",
+      "S": "“我的身体比晨间手机弹窗更懂我昨晚睡得香不香。”",
+      "L": [
+        "关闭“睡眠评分已生成”早间推送红点",
+        "夜间开启手表影院/睡眠勿扰黑屏模式防半夜亮腕惊醒",
+        "睡前专注舒服惬意的放松仪式，而不是冲刺数字KPI"
+      ]
+    },
+    "ja": {
+      "T": "軽度のスコア敏感——朝の通知を消し、毎日ではなく週1回だけ確認へ",
+      "D": "週単位の傾向だけを見ることで、1日の上下によるノシーボ落ち込みをきれいに防げます。",
+      "S": "「どれだけ休めたかを決めるのは朝のバッジではなく自分の身体。」",
+      "L": [
+        "「睡眠スコアが出ました」の朝プッシュ通知をオフにする",
+        "夜はウォッチをシアター／おやすみモードにして画面が光らないようにする",
+        "数値目標ではなく心地よい入眠前のリラックスに意識を向ける"
+      ]
+    },
+    "de": {
+      "T": "Leichte Score-Sensibilität — Morgen-Push stumm & nur wöchentlich prüfen",
+      "D": "Wochentrends anzusehen verhindert tägliche Nocebo-Dämpfer und erhält nützliche Bettzeit-Infos.",
+      "S": "„Mein Körper entscheidet, wie erholt ich bin — kein Morgen-Badge.“",
+      "L": [
+        "„Schlafscore bereit“-Morgenbenachrichtigungen abschalten",
+        "Uhr nachts in den Theater-/Schlafmodus schalten, damit nichts leuchtet",
+        "Fokus auf angenehmes Runterfahren statt auf Zahlenziele legen"
+      ]
+    },
+    "fr": {
+      "T": "Sensibilité légère aux chiffres — Coupez les alertes matin & consultez 1 fois/semaine",
+      "D": "Suivre la tendance hebdomadaire efface les coups au moral quotidiens.",
+      "S": "« C’est mon corps qui sait s’il est reposé, pas une notification matinale. »",
+      "L": [
+        "Désactiver les notifications matin « Score de sommeil prêt »",
+        "Mettre la montre en mode Cinéma/Sommeil la nuit pour éviter tout écran lumineux",
+        "Privilégier une détente plaisante le soir plutôt qu’une note chiffrée"
+      ]
+    }
   },
   "high": {
-    "enT": "Healthy Body-First Sleep Trust — Zero Data Pressure",
-    "koT": "건강한 체감 중심 수면 신뢰 — 숫자 압박 제로",
-    "enD": "You treat wearable metrics as loose curiosity rather than a daily grade.",
-    "koD": "수면 데이터를 성적표가 아닌 가벼운 참고치로 건강하게 다루고 있습니다.",
-    "enS": "\"Sleep is a gentle biological rhythm, never a graded exam.\"",
-    "koS": "\"수면은 채점받는 시험이 아니라 자연스러운 생체 리듬이다.\"",
-    "enL": [
-      "Keep mornings grounded in light and hydration.",
-      "Take periodic tracker-free weekends.",
-      "Trust steady habits over nightly graphs."
-    ],
-    "koL": [
-      "아침은 햇빛과 물 한 잔으로 가볍게 시작하세요.",
-      "가끔 주말엔 워치 없이 자유롭게 쉬어 보세요.",
-      "하루치 그래프보다 꾸준한 생활 리듬을 믿으세요."
-    ]
+    "en": {
+      "T": "Healthy Body-First Sleep Trust — Zero Data Pressure",
+      "D": "You treat wearable metrics as loose curiosity rather than a daily grade.",
+      "S": "\"Sleep is a gentle biological rhythm, never a graded exam.\"",
+      "L": [
+        "Keep mornings grounded in light and hydration.",
+        "Take periodic tracker-free weekends.",
+        "Trust steady habits over nightly graphs."
+      ]
+    },
+    "ko": {
+      "T": "건강한 체감 중심 수면 신뢰 — 숫자 압박 제로",
+      "D": "수면 데이터를 성적표가 아닌 가벼운 참고치로 건강하게 다루고 있습니다.",
+      "S": "\"수면은 채점받는 시험이 아니라 자연스러운 생체 리듬이다.\"",
+      "L": [
+        "아침은 햇빛과 물 한 잔으로 가볍게 시작하세요.",
+        "가끔 주말엔 워치 없이 자유롭게 쉬어 보세요.",
+        "하루치 그래프보다 꾸준한 생활 리듬을 믿으세요."
+      ]
+    },
+    "zh": {
+      "T": "健康的体感优先信任度——零数据压力好心态",
+      "D": "你非常成熟地把可穿戴数据当成茶余饭后参考，绝不会拿它给自己的每天表现判死刑。",
+      "S": "“睡眠是温柔的生理韵律，绝不是每晚必须及格的应试考场。”",
+      "L": [
+        "继续把清晨交给自然光、喝水和身体清醒感受",
+        "每隔几周顺手来一个完全不带任何穿戴设备的放松周末",
+        "永远把相信长期规律作息摆在任何夜间曲线图之前"
+      ]
+    },
+    "ja": {
+      "T": "健やかな体感ベースの睡眠信頼——データストレスゼロ",
+      "D": "トラッカーの数字を毎日の成績表ではなく、気楽な参考程度に扱えている理想的な状態です。",
+      "S": "「睡眠はやさしい生体リズムであって、毎晩受ける採点テストではない。」",
+      "L": [
+        "朝は引き続き自然光と水分補給を基本にする",
+        "ときどき時計を外して眠る「トラッカーお休み週末」を楽しむ",
+        "夜のグラフよりも安定した生活習慣を信じる姿勢を保つ"
+      ]
+    },
+    "de": {
+      "T": "Gesundes Körpervertrauen — null Zahlendruck beim Schlafen",
+      "D": "Du nutzt Tracker-Werte höchstens als lockere Neugier statt als tägliches Urteil.",
+      "S": "„Schlaf ist ein sanfter biologischer Rhythmus, niemals eine benotete Prüfung.“",
+      "L": [
+        "Morgens weiter mit Licht und Wasser geerdet starten",
+        "Hin und wieder ein komplett trackerfreies Wochenende einlegen",
+        "Konstanten Gewohnheiten mehr trauen als nächtlichen Kurven"
+      ]
+    },
+    "fr": {
+      "T": "Saine confiance corporelle — zéro pression du score",
+      "D": "Vous considérez ces mesures comme une simple curiosité sans les transformer en bulletin de notes.",
+      "S": "« Le sommeil est un rythme biologique doux, jamais un examen noté. »",
+      "L": [
+        "Continuer vos matins ancrés dans la lumière et l’hydratation",
+        "Prendre de temps en temps un week-end sans capteur",
+        "Garder plus confiance dans vos habitudes stables que dans les courbes"
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_orthosomnia_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "sleep-tracker-orthosomnia-calm-reset",
-        filename: 'dopabrain-sleep-tracker-orthosomnia-calm-reset-card.png',
-        badge: "SLEEP CALM • WEARABLE SLEEP-SCORE ANXIETY (ORTHOSOMNIA) RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-sleep-tracker-orthosomnia-calm-reset-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#6366f1",
         accent2: "#14b8a6"
       });

@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "치과·병원 진료 불안 진정 & 중단 신호 준비 키트 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "看牙与就医焦虑安抚及控制感工具包 | DopaBrain",
-    "heroTitle": "看牙与就医焦虑安抚及控制感工具包",
-    "heroLead": "本地准备举手暂停暗号和医生沟通脚本，缓解候诊室与牙椅紧张。",
-    "back": "← Wellness Lab"
+    "title": "看牙医与就医恐惧缓解 & “左手举手叫停”控制权卡片 | DopaBrain",
+    "heroTitle": "看牙医与就医恐惧缓解 & 举手控制权卡片",
+    "heroLead": "躺上治疗椅张不开嘴特别没安全感？心理研究发现恐惧来源是“失去暂停控制权”。在本地备好提前给医生看的“举左手就停”2句沟通脚本，安心完成预防检查。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "每次一进牙科诊所或医院候诊室就心慌腿软，结果把洗牙体检一拖再拖？本地检查5大看诊焦虑触发点，备好瞬间重掌控制权的“2句举手暂停协议”。",
+    "kicker": "就医舒压 • 牙科与医院看诊焦虑控制权卡",
+    "chip1": "5大看诊恐惧",
+    "chip2": "举手叫停脚本",
+    "step1Badge": "第 1 步 • 评估看牙或就医时令你心跳加速的触发点（1 = 平静，5 = 极恐惧）",
+    "step1Title": "在牙科或医院就诊全过程里，哪个环节最拉紧你的神经？",
+    "step1Sub": "全部评估与个人就诊舒适请求100%保留本地浏览器，隐私绝不泄露。",
+    "inputLabel": "选填：我准备签到来见医生前先开口说清楚的1个小要求（100%本地）：",
+    "ctaBtn": "生成我的看诊稳心与控制权沟通卡",
+    "resultBadge": "第 2 步 • 你的看诊安全感与手势沟通协议",
+    "noteTitle": "看诊前先跟医生对齐的舒适小要求",
+    "meterLabel": "就诊现场从容掌控度",
+    "scriptTitle": "坐上椅子前温和又清晰的 2 句“举手暂停约定”脚本",
+    "stepsTitle": "在治疗椅上瞬间让身体松弛不僵硬的3个科学动作",
+    "stickyTitle": "想测一测自己的神经系统面对“未知预感担忧”时的反应模式吗？",
+    "stickySub": "体验免费焦虑倾向测试",
+    "stickyBtn": "焦虑测试 →"
   },
   "ja": {
-    "title": "歯医者・病院の診察不安ケア＆合図スクリプト | DopaBrain",
-    "heroTitle": "歯医者・病院の診察不安ケア＆合図スクリプト",
-    "heroLead": "左手の休止合図やステップ説明リクエストを事前準備し、診察室の緊張を和らげます。",
-    "back": "← Wellness Lab"
+    "title": "歯医者・病院の診察不安緩和＆「左手ストップ合図」カード | DopaBrain",
+    "heroTitle": "歯科・病院の不安緩和＆左手ストップ合図キット",
+    "heroLead": "治療台の上で口を開けて動かなくなる怖さの正体は「自分の意思で止められない感覚」です。5つの緊張要因をローカル点検し、先生に事前伝える2行カードを用意します。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "歯科治療や病院の待合室を思うと心臓がドキドキして受診を先延ばしにしていませんか？5つの診察不安を点検し、すぐ主導権を取り戻せる「左手ポーズ合図」の2行を準備します。",
+    "kicker": "受診の安心 • 歯科・病院不安コントロールキット",
+    "chip1": "5つの受診不安",
+    "chip2": "左手合図スクリプト",
+    "step1Badge": "STEP 1 • 診察・治療時の不安トリガーを評価（1 = 平気、5 = 強い恐怖）",
+    "step1Title": "歯医者や病院の受診で、いちばん体が強ばってしまうのはどの瞬間ですか？",
+    "step1Sub": "回答や医師への一言メモはブラウザ内にのみ保存され外部へ送信されません。",
+    "inputLabel": "任意：診察が始まる前にスタッフ・医師へそっと伝える1つの希望（100% ローカル）：",
+    "ctaBtn": "診察室の安心・コントロールカードを作る",
+    "resultBadge": "STEP 2 • 主導権を取り戻す歯科・病院安心プロトコル",
+    "noteTitle": "受付・診察前に伝える安心リクエスト",
+    "meterLabel": "受診時の落ち着き準備度",
+    "scriptTitle": "治療前に気軽に伝えられる2行の左手ポーズ依頼文",
+    "stepsTitle": "診察台に座ったまま心拍と肩の力を抜く3つの方法",
+    "stickyTitle": "予期不安に神経がどう反応しやすいか無料診断で確認してみませんか？",
+    "stickySub": "無料の不安タイプ診断を試す",
+    "stickyBtn": "不安診断 →"
   },
   "es": {
     "title": "Kit de Calma y Control para Citas Dentales y Médicas | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Zahnarzt- & Arzttermin Ruhe- & Kontroll-Kit | DopaBrain",
-    "heroTitle": "Zahnarzt- & Arzttermin Ruhe- & Kontroll-Kit",
-    "heroLead": "Bereite ein klares Handzeichen-Skript und Atemanker für entspannte Termine vor.",
-    "back": "← Wellness Lab"
+    "title": "Zahnarzt- & Arzttermin ohne Panik: Handzeichen-Kit | DopaBrain",
+    "heroTitle": "Zahnarzt- & Arzttermin Ruhe- & Handzeichen-Kit",
+    "heroLead": "Auf dem Behandlungsstuhl ausgeliefert fühlen? Forschung zeigt: Die größte Angst entsteht durch gefühlten Kontrollverlust. Kläre vorab in 2 Sätzen dein Linke-Hand-Stopp-Signal.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Zahnreinigung oder Arztbesuch immer wieder aufgeschoben, weil im Wartezimmer das Herz rast? Prüfe 5 Praxis-Ängste lokal & vereinbare dein klares Handzeichen-Skript.",
+    "kicker": "PRAXIS-RUHE • ZAHNARZT- & ARZT-KONTROLL-KIT",
+    "chip1": "5 Praxis-Trigger",
+    "chip2": "Handzeichen-Skript",
+    "step1Badge": "SCHRITT 1 • TERMIN-ANGST PRÜFEN (1 = RUHIG, 5 = STARKE ANGST)",
+    "step1Title": "Was treibt beim Zahnarzt- oder Arztbesuch deinen Puls am stärksten hoch?",
+    "step1Sub": "Alle Eingaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Eine ruhige Bitte für die Anmeldung oder Ärztin vor dem Start (100 % lokal):",
+    "ctaBtn": "Meine Praxis-Ruhekarte bauen",
+    "resultBadge": "SCHRITT 2 • DEIN PRAXIS-KONTROLL- & RUHEPROTOKOLL",
+    "noteTitle": "Meine klare Bitte vor Behandlungsbeginn",
+    "meterLabel": "Behandlungs-Gelassenheit",
+    "scriptTitle": "Klares 2-Zeilen-Handzeichen-Skript fürs Team",
+    "stepsTitle": "3 wissenschaftlich bewährte Erdungen direkt auf dem Stuhl",
+    "stickyTitle": "Willst du verstehen, wie dein Nervensystem auf Erwartungsangst reagiert?",
+    "stickySub": "Kostenlosen Angsttyp-Test machen",
+    "stickyBtn": "Angsttyp-Test →"
   },
   "fr": {
-    "title": "Kit Calme & Contrôle Rendez-vous Dentiste / Médecin | DopaBrain",
-    "heroTitle": "Kit Calme & Contrôle Rendez-vous Dentiste / Médecin",
-    "heroLead": "Préparez un signal main de pause et des repères sensoriels pour apaiser la consultation.",
-    "back": "← Wellness Lab"
+    "title": "Apaiser l’Anxiété Dentiste & Médecin : Kit Signal de Pause | DopaBrain",
+    "heroTitle": "Kit Calme Dentiste & Rendez-vous Médical",
+    "heroLead": "La peur sur le fauteuil vient surtout du sentiment de perte de contrôle. Repérez 5 déclencheurs en local et convenez en 2 phrases d’un signal simple de main gauche.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Vous repoussez détartrage ou bilan médical à cause du cœur qui s’emballe en salle d’attente ? Auditez 5 freins en local et préparez votre script de signal de pause.",
+    "kicker": "CALME SOINS • KIT DENTISTE & MÉDECIN",
+    "chip1": "5 déclencheurs soins",
+    "chip2": "Script main gauche",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LES PEURS DE CONSULTATION (1 = CALME, 5 = FORTE PEUR)",
+    "step1Title": "Quel moment du rendez-vous médical ou dentaire tend le plus votre corps ?",
+    "step1Sub": "Vos notes restent 100 % privées et locales dans votre navigateur.",
+    "inputLabel": "Optionnel : Une demande simple à glisser au praticien dès l’accueil (100 % local) :",
+    "ctaBtn": "Créer ma fiche calme & contrôle",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE DE MAÎTRISE EN CABINET",
+    "noteTitle": "Ma demande de confort à l’accueil",
+    "meterLabel": "Sérénité en consultation",
+    "scriptTitle": "Script en 2 phrases pour convenir du signal de pause",
+    "stepsTitle": "3 gestes prouvés pour rester ancré sur le fauteuil",
+    "stickyTitle": "Explorer comment votre système nerveux réagit à l’anticipation ?",
+    "stickySub": "Faire le test gratuit Type d’Anxiété",
+    "stickyBtn": "Test Anxiété →"
   },
   "ru": {
     "title": "Набор спокойствия перед визитом к стоматологу и врачу | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "loss_of_control",
     "en": "Feeling Trapped in the Chair — Fear of not being able to speak or pause during procedures",
-    "ko": "통제감 상실 공포 — 의자에 누워 말을 못 하거나 멈출 수 없을 것 같은 두려움"
+    "ko": "통제감 상실 공포 — 의자에 누워 말을 못 하거나 멈출 수 없을 것 같은 두려움",
+    "zh": "椅子上动弹不得的失控恐慌——害怕嘴巴被占用时无法说话或叫停操作",
+    "ja": "治療台の無力感——口を開けて動けず「止めて」と言えなくなることへの恐怖",
+    "de": "Kontrollverlust im Stuhl: Angst, während der Behandlung nicht sprechen oder stoppen zu können",
+    "fr": "Perte de contrôle sur le fauteuil : craindre de ne plus pouvoir parler ni stopper"
   },
   {
     "id": "sensory_sounds",
     "en": "Drill Sounds & Bright Lights — Sensory overload from clinic smells, lights, or instruments",
-    "ko": "소리·조명 과자극 — 치과 기계음·밝은 조명·소독약 냄새에 몸이 굳음"
+    "ko": "소리·조명 과자극 — 치과 기계음·밝은 조명·소독약 냄새에 몸이 굳음",
+    "zh": "高速涡轮牙钻刺耳声、强刺眼顶灯与消毒水味导致的感官过载紧绷",
+    "ja": "機械音・眩しいライト・薬品の匂いによる感覚過負荷で体が強ばる",
+    "de": "Bohrer-Geräusche, grelle Lampe & Praxisgeruch lösen sensorische Überlastung aus",
+    "fr": "Surcharge sensorielle due aux bruits d’instruments, lumière vive et odeurs cliniques"
   },
   {
     "id": "judgment_shame",
     "en": "Fear of Being Scolded — Worrying the dentist/doctor will judge me for waiting so long",
-    "ko": "혼날까 봐 두려움 — 오래 미뤘다고 의료진에게 타박받을 것 같은 위축감"
+    "ko": "혼날까 봐 두려움 — 오래 미뤘다고 의료진에게 타박받을 것 같은 위축감",
+    "zh": "怕被医护训斥羞愧心理——担心医生数落自己这么久才来检查没照顾好身体",
+    "ja": "「なぜもっと早く来なかった」と医師に叱られるのではという恥ずかしさ・萎縮",
+    "de": "Angst vor Tadel: Sorge, wegen langem Aufschieben gerügt zu werden",
+    "fr": "Peur du reproche : redouter d’être sermonné d’avoir autant attendu avant de consulter"
   },
   {
     "id": "waiting_room_spike",
     "en": "Waiting-Room Anticipation — Heart pounding and worst-case imagining before my name is called",
-    "ko": "대기실 예기 불안 — 이름 불리기 전부터 최악의 상상을 하며 심장이 뜀"
+    "ko": "대기실 예기 불안 — 이름 불리기 전부터 최악의 상상을 하며 심장이 뜀",
+    "zh": "候诊区干坐越想越慌——还没喊到自己名字就已经脑补出最坏疼痛场景",
+    "ja": "待合室での予期不安——名前を呼ばれる前から最悪の痛みを想像して動悸がする",
+    "de": "Wartezimmer-Herzrasen und Katastrophen-Kopfkino schon vor dem Aufruf",
+    "fr": "Montée d’adrénaline en salle d’attente à imaginer le pire avant d’être appelé"
   },
   {
     "id": "pain_catastrophize",
     "en": "Surprise-Pain Fear — Tensing every muscle waiting for sudden sharp discomfort",
-    "ko": "갑작스런 통증 경계 — 언제 아플지 몰라 온몸에 힘을 주고 숨을 참음"
+    "ko": "갑작스런 통증 경계 — 언제 아플지 몰라 온몸에 힘을 주고 숨을 참음",
+    "zh": "防备突发尖锐疼痛——浑身肌肉死绷并屏住呼吸等待不知何时刺来的一下痛感",
+    "ja": "突然の痛みへの警戒——いつ痛むか分からず全身に力を入れて呼吸を止めてしまう",
+    "de": "Schmerz-Erwartungsstarre: jeden Muskel anspannen und auf den plötzlichen Stich warten",
+    "fr": "Anticipation douloureuse : crisper tout le corps en bloquant le souffle dans l’attente d’un pic"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Clinic Anxiety — Pre-Agree a Left-Hand Pause Signal + Bring Earbuds & Sunglass Tint",
-    "koT": "진료 불안 높음 — 왼손 중단 신호 사전 합의 + 이어폰·단계별 설명 요청이 핵심입니다",
-    "enD": "Clinical dental-anxiety studies show the #1 fear reducer is perceived control: agreeing on a simple \"raise left hand = immediate pause\" cue and asking for \"tell-show-do\" narration drops chair distress dramatically.",
-    "koD": "치과 불안 임상 연구에서 긴장을 가장 크게 낮추는 요소는 \"통제감\"입니다. 시작 전 \"왼손을 들면 바로 잠깐 멈춰 주세요\"와 \"다음 단계를 미리 말씀해 주세요\"만 합의해도 공포가 절반 이하로 줄어듭니다.",
-    "enS": "\"Hi, I get pretty nervous at appointments—would you mind briefly telling me each step before you do it, and pausing for a breath if I raise my left hand?\"",
-    "koS": "\"안녕하세요, 제가 진료를 많이 긴장하는 편이라 다음 단계를 짧게 먼저 알려 주시고, 제가 왼손을 들면 잠깐 숨 돌리게 멈춰 주실 수 있을까요?\"",
-    "enL": [
-      "Agree on the Left-Hand Pause Signal BEFORE reclining so your nervous system knows you have brakes.",
-      "Bring earbuds/podcast or calming audio (ask if one earbud is okay) and request sunglasses against bright overhead lamps.",
-      "In the chair, unclench your toes and drop your shoulders on every slow nasal exhale."
-    ],
-    "koL": [
-      "의자가 젖혀지기 전에 \"왼손 들기 = 즉시 잠깐 멈춤\" 신호를 미리 합의해 브레이크를 확보하세요.",
-      "가능하면 한쪽 이어폰으로 잔잔한 오디오를 듣고, 눈부신 조명이 부담되면 선글라스·눈가림을 요청하세요.",
-      "진료 중에는 발가락 힘을 풀고 코로 천천히 내쉴 때마다 어깨를 툭 떨어뜨리세요."
-    ]
+    "en": {
+      "T": "High Clinic Anxiety — Pre-Agree a Left-Hand Pause Signal + Bring Earbuds & Sunglass Tint",
+      "D": "Clinical dental-anxiety studies show the #1 fear reducer is perceived control: agreeing on a simple \"raise left hand = immediate pause\" cue and asking for \"tell-show-do\" narration drops chair distress dramatically.",
+      "S": "\"Hi, I get pretty nervous at appointments—would you mind briefly telling me each step before you do it, and pausing for a breath if I raise my left hand?\"",
+      "L": [
+        "Agree on the Left-Hand Pause Signal BEFORE reclining so your nervous system knows you have brakes.",
+        "Bring earbuds/podcast or calming audio (ask if one earbud is okay) and request sunglasses against bright overhead lamps.",
+        "In the chair, unclench your toes and drop your shoulders on every slow nasal exhale."
+      ]
+    },
+    "ko": {
+      "T": "진료 불안 높음 — 왼손 중단 신호 사전 합의 + 이어폰·단계별 설명 요청이 핵심입니다",
+      "D": "치과 불안 임상 연구에서 긴장을 가장 크게 낮추는 요소는 \"통제감\"입니다. 시작 전 \"왼손을 들면 바로 잠깐 멈춰 주세요\"와 \"다음 단계를 미리 말씀해 주세요\"만 합의해도 공포가 절반 이하로 줄어듭니다.",
+      "S": "\"안녕하세요, 제가 진료를 많이 긴장하는 편이라 다음 단계를 짧게 먼저 알려 주시고, 제가 왼손을 들면 잠깐 숨 돌리게 멈춰 주실 수 있을까요?\"",
+      "L": [
+        "의자가 젖혀지기 전에 \"왼손 들기 = 즉시 잠깐 멈춤\" 신호를 미리 합의해 브레이크를 확보하세요.",
+        "가능하면 한쪽 이어폰으로 잔잔한 오디오를 듣고, 눈부신 조명이 부담되면 선글라스·눈가림을 요청하세요.",
+        "진료 중에는 발가락 힘을 풀고 코로 천천히 내쉴 때마다 어깨를 툭 떨어뜨리세요."
+      ]
+    },
+    "zh": {
+      "T": "高度看诊恐惧——躺下前先约“举左手暂停信号” + 带耳机和遮光墨镜",
+      "D": "临床牙科焦虑研究一再确认：降低恐怖感的头号因子是“主观掌控感”！提前商量好“只要举左手就立刻停顿休息”、并请医生顺便做一两句“Tell-Show-Do 预告讲解”，椅上痛苦焦躁会断崖下跌。",
+      "S": "“您好，我平时看诊比较紧张——能不能每一步操作前先跟我轻声说一句，而且如果我举起左手，您就暂停几秒让我喘口气好吗？”",
+      "L": [
+        "在椅子还没放平放倒【之前】就亲口定好“举左手暂停暗号”，让神经系统知道车上有刹车",
+        "问清能不能戴一只耳机听舒缓播客或白噪音，并请护目镜/带墨镜挡住刺眼手术灯",
+        "坐上椅子后每一下鼻子慢呼气时，故意彻底松开十根脚趾和垮下双肩"
+      ]
+    },
+    "ja": {
+      "T": "受診恐怖が強め——倒す前に「左手ストップ合図」を合意＋片耳イヤホン＆色付きメガネ",
+      "D": "歯科不安研究で最大の恐怖緩和因子と証明されているのは「自分で制御できる感覚（知覚されたコントロール）」です。「左手を上げたらすぐ止まる」合意と事前一言説明だけで恐怖は大幅に下がります。",
+      "S": "「緊張しやすい方なので、始める前に手順をひと言教えていただき、もし私が左手を上げたら一呼吸おいて休ませていただけますか？」",
+      "L": [
+        "治療台を倒す【前に】「左手を上げたら一時停止」の合図を約束して脳にブレーキの存在を知らせる",
+        "片耳イヤホンで落ち着いた音楽を聴いてよいか確認し、眩しいライト対策にサングラスやタオルをお願いする",
+        "椅子に座ったら鼻からゆっくり息を吐くたびに、足の指の力と肩の力を意識的に抜く"
+      ]
+    },
+    "de": {
+      "T": "Starke Praxis-Angst — Linke-Hand-Stopp vorab klären + Kopfhörer & getönte Brille mitbringen",
+      "D": "Klinische Zahnarztangst-Studien belegen: Der stärkste Angstsenker ist gefühlte Kontrolle. Ein simples „Linke Hand heben = sofortige Pause“ plus kurzes Vorab-Erklären („Tell-Show-Do“) senkt Stuhlstress drastisch.",
+      "S": "„Hallo, ich bin bei Terminen ziemlich nervös — könnten Sie mir jeden Schritt kurz vorher ansagen und kurz pausieren, falls ich meine linke Hand hebe?“",
+      "L": [
+        "Das Linke-Hand-Stoppsignal festlegen, BEVOR der Stuhl zurückgefahren wird — dein System weiß, es gibt Bremsen",
+        "Einen Kopfhörer mit ruhigem Podcast/Musik nutzen (kurz fragen) & Sonnenbrille gegen das grelle Licht tragen",
+        "Im Stuhl bei jedem langsamen Ausatmen durch die Nase bewusst Zehen und Schultern locker lassen"
+      ]
+    },
+    "fr": {
+      "T": "Forte anxiété médicale — Convenez du signal main gauche avant + écouteur & lunettes teintées",
+      "D": "Les études cliniques montrent que le premier réducteur de peur au cabinet est le sentiment de contrôle : fixer avant l’allongement « main gauche levée = pause immédiate » et demander d’annoncer chaque geste fait chuter le stress.",
+      "S": "« Bonjour, je suis assez anxieux en rendez-vous : pourriez-vous m’annoncer brièvement chaque geste avant de le faire et marquer une pause si je lève la main gauche ? »",
+      "L": [
+        "Convenir du signal « main gauche = pause » AVANT d’incliner le fauteuil pour rassurer votre système nerveux",
+        "Apporter un écouteur (avec accord) pour un audio familier et des lunettes teintées contre la lampe",
+        "Sur le fauteuil, relâcher volontairement orteils et épaules à chaque lente expiration nasale"
+      ]
+    }
   },
   "mid": {
-    "enT": "Manageable Jitters — Use Tell-Show-Do Narration & Waiting-Room Breathing",
-    "koT": "가벼운 긴장 — 단계별 설명 요청과 대기실 천천히 내쉬기만으로 충분합니다",
-    "enD": "A brief heads-up to your clinician and a calm waiting-room anchor will make the visit smooth.",
-    "koD": "의료진에게 미리 한 줄만 전해 두고 대기실에서 호흡을 고르면 훨씬 수월하게 지나갑니다.",
-    "enS": "\"I have a pause signal, I can breathe slowly, and showing up is real self-care.\"",
-    "koS": "\"언제든 멈춤 신호를 보낼 수 있고, 오늘 방문 자체가 내 몸을 지키는 용기다.\"",
-    "enL": [
-      "Book morning slots when waiting rooms run closest to schedule.",
-      "Skip extra caffeine 3 hours before the visit.",
-      "Plan a gentle small reward right afterward."
-    ],
-    "koL": [
-      "대기 지연이 적은 오전 시간대 예약을 추천합니다.",
-      "진료 3시간 전에는 심박을 올리는 카페인을 줄여 보세요.",
-      "진료 직후 나를 위한 작은 보상을 미리 정해 두세요."
-    ]
+    "en": {
+      "T": "Manageable Jitters — Use Tell-Show-Do Narration & Waiting-Room Breathing",
+      "D": "A brief heads-up to your clinician and a calm waiting-room anchor will make the visit smooth.",
+      "S": "\"I have a pause signal, I can breathe slowly, and showing up is real self-care.\"",
+      "L": [
+        "Book morning slots when waiting rooms run closest to schedule.",
+        "Skip extra caffeine 3 hours before the visit.",
+        "Plan a gentle small reward right afterward."
+      ]
+    },
+    "ko": {
+      "T": "가벼운 긴장 — 단계별 설명 요청과 대기실 천천히 내쉬기만으로 충분합니다",
+      "D": "의료진에게 미리 한 줄만 전해 두고 대기실에서 호흡을 고르면 훨씬 수월하게 지나갑니다.",
+      "S": "\"언제든 멈춤 신호를 보낼 수 있고, 오늘 방문 자체가 내 몸을 지키는 용기다.\"",
+      "L": [
+        "대기 지연이 적은 오전 시간대 예약을 추천합니다.",
+        "진료 3시간 전에는 심박을 올리는 카페인을 줄여 보세요.",
+        "진료 직후 나를 위한 작은 보상을 미리 정해 두세요."
+      ]
+    },
+    "zh": {
+      "T": "轻度看诊紧张——请医生步骤预告 + 候诊室平稳呼吸锚定",
+      "D": "进诊室先温和提一句紧张习惯、再配合上午准点少等待时段，整场体验会平顺得多。",
+      "S": "“我手里握着叫停暗号，我能慢慢呼气，鼓起勇气来看诊本身就是珍贵的自我照顾。”",
+      "L": [
+        "优先预约医院早晨刚开诊少延误的第一个黄金时段",
+        "看诊前3小时尽量少碰浓咖啡提神饮品避免人为飙心率",
+        "约好诊所出门后给自己安排一份温柔小小的快乐奖励"
+      ]
+    },
+    "ja": {
+      "T": "中程度の受診緊張——「事前説明のお願い」＋待合室の呼吸アンカー",
+      "D": "スタッフに一言伝えて朝の待ち時間が短い枠を予約するだけで、驚くほどスムーズに終わります。",
+      "S": "「合図の約束がある、ゆっくり息が吐ける、受診すること自体が大切なセルフケア。」",
+      "L": [
+        "待合時間が最もずれにくい午前早めの診療枠を予約する",
+        "受診3時間前は心拍を上げるカフェインを控える",
+        "診察が終わった直後のためのささやかなご褒美を決めておく"
+      ]
+    },
+    "de": {
+      "T": "Leichte Nervosität — Kurze Vorab-Ansage & ruhiges Atmen im Wartezimmer",
+      "D": "Ein kurzer Hinweis ans Team plus ein früher Termin machen den Besuch spürbar entspannt.",
+      "S": "„Ich habe ein Pausenzeichen, kann ruhig atmen und dieser Termin ist aktive Selbstfürsorge.“",
+      "L": [
+        "Morgens frühe Termine buchen, wenn Wartezeiten am kürzesten sind",
+        "3 Std. vor dem Termin auf extra Koffein verzichten",
+        "Eine kleine, freundliche Belohnung direkt für danach einplanen"
+      ]
+    },
+    "fr": {
+      "T": "Appréhension gérable — Demandez l’annonce des gestes & respirez en salle d’attente",
+      "D": "Prévenir brièvement l’équipe et choisir un créneau matinal fluide suffit souvent à apaiser la visite.",
+      "S": "« J’ai un signal de pause, je respire lentement et prendre soin de ma santé est un acte positif. »",
+      "L": [
+        "Réserver le matin tôt quand les retards en salle d’attente sont minimes",
+        "Éviter le café dans les 3h précédant la consultation",
+        "Prévoir une petite récompense douce juste après le rendez-vous"
+      ]
+    }
   },
   "high": {
-    "enT": "Calm & Prepared — Steady Routine Preventive Care",
-    "koT": "차분한 준비 완료 — 건강한 정기 검진 리듬을 잘 지키고 있습니다",
-    "enD": "You have strong coping strategies for keeping preventive healthcare calm and stress-free.",
-    "koD": "정기 검진과 진료를 차분하게 소화할 수 있는 안정적인 대처 전략을 갖추고 있습니다.",
-    "enS": "\"Small routine checkups prevent big surprises.\"",
-    "koS": "\"가벼운 정기 점검이 큰 걱정을 미리 막아 준다.\"",
-    "enL": [
-      "Book your next routine checkup before leaving the front desk.",
-      "Keep shoulders relaxed while waiting.",
-      "Celebrate prioritizing preventive health."
-    ],
-    "koL": [
-      "접수처에서 다음 정기 검진 일정을 바로 잡아 두세요.",
-      "대기 중 어깨와 턱 힘을 가볍게 풀어 주세요.",
-      "건강을 미리 챙긴 스스로를 칭찬해 주세요."
-    ]
+    "en": {
+      "T": "Calm & Prepared — Steady Routine Preventive Care",
+      "D": "You have strong coping strategies for keeping preventive healthcare calm and stress-free.",
+      "S": "\"Small routine checkups prevent big surprises.\"",
+      "L": [
+        "Book your next routine checkup before leaving the front desk.",
+        "Keep shoulders relaxed while waiting.",
+        "Celebrate prioritizing preventive health."
+      ]
+    },
+    "ko": {
+      "T": "차분한 준비 완료 — 건강한 정기 검진 리듬을 잘 지키고 있습니다",
+      "D": "정기 검진과 진료를 차분하게 소화할 수 있는 안정적인 대처 전략을 갖추고 있습니다.",
+      "S": "\"가벼운 정기 점검이 큰 걱정을 미리 막아 준다.\"",
+      "L": [
+        "접수처에서 다음 정기 검진 일정을 바로 잡아 두세요.",
+        "대기 중 어깨와 턱 힘을 가볍게 풀어 주세요.",
+        "건강을 미리 챙긴 스스로를 칭찬해 주세요."
+      ]
+    },
+    "zh": {
+      "T": "沉稳有备看诊心态——健康例行预防好习惯",
+      "D": "你早已握有成熟实用的应对手段，把定期洗牙与检查当作稳稳守护未来自己的轻松小事。",
+      "S": "“定期温和的日常预防检查，帮我把所有大麻烦轻松挡在门外。”",
+      "L": [
+        "今天离开前台顺手就能把下一次半年常规复查约好",
+        "候诊坐着时保持双肩下沉轻盈呼吸",
+        "赞赏自己认真把定期预防健康摆在第一位的行动力"
+      ]
+    },
+    "ja": {
+      "T": "落ち着いた受診準備——堅実な予防ケア習慣",
+      "D": "定期検診を穏やかにこなせる素晴らしい対処力をお持ちです。",
+      "S": "「小さな定期チェックが、将来の大きな不安を未然に防いでくれる。」",
+      "L": [
+        "会計時に次の半年後定期検診をそのまま予約して帰る",
+        "待合中も肩の力を抜いた姿勢を保つ",
+        "予防ケアを優先できている自分をしっかり労う"
+      ]
+    },
+    "de": {
+      "T": "Ruhig & vorbereitet — starke Vorsorge-Routine",
+      "D": "Du gehst Vorsorgetermine gelassen und selbstbestimmt an.",
+      "S": "„Kleine Routine-Checks verhindern große Überraschungen.“",
+      "L": [
+        "Den nächsten Kontrolltermin direkt am Empfang festlegen",
+        "Beim Warten weiter entspannte Schultern halten",
+        "Deine konsequente Gesundheitsvorsorge wertschätzen"
+      ]
+    },
+    "fr": {
+      "T": "Calme et préparé — saine routine préventive",
+      "D": "Vous abordez vos soins préventifs avec recul et tranquillité.",
+      "S": "« De petits bilans réguliers évitent bien des mauvaises surprises. »",
+      "L": [
+        "Fixer votre prochain contrôle de routine avant de quitter l’accueil",
+        "Garder les épaules relâchées pendant l’attente",
+        "Vous féliciter de prendre soin de votre santé sans attendre"
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_dental_medical_calm_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "dental-medical-visit-calm-kit",
-        filename: 'dopabrain-dental-medical-visit-calm-kit-card.png',
-        badge: "ANXIETY RELIEF • DENTAL & MEDICAL VISIT CALM KIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-dental-medical-visit-calm-kit-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#14b8a6",
         accent2: "#0ea5e9"
       });

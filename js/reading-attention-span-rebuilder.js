@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "짧아진 독서 집중력·문해 지구력 복원 플래너 (5→25분) | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "深度阅读专注力重建阶梯规划器 | DopaBrain",
-    "heroTitle": "深度阅读专注力重建阶梯规划器",
-    "heroLead": "克服碎片化扫读习惯，用4周从5分钟稳步恢复25分钟沉浸阅读。",
-    "back": "← Wellness Lab"
+    "title": "阅读专注力与深度读书耐力4周阶梯修复器(5→25分钟) | DopaBrain",
+    "heroTitle": "阅读专注力与深度读书耐力4周修复(5→25分钟)",
+    "heroLead": "眼神在纸面扫过却一个字没进脑子、翻两页就想摸手机？本地排查5大现代碎屏阅读退化点，从小而有趣的每周+5分钟阶梯重塑大脑深阅读神经回路。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "曾经一下午就能啃完一本书，现在翻两段就忍不住摸手机？本地排查5大快餐扫读习惯，用5分钟→25分钟零压力四周阶梯找回沉浸读书乐趣。",
+    "kicker": "深度阅读 • 读书注意力与阅读耐力修复计划",
+    "chip1": "5大扫读退化",
+    "chip2": "5→25分钟阶梯",
+    "step1Badge": "第 1 步 • 评估静心看书时的专注打断点（1 = 顺畅，5 = 坐不住）",
+    "step1Title": "翻开书页时，是什么最快把你的视线和心思勾走？",
+    "step1Sub": "回答和今晚阅读清单100%留在本地浏览器。",
+    "inputLabel": "选填：今晚我愿意轻松翻看10分钟的一本纯粹有趣的书（100%本地）：",
+    "ctaBtn": "生成我的4周阅读耐力恢复阶梯",
+    "resultBadge": "第 2 步 • 你的5→25分钟深度阅读复健阶梯",
+    "noteTitle": "今晚的10分钟趣味选书",
+    "meterLabel": "当前深阅读耐力值",
+    "scriptTitle": "零负罪感读书启动原则",
+    "stepsTitle": "让你重新爱上安静捧读半小时的3个温柔法子",
+    "stickyTitle": "想边听极柔和雨声或图书馆微白噪音边找回沉浸读书节奏吗？",
+    "stickySub": "打开免费白噪音与环境氛围混音器",
+    "stickyBtn": "伴读白噪音 →"
   },
   "ja": {
-    "title": "読書集中力・読解持久力リカバリープランナー | DopaBrain",
-    "heroTitle": "読書集中力・読解持久力リカバリープランナー",
-    "heroLead": "スマホ読み癖を点検し、5分から25分へ無理なく深い読書力を戻します。",
-    "back": "← Wellness Lab"
+    "title": "読書集中力＆深読み持久力・4週間リハビリ計画 (5→25分) | DopaBrain",
+    "heroTitle": "読書集中力＆長文持久力 4週間リハビリ (5→25分)",
+    "heroLead": "文字を追っているのに頭に入らず2ページでスマホへ伸びる手。5つの現代スキャン癖をローカルで点検し、楽しい1冊を1日7〜10分から戻す段階プランを作成。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "以前は本を一気に読めたのに今は2段落でスマホを触っていませんか？5つの速読スキャン癖をローカル点検し、5分から25分へ無理なく戻す4週間ラダーを組みます。",
+    "kicker": "ディープリーディング • 読書集中力の段階回復",
+    "chip1": "5つの読書離脱",
+    "chip2": "5→25分ラダー",
+    "step1Badge": "STEP 1 • 読書中の集中切れパターンを評価（1 = スムーズ、5 = 落ち着かない）",
+    "step1Title": "本を開いたとき、最も早くページから意識を引き剥がすものは何ですか？",
+    "step1Sub": "回答と今夜の本メモはブラウザ内のみに保存され外部送信されません。",
+    "inputLabel": "任意：今夜プレッシャーゼロで10分だけ楽しむ面白い本1冊（100% ローカル）：",
+    "ctaBtn": "4週間・読書集中ラダーを作る",
+    "resultBadge": "STEP 2 • 5分→25分へ戻すディープリーディング手順",
+    "noteTitle": "今夜10分楽しむ1冊",
+    "meterLabel": "現在の読書持久力スコア",
+    "scriptTitle": "罪悪感ゼロで本を開くためのルール",
+    "stepsTitle": "深い読書の楽しさを自然に取り戻す3つの優しいコツ",
+    "stickyTitle": "読書リハビリ中に静かな雨音や図書館風の環境音を添えてみますか？",
+    "stickySub": "無料のホワイトノイズ・環境音ミキサーを開く",
+    "stickyBtn": "読書サウンド →"
   },
   "es": {
     "title": "Reconstructor de Resistencia de Lectura Profunda | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Lesekonzentration & Tiefenlesen Aufbau-Planer | DopaBrain",
-    "heroTitle": "Lesekonzentration & Tiefenlesen Aufbau-Planer",
-    "heroLead": "Baue deine Lesespanne sanft in 4 Wochen von 5 auf 25 Minuten wieder auf.",
-    "back": "← Wellness Lab"
+    "title": "Lesekonzentration & Lesedauer wieder aufbauen (5→25 Min) | DopaBrain",
+    "heroTitle": "Lesedauer & Fokus-Ausdauer neu aufbauen (5→25 Min)",
+    "heroLead": "Augen gleiten über Zeilen, während der Kopf abschweift? Prüfe 5 typische Bildschirm-Lese-Fallen lokal und trainiere mit der sanften 4-Wochen-Leiter zurück in echte Vertiefung.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Früher ganze Bücher verschlungen, heute nach zwei Absätzen schon am Handy? Prüfe 5 Skimming-Gewohnheiten lokal für deine sanfte 4-Wochen-Leiter auf 25 Min.",
+    "kicker": "TIEFES LESEN • LESEKONZENTRATION AUFBAUEN",
+    "chip1": "5 Skimming-Fallen",
+    "chip2": "5→25-Min-Leiter",
+    "step1Badge": "SCHRITT 1 • LESE-UNRUHE PRÜFEN (1 = FLIESSEND, 5 = RASTLOS)",
+    "step1Title": "Was zieht deinen Blick beim Lesen am schnellsten wieder von der Seite weg?",
+    "step1Sub": "Alle Eingaben bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Das spannende Buch für heute Abend ganz entspannte 10 Min. (100 % lokal):",
+    "ctaBtn": "Meine 4-Wochen-Leseleiter bauen",
+    "resultBadge": "SCHRITT 2 • DEINE 5→25-MINUTEN-TIEFENLESE-LEITER",
+    "noteTitle": "Mein leichtes 10-Min-Buch heute Abend",
+    "meterLabel": "Aktuelle Lese-Ausdauer",
+    "scriptTitle": "Lese-Regel ohne schlechtes Gewissen",
+    "stepsTitle": "3 sanfte Schritte zurück zu tiefer Lesefreude",
+    "stickyTitle": "Sanften Regen oder ruhige Bibliotheks-Atmosphäre zum Lesen einblenden?",
+    "stickySub": "Kostenlosen White-Noise- & Ambience-Mixer öffnen",
+    "stickyBtn": "Leseklang →"
   },
   "fr": {
-    "title": "Reconstructeur d’Endurance de Lecture Profonde | DopaBrain",
-    "heroTitle": "Reconstructeur d’Endurance de Lecture Profonde",
-    "heroLead": "Retrouvez 25 minutes de lecture fluide grâce à une progression douce sur 4 semaines.",
-    "back": "← Wellness Lab"
+    "title": "Reconstruire sa Concentration de Lecture (5→25 Min) | DopaBrain",
+    "heroTitle": "Rebâtir son Attention de Lecture en 4 Semaines (5→25 Min)",
+    "heroLead": "Vos yeux parcourent les lignes sans retenir et le téléphone attire votre main ? Repérez 5 habitudes de lecture rapide en local et remontez graduellement vers 25 min de plaisir.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Vous dévoriez des livres mais saisissez votre téléphone au bout de deux paragraphes ? Auditez 5 réflexes de survol en local et remontez doucement à 25 min en 4 semaines.",
+    "kicker": "LECTURE PROFONDE • ENDURANCE ATTENTIONNELLE",
+    "chip1": "5 réflexes de survol",
+    "chip2": "Palier 5→25 min",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER L’INSTABILITÉ DE LECTURE (1 = FLUIDE, 5 = AGITÉ)",
+    "step1Title": "Qu’est-ce qui décroche le plus vite votre attention face à une page ?",
+    "step1Sub": "Vos titres et réponses restent 100 % locaux dans votre navigateur.",
+    "inputLabel": "Optionnel : Le livre plaisant que je lis sans pression 10 min ce soir (100 % local) :",
+    "ctaBtn": "Créer mon programme lecture 4 semaines",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROGRESSION DE 5 À 25 MINUTES",
+    "noteTitle": "Mon livre plaisir de 10 min ce soir",
+    "meterLabel": "Endurance de lecture actuelle",
+    "scriptTitle": "Règle zéro culpabilité pour reprendre goût",
+    "stepsTitle": "3 gestes doux pour retrouver le plaisir de la lecture longue",
+    "stickyTitle": "Accompagner votre reprise d’un bruit de pluie douce ou ambiance bibliothèque ?",
+    "stickySub": "Ouvrir notre Mixeur Bruit Blanc & Ambiance gratuit",
+    "stickyBtn": "Son lecture →"
   },
   "ru": {
     "title": "Восстановление глубины и выносливости чтения | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "skim_scan_reflex",
     "en": "F-Pattern Skimming — Eyes jumping down the page hunting bold keywords",
-    "ko": "훑어읽기 반사 — 문장을 곱씹지 못하고 핵심 단어만 건너뛰며 찾음"
+    "ko": "훑어읽기 반사 — 문장을 곱씹지 못하고 핵심 단어만 건너뛰며 찾음",
+    "zh": "“F型扫读”反射——眼睛习惯性一行行跳过正文，专盯着加粗词汇急匆匆找结论",
+    "ja": "斜め読み反射——文章を味わわず太字や結論のキーワードだけを急いで拾い読みしてしまう",
+    "de": "F-Muster-Überfliegen: Augen jagen gehetzt nach fetten Stichwörtern statt Sätzen",
+    "fr": "Balayage rapide en F : les yeux sautent d’un mot gras à l’autre sans lire vraiment"
   },
   {
     "id": "two_page_phone_itch",
     "en": "Two-Page Phone Itch — Checking messages after just 3–5 minutes of quiet reading",
-    "ko": "3분 폰 충동 — 두 쪽만 넘겨도 무의식적으로 스마트폰에 손이 감"
+    "ko": "3분 폰 충동 — 두 쪽만 넘겨도 무의식적으로 스마트폰에 손이 감",
+    "zh": "“翻两页就摸手机”皮肤饥渴——安静阅读刚满3分钟手指就下意识想去看信息",
+    "ja": "3分スマホの虫——本を2ページめくる頃には無意識にスマホの通知が気になり出す",
+    "de": "2-Seiten-Handyjucken: nach nur 3–5 Min. ruhigem Lesen greift die Hand nach Nachrichten",
+    "fr": "Démangeaison au bout de 2 pages : vérifier les messages dès 3 à 5 min de calme"
   },
   {
     "id": "homework_book_choice",
     "en": "Duty-Heavy Book Choice — Forcing dense self-help or dense textbooks when tired",
-    "ko": "숙제 같은 책 선택 — 지친 저녁에 너무 딱딱한 자기계발서·전공서만 고름"
+    "ko": "숙제 같은 책 선택 — 지친 저녁에 너무 딱딱한 자기계발서·전공서만 고름",
+    "zh": "像交作业一样专挑大部头教材硬啃——下班已经很累还逼自己读晦涩枯燥的厚书",
+    "ja": "宿題のような選書——疲れた夜に難解なビジネス書や専門書ばかり無理に開いてしまう",
+    "de": "Pflichtlektüre-Wahl: sich abends müde an zähe Sach- oder Fachbücher zwingen",
+    "fr": "Choix « devoir scolaire » : se forcer le soir sur un essai aride au lieu de lire par plaisir"
   },
   {
     "id": "reading_only_exhausted",
     "en": "Midnight-Only Reading — Only opening books at 11:45 PM when eyes are closing",
-    "ko": "잠들기 직전 독서 — 눈이 감기는 밤 12시에만 책을 펼쳐 늘 2쪽에서 졸음"
+    "ko": "잠들기 직전 독서 — 눈이 감기는 밤 12시에만 책을 펼쳐 늘 2쪽에서 졸음",
+    "zh": "挑眼皮快打架的深夜23:45才拿书——每次才翻到第2页直接歪头困睡",
+    "ja": "限界の深夜読書——まぶたが落ちる23:45にしか本を開かず毎回2ページで寝落ちする",
+    "de": "Nur um 23:45 Uhr lesen, wenn den Augen ohnehin schon fast der Bildschirm zufällt",
+    "fr": "N’ouvrir un livre qu’à 23h45 quand les paupières ferment dès la page 2"
   },
   {
     "id": "reread_blank_loop",
     "en": "Blank-Mind Re-Reading — Eyes moving over lines while thoughts drift elsewhere",
-    "ko": "눈만 이동 현상 — 글자는 보는데 머릿속은 다른 생각 중이라 다시 읽음"
+    "ko": "눈만 이동 현상 — 글자는 보는데 머릿속은 다른 생각 중이라 다시 읽음",
+    "zh": "眼神滑行脑子走神循环——眼睛一路看到底行，却突然惊觉刚那页讲了啥全不知道",
+    "ja": "目だけ滑りループ——文字は追っているのに別の考え事をしていて同じ段落を何度も読み直す",
+    "de": "Leeres Wiederlesen: Augen wandern über Zeilen, während Gedanken ganz woanders sind",
+    "fr": "Relire dans le vide : les yeux parcourent la page pendant que l’esprit est ailleurs"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Skimming Overload — Start With 7-Minute Paper Reading & Zero Phone in Room",
-    "koT": "훑어읽기 피로 높음 — 폰 없는 7분 종이책·재미있는 이야기부터 근육을 깨우세요",
-    "enD": "Neuroscientist Maryanne Wolf (2018) notes that years of rapid screen skimming temporarily atrophy our \"deep reading circuit\"—yet neuroplasticity brings it right back within 2–4 weeks of short, enjoyable paper reading.",
-    "koD": "신경과학자 메리앤 울프(2018)에 따르면 화면 훑어읽기가 길어지면 깊은 독서 회로가 일시적으로 약해지지만, 즐거운 종이책을 하루 7~10분씩만 읽어도 2~4주 만에 뇌 회로가 빠르게 회복됩니다.",
-    "enS": "\"Seven uninterrupted minutes of a book I genuinely enjoy beats forcing an hour of homework reading.\"",
-    "koS": "\"억지로 버티는 1시간보다 진심으로 재밌는 책 7분 몰입이 독서 근육을 훨씬 빨리 키운다.\"",
-    "enL": [
-      "Week 1: Pick a genuinely gripping novel or short essays (drop boring \"obligation\" books guilt-free).",
-      "Leave your phone in another room and read for a modest 7–10 minutes with a physical bookmark.",
-      "Add just +5 minutes each week until 25-minute deep immersion feels effortless again."
-    ],
-    "koL": [
-      "1주차: 억지 의무감 책은 잠시 덮고 술술 넘어가는 소설·에세이부터 고르세요.",
-      "스마트폰을 다른 방에 두고 딱 7~10분만 종이책(또는 전용 리더기)으로 읽으세요.",
-      "매주 5분씩만 늘려 4주차에 자연스럽게 25분 몰입 구간을 되찾으세요."
-    ]
+    "en": {
+      "T": "Skimming Overload — Start With 7-Minute Paper Reading & Zero Phone in Room",
+      "D": "Neuroscientist Maryanne Wolf (2018) notes that years of rapid screen skimming temporarily atrophy our \"deep reading circuit\"—yet neuroplasticity brings it right back within 2–4 weeks of short, enjoyable paper reading.",
+      "S": "\"Seven uninterrupted minutes of a book I genuinely enjoy beats forcing an hour of homework reading.\"",
+      "L": [
+        "Week 1: Pick a genuinely gripping novel or short essays (drop boring \"obligation\" books guilt-free).",
+        "Leave your phone in another room and read for a modest 7–10 minutes with a physical bookmark.",
+        "Add just +5 minutes each week until 25-minute deep immersion feels effortless again."
+      ]
+    },
+    "ko": {
+      "T": "훑어읽기 피로 높음 — 폰 없는 7분 종이책·재미있는 이야기부터 근육을 깨우세요",
+      "D": "신경과학자 메리앤 울프(2018)에 따르면 화면 훑어읽기가 길어지면 깊은 독서 회로가 일시적으로 약해지지만, 즐거운 종이책을 하루 7~10분씩만 읽어도 2~4주 만에 뇌 회로가 빠르게 회복됩니다.",
+      "S": "\"억지로 버티는 1시간보다 진심으로 재밌는 책 7분 몰입이 독서 근육을 훨씬 빨리 키운다.\"",
+      "L": [
+        "1주차: 억지 의무감 책은 잠시 덮고 술술 넘어가는 소설·에세이부터 고르세요.",
+        "스마트폰을 다른 방에 두고 딱 7~10분만 종이책(또는 전용 리더기)으로 읽으세요.",
+        "매주 5분씩만 늘려 4주차에 자연스럽게 25분 몰입 구간을 되찾으세요."
+      ]
+    },
+    "zh": {
+      "T": "严重屏幕扫读退化——从7分钟有趣纸质书 + 手机放隔壁房间起步",
+      "D": "神经阅读科学家Maryanne Wolf (2018) 指出：多年高频屏幕跳跃扫读会让大脑“深度阅读回路”暂时萎缩——但得益于神经可塑性，只要用短而有趣的纸书恢复2–4周，沉浸感很快回来！",
+      "S": "“每天零负担专心读7分钟真正吸引我的故事，远胜于硬逼自己啃一小时枯燥任务书。”",
+      "L": [
+        "第1周：毫无负罪感丢开沉闷“必须读”书单，选一本真正抓住你的小说、推理或轻随笔",
+        "直接把手机放进另一个房间，只带着实体书签看短短7–10分钟就停",
+        "以后每周只温和加多+5分钟，直到无痛享受25分钟以上全神贯注沉浸感"
+      ]
+    },
+    "ja": {
+      "T": "斜め読み過多——「別の部屋にスマホ」＋「楽しい紙の本7分」から再開",
+      "D": "脳科学者メアリアン・ウルフ(2018)が示す通り、画面の速読み習慣で「深読み回路」は一時的に弱まりますが、楽しめる短時間読書を2〜4週間続けるだけで神経可塑性によりしっかり戻ります。",
+      "S": "「義務感で読む退屈な1時間より、心から楽しめる本を邪魔されず7分読むほうが価値がある。」",
+      "L": [
+        "第1週：難しい義務の本はいったん閉じ、素直に夢中になれる小説やエッセイを選ぶ",
+        "スマホを別の部屋に置き、紙の本としおりだけで7〜10分だけ読んで気持ちよく終わる",
+        "毎週＋5分ずつ無理なく伸ばし、25分の没入感を自然に取り戻す"
+      ]
+    },
+    "de": {
+      "T": "Starke Skimming-Überlastung — Mit 7 Min. Papierbuch & Handy im Nebenraum starten",
+      "D": "Neurowissenschaftlerin Maryanne Wolf (2018) zeigt: Jahrelanges Bildschirm-Überfliegen schwächt den „Deep-Reading-Schaltkreis“ vorübergehend — doch durch kurzes, angenehmes Lesen auf Papier kehrt er binnen 2–4 Wochen zurück.",
+      "S": "„Sieben ungestörte Minuten mit einem Buch, das mich wirklich packt, schlagen eine gequälte Pflichtstunde.“",
+      "L": [
+        "Woche 1: Langweilige „Pflichtbücher“ ohne Schuld weglegen und einen fesselnden Roman oder kurze Essays wählen",
+        "Handy in einen anderen Raum verbannen & bescheidene 7–10 Minuten mit echtem Lesezeichen lesen",
+        "Jede Woche nur +5 Minuten ergänzen, bis 25 Minuten Vertiefung wieder mühelos laufen"
+      ]
+    },
+    "fr": {
+      "T": "Forte habitude de survol — Reprenez avec 7 min de livre papier, mobile hors de la pièce",
+      "D": "La neuroscientifique Maryanne Wolf (2018) montre que le survol sur écran met temporairement en veille le circuit de lecture profonde — mais 2 à 4 semaines de lecture papier plaisante suffisent à le réactiver.",
+      "S": "« Sept minutes ininterrompues d’un livre qui m’captive valent mieux qu’une heure de lecture corvée. »",
+      "L": [
+        "Semaine 1 : poser sans culpabilité les livres « obligatoires » et choisir un vrai roman ou essai passionnant",
+        "Laisser le téléphone dans une autre pièce et ne viser que 7–10 minutes avec un marque-page papier",
+        "Ajouter juste +5 minutes par semaine jusqu’à retrouver aisément 25 min d’immersion"
+      ]
+    }
   },
   "mid": {
-    "enT": "Rebuilding Momentum — Anchor a 15-Minute Screen-Free Reading Slot",
-    "koT": "독서 근육 회복 중 — 하루 15분 화면 없는 고정 독서 슬롯을 심으세요",
-    "enD": "Your attention span responds quickly once phone interruptions are removed. Pairing 15 minutes of reading with morning coffee or early evening locks the habit in.",
-    "koD": "폰 방해만 치우면 집중력이 금방 살아납니다. 모닝 커피나 초저녁 15분 고정 슬롯과 묶으면 습관이 단단해집니다.",
-    "enS": "\"15 quiet minutes with a book before evening screens turn on.\"",
-    "koS": "\"저녁 화면을 켜기 전, 조용한 종이책 15분.\"",
-    "enL": [
-      "Keep your current book visibly open on the table where your phone usually sits.",
-      "Use a pencil or finger pace gently if eyes start skimming.",
-      "Track finished chapters rather than rigid page quotas."
-    ],
-    "koL": [
-      "늘 폰을 두던 테이블 자리에 현재 읽는 책을 펼쳐 두세요.",
-      "눈이 건너뛰려 할 때는 연필이나 손가락으로 천천히 줄을 따라가세요.",
-      "억지 페이지 할당보다 챕터 하나 끝내는 즐거움에 집중하세요."
-    ]
+    "en": {
+      "T": "Rebuilding Momentum — Anchor a 15-Minute Screen-Free Reading Slot",
+      "D": "Your attention span responds quickly once phone interruptions are removed. Pairing 15 minutes of reading with morning coffee or early evening locks the habit in.",
+      "S": "\"15 quiet minutes with a book before evening screens turn on.\"",
+      "L": [
+        "Keep your current book visibly open on the table where your phone usually sits.",
+        "Use a pencil or finger pace gently if eyes start skimming.",
+        "Track finished chapters rather than rigid page quotas."
+      ]
+    },
+    "ko": {
+      "T": "독서 근육 회복 중 — 하루 15분 화면 없는 고정 독서 슬롯을 심으세요",
+      "D": "폰 방해만 치우면 집중력이 금방 살아납니다. 모닝 커피나 초저녁 15분 고정 슬롯과 묶으면 습관이 단단해집니다.",
+      "S": "\"저녁 화면을 켜기 전, 조용한 종이책 15분.\"",
+      "L": [
+        "늘 폰을 두던 테이블 자리에 현재 읽는 책을 펼쳐 두세요.",
+        "눈이 건너뛰려 할 때는 연필이나 손가락으로 천천히 줄을 따라가세요.",
+        "억지 페이지 할당보다 챕터 하나 끝내는 즐거움에 집중하세요."
+      ]
+    },
+    "zh": {
+      "T": "动能稳步回归——固定每天15分钟全无屏幕阅读窗",
+      "D": "拿走手机打扰后你的注意力很快就能接上电；把15分钟阅读跟早咖或晚饭后茶歇绑死就稳了。",
+      "S": "“每天晚上打开电子屏幕之前，先给纸页留15分钟。”",
+      "L": [
+        "把正在读的书翻开亮在平时总顺手放手机的茶几C位上",
+        "如果眼神又想快进跳行，拿一支铅笔或手指轻轻顺行带读慢下来",
+        "只以“读完几章”感受满足，别拿机械的死板页数KPI压自己"
+      ]
+    },
+    "ja": {
+      "T": "回復軌道に乗っている——1日15分の画面なし読書枠を固定する段階",
+      "D": "スマホの中断を外せば集中力はすぐ戻ります。朝のコーヒーか夕方の隙間時間に15分だけ組み込みましょう。",
+      "S": "「夜のスクリーンをつける前に、まず本と過ごす静かな15分間を。」",
+      "L": [
+        "今読んでいる本を、いつもスマホを置きがちなテーブルの上へ開いて置いておく",
+        "目が先走りそうなときは鉛筆や指でラインをなぞりリズムを整える",
+        "厳しいノルマページ数ではなく「キリの良い章」を区切りに楽しむ"
+      ]
+    },
+    "de": {
+      "T": "Aufbau im Gang — Festes 15-Minuten-Lesefenster ohne Bildschirm ankern",
+      "D": "Ohne Handy-Unterbrechung kehrt deine Ausdauer schnell zurück; kopple 15 Min. an den Morgenkaffee oder frühen Abend.",
+      "S": "„15 ruhige Minuten Buch, bevor abends irgendein Bildschirm angeht.“",
+      "L": [
+        "Das aktuelle Buch sichtbar genau dorthin legen, wo sonst dein Handy liegt",
+        "Mit Stift oder Finger sanft mitführen, falls die Augen wieder springen wollen",
+        "Abgeschlossene Kapitel feiern statt starrer Seitenzahl-Quoten"
+      ]
+    },
+    "fr": {
+      "T": "Élan en reprise — Ancrez un créneau de 15 min sans écran chaque jour",
+      "D": "Une fois les interruptions mobiles écartées, l’endurance revient vite ; associez 15 min au café du matin ou à la fin d’après-midi.",
+      "S": "« 15 minutes calmes avec un livre avant d’allumer les écrans du soir. »",
+      "L": [
+        "Poser votre livre ouvert bien en vue à l’endroit où finit habituellement le téléphone",
+        "Suivre doucement la ligne avec un crayon ou le doigt si l’œil veut accélérer",
+        "Viser le plaisir de chapitres terminés plutôt qu’un quota strict de pages"
+      ]
+    }
   },
   "high": {
-    "enT": "Strong Deep-Reading Circuit — Enjoy Long-Form Immersion",
-    "koT": "탄탄한 깊은 독서 회로 — 긴 호흡의 독서 몰입을 마음껏 즐기세요",
-    "enD": "Your sustained reading stamina is strong—a rare cognitive superpower in an algorithmic era.",
-    "koD": "긴 글을 끝까지 소화하는 훌륭한 문해 지구력을 갖추고 계십니다. 이 귀한 집중 습관을 계속 지켜 나가세요.",
-    "enS": "\"Deep reading keeps my thinking original, calm, and sharp.\"",
-    "koS": "\"깊은 독서가 내 사고를 차분하고 단단하게 만든다.\"",
-    "enL": [
-      "Jot 2-line margin reflections at the end of a chapter to boost retention.",
-      "Alternate demanding non-fiction with restorative fiction.",
-      "Protect your favorite quiet reading nook."
-    ],
-    "koL": [
-      "챕터 끝에 여백에 2줄 소감을 적으면 기억과 사유가 훨씬 깊어집니다.",
-      "지적인 비문학과 마음을 쉬게 하는 문학을 번갈아 읽어 보세요.",
-      "가장 편안한 나만의 독서 자리를 계속 아껴 두세요."
-    ]
+    "en": {
+      "T": "Strong Deep-Reading Circuit — Enjoy Long-Form Immersion",
+      "D": "Your sustained reading stamina is strong—a rare cognitive superpower in an algorithmic era.",
+      "S": "\"Deep reading keeps my thinking original, calm, and sharp.\"",
+      "L": [
+        "Jot 2-line margin reflections at the end of a chapter to boost retention.",
+        "Alternate demanding non-fiction with restorative fiction.",
+        "Protect your favorite quiet reading nook."
+      ]
+    },
+    "ko": {
+      "T": "탄탄한 깊은 독서 회로 — 긴 호흡의 독서 몰입을 마음껏 즐기세요",
+      "D": "긴 글을 끝까지 소화하는 훌륭한 문해 지구력을 갖추고 계십니다. 이 귀한 집중 습관을 계속 지켜 나가세요.",
+      "S": "\"깊은 독서가 내 사고를 차분하고 단단하게 만든다.\"",
+      "L": [
+        "챕터 끝에 여백에 2줄 소감을 적으면 기억과 사유가 훨씬 깊어집니다.",
+        "지적인 비문학과 마음을 쉬게 하는 문학을 번갈아 읽어 보세요.",
+        "가장 편안한 나만의 독서 자리를 계속 아껴 두세요."
+      ]
+    },
+    "zh": {
+      "T": "珍贵的深度阅读回路——尽情沉浸于长篇世界",
+      "D": "在算法碎片统治的时代仍能保住持久长文沉浸耐力，是一种极其罕见珍贵的认知超能力。",
+      "S": "“深度长阅读让我保持思维原创、神清气定且目光锐利。”",
+      "L": [
+        "每读完一章顺手在页边写2行私人感悟，理解留存瞬间拉满",
+        "把烧脑非虚构专业书和治愈小说文学穿插搭配着读",
+        "坚定守护好你最心爱的那一角安静阅读光阴"
+      ]
+    },
+    "ja": {
+      "T": "力強い深読み回路——長編への没入を存分に味わう",
+      "D": "アルゴリズムの断片時代において長文を深く味わえる持久力は稀有な知的資産です。",
+      "S": "「深い読書が、私の思考を独自で穏やかかつ鋭く保ってくれる。」",
+      "L": [
+        "章の終わりに余白へ2行だけ自分の感想を書くと記憶定着がさらに高まる",
+        "歯ごたえのあるノンフィクションと心の栄養になるフィクションを交互に楽しむ",
+        "お気に入りの静かな読書スポットと時間を守り続ける"
+      ]
+    },
+    "de": {
+      "T": "Starker Deep-Reading-Kreislauf — langes Eintauchen genießen",
+      "D": "Ausdauerndes Lesen ist im Zeitalter kurzer Clips eine seltene kognitive Superkraft.",
+      "S": "„Tiefes Lesen hält mein Denken eigenständig, ruhig und scharf.“",
+      "L": [
+        "Am Kapitelende kurz 2 eigene Gedanken an den Rand notieren",
+        "Anspruchsvolle Sachbücher entspannt mit inspirierender Belletristik abwechseln",
+        "Deine ruhige Lieblingsecke zum Lesen konsequent schützen"
+      ]
+    },
+    "fr": {
+      "T": "Circuit de lecture profonde solide — savourez les longs formats",
+      "D": "Conserver une vraie endurance de lecture longue à l’ère des flux brefs est un précieux atout cognitif.",
+      "S": "« La lecture profonde garde ma pensée singulière, posée et vive. »",
+      "L": [
+        "Noter 2 lignes de réflexion en marge à la fin de chaque chapitre",
+        "Alterner essais exigeants et fiction ressourçante",
+        "Protéger votre coin lecture calme favori"
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_reading_span_rebuilder_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "reading-attention-span-rebuilder",
-        filename: 'dopabrain-reading-attention-span-rebuilder-card.png',
-        badge: "DEEP READING • ATTENTION SPAN REBUILDER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-reading-attention-span-rebuilder-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#10b981",
         accent2: "#0ea5e9"
       });
