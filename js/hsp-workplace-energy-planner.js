@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "HSP 직장 감각·에너지 예산 플래너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "HSP高敏感职场感官与精力预算器 | DopaBrain",
-    "heroTitle": "HSP高敏感职场感官与精力预算器",
-    "heroLead": "排查5大办公室感官耗电项，生成低调得体的专注边界与午间恢复方案。",
-    "back": "← Wellness Lab"
+    "title": "HSP 高敏感职场感官与精力预算器 | DopaBrain",
+    "heroTitle": "HSP 高敏感职场感官与精力预算器",
+    "heroLead": "工位喧闹、强光刺激加密集聊天弹窗，到了下午两点就彻底电量告急？在本地梳理 5 大办公耗电项，生成职场不显眼却实用的节奏保护与礼貌边界话术。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "开放式办公噪声、刺眼灯光与高频消息提醒让你下午两点就电量耗尽？本地评估 5 大职场感官压力源，制定低调得体的办公节奏与沟通边界。",
+    "kicker": "高敏感工作日 • 精力预算",
+    "chip1": "5 大办公刺激源",
+    "chip2": "礼貌边界话术",
+    "step1Badge": "第 1 步 • 评估职场感官负载（1 = 舒适，5 = 极度消耗）",
+    "step1Title": "在公司最快速消耗你神经能量的刺激是什么？",
+    "step1Sub": "所有输入 100% 保存在本地浏览器中——绝不上传任何工作细节。",
+    "inputLabel": "选填：我白天可以悄悄安排的 1 个 5 分钟感官微休（100% 本地）：",
+    "ctaBtn": "生成 HSP 办公精力护航计划",
+    "resultBadge": "第 2 步 • 你的 HSP 职场节律与保护方案",
+    "noteTitle": "我的午间 5 分钟低调减压锚点",
+    "meterLabel": "工作日感官精力余量",
+    "scriptTitle": "职场自然得体、低摩擦的边界表达",
+    "stepsTitle": "让办公更舒心的 3 个低调环境微调",
+    "stickyTitle": "想全面了解你的高敏感特质（HSP）画像吗？",
+    "stickySub": "免费 20 项感知评估 + 5 分钟私密感官修复空间",
+    "stickyBtn": "HSP 测试 →"
   },
   "ja": {
-    "title": "HSP職場の感覚・エネルギー予算設計 | DopaBrain",
-    "heroTitle": "HSP職場の感覚・エネルギー予算設計",
-    "heroLead": "職場の5大刺激負荷を整理し、周囲に角を立てない静かな回復ルーティンを作成。",
-    "back": "← Wellness Lab"
+    "title": "HSP職場の感覚・エネルギー予算プランナー | DopaBrain",
+    "heroTitle": "HSP 職場の感覚・エネルギー予算設計",
+    "heroLead": "職場の話し声や眩しい照明、チャット通知で午後にぐったり消耗していませんか？5つの負荷をローカルで点検し、周囲になじむ回復ルールと丁寧な境界文面を作れます。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "オープンオフィスの雑音・強い照明・絶え間ないチャット通知で14時には電池切れしていませんか？5つの職場刺激を点検し角を立てない回復＆境界フレーズを作成します。",
+    "kicker": "HSP 職場エネルギー設計 • 感覚予算",
+    "chip1": "5つの職場負荷",
+    "chip2": "角を立てない文面",
+    "step1Badge": "STEP 1 • 職場の感覚・対人負荷を評価（1 = 穏やか、5 = 消耗大）",
+    "step1Title": "職場であなたの神経を最も速く消耗させる刺激は何ですか？",
+    "step1Sub": "回答とメモはブラウザ内のみに保存され、外部には一切送信されません。",
+    "inputLabel": "任意：日中にこっそり取れる「5分間の感覚リセット」1つ（100% ローカル）：",
+    "ctaBtn": "HSP 職場ペース配分プラン作成",
+    "resultBadge": "STEP 2 • あなたの HSP 職場保護プロトコル",
+    "noteTitle": "日中の5分間クールダウン・アンカー",
+    "meterLabel": "日中の感覚エネルギー余力",
+    "scriptTitle": "職場で使いやすい丁寧な境界スクリプト",
+    "stepsTitle": "目立たず職場を快適にする 3 つの小さな調整",
+    "stickyTitle": "自分の HSP（感覚処理感受性）全体の傾向を見る",
+    "stickySub": "無料20問の感受性チェック ＋ 5分感覚リセットルーム",
+    "stickyBtn": "HSPテスト →"
   },
   "es": {
     "title": "Planificador Laboral de Energía HSP | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "HSP-Arbeitsplatz-Energie- & Reiz-Planer | DopaBrain",
+    "title": "HSP-Arbeitsplatz-Energie- & Reizbudget-Planer | DopaBrain",
     "heroTitle": "HSP-Arbeitsplatz-Energie- & Reiz-Planer",
-    "heroLead": "Prüfe 5 sensorische Büro-Belastungen und erstelle diskrete Pausen- & Grenzenskripte.",
-    "back": "← Wellness Lab"
+    "heroLead": "Bürolärm, hartes Licht und Chat-Pings rauben bis 14 Uhr jede Kraft? Kartiere 5 sensorische Arbeits-Stressoren lokal für diskrete Pacing-Tipps und höfliche Grenzen.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Großraumbüro-Lärm, grelles Licht und Dauer-Chats saugen dich bis 14 Uhr leer? Erfasse 5 Büro-Reizquellen lokal für diskrete Pausen und souveräne Grenz-Skripte.",
+    "kicker": "HOCHSENSIBLER ARBEITSTAG • REIZBUDGET",
+    "chip1": "5 Büro-Stressoren",
+    "chip2": "Diskrete Skripte",
+    "step1Badge": "SCHRITT 1 • SENSORISCHE JOB-LAST BEWERTEN (1 = RUHIG, 5 = ERSCHÖPFEND)",
+    "step1Title": "Welche Reize am Arbeitsplatz leeren dein Nervensystem am schnellsten?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Eine diskrete 5-Minuten-Reizpause mitten am Tag (100 % lokal):",
+    "ctaBtn": "Meinen HSP-Arbeitstag planen",
+    "resultBadge": "SCHRITT 2 • DEIN HSP-PACING- & SCHUTZPROTOKOLL",
+    "noteTitle": "Mein 5-Min-Mittags-Dekompressionsanker",
+    "meterLabel": "Sensorische Tagesreserve",
+    "scriptTitle": "Professionelles, reibungsarmes Grenz-Skript",
+    "stepsTitle": "3 diskrete Anpassungen für einen ruhigeren Arbeitstag",
+    "stickyTitle": "Entdecke dein vollständiges Hochsensibilitäts-(HSP)-Profil",
+    "stickySub": "Kostenloser 20-Signale-Check + 5-Minuten-Sinnesreset",
+    "stickyBtn": "HSP-Test →"
   },
   "fr": {
-    "title": "Planificateur Énergie & Travail HSP | DopaBrain",
+    "title": "Planificateur Énergie & Budget Sensoriel HSP au Travail | DopaBrain",
     "heroTitle": "Planificateur Énergie & Travail HSP",
-    "heroLead": "Cartographiez 5 surcharges sensorielles au bureau et créez vos pauses et limites discrètes.",
-    "back": "← Wellness Lab"
+    "heroLead": "Bruit de bureau, éclairage agressif et pings continus vous épuisent dès 14h ? Cartographiez 5 stresseurs en local pour bâtir un rythme calme et des phrases limites pros.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Bruit d’open space, néons et messages incessants vous vident dès 14h ? Évaluez 5 surcharges au bureau en local et adoptez des pauses discrètes et limites polies.",
+    "kicker": "TRAVAIL & HYPERSENSIBILITÉ • BUDGET ÉNERGIE",
+    "chip1": "5 stresseurs bureau",
+    "chip2": "Phrases discrètes",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LA CHARGE SENSORIELLE PRO (1 = CALME, 5 = ÉPUISANT)",
+    "step1Title": "Quels stimuli épuisent le plus vite votre système nerveux au travail ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Une micro-pause sensorielle de 5 min réalisable à la mi-journée (100 % local) :",
+    "ctaBtn": "Créer mon plan journée HSP",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE DE RYTHME HSP AU TRAVAIL",
+    "noteTitle": "Mon ancre de décompression de 5 min à la mi-journée",
+    "meterLabel": "Réserve sensorielle professionnelle",
+    "scriptTitle": "Script de limite professionnel et fluide",
+    "stepsTitle": "3 ajustements discrets pour une journée plus douce",
+    "stickyTitle": "Explorez tout votre profil d’Hypersensibilité (HSP)",
+    "stickySub": "Auto-réflexion gratuite en 20 signaux + sas sensoriel 5 min",
+    "stickyBtn": "Test HSP →"
   },
   "ru": {
     "title": "Планировщик энергии на работе для ВЧЛ | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "office_acoustics",
     "en": "Acoustic Overload — Open-office chatter, keyboard clatter, or overlapping calls",
-    "ko": "청각 과부하 — 사무실 대화 소음, 전화 소리, 배경 소음 지속"
+    "ko": "청각 과부하 — 사무실 대화 소음, 전화 소리, 배경 소음 지속",
+    "zh": "听觉过载 — 开放工位聊天声、键盘敲击声或此起彼伏的语音会议",
+    "ja": "聴覚の過負荷 — オフィスの会話、打鍵音、あちこちの通話音が絶えない",
+    "de": "Akustische Überlast — Großraum-Gespräche, Tastaturklappern oder parallele Calls",
+    "fr": "Surcharge acoustique — Discussions en open space, claviers ou appels simultanés"
   },
   {
     "id": "emotional_contagion",
     "en": "Team Mood Absorption — Picking up on stressed managers or tense Slack tone",
-    "ko": "감정 전염 — 예민한 상사·동료의 긴장이나 메신저 말투를 그대로 흡수"
+    "ko": "감정 전염 — 예민한 상사·동료의 긴장이나 메신저 말투를 그대로 흡수",
+    "zh": "团队情绪传染 — 极易吸收焦虑领导或紧绷同事在消息里的火药味",
+    "ja": "感情の伝染 — ピリピリした上司やチャットの緊張した文面を吸い込んでしまう",
+    "de": "Stimmungs-Übernahme — Angespannte Vorgesetzte oder hektischen Chat-Ton aufsaugen",
+    "fr": "Contagion émotionnelle — Absorber le stress des managers ou un ton tendu sur le chat"
   },
   {
     "id": "meeting_density",
     "en": "Meeting Stack — Back-to-back video or in-person meetings with zero quiet buffer",
-    "ko": "연속 회의 밀도 — 휴식 없이 이어지는 화상·대면 회의"
+    "ko": "연속 회의 밀도 — 휴식 없이 이어지는 화상·대면 회의",
+    "zh": "会议过密 — 线上或线下会议一场接一场，毫无安静喘息空档",
+    "ja": "会議の密集 — 休む間もなく連続するオンライン・対面ミーティング",
+    "de": "Meeting-Dichte — Pausenlose Video- oder Präsenztermine ohne Ruhezone",
+    "fr": "Densité de réunions — Visios ou réunions enchaînées sans sas silencieux"
   },
   {
     "id": "scrutiny_pressure",
     "en": "Being Watched / Rushed — Performing under sudden deadlines or live screen-sharing",
-    "ko": "주시·재촉 압박 — 갑작스러운 마감이나 실시간 관찰 속 업무 수행"
+    "ko": "주시·재촉 압박 — 갑작스러운 마감이나 실시간 관찰 속 업무 수행",
+    "zh": "注视与催促感 — 被实时盯屏、突发加急任务或强行催交进度",
+    "ja": "監視・急かし圧 — 急な締切や画面共有しながらのリアルタイム作業",
+    "de": "Beobachtungs- & Zeitdruck — Plötzliche Deadlines oder Live-Screensharing",
+    "fr": "Pression du regard/urgence — Échéances soudaines ou partage d’écran en direct"
   },
   {
     "id": "visual_glare",
     "en": "Lighting & Screen Glare — Harsh overhead fluorescents or cluttered notifications",
-    "ko": "조명·화면 눈부심 — 강한 형광등과 쉴 새 없이 뜨는 팝업 알림"
+    "ko": "조명·화면 눈부심 — 강한 형광등과 쉴 새 없이 뜨는 팝업 알림",
+    "zh": "照明与屏幕刺眼 — 头顶惨白日光灯加上停不下来的桌面弹窗",
+    "ja": "照明・画面の眩しさ — 強い蛍光灯と次々ポップアップする通知の刺激",
+    "de": "Licht- & Bildschirmblendung — Grelles Deckenlicht und unruhige Pop-up-Meldungen",
+    "fr": "Éblouissement & pop-ups — Néons agressifs au plafond et alertes visuelles constantes"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Workplace Sensory Drain — Install Quiet Buffers & Async Windows",
-    "koT": "직장 감각 소모 높음 — 조용한 완충 시간과 비동기 응답 구간을 확보하세요",
-    "enD": "Deep processing is a real strength at work, but without sensory buffers it hits a wall fast. Small structural tweaks protect both output and evening energy.",
-    "koD": "깊은 정보 처리는 직장에서 큰 강점이지만, 감각 완충 없이 달면 빠르게 방전됩니다. 작은 구조 조정만으로도 업무 품질과 퇴근 후 체력을 지킬 수 있습니다.",
-    "enS": "\"To give this thorough attention, I am going heads-down for 90 minutes and will share a written update at 2:30 PM.\"",
-    "koS": "\"이 작업을 꼼꼼히 정리하기 위해 90분간 집중한 뒤 오후 2시 30분에 문서로 공유드리겠습니다.\"",
-    "enL": [
-      "Block two 10-minute \"buffer holds\" after heavy meetings so you can step into a quiet space.",
-      "Switch one ad-hoc verbal sync to a clear written bullet summary whenever possible.",
-      "Use neutral noise dampening (earplugs, brown noise, or softer screen warmth) during solo tasks."
-    ],
-    "koL": [
-      "부담이 큰 회의 직후 10분 완충 일정을 캘린더에 확보해 조용히 숨을 고르세요.",
-      "가능한 즉흥 구두 미팅 1건은 핵심 불릿 문서 공유로 전환해 보세요.",
-      "개인 집중 시간에는 귀마개·브라운 노이즈·화면 색온도 조절로 자극을 낮추세요."
-    ]
+    "en": {
+      "T": "High Workplace Sensory Drain — Install Quiet Buffers & Async Windows",
+      "D": "Deep processing is a real strength at work, but without sensory buffers it hits a wall fast. Small structural tweaks protect both output and evening energy.",
+      "S": "\"To give this thorough attention, I am going heads-down for 90 minutes and will share a written update at 2:30 PM.\"",
+      "L": [
+        "Block two 10-minute \"buffer holds\" after heavy meetings so you can step into a quiet space.",
+        "Switch one ad-hoc verbal sync to a clear written bullet summary whenever possible.",
+        "Use neutral noise dampening (earplugs, brown noise, or softer screen warmth) during solo tasks."
+      ]
+    },
+    "ko": {
+      "T": "직장 감각 소모 높음 — 조용한 완충 시간과 비동기 응답 구간을 확보하세요",
+      "D": "깊은 정보 처리는 직장에서 큰 강점이지만, 감각 완충 없이 달면 빠르게 방전됩니다. 작은 구조 조정만으로도 업무 품질과 퇴근 후 체력을 지킬 수 있습니다.",
+      "S": "\"이 작업을 꼼꼼히 정리하기 위해 90분간 집중한 뒤 오후 2시 30분에 문서로 공유드리겠습니다.\"",
+      "L": [
+        "부담이 큰 회의 직후 10분 완충 일정을 캘린더에 확보해 조용히 숨을 고르세요.",
+        "가능한 즉흥 구두 미팅 1건은 핵심 불릿 문서 공유로 전환해 보세요.",
+        "개인 집중 시간에는 귀마개·브라운 노이즈·화면 색온도 조절로 자극을 낮추세요."
+      ]
+    },
+    "zh": {
+      "T": "职场感官耗损严重 — 立刻安排静音缓冲档与异步沟通时段",
+      "D": "深度加工信息是高敏感者在工作中的真正强项，但缺少感官缓冲会让你极快透支。微小结构调整既保产出又保住下班后的活力。",
+      "S": "“为了把这项工作梳理周全，我先集中专注 90 分钟，下午 2 点半整理成文字汇报发您。”",
+      "L": [
+        "在重度会议后面预留两个 10 分钟“日程缓冲块”，去安静角落呼吸放松。",
+        "尽量把一次临时口头沟通转化为条理清晰的文字要点同步。",
+        "独自办公时用安静降噪工具（耳塞、布朗白噪音或暖色调护眼模式）降压。"
+      ]
+    },
+    "ja": {
+      "T": "職場の感覚消耗が大きい — 静かな緩衝枠と非同期タイムを確保しよう",
+      "D": "深い情報処理は職場で大きな強みですが、感覚の防波堤がないと急激に消耗します。小さな構造調整だけで仕事の質と退勤後の体力を守れます。",
+      "S": "「丁寧に整理するため90分ほど集中作業に入り、14時30分にテキストでまとめて共有いたします。」",
+      "L": [
+        "負担の大きい会議直後に10分の「余白予定」をカレンダーに入れ静かに整える。",
+        "可能な突発的口頭相談を1件、簡潔な箇条書きメモ共有に切り替える。",
+        "集中時は耳栓・ブラウンノイズ・画面の色温度調整で刺激を穏やかに抑える。"
+      ]
+    },
+    "de": {
+      "T": "Hoher Job-Reizverlust — Ruhige Puffer und asynchrone Fenster einbauen",
+      "D": "Tiefe Verarbeitung ist eine berufliche Stärke, brennt aber ohne Reizpuffer schnell aus. Kleine strukturelle Kniffe schützen Ergebnis und Feierabendkraft.",
+      "S": "„Um das sauber auszuarbeiten, arbeite ich 90 Minuten konzentriert und teile um 14:30 Uhr ein schriftliches Update.“",
+      "L": [
+        "Blocke zwei 10-Minuten-Puffer direkt nach schweren Meetings für einen stillen Rückzug.",
+        "Wandle nach Möglichkeit ein Ad-hoc-Gespräch in eine klare schriftliche Kurzliste um.",
+        "Nutze bei Einzelarbeit sanfte Reizdämpfung (Ohrstöpsel, Brown Noise, wärmeres Licht)."
+      ]
+    },
+    "fr": {
+      "T": "Forte fatigue sensorielle pro — Installez des sas calmes et plages asynchrones",
+      "D": "Traiter l’information en profondeur est une vraie force pro, mais sans amortisseur sensoriel la batterie chute vite. Quelques réglages protègent qualité et soirées.",
+      "S": "« Pour traiter ce point à fond, je m’isole 90 minutes et je vous partage un point écrit à 14h30. »",
+      "L": [
+        "Bloquez deux sas de 10 min dans l’agenda après vos réunions chargées pour souffler au calme.",
+        "Transformez dès que possible un échange oral impromptu en mémo écrit clair.",
+        "Utilisez un atténuateur discret en solo (bouchons, bruit brun ou écran plus chaud)."
+      ]
+    }
   },
   "mid": {
-    "enT": "Moderate Office Load — Guard Your Peak Focus Window & Lunch Reset",
-    "koT": "중간 감각 부하 — 핵심 집중 시간대와 조용한 점심 리셋을 지키세요",
-    "enD": "Your workday is manageable, and adding one solo quiet reset at midday will prevent evening depletion.",
-    "koD": "감당 가능한 수준이지만, 점심 무렵 혼자만의 조용한 리셋 15분을 넣으면 퇴근 후 방전을 크게 줄일 수 있습니다.",
-    "enS": "\"I work best when I batch quick questions—let’s review these together at 3 PM.\"",
-    "koS": "\"질문을 모아 한 번에 정리할 때 정확도가 높습니다. 오후 3시에 함께 검토할까요?\"",
-    "enL": [
-      "Take at least 15 minutes of solo, low-chatter rest during lunch.",
-      "Turn off non-critical desktop pop-ups so you choose when to look.",
-      "Close your workday with a 5-minute transition walk or wash-up to leave work mood behind."
-    ],
-    "koL": [
-      "점심시간 중 최소 15분은 대화 없는 혼자만의 저자극 휴식으로 확보하세요.",
-      "필수 외 데스크톱 팝업 알림을 꺼 두고 정해진 시간에만 확인하세요.",
-      "퇴근 직후 5분 산책이나 세안으로 직장 긴장을 몸에서 털어내세요."
-    ]
+    "en": {
+      "T": "Moderate Office Load — Guard Your Peak Focus Window & Lunch Reset",
+      "D": "Your workday is manageable, and adding one solo quiet reset at midday will prevent evening depletion.",
+      "S": "\"I work best when I batch quick questions—let’s review these together at 3 PM.\"",
+      "L": [
+        "Take at least 15 minutes of solo, low-chatter rest during lunch.",
+        "Turn off non-critical desktop pop-ups so you choose when to look.",
+        "Close your workday with a 5-minute transition walk or wash-up to leave work mood behind."
+      ]
+    },
+    "ko": {
+      "T": "중간 감각 부하 — 핵심 집중 시간대와 조용한 점심 리셋을 지키세요",
+      "D": "감당 가능한 수준이지만, 점심 무렵 혼자만의 조용한 리셋 15분을 넣으면 퇴근 후 방전을 크게 줄일 수 있습니다.",
+      "S": "\"질문을 모아 한 번에 정리할 때 정확도가 높습니다. 오후 3시에 함께 검토할까요?\"",
+      "L": [
+        "점심시간 중 최소 15분은 대화 없는 혼자만의 저자극 휴식으로 확보하세요.",
+        "필수 외 데스크톱 팝업 알림을 꺼 두고 정해진 시간에만 확인하세요.",
+        "퇴근 직후 5분 산책이나 세안으로 직장 긴장을 몸에서 털어내세요."
+      ]
+    },
+    "zh": {
+      "T": "中等职场负荷 — 守护高峰专注窗口与午休独处重启",
+      "D": "当前工作尚在可控范围，在午间加进 15 分钟安静独处复位，能明显减轻下班后筋疲力尽感。",
+      "S": "“我把小问题攒到一起梳理时效率最高，下午 3 点我们一起过一遍可以吗？”",
+      "L": [
+        "午休期间至少保留 15 分钟不闲聊、纯粹独自休息的静谧时光。",
+        "关掉非必要的桌面右下角弹窗提醒，由你决定何时查看。",
+        "下班前做 5 分钟散步或洗把脸，把职场紧绷情绪留在办公室。"
+      ]
+    },
+    "ja": {
+      "T": "中程度のオフィス負荷 — ピーク集中枠と静かな昼リセットを守ろう",
+      "D": "現状は対応可能な範囲ですが、昼食時に15分の一人の静かなリセットを入れると夕方の疲労感が大きく軽くなります。",
+      "S": "「質問をまとめて整理する方が精度が上がります。15時に一度に確認しましょうか？」",
+      "L": [
+        "昼休みの中に最低15分、会話のない一人の低刺激タイムを確保する。",
+        "重要度以外のデスクトップ通知ポップアップを切り、見る時間を自分で選ぶ。",
+        "退勤直後の5分散歩や洗顔で、職場の緊張を身体から切り離す。"
+      ]
+    },
+    "de": {
+      "T": "Mittlere Büro-Last — Fokusfenster und ruhige Mittagspause schützen",
+      "D": "Dein Alltag ist machbar; eine einzige 15-minütige Allein-Pause am Mittag verhindert zuverlässig das tiefe Abendloch.",
+      "S": "„Ich arbeite präziser, wenn wir kurze Fragen sammeln – passt es, sie um 15 Uhr gebündelt zu klären?“",
+      "L": [
+        "Gönne dir mittags mindestens 15 Minuten ruhige Pause ohne Smalltalk.",
+        "Deaktiviere unwichtige Desktop-Pop-ups, damit du bestimmst, wann du schaust.",
+        "Schließe den Arbeitstag mit einem 5-Minuten-Gang oder frischem Wasser fürs Gesicht ab."
+      ]
+    },
+    "fr": {
+      "T": "Charge modérée — Protégez votre pic de focus et la coupure du midi",
+      "D": "Votre rythme reste gérable ; ajouter 15 minutes de calme seul(e) le midi évite nettement l’épuisement du soir.",
+      "S": "« Je suis plus précis(e) en regroupant les questions — on fait un point complet à 15h00 ? »",
+      "L": [
+        "Prenez au moins 15 minutes de pause seul(e) et sans bavardage le midi.",
+        "Désactivez les pop-ups non essentiels pour choisir quand consulter vos messages.",
+        "Terminez la journée par 5 min de marche ou d’eau fraîche pour laisser le bureau derrière."
+      ]
+    }
   },
   "high": {
-    "enT": "Balanced HSP Workday — Sustain Your Low-Friction Rhythm",
-    "koT": "안정적인 HSP 업무 리듬 — 현재의 건강한 감각 균형을 유지하세요",
-    "enD": "Your sensory pacing and boundaries are working well. Keep protecting quiet deep-processing blocks where your conscientiousness shines.",
-    "koD": "감각 페이싱과 업무 경계가 잘 작동하고 있습니다. 세심한 통찰력이 빛나는 조용한 집중 블록을 계속 지켜나가세요.",
-    "enS": "\"Protecting calm focus lets me bring my sharpest thinking and calm presence to the team.\"",
-    "koS": "\"차분한 집중 시간을 지킬수록 팀에도 가장 깊고 안정적인 기여를 할 수 있다.\"",
-    "enL": [
-      "Keep your weekly calendar balanced between collaborative and solo days.",
-      "Reuse written templates for recurring requests to save emotional energy.",
-      "Check in every Friday on which tiny tweak gave you the most calm."
-    ],
-    "koL": [
-      "주간 일정에서 협업 시간과 혼자 집중하는 시간의 비율을 꾸준히 관리하세요.",
-      "반복 요청에는 미리 만든 정중한 문구 템플릿을 활용해 에너지를 아끼세요.",
-      "매주 금요일 이번 주 가장 효과적이었던 감각 보호 습관 1개를 기록해 두세요."
-    ]
+    "en": {
+      "T": "Balanced HSP Workday — Sustain Your Low-Friction Rhythm",
+      "D": "Your sensory pacing and boundaries are working well. Keep protecting quiet deep-processing blocks where your conscientiousness shines.",
+      "S": "\"Protecting calm focus lets me bring my sharpest thinking and calm presence to the team.\"",
+      "L": [
+        "Keep your weekly calendar balanced between collaborative and solo days.",
+        "Reuse written templates for recurring requests to save emotional energy.",
+        "Check in every Friday on which tiny tweak gave you the most calm."
+      ]
+    },
+    "ko": {
+      "T": "안정적인 HSP 업무 리듬 — 현재의 건강한 감각 균형을 유지하세요",
+      "D": "감각 페이싱과 업무 경계가 잘 작동하고 있습니다. 세심한 통찰력이 빛나는 조용한 집중 블록을 계속 지켜나가세요.",
+      "S": "\"차분한 집중 시간을 지킬수록 팀에도 가장 깊고 안정적인 기여를 할 수 있다.\"",
+      "L": [
+        "주간 일정에서 협업 시간과 혼자 집중하는 시간의 비율을 꾸준히 관리하세요.",
+        "반복 요청에는 미리 만든 정중한 문구 템플릿을 활용해 에너지를 아끼세요.",
+        "매주 금요일 이번 주 가장 효과적이었던 감각 보호 습관 1개를 기록해 두세요."
+      ]
+    },
+    "zh": {
+      "T": "平衡舒适的 HSP 职场节律 — 延续轻盈可持续节奏",
+      "D": "你的感官节拍和工作边界运转很顺畅。继续守住能发挥你细致洞察力的安静深思窗口。",
+      "S": "“留住安静思考的空间，能让我为团队贡献最透彻、稳妥的判断。”",
+      "L": [
+        "周计划里保持“协作沟通时段”与“独处产出时段”的均衡比例。",
+        "把重复性沟通写好礼貌模板保存，省下额外情绪消耗。",
+        "每周五复盘一次：这周哪个小微调让你最觉安宁？"
+      ]
+    },
+    "ja": {
+      "T": "安定した HSP 職場リズム — この心地よいバランスを維持しよう",
+      "D": "感覚のペース配分と仕事の境界線がしっかり機能しています。細やかな洞察力が活きる静かな集中ブロックを守り続けましょう。",
+      "S": "「静かな集中時間を保つことで、チームにも最も深い思考と落ち着いた対応を届けられる。」",
+      "L": [
+        "週間予定の中でコラボ日と一人の集中日・時間の比率を保つ。",
+        "よくある定型連絡は丁寧なテンプレートを作って心の負担を減らす。",
+        "毎週金曜に「今週いちばん心が落ち着いた小さな工夫」を1つ振り返る。"
+      ]
+    },
+    "de": {
+      "T": "Ausgeglichener HSP-Arbeitstag — Deinen reibungsarmen Rhythmus halten",
+      "D": "Dein Pacing und deine Grenzen greifen gut. Schütze weiter ruhige Deep-Processing-Zeiten, in denen deine Gründlichkeit glänzt.",
+      "S": "„Ruhige Fokuszeit schützt meine Klarheit und lässt mich das Beste fürs Team einbringen.“",
+      "L": [
+        "Halte im Wochenplan Balance zwischen Austausch- und ruhigen Alleinblöcken.",
+        "Nutze höfliche Textvorlagen für wiederkehrende Anfragen, um Kraft zu sparen.",
+        "Prüfe jeden Freitag kurz, welche kleine Anpassung dir am meisten Ruhe gab."
+      ]
+    },
+    "fr": {
+      "T": "Journée HSP équilibrée — Maintenez ce rythme serein et fluide",
+      "D": "Votre gestion sensorielle et vos limites fonctionnent bien. Continuez de protéger les plages calmes où votre finesse d’analyse brille.",
+      "S": "« Protéger des temps calmes me permet d’apporter mon regard le plus juste et posé à l’équipe. »",
+      "L": [
+        "Équilibrez vos semaines entre temps d’échange et blocs solitaires calmes.",
+        "Réutilisez des modèles polis pour les demandes récurrentes afin d’économiser votre énergie.",
+        "Notez chaque vendredi quel petit réglage vous a procuré le plus de calme."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_hsp_workplace_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "hsp-workplace-energy-planner",
-        filename: 'dopabrain-hsp-workplace-energy-planner-card.png',
-        badge: "HIGHLY SENSITIVE WORKDAY • ENERGY BUDGET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-hsp-workplace-energy-planner-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#8b5cf6",
         accent2: "#14b8a6"
       });

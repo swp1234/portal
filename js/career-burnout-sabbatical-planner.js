@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "커리어 번아웃·정체기 미니 안식 회복 플래너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "职业倦怠与微间隔期恢复规划 | DopaBrain",
-    "heroTitle": "职业倦怠与微间隔期恢复规划",
-    "heroLead": "区分精力耗竭与职业错配，在做重大转行决定前规划3-14天离线重启。",
-    "back": "← Wellness Lab"
+    "title": "职业倦怠与微间隔期恢复规划师 | DopaBrain",
+    "heroTitle": "职业倦怠与微间隔期恢复规划师",
+    "heroLead": "分不清是该果断转行，还是仅仅彻底透支缺一次不看消息的真休息？本地审计 5 大职业耗竭信号，在冲动跳槽前先设计 72 小时～2 周微休整计划。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "不确定自己是真该换工作，还是单纯缺一场彻底休息？本地评估 5 项职业耗竭信号，在做重大转型决定前先设计 72 小时至两周的微休整期。",
+    "kicker": "职业倦怠平台期 • 微休整恢复方案",
+    "chip1": "5 大倦怠信号",
+    "chip2": "休整 vs 转行判断",
+    "step1Badge": "第 1 步 • 审计职业耗竭信号（1 = 清新有劲，5 = 深度枯竭）",
+    "step1Title": "眼下主要是哪些隐性消耗正在悄悄磨光你的工作热情？",
+    "step1Sub": "所有评分与计划 100% 保存在本地浏览器，绝不外泄任何职场隐私。",
+    "inputLabel": "选填：我近期就能争取到的 1 段真实彻底休息窗口（周末、3 天或年假周）（100% 本地）：",
+    "ctaBtn": "诊断消耗并制定微休整计划",
+    "resultBadge": "第 2 步 • 你的职业精力修复与方向清晰图",
+    "noteTitle": "受保护的微休整休息窗口",
+    "meterLabel": "职业能量与方向对齐度",
+    "scriptTitle": "清爽不内疚的休假/全离线自动回复话术",
+    "stepsTitle": "做出重大职业跳跃前先走的 3 个聪明步骤",
+    "stickyTitle": "想连同情绪耗竭、疏离感与效能感一起测一下完整倦怠指数吗？",
+    "stickySub": "体验免费 90 秒职业倦怠自测校准当前基线",
+    "stickyBtn": "倦怠自测 →"
   },
   "ja": {
-    "title": "キャリア燃え尽き＆ミニ休養プランナー | DopaBrain",
+    "title": "キャリア燃え尽き＆ミニ休養（サバティカル）設計 | DopaBrain",
     "heroTitle": "キャリア燃え尽き＆ミニ休養プランナー",
-    "heroLead": "単なる疲労と仕事ミスマッチを見極め、3〜14日の完全オフ回復を設計します。",
-    "back": "← Wellness Lab"
+    "heroLead": "仕事を変えるべきか、それとも単に疲れ切っているだけか判別がつきませんか？大きな決断の前に5つの消耗要因を点検し、72時間〜2週間の完全オフ休息を設計しましょう。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "転職すべきか、それともただ本当の休息が足りないだけか迷いますか？5つの消耗サインをローカルで点検し、72時間〜2週間の完全オフ休養を設計します。",
+    "kicker": "キャリア停滞期 • ミニ休養リカバリー",
+    "chip1": "5つの消耗要因",
+    "chip2": "休養 vs 転職見極め",
+    "step1Badge": "STEP 1 • 仕事の疲弊サインを点検（1 = 新鮮、5 = 枯渇）",
+    "step1Title": "今、あなたの働く意欲を静かに削っている一番の要因は何ですか？",
+    "step1Sub": "回答とメモはブラウザ内のみに保存され、外部には一切送信されません。",
+    "inputLabel": "任意：近い内に確保できる現実的な完全休養ウィンドウ（連休・3日間・有給週）（100% ローカル）：",
+    "ctaBtn": "消耗診断＆ミニ休養プランを作成",
+    "resultBadge": "STEP 2 • キャリア回復＆方向性ロードマップ",
+    "noteTitle": "私が死守するミニ休養ウィンドウ",
+    "meterLabel": "キャリア活力・一致度スコア",
+    "scriptTitle": "罪悪感ゼロの休暇・完全オフ連絡テンプレート",
+    "stepsTitle": "大きなキャリア転換を決める前に踏むべき 3 ステップ",
+    "stickyTitle": "疲労・シニシズム・達成感低下を含む全体の燃え尽き度を測りますか？",
+    "stickySub": "無料バーンアウト診断で現在地を客観視する",
+    "stickyBtn": "バーンアウト診断 →"
   },
   "es": {
     "title": "Plan de Micro-Sabático y Burnout Laboral | DopaBrain",
@@ -111,14 +185,84 @@
   "de": {
     "title": "Karriere-Burnout & Mikro-Sabbatical-Planer | DopaBrain",
     "heroTitle": "Karriere-Burnout & Mikro-Sabbatical-Planer",
-    "heroLead": "Trenne Erschöpfung von Job-Mismatch und plane eine echte 3–14-tägige Offline-Auszeit.",
-    "back": "← Wellness Lab"
+    "heroLead": "Brauchst du wirklich einen Jobwechsel – oder einfach echte Ruhe ohne Erreichbarkeit? Prüfe 5 Erschöpfungssignale lokal und plane vorab ein 72h- bis 2-Wochen-Mikro-Sabbatical.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Unsicher, ob du einen neuen Job oder schlicht echte Erholung brauchst? Bewerte 5 Karriere-Erschöpfungssignale lokal vor großen Sprüngen.",
+    "kicker": "KARRIERE-PLATEAU • MIKRO-SABBATICAL",
+    "chip1": "5 Job-Energielecks",
+    "chip2": "Pause vs. Wechsel",
+    "step1Badge": "SCHRITT 1 • BERUFLICHE ERSCHÖPFUNG PRÜFEN (1 = FRISCH, 5 = LEER)",
+    "step1Title": "Was zehrt im Arbeitsalltag gerade still an deiner Motivation?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Ein realistisches Ruhefenster bald (Wochenende, 3 Tage oder Urlaub) (100 % lokal):",
+    "ctaBtn": "Erschöpfung prüfen & Mikro-Sabbatical planen",
+    "resultBadge": "SCHRITT 2 • DEINE ERHOLUNGS- & KLARHEITS-ROADMAP",
+    "noteTitle": "Mein geschütztes Mikro-Sabbatical-Fenster",
+    "meterLabel": "Karriere-Energie & Passung",
+    "scriptTitle": "Klare Abwesenheits- & Offline-Mitteilung",
+    "stepsTitle": "3 kluge Schritte vor jedem großen Job-Wechsel",
+    "stickyTitle": "Deinen gesamten Burnout-Wert über Erschöpfung & Zynismus messen?",
+    "stickySub": "Mache jetzt den kostenlosen Burnout-Baseline-Test",
+    "stickyBtn": "Burnout-Test →"
   },
   "fr": {
-    "title": "Plan Micro-Sabbatique & Burnout Pro | DopaBrain",
-    "heroTitle": "Plan Micro-Sabbatique & Burnout Pro",
-    "heroLead": "Distinguez fatigue intense et reconversion grâce à une vraie coupure de 3 à 14 jours.",
-    "back": "← Wellness Lab"
+    "title": "Planificateur Micro-Sabbatique & Burn-out Pro | DopaBrain",
+    "heroTitle": "Plan Micro-Sabbatique & Burn-out Pro",
+    "heroLead": "Vous ne savez plus s’il faut changer de carrière ou juste couper enfin le téléphone ? Évaluez 5 signaux d’usure en local pour calibrer une pause déconnectée de 72h à 2 semaines.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Vous hésitez entre changer de métier ou simplement vous reposer vraiment ? Évaluez 5 signaux d’usure en local avant toute décision radicale.",
+    "kicker": "PLATEAU PRO • MICRO-SABBATIQUE",
+    "chip1": "5 signaux d’usure",
+    "chip2": "Pause vs Reconversion",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER VOTRE ÉPUISEMENT PRO (1 = FRAIS, 5 = VIDÉ)",
+    "step1Title": "Qu’est-ce qui sape en silence votre élan au travail en ce moment ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Une fenêtre réaliste de vraie coupure proche (week-end, 3 j, congés) (100 % local) :",
+    "ctaBtn": "Diagnostiquer & planifier ma pause",
+    "resultBadge": "ÉTAPE 2 • VOTRE FEUILLE DE ROUTE RÉCUPÉRATION & CAP",
+    "noteTitle": "Ma fenêtre micro-sabbatique protégée",
+    "meterLabel": "Score d’énergie et alignement pro",
+    "scriptTitle": "Message propre de congés / déconnexion totale",
+    "stepsTitle": "3 réflexes judicieux avant tout grand saut de carrière",
+    "stickyTitle": "Mesurer votre score complet d’épuisement et perte de sens ?",
+    "stickySub": "Passez gratuitement le Test de Burn-out pour faire le point",
+    "stickyBtn": "Test Burn-out →"
   },
   "ru": {
     "title": "План микро-саббатикала при выгорании | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "sunday_dread",
     "en": "Chronic Cynicism — Feeling detached or numb toward projects you once cared about",
-    "ko": "만성 냉소·무감각 — 예전엔 재밌던 일에도 아무 감흥이나 의미가 느껴지지 않음"
+    "ko": "만성 냉소·무감각 — 예전엔 재밌던 일에도 아무 감흥이나 의미가 느껴지지 않음",
+    "zh": "慢性倦怠冷漠 — 对曾经很在乎的项目变得彻底麻木或提不起丝毫兴致",
+    "ja": "慢性的なシニシズム・無感動 — 以前好きだった仕事にも意味や熱意を感じない",
+    "de": "Chronischer Zynismus — Abgestumpft oder taub gegenüber einst wichtigen Projekten",
+    "fr": "Cynisme chronique — Indifférence ou anesthésie face aux projets autrefois motivants"
   },
   {
     "id": "value_mismatch",
     "en": "Values Friction — Spending most of your week on work that conflicts with your core strengths",
-    "ko": "가치관·강점 불일치 — 내 강점과 전혀 맞지 않는 업무가 일주일 대부분을 차지함"
+    "ko": "가치관·강점 불일치 — 내 강점과 전혀 맞지 않는 업무가 일주일 대부분을 차지함",
+    "zh": "价值与优势错位 — 一周大部分精力花在完全违背自己天赋的事上",
+    "ja": "価値観・強みの不一致 — 自分の強みと噛み合わない業務が1週間の大半を占める",
+    "de": "Werte-Reibung — Die Woche vor allem mit Aufgaben gegen die eigenen Stärken verbringen",
+    "fr": "Désaccord de valeurs — Passer la semaine sur des tâches contraires à vos forces"
   },
   {
     "id": "zero_unplug",
     "en": "Never Truly Off — Checking work chat on evenings, weekends, or vacations",
-    "ko": "완전 단절 부재 — 퇴근 후·주말·휴가에도 업무 메신저를 계속 확인함"
+    "ko": "완전 단절 부재 — 퇴근 후·주말·휴가에도 업무 메신저를 계속 확인함",
+    "zh": "从未真正离线 — 晚上、周末甚至休假时手还是忍不住打开工作群聊",
+    "ja": "完全オフライン不在 — 夜・週末・休暇中も仕事のチャットを覗き続けてしまう",
+    "de": "Nie wirklich offline — Abends, am Wochenende oder im Urlaub im Job-Chat bleiben",
+    "fr": "Jamais vraiment déconnecté(e) — Vérifier les messages pro le soir, week-end ou congés"
   },
   {
     "id": "growth_stall",
     "en": "Learning Plateau — Repeating familiar tasks for 12+ months with no craft growth",
-    "ko": "성장 정체기 — 1년 이상 새로운 배움 없이 익숙한 일만 기계적으로 반복함"
+    "ko": "성장 정체기 — 1년 이상 새로운 배움 없이 익숙한 일만 기계적으로 반복함",
+    "zh": "学习停滞高原 — 超过 12 个月机械重复熟练流程，手艺毫无新长进",
+    "ja": "成長の停滞期 — 1年以上新しい学びがなく慣れた作業の繰り返しだけになっている",
+    "de": "Lern-Plateau — Über 12 Monate Routine abspulen ohne fachliche Weiterentwicklung",
+    "fr": "Plateau d’apprentissage — Répéter les mêmes tâches depuis 12 mois+ sans progresser"
   },
   {
     "id": "decision_escape",
     "en": "Escape Fantasy — Browsing job boards at midnight purely for instant emotional relief",
-    "ko": "도피성 이직 탐색 — 실제 준비보다 당장의 답답함을 잊으려 밤마다 채용공고만 봄"
+    "ko": "도피성 이직 탐색 — 실제 준비보다 당장의 답답함을 잊으려 밤마다 채용공고만 봄",
+    "zh": "逃避型刷招聘 — 半夜刷招聘网站纯粹为了获得瞬间的心理逃生安慰",
+    "ja": "逃避的な転職サイト巡回 — 本気の手続きより今夜の息苦しさ逃れで求人を眺める",
+    "de": "Flucht-Fantasie — Um Mitternacht Jobportale browsen nur für kurzfristige Erleichterung",
+    "fr": "Rêve d’évasion tardif — Parcourir les offres d’emploi la nuit juste pour souffler un instant"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Deep Depletion — Rest First, Decide Second (Never Pivot on Empty)",
-    "koT": "깊은 소진 상태 — 이직·퇴사 결정 전에 먼저 진짜 휴식부터 채우세요",
-    "enD": "Christina Maslach’s burnout research warns that exhausted brains misread rest needs as total career failure—or jump into an identical high-burnout role. Claim a true 72-hour unplugged micro-sabbatical before making irreversible calls.",
-    "koD": "번아웃 연구에 따르면 에너지가 바닥난 뇌는 단순 피로를 커리어 실패로 오해하거나, 비슷한 소진 환경으로 성급히 이동하기 쉽습니다. 큰 결정을 내리기 전 최소 72시간 완전 오프라인 휴식을 먼저 확보하세요.",
-    "enS": "\"I’ll be completely offline from [Date] to [Date] to recharge. [Colleague] is covering urgent requests, and I’ll follow up refreshed on [Return Date].\"",
-    "koS": "\"[날짜]부터 [날짜]까지 재충전을 위해 완전 오프라인 휴가를 사용합니다. 긴급 건은 [동료]님이 대응하며 복귀 후 순차 회신드리겠습니다.\"",
-    "enL": [
-      "Book a 3-to-4-day unplugged break within the next 30 days and remove work chat from your phone.",
-      "Spend Day 1 resting passively, Day 2 outdoors or moving, and ONLY on Day 3 write 3 things you want more/less of.",
-      "Separate \"bad workload/culture\" from \"wrong profession\" once your sleep is restored."
-    ],
-    "koL": [
-      "30일 안에 3~4일 완전 단절 휴식을 예약하고 기간 중 폰에서 업무 메신저를 잠시 지우세요.",
-      "1일 차는 완전 수동 휴식, 2일 차는 야외·신체 활동, 3일 차에만 원하는 일/줄이고 싶은 일 3가지를 적으세요.",
-      "수면이 회복된 상태에서 \"과도한 업무량 문제\"와 \"직무 부적합\"을 차분히 구분하세요."
-    ]
+    "en": {
+      "T": "Deep Depletion — Rest First, Decide Second (Never Pivot on Empty)",
+      "D": "Christina Maslach’s burnout research warns that exhausted brains misread rest needs as total career failure—or jump into an identical high-burnout role. Claim a true 72-hour unplugged micro-sabbatical before making irreversible calls.",
+      "S": "\"I’ll be completely offline from [Date] to [Date] to recharge. [Colleague] is covering urgent requests, and I’ll follow up refreshed on [Return Date].\"",
+      "L": [
+        "Book a 3-to-4-day unplugged break within the next 30 days and remove work chat from your phone.",
+        "Spend Day 1 resting passively, Day 2 outdoors or moving, and ONLY on Day 3 write 3 things you want more/less of.",
+        "Separate \"bad workload/culture\" from \"wrong profession\" once your sleep is restored."
+      ]
+    },
+    "ko": {
+      "T": "깊은 소진 상태 — 이직·퇴사 결정 전에 먼저 진짜 휴식부터 채우세요",
+      "D": "번아웃 연구에 따르면 에너지가 바닥난 뇌는 단순 피로를 커리어 실패로 오해하거나, 비슷한 소진 환경으로 성급히 이동하기 쉽습니다. 큰 결정을 내리기 전 최소 72시간 완전 오프라인 휴식을 먼저 확보하세요.",
+      "S": "\"[날짜]부터 [날짜]까지 재충전을 위해 완전 오프라인 휴가를 사용합니다. 긴급 건은 [동료]님이 대응하며 복귀 후 순차 회신드리겠습니다.\"",
+      "L": [
+        "30일 안에 3~4일 완전 단절 휴식을 예약하고 기간 중 폰에서 업무 메신저를 잠시 지우세요.",
+        "1일 차는 완전 수동 휴식, 2일 차는 야외·신체 활동, 3일 차에만 원하는 일/줄이고 싶은 일 3가지를 적으세요.",
+        "수면이 회복된 상태에서 \"과도한 업무량 문제\"와 \"직무 부적합\"을 차분히 구분하세요."
+      ]
+    },
+    "zh": {
+      "T": "深度能量耗竭 — 先充分回血、后做决定（切忌空电跳槽）",
+      "D": "职业倦怠权威 Christina Maslach 指出：过度疲惫的大脑会把单纯“极度缺觉/休息”误判为“整个行业失败”，或慌忙跳进另一个同样高压的坑。做不可逆决策前务必先争取 72 小时完全断联休整。",
+      "S": "“我将于 [日期] 至 [日期] 完全离线休整恢复。期间紧急事项由 [同事] 协助跟进，我将于 [返岗日期] 焕新回归后逐一跟进。”",
+      "L": [
+        "未来 30 天内立刻锁定 3～4 天彻底不碰工作信息的休假，暂时卸载手机办公聊天软件。",
+        "第 1 天纯放空睡觉，第 2 天户外自然活动，直到第 3 天才动笔写 3 条你想增/减的工作内容。",
+        "等睡眠恢复平稳后，再冷静拆清“工作量/管理太差”与“本职赛道真的不合”。"
+      ]
+    },
+    "ja": {
+      "T": "深い枯渇状態 — 決断より先にまず休養（電池ゼロでの転職は危険）",
+      "D": "バーンアウト研究のC.マスラック博士は、疲弊しきった脳が単なる休養不足を「キャリア全体の失敗」と誤認したり、同じ過酷な職場へ飛び込みがちだと警告します。まず72時間の完全オフ確保が最優先です。",
+      "S": "「[日付]〜[日付]は充電のため完全オフラインとなります。急ぎの件は[担当者]が対応し、[復帰日]にリフレッシュして順次お返事いたします。」",
+      "L": [
+        "30日以内に3〜4日の完全オフ休暇を押さえ、期間中はスマホから仕事チャットアプリを外す。",
+        "1日目は徹底して受け身の休息、2日目は外の空気・軽い運動、3日目になって初めて増やしたい／減らしたい仕事を3つ書く。",
+        "睡眠が回復した状態で「業務量・文化の問題」と「職種自体のミスマッチ」を切り分ける。"
+      ]
+    },
+    "de": {
+      "T": "Tiefe Erschöpfung — Erst auftanken, danach entscheiden (nie auf Reserve wechseln)",
+      "D": "Burnout-Forscherin Christina Maslach warnt: Ein erschöpftes Gehirn verwechselt Ruhebedarf oft mit völligem Berufsfehlgriff – oder springt in die nächste identische Überlastung. Sichere zuerst 72 Stunden Offline-Pause.",
+      "S": "„Ich bin von [Datum] bis [Datum] komplett offline zur Erholung. Für Dringendes vertritt [Kollege/in], danach melde ich mich ab [Rückkehrdatum].“",
+      "L": [
+        "Buche binnen 30 Tagen 3–4 echte Offline-Tage und lösche solange den Arbeitschat vom Handy.",
+        "Tag 1 rein passiv ruhen, Tag 2 raus bewegen und ERST an Tag 3 je 3 Dinge notieren, von denen du mehr/weniger willst.",
+        "Trenne nach erholtem Schlaf sauber „schlechte Auslastung/Kultur“ von „falscher Beruf“."
+      ]
+    },
+    "fr": {
+      "T": "Épuisement profond — Reposez-vous d’abord, décidez ensuite",
+      "D": "Christina Maslach souligne qu’un cerveau vidé confond vite manque de repos et impasse professionnelle — au risque de sauter vers un poste tout aussi usant. Prenez d’abord 72 h hors ligne.",
+      "S": "« Je serai totalement hors ligne du [Date] au [Date] pour recharger. [Collègue] assure les urgences et je reviens reposé(e) le [Date]. »",
+      "L": [
+        "Posez 3 à 4 jours sans aucune connexion sous 30 jours et retirez la messagerie pro du mobile.",
+        "Jour 1 : repos total ; Jour 2 : plein air et mouvement ; Jour 3 SEULEMENT : notez 3 ajustements souhaités.",
+        "Une fois le sommeil rétabli, séparez « surcharge/management » de « mauvais métier »."
+      ]
+    }
   },
   "mid": {
-    "enT": "Plateau & Friction — Run a 2-Week Job-Crafting Experiment",
-    "koT": "정체기·마찰 구간 — 이직 전 2주 직무 리디자인(Job Crafting)을 실험하세요",
-    "enD": "You still have real fuel, yet monotony or blurred boundaries are eroding satisfaction. Tweaking 20% of your weekly scope often reveals whether to stay and grow or plan a calm exit.",
-    "koD": "여력은 남아 있지만 단조로움과 흐릿한 경계가 만족도를 깎고 있습니다. 주간 업무의 20%를 재조정해 보면 남아서 성장할지, 차분히 이직할지 선명해집니다.",
-    "enS": "\"I’d love to spend 20% of next month focusing on [high-impact skill/project] and streamline [low-value recurring task].\"",
-    "koS": "\"다음 달에는 [핵심 성장 과제]에 20% 비중을 두고 반복 행정 업무는 간소화해 보고 싶습니다.\"",
-    "enL": [
-      "Log your energy (high/low) after each major task for 5 workdays.",
-      "Propose one small scope upgrade or skill-stretch project in your next 1:1.",
-      "Protect hard log-off hours 4 evenings a week so curiosity returns outside work."
-    ],
-    "koL": [
-      "5일간 주요 업무 직후 내 에너지가 올랐는지 떨어졌는지 간단히 표시해 보세요.",
-      "다음 1:1 면담에서 새로운 기술을 써볼 작은 프로젝트 1개를 제안해 보세요.",
-      "주 4일 저녁은 완전 로그오프를 지켜 일 밖의 호기심을 되살리세요."
-    ]
+    "en": {
+      "T": "Plateau & Friction — Run a 2-Week Job-Crafting Experiment",
+      "D": "You still have real fuel, yet monotony or blurred boundaries are eroding satisfaction. Tweaking 20% of your weekly scope often reveals whether to stay and grow or plan a calm exit.",
+      "S": "\"I’d love to spend 20% of next month focusing on [high-impact skill/project] and streamline [low-value recurring task].\"",
+      "L": [
+        "Log your energy (high/low) after each major task for 5 workdays.",
+        "Propose one small scope upgrade or skill-stretch project in your next 1:1.",
+        "Protect hard log-off hours 4 evenings a week so curiosity returns outside work."
+      ]
+    },
+    "ko": {
+      "T": "정체기·마찰 구간 — 이직 전 2주 직무 리디자인(Job Crafting)을 실험하세요",
+      "D": "여력은 남아 있지만 단조로움과 흐릿한 경계가 만족도를 깎고 있습니다. 주간 업무의 20%를 재조정해 보면 남아서 성장할지, 차분히 이직할지 선명해집니다.",
+      "S": "\"다음 달에는 [핵심 성장 과제]에 20% 비중을 두고 반복 행정 업무는 간소화해 보고 싶습니다.\"",
+      "L": [
+        "5일간 주요 업무 직후 내 에너지가 올랐는지 떨어졌는지 간단히 표시해 보세요.",
+        "다음 1:1 면담에서 새로운 기술을 써볼 작은 프로젝트 1개를 제안해 보세요.",
+        "주 4일 저녁은 완전 로그오프를 지켜 일 밖의 호기심을 되살리세요."
+      ]
+    },
+    "zh": {
+      "T": "停滞与摩擦区间 — 先做为期两周的“工作微重构（Job Crafting）”试验",
+      "D": "你心里还有燃料，只是长期单一重复或下班边界模糊在磨损满足感。先试着微调每周 20% 工作结构，往往就能立刻看清究竟是留下进阶还是计划体面离开。",
+      "S": "“下个月我想把约 20% 精力投入 [高成长核心项目] 中，同时把手头 [低产出例行琐事] 精简一下。”",
+      "L": [
+        "连续 5 个工作日，在每项核心任务做完后随手标一个“回血 / 耗血”记号。",
+        "在下次 1 对 1 沟通时，主动提议 1 个能锻炼新技能的小微拓展任务。",
+        "每周确保至少 4 个晚上准点彻底关机离线，让工作外的好奇心重新长回来。"
+      ]
+    },
+    "ja": {
+      "T": "停滞と摩擦ゾーン — まず2週間の「ジョブ・クラフティング」実験をしてみよう",
+      "D": "まだ燃料は残っていますが、単調さや境界の曖昧さが満足感を削っています。業務の20%を組み替えてみると「ここで伸びる」か「静かに次へ動く」かがはっきり見えます。",
+      "S": "「来月は業務時間の20%を[影響力のあるスキル案件]へ充て、[定例の手作業]を少し整理したいです。」",
+      "L": [
+        "5営業日だけ、主なタスクの直後に気分が上がったか下がったかを一言メモする。",
+        "次の1on1で新しいスキルを試せる小さな拡張テーマを1つ提案してみる。",
+        "週4日は定時で完全にログオフし、仕事の外で純粋な好奇心を取り戻す。"
+      ]
+    },
+    "de": {
+      "T": "Plateau & Reibung — 2-Wochen-Job-Crafting-Experiment starten",
+      "D": "Du hast noch Kraftreserven, doch Eintönigkeit und unscharfe Grenzen zehren. 20 % deines Wochenfokus anzupassen klärt meist rasch, ob Bleiben oder Gehen ansteht.",
+      "S": "„Ich würde nächsten Monat gern 20 % der Zeit auf [Wirkungsprojekt] verlagern und [Routineaufgabe] verschlanken.“",
+      "L": [
+        "Notiere 5 Arbeitstage lang nach jedem Hauptblock kurz: gab Energie (+) oder raubte Kraft (−)?",
+        "Schlage im nächsten 1:1 ein kleines Lern- oder Gestaltungsprojekt vor.",
+        "Schütze an 4 Abenden pro Woche einen klaren Feierabend für Interessen außerhalb des Jobs."
+      ]
+    },
+    "fr": {
+      "T": "Plateau et friction — Testez 2 semaines de « Job Crafting »",
+      "D": "Vous gardez de la ressource mais la monotonie et des limites floues érodent le plaisir. Ajuster 20 % de vos missions éclaire souvent vite s’il faut évoluer sur place ou préparer la suite.",
+      "S": "« J’aimerais consacrer 20 % du mois prochain à [projet à fort impact] tout en allégeant [tâche répétitive]. »",
+      "L": [
+        "Pendant 5 jours ouvrés, notez après chaque bloc s’il vous a chargé (+) ou vidé (−).",
+        "Proposez au prochain point individuel un petit projet stimulant pour vos compétences.",
+        "Verrouillez 4 soirées totalement hors travail par semaine pour ranimer votre curiosité."
+      ]
+    }
   },
   "high": {
-    "enT": "Strong Career Vitality — Maintain Quarterly Mini-Resets",
-    "koT": "건강한 커리어 활력 — 분기별 미니 안식 리듬으로 롱런하세요",
-    "enD": "Your alignment and recovery habits are working well. Schedule proactive quarterly rest weekends so you stay energized before fatigue ever accumulates.",
-    "koD": "직무 정렬도와 회복 습관이 아주 건강합니다. 피로가 쌓이기 전에 분기마다 선제적인 미니 휴식을 미리 심어 두면 오래 지치지 않습니다.",
-    "enS": "\"Sustainable careers are built on planned recovery, not waiting until burnout forces a stop.\"",
-    "koS": "\"지속 가능한 커리어는 방전 후 멈추는 것이 아니라 미리 설계한 회복 위에서 자란다.\"",
-    "enL": [
-      "Block one 3-day recharge weekend per quarter on your annual calendar.",
-      "Keep one curiosity-driven craft skill alive each season.",
-      "Review your career values once every 6 months when feeling calm and clear."
-    ],
-    "koL": [
-      "연간 캘린더에 분기당 1회 3일 재충전 주말을 미리 표시해 두세요.",
-      "계절마다 순수한 호기심으로 배우는 실무 기술을 하나씩 유지하세요.",
-      "마음이 가장 차분할 때 6개월마다 커리어 가치관 점검을 진행하세요."
-    ]
+    "en": {
+      "T": "Strong Career Vitality — Maintain Quarterly Mini-Resets",
+      "D": "Your alignment and recovery habits are working well. Schedule proactive quarterly rest weekends so you stay energized before fatigue ever accumulates.",
+      "S": "\"Sustainable careers are built on planned recovery, not waiting until burnout forces a stop.\"",
+      "L": [
+        "Block one 3-day recharge weekend per quarter on your annual calendar.",
+        "Keep one curiosity-driven craft skill alive each season.",
+        "Review your career values once every 6 months when feeling calm and clear."
+      ]
+    },
+    "ko": {
+      "T": "건강한 커리어 활력 — 분기별 미니 안식 리듬으로 롱런하세요",
+      "D": "직무 정렬도와 회복 습관이 아주 건강합니다. 피로가 쌓이기 전에 분기마다 선제적인 미니 휴식을 미리 심어 두면 오래 지치지 않습니다.",
+      "S": "\"지속 가능한 커리어는 방전 후 멈추는 것이 아니라 미리 설계한 회복 위에서 자란다.\"",
+      "L": [
+        "연간 캘린더에 분기당 1회 3일 재충전 주말을 미리 표시해 두세요.",
+        "계절마다 순수한 호기심으로 배우는 실무 기술을 하나씩 유지하세요.",
+        "마음이 가장 차분할 때 6개월마다 커리어 가치관 점검을 진행하세요."
+      ]
+    },
+    "zh": {
+      "T": "充沛的职业活力 — 保持每季度提前微休整的长跑节拍",
+      "D": "你目前的方向对齐度与恢复习惯非常健康。提前在全年日程里埋好每季度的预防性小休假，就能在疲惫真正堆积前永远跑在前面。",
+      "S": "“走得远的好职业靠的不是透支完才停，而是提前计划好的定期休整。”",
+      "L": [
+        "现在就在年度日历里每季度预锁一个完整的 3 天充电短假。",
+        "每个季度保留 1 项纯出于好奇心自愿精进的专业小技艺。",
+        "每半年趁着心态平静清醒的时候，轻声核对一次职业价值观坐标。"
+      ]
+    },
+    "ja": {
+      "T": "健やかなキャリア活力 — 四半期ごとのミニ休養リズムで長く走ろう",
+      "D": "方向性の一致と回復習慣がとても健全です。疲れが溜まりきる前に四半期ごとの小さなオフ週末を先取りで予約しておけば、長く安定して活躍できます。",
+      "S": "「長く続くキャリアは燃え尽きて止まるのではなく、計画的な回復の上で育っていく。」",
+      "L": [
+        "年間カレンダーに四半期1回・3日間のリフレッシュ週末を先に確保しておく。",
+        "季節ごとに純粋な好奇心から学ぶ実務スキルを1つ持ち続ける。",
+        "心が穏やかなタイミングを選び半年ごとにキャリアの価値観を軽く点検する。"
+      ]
+    },
+    "de": {
+      "T": "Starke Karriere-Vitalität — Quartalsweise Mini-Resets beibehalten",
+      "D": "Ausrichtung und Erholung greifen sauber ineinander. Plane pro Quartal vorausschauende lange Wochenenden ein, lange bevor Ermüdung sich aufstaut.",
+      "S": "„Nachhaltige Karrieren entstehen durch geplante Erholung, nicht erst durch Zwangsstopps bei Burnout.“",
+      "L": [
+        "Blocke pro Quartal ein verlängertes 3-Tage-Erholungswochenende fest im Jahreskalender.",
+        "Halte jede Saison ein neugiergetriebenes Lernfeld lebendig.",
+        "Überprüfe halbjährlich in ruhiger Stimmung deine wichtigsten beruflichen Werte."
+      ]
+    },
+    "fr": {
+      "T": "Belle vitalité pro — Gardez vos micro-coupures trimestrielles",
+      "D": "Alignement et récupération sont au vert. Planifiez déjà des week-ends prolongés chaque trimestre avant même qu’aucune fatigue ne s’installe.",
+      "S": "« Une carrière durable repose sur des pauses planifiées, pas sur l’arrêt forcé après épuisement. »",
+      "L": [
+        "Bloquez dès maintenant un week-end de 3 jours de recharge par trimestre à l’agenda.",
+        "Entretenez chaque saison une compétence apprise par pure curiosité.",
+        "Relisez vos priorités de carrière tous les 6 mois à tête reposée."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_career_sabbatical_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "career-burnout-sabbatical-planner",
-        filename: 'dopabrain-career-burnout-sabbatical-planner-card.png',
-        badge: "CAREER PLATEAU • MICRO-SABBATICAL PLAN",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-career-burnout-sabbatical-planner-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#8b5cf6",
         accent2: "#14b8a6"
       });

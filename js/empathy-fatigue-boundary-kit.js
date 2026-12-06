@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "공감 피로·돌봄 에너지 경계 키트 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
     "title": "共情疲劳与温和边界工具包 | DopaBrain",
     "heroTitle": "共情疲劳与温和边界工具包",
-    "heroLead": "排查5大情绪吸收消耗，建立不带内疚感的温和关怀边界话术。",
-    "back": "← Wellness Lab"
+    "heroLead": "总是把别人的焦虑扛到自己肩上，久了变得又麻木又委屈？本地自查 5 大共情消耗漏斗，建立温暖却不必硬扛的自保边界。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "吸纳太多身边人的负面压力直到情绪麻木或暗生怨气？本地排查 5 大共情耗电漏洞，学会不带愧疚的温暖界限沟通术。",
+    "kicker": "可持续关怀 • 共情边界工具包",
+    "chip1": "5 大共情漏斗",
+    "chip2": "温和边界话术",
+    "step1Badge": "第 1 步 • 检查共情过载信号（1 = 稳健，5 = 过度吸收）",
+    "step1Title": "别人的情绪与期待眼下是怎么一点点耗光你的？",
+    "step1Sub": "回答与备注 100% 仅保留在本地浏览器，绝不对外传输。",
+    "inputLabel": "选填：这周我不用过度解释就能练习的 1 个温和边界（100% 本地）：",
+    "ctaBtn": "生成我的共情边界工具包",
+    "resultBadge": "第 2 步 • 你的可持续关怀与边界方案",
+    "noteTitle": "本周我练习的温和边界",
+    "meterLabel": "情感独立与余裕度",
+    "scriptTitle": "有关怀但替自己留余地的高情商边界话术",
+    "stepsTitle": "从“情绪海绵”变成“沉稳锚点”的 3 个转变",
+    "stickyTitle": "想了解自己对他人的情绪和环境刺激有多敏感吗？",
+    "stickySub": "打开免费 HSP 高敏感特质自测",
+    "stickyBtn": "HSP 自测 →"
   },
   "ja": {
-    "title": "共感疲労＆ケア境界線キット | DopaBrain",
-    "heroTitle": "共感疲労＆ケア境界線キット",
-    "heroLead": "他人の感情を抱え込む5つの癖を整理し、温かい境界線スクリプトを作成します。",
-    "back": "← Wellness Lab"
+    "title": "共感疲労・ケア境界線バウンダリーキット | DopaBrain",
+    "heroTitle": "共感疲労＆温かい境界線キット",
+    "heroLead": "周囲の不安や機嫌をスポンジのように吸い込みすぎて限界が来ていませんか？5つの共感の漏れを整理し、冷たくならずに自分を守る言葉を持ちましょう。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "周りのストレスをすべて背負って心が麻痺したり密かに不満が溜まっていませんか？5つの共感消耗をローカルで点検し、罪悪感のない温かい境界線を作ります。",
+    "kicker": "持続可能な思いやり • 共感境界キット",
+    "chip1": "5つの共感漏れ",
+    "chip2": "温かい境界フレーズ",
+    "step1Badge": "STEP 1 • 共感オーバーロードのサインを確認（1 = 安定、5 = 抱え込み）",
+    "step1Title": "今、他人の感情や期待はどのようにあなたの余力を削っていますか？",
+    "step1Sub": "回答とメモはブラウザ内のみに保存され、外部には一切送信されません。",
+    "inputLabel": "任意：言い訳せずに今週試す「やさしい境界線」1つ（100% ローカル）：",
+    "ctaBtn": "共感バウンダリーキット作成",
+    "resultBadge": "STEP 2 • 持続可能な思いやりプラン",
+    "noteTitle": "今週実践するやさしい境界線",
+    "meterLabel": "感情の自律・ゆとり度",
+    "scriptTitle": "温かくも背負い込まない境界スクリプト",
+    "stepsTitle": "感情スポンジから落ち着いた支え手へ変わる 3 ステップ",
+    "stickyTitle": "他人の気分や刺激に対する自分の感受性を見ますか？",
+    "stickySub": "無料HSP感覚処理感受性プロフィールへ進む",
+    "stickyBtn": "HSP診断 →"
   },
   "es": {
     "title": "Kit de Fatiga por Empatía y Límites | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Empathie-Müdigkeits- & Grenzen-Kit | DopaBrain",
+    "title": "Empathie-Müdigkeits- & Fürsorge-Grenzen-Kit | DopaBrain",
     "heroTitle": "Empathie-Müdigkeits- & Grenzen-Kit",
-    "heroLead": "Prüfe 5 Empathie-Energielecks und nutze herzliche, schuldfreie Abgrenzungssätze.",
-    "back": "← Wellness Lab"
+    "heroLead": "Du fängst jede Stimmung anderer auf, bis du innerlich ausbrennst oder still grollst? Finde 5 Empathie-Lecks lokal und formuliere herzliche Grenzen ohne Schuld.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Den Stress aller anderen aufsaugen, bis du taub oder innerlich gereizt wirst? Prüfe 5 Empathie-Energielecks lokal für herzliche Grenzen ohne Schuldgefühle.",
+    "kicker": "NACHHALTIGE FÜRSORGE • GRENZEN-KIT",
+    "chip1": "5 Empathie-Lecks",
+    "chip2": "Herzliche Grenzen",
+    "step1Badge": "SCHRITT 1 • EMPATHIE-ÜBERLAST PRÜFEN (1 = GEERDET, 5 = AUFSAUGEND)",
+    "step1Title": "Wie zehren die Gefühle anderer gerade am stärksten an deiner Reserve?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Eine herzliche Grenze diese Woche ohne langes Rechtfertigen (100 % lokal):",
+    "ctaBtn": "Mein Empathie-Grenzen-Kit bauen",
+    "resultBadge": "SCHRITT 2 • DEIN PLAN FÜR NACHHALTIGES MITGEFÜHL",
+    "noteTitle": "Meine herzliche Grenze diese Woche",
+    "meterLabel": "Emotionale Eigenständigkeit",
+    "scriptTitle": "Mitfühlendes Grenzen-Skript ohne Übernehmen",
+    "stepsTitle": "3 Schritte vom Gefühls-Schwamm zum ruhigen Anker",
+    "stickyTitle": "Wie sensibel reagiert dein Nervensystem auf fremde Stimmungen?",
+    "stickySub": "Mache als Nächstes das kostenlose HSP-Sensibilitätsprofil",
+    "stickyBtn": "HSP-Test →"
   },
   "fr": {
-    "title": "Kit Fatigue Empathique & Limites Saines | DopaBrain",
+    "title": "Kit Fatigue Empathique & Limites Bienveillantes | DopaBrain",
     "heroTitle": "Kit Fatigue Empathique & Limites Saines",
-    "heroLead": "Repérez 5 fuites d’hyper-empathie et adoptez des limites chaleureuses sans culpabilité.",
-    "back": "← Wellness Lab"
+    "heroLead": "Vous portez l’humeur et les soucis des autres jusqu’à vous vider en silence ? Auditez 5 fuites d’hyper-empathie en local et posez des limites chaleureuses sans vous justifier.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Absorber le stress de tout le monde jusqu’à l’engourdissement ou le ressentiment ? Identifiez 5 fuites d’empathie en local pour poser des limites douces sans culpabilité.",
+    "kicker": "COMPASSION DURABLE • LIMITES SAINES",
+    "chip1": "5 fuites d’empathie",
+    "chip2": "Limites chaleureuses",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LA SURCHARGE EMPATHIQUE (1 = ANCRÉ, 5 = ÉPONGE)",
+    "step1Title": "Comment les émotions des autres puisent-elles le plus dans votre réserve ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Une limite douce à pratiquer sans sur-expliquer cette semaine (100 % local) :",
+    "ctaBtn": "Créer mon kit de limites empathiques",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN DE COMPASSION DURABLE",
+    "noteTitle": "Ma limite bienveillante de la semaine",
+    "meterLabel": "Réserve d’autonomie émotionnelle",
+    "scriptTitle": "Formule chaleureuse pour soutenir sans tout porter",
+    "stepsTitle": "3 bascules de l’éponge émotionnelle à l’ancre calme",
+    "stickyTitle": "Curieux(se) de mesurer votre sensibilité émotionnelle globale ?",
+    "stickySub": "Faites ensuite le bilan gratuit d’Hypersensibilité HSP",
+    "stickyBtn": "Test HSP →"
   },
   "ru": {
     "title": "Набор границ при усталости от эмпатии | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "emotional_sponge",
     "en": "Mood Absorption — Carrying a friend’s or colleague’s bad mood for hours afterward",
-    "ko": "감정 흡수 — 대화 후에도 상대의 우울·짜증을 몇 시간씩 내 것처럼 안고 감"
+    "ko": "감정 흡수 — 대화 후에도 상대의 우울·짜증을 몇 시간씩 내 것처럼 안고 감",
+    "zh": "情绪海绵效应 — 聊完几小时脑子里还一直背着朋友或同事的坏心情",
+    "ja": "感情の吸収スポンジ — 会話の後も相手の不機嫌や落ち込みを何時間も引きずる",
+    "de": "Stimmungs-Aufsaugen — Schlechte Laune von Freunden oder Kollegen stundenlang mittragen",
+    "fr": "Éponge émotionnelle — Garder des heures durant l’humeur lourde d’un proche ou collègue"
   },
   {
     "id": "unsolicited_fixer",
     "en": "Automatic Rescuer Mode — Feeling responsible to solve problems others didn’t ask you to fix",
-    "ko": "자동 해결사 모드 — 부탁받지 않은 상대의 문제까지 내가 해결해야 할 것 같음"
+    "ko": "자동 해결사 모드 — 부탁받지 않은 상대의 문제까지 내가 해결해야 할 것 같음",
+    "zh": "自动救火队长 — 连对方没求你帮忙解决的事，也忍不住觉得是自己责任",
+    "ja": "おせっかい救済モード — 頼まれてもいない問題まで自分が解決すべきだと感じる",
+    "de": "Automatischer Retter-Modus — Sich verantwortlich fühlen, fremde Probleme unaufgefordert zu lösen",
+    "fr": "Mode sauveur automatique — Se sentir responsable de régler des soucis non demandés"
   },
   {
     "id": "one_way_venting",
     "en": "Unbounded Venting Calls — Listening past exhaustion without checking your own capacity",
-    "ko": "무제한 하소연 수용 — 내가 지쳐 있는데도 끝없이 들어주다 방전됨"
+    "ko": "무제한 하소연 수용 — 내가 지쳐 있는데도 끝없이 들어주다 방전됨",
+    "zh": "无上限吐苦水通话 — 自己都累透了还硬撑着听完漫长抱怨，不敢顾及自己容量",
+    "ja": "際限ない愚痴聞き — 自分が限界でも相手の長話を受け止め続けて枯渇する",
+    "de": "Endlose Auskotz-Gespräche — Über die eigene Erschöpfung hinaus zuhören",
+    "fr": "Déversoir sans fin — Écouter bien au-delà de votre propre épuisement"
   },
   {
     "id": "guilt_on_rest",
     "en": "Self-Care Guilt — Feeling selfish whenever you rest while someone else is struggling",
-    "ko": "휴식 죄책감 — 다른 사람이 힘들어할 때 내가 쉬면 이기적이라고 느낌"
+    "ko": "휴식 죄책감 — 다른 사람이 힘들어할 때 내가 쉬면 이기적이라고 느낌",
+    "zh": "休息即愧疚感 — 只要想到身边有人在受苦，自己一歇着就觉得自私",
+    "ja": "休む罪悪感 — 周りが大変なときに自分が休むとわがままな気がして落ち着かない",
+    "de": "Selbstfürsorge-Schuld — Sich egoistisch fühlen, wenn man ruht, während andere kämpfen",
+    "fr": "Culpabilité du repos — Se sentir égoïste de souffler quand quelqu’un d’autre va mal"
   },
   {
     "id": "quiet_resentment",
     "en": "Silent Resentment Creep — Feeling irritable or numb because your own needs went unspoken",
-    "ko": "숨은 서운함 누적 — 내 필요를 말하지 못해 점점 무감각하거나 날카로워짐"
+    "ko": "숨은 서운함 누적 — 내 필요를 말하지 못해 점점 무감각하거나 날카로워짐",
+    "zh": "沉默委屈累积 — 长期不说出自己的需要，慢慢变得烦躁或彻底冷感",
+    "ja": "静かな不満の蓄積 — 自分の望みを言えないまま少しずつ冷淡・イライラが増す",
+    "de": "Leiser Groll — Reizbar oder taub werden, weil eigene Bedürfnisse ungesagt bleiben",
+    "fr": "Rancœur silencieuse — Devenir irritable ou indifférent(e) faute d’avoir dit ses besoins"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Empathy Reserve Depleted — Shift From Rescuing to Compassionate Witnessing",
-    "koT": "공감 에너지 고갈 — 해결사 역할에서 내려와 따뜻한 경계를 먼저 세우세요",
-    "enD": "Neuroscience distinguishes empathetic distress (absorbing pain until you shut down) from sustainable compassion (warm care with clear emotional borders). Recharging protects your kindness.",
-    "koD": "신경과학은 타인의 고통을 그대로 떠안는 공감 피로와, 경계를 지키는 지속가능한 연민을 구분합니다. 내가 먼저 충전되어야 따뜻함도 오래갑니다.",
-    "enS": "\"I care about what you’re going through, and I’m low on bandwidth tonight—can we talk for 15 minutes tomorrow when I can really be present?\"",
-    "koS": "\"네가 겪는 일에 진심으로 마음이 쓰이지만, 오늘은 내 에너지가 바닥이야. 내일 내가 온전히 집중해서 들을 수 있을 때 15분 정도 이야기할까?\"",
-    "enL": [
-      "After heavy conversations, do a 60-second physical hand-wash or shoulder shake to mark \"their feeling is theirs.\"",
-      "Ask before advising: \"Do you want listening or brainstorming right now?\"",
-      "Protect one completely unscheduled hour this week where nobody needs anything from you."
-    ],
-    "koL": [
-      "무거운 대화 뒤에는 손 씻기나 어깨 털기로 \"상대의 감정은 상대의 몫\"임을 몸으로 구분하세요.",
-      "조언하기 전 먼저 물어보세요(\"지금은 들어주길 원해, 함께 해결책을 찾을까?\").",
-      "이번 주 아무도 나에게 무언가를 기대하지 않는 완전한 자유 시간 1시간을 확보하세요."
-    ]
+    "en": {
+      "T": "Empathy Reserve Depleted — Shift From Rescuing to Compassionate Witnessing",
+      "D": "Neuroscience distinguishes empathetic distress (absorbing pain until you shut down) from sustainable compassion (warm care with clear emotional borders). Recharging protects your kindness.",
+      "S": "\"I care about what you’re going through, and I’m low on bandwidth tonight—can we talk for 15 minutes tomorrow when I can really be present?\"",
+      "L": [
+        "After heavy conversations, do a 60-second physical hand-wash or shoulder shake to mark \"their feeling is theirs.\"",
+        "Ask before advising: \"Do you want listening or brainstorming right now?\"",
+        "Protect one completely unscheduled hour this week where nobody needs anything from you."
+      ]
+    },
+    "ko": {
+      "T": "공감 에너지 고갈 — 해결사 역할에서 내려와 따뜻한 경계를 먼저 세우세요",
+      "D": "신경과학은 타인의 고통을 그대로 떠안는 공감 피로와, 경계를 지키는 지속가능한 연민을 구분합니다. 내가 먼저 충전되어야 따뜻함도 오래갑니다.",
+      "S": "\"네가 겪는 일에 진심으로 마음이 쓰이지만, 오늘은 내 에너지가 바닥이야. 내일 내가 온전히 집중해서 들을 수 있을 때 15분 정도 이야기할까?\"",
+      "L": [
+        "무거운 대화 뒤에는 손 씻기나 어깨 털기로 \"상대의 감정은 상대의 몫\"임을 몸으로 구분하세요.",
+        "조언하기 전 먼저 물어보세요(\"지금은 들어주길 원해, 함께 해결책을 찾을까?\").",
+        "이번 주 아무도 나에게 무언가를 기대하지 않는 완전한 자유 시간 1시간을 확보하세요."
+      ]
+    },
+    "zh": {
+      "T": "共情电量枯竭 — 从“立刻拯救”退回到“温和见证”",
+      "D": "脑科学清楚区分“共情痛苦”（把别人的痛直接背到熄火）与“可持续慈悲”（带着温暖但心里有边界地关心）。先把自己充好电，你的善良才能走得远。",
+      "S": "“我真的很在意你的处境，但我今晚实在没多余心力了——明天等我精力恢复些，咱们专心聊 15 分钟好吗？”",
+      "L": [
+        "沉重谈话结束后花 60 秒用流水洗手或抖抖肩膀，用身体提醒“对方的情绪归对方”。",
+        "开口给建议前先问一句：“你现在想要纯倾听，还是一起想办法？”",
+        "本周坚定保护出 1 小时谁也不用向你索取任何回应的纯粹留白时间。"
+      ]
+    },
+    "ja": {
+      "T": "共感エネルギー枯渇 — 「救済者」から降りて「温かい見守り手」へ",
+      "D": "神経科学では他人の痛みを抱え込んで潰れる共感疲労と、境界を保つ持続可能な思いやりを明確に区別します。まず自分を満たすことが優しさを守ります。",
+      "S": "「あなたが大変な状況なのは本当に気にかかるよ。ただ今夜は私の余裕が底をついていて、明日しっかり聴けるときに15分話せるかな？」",
+      "L": [
+        "重い会話のあとは60秒手を洗うか肩を振り「相手の感情は相手のもの」と身体で区切る。",
+        "助言する前にまず尋ねる：「今はただ聴いてほしい？それとも解決策を一緒に考える？」",
+        "今週、誰からも何も求められない完全な空白の1時間を死守する。"
+      ]
+    },
+    "de": {
+      "T": "Empathiereserve erschöpft — Vom Retten zum mitfühlenden Begleiten wechseln",
+      "D": "Die Neurowissenschaft trennt empathischen Stress (Fremdschmerz aufsaugen) von nachhaltigem Mitgefühl mit klaren Grenzen. Dein Auftanken schützt deine Güte.",
+      "S": "„Mir liegt wichtig am Herzen, was du durchmachst, aber heute Abend fehlt mir Kraft – wollen wir morgen 15 Minuten sprechen, wenn ich ganz da sein kann?“",
+      "L": [
+        "Nach schweren Gesprächen 60 Sekunden Hände waschen oder Schultern ausschütteln („Ihr Gefühl bleibt bei ihnen“).",
+        "Vor Ratschlägen fragen: „Möchtest du gerade einfach gehört werden oder gemeinsam nach Lösungen suchen?“",
+        "Schütze diese Woche eine Stunde komplett ohne Erwartungen an dich."
+      ]
+    },
+    "fr": {
+      "T": "Réserve épuisée — Passez du sauvetage à la présence bienveillante bornée",
+      "D": "Les neurosciences distinguent la détresse empathique (absorber jusqu’à s’éteindre) de la compassion durable avec limites nettes. Vous recharger protège votre bonté.",
+      "S": "« Ce que tu traverses compte vraiment pour moi, mais je manque d’énergie ce soir — on en parle 15 min demain quand je serai vraiment disponible ? »",
+      "L": [
+        "Après un échange lourd, lavez vos mains ou secouez vos épaules 60 s pour marquer la séparation.",
+        "Demandez avant de conseiller : « Tu veux plutôt une écoute simple ou qu’on cherche des pistes ? »",
+        "Protégez 1 heure entière cette semaine où personne n’attend rien de vous."
+      ]
+    }
   },
   "mid": {
-    "enT": "Moderate Empathy Strain — Name Your Listening Window Up Front",
-    "koT": "중간 공감 피로 — 대화를 시작할 때 나의 여유 시간을 먼저 알려주세요",
-    "enD": "Your warmth is a genuine strength; adding gentle time containers before heavy talks stops resentment before it starts.",
-    "koD": "따뜻한 공감력은 큰 강점입니다. 깊은 대화를 시작할 때 나의 가능한 시간 범위를 부드럽게 미리 알리면 지치지 않습니다.",
-    "enS": "\"I’d love to hear what’s going on—I have about 20 minutes before I need to wind down for the evening.\"",
-    "koS": "\"무슨 일인지 편하게 들려줘. 다만 오늘 저녁 정리 시간이 있어서 20분 정도 집중해서 들을 수 있어.\"",
-    "enL": [
-      "Share your available time container gently at the start of support conversations.",
-      "Check in with your own body tension once per afternoon.",
-      "Balance giving support with letting one trusted person support you too."
-    ],
-    "koL": [
-      "위로·상담 대화 초반에 내가 집중할 수 있는 시간 범위를 자연스럽게 공유하세요.",
-      "오후마다 한 번씩 내 어깨·가슴의 긴장 상태를 체크하세요.",
-      "들어주기만 하지 말고 믿을 수 있는 사람에게 내 이야기도 나눠보세요."
-    ]
+    "en": {
+      "T": "Moderate Empathy Strain — Name Your Listening Window Up Front",
+      "D": "Your warmth is a genuine strength; adding gentle time containers before heavy talks stops resentment before it starts.",
+      "S": "\"I’d love to hear what’s going on—I have about 20 minutes before I need to wind down for the evening.\"",
+      "L": [
+        "Share your available time container gently at the start of support conversations.",
+        "Check in with your own body tension once per afternoon.",
+        "Balance giving support with letting one trusted person support you too."
+      ]
+    },
+    "ko": {
+      "T": "중간 공감 피로 — 대화를 시작할 때 나의 여유 시간을 먼저 알려주세요",
+      "D": "따뜻한 공감력은 큰 강점입니다. 깊은 대화를 시작할 때 나의 가능한 시간 범위를 부드럽게 미리 알리면 지치지 않습니다.",
+      "S": "\"무슨 일인지 편하게 들려줘. 다만 오늘 저녁 정리 시간이 있어서 20분 정도 집중해서 들을 수 있어.\"",
+      "L": [
+        "위로·상담 대화 초반에 내가 집중할 수 있는 시간 범위를 자연스럽게 공유하세요.",
+        "오후마다 한 번씩 내 어깨·가슴의 긴장 상태를 체크하세요.",
+        "들어주기만 하지 말고 믿을 수 있는 사람에게 내 이야기도 나눠보세요."
+      ]
+    },
+    "zh": {
+      "T": "中度共情负担 — 对话一开头先温和说清你能聊多久",
+      "D": "温暖和倾听力是你的优势；沉重聊天开场前轻轻报一个时间容器，就能把积累暗自不满的苗头掐掉。",
+      "S": "“我很愿意听你说说最近发生了什么——不过我大概有 20 分钟，之后需要整理睡前安排。”",
+      "L": [
+        "每次陪伴倾听的对话开头，自然地交待自己方便专注的时间范围。",
+        "每天下午自查一次自己肩膀或胸口是不是正在不自觉替人绷紧。",
+        "别只做单向倾听者，允许自己也向 1 位信任的人吐露近况。"
+      ]
+    },
+    "ja": {
+      "T": "中程度の共感負荷 — 会話の最初に「聴ける時間枠」を先に伝えよう",
+      "D": "温かい傾聴力は素晴らしい強みです。重い話の冒頭に優しく時間枠を添えるだけで、後からのモヤモヤを防げます。",
+      "S": "「何が起きているかぜひ聞きたいよ。ただ今日は夜の予定があるから20分くらい集中して聞けそう。」",
+      "L": [
+        "相談や愚痴を聴き始める冒頭に自分の集中できる時間幅を自然に共有する。",
+        "毎日午後に一度、自分の肩や胸に不要な緊張が入っていないか確認する。",
+        "聞き役に回るだけでなく、信頼できる1人に自分の話も受け止めてもらう。"
+      ]
+    },
+    "de": {
+      "T": "Mittlere Empathiebelastung — Zeitfenster gleich zu Beginn nennen",
+      "D": "Deine Wärme ist eine Stärke; ein freundlicher Zeitrahmen vor schweren Gesprächen verhindert Groll, bevor er überhaupt entsteht.",
+      "S": "„Ich höre dir gern zu – ich habe heute rund 20 Minuten Zeit, bevor ich mich für den Abend ausklinke.“",
+      "L": [
+        "Nenne gleich zu Beginn unterstützender Gespräche ruhig deinen Zeitrahmen.",
+        "Prüfe einmal am Nachmittag deine eigene Schulter- und Brustspannung.",
+        "Halte die Waage zwischen Stütze für andere und eigener Entlastung bei Vertrauten."
+      ]
+    },
+    "fr": {
+      "T": "Charge modérée — Annoncez votre fenêtre d’écoute dès le départ",
+      "D": "Votre chaleur humaine est un atout ; poser un cadre temporel doux avant les discussions lourdes évite le ressentiment.",
+      "S": "« Je t’écoute avec plaisir — j’ai environ 20 minutes devant moi avant de devoir lever le pied pour ce soir. »",
+      "L": [
+        "Indiquez calmement votre durée disponible dès le début des échanges sensibles.",
+        "Vérifiez une fois l’après-midi les tensions de vos épaules ou de votre poitrine.",
+        "Équilibrez le soutien donné en vous appuyant vous aussi sur une personne de confiance."
+      ]
+    }
   },
   "high": {
-    "enT": "Grounded Compassion — Sustainable Warmth With Clear Borders",
-    "koT": "건강하고 단단한 공감력 — 경계 있는 따뜻함을 잘 유지하고 있습니다",
-    "enD": "You are showing care without losing your own emotional center. Keep honoring your recharge rituals so your empathy remains joyful and resilient.",
-    "koD": "내 감정 중심을 잃지 않으면서도 타인을 따뜻하게 대하고 있습니다. 지금의 충전 루틴을 계속 소중히 지켜가세요.",
-    "enS": "\"I can hold warm space for others while honoring my own energy limits.\"",
-    "koS": "\"내 에너지 한계를 존중하면서도 타인에게 따뜻한 여백을 건넬 수 있어.\"",
-    "enL": [
-      "Keep modeling clear, kind boundaries—it teaches others they can be honest too.",
-      "Maintain brief transition rituals between caregiving/work and personal rest.",
-      "Notice one joy-giving activity weekly that refills your own cup."
-    ],
-    "koL": [
-      "분명하고 친절한 경계를 계속 보여주세요—상대에게도 건강한 기준이 됩니다.",
-      "돌봄·업무와 개인 휴식 사이의 짧은 전환 의식을 유지하세요.",
-      "매주 나만의 기쁨을 채워주는 활동을 1가지 이상 챙기세요."
-    ]
+    "en": {
+      "T": "Grounded Compassion — Sustainable Warmth With Clear Borders",
+      "D": "You are showing care without losing your own emotional center. Keep honoring your recharge rituals so your empathy remains joyful and resilient.",
+      "S": "\"I can hold warm space for others while honoring my own energy limits.\"",
+      "L": [
+        "Keep modeling clear, kind boundaries—it teaches others they can be honest too.",
+        "Maintain brief transition rituals between caregiving/work and personal rest.",
+        "Notice one joy-giving activity weekly that refills your own cup."
+      ]
+    },
+    "ko": {
+      "T": "건강하고 단단한 공감력 — 경계 있는 따뜻함을 잘 유지하고 있습니다",
+      "D": "내 감정 중심을 잃지 않으면서도 타인을 따뜻하게 대하고 있습니다. 지금의 충전 루틴을 계속 소중히 지켜가세요.",
+      "S": "\"내 에너지 한계를 존중하면서도 타인에게 따뜻한 여백을 건넬 수 있어.\"",
+      "L": [
+        "분명하고 친절한 경계를 계속 보여주세요—상대에게도 건강한 기준이 됩니다.",
+        "돌봄·업무와 개인 휴식 사이의 짧은 전환 의식을 유지하세요.",
+        "매주 나만의 기쁨을 채워주는 활동을 1가지 이상 챙기세요."
+      ]
+    },
+    "zh": {
+      "T": "稳固的共情定力 — 有暖意又有清楚边界的可持续状态",
+      "D": "你既能温暖关照身边人，又能守住自己的情绪重心。继续好好坚持那些让你快乐回血的小习惯。",
+      "S": "“我能在尊重自己精力界限的同时，依然为身边人腾出温暖的空间。”",
+      "L": [
+        "继续自然示范清楚且友善的边界——这也在教会身边人学会坦诚相待。",
+        "保留好付出照顾/工作与个人休息之间短短的抽离过渡动作。",
+        "每周至少安排 1 件能由衷把你自己的杯子蓄满能量的小快乐。"
+      ]
+    },
+    "ja": {
+      "T": "安定した共感の軸 — 境界を保ちつつ温かく寄り添える状態",
+      "D": "自分の感情の中心を見失わず、周囲にも温かく接することができています。元気を補う自分だけの習慣をこれからも大切に続けましょう。",
+      "S": "「自分のエネルギー限界を尊重しながら、人にも温かい余白を差し出せる。」",
+      "L": [
+        "明確で親切な境界線を示し続けることで、相手にも誠実な関係の手本を示す。",
+        "ケアや仕事とプライベートの休息を切り替える短い区切り儀式を保つ。",
+        "毎週1つは自分の心を満たしてくれる純粋な楽しみを欠かさない。"
+      ]
+    },
+    "de": {
+      "T": "Geerdete Fürsorge — Nachhaltige Wärme mit klaren Grenzen",
+      "D": "Du schenkst Anteilnahme, ohne dein eigenes Zentrum zu verlieren. Pflege weiter deine Ausgleichsrituale, damit Mitgefühl leicht bleibt.",
+      "S": "„Ich kann anderen warmen Raum halten und zugleich meine eigenen Kraftgrenzen achten.“",
+      "L": [
+        "Lebe weiter freundliche, klare Grenzen vor – das lädt auch andere zu Ehrlichkeit ein.",
+        "Behalte kurze Übergangsrituale zwischen Fürsorge/Job und echter Freizeit bei.",
+        "Pflege jede Woche mindestens eine Aktivität, die deinen eigenen Akku füllt."
+      ]
+    },
+    "fr": {
+      "T": "Compassion ancrée — Chaleur durable et limites claires",
+      "D": "Vous savez accompagner avec bienveillance sans perdre votre centre émotionnel. Poursuivez vos rituels de recharge pour garder cette générosité sereine.",
+      "S": "« Je peux offrir un espace chaleureux aux autres tout en honorant mes propres limites d’énergie. »",
+      "L": [
+        "Continuez de montrer des limites claires et aimables : cela autorise aussi l’autre à être vrai.",
+        "Conservez vos courts sas entre soin/travail et détente personnelle.",
+        "Notez chaque semaine une activité source de joie qui remplit votre propre réserve."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_empathy_boundary_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "empathy-fatigue-boundary-kit",
-        filename: 'dopabrain-empathy-fatigue-boundary-kit-card.png',
-        badge: "COMPASSION SUSTAINABILITY • EMPATHY BOUNDARY KIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-empathy-fatigue-boundary-kit-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#14b8a6",
         accent2: "#8b5cf6"
       });

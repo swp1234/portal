@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "잠들기 전 꼬리 무는 생각 비우기 금고 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "睡前思绪清空与担忧寄存箱 | DopaBrain",
-    "heroTitle": "睡前思绪清空与担忧寄存箱",
-    "heroLead": "排查5大睡前胡思乱想循环，将明日待办与焦虑安全寄存至天亮。",
-    "back": "← Wellness Lab"
+    "title": "睡前思绪清空与担忧寄存保险箱 | DopaBrain",
+    "heroTitle": "睡前思绪清空与担忧寄存保险箱",
+    "heroLead": "一躺到床上脑子反而异常清醒，把尴尬往事和明天任务循环播放？在本地梳理 5 类夜间思绪噪音，放心寄存到天亮再处理。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "刚沾枕头脑子就开始回放白天的尴尬和明天的待办清单？在本地自查 5 种睡前思绪循环，安全寄存杂念直到明天清晨。",
+    "kicker": "夜间卸下思绪 • 100% 本地保险箱",
+    "chip1": "5 类夜间循环",
+    "chip2": "天亮再取寄存箱",
+    "step1Badge": "第 1 步 • 评估今晚睡前脑内噪音（1 = 平静，5 = 飞速运转）",
+    "step1Title": "今晚躺在床上最让大脑停不下来的是什么念头？",
+    "step1Sub": "所有输入 100% 保存在本地浏览器中——不会向外界发送任何隐私信息。",
+    "inputLabel": "把今晚最绕心的那 1 件明日待办先存进这里，让大脑今晚放手（100% 本地）：",
+    "ctaBtn": "锁定杂念直到明早清醒再取",
+    "resultBadge": "第 2 步 • 你的睡前思绪卸载已完成",
+    "noteTitle": "已安全寄存至明天早上",
+    "meterLabel": "睡前心智宁静度",
+    "scriptTitle": "告知大脑“今晚关门打烊”的收尾句",
+    "stepsTitle": "寄存思绪后的 3 个温和助眠步骤",
+    "stickyTitle": "想搭配柔雨声或棕色白噪音更好入睡吗？",
+    "stickySub": "打开免费白噪音自然声景混音器",
+    "stickyBtn": "助眠声景 →"
   },
   "ja": {
-    "title": "就寝前の思考デトックス・ブレインダンプ | DopaBrain",
+    "title": "就寝前のぐるぐる思考デトックス・ブレインダンプ | DopaBrain",
     "heroTitle": "就寝前の思考デトックス・ブレインダンプ",
-    "heroLead": "寝る前のぐるぐる思考5要因を整理し、翌朝まで安心して頭から手放します。",
-    "back": "← Wellness Lab"
+    "heroLead": "布団に入ると急に明日のタスクや反省会が頭を回り始めますか？5つの夜間思考ループをローカルで整理し、翌朝まで安心して思考を預けましょう。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "枕に頭をつけた途端に明日の予定や気まずい記憶が浮かんで眠れませんか？5つの就寝前思考ループを整理し、翌朝まで安全に思考を預けます。",
+    "kicker": "就寝前の脳内オフロード • 100% ローカル金庫",
+    "chip1": "5つの夜間ループ",
+    "chip2": "朝まで預ける金庫",
+    "step1Badge": "STEP 1 • 今夜の寝る前の思考ノイズを評価（1 = 静か、5 = 過回転）",
+    "step1Title": "今夜、眠りにつく前の頭を最も忙しく回しているものは何ですか？",
+    "step1Sub": "回答とメモはブラウザ内のみに保存され、外部には一切送信されません。",
+    "inputLabel": "今夜脳が手放せない明日の気がかりを1つここに預けておきましょう（100% ローカル）：",
+    "ctaBtn": "翌朝まで思考を安全にロックする",
+    "resultBadge": "STEP 2 • 就寝前の頭の中オフロード完了",
+    "noteTitle": "明日の朝まで安全に預けたメモ",
+    "meterLabel": "就寝前の心の静けさ",
+    "scriptTitle": "脳に「今日は閉店」を伝える区切りの一言",
+    "stepsTitle": "思考を預けた後にすぐ行う 3 つの穏やか入眠ステップ",
+    "stickyTitle": "穏やかな雨音やブラウンノイズで眠りにつきやすくしますか？",
+    "stickySub": "無料のホワイトノイズ・自然音ミキサーを開く",
+    "stickyBtn": "睡眠サウンド →"
   },
   "es": {
     "title": "Bóveda Nocturna para Vaciar la Mente | DopaBrain",
@@ -111,14 +185,84 @@
   "de": {
     "title": "Gedanken-Tresor vor dem Einschlafen | DopaBrain",
     "heroTitle": "Gedanken-Tresor vor dem Einschlafen",
-    "heroLead": "Prüfe 5 abendliche Grübelschleifen und parke offene To-dos sicher bis zum Morgen.",
-    "back": "← Wellness Lab"
+    "heroLead": "Im Bett gehen plötzlich alle Aufgaben von morgen im Kopf los? Prüfe 5 typische Einschlafloops lokal und schließe sie sicher bis morgen früh weg.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Kaum liegt der Kopf auf dem Kissen, rattert das Gehirn To-dos und peinliche Momente ab? Prüfe 5 abendliche Grübelschleifen lokal und parke sie bis zum Morgen.",
+    "kicker": "ABEND-ENTLASTUNG • 100 % LOKALER TRESOR",
+    "chip1": "5 Nacht-Schleifen",
+    "chip2": "Morgen-Parkplatz",
+    "step1Badge": "SCHRITT 1 • GEDANKENLÄRM HEUTE ABEND PRÜFEN (1 = RUHIG, 5 = RASEND)",
+    "step1Title": "Was hält dein Gedankenkarussell vor dem Schlafen gerade am Laufen?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Parke hier den einen lästigen Gedanken für morgen, damit dein Kopf loslässt (100 % lokal):",
+    "ctaBtn": "Gedanken bis morgen sicher verschließen",
+    "resultBadge": "SCHRITT 2 • DEIN ABEND-ENTLASTUNGSPROTOKOLL STEHT",
+    "noteTitle": "Sicher geparkt bis morgen früh",
+    "meterLabel": "Abendliche Gedankenruhe",
+    "scriptTitle": "Klare gedankliche Nachtruhe-Formel",
+    "stepsTitle": "3 sanfte Runterfahr-Schritte nach dem Wegschließen",
+    "stickyTitle": "Sanften Regen oder Brown Noise zum Einschlafen nutzen?",
+    "stickySub": "Öffne als Nächstes den kostenlosen White-Noise-Mixer",
+    "stickyBtn": "Schlafklänge →"
   },
   "fr": {
     "title": "Coffre Vide-Tête Avant de Dormir | DopaBrain",
     "heroTitle": "Coffre Vide-Tête Avant de Dormir",
-    "heroLead": "Identifiez 5 boucles mentales du soir et déposez vos soucis jusqu’au lendemain matin.",
-    "back": "← Wellness Lab"
+    "heroLead": "Dès que vous éteignez la lumière, les tâches de demain ou souvenirs gênants défilent ? Repérez 5 boucles du coucher en local et mettez-les en consigne jusqu’à demain matin.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "La tête touche l’oreiller et votre cerveau déroule déjà la liste de demain ? Auditez 5 boucles mentales du soir en local et garez-les en sûreté jusqu’au matin.",
+    "kicker": "DÉCHARGE MENTALE DU SOIR • COFFRE LOCAL",
+    "chip1": "5 boucles nocturnes",
+    "chip2": "Consigne jusqu’au matin",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LE BRUIT MENTAL CE SOIR (1 = CALME, 5 = AGITÉ)",
+    "step1Title": "Qu’est-ce qui fait encore tourner votre esprit au coucher ce soir ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est envoyé.",
+    "inputLabel": "Déposez ici la préoccupation #1 de demain pour que le cerveau lâche prise (100 % local) :",
+    "ctaBtn": "Verrouiller ces pensées jusqu’au matin",
+    "resultBadge": "ÉTAPE 2 • DÉCHARGE MENTALE DU SOIR TERMINÉE",
+    "noteTitle": "En sûreté jusqu’à demain matin",
+    "meterLabel": "Calme cognitif au coucher",
+    "scriptTitle": "Phrase de fermeture mentale de la journée",
+    "stepsTitle": "3 gestes doux pour glisser vers le sommeil ensuite",
+    "stickyTitle": "Envie d’un bruit brun ou de pluie douce pour vous endormir ?",
+    "stickySub": "Ouvrir notre Mixeur Bruit Blanc & Ambiances gratuit",
+    "stickyBtn": "Sons sommeil →"
   },
   "ru": {
     "title": "Хранилище мыслей перед сном | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "tomorrow_tasks",
     "en": "Tomorrow’s To-Do Rehearsal — Repeating tasks in your head so you won’t forget",
-    "ko": "내일 할 일 리허설 — 잊을까 봐 머릿속으로 계속 되뇌임"
+    "ko": "내일 할 일 리허설 — 잊을까 봐 머릿속으로 계속 되뇌임",
+    "zh": "明日待办彩排 — 生怕明天忘了，一直在脑子里默背任务表",
+    "ja": "明日の予定リハーサル — 忘れないように頭の中で何度もタスクを反芻する",
+    "de": "Morgen-To-do-Probe — Aufgaben im Kopf wiederholen, um nichts zu vergessen",
+    "fr": "Répétition du programme de demain — Réciter la liste pour ne rien oublier"
   },
   {
     "id": "social_replay",
     "en": "Awkward Conversation Replay — Re-editing something you said earlier today",
-    "ko": "대화 되감기 — 낮에 했던 말이나 표정을 반복해서 다시 편집함"
+    "ko": "대화 되감기 — 낮에 했던 말이나 표정을 반복해서 다시 편집함",
+    "zh": "尴尬对话回放 — 反复重写白天下意识说出口的话或表情",
+    "ja": "会話の気まずい再生 — 昼に言った言葉や反応を頭の中で何度も修正する",
+    "de": "Peinliche Gesprächs-Wiederholung — Gesagtes von heute gedanklich endlos neu schneiden",
+    "fr": "Rediffusion sociale — Rééditer en boucle ce que vous avez dit plus tôt"
   },
   {
     "id": "clock_pressure",
     "en": "Sleep-Math Anxiety — Calculating \"If I fall asleep right now I get X hours...\"",
-    "ko": "수면 시간 계산 불안 — \"지금 자면 몇 시간 자지?\" 시계를 계속 확인함"
+    "ko": "수면 시간 계산 불안 — \"지금 자면 몇 시간 자지?\" 시계를 계속 확인함",
+    "zh": "算睡眠时长焦虑 — “要是现在睡着还能睡 X 小时……”反复看表心算",
+    "ja": "睡眠時間の逆算不安 — 「今寝たらあと何時間眠れるか」時計を見て計算する",
+    "de": "Schlafzeit-Rechenstress — Ständig rechnen: „Wenn ich jetzt schlafe, bleiben X Stunden…“",
+    "fr": "Calcul anxieux du sommeil — Compter les heures restantes si vous vous endormez là"
   },
   {
     "id": "late_scrolling",
     "en": "Bedtime Screen Stimulation — Reading intense news or feeds right before lights out",
-    "ko": "취침 직전 자극 스크롤 — 불 끄기 직전까지 뉴스·영상을 시청함"
+    "ko": "취침 직전 자극 스크롤 — 불 끄기 직전까지 뉴스·영상을 시청함",
+    "zh": "关灯前强刺激刷屏 — 临睡前还在刷刺激新闻或短视频流",
+    "ja": "消灯直前までのスマホ刺激 — 寝る直前まで刺激の強いニュースやSNSを見る",
+    "de": "Spätes Bildschirm-Scrollen — Kurz vorm Lichtaus noch aufwühlende Feeds lesen",
+    "fr": "Écran stimulant tardif — Scroller actualités vives ou réseaux juste avant d’éteindre"
   },
   {
     "id": "unresolved_worry",
     "en": "Open-Ended \"What If\" Loops — Trying to solve big life questions in the dark",
-    "ko": "막연한 \"만약에\" 걱정 — 어둠 속에서 답 없는 큰 고민을 풀려 함"
+    "ko": "막연한 \"만약에\" 걱정 — 어둠 속에서 답 없는 큰 고민을 풀려 함",
+    "zh": "黑夜无解“万一” — 关了灯后在黑暗里试图想通人生大难题",
+    "ja": "暗闇での「もしも」思考 — 真っ暗な中で答えの出ない大きな悩みを解こうとする",
+    "de": "Offene „Was wäre wenn“-Schleifen — Im Dunkeln große Lebensfragen lösen wollen",
+    "fr": "Boucles « Et si… » nocturnes — Tenter de résoudre de grands dilemmes dans le noir"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Racing Bedtime Mind — Offload to Paper & Switch to Cognitive Shuffling",
-    "koT": "야간 생각 과열 상태 — 메모 보관 후 뇌를 쉬게 하는 인지 셔플로 전환하세요",
-    "enD": "Research by Scullin et al. (2018) found spending 5 minutes writing a specific to-do list before bed measurably shortens sleep onset by ending mental rehearsal.",
-    "koD": "스컬린(2018) 연구에 따르면 잠들기 전 내일 할 일을 구체적으로 적어 내려놓기만 해도 뇌의 반복 리허설이 멈춰 입면 시간이 뚜렷하게 단축됩니다.",
-    "enS": "\"Every open loop is safely written down for tomorrow morning. Nothing needs to be solved in the dark tonight.\"",
-    "koS": "\"모든 할 일과 걱정은 내일 아침을 위해 안전하게 적어두었어. 오늘 밤 어둠 속에서 해결해야 할 일은 아무것도 없어.\"",
-    "enL": [
-      "Turn your clock face away from view—checking the time spikes alertness hormones.",
-      "Dim screens and try 60 seconds of slow 4-in / 6-out exhales to cue sleep readiness.",
-      "Use gentle \"cognitive shuffling\": picture random neutral objects (apple, bench, cloud, lantern) to interrupt logical worry."
-    ],
-    "koL": [
-      "시계나 스마트폰 시간을 보이지 않게 돌려두세요—시간 확인 자체가 각성을 부릅니다.",
-      "화면을 끄고 4초 들숨 / 6초 날숨을 1분간 천천히 이어가세요.",
-      "논리적 걱정을 끊기 위해 무관한 평온한 사물(사과, 구름, 나무, 등불)을 하나씩 떠올려 보세요."
-    ]
+    "en": {
+      "T": "Racing Bedtime Mind — Offload to Paper & Switch to Cognitive Shuffling",
+      "D": "Research by Scullin et al. (2018) found spending 5 minutes writing a specific to-do list before bed measurably shortens sleep onset by ending mental rehearsal.",
+      "S": "\"Every open loop is safely written down for tomorrow morning. Nothing needs to be solved in the dark tonight.\"",
+      "L": [
+        "Turn your clock face away from view—checking the time spikes alertness hormones.",
+        "Dim screens and try 60 seconds of slow 4-in / 6-out exhales to cue sleep readiness.",
+        "Use gentle \"cognitive shuffling\": picture random neutral objects (apple, bench, cloud, lantern) to interrupt logical worry."
+      ]
+    },
+    "ko": {
+      "T": "야간 생각 과열 상태 — 메모 보관 후 뇌를 쉬게 하는 인지 셔플로 전환하세요",
+      "D": "스컬린(2018) 연구에 따르면 잠들기 전 내일 할 일을 구체적으로 적어 내려놓기만 해도 뇌의 반복 리허설이 멈춰 입면 시간이 뚜렷하게 단축됩니다.",
+      "S": "\"모든 할 일과 걱정은 내일 아침을 위해 안전하게 적어두었어. 오늘 밤 어둠 속에서 해결해야 할 일은 아무것도 없어.\"",
+      "L": [
+        "시계나 스마트폰 시간을 보이지 않게 돌려두세요—시간 확인 자체가 각성을 부릅니다.",
+        "화면을 끄고 4초 들숨 / 6초 날숨을 1분간 천천히 이어가세요.",
+        "논리적 걱정을 끊기 위해 무관한 평온한 사물(사과, 구름, 나무, 등불)을 하나씩 떠올려 보세요."
+      ]
+    },
+    "zh": {
+      "T": "睡前思绪过热 — 写入寄存后改用“认知洗牌”温柔助眠",
+      "D": "睡眠研究（Scullin 等，2018）证实：睡前花 5 分钟把明天具体待办落到纸面，能显著终止脑内预演并缩短入睡耗时。",
+      "S": "“所有未完的事都已经稳妥写下留给明早。今晚关灯后的黑暗里没有任何非解决不可的急事。”",
+      "L": [
+        "把床头闹钟或手机屏幕扣转到看不见的角度——盯着时间看只会触发清醒激素。",
+        "关暗屏幕，做 60 秒“吸 4 秒 / 呼 6 秒”的缓长呼吸发出就寝信号。",
+        "用轻柔的“认知洗牌法”：脑中随机慢慢浮现毫无逻辑的日常名词（苹果、长椅、白云、灯笼）来打断忧虑。"
+      ]
+    },
+    "ja": {
+      "T": "就寝前の思考過熱 — 紙に預けたら「認知シャッフル法」へ切り替えよう",
+      "D": "スカリンら（2018）の研究では、寝る前に5分間明日の具体的タスクを書き出すだけで脳のリハーサルが止まり入眠が早まると報告されています。",
+      "S": "「やりかけの予定はすべて明日の朝のために書き留めた。今夜の暗闇で解決すべき急用は何もない。」",
+      "L": [
+        "時計やスマホの表示が見えない向きに伏せる（時刻確認そのものが覚醒を招きます）。",
+        "画面を消し、4秒吸って6秒吐くゆっくりした呼吸を60秒間続ける。",
+        "論理的思考を断つ「認知シャッフル」：関係ない穏やかな言葉（りんご・雲・橋・灯り）を順番に思い浮かべる。"
+      ]
+    },
+    "de": {
+      "T": "Rasender Abendkopf — Auf Papier parken & kognitives Mischen nutzen",
+      "D": "Die Schlafforschung (Scullin et al., 2018) zeigt: 5 Minuten lang konkrete To-dos für morgen aufzuschreiben verkürzt nachweislich das Einschlafen, weil Kopfschleifen enden.",
+      "S": "„Alles Offene liegt sicher für morgen früh notiert. Heute Nacht im Dunkeln muss nichts mehr gelöst werden.“",
+      "L": [
+        "Drehe Wecker und Handy aus dem Blickfeld – auf die Uhr schauen weckt sofort auf.",
+        "Dimme Screens und atme 60 Sekunden ruhig 4 Sekunden ein / 6 Sekunden aus.",
+        "Nutze sanftes „Cognitive Shuffling“: Stelle dir lockere, zusammenhanglose Dinge vor (Apfel, Bank, Wolke, Laterne)."
+      ]
+    },
+    "fr": {
+      "T": "Esprit agité au coucher — Posez sur papier puis passez au brassage cognitif",
+      "D": "Les travaux de Scullin et al. (2018) montrent qu’écrire 5 minutes sa liste concrète pour demain accélère nettement l’endormissement en coupant la répétition mentale.",
+      "S": "« Chaque boucle ouverte est notée en lieu sûr pour demain matin. Rien n’a besoin d’être résolu dans le noir ce soir. »",
+      "L": [
+        "Tournez votre réveil ou téléphone hors de vue — regarder l’heure relance l’éveil.",
+        "Coupez les écrans et faites 60 secondes d’expiration longue (4 s inspir / 6 s expir).",
+        "Pratiquez le brassage cognitif : visualisez des images neutres sans lien (pomme, banc, nuage, lanterne)."
+      ]
+    }
   },
   "mid": {
-    "enT": "Mild Bedtime Chatter — Close the Day With One Clear Shutdown Ritual",
-    "koT": "가벼운 야간 잡념 — 짧은 하루 마감 의식으로 머리를 정리하세요",
-    "enD": "Your mind just needs a clear \"closed for the night\" signal. Writing one next-morning step releases lingering alertness smoothly.",
-    "koD": "뇌에 \"오늘 영업 종료\" 신호만 분명히 주면 금세 가라앉는 상태입니다. 내일 첫 행동 1줄을 적어두고 가볍게 하루를 닫으세요.",
-    "enS": "\"Today is done; tomorrow’s first step is already waiting safely on my list.\"",
-    "koS": "\"오늘은 충분히 끝났어. 내일의 첫걸음은 이미 메모에 안전하게 준비되어 있어.\"",
-    "enL": [
-      "Place your phone on charge across the room before climbing into bed.",
-      "Pair low ambient sound or 5 pages of light paper reading to transition smoothly.",
-      "Release shoulders and unclench your tongue from the roof of your mouth as you exhale."
-    ],
-    "koL": [
-      "잠자리에 들기 전 스마트폰은 손이 닿지 않는 곳에서 충전하세요.",
-      "은은한 자연 소리나 가벼운 종이책 몇 페이지로 자연스럽게 수면 모드로 넘어가세요.",
-      "숨을 내쉬며 어깨와 턱, 혀끝의 긴장을 부드럽게 풀어주세요."
-    ]
+    "en": {
+      "T": "Mild Bedtime Chatter — Close the Day With One Clear Shutdown Ritual",
+      "D": "Your mind just needs a clear \"closed for the night\" signal. Writing one next-morning step releases lingering alertness smoothly.",
+      "S": "\"Today is done; tomorrow’s first step is already waiting safely on my list.\"",
+      "L": [
+        "Place your phone on charge across the room before climbing into bed.",
+        "Pair low ambient sound or 5 pages of light paper reading to transition smoothly.",
+        "Release shoulders and unclench your tongue from the roof of your mouth as you exhale."
+      ]
+    },
+    "ko": {
+      "T": "가벼운 야간 잡념 — 짧은 하루 마감 의식으로 머리를 정리하세요",
+      "D": "뇌에 \"오늘 영업 종료\" 신호만 분명히 주면 금세 가라앉는 상태입니다. 내일 첫 행동 1줄을 적어두고 가볍게 하루를 닫으세요.",
+      "S": "\"오늘은 충분히 끝났어. 내일의 첫걸음은 이미 메모에 안전하게 준비되어 있어.\"",
+      "L": [
+        "잠자리에 들기 전 스마트폰은 손이 닿지 않는 곳에서 충전하세요.",
+        "은은한 자연 소리나 가벼운 종이책 몇 페이지로 자연스럽게 수면 모드로 넘어가세요.",
+        "숨을 내쉬며 어깨와 턱, 혀끝의 긴장을 부드럽게 풀어주세요."
+      ]
+    },
+    "zh": {
+      "T": "轻度睡前杂念 — 用一句明确的收尾仪式替今天关门",
+      "D": "你的大脑只需要一个清楚的“今日休业”暗号。写下明天早上头一件要做的事，残留警觉就能温和消退。",
+      "S": "“今天已经够好了；明天的第一步已经安稳躺在备忘里等我。”",
+      "L": [
+        "上床前先把手机放到卧室够不着的桌面上充电。",
+        "借柔和环境白噪音或翻几页纸质书平稳过渡入睡状态。",
+        "长长呼出一口气时，顺便把肩膀沉下来、舌尖离开上颚放松。"
+      ]
+    },
+    "ja": {
+      "T": "軽度の夜の雑念 — 「今日の業務終了」の合図を明確にして閉じよう",
+      "D": "頭に必要なのは「今日はもう終わり」という明確な合図だけです。翌朝の最初の一歩を1行残せば余韻の覚醒がすっと引きます。",
+      "S": "「今日はこれで十分終わった。明日最初の一歩はもう安全にメモへ預けてある。」",
+      "L": [
+        "ベッドに入る前にスマホを手の届かない場所で充電しておく。",
+        "穏やかな環境音か軽い紙の本を数ページ読み、眠りのリズムへつなげる。",
+        "息を吐くのと同時に肩の力を抜き、舌先や顎の緊張もほどく。"
+      ]
+    },
+    "de": {
+      "T": "Leichtes Abend-Gedankenrauschen — Mit klarem Tagesabschluss schließen",
+      "D": "Dein Kopf braucht nur ein deutliches „Feierabend“-Signal. Ein einziger notierter Morgenschritt baut die Restanspannung ruhig ab.",
+      "S": "„Heute ist getan; der erste Schritt für morgen liegt bereits sicher auf meinem Zettel.“",
+      "L": [
+        "Lade dein Handy über Nacht außer Reichweite auf der anderen Seite des Zimmers.",
+        "Wechsle mit leisem Hintergrundklang oder 5 Seiten Papierbuch sanft in den Schlaf.",
+        "Lockere beim Ausatmen bewusst Schultern, Kiefer und Zunge."
+      ]
+    },
+    "fr": {
+      "T": "Légère agitation du soir — Clôturez la journée par un sas net",
+      "D": "Votre esprit a juste besoin d’un signal clair de fermeture. Noter une première action pour demain matin relâche en douceur l’éveil résiduel.",
+      "S": "« La journée est finie ; mon premier geste de demain attend déjà en sûreté sur ma liste. »",
+      "L": [
+        "Mettez votre téléphone à charger hors d’atteinte avant de vous coucher.",
+        "Accompagnez la transition avec un son doux ou quelques pages de livre papier.",
+        "Relâchez épaules, mâchoire et langue à chaque lente expiration."
+      ]
+    }
   },
   "high": {
-    "enT": "Calm Pre-Sleep Mind — Enjoy Restorative Deep Rest",
-    "koT": "고요한 취침 컨디션 — 편안하고 깊은 숙면을 누리세요",
-    "enD": "Your cognitive wind-down is smooth and quiet tonight. Keep honoring this gentle transition between evening wrap-up and bed.",
-    "koD": "마음이 아주 차분하게 정리된 밤입니다. 지금의 부드러운 취침 전환 리듬을 편안하게 즐기세요.",
-    "enS": "\"My mind is quiet and ready for deep, effortless rest tonight.\"",
-    "koS": "\"마음이 고요하게 정돈되어 오늘 밤 편안하고 깊은 휴식을 맞을 준비가 됐어.\"",
-    "enL": [
-      "Keep bedroom cool, dark, and quiet.",
-      "Let sleep arrive naturally without forcing it.",
-      "Wake tomorrow to your parked note only after your first sip of water."
-    ],
-    "koL": [
-      "침실을 서늘하고 어둡고 조용하게 유지하세요.",
-      "억지로 자려 애쓰지 말고 자연스럽게 잠이 오도록 맡기세요.",
-      "내일 아침 물 한 잔을 마신 뒤 보관해 둔 메모를 가볍게 확인하세요."
-    ]
+    "en": {
+      "T": "Calm Pre-Sleep Mind — Enjoy Restorative Deep Rest",
+      "D": "Your cognitive wind-down is smooth and quiet tonight. Keep honoring this gentle transition between evening wrap-up and bed.",
+      "S": "\"My mind is quiet and ready for deep, effortless rest tonight.\"",
+      "L": [
+        "Keep bedroom cool, dark, and quiet.",
+        "Let sleep arrive naturally without forcing it.",
+        "Wake tomorrow to your parked note only after your first sip of water."
+      ]
+    },
+    "ko": {
+      "T": "고요한 취침 컨디션 — 편안하고 깊은 숙면을 누리세요",
+      "D": "마음이 아주 차분하게 정리된 밤입니다. 지금의 부드러운 취침 전환 리듬을 편안하게 즐기세요.",
+      "S": "\"마음이 고요하게 정돈되어 오늘 밤 편안하고 깊은 휴식을 맞을 준비가 됐어.\"",
+      "L": [
+        "침실을 서늘하고 어둡고 조용하게 유지하세요.",
+        "억지로 자려 애쓰지 말고 자연스럽게 잠이 오도록 맡기세요.",
+        "내일 아침 물 한 잔을 마신 뒤 보관해 둔 메모를 가볍게 확인하세요."
+      ]
+    },
+    "zh": {
+      "T": "安宁的睡前心境 — 尽情享受深沉修复的睡眠",
+      "D": "你今晚的睡前过渡平顺又安稳。保持这份白天收尾和安寝之间的轻松边界。",
+      "S": "“此刻我的大脑很安静，已准备好迎接一场安稳舒睡。”",
+      "L": [
+        "保持卧室凉爽、昏暗和静谧。",
+        "不去强迫睡意，自然让睡眠水到渠成到来。",
+        "明天起床先喝第一口水，再去翻看今晚暂存的那条便签。"
+      ]
+    },
+    "ja": {
+      "T": "穏やかな就寝前コンディション — 深い回復の眠りを味わおう",
+      "D": "今夜のクールダウンはとても静かで順調です。夜と眠りの間の心地よい余白をそのまま楽しんでください。",
+      "S": "「心はとても静かで、今夜ぐっすり深く休む準備が整っている。」",
+      "L": [
+        "寝室を涼しく暗く静かな状態に保つ。",
+        "無理に寝ようと力まず、眠気が自然に訪れるのに身を任せる。",
+        "明日の朝、まず一口水を飲んでから今夜預けたメモを開く。"
+      ]
+    },
+    "de": {
+      "T": "Ruhiger Abendgeist — Erholsamen Tiefschlaf genießen",
+      "D": "Dein abendlicher Übergang verläuft heute ruhig und klar. Genieße genau diese sanfte Schwelle zwischen Abend und Schlaf.",
+      "S": "„Mein Geist ist ruhig und bereit für tiefen, mühelosen Schlaf heute Nacht.“",
+      "L": [
+        "Halte das Schlafzimmer angenehm kühl, dunkel und ruhig.",
+        "Erzwinge den Schlaf nicht – lass die Müdigkeit natürlich kommen.",
+        "Schau morgen erst nach deinem ersten Glas Wasser auf die geparkte Notiz."
+      ]
+    },
+    "fr": {
+      "T": "Esprit apaisé au coucher — Savourez un sommeil profond réparateur",
+      "D": "Votre sas du soir est calme et fluide ce soir. Savourez simplement cette douce transition vers la nuit.",
+      "S": "« Mon esprit est calme et prêt pour un repos profond et naturel cette nuit. »",
+      "L": [
+        "Gardez la chambre fraîche, sombre et silencieuse.",
+        "Laissez venir le sommeil naturellement sans chercher à le forcer.",
+        "Ne rouvrez votre note demain qu’après votre premier verre d’eau."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_presleep_vault_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "pre-sleep-brain-dump-vault",
-        filename: 'dopabrain-pre-sleep-brain-dump-vault-card.png',
-        badge: "NIGHTTIME MIND OFF-LOAD • 100% LOCAL VAULT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-pre-sleep-brain-dump-vault-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#818cf8",
         accent2: "#38bdf8"
       });

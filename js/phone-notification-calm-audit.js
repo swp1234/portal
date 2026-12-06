@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "스마트폰 알림 소음 점검 & 디지털 평온 감사 툴 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "手机通知降噪与数字清净审计 | DopaBrain",
+    "title": "手机通知降噪与数字清净审计工具 | DopaBrain",
     "heroTitle": "手机通知降噪与数字清净审计",
-    "heroLead": "本地排查5类手机打断源，3分钟关闭80%非必要推送与红点干扰。",
-    "back": "← Wellness Lab"
+    "heroLead": "一上午不断被小振动与小红点打得注意力支离破碎？本地审计 5 大手机分心渗漏点，照着清单 3 分钟一口气消音 80% 无用噪音。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "还没到中午就被红点数字和不停振动的提示弄得心神涣散？本地评估 5 类手机打断漏斗，用 3 分钟关掉 80% 无效推送噪音。",
+    "kicker": "数字极简主义 • 通知卫生审计",
+    "chip1": "5 大提醒噪音源",
+    "chip2": "3 分钟清净设置",
+    "step1Badge": "第 1 步 • 评估日常手机打断频率（1 = 静谧，5 = 响个不停）",
+    "step1Title": "眼下是哪类手机提示最常不经同意就抢走你的注意力？",
+    "step1Sub": "回答与清单 100% 仅保存在本地浏览器，没有任何私人应用数据会外传。",
+    "inputLabel": "选填：我决定现在就立刻关闭推送的 3 个非真人软件（100% 本地）：",
+    "ctaBtn": "生成我的 3 分钟清净手机设置方案",
+    "resultBadge": "第 2 步 • 你的清净专注通知架构",
+    "noteTitle": "今天最先动手关通知的 3 个应用",
+    "meterLabel": "注意力净土守护指数",
+    "scriptTitle": "“只保留真人联络”通知筛选守则",
+    "stepsTitle": "3 分钟马上拉低日常焦躁的手机关键设置",
+    "stickyTitle": "通知关干净后，要不要顺手开启一段 30 分钟无手机专注试炼？",
+    "stickySub": "打开免费数字排毒专注计时器体验清爽心流",
+    "stickyBtn": "数字排毒 →"
   },
   "ja": {
-    "title": "スマホ通知ノイズ＆デジタル静寂監査 | DopaBrain",
-    "heroTitle": "スマホ通知ノイズ＆デジタル静寂監査",
-    "heroLead": "集中を奪う5つの通知漏れを点検し、3分で不要な通知の80%を静かにします。",
-    "back": "← Wellness Lab"
+    "title": "スマホ通知ノイズ＆デジタル静寂監査ツール | DopaBrain",
+    "heroTitle": "スマホ通知ノイズ・静寂監査ツール",
+    "heroLead": "昼前にすでに通知音と赤いバッジで頭が散らかっていませんか？5つのスマホ割り込み習慣をローカルで点検し、3分でノイズの80%をカットしましょう。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "午前中から鳴り続ける通知や赤い未読バッジで集中がズタズタですか？5つのスマホ割り込み漏れを点検し、3分で不要な通知の80%を静かにします。",
+    "kicker": "デジタル・ミニマリズム • 通知衛生チェック",
+    "chip1": "5つの通知漏れ",
+    "chip2": "3分静寂設定",
+    "step1Badge": "STEP 1 • 日常のスマホ割り込み頻度を点検（1 = 静か、5 = 絶え間ない）",
+    "step1Title": "今、あなたの許可なく集中を横取りしている通知はどれですか？",
+    "step1Sub": "回答とメモはブラウザ内のみに保存され、外部サーバーには一切送信されません。",
+    "inputLabel": "任意：今すぐ通知をOFFにする「人以外」のアプリ3つ（100% ローカル）：",
+    "ctaBtn": "3分スマホ静寂プランを作成",
+    "resultBadge": "STEP 2 • デジタル静寂の通知設計図",
+    "noteTitle": "今日最初に通知を切るアプリ3つ",
+    "meterLabel": "注意の聖域・静寂度",
+    "scriptTitle": "「生身の人間と予定だけ」を通す通知ルール",
+    "stepsTitle": "毎日のストレスを即下げる 3 つのスマホ設定",
+    "stickyTitle": "通知を絞ったら、30分のスマホ抜き集中タイムを試しますか？",
+    "stickySub": "無料デジタルデトックスタイマーで静けさを体感",
+    "stickyBtn": "デトックスへ →"
   },
   "es": {
     "title": "Auditoría de Notificaciones y Calma Digital | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Smartphone-Benachrichtigungs-Ruhe-Audit | DopaBrain",
+    "title": "Smartphone-Meldungs- & Digital-Ruhe-Audit | DopaBrain",
     "heroTitle": "Smartphone-Benachrichtigungs-Ruhe-Audit",
-    "heroLead": "Entdecke 5 Ablenkungsquellen am Handy und schalte 80 % unnötiger Pings in 3 Min. ab.",
-    "back": "← Wellness Lab"
+    "heroLead": "Vor Mittag schon zerfahren wegen roter Punkte und ständiger Vibrationen? Prüfe 5 Handy-Störquellen lokal und schalte 80 % unnötigen Lärms in 3 Minuten aus.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Schon vormittags zerstreut durch rote Zähler und dauerndes Brummen? Bewerte 5 Handy-Störquellen lokal und schalte 80 % des Lärms in 3 Minuten stumm.",
+    "kicker": "DIGITALER MINIMALISMUS • PING-HYGIENE",
+    "chip1": "5 Stör-Kanäle",
+    "chip2": "3-Min-Ruhe-Setup",
+    "step1Badge": "SCHRITT 1 • TÄGLICHE HANDY-UNTERBRECHUNGEN PRÜFEN (1 = RUHIG, 5 = DAUERFEUER)",
+    "step1Title": "Welche Handy-Hinweise kapern deine Aufmerksamkeit gerade ungefragt?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: 3 Nicht-Mensch-Apps, deren Pings ich sofort abstelle (100 % lokal):",
+    "ctaBtn": "Meinen 3-Minuten-Ruheplan erstellen",
+    "resultBadge": "SCHRITT 2 • DEINE RUHIGE BENACHRICHTIGUNGS-ARCHITEKTUR",
+    "noteTitle": "Erste 3 Apps zum Stummschalten heute",
+    "meterLabel": "Schutz der Aufmerksamkeitsruhe",
+    "scriptTitle": "Nur-Menschen-Regel für Benachrichtigungen",
+    "stepsTitle": "3 sofortige Handy-Einstellungen gegen Alltagsstress",
+    "stickyTitle": "Bereit für ein ruhiges 30-Minuten-Fokusfenster ohne Smartphone?",
+    "stickySub": "Starte als Nächstes den kostenlosen Digital-Detox-Timer",
+    "stickyBtn": "Detox-Timer →"
   },
   "fr": {
-    "title": "Audit Notifications & Calme Numérique | DopaBrain",
+    "title": "Audit Notifications Mobile & Calme Numérique | DopaBrain",
     "heroTitle": "Audit Notifications & Calme Numérique",
-    "heroLead": "Repérez 5 fuites d’attention sur mobile et coupez 80 % du bruit en 3 minutes.",
-    "back": "← Wellness Lab"
+    "heroLead": "L’esprit dispersé avant même déjeuner à cause des pastilles rouges et vibrations ? Évaluez 5 sources d’interruption en local et coupez 80 % du bruit en 3 min.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Déjà éparpillé(e) avant midi par les pastilles rouges et vibrations ? Auditez 5 fuites d’attention mobile en local et coupez 80 % du bruit en 3 minutes.",
+    "kicker": "MINIMALISME NUMÉRIQUE • HYGIÈNE DES ALERTES",
+    "chip1": "5 fuites d’alertes",
+    "chip2": "Réglages en 3 min",
+    "step1Badge": "ÉTAPE 1 • MESURER LES INTERRUPTIONS MOBILES (1 = CALME, 5 = CONTINU)",
+    "step1Title": "Quelles notifications détournent votre attention sans permission ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : 3 applis non humaines que je coupe tout de suite (100 % local) :",
+    "ctaBtn": "Créer mon plan téléphone serein (3 min)",
+    "resultBadge": "ÉTAPE 2 • VOTRE ARCHITECTURE DE CALME MOBILE",
+    "noteTitle": "Mes 3 premières applis à rendre muettes",
+    "meterLabel": "Indice de sanctuaire attentionnel",
+    "scriptTitle": "Règle stricte « Humains uniquement »",
+    "stepsTitle": "3 réglages immédiats qui allègent la journée",
+    "stickyTitle": "Prêt(e) à tester 30 minutes de vrai calme sans téléphone ?",
+    "stickySub": "Lancer ensuite le Minuteur Détox Numérique gratuit",
+    "stickyBtn": "Minuteur Détox →"
   },
   "ru": {
     "title": "Аудит уведомлений и цифровой тишины | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "bot_alerts",
     "en": "Algorithmic Push Pings — Promo, news, delivery, and social apps vibrating all day",
-    "ko": "알고리즘 푸시 남발 — 쇼핑·뉴스·SNS 좋아요 알림이 하루 종일 울림"
+    "ko": "알고리즘 푸시 남발 — 쇼핑·뉴스·SNS 좋아요 알림이 하루 종일 울림",
+    "zh": "算法推荐与营销轰炸 — 电商促销、资讯弹窗、外卖和点赞全天叮咚不停",
+    "ja": "アルゴリズム通知乱発 — 通販セール・ニュース・SNSいいね通知が一日中鳴り続ける",
+    "de": "Algorithmus-Pushs — Promo-, News-, Liefer- und Social-Apps brummen den ganzen Tag",
+    "fr": "Alertes algorithmiques — Promos, actus, livraisons et likes vibrent non-stop"
   },
   {
     "id": "red_badges",
     "en": "Red Badge Pull — Unread dot counts creating low-grade urgency every time you unlock",
-    "ko": "빨간 배지 압박 — 잠금을 풀 때마다 안 읽은 숫자 배지가 무의식적 조급함 유발"
+    "ko": "빨간 배지 압박 — 잠금을 풀 때마다 안 읽은 숫자 배지가 무의식적 조급함 유발",
+    "zh": "小红点数字强迫 — 每次一解锁屏幕看到未读角标心里就一阵微焦虑",
+    "ja": "赤いバッジの圧 — ロック解除のたびに未読数字が目に入り無意識に焦らされる",
+    "de": "Rote-Punkte-Sog — Ungelesene Zähler erzeugen bei jedem Entsperren leichten Druck",
+    "fr": "Pression des pastilles rouges — Chaque compteur non lu crée une micro-urgence au déverrouillage"
   },
   {
     "id": "desk_presence",
     "en": "Phone on Desk — Keeping your screen face-up beside your keyboard while working",
-    "ko": "책상 위 상시 노출 — 작업 중 키보드 옆에 화면이 보이도록 폰을 올려둠"
+    "ko": "책상 위 상시 노출 — 작업 중 키보드 옆에 화면이 보이도록 폰을 올려둠",
+    "zh": "手机正放桌边 — 工作时始终屏幕朝上放在键盘旁随时亮起",
+    "ja": "机上の常時露出 — 作業中ずっとキーボード横に画面を上にして置いている",
+    "de": "Handy auf dem Tisch — Display liegt während der Arbeit griffbereit neben der Tastatur",
+    "fr": "Téléphone posé face visible — Écran posé à côté du clavier pendant tout le travail"
   },
   {
     "id": "phantom_check",
     "en": "Phantom Unlock Habit — Picking up your phone during every 10-second wait or elevator ride",
-    "ko": "반사적 잠금 해제 — 10초만 비어도 무의식적으로 폰을 집어 들어 확인함"
+    "ko": "반사적 잠금 해제 — 10초만 비어도 무의식적으로 폰을 집어 들어 확인함",
+    "zh": "无意识“幻觉解锁” — 等电梯、等加载哪怕只空 10 秒就条件反射摸手机",
+    "ja": "反射ロック解除 — エレベーターや待ち時間の10秒すら無意識に画面を開いてしまう",
+    "de": "Phantom-Entsperren — Bei jeder 10-Sekunden-Pause reflexhaft zum Handy greifen",
+    "fr": "Déverrouillage réflexe — Attraper le mobile dès la moindre attente de 10 secondes"
   },
   {
     "id": "evening_pings",
     "en": "No Quiet Hours — Letting group chats and email banners light up past 9 PM",
-    "ko": "야간 방해금지 부재 — 밤 9시 이후에도 단톡방·메일 배너가 계속 화면을 깨움"
+    "ko": "야간 방해금지 부재 — 밤 9시 이후에도 단톡방·메일 배너가 계속 화면을 깨움",
+    "zh": "夜间零静音宵禁 — 晚上九点半后群聊和工作邮件依然频频亮屏",
+    "ja": "夜間おやすみ設定なし — 夜21時以降もグループチャットやメールで画面が光り続ける",
+    "de": "Keine Ruhezeiten — Gruppenchats und Mails leuchten auch nach 21 Uhr ständig auf",
+    "fr": "Pas d’heures calmes — Groupes et e-mails continuent d’allumer l’écran après 21h"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Alert Noise — Apply the \"Humans Only\" Notification Purge Now",
-    "koT": "알림 소음 과다 — 지금 바로 \"사람 연락만 허용\" 알림 대청소를 실행하세요",
-    "enD": "University of Texas research on \"brain drain\" shows even a visible phone on your desk lowers available working memory, and push notifications fragment attention for 15–23 minutes per ping.",
-    "koD": "텍사스대 인지 연구에 따르면 폰이 책상 위에 보이는 것만으로도 작업기억 용량이 줄어들고, 잦은 푸시 알림은 매번 15분 이상 집중 복구 비용을 발생시킵니다.",
-    "enS": "\"My phone works on my schedule. Only real humans and calendar alarms get to interrupt my focus.\"",
-    "koS": "\"스마트폰은 내 일정에 맞춰 움직여. 오직 실제 사람과 중요한 일정 알람만 내 집중을 두드릴 수 있어.\"",
-    "enL": [
-      "Turn OFF banners, sounds, and red badges for every shopping, news, social, and game app (takes 2 min).",
-      "Enable automatic Scheduled Summary / Focus Mode during work blocks and after 9:30 PM.",
-      "Place your phone face-down in another room or drawer during your #1 daily task."
-    ],
-    "koL": [
-      "쇼핑·뉴스·SNS·게임 앱의 배너·소리·빨간 배지를 지금 2분 만에 모두 끄세요.",
-      "업무 블록과 밤 9시 30분 이후에는 자동 집중/방해금지 모드가 켜지도록 예약하세요.",
-      "하루 핵심 업무 1가지를 할 때는 폰을 시야 밖 서랍이나 다른 방에 두세요."
-    ]
+    "en": {
+      "T": "High Alert Noise — Apply the \"Humans Only\" Notification Purge Now",
+      "D": "University of Texas research on \"brain drain\" shows even a visible phone on your desk lowers available working memory, and push notifications fragment attention for 15–23 minutes per ping.",
+      "S": "\"My phone works on my schedule. Only real humans and calendar alarms get to interrupt my focus.\"",
+      "L": [
+        "Turn OFF banners, sounds, and red badges for every shopping, news, social, and game app (takes 2 min).",
+        "Enable automatic Scheduled Summary / Focus Mode during work blocks and after 9:30 PM.",
+        "Place your phone face-down in another room or drawer during your #1 daily task."
+      ]
+    },
+    "ko": {
+      "T": "알림 소음 과다 — 지금 바로 \"사람 연락만 허용\" 알림 대청소를 실행하세요",
+      "D": "텍사스대 인지 연구에 따르면 폰이 책상 위에 보이는 것만으로도 작업기억 용량이 줄어들고, 잦은 푸시 알림은 매번 15분 이상 집중 복구 비용을 발생시킵니다.",
+      "S": "\"스마트폰은 내 일정에 맞춰 움직여. 오직 실제 사람과 중요한 일정 알람만 내 집중을 두드릴 수 있어.\"",
+      "L": [
+        "쇼핑·뉴스·SNS·게임 앱의 배너·소리·빨간 배지를 지금 2분 만에 모두 끄세요.",
+        "업무 블록과 밤 9시 30분 이후에는 자동 집중/방해금지 모드가 켜지도록 예약하세요.",
+        "하루 핵심 업무 1가지를 할 때는 폰을 시야 밖 서랍이나 다른 방에 두세요."
+      ]
+    },
+    "zh": {
+      "T": "提醒噪音超载 — 立刻动手做一次“仅限真人”推送大清理",
+      "D": "得克萨斯大学著名的“认知耗竭（Brain Drain）”实验证明：哪怕手机关静音放在桌上视野里，可用工作记忆也会明显下降；而每次弹窗打断平均要耗费 15～23 分钟才恢复深度集中。",
+      "S": "“我的手机按我的日程工作。只有真人联系和日历日程才配打断我的专注。”",
+      "L": [
+        "花 2 分钟直接关闭所有购物、新闻、社交平台与游戏应用的横幅、声音与红点角标。",
+        "为工作时段及每晚 9:30 以后自动开启专注模式或定时摘要推送。",
+        "做每天头号核心任务时，把手机屏幕朝下放进抽屉或隔壁房间。"
+      ]
+    },
+    "ja": {
+      "T": "通知ノイズ過多 — 今すぐ「生身の人間だけ許可」の大掃除を行おう",
+      "D": "テキサス大学の「ブレインドレイン」研究では、サイレントでもスマホが机の上に見えているだけで作業記憶容量が低下し、通知1回ごとに集中復帰に15分以上かかると示されています。",
+      "S": "「スマホは私のスケジュールに従う道具。生身の人間と大切な予定アラームだけが私の集中をノックできる。」",
+      "L": [
+        "買い物・ニュース・SNS・ゲーム全アプリのバナー・通知音・赤バッジを今2分で全OFFにする。",
+        "仕事時間帯と夜21時30分以降の自動「おやすみ／集中モード」と要約配信を有効にする。",
+        "1日の最重要タスク中はスマホを視界外の引き出しや別室へ伏せて置く。"
+      ]
+    },
+    "de": {
+      "T": "Hoher Ping-Lärm — Jetzt konsequent auf „Nur echte Menschen“ umstellen",
+      "D": "Die „Brain-Drain“-Studie der University of Texas belegt: Schon ein sichtbares Handy auf dem Tisch senkt das Arbeitsgedächtnis, und jede Push-Meldung reißt dich rund 15–23 Minuten heraus.",
+      "S": "„Mein Smartphone folgt meinem Takt. Nur echte Menschen und Kalendertermine dürfen meine Konzentration unterbrechen.“",
+      "L": [
+        "Schalte Banner, Töne und rote Zähler für alle Shopping-, News-, Social- und Game-Apps in 2 Minuten AUS.",
+        "Aktiviere geplante Zusammenfassungen / Fokus-Modi für Arbeitszeiten und ab 21:30 Uhr.",
+        "Lege das Handy bei deiner wichtigsten Tagesaufgabe in ein anderes Zimmer oder eine Schublade."
+      ]
+    },
+    "fr": {
+      "T": "Bruit numérique élevé — Faites le ménage « Humains uniquement » maintenant",
+      "D": "Les travaux de l’Université du Texas montrent qu’un téléphone simplement posé sur le bureau réduit déjà la mémoire de travail, et chaque alerte fragmente l’attention pendant 15 à 23 minutes.",
+      "S": "« Mon téléphone suit mon agenda. Seuls les vrais humains et mes rappels importants ont le droit de m’interrompre. »",
+      "L": [
+        "Coupez bannières, sons et pastilles rouges de toutes les applis shopping, actus, réseaux et jeux en 2 min.",
+        "Programmez le mode Concentration et un résumé différé en journée puis dès 21h30.",
+        "Rangez votre mobile dans une autre pièce ou un tiroir pendant votre tâche majeure du jour."
+      ]
+    }
   },
   "mid": {
-    "enT": "Partial Quiet — Batch Group Chats & Hide Red Badges",
-    "koT": "부분적 소음 — 단체 채팅 뮤트와 빨간 배지 숨기기로 한 단계 더 고요하게",
-    "enD": "You have cut some noise already, yet red dots and active group threads still pull micro-glances. One 60-second badge cleanup will feel surprisingly peaceful.",
-    "koD": "이미 꽤 정리했지만 빨간 숫자 배지와 활발한 단톡방이 여전히 시선을 빼앗고 있습니다. 60초만 투자해 배지를 끄면 체감 평온도가 크게 올라갑니다.",
-    "enS": "\"I check messages intentionally on my own clock instead of reacting to every red dot.\"",
-    "koS": "\"빨간 점에 끌려가지 않고 내가 정한 시간에 의도적으로 메시지를 확인한다.\"",
-    "enL": [
-      "Disable red unread badges on email and messaging apps—check them 3 fixed times daily.",
-      "Mute non-urgent group chats while keeping direct VIP contacts allowed.",
-      "Move tempting social apps off your first home screen into a folder."
-    ],
-    "koL": [
-      "메일·메신저의 빨간 숫자 배지를 끄고 하루 3회 정해진 시간에 확인하세요.",
-      "비긴급 단톡방은 알림을 끄고 가족·핵심 연락처만 예외 허용하세요.",
-      "습관적으로 누르는 앱은 첫 홈 화면에서 치워 2번째 페이지 폴더로 옮기세요."
-    ]
+    "en": {
+      "T": "Partial Quiet — Batch Group Chats & Hide Red Badges",
+      "D": "You have cut some noise already, yet red dots and active group threads still pull micro-glances. One 60-second badge cleanup will feel surprisingly peaceful.",
+      "S": "\"I check messages intentionally on my own clock instead of reacting to every red dot.\"",
+      "L": [
+        "Disable red unread badges on email and messaging apps—check them 3 fixed times daily.",
+        "Mute non-urgent group chats while keeping direct VIP contacts allowed.",
+        "Move tempting social apps off your first home screen into a folder."
+      ]
+    },
+    "ko": {
+      "T": "부분적 소음 — 단체 채팅 뮤트와 빨간 배지 숨기기로 한 단계 더 고요하게",
+      "D": "이미 꽤 정리했지만 빨간 숫자 배지와 활발한 단톡방이 여전히 시선을 빼앗고 있습니다. 60초만 투자해 배지를 끄면 체감 평온도가 크게 올라갑니다.",
+      "S": "\"빨간 점에 끌려가지 않고 내가 정한 시간에 의도적으로 메시지를 확인한다.\"",
+      "L": [
+        "메일·메신저의 빨간 숫자 배지를 끄고 하루 3회 정해진 시간에 확인하세요.",
+        "비긴급 단톡방은 알림을 끄고 가족·핵심 연락처만 예외 허용하세요.",
+        "습관적으로 누르는 앱은 첫 홈 화면에서 치워 2번째 페이지 폴더로 옮기세요."
+      ]
+    },
+    "zh": {
+      "T": "半清净状态 — 静音大群聊并藏掉小红点角标",
+      "D": "你已经精简了不少噪音，但红点角标和热闹群聊还在偷偷勾走余光。花 60 秒清理红点就会惊喜发现清静很多。",
+      "S": "“我按自己定好的钟点主动查看信息，而不是被每颗小红点牵着鼻子走。”",
+      "L": [
+        "关掉邮箱和通讯软件上的红点数字角标——改成每天固定 3 个时间看一眼。",
+        "非紧急多人大群全部免打扰，仅保留亲近家人和关键同事直呼提醒。",
+        "把最容易随手点开的娱乐应用从首屏移进第二页折叠文件夹。"
+      ]
+    },
+    "ja": {
+      "T": "あと一歩で静寂 — グループチャット消音と赤バッジ非表示で仕上げよう",
+      "D": "かなり整理できていますが、赤い未読数字や活発なグループ通知がまだ視線を引いています。60秒でバッジを消すだけで驚くほど落ち着きます。",
+      "S": "「赤い点に追い立てられるのではなく、自分で決めた時刻に意図的にメッセージを確認する。」",
+      "L": [
+        "メールやメッセージアプリの赤い未読バッジを消し、1日3回の決まった時間に確認する。",
+        "緊急でないグループ通知はミュートし、家族など重要連絡先だけ例外許可にする。",
+        "無意識に開いてしまうSNS・娯楽アプリをホーム1画面目から別ページのフォルダへ移す。"
+      ]
+    },
+    "de": {
+      "T": "Teilweise ruhig — Gruppenchats stummen & rote Zähler verstecken",
+      "D": "Viel Lärm ist schon weg, doch rote Punkte und Gruppen ziehen weiter Blicke an. Ein 60-Sekunden-Badge-Cleanup schenkt spürbare Ruhe.",
+      "S": "„Ich prüfe Nachrichten bewusst nach meiner Uhr statt auf jeden roten Punkt zu reagieren.“",
+      "L": [
+        "Deaktiviere rote Zähler auf Mail und Messengern und prüfe fest dreimal am Tag.",
+        "Schalte unkritische Gruppenchats stumm, während VIP-Kontakte durchkommen.",
+        "Verschiebe verlockende Apps vom ersten Homescreen in einen Ordner weiter hinten."
+      ]
+    },
+    "fr": {
+      "T": "Calme partiel — Passez les groupes en silencieux et masquez les pastilles",
+      "D": "Vous avez déjà élagué pas mal de bruit, mais pastilles rouges et groupes actifs attirent encore l’œil. Supprimer ces badges en 60 s apporte un vrai soulagement.",
+      "S": "« Je consulte mes messages selon mon propre horaire plutôt que de réagir à chaque pastille rouge. »",
+      "L": [
+        "Désactivez les compteurs rouges sur mail et messagerie pour vérifier à 3 heures fixes.",
+        "Mettez en sourdine les conversations de groupe non urgentes en gardant les VIP actifs.",
+        "Éloignez les applis tentantes hors du premier écran d’accueil."
+      ]
+    }
   },
   "high": {
-    "enT": "Calm Phone Architecture — Enjoy Your High-Signal Environment",
-    "koT": "고요한 스마트폰 환경 — 높은 집중력과 평온함을 잘 지키고 있습니다",
-    "enD": "Your digital hygiene is sharp. Keep reviewing newly installed apps once a month so promotional alerts never sneak back in.",
-    "koD": "디지털 알림 위생이 아주 훌륭합니다. 새로 설치하는 앱이 기본 알림을 켜놓지 않도록 월 1회만 가볍게 점검하세요.",
-    "enS": "\"Quiet devices create space for clear, unhurried thinking.\"",
-    "koS": "\"조용한 기기가 맑고 서두르지 않는 생각의 여백을 만든다.\"",
-    "enL": [
-      "Tap \"Don’t Allow\" by default whenever a newly installed app asks for notifications.",
-      "Keep your bedroom charger away from the pillow.",
-      "Protect one screen-free meal or walk every single day."
-    ],
-    "koL": [
-      "새 앱을 깔 때 알림 권한 요청은 기본값으로 \"허용 안 함\"을 누르세요.",
-      "침실 충전기는 머리맡에서 멀리 떨어뜨려 두는 습관을 유지하세요.",
-      "매일 최소 한 끼 식사나 산책은 폰 없이 온전히 즐기세요."
-    ]
+    "en": {
+      "T": "Calm Phone Architecture — Enjoy Your High-Signal Environment",
+      "D": "Your digital hygiene is sharp. Keep reviewing newly installed apps once a month so promotional alerts never sneak back in.",
+      "S": "\"Quiet devices create space for clear, unhurried thinking.\"",
+      "L": [
+        "Tap \"Don’t Allow\" by default whenever a newly installed app asks for notifications.",
+        "Keep your bedroom charger away from the pillow.",
+        "Protect one screen-free meal or walk every single day."
+      ]
+    },
+    "ko": {
+      "T": "고요한 스마트폰 환경 — 높은 집중력과 평온함을 잘 지키고 있습니다",
+      "D": "디지털 알림 위생이 아주 훌륭합니다. 새로 설치하는 앱이 기본 알림을 켜놓지 않도록 월 1회만 가볍게 점검하세요.",
+      "S": "\"조용한 기기가 맑고 서두르지 않는 생각의 여백을 만든다.\"",
+      "L": [
+        "새 앱을 깔 때 알림 권한 요청은 기본값으로 \"허용 안 함\"을 누르세요.",
+        "침실 충전기는 머리맡에서 멀리 떨어뜨려 두는 습관을 유지하세요.",
+        "매일 최소 한 끼 식사나 산책은 폰 없이 온전히 즐기세요."
+      ]
+    },
+    "zh": {
+      "T": "清澈克制的通知架构 — 好好享受高纯度注意力空间",
+      "D": "你的数字卫生水准很高。每月只需花半分钟检查一下新装的软件，别让商业推销权限悄悄钻回来了。",
+      "S": "“安静的设备，才能替清醒从容的思考留出宽阔空间。”",
+      "L": [
+        "每次新安装任何应用询问推送权限时，一律默认先选“不允许”。",
+        "坚持把夜间充电线留在离枕头够不着的位置。",
+        "每天坚持留出一顿不看手机的安心吃饭时间或散步时光。"
+      ]
+    },
+    "ja": {
+      "T": "クリアな通知環境 — 澄んだ集中環境をそのまま楽しもう",
+      "D": "デジタル通知衛生がとても高い状態です。新しく入れたアプリが勝手に通知をONにしないよう月1回軽く確認するだけで維持できます。",
+      "S": "「静かなデバイスが、急かされない明晰な思考の余白を作ってくれる。」",
+      "L": [
+        "新しくアプリを入れた際の通知許可は原則すべて「許可しない」を選ぶ。",
+        "寝室の充電器は枕元から離れた場所へ置く習慣を続ける。",
+        "毎日1回はスマホを持たない食事や散歩の時間を守る。"
+      ]
+    },
+    "de": {
+      "T": "Ruhige Handy-Architektur — Genieße dein signalstarkes Umfeld",
+      "D": "Deine digitale Hygiene ist stark. Prüfe einmal im Monat kurz neue Apps, damit Werbe-Pings sich nicht wieder einschleichen.",
+      "S": "„Stille Geräte schaffen Raum für klares, ruhiges Denken.“",
+      "L": [
+        "Tippe bei jeder neu installierten App standardmäßig auf „Nicht erlauben“.",
+        "Lasse dein Ladekabel weiterhin fern vom Kopfkissen.",
+        "Schütze jeden Tag eine bildschirmfreie Mahlzeit oder einen Spaziergang."
+      ]
+    },
+    "fr": {
+      "T": "Architecture mobile sereine — Profitez de cet environnement pur",
+      "D": "Votre hygiène numérique est excellente. Jetez un œil par mois aux nouvelles applications pour éviter que les alertes commerciales ne reviennent.",
+      "S": "« Des appareils silencieux ouvrent de l’espace pour une pensée claire et posée. »",
+      "L": [
+        "Refusez par défaut les notifications à chaque installation d’une nouvelle appli.",
+        "Gardez le chargeur loin de l’oreiller dans la chambre.",
+        "Préservez chaque jour au moins un repas ou une marche sans téléphone."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_phone_notification_audit_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "phone-notification-calm-audit",
-        filename: 'dopabrain-phone-notification-calm-audit-card.png',
-        badge: "DIGITAL MINIMALISM • ALERT HYGIENE AUDIT",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-phone-notification-calm-audit-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#0ea5e9",
         accent2: "#8b5cf6"
       });

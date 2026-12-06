@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "부담스러운 가족 모임·명절 경계선 대응 플래너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "家庭聚会与节日边界规划师 | DopaBrain",
+    "title": "高压力家庭聚会与节日边界规划师 | DopaBrain",
     "heroTitle": "家庭聚会与节日边界规划师",
-    "heroLead": "提前梳理5类家庭聚会摩擦点，准备温和体面的转移话题与离场话术。",
-    "back": "← Wellness Lab"
+    "heroLead": "害怕走亲访友或家庭聚餐被轮番追问隐私、被迫回到童年旧角色或遭遇情绪勒索？本地预判 5 个高频摩擦点，随身备好温和又不扯皮的转话题脚本。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "一想到即将到来的家庭聚会或节假日催婚催生催事业、旧日家庭角色和愧疚绑架就头大？本地排查 5 类固定冲突点，备好礼貌脱身与转话题脚本。",
+    "kicker": "家庭聚会应对 • 边界实战方案",
+    "chip1": "5 类家族摩擦",
+    "chip2": "温和脱身话术",
+    "step1Badge": "第 1 步 • 评估最可能遇到的聚会摩擦点（1 = 少见，5 = 几乎必发）",
+    "step1Title": "在家族或亲戚聚会中，哪类固定桥段最消耗你的心神？",
+    "step1Sub": "回答与计划 100% 仅保存在本地浏览器，没有任何私人家庭信息会上传。",
+    "inputLabel": "选填：我提前定好的到场/离场时间窗，或中途独自喘息的地点（100% 本地）：",
+    "ctaBtn": "生成我的家庭聚会边界剧本",
+    "resultBadge": "第 2 步 • 你的从容家庭聚会防身手册",
+    "noteTitle": "我预先承诺的离场与喘息锚点",
+    "meterLabel": "情绪独立缓冲力",
+    "scriptTitle": "不用争辩的温和转话题脚本",
+    "stepsTitle": "聚会前与聚会中稳住心态的 3 个平静动作",
+    "stickyTitle": "人声嘈杂的聚会容易让你的神经系统感官过载吗？",
+    "stickySub": "用免费 HSP 高敏感测试评估你的刺激承载度",
+    "stickyBtn": "HSP 自测 →"
   },
   "ja": {
-    "title": "家族・帰省の境界線＆穏やか対策プラン | DopaBrain",
-    "heroTitle": "家族・帰省の境界線＆穏やか対策プラン",
-    "heroLead": "帰省や家族の集まりの5大ストレスを整理し、角の立たない話題転換フレーズを準備。",
-    "back": "← Wellness Lab"
+    "title": "気の重い家族の集まり・帰省バウンダリー設計 | DopaBrain",
+    "heroTitle": "家族の集まり・帰省 バウンダリー設計",
+    "heroLead": "次の家族・親戚の集まりでプライバシーに踏み込む質問や昔ながらの役割、罪悪感プレッシャーが不安ですか？5つの摩擦要因を整理し、笑顔で流せるフレーズを用意しましょう。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "帰省や親族の集まりでの踏み込んだ質問、昔の役割への逆戻り、罪悪感の押し付けが憂鬱ですか？5つの摩擦点を事前に整理し角を立てない回避フレーズを準備します。",
+    "kicker": "家族・帰省の集まり • 境界線ゲームプラン",
+    "chip1": "5つの家族摩擦",
+    "chip2": "角の立たない回避術",
+    "step1Badge": "STEP 1 • 起きそうな集まりの摩擦点を予測（1 = 稀、5 = 確実）",
+    "step1Title": "家族や親戚の集まりで、最も心の平静を削るお決まりの力学は？",
+    "step1Sub": "回答とメモはブラウザ内のみに保存され、家族の情報は一切送信されません。",
+    "inputLabel": "任意：事前に決めておく滞在時間枠や、途中で一人になれる息抜き場所（100% ローカル）：",
+    "ctaBtn": "家族の集まりバウンダリー設計を作成",
+    "resultBadge": "STEP 2 • 穏やかな家族の集まり対策プレイブック",
+    "noteTitle": "事前コミットした退席・息抜きアンカー",
+    "meterLabel": "感情的自律バッファ",
+    "scriptTitle": "言い争わずに話題を変える温かいピボット文",
+    "stepsTitle": "集まりの前後・最中に心を守る 3 つの落ち着きステップ",
+    "stickyTitle": "賑やかな家族の集まりで感覚や感情がすぐいっぱいになりますか？",
+    "stickySub": "無料HSP感覚感受性テストで刺激の許容範囲をチェック",
+    "stickyBtn": "HSP診断 →"
   },
   "es": {
     "title": "Plan de Límites para Reuniones Familiares | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Familien- & Feiertags-Grenzen-Planer | DopaBrain",
+    "title": "Familientreffen- & Feiertags-Grenzen-Planer | DopaBrain",
     "heroTitle": "Familien- & Feiertags-Grenzen-Planer",
-    "heroLead": "Erkenne 5 typische Familientrigger und nimm höfliche Themenwechsel-Skripte mit.",
-    "back": "← Wellness Lab"
+    "heroLead": "Bangt dir vor übergriffigen Fragen, alten Kindheitsrollen oder stillem Druck am Familientisch? Plane 5 typische Trigger lokal voraus mit ruhigen Themenwechseln ohne Streit.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Bauchschmerzen vor neugierigen Fragen, alten Familienrollen oder Schuldgefühlen bei Treffen? Erkenne 5 typische Reibungspunkte lokal und packe höfliche Auswege ein.",
+    "kicker": "FAMILIENTREFFEN • GRENZEN-SPIELPLAN",
+    "chip1": "5 Familientrigger",
+    "chip2": "Höfliche Ausstiege",
+    "step1Badge": "SCHRITT 1 • ERWARTETE REIBUNGSPUNKTE PRÜFEN (1 = SELTEN, 5 = SICHER)",
+    "step1Title": "Welche wiederkehrende Familiendynamik kostet dich am meisten Kraft?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Mein geplantes Zeitfenster oder Rückzugsort zwischendurch (100 % lokal):",
+    "ctaBtn": "Meinen Familientreffen-Plan bauen",
+    "resultBadge": "SCHRITT 2 • DEIN RUHIGES FAMILIEN-GRENZEN-PLAYBOOK",
+    "noteTitle": "Mein vorher festgelegter Ausstiegs- & Atemanker",
+    "meterLabel": "Emotionaler Autonomie-Puffer",
+    "scriptTitle": "Freundlicher Themenwechsel ohne Grundsatzdebatte",
+    "stepsTitle": "3 ruhige Züge vor und während Familientreffen",
+    "stickyTitle": "Überreizen laute Familienrunden schnell dein Nervensystem?",
+    "stickySub": "Prüfe dein Sensibilitätsprofil im kostenlosen HSP-Test",
+    "stickyBtn": "HSP-Test →"
   },
   "fr": {
-    "title": "Plan de Limites Réunions de Famille | DopaBrain",
+    "title": "Planificateur Limites Réunions de Famille & Fêtes | DopaBrain",
     "heroTitle": "Plan de Limites Réunions de Famille",
-    "heroLead": "Anticipez 5 tensions familiales et préparez des transitions polies sans conflit.",
-    "back": "← Wellness Lab"
+    "heroLead": "Appréhendez-vous les questions indiscrètes, anciens rôles familiaux ou petites piques culpabilisantes ? Cartographiez 5 frictions en local et partez armé(e) de transitions douces.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Redoutez-vous les questions intrusives, vieux rôles familiaux ou chantages affectifs ? Anticipez 5 points de friction en local avec des pirouettes polies prêtes à l’emploi.",
+    "kicker": "RÉUNIONS FAMILIALES • PLAN DE LIMITES",
+    "chip1": "5 déclencheurs",
+    "chip2": "Sorties courtoises",
+    "step1Badge": "ÉTAPE 1 • REPÉRER LES TENSIONS PROBABLES (1 = RARE, 5 = CERTAIN)",
+    "step1Title": "Quelle dynamique familiale récurrente puise le plus dans votre sérénité ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Mon créneau d’arrivée/départ prévu ou sas de respiration solo (100 % local) :",
+    "ctaBtn": "Créer mon plan limites familiales",
+    "resultBadge": "ÉTAPE 2 • VOTRE GUIDE SEREIN POUR LA RÉUNION",
+    "noteTitle": "Mon ancre de sortie et de respiration prévue",
+    "meterLabel": "Marge d’autonomie émotionnelle",
+    "scriptTitle": "Script doux de changement de sujet (zéro débat)",
+    "stepsTitle": "3 réflexes calmes avant et pendant le repas familial",
+    "stickyTitle": "Les grandes tablées bruyantes saturent-elles vite vos sens ?",
+    "stickySub": "Évaluez votre profil avec le Test gratuit Hypersensibilité HSP",
+    "stickyBtn": "Test HSP →"
   },
   "ru": {
     "title": "План границ для семейных встреч | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "intrusive_questions",
     "en": "Intrusive Life Questions — Unsolicited remarks on career, marriage, body, or money",
-    "ko": "선 넘는 사생활 질문 — 진로·결혼·외모·연봉에 대한 원치 않는 참견"
+    "ko": "선 넘는 사생활 질문 — 진로·결혼·외모·연봉에 대한 원치 않는 참견",
+    "zh": "越界隐私盘问 — 对事业、婚姻、外貌或收入指手画脚的不请自来点评",
+    "ja": "踏み込んだ私生活質問 — 仕事・結婚・体型・年収への頼んでいない口出し",
+    "de": "Übergriffige Lebensfragen — Ungefragte Kommentare zu Job, Ehe, Körper oder Geld",
+    "fr": "Questions intrusives — Remarques non demandées sur carrière, couple, corps ou salaire"
   },
   {
     "id": "old_role_pull",
     "en": "Childhood Role Regression — Feeling pulled back into the peacekeeper or scapegoat role",
-    "ko": "어린 시절 역할 회귀 — 어느새 중재자나 눈치 보는 역할로 되돌아감"
+    "ko": "어린 시절 역할 회귀 — 어느새 중재자나 눈치 보는 역할로 되돌아감",
+    "zh": "退回童年旧角色 — 一进门不自觉又被拉回“和事佬”或“受气包”定位",
+    "ja": "昔の役割への逆戻り — 実家に入るとつい「聞き分け良い子・調整役」に戻ってしまう",
+    "de": "Rückfall in Kindheitsrollen — Automatisch wieder Friedensstifter oder Sündenbock werden",
+    "fr": "Régression de rôle d’enfant — Glisser malgré soi dans le rôle de médiateur ou bouc émissaire"
   },
   {
     "id": "guilt_leverage",
     "en": "Obligation & Guilt Trips — Subtle pressure to stay longer or overextend to keep peace",
-    "ko": "죄책감·의무 압박 — 평화를 지키기 위해 더 머물거나 무리해야 할 것 같은 압박"
+    "ko": "죄책감·의무 압박 — 평화를 지키기 위해 더 머물거나 무리해야 할 것 같은 압박",
+    "zh": "亲情愧疚捆绑 — 为了维持表面和气，被迫晚走或勉强自己答应过分要求",
+    "ja": "義務・罪悪感プレッシャー — 場を壊さないため無理して長く居たり引き受けすぎる",
+    "de": "Pflicht- & Schuldgefühle — Subtiler Druck, länger zu bleiben oder Grenzen zu dehnen",
+    "fr": "Pression de culpabilité — Sentiment diffus de devoir rester tard ou tout accepter par paix"
   },
   {
     "id": "trapped_logistics",
     "en": "No Independent Exit — Sharing rides or staying overnight with zero private decompression space",
-    "ko": "퇴로 없는 동선 — 단독 귀가 수단이나 혼자 숨 돌릴 방이 없음"
+    "ko": "퇴로 없는 동선 — 단독 귀가 수단이나 혼자 숨 돌릴 방이 없음",
+    "zh": "交通住宿无退路 — 与亲戚拼车或借宿一室，彻底缺乏自己随时离开的空间",
+    "ja": "退路のない移動手段 — 相乗りや宿泊で一人になってクールダウンする場所がない",
+    "de": "Keine eigene Abreise — Mitfahrgelegenheit oder Übernachtung ohne Rückzugsraum",
+    "fr": "Logistique sans issue — Covoiturage ou nuit sur place sans sas personnel"
   },
   {
     "id": "unspoken_tension",
     "en": "Walking on Eggshells — Monitoring moods around the table to stop arguments before they start",
-    "ko": "눈치 살피기 긴장 — 다툼이 터지지 않도록 식탁 분위기를 계속 감시함"
+    "ko": "눈치 살피기 긴장 — 다툼이 터지지 않도록 식탁 분위기를 계속 감시함",
+    "zh": "如履薄冰盯气氛 — 餐桌上一直神经紧绷观察所有人脸色，生怕争吵爆发",
+    "ja": "空気監視の緊張 — 喧嘩が起きないよう食卓の機嫌をずっと見張ってしまう",
+    "de": "Auf rohen Eiern gehen — Dauernd Stimmungen scannen, um Streit abzufangen",
+    "fr": "Marcher sur des œufs — Surveiller chaque humeur à table pour désamorcer les conflits"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Gathering Stress — Protect Your Logistics & Use Short, Warm Pivots",
-    "koT": "모임 긴장도 높음 — 독립 귀가 동선과 짧은 화제 전환 멘트를 먼저 확보하세요",
-    "enD": "Family systems researcher Murray Bowen showed that old emotional triangles reactivate fastest when you are tired and have no exit. Short visits, clear time limits, and boring-friendly answers protect your peace without drama.",
-    "koD": "가족체계 이론에 따르면 피곤하고 퇴로가 없을 때 오래된 가족 갈등 패턴이 가장 빨리 재작동합니다. 방문 시간을 짧게 정하고, 논쟁 없이 부드럽게 넘기는 문장을 미리 준비하면 불필요한 소모를 막을 수 있습니다.",
-    "enS": "\"Thanks for asking! I’m keeping that chapter private for now—tell me how your garden / latest trip has been going!\"",
-    "koS": "\"신경 써주셔서 감사해요! 그 부분은 아직 제가 조용히 정리 중이라 나중에 좋은 소식 있을 때 말씀드릴게요. 요즘 여행/건강은 어떠세요?\"",
-    "enL": [
-      "Arrange your own transportation or stay window upfront (\"We can stay from 2 to 5 PM!\").",
-      "Use the \"Bean-Dip Pivot\": 1 warm acknowledgment + 1 immediate question about the other person or food.",
-      "Schedule a 10-minute solo walk, porch breather, or errand run halfway through the gathering."
-    ],
-    "koL": [
-      "도착 전부터 머물 시간(\"2시부터 5시까지 있다가 이동해요\")을 미리 밝히고 독립 귀가 수단을 확보하세요.",
-      "\"감자전 피벗\": 1문장으로 부드럽게 받아넘긴 뒤 즉시 상대방 취미나 음식 이야기로 화제를 전환하세요.",
-      "모임 중간에 10분 혼자 산책하거나 심부름을 핑계로 감각을 식히는 숨통을 넣으세요."
-    ]
+    "en": {
+      "T": "High Gathering Stress — Protect Your Logistics & Use Short, Warm Pivots",
+      "D": "Family systems researcher Murray Bowen showed that old emotional triangles reactivate fastest when you are tired and have no exit. Short visits, clear time limits, and boring-friendly answers protect your peace without drama.",
+      "S": "\"Thanks for asking! I’m keeping that chapter private for now—tell me how your garden / latest trip has been going!\"",
+      "L": [
+        "Arrange your own transportation or stay window upfront (\"We can stay from 2 to 5 PM!\").",
+        "Use the \"Bean-Dip Pivot\": 1 warm acknowledgment + 1 immediate question about the other person or food.",
+        "Schedule a 10-minute solo walk, porch breather, or errand run halfway through the gathering."
+      ]
+    },
+    "ko": {
+      "T": "모임 긴장도 높음 — 독립 귀가 동선과 짧은 화제 전환 멘트를 먼저 확보하세요",
+      "D": "가족체계 이론에 따르면 피곤하고 퇴로가 없을 때 오래된 가족 갈등 패턴이 가장 빨리 재작동합니다. 방문 시간을 짧게 정하고, 논쟁 없이 부드럽게 넘기는 문장을 미리 준비하면 불필요한 소모를 막을 수 있습니다.",
+      "S": "\"신경 써주셔서 감사해요! 그 부분은 아직 제가 조용히 정리 중이라 나중에 좋은 소식 있을 때 말씀드릴게요. 요즘 여행/건강은 어떠세요?\"",
+      "L": [
+        "도착 전부터 머물 시간(\"2시부터 5시까지 있다가 이동해요\")을 미리 밝히고 독립 귀가 수단을 확보하세요.",
+        "\"감자전 피벗\": 1문장으로 부드럽게 받아넘긴 뒤 즉시 상대방 취미나 음식 이야기로 화제를 전환하세요.",
+        "모임 중간에 10분 혼자 산책하거나 심부름을 핑계로 감각을 식히는 숨통을 넣으세요."
+      ]
+    },
+    "zh": {
+      "T": "聚会压力高 — 先保住独立出行退路，备好简短温和的“挡箭牌+转话题”",
+      "D": "家庭系统学家 Murray Bowen 发现：人越疲惫又没有退路，越容易被吸回旧日家庭情绪三角中。主动缩短停留、自备独立交通并准备“无聊且友好”的敷衍答案，零冲突也能守住边界。",
+      "S": "“谢谢关心！这块我现在想先悄悄按自己步子来——对了，您最近旅游 / 种花 / 身体怎么样？”",
+      "L": [
+        "去前就先解决自己来去自由的交通工具，并提前报备时间窗（“我两点到五点得先走啦！”）。",
+        "善用“红烧肉转折法”：用 1 句温和回应收住话题 + 立刻反问对方近况或桌上菜品。",
+        "聚会中段安排一次 10 分钟独立出门买杯水、阳台透气或小区散步来散压。"
+      ]
+    },
+    "ja": {
+      "T": "集まりのストレス高 — 独自の帰路と「短い笑顔の話題転換」をまず確保しよう",
+      "D": "家族システム論のM.ボーエンは、疲労と逃げ場のなさが重なると古い家族の感情三角関係が最速で再作動すると示しました。滞在時間を短く区切り、議論せず流す返しを準備しましょう。",
+      "S": "「お気遣いありがとうございます！その件は今静かに進めているところなんです。そういえば最近のご旅行やご体調はいかがですか？」",
+      "L": [
+        "事前に「14時〜17時までで失礼します」と伝え、自分の脚で帰れる移動手段を確保する。",
+        "「豆ピボット法」：一言優しく受け止めたら即座に相手の趣味や料理の話題へ質問を切り返す。",
+        "集まりの真ん中で10分だけ一人で散歩したり買い出しに出て感覚をリセットする。"
+      ]
+    },
+    "de": {
+      "T": "Hoher Treffen-Stress — Eigene Rückfahrt sichern & freundlich umlenken",
+      "D": "Familienforscher Murray Bowen zeigte: Alte Beziehungsmuster springen am schnellsten an, wenn man müde ohne Ausweg festsitzt. Kurze Besuche, feste Zeitfenster und langweilig-freundliche Antworten schützen ohne Drama.",
+      "S": "„Danke der Nachfrage! Das behalte ich gerade noch für mich – erzähl mal, wie läuft dein Garten oder dein letzter Ausflug?“",
+      "L": [
+        "Organisiere eigene An- und Abreise samt Zeitrahmen vorab („Wir schaffen es von 14 bis 17 Uhr!“).",
+        "Nutze den „Themen-Schwenk“: 1 warmer Satz + sofort 1 Gegenfrage zu Essen oder Hobbys des Gegenübers.",
+        "Baue in der Mitte des Treffens 10 Minuten Alleingang, frische Luft oder einen kurzen Botengang ein."
+      ]
+    },
+    "fr": {
+      "T": "Forte tension attendue — Verrouillez votre logistique et vos pivots polis",
+      "D": "Murray Bowen a montré que les vieux schémas familiaux se réactivent vite quand on est fatigué(e) sans porte de sortie. Visite bornée, trajet autonome et réponses neutres protègent la paix sans conflit.",
+      "S": "« Merci de demander ! Je garde ce sujet privé pour l’instant — raconte plutôt comment avance ton projet / jardin ! »",
+      "L": [
+        "Assurez votre propre transport et annoncez votre créneau dès le départ (« Je suis là de 14h à 17h »).",
+        "Utilisez le « pivot poli » : 1 formule chaleureuse + 1 question immédiate sur l’autre ou le repas.",
+        "Accordez-vous 10 minutes d’air seul(e) ou une petite course à mi-parcours."
+      ]
+    }
   },
   "mid": {
-    "enT": "Predictable Friction — Pack Two Scripts & One Decompression Habit",
-    "koT": "예측 가능한 마찰 — 전환 멘트 2개와 귀가 후 회복 루틴을 챙기세요",
-    "enD": "Most of the gathering can feel pleasant if you stop trying to win debates or fix everyone’s mood. Let minor comments pass like background weather.",
-    "koD": "모든 사람의 기분을 맞추거나 논쟁에서 이기려 애쓰지 않으면 모임 대부분을 무난히 넘길 수 있습니다. 사소한 코멘트는 지나가는 날씨처럼 흘려보내세요.",
-    "enS": "\"That’s an interesting way to look at it—I’m going to grab some water, can I bring you anything?\"",
-    "koS": "\"그렇게 보실 수도 있겠네요. 저 물 한 잔 가져올 건데 필요한 거 있으세요?\"",
-    "enL": [
-      "Decide beforehand which 2 topics are strictly off-limits for debate.",
-      "Sit near the relative or friend who feels most grounding to you.",
-      "Plan a quiet, zero-obligation evening right after the gathering to decompress."
-    ],
-    "koL": [
-      "절대 토론하지 않을 민감 주제 2가지를 미리 마음속에 정해 두세요.",
-      "식탁에서 가장 편안하고 안정감을 주는 가족·지인 옆자리에 앉으세요.",
-      "모임이 끝난 직후 저녁은 아무 일정도 없는 나만의 회복 시간으로 비워 두세요."
-    ]
+    "en": {
+      "T": "Predictable Friction — Pack Two Scripts & One Decompression Habit",
+      "D": "Most of the gathering can feel pleasant if you stop trying to win debates or fix everyone’s mood. Let minor comments pass like background weather.",
+      "S": "\"That’s an interesting way to look at it—I’m going to grab some water, can I bring you anything?\"",
+      "L": [
+        "Decide beforehand which 2 topics are strictly off-limits for debate.",
+        "Sit near the relative or friend who feels most grounding to you.",
+        "Plan a quiet, zero-obligation evening right after the gathering to decompress."
+      ]
+    },
+    "ko": {
+      "T": "예측 가능한 마찰 — 전환 멘트 2개와 귀가 후 회복 루틴을 챙기세요",
+      "D": "모든 사람의 기분을 맞추거나 논쟁에서 이기려 애쓰지 않으면 모임 대부분을 무난히 넘길 수 있습니다. 사소한 코멘트는 지나가는 날씨처럼 흘려보내세요.",
+      "S": "\"그렇게 보실 수도 있겠네요. 저 물 한 잔 가져올 건데 필요한 거 있으세요?\"",
+      "L": [
+        "절대 토론하지 않을 민감 주제 2가지를 미리 마음속에 정해 두세요.",
+        "식탁에서 가장 편안하고 안정감을 주는 가족·지인 옆자리에 앉으세요.",
+        "모임이 끝난 직후 저녁은 아무 일정도 없는 나만의 회복 시간으로 비워 두세요."
+      ]
+    },
+    "zh": {
+      "T": "可预见的轻度摩擦 — 备好 2 句挡词 + 聚会后单独恢复仪式",
+      "D": "只要不再试图在饭桌上赢过辩论或包揽所有人的好心情，聚会大部分时间其实都能平和度过。把小刺耳评论当成窗外背景天气飘过就行。",
+      "S": "“嗯嗯您这么看也挺有道理的——我去倒杯水，顺便给您拿一点吗？”",
+      "L": [
+        "进门前心里默念绝不下场争论的 2 个敏感雷区话题。",
+        "挑餐桌或客厅里最令你感到踏实松弛的那位亲友旁边坐。",
+        "提前把聚会结束当晚腾空出来，什么事都不答应，留给自己静静回神。"
+      ]
+    },
+    "ja": {
+      "T": "予測できる摩擦 — 受け流しフレーズ2つと帰宅後リセットを持参しよう",
+      "D": "言い負かしたり全員の機嫌を取ったりしようとしなければ、集まりの大半は穏やかに乗り切れます。小さな一言は通り過ぎる天気のように受け流しましょう。",
+      "S": "「なるほど、そういう見方もありますね。少しお水を取ってきますが、お持ちしましょうか？」",
+      "L": [
+        "絶対に議論へ踏み込まないNGテーマ2つを事前に心の中で決めておく。",
+        "テーブルでは一番落ち着ける、安心感のある家族や親族の隣に座る。",
+        "集まりが終わった日の夜は完全に予定なしの自分回復時間として空けておく。"
+      ]
+    },
+    "de": {
+      "T": "Vorhersehbare Reibung — Zwei Sätze & eine Erholungs-Abendroutine einpacken",
+      "D": "Der Großteil des Treffens läuft entspannt, wenn du keine Debatten gewinnen oder Stimmungen retten willst. Lass kleine Spitzen wie Hintergrundwetter vorbeiziehen.",
+      "S": "„Das ist ein interessanter Blickwinkel – ich hole mir kurz ein Wasser, darf ich dir auch etwas mitbringen?“",
+      "L": [
+        "Lege vorher genau 2 Themen fest, über die du garantiert nicht diskutierst.",
+        "Setze dich am Tisch neben den Menschen, der dir am meisten Ruhe gibt.",
+        "Halte dir den Abend direkt danach komplett verpflichtungsfrei zum Runterkommen."
+      ]
+    },
+    "fr": {
+      "T": "Frictions prévisibles — Emportez deux scripts et une soirée calme après",
+      "D": "L’essentiel de la rencontre restera fluide si vous renoncez à convaincre ou réparer l’humeur générale. Laissez glisser les petites remarques comme la météo.",
+      "S": "« C’est une façon intéressante de voir les choses — je vais chercher un verre d’eau, je t’en rapporte un ? »",
+      "L": [
+        "Décidez à l’avance des 2 sujets strictement exclus de tout débat.",
+        "Asseyez-vous près de la personne qui vous apaise le plus.",
+        "Bloquez votre soirée juste après sans aucune obligation pour récupérer au calme."
+      ]
+    }
   },
   "high": {
-    "enT": "Steady Adult Presence — Enjoy Connection Without Absorbing Tension",
-    "koT": "단단한 어른의 중심 — 긴장은 흡수하지 않고 따뜻한 연결만 누리세요",
-    "enD": "You have strong emotional differentiation heading into this gathering. Stay curious, keep your normal pacing, and enjoy the moments that genuinely feel good.",
-    "koD": "정서적 분화가 아주 안정적으로 잡혀 있습니다. 무리하지 않는 페이스를 유지하며 진짜 따뜻한 순간만 가볍게 즐기세요.",
-    "enS": "\"I can stay warm and present while remaining completely grounded in my own adult choices.\"",
-    "koS": "\"나는 나만의 어른다운 선택 위에 단단히 서 있으면서도 따뜻하게 함께할 수 있어.\"",
-    "enL": [
-      "Bring one lighthearted conversation starter or shared activity.",
-      "Keep short micro-breaks to stay refreshed throughout the day.",
-      "Notice one sincere moment of warmth before you head home."
-    ],
-    "koL": [
-      "분위기를 부드럽게 여는 가벼운 화제나 소소한 놀이를 하나 챙겨 가세요.",
-      "하루 중간 짧은 숨 돌리기 루틴으로 에너지를 고르게 유지하세요.",
-      "귀가 전 오늘 모임에서 진심으로 좋았던 한 장면을 마음에 담아 두세요."
-    ]
+    "en": {
+      "T": "Steady Adult Presence — Enjoy Connection Without Absorbing Tension",
+      "D": "You have strong emotional differentiation heading into this gathering. Stay curious, keep your normal pacing, and enjoy the moments that genuinely feel good.",
+      "S": "\"I can stay warm and present while remaining completely grounded in my own adult choices.\"",
+      "L": [
+        "Bring one lighthearted conversation starter or shared activity.",
+        "Keep short micro-breaks to stay refreshed throughout the day.",
+        "Notice one sincere moment of warmth before you head home."
+      ]
+    },
+    "ko": {
+      "T": "단단한 어른의 중심 — 긴장은 흡수하지 않고 따뜻한 연결만 누리세요",
+      "D": "정서적 분화가 아주 안정적으로 잡혀 있습니다. 무리하지 않는 페이스를 유지하며 진짜 따뜻한 순간만 가볍게 즐기세요.",
+      "S": "\"나는 나만의 어른다운 선택 위에 단단히 서 있으면서도 따뜻하게 함께할 수 있어.\"",
+      "L": [
+        "분위기를 부드럽게 여는 가벼운 화제나 소소한 놀이를 하나 챙겨 가세요.",
+        "하루 중간 짧은 숨 돌리기 루틴으로 에너지를 고르게 유지하세요.",
+        "귀가 전 오늘 모임에서 진심으로 좋았던 한 장면을 마음에 담아 두세요."
+      ]
+    },
+    "zh": {
+      "T": "沉稳的成年人定力 — 享受温暖相聚而不吸收他人紧绷",
+      "D": "面对这次家庭聚会你具备很清晰的情绪分化力。保持好奇心、稳住日常呼吸节律，单纯享受那些真正温暖舒服的片刻即可。",
+      "S": "“我能在站稳自己成年人选择的同时，也温柔自在地留在当下陪伴。”",
+      "L": [
+        "带一个轻松有意思的日常话题或小点心/小活动活跃气氛。",
+        "中途依然保留几次短小喘息间隙，保持精力均匀舒适。",
+        "散场回家前在心里收藏 1 个今晚真诚暖心的好画面。"
+      ]
+    },
+    "ja": {
+      "T": "落ち着いた大人の軸 — 緊張を吸い込まず温かな時間だけ味わおう",
+      "D": "感情の境界線がしっかり安定しています。無理のないペースを保ちつつ、心から心地よいと感じられる瞬間だけを楽しんでください。",
+      "S": "「自分の大人の選択にしっかり立ちながら、温かく自然体でこの場にいられる。」",
+      "L": [
+        "場の空気を和ませる気軽な話題や小さなお楽しみを1つ持参する。",
+        "1日の中で短い息抜き休憩を挟み、エネルギーを均等に保つ。",
+        "帰る前に今日心から温かさを感じた場面を1つ心にとめておく。"
+      ]
+    },
+    "de": {
+      "T": "Souveräne Präsenz — Verbindung genießen ohne Stress aufzusaugen",
+      "D": "Du bringst eine klare innere Abgrenzung in dieses Treffen mit. Bleib in deinem Tempo und genieße genau die Momente, die sich echt gut anfühlen.",
+      "S": "„Ich kann warm und präsent sein und dabei fest in meinen eigenen erwachsenen Entscheidungen bleiben.“",
+      "L": [
+        "Bringe ein leichtes Gesprächsthema oder eine kleine gemeinsame Aktivität mit.",
+        "Halte kleine Mikro-Pausen über den Tag verteilt für konstante Energie.",
+        "Nimm vor dem Heimweg bewusst einen aufrichtig warmen Moment mit."
+      ]
+    },
+    "fr": {
+      "T": "Présence adulte posée — Profitez des liens sans absorber les tensions",
+      "D": "Vous abordez cette réunion avec une belle différenciation émotionnelle. Gardez votre rythme habituel et savourez les vrais moments chaleureux.",
+      "S": "« Je peux rester chaleureux(se) et présent(e) tout en demeurant ancré(e) dans mes propres choix d’adulte. »",
+      "L": [
+        "Apportez un sujet léger ou une petite activité conviviale à partager.",
+        "Conservez de brèves micro-pauses au fil de la journée.",
+        "Gardez en mémoire avant de repartir un moment sincère de chaleur partagée."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_family_holiday_boundary_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "family-holiday-boundary-planner",
-        filename: 'dopabrain-family-holiday-boundary-planner-card.png',
-        badge: "FAMILY GATHERINGS • BOUNDARY GAME PLAN",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-family-holiday-boundary-planner-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#ec4899",
         accent2: "#f59e0b"
       });

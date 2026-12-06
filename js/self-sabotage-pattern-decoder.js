@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "자기방해·미루기 보호 패턴 해독기 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "自我妨碍与拖延模式解码器 | DopaBrain",
-    "heroTitle": "自我妨碍与拖延模式解码器",
-    "heroLead": "识别5大潜意识保护性拖延循环，选出零压力的3分钟微小行动。",
-    "back": "← Wellness Lab"
+    "title": "自我妨碍与拖延保护模式解码器 | DopaBrain",
+    "heroTitle": "自我妨碍与拖延保护模式解码器",
+    "heroLead": "每当目标快顺起来就突然没干劲，或临门一脚亲手制造阻力？在本地看懂 5 种“表面拆台、实则自保”的循环，安心迈出下一步。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "事情刚开始变顺利就莫名踩刹车，或关键时刻自己拖垮进度？本地识别 5 种自我保护型妨碍循环，挑出安全可控的下一小步。",
+    "kicker": "防御惯性解码 • 温柔破局",
+    "chip1": "5 种保护循环",
+    "chip2": "安全微小一步",
+    "step1Badge": "第 1 步 • 察觉正在启动的自我妨碍信号（1 = 少见，5 = 明显）",
+    "step1Title": "眼下主要是哪种“隐形刹车”拖慢了你的节奏？",
+    "step1Sub": "回答与笔记 100% 仅存储在你的浏览器本地，绝不外泄。",
+    "inputLabel": "选填：哪怕不够完美，我也能在 3 分钟内安全做完的小步骤（100% 本地）：",
+    "ctaBtn": "解码我的模式与安全下一步",
+    "resultBadge": "第 2 步 • 你的保护模式重构方案",
+    "noteTitle": "我的不完美 3 分钟安全一步",
+    "meterLabel": "前进推动清晰度",
+    "scriptTitle": "温和中断旧循环的自我对话",
+    "stepsTitle": "跨过自我妨碍的 3 个扎实转向",
+    "stickyTitle": "想顺便测测犹豫背后的压力负载吗？",
+    "stickySub": "打开免费 2 分钟压力测试获取恢复建议",
+    "stickyBtn": "压力检测 →"
   },
   "ja": {
-    "title": "自己妨害・先延ばしパターン解読 | DopaBrain",
+    "title": "自己妨害・先延ばし防衛パターン解読 | DopaBrain",
     "heroTitle": "自己妨害・先延ばしパターン解読",
-    "heroLead": "5つの防衛的な先延ばしループを整理し、安全な3分の第一歩を作ります。",
-    "back": "← Wellness Lab"
+    "heroLead": "目標が軌道に乗る直前に急にやる気が落ちたり、自分でハードルを上げていませんか？5つの自己防衛ループを責めずに解き、安全な次の一手を見つけましょう。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "順調に進み始めた途端に失速したり大切な場面で自らブレーキをかけていませんか？5つの防衛ループをローカルで解読し安全な3分の次の一歩を選びます。",
+    "kicker": "防衛習慣の解読 • やさしい軌道修正",
+    "chip1": "5つの防衛ループ",
+    "chip2": "安全な小さな一歩",
+    "step1Badge": "STEP 1 • 働いている自己妨害サインを確認（1 = 稀、5 = 強い）",
+    "step1Title": "今あなたの前進をそっと止めているおなじみのパターンは？",
+    "step1Sub": "回答やメモはブラウザ内のみに保存され、外部には一切送信されません。",
+    "inputLabel": "任意：不完全でも今から3分で安全に終えられる小さな行動（100% ローカル）：",
+    "ctaBtn": "パターン解読＆安全ステップ作成",
+    "resultBadge": "STEP 2 • 自己妨害のリフレーム計画",
+    "noteTitle": "不完全でもOKな3分の安全行動",
+    "meterLabel": "前進モメンタム明晰度",
+    "scriptTitle": "古いブレーキを優しく止める一言",
+    "stepsTitle": "自己妨害を超える 3 つの現実的シフト",
+    "stickyTitle": "迷いの裏にあるストレス負荷もチェックしますか？",
+    "stickySub": "無料2分のストレスチェック＆回復プランを見る",
+    "stickyBtn": "ストレスチェック →"
   },
   "es": {
     "title": "Decodificador de Autosabotaje y Procrastinación | DopaBrain",
@@ -111,14 +185,84 @@
   "de": {
     "title": "Selbstsabotage- & Prokrastinations-Decoder | DopaBrain",
     "heroTitle": "Selbstsabotage- & Prokrastinations-Decoder",
-    "heroLead": "Entschlüssle 5 schützende Selbstsabotage-Schleifen und wähle einen sicheren 3-Min-Schritt.",
-    "back": "← Wellness Lab"
+    "heroLead": "Du verlierst genau dann Schwung, wenn etwas gut anläuft, oder baust kurz vor knapp Hürden ein? Entschlüssle 5 Schutzmuster lokal und finde einen sicheren nächsten Schritt.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Ausbremsen, kurz bevor es richtig gut läuft? Entschlüssle 5 schützende Selbstsabotage-Schleifen lokal und wähle einen sicheren 3-Minuten-Mikroschritt.",
+    "kicker": "SCHUTZMUSTER VERSTEHEN • SANFT WEITERGEHEN",
+    "chip1": "5 Schutzschleifen",
+    "chip2": "Sicherer Mikroschritt",
+    "step1Badge": "SCHRITT 1 • AKTIVE SELBSTSABOTAGE-SIGNALE PRÜFEN (1 = SELTEN, 5 = STARK)",
+    "step1Title": "Welche gewohnte Bremse verlangsamt deinen Fortschritt gerade am ehesten?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Der winzige 3-Minuten-Schritt, der auch unperfekt machbar ist (100 % lokal):",
+    "ctaBtn": "Mein Muster entschlüsseln",
+    "resultBadge": "SCHRITT 2 • DEIN SCHUTZMUSTER-REFRAMING",
+    "noteTitle": "Mein unperfekter sicherer 3-Minuten-Schritt",
+    "meterLabel": "Klarheit für Vorwärtsdrang",
+    "scriptTitle": "Mitfühlender Satz zur Musterunterbrechung",
+    "stepsTitle": "3 geerdete Wege aus der Selbstsabotage",
+    "stickyTitle": "Stressbelastung hinter dem Zögern mitprüfen?",
+    "stickySub": "Mache als Nächstes den kostenlosen 2-Min-Stresscheck",
+    "stickyBtn": "Stresscheck →"
   },
   "fr": {
     "title": "Décodeur d’Auto-Sabotage & Procrastination | DopaBrain",
     "heroTitle": "Décodeur d’Auto-Sabotage & Procrastination",
-    "heroLead": "Décodez 5 boucles protectrices d’auto-sabotage et lancez un micro-pas sûr de 3 min.",
-    "back": "← Wellness Lab"
+    "heroLead": "Vous perdez soudain votre élan quand ça commence à réussir ou créez de la friction à la dernière minute ? Décodez 5 boucles défensives en local et avancez sans danger.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Freiner juste quand un projet décolle ? Décodez 5 boucles protectrices d’auto-sabotage en local et choisissez une micro-action sûre de 3 minutes.",
+    "kicker": "HABITUDES PROTECTRICES • DÉCODEUR",
+    "chip1": "5 boucles protectrices",
+    "chip2": "Micro-pas sûr",
+    "step1Badge": "ÉTAPE 1 • REPÉRER VOS SIGNAUX D’AUTO-SABOTAGE (1 = RARE, 5 = FORT)",
+    "step1Title": "Quelle boucle protectrice freine votre progression en ce moment ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Le tout petit pas de 3 min faisable même imparfaitement (100 % local) :",
+    "ctaBtn": "Décoder mon schéma & agir",
+    "resultBadge": "ÉTAPE 2 • RECARDAGE DE VOTRE SCHÉMA PROTECTEUR",
+    "noteTitle": "Mon petit pas sûr de 3 minutes",
+    "meterLabel": "Clarté d’élan vers l’avant",
+    "scriptTitle": "Phrase bienveillante pour couper le frein",
+    "stepsTitle": "3 leviers concrets pour dépasser l’auto-sabotage",
+    "stickyTitle": "Vérifier la charge de stress cachée derrière l’hésitation ?",
+    "stickySub": "Passez le Test de Stress gratuit en 2 minutes",
+    "stickyBtn": "Test Stress →"
   },
   "ru": {
     "title": "Декодер самосаботажа и прокрастинации | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "upper_limit",
     "en": "Success Discomfort — Losing steam or creating friction right when things go well",
-    "ko": "성공 직전 브레이크 — 잘 풀릴 때쯤 괜히 불안해져 속도를 늦춤"
+    "ko": "성공 직전 브레이크 — 잘 풀릴 때쯤 괜히 불안해져 속도를 늦춤",
+    "zh": "顺利期踩刹车 — 一切刚走上正轨反而莫名不安、开始磨洋工或找茬",
+    "ja": "上限ブレーキ — 順調に進み出した途端に落ち着かなくなりペースを落とす",
+    "de": "Erfolgs-Unbehagen — Schwung verlieren, sobald es eigentlich gut läuft",
+    "fr": "Plafond de confort — Ralentir ou créer du flou dès que les choses vont bien"
   },
   {
     "id": "perfection_delay",
     "en": "Perfectionism Stall — Waiting for the \"ideal mood\" or plan until deadlines loom",
-    "ko": "완벽주의 지연 — 완벽한 컨디션과 계획을 기다리다 시작을 놓침"
+    "ko": "완벽주의 지연 — 완벽한 컨디션과 계획을 기다리다 시작을 놓침",
+    "zh": "完美主义拖延 — 死等“绝佳状态或万全方案”，一直拖到死线压头",
+    "ja": "完璧主義の先送り — 「理想の気分・完璧な計画」を待ち続けて締切直前になる",
+    "de": "Perfektionismus-Stau — Auf die „ideale Stimmung“ warten, bis Fristen drängen",
+    "fr": "Attente du parfait — Repousser faute de conditions parfaites jusqu’à l’urgence"
   },
   {
     "id": "self_handicap",
     "en": "Last-Minute Self-Handicapping — Leaving too little time so failure feels safer",
-    "ko": "막판 자충수 — 실패의 상처를 피하려 일부러 시간을 촉박하게 남김"
+    "ko": "막판 자충수 — 실패의 상처를 피하려 일부러 시간을 촉박하게 남김",
+    "zh": "故意留短时间 — 临近截止才动手，这样哪怕失败也有“只是时间不够”作盾牌",
+    "ja": "時間不足の自己ハンデ — 失敗の傷を避けるため無意識にギリギリまで残す",
+    "de": "Spätes Selbst-Handicap — Zu wenig Zeit lassen, damit Scheitern harmloser wirkt",
+    "fr": "Auto-handicap final — Garder trop peu de temps pour protéger son ego en cas d’échec"
   },
   {
     "id": "novelty_escape",
     "en": "Shiny-Object Detour — Starting a brand-new project whenever the current one gets hard",
-    "ko": "새 프로젝트 도피 — 현재 일이 까다로워지면 새로운 아이디어로 시선 회피"
+    "ko": "새 프로젝트 도피 — 현재 일이 까다로워지면 새로운 아이디어로 시선 회피",
+    "zh": "新点子逃生舱 — 原项目一到攻坚难点，立刻兴奋地开辟新坑",
+    "ja": "新企画への逃避 — 今の課題が難しくなると真新しいアイデアへ飛びつく",
+    "de": "Glanzobjekt-Umweg — Sobald das aktuelle Projekt zäh wird, etwas Neues starten",
+    "fr": "Fuite vers la nouveauté — Lancer un projet neuf dès que l’actuel devient exigeant"
   },
   {
     "id": "harsh_self_talk",
     "en": "Shame Spiral After Slip — Turning one small missed day into \"I ruined everything\"",
-    "ko": "실수 후 자책 루프 — 하루 놓친 것을 전체 포기로 확대 해석함"
+    "ko": "실수 후 자책 루프 — 하루 놓친 것을 전체 포기로 확대 해석함",
+    "zh": "失误全盘否定 — 漏掉一天习惯就自暴自弃认定“彻底毁了”",
+    "ja": "1回のミスで全否定 — 1日抜けただけで「もう全部台無しだ」と諦める",
+    "de": "Scham nach Ausrutscher — Einen verpassten Tag als „alles ruiniert“ bewerten",
+    "fr": "Tout-ou-rien punitif — Transformer un petit écart en « j’ai tout gâché »"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Strong Protective Loop Active — Treat Resistance as Safety-Seeking, Not Laziness",
-    "koT": "강한 보호 루프 작동 중 — 게으름이 아니라 상처를 피하려는 방어입니다",
-    "enD": "Self-sabotage usually protects you from judgment, visibility, or disappointment. Lowering the stakes to a messy 3-minute draft lets your nervous system stay calm while moving forward.",
-    "koD": "자기방해는 대개 평가·실패·실망의 아픔을 피하려는 뇌의 보호 전략입니다. 기준을 3분짜리 거친 초안으로 낮추면 저항이 빠르게 줄어듭니다.",
-    "enS": "\"This hesitation is an old safety habit, not a verdict on my ability. I can take one tiny, imperfect step safely right now.\"",
-    "koS": "\"이 망설임은 능력 부족이 아니라 오래된 보호 습관이야. 지금 당장 완벽하지 않은 3분짜리 첫걸음만 안전하게 내디딜게.\"",
-    "enL": [
-      "Name the fear neutrally (\"Part of me worries this won’t be good enough\") instead of attacking yourself.",
-      "Set a 3-minute timer to produce an intentionally ugly rough version—zero editing allowed.",
-      "Celebrate showing up once rather than demanding a flawless streak."
-    ],
-    "koL": [
-      "자책 대신 두려움을 객관적으로 이름 붙여주세요(\"완벽하지 않을까 걱정되는구나\").",
-      "3분 타이머를 켜고 수정 금지 규칙으로 일부러 투박한 초안만 만드세요.",
-      "완벽한 연속 기록보다 오늘 1번 다시 시작한 사실 자체를 인정해 주세요."
-    ]
+    "en": {
+      "T": "Strong Protective Loop Active — Treat Resistance as Safety-Seeking, Not Laziness",
+      "D": "Self-sabotage usually protects you from judgment, visibility, or disappointment. Lowering the stakes to a messy 3-minute draft lets your nervous system stay calm while moving forward.",
+      "S": "\"This hesitation is an old safety habit, not a verdict on my ability. I can take one tiny, imperfect step safely right now.\"",
+      "L": [
+        "Name the fear neutrally (\"Part of me worries this won’t be good enough\") instead of attacking yourself.",
+        "Set a 3-minute timer to produce an intentionally ugly rough version—zero editing allowed.",
+        "Celebrate showing up once rather than demanding a flawless streak."
+      ]
+    },
+    "ko": {
+      "T": "강한 보호 루프 작동 중 — 게으름이 아니라 상처를 피하려는 방어입니다",
+      "D": "자기방해는 대개 평가·실패·실망의 아픔을 피하려는 뇌의 보호 전략입니다. 기준을 3분짜리 거친 초안으로 낮추면 저항이 빠르게 줄어듭니다.",
+      "S": "\"이 망설임은 능력 부족이 아니라 오래된 보호 습관이야. 지금 당장 완벽하지 않은 3분짜리 첫걸음만 안전하게 내디딜게.\"",
+      "L": [
+        "자책 대신 두려움을 객관적으로 이름 붙여주세요(\"완벽하지 않을까 걱정되는구나\").",
+        "3분 타이머를 켜고 수정 금지 규칙으로 일부러 투박한 초안만 만드세요.",
+        "완벽한 연속 기록보다 오늘 1번 다시 시작한 사실 자체를 인정해 주세요."
+      ]
+    },
+    "zh": {
+      "T": "高强度自我保护循环 — 把抗拒当成安全防御，而非懒惰本性",
+      "D": "自我妨碍多半是为了保护你免受评价、过度曝光或失望痛感。把要求降到一份“坦然允许粗糙的 3 分钟草稿”，神经系统放松下来反而推进得更快。",
+      "S": "“这份犹豫不过是旧日求稳的小习惯，不代表我能力不够。我现在可以安全迈出粗糙的 3 分钟第一步。”",
+      "L": [
+        "中性给担忧命名（“我心里有一部分担心做不好”），停止自我攻击。",
+        "定好 3 分钟计时，故意写出一份粗糙无比的草稿——不准一边写一边删改。",
+        "为今天“重新坐下启动了一次”喝彩，而不是非要苛求完美连胜纪录。"
+      ]
+    },
+    "ja": {
+      "T": "強い防衛ループ作動中 — 怠慢ではなく「傷を避ける安全装置」として扱おう",
+      "D": "自己妨害の多くは、批判・目立ちすぎ・失望から心を守る防衛策です。基準を「雑でOKな3分下書き」に下げるほど、安心したまま前に進めます。",
+      "S": "「この迷いは昔の防衛癖であって私の能力への判決じゃない。今は不完全な3分だけ安全に進める。」",
+      "L": [
+        "自分を責める代わりに不安にそっと名前をつける（「失敗が怖いんだな」）。",
+        "3分タイマーをセットし、あえて荒削りな下書きだけを作る（修正禁止）。",
+        "完璧な連続記録ではなく「今日1回また始められたこと」自体を認める。"
+      ]
+    },
+    "de": {
+      "T": "Starke Schutzschleife aktiv — Widerstand als Sicherheitssignal sehen, nicht Faulheit",
+      "D": "Selbstsabotage schützt meist vor Bewertung, Sichtbarkeit oder Enttäuschung. Senkst du die Latte auf 3 unperfekte Minuten, bleibt dein Nervensystem ruhig.",
+      "S": "„Dieses Zögern ist nur ein altes Schutzmuster, kein Urteil über meine Fähigkeit. Ich gehe jetzt sicher einen winzigen Schritt.“",
+      "L": [
+        "Benenne die Angst neutral („Ein Teil von mir sorgt sich um Kritik“) statt dich anzugreifen.",
+        "Stelle einen 3-Min-Timer für einen bewusst hässlichen Rohentwurf – Editierverbot.",
+        "Feiere das eine Erscheinen heute statt eine makellose Serie zu verlangen."
+      ]
+    },
+    "fr": {
+      "T": "Forte boucle défensive active — Voyez la résistance comme protection, pas paresse",
+      "D": "L’auto-sabotage protège souvent du jugement, de l’exposition ou de la déception. Ramener l’objectif à un brouillon imparfait de 3 min calme le système nerveux tout en avançant.",
+      "S": "« Cette hésitation est une vieille habitude de prudence, pas un verdict sur ma valeur. Je peux faire un petit pas imparfait sans risque. »",
+      "L": [
+        "Nommez la peur sans jugement (« Une part de moi craint de ne pas être à la hauteur »).",
+        "Lancez 3 minutes de brouillon volontairement imparfait — zéro retouche.",
+        "Célébrez le fait d’avoir démarré une fois plutôt qu’une série sans faute."
+      ]
+    }
   },
   "mid": {
-    "enT": "Mild Friction Loop — Shrink the First Step and Remove Excuse Paths",
-    "koT": "중간 수준 저항 루프 — 첫 단추만 작게 줄이면 바로 풀립니다",
-    "enD": "You have clear direction, with occasional perfectionist stalls. Defining a tiny visible milestone breaks the loop before procrastination grows.",
-    "koD": "방향은 분명하지만 가끔 완벽주의적 주저가 끼어듭니다. 눈에 보이는 아주 작은 첫 마일스톤을 정하면 금세 궤도에 오릅니다.",
-    "enS": "\"Progress beats polish; version 0.1 is the only gate to version 1.0.\"",
-    "koS": "\"완성도보다 전진이 먼저야. 0.1 버전이 있어야 1.0 버전도 만들 수 있어.\"",
-    "enL": [
-      "Split the avoided task into a 5-minute opener with a clear finish line.",
-      "Remove one escape tab or app before starting the timer.",
-      "Check in with yourself kindly after finishing the first 5 minutes."
-    ],
-    "koL": [
-      "미루고 있는 일을 끝이 명확한 5분짜리 첫 단계로 쪼개세요.",
-      "타이머를 누르기 전 도피용 탭이나 앱 1개만 먼저 닫아두세요.",
-      "5분을 마친 뒤 스스로에게 짧고 따뜻한 격려를 건네세요."
-    ]
+    "en": {
+      "T": "Mild Friction Loop — Shrink the First Step and Remove Excuse Paths",
+      "D": "You have clear direction, with occasional perfectionist stalls. Defining a tiny visible milestone breaks the loop before procrastination grows.",
+      "S": "\"Progress beats polish; version 0.1 is the only gate to version 1.0.\"",
+      "L": [
+        "Split the avoided task into a 5-minute opener with a clear finish line.",
+        "Remove one escape tab or app before starting the timer.",
+        "Check in with yourself kindly after finishing the first 5 minutes."
+      ]
+    },
+    "ko": {
+      "T": "중간 수준 저항 루프 — 첫 단추만 작게 줄이면 바로 풀립니다",
+      "D": "방향은 분명하지만 가끔 완벽주의적 주저가 끼어듭니다. 눈에 보이는 아주 작은 첫 마일스톤을 정하면 금세 궤도에 오릅니다.",
+      "S": "\"완성도보다 전진이 먼저야. 0.1 버전이 있어야 1.0 버전도 만들 수 있어.\"",
+      "L": [
+        "미루고 있는 일을 끝이 명확한 5분짜리 첫 단계로 쪼개세요.",
+        "타이머를 누르기 전 도피용 탭이나 앱 1개만 먼저 닫아두세요.",
+        "5분을 마친 뒤 스스로에게 짧고 따뜻한 격려를 건네세요."
+      ]
+    },
+    "zh": {
+      "T": "轻度摩擦循环 — 把开局动作压小并关掉借口逃生口",
+      "D": "你的方向清楚，只是偶尔冒出完美主义拖延。先设一个微小可见的开篇里程碑，就能在拖延发酵前打破惯性。",
+      "S": "“前进胜过润色；只有先把 0.1 版写出来，后面才有 1.0 版。”",
+      "L": [
+        "把正在回避的事拆成 5 分钟有明确截止线的开篇一步。",
+        "按下计时前先把 1 个常逃去的标签页或应用关掉。",
+        "跑完头 5 分钟后温和给自己点个赞再决定下一步。"
+      ]
+    },
+    "ja": {
+      "T": "軽度の摩擦ループ — 最初の一歩を小さくし逃げ道を塞ごう",
+      "D": "方向性は見えているものの完璧主義の足踏みが少し出ています。小さな最初の節目を作れば先延ばしが膨らむ前に抜けられます。",
+      "S": "「磨き上げより前進が先。バージョン0.1があってこそ1.0へ進める。」",
+      "L": [
+        "避けている作業を「終わりが見える5分間の入り口」に切り分ける。",
+        "タイマーを押す前に逃げ込みやすいタブやアプリを1つ閉じる。",
+        "最初の5分を終えたら自分に温かいねぎらいをかけて次を決める。"
+      ]
+    },
+    "de": {
+      "T": "Leichte Reibungsschleife — Startschritt verkleinern & Ausreden kappen",
+      "D": "Deine Richtung steht, nur gelegentliches Perfektions-Zögern bremst. Ein winziger sichtbarer Start-Meilenstein durchbricht die Schleife früh.",
+      "S": "„Fortschritt schlägt Feinschliff; Version 0.1 ist das einzige Tor zu Version 1.0.“",
+      "L": [
+        "Teile die vermiedene Aufgabe in einen klaren 5-Minuten-Einstieg mit Endpunkt.",
+        "Schließe vor Timerstart einen typischen Flucht-Tab oder eine Ablenk-App.",
+        "Begegne dir nach den ersten 5 Minuten freundlich und anerkennend."
+      ]
+    },
+    "fr": {
+      "T": "Friction modérée — Réduisez l’amorce et coupez les échappatoires",
+      "D": "Votre cap est clair avec quelques pauses perfectionnistes. Un micro-jalon visible coupe court à la procrastination avant qu’elle ne s’installe.",
+      "S": "« Avancer bat peaufiner ; la version 0.1 est l’unique porte vers la version 1.0. »",
+      "L": [
+        "Découpez la tâche évitée en une ouverture de 5 minutes au point d’arrêt net.",
+        "Fermez un onglet ou appli de fuite avant de lancer le minuteur.",
+        "Validez avec douceur les 5 premières minutes accomplies."
+      ]
+    }
   },
   "high": {
-    "enT": "High Self-Trust & Follow-Through — Guard Against All-or-Nothing Thinking",
-    "koT": "안정적인 자기 신뢰 상태 — 흑백논리만 경계하며 꾸준히 나아가세요",
-    "enD": "Your actions align well with your goals right now. Keep treating minor off-days as normal data rather than reasons to abandon momentum.",
-    "koD": "목표와 행동이 잘 맞물려 있습니다. 가끔 찾아오는 저조한 날도 포기의 이유가 아닌 자연스러운 리듬으로 받아들이세요.",
-    "enS": "\"I keep small promises to myself calmly, one day at a time.\"",
-    "koS": "\"나와의 작은 약속을 무리 없이 차분하게 하루씩 이어가고 있어.\"",
-    "enL": [
-      "Pick one meaningful milestone to ship this week without over-polishing.",
-      "Keep a quick \"proof log\" of finished small wins to counter doubt later.",
-      "Rest intentionally after finishing so progress feels rewarding, not punishing."
-    ],
-    "koL": [
-      "이번 주 과도한 수정 없이 완료할 의미 있는 마일스톤 1개를 확정하세요.",
-      "작은 완수 기록을 짧게 남겨두어 나중에 의심이 들 때 근거로 삼으세요.",
-      "완수 후에는 충분히 쉬어주어 성취가 부담이 아닌 보상으로 느껴지게 하세요."
-    ]
+    "en": {
+      "T": "High Self-Trust & Follow-Through — Guard Against All-or-Nothing Thinking",
+      "D": "Your actions align well with your goals right now. Keep treating minor off-days as normal data rather than reasons to abandon momentum.",
+      "S": "\"I keep small promises to myself calmly, one day at a time.\"",
+      "L": [
+        "Pick one meaningful milestone to ship this week without over-polishing.",
+        "Keep a quick \"proof log\" of finished small wins to counter doubt later.",
+        "Rest intentionally after finishing so progress feels rewarding, not punishing."
+      ]
+    },
+    "ko": {
+      "T": "안정적인 자기 신뢰 상태 — 흑백논리만 경계하며 꾸준히 나아가세요",
+      "D": "목표와 행동이 잘 맞물려 있습니다. 가끔 찾아오는 저조한 날도 포기의 이유가 아닌 자연스러운 리듬으로 받아들이세요.",
+      "S": "\"나와의 작은 약속을 무리 없이 차분하게 하루씩 이어가고 있어.\"",
+      "L": [
+        "이번 주 과도한 수정 없이 완료할 의미 있는 마일스톤 1개를 확정하세요.",
+        "작은 완수 기록을 짧게 남겨두어 나중에 의심이 들 때 근거로 삼으세요.",
+        "완수 후에는 충분히 쉬어주어 성취가 부담이 아닌 보상으로 느껴지게 하세요."
+      ]
+    },
+    "zh": {
+      "T": "高自我信任与兑现力 — 只需留神“非黑即白”极端思维",
+      "D": "你的行动与目标当前协调稳健。继续把状态低落的日子视作平常波动，而不是推倒重来的借口。",
+      "S": "“我能一天一步平静而稳妥地兑现对自己的小承诺。”",
+      "L": [
+        "这周挑 1 个有意义的阶段成果按期发布，不要过度反复润色。",
+        "保留一份简短的“完成小事清单”作为日后自我怀疑时的真实反证。",
+        "完成后踏实休息，让大脑把进步和奖赏感而不是压榨绑定在一起。"
+      ]
+    },
+    "ja": {
+      "T": "高い自己信頼と実行力 — 全か無か思考だけ気をつけて進もう",
+      "D": "目標と行動がよく噛み合っています。調子が上がらない日があっても諦める理由ではなく自然なデータとして受け止め続けましょう。",
+      "S": "「自分との小さな約束を、焦らず落ち着いて一日ずつ守り続けられる。」",
+      "L": [
+        "今週、過度な磨き上げをせず世に出す意味のある節目1つを決める。",
+        "後から迷いが出たときの根拠になる小さな「達成ログ」をメモに残す。",
+        "達成後はしっかり休み、前進が負担ではなく報酬に感じられるようにする。"
+      ]
+    },
+    "de": {
+      "T": "Hohes Selbstvertrauen — Nur auf Alles-oder-Nichts-Denken achten",
+      "D": "Handeln und Ziele greifen gut ineinander. Sieh schwächere Tage weiter als normale Datenpunkte statt als Grund aufzugeben.",
+      "S": "„Ich halte kleine Versprechen an mich selbst ruhig, Tag für Tag.“",
+      "L": [
+        "Schließe diese Woche einen sinnvollen Meilenstein ab, ohne ihn totzuoptimieren.",
+        "Führe ein kurzes „Beweis-Log“ kleiner Erfolge gegen spätere Selbstzweifel.",
+        "Gönne dir nach Abschluss bewusste Pause, damit Fortschritt Freude bleibt."
+      ]
+    },
+    "fr": {
+      "T": "Forte confiance d’exécution — Gardez simplement l’esprit souple",
+      "D": "Vos actes suivent bien vos objectifs. Continuez de voir un jour moins efficace comme une donnée normale plutôt qu’une raison d’abandonner.",
+      "S": "« Je tiens calmement mes petites promesses envers moi-même, un jour après l’autre. »",
+      "L": [
+        "Finalisez un jalon concret cette semaine sans sur-peaufiner.",
+        "Gardez un mini carnet de petites victoires prouvées contre le doute futur.",
+        "Reposez-vous volontairement après coup pour associer progrès et plaisir."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_self_sabotage_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "self-sabotage-pattern-decoder",
-        filename: 'dopabrain-self-sabotage-pattern-decoder-card.png',
-        badge: "PROTECTIVE HABITS • SELF-SABOTAGE DECODER",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-self-sabotage-pattern-decoder-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#a855f7",
         accent2: "#ec4899"
       });

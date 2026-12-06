@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "딥워크 몰입 준비도·방해 마찰 감사 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "深度工作准备度与分心摩擦自查 | DopaBrain",
-    "heroTitle": "深度工作准备度与分心摩擦自查",
-    "heroLead": "评估5项专注起飞条件，快速启动无干扰的25或50分钟深度工作块。",
-    "back": "← Wellness Lab"
+    "title": "深度工作准备度与分心摩擦审计 | DopaBrain",
+    "heroTitle": "深度工作准备度与分心摩擦审计",
+    "heroLead": "明明坐到电脑前，却被杂事悄悄耗走 40 分钟？在本地评估 5 大专注前检查项，立刻启动干净利落的 25 或 50 分钟深度工作。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "坐到桌前却不知不觉被各种小打岔耗掉 40 分钟？本地评估 5 大起飞条件，快速启动干净的 25 分钟或 50 分钟深度工作块。",
+    "kicker": "起飞前检查 • 零摩擦专注",
+    "chip1": "5 项起飞检查",
+    "chip2": "25 / 50 分钟块",
+    "step1Badge": "第 1 步 • 审计分心摩擦（1 = 通畅，5 = 阻力极大）",
+    "step1Title": "眼下主要是哪几件事挡住了你进入深度工作？",
+    "step1Sub": "回答 100% 保留在本地浏览器中，没有任何个人数据外泄风险。",
+    "inputLabel": "选填：在看手机前我一定要完成的可交付小成果（100% 本地）：",
+    "ctaBtn": "启动深度工作蓝图",
+    "resultBadge": "第 2 步 • 你的深度工作起飞检查单",
+    "noteTitle": "本次具体的可交付目标",
+    "meterLabel": "深度工作准备度得分",
+    "scriptTitle": "进入深度工作前的承诺宣言",
+    "stepsTitle": "按下计时器前先做的 3 个微调",
+    "stickyTitle": "现在就准备开启计时进入专注块吗？",
+    "stickySub": "打开免费番茄钟专注计时器（含定时休息）",
+    "stickyBtn": "打开计时器 →"
   },
   "ja": {
-    "title": "ディープワーク集中準備度チェック | DopaBrain",
-    "heroTitle": "ディープワーク集中準備度チェック",
-    "heroLead": "5つの邪魔要因を点検し、迷わず25分・50分の深い集中ブロックへ入ります。",
-    "back": "← Wellness Lab"
+    "title": "ディープワーク集中準備度＆阻害摩擦チェック | DopaBrain",
+    "heroTitle": "ディープワーク準備度・阻害摩擦チェック",
+    "heroLead": "作業を始めたはずなのに小さな寄り道で40分過ぎてしまいますか？5つの事前レバーを診断し、クリアな25分/50分ブロックへ入りましょう。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "机に向かったのに小さな誘惑で40分消えていませんか？5つの事前離陸条件をローカルで点検し、澄んだ25分または50分のディープワークを開始します。",
+    "kicker": "離陸前点検 • ゼロ摩擦フォーカス",
+    "chip1": "5つの離陸要素",
+    "chip2": "25分 / 50分ブロック",
+    "step1Badge": "STEP 1 • 集中を阻む摩擦をチェック（1 = クリア、5 = 強い摩擦）",
+    "step1Title": "今、ディープワークへの入りを邪魔している要因は何ですか？",
+    "step1Sub": "回答はブラウザ内のみに保存され、外部には一切送信されません。",
+    "inputLabel": "任意：スマホを見る前に必ず仕上げる具体的な成果物1つ（100% ローカル）：",
+    "ctaBtn": "ディープワーク設計図を作成",
+    "resultBadge": "STEP 2 • ディープワーク開始チェックリスト",
+    "noteTitle": "このブロックの具体的な完了目標",
+    "meterLabel": "ディープワーク準備スコア",
+    "scriptTitle": "セッション前のコミットメント宣言",
+    "stepsTitle": "タイマーを押す前の 3 つの環境チューニング",
+    "stickyTitle": "今すぐ集中タイマーを使って始めますか？",
+    "stickySub": "休憩リマインダー付きの無料ポモドーロタイマーへ",
+    "stickyBtn": "タイマーを開く →"
   },
   "es": {
     "title": "Auditoría de Deep Work y Distracción | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Deep-Work-Bereitschafts- & Fokus-Audit | DopaBrain",
-    "heroTitle": "Deep-Work-Bereitschafts- & Fokus-Audit",
-    "heroLead": "Prüfe 5 Ablenkungsbremsen vorab und starte einen klaren 25- oder 50-Min-Fokusblock.",
-    "back": "← Wellness Lab"
+    "title": "Deep-Work-Bereitschafts- & Ablenkungs-Audit | DopaBrain",
+    "heroTitle": "Deep-Work-Bereitschaft & Ablenkungs-Audit",
+    "heroLead": "Du setzt dich an die Arbeit und verlierst doch 40 Minuten an Kleinkram? Bewerte 5 Starthebel lokal und starte einen glasklaren 25- oder 50-Minuten-Deep-Work-Block.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Am Schreibtisch gesessen und trotzdem 40 Minuten an kleine Ablenkungen verloren? Bewerte 5 Startfaktoren lokal und starte einen klaren 25- oder 50-Min-Block.",
+    "kicker": "PRE-FLIGHT-CHECK • ZERO-FRICTION FOKUS",
+    "chip1": "5 Start-Faktoren",
+    "chip2": "25m / 50m Block",
+    "step1Badge": "SCHRITT 1 • ABLENKUNGSREIBUNG PRÜFEN (1 = KLAR, 5 = HOCH)",
+    "step1Title": "Welche Reibungspunkte blockieren deinen Deep Work genau jetzt?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % lokal und privat in deinem Browser.",
+    "inputLabel": "Optional: Konkretes Ergebnis vor dem nächsten Handy-Check (100 % lokal):",
+    "ctaBtn": "Deep-Work-Blaupause starten",
+    "resultBadge": "SCHRITT 2 • DEINE DEEP-WORK-STARTCHECKLISTE",
+    "noteTitle": "Mein konkretes Lieferergebnis",
+    "meterLabel": "Deep-Work-Bereitschaftswert",
+    "scriptTitle": "Selbstverpflichtung vor dem Timerstart",
+    "stepsTitle": "3 Handgriffe vor dem Drücken auf Start",
+    "stickyTitle": "Bereit, deinen Fokusblock jetzt sofort zu starten?",
+    "stickySub": "Öffne den kostenlosen Pomodoro-Timer mit eingebauten Pausen",
+    "stickyBtn": "Timer öffnen →"
   },
   "fr": {
     "title": "Audit Deep Work & Friction Attentionnelle | DopaBrain",
     "heroTitle": "Audit Deep Work & Friction Attentionnelle",
-    "heroLead": "Évaluez 5 leviers de concentration et lancez un bloc Deep Work propre de 25 ou 50 min.",
-    "back": "← Wellness Lab"
+    "heroLead": "Assis(e) pour avancer mais 40 minutes envolées en micro-interruptions ? Évaluez 5 leviers de préparation en local pour lancer un bloc propre de 25 ou 50 min.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Installé(e) pour travailler mais 40 minutes parties en micro-distractions ? Évaluez 5 leviers en local et lancez un bloc Deep Work net de 25 ou 50 minutes.",
+    "kicker": "CHECK-LIST DÉCOLLAGE • FOCUS SANS FRICTION",
+    "chip1": "5 leviers vérifiés",
+    "chip2": "Bloc 25m / 50m",
+    "step1Badge": "ÉTAPE 1 • MESURER LES FRICTIONS DE DÉPART (1 = FLUIDE, 5 = BLOQUANT)",
+    "step1Title": "Qu’est-ce qui freine votre entrée en travail profond maintenant ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : Livrable concret à boucler avant de regarder mon téléphone (100 % local) :",
+    "ctaBtn": "Lancer mon plan Deep Work",
+    "resultBadge": "ÉTAPE 2 • VOTRE CHECK-LIST DE DÉCOLLAGE DEEP WORK",
+    "noteTitle": "Mon livrable concret ciblé",
+    "meterLabel": "Score de préparation Deep Work",
+    "scriptTitle": "Engagement court avant de lancer le minuteur",
+    "stepsTitle": "3 réglages rapides avant d’appuyer sur Démarrer",
+    "stickyTitle": "Prêt(e) à lancer votre bloc de concentration tout de suite ?",
+    "stickySub": "Ouvrir le minuteur Pomodoro gratuit avec pauses intégrées",
+    "stickyBtn": "Ouvrir minuteur →"
   },
   "ru": {
     "title": "Аудит готовности к глубокой работе | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "vague_goal",
     "en": "Vague Task Scope — Sitting down to \"work on project\" with no tiny visible finish line",
-    "ko": "모호한 목표 — 눈에 보이는 작은 완료 기준 없이 막연히 \"프로젝트 하기\""
+    "ko": "모호한 목표 — 눈에 보이는 작은 완료 기준 없이 막연히 \"프로젝트 하기\"",
+    "zh": "目标过于宽泛 — 只想“做一下项目”，没有具体可见的完成线",
+    "ja": "ゴールが曖昧 — 目に見える小さな完了ラインなしで漠然と始める",
+    "de": "Vages Ziel — Sich an „das Projekt“ setzen ohne sichtbare kleine Ziellinie",
+    "fr": "Objectif flou — S’asseoir pour « avancer sur le projet » sans livrable précis"
   },
   {
     "id": "phone_proximity",
     "en": "Phone Within Reach — Smartphone visible on desk creating passive temptation",
-    "ko": "손 닿는 스마트폰 — 책상 위 폰이 시야에 들어와 무의식적 유혹 유발"
+    "ko": "손 닿는 스마트폰 — 책상 위 폰이 시야에 들어와 무의식적 유혹 유발",
+    "zh": "手机近在咫尺 — 屏幕就在桌面视线内，诱惑一直在线",
+    "ja": "スマホが視界内 — 机の上にスマホが見えていて無意識に手が伸びる",
+    "de": "Handy in Reichweite — Smartphone sichtbar auf dem Tisch als stille Versuchung",
+    "fr": "Téléphone à portée de main — Smartphone visible sur le bureau qui tente en continu"
   },
   {
     "id": "energy_dip",
     "en": "Biological Dip — Starting heavy work hungry, dehydrated, or post-meal sluggish",
-    "ko": "신체 에너지 저하 — 배고픔·수분 부족·식곤증 상태에서 무리하게 시작"
+    "ko": "신체 에너지 저하 — 배고픔·수분 부족·식곤증 상태에서 무리하게 시작",
+    "zh": "生理低谷 — 饿着肚子、缺水或饭后犯困时强行做重脑力活",
+    "ja": "身体的エネルギー低下 — 空腹・水分不足・食後の眠気で重い作業に入る",
+    "de": "Biologisches Tief — Hungrig, durstig oder nach dem Essen an schwere Aufgaben gehen",
+    "fr": "Creux biologique — Attaquer un gros travail en ayant faim, soif ou sommeil"
   },
   {
     "id": "perfection_freeze",
     "en": "First-Draft Perfectionism — Feeling pressured to produce polished output immediately",
-    "ko": "초안 완벽주의 — 처음부터 완벽한 결과물을 내야 한다는 부담감"
+    "ko": "초안 완벽주의 — 처음부터 완벽한 결과물을 내야 한다는 부담감",
+    "zh": "初稿完美主义 — 总要求第一遍就写得无懈可击导致下不了笔",
+    "ja": "初稿の完璧主義 — 最初から完成度の高いアウトプットを出そうとして止まる",
+    "de": "Ersten-Entwurf-Perfektionismus — Druck, sofort perfekte Qualität liefern zu müssen",
+    "fr": "Perfectionnisme du 1er jet — Pression de produire tout de suite quelque chose de parfait"
   },
   {
     "id": "interruption_risk",
     "en": "Unprotected Time — Open calendar/chat inviting mid-block interruptions",
-    "ko": "열린 방해 경로 — 채팅·알림·주변 요청에 언제든 끊길 수 있는 상태"
+    "ko": "열린 방해 경로 — 채팅·알림·주변 요청에 언제든 끊길 수 있는 상태",
+    "zh": "时段未设保护 — 日历和群聊完全敞开，随时可能被打断",
+    "ja": "無防備な時間帯 — チャットや呼びかけでいつでも中断され得る状態",
+    "de": "Ungeschützte Zeit — Offener Kalender oder Chat lädt Unterbrechungen ein",
+    "fr": "Créneau non protégé — Messagerie et agenda ouverts à toute interruption"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Distraction Friction — Shrink to a 10-Minute Ugly-Draft Start",
-    "koT": "방해 마찰 높음 — 10분 \"대충 초안\"으로 진입 장벽을 확 낮추세요",
-    "enD": "When friction is high, willpower loses to environment. Shrink the scope to 10 messy minutes and physically move your phone out of sight first.",
-    "koD": "마찰이 클 때는 의지력보다 환경 설계가 우선입니다. 먼저 폰을 시야 밖으로 치우고 10분짜리 거친 초안으로 시작해 보세요.",
-    "enS": "\"I only need 10 imperfect minutes to break inertia. Once I start, momentum does the heavy lifting.\"",
-    "koS": "\"관성을 깨는 데는 완벽하지 않은 10분이면 충분해. 일단 시작하면 흐름이 나를 이끌어 줄 거야.\"",
-    "enL": [
-      "Move your phone to another room or inside a zipped bag for the next 15 minutes.",
-      "Write one ugly bullet list or rough paragraph—forbid editing until the timer rings.",
-      "Set a 10-minute starter timer; stop guilt-free or extend by 15 minutes if flow kicks in."
-    ],
-    "koL": [
-      "스마트폰을 다른 방이나 가방 속에 넣고 15분간 시야에서 치우세요.",
-      "수정은 금지하고 거친 메모나 초안 한 문단만 빠르게 써 내려가세요.",
-      "10분 타이머만 켜고 시작하세요—끝난 뒤 흐름이 붙으면 15분만 연장합니다."
-    ]
+    "en": {
+      "T": "High Distraction Friction — Shrink to a 10-Minute Ugly-Draft Start",
+      "D": "When friction is high, willpower loses to environment. Shrink the scope to 10 messy minutes and physically move your phone out of sight first.",
+      "S": "\"I only need 10 imperfect minutes to break inertia. Once I start, momentum does the heavy lifting.\"",
+      "L": [
+        "Move your phone to another room or inside a zipped bag for the next 15 minutes.",
+        "Write one ugly bullet list or rough paragraph—forbid editing until the timer rings.",
+        "Set a 10-minute starter timer; stop guilt-free or extend by 15 minutes if flow kicks in."
+      ]
+    },
+    "ko": {
+      "T": "방해 마찰 높음 — 10분 \"대충 초안\"으로 진입 장벽을 확 낮추세요",
+      "D": "마찰이 클 때는 의지력보다 환경 설계가 우선입니다. 먼저 폰을 시야 밖으로 치우고 10분짜리 거친 초안으로 시작해 보세요.",
+      "S": "\"관성을 깨는 데는 완벽하지 않은 10분이면 충분해. 일단 시작하면 흐름이 나를 이끌어 줄 거야.\"",
+      "L": [
+        "스마트폰을 다른 방이나 가방 속에 넣고 15분간 시야에서 치우세요.",
+        "수정은 금지하고 거친 메모나 초안 한 문단만 빠르게 써 내려가세요.",
+        "10분 타이머만 켜고 시작하세요—끝난 뒤 흐름이 붙으면 15분만 연장합니다."
+      ]
+    },
+    "zh": {
+      "T": "分心阻力大 — 缩小成 10 分钟“允许粗糙”的破冰起跑",
+      "D": "环境阻力大时，单纯靠意志力往往敌不过手机和琐事。先只做 10 分钟乱糟糟的草稿，并先把手机移出视线。",
+      "S": "“我只需要不完美的 10 分钟来打破惯性。一旦动起来，惯性就会推着我走。”",
+      "L": [
+        "接下来 15 分钟把手机放去另一个房间或拉上拉链的包里。",
+        "先敲一列粗糙要点或草稿段落——计时结束前禁止边写边改。",
+        "只开 10 分钟起步计时；到了如果顺了再延 15 分钟，想停也毫无愧疚。"
+      ]
+    },
+    "ja": {
+      "T": "摩擦が高い状態 — 10分の「荒削り下書きスタート」へ縮小しよう",
+      "D": "摩擦が強いときは意志力より環境設計が勝ちます。まずはスマホを視界から外し、10分だけ雑でOKな下書きで勢いをつけましょう。",
+      "S": "「慣性を壊すのに必要なのは完璧じゃない10分だけ。動き出せばリズムが運んでくれる。」",
+      "L": [
+        "次の15分間、スマホを別室かチャック付きのバッグの中へしまう。",
+        "構成メモや荒い段落を1つ書く—タイマーが鳴るまで推敲・修正を禁止する。",
+        "10分スタータータイマーを押し、波に乗れたら15分だけ延長する。"
+      ]
+    },
+    "de": {
+      "T": "Hohe Ablenkungsreibung — Schrumpfe auf einen 10-Min-Rohentwurf",
+      "D": "Bei hoher Reibung verliert Willenskraft gegen die Umgebung. Reduziere auf 10 unperfekte Minuten und schaffe das Handy außer Sichtweite.",
+      "S": "„Ich brauche nur 10 unperfekte Minuten, um die Trägheit zu brechen. Danach trägt mich der Schwung.“",
+      "L": [
+        "Lege dein Handy für 15 Minuten in ein anderes Zimmer oder eine geschlossene Tasche.",
+        "Schreibe eine grobe Stichpunktliste oder einen Rohentwurf – Editierverbot bis der Timer klingelt.",
+        "Starte einen 10-Minuten-Timer; danach ohne Schuld stoppen oder bei Flow 15 Minuten verlängern."
+      ]
+    },
+    "fr": {
+      "T": "Forte friction — Réduisez à un départ « brouillon libre » de 10 minutes",
+      "D": "Quand la friction est élevée, l’environnement bat la volonté. Ramenez l’enjeu à 10 minutes imparfaites et éloignez votre téléphone.",
+      "S": "« Je n’ai besoin que de 10 minutes imparfaites pour casser l’inertie. Ensuite l’élan prend le relais. »",
+      "L": [
+        "Mettez votre téléphone dans une autre pièce ou un sac fermé pour 15 minutes.",
+        "Rédigez une liste brute ou un premier jet sans rien corriger avant la sonnerie.",
+        "Lancez un minuteur de 10 min : arrêtez sans culpabiliser ou prolongez de 15 min si ça coule."
+      ]
+    }
   },
   "mid": {
-    "enT": "Solid Setup — Lock One 25-Minute Single-Deliverable Sprint",
-    "koT": "양호한 준비 상태 — 25분 단일 목표 스프린트를 실행하세요",
-    "enD": "You are one small boundary away from smooth deep work. Define your exact 25-minute output and silence pings before starting.",
-    "koD": "작은 경계 하나만 세우면 곧바로 몰입할 수 있습니다. 25분 뒤 끝낼 결과물 하나를 정하고 알림을 잠시 끄세요.",
-    "enS": "\"25 clean minutes on one deliverable, then a real 5-minute break away from screens.\"",
-    "koS": "\"25분 동안 딱 한 가지 결과물에만 집중하고, 끝나면 화면 없는 5분 휴식을 갖자.\"",
-    "enL": [
-      "State the exact visible output you want in 25 minutes.",
-      "Enable Do Not Disturb and close messaging tabs until the bell rings.",
-      "Stand up and stretch during your 5-minute break instead of scrolling feeds."
-    ],
-    "koL": [
-      "25분 뒤에 눈에 보일 구체적 결과물 하나를 확정하세요.",
-      "방해 금지 모드를 켜고 타이머가 울릴 때까지 메신저 탭을 닫아두세요.",
-      "5분 휴식 때는 피드 스크롤 대신 일어나 가볍게 스트레칭하세요."
-    ]
+    "en": {
+      "T": "Solid Setup — Lock One 25-Minute Single-Deliverable Sprint",
+      "D": "You are one small boundary away from smooth deep work. Define your exact 25-minute output and silence pings before starting.",
+      "S": "\"25 clean minutes on one deliverable, then a real 5-minute break away from screens.\"",
+      "L": [
+        "State the exact visible output you want in 25 minutes.",
+        "Enable Do Not Disturb and close messaging tabs until the bell rings.",
+        "Stand up and stretch during your 5-minute break instead of scrolling feeds."
+      ]
+    },
+    "ko": {
+      "T": "양호한 준비 상태 — 25분 단일 목표 스프린트를 실행하세요",
+      "D": "작은 경계 하나만 세우면 곧바로 몰입할 수 있습니다. 25분 뒤 끝낼 결과물 하나를 정하고 알림을 잠시 끄세요.",
+      "S": "\"25분 동안 딱 한 가지 결과물에만 집중하고, 끝나면 화면 없는 5분 휴식을 갖자.\"",
+      "L": [
+        "25분 뒤에 눈에 보일 구체적 결과물 하나를 확정하세요.",
+        "방해 금지 모드를 켜고 타이머가 울릴 때까지 메신저 탭을 닫아두세요.",
+        "5분 휴식 때는 피드 스크롤 대신 일어나 가볍게 스트레칭하세요."
+      ]
+    },
+    "zh": {
+      "T": "状态稳妥 — 锁定一个 25 分钟单成果冲刺",
+      "D": "你距离顺畅深度工作只差一个明确小边界。先定下 25 分钟后要交出的成品，并静音提醒。",
+      "S": "“专心做 25 分钟这一个成果，结束后离开屏幕真真正正休息 5 分钟。”",
+      "L": [
+        "用一句话写明 25 分钟后你想看到的可见输出。",
+        "开启勿扰模式，在铃响前关掉所有聊天标签。",
+        "5 分钟休息时站起来活动伸展，别刷信息流。"
+      ]
+    },
+    "ja": {
+      "T": "良好な土台 — 25分の単一アウトプット・スプリントを実行しよう",
+      "D": "あと小さな境界を1つ引くだけでスムーズに没入できます。25分後の成果物を1つ決め、通知を静かにして始めましょう。",
+      "S": "「1つの成果物に25分集中し、終わったら画面を離れて5分ちゃんと休む。」",
+      "L": [
+        "25分後に目に見える具体的な完了ラインを1文で決める。",
+        "おやすみモードをONにし、チャットのタブはベルが鳴るまで閉じる。",
+        "5分休憩はSNS閲覧ではなく立って軽くストレッチをする。"
+      ]
+    },
+    "de": {
+      "T": "Solides Setup — Einen 25-Minuten-Sprint auf ein Ergebnis festnageln",
+      "D": "Dir fehlt nur eine kleine Grenze zu flüssigem Deep Work. Definiere deinen klaren 25-Min-Output und schalte Pings stumm.",
+      "S": "„25 saubere Minuten für ein Ergebnis – danach 5 Minuten echte Pause weg vom Bildschirm.“",
+      "L": [
+        "Benenne exakt das sichtbare Ergebnis für die nächsten 25 Minuten.",
+        "Aktiviere „Nicht stören“ und schließe Chat-Tabs bis zum Signal.",
+        "Stehe in der 5-Minuten-Pause kurz auf, statt Feeds zu scrollen."
+      ]
+    },
+    "fr": {
+      "T": "Bonne base — Verrouillez un sprint de 25 min sur un seul livrable",
+      "D": "Une simple limite suffit pour entrer dans le flux. Précisez votre livrable exact des 25 minutes et coupez les alertes.",
+      "S": "« 25 minutes nettes sur un seul livrable, puis 5 vraies minutes de pause loin de l’écran. »",
+      "L": [
+        "Formulez exactement le résultat visible voulu d’ici 25 minutes.",
+        "Activez Ne pas déranger et fermez les onglets de messagerie.",
+        "Levez-vous et étirez-vous pendant les 5 minutes de pause au lieu de scroller."
+      ]
+    }
   },
   "high": {
-    "enT": "Peak Deep Work Readiness — Run a 45–50 Minute Flow Block",
-    "koT": "최적의 딥워크 준비 완료 — 45~50분 깊은 몰입 블록을 추천합니다",
-    "enD": "Your goal, energy, and environment are aligned. Protect a 45–50 minute uninterrupted window for your highest-impact creation.",
-    "koD": "목표·에너지·환경이 모두 정렬되었습니다. 방해 없는 45~50분 블록으로 가장 임팩트 큰 작업을 완성하세요.",
-    "enS": "\"Everything is set—I am protecting the next 50 minutes for calm, high-craft work.\"",
-    "koS": "\"준비는 끝났어—다음 50분은 온전히 깊고 완성도 높은 작업에 집중한다.\"",
-    "enL": [
-      "Begin immediately on the hardest 20% of your deliverable.",
-      "Keep a scratchpad beside you to jot down stray ideas without leaving the work.",
-      "Reward completion with a 10-minute walk, sunlight, or hydration break."
-    ],
-    "koL": [
-      "과제에서 가장 까다로운 핵심 20% 부분부터 바로 착수하세요.",
-      "떠오르는 다른 아이디어는 옆 메모지에만 적고 작업 창을 벗어나지 마세요.",
-      "완료 후에는 10분 산책·햇볕·수분 보충으로 뇌를 충분히 회복하세요."
-    ]
+    "en": {
+      "T": "Peak Deep Work Readiness — Run a 45–50 Minute Flow Block",
+      "D": "Your goal, energy, and environment are aligned. Protect a 45–50 minute uninterrupted window for your highest-impact creation.",
+      "S": "\"Everything is set—I am protecting the next 50 minutes for calm, high-craft work.\"",
+      "L": [
+        "Begin immediately on the hardest 20% of your deliverable.",
+        "Keep a scratchpad beside you to jot down stray ideas without leaving the work.",
+        "Reward completion with a 10-minute walk, sunlight, or hydration break."
+      ]
+    },
+    "ko": {
+      "T": "최적의 딥워크 준비 완료 — 45~50분 깊은 몰입 블록을 추천합니다",
+      "D": "목표·에너지·환경이 모두 정렬되었습니다. 방해 없는 45~50분 블록으로 가장 임팩트 큰 작업을 완성하세요.",
+      "S": "\"준비는 끝났어—다음 50분은 온전히 깊고 완성도 높은 작업에 집중한다.\"",
+      "L": [
+        "과제에서 가장 까다로운 핵심 20% 부분부터 바로 착수하세요.",
+        "떠오르는 다른 아이디어는 옆 메모지에만 적고 작업 창을 벗어나지 마세요.",
+        "완료 후에는 10분 산책·햇볕·수분 보충으로 뇌를 충분히 회복하세요."
+      ]
+    },
+    "zh": {
+      "T": "深度工作满分就绪 — 开启 45～50 分钟心流大块",
+      "D": "你的目标、精力与环境均已就位。立刻把这段 45～50 分钟的无打扰时间用来打磨最具影响力的创作。",
+      "S": "“万事俱备——我要把接下来 50 分钟全部留给沉静而高水准的深耕。”",
+      "L": [
+        "直接从交付件最核心、最吃力的 20% 动工。",
+        "手边放一张草稿纸随手记下冒出的好点子，手头工作不中断。",
+        "结束后用 10 分钟散步、晒太阳或补水来巩固奖励感。"
+      ]
+    },
+    "ja": {
+      "T": "ディープワーク万全 — 45〜50分の深いフローブロックを実行しよう",
+      "D": "目標・エネルギー・環境がすべて整っています。最も価値の高い創造的アウトプットに邪魔されない45〜50分を捧げましょう。",
+      "S": "「準備は整った—次の50分を静かで質の高い集中仕事に充てよう。」",
+      "L": [
+        "成果物の中で最も骨の折れる核心20%からすぐ取りかかる。",
+        "浮かんだ別アイデアは横のメモ紙に書き留め、作業画面から離れない。",
+        "完了後は10分の散歩・日光・水分補給でしっかり報酬休息を取る。"
+      ]
+    },
+    "de": {
+      "T": "Optimale Deep-Work-Bereitschaft — 45–50 Minuten Flow-Block starten",
+      "D": "Ziel, Energie und Umfeld passen zusammen. Schütze jetzt ein ungestörtes 45–50-Minuten-Fenster für deine wirkungsvollste Arbeit.",
+      "S": "„Alles steht bereit – die nächsten 50 Minuten gehören ruhiger, hochwertiger Vertiefung.“",
+      "L": [
+        "Beginne direkt mit den anspruchsvollsten 20 % deines Ergebnisses.",
+        "Parke abschweifende Ideen auf einem Zettel neben dir, ohne den Fokus zu verlassen.",
+        "Belohne den Abschluss mit 10 Minuten Spaziergang, Licht oder Wasser."
+      ]
+    },
+    "fr": {
+      "T": "Préparation optimale — Lancez un bloc Deep Work de 45 à 50 min",
+      "D": "Objectif, énergie et environnement sont alignés. Protégez un créneau continu de 45 à 50 minutes pour votre travail le plus décisif.",
+      "S": "« Tout est prêt — je protège les 50 prochaines minutes pour un travail calme et exigeant. »",
+      "L": [
+        "Attaquez d’emblée les 20 % les plus exigeants de votre livrable.",
+        "Notez les idées parasites sur un papier à côté sans quitter votre tâche.",
+        "Récompensez la fin du bloc par 10 min de marche, lumière ou hydratation."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_deep_work_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "deep-work-focus-readiness",
-        filename: 'dopabrain-deep-work-focus-readiness-card.png',
-        badge: "PRE-FLIGHT CHECK • ZERO-FRICTION FOCUS",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-deep-work-focus-readiness-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#10b981",
         accent2: "#0ea5e9"
       });

@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "작업 기억력·집중 스팬 트레이너 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
     "title": "工作记忆与专注跨度训练器 | DopaBrain",
     "heroTitle": "工作记忆与专注跨度训练器",
-    "heroLead": "排查5大工作记忆消耗源，生成防打扰的15分钟深度专注冲刺方案。",
-    "back": "← Wellness Lab"
+    "heroLead": "读着读着走神忘词，或刚想做什么转身就忘？在本地自查 5 大工作记忆耗损点，快速搭建防打扰的 15 分钟单核专注块。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "读一句话读到一半忘词，或同一段反复看三遍？本地自查 5 大工作记忆耗损源，构建无干扰的 15 分钟单线程专注冲刺。",
+    "kicker": "认知带宽 • 2 分钟专注校准",
+    "chip1": "5 项记忆耗损",
+    "chip2": "15 分钟专注块",
+    "step1Badge": "第 1 步 • 评估当前工作记忆负载（1 = 清醒敏锐，5 = 严重过载）",
+    "step1Title": "此刻究竟是什么在占满你的脑内工作记忆？",
+    "step1Sub": "所有评分与笔记 100% 保存在本地浏览器中，绝不向外发送个人数据。",
+    "inputLabel": "选填：在下一个 15 分钟专注块中我只完成这一件核心任务（100% 本地）：",
+    "ctaBtn": "生成专注跨度清理方案",
+    "resultBadge": "第 2 步 • 你的工作记忆与专注行动卡",
+    "noteTitle": "下一个 15 分钟单线程唯一目标",
+    "meterLabel": "工作记忆剩余容量",
+    "scriptTitle": "护航专注的心理锚点宣言",
+    "stepsTitle": "立刻释放“脑内内存”的 3 个动作",
+    "stickyTitle": "想了解自己的天然认知优势如何运转吗？",
+    "stickySub": "做一做免费 2 分钟大脑类型测评",
+    "stickyBtn": "大脑类型 →"
   },
   "ja": {
-    "title": "ワーキングメモリ＆集中スパン設計 | DopaBrain",
+    "title": "ワーキングメモリ＆集中スパン設計トレーナー | DopaBrain",
     "heroTitle": "ワーキングメモリ＆集中スパン設計",
-    "heroLead": "作業記憶を圧迫する5要因を整理し、15分の深い集中ブロックを作成します。",
-    "back": "← Wellness Lab"
+    "heroLead": "話の途中で目的を忘れたり、同じ文を何度も読み返していませんか？5つの記憶消費源をローカルで点検し、邪魔の入らない15分スプリントを組めます。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "文章の途中で見失ったり同じ段落を3回読み直したりしていませんか？作業記憶を圧迫する5要因を診断し、15分の深い単一集中ブロックを作成します。",
+    "kicker": "認知帯域ケア • 2分キャリブレーション",
+    "chip1": "5つの記憶ロス",
+    "chip2": "15分集中ブロック",
+    "step1Badge": "STEP 1 • 作業記憶の負荷をチェック（1 = 明晰、5 = 過負荷）",
+    "step1Title": "今、あなたの脳内メモリ（作業記憶）を最も圧迫している要因は？",
+    "step1Sub": "入力はすべてブラウザ内に完結し、外部サーバーには送信されません。",
+    "inputLabel": "任意：次の15分集中ブロックで終わらせる「たった1つの作業」（100% ローカル）：",
+    "ctaBtn": "集中スパン回復プロトコル作成",
+    "resultBadge": "STEP 2 • ワーキングメモリ＆集中プラン",
+    "noteTitle": "次の15分シングルタスク目標",
+    "meterLabel": "作業記憶の空き容量",
+    "scriptTitle": "集中を守るアンカー宣言文",
+    "stepsTitle": "脳内RAMを即座に空ける 3 つの行動",
+    "stickyTitle": "自分の認知スタイルの強みも見てみますか？",
+    "stickySub": "無料2分のブレインタイプ診断へ進む",
+    "stickyBtn": "脳タイプ診断 →"
   },
   "es": {
     "title": "Entrenador de Memoria de Trabajo y Foco | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Arbeitsgedächtnis- & Fokus-Trainer | DopaBrain",
-    "heroTitle": "Arbeitsgedächtnis- & Fokus-Trainer",
-    "heroLead": "Prüfe 5 Belastungsfaktoren fürs Arbeitsgedächtnis und starte einen klaren 15-Min-Fokusblock.",
-    "back": "← Wellness Lab"
+    "title": "Arbeitsgedächtnis- & Fokusspannen-Trainer | DopaBrain",
+    "heroTitle": "Arbeitsgedächtnis- & Fokusspannen-Trainer",
+    "heroLead": "Faden verloren oder gerade noch gewusst, was du tun wolltest? Bewerte 5 Speicherfresser lokal und starte einen ablenkungsfreien 15-Minuten-Fokusblock.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Faden mitten im Satz verloren oder denselben Absatz dreimal gelesen? Prüfe 5 Arbeitsgedächtnis-Lecks lokal und starte einen klaren 15-Min-Fokusblock.",
+    "kicker": "KOGNITIVE BANDBREITE • 2-MIN-CHECK",
+    "chip1": "5 Speicherfresser",
+    "chip2": "15-Min-Fokussprint",
+    "step1Badge": "SCHRITT 1 • ARBEITSSPEICHER-LAST PRÜFEN (1 = KLAR, 5 = ÜBERLASTET)",
+    "step1Title": "Was verstopft dein Arbeitsgedächtnis genau jetzt am stärksten?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Optional: Die EINE Einzelaufgabe für meinen nächsten 15-Min-Block (100 % lokal):",
+    "ctaBtn": "Mein Fokus-Protokoll erstellen",
+    "resultBadge": "SCHRITT 2 • DEIN ARBEITSGEDÄCHTNIS- & FOKUSPLAN",
+    "noteTitle": "Mein nächstes 15-Minuten-Einzelziel",
+    "meterLabel": "Freier Speicher-Spielraum",
+    "scriptTitle": "Fokus-Ankersatz vor dem Start",
+    "stepsTitle": "3 Sofort-Schritte für mehr freien Kopf",
+    "stickyTitle": "Neugierig auf deine natürlichen Denkstärken?",
+    "stickySub": "Mache jetzt den kostenlosen 2-Minuten-Gehirntyp-Test",
+    "stickyBtn": "Gehirntyp →"
   },
   "fr": {
-    "title": "Entraîneur Mémoire de Travail & Focus | DopaBrain",
+    "title": "Entraîneur Mémoire de Travail & Durée d’Attention | DopaBrain",
     "heroTitle": "Entraîneur Mémoire de Travail & Focus",
-    "heroLead": "Repérez 5 fuites de mémoire de travail et lancez un sprint focus de 15 min sans distraction.",
-    "back": "← Wellness Lab"
+    "heroLead": "Vous oubliez pourquoi vous avez ouvert un onglet ou relisez trois fois la même ligne ? Évaluez 5 fuites cognitives en local pour lancer un vrai bloc focus de 15 min.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Vous perdez le fil au milieu d’une phrase ou relisez trois fois le même paragraphe ? Auditez 5 fuites en local et lancez un sprint propre de 15 minutes.",
+    "kicker": "BANDE PASSANTE MENTALE • CALIBRAGE 2 MIN",
+    "chip1": "5 fuites évaluées",
+    "chip2": "Sprint focus 15 min",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LA CHARGE COGNITIVE (1 = CLAIR, 5 = SATURÉ)",
+    "step1Title": "Qu’est-ce qui sature le plus votre mémoire de travail en ce moment ?",
+    "step1Sub": "Vos réponses restent 100 % privées dans votre navigateur, rien n’est transmis.",
+    "inputLabel": "Optionnel : L’UNIQUE tâche précise à boucler dans mes 15 prochaines min (100 % local) :",
+    "ctaBtn": "Construire mon protocole Focus",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN MÉMOIRE & CONCENTRATION",
+    "noteTitle": "Mon objectif monotâche pour les 15 prochaines min",
+    "meterLabel": "Marge en mémoire de travail",
+    "scriptTitle": "Phrase d’ancrage avant le bloc",
+    "stepsTitle": "3 gestes immédiats pour libérer de la RAM mentale",
+    "stickyTitle": "Curieux(se) de découvrir votre profil cognitif naturel ?",
+    "stickySub": "Passez le profil Type de Cerveau gratuit en 2 min",
+    "stickyBtn": "Type de Cerveau →"
   },
   "ru": {
     "title": "Тренажёр рабочей памяти и фокуса | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "tab_overload",
     "en": "Open-Tab Overload — Switching across 5+ apps, messages, or unfinished tasks at once",
-    "ko": "열린 탭 과부하 — 5개 이상 앱·창·미완성 할 일을 동시에 오감"
+    "ko": "열린 탭 과부하 — 5개 이상 앱·창·미완성 할 일을 동시에 오감",
+    "zh": "多标签页过载 — 同时在 5 个以上应用、消息和未完成任务间来回切",
+    "ja": "タブ開きすぎ過負荷 — 5個以上のアプリや未完了タスクを同時並行で往復",
+    "de": "Offene-Tabs-Überlast — Zwischen 5+ Apps, Chats und offenen Aufgaben springen",
+    "fr": "Surcharge d’onglets — Jongler entre 5+ applis, messages et tâches ouvertes"
   },
   {
     "id": "notification_chime",
     "en": "Alert Fragmentation — Checking pings every few minutes and losing deep thread",
-    "ko": "알림 파편화 — 몇 분마다 알림을 확인해 몰입 흐름이 계속 끊김"
+    "ko": "알림 파편화 — 몇 분마다 알림을 확인해 몰입 흐름이 계속 끊김",
+    "zh": "通知碎片化 — 每几分钟查看一次弹窗提示，深度思考被不断切碎",
+    "ja": "通知の細切れ干渉 — 数分ごとの通知確認で深い思考の糸が切れる",
+    "de": "Benachrichtigungs-Fragmentierung — Alle paar Minuten Pings prüfen und Faden verlieren",
+    "fr": "Alertes fragmentées — Vérifier chaque ping et casser le fil de réflexion"
   },
   {
     "id": "mental_to_do",
     "en": "Unwritten Mental Sticky Notes — Trying to remember errands inside your head",
-    "ko": "머릿속 메모 과잉 — 적지 않고 기억에만 의존해 계속 신경이 쓰임"
+    "ko": "머릿속 메모 과잉 — 적지 않고 기억에만 의존해 계속 신경이 쓰임",
+    "zh": "全靠脑子死记琐事 — 不愿落笔记录，一直在心里默念怕忘掉",
+    "ja": "脳内付箋の抱え込み — メモに書かず頭の中で覚え続けようとして消耗",
+    "de": "Ungeschriebene Kopf-Notizen — Alles im Kopf behalten wollen statt auszulagern",
+    "fr": "Post-its mentaux non notés — Tout garder en tête au lieu de poser par écrit"
   },
   {
     "id": "visual_clutter",
     "en": "Environmental Noise — Background chatter, clutter, or autoplay tabs pulling attention",
-    "ko": "주변 자극 소음 — 배경 소음·어지러운 책상·자동재생 화면이 시선을 뺏음"
+    "ko": "주변 자극 소음 — 배경 소음·어지러운 책상·자동재생 화면이 시선을 뺏음",
+    "zh": "环境感官杂音 — 周围人声、杂乱桌面或自动播放窗口持续抢走余光",
+    "ja": "環境ノイズの干渉 — 周囲の話し声・散らかった机・再生中画面が視線を奪う",
+    "de": "Umgebungsrauschen — Stimmen, Chaos auf dem Schreibtisch oder Autoplay-Tabs",
+    "fr": "Bruit visuel et sonore — Discussions, bureau encombré ou vidéos en arrière-plan"
   },
   {
     "id": "fatigue_fog",
     "en": "Sustained-Screen Fatigue — Pushing past 90 minutes without hydration or eye break",
-    "ko": "연속 화면 피로 — 90분 넘게 휴식·수분 섭취 없이 화면만 계속 응시"
+    "ko": "연속 화면 피로 — 90분 넘게 휴식·수분 섭취 없이 화면만 계속 응시",
+    "zh": "持续盯屏疲劳 — 连续看屏幕超过 90 分钟不喝水也不让眼睛歇会儿",
+    "ja": "連続画面疲労 — 90分以上水分や目の休憩なしで画面を見続けている",
+    "de": "Dauerbildschirm-Müdigkeit — Über 90 Minuten durcharbeiten ohne Wasser oder Augenpause",
+    "fr": "Fatigue d’écran prolongée — Plus de 90 min sans eau ni vraie pause visuelle"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Saturated Working Memory — Externalize Open Loops Before Starting",
-    "koT": "작업 기억 포화 상태 — 시작 전 머릿속 열린 루프부터 비우세요",
-    "enD": "Human working memory holds roughly 4 chunks at once. Trying to focus while juggling unwritten tasks and live pings drains executive bandwidth rapidly.",
-    "koD": "인간의 작업 기억은 한 번에 약 4개 덩어리만 유지할 수 있습니다. 적지 않은 할 일과 알림을 안고 집중하려 하면 뇌 에너지가 빠르게 고갈됩니다.",
-    "enS": "\"My brain is for thinking, not storage. I will park every stray thought on paper and protect one clean 15-minute single-task block.\"",
-    "koS": "\"내 머리는 저장 장치가 아니라 생각하는 공간이야. 잡념은 종이에 옮겨 두고 딱 15분만 하나의 일에 집중할게.\"",
-    "enL": [
-      "Write every nagging open loop onto a single scratchpad so your brain stops rehearsing it.",
-      "Close all unrelated tabs and place your phone face-down out of arm’s reach for 15 minutes.",
-      "Drink a glass of water, blink/look 6 meters away for 20 seconds, then start only your single chosen task."
-    ],
-    "koL": [
-      "머릿속에 맴도는 할 일을 메모지에 모두 적어 뇌의 리허설을 멈추세요.",
-      "관련 없는 탭을 모두 닫고 스마트폰을 손이 닿지 않는 곳에 15분간 두세요.",
-      "물 한 잔을 마시고 20초간 먼 곳을 본 뒤 정해둔 딱 1가지 작업만 시작하세요."
-    ]
+    "en": {
+      "T": "Saturated Working Memory — Externalize Open Loops Before Starting",
+      "D": "Human working memory holds roughly 4 chunks at once. Trying to focus while juggling unwritten tasks and live pings drains executive bandwidth rapidly.",
+      "S": "\"My brain is for thinking, not storage. I will park every stray thought on paper and protect one clean 15-minute single-task block.\"",
+      "L": [
+        "Write every nagging open loop onto a single scratchpad so your brain stops rehearsing it.",
+        "Close all unrelated tabs and place your phone face-down out of arm’s reach for 15 minutes.",
+        "Drink a glass of water, blink/look 6 meters away for 20 seconds, then start only your single chosen task."
+      ]
+    },
+    "ko": {
+      "T": "작업 기억 포화 상태 — 시작 전 머릿속 열린 루프부터 비우세요",
+      "D": "인간의 작업 기억은 한 번에 약 4개 덩어리만 유지할 수 있습니다. 적지 않은 할 일과 알림을 안고 집중하려 하면 뇌 에너지가 빠르게 고갈됩니다.",
+      "S": "\"내 머리는 저장 장치가 아니라 생각하는 공간이야. 잡념은 종이에 옮겨 두고 딱 15분만 하나의 일에 집중할게.\"",
+      "L": [
+        "머릿속에 맴도는 할 일을 메모지에 모두 적어 뇌의 리허설을 멈추세요.",
+        "관련 없는 탭을 모두 닫고 스마트폰을 손이 닿지 않는 곳에 15분간 두세요.",
+        "물 한 잔을 마시고 20초간 먼 곳을 본 뒤 정해둔 딱 1가지 작업만 시작하세요."
+      ]
+    },
+    "zh": {
+      "T": "工作记忆已近饱和 — 开工前先把脑内未完事项倒出来",
+      "D": "人类工作记忆一次大约只能稳妥容纳 4 个信息组块。一边挂念未记下的琐事一边顶着弹窗工作，很快就会榨干执行控制带宽。",
+      "S": "“大脑是用来思考的，不是记事本。我把杂念全停靠到纸上，先用 15 分钟只推一件事。”",
+      "L": [
+        "拿一张空白便签把脑中所有挂念全部写出来，让大脑停止反复默念。",
+        "关掉无关标签页，把手机屏幕朝下放到伸手拿不到的地方 15 分钟。",
+        "喝一口水、闭眼或远眺 6 米外 20 秒，然后只启动你选好的那 1 件事。"
+      ]
+    },
+    "ja": {
+      "T": "作業記憶が飽和状態 — 開始前に頭の中の未完了をすべて外へ逃がそう",
+      "D": "人間のワーキングメモリが同時に保持できるのは約4チャンクです。書き出していない用事と通知を抱えたまま集中しようとすると脳の帯域が即座に枯渇します。",
+      "S": "「脳は保管庫ではなく考える場所。雑念はすべて紙に預けて、この15分だけは一つの作業だけに絞る。」",
+      "L": [
+        "頭に浮かぶやりかけを1枚のメモ用紙へ全部書き出し、脳のリハーサルを止める。",
+        "無関係なタブを閉じ、スマホは画面を下にして手の届かない所へ15分置く。",
+        "水を一杯飲み、20秒遠くを見て目を休めてから決めた1作業だけ始める。"
+      ]
+    },
+    "de": {
+      "T": "Arbeitsgedächtnis gesättigt — Erst offene Schleifen extern ablegen",
+      "D": "Das Arbeitsgedächtnis hält nur etwa 4 Einheiten gleichzeitig. Mit unnotierten To-dos und Live-Pings brennt die exekutive Bandbreite extrem schnell aus.",
+      "S": "„Mein Kopf ist zum Denken da, nicht als Festplatte. Alle losen Gedanken kommen aufs Papier, dann gehören 15 Minuten einer einzigen Sache.“",
+      "L": [
+        "Schreibe jede offene Aufgabe auf ein Blatt Papier, damit dein Gehirn sie loslässt.",
+        "Schließe fremde Tabs und lege dein Handy 15 Minuten außer Reichweite mit dem Display nach unten.",
+        "Trinke ein Glas Wasser, schaue 20 Sekunden in die Ferne und starte dann nur diese eine Aufgabe."
+      ]
+    },
+    "fr": {
+      "T": "Mémoire de travail saturée — Déposez d’abord vos boucles ouvertes par écrit",
+      "D": "La mémoire de travail ne retient qu’environ 4 éléments à la fois. Vouloir avancer avec des tâches non notées et des notifications actives épuise vite la bande passante.",
+      "S": "« Mon cerveau sert à réfléchir, pas à stocker. Je pose chaque pensée parasite sur papier et je protège 15 minutes monotâches propres. »",
+      "L": [
+        "Notez chaque tâche en suspens sur un brouillon unique pour arrêter la rumination.",
+        "Fermez tous les onglets inutiles et posez votre téléphone hors de portée 15 minutes.",
+        "Buvez un verre d’eau, regardez à 6 mètres pendant 20 s, puis lancez uniquement l’action choisie."
+      ]
+    }
   },
   "mid": {
-    "enT": "Moderate Cognitive Load — Trim One Friction Source for Smooth Flow",
-    "koT": "중간 수준 인지 부하 — 마찰 요인 1개만 줄여도 집중이 살아납니다",
-    "enD": "You have solid mental capacity available, but minor background switching is adding unnecessary residue between steps.",
-    "koD": "충분한 집중 여력이 남아 있지만, 사소한 창 전환과 잔여 주의 분산이 몰입 효율을 깎고 있습니다.",
-    "enS": "\"One window, one 15-minute block, zero multitasking—then a clean 3-minute reset.\"",
-    "koS": "\"창 하나, 15분 집중 블록, 멀티태스킹 금지—끝나면 3분 깔끔하게 쉬기.\"",
-    "enL": [
-      "Use full-screen mode on a single workspace window for the next 15 minutes.",
-      "Batch message replies into one dedicated check after the timer ends.",
-      "Note your exact stopping point before taking a 3-minute stretch break."
-    ],
-    "koL": [
-      "다음 15분 동안 작업 창 하나만 전체 화면으로 유지하세요.",
-      "메시지 답장은 타이머가 끝난 뒤 한 번에 몰아서 처리하세요.",
-      "3분 스트레칭 전에 다음 재개 지점을 한 줄 메모로 남겨두세요."
-    ]
+    "en": {
+      "T": "Moderate Cognitive Load — Trim One Friction Source for Smooth Flow",
+      "D": "You have solid mental capacity available, but minor background switching is adding unnecessary residue between steps.",
+      "S": "\"One window, one 15-minute block, zero multitasking—then a clean 3-minute reset.\"",
+      "L": [
+        "Use full-screen mode on a single workspace window for the next 15 minutes.",
+        "Batch message replies into one dedicated check after the timer ends.",
+        "Note your exact stopping point before taking a 3-minute stretch break."
+      ]
+    },
+    "ko": {
+      "T": "중간 수준 인지 부하 — 마찰 요인 1개만 줄여도 집중이 살아납니다",
+      "D": "충분한 집중 여력이 남아 있지만, 사소한 창 전환과 잔여 주의 분산이 몰입 효율을 깎고 있습니다.",
+      "S": "\"창 하나, 15분 집중 블록, 멀티태스킹 금지—끝나면 3분 깔끔하게 쉬기.\"",
+      "L": [
+        "다음 15분 동안 작업 창 하나만 전체 화면으로 유지하세요.",
+        "메시지 답장은 타이머가 끝난 뒤 한 번에 몰아서 처리하세요.",
+        "3분 스트레칭 전에 다음 재개 지점을 한 줄 메모로 남겨두세요."
+      ]
+    },
+    "zh": {
+      "T": "中度认知负载 — 砍掉 1 个切换干扰即可顺滑入流",
+      "D": "你具备足够的专注余力，只是微小的后台切换和注意力残留正在拉低效率。",
+      "S": "“单窗口、15 分钟、零多任务——铃响后清爽休息 3 分钟。”",
+      "L": [
+        "接下来 15 分钟把主力工作窗口切到全屏模式。",
+        "把零散回复攒到计时器结束后一次处理。",
+        "休息 3 分钟前先写好一句续接标记，方便回来立刻上手。"
+      ]
+    },
+    "ja": {
+      "T": "中程度の認知負荷 — 摩擦を1つ減らせばスムーズに没入できる",
+      "D": "十分な集中余力はありますが、細かな画面切り替えと注意の残留が効率を少し削っています。",
+      "S": "「1ウィンドウ・15分ブロック・マルチタスクなし。終わったら3分すっきり休む。」",
+      "L": [
+        "次の15分間は作業用ウィンドウ1つだけを全画面表示にする。",
+        "メッセージ返信はタイマー終了後にまとめて確認する。",
+        "3分休憩に入る前に再開ポイントを1行メモしておく。"
+      ]
+    },
+    "de": {
+      "T": "Mittlere kognitive Last — Eine Reibungsquelle entfernen für glatten Flow",
+      "D": "Solide Kapazität ist vorhanden, aber kleine Hintergrundwechsel erzeugen unnötigen Aufmerksamkeitsrückstand.",
+      "S": "„Ein Fenster, ein sauberer 15-Minuten-Block, null Multitasking – danach 3 Minuten echte Pause.“",
+      "L": [
+        "Nutze in den nächsten 15 Minuten ein einziges Arbeitsfenster im Vollbild.",
+        "Sammle kurze Antworten in einem einzigen Check nach Ablauf des Timers.",
+        "Notiere kurz deinen Stopp-Punkt vor einer 3-minütigen Dehnpause."
+      ]
+    },
+    "fr": {
+      "T": "Charge cognitive modérée — Coupez une friction pour retrouver la fluidité",
+      "D": "Vous avez de bonnes réserves, mais les micro-changements d’écran laissent un résidu d’attention évitable.",
+      "S": "« Une fenêtre, un bloc net de 15 minutes, zéro multitâche — puis une vraie pause de 3 minutes. »",
+      "L": [
+        "Passez votre fenêtre de travail principale en plein écran pour 15 minutes.",
+        "Groupez vos réponses aux messages en une seule vérification après le minuteur.",
+        "Notez votre point exact de reprise avant de vous étirer 3 minutes."
+      ]
+    }
   },
   "high": {
-    "enT": "High Working-Memory Clarity — Prime Window for Deep Work",
-    "koT": "작업 기억 최상 컨디션 — 고난도 몰입 작업에 최적의 시간입니다",
-    "enD": "Your cognitive headroom is clear and steady. Use this low-friction window for your most creative or analytical work before reactive inbox tasks.",
-    "koD": "인지 여유 공간이 매우 쾌적합니다. 단순 응답 업무 전에 가장 창의적이거나 분석적인 핵심 과제를 배치하세요.",
-    "enS": "\"My mind is clear right now—I will invest this peak focus window into what matters most.\"",
-    "koS": "\"지금 머리가 가장 맑은 시간이니 단순 업무 대신 가장 중요한 핵심 과제에 먼저 투자할게.\"",
-    "enL": [
-      "Start directly with your highest-leverage analytical or creative task for 25–45 minutes.",
-      "Keep notifications paused until the first milestone is drafted.",
-      "Protect this rhythm with a brief 5-minute non-screen recovery pause afterward."
-    ],
-    "koL": [
-      "가장 가치가 높은 분석·창작 과제로 25~45분 바로 몰입하세요.",
-      "첫 마일스톤 초안이 나올 때까지 알림을 꺼 두세요.",
-      "집중 블록 후에는 화면 없는 5분 휴식으로 리듬을 유지하세요."
-    ]
+    "en": {
+      "T": "High Working-Memory Clarity — Prime Window for Deep Work",
+      "D": "Your cognitive headroom is clear and steady. Use this low-friction window for your most creative or analytical work before reactive inbox tasks.",
+      "S": "\"My mind is clear right now—I will invest this peak focus window into what matters most.\"",
+      "L": [
+        "Start directly with your highest-leverage analytical or creative task for 25–45 minutes.",
+        "Keep notifications paused until the first milestone is drafted.",
+        "Protect this rhythm with a brief 5-minute non-screen recovery pause afterward."
+      ]
+    },
+    "ko": {
+      "T": "작업 기억 최상 컨디션 — 고난도 몰입 작업에 최적의 시간입니다",
+      "D": "인지 여유 공간이 매우 쾌적합니다. 단순 응답 업무 전에 가장 창의적이거나 분석적인 핵심 과제를 배치하세요.",
+      "S": "\"지금 머리가 가장 맑은 시간이니 단순 업무 대신 가장 중요한 핵심 과제에 먼저 투자할게.\"",
+      "L": [
+        "가장 가치가 높은 분석·창작 과제로 25~45분 바로 몰입하세요.",
+        "첫 마일스톤 초안이 나올 때까지 알림을 꺼 두세요.",
+        "집중 블록 후에는 화면 없는 5분 휴식으로 리듬을 유지하세요."
+      ]
+    },
+    "zh": {
+      "T": "工作记忆高度清透 — 深度创作的黄金窗口",
+      "D": "你的脑内余量充足而平稳。趁着低摩擦高清醒状态，优先做最需要分析或创造的核心成果，再碰日常消息。",
+      "S": "“此刻大脑状态最清透——我要把这段高光窗口投入到最关键的事上。”",
+      "L": [
+        "直接投入最高价值的分析或创作任务 25～45 分钟。",
+        "在第一个里程碑初稿落地前保持通知静音。",
+        "结束后花 5 分钟离开屏幕做短休息，延长峰值状态。"
+      ]
+    },
+    "ja": {
+      "T": "作業記憶がクリア — ディープワークに最適なゴールデンタイム",
+      "D": "認知の余白が広く安定しています。受信箱対応の前に、最も創造的または分析的な本丸タスクを片付ける好機です。",
+      "S": "「今いちばん頭が澄んでいる。このピーク時間帯を最重要タスクへ投資しよう。」",
+      "L": [
+        "最もレバレッジの高い分析・創作タスクに25〜45分すぐ着手する。",
+        "最初の節目の下書きができるまで通知オフを維持する。",
+        "完了後は画面から離れた5分休憩で良いリズムを保つ。"
+      ]
+    },
+    "de": {
+      "T": "Hohe Gedächtnisklarheit — Optimales Fenster für Deep Work",
+      "D": "Dein kognitiver Spielraum ist frei und ruhig. Nutze diese klare Phase für anspruchsvolle kreative oder analytische Arbeit vor dem Posteingang.",
+      "S": "„Mein Kopf ist jetzt klar – ich investiere dieses Top-Fokusfenster in das Wesentliche.“",
+      "L": [
+        "Starte sofort 25–45 Minuten an deiner wirkungsvollsten Analyse- oder Kreativaufgabe.",
+        "Lasse Benachrichtigungen pausiert, bis der erste Meilenstein steht.",
+        "Sichere den Rhythmus danach mit einer kurzen 5-Min-Bildschirmpause."
+      ]
+    },
+    "fr": {
+      "T": "Grande clarté cognitive — Fenêtre idéale pour le travail profond",
+      "D": "Votre espace mental est dégagé et stable. Profitez de ce créneau sans friction pour votre tâche créative ou analytique la plus importante.",
+      "S": "« Mon esprit est clair maintenant — j’investis ce pic de lucidité dans l’essentiel. »",
+      "L": [
+        "Attaquez tout de suite votre tâche d’analyse ou de création majeure pendant 25–45 min.",
+        "Gardez les notifications en pause jusqu’au premier jet de votre jalon.",
+        "Préservez cet élan avec 5 minutes de vraie pause loin des écrans ensuite."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_memory_span_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "working-memory-span-trainer",
-        filename: 'dopabrain-working-memory-span-trainer-card.png',
-        badge: "COGNITIVE BANDWIDTH • 2-MIN CALIBRATION",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-working-memory-span-trainer-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#06b6d4",
         accent2: "#6366f1"
       });

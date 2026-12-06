@@ -45,7 +45,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "월요병·일요일 저녁 불안 15분 리셋 플래너 | DopaBrain",
@@ -84,19 +86,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "周日焦虑与周一恐惧15分钟重置 | DopaBrain",
-    "heroTitle": "周日焦虑15分钟重置",
-    "ctaBtn": "生成15分钟重置计划",
-    "back": "← Wellness Lab"
+    "title": "周日傍晚焦虑与周一恐惧 15 分钟重置器 | DopaBrain",
+    "heroTitle": "周日焦虑与周一恐惧 15 分钟重置器",
+    "ctaBtn": "生成 15 分钟周日重置方案",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "免费12语言周日焦虑与预期性周一恐惧重置工具。本地排查 5 大周日恐慌触发器，用 15 分钟大脑倾倒拿回安宁夜晚。",
+    "kicker": "夺回周日夜晚 • 15 分钟重置",
+    "heroLead": "一到周日下午四点胃里就沉甸甸地开始发慌？在本地评估 5 大预期焦虑源，用 15 分钟关闭大脑悬念回路，安心享受剩下的周末。",
+    "chip1": "5 大周日触发器",
+    "chip2": "周一首件事计划",
+    "step1Badge": "第 1 步 • 评估周日恐慌信号（1 = 平静，5 = 沉重焦虑）",
+    "step1Title": "此刻究竟是什么在悄悄偷走你周日傍晚的宁静？",
+    "step1Sub": "计划 100% 仅存储在本地浏览器中——绝不外传任何工作细节。",
+    "inputLabel": "选填：周一早上 9 点我唯一先做的 1 件微小首步（100% 本地）：",
+    "resultBadge": "第 2 步 • 你的平静周日晚间协议",
+    "noteTitle": "周一早上 9 点的清晰第一步",
+    "meterLabel": "周日晚间宁静余量",
+    "scriptTitle": "守住周末剩余时光的心态边界宣言",
+    "stepsTitle": "15 分钟关闭焦虑循环的 3 个动作",
+    "stickyTitle": "工作日压力总是在周末持续溢出吗？",
+    "stickySub": "打开职场压力分流与 10 分钟下班收尾计划器",
+    "stickyBtn": "职场分流 →"
   },
   "ja": {
-    "title": "日曜夜・月曜不安15分リセット | DopaBrain",
-    "heroTitle": "日曜夜15分リセット",
-    "ctaBtn": "15分リセットを作成",
-    "back": "← Wellness Lab"
+    "title": "日曜夜の憂鬱（サザエさん症候群）15分リセット | DopaBrain",
+    "heroTitle": "日曜夜・月曜不安 15分リセット設計",
+    "ctaBtn": "15分日曜リセットを作成",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "無料12言語の日曜夜の憂鬱・月曜不安リセットツール。5つの予期不安要因をローカルで整理し、15分の思考書き出しで日曜夜を取り戻します。",
+    "kicker": "日曜夜を取り戻す • 15分リセット",
+    "heroLead": "日曜の夕方4時頃から月曜を思って胸が重くなりますか？5つの予期不安の引き金を15分で紙に追い出し、残りの休日を穏やかに味わいましょう。",
+    "chip1": "5つの不安要因",
+    "chip2": "月曜最初の一手",
+    "step1Badge": "STEP 1 • 日曜の予期不安をチェック（1 = 穏やか、5 = 非常に重い）",
+    "step1Title": "今、日曜のくつろぎを静かに奪っている正体は何ですか？",
+    "step1Sub": "入力内容はブラウザ内のみに保存され、仕事の詳細は外部に一切送信されません。",
+    "inputLabel": "任意：月曜朝9時に「これだけ」やる最小の第一歩 1つ（100% ローカル）：",
+    "resultBadge": "STEP 2 • 日曜夜を守る静かなプロトコル",
+    "noteTitle": "月曜朝9時の明確な第一歩",
+    "meterLabel": "日曜夜の穏やか余白",
+    "scriptTitle": "残りの週末を仕事思考から守る一言",
+    "stepsTitle": "15分で月曜不安のループを閉じる 3 ステップ",
+    "stickyTitle": "平日の業務負荷が週末まで漏れ出してしまいますか？",
+    "stickySub": "職場ストレストリアージ＆10分終業シャットダウンへ",
+    "stickyBtn": "職場トリアージ →"
   },
   "es": {
     "title": "Reinicio de Ansiedad del Domingo (15m) | DopaBrain",
@@ -111,16 +185,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "Sonntags-Blues & Montag-Reset (15m) | DopaBrain",
-    "heroTitle": "Sonntags-Reset (15m)",
-    "ctaBtn": "15-Min-Reset erstellen",
-    "back": "← Wellness Lab"
+    "title": "Sunday Scaries & Montag-Angst: 15-Min-Reset | DopaBrain",
+    "heroTitle": "Sonntags-Blues & Montag-Angst 15-Min-Reset",
+    "ctaBtn": "15-Min-Sonntagsreset erstellen",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Kostenloser 12-Sprachen-Planer gegen den Sonntags-Blues. Prüfe 5 Auslöser lokal und befreie deinen Abend mit einem 15-Minuten-Brain-Dump plus Montag-Startpunkt.",
+    "kicker": "SONNTAGABEND RETTEN • 15-MIN-RESET",
+    "heroLead": "Ab Sonntag 16 Uhr zieht sich der Magen wegen Montag zusammen? Bewerte 5 Erwartungsstress-Auslöser lokal, schließe offene Schleifen in 15 Minuten und genieße den Abend.",
+    "chip1": "5 Sonntags-Trigger",
+    "chip2": "Montag-Fokus #1",
+    "step1Badge": "SCHRITT 1 • SONNTAGS-ANGST SIGNALE PRÜFEN (1 = RUHIG, 5 = STARK)",
+    "step1Title": "Was raubt dir gerade still die Sonntagsruhe?",
+    "step1Sub": "Dein Plan bleibt zu 100 % lokal im Browser – es werden keinerlei Arbeitsdetails gesendet.",
+    "inputLabel": "Optional: Der EINE winzige erste Schritt für Montag um 9 Uhr (100 % lokal):",
+    "resultBadge": "SCHRITT 2 • DEIN RUHIGES SONNTAGABEND-PROTOKOLL",
+    "noteTitle": "Mein klarer erster Schritt am Montag um 9 Uhr",
+    "meterLabel": "Sonntagabend-Ruhepolster",
+    "scriptTitle": "Gedankliche Grenze für das restliche Wochenende",
+    "stepsTitle": "3 Schritte, um die Grübelschleife in 15 Minuten zu schließen",
+    "stickyTitle": "Schwappt der Arbeitsstress der Woche ins Wochenende über?",
+    "stickySub": "Starte die Job-Stress-Triage & das 10-Min-Feierabend-Ritual",
+    "stickyBtn": "Job-Triage →"
   },
   "fr": {
-    "title": "Reset Sunday Scaries & Lundi (15m) | DopaBrain",
-    "heroTitle": "Reset Dimanche Soir",
-    "ctaBtn": "Créer mon reset 15 min",
-    "back": "← Wellness Lab"
+    "title": "Reset Sunday Scaries & Anxiété du Lundi (15 min) | DopaBrain",
+    "heroTitle": "Reset Sunday Scaries & Anxiété du Lundi (15 min)",
+    "ctaBtn": "Créer mon reset dimanche 15 min",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Planificateur gratuit en 12 langues contre le blues du dimanche soir. Identifiez 5 déclencheurs en local et libérez votre soirée en 15 minutes.",
+    "kicker": "SAUVER VOTRE DIMANCHE • RESET 15 MIN",
+    "heroLead": "Une boule au ventre chaque dimanche dès 16h à l’approche du lundi ? Évaluez 5 sources d’appréhension en local, videz votre esprit en 15 min et profitez enfin de la soirée.",
+    "chip1": "5 déclencheurs",
+    "chip2": "Cap Lundi 9h #1",
+    "step1Badge": "ÉTAPE 1 • ÉVALUER LE BLUES DU DIMANCHE (1 = SEREIN, 5 = OPPRESSANT)",
+    "step1Title": "Qu’est-ce qui vole discrètement votre calme de dimanche soir ?",
+    "step1Sub": "Votre plan reste 100 % local dans votre navigateur — aucune info professionnelle envoyée.",
+    "inputLabel": "Optionnel : L’UNIQUE tout petit premier pas lundi à 9h00 (100 % local) :",
+    "resultBadge": "ÉTAPE 2 • VOTRE PROTOCOLE CALME DU DIMANCHE SOIR",
+    "noteTitle": "Mon premier pas clair lundi à 9h00",
+    "meterLabel": "Marge de sérénité dominicale",
+    "scriptTitle": "Limite mentale pour protéger la fin de votre week-end",
+    "stepsTitle": "3 gestes pour fermer la boucle d’anxiété en 15 minutes",
+    "stickyTitle": "La charge de la semaine déborde-t-elle sur vos week-ends ?",
+    "stickySub": "Ouvrir le triage stress pro & plan de coupure en 10 min",
+    "stickyBtn": "Triage Pro →"
   },
   "ru": {
     "title": "Сброс воскресной тревоги (15 мин) | DopaBrain",
@@ -147,89 +291,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "open_loops",
     "en": "Vague Monday Fog — Worrying about a blurry pile of tasks instead of 1 clear first step",
-    "ko": "모호한 월요일 안개 — 구체적 첫 행동 없이 막연한 업무 더미가 머릿속을 맴돔"
+    "ko": "모호한 월요일 안개 — 구체적 첫 행동 없이 막연한 업무 더미가 머릿속을 맴돔",
+    "zh": "模糊的周一迷雾 — 脑子里一团乱麻，却没有明确的第一步动作",
+    "ja": "ぼんやりした月曜の霧 — 明確な第一歩がなく曖昧なタスクの山だけ浮かぶ",
+    "de": "Vager Montagsnebel — Grübeln über einen unscharfen Aufgabenberg ohne ersten Schritt",
+    "fr": "Brouillard du lundi — Ruminer une pile floue de tâches sans premier pas concret"
   },
   {
     "id": "rest_deficit",
     "en": "Unrestored Weekend — Spending Saturday/Sunday on errands or scrolling without real rest",
-    "ko": "충전 실패 주말 — 밀린 집안일과 스크롤로 쉬었다는 느낌이 전혀 없음"
+    "ko": "충전 실패 주말 — 밀린 집안일과 스크롤로 쉬었다는 느낌이 전혀 없음",
+    "zh": "周末未真正休息 — 周六日忙于琐事或刷手机，根本没充到电",
+    "ja": "回復できていない休日 — 用事やスマホ閲覧で終わり休んだ実感がない",
+    "de": "Unerholtes Wochenende — Erledigungen und Scrollen statt echter Erholung",
+    "fr": "Week-end non réparateur — Courses et écrans sans véritable pause mentale"
   },
   {
     "id": "dread_event",
     "en": "One Dreaded Meeting or Deadline — A single tense item coloring the whole evening",
-    "ko": "부담스런 일정 1개 — 월요일 회의나 마감 하나가 저녁 전체를 덮어버림"
+    "ko": "부담스런 일정 1개 — 월요일 회의나 마감 하나가 저녁 전체를 덮어버림",
+    "zh": "畏惧的单一日程 — 某一个周一会议或截止日期染黑了整个傍晚",
+    "ja": "重い予定が1つ — 月曜の苦手な会議や締切1件が夕方全体を覆う",
+    "de": "Ein gefürchteter Termin — Ein einzelnes Meeting oder eine Frist verdirbt den Abend",
+    "fr": "Un rendez-vous redouté — Une seule réunion ou échéance assombrit toute la soirée"
   },
   {
     "id": "inbox_peek",
     "en": "Compulsive Work-Email Peeking — Checking messages \"just to see\" and spiking cortisol",
-    "ko": "업무 메신저 훔쳐보기 — \"혹시나\" 하고 열었다가 긴장만 치솟음"
+    "ko": "업무 메신저 훔쳐보기 — \"혹시나\" 하고 열었다가 긴장만 치솟음",
+    "zh": "强迫性偷看工作消息 — “随便看一眼”邮件/群聊结果瞬间心率升高",
+    "ja": "仕事メールの覗き見 — 「念のため」と開いてしまいコルチゾールが急上昇",
+    "de": "Zwanghafter Arbeits-Mail-Check — „Nur kurz schauen“ treibt den Stress hoch",
+    "fr": "Coup d’œil aux messages pro — Ouvrir « juste pour voir » et faire grimper le cortisol"
   },
   {
     "id": "social_jetlag",
     "en": "Weekend Sleep Shift — Staying up late and dreading the early Monday alarm",
-    "ko": "주말 수면 시차 — 늦잠·늦은 취침으로 월요일 기상 알람이 공포로 다가옴"
+    "ko": "주말 수면 시차 — 늦잠·늦은 취침으로 월요일 기상 알람이 공포로 다가옴",
+    "zh": "周末作息时差 — 熬夜晚睡又晚起，一想到周一早起闹钟就发怵",
+    "ja": "休日の睡眠時差 — 夜更かし・朝寝坊で月曜朝の目覚まし時計が怖い",
+    "de": "Wochenend-Schlafjetlag — Spät wach bleiben und vor dem frühen Montagswecker grauen",
+    "fr": "Décalage horaire social — Veiller tard et redouter le réveil précoce du lundi"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "High Sunday Dread — Run a 10-Min External Brain Dump, Then Hard-Stop",
-    "koT": "강한 월요병 예기불안 — 10분 외부 브레인덤프 후 완전히 닫으세요",
-    "enD": "Anticipatory anxiety thrives on vague, unscheduled loops spinning inside working memory. Spending exactly 10 minutes writing Monday’s first step on paper lets your brain stop rehearsing it all night.",
-    "koD": "예기불안은 머릿속에서 정리되지 않은 막연한 걱정을 먹고 자랍니다. 딱 10분만 종이에 월요일 첫 단계를 꺼내 적고 덮으면 뇌가 밤새 리허설을 멈춥니다.",
-    "enS": "\"Worrying on Sunday evening does not solve Monday—it only charges me twice. I wrote down my first 9 AM step, and the rest of tonight belongs to me.\"",
-    "koS": "\"일요일 밤에 미리 걱정한다고 월요일이 해결되지 않아—같은 피로를 두 번 치를 뿐이야. 내일 9시 첫 단계를 적어뒀으니 오늘 남은 밤은 온전히 내 시간이야.\"",
-    "enL": [
-      "Set a 10-minute timer: dump every Monday worry onto paper, circle ONLY 1 first step, then put the paper out of sight.",
-      "Close work email/Slack completely until Monday start time—no \"quick peeks.\"",
-      "Anchor Sunday night with 1 genuinely pleasurable non-work ritual (warm shower, favorite meal, cozy show, or early sleep)."
-    ],
-    "koL": [
-      "10분 타이머를 켜고 월요일 걱정을 종이에 다 적은 뒤 첫 행동 1개만 동그라미 치고 서랍에 넣으세요.",
-      "월요일 출근 시각까지 업무 메일과 메신저 확인을 완전히 차단하세요.",
-      "따뜻한 샤워·좋아하는 저녁·포근한 휴식처럼 일요일 밤만의 기분 좋은 의식 1개를 즐기세요."
-    ]
+    "en": {
+      "T": "High Sunday Dread — Run a 10-Min External Brain Dump, Then Hard-Stop",
+      "D": "Anticipatory anxiety thrives on vague, unscheduled loops spinning inside working memory. Spending exactly 10 minutes writing Monday’s first step on paper lets your brain stop rehearsing it all night.",
+      "S": "\"Worrying on Sunday evening does not solve Monday—it only charges me twice. I wrote down my first 9 AM step, and the rest of tonight belongs to me.\"",
+      "L": [
+        "Set a 10-minute timer: dump every Monday worry onto paper, circle ONLY 1 first step, then put the paper out of sight.",
+        "Close work email/Slack completely until Monday start time—no \"quick peeks.\"",
+        "Anchor Sunday night with 1 genuinely pleasurable non-work ritual (warm shower, favorite meal, cozy show, or early sleep)."
+      ]
+    },
+    "ko": {
+      "T": "강한 월요병 예기불안 — 10분 외부 브레인덤프 후 완전히 닫으세요",
+      "D": "예기불안은 머릿속에서 정리되지 않은 막연한 걱정을 먹고 자랍니다. 딱 10분만 종이에 월요일 첫 단계를 꺼내 적고 덮으면 뇌가 밤새 리허설을 멈춥니다.",
+      "S": "\"일요일 밤에 미리 걱정한다고 월요일이 해결되지 않아—같은 피로를 두 번 치를 뿐이야. 내일 9시 첫 단계를 적어뒀으니 오늘 남은 밤은 온전히 내 시간이야.\"",
+      "L": [
+        "10분 타이머를 켜고 월요일 걱정을 종이에 다 적은 뒤 첫 행동 1개만 동그라미 치고 서랍에 넣으세요.",
+        "월요일 출근 시각까지 업무 메일과 메신저 확인을 완전히 차단하세요.",
+        "따뜻한 샤워·좋아하는 저녁·포근한 휴식처럼 일요일 밤만의 기분 좋은 의식 1개를 즐기세요."
+      ]
+    },
+    "zh": {
+      "T": "强烈周日恐慌 — 做一次 10 分钟纸上脑图倾倒，然后硬性封存",
+      "D": "预期性焦虑专靠脑内未安排的模糊循环滋长。只花 10 分钟在纸上写下周一 9 点的第一步并收起来，大脑就能停止整夜反复预演。",
+      "S": "“周日晚上反复担心解决不了周一的问题——只会让我付出双倍疲惫。我已经写下了明天 9 点的第一步，今晚剩下的时间只属于我自己。”",
+      "L": [
+        "定好 10 分钟计时器：把周一所有杂念写到纸上，只圈出 1 个第一步，然后把纸放进抽屉。",
+        "直到周一上班前彻底关闭工作邮箱与聊天软件——绝不“再看一眼”。",
+        "用 1 个真正享受的非工作仪式锚定周日夜晚（热水澡、喜欢的晚餐、早睡）。"
+      ]
+    },
+    "ja": {
+      "T": "強い月曜予期不安 — 10分の紙書き出しをして完全に閉じよう",
+      "D": "予期不安は頭の中で整理されていない曖昧な未完了ループを餌に膨らみます。きっかり10分だけ紙に月曜朝9時の第一歩を書いて閉じれば、脳は夜中のリハーサルを止められます。",
+      "S": "「日曜の夜に悩んでも月曜は片付かない—同じ疲れを二度払うだけ。9時の最初の一歩はメモしたから、残りの今夜は自分の時間にする。」",
+      "L": [
+        "10分タイマーをセットし月曜の気がかりを全部書き出し、第一歩1つに丸をつけて引き出しにしまう。",
+        "月曜の始業時刻まで仕事メール・チャットを完全に閉じ「ちょっと確認」を禁止する。",
+        "温かいシャワー・好きな食事・早い就寝など仕事抜きの心地よい夜習慣を1つ味わう。"
+      ]
+    },
+    "de": {
+      "T": "Starker Sonntags-Stress — 10-Min-Brain-Dump auf Papier, dann konsequent schließen",
+      "D": "Erwartungsangst nährt sich von vagen offenen Schleifen im Arbeitsgedächtnis. Wenn du 10 Minuten lang deinen allerersten Montagsschritt notierst und das Blatt weglegst, hört dein Gehirn auf zu proben.",
+      "S": "„Sonntagabend zu grübeln löst den Montag nicht – ich zahle nur doppelt Energie. Mein erster 9-Uhr-Schritt steht fest, der Rest des Abends gehört mir.“",
+      "L": [
+        "Stelle einen 10-Min-Timer: Alles für Montag auf Papier schreiben, NUR 1 ersten Schritt einkreisen, Blatt weglegen.",
+        "Arbeits-Mails und Chats bis Montagmorgen komplett schließen – kein „kurzes Reinschauen“.",
+        "Verankere den Abend mit 1 schönen arbeitsfreien Ritual (warmes Bad, gutes Essen, früher Schlaf)."
+      ]
+    },
+    "fr": {
+      "T": "Forte appréhension du dimanche — Videz 10 min sur papier puis coupez net",
+      "D": "L’anxiété d’anticipation se nourrit de boucles floues en mémoire de travail. Écrire pendant 10 minutes votre premier geste du lundi matin suffit pour stopper les répétitions nocturnes.",
+      "S": "« M’inquiéter ce soir ne règle pas lundi — ça me fatigue juste deux fois. Mon premier pas à 9h est noté, le reste de ma soirée m’appartient. »",
+      "L": [
+        "Lancez un minuteur de 10 min : notez tout ce qui pèse, entourez SEULEMENT le 1er geste, puis rangez la feuille.",
+        "Fermez totalement e-mails et messagerie pro jusqu’à lundi — zéro « petit coup d’œil ».",
+        "Ancrez votre soirée avec 1 vrai plaisir sans écran ni travail (douche chaude, bon repas, coucher tôt)."
+      ]
+    }
   },
   "mid": {
-    "enT": "Mild Sunday Restlessness — Prep One Friction-Free Morning Anchor",
-    "koT": "은은한 일요일 초조감 — 월요일 아침 마찰 1개만 미리 줄여두세요",
-    "enD": "Removing just two tiny Monday-morning decisions (outfit, bag, first task) turns Sunday restlessness into calm readiness.",
-    "koD": "월요일 아침의 자잘한 결정 2개(옷·가방·첫 업무)만 미리 정해두면 일요일 저녁의 묘한 초조감이 차분한 준비감으로 바뀝니다.",
-    "enS": "\"Monday is already set up simply—I can relax fully into the rest of my Sunday evening.\"",
-    "koS": "\"월요일 시작 준비는 이미 깔끔하게 끝냈어—이제 남은 일요일 저녁을 마음껏 누려도 돼.\"",
-    "enL": [
-      "Lay out Monday’s clothes/bag and pick your Top-1 morning priority in 5 minutes.",
-      "Start dimming screens 45 minutes earlier tonight to soften Monday’s alarm.",
-      "Plan one small pleasant thing for Monday lunch or afternoon so Monday isn’t all grind."
-    ],
-    "koL": [
-      "5분만 투자해 월요일 옷·가방과 오전 최우선 1가지를 미리 정해두세요.",
-      "월요일 기상이 덜 힘들도록 오늘 밤은 평소보다 45분 일찍 화면 조명을 낮추세요.",
-      "월요일 점심이나 오후에 즐길 소소한 즐거움 1가지를 미리 예약해 두세요."
-    ]
+    "en": {
+      "T": "Mild Sunday Restlessness — Prep One Friction-Free Morning Anchor",
+      "D": "Removing just two tiny Monday-morning decisions (outfit, bag, first task) turns Sunday restlessness into calm readiness.",
+      "S": "\"Monday is already set up simply—I can relax fully into the rest of my Sunday evening.\"",
+      "L": [
+        "Lay out Monday’s clothes/bag and pick your Top-1 morning priority in 5 minutes.",
+        "Start dimming screens 45 minutes earlier tonight to soften Monday’s alarm.",
+        "Plan one small pleasant thing for Monday lunch or afternoon so Monday isn’t all grind."
+      ]
+    },
+    "ko": {
+      "T": "은은한 일요일 초조감 — 월요일 아침 마찰 1개만 미리 줄여두세요",
+      "D": "월요일 아침의 자잘한 결정 2개(옷·가방·첫 업무)만 미리 정해두면 일요일 저녁의 묘한 초조감이 차분한 준비감으로 바뀝니다.",
+      "S": "\"월요일 시작 준비는 이미 깔끔하게 끝냈어—이제 남은 일요일 저녁을 마음껏 누려도 돼.\"",
+      "L": [
+        "5분만 투자해 월요일 옷·가방과 오전 최우선 1가지를 미리 정해두세요.",
+        "월요일 기상이 덜 힘들도록 오늘 밤은 평소보다 45분 일찍 화면 조명을 낮추세요.",
+        "월요일 점심이나 오후에 즐길 소소한 즐거움 1가지를 미리 예약해 두세요."
+      ]
+    },
+    "zh": {
+      "T": "轻度周日烦躁 — 提前备好 1 个零摩擦早晨锚点",
+      "D": "只要提前去掉周一早上的两件琐碎决策（衣服、包、首件事），周日晚上的莫名焦躁就会转化为从容准备感。",
+      "S": "“周一开局已经轻松安排妥当，我现在可以安心享受周日剩下的时光。”",
+      "L": [
+        "花 5 分钟把明天的衣物背包和上午最优先 1 件事提前定好。",
+        "今晚提前 45 分钟调暗屏幕亮度，让明早闹钟没那么痛苦。",
+        "给周一中午或下午安排一件小确幸，让周一不全是枯燥任务。"
+      ]
+    },
+    "ja": {
+      "T": "軽度の日曜そわそわ感 — 月曜朝の摩擦を1つだけ先に減らそう",
+      "D": "月曜朝の小さな迷い2つ（服・カバン・最初の仕事）を先に決めておけば、日曜夕方の落ち着かなさは穏やかな準備感へ変わります。",
+      "S": "「月曜の立ち上がりはシンプルに準備できた。残りの日曜夜は安心してくつろいでいい。」",
+      "L": [
+        "5分だけ使って明日の服・持ち物と午前中の最優先1件を決めておく。",
+        "月曜の目覚めを楽にするため今夜は45分早く画面の明るさを落とす。",
+        "月曜の昼休みや午後に小さな楽しみを1つ予定に入れておく。"
+      ]
+    },
+    "de": {
+      "T": "Leichte Sonntagsunruhe — Bereite einen reibungsfreien Morgenanker vor",
+      "D": "Schon zwei abgenommene Mikro-Entscheidungen für Montagmorgen (Kleidung, Tasche, erste Aufgabe) verwandeln Unruhe in gelassene Klarheit.",
+      "S": "„Der Start in den Montag ist einfach vorbereitet – ich kann den restlichen Sonntagabend voll genießen.“",
+      "L": [
+        "Lege Kleidung/Tasche bereit und bestimme in 5 Minuten deine Top-1-Aufgabe.",
+        "Dimme Bildschirme heute Abend 45 Minuten früher für einen leichteren Start.",
+        "Plane eine kleine angenehme Sache für Montagmittag oder Nachmittag ein."
+      ]
+    },
+    "fr": {
+      "T": "Légère agitation du soir — Préparez une ancre simple pour demain matin",
+      "D": "Supprimer deux petites décisions du lundi matin (tenue, sac, première tâche) transforme l’agitation du dimanche en sérénité prête à agir.",
+      "S": "« Lundi est déjà organisé simplement — je peux savourer pleinement le reste de mon dimanche soir. »",
+      "L": [
+        "Préparez tenue/sac et notez votre priorité #1 du matin en 5 minutes.",
+        "Tamisez les écrans 45 minutes plus tôt ce soir pour adoucir le réveil.",
+        "Prévoyez un petit moment agréable pour lundi midi afin d’alléger la journée."
+      ]
+    }
   },
   "high": {
-    "enT": "Peaceful Sunday Baseline — Protect Your Weekend Boundary",
-    "koT": "평온한 일요일 저녁 — 지금의 건강한 주말 경계를 지켜주세요",
-    "enD": "Your weekend recovery and Monday clarity are in healthy balance. Keep protecting a calm Sunday transition so weeks start steady instead of frantic.",
-    "koD": "주말 회복과 월요일 준비가 균형 있게 유지되고 있습니다. 매주 시작이 흔들리지 않도록 지금의 편안한 일요일 전환 루틴을 이어가세요.",
-    "enS": "\"I am entering the new week rested, clear on my first step, and grounded in my pace.\"",
-    "koS": "\"충분히 쉬고 첫걸음이 명확한 상태로 이번 주도 내 페이스로 차분하게 시작할 수 있어.\"",
-    "enL": [
-      "Keep Monday’s first 30 minutes free of reactive inbox chaos whenever possible.",
-      "Protect Sunday evenings as a consistent low-pressure recharge zone.",
-      "Carry your calm morning launch routine into Monday."
-    ],
-    "koL": [
-      "월요일 첫 30분은 가급적 알림 대응 대신 내 핵심 우선순위로 시작하세요.",
-      "일요일 저녁을 꾸준히 저자극 회복 시간으로 지켜주세요.",
-      "편안한 아침 기상 루틴을 월요일에도 그대로 이어가세요."
-    ]
+    "en": {
+      "T": "Peaceful Sunday Baseline — Protect Your Weekend Boundary",
+      "D": "Your weekend recovery and Monday clarity are in healthy balance. Keep protecting a calm Sunday transition so weeks start steady instead of frantic.",
+      "S": "\"I am entering the new week rested, clear on my first step, and grounded in my pace.\"",
+      "L": [
+        "Keep Monday’s first 30 minutes free of reactive inbox chaos whenever possible.",
+        "Protect Sunday evenings as a consistent low-pressure recharge zone.",
+        "Carry your calm morning launch routine into Monday."
+      ]
+    },
+    "ko": {
+      "T": "평온한 일요일 저녁 — 지금의 건강한 주말 경계를 지켜주세요",
+      "D": "주말 회복과 월요일 준비가 균형 있게 유지되고 있습니다. 매주 시작이 흔들리지 않도록 지금의 편안한 일요일 전환 루틴을 이어가세요.",
+      "S": "\"충분히 쉬고 첫걸음이 명확한 상태로 이번 주도 내 페이스로 차분하게 시작할 수 있어.\"",
+      "L": [
+        "월요일 첫 30분은 가급적 알림 대응 대신 내 핵심 우선순위로 시작하세요.",
+        "일요일 저녁을 꾸준히 저자극 회복 시간으로 지켜주세요.",
+        "편안한 아침 기상 루틴을 월요일에도 그대로 이어가세요."
+      ]
+    },
+    "zh": {
+      "T": "平和的周日基线 — 继续守住周末心理边界",
+      "D": "你的周末恢复度与周一清晰度处于健康平衡。继续呵护安宁的周日过渡仪式，让新的一周稳步而不是仓促开始。",
+      "S": "“我休息充足、第一步清晰，可以按自己的节奏沉稳开启新的一周。”",
+      "L": [
+        "尽可能保留周一前 30 分钟不被收件箱杂讯打乱。",
+        "坚持把周日傍晚守护为低刺激的固定恢复时段。",
+        "把从容的晨间启动习惯延续到周一早上。"
+      ]
+    },
+    "ja": {
+      "T": "穏やかな日曜ベースライン — 週末の境界線を守り続けよう",
+      "D": "休日の回復と月曜の見通しが心地よく調和しています。週の始まりが慌ただしくならないよう、今の穏やかな切り替え習慣を保ちましょう。",
+      "S": "「しっかり休み、最初の行動も明確。今週も自分のペースで落ち着いて始められる。」",
+      "L": [
+        "月曜の最初の30分は可能な限り受信箱対応より自分の優先事項に充てる。",
+        "日曜夕方を低刺激なリカバリー時間として守り続ける。",
+        "穏やかな朝の立ち上げルーティンをそのまま月曜へつなげる。"
+      ]
+    },
+    "de": {
+      "T": "Ruhige Sonntags-Basis — Schütze deine Wochenendgrenze weiter",
+      "D": "Deine Erholung und dein Blick auf den Montag sind in gesunder Balance. Bewahre diesen ruhigen Übergang, damit Wochen stabil statt hektisch starten.",
+      "S": "„Ich starte ausgeruht, mit klarem ersten Schritt und in meinem eigenen Tempo in die Woche.“",
+      "L": [
+        "Halte die ersten 30 Minuten am Montag möglichst frei von reaktivem Posteingangschaos.",
+        "Schütze Sonntagabende dauerhaft als ruhige Erholungszone.",
+        "Nimm deine ruhige Morgenroutine direkt mit in den Montag."
+      ]
+    },
+    "fr": {
+      "T": "Base dominicale sereine — Préservez cette belle limite du week-end",
+      "D": "Votre récupération et votre clarté pour lundi sont bien équilibrées. Gardez cette transition douce pour démarrer la semaine avec calme plutôt que dans l’urgence.",
+      "S": "« J’entre dans la semaine reposé(e), au clair sur mon premier pas et fidèle à mon rythme. »",
+      "L": [
+        "Gardez les 30 premières minutes du lundi à l’abri de la boîte de réception.",
+        "Protégez vos dimanches soirs comme sas régulier de récupération calme.",
+        "Prolongez simplement votre routine matinale apaisée dès lundi matin."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_sunday_reset_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -243,6 +542,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -266,7 +574,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -303,13 +611,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -323,7 +631,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -410,18 +718,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "sunday-scaries-week-reset",
-        filename: 'dopabrain-sunday-scaries-week-reset-card.png',
-        badge: "RECLAIM SUNDAY EVENING • 15-MIN RESET",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-sunday-scaries-week-reset-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#f97316",
         accent2: "#6366f1"
       });

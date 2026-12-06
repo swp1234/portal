@@ -43,7 +43,9 @@
     "terms": "Terms",
     "copied": "Plan script copied!",
     "shared": "Tool link copied!",
-    "savedCard": "1080×1920 PNG Summary Card saved!"
+    "savedCard": "1080×1920 PNG Summary Card saved!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Mode"
   },
   "ko": {
     "title": "새벽 3시 깨어남·잡념 주차 및 재입면 프로토콜 | DopaBrain",
@@ -82,19 +84,91 @@
     "terms": "이용약관",
     "copied": "맞춤 문장을 복사했습니다!",
     "shared": "도구 링크를 복사했습니다!",
-    "savedCard": "1080×1920 요약 카드를 저장했습니다!"
+    "savedCard": "1080×1920 요약 카드를 저장했습니다!",
+    "cardIdxLabel": "지수",
+    "cardModeLabel": "단계"
   },
   "zh": {
-    "title": "凌晨3点惊醒与思绪暂存站 | DopaBrain",
-    "heroTitle": "凌晨3点惊醒与思绪暂存站",
-    "heroLead": "本地暂存深夜停不下来的念头，按CBT-I温和步骤重新放松入睡。",
-    "back": "← Wellness Lab"
+    "title": "凌晨 3 点惊醒与思绪暂存回睡指南 | DopaBrain",
+    "heroTitle": "凌晨 3 点惊醒与思绪暂存站",
+    "heroLead": "凌晨三点半忽然睁眼盯着钟表，越想睡着反而越清醒、越替明天发愁？把脑中绕圈的念头安全暂存在本地，配合 CBT-I 步骤轻松卸力回睡。",
+    "back": "← 心理健康实验室",
+    "chip3": "100% 本地隐私",
+    "skip": "跳至工具正文",
+    "langLabel": "语言：",
+    "resetBtn": "重置",
+    "storyBtn": "保存 1080×1920 总结卡片 (PNG)",
+    "copyBtn": "复制脚本",
+    "shareBtn": "分享工具",
+    "faqTitle": "常见问题解答",
+    "refTitle": "心理学框架与参考文献",
+    "discTitle": "编辑与自我反思声明：",
+    "discText": "本交互工作区为教育性自我反思工具，不构成临床诊断或医疗治疗。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "copied": "已复制定制方案脚本！",
+    "shared": "已复制工具链接！",
+    "savedCard": "已保存 1080×1920 PNG 卡片！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "模式",
+    "metaDesc": "半夜三点骤醒盯着时钟，明天的问题在黑暗里无限放大？本地暂存飞转念头，并用温柔的 CBT-I 失眠认知原则重新稳稳入睡。",
+    "kicker": "半夜骤醒安抚 • CBT-I 温柔回睡",
+    "chip1": "5 大半夜清醒诱因",
+    "chip2": "CBT-I 回睡方案",
+    "step1Badge": "第 1 步 • 看看此刻是什么让你保持清醒（1 = 平稳，5 = 思绪狂奔）",
+    "step1Title": "半夜醒来那一瞬间，紧接着发生了什么把睡意赶走了？",
+    "step1Sub": "所有输入 100% 仅存储在你的浏览器本地——没有任何内容外传。",
+    "inputLabel": "把反复缠绕你的那 1 个念头停放在这儿，好让大脑放心等天亮（100% 本地）：",
+    "ctaBtn": "停放杂念并启动平静回睡",
+    "resultBadge": "第 2 步 • 你的凌晨 3 点温柔回睡方案",
+    "noteTitle": "已安稳停放至明天早晨",
+    "meterLabel": "重新入睡平静度",
+    "scriptTitle": "放弃逼迫自己入睡的自我宽慰句",
+    "stepsTitle": "半夜醒来重归安眠的 3 个 CBT-I 核心动作",
+    "stickyTitle": "需要柔和棕色白噪音或雨声覆盖凌晨 3 点的杂念吗？",
+    "stickySub": "打开免费白噪音自然音效器（带定时关闭）",
+    "stickyBtn": "助眠白噪音 →"
   },
   "ja": {
-    "title": "午前3時の中途覚醒＆思考パーキング | DopaBrain",
+    "title": "午前3時の中途覚醒・思考パーキング＆再入眠 | DopaBrain",
     "heroTitle": "午前3時の中途覚醒＆思考パーキング",
-    "heroLead": "深夜のグルグル思考をローカルに預け、CBT-Iベースの穏やかな再入眠へ導きます。",
-    "back": "← Wellness Lab"
+    "heroLead": "深夜3時に目が冴えてしまい時計と明日の不安ばかり浮かびますか？脳内を回る思考をローカルに預け、CBT-Iの優しい手順で無理なく眠りへ戻りましょう。",
+    "back": "← メンタルウェルネス・ラボ",
+    "chip3": "100% ローカル非公開",
+    "skip": "ツール本文へ",
+    "langLabel": "言語:",
+    "resetBtn": "リセット",
+    "storyBtn": "1080×1920 要約カード保存 (PNG)",
+    "copyBtn": "文面をコピー",
+    "shareBtn": "ツールを共有",
+    "faqTitle": "よくある質問",
+    "refTitle": "心理学フレームワーク・参考文献",
+    "discTitle": "編集および自己省察に関する注記:",
+    "discText": "本ツールは教育目的の自己省察ワークスペースであり、臨床診断や医療行為ではありません。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copied": "カスタム文面をコピーしました！",
+    "shared": "ツールリンクをコピーしました！",
+    "savedCard": "1080×1920 PNG カードを保存しました！",
+    "cardIdxLabel": "指数",
+    "cardModeLabel": "モード",
+    "metaDesc": "夜中の3時に目が覚めて時計ばかり見ながら明日の不安が膨らみますか？浮かぶ思考をローカルに預け、CBT-Iベースの穏やかな再入眠へ戻ります。",
+    "kicker": "深夜の途中覚醒ケア • CBT-I 安眠サポート",
+    "chip1": "5つの覚醒要因",
+    "chip2": "CBT-I 再入眠手順",
+    "step1Badge": "STEP 1 • 今、目を冴えさせている要因をチェック（1 = 穏やか、5 = 過回転）",
+    "step1Title": "夜中に目が覚めた直後、どんな反応が眠りを遠ざけていますか？",
+    "step1Sub": "回答とメモはブラウザ内のみに保存され、外部には一切送信されません。",
+    "inputLabel": "朝まで脳が握りしめなくて済むよう、一番浮かぶ考え1つをここに預けましょう（100% ローカル）：",
+    "ctaBtn": "思考を預けて穏やかリセットへ",
+    "resultBadge": "STEP 2 • 午前3時のやさしい再入眠プロトコル",
+    "noteTitle": "朝まで安全に預けた思考メモ",
+    "meterLabel": "再入眠リラックス指数",
+    "scriptTitle": "無理に寝ようと焦らない休息許可フレーズ",
+    "stepsTitle": "深夜覚醒から落ち着いて再び眠る CBT-I 3ステップ",
+    "stickyTitle": "午前3時の静けさを守るブラウンノイズや雨音を使いますか？",
+    "stickySub": "タイマー付きの無料ホワイトノイズミキサーを開く",
+    "stickyBtn": "睡眠サウンド →"
   },
   "es": {
     "title": "Despertar a las 3 AM y Calma CBT-I | DopaBrain",
@@ -109,16 +183,86 @@
     "back": "← Wellness Lab"
   },
   "de": {
-    "title": "3-Uhr-Wachliegen & Gedanken-Parkplatz | DopaBrain",
+    "title": "3-Uhr-Wachliegen & Gedanken-Parkplatz (CBT-I) | DopaBrain",
     "heroTitle": "3-Uhr-Wachliegen & Gedanken-Parkplatz",
-    "heroLead": "Parke nächtliche Grübeleien lokal und finde mit ruhiger CBT-I-Routine zurück in den Schlaf.",
-    "back": "← Wellness Lab"
+    "heroLead": "Mitten in der Nacht hellwach und auf die Uhr schauend, während Probleme riesig erscheinen? Parke Nachtgedanken lokal und gleite mit sanften CBT-I-Schritten zurück.",
+    "back": "← Mental-Wellness-Labor",
+    "chip3": "100 % Privat (Lokal)",
+    "skip": "Zum Tool springen",
+    "langLabel": "Sprache:",
+    "resetBtn": "Zurücksetzen",
+    "storyBtn": "1080×1920 Infokarte speichern (PNG)",
+    "copyBtn": "Text kopieren",
+    "shareBtn": "Tool teilen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "refTitle": "Psychologische Modelle & Referenzen",
+    "discTitle": "Hinweis zur Selbstreflexion:",
+    "discText": "Dieser interaktive Bereich dient der edukativen Selbstreflexion und ersetzt keine klinische Diagnose oder Behandlung.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copied": "Plan-Text kopiert!",
+    "shared": "Tool-Link kopiert!",
+    "savedCard": "1080×1920 PNG-Karte gespeichert!",
+    "cardIdxLabel": "Index",
+    "cardModeLabel": "Modus",
+    "metaDesc": "Um 3 Uhr wach im Dunkeln auf den Wecker starren, während Sorgen riesig wirken? Parke kreisende Nachtgedanken lokal und finde per CBT-I sanft zurück in den Schlaf.",
+    "kicker": "MITTERNACHTS-WACHLIEGEN • CBT-I RUHE",
+    "chip1": "5 Wachhalte-Trigger",
+    "chip2": "CBT-I Schlafplan",
+    "step1Badge": "SCHRITT 1 • WAS HÄLT DICH GERADE WACH? (1 = RUHIG, 5 = RASEND)",
+    "step1Title": "Was passierte direkt nach dem Aufwachen mitten in der Nacht?",
+    "step1Sub": "Alle Antworten bleiben zu 100 % privat und lokal in deinem Browser.",
+    "inputLabel": "Parke hier den einen kreisenden Gedanken bis zum Morgen (100 % lokal):",
+    "ctaBtn": "Gedanken parken & sanften Reset starten",
+    "resultBadge": "SCHRITT 2 • DEIN SANFTER 3-UHR-WIEDEREINSCHLAF-PLAN",
+    "noteTitle": "Sicher geparkt bis morgen früh",
+    "meterLabel": "Ruhe-Index zum Wiedereinschlafen",
+    "scriptTitle": "Druckfreier Erlaubnissatz zum Ausruhen",
+    "stepsTitle": "3 CBT-I-Schritte für ruhiges Wiedereinschlafen um 3 Uhr",
+    "stickyTitle": "Sanftes Rauschen oder Regen gegen das nächtliche Grübeln?",
+    "stickySub": "Öffne den kostenlosen White-Noise-Mixer mit Sleep-Timer",
+    "stickyBtn": "Schlafklänge →"
   },
   "fr": {
-    "title": "Réveil à 3h & Parking à Pensées CBT-I | DopaBrain",
-    "heroTitle": "Réveil à 3h & Parking à Pensées CBT-I",
-    "heroLead": "Déposez vos pensées nocturnes localement et retrouvez le sommeil sans pression.",
-    "back": "← Wellness Lab"
+    "title": "Réveil à 3h du Matin & Parking à Pensées CBT-I | DopaBrain",
+    "heroTitle": "Réveil à 3h & Parking à Pensées TCC-I",
+    "heroLead": "Grand ouvert les yeux à 3h du matin à fixer l’heure pendant que les soucis enflent ? Déposez votre pensée en boucle en local et revenez vers le sommeil sans forcer.",
+    "back": "← Labo Bien-Être Mental",
+    "chip3": "100 % Privé (Local)",
+    "skip": "Aller à l’outil",
+    "langLabel": "Langue :",
+    "resetBtn": "Réinitialiser",
+    "storyBtn": "Enregistrer carte Résumé 1080×1920 (PNG)",
+    "copyBtn": "Copier le script",
+    "shareBtn": "Partager l’outil",
+    "faqTitle": "Questions fréquentes",
+    "refTitle": "Cadres psychologiques & références",
+    "discTitle": "Avertissement éditorial d’autoréflexion :",
+    "discText": "Cet espace interactif est un outil pédagogique d’autoréflexion, non un diagnostic clinique ni un traitement médical.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "copied": "Script copié !",
+    "shared": "Lien de l’outil copié !",
+    "savedCard": "Carte PNG 1080×1920 enregistrée !",
+    "cardIdxLabel": "Indice",
+    "cardModeLabel": "Mode",
+    "metaDesc": "Réveillé(e) à 3h devant le réveil avec des soucis géants ? Déposez vos pensées nocturnes en local et appliquez les gestes doux de la TCC-I pour vous rendormir.",
+    "kicker": "RÉVEIL NOCTURNE • CALME TCC-I",
+    "chip1": "5 freins au rendormissement",
+    "chip2": "Protocole TCC-I",
+    "step1Badge": "ÉTAPE 1 • QU’EST-CE QUI VOUS MAINTIENT ÉVEILLÉ(E) ? (1 = CALME, 5 = AGITÉ)",
+    "step1Title": "Que s’est-il passé juste après votre réveil en milieu de nuit ?",
+    "step1Sub": "Vos réponses restent 100 % locales dans votre navigateur, rien n’est envoyé.",
+    "inputLabel": "Garez ici la pensée #1 qui tourne en rond jusqu’au matin (100 % local) :",
+    "ctaBtn": "Garer la pensée & apaiser la nuit",
+    "resultBadge": "ÉTAPE 2 • VOTRE PLAN DE RENDORMISSEMENT À 3H",
+    "noteTitle": "Garé en sûreté jusqu’au matin",
+    "meterLabel": "Indice de calme nocturne",
+    "scriptTitle": "Phrase d’autorisation sans pression de dormir",
+    "stepsTitle": "3 gestes TCC-I face aux réveils de 3h du matin",
+    "stickyTitle": "Besoin de pluie douce ou bruit brun pour apaiser l’esprit ?",
+    "stickySub": "Ouvrir le Mixeur Bruit Blanc gratuit avec minuteur nuit",
+    "stickyBtn": "Sons sommeil →"
   },
   "ru": {
     "title": "Пробуждение в 3 ночи и парковка мыслей | DopaBrain",
@@ -145,89 +289,244 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "clock_math",
     "en": "Clock-Watching Math — Calculating exact hours left until your alarm rings",
-    "ko": "시계 역산 습관 — 알람까지 몇 시간 남았는지 시계를 계속 확인하며 계산함"
+    "ko": "시계 역산 습관 — 알람까지 몇 시간 남았는지 시계를 계속 확인하며 계산함",
+    "zh": "盯钟表倒计时 — 一看表就忍不住算离闹钟响还剩几小时几分钟",
+    "ja": "時計の逆算チェック — アラームまであと何時間眠れるか何度も時計を見る",
+    "de": "Uhrzeit-Kopfrechnen — Berechnen, wie viele Stunden exakt bis zum Wecker bleiben",
+    "fr": "Calcul face au réveil — Compter combien d’heures exactes il reste avant l’alarme"
   },
   {
     "id": "phone_glow",
     "en": "Phone Check Reflex — Grabbing your bright phone screen to scroll or check messages",
-    "ko": "스마트폰 확인 반사 — 습관처럼 밝은 화면을 켜서 알림이나 피드를 확인함"
+    "ko": "스마트폰 확인 반사 — 습관처럼 밝은 화면을 켜서 알림이나 피드를 확인함",
+    "zh": "抓手机开亮屏 — 下意识伸手亮屏刷通知或资讯打断褪黑素",
+    "ja": "スマホの眩しい光 — 無意識に明るい画面をつけて通知やSNSを見てしまう",
+    "de": "Handy-Lichtreflex — Im Dunkeln zum grellen Smartphone greifen",
+    "fr": "Réflexe écran lumineux — Attraper le téléphone vif pour vérifier messages ou actus"
   },
   {
     "id": "problem_solving",
     "en": "3 AM Problem Solving — Trying to rehearse conversations or fix tomorrow’s stress in bed",
-    "ko": "새벽 문제 해결 모드 — 침대 위에서 내일 할 일이나 대화를 미리 시뮬레이션함"
+    "ko": "새벽 문제 해결 모드 — 침대 위에서 내일 할 일이나 대화를 미리 시뮬레이션함",
+    "zh": "凌晨三点解难题 — 躺在被窝里提前排练明天谈判或解决生活烦事",
+    "ja": "午前3時の問題解決モード — 布団の中で明日の対話や悩みをシミュレーションする",
+    "de": "3-Uhr-Problemlösung — Im Bett Gespräche proben oder morgigen Stress lösen wollen",
+    "fr": "Résolution à 3h du matin — Répéter des discussions ou régler demain au fond du lit"
   },
   {
     "id": "sleep_effort",
     "en": "Forcing Sleep — Getting frustrated and ordering yourself to fall asleep right now",
-    "ko": "억지 수면 압박 — 빨리 자야 한다는 초조함에 오히려 심장이 더 빨라짐"
+    "ko": "억지 수면 압박 — 빨리 자야 한다는 초조함에 오히려 심장이 더 빨라짐",
+    "zh": "强迫自己秒睡 — 因为睡不着而烦躁命令自己“必须马上睡着”",
+    "ja": "無理やり寝ようとする焦り — 眠れない苛立ちから「今すぐ寝ろ」と自分に圧をかける",
+    "de": "Schlaf erzwingen — Ungeduldig werden und sich befehlen, sofort einzuschlafen",
+    "fr": "Forcer le sommeil — S’énerver contre soi-même en exigeant de dormir tout de suite"
   },
   {
     "id": "body_heat",
     "en": "Restless Body Tension — Clenched jaw, warm room, or tossing and turning in place",
-    "ko": "신체 긴장·열감 — 턱에 힘이 들어가고 몸이 더워져 계속 뒤척임"
+    "ko": "신체 긴장·열감 — 턱에 힘이 들어가고 몸이 더워져 계속 뒤척임",
+    "zh": "身体发燥紧绷 — 咬牙切齿、被窝燥热或不停翻来覆去辗转",
+    "ja": "体の火照り・こわばり — 噛みしめや寝苦しい暑さで何度も寝返りを打つ",
+    "de": "Unruhe & Körperhitze — Fester Kiefer, zu warmes Bett oder ständiges Hin- und Herwälzen",
+    "fr": "Tension & chaleur corporelle — Mâchoire serrée, chaleur excessive ou retournements"
   }
 ];
+
   var TIERS = {
   "low": {
-    "enT": "Alertness Spike — Step Out of the Struggle (CBT-I 20-Min Rule)",
-    "koT": "각성도 급상승 — 침대 위 씨름을 멈추고 CBT-I 20분 규칙을 쓰세요",
-    "enD": "Brief middle-of-the-night awakenings are biologically normal between 90-minute sleep cycles. Fighting to sleep triggers adrenaline; shifting to calm rest lets sleep pressure return naturally.",
-    "koD": "90분 수면 주기 사이의 짧은 각성은 자연스러운 생리 현상입니다. 억지로 자려 애쓸수록 아드레날린이 나오므로, \"휴식만 해도 충분하다\"로 전환하면 잠이 다시 찾아옵니다.",
-    "enS": "\"Quiet horizontal rest still restores my body. I do not have to force sleep—my brain knows how to drift back when I stop watching the clock.\"",
-    "koS": "\"눈을 감고 고요히 누워 쉬는 것만으로도 몸은 회복돼. 시계를 보지 않고 힘을 빼면 잠은 알아서 돌아와.\"",
-    "enL": [
-      "Turn your clock face away and place your phone face-down across the room.",
-      "Try cognitive shuffling: mentally picture random neutral objects (apple, bridge, cloud, lantern) for 2 minutes.",
-      "If still wide awake after ~20 minutes, sit in dim light with a dull paper book until your eyelids feel heavy."
-    ],
-    "koL": [
-      "시계 화면을 돌려놓고 스마트폰은 손이 닿지 않는 곳에 엎어 두세요.",
-      "인지 셔플링: 관련 없는 평범한 단어(사과·다리·구름·우산)를 2분간 천천히 떠올려 보세요.",
-      "20분 이상 말똥말똥하면 어두운 조명 아래 앉아 지루한 종이책을 읽다 졸릴 때 다시 누우세요."
-    ]
+    "en": {
+      "T": "Alertness Spike — Step Out of the Struggle (CBT-I 20-Min Rule)",
+      "D": "Brief middle-of-the-night awakenings are biologically normal between 90-minute sleep cycles. Fighting to sleep triggers adrenaline; shifting to calm rest lets sleep pressure return naturally.",
+      "S": "\"Quiet horizontal rest still restores my body. I do not have to force sleep—my brain knows how to drift back when I stop watching the clock.\"",
+      "L": [
+        "Turn your clock face away and place your phone face-down across the room.",
+        "Try cognitive shuffling: mentally picture random neutral objects (apple, bridge, cloud, lantern) for 2 minutes.",
+        "If still wide awake after ~20 minutes, sit in dim light with a dull paper book until your eyelids feel heavy."
+      ]
+    },
+    "ko": {
+      "T": "각성도 급상승 — 침대 위 씨름을 멈추고 CBT-I 20분 규칙을 쓰세요",
+      "D": "90분 수면 주기 사이의 짧은 각성은 자연스러운 생리 현상입니다. 억지로 자려 애쓸수록 아드레날린이 나오므로, \"휴식만 해도 충분하다\"로 전환하면 잠이 다시 찾아옵니다.",
+      "S": "\"눈을 감고 고요히 누워 쉬는 것만으로도 몸은 회복돼. 시계를 보지 않고 힘을 빼면 잠은 알아서 돌아와.\"",
+      "L": [
+        "시계 화면을 돌려놓고 스마트폰은 손이 닿지 않는 곳에 엎어 두세요.",
+        "인지 셔플링: 관련 없는 평범한 단어(사과·다리·구름·우산)를 2분간 천천히 떠올려 보세요.",
+        "20분 이상 말똥말똥하면 어두운 조명 아래 앉아 지루한 종이책을 읽다 졸릴 때 다시 누우세요."
+      ]
+    },
+    "zh": {
+      "T": "警觉度飙升 — 停止和失眠硬碰硬（CBT-I 20 分钟原则）",
+      "D": "在 90 分钟睡眠周期的衔接处短暂醒来本是完全正常的生理现象。拼命强逼自己睡觉只会诱发肾上腺素飙升；把目标改为“闭眼平躺安心休息就够”，自然睡意反而回来。",
+      "S": "“静静平躺闭目养神同样能恢复身体。我不必强迫入睡——只要不看表、松开紧绷，大脑自己知道怎样滑回睡眠。”",
+      "L": [
+        "立刻把闹钟朝别处转过去，手机扣放于床边够不着之处。",
+        "用 2 分钟做“认知洗牌法”：脑中慢慢随机想象中性无害事物（苹果、木桥、云朵、灯笼）。",
+        "若 20 分钟左右仍清醒精神，起身到微光下看几页平淡纸质书直到眼皮发沉再回床。"
+      ]
+    },
+    "ja": {
+      "T": "覚醒度の急上昇 — 布団での格闘を止めよう（CBT-I 20分ルール）",
+      "D": "90分ごとの睡眠サイクルの切れ目で短く目が覚めるのはごく自然な生理現象です。寝ようと力むほどアドレナリンが出るため「ただ横になって体を休めるだけで十分」と切り替えると眠気が戻ります。",
+      "S": "「静かに横になっているだけでも身体はしっかり回復している。時計を見ずに力を抜けば、眠りは自然と戻ってくる。」",
+      "L": [
+        "時計の文字盤を見えない向きにし、スマホは手の届かない場所に伏せて置く。",
+        "2分間の認知シャッフル：脈絡のない穏やかな映像（りんご・橋・雲・灯り）を順番に浮かべる。",
+        "20分ほど経っても目が冴えている場合は、薄暗い部屋で退屈な紙の本を眠くなるまで読む。"
+      ]
+    },
+    "de": {
+      "T": "Wach-Spitze — Kampf im Bett beenden (CBT-I 20-Minuten-Regel)",
+      "D": "Kurzes Erwachen zwischen 90-Minuten-Schlafzyklen ist biologisch völlig normal. Schlaf erzwingen weckt mit Adrenalin; ruhiges Ausruhen lässt den Schlafdruck von selbst zurückkehren.",
+      "S": "„Ruhiges Liegen regeneriert meinen Körper bereits. Ich muss Schlaf nicht erzwingen – ohne Uhrblick findet mein Gehirn zurück.“",
+      "L": [
+        "Drehe den Wecker weg und lege das Handy mit Display nach unten außer Reichweite.",
+        "Probiere 2 Minuten „Cognitive Shuffling“: Bunte, zusammenhanglose Dinge (Apfel, Brücke, Wolke, Laterne) vorstellen.",
+        "Bist du nach ca. 20 Minuten noch hellwach, lies bei gedimmtem Licht ein ruhiges Buch bis zur Bettschwere."
+      ]
+    },
+    "fr": {
+      "T": "Pic d’éveil — Sortez de la lutte au lit (règle TCC-I des 20 minutes)",
+      "D": "Se réveiller brièvement entre cycles de 90 min est biologiquement normal. Forcer le sommeil déclenche l’adrénaline ; passer au repos calme sans pression laisse revenir le sommeil.",
+      "S": "« Le simple repos allongé au calme régénère déjà mon corps. Je n’ai pas à forcer : sans regarder l’heure, le sommeil revient seul. »",
+      "L": [
+        "Détournez le réveil et posez le téléphone face cachée hors de portée.",
+        "Faites 2 min de brassage cognitif : visualisez des objets neutres aléatoires (pomme, pont, nuage, lanterne).",
+        "Si vous restez bien réveillé(e) après ~20 min, lisez quelques pages tranquilles à la lumière douce."
+      ]
+    }
   },
   "mid": {
-    "enT": "Light Wakefulness — Park the Thought & Cool Down Your Nervous System",
-    "koT": "가벼운 새벽 각성 — 생각을 주차하고 호흡과 체온을 살짝 낮추세요",
-    "enD": "Your sleep pressure is still close. Dropping cognitive problem-solving and lengthening your exhale usually brings sleep back within 10–15 minutes.",
-    "koD": "아직 수면 압력이 충분히 남아 있습니다. 머릿속 계산을 멈추고 날숨만 길게 늘려도 10~15분 안에 다시 잠들 수 있습니다.",
-    "enS": "\"This thought is safely written down for 9 AM. Right now my only job is soft breathing.\"",
-    "koS": "\"이 생각은 아침 9시용으로 안전하게 적어 두었어. 지금 내가 할 일은 부드럽게 숨 내쉬기뿐이야.\"",
-    "enL": [
-      "Unclench your jaw, drop your shoulders, and exhale 2 counts longer than you inhale for 6 breaths.",
-      "Stick one foot slightly outside the blanket to let core temperature dip gently.",
-      "Keep your eyes softly closed without checking the time again."
-    ],
-    "koL": [
-      "턱 힘과 어깨를 툭 풀고 들이마시는 숨보다 내쉬는 숨을 2박자 길게 6회 쉬세요.",
-      "이불 밖으로 발 하나를 살짝 내어 심부 체온을 부드럽게 낮춰 주세요.",
-      "시간을 다시 확인하지 말고 눈꺼풀에 힘을 뺀 채 편안히 머무세요."
-    ]
+    "en": {
+      "T": "Light Wakefulness — Park the Thought & Cool Down Your Nervous System",
+      "D": "Your sleep pressure is still close. Dropping cognitive problem-solving and lengthening your exhale usually brings sleep back within 10–15 minutes.",
+      "S": "\"This thought is safely written down for 9 AM. Right now my only job is soft breathing.\"",
+      "L": [
+        "Unclench your jaw, drop your shoulders, and exhale 2 counts longer than you inhale for 6 breaths.",
+        "Stick one foot slightly outside the blanket to let core temperature dip gently.",
+        "Keep your eyes softly closed without checking the time again."
+      ]
+    },
+    "ko": {
+      "T": "가벼운 새벽 각성 — 생각을 주차하고 호흡과 체온을 살짝 낮추세요",
+      "D": "아직 수면 압력이 충분히 남아 있습니다. 머릿속 계산을 멈추고 날숨만 길게 늘려도 10~15분 안에 다시 잠들 수 있습니다.",
+      "S": "\"이 생각은 아침 9시용으로 안전하게 적어 두었어. 지금 내가 할 일은 부드럽게 숨 내쉬기뿐이야.\"",
+      "L": [
+        "턱 힘과 어깨를 툭 풀고 들이마시는 숨보다 내쉬는 숨을 2박자 길게 6회 쉬세요.",
+        "이불 밖으로 발 하나를 살짝 내어 심부 체온을 부드럽게 낮춰 주세요.",
+        "시간을 다시 확인하지 말고 눈꺼풀에 힘을 뺀 채 편안히 머무세요."
+      ]
+    },
+    "zh": {
+      "T": "轻度夜醒清醒 — 停好念头，顺便降一降呼吸与体温",
+      "D": "你的困意其实离得很近。停止在被窝里“想办法解决”，并把呼气拉长一点，通常 10～15 分钟内就会重回睡乡。",
+      "S": "“这个念头已经稳稳记给明早九点了。此刻我唯一的工作就是柔柔地呼气。”",
+      "L": [
+        "松开咬紧的牙关、垂下双肩，连续 6 口气把呼气比吸气多拉长两拍。",
+        "试着把一只脚稍微伸出被子外，帮助核心体温微微下降助眠。",
+        "轻轻合上眼帘休息，不要再点亮看表。"
+      ]
+    },
+    "ja": {
+      "T": "軽度の中途覚醒 — 思考を預け、呼吸と深部体温を少し下げよう",
+      "D": "眠気はまだすぐ近くにあります。頭での解決モードを手放して吐く息を長くすると、多くの場合10〜15分で再び眠れます。",
+      "S": "「この考えは朝9時のためにしっかり書き留めた。今やることは柔らかく息を吐くだけ。」",
+      "L": [
+        "奥歯の噛みしめと肩をゆるめ、吸う息より2拍長く吐く呼吸を6回行う。",
+        "布団の外へ片足先を少しだけ出して体の熱をほんのり逃がす。",
+        "時刻を再確認せず、まぶたの力を抜いて静かに横たわる。"
+      ]
+    },
+    "de": {
+      "T": "Leichtes Aufwachen — Gedanken parken & Nervensystem leicht abkühlen",
+      "D": "Dein Schlafdruck ist noch ganz nah. Wenn du das Grübeln abstellst und länger ausatmest, kehrt der Schlaf oft binnen 10–15 Minuten zurück.",
+      "S": "„Dieser Gedanke ist sicher bis 9 Uhr geparkt. Gerade ist weiches Ausatmen meine einzige Aufgabe.“",
+      "L": [
+        "Löse Kiefer und Schultern und atme 6 Atemzüge lang je 2 Zählzeiten länger aus als ein.",
+        "Strecke einen Fuß leicht unter der Decke hervor, um sanft abzukühlen.",
+        "Halte die Augen locker geschlossen, ohne noch einmal nach der Uhrzeit zu schauen."
+      ]
+    },
+    "fr": {
+      "T": "Éveil léger — Garez la pensée et rafraîchissez doucement le corps",
+      "D": "La pression de sommeil reste toute proche. Couper la résolution mentale et allonger l’expiration ramène généralement le sommeil en 10 à 15 minutes.",
+      "S": "« Cette idée est notée pour 9h demain. Là tout de suite, mon seul rôle est d’expirer doucement. »",
+      "L": [
+        "Desserrez mâchoire et épaules puis expirez 2 temps plus long que l’inspiration sur 6 cycles.",
+        "Sortez légèrement un pied de la couette pour faire baisser doucement la température.",
+        "Gardez les paupières souples et fermées sans revérifier l’heure."
+      ]
+    }
   },
   "high": {
-    "enT": "Calm Night Transition — Let Natural Drowsiness Carry You Back",
-    "koT": "안정적인 새벽 이완 — 자연스러운 졸림에 몸을 맡기세요",
-    "enD": "You caught the awakening early before stress escalated. Put the screen away now and enjoy calm, pressure-free rest.",
-    "koD": "불안이 커지기 전에 아주 잘 멈추셨습니다. 지금 화면을 끄고 부담 없는 고요한 휴식으로 돌아가세요.",
-    "enS": "\"Waking briefly between sleep cycles is normal; I drift back easily.\"",
-    "koS": "\"수면 주기 사이 잠깐 깨는 건 자연스러운 일이야. 편안하게 다시 잠들 수 있어.\"",
-    "enL": [
-      "Lock your screen right now to preserve melatonin.",
-      "Let your breathing find its slow, automatic rhythm.",
-      "Picture a calm, familiar place with zero agenda until morning."
-    ],
-    "koL": [
-      "멜라토닌 분비를 지키기 위해 지금 바로 화면을 잠그세요.",
-      "호흡을 조절하려 하지 말고 저절로 느려지는 리듬에 맡기세요.",
-      "아침까지 아무 계획 없는 평온한 장면을 떠올리며 쉬세요."
-    ]
+    "en": {
+      "T": "Calm Night Transition — Let Natural Drowsiness Carry You Back",
+      "D": "You caught the awakening early before stress escalated. Put the screen away now and enjoy calm, pressure-free rest.",
+      "S": "\"Waking briefly between sleep cycles is normal; I drift back easily.\"",
+      "L": [
+        "Lock your screen right now to preserve melatonin.",
+        "Let your breathing find its slow, automatic rhythm.",
+        "Picture a calm, familiar place with zero agenda until morning."
+      ]
+    },
+    "ko": {
+      "T": "안정적인 새벽 이완 — 자연스러운 졸림에 몸을 맡기세요",
+      "D": "불안이 커지기 전에 아주 잘 멈추셨습니다. 지금 화면을 끄고 부담 없는 고요한 휴식으로 돌아가세요.",
+      "S": "\"수면 주기 사이 잠깐 깨는 건 자연스러운 일이야. 편안하게 다시 잠들 수 있어.\"",
+      "L": [
+        "멜라토닌 분비를 지키기 위해 지금 바로 화면을 잠그세요.",
+        "호흡을 조절하려 하지 말고 저절로 느려지는 리듬에 맡기세요.",
+        "아침까지 아무 계획 없는 평온한 장면을 떠올리며 쉬세요."
+      ]
+    },
+    "zh": {
+      "T": "平和的夜间过渡 — 顺着自然涌回的睡意重新睡着",
+      "D": "你在焦虑起势前就及时叫停得非常漂亮。现在就熄灭屏幕，安然回到无压休息里吧。",
+      "S": "“睡眠周期之间偶尔短暂转醒非常正常；我能舒舒服服再次入梦。”",
+      "L": [
+        "马上锁屏关光，保护褪黑素持续分泌。",
+        "不必刻意数呼吸，任由呼吸自行慢慢变缓。",
+        "脑海中留一幅熟悉安宁、天亮前没有任何任务的画面。"
+      ]
+    },
+    "ja": {
+      "T": "落ち着いた夜の切り替え — 自然な眠気に身を預けて戻ろう",
+      "D": "不安が大きくなる前にとても上手に止められました。今すぐ画面を閉じてプレッシャーのない休息に戻りましょう。",
+      "S": "「睡眠の切れ目で一時的に目が覚めるのは自然なこと。無理なくまた眠りに戻れる。」",
+      "L": [
+        "メラトニンを守るため今すぐスマホの画面を閉じる。",
+        "呼吸をコントロールしようとせず、自然にゆっくりになるリズムに任せる。",
+        "朝まで何の予定もない安心できる風景を思い浮かべて休む。"
+      ]
+    },
+    "de": {
+      "T": "Ruhiger Nachtübergang — Von natürlicher Müdigkeit zurücktragen lassen",
+      "D": "Du hast das Wachwerden abgefangen, bevor Stress entstand. Sperre jetzt das Display und gleite druckfrei zurück.",
+      "S": "„Kurzes Aufwachen zwischen Schlafzyklen ist normal – ich drifte ganz leicht zurück.“",
+      "L": [
+        "Sperre sofort den Bildschirm, um dein Melatonin zu schützen.",
+        "Lasse deinen Atem von selbst in seinen ruhigen Takt finden.",
+        "Denke an einen vertrauten, ruhigen Ort ganz ohne To-dos bis zum Morgen."
+      ]
+    },
+    "fr": {
+      "T": "Transition nocturne calme — Laissez l’assoupissement vous reprendre",
+      "D": "Vous avez stoppé l’éveil avant que l’anxiété ne monte. Verrouillez vite l’écran et savourez un repos sans attente.",
+      "S": "« Se réveiller brièvement entre deux cycles est normal ; je glisse doucement à nouveau. »",
+      "L": [
+        "Éteignez votre écran tout de suite pour préserver votre mélatonine.",
+        "Laissez votre respiration trouver d’elle-même son rythme lent.",
+        "Évoquez un lieu calme familier sans rien à prévoir jusqu’au matin."
+      ]
+    }
   }
 };
+
   var STORAGE_KEY = "dopabrain_insomnia_3am_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -241,6 +540,15 @@
 
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
+  }
+
+  function loc(o) {
+    if (!o) return '';
+    return o[state.lang] || o.en || '';
+  }
+
+  function pickTier(tierObj) {
+    return tierObj[state.lang] || tierObj.en;
   }
 
   function sendSafeEvent(band) {
@@ -264,7 +572,7 @@
       head.className = 'axis-head';
       var lbl = document.createElement('label');
       lbl.setAttribute('for', 'ax-' + ax.id);
-      lbl.textContent = state.lang === 'ko' ? ax.ko : ax.en;
+      lbl.textContent = loc(ax);
       var val = document.createElement('span');
       val.className = 'axis-val';
       val.textContent = state.vals[ax.id] + ' / 5';
@@ -301,13 +609,13 @@
     var inp = document.getElementById('noteInput');
     state.note = inp ? inp.value.trim() : '';
     var res = compute();
-    var isKo = state.lang === 'ko';
+    var tObj = pickTier(res.tier);
 
-    document.getElementById('verdictTitle').textContent = isKo ? res.tier.koT : res.tier.enT;
-    document.getElementById('verdictDesc').textContent = isKo ? res.tier.koD : res.tier.enD;
+    document.getElementById('verdictTitle').textContent = tObj.T;
+    document.getElementById('verdictDesc').textContent = tObj.D;
     document.getElementById('pctOut').textContent = res.pct + '%';
     document.getElementById('pctBar').style.width = res.pct + '%';
-    document.getElementById('scriptOut').textContent = isKo ? res.tier.koS : res.tier.enS;
+    document.getElementById('scriptOut').textContent = tObj.S;
 
     var nb = document.getElementById('noteBox');
     var no = document.getElementById('noteOut');
@@ -321,7 +629,7 @@
 
     var ul = document.getElementById('actionList');
     ul.textContent = '';
-    (isKo ? res.tier.koL : res.tier.enL).forEach(function (item) {
+    tObj.L.forEach(function (item) {
       var li = document.createElement('li');
       li.textContent = item;
       ul.appendChild(li);
@@ -408,18 +716,18 @@
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
-      var isKo = state.lang === 'ko';
+      var tObj = pickTier(res.tier);
       window.DopaBrainStoryCard.downloadStoryCard({
         slug: "insomnia-3am-thought-parker",
-        filename: 'dopabrain-insomnia-3am-thought-parker-card.png',
-        badge: "MIDDLE-OF-THE-NIGHT WAKING • CBT-I CALM",
-        headline: isKo ? res.tier.koT : res.tier.enT,
+        filename: "dopabrain-insomnia-3am-thought-parker-card.png",
+        badge: t('kicker'),
+        headline: tObj.T,
         subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: 'Index', value: res.pct + '%' },
-          { label: 'Mode', value: res.band.toUpperCase() }
+          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
+          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
         ],
-        quote: isKo ? res.tier.koS : res.tier.enS,
+        quote: tObj.S,
         accent: "#38bdf8",
         accent2: "#6366f1"
       });
