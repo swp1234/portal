@@ -284,6 +284,34 @@
       needTitle: 'Zugrundeliegendes Bedürfnis', scriptTitle: 'Versandbereites sicheres Skript', stepsTitle: '3 Erdungs-Schritte',
       storyBtn: '1080×1920 Story-Karte speichern (PNG)', copyBtn: 'Skript kopieren', shareBtn: 'Teilen',
       copied: 'Skript kopiert!', cardSaved: '1080×1920 Story-Karte heruntergeladen!', topicPrefix: 'Thema: ',
+      triggers: {
+        silence: ['⏳ Verzögerte Antwort / Stille', 'Nachrichten blieben länger still als erwartet.'],
+        conflict: ['⚡ Plötzliche Eskalation', 'Die Spannung stieg in einer Meinungsverschiedenheit schnell an.'],
+        space: ['🌿 Partner bat um Abstand', 'Jemand brauchte Zeit allein zum Auftanken.'],
+        expectation: ['🧩 Unausgesprochene Erwartung', 'Sich übersehen fühlen, ohne das Bedürfnis klar gesagt zu haben.'],
+        repair: ['🤝 Klärung nach dem Streit', 'Nach einem rauen Austausch ruhig wieder verbinden.'],
+        boundary: ['🛡️ Klare Grenze setzen', 'Nein sagen müssen und dabei Wärme bewahren.']
+      },
+      impulses: {
+        anxious: ['🔥 Ängstlicher Protest', 'Drang nachzuhaken, sofortige Beruhigung zu fordern oder Loyalität zu testen.'],
+        avoidant: ['🧊 Vermeidender Rückzug', 'Drang abzutauchen, Gefühle zu minimieren oder innerlich dichtzumachen.'],
+        disorganized: ['🌪️ Nähe-Distanz-Überlastung', 'Sich stark nach Nähe sehnen und zugleich vor Verletzung zurückschrecken.'],
+        secure: ['🌱 Ruhige sichere Klärung', 'Bereit, Fakten, Gefühle und einen klaren nächsten Schritt zu benennen.']
+      },
+      profiles: {
+        anxious: ['Ängstlicher Protest → Klare direkte Bitte', 'Dein Alarmsystem fürchtet Kontaktabbruch und drängt auf sofortige Sicherheit. Eine offene, freundliche Bitte ersetzt Druck und Rätselraten.', 'Dein Nervensystem sucht verlässliche emotionale Beruhigung – keine Perfektion.', ['Lege das Handy für 3 ruhige Ausatmungen weg, bevor du tippst.', 'Benenne dein eigenes Gefühl („Ich wurde unruhig“), statt Absichten zu unterstellen.', 'Formuliere eine konkrete Bitte ohne Druck und mit klarem Zeitrahmen.']],
+        avoidant: ['Vermeidender Rückzug → Transparente Atempause', 'Dein System schützt Autonomie durch Abschalten, sobald Druck steigt. Wenn du eine Rückkehrzeit nennst, wirkt Abstand sicher statt abweisend.', 'Dein Nervensystem braucht druckfreien Raum ohne Verlust von Vertrauen.', ['Bemerke den Drang, wortlos zu verschwinden – gib stattdessen ein kurzes Zeitfenster.', 'Sage klar, dass dir die Verbindung wichtig ist UND du kurz durchatmen möchtest.', 'Melde dich zur vereinbarten Zeit zurück, um Verlässlichkeit zu stärken.']],
+        disorganized: ['Nähe-Distanz-Überlastung → Ruhige Verankerung', 'Gerade wirken Nähe und Distanz zugleich intensiv. Ein langsames Tempo und ein kleiner konkreter Schritt verhindern Überforderung.', 'Dein Nervensystem braucht emotionale Sicherheit und verlässliches Tempo.', ['Pausiere sowohl Nachhaken als auch Rückzug für 10 Minuten.', 'Teile einen ehrlichen Ich-Satz über deine Überforderung ohne Vorwurf.', 'Vereinbare einen ruhigen Check-in statt sofortiger Klärung unter Druck.']],
+        secure: ['Geerdete sichere Ausrichtung', 'Du bist bereit, Wärme mit klaren Grenzen zu verbinden. Halte die Nachricht kurz, konkret und kooperativ.', 'Gegenseitiger Respekt, Klarheit und ruhige emotionale Sicherheit.', ['Beginne mit Wertschätzung oder gemeinsamer Absicht.', 'Nenne Beobachtung und Bitte konkret in zwei Sätzen.', 'Lade offen die Sichtweise der anderen Person ein.']]
+      },
+      scripts: {
+        silence: '„Hey, mir ist aufgefallen, dass mein Kopf in der Stille angefangen hat zu grübeln. Kein Stress – gibst du mir Bescheid, wann es dir passt, kurz zu sprechen?“',
+        conflict: '„Du bist mir wichtig, und ich möchte nicht, dass wir im Ärger aneinander vorbeireden. Wollen wir 20 Minuten durchatmen und um [Uhrzeit] ruhig weitersprechen?“',
+        space: '„Danke, dass du offen gesagt hast, dass du kurz Raum zum Auftanken brauchst. Nimm dir deine Zeit, und lass uns heute Abend oder morgen kurz einchecken.“',
+        expectation: '„Mir wurde klar, dass ich still gehofft habe, du merkst, was ich brauche, statt es direkt zu sagen. Was mir gerade wirklich helfen würde, ist [konkreter Schritt].“',
+        repair: '„Ich hatte jetzt Zeit herunterzukühlen und möchte lieber klären als auf Distanz bleiben. Mein Anteil an der Eskalation tut mir leid – passt dir ein ruhiger Neustart?“',
+        boundary: '„Mir liegt viel an unserer Verbindung, deshalb möchte ich für heute ehrlich Nein sagen, um meine Energie zu schützen. Was ich stattdessen gut anbieten kann, ist [Option].“'
+      },
       bridgeAttachTitle: 'Bindungs-Reflexion', bridgeAttachDesc: 'Entdecke dein Bindungsmuster in 10 Szenarien.',
       bridgeRsdTitle: 'RSD-Sensitivitäts-Audit', bridgeRsdDesc: 'Beruhige Ablehnungsstress in 90 Sekunden.',
       bridgeCbtTitle: 'KVT-Reframer', bridgeCbtDesc: 'Trenne Fakten klar vom Gedankenlesen.',
@@ -305,6 +333,34 @@
       needTitle: 'Besoin Fondamental', scriptTitle: 'Script Sécure Prêt à Envoyer', stepsTitle: '3 Étapes de Régulation',
       storyBtn: 'Enregistrer Carte 1080×1920 (PNG)', copyBtn: 'Copier le Script', shareBtn: 'Partager',
       copied: 'Script copié !', cardSaved: 'Carte 1080×1920 téléchargée !', topicPrefix: 'Sujet : ',
+      triggers: {
+        silence: ['⏳ Réponse Tardive / Silence', 'Les messages sont restés silencieux plus longtemps que prévu.'],
+        conflict: ['⚡ Pic de Conflit Soudain', 'La tension est montée vite lors d’un désaccord.'],
+        space: ['🌿 Demande d’Espace', 'L’un des deux a demandé un moment seul pour souffler.'],
+        expectation: ['🧩 Attente Implicite', 'Se sentir incompris sans avoir formulé le besoin clairement.'],
+        repair: ['🤝 Réparation Après Dispute', 'Vouloir se reconnecter calmement après un échange tendu.'],
+        boundary: ['🛡️ Poser une Limite Claire', 'Devoir dire non tout en préservant la bienveillance.']
+      },
+      impulses: {
+        anxious: ['🔥 Protestation Anxieuse', 'Envie de relancer plusieurs fois, d’exiger une réassurance immédiate ou de tester le lien.'],
+        avoidant: ['🧊 Retrait Évitant', 'Envie de disparaître, de minimiser ses émotions ou de se couper du lien.'],
+        disorganized: ['🌪️ Surcharge Chaud-Froid', 'Vouloir être proche tout en craignant d’être blessé.'],
+        secure: ['🌱 Réparation Sécure Calme', 'Prêt à nommer les faits, son ressenti et une prochaine étape claire.']
+      },
+      profiles: {
+        anxious: ['Protestation Anxieuse → Demande Directe et Douce', 'Votre alarme craint la coupure et réclame une certitude immédiate. Remplacer les sous-entendus par une demande claire réduit la tension des deux côtés.', 'Votre système nerveux demande une réassurance prévisible, pas la perfection.', ['Posez le téléphone le temps de 3 expirations lentes avant d’écrire.', 'Nommez votre ressenti (« Je me suis senti inquiet ») sans accuser l’intention.', 'Formulez une demande concrète, sans pression, avec un repère simple.']],
+        avoidant: ['Retrait Évitant → Pause Transparente', 'Votre système protège votre autonomie en coupant le contact sous pression. Indiquer quand vous revenez rassure sans vous enfermer.', 'Votre système nerveux a besoin d’espace sans pression ni perte de confiance.', ['Repérez l’élan de disparaître sans mot dire : donnez un horaire de retour bref.', 'Dites clairement que le lien compte ET que vous prenez un moment pour souffler.', 'Revenez à l’heure annoncée pour consolider la confiance mutuelle.']],
+        disorganized: ['Surcharge Chaud-Froid → Ancrage Progressif', 'Proximité et distance semblent intenses en même temps. Ralentir et s’appuyer sur un petit fait évite les à-coups.', 'Votre système nerveux a besoin de sécurité émotionnelle et de rythme stable.', ['Mettez en pause les relances comme le retrait pendant 10 minutes.', 'Partagez une phrase simple sur votre surcharge sans faire de reproche.', 'Fixez un court point calme plutôt que de forcer une résolution immédiate.']],
+        secure: ['Alignement Sécure Ancré', 'Vous êtes prêt à allier chaleur et limites nettes. Gardez un message court, précis et coopératif.', 'Respect mutuel, clarté et sécurité émotionnelle stable.', ['Commencez par reconnaître le lien ou l’intention commune.', 'Énoncez l’observation et la demande en 2 phrases simples.', 'Invitez ouvertement l’autre point de vue.']]
+      },
+      scripts: {
+        silence: '« Coucou, j’ai remarqué que je commençais à trop cogiter pendant ce silence. Aucune urgence : quand tu auras un moment, dis-moi quand tu es dispo pour qu’on échange ? »',
+        conflict: '« Je tiens à nous deux et je ne veux pas qu’on se blesse sous le coup de la tension. On fait une pause de 20 minutes pour en reparler calmement à [heure] ? »',
+        space: '« Merci de m’avoir dit que tu avais besoin d’un moment pour recharger tes batteries. Prends ton temps, et on se fait un signe ce soir ou demain quand tu te sens prêt. »',
+        expectation: '« Je me rends compte que j’espérais que tu devines mon besoin au lieu de te le dire directement. Ce qui m’aiderait vraiment là maintenant, c’est [action concrète]. »',
+        repair: '« J’ai pris le temps de redescendre et je préfère qu’on répare plutôt que de rester distants. Je suis désolé pour ma part dans l’escalade : partant pour repartir à plat calmement ? »',
+        boundary: '« Notre lien compte beaucoup pour moi, donc je préfère dire non aujourd’hui pour préserver mon énergie. En revanche, voici ce que je peux proposer à la place. »'
+      },
       bridgeAttachTitle: 'Réflexion d’Attachement', bridgeAttachDesc: 'Explorez 10 scénarios privés d’attachement.',
       bridgeRsdTitle: 'Audit RSD', bridgeRsdDesc: 'Apaisez les pics de rejet en 90 secondes.',
       bridgeCbtTitle: 'Recadrage TCC', bridgeCbtDesc: 'Séparez faits observables et lecture de pensée.',

@@ -4,10 +4,11 @@
 (function() {
     'use strict';
 
-    var VERSION = '2026-12-05-direct-blog-bounce-and-sg-guard';
+    var VERSION = '2026-12-08-direct-tools-bounce-and-spam-ref';
     var SCAN_GUARD_DELAY_MS = 8000;
     var DIRECT_BLOG_DELAY_MS = 3000;
-    var SPAM_REFERRER_HOSTS = ['aocr.org', 'gipkd.com'];
+    var DIRECT_TOOLS_DELAY_MS = 3000;
+    var SPAM_REFERRER_HOSTS = ['aocr.org', 'gipkd.com', 'serpcraft.online', 'scriblihelp.com'];
     var CLIENT_ID = 'ca-pub-3600813755953882';
     var ADSENSE_SRC = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + CLIENT_ID;
     var startedAt = Date.now();
@@ -96,6 +97,11 @@
     function isDirectBlogBounceRisk() {
         var path = window.location.pathname;
         return path.indexOf('/portal/blog/') === 0 && !document.referrer;
+    }
+
+    function isDirectToolsBounceRisk() {
+        var path = window.location.pathname;
+        return path.indexOf('/portal/tools/') === 0 && !document.referrer;
     }
 
     function requestAdsense(reason) {
@@ -195,6 +201,22 @@
         window.setTimeout(function() {
             requestWhenVisible('direct_blog_visible_3000');
         }, DIRECT_BLOG_DELAY_MS);
+        return;
+    }
+
+    if (isDirectToolsBounceRisk()) {
+        window.__dopabrainAdsenseLoadState.delayed = true;
+        window.__dopabrainAdsenseLoadState.delayReason = 'direct_tools_bounce_guard';
+
+        ['scroll', 'click', 'keydown', 'touchstart', 'pointerdown'].forEach(function(evtName) {
+            document.addEventListener(evtName, function() {
+                requestAdsense('direct_tools_interaction_' + evtName);
+            }, { once: true, passive: true });
+        });
+
+        window.setTimeout(function() {
+            requestWhenVisible('direct_tools_visible_3000');
+        }, DIRECT_TOOLS_DELAY_MS);
         return;
     }
 

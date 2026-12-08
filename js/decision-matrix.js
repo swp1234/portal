@@ -3,6 +3,7 @@
 
   const I18N = {
     en: {
+      language: "Language:",
       title: "Dilemma Decision Matrix",
       kicker: "ANALYTICAL CLARITY TOOL · NO ACCOUNT",
       lead: "Overcome analysis paralysis. Score two options across weighted criteria to reveal the mathematically optimal choice.",
@@ -51,6 +52,7 @@
       tableOptB: "Option B"
     },
     ko: {
+      language: "언어:",
       title: "딜레마 의사결정 매트릭스",
       kicker: "가중치 기반 결정 분석 도구 · 비로그인",
       lead: "결정 장애와 생각 과부하를 해소하세요. 가중치 매트릭스를 통해 두 선택지 중 수학적으로 가장 현명한 답을 도출합니다.",
@@ -99,6 +101,7 @@
       tableOptB: "선택지 B"
     },
     ja: {
+      language: "言語:",
       title: "ジレンマ意思決定マトリクス",
       kicker: "重み付け意思決定ツール · 登録不要",
       lead: "決断の迷いや思考の堂々巡りを解消。重み付けマトリクスを用いて、2つの選択肢から客観的に最適な結論を導きます。",
@@ -147,6 +150,7 @@
       tableOptB: "選択肢 B"
     },
     zh: {
+      language: "语言：",
       title: "两难决策加权矩阵",
       kicker: "理性选择分析工具 · 无需注册",
       lead: "告别选择困难与精神内耗。通过加权决策矩阵，科学对比两个选项，找出最优解。",
@@ -243,6 +247,7 @@
       tableOptB: "Opción B"
     },
     de: {
+      language: "Sprache:",
       title: "Dilemma-Entscheidungsmatrix",
       kicker: "ANALYTISCHES ENTSCHEIDUNGSTOOL",
       lead: "Überwinden Sie Analyse-Paralyse. Gewichten Sie Kriterien und bewerten Sie Optionen für eine rationale Entscheidung.",
@@ -291,6 +296,7 @@
       tableOptB: "Option B"
     },
     fr: {
+      language: "Langue :",
       title: "Matrice de Décision & Dilemmes",
       kicker: "OUTIL D'AIDE À LA DÉCISION",
       lead: "Dépassez la paralysie du choix. Évaluez deux options sur des critères pondérés pour révéler la meilleure voie.",
@@ -593,7 +599,7 @@
 
   function t(key) {
     const dict = I18N[currentLang] || I18N.en;
-    return dict[key] || I18N.en[key] || key;
+    return dict[key] !== undefined ? dict[key] : I18N.en[key];
   }
 
   function applyLanguage(lang) {
@@ -606,7 +612,8 @@
     // Update data-i18n elements
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const k = el.getAttribute('data-i18n');
-      if (k) el.textContent = t(k);
+      const val = k ? t(k) : undefined;
+      if (val !== undefined) el.textContent = val;
     });
 
     // Update placeholders

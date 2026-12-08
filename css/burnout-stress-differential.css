@@ -159,7 +159,9 @@ h1 {
 }
 
 .main-wrap {
+  width: 100%;
   max-width: 900px;
+  min-width: 0;
   margin: 0 auto;
   padding: 40px 20px 80px;
   flex: 1;
@@ -661,6 +663,23 @@ footer a:hover {
 
 /* Responsive */
 @media (max-width: 680px) {
+  .main-wrap {
+    padding: 24px 14px 64px;
+  }
+  .panel {
+    padding: 20px 16px;
+  }
+  .q-card {
+    padding: 16px 14px;
+  }
+  .q-header {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  h1, h2, .section-sub, .q-title, .opt-btn {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
   .q-options {
     grid-template-columns: 1fr 1fr;
   }

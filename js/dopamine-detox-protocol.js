@@ -633,12 +633,15 @@
     var compValText = document.getElementById('compValText');
     var resultCard = document.getElementById('resultCard');
 
+    var verdictKey = 'balanced';
     if (ratio >= 65) {
       titleEl.textContent = dict.titleSevere;
       descEl.textContent = dict.descSevere;
+      verdictKey = 'severe';
     } else if (ratio >= 42) {
       titleEl.textContent = dict.titleModerate;
       descEl.textContent = dict.descModerate;
+      verdictKey = 'moderate';
     } else {
       titleEl.textContent = dict.titleBalanced;
       descEl.textContent = dict.descBalanced;
@@ -655,7 +658,7 @@
       gtag('event', 'tool_calculate', {
         tool_name: 'dopamine_detox_protocol',
         cheap_ratio: ratio,
-        verdict: verdict.key
+        verdict: verdictKey
       });
     }
   }

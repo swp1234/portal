@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v27-wave5-100pct-207labs-6lang';
+const CACHE_NAME = 'dopabrain-portal-v28-220labs-6lang-indexing';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

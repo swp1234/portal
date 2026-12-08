@@ -846,7 +846,7 @@
 
   function t(key) {
     const dict = translations[currentLang] || translations.en;
-    return dict[key] !== undefined ? dict[key] : (translations.en[key] || key);
+    return dict[key] !== undefined ? dict[key] : translations.en[key];
   }
 
   function applyLanguage(lang) {
@@ -857,7 +857,7 @@
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
       const val = t(key);
-      if (Array.isArray(val)) return;
+      if (val === undefined || Array.isArray(val)) return;
       if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
         el.placeholder = val;
       } else {
