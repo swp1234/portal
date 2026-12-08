@@ -436,12 +436,152 @@
       bridgeAttachTitle: 'Scripts d’Attachement', bridgeAttachDesc: 'Équilibrez proximité et autonomie dans vos relations.',
       stickyTitle: 'Protégez votre temps & calme', stickySub: 'Associez vos limites au plan Reset Stress 7 jours', stickyBtn: 'Scripts Stress →',
       privacy: 'Confidentialité', terms: 'Conditions'
+    },
+    es: {
+      title: 'Generador de Guiones de Límites Sanos | DopaBrain',
+      metaDesc: 'Generador gratuito en 12 idiomas para poner límites en trabajo, familia y amigos sin culpa ni excusas largas.',
+      skip: 'Ir al generador de guiones', back: '← Catálogo de herramientas', langLabel: 'Idioma:',
+      kicker: 'TALLER DE LÍMITES ASERTIVOS', heroTitle: 'Generador de Guiones de Límites Sanos',
+      heroLead: 'Di no con claridad, sin culpa ni excusas interminables. Elige la situación de presión y tu tono para obtener un mensaje listo para enviar en tu navegador.',
+      chip1: '6 situaciones de presión', chip2: '3 tonos asertivos', chip3: '100% privado (local)',
+      step1Badge: 'PASO 1 • ELIGE LA SITUACIÓN DE PRESIÓN', step1Title: '¿Dónde se está agotando tu energía?', step1Sub: 'Elige la situación donde complacer te suele llevar a decir que sí.',
+      step2Badge: 'PASO 2 • ELIGE TU TONO ASERTIVO', step2Title: '¿Qué tan firme debe ser este límite?', step2Sub: 'Cálido para primeras peticiones, firme si se repite o disco rayado si insisten.',
+      detailLabel: 'Contexto privado opcional (se queda en este navegador):', placeholder: 'Ejemplo: horas extra el sábado / favor de fin de semana',
+      buildBtn: 'Generar Guion Sin Culpa', resetBtn: 'Reiniciar',
+      resultBadge: 'PASO 3 • TU LÍMITE LISTO PARA ENVIAR', scriptTitle: 'Guion de Límite Listo para Enviar', reframeTitle: 'Ancla Mental Anti-Culpa',
+      storyBtn: 'Guardar Tarjeta 1080×1920 (PNG)', copyBtn: 'Copiar Guion', shareBtn: 'Compartir Herramienta',
+      copied: '¡Guion de límite copiado!', cardSaved: '¡Tarjeta 1080×1920 descargada!',
+      prefix: 'Asunto: ',
+      scenarios: {
+        overtime: ['💼 Trabajo extra / fuera de horario', 'Tareas imprevistas fuera de tu capacidad o jornada.'],
+        family: ['🏠 Obligación o culpa familiar', 'Presión para asistir a planes o cumplir expectativas que te agotan.'],
+        friend_favor: ['🤝 Favor unilateral', 'Te piden rescatar o cubrir de nuevo la falta de previsión de otro.'],
+        last_minute: ['⏱️ Planes de último minuto', 'Invitaciones repentinas cuando ya habías protegido tu descanso.'],
+        advice: ['🗣️ Consejos o críticas no pedidas', 'Personas diciéndote cómo llevar tu vida, trabajo o cuerpo.'],
+        venting: ['🌧️ Descarga emocional sin filtro', 'Alguien se desahoga sin parar sin comprobar si tienes energía.']
+      },
+      tones: {
+        warm: ['🌿 Cálido y colaborativo', 'Límite amable y claro sin dar explicaciones de más.'],
+        firm: ['🛡️ Firme y directo', 'Un no breve y respetuoso sin espacio para chantajes.'],
+        broken_record: ['🔁 Disco rayado en calma', 'Frase corta y repetible cuando insisten tras tu primer no.']
+      },
+      anchors: {
+        warm: 'Decir no a una petición excesiva es lo que protege el valor de tu sí.',
+        firm: 'Decepcionar un instante es más sano que acumular resentimiento semanas.',
+        broken_record: 'Tu límite no necesita permiso ajeno para ser válido: respira y repite con calma.'
+      },
+      scripts: {
+        overtime: {
+          warm: '“Gracias por contar conmigo. Hoy voy al límite y no puedo asumirlo fuera de horario; lo vemos el [día] o ajustamos prioridades.”',
+          firm: '“Estoy desconectado fuera de horario y no puedo tomar esto esta noche. Mañana revisamos prioridades en jornada laboral.”',
+          broken_record: '“Entiendo que parezca urgente, pero sigo sin poder asumirlo esta noche. Estaré disponible a las [hora].”'
+        },
+        family: {
+          warm: '“Os quiero y agradezco la invitación. Necesito un fin de semana tranquilo para recargar, así que esta vez me quedo en casa y nos vemos la próxima.”',
+          firm: '“Esta vez no me viene bien, así que no podré asistir. Gracias por entenderlo.”',
+          broken_record: '“Entiendo que te dé pena, y aun así no podré ir en esta ocasión.”'
+        },
+        friend_favor: {
+          warm: '“Ojalá pudiera ayudar, pero ahora mismo no tengo energía disponible. ¡Espero que salga todo bien!”',
+          firm: '“No puedo encargarme de eso ahora, así que tendrás que buscar otra alternativa.”',
+          broken_record: '“Te aprecio mucho, pero sigo sin disponibilidad para cubrir esto.”'
+        },
+        last_minute: {
+          warm: '“¡Suena genial! Hoy ya me prometí descansar, así que paso; organicemos algo con tiempo la próxima semana.”',
+          firm: '“Hoy no puedo sumarme a planes improvisados. Avísame con algo más de margen la próxima.”',
+          broken_record: '“Gracias por insistir, pero esta noche sigo quedándome en casa.”'
+        },
+        advice: {
+          warm: '“Agradezco que te preocupes; ahora solo necesito desahogarme, no buscar soluciones.”',
+          firm: '“Ya tengo claro cómo voy a manejar este tema, así que no busco consejos ahora mismo.”',
+          broken_record: '“Gracias por tu punto de vista, pero voy a gestionarlo a mi manera.”'
+        },
+        venting: {
+          warm: '“Me importa lo que estás pasando. Ahora solo tengo 10 minutos de espacio mental: ¿vamos al titular o hablamos mañana con calma?”',
+          firm: '“Ahora no tengo capacidad emocional para sostener una descarga tan pesada. Hagamos pausa y retomamos otro día.”',
+          broken_record: '“Escucho lo duro que es, y aun así necesito pausar esta conversación hoy.”'
+        }
+      },
+      bridgeStressTitle: 'Guiones de Estrés y Carga', bridgeStressDesc: 'Negocia plazos y carga laboral con calma.',
+      bridgeRsdTitle: 'Auditoría de Sensibilidad al Rechazo', bridgeRsdDesc: 'Calma en 90 s el miedo a defraudar.',
+      bridgeAttachTitle: 'Guiones de Apego Seguro', bridgeAttachDesc: 'Equilibra cercanía y autonomía en pareja.',
+      stickyTitle: 'Protege tu tiempo y calma', stickySub: 'Combínalo con el Plan Reset Estrés 7 días', stickyBtn: 'Test de Estrés →',
+      privacy: 'Política de Privacidad', terms: 'Términos'
+    },
+    pt: {
+      title: 'Gerador de Scripts de Limites Saudáveis | DopaBrain',
+      metaDesc: 'Gerador gratuito em 12 idiomas para dizer não sem culpa no trabalho, família e amizades com scripts locais no navegador.',
+      skip: 'Ir para o gerador de scripts', back: '← Catálogo de Ferramentas', langLabel: 'Idioma:',
+      kicker: 'OFICINA DE LIMITES ASSERTIVOS', heroTitle: 'Gerador de Scripts de Limites Saudáveis',
+      heroLead: 'Diga não com clareza, sem culpa, desculpas longas ou conflitos desnecessários. Escolha o cenário de pressão e o tom para gerar seu script localmente.',
+      chip1: '6 cenários de pressão', chip2: '3 tons assertivos', chip3: '100% privado (local)',
+      step1Badge: 'PASSO 1 • ESCOLHA O CENÁRIO DE PRESSÃO', step1Title: 'Onde sua energia está sendo drenada?', step1Sub: 'Selecione a situação em que agradar os outros costuma fazer você dizer sim.',
+      step2Badge: 'PASSO 2 • ESCOLHA SEU TOM ASSERTIVO', step2Title: 'Qual o nível de firmeza necessário?', step2Sub: 'Acolhedor para primeiros pedidos, firme para reincidências ou disco riscado para insistência.',
+      detailLabel: 'Contexto privado opcional (fica apenas neste navegador):', placeholder: 'Exemplo: hora extra no sábado / favor no fim de semana',
+      buildBtn: 'Gerar Script Sem Culpa', resetBtn: 'Reiniciar',
+      resultBadge: 'PASSO 3 • SEU LIMITE PRONTO PARA ENVIAR', scriptTitle: 'Script de Limite Pronto para Enviar', reframeTitle: 'Âncora Mental Anti-Culpa',
+      storyBtn: 'Salvar Card 1080×1920 (PNG)', copyBtn: 'Copiar Script', shareBtn: 'Compartilhar',
+      copied: 'Script de limite copiado!', cardSaved: 'Card 1080×1920 baixado!',
+      prefix: 'Assunto: ',
+      scenarios: {
+        overtime: ['💼 Hora extra / pedido fora do expediente', 'Demandas fora do horário ou além da sua capacidade.'],
+        family: ['🏠 Culpa ou obrigação familiar', 'Pressão para ir a eventos ou cumprir expectativas exaustivas.'],
+        friend_favor: ['🤝 Favor unilateral', 'Pedido repetido para cobrir a falta de planejamento de alguém.'],
+        last_minute: ['⏱️ Convites de última hora', 'Planos repentinos quando você já protegeu seu descanso.'],
+        advice: ['🗣️ Conselhos ou críticas não solicitadas', 'Pessoas dizendo como conduzir sua vida, carreira ou corpo.'],
+        venting: ['🌧️ Desabafo sem filtro', 'Alguém despejando tensão sem checar se você tem espaço emocional.']
+      },
+      tones: {
+        warm: ['🌿 Acolhedor e colaborativo', 'Limite educado e claro sem se justificar demais.'],
+        firm: ['🛡️ Firme e direto', 'Não respeitoso e objetivo, sem brecha para culpa.'],
+        broken_record: ['🔁 Disco riscado calmo', 'Frase curta e repetível para quem insiste após o primeiro não.']
+      },
+      anchors: {
+        warm: 'Dizer não a um excesso é o que preserva a sinceridade do seu sim.',
+        firm: 'Frustrar alguém por um minuto é mais saudável do que guardar ressentimento por semanas.',
+        broken_record: 'Seu limite não precisa da aprovação do outro para valer: mantenha a calma e repita uma vez.'
+      },
+      scripts: {
+        overtime: {
+          warm: '“Obrigado por confiar em mim. Hoje estou no limite e não consigo assumir fora do horário; podemos olhar na [dia] ou repriorizar.”',
+          firm: '“Estou offline após o expediente e não consigo pegar isso hoje à noite. Amanhã revisamos as prioridades em horário comercial.”',
+          broken_record: '“Entendo a urgência, mas minha resposta segue sendo que não consigo assumir hoje à noite. Fico disponível às [horário].”'
+        },
+        family: {
+          warm: '“Amo vocês e agradeço o convite. Preciso de um fim de semana calmo para recarregar, então desta vez fico de fora e conversamos na próxima semana.”',
+          firm: '“Desta vez não funciona para mim, então não vou conseguir comparecer. Obrigado por entender.”',
+          broken_record: '“Entendo a chateação, e mesmo assim não poderei ir desta vez.”'
+        },
+        friend_favor: {
+          warm: '“Queria muito ajudar, mas agora estou sem margem de energia. Torço para dar tudo certo!”',
+          firm: '“Não consigo assumir isso agora, então você vai precisar de outro plano.”',
+          broken_record: '“Me importo com você, mas continuo indisponível para cobrir esse favor.”'
+        },
+        last_minute: {
+          warm: '“Parece ótimo! Já me comprometi a descansar hoje à noite, então vou passar desta vez — combinamos com calma semana que vem.”',
+          firm: '“Hoje não consigo planos de última hora. Na próxima, me avise com mais antecedência.”',
+          broken_record: '“Valeu por insistir, mas continuo em casa hoje à noite.”'
+        },
+        advice: {
+          warm: '“Agradeço sua preocupação — neste momento eu só queria desabafar, sem buscar soluções.”',
+          firm: '“Já defini como vou lidar com isso, então não estou buscando conselhos agora.”',
+          broken_record: '“Obrigado pela opinião, mas ainda vou conduzir isso do meu jeito.”'
+        },
+        venting: {
+          warm: '“Me importo com o que você está passando. Agora só tenho 10 minutos de fôlego mental: quer resumir ou conversar amanhã com calma?”',
+          firm: '“Não tenho espaço emocional para acolher um desabafo pesado agora. Vamos pausar e falar outro dia.”',
+          broken_record: '“Percebo o quanto está difícil, e mesmo assim preciso pausar essa conversa hoje.”'
+        }
+      },
+      bridgeStressTitle: 'Scripts de Estresse e Carga', bridgeStressDesc: 'Negocie prazos e carga no trabalho com clareza.',
+      bridgeRsdTitle: 'Auditoria de Sensibilidade à Rejeição', bridgeRsdDesc: 'Acalme em 90 s o medo de decepcionar.',
+      bridgeAttachTitle: 'Scripts de Apego Seguro', bridgeAttachDesc: 'Equilibre conexão e autonomia nos vínculos.',
+      stickyTitle: 'Proteja seu tempo e calma', stickySub: 'Combine com o Plano Reset Estresse 7 dias', stickyBtn: 'Check de Estresse →',
+      privacy: 'Política de Privacidade', terms: 'Termos'
     }
   };
 
   ['zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) { if (!T[loc]) T[loc] = Object.assign({}, T.en); });
-  T.es.heroTitle = 'Generador de Guiones de Límites Sanos'; T.es.buildBtn = 'Generar Guion Sin Culpa'; T.es.back = '← Catálogo de herramientas';
-  T.pt.heroTitle = 'Gerador de Scripts de Limites Saudáveis'; T.pt.buildBtn = 'Gerar Script Sem Culpa'; T.pt.back = '← Catálogo de Ferramentas';
   T.ru.heroTitle = 'Генератор скриптов здоровых границ'; T.ru.buildBtn = 'Создать скрипт отказа'; T.ru.back = '← Каталог инструментов';
   T.hi.heroTitle = 'स्वस्थ सीमा और बिना अपराधबोध ‘न’ कहने की स्क्रिप्ट'; T.hi.buildBtn = 'स्क्रिप्ट बनाएं'; T.hi.back = '← टूल कैटलॉग';
   T.id.heroTitle = 'Pembuat Skrip Batasan Sehat Tanpa Rasa Bersalah'; T.id.buildBtn = 'Buat Skrip Batasan'; T.id.back = '← Katalog Alat';

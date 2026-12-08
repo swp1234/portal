@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Kit de Calma Sobrecarga Sensorial | DopaBrain",
-    "heroTitle": "Kit Sobrecarga Sensorial",
-    "ctaBtn": "Crear kit de 5 minutos",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Kit Calma 5 Minutos para Sobrecarga Sensorial y PAS | DopaBrain",
+    "metaDesc": "Evalúa 5 canales sensoriales (ruido, luz, multitudes, contagio emocional) en local y arma un reseteo de 5 minutos para PAS.",
+    "keywords": "sobrecarga sensorial pas, altamente sensible calma, exceso de estimulos, dopabrain",
+    "kicker": "RECUPERACIÓN PAS Y SOBRECARGA SENSORIAL",
+    "heroTitle": "Kit Calma 5m para Sobrecarga Sensorial",
+    "heroLead": "¿Luces intensas, voces cruzadas, alertas sin pausa y absorber la tensión ajena? Mide 5 canales sensoriales en privado para cortar el mayor desgaste en 5 minutos.",
+    "chip1": "5 canales sensoriales",
+    "chip2": "Reset 5m bajo estímulo",
+    "step1Badge": "PASO 1 • MIDE TU SATURACIÓN SENSORIAL (1 = CALMA, 5 = SATURADO)",
+    "step1Title": "¿Qué estímulos están inundando tu energía ahora mismo?",
+    "step1Sub": "Tu sensibilidad es un rasgo neurológico, no un defecto. Todo queda 100% local.",
+    "inputLabel": "Opcional: 1 estímulo que puedo atenuar, silenciar o dejar atrás ya (100% local):",
+    "inputPlaceholder": "Ejemplo: Poner auriculares con cancelación, bajar luz y 5 min solo/a",
+    "ctaBtn": "Crear Kit Calma de 5 Minutos",
+    "resultBadge": "PASO 2 • TU KIT DE DESCOMPRESIÓN SENSORIAL 5M",
+    "noteTitle": "Mi Regulador Sensorial Inmediato",
+    "meterLabel": "Ancho de Banda Sensorial Restante",
+    "scriptTitle": "Guion Amable para Pausa Sensorial de 5 Minutos",
+    "stepsTitle": "3 Formas Rápidas de Bajar el Ruido Sensorial Hoy",
+    "stickyTitle": "¿Quieres un temporizador completo de Reset Sensorial 5m?",
+    "stickySub": "Abre nuestro espacio dedicado de Reset Sensorial PAS ahora",
+    "stickyBtn": "Reset PAS →"
   },
   "pt": {
-    "title": "Kit de Calma Sobrecarga Sensorial | DopaBrain",
-    "heroTitle": "Kit Sobrecarga Sensorial",
-    "ctaBtn": "Criar kit de 5 minutos",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Kit Calma 5 Minutos para Sobrecarga Sensorial e PAS | DopaBrain",
+    "metaDesc": "Avalie 5 canais sensoriais (barulho, luz forte, multidão, contágio emocional) no navegador e monte um reset de 5 minutos para PAS.",
+    "keywords": "sobrecarga sensorial pas, pessoa altamente sensivel, excesso de estimulos, dopabrain",
+    "kicker": "RECUPERAÇÃO PAS E SOBRECARGA SENSORIAL",
+    "heroTitle": "Kit Calma 5m para Sobrecarga Sensorial",
+    "heroLead": "Luzes fortes, várias vozes falando juntas, alertas sem fim e absorver o humor alheio? Avalie 5 canais no navegador para cortar o maior dreno em 5 minutos.",
+    "chip1": "5 canais sensoriais",
+    "chip2": "Reset 5m baixo estímulo",
+    "step1Badge": "PASSO 1 • MEÇA SUA SATURAÇÃO SENSORIAL (1 = CALMO, 5 = INUNDADO)",
+    "step1Title": "Quais estímulos estão saturando sua mente neste momento?",
+    "step1Sub": "Sua sensibilidade é um traço neurológico, não defeito. Tudo fica 100% local.",
+    "inputLabel": "Opcional: 1 estímulo que posso reduzir, silenciar ou afastar agora (100% local):",
+    "inputPlaceholder": "Exemplo: Colocar fone com cancelamento, apagar luz forte e ficar 5 min só",
+    "ctaBtn": "Montar Kit Calma de 5 Minutos",
+    "resultBadge": "PASSO 2 • SEU KIT DE DESCOMPRESSÃO SENSORIAL 5M",
+    "noteTitle": "Meu Redutor Sensorial Imediato",
+    "meterLabel": "Largura de Banda Sensorial Restante",
+    "scriptTitle": "Script Educado para Pausa Sensorial de 5 Minutos",
+    "stepsTitle": "3 Formas Rápidas de Baixar o Ruído Sensorial Agora",
+    "stickyTitle": "Quer um timer completo de Reset Sensorial de 5m?",
+    "stickySub": "Abra nossa estação dedicada de Reset Sensorial PAS",
+    "stickyBtn": "Reset PAS →"
   },
   "de": {
     "title": "Reizüberflutungs- & HSP-Ruhe-Kit | DopaBrain",
@@ -155,7 +225,9 @@
     "zh": "听觉杂音超载 — 交谈声、背景电视、车流或手机提示音同时轰炸",
     "ja": "聴覚ノイズ過多 — 会話・テレビ・交通音・通知音が重なり続ける",
     "de": "Akustische Reizflut — Stimmengewirr, TV, Verkehr oder dauernde Pings",
-    "fr": "Saturation sonore — Voix croisées, TV, trafic ou notifications continues"
+    "fr": "Saturation sonore — Voix croisées, TV, trafic ou notifications continues",
+    "es": "Ruido auditivo — Charlas cruzadas, TV de fondo, tráfico o notificaciones",
+    "pt": "Poluição sonora — Conversas cruzadas, TV ao fundo, trânsito ou notificações"
   },
   {
     "id": "visual_glare",
@@ -164,7 +236,9 @@
     "zh": "视觉眩光与亮屏 — 刺眼顶灯、杂乱标签页或快速闪烁画面",
     "ja": "視覚グレアと画面 — 強い照明・大量のタブ・速い映像刺激",
     "de": "Visuelle Blendung — Grelles Deckenlicht, volle Tabs oder schnelle Bewegungen",
-    "fr": "Éblouissement visuel — Plafonniers vifs, onglets saturés ou mouvements rapides"
+    "fr": "Éblouissement visuel — Plafonniers vifs, onglets saturés ou mouvements rapides",
+    "es": "Brillo visual y pantallas — Luces frías intensas, mil pestañas o movimiento rápido",
+    "pt": "Brilho visual e telas — Luz branca forte, abas demais ou movimento rápido"
   },
   {
     "id": "crowd_pace",
@@ -173,7 +247,9 @@
     "zh": "拥挤与多线程 — 同时被三件事催促拉扯，完全喘不过气",
     "ja": "人混み・マルチタスク — 3方向から同時に急かされ余裕がない",
     "de": "Menschenmenge & Multitasking — Gleichzeitig in 3 Richtungen gezogen werden",
-    "fr": "Foule & multitâche — Tiré dans 3 directions à la fois dans l’urgence"
+    "fr": "Foule & multitâche — Tiré dans 3 directions à la fois dans l’urgence",
+    "es": "Multitudes y prisa — Sentirse apurado/a o tirado/a en 3 direcciones a la vez",
+    "pt": "Multidão e pressa — Sensação de ser puxado(a) em 3 direções ao mesmo tempo"
   },
   {
     "id": "emo_sponge",
@@ -182,7 +258,9 @@
     "zh": "情绪海绵效应 — 不自觉吸收周围人的紧张、烦躁或低落",
     "ja": "感情スポンジ状態 — 周囲の人のイライラや緊張を無意識に吸い込む",
     "de": "Emotionaler Schwamm — Anspannung und Frust anderer sofort mitaufnehmen",
-    "fr": "Éponge émotionnelle — Absorber la tension ou la contrariété des gens autour"
+    "fr": "Éponge émotionnelle — Absorber la tension ou la contrariété des gens autour",
+    "es": "Esponja emocional — Absorber tensión, frustración o tristeza de quienes te rodean",
+    "pt": "Esponja emocional — Absorver tensão, frustração ou tristeza de quem está perto"
   },
   {
     "id": "tactile_body",
@@ -191,7 +269,9 @@
     "zh": "躯体与触觉摩擦 — 紧身衣物、闷热寒冷、饥饿或咖啡因心悸",
     "ja": "身体・触覚の不快感 — きつい服・温度差・空腹・カフェインのざわつき",
     "de": "Körperliche Reibung — Enge Kleidung, Hitze/Kälte, Hunger oder Koffein-Unruhe",
-    "fr": "Friction corporelle — Vêtements serrés, inconfort thermique, faim ou caféine"
+    "fr": "Friction corporelle — Vêtements serrés, inconfort thermique, faim ou caféine",
+    "es": "Fricción física — Ropa apretada, calor/frío incómodo, hambre o exceso de cafeína",
+    "pt": "Atrito físico — Roupa apertada, desconforto térmico, fome ou excesso de cafeína"
   }
 ];
   var TIERS = {
@@ -243,6 +323,22 @@
       "Coupez 2 entrées à la fois : téléphone silencieux/bouchons ET lumière tamisée ou yeux fermés 180s.",
       "Buvez de l’eau fraîche et desserrez ce qui comprime (col, montre, posture).",
       "Évitez de scroller pendant la pause : l’écran ajoute du bruit visuel."
+    ],
+    "esT": "Línea roja sensorial — Busca un rincón tranquilo u oscuro 5 minutos ya",
+    "esD": "Tu filtro sensorial está desbordado. Seguir socializando o decidiendo ahora genera irritabilidad o apagón; sal primero 5 minutos en silencio.",
+    "esS": "«Disculpad 5 minutos, necesito un respiro tranquilo para despejarme y vuelvo enseguida.»",
+    "esL": [
+      "Corta 2 entradas a la vez: silencia móvil/ponte tapones Y baja la luz o cierra ojos 180s.",
+      "Toma agua fresca y afloja algo apretado (cuello, reloj, postura).",
+      "Evita mirar redes durante la pausa: la pantalla suma ruido visual, no descanso."
+    ],
+    "ptT": "Limite sensorial — Vá para um lugar escuro ou silencioso por 5 minutos já",
+    "ptD": "Seu filtro sensorial transbordou. Insistir em socializar ou decidir agora gera irritação ou desligamento; faça uma pausa em silêncio primeiro.",
+    "ptS": "“Com licença por 5 minutinhos — preciso de um respiro silencioso para recuperar o foco e já volto.”",
+    "ptL": [
+      "Corte 2 estímulos juntos: silencie o celular/coloque tampões E apague luzes ou feche os olhos por 180s.",
+      "Beba água fresca e afrouxe qualquer aperto (gola, relógio, postura).",
+      "Evite redes sociais na pausa — telas somam ruído visual em vez de descanso."
     ]
   },
   "mid": {
@@ -293,6 +389,22 @@
       "Fermez les onglets superflus et passez l’écran en lumière chaude douce.",
       "Utilisez un bruit brun léger ou le silence pour masquer le brouhaha.",
       "Gardez 15 minutes de sas solo après le travail ou une sortie."
+    ],
+    "esT": "Carga sensorial elevada — Reduce fricción de fondo antes de agotarte",
+    "esD": "Aún conservas margen, pero el ruido ambiental y visual consumen energía. Pequeños ajustes ahora salvan tu tarde.",
+    "esS": "«¿Podemos pasar a un sitio algo más tranquilo o ver esto punto por punto para prestarte total atención?»",
+    "esL": [
+      "Cierra pestañas extra y pon brillo cálido y bajo en pantalla.",
+      "Usa ruido marrón/rosa suave o silencio para tapar ruidos imprevisibles.",
+      "Reserva 15 minutos a solas justo tras terminar trabajo o planes sociales."
+    ],
+    "ptT": "Carga sensorial elevada — Corte ruído de fundo antes de esvaziar",
+    "ptD": "Você ainda tem margem estável, mas estímulos contínuos estão drenando energia. Ajustes pequenos agora salvam sua noite.",
+    "ptS": "“Podemos ir para um canto um pouco mais silencioso ou ver um ponto por vez para eu te ouvir bem?”",
+    "ptL": [
+      "Feche abas extras e ajuste a tela para brilho baixo e tom quente.",
+      "Use ruído marrom/rosa suave ou silêncio para mascarar sons imprevisíveis.",
+      "Reserve 15 minutos solo logo após trabalho ou encontros sociais."
     ]
   },
   "high": {
@@ -343,6 +455,22 @@
       "Gardez bouchons ou écouteurs à portée avant transports ou cafés animés.",
       "Protégez une heure basse stimulation avant le coucher.",
       "Utilisez doucement le bruit brun lors des sessions de concentration."
+    ],
+    "esT": "Reserva sensorial equilibrada — Foco claro y percepción fina",
+    "esD": "Cuando la estimulación está dosificada, tu sensibilidad brilla en creatividad, empatía y detalle. Cuida tus anclas tranquilas.",
+    "esS": "«Hoy mi entorno se siente sereno y equilibrado; proteger micro-pausas tranquilas me mantiene al máximo.»",
+    "esL": [
+      "Lleva tapones o auriculares a mano antes de transporte ruidoso o cafés.",
+      "Protege una hora de baja estimulación antes de dormir.",
+      "Apóyate en ruido blanco o marrón suave cuando necesites foco profundo."
+    ],
+    "ptT": "Filtro sensorial equilibrado — Foco nítido e profundidade sutil",
+    "ptD": "Com estímulos bem dosados, sua sensibilidade vira força para criatividade, empatia e atenção a detalhes.",
+    "ptS": "“Meu ambiente está calmo e equilibrado hoje — manter pequenas pausas silenciosas preserva meu melhor ritmo.”",
+    "ptL": [
+      "Tenha fones ou protetores auriculares à mão antes de lugares barulhentos.",
+      "Proteja 1 hora de baixo estímulo antes de dormir.",
+      "Use ruído branco ou marrom leve quando precisar de concentração profunda."
     ]
   }
 };
@@ -357,7 +485,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

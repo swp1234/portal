@@ -155,74 +155,82 @@
     "metaDesc": "急騰への焦りや損失直後の取り返し売買衝動を点検し、15分クールダウンを実行します。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "chip3": "100% privado (local)",
     "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartir herramienta",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
     "faqTitle": "Preguntas frecuentes",
-    "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
-    "privacy": "Privacidad",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Plan copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Freno de FOMO Cripto/Bolsa y Trading por Revancha | DopaBrain",
-    "heroTitle": "Freno de FOMO Cripto/Bolsa y Trading por Revancha",
-    "heroLead": "Evalúa 5 impulsos de psicología financiera y activa una pausa de 15 minutos antes de operar.",
-    "metaDesc": "Evalúa 5 impulsos de psicología financiera y activa una pausa de 15 minutos antes de operar."
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Freno al FOMO en Cripto/Bolsa y Trading de Venganza | DopaBrain",
+    "metaDesc": "¿Tentado/a a perseguir una vela verde +12% o recuperar pérdidas impulsivamente? Audita 5 trampas de finanzas conductuales y activa un escudo de 15 min.",
+    "kicker": "PSICOLOGÍA FINANCIERA • FRENO AL FOMO Y VENGANZA",
+    "heroTitle": "Freno al FOMO y Trading de Venganza",
+    "heroLead": "¿Sientes impulso de perseguir una subida repentina o doblar apuesta tras perder? Audita 5 sesgos emocionales en local y activa un enfriamiento de 15 minutos antes de operar.",
+    "chip1": "5 trampas de trading",
+    "chip2": "Enfriamiento 15 min",
+    "step1Badge": "PASO 1 • MIDE TU IMPULSO ANTES DE TOCAR COMPRAR/VENDER (1 = CALMA, 5 = TILT)",
+    "step1Title": "¿Cuánto tiran de tu mano el FOMO, la aversión a perder o el gráfico?",
+    "step1Sub": "Tus respuestas permanecen 100% privadas en este navegador; nunca se envía nada.",
+    "inputLabel": "Opcional: mi regla escrita antes de cualquier operación (nota privada 100% local):",
+    "ctaBtn": "Ejecutar Chequeo de Calma 15 Min",
+    "resultBadge": "PASO 2 • TU ESCUDO DE PSICOLOGÍA CONDUCTUAL",
+    "noteTitle": "Mi Regla Personal de Protección",
+    "meterLabel": "Índice de Serenidad al Decidir",
+    "scriptTitle": "Regla Anti-Tilt de 15 Minutos (Pausa Antes de Adrenalina)",
+    "stepsTitle": "3 Pasos de Finanzas Conductuales para Evitar Arrepentimientos",
+    "stickyTitle": "¿La volatilidad está disparando tu estrés diario?",
+    "stickySub": "Revisa tu perfil de estrés de 5 ejes gratis en 2 min",
+    "stickyBtn": "Test de Estrés →"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "chip3": "100% privado (local)",
     "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
-    "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
-    "privacy": "Privacidade",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Plano copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Freio de FOMO Cripto/Ações e Trade de Vingança | DopaBrain",
-    "heroTitle": "Freio de FOMO Cripto/Ações e Trade de Vingança",
-    "heroLead": "Audite 5 armadilhas emocionais do mercado e ative uma pausa local de 15 minutos antes de agir.",
-    "metaDesc": "Audite 5 armadilhas emocionais do mercado e ative uma pausa local de 15 minutos antes de agir."
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Freio de FOMO em Cripto/Bolsa e Trade de Vingança | DopaBrain",
+    "metaDesc": "Tentado(a) a correr atrás de um candle verde de +12% ou recuperar prejuízo no impulso? Audite 5 armadilhas comportamentais e ative pausa de 15 min.",
+    "kicker": "FINANÇAS COMPORTAMENTAIS • FREIO DE FOMO E VINGANÇA",
+    "heroTitle": "Freio de FOMO e Trade de Vingança",
+    "heroLead": "Sentindo urgência para comprar uma alta súbita ou dobrar risco após perder? Audite 5 impulsos financeiros no navegador e ative um escudo de resfriamento de 15 minutos.",
+    "chip1": "5 armadilhas de trade",
+    "chip2": "Pausa fria 15 min",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS IMPULSOS ANTES DE COMPRAR/VENDER (1 = CALMO, 5 = TILT)",
+    "step1Title": "Quanto o FOMO, aversão à perda ou gráfico estão puxando sua mão agora?",
+    "step1Sub": "Suas respostas ficam 100% privadas no navegador — nada é enviado.",
+    "inputLabel": "Opcional: minha regra pré-escrita antes de operar (nota pessoal 100% local):",
+    "ctaBtn": "Rodar Check de Calma 15 Min",
+    "resultBadge": "PASSO 2 • SEU ESCUDO DE FINANÇAS COMPORTAMENTAIS",
+    "noteTitle": "Minha Regra Pessoal de Proteção",
+    "meterLabel": "Índice de Serenidade na Decisão",
+    "scriptTitle": "Regra Anti-Tilt de 15 Minutos (Pausa Antes da Adrenalina)",
+    "stepsTitle": "3 Atitudes Comportamentais para Evitar Trades Arrependidos",
+    "stickyTitle": "Oscilações do mercado estão disparando seu estresse diário?",
+    "stickySub": "Veja seu perfil de estresse em 5 eixos (grátis em 2 min)",
+    "stickyBtn": "Check de Estresse →"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -443,7 +451,9 @@
     "zh": "暴涨踏空焦虑（FOMO）— 感觉不立刻追高就要错过暴富机会",
     "ja": "急騰飛びつきFOMO — 今買わないと自分だけ取り残される焦り",
     "de": "Grüne-Kerzen-FOMO — Panik, eine Rallye zu verpassen, wenn man nicht sofort kauft",
-    "fr": "FOMO bougie verte — Panique de rater une hausse si vous n’achetez pas à la seconde"
+    "fr": "FOMO bougie verte — Panique de rater une hausse si vous n’achetez pas à la seconde",
+    "es": "FOMO de vela verde — Pánico a perder dinero mientras parece que todos ganan ahora",
+    "pt": "FOMO de candle verde — Pânico de ficar de fora enquanto outros parecem lucrar agora"
   },
   {
     "id": "revenge_loss_chase",
@@ -452,7 +462,9 @@
     "zh": "报复性回本冲动 — 亏损后想立刻加大仓位或杠杆当天翻盘",
     "ja": "リベンジ売買衝動 — 今日の損失をすぐ取り返そうとリスクを上げたくなる",
     "de": "Revenge-Trading-Drang — Nach Verlusten sofort Risiko verdoppeln wollen",
-    "fr": "Revenge trading — Envie de doubler la mise pour effacer une perte du jour"
+    "fr": "Revenge trading — Envie de doubler la mise pour effacer une perte du jour",
+    "es": "Trading de venganza — Querer doblar riesgo al instante para borrar la pérdida de hoy",
+    "pt": "Trade de vingança — Vontade de dobrar a mão já para apagar a perda de hoje"
   },
   {
     "id": "one_min_chart_glued",
@@ -461,7 +473,9 @@
     "zh": "1 分钟 K 线盯盘催眠 — 死盯实时波动，每跳动 0.5% 心率飙升",
     "ja": "1分足チャート依存 — リアルタイム値動きから目が離せず動悸がする",
     "de": "1-Minuten-Chart-Trance — Auf jeden Tick starren bei rasendem Puls",
-    "fr": "Transe du graphique 1 min — Yeux collés aux ticks avec cœur qui s’emballe"
+    "fr": "Transe du graphique 1 min — Yeux collés aux ticks avec cœur qui s’emballe",
+    "es": "Hipnosis del gráfico de 1m — Mirar cada tick con el corazón acelerado por un 0,5 %",
+    "pt": "Transe do gráfico de 1m — Ficar vidrado em cada tick com o coração acelerando por 0,5%"
   },
   {
     "id": "social_hype_trigger",
@@ -470,7 +484,9 @@
     "zh": "社区晒单与喊单诱导 — 被 X / YouTube / 群里的盈利截图牵着鼻子走",
     "ja": "SNS煽り・爆益スクショ反応 — 自分の根拠より煽り投稿に揺さぶられる",
     "de": "Social-Hype-Trigger — Auf virale Gewinn-Screenshots statt eigenen Plan reagieren",
-    "fr": "Hype réseaux sociaux — Réagir à des captures de gains plutôt qu’à votre plan"
+    "fr": "Hype réseaux sociaux — Réagir à des captures de gains plutôt qu’à votre plan",
+    "es": "Hype de redes — Actuar por una captura viral en X/YouTube/Telegram en vez de tu plan",
+    "pt": "Hype de redes — Agir por print viral no X/YouTube/Telegram em vez do próprio plano"
   },
   {
     "id": "sleep_deprived_trade",
@@ -479,7 +495,9 @@
     "zh": "深夜疲惫决策 — 晚上 11 点后前额叶自控力耗尽时仍想做资金决定",
     "ja": "深夜の疲労判断 — 判断力が落ちた23時以降に大きな売買をしようとする",
     "de": "Spätabend-Müdigkeit — Nach 23 Uhr bei erschöpfter Selbstkontrolle handeln",
-    "fr": "Fatigue nocturne — Prendre des décisions financières après 23h en étant épuisé"
+    "fr": "Fatigue nocturne — Prendre des décisions financières après 23h en étant épuisé",
+    "es": "Fatiga nocturna — Tomar decisiones de dinero de madrugada con autocontrol agotado",
+    "pt": "Fadiga noturna — Tomar decisões financeiras de madrugada com autocontrole esgotado"
   }
 ];
   var TIERS = {
@@ -531,6 +549,22 @@
       "Fermez le graphique 1 minute et laissez le téléphone dans une autre pièce 15 minutes.",
       "Buvez un verre d’eau fraîche et faites 3 soupirs physiologiques lents.",
       "Notez votre thèse calme sur papier avant de rouvrir l’application."
+    ],
+    "esT": "Alto tilt emocional — Bloquea la app 15 minutos antes de tocar ninguna orden",
+    "esD": "La Teoría Prospectiva de Kahneman y Tversky muestra que perder duele ~2,25x más de lo que alegra ganar, secuestrando el control de riesgo. Alejarte 15 minutos protege más que cualquier indicador.",
+    "esS": "«El mercado seguirá abierto en 15 minutos. Jamás ejecuto una orden con el pulso alto o justo después de una pérdida.»",
+    "esL": [
+      "Cierra el gráfico de 1 minuto y deja el móvil en otra habitación 15 minutos completos.",
+      "Bebe agua fría y haz 3 suspiros fisiológicos lentos (doble inhalación, exhalación larga).",
+      "Escribe tu tesis y riesgo máximo en papel antes de volver a abrir la app."
+    ],
+    "ptT": "Alto tilt emocional — Feche o app por 15 minutos antes de tocar em qualquer ordem",
+    "ptD": "A Teoria dos Prospectos de Kahneman e Tversky mostra que perdas doem ~2,25x mais que ganhos equivalentes, sequestrando o controle de risco. Afastar-se 15 minutos protege mais que qualquer indicador.",
+    "ptS": "“O mercado continuará aberto em 15 minutos. Eu nunca coloco uma ordem com o coração acelerado ou logo após um prejuízo.”",
+    "ptL": [
+      "Feche o gráfico de 1 minuto e deixe o celular em outro cômodo por 15 minutos inteiros.",
+      "Beba um copo de água fria e faça 3 suspiros fisiológicos lentos (duas puxadas pelo nariz, soltura longa).",
+      "Anote no papel sua tese e risco máximo antes de reabrir o aplicativo."
     ]
   },
   "mid": {
@@ -581,6 +615,22 @@
       "Désactivez dès aujourd’hui les alertes push de prix en temps réel.",
       "Passez des bougies 5 min à une vue journalière ou hebdomadaire.",
       "Fixez une règle simple : aucune décision financière après 22h."
+    ],
+    "esT": "Ruido de mercado elevado — Pasa a escala semanal y silencia alertas",
+    "esD": "Tus impulsos son manejables, pero alertas en tiempo real y marcos de minutos crean falsa urgencia.",
+    "esS": "«El ruido mueve el precio al minuto; las reglas serenas protegen el capital al año.»",
+    "esL": [
+      "Desactiva hoy notificaciones push de alertas de precio.",
+      "Aleja los gráficos de velas de 5m a contexto diario o semanal.",
+      "Fija regla estricta: cero decisiones financieras tras las 22:00."
+    ],
+    "ptT": "Ruído de mercado elevado — Abra o gráfico semanal e silencie alertas",
+    "ptD": "Seus impulsos ainda estão sob controle, mas alertas em tempo real e tempos gráficos curtos criam falsa urgência.",
+    "ptS": "“Ruído move preços por minuto; regras calmas no papel protegem patrimônio ao longo do ano.”",
+    "ptL": [
+      "Desative hoje notificações push de alerta de preço.",
+      "Mude gráficos de 5 minutos para visão diária ou semanal.",
+      "Defina regra firme: zero decisões financeiras após as 22h."
     ]
   },
   "high": {
@@ -631,6 +681,22 @@
       "Notez une décision calme dont vous êtes fier aujourd’hui.",
       "Gardez 2 créneaux de consultation fixes maximum par jour.",
       "Rappel : outil éducatif de psychologie comportementale, pas un conseil financier."
+    ],
+    "esT": "Disciplina serena — Proceso por encima de adrenalina",
+    "esD": "Observas la volatilidad con distancia emocional en lugar de perseguir velas.",
+    "esS": "«No entrar en una operación impulsiva también es una decisión ganadora.»",
+    "esL": [
+      "Anota una buena decisión de NO operar de la que estés orgulloso/a.",
+      "Mantén ventanas fijas de revisión (máximo 2 veces al día).",
+      "Recuerda: esto es autorreflexión conductual, nunca asesoría financiera."
+    ],
+    "ptT": "Disciplina calma — Processo acima da adrenalina",
+    "ptD": "Você observa a volatilidade com distância emocional em vez de perseguir movimentos.",
+    "ptS": "“Deixar de entrar em um trade impulsivo também é uma decisão vencedora.”",
+    "ptL": [
+      "Registre uma boa decisão de NÃO operar da qual você se orgulha.",
+      "Mantenha horários fixos de checagem (máximo 2x/dia).",
+      "Lembrete: esta ferramenta é apenas autorreflexão comportamental, não recomendação financeira."
     ]
   }
 };
@@ -644,7 +710,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {

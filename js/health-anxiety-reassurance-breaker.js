@@ -161,16 +161,82 @@
     "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
-    "title": "Freno de Ansiedad por Salud y Búsquedas | DopaBrain",
-    "heroTitle": "Freno de Ansiedad por Salud y Búsquedas",
-    "heroLead": "Detén las búsquedas nocturnas de síntomas con un plan sereno basado en TCC.",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Rompedor de Ansiedad por Salud y Búsqueda de Síntomas | DopaBrain",
+    "metaDesc": "¿Atrapado/a buscando síntomas de madrugada y revisando el pulso con más pánico? Audita 5 trampas en local y practica un plan sereno y acotado.",
+    "kicker": "BUCLE DE BÚSQUEDA DE SÍNTOMAS • INCERTIDUMBRE SERENA",
+    "heroTitle": "Rompedor de Búsqueda de Síntomas",
+    "heroLead": "¿Buscas sensaciones en internet de noche y terminas con más miedo que alivio? Audita 5 trampas de reaseguro en local y practica un plan calmado y claro.",
+    "chip1": "5 trampas de chequeo",
+    "chip2": "Plan de pausa calma",
+    "step1Badge": "PASO 1 • MIDE LAS SEÑALES DEL BUCLE (1 = CALMA, 5 = COMPULSIVO)",
+    "step1Title": "¿Qué patrones alimentan ahora tu espiral de preocupación por salud?",
+    "step1Sub": "Tus respuestas permanecen 100% privadas en este navegador; nunca se envía nada.",
+    "inputLabel": "Opcional: 1 actividad tranquila sin pantallas ni búsquedas los próximos 20 min (100% local):",
+    "ctaBtn": "Romper Bucle de Búsquedas",
+    "resultBadge": "PASO 2 • TU PLAN SERENO ANTE LA INCERTIDUMBRE",
+    "noteTitle": "Mi Ancla de 20 Minutos Sin Búsquedas",
+    "meterLabel": "Margen de Perspectiva Serena",
+    "scriptTitle": "Frase TCC de Perspectiva Realista",
+    "stepsTitle": "3 Pasos Informados en Evidencia Para Salir de la Cibercondría",
+    "stickyTitle": "Comprende cómo funcionan tus patrones de ansiedad en general",
+    "stickySub": "Reflexión gratuita de 2 min sobre Tipo de Ansiedad • Privado",
+    "stickyBtn": "Tipo de Ansiedad →"
   },
   "pt": {
-    "title": "Freio de Ansiedade de Saúde e Buscas | DopaBrain",
-    "heroTitle": "Freio de Ansiedade de Saúde e Buscas",
-    "heroLead": "Interrompa buscas noturnas de sintomas com um plano calmo baseado em TCC.",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Quebrador de Ansiedade de Saúde e Busca de Sintomas | DopaBrain",
+    "metaDesc": "Preso(a) pesquisando sintomas de madrugada e medindo pulso com pânico crescente? Audite 5 armadilhas no navegador e pratique um plano calmo.",
+    "kicker": "CICLO DE BUSCA DE SINTOMAS • INCERTEZA CALMA",
+    "heroTitle": "Quebrador de Busca de Sintomas",
+    "heroLead": "Pesquisando sensações na internet à noite e ficando ainda mais tenso(a)? Audite 5 armadilhas de reasseguramento no navegador e crie um plano calmo e objetivo.",
+    "chip1": "5 armadilhas de checagem",
+    "chip2": "Plano pausa calma",
+    "step1Badge": "PASSO 1 • MEÇA OS SINAIS DO CICLO (1 = CALMO, 5 = COMPULSIVO)",
+    "step1Title": "Quais hábitos estão alimentando sua espiral de preocupação com a saúde agora?",
+    "step1Sub": "Suas respostas ficam 100% privadas neste navegador — nada é enviado.",
+    "inputLabel": "Opcional: 1 atividade tranquila fora de pesquisas pelos próximos 20 min (100% local):",
+    "ctaBtn": "Quebrar Ciclo de Pesquisas",
+    "resultBadge": "PASSO 2 • SEU PLANO CALMO PARA A INCERTEZA",
+    "noteTitle": "Minha Âncora de 20 Minutos Sem Buscas",
+    "meterLabel": "Margem de Perspectiva Calma",
+    "scriptTitle": "Frase TCC de Perspectiva Realista",
+    "stepsTitle": "3 Passos Baseados em Evidência Para Sair da Cibercondria",
+    "stickyTitle": "Entenda como seus padrões de ansiedade operam no dia a dia",
+    "stickySub": "Reflexão gratuita de 2 min sobre Tipo de Ansiedade • Privado",
+    "stickyBtn": "Tipo de Ansiedade →"
   },
   "de": {
     "title": "Gesundheitsangst- & Such-Loop-Stopper | DopaBrain",
@@ -281,7 +347,9 @@
     "zh": "最坏情况搜索 — 把普通身体感觉输入搜索引擎并反复浏览罕见重症案例",
     "ja": "最悪ケース検索 — 些細な体調変化を検索し、稀な重い病気の記事ばかり読んでしまう",
     "de": "Worst-Case-Googeln — Normale Körperempfindungen googeln und bei seltenen Extremfällen hängen bleiben",
-    "fr": "Recherche du pire scénario — Taper une sensation banale en ligne et lire les cas graves rares"
+    "fr": "Recherche du pire scénario — Taper une sensation banale en ligne et lire les cas graves rares",
+    "es": "Búsqueda catastrófica — Escribir sensaciones normales en buscadores y leer diagnósticos raros",
+    "pt": "Busca catastrófica — Digitar sensações normais em buscadores e ler desfechos raros"
   },
   {
     "id": "body_scanning",
@@ -290,7 +358,9 @@
     "zh": "高频身体扫描 — 每隔几分钟就反复检查脉搏、左右对称或细微不适",
     "ja": "過剰ボディスキャン — 数分おきに脈拍や違和感、左右差を何度も確かめてしまう",
     "de": "Dauer-Body-Scanning — Puls, Symmetrie oder kleinste Missempfindungen alle paar Minuten prüfen",
-    "fr": "Surveillance corporelle — Vérifier pouls, symétrie ou tensions toutes les quelques minutes"
+    "fr": "Surveillance corporelle — Vérifier pouls, symétrie ou tensions toutes les quelques minutes",
+    "es": "Hiperescaneo corporal — Tomarse el pulso, simetría o latidos cada pocos minutos",
+    "pt": "Hiperchecagem corporal — Medir pulso, simetria ou sensações a cada poucos minutos"
   },
   {
     "id": "reassurance_ask",
@@ -299,7 +369,9 @@
     "zh": "反复求证安心 — 不断向亲友或 AI 追问同一个问题以求 100% 确定",
     "ja": "繰り返しの安心確認 — 100%の保証を求めて家族やAIに同じ質問を何度もしてしまう",
     "de": "Rückversicherungs-Drang — Freunde oder KI immer wieder dasselbe fragen für 100% Sicherheit",
-    "fr": "Quête de réassurance — Poser la même question à ses proches ou à une IA pour 100% de certitude"
+    "fr": "Quête de réassurance — Poser la même question à ses proches ou à une IA pour 100% de certitude",
+    "es": "Búsqueda de reaseguro — Preguntar a amigos o IA lo mismo buscando 100 % certeza",
+    "pt": "Pedido de reasseguramento — Perguntar a amigos ou IA buscando 100% de certeza"
   },
   {
     "id": "sensations_equal_danger",
@@ -308,7 +380,9 @@
     "zh": "感觉=危险反射 — 把压力导致的正常心跳加快或紧绷解读成重大隐患",
     "ja": "感覚＝危険の即断 — ストレスや疲労による一般的な反応を重大な危機と解釈してしまう",
     "de": "Empfindung = Gefahr — Harmlose Stresssignale (Anspannung, Puls) sofort als Katastrophe deuten",
-    "fr": "Sensation = danger — Interpréter une tension ou un pouls lié au stress comme une catastrophe"
+    "fr": "Sensation = danger — Interpréter une tension ou un pouls lié au stress comme une catastrophe",
+    "es": "Reflejo sensación = peligro — Interpretar señales benignas de estrés como algo grave",
+    "pt": "Reflexo sensação = perigo — Interpretar sinais benignos de tensão como emergência grave"
   },
   {
     "id": "night_amplification",
@@ -317,7 +391,9 @@
     "zh": "深夜担忧放大 — 疲劳且独处安静房间时，担忧瞬间呈滚雪球式扩大",
     "ja": "深夜の不安増幅 — 疲れて静かな夜にひとりになると心配が一気に膨らむ",
     "de": "Nacht-Verstärkung — Sorgen eskalieren, sobald man abends müde und allein im ruhigen Zimmer ist",
-    "fr": "Spirale nocturne — L’inquiétude s’amplifie le soir quand la fatigue et le silence arrivent"
+    "fr": "Spirale nocturne — L’inquiétude s’amplifie le soir quand la fatigue et le silence arrivent",
+    "es": "Espiral nocturna — La inquietud escala al estar cansado/a y solo/a en silencio",
+    "pt": "Espiral noturna — A preocupação dispara à noite, cansado(a) e em silêncio"
   }
 ];
   var TIERS = {
@@ -369,6 +445,22 @@
       "Fermez tous les onglets de recherche maintenant et reportez toute recherche de 24 heures.",
       "Notez l’inquiétude une fois sur papier : si elle persiste à 3 jours, prenez un vrai avis médical.",
       "Suivez 60 secondes d’expiration lente ci-dessous : l’adrénaline de stress mime souvent les tensions."
+    ],
+    "esT": "Espiral activa de búsqueda — Cierra pestañas y usa una ventana racional",
+    "esD": "Los buscadores posicionan peor escenario por encima de causas benignas, creando alivio breve y rebote de pánico. Aviso: esto es autorreflexión; consulta siempre a un profesional médico ante síntomas nuevos, intensos o urgentes.",
+    "esS": "«Abrir diez pestañas más no me dará certeza médica, solo dispara adrenalina. Si un síntoma persiste o preocupa con razón, pediré cita médica serena en lugar de buscar en internet.»",
+    "esL": [
+      "Cierra ahora todas las pestañas de síntomas y aplaza buscar al menos 24 horas.",
+      "Anota la duda una sola vez en papel: si sigue importando en 3 días (o es urgente), consulta a un médico real.",
+      "Haz 60 segundos de exhalaciones lentas: la adrenalina del estrés por sí sola produce opresión y mareo benignos."
+    ],
+    "ptT": "Espiral ativa de pesquisa — Feche as abas e use uma janela racional",
+    "ptD": "Buscadores destacam piores cenários acima de causas comuns, gerando alívio curto seguido de pico de pânico. Aviso: ferramenta de autorreflexão; consulte sempre um médico diante de sintomas novos, fortes ou urgentes.",
+    "ptS": "“Abrir mais dez abas não vai me dar certeza médica — só aumenta adrenalina. Se algum sintoma persistir ou preocupar de forma real, agendo consulta com um médico de verdade.”",
+    "ptL": [
+      "Feche todas as abas de pesquisa de sintomas agora e adie buscar por pelo menos 24h.",
+      "Anote a dúvida uma vez no papel: se ainda importar em 3 dias (ou for urgente), marque consulta médica.",
+      "Faça 60s de expirações lentas — a própria adrenalina do estresse causa aperto benigno no peito e tontura."
     ]
   },
   "mid": {
@@ -419,6 +511,22 @@
       "Instaurez une règle claire : aucune recherche de symptômes après 20 h.",
       "Attendez 15 minutes avant de revérifier une sensation ; observez si elle diminue ailleurs.",
       "Tournez l’attention vers l’extérieur : marche, discussion ou lecture apaisante."
+    ],
+    "esT": "Impulso moderado de comprobación — Fija límite firme «sin búsquedas nocturnas»",
+    "esD": "Sabes notar cuándo revisar deja de ayudar. Guardar dudas de salud para horario médico diurno frena espirales de medianoche.",
+    "esS": "«Una sensación corporal pasajera es ruido humano normal, no una emergencia automática.»",
+    "esL": [
+      "Instaura regla firme: cero búsquedas de síntomas después de las 20:00.",
+      "Espera 15 minutos antes de comprobar una sensación por segunda vez y nota si cede al distraerte.",
+      "Cambia tu foco hacia fuera: charla grata, paseo o lectura."
+    ],
+    "ptT": "Impulso moderado de checagem — Trave a regra «zero buscas à noite»",
+    "ptD": "Você percebe quando conferir deixa de ajudar. Guardar dúvidas médicas para o horário diurno evita espirais de madrugada.",
+    "ptS": "“Uma sensação corporal passageira faz parte do ruído normal do corpo, não é emergência automática.”",
+    "ptL": [
+      "Crie regra firme: nada de pesquisar sintomas após as 20h.",
+      "Espere 15 minutos antes de checar uma sensação de novo e veja se some ao se distrair.",
+      "Mude o foco para fora: conversa leve, caminhada ou leitura."
     ]
   },
   "high": {
@@ -469,6 +577,22 @@
       "Appuyez-vous sur des bilans réguliers plutôt que sur des recherches impulsives.",
       "Maintenez vos habitudes de sommeil et de gestion du stress.",
       "Gardez en tête que le corps produit chaque jour de petits signaux sans gravité."
+    ],
+    "esT": "Perspectiva saludable — Cuidado equilibrado sin espirales",
+    "esD": "Equilibras autocuidado sensato y revisiones médicas sin regalar tu paz a búsquedas compulsivas.",
+    "esS": "«Cuido mi cuerpo con calma mediante chequeos habituales, descanso y hábitos estables.»",
+    "esL": [
+      "Limítate a controles médicos rutinarios confiables en lugar de búsquedas improvisadas.",
+      "Cuida a diario sueño y manejo del estrés.",
+      "Recuerda que el cuerpo produce sensaciones inofensivas pasajeras todos los días."
+    ],
+    "ptT": "Perspectiva saudável — Cuidado equilibrado sem espirais",
+    "ptD": "Você equilibra autocuidado sensato e acompanhamento médico sem deixar buscas roubarem sua paz.",
+    "ptS": "“Cuido do meu corpo com tranquilidade por meio de exames de rotina, descanso e hábitos constantes.”",
+    "ptL": [
+      "Mantenha check-ups regulares de confiança em vez de pesquisas avulsas online.",
+      "Preserve hábitos sólidos de sono e alívio do estresse.",
+      "Lembre que corpos produzem pequenas variações inofensivas todos os dias."
     ]
   }
 };

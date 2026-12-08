@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Plan de Descongelamiento Funcional (5m) | DopaBrain",
-    "heroTitle": "Descongelamiento Funcional",
-    "ctaBtn": "Crear plan suave de 5m",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Planificador de Deshielo 5m para Bloqueo Funcional | DopaBrain",
+    "metaDesc": "Reconoce 5 señales de bloqueo dorsal-vagal en local y desbloquea una escalera somática de 5 minutos sin culpa ni autoexigencia.",
+    "keywords": "bloqueo funcional, paralisis en el sofa, descongelar sistema nervioso, disociacion leve, dopabrain",
+    "kicker": "ESCALERA DE DESHIELO SOMÁTICO SIN CULPA",
+    "heroTitle": "Deshielo 5m para Bloqueo Funcional",
+    "heroLead": "¿Pareces «normal» por fuera pero te sientes entumecido/a, pegado/a al sofá o viendo pasar horas en piloto automático? Evalúa 5 señales para activar un deshielo suave de 5 minutos.",
+    "chip1": "5 señales de bloqueo",
+    "chip2": "Deshielo somático 5m",
+    "step1Badge": "PASO 1 • MIDE EL PESO DEL BLOQUEO (1 = FLUIDO, 5 = CONGELADO)",
+    "step1Title": "¿Con qué fuerza aparecen estas señales de apagado funcional ahora?",
+    "step1Sub": "El bloqueo es protección del sistema nervioso, no pereza. Todo queda en tu navegador.",
+    "inputLabel": "Opcional: 1 micro-movimiento físico de 2 min sin presión (100% local):",
+    "inputPlaceholder": "Ejemplo: Sentarme, beber medio vaso de agua fresca y salir al balcón 60s",
+    "ctaBtn": "Crear Plan de Deshielo 5m Sin Culpa",
+    "resultBadge": "PASO 2 • TU ESCALERA SUAVE DE DESHIELO",
+    "noteTitle": "Mi Primer Micro-Movimiento Sin Presión",
+    "meterLabel": "Reserva de Movilidad Nerviosa",
+    "scriptTitle": "Frase Compasiva para Cortar la Vergüenza",
+    "stepsTitle": "3 Pasos Somáticos Suaves (Del Cuerpo Hacia Arriba)",
+    "stickyTitle": "¿Quieres un menú guiado de 60 segundos de reseteo vagal?",
+    "stickySub": "Prueba orientación suave y suspiros adaptados al bloqueo",
+    "stickyBtn": "Reset vagal →"
   },
   "pt": {
-    "title": "Plano de Descongelamento Funcional (5m) | DopaBrain",
-    "heroTitle": "Descongelamento Funcional",
-    "ctaBtn": "Criar plano de 5m",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Planejador de Degelo 5m para Congelamento Funcional | DopaBrain",
+    "metaDesc": "Reconheça 5 sinais de desligamento dorsal-vagal no navegador e destrave uma escada somática de 5 minutos sem culpa.",
+    "keywords": "congelamento funcional, paralisia no sofa, desligamento dorsal vagal, dopabrain",
+    "kicker": "ESCADA DE DEGELO SOMÁTICO SEM CULPA",
+    "heroTitle": "Degelo 5m para Congelamento Funcional",
+    "heroLead": "Parece “tudo bem” por fora, mas sente dormência, peso no sofá ou horas sumindo no piloto automático? Avalie 5 sinais no navegador para um degelo gentil de 5 minutos.",
+    "chip1": "5 sinais de travamento",
+    "chip2": "Degelo somático 5m",
+    "step1Badge": "PASSO 1 • MEÇA O PESO DO CONGELAMENTO (1 = FLUINDO, 5 = TRAVADO)",
+    "step1Title": "Com que força esses sinais de desligamento funcional aparecem agora?",
+    "step1Sub": "Congelar é proteção do sistema nervoso, não preguiça. Tudo fica local.",
+    "inputLabel": "Opcional: 1 micromovimento físico de 2 min sem pressão (100% local):",
+    "inputPlaceholder": "Exemplo: Sentar na cama, beber meio copo de água fria e ir à janela por 60s",
+    "ctaBtn": "Gerar Plano de Degelo 5m Sem Culpa",
+    "resultBadge": "PASSO 2 • SUA ESCADA GENTIL DE DEGELO",
+    "noteTitle": "Meu Primeiro Micromovimento Sem Pressão",
+    "meterLabel": "Reserva de Mobilidade Nervosa",
+    "scriptTitle": "Frase Compassiva Contra a Culpa",
+    "stepsTitle": "3 Passos Somáticos Gentis (De Baixo Para Cima)",
+    "stickyTitle": "Quer um menu guiado de 60s de reset vagal?",
+    "stickySub": "Experimente orientação suave e suspiros adaptados",
+    "stickyBtn": "Reset vagal →"
   },
   "de": {
     "title": "Functional-Freeze-Auftau-Planer (5m) | DopaBrain",
@@ -155,7 +225,9 @@
     "zh": "自动驾驶麻木 — 勉强完成最低限度任务，内心却像隔了一层雾",
     "ja": "自動操縦の麻痺 — 最低限の用事だけこなし内側は霧がかかったよう",
     "de": "Autopilot-Taubheit — Minimalprogramm abspulen, innerlich wie im Nebel",
-    "fr": "Pilote automatique figé — Faire le strict minimum en se sentant détaché et embrumé"
+    "fr": "Pilote automatique figé — Faire le strict minimum en se sentant détaché et embrumé",
+    "es": "Entumecimiento en piloto automático — Cumplir mínimos sintiendo niebla interna",
+    "pt": "Dormência no piloto automático — Fazer o mínimo sentindo nevoeiro interno"
   },
   {
     "id": "couch_lock",
@@ -164,7 +236,9 @@
     "zh": "身体沉重定身 — 脑子知道该做什么，身体却像被胶水粘在原地",
     "ja": "身体の重さ・動けなさ — やるべきことは分かるのにソファから動けない",
     "de": "Körperliche Schwere / Couch-Lock — Wissen was ansteht, aber wie festgeklebt",
-    "fr": "Lourdeur corporelle — Savoir quoi faire tout en se sentant collé sur place"
+    "fr": "Lourdeur corporelle — Savoir quoi faire tout en se sentant collé sur place",
+    "es": "Pesadez corporal / sofá — Saber qué hacer pero sentirse pegado/a al sitio",
+    "pt": "Corpo pesado / preso ao sofá — Saber o que fazer e não conseguir levantar"
   },
   {
     "id": "scroll_trance",
@@ -173,7 +247,9 @@
     "zh": "麻木刷屏出神 — 毫无乐趣地刷掉 1–2 小时信息流却停不下来",
     "ja": "無感覚スクロール — 楽しくもないのにSNSで1〜2時間溶けてしまう",
     "de": "Taube Scroll-Trance — 1–2 Stunden im Feed verlieren ohne echten Spaß",
-    "fr": "Transe de scroll anesthésiée — Perdre 1 à 2h sur les fils sans même aimer ça"
+    "fr": "Transe de scroll anesthésiée — Perdre 1 à 2h sur les fils sans même aimer ça",
+    "es": "Trance anestesiado — Perder 1–2 horas en feeds sin siquiera disfrutarlo",
+    "pt": "Transe anestesiado de tela — Perder 1–2h em feeds sem sequer aproveitar"
   },
   {
     "id": "time_fog",
@@ -182,7 +258,9 @@
     "zh": "时间与感官失焦 — 像轻微游离在房间之外，不知不觉几个小时滑过",
     "ja": "時間と感覚のぼやけ — 現実感が薄く気づくと数時間経っている",
     "de": "Zeit- & Sinnes-Nebel — Leicht entrückt wirken und Stunden verlieren",
-    "fr": "Flou temporel et sensoriel — Se sentir légèrement ailleurs et perdre la notion des heures"
+    "fr": "Flou temporel et sensoriel — Se sentir légèrement ailleurs et perdre la notion des heures",
+    "es": "Niebla temporal y sensorial — Sentirse fuera del cuarto o perder la noción de la hora",
+    "pt": "Névoa de tempo e ambiente — Sentir-se meio fora da sala ou perder a noção das horas"
   },
   {
     "id": "shame_loop",
@@ -191,7 +269,9 @@
     "zh": "自责羞耻循环 — 骂自己“太懒”，结果把冻结关机推得更深",
     "ja": "自己嫌悪ループ — 自分を「怠け者」と責めるほど余計に動けなくなる",
     "de": "Selbstscham-Spirale — Sich „faul“ nennen, was den Freeze nur vertieft",
-    "fr": "Spirale de honte — Se traiter de « paresseux », ce qui aggrave le figement"
+    "fr": "Spirale de honte — Se traiter de « paresseux », ce qui aggrave le figement",
+    "es": "Espiral de autocrítica — Llamarse «vago/a», lo cual profundiza el bloqueo",
+    "pt": "Espiral de vergonha — Chamar-se de “preguiçoso(a)”, aprofundando a trava"
   }
 ];
   var TIERS = {
@@ -243,6 +323,22 @@
       "Assis, bougez doucement les orteils et tournez les poignets 20 secondes.",
       "Regardez lentement la pièce et nommez 3 couleurs ou textures.",
       "Tenez une tasse chaude ou passez de l’eau fraîche sur les poignets ; oubliez la grande to-do 1 heure."
+    ],
+    "esT": "Bloqueo dorsal profundo — Solo deshielo micro-sensorial (cero tareas grandes)",
+    "esD": "Forzar productividad durante bloqueo profundo empeora la parálisis porque tu cuerpo ahorra energía tras saturarse. Empieza con temperatura cálida, mirada y un gesto mínimo.",
+    "esS": "«Mi cuerpo bajó el interruptor para protegerme de la sobrecarga: no estoy roto/a ni soy vago/a. Un movimiento suave de 60 segundos basta ahora.»",
+    "esL": [
+      "Mueve los dedos de los pies y gira las muñecas lento 20 segundos sentado/a.",
+      "Mira despacio alrededor y nombra 3 colores o texturas para señalar seguridad presente.",
+      "Sostén una taza tibia o moja tus muñecas con agua fresca; deja tareas grandes 1 hora."
+    ],
+    "ptT": "Congelamento dorsal profundo — Só degelo micro-sensorial (zero cobrança grande)",
+    "ptD": "Forçar produtividade durante travamento profundo piora a paralisia porque o corpo poupa energia pós-exaustão. Comece por calor, olhar e movimento mínimo.",
+    "ptS": "“Meu corpo desarmou o disjuntor para me proteger da sobrecarga — não sou falho(a) nem preguiçoso(a). Um movimento leve de 60 segundos basta agora.”",
+    "ptL": [
+      "Mexa os dedos dos pés e gire os punhos devagar por 20s ainda sentado(a).",
+      "Olhe devagar pelo quarto e nomeie 3 cores ou texturas para ancorar segurança.",
+      "Segure uma caneca morna ou molhe os punhos com água fresca; adie listas grandes por 1h."
     ]
   },
   "mid": {
@@ -293,6 +389,22 @@
       "Lancez une chanson familière agréable et étirez-vous debout le temps du morceau.",
       "Buvez un grand verre d’eau et ouvrez volets ou fenêtre pour la lumière naturelle.",
       "Choisissez une micro-action de 2 minutes plaisante plutôt que la tâche la plus dure."
+    ],
+    "esT": "Bloqueo parcial — Escalera de activación amable de 5 minutos",
+    "esD": "Tienes energía suficiente para pasar de entumecimiento a movimiento ligero si el primer paso es diminuto y agradable.",
+    "esS": "«No tengo que resolver todo hoy; solo moveré el cuerpo 5 minutos con calma y veré cómo me siento.»",
+    "esL": [
+      "Pon 1 canción conocida agradable y ponte de pie para estirarte mientras suena.",
+      "Bebe un vaso entero de agua y abre persianas o cortinas para luz natural.",
+      "Elige 1 tarea de confort de 2 minutos (no la más difícil) para ganar impulso."
+    ],
+    "ptT": "Congelamento parcial — Escada de ativação leve em 5 minutos",
+    "ptD": "Você já tem energia para sair da inércia para movimento leve se o primeiro passo for minúsculo e agradável.",
+    "ptS": "“Não preciso resolver tudo hoje — vou apenas mexer o corpo com calma por 5 minutos e observar como fico.”",
+    "ptL": [
+      "Coloque 1 música querida e levante para espreguiçar enquanto ela toca.",
+      "Beba um copo cheio de água e abra a janela ou cortina para entrar luz natural.",
+      "Escolha 1 tarefa de conforto de 2 minutos (não a mais pesada) para criar embalo."
     ]
   },
   "high": {
@@ -343,6 +455,22 @@
       "Prenez 3 minutes de posture et lumière naturelle toutes les 90 minutes.",
       "Accueillez les premiers signes d’absence comme un signal de pause.",
       "Gardez des soirées douces sans écran pour restaurer votre énergie."
+    ],
+    "esT": "Conectado/a y móvil — Cuida un ritmo amable antes de saturarte",
+    "esD": "Tu sistema nervioso está presente sin necesidad de apagado protector. Inserta pausas sensoriales cortas para evitar futuros bloqueos.",
+    "esS": "«Mantengo mi energía estable dosificando esfuerzos en vez de correr hasta chocar.»",
+    "esL": [
+      "Haz una pausa de postura y luz natural de 3 min cada 90 minutos.",
+      "Interpreta la desconexión temprana como invitación a descansar, no a exigirte más.",
+      "Cuida fricción suave de pantallas por la noche."
+    ],
+    "ptT": "Conectado(a) e móvel — Mantenha ritmo gentil antes de saturar",
+    "ptD": "Seu sistema nervoso está presente sem precisar de travamento protetor. Insira micro-pausas sensoriais ao longo do dia.",
+    "ptS": "“Sigo estável hoje dosando minha energia em vez de correr até travar.”",
+    "ptL": [
+      "Faça uma pausa de 3 min com postura e luz natural a cada 90 minutos.",
+      "Leia desconexão precoce como sinal de descanso, não de cobrança extra.",
+      "Mantenha redução leve de telas antes de dormir."
     ]
   }
 };
@@ -357,7 +485,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

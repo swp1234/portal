@@ -155,74 +155,82 @@
     "metaDesc": "「あと1本だけ」が止まらない夜に、物理的パターン遮断で90秒でスマホを置くプロトコル。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "chip3": "100% privado (local)",
     "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartir herramienta",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
     "faqTitle": "Preguntas frecuentes",
-    "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
-    "privacy": "Privacidad",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Plan copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Rompe-Trance de Reels/TikTok a las 2 AM (90s) | DopaBrain",
-    "heroTitle": "Rompe-Trance de Reels/TikTok a las 2 AM (90s)",
-    "heroLead": "¿Dijiste \"solo un video más\" hace 45 minutos? Corta el bucle de dopamina en 90 segundos.",
-    "metaDesc": "¿Dijiste \"solo un video más\" hace 45 minutos? Corta el bucle de dopamina en 90 segundos."
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Cortador de Trance en Reels/TikTok/Shorts a las 2 AM | DopaBrain",
+    "metaDesc": "¿Dijiste «un vídeo más» hace 45 minutos y tu pulgar sigue bajando? Rompe el trance dopaminérgico en 90s con una salida física clara.",
+    "kicker": "RESET DE DOPAMINA DIGITAL • CORTAR TRANCE DE 2 AM",
+    "heroTitle": "Cortador de Trance en Videos Cortos (2 AM)",
+    "heroLead": "¿Dijiste «solo un vídeo más» hace 45 minutos y el pulgar no frena? Corta el trance de recompensa variable en 90 segundos con una señal física real.",
+    "chip1": "5 ganchos de scroll",
+    "chip2": "Salida física 90s",
+    "step1Badge": "PASO 1 • DETECTA QUÉ ATRAPÓ TU PULGAR EN AUTO-SCROLL (1 = BAJO, 5 = TRANCE)",
+    "step1Title": "¿Por qué te cuesta tanto soltar estos vídeos cortos ahora?",
+    "step1Sub": "Tus respuestas quedan 100% privadas en este navegador; no se guarda nada fuera.",
+    "inputLabel": "Opcional: acción física exacta de 10 segundos apenas cierre la pantalla (100% local):",
+    "ctaBtn": "Cortar Mi Trance de Scroll Ya",
+    "resultBadge": "PASO 2 • TU INTERRUPCIÓN DE PATRÓN EN 90 SEGUNDOS",
+    "noteTitle": "Mi Acción Física de Salida (10s)",
+    "meterLabel": "Índice de Control para Soltar el Móvil",
+    "scriptTitle": "Recordatorio Antialgoritmo (El Siguiente Clip Tampoco Llena)",
+    "stepsTitle": "3 Cortes Físicos que Vencen al Feed Infinito Rápido",
+    "stickyTitle": "Descubre qué engancha los circuitos de novedad de tu cerebro",
+    "stickySub": "Haz gratis el Test de Tipo de Dopamina",
+    "stickyBtn": "Tipo de Dopamina →"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "chip3": "100% privado (local)",
     "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
-    "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
-    "privacy": "Privacidade",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Plano copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Quebra-Transe de Reels/TikTok às 2h da Manhã (90s) | DopaBrain",
-    "heroTitle": "Quebra-Transe de Reels/TikTok às 2h da Manhã (90s)",
-    "heroLead": "Disse \"só mais um vídeo\" há 45 minutos? Interrompa o loop de dopamina em 90 segundos.",
-    "metaDesc": "Disse \"só mais um vídeo\" há 45 minutos? Interrompa o loop de dopamina em 90 segundos."
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Quebrador de Transe em Reels/TikTok/Shorts às 2h | DopaBrain",
+    "metaDesc": "Disse “só mais um vídeo” há 45 minutos e o dedão não para? Quebre o transe de recompensa variável em 90 segundos com uma ação física.",
+    "kicker": "DETOX DE DOPAMINA DIGITAL • CORTAR TRANSE DAS 2H",
+    "heroTitle": "Quebrador de Transe em Vídeos Curtos (2h)",
+    "heroLead": "Falou “só mais um vídeo” há 45 minutos e não consegue largar a tela? Interrompa o transe da recompensa variável em 90 segundos direto no navegador.",
+    "chip1": "5 ganchos de scroll",
+    "chip2": "Saída física 90s",
+    "step1Badge": "PASSO 1 • VEJA O QUE TRAVOU SEU DEDÃO NO AUTOMÁTICO (1 = BAIXO, 5 = TRANSE)",
+    "step1Title": "Por que parar de rolar esses vídeos curtos parece quase impossível agora?",
+    "step1Sub": "Suas respostas ficam 100% privadas neste navegador — nada é enviado.",
+    "inputLabel": "Opcional: ação física exata de 10 segundos assim que eu fechar esta tela (100% local):",
+    "ctaBtn": "Quebrar Meu Transe de Scroll Agora",
+    "resultBadge": "PASSO 2 • SUA INTERRUPÇÃO DE PADRÃO EM 90 SEGUNDOS",
+    "noteTitle": "Minha Ação Física de Saída (10s)",
+    "meterLabel": "Índice de Controle para Largar o Celular",
+    "scriptTitle": "Lembrete Antialgoritmo (O Próximo Clipe Também Não Vai Saciar)",
+    "stepsTitle": "3 Cortes Físicos que Vencem o Feed Infinito Rápido",
+    "stickyTitle": "Descubra o que fisga os circuitos de novidade do seu cérebro",
+    "stickySub": "Faça grátis o Teste de Tipo de Dopamina",
+    "stickyBtn": "Tipo de Dopamina →"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -443,7 +451,9 @@
     "zh": "老虎机式下滑 — 总觉得“下一条肯定更精彩”而停不下来",
     "ja": "スロット式スワイプ — 「次の1本はもっと面白いはず」と指が止まらない",
     "de": "Spielautomaten-Swipe — Glauben, der nächste Clip sei der Treffer",
-    "fr": "Swipe machine à sous — Croire que le prochain clip sera enfin le bon"
+    "fr": "Swipe machine à sous — Croire que le prochain clip sera enfin le bon",
+    "es": "Tragaperras del siguiente — Pasar 6 clips mediocres buscando 1 gran golpe de dopamina",
+    "pt": "Caça-níquel do próximo — Passar 6 vídeos mornos caçando 1 grande pico de dopamina"
   },
   {
     "id": "revenge_me_time",
@@ -452,7 +462,9 @@
     "zh": "报复性熬夜补偿 — 觉得只有凌晨刷视频的时间才真正属于自己",
     "ja": "リベンジ自由時間 — 深夜のスクロールだけが自分の時間に思えてしまう",
     "de": "Rache-Me-Time — Gefühl, nur nachts gehöre dir die Zeit wirklich",
-    "fr": "Temps libre vengeur — Sentir que seule la nuit vous appartient vraiment"
+    "fr": "Temps libre vengeur — Sentir que seule la nuit vous appartient vraiment",
+    "es": "Procrastinación vengativa del sueño — Negarse a dormir por sentir el día robado",
+    "pt": "Procrastinação de vingança — Recusar dormir porque o dia inteiro foi só obrigação"
   },
   {
     "id": "zombie_numbness",
@@ -461,7 +473,9 @@
     "zh": "僵尸麻木滑屏 — 视频其实早已无聊，却没有力气按退出键",
     "ja": "ゾンビ視聴 — もう面白くないのにアプリを閉じる気力すら出ない",
     "de": "Zombie-Scrollen — Clips machen keinen Spaß mehr, aber du kannst nicht stoppen",
-    "fr": "Scroll zombie — Les vidéos ne vous plaisent plus, mais impossible de fermer"
+    "fr": "Scroll zombie — Les vidéos ne vous plaisent plus, mais impossible de fermer",
+    "es": "Disociación zombi — Ni siquiera disfrutar los vídeos, solo anestesiar el cansancio",
+    "pt": "Dissociação zumbi — Nem curtir mais os clipes, apenas anestesiar a exaustão"
   },
   {
     "id": "cliffhanger_hook",
@@ -470,7 +484,9 @@
     "zh": "自动连播悬念钩子 — 刚想退出就被下一条前 2 秒的强刺激钩住",
     "ja": "自動再生フック — 閉じようとした瞬間に次の冒頭2秒に引き込まれる",
     "de": "Autoplay-Haken — Die ersten 2 Sekunden des nächsten Clips fangen dich sofort",
-    "fr": "Piège lecture auto — Accroché par les 2 premières secondes du clip suivant"
+    "fr": "Piège lecture auto — Accroché par les 2 premières secondes du clip suivant",
+    "es": "Gancho de 3 segundos — Quedarse atrapado en «Parte 2», rankings o finales en suspenso",
+    "pt": "Gancho de 3 segundos — Ficar preso(a) em “Parte 2”, rankings ou suspense artificial"
   },
   {
     "id": "hand_proximity",
@@ -479,7 +495,9 @@
     "zh": "枕边零距离 — 手机就在黑暗枕边，翻个身手指就自动解锁",
     "ja": "枕元ゼロ距離 — 暗い部屋で手が届く位置にスマホがある",
     "de": "Handy am Kissen — In Griffweite im Dunkeln direkt neben dem Kopf",
-    "fr": "Téléphone sur l’oreiller — À portée de main dans le noir"
+    "fr": "Téléphone sur l’oreiller — À portée de main dans le noir",
+    "es": "Alcance en la almohada — El móvil a 10 cm de la cara completamente a oscuras",
+    "pt": "Alcance do travesseiro — Celular a 10 cm do rosto no escuro total"
   }
 ];
   var TIERS = {
@@ -531,6 +549,22 @@
       "Comptez 5-4-3-2-1, verrouillez l’écran et posez le téléphone face cachée.",
       "Levez-vous boire de l’eau et branchez le chargeur à 2 mètres du lit.",
       "Si besoin, passez à un bruit de pluie yeux fermés (minuteur 15 min)."
+    ],
+    "esT": "Trance profundo — Cuenta 5-4-3-2-1, levántate y pon el móvil boca abajo ya",
+    "esD": "Los feeds infinitos usan refuerzo variable para que tu cerebro nunca reciba señal de cierre (a diferencia de un capítulo de libro). Solo una interrupción física corta el hipnotismo.",
+    "esS": "«El próximo clip de 15 segundos tampoco me dará la satisfacción que no me dieron los últimos 40. Móvil boca abajo en 3… 2… 1.»",
+    "esL": [
+      "Cuenta 5-4-3-2-1 en voz alta, bloquea la pantalla y deja el móvil boca abajo fuera de alcance.",
+      "Activa Escala de Grises o Modo Sueño ahora para quitar el anzuelo de colores.",
+      "Haz 3 exhalaciones profundas a oscuras: la energía de mañana empieza en este minuto."
+    ],
+    "ptT": "Transe profundo — Conte 5-4-3-2-1, levante e vire o celular para baixo já",
+    "ptD": "Feeds infinitos exploram reforço variável para o cérebro nunca receber sinal de fim (ao contrário de um capítulo de livro). Só uma ruptura física quebra o transe.",
+    "ptS": "“O próximo vídeo de 15 segundos não vai me dar a satisfação que os últimos 40 não deram. Celular virado para baixo em 3… 2… 1.”",
+    "ptL": [
+      "Conte 5-4-3-2-1 em voz alta, trave a tela e coloque o aparelho virado para baixo longe do braço.",
+      "Ative Escala de Cinza ou Foco Sono agora para tirar o apelo visual das cores.",
+      "Solte 3 expirações fundas no escuro — sua energia de amanhã começa neste minuto."
     ]
   },
   "mid": {
@@ -581,6 +615,22 @@
       "Activez le mode niveaux de gris dès 23h.",
       "Fixez une limite quotidienne automatique sur les apps de vidéos courtes.",
       "Étirez vos épaules 30 secondes et préparez-vous à dormir."
+    ],
+    "esT": "Desvío leve — Pon señal de corte y carga el móvil al otro lado",
+    "esD": "Pillas el bucle a tiempo. Un pequeño ajuste físico esta noche te devuelve 45 minutos de sueño.",
+    "esS": "«Elijo descanso real por encima de novedad prestada sin fin esta noche.»",
+    "esL": [
+      "Activa un límite automático de 15 min para apps de vídeo corto.",
+      "Cambia los últimos 10 minutos antes de dormir por audio o papel.",
+      "Enchufa el cargador lejos de la cama hoy."
+    ],
+    "ptT": "Desvio leve — Crie um sinal firme de parada e carregue fora da cama",
+    "ptD": "Você percebeu o ciclo cedo. Um ajuste físico pequeno hoje devolve 45 minutos de sono real.",
+    "ptS": "“Hoje eu escolho descanso profundo no lugar de novidade sem fim.”",
+    "ptL": [
+      "Defina limite automático de 15 min para apps de vídeos curtos.",
+      "Troque os últimos 10 minutos antes de dormir por áudio calmo ou papel.",
+      "Deixe o carregador fora do alcance da cama hoje à noite."
     ]
   },
   "high": {
@@ -631,6 +681,22 @@
       "Gardez le téléphone hors du lit.",
       "Savourez 20 minutes calmes sans écran avant de dormir.",
       "Profitez d’une vraie nuit réparatrice."
+    ],
+    "esT": "Alta soberanía digital — Tú mandas sobre la pantalla",
+    "esD": "Detectas rápido los ganchos algorítmicos y sales limpio/a sin regalar tu noche.",
+    "esS": "«Mi atención vale demasiado como para alquilarla gratis a las 2 de la mañana.»",
+    "esL": [
+      "Mantén el dormitorio libre de pantallas de mano.",
+      "Elige historias largas intencionales en lugar de feeds aleatorios.",
+      "Disfruta despertar con verdadera lucidez."
+    ],
+    "ptT": "Alta soberania digital — Você comanda a tela",
+    "ptD": "Você reconhece iscas algorítmicas cedo e sai com leveza sem perder a noite.",
+    "ptS": "“Minha atenção é valiosa demais para alugar de graça às 2h da manhã.”",
+    "ptL": [
+      "Mantenha o quarto livre de telas na cama.",
+      "Prefira histórias longas escolhidas por você em vez de feeds aleatórios.",
+      "Curta acordar realmente descansado(a)."
     ]
   }
 };
@@ -644,7 +710,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {

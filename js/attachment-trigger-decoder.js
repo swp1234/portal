@@ -242,6 +242,34 @@
       needTitle: 'Necesidad del Sistema Nervioso', scriptTitle: 'Guion Seguro Listo para Enviar', stepsTitle: '3 Pasos de Regulación',
       storyBtn: 'Guardar Tarjeta 1080×1920 (PNG)', copyBtn: 'Copiar Guion', shareBtn: 'Compartir',
       copied: '¡Guion seguro copiado!', cardSaved: '¡Tarjeta 1080×1920 descargada!', topicPrefix: 'Sobre: ',
+      triggers: {
+        silence: ['⏳ Respuesta tardía / Silencio', 'Los mensajes se detuvieron más tiempo del esperado.'],
+        conflict: ['⚡ Escalada repentina de conflicto', 'La tensión subió rápido durante un desacuerdo.'],
+        space: ['🌿 Pareja pidió espacio', 'Alguien necesitó tiempo a solas para recargar.'],
+        expectation: ['🧩 Expectativa no expresada', 'Sentirte invisible sin haber dicho la necesidad claramente.'],
+        repair: ['🤝 Reparación tras discusión', 'Querer reconectar con calma después de un cruce duro.'],
+        boundary: ['🛡️ Poner un límite claro', 'Necesidad de decir no manteniendo la calidez.']
+      },
+      impulses: {
+        anxious: ['🔥 Protesta ansiosa', 'Impulso de escribir doble, exigir calma inmediata o probar lealtad.'],
+        avoidant: ['🧊 Desactivación evitativa', 'Impulso de callar, minimizar lo que sientes o desconectar.'],
+        disorganized: ['🌪️ Vaivén de sobrecarga', 'Desear cercanía urgente mientras temes salir herido/a.'],
+        secure: ['🌱 Reparación segura en calma', 'Listo/a para nombrar hechos, sentimientos y un paso claro.']
+      },
+      profiles: {
+        anxious: ['Protesta Ansiosa → Petición Directa y Clara', 'Tu sistema de alarma teme la desconexión y busca certeza inmediata. Cambiar pistas o pruebas por una petición cálida baja la fricción.', 'Tu sistema nervioso pide seguridad emocional predecible, no perfección.', ['Deja el teléfono 3 exhalaciones lentas antes de escribir.', 'Nombra cómo te sientes («me sentí inquieto/a») sin acusar intenciones.', 'Haz una petición concreta y sin presión con un marco temporal claro.']],
+        avoidant: ['Desactivación Evitativa → Espacio Transparente', 'Tu sistema protege tu autonomía cerrándose cuando sube la presión. Decir cuándo regresarás evita que el espacio se sienta como abandono.', 'Tu sistema nervioso necesita autonomía sin perder confianza mutua.', ['Nota el impulso de desaparecer sin avisar y da una hora breve de regreso.', 'Di que valoras el vínculo Y que necesitas una pausa corta.', 'Cumple el horario acordado para reforzar la confianza.']],
+        disorganized: ['Vaivén de Sobrecarga → Anclaje Lento y Seguro', 'Tanto la cercanía como la distancia se sienten intensas hoy. Bajar el ritmo con un paso pequeño evita latigazos emocionales.', 'Tu sistema nervioso necesita seguridad emocional y ritmo predecible.', ['Pausa tanto perseguir como desconectar durante 10 minutos.', 'Comparte una frase honesta sobre sentirte saturado/a sin culpar.', 'Acuerda una hora tranquila para hablar en lugar de forzar cierre ya.']],
+        secure: ['Alineación Segura y Estable', 'Estás listo/a para unir calidez y límites claros. Mantén el mensaje breve, concreto y colaborativo.', 'Respeto mutuo, claridad y seguridad emocional estable.', ['Empieza agradeciendo o recordando la intención compartida.', 'Expresa la observación concreta y tu petición en 2 frases.', 'Invita con apertura a escuchar su punto de vista.']]
+      },
+      scripts: {
+        silence: '«Oye, noté que empecé a darle vueltas durante el silencio. Sin prisa alguna: cuando tengas un hueco, ¿me avisas cuándo puedes charlar?»',
+        conflict: '«Me importas y no quiero que nos hablemos mal en caliente. ¿Hacemos una pausa de 20 minutos y volvemos a las [hora] con calma?»',
+        space: '«Gracias por decirme que necesitas recargar energía. Tómate tu espacio y hablamos esta noche o mañana cuando te sientas listo/a.»',
+        expectation: '«Me di cuenta de que esperaba que adivinaras lo que necesitaba en lugar de pedirlo claro. Ahora me ayudaría mucho [acción concreta].»',
+        repair: '«Ya tuve tiempo de enfriar la cabeza y quiero reparar en vez de seguir distante. Siento mi parte al subir el tono; ¿hablamos con calma?»',
+        boundary: '«Valoro nuestro vínculo y quiero estar presente de verdad, así que hoy necesito decir que no para cuidar mi energía. Esto sí puedo ofrecer.»'
+      },
       bridgeAttachTitle: 'Reflexión de Estilo de Apego', bridgeAttachDesc: 'Explora 10 escenarios privados de apego.',
       bridgeRsdTitle: 'Auditoría RSD', bridgeRsdDesc: 'Calma picos de rechazo con pausa de 90 segundos.',
       bridgeCbtTitle: 'Reencuadre CBT', bridgeCbtDesc: 'Separa hechos reales de la lectura de mente.',
@@ -263,6 +291,34 @@
       needTitle: 'Necessidade Emocional Subjacente', scriptTitle: 'Script Seguro Pronto para Enviar', stepsTitle: '3 Passos de Regulação',
       storyBtn: 'Salvar Cartão 1080×1920 (PNG)', copyBtn: 'Copiar Script', shareBtn: 'Compartilhar',
       copied: 'Script seguro copiado!', cardSaved: 'Cartão 1080×1920 baixado!', topicPrefix: 'Sobre: ',
+      triggers: {
+        silence: ['⏳ Resposta demorada / Silêncio', 'As mensagens silenciaram por mais tempo que o esperado.'],
+        conflict: ['⚡ Pico súbito de conflito', 'A tensão subiu rápido durante um desentendimento.'],
+        space: ['🌿 Parceiro(a) pediu espaço', 'Alguém precisou de tempo a sós para recarregar.'],
+        expectation: ['🧩 Expectativa não dita', 'Sentir-se invisível sem ter expressado a necessidade.'],
+        repair: ['🤝 Reparo pós-discussão', 'Querer reconectar com calma depois de um atrito.'],
+        boundary: ['🛡️ Definir limite claro', 'Precisar dizer não mantendo o respeito e o afeto.']
+      },
+      impulses: {
+        anxious: ['🔥 Protesto ansioso', 'Impulso de mandar várias mensagens, cobrar segurança já ou testar lealdade.'],
+        avoidant: ['🧊 Desativação evitativa', 'Impulso de sumir em silêncio, minimizar emoções ou se fechar.'],
+        disorganized: ['🌪️ Sobrecarga vai-e-vem', 'Querer proximidade urgente enquanto teme se machucar.'],
+        secure: ['🌱 Reparo seguro e calmo', 'Pronto(a) para nomear fatos, sentimentos e o próximo passo.']
+      },
+      profiles: {
+        anxious: ['Protesto Ansioso → Pedido Direto e Claro', 'Seu sistema de alarme teme desconexão e exige certeza imediata. Trocar indiretas ou testes por um pedido acolhedor reduz o atrito.', 'Seu sistema nervoso pede previsibilidade emocional, não perfeição.', ['Apoie o celular e faça 3 expirações lentas antes de digitar.', 'Nomeie seu sentimento (“fiquei apreensivo/a”) sem acusar intenção.', 'Faça um pedido concreto, sem pressão, com janela de tempo clara.']],
+        avoidant: ['Desativação Evitativa → Espaço Transparente', 'Seu sistema protege a autonomia se fechando sob pressão. Avisar quando você volta impede que a pausa pareça abandono.', 'Seu sistema nervoso precisa de autonomia sem perder confiança mútua.', ['Note o impulso de sumir sem explicar e dê uma referência de horário.', 'Diga que se importa com a relação E precisa de uma pausa curta.', 'Cumpra o combinado no horário para reconstruir segurança.']],
+        disorganized: ['Sobrecarga Vai-e-Vem → Ancoragem Lenta e Segura', 'Proximidade e distância parecem intensas agora. Diminuir o ritmo com um passo factual pequeno evita desgaste emocional.', 'Seu sistema nervoso precisa de segurança emocional e ritmo previsível.', ['Pause por 10 minutos tanto a perseguição quanto o fechamento.', 'Compartilhe uma frase honesta sobre estar sobrecarregado(a) sem culpar.', 'Combine um horário calmo para conversar em vez de forçar solução já.']],
+        secure: ['Alinhamento Seguro e Estável', 'Você está pronto(a) para unir acolhimento e limites claros. Mantenha a mensagem breve, específica e colaborativa.', 'Respeito mútuo, clareza e segurança emocional estável.', ['Comece com apreço ou pela intenção em comum.', 'Apresente a observação concreta e o pedido em 2 frases.', 'Convide a outra pessoa a compartilhar a visão dela com abertura.']]
+      },
+      scripts: {
+        silence: '“Oi, notei que comecei a pensar demais durante o silêncio. Sem pressa nenhuma — quando tiver um tempinho, pode me avisar quando dá para falarmos?”',
+        conflict: '“Eu me importo com a gente e não quero que falemos no calor da hora. Podemos fazer uma pausa de 20 minutos e voltar às [horário] com calma?”',
+        space: '“Obrigado(a) por avisar que precisa recarregar. Tire o seu espaço e nos falamos hoje à noite ou amanhã quando estiver pronto(a).”',
+        expectation: '“Percebi que fiquei esperando você adivinhar o que eu precisava em vez de pedir direto. O que me ajudaria agora seria [ação específica].”',
+        repair: '“Já tive tempo de esfriar a cabeça e quero reparar em vez de ficar distante. Peço desculpas pela minha parte na escalada; topa conversar com calma?”',
+        boundary: '“Valorizo nossa conexão e quero estar inteiro(a), então hoje preciso dizer não a isso para cuidar da minha energia. O que consigo fazer é isto aqui.”'
+      },
       bridgeAttachTitle: 'Reflexão de Apego', bridgeAttachDesc: 'Explore 10 cenários privados de apego.',
       bridgeRsdTitle: 'Auditoria RSD', bridgeRsdDesc: 'Acalme gatilhos de rejeição em 90 segundos.',
       bridgeCbtTitle: 'Reenquadramento TCC', bridgeCbtDesc: 'Separe fatos de suposições mentais.',

@@ -155,74 +155,82 @@
     "metaDesc": "急に冷たくなる駆け引き（間欠強化）を見抜き、品よく距離を整えるメッセージを作成します。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "chip3": "100% privado (local)",
     "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartir herramienta",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
     "faqTitle": "Preguntas frecuentes",
-    "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
-    "privacy": "Privacidad",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Plan copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Detector de Señales Mixtas, Situationship y Breadcrumbing | DopaBrain",
-    "heroTitle": "Detector de Señales Mixtas, Situationship y Breadcrumbing",
-    "heroLead": "¿Cariñoso un día y frío cuatro? Detecta el refuerzo intermitente y copia un mensaje digno y claro.",
-    "metaDesc": "¿Cariñoso un día y frío cuatro? Detecta el refuerzo intermitente y copia un mensaje digno y claro."
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Decodificador de Situacionship, Señales Mixtas y Migajas | DopaBrain",
+    "metaDesc": "¿Cercanía intensa una noche y frialdad vaga 4 días? Distingue refuerzo intermitente de ocupación real y obtén un guion digno y sereno.",
+    "kicker": "PSICOLOGÍA DE CITAS Y APEGO • CLARIDAD ANTE SEÑALES MIXTAS",
+    "heroTitle": "Decodificador de Señales Mixtas y Breadcrumbing",
+    "heroLead": "¿Cálido/a e intenso/a una noche y frío/a 4 días después? Distingue el refuerzo intermitente de estar ocupado/a de verdad y copia un guion sereno con amor propio.",
+    "chip1": "5 bucles de señal mixta",
+    "chip2": "Guion con dignidad",
+    "step1Badge": "PASO 1 • AUDITA EL PATRÓN REAL (NO SOLO SU MENSAJE MÁS DULCE) (1 = CONSTANTE, 5 = FRÍO/CALIENTE)",
+    "step1Title": "¿Cómo fue su coherencia real en las últimas 3 semanas?",
+    "step1Sub": "Tus respuestas quedan 100% privadas en tu navegador; no se envía ningún dato.",
+    "inputLabel": "Opcional: mi estándar mínimo innegociable en cómo quiero sentirme (100% local):",
+    "ctaBtn": "Decodificar Patrón y Ver Guion",
+    "resultBadge": "PASO 2 • TU VEREDICTO DE CLARIDAD Y CONSISTENCIA",
+    "noteTitle": "Mi Estándar Mínimo al Salir con Alguien",
+    "meterLabel": "Claridad y Constancia del Vínculo",
+    "scriptTitle": "Mensaje Sereno de Alto Autorrespeto (Sin Apego Ansioso ni Juegos)",
+    "stepsTitle": "3 Movimientos para Romper el Enganche por Refuerzo Intermitente",
+    "stickyTitle": "Descubre por qué las señales mixtas activan tanto tu apego",
+    "stickySub": "Haz gratis el Test de Estilo de Apego",
+    "stickyBtn": "Estilo de Apego →"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "chip3": "100% privado (local)",
     "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
-    "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
-    "privacy": "Privacidade",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Plano copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Decodificador de Sinais Mistos, Situationship e Breadcrumbing | DopaBrain",
-    "heroTitle": "Decodificador de Sinais Mistos, Situationship e Breadcrumbing",
-    "heroLead": "Quente num dia e frio no outro? Identifique reforço intermitente e copie um limite digno.",
-    "metaDesc": "Quente num dia e frio no outro? Identifique reforço intermitente e copie um limite digno."
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Decodificador de Sinais Mistos e Breadcrumbing | DopaBrain",
+    "metaDesc": "Carinhoso(a) numa noite e frio(a) por 4 dias? Separe reforço intermitente de rotina ocupada e copie um script calmo com dignidade.",
+    "kicker": "PSICOLOGIA AFETIVA • CLAREZA DIANTE DE SINAIS MISTOS",
+    "heroTitle": "Decodificador de Sinais Mistos e Breadcrumbing",
+    "heroLead": "Quente e intenso numa noite, frio e vago por 4 dias? Diferencie reforço intermitente de correria genuína no navegador e copie um script calmo de alto respeito próprio.",
+    "chip1": "5 ciclos de sinal misto",
+    "chip2": "Script com dignidade",
+    "step1Badge": "PASSO 1 • AUDITE O PADRÃO REAL (NÃO SÓ A MENSAGEM MAIS FOFA) (1 = CONSTANTE, 5 = QUENTE/FRIO)",
+    "step1Title": "Como foram as ações concretas dessa pessoa nas últimas 3 semanas?",
+    "step1Sub": "Suas respostas ficam 100% privadas neste navegador — nada é enviado.",
+    "inputLabel": "Opcional: meu padrão mínimo inegociável de como quero me sentir (100% local):",
+    "ctaBtn": "Decodificar Padrão e Gerar Script",
+    "resultBadge": "PASSO 2 • SEU VEREDITO DE CLAREZA E CONSISTÊNCIA",
+    "noteTitle": "Meu Padrão Mínimo em Relações",
+    "meterLabel": "Clareza e Consistência do Vínculo",
+    "scriptTitle": "Mensagem Calma e Firme (Zero Carência, Zero Joguinhos)",
+    "stepsTitle": "3 Atitudes para Quebrar o Gancho do Reforço Intermitente",
+    "stickyTitle": "Entenda por que sinais mistos fisgam tanto seu sistema de apego",
+    "stickySub": "Faça grátis o Teste de Estilo de Apego",
+    "stickyBtn": "Estilo de Apego →"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -443,7 +451,9 @@
     "zh": "忽冷忽热过山车 — 一晚无比亲密，随后连续 3～5 天冷淡敷衍",
     "ja": "温度差のジェットコースター — 昨夜は優しかったのに急に3〜5日冷たくなる",
     "de": "Heiß-Kalt-Schleudertrauma — Erst intensiv nah, dann 3–5 Tage Funkstille",
-    "fr": "Chaud-froid brutal — Intense un soir, puis distant pendant 3 à 5 jours"
+    "fr": "Chaud-froid brutal — Intense un soir, puis distant pendant 3 à 5 jours",
+    "es": "Vaivén frío-calor — Mucho afecto seguido de 3 a 5 días de sequía repentina",
+    "pt": "Efeito quente-e-frio — Afeto intenso seguido de sumiço seco de 3 a 5 dias"
   },
   {
     "id": "late_night_only",
@@ -452,7 +462,9 @@
     "zh": "便利型联系 — 很少提前正式约会，大多在深夜或无聊时临时找你",
     "ja": "都合のいい連絡 — 事前予定は組まず深夜や暇な時だけ急に連絡が来る",
     "de": "Bequemlichkeits-Kontakt — Meldet sich meist nur spät nachts oder spontan",
-    "fr": "Effort de convenance — Écrit surtout tard le soir ou à la dernière minute"
+    "fr": "Effort de convenance — Écrit surtout tard le soir ou à la dernière minute",
+    "es": "Esfuerzo solo por conveniencia — Aparece tarde de noche o a última hora por aburrimiento",
+    "pt": "Esforço só por conveniência — Aparece tarde da noite ou em cima da hora quando entediado(a)"
   },
   {
     "id": "label_allergy",
@@ -461,7 +473,9 @@
     "zh": "回避关系定义 — 一问彼此方向就开玩笑岔开话题或含糊其辞",
     "ja": "関係性の定義回避 — 二人の方向を聞くと冗談ではぐらかされる",
     "de": "Klarheits-Allergie — Weicht aus, sobald du fragst, woran ihr seid",
-    "fr": "Allergie à la clarté — Élude dès que vous demandez où va la relation"
+    "fr": "Allergie à la clarté — Élude dès que vous demandez où va la relation",
+    "es": "Alergia a definir — Cambia de tema o responde vago cuando preguntas qué sois",
+    "pt": "Alergia a definir — Muda de assunto ou desconversa ao perguntar o que vocês têm"
   },
   {
     "id": "breadcrumb_timing",
@@ -470,7 +484,9 @@
     "zh": "精准投喂“面包屑” — 每当你准备放下时，刚好发个表情或点赞动态",
     "ja": "絶妙なパンくず（思わせぶり） — 諦めかけた頃にスタンプやいいねが来る",
     "de": "Breadcrumb-Timing — Ein kleines Emoji oder Story-Like genau dann, wenn du loslässt",
-    "fr": "Timing breadcrumbing — Un petit like ou message juste quand vous passez à autre chose"
+    "fr": "Timing breadcrumbing — Un petit like ou message juste quand vous passez à autre chose",
+    "es": "Migajas calculadas — Manda un emoji o like justo cuando empiezas a soltarlo",
+    "pt": "Migalhas cronometradas — Manda um emoji ou curtida bem quando você começa a desapegar"
   },
   {
     "id": "anxiety_as_chemistry",
@@ -479,7 +495,9 @@
     "zh": "把焦虑误当心动 — 花几小时和朋友逐字分析回复时间与语气",
     "ja": "不安をときめきと錯覚 — 返信時間や文面の深読みで1日の体力を消耗する",
     "de": "Verwirrung als Chemie — Stundenlang Zeitstempel und Nachrichten analysieren",
-    "fr": "Confusion prise pour alchimie — Passer des heures à décoder les temps de réponse"
+    "fr": "Confusion prise pour alchimie — Passer des heures à décoder les temps de réponse",
+    "es": "Confundir ansiedad con química — Pasar horas descifrando tiempos de respuesta",
+    "pt": "Confundir confusão com química — Passar horas decifrando demora de resposta com amigos"
   }
 ];
   var TIERS = {
@@ -531,6 +549,22 @@
       "Jugez uniquement sur 3 semaines de constance, pas sur un seul message doux.",
       "Demandez une fois calmement et traitez toute réponse floue comme un non.",
       "Mettez ses stories en sourdine 14 jours pour couper les miettes d’attention."
+    ],
+    "esT": "Patrón fuerte de señales mixtas / breadcrumbing — Elige claridad",
+    "esD": "La psicología conductual muestra que la atención intermitente imita una tragaperras: dispara ansia que parece química especial cuando en realidad es ansiedad nerviosa.",
+    "esS": "«Me gustó conocerte, y busco esfuerzo constante y una dirección clara. Si ahora mismo no estás en ese punto, sin rencores: doy un paso atrás y te deseo lo mejor.»",
+    "esL": [
+      "Deja de analizar mensajes bonitos aislados: juzga por constancia de 3 semanas.",
+      "Pregunta una vez con calma y acepta cualquier respuesta vaga como un «no» claro.",
+      "Silencia sus Stories 14 días para que las migajas dejen de reiniciar tu ansiedad."
+    ],
+    "ptT": "Padrão forte de sinais mistos / migalhas — Escolha clareza",
+    "ptD": "A psicologia comportamental mostra que atenção imprevisível imita máquina caça-níquel: gera fissura que parece paixão intensa quando na verdade é ansiedade nervosa.",
+    "ptS": "“Gostei de te conhecer, mas busco constância e direção clara. Se você não estiver nesse momento agora, tudo bem mesmo — vou dar um passo atrás e te desejar o melhor.”",
+    "ptL": [
+      "Pare de analisar mensagens fofas isoladas — julgue pela consistência de 3 semanas.",
+      "Pergunte uma única vez com calma e aceite resposta vaga como um “não” claro.",
+      "Silencie os Stories por 14 dias para migalhas pararem de reiniciar sua ansiedade."
     ]
   },
   "mid": {
@@ -581,6 +615,22 @@
       "Proposez un rendez-vous planifié et observez la réciprocité.",
       "Gardez intactes vos sorties, amitiés et heures de sommeil.",
       "Un intérêt sincère apaise plus qu’il n’inquiète."
+    ],
+    "esT": "Fase poco clara — Pon a prueba la constancia con 1 propuesta concreta",
+    "esD": "A veces estar muy ocupado/a parece desinterés. Una propuesta clara y sin drama revela si responde con hechos reales.",
+    "esS": "«Disfruto pasando tiempo contigo; esta semana pongamos una cena o café concreto en agenda en vez de improvisar sobre la marcha.»",
+    "esL": [
+      "Propón un plan concreto con antelación y observa si iguala el esfuerzo.",
+      "Mantén intactos tus hobbies, amistades y horas de sueño.",
+      "Recuerda: el interés genuino se siente estable, no confuso."
+    ],
+    "ptT": "Fase nebulosa — Teste consistência com 1 convite concreto",
+    "ptD": "Às vezes rotina corrida parece desinteresse. Um convite simples e direto revela rápido se há empenho real.",
+    "ptS": "“Gosto da sua companhia — vamos marcar um café ou jantar certo na agenda esta semana em vez de deixar solto.”",
+    "ptL": [
+      "Proponha um plano concreto com antecedência e observe se há reciprocidade.",
+      "Mantenha seus hobbies, amigos e rotina de sono intactos.",
+      "Lembre-se: interesse genuíno traz paz, não confusão."
     ]
   },
   "high": {
@@ -631,6 +681,22 @@
       "Savourez le calme ressenti face à quelqu’un de cohérent.",
       "Exprimez votre appréciation simplement.",
       "Gardez un bel équilibre personnel au fil du lien."
+    ],
+    "esT": "Esfuerzo mutuo estable — Energía de vínculo sano",
+    "esD": "Palabras y hechos coinciden sin juegos mentales. Disfruta conociéndose a un ritmo tranquilo.",
+    "esS": "«La constancia es la señal verde más silenciosa y clara.»",
+    "esL": [
+      "Nota lo tranquilo que se siente tu cuerpo junto a alguien coherente.",
+      "Expresa gratitud directa cuando su esfuerzo te sienta bien.",
+      "Conserva límites personales sanos mientras crece la cercanía."
+    ],
+    "ptT": "Esforço mútuo estável — Energia de conexão madura",
+    "ptD": "Atitudes e palavras caminham juntas sem joguinhos. Aproveite para construir intimidade em ritmo leve.",
+    "ptS": "“Consistência é a bandeira verde mais silenciosa e nítida que existe.”",
+    "ptL": [
+      "Perceba como seu sistema nervoso fica tranquilo perto de gente coerente.",
+      "Valorize diretamente quando o empenho do outro faz bem.",
+      "Mantenha limites saudáveis conforme a proximidade cresce."
     ]
   }
 };
@@ -644,7 +710,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {

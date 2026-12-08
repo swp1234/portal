@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Decodificador de Detonantes Emocionales (60s) | DopaBrain",
-    "heroTitle": "Decodificador de Detonantes",
-    "ctaBtn": "Decodificar y crear pausa",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Decodificador de Detonantes Emocionales y Pausa de 60s | DopaBrain",
+    "metaDesc": "Decodificador de detonantes emocionales en 12 idiomas. Identifica qué activó tu pico emocional en 5 señales y obtén un guion tranquilo de pausa de 60s.",
+    "keywords": "decodificador detonantes emocionales, por que me altere, pausa 60 segundos, gestion emocional, dopabrain",
+    "kicker": "CLARIDAD ANTE DETONANTES • PAUSA DE 60S",
+    "heroTitle": "Decodificador de Detonantes Emocionales",
+    "heroLead": "¿Un comentario breve, cambio de tono o silencio se sintió 10 veces más grande que el momento real? Puntúa 5 señales para separar la vieja alarma de la realidad actual.",
+    "chip1": "5 heridas detonantes",
+    "chip2": "Guion de pausa 60s",
+    "step1Badge": "PASO 1 • MIDE LA INTENSIDAD DEL DETONANTE (1 = CALMA, 5 = PICO)",
+    "step1Title": "¿Qué alarmas emocionales suenan más fuerte ahora mismo?",
+    "step1Sub": "Tus respuestas quedan estrictamente en tu navegador; nunca se suben notas privadas.",
+    "inputLabel": "Opcional: 1 hecho neutro sobre lo ocurrido sin interpretarlo (100% local):",
+    "inputPlaceholder": "Ejemplo: Respondió breve porque estaba ocupado — no demuestra enfado conmigo",
+    "ctaBtn": "Decodificar Detonante y Crear Pausa",
+    "resultBadge": "PASO 2 • TU TARJETA DE CLARIDAD EMOCIONAL",
+    "noteTitle": "Mi Ancla de Hecho Neutro Presente",
+    "meterLabel": "Margen Actual de Calma y Arraigo",
+    "scriptTitle": "Guion de Pausa de 60s Antes de Responder",
+    "stepsTitle": "3 Pasos para Responder en Lugar de Reaccionar",
+    "stickyTitle": "¿Este pico se siente como un recuerdo antiguo desbordado?",
+    "stickySub": "Recorre 6 anclas somáticas para volver al presente",
+    "stickyBtn": "Grounding 6 pasos →"
   },
   "pt": {
-    "title": "Decodificador de Gatilhos Emocionais (60s) | DopaBrain",
-    "heroTitle": "Decodificador de Gatilhos",
-    "ctaBtn": "Decodificar gatilho",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Decodificador de Gatilhos Emocionais e Pausa de 60s | DopaBrain",
+    "metaDesc": "Decodificador de gatilhos emocionais em 12 idiomas. Identifique o que disparou sua reação em 5 sinais e receba um script calmo de pausa de 60s.",
+    "keywords": "decodificador gatilhos emocionais, pausa 60 segundos, regulacao emocional, dopabrain",
+    "kicker": "CLAREZA DE GATILHOS • PAUSA DE 60S",
+    "heroTitle": "Decodificador de Gatilhos Emocionais",
+    "heroLead": "Um comentário curto, mudança de tom ou silêncio pareceu 10x maior que o momento? Avalie 5 sinais de gatilho no navegador para separar o alarme antigo do fato presente.",
+    "chip1": "5 gatilhos centrais",
+    "chip2": "Script pausa 60s",
+    "step1Badge": "PASSO 1 • MEÇA A INTENSIDADE DO GATILHO (1 = CALMO, 5 = PICO)",
+    "step1Title": "Quais alarmes emocionais estão tocando mais alto agora?",
+    "step1Sub": "Suas notas ficam estritamente no navegador — nada pessoal é enviado.",
+    "inputLabel": "Opcional: 1 fato neutro sobre o que realmente aconteceu (100% local):",
+    "inputPlaceholder": "Exemplo: Respondeu curto porque estava ocupado — não prova que está com raiva",
+    "ctaBtn": "Decodificar Gatilho e Criar Pausa",
+    "resultBadge": "PASSO 2 • SEU CARTÃO DE CLAREZA EMOCIONAL",
+    "noteTitle": "Minha Âncora de Fato Neutro Presente",
+    "meterLabel": "Margem Atual de Presença e Calma",
+    "scriptTitle": "Script de Pausa de 60s Antes de Responder",
+    "stepsTitle": "3 Passos para Responder em Vez de Reagir",
+    "stickyTitle": "Esse pico parece uma memória antiga transbordando?",
+    "stickySub": "Use 6 âncoras sensoriais para voltar ao momento presente",
+    "stickyBtn": "Grounding 6 passos →"
   },
   "de": {
     "title": "Emotions-Trigger-Decoder & 60s-Pause | DopaBrain",
@@ -155,7 +225,9 @@
     "zh": "被忽视或打断 — 说话被插嘴、敷衍或轻描淡写打发",
     "ja": "軽視・無視された感覚 — 話を遮られたり軽く扱われたりした",
     "de": "Überhört oder abgetan — Unterbrochen, abgewimmelt oder kleingeredet werden",
-    "fr": "Sentiment d’être ignoré — Interrompu, balayé d’un revers ou minimisé"
+    "fr": "Sentiment d’être ignoré — Interrompu, balayé d’un revers ou minimisé",
+    "es": "Sentirse ignorado/a — Interrumpido/a, minimizado/a o descartado/a",
+    "pt": "Sentir-se ignorado(a) — Interrompido(a), minimizado(a) ou descartado(a)"
   },
   {
     "id": "criticized",
@@ -164,7 +236,9 @@
     "zh": "尖锐批评与羞耻警报 — 感到指责、否定或“我不够好”",
     "ja": "鋭い批判・恥アラーム — 責められている・十分でないという強い痛み",
     "de": "Scharfe Kritik / Schamalarm — Vorwurf, Missbilligung oder „nicht gut genug“",
-    "fr": "Critique vive / alarme de honte — Ressentir blâme ou « pas assez bien »"
+    "fr": "Critique vive / alarme de honte — Ressentir blâme ou « pas assez bien »",
+    "es": "Alarma de crítica o vergüenza — Percibir desaprobación o sensación de «no bastar»",
+    "pt": "Alarme de crítica ou vergonha — Perceber desaprovação ou “não sou bom o bastante”"
   },
   {
     "id": "controlled",
@@ -173,7 +247,9 @@
     "zh": "失去自主权 — 感到被逼到墙角、微观控制或被迫服从",
     "ja": "自律性の喪失 — 追い詰められたり細かく管理・強制されたりする感覚",
     "de": "Autonomieverlust — Eingeengt, mikrogemanagt oder zum Nachgeben gedrängt",
-    "fr": "Perte d’autonomie — Se sentir coincé, micro-managé ou forcé d’obéir"
+    "fr": "Perte d’autonomie — Se sentir coincé, micro-managé ou forcé d’obéir",
+    "es": "Pérdida de autonomía — Sentirse acorralado/a, microgestionado/a o forzado/a",
+    "pt": "Perda de autonomia — Sentir-se encurralado(a), cobrado(a) ou forçado(a)"
   },
   {
     "id": "abandoned",
@@ -182,7 +258,9 @@
     "zh": "疏离与冷漠 — 突然沉默、拉远距离或被排除在外",
     "ja": "断絶・冷たさ — 急な沈黙・距離・仲間外れの感覚",
     "de": "Distanz / Kälte — Plötzliches Schweigen, Rückzug oder Ausgrenzung",
-    "fr": "Déconnexion / froideur — Silence soudain, distance ou sentiment d’exclusion"
+    "fr": "Déconnexion / froideur — Silence soudain, distance ou sentiment d’exclusion",
+    "es": "Desconexión / frialdad — Silencio repentino, distancia o sentirse excluido/a",
+    "pt": "Desconexão / frieza — Silêncio repentino, distância ou sensação de exclusão"
   },
   {
     "id": "overloaded",
@@ -191,7 +269,9 @@
     "zh": "感官与要求过载 — 本就电量告急的大脑又涌入过多需求",
     "ja": "感覚と要求の過負荷 — すでに疲れた脳へ次々要求が押し寄せる",
     "de": "Reiz- & Anforderungsflut — Zu viele Bitten treffen ein erschöpftes Gehirn",
-    "fr": "Surcharge de demandes — Trop de requêtes sur un cerveau déjà vidé"
+    "fr": "Surcharge de demandes — Trop de requêtes sur un cerveau déjà vidé",
+    "es": "Saturación sensorial y de exigencias — Más pedidos sobre un cerebro ya agotado",
+    "pt": "Sobrecarga sensorial e de demandas — Pedidos extras num cérebro já esgotado"
   }
 ];
   var TIERS = {
@@ -243,6 +323,22 @@
       "Relâchez épaules et mâchoire, puis faites 3 soupirs physiologiques doubles.",
       "Écrivez votre réaction brute dans une note privée sans l’envoyer.",
       "Demandez : « Quelle part (10 %) appartient à aujourd’hui, et quelle part (90 %) à un ancien souvenir ? »"
+    ],
+    "esT": "Oleada intensa de detonante — Aplaza cualquier respuesta 20 minutos",
+    "esD": "Tu sistema nervioso está en defensa total. Contestar en pleno pico de adrenalina suele generar arrepentimiento; deja pasar la ola química de 90 segundos.",
+    "esS": "«Quiero responder con cuidado y no desde el impulso del momento. Dame 20 minutos para ordenar mis ideas y te escribo enseguida.»",
+    "esL": [
+      "Baja los hombros, destensa la mandíbula y haz 3 suspiros fisiológicos (doble inhalación nasal, exhalación larga).",
+      "Escribe tu reacción cruda en una nota privada — NO la envíes.",
+      "Pregúntate: «¿Qué 10 % es real hoy y qué 90 % viene de una memoria pasada?»"
+    ],
+    "ptT": "Onda alta de gatilho — Adie qualquer resposta por 20 minutos",
+    "ptD": "Seu sistema nervoso entrou em defesa total. Responder no pico de adrenalina costuma gerar arrependimento; deixe a onda química de 90s passar antes.",
+    "ptS": "“Quero responder com calma e atenção, sem agir no calor do momento. Me dê 20 minutos para organizar o pensamento e já te retorno.”",
+    "ptL": [
+      "Solte os ombros, destrave o maxilar e faça 3 suspiros fisiológicos (duas puxadas pelo nariz, soltura bem longa).",
+      "Escreva sua reação crua num rascunho privado — NÃO envie.",
+      "Pergunte-se: “O que é 10% fato de hoje e o que é 90% memória antiga?”"
     ]
   },
   "mid": {
@@ -293,6 +389,22 @@
       "Nommez l’émotion en peu de mots (« Je me sens ignoré(e) » plutôt que « Tu n’écoutes jamais »).",
       "Buvez de l’eau fraîche ou changez de posture pour apaiser le corps.",
       "Formulez une demande concrète tournée vers la suite, sans ressortir le passé."
+    ],
+    "esT": "Activación moderada — Nombra tu necesidad central antes de hablar",
+    "esD": "Notas el golpe emocional, pero conservas claridad prefrontal para pausar, nombrar qué necesitas y hacer una petición limpia.",
+    "esS": "«Cuando pasó eso noté tensión porque valoro mucho la claridad aquí. ¿Podemos bajar un minuto el ritmo y alinearnos?»",
+    "esL": [
+      "Nombra la emoción en 2 palabras («me sentí desoído/a») sin acusar intenciones.",
+      "Bebe agua fría o cambia de postura para marcar seguridad física.",
+      "Haz 1 petición concreta orientada al siguiente paso, no a pasar factura."
+    ],
+    "ptT": "Oscilação ativa — Nomeie sua necessidade antes de falar",
+    "ptD": "Você sente o incômodo, mas ainda tem clareza pré-frontal para pausar, nomear o que precisa e fazer um pedido limpo.",
+    "ptS": "“Quando isso aconteceu percebi tensão em mim porque valorizo clareza aqui. Podemos desacelerar um minuto para alinhar?”",
+    "ptL": [
+      "Nomeie a emoção em 2 palavras (“me senti deixado de lado”) em vez de acusar intenções.",
+      "Beba água fria ou mude de postura para sinalizar segurança física.",
+      "Faça 1 pedido concreto voltado ao próximo passo, não a cobranças passadas."
     ]
   },
   "high": {
@@ -343,6 +455,22 @@
       "Répondez directement avec des faits calmes et observables.",
       "Repérez tôt les légères tensions corporelles.",
       "Continuez à protéger sommeil et marges pour garder ce seuil résilient."
+    ],
+    "esT": "Ventana regulada — Alta claridad y liderazgo emocional",
+    "esD": "Tu sistema nervioso está lo bastante estable para leer el momento sin secuestro emocional. Anota qué te ayudó hoy.",
+    "esS": "«Gracias por compartir tu perspectiva; lo reflexiono y te cuento también qué funciona mejor de mi lado.»",
+    "esL": [
+      "Responde con calma usando hechos observables.",
+      "Detecta tensiones corporales leves antes de que escalen.",
+      "Sigue cuidando descanso y márgenes para mantener estable tu umbral."
+    ],
+    "ptT": "Janela estável — Alta clareza e autoliderança calma",
+    "ptD": "Seu sistema nervoso está firme para ler a situação sem sequestro emocional. Guarde o que manteve você centrado(a) hoje.",
+    "ptS": "“Obrigado(a) por compartilhar seu ponto — vou refletir com calma e também dividir o que funciona melhor do meu lado.”",
+    "ptL": [
+      "Responda de forma direta com base em fatos observáveis.",
+      "Note tensões sutis cedo antes que cresçam.",
+      "Continue protegendo sono e pausas para manter sua estabilidade."
     ]
   }
 };
@@ -357,7 +485,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

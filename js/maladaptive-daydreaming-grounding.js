@@ -171,16 +171,86 @@
     "stickyBtn": "グラウンディング →"
   },
   "es": {
-    "title": "Kit de Anclaje contra Ensoñación Excesiva | DopaBrain",
-    "heroTitle": "Kit de Anclaje contra Ensoñación Excesiva",
-    "heroLead": "Identifica 5 detonantes sin culpa y vuelve suavemente al momento presente en 2 min.",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Kit Arraigo al Presente para Ensoñación Excesiva | DopaBrain",
+    "metaDesc": "¿Pierdes horas en películas mentales vívidas mientras se acumulan pendientes? Mapea 5 disparadores sin culpa en local y vuelve suave al presente.",
+    "kicker": "RETORNO AL PRESENTE • ARRAIGO SIN CULPA",
+    "heroTitle": "Kit de Arraigo para Ensoñación Excesiva",
+    "heroLead": "¿Pierdes horas en escenas mentales con música o caminando en círculos mientras las tareas reales esperan? Detecta 5 detonantes sin vergüenza para volver suave a tu cuarto.",
+    "chip1": "5 detonantes del bucle",
+    "chip2": "Regreso suave",
+    "step1Badge": "PASO 1 • OBSERVA QUÉ TE LLEVA A PELÍCULAS MENTALES (1 = RARO, 5 = FUERTE)",
+    "step1Title": "¿Qué pistas te desconectan con más frecuencia del momento presente?",
+    "step1Sub": "Tus respuestas quedan 100% privadas en tu navegador; no se envía nada fuera.",
+    "inputLabel": "Opcional: 1 micro-acción física de 2 min en la habitación real ya (100% local):",
+    "ctaBtn": "Crear Plan Suave de Regreso",
+    "resultBadge": "PASO 2 • TU ANCLA PRESENTE SIN AUTOCRÍTICA",
+    "noteTitle": "Mi Acción Real de 2 Minutos",
+    "meterLabel": "Anclaje al Momento Presente",
+    "scriptTitle": "Frase Amable de Regreso (Cero Culpa)",
+    "stepsTitle": "3 Pasos de Baja Fricción Para Volver al Ahora",
+    "stickyTitle": "¿Quieres una sesión guiada de grounding sensorial 5-4-3-2-1?",
+    "stickySub": "Anclaje sensorial interactivo y respiración calma",
+    "stickyBtn": "Abrir Grounding →",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Aterramento para Devaneio Excessivo | DopaBrain",
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Kit de Aterramento no Presente para Devaneio Excessivo | DopaBrain",
+    "metaDesc": "Perdendo horas em filmes mentais vívidos com música enquanto tarefas reais se acumulam? Mapeie 5 gatilhos sem culpa no navegador e volte suave ao agora.",
+    "kicker": "RETORNO AO PRESENTE • ATERRAMENTO SEM CULPA",
     "heroTitle": "Kit de Aterramento para Devaneio Excessivo",
-    "heroLead": "Mapeie 5 gatilhos sem culpa e retorne com suavidade ao momento presente em 2 min.",
-    "back": "← Wellness Lab"
+    "heroLead": "Perdendo horas em histórias mentais com música ou andando pelo quarto enquanto tarefas reais esperam? Mapeie 5 gatilhos sem vergonha e volte ao ambiente real.",
+    "chip1": "5 gatilhos do loop",
+    "chip2": "Retorno gentil",
+    "step1Badge": "PASSO 1 • NOTE O QUE PUXA VOCÊ PARA FILMES MENTAIS (1 = RARO, 5 = FORTE)",
+    "step1Title": "Quais sinais costumam afastar você do momento presente?",
+    "step1Sub": "Suas respostas ficam 100% privadas neste navegador — nada é enviado.",
+    "inputLabel": "Opcional: 1 microação física de 2 min no quarto real agora (100% local):",
+    "ctaBtn": "Gerar Plano Gentil de Retorno",
+    "resultBadge": "PASSO 2 • SUA ÂNCORA PRESENTE SEM CULPA",
+    "noteTitle": "Minha Ação Real de 2 Minutos",
+    "meterLabel": "Âncora no Momento Presente",
+    "scriptTitle": "Frase Gentil de Retorno (Zero Autocrítica)",
+    "stepsTitle": "3 Passos de Baixa Fricção Para Voltar ao Agora",
+    "stickyTitle": "Quer uma sessão guiada de grounding sensorial 5-4-3-2-1?",
+    "stickySub": "Ancoragem sensorial interativa e respiração calma",
+    "stickyBtn": "Abrir Grounding →",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Tagträumen-Stopp & Gegenwarts-Anker-Kit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "歌单循环诱发 — 一戴耳机或放戏剧感配乐就自动开演脑内剧情",
     "ja": "音楽トリガー — イヤホンやドラマチックな曲をかけると自動で物語が始まる",
     "de": "Soundtrack-Schleife — Kopfhörer oder emotionale Playlists starten sofort Kopfkino",
-    "fr": "Boucle musicale — Écouteurs ou playlists épiques déclenchent aussitôt un scénario"
+    "fr": "Boucle musicale — Écouteurs ou playlists épiques déclenchent aussitôt un scénario",
+    "es": "Bucle con banda sonora — Auriculares o playlists intensas que disparan escenas",
+    "pt": "Gatilho de trilha sonora — Fones de ouvido ou playlists intensas iniciando cenas no automático"
   },
   {
     "id": "stress_escape",
@@ -307,7 +379,9 @@
     "zh": "过载逃避开关 — 现实压力或无聊一升高就瞬间滑入幻想",
     "ja": "ストレス逃避 — 現実のプレッシャーや退屈が上がるとすぐ空想へ逃げる",
     "de": "Überforderungs-Flucht — Bei Alltagsstress oder Langeweile sofort in Fantasie abdriften",
-    "fr": "Fuite de surcharge — Glisser dans la rêverie dès que stress ou ennui montent"
+    "fr": "Fuite de surcharge — Glisser dans la rêverie dès que stress ou ennui montent",
+    "es": "Escape de saturación — Huir a la fantasía cuando sube el estrés o el aburrimiento real",
+    "pt": "Fuga de sobrecarga — Escapar para fantasias quando bate estresse ou tédio real"
   },
   {
     "id": "loneliness_fill",
@@ -316,7 +390,9 @@
     "zh": "连接感替代 — 感到孤独或不被理解时，在脑海里反复排练理想对话",
     "ja": "つながり代替 — 孤独感や理解されない寂しさを理想の会話シミュレーションで埋める",
     "de": "Nähe-Ersatz — Ideale Gespräche im Kopf proben, wenn man sich einsam fühlt",
-    "fr": "Substitut de lien — Répéter des dialogues idéaux quand on se sent seul(e) ou incompris(e)"
+    "fr": "Substitut de lien — Répéter des dialogues idéaux quand on se sent seul(e) ou incompris(e)",
+    "es": "Sustituto de vínculo — Ensayar charlas ideales al sentirse solo/a o incomprendido/a",
+    "pt": "Substituto de conexão — Ensaiar conversas ideais quando se sente só ou invisível"
   },
   {
     "id": "pacing_cue",
@@ -325,7 +401,9 @@
     "zh": "踱步/昏暗线索 — 在房间来回走动或躺暗处听歌越想越久",
     "ja": "徘徊・暗がり癖 — 部屋を歩き回ったり暗い部屋で横になって長時間没頭する",
     "de": "Bewegungs-Reiz — Im Kreis gehen oder im halbdunklen Zimmer stundenlang abtauchen",
-    "fr": "Marche en boucle — Tourner en rond ou rester allongé(e) dans la pénombre"
+    "fr": "Marche en boucle — Tourner en rond ou rester allongé(e) dans la pénombre",
+    "es": "Movimiento cinético — Caminar en círculos o acostarse a oscuras alimentando episodios largos",
+    "pt": "Movimento cinético — Andar em círculos ou deitar no escuro alimentando longos episódios"
   },
   {
     "id": "shame_spiral",
@@ -334,7 +412,9 @@
     "zh": "事后羞愧恶性循环 — 责怪自己浪费时间，痛苦之下反而再次逃回幻想",
     "ja": "事後の自己嫌悪ループ — 時間を失った自責で苦しくなり余計に空想へ逃げる",
     "de": "Schamspirale danach — Schuldgefühle wegen verlorener Zeit lösen erneute Flucht aus",
-    "fr": "Spirale de honte après coup — Culpabiliser du temps perdu, ce qui relance l’évasion"
+    "fr": "Spirale de honte après coup — Culpabiliser du temps perdu, ce qui relance l’évasion",
+    "es": "Vergüenza posterior — Culparse por el tiempo perdido, lo que irónicamente dispara más huida",
+    "pt": "Vergonha pós-episódio — Culpar-se pelo tempo perdido, o que gera ainda mais fuga"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Changez posture et luminosité (s’asseoir droit, ouvrir les rideaux, passer l’eau fraîche sur les mains).",
         "Donnez à vos mains une tâche concrète de 2 min (préparer un thé, ranger un coin, écrire 3 lignes)."
       ]
+    },
+    "es": {
+      "T": "Fuerte atracción a películas mentales — Interrumpe la señal con tacto, no vergüenza",
+      "D": "La ensoñación intensa suele nacer como hábito creativo de consuelo. Castigarte sube el estrés y alimenta el escape; cambiar una pista física (música, postura, luz) rompe el ciclo limpio.",
+      "S": "«Mi imaginación intentaba calmarme; gracias, cerebro. Ahora elijo 5 minutos reales en este cuarto sin juzgarme.»",
+      "L": [
+        "Pausa playlists emocionales o cinematográficas y pasa a silencio o sonido neutro 15 min.",
+        "Cambia postura e iluminación (siéntate recto/a, abre cortinas, moja tus manos con agua fresca).",
+        "Da a tus manos una tarea tangible de 2 min (hacer té, ordenar una esquina, anotar 3 líneas)."
+      ]
+    },
+    "pt": {
+      "T": "Forte puxão para filmes mentais — Interrompa o sinal com gentileza, sem culpa",
+      "D": "Devaneios vívidos geralmente nascem como hábito criativo de consolo. Se punir aumenta o estresse e alimenta a fuga; mudar uma pista física (música, postura, luz) corta o ciclo limpo.",
+      "S": "“Minha imaginação estava tentando me acolher — obrigado, cérebro. Agora escolho 5 minutos reais neste quarto sem julgamento.”",
+      "L": [
+        "Pause playlists emocionais/cinematográficas e troque para silêncio ou som neutro por 15 min.",
+        "Mude postura e luz do ambiente (sente ereto, abra cortinas, lave as mãos com água fria).",
+        "Dê às mãos uma tarefa física de 2 min (fazer chá, arrumar um canto, escrever 3 linhas reais)."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Posez vos idées récurrentes sur papier pendant 5 min au lieu de les rejouer en boucle.",
         "Lancez une petite action concrète avec un minuteur visible de 10 minutes."
       ]
+    },
+    "es": {
+      "T": "Deriva notable — Reserva una «ventana creativa» acotada y ancla tareas",
+      "D": "Notas cuándo empieza la deriva, y eso ya es la mitad del camino. Darle una salida intencional (escribir, arte, paseo breve) evita que invada tus horas de trabajo.",
+      "S": "«Luego puedo disfrutar mi creatividad con intención; ahora estoy presente los próximos 15 minutos.»",
+      "L": [
+        "Detecta tu disparador #1 (a menudo auriculares o transiciones) y mete una pausa de 30s.",
+        "Pasa ideas vívidas a papel durante 5 minutos en vez de repetirlas en bucle.",
+        "Arranca una micro-tarea real con temporizador visible de 10 minutos."
+      ]
+    },
+    "pt": {
+      "T": "Desvio perceptível — Agende uma «janela criativa» fixa e ancore tarefas",
+      "D": "Você percebe quando começa a viajar, o que já é metade da vitória. Dar saída intencional à imaginação evita que invada horas de trabalho.",
+      "S": "“Posso curtir minha criatividade com intenção mais tarde; agora fico presente nos próximos 15 minutos.”",
+      "L": [
+        "Identifique seu gatilho #1 (muitas vezes fones ou trocas de tarefa) e faça pausa de 30s.",
+        "Coloque ideias vívidas no papel por 5 minutos em vez de reprisá-las em loop.",
+        "Comece uma microtarefa real com timer visível de 10 minutos."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Associez vos routines concrètes à des repères sensoriels agréables (musique après l’effort, lumière douce).",
         "Entretenez des échanges légers avec des personnes réelles.",
         "Faites un court point sensoriel dès que le stress remonte."
+      ]
+    },
+    "es": {
+      "T": "Presencia estable — Equilibrio sano entre imaginación y realidad",
+      "D": "Reconoces bien tu estado mental y vuelves con facilidad al entorno real. Sigue cuidando pequeños placeres reales y salidas creativas.",
+      "S": "«Mi imaginación es un don creativo que puedo visitar y dejar cuando yo decida.»",
+      "L": [
+        "Premia rutinas cotidianas con detalles sensoriales gratos (música tras acabar, luz cálida).",
+        "Mantén contacto con personas reales mediante charlas breves sin presión.",
+        "Usa chequeos sensoriales cortos cuando suba el estrés."
+      ]
+    },
+    "pt": {
+      "T": "Presença estável — Equilíbrio saudável entre imaginação e realidade",
+      "D": "Você tem boa percepção do estado mental e volta fácil ao presente. Siga cuidando de pequenos prazeres concretos e válvulas criativas.",
+      "S": "“Minha imaginação é um dom criativo que posso visitar e encerrar quando eu escolher.”",
+      "L": [
+        "Recompense rotinas reais com detalhes sensoriais gostosos (música após tarefas, luz aconchegante).",
+        "Mantenha contato com pessoas reais em conversas leves sem pressão.",
+        "Use checagens sensoriais curtas sempre que o estresse subir."
       ]
     }
   }

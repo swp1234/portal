@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Lab de Apego Evitativo y Espacio Seguro | DopaBrain",
-    "heroTitle": "Lab Apego Evitativo",
-    "ctaBtn": "Crear mensaje de espacio",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Laboratorio Apego Evitativo y Guion de Espacio Seguro | DopaBrain",
+    "metaDesc": "Detecta 5 reflejos de desactivación evitativa en local y reemplaza el silencio o ghosting por un mensaje tranquilo de «Espacio con Hora de Regreso».",
+    "keywords": "apego evitativo guion, pedir espacio sin desaparecer, miedo al compromiso psicologia, dopabrain",
+    "kicker": "AUTONOMÍA + CONEXIÓN • CERO GHOSTING",
+    "heroTitle": "Deshielo del Apego Evitativo y Espacio Seguro",
+    "heroLead": "¿Sientes agobio repentino tras un gran fin de semana y ganas de alejarte en silencio? Evalúa 5 reflejos de desactivación para cuidar tu espacio sin dañar el vínculo.",
+    "chip1": "5 señales de desactivación",
+    "chip2": "Guion espacio + regreso",
+    "step1Badge": "PASO 1 • MIDE TU IMPULSO DE RETIRADA (1 = ABIERTO, 5 = CERRÁNDOSE)",
+    "step1Title": "¿Con qué fuerza se activan hoy estos reflejos de desconexión?",
+    "step1Sub": "Necesitar soledad es sano; desaparecer sin avisar rompe la confianza. Todo queda local.",
+    "inputLabel": "Opcional: hora exacta en que podré reconectar tras recargar (100% local):",
+    "inputPlaceholder": "Ejemplo: Mañana a las 19:00 tras salir del trabajo y descansar solo/a",
+    "ctaBtn": "Decodificar Impulso y Crear Guion",
+    "resultBadge": "PASO 2 • TU PLAN DE ESPACIO TRANSPARENTE",
+    "noteTitle": "Mi Ancla Realista de Reconexión",
+    "meterLabel": "Equilibrio Conexión–Autonomía",
+    "scriptTitle": "Guion Tranquilo de «Espacio con Hora de Regreso»",
+    "stepsTitle": "3 Hábitos Seguros para Cuidar Libertad y Confianza",
+    "stickyTitle": "¿Quieres mapear también disparadores ansiosos y evitativos?",
+    "stickySub": "Abre el Decodificador Completo de Apego en 12 idiomas",
+    "stickyBtn": "Decodificador Apego →"
   },
   "pt": {
-    "title": "Lab de Apego Evitativo e Espaço Seguro | DopaBrain",
-    "heroTitle": "Lab Apego Evitativo",
-    "ctaBtn": "Criar mensagem de espaço",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Laboratório Apego Evitativo e Script de Espaço Seguro | DopaBrain",
+    "metaDesc": "Identifique 5 reflexos de desativação evitativa no navegador e troque o sumiço silencioso por uma mensagem tranquila de «Espaço com Hora de Retorno».",
+    "keywords": "apego evitativo script, pedir espaco sem sumir, medo de intimidade psicologia, dopabrain",
+    "kicker": "AUTONOMIA + CONEXÃO • ZERO GHOSTING",
+    "heroTitle": "Desgelo do Apego Evitativo e Espaço Seguro",
+    "heroLead": "Sentindo sufoco repentino logo após um bom fim de semana e vontade de sumir em silêncio? Avalie 5 reflexos de desativação para proteger seu espaço sem ferir o vínculo.",
+    "chip1": "5 sinais de desativação",
+    "chip2": "Script espaço + retorno",
+    "step1Badge": "PASSO 1 • MEÇA SEU IMPULSO DE AFASTAMENTO (1 = ABERTO, 5 = FECHANDO)",
+    "step1Title": "Com que força esses reflexos de fechamento estão agindo agora?",
+    "step1Sub": "Precisar de tempo só é saudável; sumir sem avisar destrói confiança. Tudo fica local.",
+    "inputLabel": "Opcional: horário exato em que posso reconectar após recarregar (100% local):",
+    "inputPlaceholder": "Exemplo: Amanhã às 19h após o trabalho e uma noite calma sozinho(a)",
+    "ctaBtn": "Decodificar Impulso e Gerar Script",
+    "resultBadge": "PASSO 2 • SEU PLANO DE ESPAÇO TRANSPARENTE",
+    "noteTitle": "Minha Âncora Realista de Retorno",
+    "meterLabel": "Equilíbrio Conexão–Autonomia",
+    "scriptTitle": "Script Calmo de «Espaço com Hora de Retorno»",
+    "stepsTitle": "3 Hábitos Seguros que Preservam Liberdade e Confiança",
+    "stickyTitle": "Quer mapear gatilhos ansiosos e evitativos juntos?",
+    "stickySub": "Abra o Decodificador Completo de Apego em 12 idiomas",
+    "stickyBtn": "Decodificador Apego →"
   },
   "de": {
     "title": "Vermeidende-Bindung- & Raum-Lab | DopaBrain",
@@ -155,7 +225,9 @@
     "zh": "亲密窒息感 — 刚度过愉快的亲密时光，转头就突然觉得失去自由、喘不过气",
     "ja": "親密感への息苦しさ — 楽しい時間を過ごした直後に自由を奪われる圧迫感が出る",
     "de": "Nähe-Klaustrophobie — Plötzliches Eingeengtsein direkt nach tiefer Nähe oder Plänen",
-    "fr": "Claustrophobie affective — Sentiment soudain d’étouffer juste après un moment proche"
+    "fr": "Claustrophobie affective — Sentiment soudain d’étouffer juste après un moment proche",
+    "es": "Claustrofobia tras cercanía — Sentirse atrapado/a justo después de intimidad o planes",
+    "pt": "Claustrofobia pós-intimidade — Sentir-se preso(a) logo após grande proximidade"
   },
   {
     "id": "flaw_lens",
@@ -164,7 +236,9 @@
     "zh": "突然放大缺点 — 像寻找抽离借口一样，突然对伴侣的小习惯格外挑剔",
     "ja": "急な欠点探し — 距離を置く理由を探すように相手の些細な癖が急に気になる",
     "de": "Plötzliche Fehlersuche — Kleine Macken vergrößern, um den Rückzug zu rechtfertigen",
-    "fr": "Loupe à défauts — Zoomer soudain sur des détails mineurs pour justifier le retrait"
+    "fr": "Loupe à défauts — Zoomer soudain sur des détails mineurs pour justifier le retrait",
+    "es": "Caza repentina de defectos — Ampliar manías menores para justificar alejarse",
+    "pt": "Lupa súbita de defeitos — Focar em manias pequenas para justificar o recuo"
   },
   {
     "id": "silent_cave",
@@ -173,7 +247,9 @@
     "zh": "沉默洞穴冲动 — 宁愿几天已读不回，也说不出一句“今晚我想独处充电”",
     "ja": "沈黙の洞窟衝動 — 「今夜は一人で休みたい」の代わりに未読・既読スルーしたくなる",
     "de": "Schweige-Höhlen-Impuls — Nachrichten tagelang ignorieren statt „Ich brauche Ruhe“ zu sagen",
-    "fr": "Réflexe de la grotte — Laisser sans réponse plutôt que dire « j’ai besoin d’une soirée calme »"
+    "fr": "Réflexe de la grotte — Laisser sans réponse plutôt que dire « j’ai besoin d’une soirée calme »",
+    "es": "Refugio en silencio — Dejar mensajes sin leer días en lugar de pedir una noche tranquila",
+    "pt": "Caverna silenciosa — Deixar mensagens sem resposta por dias em vez de pedir uma noite calma"
   },
   {
     "id": "hyper_indep",
@@ -182,7 +258,9 @@
     "zh": "过度独立防御 — 觉得开口求助或流露压力就像暴露软肋一样浑身不自在",
     "ja": "過剰な自立防御 — 助けを求めたり弱音を見せたりすることが弱みを見せるようで苦しい",
     "de": "Hyper-Unabhängigkeit — Unbehagen, um Hilfe zu bitten oder Stress sichtbar zu machen",
-    "fr": "Hyper-indépendance — Malaise à demander de l’aide ou à montrer votre fatigue"
+    "fr": "Hyper-indépendance — Malaise à demander de l’aide ou à montrer votre fatigue",
+    "es": "Hiperindependencia — Incomodidad al pedir ayuda o mostrar vulnerabilidad",
+    "pt": "Hiperindependência — Desconforto forte ao pedir ajuda ou mostrar fragilidade"
   },
   {
     "id": "conflict_exit",
@@ -191,7 +269,9 @@
     "zh": "情绪洪流关机 — 对方情绪强烈时大脑一片空白，只想立刻结束对话逃离",
     "ja": "感情過負荷シャットダウン — 相手の強い感情に頭が真っ白になり会話を打ち切りたくなる",
     "de": "Emotionsflut-Abschaltung — Inneres Abschalten, sobald der Partner starke Gefühle zeigt",
-    "fr": "Coupure sous charge émotionnelle — Se fermer net dès que l’autre exprime une forte émotion"
+    "fr": "Coupure sous charge émotionnelle — Se fermer net dès que l’autre exprime une forte émotion",
+    "es": "Apagón en discusiones — Quedarse en blanco o desconectar cuando la pareja expresa emoción",
+    "pt": "Apagão emocional no atrito — Desligar por dentro quando o parceiro expressa emoção forte"
   }
 ];
   var TIERS = {
@@ -243,6 +323,22 @@
       "Envoyez ce message court avec heure de retour AVANT de couper les notifications.",
       "Reconnaissez la loupe à défauts comme une défense nerveuse et attendez 48h avant toute décision.",
       "Honorez l’heure promise : la fiabilité crée une sécurité immédiate."
+    ],
+    "esT": "Ola fuerte de desactivación — Pide espacio explícito (no desaparezcas)",
+    "esD": "Tu sistema nervioso asocia intensidad emocional con pérdida de libertad. Tomar tiempo a solas es válido; la clave para no dañar es decir cuándo volverás.",
+    "esS": "«Me importas mucho y ahora mismo tengo la batería saturada. Necesito una tarde tranquila a solas para recargar; mañana sobre las 19:00 te escribo ya descansado/a.»",
+    "esL": [
+      "Envía el mensaje breve de Espacio + Regreso ANTES de silenciar notificaciones.",
+      "Observa pensamientos repentinos de «defectos» como defensa nerviosa, no sentencia definitiva: espera 48 horas.",
+      "Cumple la hora de regreso prometida; la fiabilidad construye confianza sin esfuerzo."
+    ],
+    "ptT": "Onda alta de desativação — Peça espaço claramente (nunca suma)",
+    "ptD": "Seu sistema nervoso confunde proximidade intensa com perda de liberdade. Tirar tempo só é válido — o segredo é avisar quando você retorna.",
+    "ptS": "“Eu me importo muito com a gente e agora estou com a bateria social bem cheia. Preciso de uma noite calma sozinho(a) para recarregar — te escrevo amanhã às 19h.”",
+    "ptL": [
+      "Envie a mensagem curta de Espaço + Retorno ANTES de silenciar notificações.",
+      "Reconheça pensamentos súbitos de “defeitos” como defesa nervosa, não veredito: espere 48h.",
+      "Cumpra o horário combinado para fortalecer confiança sem esforço."
     ]
   },
   "mid": {
@@ -293,6 +389,22 @@
       "Partagez un petit ressenti honnête (« Je suis un peu fatigué aujourd’hui »).",
       "Planifiez chaque semaine votre temps solo protégé.",
       "Restez présent 2 minutes de plus lors d’un échange émotionnel avant de passer en mode logique."
+    ],
+    "esT": "Fricción moderada — Practica micro-transparencia temprana",
+    "esD": "Valoras el vínculo real y también tu independencia. Nombrar pronto tu necesidad de recarga evita el resentimiento y calma a ambos.",
+    "esS": "«Lo pasé muy bien juntos; mañana por la mañana voy a tomar unas horas tranquilas para mí y luego me encantará ponernos al día.»",
+    "esL": [
+      "Comparte 1 sensación honesta («hoy estoy algo saturado/a») en vez de fingir que no pasa nada.",
+      "Agenda tiempo a solas semanal antes de sentir encierro.",
+      "Quédate 2 minutos extra cuando surja emoción suave antes de huir a la lógica fría."
+    ],
+    "ptT": "Fricção moderada — Pratique microtransparência cedo",
+    "ptD": "Você quer conexão real e ainda preza independência. Avisar cedo sobre sua necessidade de recarga evita ressentimento.",
+    "ptS": "“Adorei nosso tempo juntos — amanhã de manhã vou tirar umas horas sozinho(a) para descansar e depois nos falamos com calma.”",
+    "ptL": [
+      "Compartilhe 1 sentimento honesto (“hoje estou um pouco cansado”) em vez de fingir perfeição.",
+      "Reserve tempo solo fixo na semana para a relação nunca parecer gaiola.",
+      "Permaneça 2 minutos extras diante de emoção leve antes de fugir para o racional."
     ]
   },
   "high": {
@@ -343,6 +455,22 @@
       "Continuez à communiquer vos besoins de recharge avec douceur.",
       "Célébrez les moments où la vulnérabilité a apporté du soulagement.",
       "Ajustez simplement vos rythmes lors des grandes transitions de vie."
+    ],
+    "esT": "Equilibrio seguro ganado — Libertad y calidez conviven bien",
+    "esD": "Sabes pedir espacio personal con claridad sin desaparecer, y volver con cercanía sin perderte.",
+    "esS": "«Me encanta que ambos podamos disfrutar nuestro tiempo de recarga y seguir sintiéndonos cerca.»",
+    "esL": [
+      "Sigue comunicando necesidades de descanso con amabilidad y antelación.",
+      "Celebra momentos en que abrirte trajo alivio en vez de peligro.",
+      "Mantén conversaciones claras durante cambios o etapas importantes."
+    ],
+    "ptT": "Equilíbrio seguro conquistado — Liberdade e afeto juntos",
+    "ptD": "Você sabe pedir espaço pessoal sem sumir e voltar com calor sem se anular.",
+    "ptS": "“Gosto muito de podermos respeitar o tempo solo um do outro e continuar próximos.”",
+    "ptL": [
+      "Continue comunicando necessidades de descanso com clareza e gentileza.",
+      "Celebre ocasiões em que a vulnerabilidade trouxe alívio em vez de risco.",
+      "Mantenha conversas francas em fases de mudança."
     ]
   }
 };
@@ -357,7 +485,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

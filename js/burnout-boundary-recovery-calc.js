@@ -163,16 +163,82 @@
     "stickyBtn": "バーンアウト診断 →"
   },
   "es": {
-    "title": "Calculadora de Carga Burnout vs. Recuperación | DopaBrain",
-    "heroTitle": "Calculadora de Carga Burnout vs. Recuperación",
-    "heroLead": "Compara 5 desgastes semanales con tu margen real y crea un plan de ajuste de 7 días.",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Calculadora Carga Burnout vs. Capacidad de Recuperación | DopaBrain",
+    "metaDesc": "¿Trabajas más mientras te sientes más vacío/a cada semana? Compara 5 desgastes semanales frente a tu margen real y obtén un plan de recorte de 7 días.",
+    "kicker": "CARGA VS. RECUPERACIÓN • REEQUILIBRIO 7 DÍAS",
+    "heroTitle": "Calculadora de Burnout vs. Recuperación",
+    "heroLead": "¿Sientes más agotamiento cada semana pese al esfuerzo? Compara 5 fugas semanales contra tu capacidad real de recuperación y arma un plan de recorte de 7 días.",
+    "chip1": "5 fugas de burnout",
+    "chip2": "Plan recorte 7 días",
+    "step1Badge": "PASO 1 • MIDE TUS FACTORES DE DESGASTE SEMANAL (1 = SOSTENIBLE, 5 = CRÍTICO)",
+    "step1Title": "¿Dónde supera el ritmo semanal a tu capacidad de recuperación?",
+    "step1Sub": "Tus respuestas quedan 100% privadas en este navegador; no se guarda nada fuera.",
+    "inputLabel": "Opcional: 1 obligación no esencial que puedo pausar, achicar o delegar (100% local):",
+    "ctaBtn": "Calcular Margen de Recuperación",
+    "resultBadge": "PASO 2 • TU PLAN DE LÍMITES Y RECUPERACIÓN 7 DÍAS",
+    "noteTitle": "Mi Compromiso de Recorte de Carga Esta Semana",
+    "meterLabel": "Margen Semanal de Recuperación",
+    "scriptTitle": "Guion Claro de Límite de Capacidad",
+    "stepsTitle": "3 Medidas Prácticas para Volver a Margen Positivo",
+    "stickyTitle": "Revisa tu Perfil Completo de Reflexión Burnout",
+    "stickySub": "Evaluación privada en 12 idiomas • Sin registro",
+    "stickyBtn": "Test Burnout →"
   },
   "pt": {
-    "title": "Calculadora Burnout vs. Capacidade de Recuperação | DopaBrain",
-    "heroTitle": "Calculadora Burnout vs. Capacidade de Recuperação",
-    "heroLead": "Compare 5 drenos semanais com sua margem real e monte um plano de 7 dias.",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Calculadora Carga de Burnout vs. Recuperação | DopaBrain",
+    "metaDesc": "Trabalhando mais e se sentindo mais vazio(a) toda semana? Compare 5 desgastes semanais com sua margem real e gere um plano de corte de 7 dias.",
+    "kicker": "CARGA VS. RECUPERAÇÃO • REEQUILÍBRIO 7 DIAS",
+    "heroTitle": "Calculadora de Burnout vs. Recuperação",
+    "heroLead": "Sentindo o tanque mais vazio a cada semana? Compare 5 drenos semanais com sua capacidade real de recuperação e receba um plano prático de corte de 7 dias.",
+    "chip1": "5 drenos de burnout",
+    "chip2": "Plano corte 7 dias",
+    "step1Badge": "PASSO 1 • AVALIE OS DESGASTES DA SEMANA (1 = SUSTENTÁVEL, 5 = CRÍTICO)",
+    "step1Title": "Onde a cobrança semanal está passando da sua margem de recuperação?",
+    "step1Sub": "Suas respostas ficam 100% privadas neste navegador — nada é enviado.",
+    "inputLabel": "Opcional: 1 obrigação não essencial que posso pausar, reduzir ou delegar (100% local):",
+    "ctaBtn": "Calcular Margem de Recuperação",
+    "resultBadge": "PASSO 2 • SEU PLANO DE LIMITES E RECUPERAÇÃO 7 DIAS",
+    "noteTitle": "Meu Compromisso de Corte Esta Semana",
+    "meterLabel": "Margem Semanal de Recuperação",
+    "scriptTitle": "Script Limpo de Limite de Capacidade",
+    "stepsTitle": "3 Ações Práticas Para Voltar à Margem Positiva",
+    "stickyTitle": "Cheque seu Perfil Completo de Burnout em seguida",
+    "stickySub": "Reflexão gratuita em 12 idiomas • Sem cadastro",
+    "stickyBtn": "Teste Burnout →"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -285,7 +351,9 @@
     "zh": "下班后思维渗透 — 晚上和周末仍在反复想工作或收消息",
     "ja": "時間外の侵食 — 夜や週末も仕事の連絡や心配が頭から離れない",
     "de": "Feierabend-Durchbruch — Arbeitsgedanken und Nachrichten abends und am Wochenende",
-    "fr": "Débordement hors horaires — Travail et messages envahissent soirées et week-ends"
+    "fr": "Débordement hors horaires — Travail et messages envahissent soirées et week-ends",
+    "es": "Invasión fuera de horario — Pensamientos o mensajes laborales en tardes y findes",
+    "pt": "Invasão fora do expediente — Pensamentos ou mensagens de trabalho à noite e fim de semana"
   },
   {
     "id": "cynicism_drop",
@@ -294,7 +362,9 @@
     "zh": "抽离与倦怠抵触 — 对原本在意的事情变得麻木、易怒或厌烦",
     "ja": "シニシズム・距離感 — 以前は大切だった仕事にも無感覚や苛立ちを感じる",
     "de": "Zynismus & Distanz — Abstumpfung oder Gereiztheit bei früher geschätzten Aufgaben",
-    "fr": "Détachement et cynisme — Sensation de lassitude ou d’irritation face aux tâches habituelles"
+    "fr": "Détachement et cynisme — Sensation de lassitude ou d’irritation face aux tâches habituelles",
+    "es": "Desapego y cinismo — Sentir entumecimiento o fastidio hacia tareas que antes importaban",
+    "pt": "Distanciamento e cinismo — Sentir dormência ou irritação com tarefas antes importantes"
   },
   {
     "id": "sleep_unrestored",
@@ -303,7 +373,9 @@
     "zh": "休息无法解乏 — 睡整晚或放假回来依然醒来浑身沉重",
     "ja": "回復しない休息 — 週末や十分な睡眠の後でも疲れが抜けない",
     "de": "Unerholsame Ruhe — Müde aufwachen selbst nach langer Nacht oder freiem Wochenende",
-    "fr": "Repos non réparateur — Se réveiller fatigué même après une nuit complète ou un week-end"
+    "fr": "Repos non réparateur — Se réveiller fatigué même après une nuit complète ou un week-end",
+    "es": "Descanso sin recuperación — Despertar cansado/a tras dormir toda la noche o el finde",
+    "pt": "Descanso que não repara — Acordar cansado(a) mesmo após noite cheia ou folga"
   },
   {
     "id": "invisible_labor",
@@ -312,7 +384,9 @@
     "zh": "隐形情绪与协调负荷 — 默默承担大量不被看见的照顾或收尾工作",
     "ja": "見えない感情・調整労働 — 評価されない配慮や裏方調整を一人で抱えている",
     "de": "Unsichtbare Last — Emotionale Fürsorge oder ungedankte Koordination allein schultern",
-    "fr": "Charge invisible — Porter seul la coordination et le soin relationnel non reconnus"
+    "fr": "Charge invisible — Porter seul la coordination et le soin relationnel non reconnus",
+    "es": "Carga invisible no reconocida — Cuidar emociones o coordinar tareas sin crédito",
+    "pt": "Carga invisível sem crédito — Cuidado emocional ou coordenações extras não reconhecidas"
   },
   {
     "id": "autonomy_pinch",
@@ -321,7 +395,9 @@
     "zh": "低自主权高需求 — 无休止的紧急请求却极少有优先级话语权",
     "ja": "裁量不足・高負荷 — 優先順位を決める裁量がないまま急ぎの依頼だけが続く",
     "de": "Wenig Kontrolle / Hoher Druck — Endlose Eilaufträge ohne Mitsprache bei Prioritäten",
-    "fr": "Faible contrôle / Forte demande — Demandes urgentes sans marge sur les priorités"
+    "fr": "Faible contrôle / Forte demande — Demandes urgentes sans marge sur les priorités",
+    "es": "Poco control y alta exigencia — Pedidos urgentes continuos sin voz en prioridades",
+    "pt": "Pouco controle e alta pressão — Urgências contínuas sem voz sobre prioridades"
   }
 ];
   var TIERS = {
@@ -373,6 +449,22 @@
       "Retirez ou reportez 1 engagement non critique cette semaine avant tout ajout.",
       "Respectez pendant 5 soirs une heure d’arrêt strict des notifications pro.",
       "Bloquez 20 min par jour de repos passif sans aucun objectif ni contenu audio."
+    ],
+    "esT": "Margen negativo — Recorta carga primero, no sumes tareas de «autocuidado»",
+    "esD": "No se sale de la sobrecarga crónica añadiendo más obligaciones. Recuperar margen empieza por restar un drenaje fijo y cerrar una hora límite de trabajo.",
+    "esS": "«Para mantener alta calidad en mis prioridades principales, no tengo margen para sumar esto hasta la próxima semana; ¿qué dejamos en pausa si esto es urgente?»",
+    "esL": [
+      "Resta o pospón esta semana 1 compromiso no crítico antes de aceptar nada nuevo.",
+      "Fija una hora límite inamovible para notificaciones laborales durante 5 noches seguidas.",
+      "Reserva 20 minutos al día de descanso pasivo sin metas ni podcasts de productividad."
+    ],
+    "ptT": "Margem negativa — Corte carga primeiro, não some tarefas de “autocuidado”",
+    "ptD": "Não se sai da sobrecarga crônica acumulando mais metas. Recuperar fôlego começa cortando um dreno recorrente e travando hora firme para encerrar o dia.",
+    "ptS": "“Para manter qualidade nas prioridades principais, não tenho margem para pegar isso até semana que vem — o que tiramos da fila se for urgente?”",
+    "ptL": [
+      "Corte ou adie esta semana 1 compromisso não crítico antes de aceitar algo novo.",
+      "Trave um horário inegociável para silenciar avisos de trabalho por 5 noites seguidas.",
+      "Garanta 20 minutos diários de descanso passivo sem metas ou áudio produtivo."
     ]
   },
   "mid": {
@@ -423,6 +515,22 @@
       "Protégez deux soirées sans rattrapage ni corvées cette semaine.",
       "Clarifiez vos 3 priorités majeures pour stopper l’inflation de petites tâches.",
       "Ajoutez 15 min de sas corporel après le travail (marche rapide, étirements)."
+    ],
+    "esT": "Margen estrecho — Recupera dos ventanas protegidas de descanso",
+    "esD": "Cumples en la superficie, pero cualquier imprevisto te llevaría al agotamiento. Crea colchones pequeños esta semana.",
+    "esS": "«Puedo tomarlo el próximo martes en cuanto cierre limpio el sprint actual.»",
+    "esL": [
+      "Protege dos tardes esta semana con cero tareas atrasadas ni pendientes.",
+      "Aclara tus 3 prioridades principales para frenar trabajo invisible.",
+      "Suma una descarga física breve tras trabajar (caminata rápida, estiramiento, música)."
+    ],
+    "ptT": "Margem fina — Recupere duas janelas protegidas de descanso esta semana",
+    "ptD": "Você dá conta na superfície, mas qualquer imprevisto empurra para exaustão. Crie folgas pequenas agora.",
+    "ptS": "“Consigo assumir isso na próxima terça-feira assim que concluir o ciclo atual.”",
+    "ptL": [
+      "Proteja duas noites na semana com zero pendências ou trabalho atrasado.",
+      "Alinhe suas 3 prioridades reais com quem cobra para frear demandas soltas.",
+      "Faça uma descarga física breve pós-expediente (caminhada leve, alongamento, música)."
     ]
   },
   "high": {
@@ -473,6 +581,22 @@
       "Chaque vendredi (5 min) : qu’est-ce qui m’a rechargé vs vidé ?",
       "Maintenez vos limites de récupération du week-end.",
       "Investissez le surplus dans un loisir purement gratuit et joyeux."
+    ],
+    "esT": "Ritmo sostenible — Protege tu sistema sano de límites",
+    "esD": "Tu carga y recuperación mantienen buen equilibrio. Revisa compromisos cada semana para que no se cuelen fugas silenciosas.",
+    "esS": "«Decir no a tiempo protege mi mejor energía para el trabajo y las personas que más valoro.»",
+    "esL": [
+      "Haz un chequeo de 5 minutos los viernes: ¿qué me dio energía y qué me drenó?",
+      "Mantén constante tu límite de descanso de fin de semana.",
+      "Invierte energía extra en un pasatiempo alegre sin monetizar."
+    ],
+    "ptT": "Ritmo sustentável — Proteja seu sistema saudável de limites",
+    "ptD": "Carga e recuperação estão em equilíbrio sólido. Revise compromissos semanalmente para evitar acúmulo invisível.",
+    "ptS": "“Dizer não cedo preserva minha melhor energia para o trabalho e pessoas que valorizo.”",
+    "ptL": [
+      "Faça um check de 5 min às sextas: o que me deu energia vs. o que drenou?",
+      "Mantenha seu limite de descanso nos fins de semana consistente.",
+      "Invista energia extra em um hobby leve sem foco em desempenho."
     ]
   }
 };

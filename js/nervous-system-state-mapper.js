@@ -161,16 +161,82 @@
     "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
-    "title": "Mapa del Estado del Sistema Nervioso | DopaBrain",
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Mapa del Estado del Sistema Nervioso y Guía de Reset | DopaBrain",
+    "metaDesc": "¿No sabes si tu cuerpo necesita calmarse (tenso) o activarse suave (apagado)? Mapea 5 señales somáticas en local y elige el ajuste exacto.",
+    "kicker": "CHEQUEO AUTONÓMICO • RESET ADAPTADO AL ESTADO",
     "heroTitle": "Mapa del Estado del Sistema Nervioso",
-    "heroLead": "Identifica 5 señales somáticas para elegir la regulación corporal exacta que necesitas hoy.",
-    "back": "← Wellness Lab"
+    "heroLead": "¿Dudas si necesitas calmarte (acelerado/tenso) o reanimarte suave (entumecido/plano)? Mapea 5 señales somáticas en local para aplicar justo lo que tu cuerpo pide.",
+    "chip1": "5 señales somáticas",
+    "chip2": "Reset a tu medida",
+    "step1Badge": "PASO 1 • REVISA TUS SEÑALES CORPORALES (1 = ESTABLE, 5 = INTENSO)",
+    "step1Title": "¿Qué señales está enviando tu sistema nervioso ahora mismo?",
+    "step1Sub": "Tus respuestas quedan 100% privadas en este navegador; no se envía nada.",
+    "inputLabel": "Opcional: 1 objeto neutro o textura que puedo notar en el cuarto ya (100% local):",
+    "ctaBtn": "Mapear Estado y Ver Reset",
+    "resultBadge": "PASO 2 • TU MENÚ DE REGULACIÓN ADAPTADO",
+    "noteTitle": "Mi Ancla Sensorial Presente",
+    "meterLabel": "Línea Base de Seguridad y Arraigo",
+    "scriptTitle": "Pista de Orientación Somática",
+    "stepsTitle": "3 Gestos Corporales Ajustados a Este Momento",
+    "stickyTitle": "¿Quieres ver una imagen más amplia de tu estrés semanal?",
+    "stickySub": "Haz el Test de Estrés gratis de 2 min + plan 7 días",
+    "stickyBtn": "Test de Estrés →"
   },
   "pt": {
-    "title": "Mapa do Estado do Sistema Nervoso | DopaBrain",
-    "heroTitle": "Mapa do Estado do Sistema Nervoso",
-    "heroLead": "Mapeie 5 sinais somáticos para escolher o ajuste corporal ideal para seu estado atual.",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Mapeador do Estado do Sistema Nervoso e Guia de Reset | DopaBrain",
+    "metaDesc": "Não sabe se seu corpo precisa acalmar (tenso) ou aquecer leve (travado)? Mapeie 5 sinais somáticos no navegador e receba o ajuste exato.",
+    "kicker": "CHECK AUTONÔMICO • RESET SOB MEDIDA",
+    "heroTitle": "Mapeador do Sistema Nervoso",
+    "heroLead": "Em dúvida se seu corpo pede desacelerar (ligado/tenso) ou reativar leve (apagado/plano)? Mapeie 5 sinais somáticos no navegador e escolha o movimento certo.",
+    "chip1": "5 sinais somáticos",
+    "chip2": "Reset ao estado",
+    "step1Badge": "PASSO 1 • CHEQUE SINAIS CORPORAIS ATUAIS (1 = ESTÁVEL, 5 = INTENSO)",
+    "step1Title": "Quais sinais seu sistema nervoso está emitindo neste momento?",
+    "step1Sub": "Suas respostas ficam 100% privadas neste navegador — nada é enviado.",
+    "inputLabel": "Opcional: 1 objeto neutro ou textura que percebo no quarto agora (100% local):",
+    "ctaBtn": "Mapear Estado e Ver Reset",
+    "resultBadge": "PASSO 2 • SEU MENU DE REGULAÇÃO SOB MEDIDA",
+    "noteTitle": "Minha Âncora Sensorial Presente",
+    "meterLabel": "Base Atual de Segurança e Calma",
+    "scriptTitle": "Comando de Orientação Somática",
+    "stepsTitle": "3 Movimentos Corporais Certos Para Agora",
+    "stickyTitle": "Quer um panorama maior da sua carga semanal de estresse?",
+    "stickySub": "Faça grátis o Check de Estresse em 2 min + plano de 7 dias",
+    "stickyBtn": "Check de Estresse →"
   },
   "de": {
     "title": "Nervensystem-Zustands-Mapper & Reset | DopaBrain",
@@ -281,7 +347,9 @@
     "zh": "胸式浅呼吸 — 呼吸变快变浅，甚至不自觉屏住呼吸",
     "ja": "浅い胸式呼吸 — 呼吸が速く浅くなったり、無意識に息を止めてしまう",
     "de": "Flache Brustatmung — Schneller, enger oder unbewusst angehaltener Atem",
-    "fr": "Respiration haute — Souffle rapide, court ou bloqué sans y penser"
+    "fr": "Respiration haute — Souffle rapide, court ou bloqué sans y penser",
+    "es": "Respiración alta — Rápida, apretada o retenida sin darte cuenta",
+    "pt": "Respiração alta no peito — Rápida, curta ou presa sem perceber"
   },
   {
     "id": "muscle_bracing",
@@ -290,7 +358,9 @@
     "zh": "下颌/肩颈紧绷 — 咬紧牙关、耸肩或腹部僵硬",
     "ja": "あご・肩のこわばり — 歯の食いしばり、肩の力み、お腹の張り",
     "de": "Kiefer- & Schulterspannung — Zusammengebissene Zähne, hochgezogene Schultern",
-    "fr": "Tensions mâchoire/épaules — Dents serrées, épaules haussées ou ventre noué"
+    "fr": "Tensions mâchoire/épaules — Dents serrées, épaules haussées ou ventre noué",
+    "es": "Mandíbula y hombros tensos — Dientes apretados, hombros arriba o estómago duro",
+    "pt": "Mandíbula e ombros travados — Dentes cerrados, ombros altos ou barriga rígida"
   },
   {
     "id": "urgency_surge",
@@ -299,7 +369,9 @@
     "zh": "紧迫催促感 — 觉得时间不够、烦躁或不断扫描哪里会出错",
     "ja": "焦燥・切迫感 — 急かされる感覚、イライラ、失敗への警戒が続く",
     "de": "Innere Dringlichkeit — Gehetztes, gereiztes Gefühl oder ständiges Fehlersuchen",
-    "fr": "Sentiment d’urgence — Sensation d’être pressé, irritable ou en alerte"
+    "fr": "Sentiment d’urgence — Sensation d’être pressé, irritable ou en alerte",
+    "es": "Urgencia mental — Sensación de prisa, irritabilidad o vigilar qué puede salir mal",
+    "pt": "Urgência mental — Pressa constante, irritação ou radar buscando problemas"
   },
   {
     "id": "flat_fog",
@@ -308,7 +380,9 @@
     "zh": "沉重麻木感 — 发呆放空、四肢沉重或对周围产生疏离感",
     "ja": "重いぼんやり感 — 頭が霧がかかり体が重く、周囲から切り離された感覚",
     "de": "Schwere Leere — Benommen, schwere Glieder oder innerlich abgetrennt",
-    "fr": "Lourdeur ou flou — Sensation d’être déconnecté, lourd ou engourdi"
+    "fr": "Lourdeur ou flou — Sensation d’être déconnecté, lourd ou engourdi",
+    "es": "Pesadez plana — Sentirse ido/a, con extremidades pesadas o desconectado/a",
+    "pt": "Peso apagado — Sensação de estar fora do ar, membros pesados ou desconexão"
   },
   {
     "id": "sensory_edge",
@@ -317,7 +391,9 @@
     "zh": "感官刺痛感 — 日常声音或手机提示音突然变得格外刺耳",
     "ja": "感覚の過敏さ — 普段の生活音や通知音がいつもより刺さるように感じる",
     "de": "Sensorische Reizbarkeit — Alltagsgeräusche oder Pings wirken schrill und spitz",
-    "fr": "Sensibilité vive — Les bruits banals ou notifications semblent agressifs"
+    "fr": "Sensibilité vive — Les bruits banals ou notifications semblent agressifs",
+    "es": "Hipersensibilidad al entorno — Ruidos cotidianos o alertas que sobresaltan",
+    "pt": "Sensorial à flor da pele — Sons comuns ou notificações soando cortantes"
   }
 ];
   var TIERS = {
@@ -369,6 +445,22 @@
       "Faites 3 soupirs physiologiques (deux petites inspirations nasales, longue expiration buccale).",
       "Tournez doucement la tête à gauche puis à droite en nommant 3 objets neutres.",
       "Abaissez les épaules de 2 cm, desserrez la mâchoire et sentez vos pieds au sol."
+    ],
+    "esT": "Alta activación autonómica — Regula el cuerpo primero, pensamientos después",
+    "esD": "Cuando el cuerpo está en alerta máxima, la lógica rara vez calma sola. Exhalaciones largas y mirar lento el entorno envían seguridad física directa.",
+    "esS": "«Mi cuerpo está intentando protegerme, y en este cuarto ahora mismo estoy lo bastante seguro/a para exhalar despacio.»",
+    "esL": [
+      "Haz 3 suspiros fisiológicos (dos inhalaciones breves por nariz y una exhalación larga por boca).",
+      "Gira lento la cabeza a izquierda y derecha nombrando 3 objetos neutros.",
+      "Baja los hombros 2 cm y destensa la mandíbula sintiendo ambos pies firmes en el suelo."
+    ],
+    "ptT": "Alta ativação autonômica — Acalme o corpo primeiro, pensamentos depois",
+    "ptD": "Quando o corpo entra em alerta alto, argumentar com a mente quase nunca funciona sozinho. Expirações longas e olhar lento pelo ambiente enviam segurança direta.",
+    "ptS": "“Meu corpo está fazendo seu trabalho de proteção, e neste cômodo agora estou seguro(a) o bastante para expirar devagar.”",
+    "ptL": [
+      "Faça 3 suspiros fisiológicos (duas puxadas curtas pelo nariz e uma soltura longa pela boca).",
+      "Vire a cabeça devagar para a esquerda e direita citando 3 objetos neutros.",
+      "Abaixe os ombros 2 cm e destrave os dentes sentindo os dois pés firmes no chão."
     ]
   },
   "mid": {
@@ -419,6 +511,22 @@
       "Respirez 6 fois calmement avec une expiration 2 secondes plus longue que l’inspiration.",
       "Roulez les épaules en arrière et buvez doucement une gorgée d’eau.",
       "Stoppez le multitâche et choisissez une seule petite action simple."
+    ],
+    "esT": "Activación mixta — Recalibración somática suave de 2 minutos",
+    "esD": "Llevas tensión de fondo perceptible, pero estás muy cerca de tu línea base calma para reajustar en dos minutos.",
+    "esS": "«Puedo bajar el ritmo un 15 % ahora mismo sin quedarme atrás.»",
+    "esL": [
+      "Exhala 2 segundos más largo que tu inhalación durante 6 respiraciones tranquilas.",
+      "Rueda los hombros atrás y bebe agua fresca o tibia despacio.",
+      "Elige un único siguiente paso físico simple en vez de multitarea."
+    ],
+    "ptT": "Ativação mista — Recalibração somática leve em 2 minutos",
+    "ptD": "Há tensão de fundo perceptível, mas você segue perto da base calma para reequilibrar rápido em dois minutos.",
+    "ptS": "“Posso reduzir meu ritmo em 15% agora mesmo sem ficar para trás.”",
+    "ptL": [
+      "Expire 2 segundos mais longo que a inspiração por 6 respirações calmas.",
+      "Gire os ombros para trás e beba água fresca ou morna devagar.",
+      "Escolha apenas um próximo passo físico simples em vez de fazer tudo junto."
     ]
   },
   "high": {
@@ -469,6 +577,22 @@
       "Notez deux repères corporels d’aisance (mains tièdes, souffle fluide, regard détendu).",
       "Prévoyez une courte pause plus tard avant que la fatigue ne monte.",
       "Profitez de cet état clair pour un échange sincère ou un travail créatif."
+    ],
+    "esT": "Línea base serena y estable — Saborea y fija esta calma",
+    "esD": "Tu sistema nervioso está estable y regulado. Dedicar 15 segundos a registrar cómo se siente la calma facilita volver luego.",
+    "esS": "«Observo cómo se siente la estabilidad en mis hombros, respiración y mandíbula ahora.»",
+    "esL": [
+      "Nota dos señales físicas de alivio (manos tibias, aliento suave, mirada tranquila).",
+      "Protege una pausa breve de descanso más tarde antes de cansarte.",
+      "Aprovecha esta claridad para crear o conectar con calma."
+    ],
+    "ptT": "Base tranquila e regulada — Saboreie e fixe essa calma",
+    "ptD": "Seu sistema nervoso está firme e equilibrado. Registrar fisicamente como a calma se sente ajuda a voltar depois.",
+    "ptS": "“Percebo como estabilidade se sente nos meus ombros, respiração e maxilar agora.”",
+    "ptL": [
+      "Observe dois sinais físicos de bem-estar (mãos mornas, respiração leve, olhar relaxado).",
+      "Proteja uma pausa curta de descanso mais tarde antes de acumular fadiga.",
+      "Use essa clareza para conexões ou trabalho criativo."
     ]
   }
 };

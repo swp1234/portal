@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Medidor de Agotamiento Emocional (Plan 48h) | DopaBrain",
-    "heroTitle": "Agotamiento Emocional y Fatiga",
-    "ctaBtn": "Crear plan de 48 horas",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Medidor de Agotamiento Emocional y Fatiga por Compasión | DopaBrain",
+    "metaDesc": "Mide tu desgaste empático en 5 ejes en privado y genera un plan realista de recuperación nerviosa de 48 horas.",
+    "keywords": "agotamiento emocional, fatiga por compasion, desgaste empatico, plan recuperacion, dopabrain",
+    "kicker": "DESGASTE EMPÁTICO Y RECUPERACIÓN DE 48H",
+    "heroTitle": "Medidor de Agotamiento Emocional",
+    "heroLead": "¿Te sientes plano/a, irritable o incapaz de sostener más problemas tras meses cuidando a todos? Evalúa 5 señales para armar un plan realista de recuperación de 48 horas.",
+    "chip1": "5 ejes de agotamiento",
+    "chip2": "Plan de 48 horas",
+    "step1Badge": "PASO 1 • REVISA TU RESERVA EMOCIONAL (1 = BIEN, 5 = AGOTADO)",
+    "step1Title": "¿Qué tan pesadas se sienten estas señales de desgaste esta semana?",
+    "step1Sub": "Tus respuestas sinceras permanecen dentro del navegador; nada sale de tu dispositivo.",
+    "inputLabel": "Opcional: 1 responsabilidad emocional que puedo pausar 48 horas (100% local):",
+    "inputPlaceholder": "Ejemplo: Pausar consejos nocturnos y dejar el sábado sin móvil por la mañana",
+    "ctaBtn": "Calcular Reserva y Plan 48h",
+    "resultBadge": "PASO 2 • TU PLAN DE RECUPERACIÓN EMOCIONAL 48H",
+    "noteTitle": "Mi Límite Emocional de 48 Horas",
+    "meterLabel": "Reserva Emocional Restante",
+    "scriptTitle": "Límite Cálido Cuando tu Tanque Está Vacío",
+    "stepsTitle": "3 Acciones Restauradoras para las Próximas 48 Horas",
+    "stickyTitle": "¿Quieres tapar las fugas invisibles de energía de tu semana?",
+    "stickySub": "Audita 6 fugas ocultas vs. 4 fuentes de recarga en 2 minutos",
+    "stickyBtn": "Auditoría Energía →"
   },
   "pt": {
-    "title": "Medidor de Exaustão Emocional (Plano 48h) | DopaBrain",
-    "heroTitle": "Exaustão Emocional e Compaixão",
-    "ctaBtn": "Criar plano de 48 horas",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Medidor de Exaustão Emocional e Fadiga de Compaixão | DopaBrain",
+    "metaDesc": "Meça seu esgotamento empático em 5 dimensões no navegador e gere um plano realista de recuperação nervosa para 48 horas.",
+    "keywords": "exaustao emocional, fadiga por compaixao, desgaste empatico, plano recuperacao, dopabrain",
+    "kicker": "ESGOTAMENTO EMPÁTICO E RECUPERAÇÃO 48H",
+    "heroTitle": "Medidor de Exaustão Emocional",
+    "heroLead": "Sentindo apatia, irritabilidade rápida ou incapacidade de acolher mais problemas após meses cuidando de todos? Avalie 5 sinais no navegador e monte um plano de 48h.",
+    "chip1": "5 eixos de exaustão",
+    "chip2": "Plano de 48 horas",
+    "step1Badge": "PASSO 1 • CHEQUE SUA RESERVA EMOCIONAL (1 = BEM, 5 = ESGOTADO)",
+    "step1Title": "Quanto esses sinais de desgaste emocional pesaram esta semana?",
+    "step1Sub": "Suas respostas ficam apenas neste navegador — nada é enviado.",
+    "inputLabel": "Opcional: 1 responsabilidade emocional que posso pausar por 48h (100% local):",
+    "inputPlaceholder": "Exemplo: Pausar conselhos tarde da noite e ficar offline no sábado de manhã",
+    "ctaBtn": "Calcular Reserva e Plano 48h",
+    "resultBadge": "PASSO 2 • SEU PLANO DE RECUPERAÇÃO EMOCIONAL 48H",
+    "noteTitle": "Meu Limite Emocional de 48 Horas",
+    "meterLabel": "Reserva Emocional Restante",
+    "scriptTitle": "Limite Gentil Quando o Tanque Está Vazio",
+    "stepsTitle": "3 Ações Restauradoras para as Próximas 48 Horas",
+    "stickyTitle": "Quer fechar os vazamentos invisíveis de energia da sua semana?",
+    "stickySub": "Audite 6 drenos ocultos vs. 4 restauradores em 2 minutos",
+    "stickyBtn": "Auditoria Energia →"
   },
   "de": {
     "title": "Emotionale Erschöpfung & Mitgefühls-Müdigkeit | DopaBrain",
@@ -155,7 +225,9 @@
     "zh": "情绪麻木钝化 — 听到好消息也很难提得起兴致或感动",
     "ja": "感情の麻痺 — 良いニュースを聞いても嬉しさや実感が湧きにくい",
     "de": "Emotionale Taubheit — Selbst gute Nachrichten lösen kaum Freude aus",
-    "fr": "Engourdissement émotionnel — Peine à ressentir de la joie même face aux bonnes nouvelles"
+    "fr": "Engourdissement émotionnel — Peine à ressentir de la joie même face aux bonnes nouvelles",
+    "es": "Entumecimiento afectivo — Cuesta ilusionarse o emocionarse incluso con buenas noticias",
+    "pt": "Dormência emocional — Dificuldade de sentir alegria ou empolgação até com boas notícias"
   },
   {
     "id": "irritability",
@@ -164,7 +236,9 @@
     "zh": "易燃易耗 — 一点小请求或小声响就瞬间感到精疲力竭",
     "ja": "短気・過敏 — 小さな頼みごとや物音で一気に疲れが吹き出す",
     "de": "Kurze Zündschnur — Kleine Bitten oder Geräusche erschöpfen sofort",
-    "fr": "Mèche courte — La moindre sollicitation ou bruit vous vide aussitôt"
+    "fr": "Mèche courte — La moindre sollicitation ou bruit vous vide aussitôt",
+    "es": "Mecha corta — Pequeños ruidos o favores disparan cansancio inmediato",
+    "pt": "Pavio curto — Pedidos pequenos ou ruídos geram esgotamento imediato"
   },
   {
     "id": "caregiver_drain",
@@ -173,7 +247,9 @@
     "zh": "照护者/倾听者透支 — 替所有人托住情绪已经累到极点",
     "ja": "ケア・支え疲れ — 周囲全員の気持ちを受け止め続けることに限界を感じる",
     "de": "Helfer-Erschöpfung — Müde davon, ständig für alle anderen stark zu sein",
-    "fr": "Fatigue de soutien — Épuisé d’absorber les besoins de tout le monde"
+    "fr": "Fatigue de soutien — Épuisé d’absorber les besoins de tout le monde",
+    "es": "Fatiga de sostener a todos — Cansancio de contener emociones de los demás",
+    "pt": "Fadiga de cuidador(a) — Cansaço de segurar a barra emocional de todo mundo"
   },
   {
     "id": "dread_morning",
@@ -182,7 +258,9 @@
     "zh": "晨起沉重倦意 — 一睁眼还没开始一天就已经觉得透支",
     "ja": "朝の重い疲労感 — 目覚めた瞬間からすでに疲れ切っている",
     "de": "Schwere Morgen-Unlust — Schon vor Beginn des Tages völlig ausgelaugt aufwachen",
-    "fr": "Lourdeur matinale — Se réveiller déjà vidé avant même le début de journée"
+    "fr": "Lourdeur matinale — Se réveiller déjà vidé avant même le début de journée",
+    "es": "Pesadez matinal — Despertar ya agotado/a antes de empezar el día",
+    "pt": "Peso ao acordar — Despertar já exausto(a) antes mesmo do dia começar"
   },
   {
     "id": "cynicism",
@@ -191,7 +269,9 @@
     "zh": "疏离防卫 — 刻意躲开朋友，因为连假装“我很好”的力气都没了",
     "ja": "距離と皮肉 — 元気なふりをする気力もなく友人から遠ざかっている",
     "de": "Distanziertes Abschotten — Freunde meiden, um nicht „mir geht’s gut“ spielen zu müssen",
-    "fr": "Retrait cynique — Éviter vos proches faute d’énergie pour faire semblant"
+    "fr": "Retrait cynique — Éviter vos proches faute d’énergie pour faire semblant",
+    "es": "Cinismo distante — Alejarse de amigos para no fingir que todo está bien",
+    "pt": "Cinismo defensivo — Afastar-se de amigos para não precisar fingir que está bem"
   }
 ];
   var TIERS = {
@@ -243,6 +323,22 @@
       "Annulez ou reportez maintenant une obligation sociale ou d’aide non essentielle.",
       "Choisissez un repos passif sans écran (douche chaude, marche calme, coucher tôt).",
       "Mangez équilibré, hydratez-vous et coupez les actualités anxiogènes 48h."
+    ],
+    "esT": "Agotamiento empático crítico — Entra en descanso protegido de 48 horas",
+    "esD": "Tu tanque emocional está casi vacío. No puedes sostener a nadie con la copa seca: reduce el esfuerzo emocional al mínimo esencial durante 48 horas.",
+    "esS": "«Te aprecio muchísimo y este fin de semana tengo la energía al límite de verdad. ¿Hablamos el lunes cuando me haya recuperado?»",
+    "esL": [
+      "Cancela o aplaza hoy 1 compromiso social o de ayuda no esencial.",
+      "Elige descanso pasivo sin rendimiento (ducha tibia, paseo lento, dormir temprano) en vez de pantallas.",
+      "Come proteína y agua con regularidad y evita noticias dramáticas 48 horas."
+    ],
+    "ptT": "Exaustão empática crítica — Entre em descanso protegido de 48h",
+    "ptD": "Seu tanque emocional está quase zerado. Não dá para servir ninguém de copo vazio — reduza o esforço emocional ao mínimo essencial por 48 horas.",
+    "ptS": "“Eu gosto muito de você, e minha energia está realmente no limite neste fim de semana. Podemos conversar na segunda depois que eu recarregar?”",
+    "ptL": [
+      "Cancele ou adie agora 1 compromisso social ou favor não essencial.",
+      "Escolha descanso passivo sem cobrança (banho morno, caminhada calma, dormir cedo) em vez de telas.",
+      "Mantenha proteína/água constantes e evite notícias pesadas por 48 horas."
     ]
   },
   "mid": {
@@ -293,6 +389,22 @@
       "Bloquez un créneau de 90 minutes « personne n’a besoin de moi » sous 48h.",
       "Posez une limite douce sur un ressentiment silencieux.",
       "Remplacez le mode sauveur par un simple « Ça a l’air vraiment difficile »."
+    ],
+    "esT": "Desgaste emocional moderado — Recarga antes del colapso completo",
+    "esD": "Se encienden luces amarillas. Bloquear dos espacios de soledad tranquila en las próximas 48 horas frena una caída mayor.",
+    "esS": "«Me encantaría apoyar, aunque hoy solo tengo 15 minutos de energía disponible; vayamos al grano para poder estar presente.»",
+    "esL": [
+      "Reserva un bloque de 90 minutos en 48 horas donde «nadie necesite nada de mí».",
+      "Identifica un resentimiento callado y pon un límite amable antes de que crezca.",
+      "Pasa de intentar arreglar vidas ajenas a decir simplemente «suena muy duro»."
+    ],
+    "ptT": "Desgaste emocional moderado — Reabasteça antes de pifar",
+    "ptD": "As luzes de alerta piscaram. Garantir duas janelas curtas de solidão calma nas próximas 48 horas evita um tombo maior.",
+    "ptS": "“Queria muito ajudar, mas agora só tenho 15 minutos de fôlego — vamos resumir para eu conseguir estar presente de verdade.”",
+    "ptL": [
+      "Bloqueie 90 minutos nas próximas 48h em que “ninguém precise de mim”.",
+      "Nomeie um ressentimento calado e coloque um limite gentil antes que cresça.",
+      "Troque tentar consertar a vida dos outros por apenas dizer “isso parece muito difícil”."
     ]
   },
   "high": {
@@ -343,6 +455,22 @@
       "Gardez 15 minutes sans écran chaque soir après le travail.",
       "Lisez l’agacement précoce comme un signal de repos.",
       "Vérifiez votre équilibre d’énergie une fois par semaine."
+    ],
+    "esT": "Reserva emocional saludable — Protege tu ritmo sostenible",
+    "esD": "Tu reserva emocional aún responde con equilibrio. Cuida micro-hábitos de recuperación antes de semanas intensas.",
+    "esS": "«Me alegra acompañarte, y también cuidaré mi descanso esta noche para seguir bien toda la semana.»",
+    "esL": [
+      "Mantén una transición diaria de 15 min sin pantallas al terminar de trabajar.",
+      "Lee la irritabilidad temprana como señal de pausa, no de exigirte más.",
+      "Revisa tu equilibrio de energía una vez por semana."
+    ],
+    "ptT": "Reserva emocional saudável — Proteja seu ritmo sustentável",
+    "ptD": "Sua capacidade emocional segue estável. Preserve microrrecuperações diárias antes de semanas corridas.",
+    "ptS": "“Fico feliz em estar presente — e também vou proteger meu descanso hoje para seguir bem a semana inteira.”",
+    "ptL": [
+      "Mantenha uma transição diária de 15 min sem telas após o trabalho.",
+      "Encare irritação precoce como convite para pausar, não para acelerar.",
+      "Cheque seu saldo de energia uma vez por semana."
     ]
   }
 };
@@ -357,7 +485,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

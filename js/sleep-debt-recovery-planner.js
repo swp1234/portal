@@ -161,16 +161,82 @@
     "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
-    "title": "Planificador de Deuda de Sueño (7 Días) | DopaBrain",
-    "heroTitle": "Planificador de Deuda de Sueño (7 Días)",
-    "heroLead": "Identifica 5 causas de déficit de sueño y arma un plan circadiano realista de 7 días.",
-    "back": "← Wellness Lab"
+    "chip3": "100% privado (local)",
+    "skip": "Ir a la herramienta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso de autorreflexión editorial:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión; no constituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Plan copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta resumen 1080×1920 guardada!",
+    "title": "Deuda de Sueño y Plan Circadiano de 7 Días | DopaBrain",
+    "metaDesc": "¿Duermes 5–6h entre semana y te desplomas el finde sin sentirte descansado/a? Audita 5 causas en local y recibe un plan realista de 7 días.",
+    "kicker": "RECUPERACIÓN CIRCADIANA • RESET DE SUEÑO 7 DÍAS",
+    "heroTitle": "Plan Circadiano para Deuda de Sueño (7 Días)",
+    "heroLead": "¿Vives con 5–6 horas entre semana y el fin de semana sigues agotado/a? Revisa 5 fugas de sueño en privado y obtén un plan circadiano realista de 7 días.",
+    "chip1": "5 fugas de sueño",
+    "chip2": "Plan gradual 7 días",
+    "step1Badge": "PASO 1 • MIDE TU DEUDA DE SUEÑO (1 = DESCANSADO, 5 = DEUDA ALTA)",
+    "step1Title": "¿Qué está acumulando silenciosamente deuda de sueño esta semana?",
+    "step1Sub": "Tus respuestas quedan 100% privadas en tu navegador; nada se envía fuera.",
+    "inputLabel": "Opcional: hora realista para apagar luces esta noche (100% local):",
+    "ctaBtn": "Crear Plan de Sueño 7 Días",
+    "resultBadge": "PASO 2 • TU PLAN DE RECUPERACIÓN CIRCADIANA 7 DÍAS",
+    "noteTitle": "Mi Meta Realista de Luces Apagadas Hoy",
+    "meterLabel": "Índice de Restauración del Sueño",
+    "scriptTitle": "Permiso Mental para Desconectar de Noche",
+    "stepsTitle": "3 Pasos Basados en Evidencia para Pagar Deuda Sin Rebote",
+    "stickyTitle": "¿Necesitas lluvia suave, ruido marrón u olas esta noche?",
+    "stickySub": "Abre gratis el Mezclador de Ruido Blanco y Ambiente",
+    "stickyBtn": "Ruido Blanco →"
   },
   "pt": {
-    "title": "Planejador de Dívida de Sono (7 Dias) | DopaBrain",
+    "chip3": "100% privado (local)",
+    "skip": "Ir para a ferramenta",
+    "back": "← Mental Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Card Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Script",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências Psicológicas e Científicas",
+    "discTitle": "Aviso de autorreflexão editorial:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão; não substitui diagnóstico clínico nem tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Plano copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card resumo 1080×1920 salvo!",
+    "title": "Dívida de Sono e Planejador Circadiano 7 Dias | DopaBrain",
+    "metaDesc": "Dormindo 5–6h na semana e capotando no fim de semana sem descansar? Audite 5 causas no navegador e receba um plano circadiano realista de 7 dias.",
+    "kicker": "RECUPERAÇÃO CIRCADIANA • RESET DO SONO 7 DIAS",
     "heroTitle": "Planejador de Dívida de Sono (7 Dias)",
-    "heroLead": "Mapeie 5 causas da falta de sono e crie um plano circadiano gradual de 7 dias.",
-    "back": "← Wellness Lab"
+    "heroLead": "Vivendo com 5–6 horas durante a semana e ainda cansado(a) no domingo? Audite 5 drenos do sono no navegador para montar um plano gradual de 7 dias.",
+    "chip1": "5 drenos do sono",
+    "chip2": "Plano gradual 7 dias",
+    "step1Badge": "PASSO 1 • CHEQUE SINAIS DE DÍVIDA DE SONO (1 = DESCANSADO, 5 = DÍVIDA ALTA)",
+    "step1Title": "O que está aumentando sua dívida de sono em silêncio esta semana?",
+    "step1Sub": "Suas respostas ficam 100% privadas neste navegador — nada é enviado.",
+    "inputLabel": "Opcional: meu horário realista para apagar as luzes hoje (100% local):",
+    "ctaBtn": "Gerar Plano de Sono 7 Dias",
+    "resultBadge": "PASSO 2 • SEU PLANO DE RECUPERAÇÃO CIRCADIANA 7 DIAS",
+    "noteTitle": "Minha Meta Realista de Luzes Apagadas Hoje",
+    "meterLabel": "Índice de Restauração do Sono",
+    "scriptTitle": "Permissão Mental Para Desligar à Noite",
+    "stepsTitle": "3 Ações Baseadas em Evidência Para Quitar a Dívida",
+    "stickyTitle": "Precisa de chuva calma, ruído marrom ou mar hoje à noite?",
+    "stickySub": "Abra grátis o Mixer de Ruído Branco e Sons Ambientes",
+    "stickyBtn": "Ruído Branco →"
   },
   "de": {
     "title": "Schlafschuld- & 7-Tage-Rhythmus-Planer | DopaBrain",
@@ -281,7 +347,9 @@
     "zh": "报复性熬夜刷屏 — 已经很困却为了夺回安静独处时间硬撑不睡",
     "ja": "リベンジ夜更かし — 眠いのに静かな自分時間を取り戻したくて起き続けてしまう",
     "de": "Revenge Bedtime Scrolling — Trotz Müdigkeit wach bleiben für ruhige Ich-Zeit",
-    "fr": "Procrastination du coucher — Rester éveillé par fatigue pour garder un moment à soi"
+    "fr": "Procrastination du coucher — Rester éveillé par fatigue pour garder un moment à soi",
+    "es": "Venganza nocturna con pantallas — Quedarse despierto/a robando tiempo propio",
+    "pt": "Procrastinação noturna de telas — Ficar acordado(a) além do cansaço buscando tempo livre"
   },
   {
     "id": "wake_drift",
@@ -290,7 +358,9 @@
     "zh": "周末社交时差 — 周末起床时间比工作日推迟 2 小时以上",
     "ja": "週末の社会的時差ボケ — 休日の起床時刻が平日より2時間以上遅くなる",
     "de": "Wochenend-Jetlag — Am Wochenende 2+ Stunden später aufstehen als werktags",
-    "fr": "Décalage du week-end — Se lever 2 h+ plus tard le week-end qu’en semaine"
+    "fr": "Décalage du week-end — Se lever 2 h+ plus tard le week-end qu’en semaine",
+    "es": "Jetlag social de finde — Despertar 2+ horas más tarde sábado y domingo",
+    "pt": "Jetlag social de fim de semana — Acordar 2+ horas mais tarde sábado e domingo"
   },
   {
     "id": "late_caffeine",
@@ -299,7 +369,9 @@
     "zh": "睡前晚间刺激 — 睡前 6 小时内摄入咖啡因、大餐或高强度工作",
     "ja": "就寝前の刺激物 — 就寝6時間以内のカフェイン・重い食事・強い集中作業",
     "de": "Späte Stimulanzien — Koffein, schweres Essen oder intensive Arbeit unter 6 Std. vor Schlaf",
-    "fr": "Stimulants tardifs — Caféine, repas lourd ou travail intense moins de 6 h avant le coucher"
+    "fr": "Stimulants tardifs — Caféine, repas lourd ou travail intense moins de 6 h avant le coucher",
+    "es": "Estimulantes tardíos — Cafeína, cena pesada o trabajo intenso <6h antes de dormir",
+    "pt": "Estímulos tardios — Cafeína, refeição pesada ou trabalho intenso <6h antes de dormir"
   },
   {
     "id": "racing_pillow",
@@ -308,7 +380,9 @@
     "zh": "枕头反刍思维 — 一关灯躺下，大脑就开始回放待办清单与担忧",
     "ja": "布団での反芻思考 — 電気を消した瞬間に頭の中でToDoや心配事が再生される",
     "de": "Kissen-Grübeln — Sobald das Licht ausgeht, spult der Kopf To-do-Listen ab",
-    "fr": "Rumination sur l’oreiller — Le cerveau rejoue les tâches dès que la lumière s’éteint"
+    "fr": "Rumination sur l’oreiller — Le cerveau rejoue les tâches dès que la lumière s’éteint",
+    "es": "Rumiación en la almohada — La mente repasa listas justo al apagar la luz",
+    "pt": "Ruminação no travesseiro — A cabeça repassa listas assim que a luz apaga"
   },
   {
     "id": "morning_dim",
@@ -317,7 +391,9 @@
     "zh": "早晨光线不足 — 醒后第一小时几乎没有接触自然户外阳光",
     "ja": "朝の光不足 — 起床後1時間以内に屋外の自然光をほとんど浴びない",
     "de": "Dunkler Morgenstart — In der ersten Stunde nach dem Aufwachen kein Tageslicht",
-    "fr": "Matin sans lumière — Pas de lumière naturelle extérieure dans l’heure suivant le réveil"
+    "fr": "Matin sans lumière — Pas de lumière naturelle extérieure dans l’heure suivant le réveil",
+    "es": "Mañanas sin luz — Saltarse la luz natural exterior la primera hora tras despertar",
+    "pt": "Manhã sem luz natural — Ficar longe da claridade externa na primeira hora acordado"
   }
 ];
   var TIERS = {
@@ -369,6 +445,22 @@
       "Avancez le coucher de 30 minutes seulement ce soir, sans viser 2 heures d’un coup.",
       "Prenez 10 minutes de lumière extérieure dans l’heure qui suit le réveil.",
       "Placez le chargeur hors de portée du lit et terminez par 20 minutes d’audio ou de lecture papier."
+    ],
+    "esT": "Deuda de sueño acumulada — Recupérala en 5–7 noches (sin atracón de 4h)",
+    "esD": "Dormir de más de golpe el finde crea jetlag social el lunes. Adelantar 30–45 min el sueño durante 5 noches más luz solar matinal restaura mucho mejor.",
+    "esS": "«Descansar no es perder tiempo: acostarme 30 minutos antes hoy me devuelve ánimo, foco y paciencia mañana.»",
+    "esL": [
+      "Adelanta hoy la hora de dormir solo 30 minutos en lugar de intentar un salto irreal de 2h.",
+      "Toma 10 minutos de luz natural exterior en los primeros 60 min tras despertar.",
+      "Deja el cargador fuera del alcance de la cama y cambia los últimos 20 min por audio o lectura."
+    ],
+    "ptT": "Dívida de sono acumulada — Pague aos poucos em 5–7 noites (sem exagerar 4h extras)",
+    "ptD": "Dormir demais de uma vez no fim de semana causa jetlag social na segunda. Deitar 30–45 min mais cedo por 5 noites + luz natural de manhã restaura muito melhor.",
+    "ptS": "“Descansar não é perder tempo — deitar 30 minutos mais cedo hoje compra humor, foco e paciência amanhã.”",
+    "ptL": [
+      "Antecipe o sono hoje em apenas 30 minutos em vez de tentar pular 2 horas de vez.",
+      "Pegue 10 minutos de luz natural lá fora nos primeiros 60 min após acordar.",
+      "Carregue o celular longe da cama e troque os últimos 20 min por áudio ou livro físico."
     ]
   },
   "mid": {
@@ -419,6 +511,22 @@
       "Programmez un rappel doux « tamiser lumières et écrans » 30 min avant le coucher.",
       "Évitez la caféine après 14 h pour protéger votre sommeil profond.",
       "Gardez l’heure de lever du week-end à 60 min max de la semaine (sieste de 20 min si besoin)."
+    ],
+    "esT": "Desajuste leve — Ajusta luz matinal y atenuación 30 min antes",
+    "esD": "Tu base es buena; bajar luces del techo 30 min antes y mantener el despertar dentro de 60 min afina tu energía diurna.",
+    "esS": "«Bajar luces 30 minutos antes avisa a mi cerebro de que la jornada terminó.»",
+    "esL": [
+      "Pon una alarma suave «bajar luces y pantallas» 30 min antes de dormir.",
+      "Corta la cafeína antes de las 14:00 para cuidar sueño profundo.",
+      "Mantén la hora de despertar del finde a menos de 60 min respecto a entre semana."
+    ],
+    "ptT": "Desajuste leve — Ajuste luz matinal e penumbra 30 min antes",
+    "ptD": "Sua base está boa; reduzir luzes fortes 30 min antes e manter horário de despertar em 60 min melhora muito o alerta diurno.",
+    "ptS": "“Abaixar as luzes 30 minutos antes avisa ao cérebro que o expediente acabou.”",
+    "ptL": [
+      "Coloque um alarme leve de “baixar telas e luzes” 30 min antes da hora alvo.",
+      "Evite cafeína após 14h para proteger sono profundo.",
+      "Mantenha o despertar do fim de semana dentro de 60 min da rotina útil."
     ]
   },
   "high": {
@@ -469,6 +577,22 @@
       "Conservez lumière matinale et heure de lever fixe comme repères centraux.",
       "Gardez la chambre fraîche, sombre et sans tension.",
       "Utilisez un fond sonore calme lors des déplacements ou nuits bruyantes."
+    ],
+    "esT": "Ritmo de sueño alineado — Protege tu ancla circadiana estable",
+    "esD": "Tus horarios y hábitos de descanso trabajan en sintonía. Sigue cuidando despertar estable y cierre tranquilo.",
+    "esS": "«Dormir con regularidad es mi superpoder silencioso para calma emocional y mente ágil.»",
+    "esL": [
+      "Mantén luz solar matinal y hora constante al despertar como anclas base.",
+      "Cuida el dormitorio fresco, oscuro y libre de trabajo.",
+      "Apóyate en sonido ambiente suave si ruidos o viajes alteran tu noche."
+    ],
+    "ptT": "Ritmo de sono alinhado — Proteja sua âncora circadiana estável",
+    "ptD": "Seus horários e hábitos noturnos estão em sintonia. Siga valorizando horário regular ao acordar e desaceleração leve.",
+    "ptS": "“Sono regular é meu superpoder silencioso para mente clara e humor estável.”",
+    "ptL": [
+      "Mantenha luz natural pela manhã e hora estável ao acordar como âncoras.",
+      "Proteja o quarto fresco, escuro e sem trabalho.",
+      "Use som ambiente suave se viagens ou barulho atrapalharem a noite."
     ]
   }
 };
