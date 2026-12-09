@@ -436,204 +436,262 @@
   }
 };
   var AXES = [
-  {
-    "id": "treat_yourself",
-    "en": "Burnout \"I Deserve This\" Splurges — Using expensive dinners/upgrades to numb work exhaustion",
-    "ko": "번아웃 보상 소비 — 직장 스트레스를 풀려고 월급 직후 고가 외식·쇼핑으로 보상함",
-    "zh": "倦怠补偿式挥霍 — 发薪后立刻靠高价大餐和消费犒劳疲惫",
-    "ja": "疲労ご褒美散財 — 仕事のストレス発散で給料日直後に高額出費する",
-    "de": "Burnout-Belohnungskäufe — Direkt nach Gehaltseingang Frust wegshoppen",
-    "fr": "Dépenses récompense — Dépenser gros dès la paie pour compenser l’épuisement"
-  },
-  {
-    "id": "peer_benchmark",
-    "en": "Peer Salary & Lifestyle Comparison — Feeling behind when friends upgrade cars, trips, or apartments",
-    "ko": "또래 연봉·소비 비교 — 주변의 차·여행·집 업그레이드를 보면 나만 뒤처진 것 같음",
-    "zh": "同龄人薪资与生活攀比 — 看到朋友换车旅行买房瞬间觉得自己落后",
-    "ja": "同世代の年収・生活比較 — 周囲の車・旅行・住まいを見て焦る",
-    "de": "Gehalts- & Statusvergleich — Bei Upgrades von Freunden abgehängt fühlen",
-    "fr": "Comparaison salariale — Se sentir en retard face aux upgrades des proches"
-  },
-  {
-    "id": "subscription_creep",
-    "en": "Silent Subscription & Delivery Drift — Tiny recurring conveniences quietly eating hundreds each month",
-    "ko": "구독·배달비 누수 — 작은 편의 지출과 자동결제가 매달 조용히 눈덩이처럼 불어남",
-    "zh": "隐形订阅与外卖漏水 — 几十块的小额便利支出悄悄吃光结余",
-    "ja": "サブスク・宅配の静かな漏れ — 小さな便利出費が毎月雪だるま式に膨らむ",
-    "de": "Stilles Abo- & Liefer-Leck — Kleine Bequemlichkeiten fressen das Budget",
-    "fr": "Fuite abonnements & livraisons — Petites dépenses récurrentes qui s’accumulent"
-  },
-  {
-    "id": "day5_evaporation",
-    "en": "Payday Evaporation — Spending heavily in Week 1 and stressing tightly in Week 4",
-    "ko": "월급 증발 패턴 — 1주차에 넉넉하게 쓰고 4주차에 카드값으로 스트레스를 받음",
-    "zh": "发薪五日蒸发 — 第 1 周大手大脚，第 4 周为账单紧绷焦虑",
-    "ja": "給料日5日で蒸発 — 第1週に使い過ぎ、第4週に支払いで苦しくなる",
-    "de": "Woche-1-Verdunstung — Erst großzügig ausgeben, ab Woche 4 knapp werden",
-    "fr": "Évaporation semaine 1 — Large au début du mois, tendu la dernière semaine"
-  },
-  {
-    "id": "future_stranger",
-    "en": "Future-Self Discounting — Treating next year’s you like a stranger who will \"figure it out later\"",
-    "ko": "미래의 나 타인화 — 내년의 나는 알아서 하겠지 하며 오늘의 즉각 만족만 선택함",
-    "zh": "未来自我陌生化 — 把明年的自己当成“以后再说”的陌生人",
-    "ja": "未来の自分の他人化 — 来年の自分は後回しにして今だけの快楽を選ぶ",
-    "de": "Zukunfts-Ich als Fremder — Denken „später kümmere ich mich darum“",
-    "fr": "Futur soi étranger — Repousser l’équilibre à un futur soi imaginaire"
-  }
-];
+    {
+      "id": "treat_yourself",
+      "en": "Burnout \"I Deserve This\" Splurges — Using expensive dinners/upgrades to numb work exhaustion",
+      "ko": "번아웃 보상 소비 — 직장 스트레스를 풀려고 월급 직후 고가 외식·쇼핑으로 보상함",
+      "zh": "倦怠补偿式挥霍 — 发薪后立刻靠高价大餐和消费犒劳疲惫",
+      "ja": "疲労ご褒美散財 — 仕事のストレス発散で給料日直後に高額出費する",
+      "es": "Derroches por agotamiento (\"Me lo merezco\") — Usar cenas caras o caprichos para anestesiar el cansancio laboral",
+      "pt": "Gastos de compensação (\"Eu mereço\") — Usar jantares caros ou upgrades para anestesiar a exaustão do trabalho",
+      "de": "Burnout-Belohnungskäufe — Direkt nach Gehaltseingang Frust wegshoppen",
+      "fr": "Dépenses récompense — Dépenser gros dès la paie pour compenser l’épuisement"
+    },
+    {
+      "id": "peer_benchmark",
+      "en": "Peer Salary & Lifestyle Comparison — Feeling behind when friends upgrade cars, trips, or apartments",
+      "ko": "또래 연봉·소비 비교 — 주변의 차·여행·집 업그레이드를 보면 나만 뒤처진 것 같음",
+      "zh": "同龄人薪资与生活攀比 — 看到朋友换车旅行买房瞬间觉得自己落后",
+      "ja": "同世代の年収・生活比較 — 周囲の車・旅行・住まいを見て焦る",
+      "es": "Comparación salarial y de estilo de vida — Sentirte atrás cuando amistades mejoran coche, viajes o piso",
+      "pt": "Comparação salarial e de estilo de vida — Sentir-se atrás quando amigos trocam de carro, viajam ou mudam de apê",
+      "de": "Gehalts- & Statusvergleich — Bei Upgrades von Freunden abgehängt fühlen",
+      "fr": "Comparaison salariale — Se sentir en retard face aux upgrades des proches"
+    },
+    {
+      "id": "subscription_creep",
+      "en": "Silent Subscription & Delivery Drift — Tiny recurring conveniences quietly eating hundreds each month",
+      "ko": "구독·배달비 누수 — 작은 편의 지출과 자동결제가 매달 조용히 눈덩이처럼 불어남",
+      "zh": "隐形订阅与外卖漏水 — 几十块的小额便利支出悄悄吃光结余",
+      "ja": "サブスク・宅配の静かな漏れ — 小さな便利出費が毎月雪だるま式に膨らむ",
+      "es": "Goteo silencioso de suscripciones y envíos — Pequeñas comodidades fijas que devoran cientos al mes",
+      "pt": "Vazamento silencioso de assinaturas e entregas — Pequenas conveniências recorrentes comendo centenas por mês",
+      "de": "Stilles Abo- & Liefer-Leck — Kleine Bequemlichkeiten fressen das Budget",
+      "fr": "Fuite abonnements & livraisons — Petites dépenses récurrentes qui s’accumulent"
+    },
+    {
+      "id": "day5_evaporation",
+      "en": "Payday Evaporation — Spending heavily in Week 1 and stressing tightly in Week 4",
+      "ko": "월급 증발 패턴 — 1주차에 넉넉하게 쓰고 4주차에 카드값으로 스트레스를 받음",
+      "zh": "发薪五日蒸发 — 第 1 周大手大脚，第 4 周为账单紧绷焦虑",
+      "ja": "給料日5日で蒸発 — 第1週に使い過ぎ、第4週に支払いで苦しくなる",
+      "es": "Evaporación tras cobrar — Gastar fuerte en la semana 1 y llegar ajustado y tenso a la semana 4",
+      "pt": "Evaporação pós-salário — Gastar alto na semana 1 e passar aperto estressante na semana 4",
+      "de": "Woche-1-Verdunstung — Erst großzügig ausgeben, ab Woche 4 knapp werden",
+      "fr": "Évaporation semaine 1 — Large au début du mois, tendu la dernière semaine"
+    },
+    {
+      "id": "future_stranger",
+      "en": "Future-Self Discounting — Treating next year’s you like a stranger who will \"figure it out later\"",
+      "ko": "미래의 나 타인화 — 내년의 나는 알아서 하겠지 하며 오늘의 즉각 만족만 선택함",
+      "zh": "未来自我陌生化 — 把明年的自己当成“以后再说”的陌生人",
+      "ja": "未来の自分の他人化 — 来年の自分は後回しにして今だけの快楽を選ぶ",
+      "es": "Descuento del yo futuro — Tratar a tu yo del próximo año como un extraño que \"ya verá cómo se arregla\"",
+      "pt": "Desprezo ao eu futuro — Tratar o seu eu do ano que vem como um estranho que \"depois se vira\"",
+      "de": "Zukunfts-Ich als Fremder — Denken „später kümmere ich mich darum“",
+      "fr": "Futur soi étranger — Repousser l’équilibre à un futur soi imaginaire"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Active Hedonic Treadmill — Automate Payday Morning Before Emotions Wake Up",
-    "koT": "쾌락의 쳇바퀴 과열 — 감정이 깨기 전 월급날 아침 자동이체부터 고정하세요",
-    "enD": "Research by Hershfield and Thaler shows willpower fails after money hits checking. Automating a quiet transfer on payday morning removes 90% of daily friction.",
-    "koD": "허시필드와 탈러의 행동경제학 연구에 따르면 돈이 생활비 통장에 남으면 의지력은 항상 패배합니다. 월급날 아침 자동 분리 1개만 걸어도 스트레스와 누수가 90% 줄어듭니다.",
-    "enS": "\"True status is sleeping peacefully without worrying about next month’s bill—not impressing people who aren’t paying it.\"",
-    "koS": "\"진짜 여유는 남에게 보여 주는 명품이 아니라, 다음 달 카드값 걱정 없이 푹 자는 밤이다.\"",
-    "enL": [
-      "Automate one payday-morning transfer before opening any shopping or delivery app.",
-      "Cancel 2 unused subscriptions today and keep the difference invisible.",
-      "Mute 5 lifestyle-flex accounts that make your real life feel artificially small."
-    ],
-    "koL": [
-      "월급날 오전 쇼핑 앱보다 먼저 자동 선저축·분리 이체가 실행되게 설정하세요.",
-      "오늘 당장 덜 쓰는 정기구독 2개를 해지해 고정비 누수를 막으세요.",
-      "내 삶을 작아 보이게 만드는 과시형 계정 5개를 조용히 뮤트하세요."
-    ],
-    "zhT": "享乐跑步机过热 — 趁情绪还没醒，在发薪日早晨先自动分流",
-    "zhD": "赫什菲尔德与塞勒的行为经济学证明：钱留在活期里时意志力必败。发薪日早晨自动转走一笔，即可省去 90% 的日常纠结。",
-    "zhS": "“真正的底气是不用为下月账单失眠，而不是买给不替我付账的人看。”",
-    "zhL": [
-      "设置发薪日早晨自动转存，先于任何购物外卖 App 执行。",
-      "今天取消 2 个几乎不用的自动续费订阅。",
-      "静音 5 个让你产生无端焦虑的炫耀型生活账号。"
-    ],
-    "jaT": "快楽の踏み車が過熱 — 感情が動く前の給料日朝に自動先取りを設定しましょう",
-    "jaD": "生活費口座に残ったお金を意志力で守るのは困難です。給料日朝の自動振替を1つ組むだけで日々の迷いが9割減ります。",
-    "jaS": "「本当の余裕とは見栄の品ではなく、来月の支払いを気にせずぐっすり眠れること。」",
-    "jaL": [
-      "給料日の朝一番に自動先取り振替が動くよう設定しましょう。",
-      "今日すぐ使用頻度の低いサブスクを2つ解約します。",
-      "自分の生活を小さく見せる誇示アカウントを5つ静かにミュートしましょう。"
-    ],
-    "deT": "Aktive hedonistische Tretmühle — Gehaltstag morgens automatisieren",
-    "deD": "Willenskraft verliert, sobald Geld auf dem Girokonto liegt (Thaler/Hershfield). Ein automatischer Dauerauftrag am Gehaltstag nimmt 90 % Druck heraus.",
-    "deS": "„Echter Status ist ruhiger Schlaf ohne Rechnungssorgen – nicht das Beeindrucken Fremder.“",
-    "deL": [
-      "Richte einen automatischen Spar-Dauerauftrag direkt am Morgen des Gehaltstags ein.",
-      "Kündige heute 2 ungenutzte Abos.",
-      "Schalte 5 Luxus-Flex-Accounts stumm, die dein echtes Leben klein wirken lassen."
-    ],
-    "frT": "Tapis roulant hédonique actif — Automatisez dès le matin du jour de paie",
-    "frD": "La volonté échoue quand l’argent reste sur le compte courant (Thaler/Hershfield). Un virement automatique le matin de paie supprime 90 % des frictions.",
-    "frS": "« Le vrai luxe est de dormir serein sans craindre la fin du mois, pas d’impressionner des inconnus. »",
-    "frL": [
-      "Programmez un virement automatique le matin du jour de paie.",
-      "Résiliez 2 abonnements dormants dès aujourd’hui.",
-      "Mettez en sourdine 5 comptes de vitrine qui faussent vos repères."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Creep — Tighten Fixed Leaks & Keep One Joyful Guilt-Free Treat",
-    "koT": "중간 소비 팽창 — 고정 누수 2개만 줄이고 작은 즐거움 1개는 당당히 남기세요",
-    "enD": "You have solid awareness, but tiny convenience leaks and peer noise are trimming your buffer.",
-    "koD": "감각은 좋지만 자잘한 편의 지출과 주변 비교가 여유 자금을 조금씩 깎아먹고 있습니다.",
-    "enS": "\"Spend extravagantly on the one thing I truly love, and cut mercilessly on things I buy just to fit in.\"",
-    "koS": "\"내가 진짜 사랑하는 1가지엔 기쁘게 쓰고, 남들 시선 때문에 쓰는 돈은 과감히 자른다.\"",
-    "enL": [
-      "Pick 1 conscious joy budget and cut 2 unconscious convenience habits.",
-      "Split your raise/bonus 50% future-you, 50% present-you.",
-      "Review bank statements once a week for 5 calm minutes."
-    ],
-    "koL": [
-      "의식적인 즐거움 예산 1개를 남기고 무의식적 배달·구독 2개를 줄이세요.",
-      "보너스나 인상분의 50%는 자동으로 미래의 나에게 배정하세요.",
-      "주 1회 5분만 차분히 지출 내역을 훑어보는 습관을 들이세요."
-    ],
-    "zhT": "轻度消费膨胀 — 堵住 2 个隐形漏水口，大方保留 1 项真心热爱",
-    "zhD": "整体意识良好，只需砍掉无意识便利支出就能轻松攒出安全垫。",
-    "zhS": "“为真心热爱的那 1 件事痛快花钱，对合群面子消费果断说不。”",
-    "zhL": [
-      "选定 1 项无愧疚快乐预算，砍掉 2 项无意识外卖/订阅。",
-      "把奖金或涨薪的 50% 自动留给未来的自己。",
-      "每周花 5 分钟平静看一次账单。"
-    ],
-    "jaT": "中程度の生活膨張 — 無意識の漏れ2つを止め、好きな楽しみ1つは堂々と残しましょう",
-    "jaD": "感覚は良好です。小さな便利出費と周囲比較だけ整えれば余裕が一気に増えます。",
-    "jaS": "「本当に好きな1つには喜んで使い、見栄のための出費は潔く削る。」",
-    "jaL": [
-      "心から楽しむ予算を1つ残し、惰性の出費を2つ減らしましょう。",
-      "昇給やボーナスの半分は自動で未来の自分に配分します。",
-      "週1回5分だけ落ち着いて支出を振り返る習慣を付けましょう。"
-    ],
-    "deT": "Moderater Creep — 2 stille Lecks schließen & 1 bewusste Freude behalten",
-    "deD": "Dein Bewusstsein ist gut, aber kleine Bequemlichkeiten knabbern an deinem Puffer.",
-    "deS": "„Bewusst ausgeben für das, was ich liebe – und konsequent streichen, was nur Status ist.“",
-    "deL": [
-      "Behalte 1 bewusstes Genussbudget und streiche 2 unbewusste Abos.",
-      "Teile Gehaltserhöhungen automatisch 50 % Zukunfts-Ich / 50 % Heute.",
-      "Wirf einmal pro Woche 5 ruhige Minuten einen Blick aufs Konto."
-    ],
-    "frT": "Inflation modérée — Bouchez 2 fuites et gardez 1 vrai plaisir sans culpabilité",
-    "frD": "Votre conscience est bonne, mais quelques automatismes grignotent votre marge.",
-    "frS": "« Dépenser avec joie pour ce que j’aime vraiment, et couper sans regret le superflu. »",
-    "frL": [
-      "Gardez 1 budget plaisir assumé et coupez 2 dépenses automatiques.",
-      "Affectez 50 % de toute prime ou hausse à votre futur vous.",
-      "Faites un point compte calme de 5 minutes par semaine."
-    ]
-  },
-  "high": {
-    "enT": "Quiet Financial Autonomy — Immune to Status Games",
-    "koT": "단단한 소비 자율성 — 남의 시선 게임에서 자유로운 상태",
-    "enD": "You spend according to your own values rather than social pressure or stress rebounds.",
-    "koD": "사회적 압박이나 감정 보상이 아닌 나만의 가치 기준대로 여유롭게 소비하고 있습니다.",
-    "enS": "\"Freedom of time is worth more than any status upgrade.\"",
-    "koS": "\"내 시간의 자유가 그 어떤 과시적 업그레이드보다 값지다.\"",
-    "enL": [
-      "Keep your automated payday system running effortlessly.",
-      "Enjoy your planned treats with zero guilt.",
-      "Check in quarterly with your long-term Future Self goals."
-    ],
-    "koL": [
-      "이미 잘 작동 중인 월급날 자동 분리 시스템을 유지하세요.",
-      "계획한 즐거움에는 죄책감 없이 온전히 만족하세요.",
-      "분기마다 한 번씩 장기 미래의 나 목표와 방향만 점검하세요."
-    ],
-    "zhT": "清醒的财务自主权 — 免疫攀比游戏",
-    "zhD": "你按自己的真实价值观消费，完全不被同辈压力或情绪反弹绑架。",
-    "zhS": "“时间的自由远比任何面子升级更值钱。”",
-    "zhL": [
-      "保持现有的发薪日自动化节奏。",
-      "毫无负担地享受计划内的美好体验。",
-      "每季度与长期目标轻松核对一次方向。"
-    ],
-    "jaT": "静かな経済的自律 — 見栄のゲームから自由な状態",
-    "jaD": "周囲の目ではなく自分の価値観で心地よくお金を使えています。",
-    "jaS": "「時間の自由は、どんな見栄のアップグレードよりも価値がある。」",
-    "jaL": [
-      "うまく回っている自動先取りの仕組みを継続しましょう。",
-      "計画した楽しみには罪悪感なく満足してください。",
-      "四半期ごとに長期目標とのズレだけ軽く確認しましょう。"
-    ],
-    "deT": "Stille finanzielle Autonomie — Immun gegen Status-Spiele",
-    "deD": "Du gibst nach eigenen Werten aus statt aus Gruppendruck oder Frust.",
-    "deS": "„Zeitliche Freiheit ist mehr wert als jedes Status-Upgrade.“",
-    "deL": [
-      "Lass dein automatisches Gehaltstag-System entspannt weiterlaufen.",
-      "Genieße geplante Freuden ohne jedes schlechte Gewissen.",
-      "Prüfe einmal im Quartal deine langfristige Richtung."
-    ],
-    "frT": "Autonomie financière sereine — Libre des jeux de statut",
-    "frD": "Vous dépensez selon vos propres valeurs sans pression sociale ni achat compensatoire.",
-    "frS": "« La liberté de temps vaut plus que n’importe quel symbole de statut. »",
-    "frL": [
-      "Laissez tourner votre système automatique du jour de paie.",
-      "Profitez de vos plaisirs planifiés sans culpabilité.",
-      "Faites un point trimestriel avec vos projets de fond."
-    ]
-  }
-};
+    "low": {
+      "enT": "Active Hedonic Treadmill — Automate Payday Morning Before Emotions Wake Up",
+      "enD": "Research by Hershfield and Thaler shows willpower fails after money hits checking. Automating a quiet transfer on payday morning removes 90% of daily friction.",
+      "enS": "\"True status is sleeping peacefully without worrying about next month’s bill—not impressing people who aren’t paying it.\"",
+      "enL": [
+        "Automate one payday-morning transfer before opening any shopping or delivery app.",
+        "Cancel 2 unused subscriptions today and keep the difference invisible.",
+        "Mute 5 lifestyle-flex accounts that make your real life feel artificially small."
+      ],
+      "koT": "쾌락의 쳇바퀴 과열 — 감정이 깨기 전 월급날 아침 자동이체부터 고정하세요",
+      "koD": "허시필드와 탈러의 행동경제학 연구에 따르면 돈이 생활비 통장에 남으면 의지력은 항상 패배합니다. 월급날 아침 자동 분리 1개만 걸어도 스트레스와 누수가 90% 줄어듭니다.",
+      "koS": "\"진짜 여유는 남에게 보여 주는 명품이 아니라, 다음 달 카드값 걱정 없이 푹 자는 밤이다.\"",
+      "koL": [
+        "월급날 오전 쇼핑 앱보다 먼저 자동 선저축·분리 이체가 실행되게 설정하세요.",
+        "오늘 당장 덜 쓰는 정기구독 2개를 해지해 고정비 누수를 막으세요.",
+        "내 삶을 작아 보이게 만드는 과시형 계정 5개를 조용히 뮤트하세요."
+      ],
+      "zhT": "享乐跑步机过热 — 趁情绪还没醒，在发薪日早晨先自动分流",
+      "zhD": "赫什菲尔德与塞勒的行为经济学证明：钱留在活期里时意志力必败。发薪日早晨自动转走一笔，即可省去 90% 的日常纠结。",
+      "zhS": "“真正的底气是不用为下月账单失眠，而不是买给不替我付账的人看。”",
+      "zhL": [
+        "设置发薪日早晨自动转存，先于任何购物外卖 App 执行。",
+        "今天取消 2 个几乎不用的自动续费订阅。",
+        "静音 5 个让你产生无端焦虑的炫耀型生活账号。"
+      ],
+      "jaT": "快楽の踏み車が過熱 — 感情が動く前の給料日朝に自動先取りを設定しましょう",
+      "jaD": "生活費口座に残ったお金を意志力で守るのは困難です。給料日朝の自動振替を1つ組むだけで日々の迷いが9割減ります。",
+      "jaS": "「本当の余裕とは見栄の品ではなく、来月の支払いを気にせずぐっすり眠れること。」",
+      "jaL": [
+        "給料日の朝一番に自動先取り振替が動くよう設定しましょう。",
+        "今日すぐ使用頻度の低いサブスクを2つ解約します。",
+        "自分の生活を小さく見せる誇示アカウントを5つ静かにミュートしましょう。"
+      ],
+      "esT": "Cinta hedónica activa — Automatiza la mañana de cobro antes de despertar emociones",
+      "esD": "Estudios de Hershfield y Thaler muestran que la fuerza de voluntad falla cuando el dinero ya está en cuenta. Automatizar una transferencia tranquila al cobrar elimina 90% de la fricción diaria.",
+      "esS": "\"El verdadero estatus es dormir en paz sin temer la factura del próximo mes, no impresionar a quienes no la pagan.\"",
+      "esL": [
+        "Programa una transferencia automática la mañana del pago antes de abrir apps de compras o comida.",
+        "Cancela hoy 2 suscripciones sin uso y deja invisible esa diferencia.",
+        "Silencia 5 cuentas de ostentación que hacen que tu vida real parezca pequeña."
+      ],
+      "ptT": "Esteira hedônica ativa — Automatize na manhã do salário antes das emoções acordarem",
+      "ptD": "Pesquisas de Hershfield e Thaler mostram que a força de vontade falha depois que o dinheiro cai na conta. Automatizar uma transferência silenciosa na manhã do pagamento remove 90% do atrito diário.",
+      "ptS": "\"Status real é dormir tranquilo sem temer a conta do mês seguinte — não impressionar quem não paga seus boletos.\"",
+      "ptL": [
+        "Automatize uma transferência na manhã do pagamento antes de abrir qualquer app de loja ou entrega.",
+        "Cancele hoje 2 assinaturas paradas e deixe a diferença longe da vista.",
+        "Silencie 5 contas de ostentação que fazem sua vida real parecer pequena."
+      ],
+      "deT": "Aktive hedonistische Tretmühle — Gehaltstag morgens automatisieren",
+      "deD": "Willenskraft verliert, sobald Geld auf dem Girokonto liegt (Thaler/Hershfield). Ein automatischer Dauerauftrag am Gehaltstag nimmt 90 % Druck heraus.",
+      "deS": "„Echter Status ist ruhiger Schlaf ohne Rechnungssorgen – nicht das Beeindrucken Fremder.“",
+      "deL": [
+        "Richte einen automatischen Spar-Dauerauftrag direkt am Morgen des Gehaltstags ein.",
+        "Kündige heute 2 ungenutzte Abos.",
+        "Schalte 5 Luxus-Flex-Accounts stumm, die dein echtes Leben klein wirken lassen."
+      ],
+      "frT": "Tapis roulant hédonique actif — Automatisez dès le matin du jour de paie",
+      "frD": "La volonté échoue quand l’argent reste sur le compte courant (Thaler/Hershfield). Un virement automatique le matin de paie supprime 90 % des frictions.",
+      "frS": "« Le vrai luxe est de dormir serein sans craindre la fin du mois, pas d’impressionner des inconnus. »",
+      "frL": [
+        "Programmez un virement automatique le matin du jour de paie.",
+        "Résiliez 2 abonnements dormants dès aujourd’hui.",
+        "Mettez en sourdine 5 comptes de vitrine qui faussent vos repères."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Creep — Tighten Fixed Leaks & Keep One Joyful Guilt-Free Treat",
+      "enD": "You have solid awareness, but tiny convenience leaks and peer noise are trimming your buffer.",
+      "enS": "\"Spend extravagantly on the one thing I truly love, and cut mercilessly on things I buy just to fit in.\"",
+      "enL": [
+        "Pick 1 conscious joy budget and cut 2 unconscious convenience habits.",
+        "Split your raise/bonus 50% future-you, 50% present-you.",
+        "Review bank statements once a week for 5 calm minutes."
+      ],
+      "koT": "중간 소비 팽창 — 고정 누수 2개만 줄이고 작은 즐거움 1개는 당당히 남기세요",
+      "koD": "감각은 좋지만 자잘한 편의 지출과 주변 비교가 여유 자금을 조금씩 깎아먹고 있습니다.",
+      "koS": "\"내가 진짜 사랑하는 1가지엔 기쁘게 쓰고, 남들 시선 때문에 쓰는 돈은 과감히 자른다.\"",
+      "koL": [
+        "의식적인 즐거움 예산 1개를 남기고 무의식적 배달·구독 2개를 줄이세요.",
+        "보너스나 인상분의 50%는 자동으로 미래의 나에게 배정하세요.",
+        "주 1회 5분만 차분히 지출 내역을 훑어보는 습관을 들이세요."
+      ],
+      "zhT": "轻度消费膨胀 — 堵住 2 个隐形漏水口，大方保留 1 项真心热爱",
+      "zhD": "整体意识良好，只需砍掉无意识便利支出就能轻松攒出安全垫。",
+      "zhS": "“为真心热爱的那 1 件事痛快花钱，对合群面子消费果断说不。”",
+      "zhL": [
+        "选定 1 项无愧疚快乐预算，砍掉 2 项无意识外卖/订阅。",
+        "把奖金或涨薪的 50% 自动留给未来的自己。",
+        "每周花 5 分钟平静看一次账单。"
+      ],
+      "jaT": "中程度の生活膨張 — 無意識の漏れ2つを止め、好きな楽しみ1つは堂々と残しましょう",
+      "jaD": "感覚は良好です。小さな便利出費と周囲比較だけ整えれば余裕が一気に増えます。",
+      "jaS": "「本当に好きな1つには喜んで使い、見栄のための出費は潔く削る。」",
+      "jaL": [
+        "心から楽しむ予算を1つ残し、惰性の出費を2つ減らしましょう。",
+        "昇給やボーナスの半分は自動で未来の自分に配分します。",
+        "週1回5分だけ落ち着いて支出を振り返る習慣を付けましょう。"
+      ],
+      "esT": "Inflación moderada — Tapa fugas fijas y reserva un gusto consciente sin culpa",
+      "esD": "Tienes buena conciencia, pero pequeñas fugas de comodidad y ruido ajeno recortan tu colchón.",
+      "esS": "\"Gasto con gusto en lo único que amo de verdad y recorto sin piedad lo que compro solo por encajar.\"",
+      "esL": [
+        "Elige 1 presupuesto de disfrute consciente y recorta 2 hábitos automáticos de comodidad.",
+        "Divide cualquier aumento o extra: 50% yo futuro, 50% yo presente.",
+        "Revisa extractos bancarios una vez por semana durante 5 minutos tranquilos."
+      ],
+      "ptT": "Deslize moderado — Feche vazamentos fixos e guarde um agrado consciente sem culpa",
+      "ptD": "Você tem boa noção, mas pequenos gastos de conveniência e barulho social estão aparando sua reserva.",
+      "ptS": "\"Gasto com prazer no que realmente amo e corto sem dó o que compro só para acompanhar os outros.\"",
+      "ptL": [
+        "Escolha 1 verba de prazer consciente e corte 2 hábitos automáticos de conveniência.",
+        "Divida aumentos ou bônus em 50% eu futuro e 50% eu presente.",
+        "Revise seus extratos uma vez por semana por 5 minutos calmos."
+      ],
+      "deT": "Moderater Creep — 2 stille Lecks schließen & 1 bewusste Freude behalten",
+      "deD": "Dein Bewusstsein ist gut, aber kleine Bequemlichkeiten knabbern an deinem Puffer.",
+      "deS": "„Bewusst ausgeben für das, was ich liebe – und konsequent streichen, was nur Status ist.“",
+      "deL": [
+        "Behalte 1 bewusstes Genussbudget und streiche 2 unbewusste Abos.",
+        "Teile Gehaltserhöhungen automatisch 50 % Zukunfts-Ich / 50 % Heute.",
+        "Wirf einmal pro Woche 5 ruhige Minuten einen Blick aufs Konto."
+      ],
+      "frT": "Inflation modérée — Bouchez 2 fuites et gardez 1 vrai plaisir sans culpabilité",
+      "frD": "Votre conscience est bonne, mais quelques automatismes grignotent votre marge.",
+      "frS": "« Dépenser avec joie pour ce que j’aime vraiment, et couper sans regret le superflu. »",
+      "frL": [
+        "Gardez 1 budget plaisir assumé et coupez 2 dépenses automatiques.",
+        "Affectez 50 % de toute prime ou hausse à votre futur vous.",
+        "Faites un point compte calme de 5 minutes par semaine."
+      ]
+    },
+    "high": {
+      "enT": "Quiet Financial Autonomy — Immune to Status Games",
+      "enD": "You spend according to your own values rather than social pressure or stress rebounds.",
+      "enS": "\"Freedom of time is worth more than any status upgrade.\"",
+      "enL": [
+        "Keep your automated payday system running effortlessly.",
+        "Enjoy your planned treats with zero guilt.",
+        "Check in quarterly with your long-term Future Self goals."
+      ],
+      "koT": "단단한 소비 자율성 — 남의 시선 게임에서 자유로운 상태",
+      "koD": "사회적 압박이나 감정 보상이 아닌 나만의 가치 기준대로 여유롭게 소비하고 있습니다.",
+      "koS": "\"내 시간의 자유가 그 어떤 과시적 업그레이드보다 값지다.\"",
+      "koL": [
+        "이미 잘 작동 중인 월급날 자동 분리 시스템을 유지하세요.",
+        "계획한 즐거움에는 죄책감 없이 온전히 만족하세요.",
+        "분기마다 한 번씩 장기 미래의 나 목표와 방향만 점검하세요."
+      ],
+      "zhT": "清醒的财务自主权 — 免疫攀比游戏",
+      "zhD": "你按自己的真实价值观消费，完全不被同辈压力或情绪反弹绑架。",
+      "zhS": "“时间的自由远比任何面子升级更值钱。”",
+      "zhL": [
+        "保持现有的发薪日自动化节奏。",
+        "毫无负担地享受计划内的美好体验。",
+        "每季度与长期目标轻松核对一次方向。"
+      ],
+      "jaT": "静かな経済的自律 — 見栄のゲームから自由な状態",
+      "jaD": "周囲の目ではなく自分の価値観で心地よくお金を使えています。",
+      "jaS": "「時間の自由は、どんな見栄のアップグレードよりも価値がある。」",
+      "jaL": [
+        "うまく回っている自動先取りの仕組みを継続しましょう。",
+        "計画した楽しみには罪悪感なく満足してください。",
+        "四半期ごとに長期目標とのズレだけ軽く確認しましょう。"
+      ],
+      "esT": "Autonomía financiera serena — Inmune a juegos de estatus",
+      "esD": "Gastas según tus propios valores y no por presión social o rebote de estrés.",
+      "esS": "\"La libertad de tiempo vale más que cualquier mejora de estatus.\"",
+      "esL": [
+        "Mantén funcionando sin esfuerzo tu sistema automático de cobro.",
+        "Disfruta tus gustos planificados con cero culpa.",
+        "Revisa cada trimestre tus metas de largo plazo con tu Yo Futuro."
+      ],
+      "ptT": "Autonomia financeira tranquila — Imune a jogos de status",
+      "ptD": "Você gasta conforme seus próprios valores, não por pressão social ou rebote de estresse.",
+      "ptS": "\"Liberdade de tempo vale muito mais do que qualquer upgrade de status.\"",
+      "ptL": [
+        "Mantenha seu sistema automático do dia do pagamento rodando leve.",
+        "Curta seus agrados planejados com zero culpa.",
+        "Faça check-ins trimestrais com suas metas de longo prazo do Eu Futuro."
+      ],
+      "deT": "Stille finanzielle Autonomie — Immun gegen Status-Spiele",
+      "deD": "Du gibst nach eigenen Werten aus statt aus Gruppendruck oder Frust.",
+      "deS": "„Zeitliche Freiheit ist mehr wert als jedes Status-Upgrade.“",
+      "deL": [
+        "Lass dein automatisches Gehaltstag-System entspannt weiterlaufen.",
+        "Genieße geplante Freuden ohne jedes schlechte Gewissen.",
+        "Prüfe einmal im Quartal deine langfristige Richtung."
+      ],
+      "frT": "Autonomie financière sereine — Libre des jeux de statut",
+      "frD": "Vous dépensez selon vos propres valeurs sans pression sociale ni achat compensatoire.",
+      "frS": "« La liberté de temps vaut plus que n’importe quel symbole de statut. »",
+      "frL": [
+        "Laissez tourner votre système automatique du jour de paie.",
+        "Profitez de vos plaisirs planifiés sans culpabilité.",
+        "Faites un point trimestriel avec vos projets de fond."
+      ]
+    }
+  };
   var STORAGE_KEY = "dopabrain_payday_creep_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -644,7 +702,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {

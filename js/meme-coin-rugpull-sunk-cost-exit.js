@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_memecoin_sunkcost_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "breakeven_fixation",
-    "en": "Break-Even Fixation — Caring more about recovering the exact entry price than protecting remaining cash",
-    "ko": "본전가 집착 — 남은 현금 보호보다 최초 매수가 회복에만 시선이 고정됨",
-    "zh": "回本价执念 — 眼里只有“回到买入价”，完全忽略剩余现金的安全性",
-    "ja": "元本価格への固執 — 残る現金を守ることより買値に戻すことばかり考えている",
-    "de": "Break-even-Fixierung — Der Einstiegspreis zählt mehr als der Schutz des restlichen Kapitals",
-    "fr": "Fixation sur le point mort — Obsession de revoir le prix d’achat au lieu de protéger le reste"
-  },
-  {
-    "id": "emotional_averaging",
-    "en": "Emotional Averaging Down — Wanting to deposit fresh savings purely to lower the average entry number",
-    "ko": "감정적 물타기 — 새 근거 없이 평단가 숫자만 낮추려 생활비·저축을 넣으려 함",
-    "zh": "情绪化摊平 — 没有新逻辑，只为拉低成本数字就想投入新存款",
-    "ja": "感情的なナンピン — 新たな根拠なしに平均単価を下げるため追加資金を入れたくなる",
-    "de": "Emotionales Nachkaufen — Frisches Geld einschießen nur für einen schöneren Durchschnittskurs",
-    "fr": "Moyennage émotionnel — Injecter de l’épargne fraîche juste pour baisser le prix moyen"
-  },
-  {
-    "id": "echo_chamber_hopium",
-    "en": "Community Echo Chamber — Reading only bullish Telegram/X threads that mock anyone who steps out",
-    "ko": "커뮤니티 확증편향 — 찬티 글만 읽으며 손절을 조롱하는 분위기에 휩쓸림",
-    "zh": "社区回音室 — 只刷看多群组与喊单帖，自动屏蔽一切风险提醒",
-    "ja": "コミュニティ確証バイアス — 強気な投稿だけを読み、撤退を笑う空気に流される",
-    "de": "Echo-Kammer-Hopium — Nur bullische Gruppen lesen, die jede Vorsicht verspotten",
-    "fr": "Chambre d’écho — Ne lire que les fils euphoriques qui raillent la prudence"
-  },
-  {
-    "id": "identity_fusion",
-    "en": "Ego & Identity Fusion — Feeling that closing a losing position means admitting you were foolish",
-    "ko": "자존심 동일시 — 손실을 인정하면 내가 바보였다고 시인하는 기분이 듦",
-    "zh": "自尊绑定 — 觉得认亏离场等于承认自己愚蠢，宁愿硬扛也不愿面对",
-    "ja": "プライドとの一体化 — 損切りすることが自分の失敗を認める敗北のように感じる",
-    "de": "Ego-Verschmelzung — Einen Verlust zu realisieren fühlt sich wie persönliches Scheitern an",
-    "fr": "Fusion avec l’ego — Accepter une perte semble revenir à avouer un échec personnel"
-  },
-  {
-    "id": "daily_bandwidth_drain",
-    "en": "Mental Bandwidth Tax — Checking the dead chart 20+ times a day and losing focus on work or life",
-    "ko": "일상 주의력 잠식 — 하루 20번 넘게 하락 차트를 보며 일과 휴식을 모두 망침",
-    "zh": "日常精力透支 — 每天刷下跌图表二十多次，工作与休息全面失焦",
-    "ja": "日常の集中力消耗 — 1日20回以上下落チャートを見て仕事も休息も手につかない",
-    "de": "Mentale Dauersteuer — 20× täglich den roten Chart prüfen und Fokus im Alltag verlieren",
-    "fr": "Taxe mentale quotidienne — Vérifier le graphique 20 fois par jour et perdre tout focus"
-  }
-];
+    {
+      "id": "breakeven_fixation",
+      "en": "Break-Even Fixation — Caring more about recovering the exact entry price than protecting remaining cash",
+      "ko": "본전가 집착 — 남은 현금 보호보다 최초 매수가 회복에만 시선이 고정됨",
+      "zh": "回本价执念 — 眼里只有“回到买入价”，完全忽略剩余现金的安全性",
+      "ja": "元本価格への固執 — 残る現金を守ることより買値に戻すことばかり考えている",
+      "es": "Fijación en empatar — Importarte más recuperar el precio exacto de entrada que proteger tu efectivo restante",
+      "pt": "Fixação no zero a zero — Se importar mais em recuperar o preço exato de entrada do que proteger o saldo restante",
+      "de": "Break-even-Fixierung — Der Einstiegspreis zählt mehr als der Schutz des restlichen Kapitals",
+      "fr": "Fixation sur le point mort — Obsession de revoir le prix d’achat au lieu de protéger le reste"
+    },
+    {
+      "id": "emotional_averaging",
+      "en": "Emotional Averaging Down — Wanting to deposit fresh savings purely to lower the average entry number",
+      "ko": "감정적 물타기 — 새 근거 없이 평단가 숫자만 낮추려 생활비·저축을 넣으려 함",
+      "zh": "情绪化摊平 — 没有新逻辑，只为拉低成本数字就想投入新存款",
+      "ja": "感情的なナンピン — 新たな根拠なしに平均単価を下げるため追加資金を入れたくなる",
+      "es": "Promediar a la baja emocional — Querer meter ahorros nuevos solo para ver un precio promedio más bajo",
+      "pt": "Preço médio emocional — Querer depositar poupança nova só para baixar o preço médio na tela",
+      "de": "Emotionales Nachkaufen — Frisches Geld einschießen nur für einen schöneren Durchschnittskurs",
+      "fr": "Moyennage émotionnel — Injecter de l’épargne fraîche juste pour baisser le prix moyen"
+    },
+    {
+      "id": "echo_chamber_hopium",
+      "en": "Community Echo Chamber — Reading only bullish Telegram/X threads that mock anyone who steps out",
+      "ko": "커뮤니티 확증편향 — 찬티 글만 읽으며 손절을 조롱하는 분위기에 휩쓸림",
+      "zh": "社区回音室 — 只刷看多群组与喊单帖，自动屏蔽一切风险提醒",
+      "ja": "コミュニティ確証バイアス — 強気な投稿だけを読み、撤退を笑う空気に流される",
+      "es": "Cámara de eco comunitaria — Leer solo grupos de Telegram/X alcistas que se burlan de quien sale",
+      "pt": "Câmara de eco da comunidade — Ler só grupos otimistas de Telegram/X que zombam de quem sai",
+      "de": "Echo-Kammer-Hopium — Nur bullische Gruppen lesen, die jede Vorsicht verspotten",
+      "fr": "Chambre d’écho — Ne lire que les fils euphoriques qui raillent la prudence"
+    },
+    {
+      "id": "identity_fusion",
+      "en": "Ego & Identity Fusion — Feeling that closing a losing position means admitting you were foolish",
+      "ko": "자존심 동일시 — 손실을 인정하면 내가 바보였다고 시인하는 기분이 듦",
+      "zh": "自尊绑定 — 觉得认亏离场等于承认自己愚蠢，宁愿硬扛也不愿面对",
+      "ja": "プライドとの一体化 — 損切りすることが自分の失敗を認める敗北のように感じる",
+      "es": "Fusión de ego e identidad — Sentir que cerrar una posición perdedora es admitir que fuiste ingenuo",
+      "pt": "Fusão de ego e identidade — Sentir que encerrar uma perda significa admitir que foi bobo",
+      "de": "Ego-Verschmelzung — Einen Verlust zu realisieren fühlt sich wie persönliches Scheitern an",
+      "fr": "Fusion avec l’ego — Accepter une perte semble revenir à avouer un échec personnel"
+    },
+    {
+      "id": "daily_bandwidth_drain",
+      "en": "Mental Bandwidth Tax — Checking the dead chart 20+ times a day and losing focus on work or life",
+      "ko": "일상 주의력 잠식 — 하루 20번 넘게 하락 차트를 보며 일과 휴식을 모두 망침",
+      "zh": "日常精力透支 — 每天刷下跌图表二十多次，工作与休息全面失焦",
+      "ja": "日常の集中力消耗 — 1日20回以上下落チャートを見て仕事も休息も手につかない",
+      "es": "Impuesto mental diario — Mirar el gráfico muerto más de 20 veces al día perdiendo foco laboral o vital",
+      "pt": "Dreno mental diário — Checar o gráfico parado mais de 20x por dia perdendo foco no trabalho e vida",
+      "de": "Mentale Dauersteuer — 20× täglich den roten Chart prüfen und Fokus im Alltag verlieren",
+      "fr": "Taxe mentale quotidienne — Vérifier le graphique 20 fois par jour et perdre tout focus"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Deep Sunk-Cost Trap — Freeze Fresh Cash & Apply the \"Clean-Slate Question\"",
-    "koT": "강한 매몰비용 함정 — 추가 입금을 즉시 멈추고 \"백지 질문\"을 적용하세요",
-    "zhT": "深度沉没成本陷阱 — 立即冻结新资金，使用“白纸测试”",
-    "jaT": "深いサンクコストの罠 — 追加資金を即停止し「白紙の問い」を適用",
-    "deT": "Tiefe Sunk-Cost-Falle — Frisches Geld einfrieren & die „Weißes-Blatt“-Frage stellen",
-    "frT": "Piège profond des coûts irrécupérables — Gelez tout nouvel apport et posez la question page blanche",
-    "enD": "Behavioral economics shows the market has zero memory of your entry price. Ask: \"If I had this remaining cash today with zero history, would I still buy this?\" (Educational self-check, not financial advice.)",
-    "koD": "행동경제학에서 시장은 내 매수가를 전혀 기억하지 못합니다. \"오늘 이 남은 현금을 새로 들고 있다면, 이 종목을 다시 살 것인가?\"라고 물어보세요. (교육용 자기점검이며 투자 자문이 아닙니다.)",
-    "zhD": "行为经济学指出市场完全不记得你的买入成本。问自己：“如果今天手握这笔剩余现金且毫无持仓历史，我还会买它吗？”（教育性心理自检，非投资建议。）",
-    "jaD": "行動経済学では市場はあなたの買値を記憶しません。「今日この残高を現金で持っていたら、改めて買うか？」と自問しましょう。（教育用チェックであり投資助言ではありません。）",
-    "deD": "Der Markt kennt deinen Einstiegskurs nicht. Frage dich: „Würde ich mit diesem Restbetrag heute völlig neu einsteigen?“ (Bildungstool, keine Finanzberatung.)",
-    "frD": "Le marché ignore votre prix d’entrée. Demandez-vous : « Si j’avais cette somme en liquide aujourd’hui, l’achèterais-je de zéro ? » (Outil éducatif, non un conseil financier.)",
-    "enS": "\"Past money is already gone; my only job today is protecting my future peace and never letting ego pour fresh cash into an old mistake.\"",
-    "koS": "\"이미 지나간 손실은 과거의 비용이다. 오늘 내 역할은 자존심 때문에 새 현금까지 과거에 쏟아붓지 않는 것이다.\"",
-    "zhS": "“已经失去的钱属于过去；今天我唯一的职责是保护未来，绝不让面子把新现金倒进旧坑。”",
-    "jaS": "「失ったお金は過去のもの。今日の役目はプライドで新しい現金を古い失敗に注ぎ込まないことだ。」",
-    "deS": "„Vergangenes Geld ist weg; heute schütze ich meine Zukunft und kippe kein frisches Geld in alten Stolz.“",
-    "frS": "« L’argent perdu appartient au passé ; aujourd’hui je protège mon avenir sans injecter de liquide par ego. »",
-    "enL": [
-      "Put a strict 48-hour freeze on any additional deposit or averaging-down transfer.",
-      "Mute hype Telegram/Discord/X channels for 72 hours so your judgment clears.",
-      "Write down your honest answer to the Clean-Slate Question on paper offline."
-    ],
-    "koL": [
-      "추가 입금 및 물타기 이체에 즉시 48시간 냉각 잠금을 걸어 두세요.",
-      "판단력을 흐리는 종목 텔레그램·SNS 커뮤니티 알림을 72시간 끄세요.",
-      "종이에 \"백지 상태라면 다시 살 것인가?\"에 대한 솔직한 답을 적어 보세요."
-    ],
-    "zhL": [
-      "立即对任何新增充值或摊平操作执行 48 小时冻结。",
-      "静音喊单群组与社交动态 72 小时，让判断力恢复清明。",
-      "离线在纸上写下对“白纸测试”的诚实回答。"
-    ],
-    "jaL": [
-      "追加資金の入金・ナンピンに48時間の完全停止ルールを設ける。",
-      "煽り系SNS・チャットグループを72時間ミュートして視界をクリアにする。",
-      "「ゼロから今これを買うか？」への正直な答えを紙に書く。"
-    ],
-    "deL": [
-      "48-Stunden-Sperre für jede weitere Einzahlung oder Nachkauf-Order setzen.",
-      "Hype-Gruppen für 72 Stunden stummschalten, um klaren Kopf zu bekommen.",
-      "Die ehrliche Antwort auf die Weißes-Blatt-Frage offline notieren."
-    ],
-    "frL": [
-      "Appliquez un gel de 48 heures sur tout nouvel apport ou moyennage.",
-      "Coupez les groupes euphoriques pendant 72 heures pour retrouver du recul.",
-      "Notez hors ligne votre réponse honnête à la question de la page blanche."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Break-Even Pull — Lower Screen Exposure & Separate Ego From Outcomes",
-    "koT": "중간 본전 집착 — 차트 노출을 줄이고 자존심과 결과를 분리하세요",
-    "zhT": "中度回本执念 — 减少看盘频率，把自尊与结果拆开",
-    "jaT": "中程度の元本執着 — 画面チェックを減らし自尊心と結果を切り離す",
-    "deT": "Mittlerer Break-even-Zug — Bildschirmzeit senken & Ego vom Ergebnis trennen",
-    "frT": "Attraction modérée du point mort — Réduisez l’écran et séparez ego et résultat",
-    "enD": "You still have rational footing, but checking price ticks keeps the sunk-cost loop warm.",
-    "koD": "이성적 판단은 살아 있지만 잦은 시세 확인이 본전 집착 회로를 계속 자극하고 있습니다.",
-    "zhD": "理性基础仍在，但频繁刷行情会不断激活沉没成本回路。",
-    "jaD": "冷静さは保っていますが、頻繁な価格確認が執着ループを温め続けています。",
-    "deD": "Dein rationaler Boden hält noch, aber ständiges Kursprüfen hält den Sunk-Cost-Loop aktiv.",
-    "frD": "Votre recul reste présent, mais vérifier les ticks entretient la boucle émotionnelle.",
-    "enS": "\"A decision’s quality is separate from my worth as a person.\"",
-    "koS": "\"한 번의 선택 결과와 내 사람으로서의 가치는 완전히 별개다.\"",
-    "zhS": "“一次决策的结果与我个人的价值完全无关。”",
-    "jaS": "「一つの判断の結果と、私自身の価値はまったく別物だ。」",
-    "deS": "„Das Ergebnis einer Entscheidung hat nichts mit meinem Selbstwert zu tun.“",
-    "frS": "« Le résultat d’une décision est totalement indépendant de ma valeur personnelle. »",
-    "enL": [
-      "Limit price checks to once a day on desktop only.",
-      "Remove the ticker widget from your phone lock screen.",
-      "Redirect saved mental energy into one concrete skill or rest block tonight."
-    ],
-    "koL": [
-      "시세 확인을 하루 1회, 데스크톱 환경으로만 제한하세요.",
-      "스마트폰 잠금화면과 홈 화면에서 시세 위젯을 치우세요.",
-      "아낀 에너지를 오늘 밤 휴식이나 본업 루틴 1개에 쓰세요."
-    ],
-    "zhL": [
-      "把看盘限制为每天仅在电脑端查看 1 次。",
-      "立刻移除手机锁屏和主屏幕上的行情小组件。",
-      "把省下的精力投入今晚 1 项真实成长或休息中。"
-    ],
-    "jaL": [
-      "価格確認を1日1回・PCのみに制限する。",
-      "スマホのロック画面から価格ウィジェットを外す。",
-      "浮いた集中力を今夜の休息やスキル時間へ回す。"
-    ],
-    "deL": [
-      "Kurs-Checks auf einmal täglich am Desktop begrenzen.",
-      "Kurs-Widgets vom Handy-Sperrbildschirm entfernen.",
-      "Freigewordene Energie heute Abend in Erholung oder Fokus stecken."
-    ],
-    "frL": [
-      "Limitez la consultation des cours à une fois par jour sur ordinateur.",
-      "Retirez les widgets de prix de l’écran d’accueil mobile.",
-      "Réinvestissez cette énergie dans un vrai moment de repos ce soir."
-    ]
-  },
-  "high": {
-    "enT": "Clear Rational Distance — Immune to Sunk-Cost Pressure",
-    "koT": "명확한 이성적 거리 — 매몰비용 압박에서 자유로운 상태",
-    "zhT": "理性距离清晰 — 不受沉没成本情绪裹挟",
-    "jaT": "クリアな理性的距離 — サンクコスト圧力に流されない状態",
-    "deT": "Klare rationale Distanz — Immun gegen Sunk-Cost-Druck",
-    "frT": "Distance rationnelle claire — Protégé contre les coûts irrécupérables",
-    "enD": "You evaluate forward reality rather than past pride—protecting both sleep and judgment.",
-    "koD": "과거 자존심이 아닌 앞으로의 현실 기준으로 판단하며 수면과 평온을 잘 지키고 있습니다.",
-    "zhD": "你按未来现实而非过去面子做判断，兼顾了睡眠与清醒。",
-    "jaD": "過去の意地ではなくこれからの現実で判断し、睡眠と冷静さを守れています。",
-    "deD": "Du bewertest die Zukunft statt alten Stolz und schützt Schlaf wie Urteilskraft.",
-    "frD": "Vous évaluez le présent plutôt que l’orgueil passé, protégeant sommeil et lucidité.",
-    "enS": "\"Calm boundaries beat hopeful illusions every single cycle.\"",
-    "koS": "\"차분한 경계 원칙이 희망고문보다 언제나 강하다.\"",
-    "zhS": "“清醒的边界永远胜过一厢情愿的幻想。”",
-    "jaS": "「冷静な境界ルールはどんな希望的観測にも勝る。」",
-    "deS": "„Klare Grenzen schlagen hoffnungsvolle Illusionen in jedem Zyklus.“",
-    "frS": "« Des limites calmes valent toujours mieux que l’illusion. »",
-    "enL": [
-      "Keep your written risk-boundary note handy for volatile weeks.",
-      "Stay unplugged from hype chatrooms.",
-      "Notice how much lighter your mind feels without ticker noise."
-    ],
-    "koL": [
-      "변동성이 큰 주간을 위해 나만의 경계 메모를 보관해 두세요.",
-      "자극적인 종목 채팅방과의 거리를 유지하세요.",
-      "시세 소음 없이 가벼워진 머릿속 여유를 느껴 보세요."
-    ],
-    "zhL": [
-      "保留你的书面冷静原则以应对高波动周。",
-      "继续远离煽动情绪的喊单聊天室。",
-      "享受远离行情噪音后的轻盈专注。"
-    ],
-    "jaL": [
-      "値動きの激しい週に備え自分の原則メモを残しておく。",
-      "煽りチャットから距離を保ち続ける。",
-      "価格ノイズのない軽やかな頭を味わう。"
-    ],
-    "deL": [
-      "Deine schriftlichen Grenzen für volatile Wochen bereithalten.",
-      "Weiter Abstand zu Hype-Chats halten.",
-      "Die mentale Ruhe ohne Kursrauschen bewusst genießen."
-    ],
-    "frL": [
-      "Gardez vos limites écrites sous la main lors des semaines volatiles.",
-      "Restez à l’écart des salons euphoriques.",
-      "Savourez la légèreté mentale loin du bruit des cours."
-    ]
-  }
-};
+    "low": {
+      "enT": "Deep Sunk-Cost Trap — Freeze Fresh Cash & Apply the \"Clean-Slate Question\"",
+      "enD": "Behavioral economics shows the market has zero memory of your entry price. Ask: \"If I had this remaining cash today with zero history, would I still buy this?\" (Educational self-check, not financial advice.)",
+      "enS": "\"Past money is already gone; my only job today is protecting my future peace and never letting ego pour fresh cash into an old mistake.\"",
+      "enL": [
+        "Put a strict 48-hour freeze on any additional deposit or averaging-down transfer.",
+        "Mute hype Telegram/Discord/X channels for 72 hours so your judgment clears.",
+        "Write down your honest answer to the Clean-Slate Question on paper offline."
+      ],
+      "koT": "강한 매몰비용 함정 — 추가 입금을 즉시 멈추고 \"백지 질문\"을 적용하세요",
+      "koD": "행동경제학에서 시장은 내 매수가를 전혀 기억하지 못합니다. \"오늘 이 남은 현금을 새로 들고 있다면, 이 종목을 다시 살 것인가?\"라고 물어보세요. (교육용 자기점검이며 투자 자문이 아닙니다.)",
+      "koS": "\"이미 지나간 손실은 과거의 비용이다. 오늘 내 역할은 자존심 때문에 새 현금까지 과거에 쏟아붓지 않는 것이다.\"",
+      "koL": [
+        "추가 입금 및 물타기 이체에 즉시 48시간 냉각 잠금을 걸어 두세요.",
+        "판단력을 흐리는 종목 텔레그램·SNS 커뮤니티 알림을 72시간 끄세요.",
+        "종이에 \"백지 상태라면 다시 살 것인가?\"에 대한 솔직한 답을 적어 보세요."
+      ],
+      "zhT": "深度沉没成本陷阱 — 立即冻结新资金，使用“白纸测试”",
+      "zhD": "行为经济学指出市场完全不记得你的买入成本。问自己：“如果今天手握这笔剩余现金且毫无持仓历史，我还会买它吗？”（教育性心理自检，非投资建议。）",
+      "zhS": "“已经失去的钱属于过去；今天我唯一的职责是保护未来，绝不让面子把新现金倒进旧坑。”",
+      "zhL": [
+        "立即对任何新增充值或摊平操作执行 48 小时冻结。",
+        "静音喊单群组与社交动态 72 小时，让判断力恢复清明。",
+        "离线在纸上写下对“白纸测试”的诚实回答。"
+      ],
+      "jaT": "深いサンクコストの罠 — 追加資金を即停止し「白紙の問い」を適用",
+      "jaD": "行動経済学では市場はあなたの買値を記憶しません。「今日この残高を現金で持っていたら、改めて買うか？」と自問しましょう。（教育用チェックであり投資助言ではありません。）",
+      "jaS": "「失ったお金は過去のもの。今日の役目はプライドで新しい現金を古い失敗に注ぎ込まないことだ。」",
+      "jaL": [
+        "追加資金の入金・ナンピンに48時間の完全停止ルールを設ける。",
+        "煽り系SNS・チャットグループを72時間ミュートして視界をクリアにする。",
+        "「ゼロから今これを買うか？」への正直な答えを紙に書く。"
+      ],
+      "esT": "Trampa profunda de costo hundido — Congela efectivo nuevo y haz la \"Pregunta de Pizarra Limpia\"",
+      "esD": "La economía conductual muestra que el mercado no recuerda tu precio de entrada. Pregúntate: \"Si tuviera hoy este efectivo sin historial, ¿volvería a comprarlo?\" (Solo autochequeo educativo).",
+      "esS": "\"El dinero pasado ya se fue; mi único deber hoy es proteger mi paz futura y no dejar que el ego vierta efectivo sano en un error viejo.\"",
+      "esL": [
+        "Aplica un congelamiento estricto de 48 horas a cualquier depósito o promediado adicional.",
+        "Silencia canales eufóricos de Telegram/Discord/X durante 72 horas para despejar tu juicio.",
+        "Escribe en papel sin pantallas tu respuesta honesta a la Pregunta de Pizarra Limpia."
+      ],
+      "ptT": "Armadilha funda de custo afundado — Congele dinheiro novo e faça a \"Pergunta da Folha Limpa\"",
+      "ptD": "A economia comportamental mostra que o mercado não tem memória do seu preço médio. Pergunte: \"Se eu tivesse esse saldo hoje do zero, compraria isso de novo?\" (Autorreflexão educativa, não recomendação).",
+      "ptS": "\"Dinheiro passado já foi; meu único trabalho hoje é proteger minha paz futura e nunca deixar o ego jogar dinheiro bom em erro antigo.\"",
+      "ptL": [
+        "Aplique trava rígida de 48 horas em qualquer depósito novo ou preço médio.",
+        "Silencie canais barulhentos de Telegram/Discord/X por 72 horas para limpar a mente.",
+        "Escreva no papel offline sua resposta honesta à Pergunta da Folha Limpa."
+      ],
+      "deT": "Tiefe Sunk-Cost-Falle — Frisches Geld einfrieren & die „Weißes-Blatt“-Frage stellen",
+      "deD": "Der Markt kennt deinen Einstiegskurs nicht. Frage dich: „Würde ich mit diesem Restbetrag heute völlig neu einsteigen?“ (Bildungstool, keine Finanzberatung.)",
+      "deS": "„Vergangenes Geld ist weg; heute schütze ich meine Zukunft und kippe kein frisches Geld in alten Stolz.“",
+      "deL": [
+        "48-Stunden-Sperre für jede weitere Einzahlung oder Nachkauf-Order setzen.",
+        "Hype-Gruppen für 72 Stunden stummschalten, um klaren Kopf zu bekommen.",
+        "Die ehrliche Antwort auf die Weißes-Blatt-Frage offline notieren."
+      ],
+      "frT": "Piège profond des coûts irrécupérables — Gelez tout nouvel apport et posez la question page blanche",
+      "frD": "Le marché ignore votre prix d’entrée. Demandez-vous : « Si j’avais cette somme en liquide aujourd’hui, l’achèterais-je de zéro ? » (Outil éducatif, non un conseil financier.)",
+      "frS": "« L’argent perdu appartient au passé ; aujourd’hui je protège mon avenir sans injecter de liquide par ego. »",
+      "frL": [
+        "Appliquez un gel de 48 heures sur tout nouvel apport ou moyennage.",
+        "Coupez les groupes euphoriques pendant 72 heures pour retrouver du recul.",
+        "Notez hors ligne votre réponse honnête à la question de la page blanche."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Break-Even Pull — Lower Screen Exposure & Separate Ego From Outcomes",
+      "enD": "You still have rational footing, but checking price ticks keeps the sunk-cost loop warm.",
+      "enS": "\"A decision’s quality is separate from my worth as a person.\"",
+      "enL": [
+        "Limit price checks to once a day on desktop only.",
+        "Remove the ticker widget from your phone lock screen.",
+        "Redirect saved mental energy into one concrete skill or rest block tonight."
+      ],
+      "koT": "중간 본전 집착 — 차트 노출을 줄이고 자존심과 결과를 분리하세요",
+      "koD": "이성적 판단은 살아 있지만 잦은 시세 확인이 본전 집착 회로를 계속 자극하고 있습니다.",
+      "koS": "\"한 번의 선택 결과와 내 사람으로서의 가치는 완전히 별개다.\"",
+      "koL": [
+        "시세 확인을 하루 1회, 데스크톱 환경으로만 제한하세요.",
+        "스마트폰 잠금화면과 홈 화면에서 시세 위젯을 치우세요.",
+        "아낀 에너지를 오늘 밤 휴식이나 본업 루틴 1개에 쓰세요."
+      ],
+      "zhT": "中度回本执念 — 减少看盘频率，把自尊与结果拆开",
+      "zhD": "理性基础仍在，但频繁刷行情会不断激活沉没成本回路。",
+      "zhS": "“一次决策的结果与我个人的价值完全无关。”",
+      "zhL": [
+        "把看盘限制为每天仅在电脑端查看 1 次。",
+        "立刻移除手机锁屏和主屏幕上的行情小组件。",
+        "把省下的精力投入今晚 1 项真实成长或休息中。"
+      ],
+      "jaT": "中程度の元本執着 — 画面チェックを減らし自尊心と結果を切り離す",
+      "jaD": "冷静さは保っていますが、頻繁な価格確認が執着ループを温め続けています。",
+      "jaS": "「一つの判断の結果と、私自身の価値はまったく別物だ。」",
+      "jaL": [
+        "価格確認を1日1回・PCのみに制限する。",
+        "スマホのロック画面から価格ウィジェットを外す。",
+        "浮いた集中力を今夜の休息やスキル時間へ回す。"
+      ],
+      "esT": "Atracción moderada por empatar — Baja exposición y separa ego de resultados",
+      "esD": "Aún conservas base racional, pero vigilar ticks mantiene vivo el bucle del costo hundido.",
+      "esS": "\"La calidad de una decisión no define mi valor como persona.\"",
+      "esL": [
+        "Limita revisar precios a una vez al día solo en computadora.",
+        "Quita el widget de cotizaciones de la pantalla de bloqueo.",
+        "Redirige hoy la energía mental liberada a una habilidad concreta o descanso."
+      ],
+      "ptT": "Puxão moderado do empate — Reduza tela e separe ego dos resultados",
+      "ptD": "Você ainda tem base racional, mas checar oscilações mantém o loop do custo afundado aceso.",
+      "ptS": "\"A qualidade de uma decisão é separada do meu valor como pessoa.\"",
+      "ptL": [
+        "Limite checar preços a uma vez ao dia apenas no computador.",
+        "Remova o widget de cotação da tela de bloqueio do celular.",
+        "Redirecione a energia mental poupada para uma habilidade ou bloco de descanso hoje."
+      ],
+      "deT": "Mittlerer Break-even-Zug — Bildschirmzeit senken & Ego vom Ergebnis trennen",
+      "deD": "Dein rationaler Boden hält noch, aber ständiges Kursprüfen hält den Sunk-Cost-Loop aktiv.",
+      "deS": "„Das Ergebnis einer Entscheidung hat nichts mit meinem Selbstwert zu tun.“",
+      "deL": [
+        "Kurs-Checks auf einmal täglich am Desktop begrenzen.",
+        "Kurs-Widgets vom Handy-Sperrbildschirm entfernen.",
+        "Freigewordene Energie heute Abend in Erholung oder Fokus stecken."
+      ],
+      "frT": "Attraction modérée du point mort — Réduisez l’écran et séparez ego et résultat",
+      "frD": "Votre recul reste présent, mais vérifier les ticks entretient la boucle émotionnelle.",
+      "frS": "« Le résultat d’une décision est totalement indépendant de ma valeur personnelle. »",
+      "frL": [
+        "Limitez la consultation des cours à une fois par jour sur ordinateur.",
+        "Retirez les widgets de prix de l’écran d’accueil mobile.",
+        "Réinvestissez cette énergie dans un vrai moment de repos ce soir."
+      ]
+    },
+    "high": {
+      "enT": "Clear Rational Distance — Immune to Sunk-Cost Pressure",
+      "enD": "You evaluate forward reality rather than past pride—protecting both sleep and judgment.",
+      "enS": "\"Calm boundaries beat hopeful illusions every single cycle.\"",
+      "enL": [
+        "Keep your written risk-boundary note handy for volatile weeks.",
+        "Stay unplugged from hype chatrooms.",
+        "Notice how much lighter your mind feels without ticker noise."
+      ],
+      "koT": "명확한 이성적 거리 — 매몰비용 압박에서 자유로운 상태",
+      "koD": "과거 자존심이 아닌 앞으로의 현실 기준으로 판단하며 수면과 평온을 잘 지키고 있습니다.",
+      "koS": "\"차분한 경계 원칙이 희망고문보다 언제나 강하다.\"",
+      "koL": [
+        "변동성이 큰 주간을 위해 나만의 경계 메모를 보관해 두세요.",
+        "자극적인 종목 채팅방과의 거리를 유지하세요.",
+        "시세 소음 없이 가벼워진 머릿속 여유를 느껴 보세요."
+      ],
+      "zhT": "理性距离清晰 — 不受沉没成本情绪裹挟",
+      "zhD": "你按未来现实而非过去面子做判断，兼顾了睡眠与清醒。",
+      "zhS": "“清醒的边界永远胜过一厢情愿的幻想。”",
+      "zhL": [
+        "保留你的书面冷静原则以应对高波动周。",
+        "继续远离煽动情绪的喊单聊天室。",
+        "享受远离行情噪音后的轻盈专注。"
+      ],
+      "jaT": "クリアな理性的距離 — サンクコスト圧力に流されない状態",
+      "jaD": "過去の意地ではなくこれからの現実で判断し、睡眠と冷静さを守れています。",
+      "jaS": "「冷静な境界ルールはどんな希望的観測にも勝る。」",
+      "jaL": [
+        "値動きの激しい週に備え自分の原則メモを残しておく。",
+        "煽りチャットから距離を保ち続ける。",
+        "価格ノイズのない軽やかな頭を味わう。"
+      ],
+      "esT": "Distancia racional clara — Inmune a la presión del costo hundido",
+      "esD": "Evalúas la realidad futura y no el orgullo pasado, cuidando descanso y criterio.",
+      "esS": "\"Los límites serenos vencen a las ilusiones en cada ciclo.\"",
+      "esL": [
+        "Ten a mano tu nota escrita de límites en semanas volátiles.",
+        "Mantente desconectado de chats de euforia.",
+        "Nota lo ligera que se siente tu mente sin ruido de velas."
+      ],
+      "ptT": "Distância racional clara — Imune à pressão do custo afundado",
+      "ptD": "Você avalia a realidade à frente em vez do orgulho passado, protegendo sono e clareza.",
+      "ptS": "\"Limites calmos vencem ilusões esperançosas em todo ciclo.\"",
+      "ptL": [
+        "Mantenha por perto sua nota de limite pessoal para semanas voláteis.",
+        "Fique longe de chats de euforia.",
+        "Perceba o quanto sua mente fica mais leve sem ruído de gráficos."
+      ],
+      "deT": "Klare rationale Distanz — Immun gegen Sunk-Cost-Druck",
+      "deD": "Du bewertest die Zukunft statt alten Stolz und schützt Schlaf wie Urteilskraft.",
+      "deS": "„Klare Grenzen schlagen hoffnungsvolle Illusionen in jedem Zyklus.“",
+      "deL": [
+        "Deine schriftlichen Grenzen für volatile Wochen bereithalten.",
+        "Weiter Abstand zu Hype-Chats halten.",
+        "Die mentale Ruhe ohne Kursrauschen bewusst genießen."
+      ],
+      "frT": "Distance rationnelle claire — Protégé contre les coûts irrécupérables",
+      "frD": "Vous évaluez le présent plutôt que l’orgueil passé, protégeant sommeil et lucidité.",
+      "frS": "« Des limites calmes valent toujours mieux que l’illusion. »",
+      "frL": [
+        "Gardez vos limites écrites sous la main lors des semaines volatiles.",
+        "Restez à l’écart des salons euphoriques.",
+        "Savourez la légèreté mentale loin du bruit des cours."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Meme Coin & Bag-Holding Sunk-Cost Bias Reality Check | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

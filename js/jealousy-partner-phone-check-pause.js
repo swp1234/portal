@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_phone_check_pause_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "certainty_craving",
-    "en": "100% Certainty Craving — Thinking \"if I just take one quick look, my anxiety will finally stop\"",
-    "ko": "100% 확신 갈망 — \"딱 한 번만 보면 불안이 끝날 거야\"라는 강박적 확신 욕구",
-    "zh": "绝对确定感渴求 — 以为“只要偷看一眼，我的焦虑就会彻底消失”",
-    "ja": "100%の安心渇望 — 「一瞬だけ見れば不安が消えるはず」という思い込み",
-    "de": "100%-Gewissheitsdrang — Glauben, „ein kurzer Blick beendet meine Angst für immer“",
-    "fr": "Quête de certitude absolue — Croire qu’« un seul coup d’œil calmerait tout »"
-  },
-  {
-    "id": "story_catastrophizing",
-    "en": "Mind-Reading Spiral — Turning a delayed reply or phone-face-down into a full worst-case story",
-    "ko": "독심술 파국화 — 답장 지연이나 폰 뒤집어 놓기 하나로 최악의 시나리오를 완성함",
-    "zh": "脑补最坏剧本 — 仅凭回复变慢或手机朝下就迅速推演出整套背叛剧情",
-    "ja": "最悪シナリオの脳内補完 — 返信の遅れやスマホの置き方だけで最悪の物語を作る",
-    "de": "Katastrophen-Kopfkino — Aus einer späten Antwort sofort das schlimmste Drehbuch bauen",
-    "fr": "Scénario catastrophe — Transformer un message tardif en trahison imaginaire"
-  },
-  {
-    "id": "past_wound_echo",
-    "en": "Old Relationship Echo — Current stress activating betrayal wounds from a completely past relationship",
-    "ko": "과거 상처 재현 — 예전 연애의 배신 기억이 현재 관계에 그대로 겹쳐 보임",
-    "zh": "旧伤投射回响 — 上一段关系的背叛创伤在今天的关系里突然拉响警报",
-    "ja": "過去の傷の投影 — 以前の恋愛の裏切り記憶が今の相手に重なって反応している",
-    "de": "Echo alter Verletzungen — Frühere Vertrauensbrüche triggern Alarm im heutigen Moment",
-    "fr": "Écho d’une ancienne blessure — Des trahisons passées réveillent l’alarme aujourd’hui"
-  },
-  {
-    "id": "reassurance_tolerance",
-    "en": "Short-Lived Relief — Remembering that previous checking only calmed you for an hour before anxiety returned",
-    "ko": "짧은 안도 내성 — 예전에 확인해도 1시간만 안심되고 곧 더 큰 불안이 돌아왔음",
-    "zh": "短暂安抚耐受 — 回想上次偷看其实只换来一小时安心，随后焦虑反扑更强",
-    "ja": "一時的な安心の反動 — 以前チェックしても1時間しか安心できず不安が倍増した",
-    "de": "Kurze Erleichterung — Früheres Prüfen beruhigte nur kurz, danach kam die Unruhe stärker zurück",
-    "fr": "Soulagement éphémère — Les vérifications passées n’ont apaisé qu’une heure avant pire"
-  },
-  {
-    "id": "trust_regret_cost",
-    "en": "Trust-Erosion Cost — Knowing secret snooping hurts both your own integrity and relationship safety",
-    "ko": "신뢰 훼손 비용 — 몰래 확인하면 내 자존감과 관계의 안전감이 함께 무너짐을 앎",
-    "zh": "信任磨损代价 — 清楚秘密偷看会同时伤害自己的尊严与关系的安全感",
-    "ja": "信頼毀損のコスト — 秘密のチェックは自分の尊厳も関係の安心感も傷つけると知っている",
-    "de": "Vertrauens-Kosten — Wissen, dass heimliches Schnüffeln Integrität und Sicherheit beschädigt",
-    "fr": "Coût sur la confiance — Savoir que fouiller blesse autant votre intégrité que le lien"
-  }
-];
+    {
+      "id": "certainty_craving",
+      "en": "100% Certainty Craving — Thinking \"if I just take one quick look, my anxiety will finally stop\"",
+      "ko": "100% 확신 갈망 — \"딱 한 번만 보면 불안이 끝날 거야\"라는 강박적 확신 욕구",
+      "zh": "绝对确定感渴求 — 以为“只要偷看一眼，我的焦虑就会彻底消失”",
+      "ja": "100%の安心渇望 — 「一瞬だけ見れば不安が消えるはず」という思い込み",
+      "es": "Urgencia de certeza al 100% — Pensar \"si echo un vistazo rápido, mi ansiedad por fin parará\"",
+      "pt": "Fome de 100% de certeza — Pensar \"se eu der só uma olhada, minha ansiedade enfim vai parar\"",
+      "de": "100%-Gewissheitsdrang — Glauben, „ein kurzer Blick beendet meine Angst für immer“",
+      "fr": "Quête de certitude absolue — Croire qu’« un seul coup d’œil calmerait tout »"
+    },
+    {
+      "id": "story_catastrophizing",
+      "en": "Mind-Reading Spiral — Turning a delayed reply or phone-face-down into a full worst-case story",
+      "ko": "독심술 파국화 — 답장 지연이나 폰 뒤집어 놓기 하나로 최악의 시나리오를 완성함",
+      "zh": "脑补最坏剧本 — 仅凭回复变慢或手机朝下就迅速推演出整套背叛剧情",
+      "ja": "最悪シナリオの脳内補完 — 返信の遅れやスマホの置き方だけで最悪の物語を作る",
+      "es": "Espiral de lectura mental — Convertir un mensaje tardío o el móvil boca abajo en el peor guion",
+      "pt": "Espiral de leitura mental — Transformar demora ou celular virado para baixo no pior roteiro",
+      "de": "Katastrophen-Kopfkino — Aus einer späten Antwort sofort das schlimmste Drehbuch bauen",
+      "fr": "Scénario catastrophe — Transformer un message tardif en trahison imaginaire"
+    },
+    {
+      "id": "past_wound_echo",
+      "en": "Old Relationship Echo — Current stress activating betrayal wounds from a completely past relationship",
+      "ko": "과거 상처 재현 — 예전 연애의 배신 기억이 현재 관계에 그대로 겹쳐 보임",
+      "zh": "旧伤投射回响 — 上一段关系的背叛创伤在今天的关系里突然拉响警报",
+      "ja": "過去の傷の投影 — 以前の恋愛の裏切り記憶が今の相手に重なって反応している",
+      "es": "Eco de herida pasada — El estrés actual activando traiciones de una relación totalmente distinta",
+      "pt": "Eco de ferida antiga — Estresse atual reativando traições de outro relacionamento do passado",
+      "de": "Echo alter Verletzungen — Frühere Vertrauensbrüche triggern Alarm im heutigen Moment",
+      "fr": "Écho d’une ancienne blessure — Des trahisons passées réveillent l’alarme aujourd’hui"
+    },
+    {
+      "id": "reassurance_tolerance",
+      "en": "Short-Lived Relief — Remembering that previous checking only calmed you for an hour before anxiety returned",
+      "ko": "짧은 안도 내성 — 예전에 확인해도 1시간만 안심되고 곧 더 큰 불안이 돌아왔음",
+      "zh": "短暂安抚耐受 — 回想上次偷看其实只换来一小时安心，随后焦虑反扑更强",
+      "ja": "一時的な安心の反動 — 以前チェックしても1時間しか安心できず不安が倍増した",
+      "es": "Alivio fugaz — Recordar que espiar antes solo te calmó una hora antes de que volviera la duda",
+      "pt": "Alívio curto — Lembrar que espiar antes só acalmou por uma hora antes da dúvida voltar",
+      "de": "Kurze Erleichterung — Früheres Prüfen beruhigte nur kurz, danach kam die Unruhe stärker zurück",
+      "fr": "Soulagement éphémère — Les vérifications passées n’ont apaisé qu’une heure avant pire"
+    },
+    {
+      "id": "trust_regret_cost",
+      "en": "Trust-Erosion Cost — Knowing secret snooping hurts both your own integrity and relationship safety",
+      "ko": "신뢰 훼손 비용 — 몰래 확인하면 내 자존감과 관계의 안전감이 함께 무너짐을 앎",
+      "zh": "信任磨损代价 — 清楚秘密偷看会同时伤害自己的尊严与关系的安全感",
+      "ja": "信頼毀損のコスト — 秘密のチェックは自分の尊厳も関係の安心感も傷つけると知っている",
+      "es": "Costo en confianza — Saber que husmear a escondidas daña tu integridad y la seguridad del vínculo",
+      "pt": "Custo na confiança — Saber que bisbilhotar escondido fere sua integridade e a segurança do casal",
+      "de": "Vertrauens-Kosten — Wissen, dass heimliches Schnüffeln Integrität und Sicherheit beschädigt",
+      "fr": "Coût sur la confiance — Savoir que fouiller blesse autant votre intégrité que le lien"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Acute Reassurance-Checking Spike — Hands Off the Phone & Name the Need Directly",
-    "koT": "강한 의심·확인 충동 — 휴대폰에서 손을 떼고 불안을 솔직하게 말로 표현하세요",
-    "zhT": "强烈查机不安高峰 — 双手离开手机，直接坦诚表达你的安全感需求",
-    "jaT": "強い確認衝動ピーク — スマホから手を離し、不安を言葉でまっすぐ伝える",
-    "deT": "Akuter Kontroll-Impuls — Hände weg vom Handy & Bedürfnis offen ansprechen",
-    "frT": "Pic aigu de vérification — Mains loin du téléphone et exprimez votre besoin directement",
-    "enD": "Reassurance-checking works like scratching an itch: secret snooping never cures attachment anxiety and erodes trust. Naming vulnerability calmly builds real closeness.",
-    "koD": "몰래 확인하는 습관은 가려운 곳을 긁는 것과 같아, 일시적 안도 뒤 더 큰 불안과 신뢰 균열을 남깁니다. 내 불안을 비난 없이 솔직히 말할 때 진짜 안전감이 자랍니다.",
-    "zhD": "秘密查手机就像挠痒，只能换来片刻缓解却不断放大焦虑并破坏信任。温和坦诚地说出脆弱，才是建立真实安全感的正道。",
-    "jaD": "秘密のチェックは痒みを掻くのと同じで、一瞬の安心の後に不安と不信を広げます。責めずに弱さを言葉にすることで本当の安心が育ちます。",
-    "deD": "Heimliches Prüfen wirkt wie Kratzen bei Juckreiz: Es heilt nie die Angst, zerstört aber Vertrauen. Offenes Benennen eigener Unsicherheit schafft echte Nähe.",
-    "frD": "Fouiller en secret entretient l’anxiété tout en abîmant la confiance. Exprimer sa vulnérabilité sans accuser construit une vraie sécurité.",
-    "enS": "\"I noticed my own anxiety flaring up tonight and I don’t want to act on it secretly. Could we connect for 10 minutes—I’d love a bit of reassurance and closeness.\"",
-    "koS": "\"오늘 밤 내 안의 불안이 살짝 올라오는데 혼자 끙끙 앓거나 오해하고 싶지 않아. 잠깐 10분만 편하게 이야기하면서 마음 좀 나누어도 될까?\"",
-    "zhS": "“今晚我感觉自己的不安全感有点冒头，我不想胡思乱想或偷偷猜疑。方便一起聊 10 分钟吗？我想听听你的声音获得一点安心。”",
-    "jaS": "「今夜ちょっと自分の不安が強くなってしまって、勝手に疑いたくないんだ。10分だけ落ち着いて話して安心を共有できるかな？」",
-    "deS": "„Meine eigene Unsicherheit meldet sich heute Abend und ich möchte nicht heimlich grübeln. Hast du 10 Minuten zum Reden – etwas Nähe würde mir gut tun.“",
-    "frS": "« Mon anxiété remonte un peu ce soir et je ne veux pas agir en cachette. On peut prendre 10 minutes pour se reconnecter ? Un peu de réassurance m’aiderait beaucoup. »",
-    "enL": [
-      "Start the 5-minute cool-off lock above and walk into another room.",
-      "Separate objective facts from the story your anxious brain filled in.",
-      "If you have a genuine concrete concern, bring it up calmly face-to-face instead of snooping."
-    ],
-    "koL": [
-      "위 5분 쿨다운 잠금을 시작하고 다른 방으로 이동해 숨을 고르세요.",
-      "실제 객관적 사실과 내 불안이 덧붙인 추측을 종이에 분리해 적어 보세요.",
-      "실제 짚고 넘어가야 할 우려가 있다면 몰래보기가 아니라 차분한 대면 대화로 꺼내세요."
-    ],
-    "zhL": [
-      "启动上方 5 分钟冷静锁并走到另一个房间深呼吸。",
-      "把客观事实与大脑脑补的情节分开写下来。",
-      "若有真实具体的担忧，用平静坦诚的对话代替偷偷查看。"
-    ],
-    "jaL": [
-      "上の5分ロックを開始し別室へ移動して深呼吸する。",
-      "客観的事実と不安が作った推測を分けて書き出す。",
-      "本当に確認すべき懸念があるなら覗き見ではなく冷静な対話を選ぶ。"
-    ],
-    "deL": [
-      "5-Minuten-Cooldown oben starten und kurz den Raum wechseln.",
-      "Objektive Fakten klar von eigenen Angst-Geschichten trennen.",
-      "Bei echten konkreten Sorgen ruhig und direkt das Gespräch suchen."
-    ],
-    "frL": [
-      "Lancez le verrou de 5 minutes ci-dessus et changez de pièce.",
-      "Distinguez les faits objectifs du scénario imaginé par l’anxiété.",
-      "S’il existe un souci concret, parlez-en calmement face à face."
-    ]
-  },
-  "mid": {
-    "enT": "Passing Jealousy Ripple — Ground Your Body Before Interpreting Silence",
-    "koT": "가벼운 질투 파동 — 해석하기 전에 먼저 호흡으로 몸을 진정하세요",
-    "zhT": "轻度嫉妒涟漪 — 先安抚身体，再看待沉默与延迟",
-    "jaT": "軽い嫉妬のさざ波 — 解釈する前にまず呼吸で身体を落ち着ける",
-    "deT": "Leichte Eifersuchtswelle — Erst Körper beruhigen, dann deuten",
-    "frT": "Onde de jalousie modérée — Apaisez le corps avant d’interpréter",
-    "enD": "A brief grounding pause stops a tiny uncertainty from spiraling into an argument.",
-    "koD": "짧은 그라운딩 멈춤만으로 작은 불확실성이 큰 다툼으로 번지는 걸 막을 수 있습니다.",
-    "zhD": "一次短暂的身体着陆暂停，就能拦住小疑虑滚雪球变成争吵。",
-    "jaD": "短いグラウンディング休憩で、小さな違和感が大きな喧嘩へ膨らむのを防げます。",
-    "deD": "Eine kurze Grounding-Pause verhindert, dass kleine Unsicherheit eskaliert.",
-    "frD": "Une brève pause d’ancrage empêche un petit doute de dégénérer.",
-    "enS": "\"Uncertainty is uncomfortable, not automatically a danger signal.\"",
-    "koS": "\"불확실함은 조금 불편할 뿐, 곧바로 위험 신호는 아니다.\"",
-    "zhS": "“不确定感只是有点不舒服，并不自动等于危险信号。”",
-    "jaS": "「不確かさは少し心地悪いだけで、危険の証拠ではない。」",
-    "deS": "„Unsicherheit ist unangenehm, aber nicht automatisch eine Gefahr.“",
-    "frS": "« L’incertitude est inconfortable, pas automatiquement un danger. »",
-    "enL": [
-      "Take 6 slow exhales to lower acute cortisol.",
-      "Ask yourself what calm evidence of care you already saw this week.",
-      "Choose one warm connecting gesture instead of testing."
-    ],
-    "koL": [
-      "긴 날숨 6회로 급성 긴장을 낮추세요.",
-      "이번 주 이미 받았던 따뜻한 배려의 증거 2가지를 떠올려 보세요.",
-      "시험하는 말 대신 따뜻한 연결 제스처 1가지를 선택하세요."
-    ],
-    "zhL": [
-      "做 6 次缓慢呼气降低皮质醇。",
-      "回想本周已经感受到的 2 个真实关爱证据。",
-      "用一次温暖互动代替试探。"
-    ],
-    "jaL": [
-      "ゆっくり6回息を吐いて緊張を下げる。",
-      "今週すでに受け取った優しさの証拠を2つ思い出す。",
-      "試す言動の代わりに温かい一言を選ぶ。"
-    ],
-    "deL": [
-      "6 langsame Ausatmungen zum Cortisol-Abbau.",
-      "Zwei konkrete Zeichen von Fürsorge aus dieser Woche erinnern.",
-      "Eine warme Geste statt eines Tests wählen."
-    ],
-    "frL": [
-      "Faites 6 expirations lentes pour abaisser la tension.",
-      "Rappelez-vous 2 preuves concrètes d’attention cette semaine.",
-      "Choisissez un geste chaleureux plutôt qu’un test."
-    ]
-  },
-  "high": {
-    "enT": "Secure Trust Anchor — Respecting Both Privacy & Openness",
-    "koT": "단단한 신뢰 앵커 — 프라이버시와 솔직한 소통의 균형",
-    "zhT": "稳固信任锚点 — 兼顾尊重隐私与坦诚交流",
-    "jaT": "安定した信頼アンカー — プライバシーとオープンさの調和",
-    "deT": "Sicherer Vertrauensanker — Balance aus Privatsphäre & Offenheit",
-    "frT": "Ancrage de confiance solide — Équilibre entre intimité et ouverture",
-    "enD": "You handle relationship vulnerability with honesty rather than covert checking.",
-    "koD": "관계의 불안을 비밀 확인이 아니라 솔직하고 존중 어린 대화로 다루고 있습니다.",
-    "zhD": "你用坦诚和尊重而非暗中试探来呵护关系中的安全感。",
-    "jaD": "関係の不安を隠れた確認ではなく、誠実で敬意ある対話で扱えています。",
-    "deD": "Du gehst mit Unsicherheit ehrlich statt heimlich um.",
-    "frD": "Vous gérez la vulnérabilité par la sincérité plutôt que la surveillance.",
-    "enS": "\"Real trust grows in open conversation, never in secret surveillance.\"",
-    "koS": "\"진짜 신뢰는 몰래 감시하는 곳이 아니라 열린 대화 속에서 자란다.\"",
-    "zhS": "“真正的信任长在坦诚对话里，从不长在暗中监视里。”",
-    "jaS": "「本当の信頼は監視ではなく、開かれた対話の中で育つ。」",
-    "deS": "„Echtes Vertrauen wächst im offenen Gespräch, nie durch Kontrolle.“",
-    "frS": "« La vraie confiance grandit dans le dialogue, jamais dans la surveillance. »",
-    "enL": [
-      "Keep weekly low-pressure check-ins alive.",
-      "Honor both privacy and transparent kindness.",
-      "Notice how secure your body feels when choosing trust."
-    ],
-    "koL": [
-      "부담 없는 주간 마음 체크인 대화를 이어가세요.",
-      "서로의 프라이버시와 다정한 투명함을 지켜 주세요.",
-      "신뢰를 선택할 때 몸이 느끼는 편안함을 기억하세요."
-    ],
-    "zhL": [
-      "保持每周一次轻松无压力的彼此核对。",
-      "共同守护隐私边界与温柔透明。",
-      "体会选择信任时内心的踏实与舒展。"
-    ],
-    "jaL": [
-      "週1回の気軽な気持ちシェアを続ける。",
-      "プライバシーと誠実な思いやりを両立する。",
-      "信頼を選んだ時の心の軽さを味わう。"
-    ],
-    "deL": [
-      "Entspannte wöchentliche Check-ins pflegen.",
-      "Privatsphäre und liebevolle Offenheit wahren.",
-      "Die innere Ruhe bewussten Vertrauens genießen."
-    ],
-    "frL": [
-      "Entretenez un point hebdomadaire détendu.",
-      "Honorez à la fois intimité et bienveillance transparente.",
-      "Appréciez la sérénité d’une confiance choisie."
-    ]
-  }
-};
+    "low": {
+      "enT": "Acute Reassurance-Checking Spike — Hands Off the Phone & Name the Need Directly",
+      "enD": "Reassurance-checking works like scratching an itch: secret snooping never cures attachment anxiety and erodes trust. Naming vulnerability calmly builds real closeness.",
+      "enS": "\"I noticed my own anxiety flaring up tonight and I don’t want to act on it secretly. Could we connect for 10 minutes—I’d love a bit of reassurance and closeness.\"",
+      "enL": [
+        "Start the 5-minute cool-off lock above and walk into another room.",
+        "Separate objective facts from the story your anxious brain filled in.",
+        "If you have a genuine concrete concern, bring it up calmly face-to-face instead of snooping."
+      ],
+      "koT": "강한 의심·확인 충동 — 휴대폰에서 손을 떼고 불안을 솔직하게 말로 표현하세요",
+      "koD": "몰래 확인하는 습관은 가려운 곳을 긁는 것과 같아, 일시적 안도 뒤 더 큰 불안과 신뢰 균열을 남깁니다. 내 불안을 비난 없이 솔직히 말할 때 진짜 안전감이 자랍니다.",
+      "koS": "\"오늘 밤 내 안의 불안이 살짝 올라오는데 혼자 끙끙 앓거나 오해하고 싶지 않아. 잠깐 10분만 편하게 이야기하면서 마음 좀 나누어도 될까?\"",
+      "koL": [
+        "위 5분 쿨다운 잠금을 시작하고 다른 방으로 이동해 숨을 고르세요.",
+        "실제 객관적 사실과 내 불안이 덧붙인 추측을 종이에 분리해 적어 보세요.",
+        "실제 짚고 넘어가야 할 우려가 있다면 몰래보기가 아니라 차분한 대면 대화로 꺼내세요."
+      ],
+      "zhT": "强烈查机不安高峰 — 双手离开手机，直接坦诚表达你的安全感需求",
+      "zhD": "秘密查手机就像挠痒，只能换来片刻缓解却不断放大焦虑并破坏信任。温和坦诚地说出脆弱，才是建立真实安全感的正道。",
+      "zhS": "“今晚我感觉自己的不安全感有点冒头，我不想胡思乱想或偷偷猜疑。方便一起聊 10 分钟吗？我想听听你的声音获得一点安心。”",
+      "zhL": [
+        "启动上方 5 分钟冷静锁并走到另一个房间深呼吸。",
+        "把客观事实与大脑脑补的情节分开写下来。",
+        "若有真实具体的担忧，用平静坦诚的对话代替偷偷查看。"
+      ],
+      "jaT": "強い確認衝動ピーク — スマホから手を離し、不安を言葉でまっすぐ伝える",
+      "jaD": "秘密のチェックは痒みを掻くのと同じで、一瞬の安心の後に不安と不信を広げます。責めずに弱さを言葉にすることで本当の安心が育ちます。",
+      "jaS": "「今夜ちょっと自分の不安が強くなってしまって、勝手に疑いたくないんだ。10分だけ落ち着いて話して安心を共有できるかな？」",
+      "jaL": [
+        "上の5分ロックを開始し別室へ移動して深呼吸する。",
+        "客観的事実と不安が作った推測を分けて書き出す。",
+        "本当に確認すべき懸念があるなら覗き見ではなく冷静な対話を選ぶ。"
+      ],
+      "esT": "Pico agudo de comprobación ansiosa — Manos lejos del teléfono y expresa tu necesidad directo",
+      "esD": "Revisar a escondidas funciona como rascarse una picazón: nunca cura la ansiedad de apego y erosiona la confianza. Nombrar tu vulnerabilidad con calma crea cercanía real.",
+      "esS": "\"Noté que hoy subió mi propia ansiedad y no quiero actuar desde ahí a escondidas. ¿Podemos conversar 10 minutos? Necesito un poco de cercanía y tranquilidad.\"",
+      "esL": [
+        "Inicia arriba el bloqueo de 5 minutos y sal a otra habitación.",
+        "Separa hechos observables de la historia que completó tu mente ansiosa.",
+        "Si tienes una duda concreta real, háblala cara a cara con serenidad en vez de espiar."
+      ],
+      "ptT": "Pico agudo de checagem ansiosa — Tire as mãos do celular e nomeie a necessidade",
+      "ptD": "Checar escondido funciona como coçar uma coceira: nunca cura ansiedade de apego e corrói confiança. Nomear sua vulnerabilidade com calma constrói proximidade real.",
+      "ptS": "\"Percebi minha própria ansiedade subindo hoje e não quero agir escondido por causa dela. A gente pode ficar juntos 10 minutinhos? Queria um pouco de colo e conexão.\"",
+      "ptL": [
+        "Inicie a trava de esfriamento de 5 minutos acima e vá para outro cômodo.",
+        "Separe fatos objetivos da história que sua mente ansiosa preencheu.",
+        "Se houver preocupação real concreta, converse com calma cara a cara em vez de bisbilhotar."
+      ],
+      "deT": "Akuter Kontroll-Impuls — Hände weg vom Handy & Bedürfnis offen ansprechen",
+      "deD": "Heimliches Prüfen wirkt wie Kratzen bei Juckreiz: Es heilt nie die Angst, zerstört aber Vertrauen. Offenes Benennen eigener Unsicherheit schafft echte Nähe.",
+      "deS": "„Meine eigene Unsicherheit meldet sich heute Abend und ich möchte nicht heimlich grübeln. Hast du 10 Minuten zum Reden – etwas Nähe würde mir gut tun.“",
+      "deL": [
+        "5-Minuten-Cooldown oben starten und kurz den Raum wechseln.",
+        "Objektive Fakten klar von eigenen Angst-Geschichten trennen.",
+        "Bei echten konkreten Sorgen ruhig und direkt das Gespräch suchen."
+      ],
+      "frT": "Pic aigu de vérification — Mains loin du téléphone et exprimez votre besoin directement",
+      "frD": "Fouiller en secret entretient l’anxiété tout en abîmant la confiance. Exprimer sa vulnérabilité sans accuser construit une vraie sécurité.",
+      "frS": "« Mon anxiété remonte un peu ce soir et je ne veux pas agir en cachette. On peut prendre 10 minutes pour se reconnecter ? Un peu de réassurance m’aiderait beaucoup. »",
+      "frL": [
+        "Lancez le verrou de 5 minutes ci-dessus et changez de pièce.",
+        "Distinguez les faits objectifs du scénario imaginé par l’anxiété.",
+        "S’il existe un souci concret, parlez-en calmement face à face."
+      ]
+    },
+    "mid": {
+      "enT": "Passing Jealousy Ripple — Ground Your Body Before Interpreting Silence",
+      "enD": "A brief grounding pause stops a tiny uncertainty from spiraling into an argument.",
+      "enS": "\"Uncertainty is uncomfortable, not automatically a danger signal.\"",
+      "enL": [
+        "Take 6 slow exhales to lower acute cortisol.",
+        "Ask yourself what calm evidence of care you already saw this week.",
+        "Choose one warm connecting gesture instead of testing."
+      ],
+      "koT": "가벼운 질투 파동 — 해석하기 전에 먼저 호흡으로 몸을 진정하세요",
+      "koD": "짧은 그라운딩 멈춤만으로 작은 불확실성이 큰 다툼으로 번지는 걸 막을 수 있습니다.",
+      "koS": "\"불확실함은 조금 불편할 뿐, 곧바로 위험 신호는 아니다.\"",
+      "koL": [
+        "긴 날숨 6회로 급성 긴장을 낮추세요.",
+        "이번 주 이미 받았던 따뜻한 배려의 증거 2가지를 떠올려 보세요.",
+        "시험하는 말 대신 따뜻한 연결 제스처 1가지를 선택하세요."
+      ],
+      "zhT": "轻度嫉妒涟漪 — 先安抚身体，再看待沉默与延迟",
+      "zhD": "一次短暂的身体着陆暂停，就能拦住小疑虑滚雪球变成争吵。",
+      "zhS": "“不确定感只是有点不舒服，并不自动等于危险信号。”",
+      "zhL": [
+        "做 6 次缓慢呼气降低皮质醇。",
+        "回想本周已经感受到的 2 个真实关爱证据。",
+        "用一次温暖互动代替试探。"
+      ],
+      "jaT": "軽い嫉妬のさざ波 — 解釈する前にまず呼吸で身体を落ち着ける",
+      "jaD": "短いグラウンディング休憩で、小さな違和感が大きな喧嘩へ膨らむのを防げます。",
+      "jaS": "「不確かさは少し心地悪いだけで、危険の証拠ではない。」",
+      "jaL": [
+        "ゆっくり6回息を吐いて緊張を下げる。",
+        "今週すでに受け取った優しさの証拠を2つ思い出す。",
+        "試す言動の代わりに温かい一言を選ぶ。"
+      ],
+      "esT": "Onda leve de celos — Ancla el cuerpo antes de interpretar el silencio",
+      "esD": "Una pausa breve evita que una duda pequeña escale en discusión.",
+      "esS": "\"La incertidumbre incomoda, pero no equivale automáticamente a peligro.\"",
+      "esL": [
+        "Haz 6 exhalaciones lentas para bajar el cortisol agudo.",
+        "Pregúntate qué pruebas tranquilas de cuidado ya viste esta semana.",
+        "Elige un gesto cálido de conexión en vez de poner a prueba."
+      ],
+      "ptT": "Ondinha de ciúme — Aterre o corpo antes de interpretar silêncio",
+      "ptD": "Uma pausa rápida impede que uma pequena incerteza vire discussão.",
+      "ptS": "\"Incerteza é desconfortável, não automaticamente um sinal de perigo.\"",
+      "ptL": [
+        "Faça 6 expirações lentas para baixar o cortisol agudo.",
+        "Lembre que evidências calmas de cuidado você já viu nesta semana.",
+        "Escolha um gesto carinhoso de conexão em vez de testar."
+      ],
+      "deT": "Leichte Eifersuchtswelle — Erst Körper beruhigen, dann deuten",
+      "deD": "Eine kurze Grounding-Pause verhindert, dass kleine Unsicherheit eskaliert.",
+      "deS": "„Unsicherheit ist unangenehm, aber nicht automatisch eine Gefahr.“",
+      "deL": [
+        "6 langsame Ausatmungen zum Cortisol-Abbau.",
+        "Zwei konkrete Zeichen von Fürsorge aus dieser Woche erinnern.",
+        "Eine warme Geste statt eines Tests wählen."
+      ],
+      "frT": "Onde de jalousie modérée — Apaisez le corps avant d’interpréter",
+      "frD": "Une brève pause d’ancrage empêche un petit doute de dégénérer.",
+      "frS": "« L’incertitude est inconfortable, pas automatiquement un danger. »",
+      "frL": [
+        "Faites 6 expirations lentes pour abaisser la tension.",
+        "Rappelez-vous 2 preuves concrètes d’attention cette semaine.",
+        "Choisissez un geste chaleureux plutôt qu’un test."
+      ]
+    },
+    "high": {
+      "enT": "Secure Trust Anchor — Respecting Both Privacy & Openness",
+      "enD": "You handle relationship vulnerability with honesty rather than covert checking.",
+      "enS": "\"Real trust grows in open conversation, never in secret surveillance.\"",
+      "enL": [
+        "Keep weekly low-pressure check-ins alive.",
+        "Honor both privacy and transparent kindness.",
+        "Notice how secure your body feels when choosing trust."
+      ],
+      "koT": "단단한 신뢰 앵커 — 프라이버시와 솔직한 소통의 균형",
+      "koD": "관계의 불안을 비밀 확인이 아니라 솔직하고 존중 어린 대화로 다루고 있습니다.",
+      "koS": "\"진짜 신뢰는 몰래 감시하는 곳이 아니라 열린 대화 속에서 자란다.\"",
+      "koL": [
+        "부담 없는 주간 마음 체크인 대화를 이어가세요.",
+        "서로의 프라이버시와 다정한 투명함을 지켜 주세요.",
+        "신뢰를 선택할 때 몸이 느끼는 편안함을 기억하세요."
+      ],
+      "zhT": "稳固信任锚点 — 兼顾尊重隐私与坦诚交流",
+      "zhD": "你用坦诚和尊重而非暗中试探来呵护关系中的安全感。",
+      "zhS": "“真正的信任长在坦诚对话里，从不长在暗中监视里。”",
+      "zhL": [
+        "保持每周一次轻松无压力的彼此核对。",
+        "共同守护隐私边界与温柔透明。",
+        "体会选择信任时内心的踏实与舒展。"
+      ],
+      "jaT": "安定した信頼アンカー — プライバシーとオープンさの調和",
+      "jaD": "関係の不安を隠れた確認ではなく、誠実で敬意ある対話で扱えています。",
+      "jaS": "「本当の信頼は監視ではなく、開かれた対話の中で育つ。」",
+      "jaL": [
+        "週1回の気軽な気持ちシェアを続ける。",
+        "プライバシーと誠実な思いやりを両立する。",
+        "信頼を選んだ時の心の軽さを味わう。"
+      ],
+      "esT": "Ancla de confianza segura — Respetando privacidad y apertura",
+      "esD": "Manejas la vulnerabilidad relacional con franqueza y no con vigilancia encubierta.",
+      "esS": "\"La confianza real crece hablando abierto, nunca vigilando en secreto.\"",
+      "esL": [
+        "Mantén vivas charlas semanales tranquilas sin presión.",
+        "Honra tanto la privacidad como la amabilidad transparente.",
+        "Nota lo seguro que se siente tu cuerpo al elegir confianza."
+      ],
+      "ptT": "Âncora de confiança segura — Respeitando privacidade e abertura",
+      "ptD": "Você lida com vulnerabilidade no relacionamento com franqueza, não com vigilância oculta.",
+      "ptS": "\"Confiança real cresce na conversa aberta, nunca na vigilância secreta.\"",
+      "ptL": [
+        "Mantenha conversas semanais leves em dia.",
+        "Honre tanto privacidade quanto transparência gentil.",
+        "Perceba a segurança no corpo ao escolher confiar."
+      ],
+      "deT": "Sicherer Vertrauensanker — Balance aus Privatsphäre & Offenheit",
+      "deD": "Du gehst mit Unsicherheit ehrlich statt heimlich um.",
+      "deS": "„Echtes Vertrauen wächst im offenen Gespräch, nie durch Kontrolle.“",
+      "deL": [
+        "Entspannte wöchentliche Check-ins pflegen.",
+        "Privatsphäre und liebevolle Offenheit wahren.",
+        "Die innere Ruhe bewussten Vertrauens genießen."
+      ],
+      "frT": "Ancrage de confiance solide — Équilibre entre intimité et ouverture",
+      "frD": "Vous gérez la vulnérabilité par la sincérité plutôt que la surveillance.",
+      "frS": "« La vraie confiance grandit dans le dialogue, jamais dans la surveillance. »",
+      "frL": [
+        "Entretenez un point hebdomadaire détendu.",
+        "Honorez à la fois intimité et bienveillance transparente.",
+        "Appréciez la sérénité d’une confiance choisie."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Partner Phone-Check & Jealousy Impulse Pause | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

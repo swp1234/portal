@@ -436,204 +436,262 @@
   }
 };
   var AXES = [
-  {
-    "id": "too_many_goals",
-    "en": "Resolution Overload — Trying to overhaul sleep, gym, diet, money & reading all on Jan 1",
-    "ko": "목표 과적 — 1월 1일부터 운동·독서·저축·수면을 한꺼번에 5개씩 바꾸려 함",
-    "zh": "一次立太多 Flag — 同时列了 5～10 个宏大新年目标",
-    "ja": "目標の盛りすぎ — 新年の抱負を5〜10個同時に立ててしまっている",
-    "de": "Zu viele Ziele gleichzeitig — 5–10 große Neujahrsvorsätze auf einmal",
-    "fr": "Trop d’objectifs à la fois — Empiler 5 à 10 grandes résolutions en janvier"
-  },
-  {
-    "id": "best_day_only",
-    "en": "Best-Day-Only Design — Routine requires 60 minutes of peak energy and collapses on busy days",
-    "ko": "최상 컨디션 전용 설계 — 여유로운 날에만 가능한 1시간 루틴이라 바쁜 날 바로 무너짐",
-    "zh": "只按精力满分日设计 — 计划前提是“每天都精力充沛且毫不加班”",
-    "ja": "絶好調の日前提 — 疲れも残業もない理想の1日基準で計画している",
-    "de": "Nur für Bestform-Tage geplant — Keine Version für müde oder stressige Tage",
-    "fr": "Pensé pour les jours parfaits — Zéro version pour les jours fatigués"
-  },
-  {
-    "id": "all_or_nothing",
-    "en": "All-or-Nothing Streak Guilt — Missing 1 day feels like failure and triggers quitting the whole month",
-    "ko": "전부 아니면 전무 사고 — 하루 빠지면 실패했다고 느껴 한 달 전체를 포기함",
-    "zh": "全或无完美主义 — 只要漏做一天就觉得前功尽弃干脆放弃",
-    "ja": "完璧主義（0か100か） — 1日抜けただけで全部ダメだと投げ出しやすい",
-    "de": "Alles-oder-Nichts — Ein verpasster Tag fühlt sich wie komplettes Scheitern an",
-    "fr": "Tout ou rien — Un seul jour manqué donne envie de tout abandonner"
-  },
-  {
-    "id": "no_anchor_cue",
-    "en": "Vague Timing — Saying \"I will exercise more\" without tying it to an existing daily cue",
-    "ko": "모호한 시간 트리거 — \"더 자주 하기\"만 적고 기존 일상 행동(커피·퇴근)에 묶지 않음",
-    "zh": "缺少触发锚点 — 只说“多运动/多读书”，没绑定具体时间地点",
-    "ja": "トリガー不在 — 「運動する」だけで具体的な時間やきっかけが決まっていない",
-    "de": "Kein fester Auslöser — Vages Ziel ohne konkreten „Nach X mache ich Y“-Anker",
-    "fr": "Aucun déclencheur précis — Objectif flou sans ancre « Après X, je fais Y »"
-  },
-  {
-    "id": "outcome_only",
-    "en": "Outcome Obsession — Focusing on a distant metric instead of a daily identity vote",
-    "ko": "결과 수치 집착 — 오늘의 작은 정체성 행동보다 멀리 있는 최종 숫자만 바라봄",
-    "zh": "只盯远期数字 — 眼里只有减重/存款结果，忘了每天享受的小身份感",
-    "ja": "結果数字のみ — 数値目標ばかり追って日々の小さなアイデンティティがない",
-    "de": "Nur Ergebniszahlen — Fokus auf Endziel statt täglicher Identität",
-    "fr": "Uniquement le résultat — Obsédé par le chiffre final sans identité quotidienne"
-  }
-];
+    {
+      "id": "too_many_goals",
+      "en": "Resolution Overload — Trying to overhaul sleep, gym, diet, money & reading all on Jan 1",
+      "ko": "목표 과적 — 1월 1일부터 운동·독서·저축·수면을 한꺼번에 5개씩 바꾸려 함",
+      "zh": "一次立太多 Flag — 同时列了 5～10 个宏大新年目标",
+      "ja": "目標の盛りすぎ — 新年の抱負を5〜10個同時に立ててしまっている",
+      "es": "Sobrecarga de propósitos — Intentar cambiar sueño, gimnasio, dieta, dinero y lectura el 1 de enero",
+      "pt": "Excesso de resoluções — Tentar mudar sono, academia, dieta, dinheiro e leitura tudo em 1º de jan",
+      "de": "Zu viele Ziele gleichzeitig — 5–10 große Neujahrsvorsätze auf einmal",
+      "fr": "Trop d’objectifs à la fois — Empiler 5 à 10 grandes résolutions en janvier"
+    },
+    {
+      "id": "best_day_only",
+      "en": "Best-Day-Only Design — Routine requires 60 minutes of peak energy and collapses on busy days",
+      "ko": "최상 컨디션 전용 설계 — 여유로운 날에만 가능한 1시간 루틴이라 바쁜 날 바로 무너짐",
+      "zh": "只按精力满分日设计 — 计划前提是“每天都精力充沛且毫不加班”",
+      "ja": "絶好調の日前提 — 疲れも残業もない理想の1日基準で計画している",
+      "es": "Diseño solo para días ideales — Rutina que exige 60 min de energía pico y colapsa en días ocupados",
+      "pt": "Plano só para o melhor dia — Rotina que exige 60 minutos de pico e desaba em dias corridos",
+      "de": "Nur für Bestform-Tage geplant — Keine Version für müde oder stressige Tage",
+      "fr": "Pensé pour les jours parfaits — Zéro version pour les jours fatigués"
+    },
+    {
+      "id": "all_or_nothing",
+      "en": "All-or-Nothing Streak Guilt — Missing 1 day feels like failure and triggers quitting the whole month",
+      "ko": "전부 아니면 전무 사고 — 하루 빠지면 실패했다고 느껴 한 달 전체를 포기함",
+      "zh": "全或无完美主义 — 只要漏做一天就觉得前功尽弃干脆放弃",
+      "ja": "完璧主義（0か100か） — 1日抜けただけで全部ダメだと投げ出しやすい",
+      "es": "Culpa de racha todo o nada — Faltar 1 día se siente como fracaso y hace abandonar todo el mes",
+      "pt": "Culpa de tudo ou nada — Falhar 1 dia parece derrota e faz largar o mês inteiro",
+      "de": "Alles-oder-Nichts — Ein verpasster Tag fühlt sich wie komplettes Scheitern an",
+      "fr": "Tout ou rien — Un seul jour manqué donne envie de tout abandonner"
+    },
+    {
+      "id": "no_anchor_cue",
+      "en": "Vague Timing — Saying \"I will exercise more\" without tying it to an existing daily cue",
+      "ko": "모호한 시간 트리거 — \"더 자주 하기\"만 적고 기존 일상 행동(커피·퇴근)에 묶지 않음",
+      "zh": "缺少触发锚点 — 只说“多运动/多读书”，没绑定具体时间地点",
+      "ja": "トリガー不在 — 「運動する」だけで具体的な時間やきっかけが決まっていない",
+      "es": "Horario vago — Decir \"haré más ejercicio\" sin atarlo a una señal diaria que ya existe",
+      "pt": "Horário vago — Dizer \"vou me exercitar mais\" sem prender a um gatilho diário que já existe",
+      "de": "Kein fester Auslöser — Vages Ziel ohne konkreten „Nach X mache ich Y“-Anker",
+      "fr": "Aucun déclencheur précis — Objectif flou sans ancre « Après X, je fais Y »"
+    },
+    {
+      "id": "outcome_only",
+      "en": "Outcome Obsession — Focusing on a distant metric instead of a daily identity vote",
+      "ko": "결과 수치 집착 — 오늘의 작은 정체성 행동보다 멀리 있는 최종 숫자만 바라봄",
+      "zh": "只盯远期数字 — 眼里只有减重/存款结果，忘了每天享受的小身份感",
+      "ja": "結果数字のみ — 数値目標ばかり追って日々の小さなアイデンティティがない",
+      "es": "Obsesión por el resultado — Mirar una meta lejana en vez de votar cada día por tu identidad",
+      "pt": "Obsessão pelo resultado — Focar só numa métrica distante em vez do voto diário de identidade",
+      "de": "Nur Ergebniszahlen — Fokus auf Endziel statt täglicher Identität",
+      "fr": "Uniquement le résultat — Obsédé par le chiffre final sans identité quotidienne"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "High Willpower Fragility — Cut to 1 Single Habit & Shrink It to 2 Minutes",
-    "koT": "의지력 소모 위험 높음 — 목표를 딱 1개로 줄이고 2분 최소 버전으로 축소하세요",
-    "enD": "Willpower drops sharply in week two of January. Shrink your 2027 goal to a \"Bad-Day\" floor so tiny you can do it while exhausted.",
-    "koD": "1월 둘째 주부터 의지력은 급격히 떨어집니다. 야근하고 피곤한 날에도 할 수 있는 2분 바닥 버전(MVH) 하나만 남기세요.",
-    "enS": "\"In 2027, I am the kind of person who never misses twice. Right after [existing morning cue], I will do my 2-minute floor version—and count it as a full win.\"",
-    "koS": "\"2027년의 나는 이틀 연속 쉬지 않는 사람이다. [아침 커피/퇴근 직후]에 2분 최소 버전을 실행하고, 그것만으로도 오늘의 성공으로 인정한다.\"",
-    "enL": [
-      "Pause 4 of your 5 New Year goals until April; keep only ONE Q1 anchor habit.",
-      "Define both a Good-Day version (20 min) and a Bad-Day floor (2 min).",
-      "Track quantitative micro-wins (e.g., 2 pages) instead of harsh pass/fail checkboxes."
-    ],
-    "koL": [
-      "새해 목표 5개 중 4개는 4월로 보류하고 1분기 핵심 습관 딱 1개만 남기세요.",
-      "컨디션 좋은 날 버전(20분)과 지친 날 바닥 버전(2분)을 둘 다 적어 두세요.",
-      "성공/실패 O·X 대신 2페이지·5분 같은 정량 마이크로 기록으로 연속성을 지키세요."
-    ],
-    "zhT": "易碎型旧决心 — 立刻精简为 1 个身份标签 + “累瘫日 2 分钟最低习惯（MVH）”",
-    "zhD": "BJ Fogg 微习惯研究证实：决定 2027 成败的不是元旦那天的激情，而是你加班累瘫那天依然能轻松完成的 2 分钟底线动作。",
-    "zhS": "“2027 年我不靠完美打卡，我只守住一个 2 分钟最低可行习惯——就算今天累垮也能轻松赢下一局。”",
-    "zhL": [
-      "把 10 个目标砍到只剩 1 个核心身份方向（如“每天动一动的人”）。",
-      "写下“累瘫日 2 分钟保底版”（如换上运动鞋走 2 分钟 / 读 1 页书）。",
-      "直接挂靠在已有习惯之后：“早晨倒完咖啡后，立刻做这 2 分钟”。"
-    ],
-    "jaT": "折れやすい旧来の抱負 — 1つの軸＋「疲れた日の2分最小習慣」へ作り替えましょう",
-    "jaD": "BJフォッグ博士の習慣研究通り、継続を決めるのは元日の気合ではなく疲れた日でもできる「2分の最低ライン」です。",
-    "jaS": "「2027年は完璧主義を捨て、どんなに疲れた日でも達成できる2分最小習慣を1つだけ守る。」",
-    "jaL": [
-      "目標を1つだけのアイデンティティ軸に絞り込みます。",
-      "最悪に疲れた日用の「2分版（本を1ページ・靴を履いて2分歩く）」を決めます。",
-      "既存の習慣に直結させましょう（例：朝のコーヒーを淹れたらすぐ2分）。"
-    ],
-    "deT": "Fragile Neujahrsvorsätze — Auf 1 Identitäts-Anker + 2-Minuten-Minimum reduzieren",
-    "deD": "BJ Foggs Tiny-Habits-Forschung zeigt: Nicht Neujahrs-Euphorie entscheidet über 2027, sondern die winzige 2-Minuten-Version für müde Tage.",
-    "deS": "„2027 verlasse ich mich nicht auf Perfektion, sondern auf eine 2-Minuten-Gewohnheit, die selbst an miesen Tagen klappt.“",
-    "deL": [
-      "Streiche alle Nebenziele und wähle genau 1 Identitäts-Fokus für Q1.",
-      "Definiere deine 2-Minuten-Schlechtwetter-Version (z. B. 1 Seite lesen).",
-      "Verknüpfe sie mit einem festen Anker: „Nach dem Morgenkaffee mache ich 2 Minuten…“"
-    ],
-    "frT": "Résolutions fragiles — Passez à 1 identité + 1 micro-habitude de 2 minutes",
-    "frD": "Les recherches Tiny Habits de BJ Fogg prouvent que 2027 se joue sur la version de 2 minutes faisable même les jours épuisés.",
-    "frS": "« En 2027, je remplace les résolutions rigides par une micro-habitude de 2 minutes imbattable même les mauvais jours. »",
-    "frL": [
-      "Réduisez votre liste à 1 seul axe d’identité pour le trimestre.",
-      "Définissez votre version « jour épuisé » de 2 minutes (1 page, 2 min de marche).",
-      "Ancrez-la après un geste existant : « Après mon café du matin, je fais 2 min… »"
-    ]
-  },
-  "mid": {
-    "enT": "Solid Intent — Lock Your If-Then Cue & Pre-Plan Your Bad-Day Floor",
-    "koT": "좋은 출발 — If-Then 트리거를 고정하고 컨디션 저하일 플랜만 붙이세요",
-    "enD": "You have clear direction; tying your habit to an existing daily anchor removes decision friction when January gets busy.",
-    "koD": "방향은 잘 잡혀 있습니다. 기존 일상 신호에 습관을 묶어 두면 바쁜 평일에도 고민 없이 자동 실행됩니다.",
-    "enS": "\"After I [brush teeth / brew coffee / close my laptop], I will immediately spend 5 minutes on [one Q1 priority].\"",
-    "koS": "\"[아침 커피를 내린 직후 / 노트북을 덮은 직후] 바로 5분간 [1분기 핵심 루틴]을 시작한다.\"",
-    "enL": [
-      "Prepare the environment the night before (shoes by door, book on pillow).",
-      "Apply the \"Never Miss Twice\" recovery rule after any hectic day.",
-      "Review and adjust scope every Sunday in 3 minutes."
-    ],
-    "koL": [
-      "전날 밤 환경 마찰을 없애 두세요(운동화 현관 배치, 책 베개 옆).",
-      "바쁜 날 하루 쉬었다면 자책 대신 \"이틀 연속은 안 쉰다\" 규칙만 적용하세요.",
-      "매주 일요일 3분만 투자해 난이도를 현실적으로 조율하세요."
-    ],
-    "zhT": "框架不错 — 再补 1 个“最差天气 2 分钟底线”就稳了",
-    "zhD": "你的方向很清晰，只需提前设计好忙碌日不中断的极简底线。",
-    "zhS": "“好状态时多做一点，累的时候守住 2 分钟就算赢。”",
-    "zhL": [
-      "给当前习惯配一个具体的时间/地点锚点。",
-      "提前约定“绝不连续断档两天”的温和重启法则。",
-      "把工具放到触手可及的位置降低启动阻力。"
-    ],
-    "jaT": "良い設計 — 「忙しい日の2分底線」を足せば2027年は磐石です",
-    "jaD": "方向は明確です。忙しい日でも途切れない極小ラインだけ添えておきましょう。",
-    "jaS": "「元気な日はたっぷり、疲れた日は2分やれば大成功。」",
-    "jaL": [
-      "今の習慣に具体的な実行タイミングのアンカーを1つ付けます。",
-      "「2日連続では休まない」穏やかなルールを決めておきましょう。",
-      "道具を視界に入る場所へ置いて開始の摩擦を減らします。"
-    ],
-    "deT": "Gute Basis — Ergänze noch deine 2-Minuten-Notfallversion",
-    "deD": "Deine Richtung stimmt; eine winzige Version für volle Tage macht sie kugelsicher.",
-    "deS": "„An guten Tagen mehr, an vollen Tagen reichen 2 Minuten für den Sieg.“",
-    "deL": [
-      "Verbinde die Gewohnheit mit einem festen Tages-Anker.",
-      "Halte die „Nie zweimal hintereinander auslassen“-Regel fest.",
-      "Lege alles sichtbar bereit, um Startreibung zu senken."
-    ],
-    "frT": "Bonne base — Ajoutez juste votre plancher de 2 minutes pour les jours chargés",
-    "frD": "La direction est bonne ; une version minimale pour les journées chargées la rendra durable.",
-    "frS": "« Plus les bons jours, et 2 minutes les jours chargés suffisent pour gagner. »",
-    "frL": [
-      "Associez l’habitude à un moment précis déjà ancré.",
-      "Adoptez la règle bienveillante « ne jamais manquer deux jours de suite ».",
-      "Préparez votre matériel en évidence pour réduire la friction."
-    ]
-  },
-  "high": {
-    "enT": "Durable 2027 Habit Architecture — Identity-Driven & Sustainable",
-    "koT": "탄탄한 2027 습관 시스템 — 정체성 중심의 지속 가능한 설계",
-    "enD": "Your system relies on cues and realistic floors rather than fleeting New Year hype.",
-    "koD": "반짝 의욕이 아니라 환경 트리거와 최소 기준에 기반한 지속 가능한 설계입니다.",
-    "enS": "\"Small repeatable votes every week beat heroic January sprints.\"",
-    "koS": "\"1월의 거창한 질주보다 매주 반복되는 작은 투표가 2027년을 바꾼다.\"",
-    "enL": [
-      "Include one deliberate rest ritual in your weekly habit list.",
-      "Celebrate your first 14 non-zero days.",
-      "Expand scope only after 30 calm, repeatable days."
-    ],
-    "koL": [
-      "주간 루틴 목록에 의도적인 \"무자극 휴식 루틴\"도 1개 포함하세요.",
-      "첫 14일 연속 비제로(Non-Zero) 기록을 스스로 축하하세요.",
-      "30일간 무리 없이 정착된 뒤에만 강도를 높이세요."
-    ],
-    "zhT": "高韧性反决心架构 — 真正能陪你走完 2027 的习惯系统",
-    "zhD": "轻盈、具体、兼容疲惫日——这正是长跑型习惯系统的黄金设计。",
-    "zhS": "“微小且持续的每一天，终会在 2027 年底复利成惊人的改变。”",
-    "zhL": [
-      "立刻在今天完成第一次 2 分钟启动。",
-      "每月底只需回看一次节奏，无需焦虑比较。",
-      "享受慢慢变成理想自己的过程。"
-    ],
-    "jaT": "折れない習慣設計 — 2027年を軽やかに走り抜けるシステム完成",
-    "jaD": "軽くて具体的で疲れの日にも対応した理想的な設計です。",
-    "jaS": "「小さく続く毎日が、2027年末に大きな複利を生む。」",
-    "jaL": [
-      "今日すぐ最初の2分アクションを完了させましょう。",
-      "月末に1度だけ軽く振り返り、無理なく微調整します。",
-      "理想の自分に少しずつ近づく過程を楽しんでください。"
-    ],
-    "deT": "Widerstandsfähiges Anti-Vorsatz-System — Bereit für ganz 2027",
-    "deD": "Klein, klar verankert und alltagstauglich – genau so halten Gewohnheiten dauerhaft.",
-    "deS": "„Kleine, beständige Schritte tragen mich entspannt durch 2027.“",
-    "deL": [
-      "Starte noch heute deine ersten 2 Minuten.",
-      "Überprüfe einmal pro Monat ruhig dein Tempo.",
-      "Genieße die Leichtigkeit echter Kontinuität."
-    ],
-    "frT": "Système anti-résolutions robuste — Prêt pour toute l’année 2027",
-    "frD": "Simple, ancré et réaliste même les jours chargés : la formule qui dure.",
-    "frS": "« De petits gestes réguliers construisent une année 2027 solide. »",
-    "frL": [
-      "Faites vos 2 premières minutes dès aujourd’hui.",
-      "Faites un point mensuel calme sans jugement.",
-      "Savourez le plaisir d’une constance sans pression."
-    ]
-  }
-};
+    "low": {
+      "enT": "High Willpower Fragility — Cut to 1 Single Habit & Shrink It to 2 Minutes",
+      "enD": "Willpower drops sharply in week two of January. Shrink your 2027 goal to a \"Bad-Day\" floor so tiny you can do it while exhausted.",
+      "enS": "\"In 2027, I am the kind of person who never misses twice. Right after [existing morning cue], I will do my 2-minute floor version—and count it as a full win.\"",
+      "enL": [
+        "Pause 4 of your 5 New Year goals until April; keep only ONE Q1 anchor habit.",
+        "Define both a Good-Day version (20 min) and a Bad-Day floor (2 min).",
+        "Track quantitative micro-wins (e.g., 2 pages) instead of harsh pass/fail checkboxes."
+      ],
+      "koT": "의지력 소모 위험 높음 — 목표를 딱 1개로 줄이고 2분 최소 버전으로 축소하세요",
+      "koD": "1월 둘째 주부터 의지력은 급격히 떨어집니다. 야근하고 피곤한 날에도 할 수 있는 2분 바닥 버전(MVH) 하나만 남기세요.",
+      "koS": "\"2027년의 나는 이틀 연속 쉬지 않는 사람이다. [아침 커피/퇴근 직후]에 2분 최소 버전을 실행하고, 그것만으로도 오늘의 성공으로 인정한다.\"",
+      "koL": [
+        "새해 목표 5개 중 4개는 4월로 보류하고 1분기 핵심 습관 딱 1개만 남기세요.",
+        "컨디션 좋은 날 버전(20분)과 지친 날 바닥 버전(2분)을 둘 다 적어 두세요.",
+        "성공/실패 O·X 대신 2페이지·5분 같은 정량 마이크로 기록으로 연속성을 지키세요."
+      ],
+      "zhT": "易碎型旧决心 — 立刻精简为 1 个身份标签 + “累瘫日 2 分钟最低习惯（MVH）”",
+      "zhD": "BJ Fogg 微习惯研究证实：决定 2027 成败的不是元旦那天的激情，而是你加班累瘫那天依然能轻松完成的 2 分钟底线动作。",
+      "zhS": "“2027 年我不靠完美打卡，我只守住一个 2 分钟最低可行习惯——就算今天累垮也能轻松赢下一局。”",
+      "zhL": [
+        "把 10 个目标砍到只剩 1 个核心身份方向（如“每天动一动的人”）。",
+        "写下“累瘫日 2 分钟保底版”（如换上运动鞋走 2 分钟 / 读 1 页书）。",
+        "直接挂靠在已有习惯之后：“早晨倒完咖啡后，立刻做这 2 分钟”。"
+      ],
+      "jaT": "折れやすい旧来の抱負 — 1つの軸＋「疲れた日の2分最小習慣」へ作り替えましょう",
+      "jaD": "BJフォッグ博士の習慣研究通り、継続を決めるのは元日の気合ではなく疲れた日でもできる「2分の最低ライン」です。",
+      "jaS": "「2027年は完璧主義を捨て、どんなに疲れた日でも達成できる2分最小習慣を1つだけ守る。」",
+      "jaL": [
+        "目標を1つだけのアイデンティティ軸に絞り込みます。",
+        "最悪に疲れた日用の「2分版（本を1ページ・靴を履いて2分歩く）」を決めます。",
+        "既存の習慣に直結させましょう（例：朝のコーヒーを淹れたらすぐ2分）。"
+      ],
+      "esT": "Alta fragilidad de voluntad — Quédate con 1 solo hábito y redúcelo a 2 minutos",
+      "esD": "La fuerza de voluntad cae fuerte en la segunda semana de enero. Reduce tu meta de 2027 a un piso mínimo de \"Día Malo\" tan pequeño que puedas hacerlo cansado.",
+      "esS": "\"En 2027 soy alguien que nunca falla dos veces seguidas. Justo después de [señal matutina actual], haré mi versión de 2 minutos y contará como triunfo completo.\"",
+      "esL": [
+        "Pausa 4 de tus 5 metas de Año Nuevo hasta abril; conserva SOLO UN hábito ancla para el Q1.",
+        "Define versión de Día Bueno (20 min) y piso de Día Malo (2 min).",
+        "Registra micro-victorias concretas (ej. 2 páginas) en lugar de casillas rígidas de éxito o fallo."
+      ],
+      "ptT": "Alta fragilidade de vontade — Fique com 1 único hábito e encolha para 2 minutos",
+      "ptD": "A força de vontade cai forte na segunda semana de janeiro. Encolha sua meta de 2027 para um piso de \"Dia Ruim\" tão pequeno que você consiga fazer exausto.",
+      "ptS": "\"Em 2027 sou alguém que nunca falha duas vezes seguidas. Logo após [gatilho diário existente], faço minha versão de 2 minutos — e conto como vitória cheia.\"",
+      "ptL": [
+        "Pause 4 das suas 5 metas até abril; mantenha APENAS UM hábito âncora no Q1.",
+        "Defina tanto a versão de Dia Bom (20 min) quanto o piso de Dia Ruim (2 min).",
+        "Acompanhe micro-vitórias quantitativas (ex.: 2 páginas) em vez de tudo ou nada."
+      ],
+      "deT": "Fragile Neujahrsvorsätze — Auf 1 Identitäts-Anker + 2-Minuten-Minimum reduzieren",
+      "deD": "BJ Foggs Tiny-Habits-Forschung zeigt: Nicht Neujahrs-Euphorie entscheidet über 2027, sondern die winzige 2-Minuten-Version für müde Tage.",
+      "deS": "„2027 verlasse ich mich nicht auf Perfektion, sondern auf eine 2-Minuten-Gewohnheit, die selbst an miesen Tagen klappt.“",
+      "deL": [
+        "Streiche alle Nebenziele und wähle genau 1 Identitäts-Fokus für Q1.",
+        "Definiere deine 2-Minuten-Schlechtwetter-Version (z. B. 1 Seite lesen).",
+        "Verknüpfe sie mit einem festen Anker: „Nach dem Morgenkaffee mache ich 2 Minuten…“"
+      ],
+      "frT": "Résolutions fragiles — Passez à 1 identité + 1 micro-habitude de 2 minutes",
+      "frD": "Les recherches Tiny Habits de BJ Fogg prouvent que 2027 se joue sur la version de 2 minutes faisable même les jours épuisés.",
+      "frS": "« En 2027, je remplace les résolutions rigides par une micro-habitude de 2 minutes imbattable même les mauvais jours. »",
+      "frL": [
+        "Réduisez votre liste à 1 seul axe d’identité pour le trimestre.",
+        "Définissez votre version « jour épuisé » de 2 minutes (1 page, 2 min de marche).",
+        "Ancrez-la après un geste existant : « Après mon café du matin, je fais 2 min… »"
+      ]
+    },
+    "mid": {
+      "enT": "Solid Intent — Lock Your If-Then Cue & Pre-Plan Your Bad-Day Floor",
+      "enD": "You have clear direction; tying your habit to an existing daily anchor removes decision friction when January gets busy.",
+      "enS": "\"After I [brush teeth / brew coffee / close my laptop], I will immediately spend 5 minutes on [one Q1 priority].\"",
+      "enL": [
+        "Prepare the environment the night before (shoes by door, book on pillow).",
+        "Apply the \"Never Miss Twice\" recovery rule after any hectic day.",
+        "Review and adjust scope every Sunday in 3 minutes."
+      ],
+      "koT": "좋은 출발 — If-Then 트리거를 고정하고 컨디션 저하일 플랜만 붙이세요",
+      "koD": "방향은 잘 잡혀 있습니다. 기존 일상 신호에 습관을 묶어 두면 바쁜 평일에도 고민 없이 자동 실행됩니다.",
+      "koS": "\"[아침 커피를 내린 직후 / 노트북을 덮은 직후] 바로 5분간 [1분기 핵심 루틴]을 시작한다.\"",
+      "koL": [
+        "전날 밤 환경 마찰을 없애 두세요(운동화 현관 배치, 책 베개 옆).",
+        "바쁜 날 하루 쉬었다면 자책 대신 \"이틀 연속은 안 쉰다\" 규칙만 적용하세요.",
+        "매주 일요일 3분만 투자해 난이도를 현실적으로 조율하세요."
+      ],
+      "zhT": "框架不错 — 再补 1 个“最差天气 2 分钟底线”就稳了",
+      "zhD": "你的方向很清晰，只需提前设计好忙碌日不中断的极简底线。",
+      "zhS": "“好状态时多做一点，累的时候守住 2 分钟就算赢。”",
+      "zhL": [
+        "给当前习惯配一个具体的时间/地点锚点。",
+        "提前约定“绝不连续断档两天”的温和重启法则。",
+        "把工具放到触手可及的位置降低启动阻力。"
+      ],
+      "jaT": "良い設計 — 「忙しい日の2分底線」を足せば2027年は磐石です",
+      "jaD": "方向は明確です。忙しい日でも途切れない極小ラインだけ添えておきましょう。",
+      "jaS": "「元気な日はたっぷり、疲れた日は2分やれば大成功。」",
+      "jaL": [
+        "今の習慣に具体的な実行タイミングのアンカーを1つ付けます。",
+        "「2日連続では休まない」穏やかなルールを決めておきましょう。",
+        "道具を視界に入る場所へ置いて開始の摩擦を減らします。"
+      ],
+      "esT": "Buena intención — Fija tu señal Si-Entonces y planea antes tu piso de Día Malo",
+      "esD": "Tienes rumbo claro; atar el hábito a una rutina fija quita fricción cuando enero se complica.",
+      "esS": "\"Después de [cepillarme los dientes / hacer café / cerrar la laptop], dedicaré de inmediato 5 minutos a [una prioridad de Q1].\"",
+      "esL": [
+        "Deja preparado el entorno la noche anterior (zapatillas en la puerta, libro sobre la almohada).",
+        "Aplica la regla de \"Nunca fallar dos veces\" tras cualquier día caótico.",
+        "Revisa y ajusta el alcance cada domingo en 3 minutos."
+      ],
+      "ptT": "Boa intenção — Trave seu gatilho Se-Então e defina o piso de Dia Ruim antes",
+      "ptD": "Você tem direção clara; ligar o hábito a uma âncora diária elimina atrito quando janeiro aperta.",
+      "ptS": "\"Depois que eu [escovar os dentes / passar café / fechar o notebook], vou dedicar 5 minutos na hora a [1 prioridade do Q1].\"",
+      "ptL": [
+        "Prepare o ambiente na noite anterior (tênis perto da porta, livro no travesseiro).",
+        "Aplique a regra \"Nunca falhar duas vezes\" após qualquer dia agitado.",
+        "Revise e ajuste o escopo todo domingo em 3 minutos."
+      ],
+      "deT": "Gute Basis — Ergänze noch deine 2-Minuten-Notfallversion",
+      "deD": "Deine Richtung stimmt; eine winzige Version für volle Tage macht sie kugelsicher.",
+      "deS": "„An guten Tagen mehr, an vollen Tagen reichen 2 Minuten für den Sieg.“",
+      "deL": [
+        "Verbinde die Gewohnheit mit einem festen Tages-Anker.",
+        "Halte die „Nie zweimal hintereinander auslassen“-Regel fest.",
+        "Lege alles sichtbar bereit, um Startreibung zu senken."
+      ],
+      "frT": "Bonne base — Ajoutez juste votre plancher de 2 minutes pour les jours chargés",
+      "frD": "La direction est bonne ; une version minimale pour les journées chargées la rendra durable.",
+      "frS": "« Plus les bons jours, et 2 minutes les jours chargés suffisent pour gagner. »",
+      "frL": [
+        "Associez l’habitude à un moment précis déjà ancré.",
+        "Adoptez la règle bienveillante « ne jamais manquer deux jours de suite ».",
+        "Préparez votre matériel en évidence pour réduire la friction."
+      ]
+    },
+    "high": {
+      "enT": "Durable 2027 Habit Architecture — Identity-Driven & Sustainable",
+      "enD": "Your system relies on cues and realistic floors rather than fleeting New Year hype.",
+      "enS": "\"Small repeatable votes every week beat heroic January sprints.\"",
+      "enL": [
+        "Include one deliberate rest ritual in your weekly habit list.",
+        "Celebrate your first 14 non-zero days.",
+        "Expand scope only after 30 calm, repeatable days."
+      ],
+      "koT": "탄탄한 2027 습관 시스템 — 정체성 중심의 지속 가능한 설계",
+      "koD": "반짝 의욕이 아니라 환경 트리거와 최소 기준에 기반한 지속 가능한 설계입니다.",
+      "koS": "\"1월의 거창한 질주보다 매주 반복되는 작은 투표가 2027년을 바꾼다.\"",
+      "koL": [
+        "주간 루틴 목록에 의도적인 \"무자극 휴식 루틴\"도 1개 포함하세요.",
+        "첫 14일 연속 비제로(Non-Zero) 기록을 스스로 축하하세요.",
+        "30일간 무리 없이 정착된 뒤에만 강도를 높이세요."
+      ],
+      "zhT": "高韧性反决心架构 — 真正能陪你走完 2027 的习惯系统",
+      "zhD": "轻盈、具体、兼容疲惫日——这正是长跑型习惯系统的黄金设计。",
+      "zhS": "“微小且持续的每一天，终会在 2027 年底复利成惊人的改变。”",
+      "zhL": [
+        "立刻在今天完成第一次 2 分钟启动。",
+        "每月底只需回看一次节奏，无需焦虑比较。",
+        "享受慢慢变成理想自己的过程。"
+      ],
+      "jaT": "折れない習慣設計 — 2027年を軽やかに走り抜けるシステム完成",
+      "jaD": "軽くて具体的で疲れの日にも対応した理想的な設計です。",
+      "jaS": "「小さく続く毎日が、2027年末に大きな複利を生む。」",
+      "jaL": [
+        "今日すぐ最初の2分アクションを完了させましょう。",
+        "月末に1度だけ軽く振り返り、無理なく微調整します。",
+        "理想の自分に少しずつ近づく過程を楽しんでください。"
+      ],
+      "esT": "Arquitectura duradera de hábitos 2027 — Impulsada por identidad y sostenible",
+      "esD": "Tu sistema descansa en señales y pisos realistas, no en entusiasmo pasajero de Año Nuevo.",
+      "esS": "\"Votos pequeños repetibles cada semana vencen a esprints heroicos de enero.\"",
+      "esL": [
+        "Incluye un ritual deliberado de descanso en tu lista semanal.",
+        "Celebra tus primeros 14 días distintos de cero.",
+        "Amplía el alcance solo tras 30 días tranquilos y repetibles."
+      ],
+      "ptT": "Arquitetura duradoura de hábitos 2027 — Guiada por identidade e sustentável",
+      "ptD": "Seu sistema se apoia em gatilhos e pisos realistas em vez de empolgação passageira de Ano Novo.",
+      "ptS": "\"Pequenos votos repetíveis toda semana vencem sprints heroicos de janeiro.\"",
+      "ptL": [
+        "Inclua um ritual intencional de descanso na lista semanal.",
+        "Comemore seus primeiros 14 dias não nulos.",
+        "Expanda o escopo só depois de 30 dias calmos e repetíveis."
+      ],
+      "deT": "Widerstandsfähiges Anti-Vorsatz-System — Bereit für ganz 2027",
+      "deD": "Klein, klar verankert und alltagstauglich – genau so halten Gewohnheiten dauerhaft.",
+      "deS": "„Kleine, beständige Schritte tragen mich entspannt durch 2027.“",
+      "deL": [
+        "Starte noch heute deine ersten 2 Minuten.",
+        "Überprüfe einmal pro Monat ruhig dein Tempo.",
+        "Genieße die Leichtigkeit echter Kontinuität."
+      ],
+      "frT": "Système anti-résolutions robuste — Prêt pour toute l’année 2027",
+      "frD": "Simple, ancré et réaliste même les jours chargés : la formule qui dure.",
+      "frS": "« De petits gestes réguliers construisent une année 2027 solide. »",
+      "frL": [
+        "Faites vos 2 premières minutes dès aujourd’hui.",
+        "Faites un point mensuel calme sans jugement.",
+        "Savourez le plaisir d’une constance sans pression."
+      ]
+    }
+  };
   var STORAGE_KEY = "dopabrain_anti_resolution_2027_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +703,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

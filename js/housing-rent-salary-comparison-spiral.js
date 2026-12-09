@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_housing_spiral_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "listing_doomscroll",
-    "en": "Real-Estate Doom-Browsing — Checking home prices or rent maps late at night with a heavy chest",
-    "ko": "부동산 호가 둠스크롤 — 밤늦게 아파트 실거래가·월세 시세만 보며 가슴이 답답해짐",
-    "zh": "深夜刷房价内耗 — 明知买不起或暂不换房，半夜仍刷房价房租越刷越闷",
-    "ja": "深夜の不動産アプリ巡回 — 買う予定もないのに物件価格を見続けて胸が重くなる",
-    "de": "Immobilien-Doomscrolling — Spätabends Miet- und Kaufpreise wälzen mit Druck auf der Brust",
-    "fr": "Doomscroll immobilier — Parcourir annonces et loyers tard le soir le cœur lourd"
-  },
-  {
-    "id": "hidden_headstarts",
-    "en": "Invisible Head-Starts — Comparing your solo path to peers who had family help or different timing",
-    "ko": "보이지 않는 출발선 무시 — 부모 지원·시기가 다른 타인의 결과와 내 현재를 단순 비교함",
-    "zh": "忽略隐形起跑线 — 拿白手起家的自己去和有家庭托举或周期红利的人硬比",
-    "ja": "見えないスタート差の無視 — 家族支援や時期が違う他人の結果と自分を単純比較する",
-    "de": "Unsichtbare Startvorteile — Deinen eigenen Weg mit fremdem Erbe oder Timing vergleichen",
-    "fr": "Départs inégaux oubliés — Comparer votre parcours solo à des aides familiales invisibles"
-  },
-  {
-    "id": "timeline_shame",
-    "en": "\"Behind Schedule\" Shame — Feeling your whole life is failing because of one macro cost curve",
-    "ko": "인생 지각 자책 — 거시경제 주거비 곡선 때문에 내 인생 전체가 실패한 것처럼 느껴짐",
-    "zh": "“人生落后”羞耻感 — 因为宏观房价曲线就否定自己这些年的所有努力",
-    "ja": "「遅れている」自責 — マクロの住宅費高騰のせいで自分の人生全体が失敗に思える",
-    "de": "„Zu spät dran“-Scham — Wegen einer Makro-Preiskurve das ganze Leben kleinreden",
-    "fr": "Honte d’être « en retard » — Juger toute votre vie à l’aune d’une courbe macroéconomique"
-  },
-  {
-    "id": "panic_risk_urge",
-    "en": "Desperation Risk Urge — Feeling pushed toward reckless shortcuts just to \"catch up fast\"",
-    "ko": "조급한 한방 유혹 — 격차를 단번에 따라잡으려 무리한 영끌·고위험 베팅이 떠오름",
-    "zh": "孤注一掷冲动 — 为了“快速追上差距”突然想冒险走高风险捷径",
-    "ja": "一発逆転の焦り — 差を一気に縮めようと無謀なリスクを取りたくなる",
-    "de": "Verzweiflungs-Risikodrang — Versuchung zu riskanten Abkürzungen zum „Aufholen“",
-    "fr": "Pulsion de raccourci risqué — Tentation de coups risqués pour « rattraper vite »"
-  },
-  {
-    "id": "present_joy_loss",
-    "en": "Erased Present Peace — Losing appreciation for today’s roof, health, and calm relationships",
-    "ko": "현재 평온 상실 — 오늘 누리는 건강·보금자리·소중한 관계의 온기가 전혀 안 느껴짐",
-    "zh": "当下幸福感归零 — 眼里只剩数字落差，感受不到此刻健康与生活的温度",
-    "ja": "今の平穏の喪失 — 今日の健康や住まい・身近な人との温かさが見えなくなる",
-    "de": "Verlorene Gegenwart — Heutige Gesundheit, Zuhause und Ruhe völlig ausblenden",
-    "fr": "Présent effacé — Ne plus ressentir la valeur de votre santé et de vos liens actuels"
-  }
-];
+    {
+      "id": "listing_doomscroll",
+      "en": "Real-Estate Doom-Browsing — Checking home prices or rent maps late at night with a heavy chest",
+      "ko": "부동산 호가 둠스크롤 — 밤늦게 아파트 실거래가·월세 시세만 보며 가슴이 답답해짐",
+      "zh": "深夜刷房价内耗 — 明知买不起或暂不换房，半夜仍刷房价房租越刷越闷",
+      "ja": "深夜の不動産アプリ巡回 — 買う予定もないのに物件価格を見続けて胸が重くなる",
+      "es": "Navegación ansiosa de portales — Mirar precios de casas o alquileres de noche con presión en el pecho",
+      "pt": "Scroll ansioso de imóveis — Olhar preços de casas ou aluguéis de madrugada com aperto no peito",
+      "de": "Immobilien-Doomscrolling — Spätabends Miet- und Kaufpreise wälzen mit Druck auf der Brust",
+      "fr": "Doomscroll immobilier — Parcourir annonces et loyers tard le soir le cœur lourd"
+    },
+    {
+      "id": "hidden_headstarts",
+      "en": "Invisible Head-Starts — Comparing your solo path to peers who had family help or different timing",
+      "ko": "보이지 않는 출발선 무시 — 부모 지원·시기가 다른 타인의 결과와 내 현재를 단순 비교함",
+      "zh": "忽略隐形起跑线 — 拿白手起家的自己去和有家庭托举或周期红利的人硬比",
+      "ja": "見えないスタート差の無視 — 家族支援や時期が違う他人の結果と自分を単純比較する",
+      "es": "Ventajas ocultas — Comparar tu camino en solitario con quienes tuvieron apoyo familiar u otro momento",
+      "pt": "Vantagens ocultas — Comparar sua caminhada solo com quem teve apoio familiar ou outro timing",
+      "de": "Unsichtbare Startvorteile — Deinen eigenen Weg mit fremdem Erbe oder Timing vergleichen",
+      "fr": "Départs inégaux oubliés — Comparer votre parcours solo à des aides familiales invisibles"
+    },
+    {
+      "id": "timeline_shame",
+      "en": "\"Behind Schedule\" Shame — Feeling your whole life is failing because of one macro cost curve",
+      "ko": "인생 지각 자책 — 거시경제 주거비 곡선 때문에 내 인생 전체가 실패한 것처럼 느껴짐",
+      "zh": "“人生落后”羞耻感 — 因为宏观房价曲线就否定自己这些年的所有努力",
+      "ja": "「遅れている」自責 — マクロの住宅費高騰のせいで自分の人生全体が失敗に思える",
+      "es": "Vergüenza de ir \"atrasado\" — Sentir que toda tu vida falla por una curva macro de costos",
+      "pt": "Vergonha de estar \"atrasado\" — Sentir que a vida inteira falhou por causa de uma curva macro de custos",
+      "de": "„Zu spät dran“-Scham — Wegen einer Makro-Preiskurve das ganze Leben kleinreden",
+      "fr": "Honte d’être « en retard » — Juger toute votre vie à l’aune d’une courbe macroéconomique"
+    },
+    {
+      "id": "panic_risk_urge",
+      "en": "Desperation Risk Urge — Feeling pushed toward reckless shortcuts just to \"catch up fast\"",
+      "ko": "조급한 한방 유혹 — 격차를 단번에 따라잡으려 무리한 영끌·고위험 베팅이 떠오름",
+      "zh": "孤注一掷冲动 — 为了“快速追上差距”突然想冒险走高风险捷径",
+      "ja": "一発逆転の焦り — 差を一気に縮めようと無謀なリスクを取りたくなる",
+      "es": "Urgencia temeraria — Sentir empuje hacia apuestas arriesgadas solo por \"alcanzar rápido\"",
+      "pt": "Impulso desesperado de risco — Sentir pressão para arriscar tudo só para \"alcançar rápido\"",
+      "de": "Verzweiflungs-Risikodrang — Versuchung zu riskanten Abkürzungen zum „Aufholen“",
+      "fr": "Pulsion de raccourci risqué — Tentation de coups risqués pour « rattraper vite »"
+    },
+    {
+      "id": "present_joy_loss",
+      "en": "Erased Present Peace — Losing appreciation for today’s roof, health, and calm relationships",
+      "ko": "현재 평온 상실 — 오늘 누리는 건강·보금자리·소중한 관계의 온기가 전혀 안 느껴짐",
+      "zh": "当下幸福感归零 — 眼里只剩数字落差，感受不到此刻健康与生活的温度",
+      "ja": "今の平穏の喪失 — 今日の健康や住まい・身近な人との温かさが見えなくなる",
+      "es": "Pérdida de calma presente — Dejar de valorar tu techo actual, tu salud y tus vínculos tranquilos",
+      "pt": "Perda da paz atual — Parar de valorizar o teto, a saúde e as relações calmas que já existem hoje",
+      "de": "Verlorene Gegenwart — Heutige Gesundheit, Zuhause und Ruhe völlig ausblenden",
+      "fr": "Présent effacé — Ne plus ressentir la valeur de votre santé et de vos liens actuels"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Heavy Macro-Comparison Spiral — Close Price Apps & Separate Effort From Macro Markets",
-    "koT": "깊은 자산 비교 소용돌이 — 시세 앱을 닫고 내 노력과 거시 시장을 분리하세요",
-    "zhT": "重度资产比较漩涡 — 关掉房价行情，把个人价值与宏观周期拆开",
-    "jaT": "強い資産比較スパイラル — 価格アプリを閉じ自分の努力とマクロ市場を切り離す",
-    "deT": "Starke Vergleichs-Spirale — Preis-Apps schließen & Eigenwert vom Markt trennen",
-    "frT": "Spirale de comparaison forte — Fermez les applis immobilières et séparez valeur et marché",
-    "enD": "Housing and wage curves are structural macro waves—not personal report cards. Comparing in the dark breeds desperation risk, while calm steady agency builds real resilience.",
-    "koD": "주거비와 금리 곡선은 개인의 성적표가 아니라 거시경제 구조의 파도입니다. 밤중 비교는 무리한 조급함만 키울 뿐, 차분한 내 속도와 체력이 진짜 자산을 지킵니다.",
-    "zhD": "房价与收入曲线是宏观结构波动，绝不是你的个人成绩单。深夜焦虑只会诱发盲目冒险，稳住身心和核心技能才是最强护城河。",
-    "jaD": "住宅価格や相場は個人の成績表ではなくマクロ構造の波です。夜の比較は焦りリスクを生むだけ。自分のペースとスキルが確かな土台になります。",
-    "deD": "Wohnungs- und Zinskurven sind Makro-Wellen, kein persönliches Zeugnis. Nächtliches Vergleichen schürt riskante Hektik; ruhige Schritte bauen echte Stärke.",
-    "frD": "Les courbes immobilières sont des vagues macroéconomiques, pas un bulletin de notes personnel. Revenez à vos leviers concrets et sereins.",
-    "enS": "\"My worth and future are not measured by a real-estate app at midnight. I focus strictly on the next calm step inside my control.\"",
-    "koS": "\"내 가치와 미래는 자정의 부동산 시세 앱이 결정하지 않는다. 나는 내가 통제할 수 있는 다음 한 걸음에만 집중한다.\"",
-    "zhS": "“我的价值与未来不由半夜的房价软件定义。我只专注掌控范围内的下一个踏实动作。”",
-    "jaS": "「私の価値と未来は深夜の不動産アプリが決めるものではない。自分で動かせる次の一歩に集中する。」",
-    "deS": "„Mein Wert wird nicht um Mitternacht von einer Immobilien-App bestimmt. Ich fokussiere mich auf den nächsten ruhigen Schritt in meiner Hand.“",
-    "frS": "« Ma valeur ne se mesure pas sur une appli immobilière à minuit. Je me concentre sur le prochain pas calme en mon pouvoir. »",
-    "enL": [
-      "Close real-estate portals and anonymous salary forums for the next 72 hours.",
-      "Write down 1 concrete skill, savings habit, or rest step you actually control this week.",
-      "Never make major financial or risk decisions while feeling \"behind.\""
-    ],
-    "koL": [
-      "앞으로 72시간 동안 부동산 시세 앱과 익명 연봉·자산 게시판을 닫아 두세요.",
-      "이번 주 내가 직접 통제할 수 있는 역량·저축·휴식 행동 1가지만 적으세요.",
-      "\"뒤처졌다\"는 조급함이 올라올 때는 절대 큰 재무·투자 결정을 내리지 마세요."
-    ],
-    "zhL": [
-      "未来 72 小时关闭房产行情软件与匿名薪资攀比社区。",
-      "写下本周你真正能掌控的 1 个技能提升、储蓄或睡眠习惯。",
-      "绝不在“觉得落后”的焦虑情绪里做任何高风险决定。"
-    ],
-    "jaL": [
-      "72時間、不動産アプリと匿名資産掲示板を閉じる。",
-      "今週自分でコントロールできるスキル・貯蓄・休息の1歩だけ書く。",
-      "「遅れている」と感じる焦りの中では大きなリスク判断をしない。"
-    ],
-    "deL": [
-      "Immobilien-Portale und anonyme Gehaltsforen für 72 Stunden schließen.",
-      "Einen konkreten Schritt (Skill, Sparrate, Schlaf) notieren, den du diese Woche steuerst.",
-      "Nie aus dem Gefühl des „Hinterherhinkens“ riskante Entscheidungen treffen."
-    ],
-    "frL": [
-      "Fermez les portails immobiliers et forums de salaires pendant 72 heures.",
-      "Notez une action concrète sous votre contrôle cette semaine (compétence, épargne, repos).",
-      "Ne prenez jamais de décision risquée sous le sentiment d’être « en retard »."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Comparison Strain — Zoom Back Into Your Own 90-Day Horizon",
-    "koT": "중간 비교 피로 — 남의 타임라인 대신 내 90일 시야로 돌아오세요",
-    "zhT": "中度落差疲惫 — 把视线收回自己的 90 天成长周期",
-    "jaT": "中程度の比較疲れ — 他人の年表ではなく自分の90日視点へ戻す",
-    "deT": "Mittlere Vergleichslast — Zurück auf deinen eigenen 90-Tage-Horizont",
-    "frT": "Tension de comparaison modérée — Revenez à votre horizon de 90 jours",
-    "enD": "Measuring progress against yourself 12 months ago restores clarity immediately.",
-    "koD": "타인의 10년 차 결과 대신 1년 전의 나와 비교하면 내 성장의 궤적이 선명하게 보입니다.",
-    "zhD": "拿现在的自己对比 12 个月前的自己，清晰感会立刻回来。",
-    "jaD": "他人の結果ではなく1年前の自分と比べるだけで視界が晴れます。",
-    "deD": "Dich mit dir selbst vor 12 Monaten zu vergleichen bringt sofort Klarheit zurück.",
-    "frD": "Vous comparer à vous-même il y a 12 mois redonne aussitôt de la clarté.",
-    "enS": "\"My timeline is unique—steady direction beats anxious speed.\"",
-    "koS": "\"나만의 시간표는 고유하며, 꾸준한 방향이 조급한 속도를 이긴다.\"",
-    "zhS": "“每个人都有自己的时区，稳健方向胜过焦虑赶路。”",
-    "jaS": "「自分のタイムラインは唯一無二。焦る速さより確かな方向が勝つ。」",
-    "deS": "„Mein Zeitplan ist einzigartig – ruhige Richtung schlägt hektisches Tempo.“",
-    "frS": "« Mon rythme est unique : une direction constante bat la vitesse anxieuse. »",
-    "enL": [
-      "Mute 3 status-bragging or market-doom accounts today.",
-      "Name 2 real stability wins you built over the past year.",
-      "Schedule one joyful low-cost evening this week."
-    ],
-    "koL": [
-      "과시·공포를 부추기는 계정 3개를 오늘 뮤트하세요.",
-      "지난 1년간 내가 직접 일궈 낸 안정과 성장 2가지를 적어 보세요.",
-      "이번 주 적은 비용으로도 충분히 행복한 저녁 1번을 예약하세요."
-    ],
-    "zhL": [
-      "今天静音 3 个贩卖阶层焦虑的账号。",
-      "写下过去一年你靠自己稳住的 2 项真实进步。",
-      "本周安排一个低成本却非常愉悦的傍晚。"
-    ],
-    "jaL": [
-      "不安や自慢を煽るアカウントを3つミュートする。",
-      "この1年で自分が築いた確かな前進を2つ書き出す。",
-      "今週低コストで心満たされる夜を1回つくる。"
-    ],
-    "deL": [
-      "3 Status- oder Krisen-Accounts heute stummschalten.",
-      "2 echte Fortschritte deines letzten Jahres notieren.",
-      "Einen schönen, entspannten Abend diese Woche einplanen."
-    ],
-    "frL": [
-      "Coupez 3 comptes ostentatoires ou catastrophistes aujourd’hui.",
-      "Notez 2 vrais progrès bâtis au cours de l’année écoulée.",
-      "Planifiez une soirée simple et joyeuse cette semaine."
-    ]
-  },
-  "high": {
-    "enT": "Grounded Self-Paced Perspective — Resilient Against Status Noise",
-    "koT": "단단한 자기 페이스 — 자산·지위 소음에 흔들리지 않는 상태",
-    "zhT": "稳健自有节奏 — 不被阶层噪音动摇",
-    "jaT": "揺るがないマイペース視点 — ステータス雑音に強い状態",
-    "deT": "Geerdetes eigenes Tempo — Stabil gegen Status-Lärm",
-    "frT": "Perspective sereine à votre rythme — Solide face au bruit statutaire",
-    "enD": "You run your own race with calm focus on health, craft, and sustainable progress.",
-    "koD": "건강·실력·지속 가능한 성장에 집중하며 나만의 페이스를 멋지게 지키고 있습니다.",
-    "zhD": "你稳稳跑在自己的赛道上，专注健康、本领与长期复利。",
-    "jaD": "健康・実力・持続可能な前進に軸足を置き、自分らしいペースを守れています。",
-    "deD": "Du läufst dein eigenes Rennen mit ruhigem Fokus auf Gesundheit und Substanz.",
-    "frD": "Vous avancez sur votre propre voie avec sérénité et constance.",
-    "enS": "\"Enoughness and steady growth beat endless comparison every day.\"",
-    "koS": "\"충분함을 아는 평온과 꾸준한 성장이 끝없는 비교를 매일 이긴다.\"",
-    "zhS": "“知足的安稳与持续成长，每一天都胜过无休止的比较。”",
-    "jaS": "「足るを知る平穏と着実な成長が、終わらない比較に毎日勝つ。」",
-    "deS": "„Genug und stetiges Wachstum schlagen ewigen Vergleich jeden Tag.“",
-    "frS": "« La sérénité et la constance l’emportent chaque jour sur la comparaison. »",
-    "enL": [
-      "Keep anonymous comparison boards out of your routine.",
-      "Protect sleep and real-life friendships.",
-      "Review your own personal goals once a quarter."
-    ],
-    "koL": [
-      "익명 비교 게시판을 일상에서 계속 멀리하세요.",
-      "숙면과 현실의 따뜻한 인간관계를 지켜 나가세요.",
-      "분기마다 오직 나만의 기준으로 목표를 점검하세요."
-    ],
-    "zhL": [
-      "继续远离匿名攀比论坛。",
-      "守护好睡眠与真实人际温度。",
-      "每季度只按自己的坐标系复盘一次。"
-    ],
-    "jaL": [
-      "匿名比較掲示板から距離を保ち続ける。",
-      "睡眠とリアルな人間関係を大切にする。",
-      "四半期に一度だけ自分の基準で振り返る。"
-    ],
-    "deL": [
-      "Anonyme Vergleichsforen weiter meiden.",
-      "Schlaf und echte Freundschaften schützen.",
-      "Eigene Ziele einmal pro Quartal ruhig prüfen."
-    ],
-    "frL": [
-      "Restez loin des forums anonymes de comparaison.",
-      "Protégez votre sommeil et vos vrais liens.",
-      "Faites le point sur vos propres objectifs chaque trimestre."
-    ]
-  }
-};
+    "low": {
+      "enT": "Heavy Macro-Comparison Spiral — Close Price Apps & Separate Effort From Macro Markets",
+      "enD": "Housing and wage curves are structural macro waves—not personal report cards. Comparing in the dark breeds desperation risk, while calm steady agency builds real resilience.",
+      "enS": "\"My worth and future are not measured by a real-estate app at midnight. I focus strictly on the next calm step inside my control.\"",
+      "enL": [
+        "Close real-estate portals and anonymous salary forums for the next 72 hours.",
+        "Write down 1 concrete skill, savings habit, or rest step you actually control this week.",
+        "Never make major financial or risk decisions while feeling \"behind.\""
+      ],
+      "koT": "깊은 자산 비교 소용돌이 — 시세 앱을 닫고 내 노력과 거시 시장을 분리하세요",
+      "koD": "주거비와 금리 곡선은 개인의 성적표가 아니라 거시경제 구조의 파도입니다. 밤중 비교는 무리한 조급함만 키울 뿐, 차분한 내 속도와 체력이 진짜 자산을 지킵니다.",
+      "koS": "\"내 가치와 미래는 자정의 부동산 시세 앱이 결정하지 않는다. 나는 내가 통제할 수 있는 다음 한 걸음에만 집중한다.\"",
+      "koL": [
+        "앞으로 72시간 동안 부동산 시세 앱과 익명 연봉·자산 게시판을 닫아 두세요.",
+        "이번 주 내가 직접 통제할 수 있는 역량·저축·휴식 행동 1가지만 적으세요.",
+        "\"뒤처졌다\"는 조급함이 올라올 때는 절대 큰 재무·투자 결정을 내리지 마세요."
+      ],
+      "zhT": "重度资产比较漩涡 — 关掉房价行情，把个人价值与宏观周期拆开",
+      "zhD": "房价与收入曲线是宏观结构波动，绝不是你的个人成绩单。深夜焦虑只会诱发盲目冒险，稳住身心和核心技能才是最强护城河。",
+      "zhS": "“我的价值与未来不由半夜的房价软件定义。我只专注掌控范围内的下一个踏实动作。”",
+      "zhL": [
+        "未来 72 小时关闭房产行情软件与匿名薪资攀比社区。",
+        "写下本周你真正能掌控的 1 个技能提升、储蓄或睡眠习惯。",
+        "绝不在“觉得落后”的焦虑情绪里做任何高风险决定。"
+      ],
+      "jaT": "強い資産比較スパイラル — 価格アプリを閉じ自分の努力とマクロ市場を切り離す",
+      "jaD": "住宅価格や相場は個人の成績表ではなくマクロ構造の波です。夜の比較は焦りリスクを生むだけ。自分のペースとスキルが確かな土台になります。",
+      "jaS": "「私の価値と未来は深夜の不動産アプリが決めるものではない。自分で動かせる次の一歩に集中する。」",
+      "jaL": [
+        "72時間、不動産アプリと匿名資産掲示板を閉じる。",
+        "今週自分でコントロールできるスキル・貯蓄・休息の1歩だけ書く。",
+        "「遅れている」と感じる焦りの中では大きなリスク判断をしない。"
+      ],
+      "esT": "Espiral pesada de macro-comparación — Cierra portales y separa tu esfuerzo del mercado macro",
+      "esD": "Las curvas de vivienda y salarios son olas macro estructurales, no boletines de nota personal. Comparar a oscuras alimenta riesgos desesperados; avanzar con calma construye solidez real.",
+      "esS": "\"Mi valor y mi futuro no se miden en una app inmobiliaria a medianoche. Me centro solo en el siguiente paso sereno bajo mi control.\"",
+      "esL": [
+        "Cierra portales inmobiliarios y foros anónimos de sueldos durante las próximas 72 horas.",
+        "Anota 1 habilidad concreta, hábito de ahorro o descanso que sí controlas esta semana.",
+        "Jamás tomes decisiones grandes de riesgo sintiéndote \"atrasado\"."
+      ],
+      "ptT": "Espiral pesada de macrocomparação — Feche portais e separe seu esforço do mercado macro",
+      "ptD": "Curvas de imóveis e salários são ondas estruturais macro, não boletins de valor pessoal. Comparar no escuro gera risco desesperado; constância calma constrói solidez real.",
+      "ptS": "\"Meu valor e futuro não são medidos em um app de imóveis à meia-noite. Foco estritamente no próximo passo calmo sob meu controle.\"",
+      "ptL": [
+        "Feche portais imobiliários e fóruns anônimos de salário pelas próximas 72 horas.",
+        "Anote 1 habilidade, hábito de poupança ou descanso real que você controla esta semana.",
+        "Nunca tome decisões financeiras ou de risco grandes sentindo-se \"atrasado\"."
+      ],
+      "deT": "Starke Vergleichs-Spirale — Preis-Apps schließen & Eigenwert vom Markt trennen",
+      "deD": "Wohnungs- und Zinskurven sind Makro-Wellen, kein persönliches Zeugnis. Nächtliches Vergleichen schürt riskante Hektik; ruhige Schritte bauen echte Stärke.",
+      "deS": "„Mein Wert wird nicht um Mitternacht von einer Immobilien-App bestimmt. Ich fokussiere mich auf den nächsten ruhigen Schritt in meiner Hand.“",
+      "deL": [
+        "Immobilien-Portale und anonyme Gehaltsforen für 72 Stunden schließen.",
+        "Einen konkreten Schritt (Skill, Sparrate, Schlaf) notieren, den du diese Woche steuerst.",
+        "Nie aus dem Gefühl des „Hinterherhinkens“ riskante Entscheidungen treffen."
+      ],
+      "frT": "Spirale de comparaison forte — Fermez les applis immobilières et séparez valeur et marché",
+      "frD": "Les courbes immobilières sont des vagues macroéconomiques, pas un bulletin de notes personnel. Revenez à vos leviers concrets et sereins.",
+      "frS": "« Ma valeur ne se mesure pas sur une appli immobilière à minuit. Je me concentre sur le prochain pas calme en mon pouvoir. »",
+      "frL": [
+        "Fermez les portails immobiliers et forums de salaires pendant 72 heures.",
+        "Notez une action concrète sous votre contrôle cette semaine (compétence, épargne, repos).",
+        "Ne prenez jamais de décision risquée sous le sentiment d’être « en retard »."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Comparison Strain — Zoom Back Into Your Own 90-Day Horizon",
+      "enD": "Measuring progress against yourself 12 months ago restores clarity immediately.",
+      "enS": "\"My timeline is unique—steady direction beats anxious speed.\"",
+      "enL": [
+        "Mute 3 status-bragging or market-doom accounts today.",
+        "Name 2 real stability wins you built over the past year.",
+        "Schedule one joyful low-cost evening this week."
+      ],
+      "koT": "중간 비교 피로 — 남의 타임라인 대신 내 90일 시야로 돌아오세요",
+      "koD": "타인의 10년 차 결과 대신 1년 전의 나와 비교하면 내 성장의 궤적이 선명하게 보입니다.",
+      "koS": "\"나만의 시간표는 고유하며, 꾸준한 방향이 조급한 속도를 이긴다.\"",
+      "koL": [
+        "과시·공포를 부추기는 계정 3개를 오늘 뮤트하세요.",
+        "지난 1년간 내가 직접 일궈 낸 안정과 성장 2가지를 적어 보세요.",
+        "이번 주 적은 비용으로도 충분히 행복한 저녁 1번을 예약하세요."
+      ],
+      "zhT": "中度落差疲惫 — 把视线收回自己的 90 天成长周期",
+      "zhD": "拿现在的自己对比 12 个月前的自己，清晰感会立刻回来。",
+      "zhS": "“每个人都有自己的时区，稳健方向胜过焦虑赶路。”",
+      "zhL": [
+        "今天静音 3 个贩卖阶层焦虑的账号。",
+        "写下过去一年你靠自己稳住的 2 项真实进步。",
+        "本周安排一个低成本却非常愉悦的傍晚。"
+      ],
+      "jaT": "中程度の比較疲れ — 他人の年表ではなく自分の90日視点へ戻す",
+      "jaD": "他人の結果ではなく1年前の自分と比べるだけで視界が晴れます。",
+      "jaS": "「自分のタイムラインは唯一無二。焦る速さより確かな方向が勝つ。」",
+      "jaL": [
+        "不安や自慢を煽るアカウントを3つミュートする。",
+        "この1年で自分が築いた確かな前進を2つ書き出す。",
+        "今週低コストで心満たされる夜を1回つくる。"
+      ],
+      "esT": "Tensión moderada — Vuelve a enfocar tu propio horizonte de 90 días",
+      "esD": "Medir tu avance frente a ti hace 12 meses devuelve claridad al instante.",
+      "esS": "\"Mi cronograma es único; una dirección firme vence a la prisa ansiosa.\"",
+      "esL": [
+        "Silencia hoy 3 cuentas que presumen estatus o anuncian catástrofes.",
+        "Nombra 2 logros reales de estabilidad que construiste este año.",
+        "Programa una tarde alegre de bajo costo esta semana."
+      ],
+      "ptT": "Tensão moderada de comparação — Retome seu próprio horizonte de 90 dias",
+      "ptD": "Medir progresso contra você mesmo de 12 meses atrás restaura clareza na hora.",
+      "ptS": "\"Minha linha do tempo é única — direção firme vence pressa ansiosa.\"",
+      "ptL": [
+        "Silencie hoje 3 contas de ostentação ou catastrofismo econômico.",
+        "Cite 2 conquistas reais de estabilidade que você construiu no último ano.",
+        "Agende uma noite gostosa e econômica nesta semana."
+      ],
+      "deT": "Mittlere Vergleichslast — Zurück auf deinen eigenen 90-Tage-Horizont",
+      "deD": "Dich mit dir selbst vor 12 Monaten zu vergleichen bringt sofort Klarheit zurück.",
+      "deS": "„Mein Zeitplan ist einzigartig – ruhige Richtung schlägt hektisches Tempo.“",
+      "deL": [
+        "3 Status- oder Krisen-Accounts heute stummschalten.",
+        "2 echte Fortschritte deines letzten Jahres notieren.",
+        "Einen schönen, entspannten Abend diese Woche einplanen."
+      ],
+      "frT": "Tension de comparaison modérée — Revenez à votre horizon de 90 jours",
+      "frD": "Vous comparer à vous-même il y a 12 mois redonne aussitôt de la clarté.",
+      "frS": "« Mon rythme est unique : une direction constante bat la vitesse anxieuse. »",
+      "frL": [
+        "Coupez 3 comptes ostentatoires ou catastrophistes aujourd’hui.",
+        "Notez 2 vrais progrès bâtis au cours de l’année écoulée.",
+        "Planifiez une soirée simple et joyeuse cette semaine."
+      ]
+    },
+    "high": {
+      "enT": "Grounded Self-Paced Perspective — Resilient Against Status Noise",
+      "enD": "You run your own race with calm focus on health, craft, and sustainable progress.",
+      "enS": "\"Enoughness and steady growth beat endless comparison every day.\"",
+      "enL": [
+        "Keep anonymous comparison boards out of your routine.",
+        "Protect sleep and real-life friendships.",
+        "Review your own personal goals once a quarter."
+      ],
+      "koT": "단단한 자기 페이스 — 자산·지위 소음에 흔들리지 않는 상태",
+      "koD": "건강·실력·지속 가능한 성장에 집중하며 나만의 페이스를 멋지게 지키고 있습니다.",
+      "koS": "\"충분함을 아는 평온과 꾸준한 성장이 끝없는 비교를 매일 이긴다.\"",
+      "koL": [
+        "익명 비교 게시판을 일상에서 계속 멀리하세요.",
+        "숙면과 현실의 따뜻한 인간관계를 지켜 나가세요.",
+        "분기마다 오직 나만의 기준으로 목표를 점검하세요."
+      ],
+      "zhT": "稳健自有节奏 — 不被阶层噪音动摇",
+      "zhD": "你稳稳跑在自己的赛道上，专注健康、本领与长期复利。",
+      "zhS": "“知足的安稳与持续成长，每一天都胜过无休止的比较。”",
+      "zhL": [
+        "继续远离匿名攀比论坛。",
+        "守护好睡眠与真实人际温度。",
+        "每季度只按自己的坐标系复盘一次。"
+      ],
+      "jaT": "揺るがないマイペース視点 — ステータス雑音に強い状態",
+      "jaD": "健康・実力・持続可能な前進に軸足を置き、自分らしいペースを守れています。",
+      "jaS": "「足るを知る平穏と着実な成長が、終わらない比較に毎日勝つ。」",
+      "jaL": [
+        "匿名比較掲示板から距離を保ち続ける。",
+        "睡眠とリアルな人間関係を大切にする。",
+        "四半期に一度だけ自分の基準で振り返る。"
+      ],
+      "esT": "Perspectiva firme a tu propio ritmo — Resistente al ruido de estatus",
+      "esD": "Corres tu propia carrera cuidando salud, oficio y progreso sostenible.",
+      "esS": "\"Suficiencia y crecimiento constante vencen cada día a la comparación infinita.\"",
+      "esL": [
+        "Mantén foros anónimos de comparación fuera de tu rutina.",
+        "Protege sueño y amistades reales.",
+        "Revisa tus propias metas personales una vez por trimestre."
+      ],
+      "ptT": "Perspectiva firme no próprio ritmo — Resiliente ao barulho de status",
+      "ptD": "Você corre a sua própria prova com foco sereno em saúde, ofício e avanço sustentável.",
+      "ptS": "\"Suficiência e crescimento firme vencem comparação infinita todo dia.\"",
+      "ptL": [
+        "Deixe fóruns anônimos de comparação fora da rotina.",
+        "Proteja sono e amizades reais.",
+        "Revise suas metas pessoais uma vez por trimestre."
+      ],
+      "deT": "Geerdetes eigenes Tempo — Stabil gegen Status-Lärm",
+      "deD": "Du läufst dein eigenes Rennen mit ruhigem Fokus auf Gesundheit und Substanz.",
+      "deS": "„Genug und stetiges Wachstum schlagen ewigen Vergleich jeden Tag.“",
+      "deL": [
+        "Anonyme Vergleichsforen weiter meiden.",
+        "Schlaf und echte Freundschaften schützen.",
+        "Eigene Ziele einmal pro Quartal ruhig prüfen."
+      ],
+      "frT": "Perspective sereine à votre rythme — Solide face au bruit statutaire",
+      "frD": "Vous avancez sur votre propre voie avec sérénité et constance.",
+      "frS": "« La sérénité et la constance l’emportent chaque jour sur la comparaison. »",
+      "frL": [
+        "Restez loin des forums anonymes de comparaison.",
+        "Protégez votre sommeil et vos vrais liens.",
+        "Faites le point sur vos propres objectifs chaque trimestre."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Housing, Rent & Wealth-Gap Comparison Anxiety Reset | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

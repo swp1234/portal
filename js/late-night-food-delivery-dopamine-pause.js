@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_midnight_delivery_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "specific_crunch_craving",
-    "en": "Hyper-Specific Craving — Only wanting fried/salty/sweet delivery food, while a simple apple sounds boring",
-    "ko": "특정 자극 음식 갈망 — 과일·계란은 안 당기고 오직 맵고 짠 치킨·야식만 떠오름",
-    "zh": "特定重口渴望 — 对清淡食物毫无兴趣，脑子里只有炸鸡、烧烤或甜品",
-    "ja": "ピンポイント刺激欲求 — フルーツは欲しくなく揚げ物や濃い味だけが頭を占める",
-    "de": "Spezifischer Kick-Hunger — Nur Frittiertes/Süßes lockt, ein einfacher Apfel wirkt langweilig",
-    "fr": "Envie ultra-ciblée — Uniquement gras/sucré/salé alors qu’un fruit ne tente pas"
-  },
-  {
-    "id": "hard_day_reward",
-    "en": "\"I Earned This\" Decompression — Using midnight food as the only reward after a stressful day",
-    "ko": "보상 심리 — 고단한 하루를 버틴 보상으로 야식 배달만 한 게 없다고 느낌",
-    "zh": "辛苦补偿心理 — 觉得劳累一天必须靠顿丰盛夜宵才算犒劳自己",
-    "ja": "ご褒美マインド — 疲れた1日の締めくくりに夜食しか楽しみがない気がする",
-    "de": "„Das hab ich mir verdient“ — Spätes Essen als einzige Belohnung nach einem harten Tag",
-    "fr": "Récompense de fin de journée — Utiliser la commande tardive comme seul réconfort"
-  },
-  {
-    "id": "scrolling_menu_trance",
-    "en": "Menu-Browsing Trance — Scrolling delivery menus for 25 minutes even though you ate dinner",
-    "ko": "메뉴판 스크롤 트랜스 — 저녁을 먹었는데도 25분째 배달앱 메뉴를 훑고 있음",
-    "zh": "刷菜单上瘾 — 明明吃过晚饭，却已连续刷外卖界面 25 分钟",
-    "ja": "メニュー徘徊トランス — 夕食を食べたのに25分も配達アプリを眺めている",
-    "de": "Menü-Scroll-Trance — 25 Minuten Liefer-Apps durchstöbern trotz Abendessen",
-    "fr": "Transe des menus — Parcourir les applis 25 minutes alors que vous avez déjà dîné"
-  },
-  {
-    "id": "tired_willpower_drop",
-    "en": "Late-Hour Fatigue — It is past 11 PM and sleep deprivation is amplifying ghrelin & cravings",
-    "ko": "심야 피로 증폭 — 밤 11시가 넘어 수면 부족이 식욕 호르몬과 충동을 키우고 있음",
-    "zh": "熬夜激素放大 — 已过晚 11 点，疲惫缺觉正把食欲激素拉满",
-    "ja": "深夜の疲労増幅 — 23時を過ぎ、眠気が食欲ホルモンと衝動を強めている",
-    "de": "Spätstunden-Müdigkeit — Nach 23 Uhr verstärkt Schlafmangel Heißhunger stark",
-    "fr": "Fatigue tardive — Passé 23h, le manque de sommeil amplifie fortement les fringales"
-  },
-  {
-    "id": "morning_regret_pattern",
-    "en": "Morning-After Sluggishness — Knowing heavy midnight meals wreck your sleep quality and 7 AM energy",
-    "ko": "아침 숙면 훼손 예고 — 야식을 먹으면 새벽 속쓰림과 다음 날 아침 부종·피로가 반복됨",
-    "zh": "次日疲惫规律 — 清楚深夜重餐会打碎深睡并让明早浮肿乏力",
-    "ja": "翌朝の重だるさ — 深夜の重い食事が翌朝の睡眠の質と体調を落とすと分かっている",
-    "de": "Morgen-Kater-Muster — Wissen, dass spätes schweres Essen Schlaf und Morgenenergie raubt",
-    "fr": "Lourdeur du lendemain — Savoir qu’un repas lourd tardif gâche sommeil et réveil"
-  }
-];
+    {
+      "id": "specific_crunch_craving",
+      "en": "Hyper-Specific Craving — Only wanting fried/salty/sweet delivery food, while a simple apple sounds boring",
+      "ko": "특정 자극 음식 갈망 — 과일·계란은 안 당기고 오직 맵고 짠 치킨·야식만 떠오름",
+      "zh": "特定重口渴望 — 对清淡食物毫无兴趣，脑子里只有炸鸡、烧烤或甜品",
+      "ja": "ピンポイント刺激欲求 — フルーツは欲しくなく揚げ物や濃い味だけが頭を占める",
+      "es": "Antojo hiperespecífico — Solo querer fritos/salado/dulce a domicilio mientras una fruta aburre",
+      "pt": "Desejo hiperespecífico — Só querer fritura/salgado/doce por delivery enquanto maçã parece sem graça",
+      "de": "Spezifischer Kick-Hunger — Nur Frittiertes/Süßes lockt, ein einfacher Apfel wirkt langweilig",
+      "fr": "Envie ultra-ciblée — Uniquement gras/sucré/salé alors qu’un fruit ne tente pas"
+    },
+    {
+      "id": "hard_day_reward",
+      "en": "\"I Earned This\" Decompression — Using midnight food as the only reward after a stressful day",
+      "ko": "보상 심리 — 고단한 하루를 버틴 보상으로 야식 배달만 한 게 없다고 느낌",
+      "zh": "辛苦补偿心理 — 觉得劳累一天必须靠顿丰盛夜宵才算犒劳自己",
+      "ja": "ご褒美マインド — 疲れた1日の締めくくりに夜食しか楽しみがない気がする",
+      "es": "Descompresión \"me lo gané\" — Usar comida de medianoche como único premio tras un día duro",
+      "pt": "Recompensa \"eu mereci\" — Usar lanche da madrugada como único prêmio após um dia estressante",
+      "de": "„Das hab ich mir verdient“ — Spätes Essen als einzige Belohnung nach einem harten Tag",
+      "fr": "Récompense de fin de journée — Utiliser la commande tardive comme seul réconfort"
+    },
+    {
+      "id": "scrolling_menu_trance",
+      "en": "Menu-Browsing Trance — Scrolling delivery menus for 25 minutes even though you ate dinner",
+      "ko": "메뉴판 스크롤 트랜스 — 저녁을 먹었는데도 25분째 배달앱 메뉴를 훑고 있음",
+      "zh": "刷菜单上瘾 — 明明吃过晚饭，却已连续刷外卖界面 25 分钟",
+      "ja": "メニュー徘徊トランス — 夕食を食べたのに25分も配達アプリを眺めている",
+      "es": "Trance mirando menús — Deslizar cartas de delivery 25 minutos aunque ya cenaste",
+      "pt": "Transe de cardápios — Rolar menus de delivery por 25 minutos mesmo já tendo jantado",
+      "de": "Menü-Scroll-Trance — 25 Minuten Liefer-Apps durchstöbern trotz Abendessen",
+      "fr": "Transe des menus — Parcourir les applis 25 minutes alors que vous avez déjà dîné"
+    },
+    {
+      "id": "tired_willpower_drop",
+      "en": "Late-Hour Fatigue — It is past 11 PM and sleep deprivation is amplifying ghrelin & cravings",
+      "ko": "심야 피로 증폭 — 밤 11시가 넘어 수면 부족이 식욕 호르몬과 충동을 키우고 있음",
+      "zh": "熬夜激素放大 — 已过晚 11 点，疲惫缺觉正把食欲激素拉满",
+      "ja": "深夜の疲労増幅 — 23時を過ぎ、眠気が食欲ホルモンと衝動を強めている",
+      "es": "Fatiga tardía — Pasan las 23:00 y la falta de sueño dispara grelina y antojos",
+      "pt": "Fadiga da madrugada — Passou das 23h e a falta de sono amplia grelina e impulsos",
+      "de": "Spätstunden-Müdigkeit — Nach 23 Uhr verstärkt Schlafmangel Heißhunger stark",
+      "fr": "Fatigue tardive — Passé 23h, le manque de sommeil amplifie fortement les fringales"
+    },
+    {
+      "id": "morning_regret_pattern",
+      "en": "Morning-After Sluggishness — Knowing heavy midnight meals wreck your sleep quality and 7 AM energy",
+      "ko": "아침 숙면 훼손 예고 — 야식을 먹으면 새벽 속쓰림과 다음 날 아침 부종·피로가 반복됨",
+      "zh": "次日疲惫规律 — 清楚深夜重餐会打碎深睡并让明早浮肿乏力",
+      "ja": "翌朝の重だるさ — 深夜の重い食事が翌朝の睡眠の質と体調を落とすと分かっている",
+      "es": "Pesadez matutina — Saber que cenas pesadas arruinan tu descanso y tu energía de las 7 AM",
+      "pt": "Ressaca pela manhã — Saber que refeições pesadas à meia-noite estragam o sono e a energia das 7h",
+      "de": "Morgen-Kater-Muster — Wissen, dass spätes schweres Essen Schlaf und Morgenenergie raubt",
+      "fr": "Lourdeur du lendemain — Savoir qu’un repas lourd tardif gâche sommeil et réveil"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Stress-Dopamine Craving (Not Real Hunger) — Drink Water, Close the App & Sleep First",
-    "koT": "스트레스성 가짜 배고픔 — 물 한 잔 마시고 배달앱을 닫은 뒤 잠부터 챙기세요",
-    "zhT": "压力型多巴胺渴望 — 先喝杯温水关掉外卖，把好觉还给明早",
-    "jaT": "ストレス由来の偽の空腹 — 水を飲んでアプリを閉じ、今夜は睡眠を優先",
-    "deT": "Stress-Dopamin-Appetit — Wasser trinken, App schließen & zuerst schlafen",
-    "frT": "Fringale dopaminergique — Buvez de l’eau, fermez l’appli et privilégiez le sommeil",
-    "enD": "Late-night fatigue lowers prefrontal inhibition while raising hunger-cue noise. If a light snack (water, herbal tea, banana) sounds unappealing, your brain is asking for rest—not a 1,200-kcal delivery.",
-    "koD": "밤늦은 피로는 전전두엽 억제를 낮추고 자극적 보상 신호를 키웁니다. 물·허브티·가벼운 과일이 당기지 않는다면 몸이 원하는 건 1,200kcal 야식이 아니라 진짜 수면입니다.",
-    "zhD": "深夜疲惫会削弱自控并放大高热量渴望。如果清淡温水或水果毫无吸引力，说明大脑真正需要的是休息而不是千卡外卖。",
-    "jaD": "深夜の疲労は自制心を下げ高刺激な報酬を求めさせます。水や軽い果物に魅力を感じないなら、脳が欲しているのは1200kcalではなく睡眠です。",
-    "deD": "Späte Müdigkeit senkt die Impulskontrolle. Wenn Wasser oder Obst unattraktiv wirken, sucht dein Gehirn Ruhe – keine 1.200-kcal-Lieferung.",
-    "frD": "La fatigue tardive abaisse le frein rationnel. Si un verre d’eau ou un fruit ne vous tente pas, votre cerveau réclame du repos, pas une commande lourde.",
-    "enS": "\"I am tired, not starving. If I still want this meal tomorrow at noon, I can enjoy it guilt-free in daylight.\"",
-    "koS": "\"나는 굶주린 게 아니라 지친 것이다. 내일 낮 12시에도 먹고 싶다면 그때 햇빛 아래서 맛있게 먹겠다.\"",
-    "zhS": "“我只是累了，不是饿了。如果明天中午还想吃，我就在阳光下痛快享用。”",
-    "jaS": "「お腹が空いているのではなく疲れているだけ。明日のお昼にも食べたければ、その時おいしく食べよう。」",
-    "deS": "„Ich bin müde, nicht hungrig. Wenn ich es morgen Mittag noch möchte, genieße ich es bei Tageslicht.“",
-    "frS": "« Je suis fatigué, pas affamé. Si j’en ai encore envie demain midi, j’en profiterai au grand jour. »",
-    "enL": [
-      "Drink one full glass of warm water or herbal tea and start the 5-minute cooldown.",
-      "Close the delivery app and brush your teeth right now (strong sensory \"kitchen closed\" cue).",
-      "Promise yourself you can order your favorite lunch tomorrow if you still want it."
-    ],
-    "koL": [
-      "따뜻한 물이나 허브티 한 잔을 마시고 위 5분 쿨다운을 켜세요.",
-      "배달앱을 닫고 지금 바로 양치를 하세요(뇌에 \"오늘 식사 끝\"을 알리는 최강 신호입니다).",
-      "내일 점심에도 생각나면 죄책감 없이 먹기로 나 자신과 약속하세요."
-    ],
-    "zhL": [
-      "先喝一大杯温水或花茶，开启上方 5 分钟冷静锁。",
-      "关掉外卖软件立刻刷牙（向大脑发出强有力的“打烊”感官信号）。",
-      "答应自己明天中午如果还想吃就大大方方点。"
-    ],
-    "jaL": [
-      "温かい水かハーブティーを1杯飲み、上の5分ロックを開始する。",
-      "配達アプリを閉じ今すぐ歯を磨く（脳への強力な終了合図）。",
-      "明日のお昼にも食べたければ遠慮なく頼むと約束する。"
-    ],
-    "deL": [
-      "Ein großes Glas warmes Wasser oder Tee trinken und den 5-Minuten-Timer starten.",
-      "Liefer-App schließen und sofort Zähne putzen (starkes „Küche zu“-Signal).",
-      "Dir erlauben, es morgen Mittag zu essen, falls die Lust bleibt."
-    ],
-    "frL": [
-      "Buvez un grand verre d’eau tiède ou une tisane et lancez les 5 minutes.",
-      "Fermez l’appli et brossez-vous les dents (signal sensoriel fort de fin de journée).",
-      "Autorisez-vous ce plat demain midi si l’envie persiste."
-    ]
-  },
-  "mid": {
-    "enT": "Borderline Hunger — Choose a Light 150-kcal Bridge Instead of a Heavy Feast",
-    "koT": "가벼운 실제 허기 — 무거운 배달 대신 가벼운 150kcal 간식으로 달래세요",
-    "zhT": "轻微真实饥饿 — 用清淡 150 千卡小食替代重油夜宵",
-    "jaT": "軽い空腹ゾーン — 重い出前ではなく軽い150kcalスナックで満たす",
-    "deT": "Grenzwertiger Hunger — Lieber ein leichter 150-kcal-Snack statt Festmahl",
-    "frT": "Faim légère — Préférez une collation douce de 150 kcal à une grosse commande",
-    "enD": "If you truly ate an early or tiny dinner, a light sleep-friendly bite beats starving OR ordering a heavy feast.",
-    "koD": "저녁을 너무 일찍·적게 먹었다면 억지로 참거나 폭식 배달을 시키기보다 수면을 방해하지 않는 가벼운 간식이 최선입니다.",
-    "zhD": "如果晚饭吃得太早太少，一份清淡助眠小食远胜过硬扛或暴食外卖。",
-    "jaD": "夕食が早すぎたなら、我慢や重い出前より睡眠に優しい軽い一品がベストです。",
-    "deD": "Wenn das Abendessen klein war, schlägt ein leichter Snack sowohl Hungern als auch ein schweres Mahl.",
-    "frD": "Si votre dîner était léger, une petite collation digeste vaut bien mieux qu’une grosse commande.",
-    "enS": "\"A light, calm snack respects both my body and tonight’s sleep.\"",
-    "koS": "\"가볍고 편안한 간식이 내 몸과 오늘 밤 숙면을 모두 지켜 준다.\"",
-    "zhS": "“清淡温和的一小口，既照顾了身体也守住了好睡眠。”",
-    "jaS": "「軽くて優しいひと口が、体と今夜の眠りの両方を守ってくれる。」",
-    "deS": "„Ein leichter Snack respektiert meinen Körper und meinen Schlaf.“",
-    "frS": "« Une collation légère respecte mon corps et mon sommeil. »",
-    "enL": [
-      "Have yogurt, a banana, or warm tea instead of opening the delivery app.",
-      "Eat away from bright screens for 5 calm minutes.",
-      "Head to bed within 30 minutes before the second wind hits."
-    ],
-    "koL": [
-      "배달앱 대신 요거트·바나나·따뜻한 차로 가볍게 달래세요.",
-      "스마트폰 화면을 끄고 5분간 편안히 드세요.",
-      "새벽 각성이 다시 오기 전 30분 안에 침대로 향하세요."
-    ],
-    "zhL": [
-      "用酸奶、香蕉或热茶替代打开外卖软件。",
-      "远离亮屏安静吃 5 分钟。",
-      "在第二波熬夜精神来袭前 30 分钟内上床。"
-    ],
-    "jaL": [
-      "配達アプリの代わりにヨーグルトやバナナ、温かいお茶を選ぶ。",
-      "画面を見ずに5分間ゆっくり味わう。",
-      "目が冴え直す前に30分以内に就寝する。"
-    ],
-    "deL": [
-      "Joghurt, Banane oder warmen Tee statt Liefer-App wählen.",
-      "5 Minuten ruhig ohne Bildschirm essen.",
-      "Binnen 30 Minuten schlafen gehen."
-    ],
-    "frL": [
-      "Prenez un yaourt, une banane ou une tisane plutôt que l’appli.",
-      "Mangez 5 minutes au calme loin des écrans.",
-      "Couchez-vous dans les 30 minutes."
-    ]
-  },
-  "high": {
-    "enT": "Calm Evening Rhythm — Kitchen Closed & Sleep Protected",
-    "koT": "안정적인 저녁 리듬 — 주방 마감과 숙면이 잘 지켜지고 있습니다",
-    "zhT": "安稳晚间节律 — 厨房按时打烊，好睡眠受保护",
-    "jaT": "安定した夜のリズム — キッチン終了と快眠が守られています",
-    "deT": "Ruhiger Abendrhythmus — Küche zu & Schlaf geschützt",
-    "frT": "Rythme du soir serein — Cuisine fermée et sommeil protégé",
-    "enD": "Your evening wind-down is protecting deep restorative sleep and morning clarity.",
-    "koD": "저녁 이완 루틴이 깊은 수면과 상쾌한 아침 컨디션을 잘 지켜 내고 있습니다.",
-    "zhD": "你的晚间收尾节律正在稳稳守护深度睡眠和清晨状态。",
-    "jaD": "夜のクールダウン習慣が深い睡眠と爽やかな朝を支えています。",
-    "deD": "Deine Abendroutine schützt tiefen Schlaf und Morgenfrische.",
-    "frD": "Votre routine du soir protège votre sommeil profond et votre réveil.",
-    "enS": "\"Tomorrow morning’s energy starts with tonight’s gentle boundary.\"",
-    "koS": "\"내일 아침의 가벼운 컨디션은 오늘 밤의 부드러운 경계에서 시작된다.\"",
-    "zhS": "“明早的轻盈精力，从今晚温柔按时收尾开始。”",
-    "jaS": "「明朝の軽やかな元気は、今夜の優しい区切りから始まる。」",
-    "deS": "„Die Energie von morgen früh beginnt mit meiner ruhigen Grenze heute Abend.“",
-    "frS": "« L’énergie de demain matin commence par ma limite douce de ce soir. »",
-    "enL": [
-      "Turn off delivery app push promos.",
-      "Enjoy a warm non-caffeinated drink.",
-      "Protect your target bedtime tonight."
-    ],
-    "koL": [
-      "배달앱 심야 쿠폰 푸시 알림을 꺼 두세요.",
-      "카페인 없는 따뜻한 차로 하루를 마무리하세요.",
-      "오늘 밤 목표 취침 시간을 가볍게 지켜 보세요."
-    ],
-    "zhL": [
-      "关闭外卖软件的深夜满减推送。",
-      "喝一杯无咖啡因热饮放松。",
-      "今晚按时享受好觉。"
-    ],
-    "jaL": [
-      "配達アプリの深夜クーポン通知をオフにしておく。",
-      "ノンカフェインの温かい飲み物で締めくくる。",
-      "今夜の目標就寝時刻を守る。"
-    ],
-    "deL": [
-      "Spät-Gutschein-Pushes von Liefer-Apps deaktivieren.",
-      "Ein warmes koffeinfreies Getränk genießen.",
-      "Die Ziel-Schlafenszeit heute schützen."
-    ],
-    "frL": [
-      "Coupez les notifications promo nocturnes des applis de livraison.",
-      "Savourez une infusion chaude sans caféine.",
-      "Protégez votre heure de coucher ce soir."
-    ]
-  }
-};
+    "low": {
+      "enT": "Stress-Dopamine Craving (Not Real Hunger) — Drink Water, Close the App & Sleep First",
+      "enD": "Late-night fatigue lowers prefrontal inhibition while raising hunger-cue noise. If a light snack (water, herbal tea, banana) sounds unappealing, your brain is asking for rest—not a 1,200-kcal delivery.",
+      "enS": "\"I am tired, not starving. If I still want this meal tomorrow at noon, I can enjoy it guilt-free in daylight.\"",
+      "enL": [
+        "Drink one full glass of warm water or herbal tea and start the 5-minute cooldown.",
+        "Close the delivery app and brush your teeth right now (strong sensory \"kitchen closed\" cue).",
+        "Promise yourself you can order your favorite lunch tomorrow if you still want it."
+      ],
+      "koT": "스트레스성 가짜 배고픔 — 물 한 잔 마시고 배달앱을 닫은 뒤 잠부터 챙기세요",
+      "koD": "밤늦은 피로는 전전두엽 억제를 낮추고 자극적 보상 신호를 키웁니다. 물·허브티·가벼운 과일이 당기지 않는다면 몸이 원하는 건 1,200kcal 야식이 아니라 진짜 수면입니다.",
+      "koS": "\"나는 굶주린 게 아니라 지친 것이다. 내일 낮 12시에도 먹고 싶다면 그때 햇빛 아래서 맛있게 먹겠다.\"",
+      "koL": [
+        "따뜻한 물이나 허브티 한 잔을 마시고 위 5분 쿨다운을 켜세요.",
+        "배달앱을 닫고 지금 바로 양치를 하세요(뇌에 \"오늘 식사 끝\"을 알리는 최강 신호입니다).",
+        "내일 점심에도 생각나면 죄책감 없이 먹기로 나 자신과 약속하세요."
+      ],
+      "zhT": "压力型多巴胺渴望 — 先喝杯温水关掉外卖，把好觉还给明早",
+      "zhD": "深夜疲惫会削弱自控并放大高热量渴望。如果清淡温水或水果毫无吸引力，说明大脑真正需要的是休息而不是千卡外卖。",
+      "zhS": "“我只是累了，不是饿了。如果明天中午还想吃，我就在阳光下痛快享用。”",
+      "zhL": [
+        "先喝一大杯温水或花茶，开启上方 5 分钟冷静锁。",
+        "关掉外卖软件立刻刷牙（向大脑发出强有力的“打烊”感官信号）。",
+        "答应自己明天中午如果还想吃就大大方方点。"
+      ],
+      "jaT": "ストレス由来の偽の空腹 — 水を飲んでアプリを閉じ、今夜は睡眠を優先",
+      "jaD": "深夜の疲労は自制心を下げ高刺激な報酬を求めさせます。水や軽い果物に魅力を感じないなら、脳が欲しているのは1200kcalではなく睡眠です。",
+      "jaS": "「お腹が空いているのではなく疲れているだけ。明日のお昼にも食べたければ、その時おいしく食べよう。」",
+      "jaL": [
+        "温かい水かハーブティーを1杯飲み、上の5分ロックを開始する。",
+        "配達アプリを閉じ今すぐ歯を磨く（脳への強力な終了合図）。",
+        "明日のお昼にも食べたければ遠慮なく頼むと約束する。"
+      ],
+      "esT": "Antojo dopaminérgico por estrés (no hambre real) — Agua, cierra app y duerme primero",
+      "esD": "El cansancio nocturno baja el freno prefrontal y sube ruido de hambre. Si algo ligero (agua, infusión, plátano) no apetece, tu cerebro pide descanso, no 1,200 kcal a domicilio.",
+      "esS": "\"Estoy cansado, no muerto de hambre. Si mañana al mediodía aún quiero esta comida, la disfrutaré sin culpa con luz del día.\"",
+      "esL": [
+        "Bebe un vaso lleno de agua tibia o té herbal y arranca el enfriamiento de 5 minutos.",
+        "Cierra la app de entregas y lávate los dientes ya (señal sensorial clara de \"cocina cerrada\").",
+        "Prométete pedirlo feliz mañana al almuerzo si aún lo deseas."
+      ],
+      "ptT": "Desejo dopaminérgico de estresse (não fome real) — Beba água, feche o app e durma",
+      "ptD": "O cansaço da noite reduz o freio pré-frontal e amplia ruído de fome. Se um lanche leve (água, chá, banana) não atrai, seu cérebro pede descanso — não 1.200 kcal por delivery.",
+      "ptS": "\"Estou cansado, não faminto. Se amanhã ao meio-dia eu ainda quiser essa refeição, aproveito sem culpa à luz do dia.\"",
+      "ptL": [
+        "Beba um copo cheio de água morna ou chá sem cafeína e inicie os 5 minutos de pausa.",
+        "Feche o app de entrega e escove os dentes agora (sinal físico de \"cozinha fechada\").",
+        "Combine consigo que pode pedir no almoço de amanhã se ainda tiver vontade."
+      ],
+      "deT": "Stress-Dopamin-Appetit — Wasser trinken, App schließen & zuerst schlafen",
+      "deD": "Späte Müdigkeit senkt die Impulskontrolle. Wenn Wasser oder Obst unattraktiv wirken, sucht dein Gehirn Ruhe – keine 1.200-kcal-Lieferung.",
+      "deS": "„Ich bin müde, nicht hungrig. Wenn ich es morgen Mittag noch möchte, genieße ich es bei Tageslicht.“",
+      "deL": [
+        "Ein großes Glas warmes Wasser oder Tee trinken und den 5-Minuten-Timer starten.",
+        "Liefer-App schließen und sofort Zähne putzen (starkes „Küche zu“-Signal).",
+        "Dir erlauben, es morgen Mittag zu essen, falls die Lust bleibt."
+      ],
+      "frT": "Fringale dopaminergique — Buvez de l’eau, fermez l’appli et privilégiez le sommeil",
+      "frD": "La fatigue tardive abaisse le frein rationnel. Si un verre d’eau ou un fruit ne vous tente pas, votre cerveau réclame du repos, pas une commande lourde.",
+      "frS": "« Je suis fatigué, pas affamé. Si j’en ai encore envie demain midi, j’en profiterai au grand jour. »",
+      "frL": [
+        "Buvez un grand verre d’eau tiède ou une tisane et lancez les 5 minutes.",
+        "Fermez l’appli et brossez-vous les dents (signal sensoriel fort de fin de journée).",
+        "Autorisez-vous ce plat demain midi si l’envie persiste."
+      ]
+    },
+    "mid": {
+      "enT": "Borderline Hunger — Choose a Light 150-kcal Bridge Instead of a Heavy Feast",
+      "enD": "If you truly ate an early or tiny dinner, a light sleep-friendly bite beats starving OR ordering a heavy feast.",
+      "enS": "\"A light, calm snack respects both my body and tonight’s sleep.\"",
+      "enL": [
+        "Have yogurt, a banana, or warm tea instead of opening the delivery app.",
+        "Eat away from bright screens for 5 calm minutes.",
+        "Head to bed within 30 minutes before the second wind hits."
+      ],
+      "koT": "가벼운 실제 허기 — 무거운 배달 대신 가벼운 150kcal 간식으로 달래세요",
+      "koD": "저녁을 너무 일찍·적게 먹었다면 억지로 참거나 폭식 배달을 시키기보다 수면을 방해하지 않는 가벼운 간식이 최선입니다.",
+      "koS": "\"가볍고 편안한 간식이 내 몸과 오늘 밤 숙면을 모두 지켜 준다.\"",
+      "koL": [
+        "배달앱 대신 요거트·바나나·따뜻한 차로 가볍게 달래세요.",
+        "스마트폰 화면을 끄고 5분간 편안히 드세요.",
+        "새벽 각성이 다시 오기 전 30분 안에 침대로 향하세요."
+      ],
+      "zhT": "轻微真实饥饿 — 用清淡 150 千卡小食替代重油夜宵",
+      "zhD": "如果晚饭吃得太早太少，一份清淡助眠小食远胜过硬扛或暴食外卖。",
+      "zhS": "“清淡温和的一小口，既照顾了身体也守住了好睡眠。”",
+      "zhL": [
+        "用酸奶、香蕉或热茶替代打开外卖软件。",
+        "远离亮屏安静吃 5 分钟。",
+        "在第二波熬夜精神来袭前 30 分钟内上床。"
+      ],
+      "jaT": "軽い空腹ゾーン — 重い出前ではなく軽い150kcalスナックで満たす",
+      "jaD": "夕食が早すぎたなら、我慢や重い出前より睡眠に優しい軽い一品がベストです。",
+      "jaS": "「軽くて優しいひと口が、体と今夜の眠りの両方を守ってくれる。」",
+      "jaL": [
+        "配達アプリの代わりにヨーグルトやバナナ、温かいお茶を選ぶ。",
+        "画面を見ずに5分間ゆっくり味わう。",
+        "目が冴え直す前に30分以内に就寝する。"
+      ],
+      "esT": "Hambre en el límite — Elige un puente ligero de 150 kcal en vez de un festín pesado",
+      "esD": "Si de verdad cenaste muy temprano o poco, un bocado ligero amigo del sueño supera pasar hambre o pedir de más.",
+      "esS": "\"Un bocado suave y tranquilo respeta tanto mi cuerpo como mi sueño de hoy.\"",
+      "esL": [
+        "Toma yogur, un plátano o té tibio en lugar de abrir la app de reparto.",
+        "Come lejos de pantallas brillantes 5 minutos en calma.",
+        "Ve a la cama en 30 minutos antes del segundo aire."
+      ],
+      "ptT": "Fome no limite — Escolha ponte leve de 150 kcal em vez de banquete pesado",
+      "ptD": "Se você jantou cedo ou pouco, um lanche leve amigo do sono vence passar fome ou exagerar.",
+      "ptS": "\"Um lanche leve e calmo respeita tanto meu corpo quanto o sono desta noite.\"",
+      "ptL": [
+        "Prefira iogurte, banana ou chá morno em vez de abrir o delivery.",
+        "Coma longe de telas brilhantes por 5 minutos tranquilos.",
+        "Vá se deitar em até 30 minutos."
+      ],
+      "deT": "Grenzwertiger Hunger — Lieber ein leichter 150-kcal-Snack statt Festmahl",
+      "deD": "Wenn das Abendessen klein war, schlägt ein leichter Snack sowohl Hungern als auch ein schweres Mahl.",
+      "deS": "„Ein leichter Snack respektiert meinen Körper und meinen Schlaf.“",
+      "deL": [
+        "Joghurt, Banane oder warmen Tee statt Liefer-App wählen.",
+        "5 Minuten ruhig ohne Bildschirm essen.",
+        "Binnen 30 Minuten schlafen gehen."
+      ],
+      "frT": "Faim légère — Préférez une collation douce de 150 kcal à une grosse commande",
+      "frD": "Si votre dîner était léger, une petite collation digeste vaut bien mieux qu’une grosse commande.",
+      "frS": "« Une collation légère respecte mon corps et mon sommeil. »",
+      "frL": [
+        "Prenez un yaourt, une banane ou une tisane plutôt que l’appli.",
+        "Mangez 5 minutes au calme loin des écrans.",
+        "Couchez-vous dans les 30 minutes."
+      ]
+    },
+    "high": {
+      "enT": "Calm Evening Rhythm — Kitchen Closed & Sleep Protected",
+      "enD": "Your evening wind-down is protecting deep restorative sleep and morning clarity.",
+      "enS": "\"Tomorrow morning’s energy starts with tonight’s gentle boundary.\"",
+      "enL": [
+        "Turn off delivery app push promos.",
+        "Enjoy a warm non-caffeinated drink.",
+        "Protect your target bedtime tonight."
+      ],
+      "koT": "안정적인 저녁 리듬 — 주방 마감과 숙면이 잘 지켜지고 있습니다",
+      "koD": "저녁 이완 루틴이 깊은 수면과 상쾌한 아침 컨디션을 잘 지켜 내고 있습니다.",
+      "koS": "\"내일 아침의 가벼운 컨디션은 오늘 밤의 부드러운 경계에서 시작된다.\"",
+      "koL": [
+        "배달앱 심야 쿠폰 푸시 알림을 꺼 두세요.",
+        "카페인 없는 따뜻한 차로 하루를 마무리하세요.",
+        "오늘 밤 목표 취침 시간을 가볍게 지켜 보세요."
+      ],
+      "zhT": "安稳晚间节律 — 厨房按时打烊，好睡眠受保护",
+      "zhD": "你的晚间收尾节律正在稳稳守护深度睡眠和清晨状态。",
+      "zhS": "“明早的轻盈精力，从今晚温柔按时收尾开始。”",
+      "zhL": [
+        "关闭外卖软件的深夜满减推送。",
+        "喝一杯无咖啡因热饮放松。",
+        "今晚按时享受好觉。"
+      ],
+      "jaT": "安定した夜のリズム — キッチン終了と快眠が守られています",
+      "jaD": "夜のクールダウン習慣が深い睡眠と爽やかな朝を支えています。",
+      "jaS": "「明朝の軽やかな元気は、今夜の優しい区切りから始まる。」",
+      "jaL": [
+        "配達アプリの深夜クーポン通知をオフにしておく。",
+        "ノンカフェインの温かい飲み物で締めくくる。",
+        "今夜の目標就寝時刻を守る。"
+      ],
+      "esT": "Ritmo nocturno sereno — Cocina cerrada y sueño protegido",
+      "esD": "Tu cierre nocturno protege el sueño profundo reparador y la lucidez de la mañana.",
+      "esS": "\"La energía de mañana empieza con este límite suave de hoy.\"",
+      "esL": [
+        "Desactiva alertas promocionales de apps de comida.",
+        "Disfruta una bebida tibia sin cafeína.",
+        "Cuida tu hora objetivo de dormir esta noche."
+      ],
+      "ptT": "Ritmo noturno tranquilo — Cozinha fechada e sono protegido",
+      "ptD": "Seu ritual noturno preserva o sono profundo reparador e a clareza matinal.",
+      "ptS": "\"A energia de amanhã começa com o limite gentil de hoje.\"",
+      "ptL": [
+        "Desative notificações promocionais de apps de comida.",
+        "Curta uma bebida morna sem cafeína.",
+        "Proteja seu horário de dormir hoje."
+      ],
+      "deT": "Ruhiger Abendrhythmus — Küche zu & Schlaf geschützt",
+      "deD": "Deine Abendroutine schützt tiefen Schlaf und Morgenfrische.",
+      "deS": "„Die Energie von morgen früh beginnt mit meiner ruhigen Grenze heute Abend.“",
+      "deL": [
+        "Spät-Gutschein-Pushes von Liefer-Apps deaktivieren.",
+        "Ein warmes koffeinfreies Getränk genießen.",
+        "Die Ziel-Schlafenszeit heute schützen."
+      ],
+      "frT": "Rythme du soir serein — Cuisine fermée et sommeil protégé",
+      "frD": "Votre routine du soir protège votre sommeil profond et votre réveil.",
+      "frS": "« L’énergie de demain matin commence par ma limite douce de ce soir. »",
+      "frL": [
+        "Coupez les notifications promo nocturnes des applis de livraison.",
+        "Savourez une infusion chaude sans caféine.",
+        "Protégez votre heure de coucher ce soir."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Midnight Food Delivery & Late-Night Craving Pause | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

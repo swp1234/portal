@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_ex_hoovering_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "zero_accountability",
-    "en": "Zero Accountability — Texting \"miss you\" while skipping any real apology for why it ended",
-    "ko": "책임 언급 전무 — 이별의 핵심 원인에 대한 진정한 사과 없이 \"보고 싶어\"만 보냄",
-    "zh": "零担责避重就轻 — 只说“想你了”，对当初为何分开绝口不提也不道歉",
-    "ja": "責任言及ゼロ — 別れた核心原因への誠実な謝罪なしに「会いたい」だけ送る",
-    "de": "Null Verantwortung — „Vermisse dich“ schreiben ohne jedes Wort zum Trennungsgrund",
-    "fr": "Zéro responsabilité — Écrire « tu me manques » sans jamais reconnaître les causes passées"
-  },
-  {
-    "id": "healing_timing",
-    "en": "Uncanny Healing Timing — Showing up right when you posted a happy photo or finally felt calm",
-    "ko": "기막힌 타이밍 — 내가 막 평온해지거나 즐거운 근황을 올린 직후 귀신같이 연락 옴",
-    "zh": "精准卡点复现 — 偏偏在你刚走出阴影或发了开心动态后突然出现",
-    "ja": "絶妙な回復タイミング — 自分がようやく前を向いた瞬間に限って連絡が来る",
-    "de": "Verdächtiges Timing — Genau dann melden, wenn es dir endlich wieder gut geht",
-    "fr": "Timing troublant — Réapparaître pile au moment où vous allez enfin mieux"
-  },
-  {
-    "id": "euphoric_recall",
-    "en": "Euphoric Recall Bias — Your brain instantly remembering the 10% highs and forgetting the 90% stress",
-    "ko": "추억 미화 착시 — 90%의 눈물·불안은 까맣게 잊고 좋았던 10% 기억만 자동 재생됨",
-    "zh": "玫瑰滤镜美化 — 大脑瞬间只回放 10% 的甜蜜，自动屏蔽 90% 的委屈消耗",
-    "ja": "美化バイアス — 9割の苦しみを忘れ、良かった1割の思い出だけがフラッシュバックする",
-    "de": "Rosarote Erinnerung — Sofort die 10 % Hochs erinnern und die 90 % Stress vergessen",
-    "fr": "Mémoire idéalisée — Ne revoir que les 10 % lumineux en oubliant les 90 % de tension"
-  },
-  {
-    "id": "ego_validation_check",
-    "en": "Access / Ego Check — Feeling like they are mainly testing whether they still have emotional access to you",
-    "ko": "반응 떠보기 의심 — 진심 재회보다 아직 내가 반응하는지 확인하는 느낌",
-    "zh": "试探掌控感 — 隐约觉得对方只是无聊时确认“你是不是还在原地等我”",
-    "ja": "アクセス確認の気配 — 本気のやり直しより「まだ自分に反応するか」試している感じ",
-    "de": "Zugangs-Test — Gefühl, es geht primär darum zu testen, ob die Tür noch offen steht",
-    "fr": "Test d’accès — Sensation qu’il/elle vérifie surtout si votre porte reste ouverte"
-  },
-  {
-    "id": "body_tension_alert",
-    "en": "Gut Tightness Alert — Notice that despite the dopamine jolt, your chest or stomach tightened up",
-    "ko": "몸의 긴장 경보 — 반가운 도파민과 동시에 가슴·위가 묵직하게 굳어지는 느낌",
-    "zh": "躯体警报发紧 — 心跳加速的同时，胃部或胸口其实本能地收紧不安",
-    "ja": "身体の緊張アラート — ドキッとする反面、胸や胃が重く引き締まる感覚がある",
-    "de": "Bauch-Alarm — Trotz Dopamin-Kick ziehen sich Brust oder Magen spürbar zusammen",
-    "fr": "Alerte corporelle — Malgré le choc dopaminergique, votre ventre se serre"
-  }
-];
+    {
+      "id": "zero_accountability",
+      "en": "Zero Accountability — Texting \"miss you\" while skipping any real apology for why it ended",
+      "ko": "책임 언급 전무 — 이별의 핵심 원인에 대한 진정한 사과 없이 \"보고 싶어\"만 보냄",
+      "zh": "零担责避重就轻 — 只说“想你了”，对当初为何分开绝口不提也不道歉",
+      "ja": "責任言及ゼロ — 別れた核心原因への誠実な謝罪なしに「会いたい」だけ送る",
+      "es": "Cero responsabilidad — Escribir \"te extraño\" saltándose cualquier disculpa real por cómo terminó",
+      "pt": "Zero responsabilização — Mandar \"saudades\" pulando qualquer desculpa real pelo motivo do fim",
+      "de": "Null Verantwortung — „Vermisse dich“ schreiben ohne jedes Wort zum Trennungsgrund",
+      "fr": "Zéro responsabilité — Écrire « tu me manques » sans jamais reconnaître les causes passées"
+    },
+    {
+      "id": "healing_timing",
+      "en": "Uncanny Healing Timing — Showing up right when you posted a happy photo or finally felt calm",
+      "ko": "기막힌 타이밍 — 내가 막 평온해지거나 즐거운 근황을 올린 직후 귀신같이 연락 옴",
+      "zh": "精准卡点复现 — 偏偏在你刚走出阴影或发了开心动态后突然出现",
+      "ja": "絶妙な回復タイミング — 自分がようやく前を向いた瞬間に限って連絡が来る",
+      "es": "Momento sospechoso al sanar — Reaparecer justo cuando subiste una foto feliz o por fin sentías paz",
+      "pt": "Timing curioso da cura — Aparecer justo quando você postou foto feliz ou enfim estava em paz",
+      "de": "Verdächtiges Timing — Genau dann melden, wenn es dir endlich wieder gut geht",
+      "fr": "Timing troublant — Réapparaître pile au moment où vous allez enfin mieux"
+    },
+    {
+      "id": "euphoric_recall",
+      "en": "Euphoric Recall Bias — Your brain instantly remembering the 10% highs and forgetting the 90% stress",
+      "ko": "추억 미화 착시 — 90%의 눈물·불안은 까맣게 잊고 좋았던 10% 기억만 자동 재생됨",
+      "zh": "玫瑰滤镜美化 — 大脑瞬间只回放 10% 的甜蜜，自动屏蔽 90% 的委屈消耗",
+      "ja": "美化バイアス — 9割の苦しみを忘れ、良かった1割の思い出だけがフラッシュバックする",
+      "es": "Sesgo de recuerdo eufórico — Tu cerebro recuerda al instante el 10% bueno olvidando el 90% de estrés",
+      "pt": "Viés da lembrança eufórica — Seu cérebro lembra na hora os 10% bons e esquece os 90% de desgaste",
+      "de": "Rosarote Erinnerung — Sofort die 10 % Hochs erinnern und die 90 % Stress vergessen",
+      "fr": "Mémoire idéalisée — Ne revoir que les 10 % lumineux en oubliant les 90 % de tension"
+    },
+    {
+      "id": "ego_validation_check",
+      "en": "Access / Ego Check — Feeling like they are mainly testing whether they still have emotional access to you",
+      "ko": "반응 떠보기 의심 — 진심 재회보다 아직 내가 반응하는지 확인하는 느낌",
+      "zh": "试探掌控感 — 隐约觉得对方只是无聊时确认“你是不是还在原地等我”",
+      "ja": "アクセス確認の気配 — 本気のやり直しより「まだ自分に反応するか」試している感じ",
+      "es": "Prueba de acceso y ego — Sentir que solo comprueba si aún tiene entrada emocional contigo",
+      "pt": "Teste de acesso / ego — Sentir que está só checando se ainda tem acesso emocional a você",
+      "de": "Zugangs-Test — Gefühl, es geht primär darum zu testen, ob die Tür noch offen steht",
+      "fr": "Test d’accès — Sensation qu’il/elle vérifie surtout si votre porte reste ouverte"
+    },
+    {
+      "id": "body_tension_alert",
+      "en": "Gut Tightness Alert — Notice that despite the dopamine jolt, your chest or stomach tightened up",
+      "ko": "몸의 긴장 경보 — 반가운 도파민과 동시에 가슴·위가 묵직하게 굳어지는 느낌",
+      "zh": "躯体警报发紧 — 心跳加速的同时，胃部或胸口其实本能地收紧不安",
+      "ja": "身体の緊張アラート — ドキッとする反面、胸や胃が重く引き締まる感覚がある",
+      "es": "Alerta física en el pecho — Notar que pese al chispazo de dopamina, se te encogió el estómago o pecho",
+      "pt": "Alerta de aperto no corpo — Perceber que apesar do choque de dopamina, o peito ou estômago travou",
+      "de": "Bauch-Alarm — Trotz Dopamin-Kick ziehen sich Brust oder Magen spürbar zusammen",
+      "fr": "Alerte corporelle — Malgré le choc dopaminergique, votre ventre se serre"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Strong Hoovering Signal — Pause 48 Hours & Re-Read Your Real Breakup List",
-    "koT": "강한 후버링(감정 낚시) 신호 — 48시간 답장을 보류하고 이별의 진짜 이유를 다시 읽으세요",
-    "zhT": "明显回吸试探信号 — 暂停回复 48 小时，重读当初分开的真实原因清单",
-    "jaT": "強いフーバリング兆候 — 48時間返信を保留し別れの現実リストを読み返す",
-    "deT": "Starkes Hoovering-Signal — 48 Stunden nicht antworten & deine echte Trennungsliste lesen",
-    "frT": "Signal fort de hoovering — Attendez 48h et relisez vos vraies raisons de rupture",
-    "enD": "Euphoric recall makes an unhealthy past look golden for 20 minutes. Genuine change never arrives as a vague midnight text—it shows sustained accountability and respect for your boundaries.",
-    "koD": "추억 미화 편향은 힘들었던 과거도 20분 동안 황금빛으로 포장합니다. 진짜 변화는 막연한 심야 \"잘 지내?\"가 아니라 지속적인 책임과 경계 존중으로 증명됩니다.",
-    "zhD": "记忆美化会让曾经痛苦的关系在 20 分钟内闪闪发光。真正的成长从不靠一句模糊问候，而靠长期的责任与行动证明。",
-    "jaD": "美化バイアスはつらかった過去も20分だけ輝かせます。本気の変化は深夜の一言ではなく、継続的な誠実さと境界の尊重で示されます。",
-    "deD": "Rosarote Erinnerung verklärt selbst schmerzhafte Phasen für 20 Minuten. Echte Veränderung zeigt sich durch Verantwortung und Taten – nie durch eine vage Nachricht.",
-    "frD": "La nostalgie embellit le passé pendant 20 minutes. Un vrai changement se prouve par la constance et le respect de vos limites, jamais par un message vague.",
-    "enS": "\"No reply is also a complete, dignified reply. If I choose to respond at all: ‘Hope you are well. I am focused on moving forward and prefer to keep no contact—take care.’\"",
-    "koS": "\"답장하지 않는 것도 완벽하고 품위 있는 답이다. 꼭 한 줄만 보낸다면: ‘잘 지내길 바라. 나는 내 앞날에 집중하고 싶어서 연락은 여기까지 하려고 해. 건강히 잘 지내.’\"",
-    "zhS": "“不回复本身就是完整而体面的答复。若一定要回一句：‘祝你一切都好。我现在专注向前看，希望保持不联系，保重。’”",
-    "jaS": "「返信しないことも立派で誠実な答え。どうしても一言返すなら：『元気でいてね。私は前を向いて進みたいので連絡は控えます。お元気で。』」",
-    "deS": "„Keine Antwort ist ebenfalls eine vollständige, würdevolle Antwort. Falls doch: ‚Ich wünsche dir alles Gute. Ich blicke nach vorn und möchte den Kontakt ruhen lassen.‘“",
-    "frS": "« Ne pas répondre est aussi une réponse complète et digne. Sinon : “J’espère que tu vas bien. Je continue d’avancer et préfère garder le silence, prends soin de toi.” »",
-    "enL": [
-      "Do NOT reply for at least 48 hours while the initial dopamine surge settles.",
-      "Write down 3 real factual reasons the relationship ended so memory stays balanced.",
-      "Call a grounded friend who knew the truth of that chapter before touching the keyboard."
-    ],
-    "koL": [
-      "초기 도파민 파동이 가라앉도록 최소 48시간 동안 답장하지 마세요.",
-      "기억이 미화되지 않도록 관계가 끝났던 실제 객관적 이유 3가지를 적어 보세요.",
-      "키보드에 손대기 전, 당시 상황을 객관적으로 아는 믿을 만한 친구와 통화하세요."
-    ],
-    "zhL": [
-      "在最初的多巴胺冲动平复前，至少 48 小时不要回复。",
-      "写下当初分开的 3 个客观事实原因，防止大脑选择性美颜。",
-      "动手指前先联系一位了解当时实情的清醒挚友聊 5 分钟。"
-    ],
-    "jaL": [
-      "初期の衝動が下がるまで最低48時間は返信しない。",
-      "記憶が美化されないよう別れた客観的理由を3つ紙に書く。",
-      "返信前に当時の現実を知る信頼できる友人と話す。"
-    ],
-    "deL": [
-      "Mindestens 48 Stunden nicht antworten, bis die erste Welle abklingt.",
-      "3 objektive Gründe notieren, warum die Beziehung endete.",
-      "Vor jeder Antwort mit einer geerdeten Vertrauensperson sprechen."
-    ],
-    "frL": [
-      "Ne répondez pas pendant au moins 48 heures le temps que le pic retombe.",
-      "Notez 3 raisons factuelles de la fin de cette relation.",
-      "Appelez un proche lucide qui connaît la réalité de ce chapitre avant d’écrire."
-    ]
-  },
-  "mid": {
-    "enT": "Unclear Intent — Stay Slow, Brief & Judge Strictly by Sustained Actions",
-    "koT": "의도 불명확 — 속도를 늦추고 간결히 대응하며 지속적 행동만 보세요",
-    "zhT": "意图尚不明朗 — 放慢节奏、简短回应，只看长期行动",
-    "jaT": "意図が曖昧 — ゆっくり簡潔に対応し継続的な行動だけで判断",
-    "deT": "Unklare Absicht — Langsam, knapp & rein nach Taten urteilen",
-    "frT": "Intention floue — Restez lent, bref et jugez uniquement aux actes durables",
-    "enD": "Never rush back into old intimacy after one nice message. Calm pacing reveals true intent fast.",
-    "koD": "다정한 메시지 한 통에 예전 친밀감으로 바로 돌아가지 마세요. 천천히 두면 진짜 의도가 금방 드러납니다.",
-    "zhD": "别因一条温和消息立刻回到从前。放慢节奏，对方的真实诚意很快就会水落石出。",
-    "jaD": "優しい一通ですぐ元に戻らないこと。ゆっくり構えれば本気度が自然に見えます。",
-    "deD": "Nach einer netten Nachricht nie sofort alte Nähe öffnen – ruhiges Tempo zeigt wahre Absichten.",
-    "frD": "Ne rouvrez jamais l’intimité sur un seul beau message : la lenteur révèle les vraies intentions.",
-    "enS": "\"Thanks for reaching out—I’m keeping things simple and taking space right now.\"",
-    "koS": "\"연락 고마워—요즘은 내 일상에 집중하면서 차분하게 지내고 있어.\"",
-    "zhS": "“谢谢问候——我最近专注过好自己的生活，暂时保持简单距离。”",
-    "jaS": "「連絡ありがとう。今は自分の日常に集中して穏やかに過ごしているよ。」",
-    "deS": "„Danke für die Nachricht – ich halte es gerade ruhig und fokussiere mich auf meinen Weg.“",
-    "frS": "« Merci pour ton message — je reste centré(e) sur mon quotidien en ce moment. »",
-    "enL": [
-      "Wait at least 12–24 hours before deciding whether to reply.",
-      "Keep any response brief, neutral, and non-flirtatious.",
-      "Protect your peace and weekly routine first."
-    ],
-    "koL": [
-      "답장 여부를 결정하기 전 최소 12~24시간 여유를 두세요.",
-      "답하더라도 간결하고 중립적인 톤을 유지하세요.",
-      "내 평온과 이번 주 루틴을 최우선에 두세요."
-    ],
-    "zhL": [
-      "决定是否回复前先间隔 12–24 小时。",
-      "若回复也保持简短、中性、不暧昧。",
-      "把自己的平静与本周节奏放在首位。"
-    ],
-    "jaL": [
-      "返信するかどうか12〜24時間置いてから決める。",
-      "返す場合も短く中立的なトーンを保つ。",
-      "自分の平穏と今週の生活リズムを最優先にする。"
-    ],
-    "deL": [
-      "12–24 Stunden warten vor der Entscheidung zu antworten.",
-      "Falls Antwort, dann kurz, neutral und ohne Flirt.",
-      "Deinen Frieden und Alltag an erste Stelle setzen."
-    ],
-    "frL": [
-      "Attendez 12 à 24 heures avant de décider de répondre.",
-      "Restez bref, neutre et sans ambiguïté si vous répondez.",
-      "Protégez votre calme et votre semaine avant tout."
-    ]
-  },
-  "high": {
-    "enT": "Clear Self-Protection — Grounded Beyond Old Loops",
-    "koT": "단단한 자기 보호 — 과거 패턴 너머로 성장한 상태",
-    "zhT": "清晰自我保护 — 已稳稳走出旧循环",
-    "jaT": "確かな自己保護 — 過去のループを超えた落ち着いた視点",
-    "deT": "Klare Selbstfürsorge — Über alte Muster hinausgewachsen",
-    "frT": "Protection sereine — Solidement ancré au-delà des vieux schémas",
-    "enD": "You see the full picture calmly without being swept off your feet by sudden nostalgia.",
-    "koD": "갑작스러운 그리움에 휩쓸리지 않고 전체 그림을 차분히 바라보고 있습니다.",
-    "zhD": "你能平静看清全貌，不再轻易被突如其来的怀旧带偏。",
-    "jaD": "急な懐かしさに流されず全体を冷静に見渡せています。",
-    "deD": "Du siehst das Gesamtbild ruhig, ohne von plötzlicher Nostalgie überrollt zu werden.",
-    "frD": "Vous voyez l’ensemble avec lucidité sans céder à la nostalgie soudaine.",
-    "enS": "\"My peace was hard-won, and I protect it with quiet clarity.\"",
-    "koS": "\"어렵게 되찾은 나의 평온을 고요하고 단단한 명료함으로 지킨다.\"",
-    "zhS": "“这份来之不易的平静，我会用清醒温柔地守护好。”",
-    "jaS": "「苦労して取り戻した平穏を、静かな明晰さで守り抜く。」",
-    "deS": "„Mein Frieden war hart erarbeitet – ich schütze ihn mit ruhiger Klarheit.“",
-    "frS": "« Ma paix a été durement gagnée, je la protège avec une lucidité tranquille. »",
-    "enL": [
-      "Honor whichever boundary keeps your nervous system steady.",
-      "Keep investing in healthy, consistent people.",
-      "Celebrate how far your self-respect has grown."
-    ],
-    "koL": [
-      "내 신경계가 가장 편안한 경계선을 그대로 선택하세요.",
-      "일관되고 건강한 사람들에게 계속 에너지를 쓰세요.",
-      "몰라보게 단단해진 내 자존감을 스스로 격려하세요."
-    ],
-    "zhL": [
-      "坚守让神经系统最踏实的边界选择。",
-      "继续把时间留给稳定真诚的新旧挚友。",
-      "为成长后更加稳重自爱的自己鼓掌。"
-    ],
-    "jaL": [
-      "自分の神経が一番落ち着く境界を選び続ける。",
-      "誠実で一貫した人々へ時間を使い続ける。",
-      "大きく育った自分の自己尊重を誇りに思う。"
-    ],
-    "deL": [
-      "Die Grenze wählen, die dein Nervensystem ruhig hält.",
-      "Weiter in verlässliche, gesunde Menschen investieren.",
-      "Dein gewachsenes Selbstvertrauen würdigen."
-    ],
-    "frL": [
-      "Choisissez la limite qui garde votre système nerveux apaisé.",
-      "Continuez à investir dans des relations fiables et saines.",
-      "Célébrez tout le chemin parcouru en respect de vous-même."
-    ]
-  }
-};
+    "low": {
+      "enT": "Strong Hoovering Signal — Pause 48 Hours & Re-Read Your Real Breakup List",
+      "enD": "Euphoric recall makes an unhealthy past look golden for 20 minutes. Genuine change never arrives as a vague midnight text—it shows sustained accountability and respect for your boundaries.",
+      "enS": "\"No reply is also a complete, dignified reply. If I choose to respond at all: ‘Hope you are well. I am focused on moving forward and prefer to keep no contact—take care.’\"",
+      "enL": [
+        "Do NOT reply for at least 48 hours while the initial dopamine surge settles.",
+        "Write down 3 real factual reasons the relationship ended so memory stays balanced.",
+        "Call a grounded friend who knew the truth of that chapter before touching the keyboard."
+      ],
+      "koT": "강한 후버링(감정 낚시) 신호 — 48시간 답장을 보류하고 이별의 진짜 이유를 다시 읽으세요",
+      "koD": "추억 미화 편향은 힘들었던 과거도 20분 동안 황금빛으로 포장합니다. 진짜 변화는 막연한 심야 \"잘 지내?\"가 아니라 지속적인 책임과 경계 존중으로 증명됩니다.",
+      "koS": "\"답장하지 않는 것도 완벽하고 품위 있는 답이다. 꼭 한 줄만 보낸다면: ‘잘 지내길 바라. 나는 내 앞날에 집중하고 싶어서 연락은 여기까지 하려고 해. 건강히 잘 지내.’\"",
+      "koL": [
+        "초기 도파민 파동이 가라앉도록 최소 48시간 동안 답장하지 마세요.",
+        "기억이 미화되지 않도록 관계가 끝났던 실제 객관적 이유 3가지를 적어 보세요.",
+        "키보드에 손대기 전, 당시 상황을 객관적으로 아는 믿을 만한 친구와 통화하세요."
+      ],
+      "zhT": "明显回吸试探信号 — 暂停回复 48 小时，重读当初分开的真实原因清单",
+      "zhD": "记忆美化会让曾经痛苦的关系在 20 分钟内闪闪发光。真正的成长从不靠一句模糊问候，而靠长期的责任与行动证明。",
+      "zhS": "“不回复本身就是完整而体面的答复。若一定要回一句：‘祝你一切都好。我现在专注向前看，希望保持不联系，保重。’”",
+      "zhL": [
+        "在最初的多巴胺冲动平复前，至少 48 小时不要回复。",
+        "写下当初分开的 3 个客观事实原因，防止大脑选择性美颜。",
+        "动手指前先联系一位了解当时实情的清醒挚友聊 5 分钟。"
+      ],
+      "jaT": "強いフーバリング兆候 — 48時間返信を保留し別れの現実リストを読み返す",
+      "jaD": "美化バイアスはつらかった過去も20分だけ輝かせます。本気の変化は深夜の一言ではなく、継続的な誠実さと境界の尊重で示されます。",
+      "jaS": "「返信しないことも立派で誠実な答え。どうしても一言返すなら：『元気でいてね。私は前を向いて進みたいので連絡は控えます。お元気で。』」",
+      "jaL": [
+        "初期の衝動が下がるまで最低48時間は返信しない。",
+        "記憶が美化されないよう別れた客観的理由を3つ紙に書く。",
+        "返信前に当時の現実を知る信頼できる友人と話す。"
+      ],
+      "esT": "Señal clara de hoovering — Pausa 48 horas y relee tu lista real de la ruptura",
+      "esD": "El recuerdo eufórico vuelve dorado un pasado dañino por 20 minutos. El cambio genuino nunca llega como un mensaje vago nocturno: exige responsabilidad sostenida y respeto a tus límites.",
+      "esS": "\"No responder también es una respuesta completa y digna. Si elijo contestar: ‘Espero que estés bien. Estoy enfocado en avanzar y prefiero mantener contacto cero; cuídate.’\"",
+      "esL": [
+        "NO respondas al menos durante 48 horas mientras baja la descarga inicial de dopamina.",
+        "Anota 3 hechos reales por los que terminó para mantener equilibrada tu memoria.",
+        "Llama antes de escribir a una amistad centrada que conoció la verdad de esa etapa."
+      ],
+      "ptT": "Sinal forte de hoovering — Pause 48 horas e releia sua lista real do término",
+      "ptD": "A memória eufórica faz um passado desgastante parecer dourado por 20 minutos. Mudança genuína nunca chega em mensagem vaga de madrugada — exige responsabilidade contínua e respeito aos limites.",
+      "ptS": "\"Não responder também é resposta inteira e digna. Se eu optar por responder: ‘Espero que esteja bem. Estou focado em seguir em frente e prefiro manter contato zero — se cuida.’\"",
+      "ptL": [
+        "NÃO responda por pelo menos 48 horas até a onda inicial de dopamina baixar.",
+        "Anote 3 fatos reais de por que acabou para manter a memória equilibrada.",
+        "Ligue antes de digitar para uma amizade firme que viveu a verdade daquela fase."
+      ],
+      "deT": "Starkes Hoovering-Signal — 48 Stunden nicht antworten & deine echte Trennungsliste lesen",
+      "deD": "Rosarote Erinnerung verklärt selbst schmerzhafte Phasen für 20 Minuten. Echte Veränderung zeigt sich durch Verantwortung und Taten – nie durch eine vage Nachricht.",
+      "deS": "„Keine Antwort ist ebenfalls eine vollständige, würdevolle Antwort. Falls doch: ‚Ich wünsche dir alles Gute. Ich blicke nach vorn und möchte den Kontakt ruhen lassen.‘“",
+      "deL": [
+        "Mindestens 48 Stunden nicht antworten, bis die erste Welle abklingt.",
+        "3 objektive Gründe notieren, warum die Beziehung endete.",
+        "Vor jeder Antwort mit einer geerdeten Vertrauensperson sprechen."
+      ],
+      "frT": "Signal fort de hoovering — Attendez 48h et relisez vos vraies raisons de rupture",
+      "frD": "La nostalgie embellit le passé pendant 20 minutes. Un vrai changement se prouve par la constance et le respect de vos limites, jamais par un message vague.",
+      "frS": "« Ne pas répondre est aussi une réponse complète et digne. Sinon : “J’espère que tu vas bien. Je continue d’avancer et préfère garder le silence, prends soin de toi.” »",
+      "frL": [
+        "Ne répondez pas pendant au moins 48 heures le temps que le pic retombe.",
+        "Notez 3 raisons factuelles de la fin de cette relation.",
+        "Appelez un proche lucide qui connaît la réalité de ce chapitre avant d’écrire."
+      ]
+    },
+    "mid": {
+      "enT": "Unclear Intent — Stay Slow, Brief & Judge Strictly by Sustained Actions",
+      "enD": "Never rush back into old intimacy after one nice message. Calm pacing reveals true intent fast.",
+      "enS": "\"Thanks for reaching out—I’m keeping things simple and taking space right now.\"",
+      "enL": [
+        "Wait at least 12–24 hours before deciding whether to reply.",
+        "Keep any response brief, neutral, and non-flirtatious.",
+        "Protect your peace and weekly routine first."
+      ],
+      "koT": "의도 불명확 — 속도를 늦추고 간결히 대응하며 지속적 행동만 보세요",
+      "koD": "다정한 메시지 한 통에 예전 친밀감으로 바로 돌아가지 마세요. 천천히 두면 진짜 의도가 금방 드러납니다.",
+      "koS": "\"연락 고마워—요즘은 내 일상에 집중하면서 차분하게 지내고 있어.\"",
+      "koL": [
+        "답장 여부를 결정하기 전 최소 12~24시간 여유를 두세요.",
+        "답하더라도 간결하고 중립적인 톤을 유지하세요.",
+        "내 평온과 이번 주 루틴을 최우선에 두세요."
+      ],
+      "zhT": "意图尚不明朗 — 放慢节奏、简短回应，只看长期行动",
+      "zhD": "别因一条温和消息立刻回到从前。放慢节奏，对方的真实诚意很快就会水落石出。",
+      "zhS": "“谢谢问候——我最近专注过好自己的生活，暂时保持简单距离。”",
+      "zhL": [
+        "决定是否回复前先间隔 12–24 小时。",
+        "若回复也保持简短、中性、不暧昧。",
+        "把自己的平静与本周节奏放在首位。"
+      ],
+      "jaT": "意図が曖昧 — ゆっくり簡潔に対応し継続的な行動だけで判断",
+      "jaD": "優しい一通ですぐ元に戻らないこと。ゆっくり構えれば本気度が自然に見えます。",
+      "jaS": "「連絡ありがとう。今は自分の日常に集中して穏やかに過ごしているよ。」",
+      "jaL": [
+        "返信するかどうか12〜24時間置いてから決める。",
+        "返す場合も短く中立的なトーンを保つ。",
+        "自分の平穏と今週の生活リズムを最優先にする。"
+      ],
+      "esT": "Intención confusa — Ve despacio, breve y juzga solo por acciones sostenidas",
+      "esD": "Nunca corras de vuelta a vieja intimidad tras un mensaje amable. Un ritmo sereno revela la intención real rápido.",
+      "esS": "\"Gracias por escribir; estoy manteniendo todo sencillo y tomando espacio ahora.\"",
+      "esL": [
+        "Espera mínimo 12–24 horas antes de decidir si respondes.",
+        "Mantén cualquier respuesta breve, neutra y sin coqueteo.",
+        "Cuida primero tu paz y rutina semanal."
+      ],
+      "ptT": "Intenção pouco clara — Vá devagar, seja breve e julgue só por ações constantes",
+      "ptD": "Nunca corra de volta à intimidade antiga após uma mensagem simpática. Ritmo calmo revela intenção real rápido.",
+      "ptS": "\"Obrigado pelo contato — estou mantendo as coisas simples e preservando meu espaço agora.\"",
+      "ptL": [
+        "Espere pelo menos 12–24 horas antes de decidir se responde.",
+        "Mantenha qualquer resposta curta, neutra e sem flerte.",
+        "Proteja sua paz e rotina semanal em primeiro lugar."
+      ],
+      "deT": "Unklare Absicht — Langsam, knapp & rein nach Taten urteilen",
+      "deD": "Nach einer netten Nachricht nie sofort alte Nähe öffnen – ruhiges Tempo zeigt wahre Absichten.",
+      "deS": "„Danke für die Nachricht – ich halte es gerade ruhig und fokussiere mich auf meinen Weg.“",
+      "deL": [
+        "12–24 Stunden warten vor der Entscheidung zu antworten.",
+        "Falls Antwort, dann kurz, neutral und ohne Flirt.",
+        "Deinen Frieden und Alltag an erste Stelle setzen."
+      ],
+      "frT": "Intention floue — Restez lent, bref et jugez uniquement aux actes durables",
+      "frD": "Ne rouvrez jamais l’intimité sur un seul beau message : la lenteur révèle les vraies intentions.",
+      "frS": "« Merci pour ton message — je reste centré(e) sur mon quotidien en ce moment. »",
+      "frL": [
+        "Attendez 12 à 24 heures avant de décider de répondre.",
+        "Restez bref, neutre et sans ambiguïté si vous répondez.",
+        "Protégez votre calme et votre semaine avant tout."
+      ]
+    },
+    "high": {
+      "enT": "Clear Self-Protection — Grounded Beyond Old Loops",
+      "enD": "You see the full picture calmly without being swept off your feet by sudden nostalgia.",
+      "enS": "\"My peace was hard-won, and I protect it with quiet clarity.\"",
+      "enL": [
+        "Honor whichever boundary keeps your nervous system steady.",
+        "Keep investing in healthy, consistent people.",
+        "Celebrate how far your self-respect has grown."
+      ],
+      "koT": "단단한 자기 보호 — 과거 패턴 너머로 성장한 상태",
+      "koD": "갑작스러운 그리움에 휩쓸리지 않고 전체 그림을 차분히 바라보고 있습니다.",
+      "koS": "\"어렵게 되찾은 나의 평온을 고요하고 단단한 명료함으로 지킨다.\"",
+      "koL": [
+        "내 신경계가 가장 편안한 경계선을 그대로 선택하세요.",
+        "일관되고 건강한 사람들에게 계속 에너지를 쓰세요.",
+        "몰라보게 단단해진 내 자존감을 스스로 격려하세요."
+      ],
+      "zhT": "清晰自我保护 — 已稳稳走出旧循环",
+      "zhD": "你能平静看清全貌，不再轻易被突如其来的怀旧带偏。",
+      "zhS": "“这份来之不易的平静，我会用清醒温柔地守护好。”",
+      "zhL": [
+        "坚守让神经系统最踏实的边界选择。",
+        "继续把时间留给稳定真诚的新旧挚友。",
+        "为成长后更加稳重自爱的自己鼓掌。"
+      ],
+      "jaT": "確かな自己保護 — 過去のループを超えた落ち着いた視点",
+      "jaD": "急な懐かしさに流されず全体を冷静に見渡せています。",
+      "jaS": "「苦労して取り戻した平穏を、静かな明晰さで守り抜く。」",
+      "jaL": [
+        "自分の神経が一番落ち着く境界を選び続ける。",
+        "誠実で一貫した人々へ時間を使い続ける。",
+        "大きく育った自分の自己尊重を誇りに思う。"
+      ],
+      "esT": "Autoprotección clara — Centrado más allá de viejos bucles",
+      "esD": "Ves la película completa con calma sin dejarte arrastrar por nostalgia súbita.",
+      "esS": "\"Mi paz costó mucho ganarla y la cuido con claridad serena.\"",
+      "esL": [
+        "Honra cualquier límite que mantenga estable tu sistema nervioso.",
+        "Sigue invirtiendo en personas sanas y constantes.",
+        "Celebra cuánto creció tu autorrespeto."
+      ],
+      "ptT": "Autoproteção clara — Firme além de velhos ciclos",
+      "ptD": "Você enxerga o quadro completo com calma sem se deixar levar por nostalgia súbita.",
+      "ptS": "\"Minha paz foi conquistada com esforço, e eu a protejo com clareza calma.\"",
+      "ptL": [
+        "Respeite qualquer limite que mantenha seu sistema nervoso estável.",
+        "Continue investindo em pessoas saudáveis e consistentes.",
+        "Celebre o quanto seu autorrespeito cresceu."
+      ],
+      "deT": "Klare Selbstfürsorge — Über alte Muster hinausgewachsen",
+      "deD": "Du siehst das Gesamtbild ruhig, ohne von plötzlicher Nostalgie überrollt zu werden.",
+      "deS": "„Mein Frieden war hart erarbeitet – ich schütze ihn mit ruhiger Klarheit.“",
+      "deL": [
+        "Die Grenze wählen, die dein Nervensystem ruhig hält.",
+        "Weiter in verlässliche, gesunde Menschen investieren.",
+        "Dein gewachsenes Selbstvertrauen würdigen."
+      ],
+      "frT": "Protection sereine — Solidement ancré au-delà des vieux schémas",
+      "frD": "Vous voyez l’ensemble avec lucidité sans céder à la nostalgie soudaine.",
+      "frS": "« Ma paix a été durement gagnée, je la protège avec une lucidité tranquille. »",
+      "frL": [
+        "Choisissez la limite qui garde votre système nerveux apaisé.",
+        "Continuez à investir dans des relations fiables et saines.",
+        "Célébrez tout le chemin parcouru en respect de vous-même."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Ex \"Hey Stranger\" Hoovering & Nostalgia Reality Check | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

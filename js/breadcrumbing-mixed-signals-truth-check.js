@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_breadcrumbing_check_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "vague_plans",
-    "en": "Zero Concrete Plans — Saying \"we should hang out soon\" for weeks without locking a day or time",
-    "ko": "구체적 약속 전무 — 몇 주째 \"조만간 보자\" 말만 하고 날짜·시간은 잡지 않음",
-    "zh": "从不落定邀约 — 嘴上总说“改天约”，却几周都不定具体时间地点",
-    "ja": "具体的な予定ゼロ — 何週間も「近いうちに会おう」と言うだけで日時を決めない",
-    "de": "Keine konkreten Pläne — Wochenlang „wir müssen uns mal treffen“ ohne Datum oder Uhrzeit",
-    "fr": "Aucun plan concret — Répéter « on devrait se voir vite » sans jamais fixer de date"
-  },
-  {
-    "id": "disappear_reappear",
-    "en": "Pull-Away Timing — Popping back up with a cute meme or like right when you start moving on",
-    "ko": "포기 타이밍 재등장 — 마음 정리하려 할 때쯤 딱 맞춰 좋아요·안부로 다시 나타남",
-    "zh": "精准卡点复现 — 每次你刚准备放下时，对方就发个表情包或点赞刷存在感",
-    "ja": "諦めかけた頃の再登場 — 忘れかけたタイミングで急にいいねや軽い連絡が来る",
-    "de": "Timing beim Loslassen — Genau wenn du abschließt, kommt plötzlich ein Meme oder Like",
-    "fr": "Timing parfait — Réapparaître avec un like ou un mème pile quand vous tournez la page"
-  },
-  {
-    "id": "effort_asymmetry",
-    "en": "One-Sided Effort — You initiate thoughtful check-ins while receiving low-effort late-night replies",
-    "ko": "노력 비대칭 — 나는 진심으로 챙기는데 상대는 밤늦게 짧은 단답만 던짐",
-    "zh": "付出极度失衡 — 你认真回应规划，对方只在深夜丢来敷衍短句",
-    "ja": "努力の非対称 — こちらは丁寧に連絡するのに相手は深夜の短い一言だけ",
-    "de": "Einseitiger Einsatz — Du gibst echte Aufmerksamkeit, zurück kommen nur späte Kurzantworten",
-    "fr": "Effort asymétrique — Vous investissez sincèrement pour des réponses tardives minimales"
-  },
-  {
-    "id": "hope_spike_crash",
-    "en": "Crumb High & Silence Crash — One tiny text boosts your mood for hours, followed by 4 days of anxiety",
-    "ko": "미끼 도파민과 침묵 추락 — 짧은 톡 하나에 들떴다가 며칠간의 침묵에 크게 지침",
-    "zh": "甜头亢奋与冷落坠落 — 一条敷衍消息开心半天，随后在几天沉默里反复内耗",
-    "ja": "一瞬の高揚と沈黙の落差 — 短い返信で舞い上がり、その後の数日の沈黙で消耗する",
-    "de": "Krümel-Hoch & Stille-Absturz — Eine kurze Nachricht macht euphorisch, dann folgen Tage Unruhe",
-    "fr": "Pic sur une miette & chute — Un court message vous porte puis quatre jours de silence vous vident"
-  },
-  {
-    "id": "making_excuses",
-    "en": "Over-Explaining Excuses — Inventing busy-week stories for them instead of trusting consistent actions",
-    "ko": "대신 변명해 주기 — 일관된 행동 대신 \"요즘 바빠서 그럴 거야\"라며 혼자 합리화함",
-    "zh": "替对方找借口 — 忽略一贯行为，不断脑补“TA 只是最近太忙”来安慰自己",
-    "ja": "相手の言い訳を代弁 — 行動の一貫性ではなく「忙しいだけ」と自分で正当化してしまう",
-    "de": "Ausreden erfinden — Dauernd „viel Stress“ annehmen statt konsequente Taten zu bewerten",
-    "fr": "Trouver des excuses — Justifier son manque d’efforts au lieu de regarder la constance réelle"
-  }
-];
+    {
+      "id": "vague_plans",
+      "en": "Zero Concrete Plans — Saying \"we should hang out soon\" for weeks without locking a day or time",
+      "ko": "구체적 약속 전무 — 몇 주째 \"조만간 보자\" 말만 하고 날짜·시간은 잡지 않음",
+      "zh": "从不落定邀约 — 嘴上总说“改天约”，却几周都不定具体时间地点",
+      "ja": "具体的な予定ゼロ — 何週間も「近いうちに会おう」と言うだけで日時を決めない",
+      "es": "Cero planes concretos — Decir \"a ver cuándo nos vemos pronto\" por semanas sin fijar día ni hora",
+      "pt": "Zero planos concretos — Dizer \"vamos marcar logo\" por semanas sem fechar dia nem hora",
+      "de": "Keine konkreten Pläne — Wochenlang „wir müssen uns mal treffen“ ohne Datum oder Uhrzeit",
+      "fr": "Aucun plan concret — Répéter « on devrait se voir vite » sans jamais fixer de date"
+    },
+    {
+      "id": "disappear_reappear",
+      "en": "Pull-Away Timing — Popping back up with a cute meme or like right when you start moving on",
+      "ko": "포기 타이밍 재등장 — 마음 정리하려 할 때쯤 딱 맞춰 좋아요·안부로 다시 나타남",
+      "zh": "精准卡点复现 — 每次你刚准备放下时，对方就发个表情包或点赞刷存在感",
+      "ja": "諦めかけた頃の再登場 — 忘れかけたタイミングで急にいいねや軽い連絡が来る",
+      "es": "Aparición oportuna al alejarte — Reaparecer con un meme o like justo cuando empezabas a seguir adelante",
+      "pt": "Timing de sumir e voltar — Reaparecer com um meme ou curtida justo quando você está superando",
+      "de": "Timing beim Loslassen — Genau wenn du abschließt, kommt plötzlich ein Meme oder Like",
+      "fr": "Timing parfait — Réapparaître avec un like ou un mème pile quand vous tournez la page"
+    },
+    {
+      "id": "effort_asymmetry",
+      "en": "One-Sided Effort — You initiate thoughtful check-ins while receiving low-effort late-night replies",
+      "ko": "노력 비대칭 — 나는 진심으로 챙기는데 상대는 밤늦게 짧은 단답만 던짐",
+      "zh": "付出极度失衡 — 你认真回应规划，对方只在深夜丢来敷衍短句",
+      "ja": "努力の非対称 — こちらは丁寧に連絡するのに相手は深夜の短い一言だけ",
+      "es": "Esfuerzo unilateral — Tú propones interés cuidado mientras recibes respuestas mínimas de madrugada",
+      "pt": "Esforço unilateral — Você puxa conversas cuidadosas enquanto recebe migalhas tarde da noite",
+      "de": "Einseitiger Einsatz — Du gibst echte Aufmerksamkeit, zurück kommen nur späte Kurzantworten",
+      "fr": "Effort asymétrique — Vous investissez sincèrement pour des réponses tardives minimales"
+    },
+    {
+      "id": "hope_spike_crash",
+      "en": "Crumb High & Silence Crash — One tiny text boosts your mood for hours, followed by 4 days of anxiety",
+      "ko": "미끼 도파민과 침묵 추락 — 짧은 톡 하나에 들떴다가 며칠간의 침묵에 크게 지침",
+      "zh": "甜头亢奋与冷落坠落 — 一条敷衍消息开心半天，随后在几天沉默里反复内耗",
+      "ja": "一瞬の高揚と沈黙の落差 — 短い返信で舞い上がり、その後の数日の沈黙で消耗する",
+      "es": "Subidón por migaja y bajón — Un mensaje breve te ilusiona horas, seguido de 4 días de ansiedad",
+      "pt": "Pico com migalha e tombo — Uma mensagem curta anima por horas, seguida de 4 dias de ansiedade",
+      "de": "Krümel-Hoch & Stille-Absturz — Eine kurze Nachricht macht euphorisch, dann folgen Tage Unruhe",
+      "fr": "Pic sur une miette & chute — Un court message vous porte puis quatre jours de silence vous vident"
+    },
+    {
+      "id": "making_excuses",
+      "en": "Over-Explaining Excuses — Inventing busy-week stories for them instead of trusting consistent actions",
+      "ko": "대신 변명해 주기 — 일관된 행동 대신 \"요즘 바빠서 그럴 거야\"라며 혼자 합리화함",
+      "zh": "替对方找借口 — 忽略一贯行为，不断脑补“TA 只是最近太忙”来安慰自己",
+      "ja": "相手の言い訳を代弁 — 行動の一貫性ではなく「忙しいだけ」と自分で正当化してしまう",
+      "es": "Sobrejustificar excusas — Inventar semanas imposibles por ellos en vez de mirar hechos constantes",
+      "pt": "Inventar desculpas por eles — Criar justificativas de \"semana corrida\" em vez de confiar nas ações",
+      "de": "Ausreden erfinden — Dauernd „viel Stress“ annehmen statt konsequente Taten zu bewerten",
+      "fr": "Trouver des excuses — Justifier son manque d’efforts au lieu de regarder la constance réelle"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Strong Breadcrumbing Loop — Stop Rewarding Low-Effort Crumbs & Match Actual Energy",
-    "koT": "뚜렷한 어장관리·희망고문 패턴 — 저노력 미끼에 반응하지 말고 행동 일관성만 보세요",
-    "zhT": "明显面包屑吊胃口循环 — 停止奖励敷衍甜头，只看实际行动",
-    "jaT": "明確なブレッドクラミング傾向 — 気まぐれな餌に反応せず行動の一貫性を見る",
-    "deT": "Klares Breadcrumbing-Muster — Keine Energie mehr für Krümel ohne echte Taten",
-    "frT": "Schéma net de breadcrumbing — Cessez de nourrir les miettes sans actes",
-    "enD": "Psychologists call this intermittent reinforcement: unpredictable tiny rewards create a stronger craving hook than consistent warmth, even when real investment is missing.",
-    "koD": "심리학에서 이를 간헐적 강화(Intermittent Reinforcement)라 부릅니다. 불규칙하게 떨어지는 작은 보상은 일관된 다정함보다 뇌를 더 강하게 묶어 두지만, 실제 관계의 진전은 만들지 못합니다.",
-    "zhD": "心理学称之为“间歇性强化”：不可预测的小甜头比稳定真诚更容易让人上瘾，却永远无法变成踏实的双向奔赴。",
-    "jaD": "心理学では「間欠強化」と呼ばれます。予測不能な小さな報酬は安定した優しさ以上に脳を強く縛りますが、誠実な関係には育ちません。",
-    "deD": "Psychologisch heißt das intermittierende Verstärkung: Unvorhersehbare kleine Signale fesseln stärker als verlässliche Wärme, ersetzen aber nie echtes Interesse.",
-    "frD": "En psychologie, le renforcement intermittent accroche le cerveau plus fort qu’une chaleur stable, sans jamais offrir de véritable engagement.",
-    "enS": "\"I enjoy talking with you, and I’m only putting energy into connections with real plans and consistent follow-through. Let me know if you want to set a real date—otherwise take care.\"",
-    "koS": "\"대화하는 건 즐거웠지만, 저는 실제로 시간과 약속을 함께 만드는 관계에만 마음을 쓰려고 해요. 구체적으로 만날 의향이 있을 때 편하게 말씀해 주세요.\"",
-    "zhS": "“和你聊天挺轻松的，但我只把精力留给有实际安排和稳定回应的关系。如果你真想约具体时间再告诉我，不然就祝好。”",
-    "jaS": "「やり取りは楽しかったけれど、私は実際に会う予定や一貫した行動がある関係に時間を使いたいと思っています。具体的に会える時にまた連絡してね。」",
-    "deS": "„Ich mag unsere Gespräche, investiere meine Energie aber nur in Verbindungen mit echten Treffen und Verlässlichkeit. Melde dich gern für einen konkreten Termin – sonst alles Gute.“",
-    "frS": "« J’apprécie nos échanges, mais j’investis mon énergie uniquement dans des liens avec de vrais projets et de la constance. Dis-moi si tu veux fixer un vrai moment, sinon prends soin de toi. »",
-    "enL": [
-      "Do not reply instantly to vague late-night \"wyd\" or emoji-only pings.",
-      "Evaluate the last 30 days strictly by confirmed dates/actions, not potential.",
-      "Reinvest your freed emotional energy into friends and hobbies that show up consistently."
-    ],
-    "koL": [
-      "약속 없는 심야 \"뭐해?\"나 이모티콘 단답에는 즉각 답장하지 마세요.",
-      "가능성이 아니라 최근 30일간 성사된 실제 만남과 행동으로만 판단하세요.",
-      "아낀 감정 에너지를 나를 일관되게 대하는 친구와 일상에 돌려주세요."
-    ],
-    "zhL": [
-      "对深夜模糊问候或纯表情包不再秒回。",
-      "严格按过去 30 天的实际见面与兑现记录评估，而非脑补潜力。",
-      "把省下的情绪能量回流给真诚稳定的朋友和生活。"
-    ],
-    "jaL": [
-      "曖昧な深夜メッセージや絵文字だけの連絡に即レスしない。",
-      "可能性ではなく直近30日間の「実際の行動と約束」だけで判断する。",
-      "空いたエネルギーを誠実に向き合ってくれる友人や趣味へ戻す。"
-    ],
-    "deL": [
-      "Auf vage späte „Was machst du?“-Nachrichten nicht mehr sofort springen.",
-      "Die letzten 30 Tage rein nach echten Treffen statt nach Potenzial bewerten.",
-      "Deine Energie Menschen widmen, die verlässlich auftauchen."
-    ],
-    "frL": [
-      "Ne répondez plus instantanément aux messages vagues tardifs.",
-      "Évaluez les 30 derniers jours sur les actes concrets, pas sur le potentiel.",
-      "Réinvestissez votre énergie dans des proches constants et fiables."
-    ]
-  },
-  "mid": {
-    "enT": "Mixed Consistency — Test Clarity With One Direct, Calm Invitation",
-    "koT": "일관성 애매함 — 추측을 멈추고 명확한 제안 1번으로 진의를 확인하세요",
-    "zhT": "一致性模糊 — 停止猜测，用一次大方具体的邀约验证诚意",
-    "jaT": "一貫性が曖昧 — 推測をやめ、明確な提案1回で本気度を確認する",
-    "deT": "Gemischte Verlässlichkeit — Klarheit mit einer direkten Einladung testen",
-    "frT": "Constance mitigée — Clarifiez avec une seule invitation directe et calme",
-    "enD": "One concrete proposal (\"Coffee Thursday at 7?\") reveals more in 24 hours than 3 weeks of decoding texts.",
-    "koD": "3주간 카톡 말투를 해석하는 것보다 \"목요일 저녁 7시에 커피 어때요?\"라는 구체적 제안 한 번이 24시간 안에 답을 줍니다.",
-    "zhD": "比起花三周逐字解读聊天记录，一次具体邀约（“周四晚 7 点喝杯咖啡吗？”）24 小时就能给出清晰答案。",
-    "jaD": "3週間メッセージを深読みするより「木曜19時にお茶どう？」の具体的提案1回が24時間で答えをくれます。",
-    "deD": "Ein konkreter Vorschlag („Donnerstag 19 Uhr Kaffee?“) bringt in 24 Stunden mehr Klarheit als drei Wochen Rätselraten.",
-    "frD": "Une proposition concrète (« Café jeudi à 19h ? ») éclaire plus en 24h que trois semaines d’interprétation.",
-    "enS": "\"I’d love to actually catch up—are you free Thursday evening or Saturday afternoon?\"",
-    "koS": "\"말로만 미루지 말고 진짜 한 번 봐요—목요일 저녁이나 토요일 오후 중 편한 시간 있나요?\"",
-    "zhS": "“不如真的见一面吧——周四晚上或周六下午你哪天方便？”",
-    "jaS": "「ぜひ実際に会って話しましょう。木曜の夜か土曜の午後、どちらが空いてますか？」",
-    "deS": "„Ich würde mich freuen, dich wirklich zu sehen – passt Donnerstagabend oder Samstagnachmittag?“",
-    "frS": "« J’aimerais qu’on se voie vraiment : es-tu libre jeudi soir ou samedi après-midi ? »",
-    "enL": [
-      "Offer one clear day/time—no double-texting if it stays vague.",
-      "Notice whether they counter-propose a real day if busy.",
-      "Keep your own calendar full and grounded either way."
-    ],
-    "koL": [
-      "명확한 날짜·시간을 1번 제안하고 애매하면 추가 추궁은 멈추세요.",
-      "바쁘더라도 다른 구체적 날짜를 역제안하는지 관찰하세요.",
-      "어떤 답이 오든 내 이번 주 일정은 즐겁게 채워 두세요."
-    ],
-    "zhL": [
-      "给出一次明确时间，如果对方继续含糊就不再追问。",
-      "观察对方若忙碌是否会主动改约具体日期。",
-      "无论结果如何，把自己的本周行程安排充实。"
-    ],
-    "jaL": [
-      "明確な日時を1回提案し、曖昧なら追いメッセージはしない。",
-      "忙しい場合に別日を具体的に逆提案してくるかを見る。",
-      "返事に関わらず自分の今週の予定を心地よく満たしておく。"
-    ],
-    "deL": [
-      "Einen klaren Termin nennen – bei Ausweichen nicht nachhaken.",
-      "Achten, ob bei Zeitmangel ein konkreter Gegenvorschlag kommt.",
-      "Den eigenen Kalender unabhängig davon schön füllen."
-    ],
-    "frL": [
-      "Proposez un créneau clair, sans relancer si la réponse reste floue.",
-      "Observez s’il y a une contre-proposition concrète en cas d’indisponibilité.",
-      "Gardez votre propre semaine riche et équilibrée."
-    ]
-  },
-  "high": {
-    "enT": "Healthy Mutual Effort — Grounded Clarity Present",
-    "koT": "건강한 상호 노력 — 일관된 존중과 명확성이 있는 관계",
-    "zhT": "健康的双向奔赴 — 诚意与一致性清晰可见",
-    "jaT": "健やかな相互努力 — 一貫した誠実さと明確さがある状態",
-    "deT": "Gesunde Gegenseitigkeit — Verlässliche Klarheit vorhanden",
-    "frT": "Effort mutuel sain — Clarté et constance présentes",
-    "enD": "Words and follow-through match—you do not have to guess where you stand.",
-    "koD": "말과 행동이 일치해 혼자 속을 태우며 추측할 필요가 없는 건강한 흐름입니다.",
-    "zhD": "言行一致，你不需要靠反复猜测来确认自己的位置。",
-    "jaD": "言葉と行動が一致しており、相手の気持ちを推測し続ける必要がありません。",
-    "deD": "Worte und Taten passen zusammen – du musst nicht rätseln, woran du bist.",
-    "frD": "Paroles et actes s’accordent : vous n’avez pas à deviner votre place.",
-    "enS": "\"Consistent kindness feels calm, never like a guessing game.\"",
-    "koS": "\"진심 어린 다정함은 언제나 평온하며 추리 게임처럼 느껴지지 않는다.\"",
-    "zhS": "“稳定的善意带来的是安心，而不是猜谜游戏。”",
-    "jaS": "「誠実な優しさはいつも穏やかで、駆け引きゲームにはならない。」",
-    "deS": "„Verlässliche Zuneigung fühlt sich ruhig an, nie wie ein Ratespiel.“",
-    "frS": "« Une affection constante apaise, elle ne ressemble jamais à une devinette. »",
-    "enL": [
-      "Appreciate clear communication openly.",
-      "Keep honoring your own pace and boundaries.",
-      "Stay grounded in mutual warmth."
-    ],
-    "koL": [
-      "서로의 명확한 소통에 편안히 고마움을 표현하세요.",
-      "내 속도와 경계선을 계속 건강하게 지키세요.",
-      "안정적인 온기를 그대로 즐기세요."
-    ],
-    "zhL": [
-      "坦诚欣赏彼此清晰直接的沟通。",
-      "继续温柔守护自己的节奏与边界。",
-      "安心享受这份稳定踏实的连接。"
-    ],
-    "jaL": [
-      "誠実なコミュニケーションへの感謝を素直に伝える。",
-      "自分のペースと境界線を引き続き大切にする。",
-      "穏やかなつながりをそのまま味わう。"
-    ],
-    "deL": [
-      "Klare Kommunikation offen wertschätzen.",
-      "Eigenes Tempo und Grenzen weiter wahren.",
-      "Die verlässliche Wärme genießen."
-    ],
-    "frL": [
-      "Valorisez ouvertement cette communication claire.",
-      "Continuez à honorer votre rythme et vos limites.",
-      "Profitez sereinement de cette chaleur mutuelle."
-    ]
-  }
-};
+    "low": {
+      "enT": "Strong Breadcrumbing Loop — Stop Rewarding Low-Effort Crumbs & Match Actual Energy",
+      "enD": "Psychologists call this intermittent reinforcement: unpredictable tiny rewards create a stronger craving hook than consistent warmth, even when real investment is missing.",
+      "enS": "\"I enjoy talking with you, and I’m only putting energy into connections with real plans and consistent follow-through. Let me know if you want to set a real date—otherwise take care.\"",
+      "enL": [
+        "Do not reply instantly to vague late-night \"wyd\" or emoji-only pings.",
+        "Evaluate the last 30 days strictly by confirmed dates/actions, not potential.",
+        "Reinvest your freed emotional energy into friends and hobbies that show up consistently."
+      ],
+      "koT": "뚜렷한 어장관리·희망고문 패턴 — 저노력 미끼에 반응하지 말고 행동 일관성만 보세요",
+      "koD": "심리학에서 이를 간헐적 강화(Intermittent Reinforcement)라 부릅니다. 불규칙하게 떨어지는 작은 보상은 일관된 다정함보다 뇌를 더 강하게 묶어 두지만, 실제 관계의 진전은 만들지 못합니다.",
+      "koS": "\"대화하는 건 즐거웠지만, 저는 실제로 시간과 약속을 함께 만드는 관계에만 마음을 쓰려고 해요. 구체적으로 만날 의향이 있을 때 편하게 말씀해 주세요.\"",
+      "koL": [
+        "약속 없는 심야 \"뭐해?\"나 이모티콘 단답에는 즉각 답장하지 마세요.",
+        "가능성이 아니라 최근 30일간 성사된 실제 만남과 행동으로만 판단하세요.",
+        "아낀 감정 에너지를 나를 일관되게 대하는 친구와 일상에 돌려주세요."
+      ],
+      "zhT": "明显面包屑吊胃口循环 — 停止奖励敷衍甜头，只看实际行动",
+      "zhD": "心理学称之为“间歇性强化”：不可预测的小甜头比稳定真诚更容易让人上瘾，却永远无法变成踏实的双向奔赴。",
+      "zhS": "“和你聊天挺轻松的，但我只把精力留给有实际安排和稳定回应的关系。如果你真想约具体时间再告诉我，不然就祝好。”",
+      "zhL": [
+        "对深夜模糊问候或纯表情包不再秒回。",
+        "严格按过去 30 天的实际见面与兑现记录评估，而非脑补潜力。",
+        "把省下的情绪能量回流给真诚稳定的朋友和生活。"
+      ],
+      "jaT": "明確なブレッドクラミング傾向 — 気まぐれな餌に反応せず行動の一貫性を見る",
+      "jaD": "心理学では「間欠強化」と呼ばれます。予測不能な小さな報酬は安定した優しさ以上に脳を強く縛りますが、誠実な関係には育ちません。",
+      "jaS": "「やり取りは楽しかったけれど、私は実際に会う予定や一貫した行動がある関係に時間を使いたいと思っています。具体的に会える時にまた連絡してね。」",
+      "jaL": [
+        "曖昧な深夜メッセージや絵文字だけの連絡に即レスしない。",
+        "可能性ではなく直近30日間の「実際の行動と約束」だけで判断する。",
+        "空いたエネルギーを誠実に向き合ってくれる友人や趣味へ戻す。"
+      ],
+      "esT": "Bucle fuerte de breadcrumbing — Deja de premiar migajas y empata con la energía real",
+      "esD": "La psicología llama a esto refuerzo intermitente: recompensas mínimas impredecibles crean más enganche que la calidez constante, aun sin inversión real.",
+      "esS": "\"Me cae bien hablar contigo, y solo pongo energía en vínculos con planes reales y constancia. Avísame si quieres concretar una cita real; si no, cuídate mucho.\"",
+      "esL": [
+        "No respondas al instante a mensajes vagos nocturnos ni emojis sueltos.",
+        "Evalúa los últimos 30 días estrictamente por citas y hechos confirmados, no potencial.",
+        "Reinvierte la energía liberada en amistades y planes que sí cumplen."
+      ],
+      "ptT": "Loop forte de breadcrumbing — Pare de premiar migalhas e espelhe a energia real",
+      "ptD": "Psicólogos chamam isso de reforço intermitente: pequenas recompensas imprevisíveis viciam mais do que afeto estável, mesmo sem investimento real.",
+      "ptS": "\"Gosto de conversar com você, mas só coloco energia onde existem planos reais e constância. Me avise se quiser marcar algo de verdade — senão, fica bem.\"",
+      "ptL": [
+        "Não responda na hora a \"oi sumido(a)\" vago de madrugada ou só emoji.",
+        "Avalie os últimos 30 dias estritamente por encontros e ações reais, não potencial.",
+        "Reinvista a energia livre em amigos e hobbies que realmente aparecem."
+      ],
+      "deT": "Klares Breadcrumbing-Muster — Keine Energie mehr für Krümel ohne echte Taten",
+      "deD": "Psychologisch heißt das intermittierende Verstärkung: Unvorhersehbare kleine Signale fesseln stärker als verlässliche Wärme, ersetzen aber nie echtes Interesse.",
+      "deS": "„Ich mag unsere Gespräche, investiere meine Energie aber nur in Verbindungen mit echten Treffen und Verlässlichkeit. Melde dich gern für einen konkreten Termin – sonst alles Gute.“",
+      "deL": [
+        "Auf vage späte „Was machst du?“-Nachrichten nicht mehr sofort springen.",
+        "Die letzten 30 Tage rein nach echten Treffen statt nach Potenzial bewerten.",
+        "Deine Energie Menschen widmen, die verlässlich auftauchen."
+      ],
+      "frT": "Schéma net de breadcrumbing — Cessez de nourrir les miettes sans actes",
+      "frD": "En psychologie, le renforcement intermittent accroche le cerveau plus fort qu’une chaleur stable, sans jamais offrir de véritable engagement.",
+      "frS": "« J’apprécie nos échanges, mais j’investis mon énergie uniquement dans des liens avec de vrais projets et de la constance. Dis-moi si tu veux fixer un vrai moment, sinon prends soin de toi. »",
+      "frL": [
+        "Ne répondez plus instantanément aux messages vagues tardifs.",
+        "Évaluez les 30 derniers jours sur les actes concrets, pas sur le potentiel.",
+        "Réinvestissez votre énergie dans des proches constants et fiables."
+      ]
+    },
+    "mid": {
+      "enT": "Mixed Consistency — Test Clarity With One Direct, Calm Invitation",
+      "enD": "One concrete proposal (\"Coffee Thursday at 7?\") reveals more in 24 hours than 3 weeks of decoding texts.",
+      "enS": "\"I’d love to actually catch up—are you free Thursday evening or Saturday afternoon?\"",
+      "enL": [
+        "Offer one clear day/time—no double-texting if it stays vague.",
+        "Notice whether they counter-propose a real day if busy.",
+        "Keep your own calendar full and grounded either way."
+      ],
+      "koT": "일관성 애매함 — 추측을 멈추고 명확한 제안 1번으로 진의를 확인하세요",
+      "koD": "3주간 카톡 말투를 해석하는 것보다 \"목요일 저녁 7시에 커피 어때요?\"라는 구체적 제안 한 번이 24시간 안에 답을 줍니다.",
+      "koS": "\"말로만 미루지 말고 진짜 한 번 봐요—목요일 저녁이나 토요일 오후 중 편한 시간 있나요?\"",
+      "koL": [
+        "명확한 날짜·시간을 1번 제안하고 애매하면 추가 추궁은 멈추세요.",
+        "바쁘더라도 다른 구체적 날짜를 역제안하는지 관찰하세요.",
+        "어떤 답이 오든 내 이번 주 일정은 즐겁게 채워 두세요."
+      ],
+      "zhT": "一致性模糊 — 停止猜测，用一次大方具体的邀约验证诚意",
+      "zhD": "比起花三周逐字解读聊天记录，一次具体邀约（“周四晚 7 点喝杯咖啡吗？”）24 小时就能给出清晰答案。",
+      "zhS": "“不如真的见一面吧——周四晚上或周六下午你哪天方便？”",
+      "zhL": [
+        "给出一次明确时间，如果对方继续含糊就不再追问。",
+        "观察对方若忙碌是否会主动改约具体日期。",
+        "无论结果如何，把自己的本周行程安排充实。"
+      ],
+      "jaT": "一貫性が曖昧 — 推測をやめ、明確な提案1回で本気度を確認する",
+      "jaD": "3週間メッセージを深読みするより「木曜19時にお茶どう？」の具体的提案1回が24時間で答えをくれます。",
+      "jaS": "「ぜひ実際に会って話しましょう。木曜の夜か土曜の午後、どちらが空いてますか？」",
+      "jaL": [
+        "明確な日時を1回提案し、曖昧なら追いメッセージはしない。",
+        "忙しい場合に別日を具体的に逆提案してくるかを見る。",
+        "返事に関わらず自分の今週の予定を心地よく満たしておく。"
+      ],
+      "esT": "Consistencia mixta — Pon a prueba la claridad con 1 invitación directa y serena",
+      "esD": "Una propuesta concreta (\"¿Un café el jueves a las 19:00?\") revela más en 24 horas que 3 semanas descifrando chats.",
+      "esS": "\"Me encantaría ponernos al día en persona; ¿tienes libre el jueves por la tarde o el sábado?\"",
+      "esL": [
+        "Ofrece un día y hora claros; cero doble mensaje si sigue vago.",
+        "Observa si contrapropone un día concreto si está ocupado.",
+        "Mantén tu propia agenda llena y tranquila pase lo que pase."
+      ],
+      "ptT": "Constância mista — Teste a clareza com um convite direto e calmo",
+      "ptD": "Uma proposta concreta (\"Café quinta às 19h?\") revela mais em 24 horas do que 3 semanas decifrando mensagens.",
+      "ptS": "\"Adoraria colocar o papo em dia ao vivo — você está livre quinta à noite ou sábado à tarde?\"",
+      "ptL": [
+        "Ofereça um dia/horário claro — nada de cobrar se ficar vago.",
+        "Observe se a pessoa sugere outra data concreta caso esteja ocupada.",
+        "Mantenha sua própria agenda cheia e leve de qualquer forma."
+      ],
+      "deT": "Gemischte Verlässlichkeit — Klarheit mit einer direkten Einladung testen",
+      "deD": "Ein konkreter Vorschlag („Donnerstag 19 Uhr Kaffee?“) bringt in 24 Stunden mehr Klarheit als drei Wochen Rätselraten.",
+      "deS": "„Ich würde mich freuen, dich wirklich zu sehen – passt Donnerstagabend oder Samstagnachmittag?“",
+      "deL": [
+        "Einen klaren Termin nennen – bei Ausweichen nicht nachhaken.",
+        "Achten, ob bei Zeitmangel ein konkreter Gegenvorschlag kommt.",
+        "Den eigenen Kalender unabhängig davon schön füllen."
+      ],
+      "frT": "Constance mitigée — Clarifiez avec une seule invitation directe et calme",
+      "frD": "Une proposition concrète (« Café jeudi à 19h ? ») éclaire plus en 24h que trois semaines d’interprétation.",
+      "frS": "« J’aimerais qu’on se voie vraiment : es-tu libre jeudi soir ou samedi après-midi ? »",
+      "frL": [
+        "Proposez un créneau clair, sans relancer si la réponse reste floue.",
+        "Observez s’il y a une contre-proposition concrète en cas d’indisponibilité.",
+        "Gardez votre propre semaine riche et équilibrée."
+      ]
+    },
+    "high": {
+      "enT": "Healthy Mutual Effort — Grounded Clarity Present",
+      "enD": "Words and follow-through match—you do not have to guess where you stand.",
+      "enS": "\"Consistent kindness feels calm, never like a guessing game.\"",
+      "enL": [
+        "Appreciate clear communication openly.",
+        "Keep honoring your own pace and boundaries.",
+        "Stay grounded in mutual warmth."
+      ],
+      "koT": "건강한 상호 노력 — 일관된 존중과 명확성이 있는 관계",
+      "koD": "말과 행동이 일치해 혼자 속을 태우며 추측할 필요가 없는 건강한 흐름입니다.",
+      "koS": "\"진심 어린 다정함은 언제나 평온하며 추리 게임처럼 느껴지지 않는다.\"",
+      "koL": [
+        "서로의 명확한 소통에 편안히 고마움을 표현하세요.",
+        "내 속도와 경계선을 계속 건강하게 지키세요.",
+        "안정적인 온기를 그대로 즐기세요."
+      ],
+      "zhT": "健康的双向奔赴 — 诚意与一致性清晰可见",
+      "zhD": "言行一致，你不需要靠反复猜测来确认自己的位置。",
+      "zhS": "“稳定的善意带来的是安心，而不是猜谜游戏。”",
+      "zhL": [
+        "坦诚欣赏彼此清晰直接的沟通。",
+        "继续温柔守护自己的节奏与边界。",
+        "安心享受这份稳定踏实的连接。"
+      ],
+      "jaT": "健やかな相互努力 — 一貫した誠実さと明確さがある状態",
+      "jaD": "言葉と行動が一致しており、相手の気持ちを推測し続ける必要がありません。",
+      "jaS": "「誠実な優しさはいつも穏やかで、駆け引きゲームにはならない。」",
+      "jaL": [
+        "誠実なコミュニケーションへの感謝を素直に伝える。",
+        "自分のペースと境界線を引き続き大切にする。",
+        "穏やかなつながりをそのまま味わう。"
+      ],
+      "esT": "Esfuerzo mutuo sano — Claridad presente con los pies en la tierra",
+      "esD": "Palabras y hechos coinciden; no necesitas adivinar dónde estás parado.",
+      "esS": "\"La amabilidad constante se siente tranquila, nunca como un acertijo.\"",
+      "esL": [
+        "Valora abiertamente la comunicación clara.",
+        "Sigue cuidando tu propio ritmo y límites.",
+        "Permanece anclado en la calidez recíproca."
+      ],
+      "ptT": "Esforço mútuo saudável — Clareza presente com pé no chão",
+      "ptD": "Palavras e atitudes combinam — você não precisa adivinhar onde pisa.",
+      "ptS": "\"Carinho consistente é tranquilo, nunca um jogo de adivinhação.\"",
+      "ptL": [
+        "Valorize abertamente a comunicação clara.",
+        "Continue respeitando seu ritmo e limites.",
+        "Permaneça firme no afeto recíproco."
+      ],
+      "deT": "Gesunde Gegenseitigkeit — Verlässliche Klarheit vorhanden",
+      "deD": "Worte und Taten passen zusammen – du musst nicht rätseln, woran du bist.",
+      "deS": "„Verlässliche Zuneigung fühlt sich ruhig an, nie wie ein Ratespiel.“",
+      "deL": [
+        "Klare Kommunikation offen wertschätzen.",
+        "Eigenes Tempo und Grenzen weiter wahren.",
+        "Die verlässliche Wärme genießen."
+      ],
+      "frT": "Effort mutuel sain — Clarté et constance présentes",
+      "frD": "Paroles et actes s’accordent : vous n’avez pas à deviner votre place.",
+      "frS": "« Une affection constante apaise, elle ne ressemble jamais à une devinette. »",
+      "frL": [
+        "Valorisez ouvertement cette communication claire.",
+        "Continuez à honorer votre rythme et vos limites.",
+        "Profitez sereinement de cette chaleur mutuelle."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Breadcrumbing & Intermittent-Reward Reality Check | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

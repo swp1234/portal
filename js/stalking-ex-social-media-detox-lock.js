@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_ex_stalking_lock_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "story_viewer_check",
-    "en": "Story & Post Compulsion — Checking their stories or using anonymous viewer sites to stay invisible",
-    "ko": "스토리 몰래보기 충동 — 스토리나 비공개 뷰어로 근황을 확인하려는 욕구",
-    "zh": "偷看动态冲动 — 忍不住刷对方动态，甚至用小号或匿名工具窥屏",
-    "ja": "ストーリー覗き見衝動 — 裏垢や匿名ツールで近況を確認したくなる",
-    "de": "Story-Spähdrang — Storys prüfen oder anonyme Viewer nutzen, um unsichtbar zu bleiben",
-    "fr": "Compulsion des stories — Regarder ses stories ou utiliser un compte secondaire"
-  },
-  {
-    "id": "follower_forensics",
-    "en": "Follower Forensics — Tracking who they recently followed, liked, or got tagged with",
-    "ko": "팔로워 수사 습관 — 새로 팔로우한 사람, 좋아요, 태그된 사진을 추리함",
-    "zh": "粉丝列表侦查 — 逐条比对对方新关注了谁、点赞了谁或被谁标记",
-    "ja": "フォロワー探偵癖 — 新規フォローやいいね相手を細かく推理してしまう",
-    "de": "Follower-Forensik — Verfolgen, wem neu gefolgt oder welches Foto geliked wurde",
-    "fr": "Enquête d’abonnés — Traquer les nouveaux abonnements, likes ou tags"
-  },
-  {
-    "id": "post_check_pain",
-    "en": "Guaranteed Pain Aftermath — Knowing 99% of checks leave your stomach in knots, yet still wanting to look",
-    "ko": "예고된 고통 — 확인하면 99% 가슴이 찢어질 걸 알면서도 손이 먼저 감",
-    "zh": "明知必痛仍要看 — 清楚 99% 看完只会胃痛失眠，手指却仍不听使唤",
-    "ja": "確定済みのダメージ — 見れば99%苦しくなると分かっているのに手が伸びる",
-    "de": "Sicherer Schmerz danach — Wissen, dass 99 % der Checks wehtun, und trotzdem suchen",
-    "fr": "Douleur garantie après coup — Savoir que 99 % des visites blessent mais vouloir regarder"
-  },
-  {
-    "id": "late_night_trigger",
-    "en": "Lonely Late-Night Trigger — The urge peaks mostly when tired, lonely, or lying in bed after 11 PM",
-    "ko": "심야 외로움 트리거 — 밤 11시 이후 피곤하고 외로울 때 검색 충동이 폭발함",
-    "zh": "深夜孤独诱发 — 每到晚 11 点后疲惫孤单时，搜索冲动成倍放大",
-    "ja": "深夜の孤独トリガー — 23時以降に疲れや寂しさが重なると衝動が跳ね上がる",
-    "de": "Spätabend-Auslöser — Der Drang eskaliert vor allem müde und allein nach 23 Uhr",
-    "fr": "Déclencheur nocturne — L’envie explose surtout fatigué et seul après 23h"
-  },
-  {
-    "id": "unmuted_reminders",
-    "en": "Unmuted Digital Reminders — Still keeping them unmuted or their name at the top of recent searches",
-    "ko": "차단·뮤트 미설정 — 계정 뮤트나 검색 기록 삭제를 하지 않아 자꾸 눈에 밟힘",
-    "zh": "未静音数字残留 — 仍未静音对方账号或清空最近搜索，随时映入眼帘",
-    "ja": "ミュート未設定 — アカウントをミュートせず検索履歴にも残ったまま",
-    "de": "Ungemutete Erinnerungen — Profil noch nicht stummgeschaltet oder ganz oben in der Suche",
-    "fr": "Rappels non masqués — Compte non mis en sourdine ou toujours en haut des recherches"
-  }
-];
+    {
+      "id": "story_viewer_check",
+      "en": "Story & Post Compulsion — Checking their stories or using anonymous viewer sites to stay invisible",
+      "ko": "스토리 몰래보기 충동 — 스토리나 비공개 뷰어로 근황을 확인하려는 욕구",
+      "zh": "偷看动态冲动 — 忍不住刷对方动态，甚至用小号或匿名工具窥屏",
+      "ja": "ストーリー覗き見衝動 — 裏垢や匿名ツールで近況を確認したくなる",
+      "es": "Compulsión de historias y posts — Revisar sus historias o usar visores anónimos para no dejar rastro",
+      "pt": "Compulsão de stories e posts — Checar stories ou usar sites anônimos para não ser visto",
+      "de": "Story-Spähdrang — Storys prüfen oder anonyme Viewer nutzen, um unsichtbar zu bleiben",
+      "fr": "Compulsion des stories — Regarder ses stories ou utiliser un compte secondaire"
+    },
+    {
+      "id": "follower_forensics",
+      "en": "Follower Forensics — Tracking who they recently followed, liked, or got tagged with",
+      "ko": "팔로워 수사 습관 — 새로 팔로우한 사람, 좋아요, 태그된 사진을 추리함",
+      "zh": "粉丝列表侦查 — 逐条比对对方新关注了谁、点赞了谁或被谁标记",
+      "ja": "フォロワー探偵癖 — 新規フォローやいいね相手を細かく推理してしまう",
+      "es": "Forense de seguidores — Rastrear a quién siguió recién, dio like o en qué fotos salió etiquetado",
+      "pt": "Investigação de seguidores — Rastrear quem seguiu há pouco, curtiu ou marcou em fotos",
+      "de": "Follower-Forensik — Verfolgen, wem neu gefolgt oder welches Foto geliked wurde",
+      "fr": "Enquête d’abonnés — Traquer les nouveaux abonnements, likes ou tags"
+    },
+    {
+      "id": "post_check_pain",
+      "en": "Guaranteed Pain Aftermath — Knowing 99% of checks leave your stomach in knots, yet still wanting to look",
+      "ko": "예고된 고통 — 확인하면 99% 가슴이 찢어질 걸 알면서도 손이 먼저 감",
+      "zh": "明知必痛仍要看 — 清楚 99% 看完只会胃痛失眠，手指却仍不听使唤",
+      "ja": "確定済みのダメージ — 見れば99%苦しくなると分かっているのに手が伸びる",
+      "es": "Dolor asegurado después — Saber que 99% de los vistazos te dejan un nudo en el estómago y aun así mirar",
+      "pt": "Dor garantida depois — Saber que 99% das olhadas embrulham o estômago e ainda querer espiar",
+      "de": "Sicherer Schmerz danach — Wissen, dass 99 % der Checks wehtun, und trotzdem suchen",
+      "fr": "Douleur garantie après coup — Savoir que 99 % des visites blessent mais vouloir regarder"
+    },
+    {
+      "id": "late_night_trigger",
+      "en": "Lonely Late-Night Trigger — The urge peaks mostly when tired, lonely, or lying in bed after 11 PM",
+      "ko": "심야 외로움 트리거 — 밤 11시 이후 피곤하고 외로울 때 검색 충동이 폭발함",
+      "zh": "深夜孤独诱发 — 每到晚 11 点后疲惫孤单时，搜索冲动成倍放大",
+      "ja": "深夜の孤独トリガー — 23時以降に疲れや寂しさが重なると衝動が跳ね上がる",
+      "es": "Detonante solitario nocturno — El impulso sube justo con cansancio, soledad o en cama tras las 23:00",
+      "pt": "Gatilho solitário da madrugada — A vontade bate mais forte no cansaço ou na cama após as 23h",
+      "de": "Spätabend-Auslöser — Der Drang eskaliert vor allem müde und allein nach 23 Uhr",
+      "fr": "Déclencheur nocturne — L’envie explose surtout fatigué et seul après 23h"
+    },
+    {
+      "id": "unmuted_reminders",
+      "en": "Unmuted Digital Reminders — Still keeping them unmuted or their name at the top of recent searches",
+      "ko": "차단·뮤트 미설정 — 계정 뮤트나 검색 기록 삭제를 하지 않아 자꾸 눈에 밟힘",
+      "zh": "未静音数字残留 — 仍未静音对方账号或清空最近搜索，随时映入眼帘",
+      "ja": "ミュート未設定 — アカウントをミュートせず検索履歴にも残ったまま",
+      "es": "Recordatorios sin silenciar — Seguir teniéndolo sin silenciar o arriba del historial de búsquedas",
+      "pt": "Lembretes sem silenciar — Ainda deixar a conta sem silenciar ou no topo das buscas recentes",
+      "de": "Ungemutete Erinnerungen — Profil noch nicht stummgeschaltet oder ganz oben in der Suche",
+      "fr": "Rappels non masqués — Compte non mis en sourdine ou toujours en haut des recherches"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Acute Surveillance Urge — Close the Search Bar & Protect Your Healing Streak",
-    "koT": "강한 염탐 충동 — 지금 검색창을 닫고 내 회복 스트릭을 지켜 내세요",
-    "zhT": "强烈窥屏冲动 — 立刻关闭搜索框，守住你的复原连续记录",
-    "jaT": "強い監視衝動 — 今すぐ検索バーを閉じ、これまでの回復日数を守る",
-    "deT": "Akuter Späh-Impuls — Suchleiste schließen & deinen Heilungs-Streak schützen",
-    "frT": "Pulsion de surveillance aiguë — Fermez la barre de recherche et protégez votre guérison",
-    "enD": "Attachment-recovery studies show every social-media check re-opens the neural breakup wound and resets emotional detachment by days. Nothing on their highlight reel can give you real closure.",
-    "koD": "이별 회복 연구에 따르면 SNS를 한 번 확인할 때마다 뇌의 이별 상처 회로가 다시 열리며 감정 회복이 며칠씩 뒤로 밀립니다. 꾸며진 피드 안에는 당신을 편안하게 해 줄 답이 없습니다.",
-    "zhD": "依恋恢复研究表明，每一次偷看前任动态都会重新撕开神经层面的分离伤口，让疗愈倒退数日。精心修饰的主页里永远没有真正的释怀。",
-    "jaD": "失恋回復研究ではSNSを1回確認するたびに脳の別離回路が再点火し、回復が数日逆戻りします。切り取られた投稿に本当の区切りはありません。",
-    "deD": "Studien zeigen: Jeder Profil-Check reißt die Trennungswunde neuronal neu auf und wirft die Erholung Tage zurück. Im Highlight-Reel liegt kein echter Abschluss.",
-    "frD": "Chaque visite sur le profil d’un ex réactive la blessure neuronale de rupture et retarde le détachement de plusieurs jours.",
-    "enS": "\"Looking at their profile is picking at a healing stitch. I choose my peace tonight over information that can only hurt me.\"",
-    "koS": "\"전애인 프로필을 보는 건 아물어 가는 상처를 다시 뜯는 일이다. 오늘 밤은 나를 아프게 할 정보 대신 나의 평온을 선택한다.\"",
-    "zhS": "“偷看主页等于亲手撕开正在愈合的伤口。今晚我选择自己的平静，而不是只会刺痛我的信息。”",
-    "jaS": "「プロフィールを見るのは治りかけた傷を剥がすこと。今夜は痛むだけの情報より自分の平穏を選ぶ。」",
-    "deS": "„Auf das Profil zu schauen reißt eine heilende Wunde auf. Heute wähle ich meinen Frieden statt neuer Schmerzen.“",
-    "frS": "« Regarder son profil rouvre une cicatrice. Ce soir, je choisis ma paix plutôt qu’une douleur inutile. »",
-    "enL": [
-      "Start the 5-minute cool-off lock above and put your phone face down.",
-      "Mute/restrict their account and clear your recent search history right now.",
-      "Text a safe friend or write 3 honest lines in a private offline note instead."
-    ],
-    "koL": [
-      "위 5분 쿨다운 잠금을 켜고 스마트폰을 뒤집어 내려놓으세요.",
-      "지금 바로 계정을 뮤트·제한하고 최근 검색 기록을 깨끗이 지우세요.",
-      "대신 믿을 수 있는 친구에게 가벼운 안부를 보내거나 오프라인 메모에 3줄을 적으세요."
-    ],
-    "zhL": [
-      "启动上方 5 分钟冷静锁并将手机倒扣。",
-      "现在就静音或限制对方账号，并清空最近搜索记录。",
-      "改为给信任的朋友发条消息，或在离线笔记里写 3 句真心话。"
-    ],
-    "jaL": [
-      "上の5分ロックを開始しスマホを伏せて置く。",
-      "今すぐ相手をミュート・制限し検索履歴を消去する。",
-      "代わりに信頼できる友人へ連絡するかオフラインメモに3行書く。"
-    ],
-    "deL": [
-      "Den 5-Minuten-Cooldown oben starten und das Handy umdrehen.",
-      "Das Profil jetzt stummschalten und den Suchverlauf leeren.",
-      "Stattdessen einer vertrauten Person schreiben oder 3 Zeilen offline notieren."
-    ],
-    "frL": [
-      "Lancez le verrou de 5 minutes ci-dessus et posez le téléphone face cachée.",
-      "Mettez le compte en sourdine et videz l’historique de recherche maintenant.",
-      "Écrivez plutôt à un ami sûr ou notez 3 phrases hors ligne."
-    ]
-  },
-  "mid": {
-    "enT": "Passing Nostalgia Wave — Surf the 5-Minute Craving Without Searching",
-    "koT": "지나가는 그리움 파도 — 검색창을 열지 말고 5분만 파도를 넘기세요",
-    "zhT": "短暂怀旧浪潮 — 不点搜索，静待 5 分钟自然退潮",
-    "jaT": "一過性の懐かしさの波 — 検索せず5分間だけやり過ごす",
-    "deT": "Vorübergehende Nostalgie-Welle — 5 Minuten ohne Suche überstehen",
-    "frT": "Vague de nostalgie passagère — Surfez 5 minutes sans chercher",
-    "enD": "Nostalgia waves are normal during healing—and they fade far faster when you do not feed them fresh images.",
-    "koD": "회복 중 그리움이 올라오는 건 지극히 자연스럽습니다. 새로운 사진 자극만 주지 않으면 몇 분 안에 훨씬 빠르게 가라앉습니다.",
-    "zhD": "疗愈期泛起怀念很正常——只要不投喂新照片，情绪会在几分钟内迅速退去。",
-    "jaD": "回復途中の懐かしさは自然なもの。新しい画像刺激を与えなければ数分で静まります。",
-    "deD": "Nostalgie-Wellen sind normal – ohne neue Bilder klingen sie binnen Minuten ab.",
-    "frD": "Les vagues de nostalgie sont normales et retombent vite sans nouvelles images.",
-    "enS": "\"Missing a chapter does not mean I need to reopen the book.\"",
-    "koS": "\"지나간 챕터가 그립다고 해서 그 책을 다시 펼칠 필요는 없다.\"",
-    "zhS": "“怀念过去的一章，不代表要重新翻开那本书。”",
-    "jaS": "「過ぎた章が懐かしくても、その本をまた開く必要はない。」",
-    "deS": "„Ein Kapitel zu vermissen heißt nicht, das Buch wieder aufzuschlagen.“",
-    "frS": "« Regretter un chapitre ne veut pas dire rouvrir le livre. »",
-    "enL": [
-      "Switch rooms or step outside for 3 minutes of fresh air.",
-      "Log off visual social apps after 10 PM tonight.",
-      "Acknowledge each urge you skip as a real recovery win."
-    ],
-    "koL": [
-      "방을 옮기거나 3분간 바깥 공기를 쐬어 시선을 전환하세요.",
-      "오늘 밤 10시 이후엔 사진 기반 SNS 앱을 닫아 두세요.",
-      "검색을 참아 낸 매 순간을 회복의 승리로 기록하세요."
-    ],
-    "zhL": [
-      "换个房间或透气 3 分钟打破场景触发。",
-      "今晚 10 点后退出视觉类社交应用。",
-      "把每一次忍住不搜都记作一次真正的复原胜利。"
-    ],
-    "jaL": [
-      "部屋を移るか3分間外の空気を吸って気分を切り替える。",
-      "今夜は22時以降SNSアプリを閉じる。",
-      "検索を見送るたびに回復の前進として自分を褒める。"
-    ],
-    "deL": [
-      "Kurz den Raum wechseln oder 3 Minuten frische Luft schnappen.",
-      "Visuelle Social-Apps heute nach 22 Uhr schließen.",
-      "Jeden übersprungenen Suchimpuls als echten Heilungssieg verbuchen."
-    ],
-    "frL": [
-      "Changez de pièce ou prenez 3 minutes d’air frais.",
-      "Fermez les réseaux visuels après 22h ce soir.",
-      "Comptez chaque envie surmontée comme une vraie victoire."
-    ]
-  },
-  "high": {
-    "enT": "Strong Digital Detachment — Reclaiming Your Story",
-    "koT": "단단한 디지털 분리 — 나의 삶을 온전히 되찾는 중",
-    "zhT": "稳健数字抽离 — 正在重掌自己的生活节奏",
-    "jaT": "健やかなデジタル距離 — 自分の人生を取り戻しています",
-    "deT": "Starke digitale Abgrenzung — Du holst dir deinen Fokus zurück",
-    "frT": "Détachement numérique solide — Vous reprenez votre histoire en main",
-    "enD": "Your nervous system is detaching cleanly and making space for real present-day joy.",
-    "koD": "신경계가 과거에서 건강하게 분리되며 현재의 새로운 즐거움을 맞을 공간을 열고 있습니다.",
-    "zhD": "你的神经系统正在平稳抽离，为当下的新快乐腾出空间。",
-    "jaD": "神経系が過去から健やかに離れ、今の新しい喜びのための余白が生まれています。",
-    "deD": "Dein Nervensystem löst sich sauber und schafft Raum für echte Gegenwart.",
-    "frD": "Votre système nerveux se détache sainement pour accueillir le présent.",
-    "enS": "\"My attention belongs to the life I am building today.\"",
-    "koS": "\"나의 시선은 내가 오늘 만들어 가는 삶에 머문다.\"",
-    "zhS": "“我的注意力属于我正在亲手搭建的今天。”",
-    "jaS": "「私のまなざしは、今日つくっている自分の人生に向いている。」",
-    "deS": "„Meine Aufmerksamkeit gehört dem Leben, das ich heute aufbaue.“",
-    "frS": "« Mon attention appartient à la vie que je construis aujourd’hui. »",
-    "enL": [
-      "Keep mutual-trigger accounts muted for another 30 days.",
-      "Invest tonight in a fresh routine that is 100% yours.",
-      "Notice how much calmer your evenings feel now."
-    ],
-    "koL": [
-      "연관 트리거 계정은 30일 더 뮤트 상태를 유지하세요.",
-      "오늘 밤 오직 나만의 새 루틴에 시간을 써 보세요.",
-      "한결 고요해진 저녁 시간을 온전히 누려 보세요."
-    ],
-    "zhL": [
-      "把容易勾起回忆的关联账号再静音 30 天。",
-      "今晚投入一件 100% 属于你的新爱好。",
-      "感受如今更加宁静安稳的夜晚。"
-    ],
-    "jaL": [
-      "刺激になりやすい関連アカウントはあと30日ミュートを維持。",
-      "今夜は100%自分だけの新習慣に時間を使う。",
-      "以前より穏やかになった夜の静けさを味わう。"
-    ],
-    "deL": [
-      "Auslösende Accounts noch 30 Tage stumm lassen.",
-      "Heute Abend Zeit in eine neue eigene Routine stecken.",
-      "Spüren, wie viel ruhiger deine Abende geworden sind."
-    ],
-    "frL": [
-      "Gardez les comptes déclencheurs en sourdine 30 jours de plus.",
-      "Consacrez votre soirée à un rituel 100 % vôtre.",
-      "Savourez le calme retrouvé de vos soirées."
-    ]
-  }
-};
+    "low": {
+      "enT": "Acute Surveillance Urge — Close the Search Bar & Protect Your Healing Streak",
+      "enD": "Attachment-recovery studies show every social-media check re-opens the neural breakup wound and resets emotional detachment by days. Nothing on their highlight reel can give you real closure.",
+      "enS": "\"Looking at their profile is picking at a healing stitch. I choose my peace tonight over information that can only hurt me.\"",
+      "enL": [
+        "Start the 5-minute cool-off lock above and put your phone face down.",
+        "Mute/restrict their account and clear your recent search history right now.",
+        "Text a safe friend or write 3 honest lines in a private offline note instead."
+      ],
+      "koT": "강한 염탐 충동 — 지금 검색창을 닫고 내 회복 스트릭을 지켜 내세요",
+      "koD": "이별 회복 연구에 따르면 SNS를 한 번 확인할 때마다 뇌의 이별 상처 회로가 다시 열리며 감정 회복이 며칠씩 뒤로 밀립니다. 꾸며진 피드 안에는 당신을 편안하게 해 줄 답이 없습니다.",
+      "koS": "\"전애인 프로필을 보는 건 아물어 가는 상처를 다시 뜯는 일이다. 오늘 밤은 나를 아프게 할 정보 대신 나의 평온을 선택한다.\"",
+      "koL": [
+        "위 5분 쿨다운 잠금을 켜고 스마트폰을 뒤집어 내려놓으세요.",
+        "지금 바로 계정을 뮤트·제한하고 최근 검색 기록을 깨끗이 지우세요.",
+        "대신 믿을 수 있는 친구에게 가벼운 안부를 보내거나 오프라인 메모에 3줄을 적으세요."
+      ],
+      "zhT": "强烈窥屏冲动 — 立刻关闭搜索框，守住你的复原连续记录",
+      "zhD": "依恋恢复研究表明，每一次偷看前任动态都会重新撕开神经层面的分离伤口，让疗愈倒退数日。精心修饰的主页里永远没有真正的释怀。",
+      "zhS": "“偷看主页等于亲手撕开正在愈合的伤口。今晚我选择自己的平静，而不是只会刺痛我的信息。”",
+      "zhL": [
+        "启动上方 5 分钟冷静锁并将手机倒扣。",
+        "现在就静音或限制对方账号，并清空最近搜索记录。",
+        "改为给信任的朋友发条消息，或在离线笔记里写 3 句真心话。"
+      ],
+      "jaT": "強い監視衝動 — 今すぐ検索バーを閉じ、これまでの回復日数を守る",
+      "jaD": "失恋回復研究ではSNSを1回確認するたびに脳の別離回路が再点火し、回復が数日逆戻りします。切り取られた投稿に本当の区切りはありません。",
+      "jaS": "「プロフィールを見るのは治りかけた傷を剥がすこと。今夜は痛むだけの情報より自分の平穏を選ぶ。」",
+      "jaL": [
+        "上の5分ロックを開始しスマホを伏せて置く。",
+        "今すぐ相手をミュート・制限し検索履歴を消去する。",
+        "代わりに信頼できる友人へ連絡するかオフラインメモに3行書く。"
+      ],
+      "esT": "Impulso agudo de vigilancia — Cierra la barra de búsqueda y protege tu racha de sanación",
+      "esD": "Estudios de recuperación tras rupturas muestran que cada visita en redes reabre la herida y retrasa días el desapego emocional. Nada en su escaparate te dará cierre real.",
+      "esS": "\"Mirar su perfil es arrancarme una sutura que está sanando. Elijo esta noche mi paz sobre información que solo puede dolerme.\"",
+      "esL": [
+        "Inicia arriba el bloqueo de enfriamiento de 5 minutos y pon el móvil boca abajo.",
+        "Silencia o restringe su cuenta y borra ya tu historial reciente de búsqueda.",
+        "Escribe a una amistad segura o anota 3 líneas sinceras en una nota privada sin conexión."
+      ],
+      "ptT": "Impulso agudo de vigilância — Feche a busca e proteja sua sequência de cura",
+      "ptD": "Estudos de recuperação mostram que cada checada nas redes reabre a ferida do término e atrasa o desapego em dias. Nada no destaque da pessoa trará encerramento real.",
+      "ptS": "\"Olhar o perfil é mexer num ponto cicatrizando. Escolho minha paz hoje acima de informação que só pode me ferir.\"",
+      "ptL": [
+        "Inicie a trava de esfriamento de 5 minutos acima e vire o celular para baixo.",
+        "Silencie/restrinja a conta e limpe o histórico de buscas agora mesmo.",
+        "Mande mensagem para uma amizade segura ou escreva 3 linhas sinceras num bloco offline."
+      ],
+      "deT": "Akuter Späh-Impuls — Suchleiste schließen & deinen Heilungs-Streak schützen",
+      "deD": "Studien zeigen: Jeder Profil-Check reißt die Trennungswunde neuronal neu auf und wirft die Erholung Tage zurück. Im Highlight-Reel liegt kein echter Abschluss.",
+      "deS": "„Auf das Profil zu schauen reißt eine heilende Wunde auf. Heute wähle ich meinen Frieden statt neuer Schmerzen.“",
+      "deL": [
+        "Den 5-Minuten-Cooldown oben starten und das Handy umdrehen.",
+        "Das Profil jetzt stummschalten und den Suchverlauf leeren.",
+        "Stattdessen einer vertrauten Person schreiben oder 3 Zeilen offline notieren."
+      ],
+      "frT": "Pulsion de surveillance aiguë — Fermez la barre de recherche et protégez votre guérison",
+      "frD": "Chaque visite sur le profil d’un ex réactive la blessure neuronale de rupture et retarde le détachement de plusieurs jours.",
+      "frS": "« Regarder son profil rouvre une cicatrice. Ce soir, je choisis ma paix plutôt qu’une douleur inutile. »",
+      "frL": [
+        "Lancez le verrou de 5 minutes ci-dessus et posez le téléphone face cachée.",
+        "Mettez le compte en sourdine et videz l’historique de recherche maintenant.",
+        "Écrivez plutôt à un ami sûr ou notez 3 phrases hors ligne."
+      ]
+    },
+    "mid": {
+      "enT": "Passing Nostalgia Wave — Surf the 5-Minute Craving Without Searching",
+      "enD": "Nostalgia waves are normal during healing—and they fade far faster when you do not feed them fresh images.",
+      "enS": "\"Missing a chapter does not mean I need to reopen the book.\"",
+      "enL": [
+        "Switch rooms or step outside for 3 minutes of fresh air.",
+        "Log off visual social apps after 10 PM tonight.",
+        "Acknowledge each urge you skip as a real recovery win."
+      ],
+      "koT": "지나가는 그리움 파도 — 검색창을 열지 말고 5분만 파도를 넘기세요",
+      "koD": "회복 중 그리움이 올라오는 건 지극히 자연스럽습니다. 새로운 사진 자극만 주지 않으면 몇 분 안에 훨씬 빠르게 가라앉습니다.",
+      "koS": "\"지나간 챕터가 그립다고 해서 그 책을 다시 펼칠 필요는 없다.\"",
+      "koL": [
+        "방을 옮기거나 3분간 바깥 공기를 쐬어 시선을 전환하세요.",
+        "오늘 밤 10시 이후엔 사진 기반 SNS 앱을 닫아 두세요.",
+        "검색을 참아 낸 매 순간을 회복의 승리로 기록하세요."
+      ],
+      "zhT": "短暂怀旧浪潮 — 不点搜索，静待 5 分钟自然退潮",
+      "zhD": "疗愈期泛起怀念很正常——只要不投喂新照片，情绪会在几分钟内迅速退去。",
+      "zhS": "“怀念过去的一章，不代表要重新翻开那本书。”",
+      "zhL": [
+        "换个房间或透气 3 分钟打破场景触发。",
+        "今晚 10 点后退出视觉类社交应用。",
+        "把每一次忍住不搜都记作一次真正的复原胜利。"
+      ],
+      "jaT": "一過性の懐かしさの波 — 検索せず5分間だけやり過ごす",
+      "jaD": "回復途中の懐かしさは自然なもの。新しい画像刺激を与えなければ数分で静まります。",
+      "jaS": "「過ぎた章が懐かしくても、その本をまた開く必要はない。」",
+      "jaL": [
+        "部屋を移るか3分間外の空気を吸って気分を切り替える。",
+        "今夜は22時以降SNSアプリを閉じる。",
+        "検索を見送るたびに回復の前進として自分を褒める。"
+      ],
+      "esT": "Ola pasajera de nostalgia — Surfea los 5 minutos sin buscar su usuario",
+      "esD": "Las olas de nostalgia son normales al sanar y se disuelven mucho antes cuando no las alimentas con fotos nuevas.",
+      "esS": "\"Extrañar un capítulo no significa que deba reabrir el libro.\"",
+      "esL": [
+        "Cambia de habitación o sal 3 minutos a tomar aire fresco.",
+        "Cierra redes visuales después de las 22:00 esta noche.",
+        "Reconoce cada impulso superado como un triunfo real de recuperación."
+      ],
+      "ptT": "Onda passageira de nostalgia — Surfe os 5 minutos sem pesquisar",
+      "ptD": "Ondas de nostalgia são normais na cura e passam muito mais rápido quando você não as alimenta com imagens novas.",
+      "ptS": "\"Sentir falta de um capítulo não quer dizer que eu precise reabrir o livro.\"",
+      "ptL": [
+        "Mude de cômodo ou saia 3 minutos para pegar ar fresco.",
+        "Saia de redes visuais após as 22h hoje à noite.",
+        "Reconheça cada impulso vencido como vitória real da sua recuperação."
+      ],
+      "deT": "Vorübergehende Nostalgie-Welle — 5 Minuten ohne Suche überstehen",
+      "deD": "Nostalgie-Wellen sind normal – ohne neue Bilder klingen sie binnen Minuten ab.",
+      "deS": "„Ein Kapitel zu vermissen heißt nicht, das Buch wieder aufzuschlagen.“",
+      "deL": [
+        "Kurz den Raum wechseln oder 3 Minuten frische Luft schnappen.",
+        "Visuelle Social-Apps heute nach 22 Uhr schließen.",
+        "Jeden übersprungenen Suchimpuls als echten Heilungssieg verbuchen."
+      ],
+      "frT": "Vague de nostalgie passagère — Surfez 5 minutes sans chercher",
+      "frD": "Les vagues de nostalgie sont normales et retombent vite sans nouvelles images.",
+      "frS": "« Regretter un chapitre ne veut pas dire rouvrir le livre. »",
+      "frL": [
+        "Changez de pièce ou prenez 3 minutes d’air frais.",
+        "Fermez les réseaux visuels après 22h ce soir.",
+        "Comptez chaque envie surmontée comme une vraie victoire."
+      ]
+    },
+    "high": {
+      "enT": "Strong Digital Detachment — Reclaiming Your Story",
+      "enD": "Your nervous system is detaching cleanly and making space for real present-day joy.",
+      "enS": "\"My attention belongs to the life I am building today.\"",
+      "enL": [
+        "Keep mutual-trigger accounts muted for another 30 days.",
+        "Invest tonight in a fresh routine that is 100% yours.",
+        "Notice how much calmer your evenings feel now."
+      ],
+      "koT": "단단한 디지털 분리 — 나의 삶을 온전히 되찾는 중",
+      "koD": "신경계가 과거에서 건강하게 분리되며 현재의 새로운 즐거움을 맞을 공간을 열고 있습니다.",
+      "koS": "\"나의 시선은 내가 오늘 만들어 가는 삶에 머문다.\"",
+      "koL": [
+        "연관 트리거 계정은 30일 더 뮤트 상태를 유지하세요.",
+        "오늘 밤 오직 나만의 새 루틴에 시간을 써 보세요.",
+        "한결 고요해진 저녁 시간을 온전히 누려 보세요."
+      ],
+      "zhT": "稳健数字抽离 — 正在重掌自己的生活节奏",
+      "zhD": "你的神经系统正在平稳抽离，为当下的新快乐腾出空间。",
+      "zhS": "“我的注意力属于我正在亲手搭建的今天。”",
+      "zhL": [
+        "把容易勾起回忆的关联账号再静音 30 天。",
+        "今晚投入一件 100% 属于你的新爱好。",
+        "感受如今更加宁静安稳的夜晚。"
+      ],
+      "jaT": "健やかなデジタル距離 — 自分の人生を取り戻しています",
+      "jaD": "神経系が過去から健やかに離れ、今の新しい喜びのための余白が生まれています。",
+      "jaS": "「私のまなざしは、今日つくっている自分の人生に向いている。」",
+      "jaL": [
+        "刺激になりやすい関連アカウントはあと30日ミュートを維持。",
+        "今夜は100%自分だけの新習慣に時間を使う。",
+        "以前より穏やかになった夜の静けさを味わう。"
+      ],
+      "esT": "Desapego digital firme — Recuperando tu propia historia",
+      "esD": "Tu sistema nervioso se desengancha con limpieza y abre espacio para alegría real del presente.",
+      "esS": "\"Mi atención pertenece a la vida que estoy construyendo hoy.\"",
+      "esL": [
+        "Mantén silenciadas cuentas que detonen recuerdos otros 30 días.",
+        "Invierte esta noche en una rutina nueva que sea 100% tuya.",
+        "Nota cuánto más tranquilas se sienten ahora tus tardes."
+      ],
+      "ptT": "Desapego digital firme — Reivindicando sua própria história",
+      "ptD": "Seu sistema nervoso está desenganchando bem e abrindo espaço para alegria real no presente.",
+      "ptS": "\"Minha atenção pertence à vida que estou construindo hoje.\"",
+      "ptL": [
+        "Mantenha contas gatilho silenciadas por mais 30 dias.",
+        "Invista hoje em uma rotina nova 100% sua.",
+        "Perceba o quanto suas noites ficaram mais tranquilas."
+      ],
+      "deT": "Starke digitale Abgrenzung — Du holst dir deinen Fokus zurück",
+      "deD": "Dein Nervensystem löst sich sauber und schafft Raum für echte Gegenwart.",
+      "deS": "„Meine Aufmerksamkeit gehört dem Leben, das ich heute aufbaue.“",
+      "deL": [
+        "Auslösende Accounts noch 30 Tage stumm lassen.",
+        "Heute Abend Zeit in eine neue eigene Routine stecken.",
+        "Spüren, wie viel ruhiger deine Abende geworden sind."
+      ],
+      "frT": "Détachement numérique solide — Vous reprenez votre histoire en main",
+      "frD": "Votre système nerveux se détache sainement pour accueillir le présent.",
+      "frS": "« Mon attention appartient à la vie que je construis aujourd’hui. »",
+      "frL": [
+        "Gardez les comptes déclencheurs en sourdine 30 jours de plus.",
+        "Consacrez votre soirée à un rituel 100 % vôtre.",
+        "Savourez le calme retrouvé de vos soirées."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Ex-Partner Social Media Stalking Detox Lock | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

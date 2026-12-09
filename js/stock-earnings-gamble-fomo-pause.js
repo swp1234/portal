@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_earnings_gamble_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "screenshot_envy",
-    "en": "Gain-Porn Screenshot Envy — Seeing viral +500% option screenshots and feeling behind",
-    "ko": "수익 인증샷 박탈감 — 커뮤니티 +500% 옵션 인증을 보고 나만 뒤처진 기분",
-    "zh": "晒单暴富羡慕 — 刷到社区 +500% 收益截图后觉得自己落后了",
-    "ja": "爆益スクショへの焦り — SNSの+500%スクショを見て取り残された気分になる",
-    "de": "Screenshot-Neid — Virale +500%-Gewinn-Screenshots lösen Rückstandsgefühl aus",
-    "fr": "Envie des captures de gains — Voir des +500 % viraux et se sentir en retard"
-  },
-  {
-    "id": "countdown_urgency",
-    "en": "Closing-Bell Urgency — Feeling frantic because the market closes in 15 minutes",
-    "ko": "장 마감 카운트다운 압박 — 15분 뒤 마감이라는 시계 때문에 조급해짐",
-    "zh": "收盘倒计时紧迫 — 离收盘只剩 15 分钟，急着非要下注不可",
-    "ja": "引け間際の切迫感 — あと15分で閉まるという時計に急かされる",
-    "de": "Schlussglocken-Hektik — Panik, weil die Börse in 15 Minuten schließt",
-    "fr": "Urgence de la cloche — Frénésie parce que le marché ferme dans 15 minutes"
-  },
-  {
-    "id": "boredom_thrill",
-    "en": "Boredom & Thrill Seeking — Wanting overnight excitement more than a calm week",
-    "ko": "지루함 탈출 스릴 — 평온한 하루보다 밤사이 급등락의 짜릿함을 원함",
-    "zh": "无聊寻求刺激 — 渴望盘后剧烈波动的肾上腺素胜过安稳的一周",
-    "ja": "退屈しのぎのスリル — 穏やかな毎日より一晩のギャンブル刺激を求めている",
-    "de": "Langeweile-Kick — Mehr Lust auf Übernacht-Nervenkitzel als auf eine ruhige Woche",
-    "fr": "Recherche de frisson — Vouloir de l’adrénaline nocturne plus qu’une semaine sereine"
-  },
-  {
-    "id": "unwritten_exit",
-    "en": "No Pre-Written Limit — Entering purely on a gut hunch without a calm pre-set boundary",
-    "ko": "원칙 없는 감 배팅 — 미리 정한 한도 없이 즉흥적 직감으로만 들어가려 함",
-    "zh": "无预设边界 — 纯凭直觉冲动进场，没有任何事前写好的冷静底线",
-    "ja": "ルールなき勘トレード — 事前の基準なく直感だけで飛び込もうとしている",
-    "de": "Kein vorab gesetztes Limit — Einstieg rein nach Bauchgefühl ohne ruhige Grenze",
-    "fr": "Aucune limite préalable — Entrer au pur instinct sans règle écrite à froid"
-  },
-  {
-    "id": "sleep_collateral",
-    "en": "After-Hours Sleep Cost — Knowing this bet will keep you refreshing after-hours quotes all night",
-    "ko": "장외 밤샘 예고 — 들어가면 밤새 애프터마켓 시세만 새로고침할 게 뻔함",
-    "zh": "盘后失眠代价 — 明知下单后整晚都会盯着盘后报价睡不着",
-    "ja": "時間外チェックの徹夜予感 — エントリーすれば今夜ずっと時間外価格を見続けると分かっている",
-    "de": "After-Hours-Schlafverlust — Wissen, dass man die ganze Nacht Kurse aktualisiert",
-    "fr": "Coût sur le sommeil — Savoir que vous rafraîchirez les cours hors séance toute la nuit"
-  }
-];
+    {
+      "id": "screenshot_envy",
+      "en": "Gain-Porn Screenshot Envy — Seeing viral +500% option screenshots and feeling behind",
+      "ko": "수익 인증샷 박탈감 — 커뮤니티 +500% 옵션 인증을 보고 나만 뒤처진 기분",
+      "zh": "晒单暴富羡慕 — 刷到社区 +500% 收益截图后觉得自己落后了",
+      "ja": "爆益スクショへの焦り — SNSの+500%スクショを見て取り残された気分になる",
+      "es": "Envidia de capturas +500% — Ver capturas virales de opciones y sentirte quedado atrás",
+      "pt": "Inveja de prints +500% — Ver capturas virais de ganhos rápidos e sentir-se atrasado",
+      "de": "Screenshot-Neid — Virale +500%-Gewinn-Screenshots lösen Rückstandsgefühl aus",
+      "fr": "Envie des captures de gains — Voir des +500 % viraux et se sentir en retard"
+    },
+    {
+      "id": "countdown_urgency",
+      "en": "Closing-Bell Urgency — Feeling frantic because the market closes in 15 minutes",
+      "ko": "장 마감 카운트다운 압박 — 15분 뒤 마감이라는 시계 때문에 조급해짐",
+      "zh": "收盘倒计时紧迫 — 离收盘只剩 15 分钟，急着非要下注不可",
+      "ja": "引け間際の切迫感 — あと15分で閉まるという時計に急かされる",
+      "es": "Urgencia del cierre — Sentir prisa frenética porque el mercado cierra en 15 minutos",
+      "pt": "Urgência do fechamento — Sentir pressa porque o pregão fecha em 15 minutos",
+      "de": "Schlussglocken-Hektik — Panik, weil die Börse in 15 Minuten schließt",
+      "fr": "Urgence de la cloche — Frénésie parce que le marché ferme dans 15 minutes"
+    },
+    {
+      "id": "boredom_thrill",
+      "en": "Boredom & Thrill Seeking — Wanting overnight excitement more than a calm week",
+      "ko": "지루함 탈출 스릴 — 평온한 하루보다 밤사이 급등락의 짜릿함을 원함",
+      "zh": "无聊寻求刺激 — 渴望盘后剧烈波动的肾上腺素胜过安稳的一周",
+      "ja": "退屈しのぎのスリル — 穏やかな毎日より一晩のギャンブル刺激を求めている",
+      "es": "Aburrimiento y búsqueda de adrenalina — Querer emoción nocturna más que una semana tranquila",
+      "pt": "Tédio e busca por adrenalina — Querer emoção noturna mais do que uma semana calma",
+      "de": "Langeweile-Kick — Mehr Lust auf Übernacht-Nervenkitzel als auf eine ruhige Woche",
+      "fr": "Recherche de frisson — Vouloir de l’adrénaline nocturne plus qu’une semaine sereine"
+    },
+    {
+      "id": "unwritten_exit",
+      "en": "No Pre-Written Limit — Entering purely on a gut hunch without a calm pre-set boundary",
+      "ko": "원칙 없는 감 배팅 — 미리 정한 한도 없이 즉흥적 직감으로만 들어가려 함",
+      "zh": "无预设边界 — 纯凭直觉冲动进场，没有任何事前写好的冷静底线",
+      "ja": "ルールなき勘トレード — 事前の基準なく直感だけで飛び込もうとしている",
+      "es": "Sin límite escrito previo — Entrar por pura corazonada sin haber definido frontera en calma",
+      "pt": "Sem limite escrito antes — Entrar por puro palpite sem regra calma pré-definida",
+      "de": "Kein vorab gesetztes Limit — Einstieg rein nach Bauchgefühl ohne ruhige Grenze",
+      "fr": "Aucune limite préalable — Entrer au pur instinct sans règle écrite à froid"
+    },
+    {
+      "id": "sleep_collateral",
+      "en": "After-Hours Sleep Cost — Knowing this bet will keep you refreshing after-hours quotes all night",
+      "ko": "장외 밤샘 예고 — 들어가면 밤새 애프터마켓 시세만 새로고침할 게 뻔함",
+      "zh": "盘后失眠代价 — 明知下单后整晚都会盯着盘后报价睡不着",
+      "ja": "時間外チェックの徹夜予感 — エントリーすれば今夜ずっと時間外価格を見続けると分かっている",
+      "es": "Costo nocturno de sueño — Saber que esta apuesta te tendrá mirando el after-hours toda la noche",
+      "pt": "Custo no sono à noite — Saber que essa aposta fará você checar cotações a noite toda",
+      "de": "After-Hours-Schlafverlust — Wissen, dass man die ganze Nacht Kurse aktualisiert",
+      "fr": "Coût sur le sommeil — Savoir que vous rafraîchirez les cours hors séance toute la nuit"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "High Lottery-Adrenaline Peak — Sit Out This Bell & Protect Tonight’s Peace",
-    "koT": "도박성 아드레날린 정점 — 이번 장 마감은 관망하고 오늘 밤 평온을 지키세요",
-    "zhT": "彩票式肾上腺素高峰 — 跳过这次收盘，保住今晚的安稳",
-    "jaT": "ギャンブル衝動のピーク — 今日の引けは見送り、今夜の平穏を守る",
-    "deT": "Hohe Lotterie-Adrenalin-Spitze — Diese Schlussglocke aussetzen & Ruhe schützen",
-    "frT": "Pic d’adrénaline loterie — Laissez passer cette cloche et protégez votre soirée",
-    "enD": "Variable-ratio rewards (like earnings spikes and short-dated bets) trigger the exact same dopamine circuitry as slot machines. Missing one coin-flip event costs $0 and preserves 100% of your calm. (Educational self-reflection, not financial advice.)",
-    "koD": "실적 급등락과 단기 베팅의 불확실한 보상은 슬롯머신과 동일한 도파민 회로를 자극합니다. 동전 던지기 이벤트를 한 번 건너뛰는 비용은 0원이며 평온은 100% 지켜집니다. (교육용 자기점검이며 투자 자문이 아닙니다.)",
-    "zhD": "财报跳空和短期博弈的不确定奖励与老虎机激活同一套多巴胺回路。错过一次抛硬币事件成本为零，却能保住全部安宁。（教育性自检，非投资建议。）",
-    "jaD": "決算の急騰落という不確実な報酬はスロットと同じドーパミン回路を刺激します。コイントスを1回見送るコストはゼロで、心の平穏は100%守れます。（教育用チェックであり投資助言ではありません。）",
-    "deD": "Zufallsbelohnungen wie Earnings-Sprünge aktivieren denselben Dopamin-Kreislauf wie Spielautomaten. Ein Münzwurf weniger kostet 0 € und erhält 100 % Ruhe. (Kein Finanzrat.)",
-    "frD": "Les gains aléatoires des résultats activent le même circuit dopaminergique que les machines à sous. Passer son tour coûte 0 € et préserve 100 % de sérénité. (Non un conseil financier.)",
-    "enS": "\"I do not need a closing-bell coin flip to make tonight exciting. Calm clarity beats casino adrenaline.\"",
-    "koS": "\"오늘 밤의 재미를 위해 장 마감 동전 던지기를 할 필요는 없다. 차분한 명료함이 카지노 스릴을 이긴다.\"",
-    "zhS": "“我不需要靠收盘前的抛硬币来制造今晚的刺激。清醒从容胜过赌场肾上腺素。”",
-    "jaS": "「今夜の刺激のために引け前のコイントスをする必要はない。冷静さがカジノ興奮に勝つ。」",
-    "deS": "„Ich brauche keinen Schlussglocken-Münzwurf für Spannung heute Abend. Klarheit schlägt Casino-Adrenalin.“",
-    "frS": "« Je n’ai pas besoin d’un pile ou face à la clôture pour animer ma soirée. »",
-    "enL": [
-      "Close the brokerage tab until after the closing bell has rung.",
-      "Mute screenshot-bragging subreddits and social feeds tonight.",
-      "Pick one real offline reward (workout, movie, hot meal) to replace the thrill cue."
-    ],
-    "koL": [
-      "장 마감 종이 울릴 때까지 주문 앱·브라우저 탭을 닫아 두세요.",
-      "수익 인증샷이 올라오는 커뮤니티 피드를 오늘 밤 뮤트하세요.",
-      "스릴 대신 운동·영화·따뜻한 식사 등 건강한 오프라인 보상을 선택하세요."
-    ],
-    "zhL": [
-      "在收盘铃响完前先关闭交易软件与网页标签。",
-      "今晚静音晒单炫耀类论坛和动态流。",
-      "用运动、电影或热腾腾的晚餐替代刺激信号。"
-    ],
-    "jaL": [
-      "取引終了の鐘が鳴るまで証券アプリを閉じる。",
-      "爆益スクショが流れるSNSを今夜ミュートする。",
-      "スリルの代わりに運動や映画など健全なオフライン報酬を選ぶ。"
-    ],
-    "deL": [
-      "Broker-Tab bis nach der Schlussglocke schließen.",
-      "Screenshot-Feeds und Hype-Foren heute Abend stummschalten.",
-      "Eine echte Offline-Belohnung (Sport, Film, gutes Essen) als Ersatz wählen."
-    ],
-    "frL": [
-      "Fermez l’application de courtage jusqu’après la cloche de clôture.",
-      "Coupez les fils de captures de gains ce soir.",
-      "Choisissez une vraie récompense hors ligne (sport, film, bon repas)."
-    ]
-  },
-  "mid": {
-    "enT": "Elevated Thrill Pull — Run the 10-Minute Cool-Off Before Touching Any Screen",
-    "koT": "스릴 충동 상승 — 어떤 화면도 누르기 전 10분 쿨다운을 먼저 돌리세요",
-    "zhT": "刺激冲动偏高 — 碰任何界面前先走完 10 分钟冷静锁",
-    "jaT": "スリル衝動やや高め — 画面に触れる前に10分クールダウンを実行",
-    "deT": "Erhöhter Nervenkitzel — Erst 10-Minuten-Cooldown laufen lassen",
-    "frT": "Attraction du frisson élevée — Lancez d’abord le verrou de 10 minutes",
-    "enD": "Notice whether you are seeking a thoughtful process or simply curing afternoon boredom.",
-    "koD": "지금 필요한 것이 신중한 판단인지, 단순히 오후의 지루함 해소인지 구분해 보세요.",
-    "zhD": "先分清自己是在执行冷静流程，还是单纯想给无聊的下午找点刺激。",
-    "jaD": "丁寧な判断をしたいのか、午後の退屈を紛らわせたいだけなのかを見極めましょう。",
-    "deD": "Prüfe kurz, ob du ruhig planst oder nur Nachmittags-Langeweile betäuben willst.",
-    "frD": "Vérifiez si vous suivez un plan réfléchi ou si vous cherchez juste à tromper l’ennui.",
-    "enS": "\"Boredom is a signal to take a walk, not a signal to press an urgent button.\"",
-    "koS": "\"지루함은 산책하라는 신호이지, 급하게 버튼을 누르라는 신호가 아니다.\"",
-    "zhS": "“无聊是去散步的信号，不是冲动按按钮的信号。”",
-    "jaS": "「退屈は散歩する合図であって、急いでボタンを押す合図ではない。」",
-    "deS": "„Langeweile ist ein Signal für einen Spaziergang, nicht für einen Eil-Klick.“",
-    "frS": "« L’ennui est un signal pour marcher, pas pour appuyer sur un bouton urgent. »",
-    "enL": [
-      "Start the 10-minute cool-off timer above and step away from the desk.",
-      "Drink cold water and notice if the urgency drops by half.",
-      "Review your calm, non-urgent routine for the evening."
-    ],
-    "koL": [
-      "위 10분 쿨다운 타이머를 켜고 자리에서 잠시 일어나세요.",
-      "찬물 한 잔을 마시며 조급함이 절반으로 줄어드는지 관찰하세요.",
-      "오늘 저녁의 평온한 일상 루틴을 먼저 확인하세요."
-    ],
-    "zhL": [
-      "启动上方 10 分钟冷静倒计时并离开书桌。",
-      "喝一杯冷水，观察紧迫感是否自然减半。",
-      "重新确认今晚轻松安稳的日常安排。"
-    ],
-    "jaL": [
-      "上の10分タイマーを開始しデスクから少し離れる。",
-      "冷たい水を飲み、焦りが半分に減る感覚を観察する。",
-      "今夜の落ち着いたルーティンを先に確認する。"
-    ],
-    "deL": [
-      "Den 10-Minuten-Cooldown oben starten und kurz aufstehen.",
-      "Kaltes Wasser trinken und spüren, wie die Hektik halbiert wird.",
-      "Deine ruhige Abendroutine vorziehen."
-    ],
-    "frL": [
-      "Lancez le minuteur de 10 minutes ci-dessus et éloignez-vous du bureau.",
-      "Buvez un verre d’eau fraîche et observez la baisse d’urgence.",
-      "Recadrez votre soirée autour d’une routine apaisante."
-    ]
-  },
-  "high": {
-    "enT": "Calm Process Mindset — Unaffected by Closing-Bell Noise",
-    "koT": "차분한 원칙 마인드 — 장 마감 소음에 흔들리지 않는 상태",
-    "zhT": "沉稳原则心态 — 不被收盘倒计时噪音带偏",
-    "jaT": "落ち着いたプロセス思考 — 引け間際ノイズに動じない状態",
-    "deT": "Ruhiges Prozess-Mindset — Unbeeindruckt von Börsenhektik",
-    "frT": "Esprit calme et méthodique — Imperméable au bruit de clôture",
-    "enD": "You keep healthy separation between entertainment and personal boundaries.",
-    "koD": "오락적 스릴과 개인적 판단 경계를 건강하게 분리하고 있습니다.",
-    "zhD": "你把娱乐刺激与理性边界分得很清楚。",
-    "jaD": "娯楽のスリルと冷静な判断基準をしっかり分けられています。",
-    "deD": "Du trennst Unterhaltungs-Kicks sauber von ruhigen persönlichen Grenzen.",
-    "frD": "Vous séparez sainement le divertissement de vos décisions réfléchies.",
-    "enS": "\"Peaceful sleep is worth far more than a loud headline.\"",
-    "koS": "\"평온한 숙면이 시끄러운 헤드라인보다 훨씬 값지다.\"",
-    "zhS": "“安稳的睡眠远比喧嚣的行情头条珍贵。”",
-    "jaS": "「穏やかな睡眠はどんな派手なヘッドラインより価値がある。」",
-    "deS": "„Ruhiger Schlaf ist wertvoller als jede laute Schlagzeile.“",
-    "frS": "« Un sommeil paisible vaut bien plus qu’un titre bruyant. »",
-    "enL": [
-      "Keep market alerts muted after dinner.",
-      "Enjoy a screen-free wind-down tonight.",
-      "Celebrate choosing clarity over noise."
-    ],
-    "koL": [
-      "저녁 식사 이후 시세 알림을 계속 꺼 두세요.",
-      "오늘 밤 스크린 없는 편안한 휴식을 즐기세요.",
-      "소음 대신 평온을 선택한 자신을 격려하세요."
-    ],
-    "zhL": [
-      "晚饭后保持行情推送静音。",
-      "今晚享受无屏幕放松时光。",
-      "为自己选择清醒而非噪音点赞。"
-    ],
-    "jaL": [
-      "夕食後は相場通知をオフのまま保つ。",
-      "今夜は画面から離れてゆっくり休む。",
-      "ノイズより冷静さを選んだ自分を労う。"
-    ],
-    "deL": [
-      "Marktalarme nach dem Abendessen stumm lassen.",
-      "Heute Abend bildschirmfrei abschalten.",
-      "Die ruhige Klarheit bewusst wertschätzen."
-    ],
-    "frL": [
-      "Gardez les alertes de marché coupées après le dîner.",
-      "Profitez d’une soirée sans écran.",
-      "Appréciez votre choix de la sérénité."
-    ]
-  }
-};
+    "low": {
+      "enT": "High Lottery-Adrenaline Peak — Sit Out This Bell & Protect Tonight’s Peace",
+      "enD": "Variable-ratio rewards (like earnings spikes and short-dated bets) trigger the exact same dopamine circuitry as slot machines. Missing one coin-flip event costs $0 and preserves 100% of your calm. (Educational self-reflection, not financial advice.)",
+      "enS": "\"I do not need a closing-bell coin flip to make tonight exciting. Calm clarity beats casino adrenaline.\"",
+      "enL": [
+        "Close the brokerage tab until after the closing bell has rung.",
+        "Mute screenshot-bragging subreddits and social feeds tonight.",
+        "Pick one real offline reward (workout, movie, hot meal) to replace the thrill cue."
+      ],
+      "koT": "도박성 아드레날린 정점 — 이번 장 마감은 관망하고 오늘 밤 평온을 지키세요",
+      "koD": "실적 급등락과 단기 베팅의 불확실한 보상은 슬롯머신과 동일한 도파민 회로를 자극합니다. 동전 던지기 이벤트를 한 번 건너뛰는 비용은 0원이며 평온은 100% 지켜집니다. (교육용 자기점검이며 투자 자문이 아닙니다.)",
+      "koS": "\"오늘 밤의 재미를 위해 장 마감 동전 던지기를 할 필요는 없다. 차분한 명료함이 카지노 스릴을 이긴다.\"",
+      "koL": [
+        "장 마감 종이 울릴 때까지 주문 앱·브라우저 탭을 닫아 두세요.",
+        "수익 인증샷이 올라오는 커뮤니티 피드를 오늘 밤 뮤트하세요.",
+        "스릴 대신 운동·영화·따뜻한 식사 등 건강한 오프라인 보상을 선택하세요."
+      ],
+      "zhT": "彩票式肾上腺素高峰 — 跳过这次收盘，保住今晚的安稳",
+      "zhD": "财报跳空和短期博弈的不确定奖励与老虎机激活同一套多巴胺回路。错过一次抛硬币事件成本为零，却能保住全部安宁。（教育性自检，非投资建议。）",
+      "zhS": "“我不需要靠收盘前的抛硬币来制造今晚的刺激。清醒从容胜过赌场肾上腺素。”",
+      "zhL": [
+        "在收盘铃响完前先关闭交易软件与网页标签。",
+        "今晚静音晒单炫耀类论坛和动态流。",
+        "用运动、电影或热腾腾的晚餐替代刺激信号。"
+      ],
+      "jaT": "ギャンブル衝動のピーク — 今日の引けは見送り、今夜の平穏を守る",
+      "jaD": "決算の急騰落という不確実な報酬はスロットと同じドーパミン回路を刺激します。コイントスを1回見送るコストはゼロで、心の平穏は100%守れます。（教育用チェックであり投資助言ではありません。）",
+      "jaS": "「今夜の刺激のために引け前のコイントスをする必要はない。冷静さがカジノ興奮に勝つ。」",
+      "jaL": [
+        "取引終了の鐘が鳴るまで証券アプリを閉じる。",
+        "爆益スクショが流れるSNSを今夜ミュートする。",
+        "スリルの代わりに運動や映画など健全なオフライン報酬を選ぶ。"
+      ],
+      "esT": "Pico alto de adrenalina tipo lotería — Quédate fuera hoy y cuida tu noche",
+      "esD": "Las recompensas de razón variable activan el mismo circuito dopaminérgico que una tragamonedas. Perderse un volado cuesta $0 y conserva intacta tu calma (autorreflexión educativa).",
+      "esS": "\"No necesito un volado al cierre de la campana para hacer emocionante mi noche. La claridad serena supera la adrenalina de casino.\"",
+      "esL": [
+        "Cierra la pestaña del bróker hasta después del cierre de mercado.",
+        "Silencia hoy comunidades y redes de presunción de capturas.",
+        "Elige una recompensa real fuera de línea (ejercicio, película, cena caliente)."
+      ],
+      "ptT": "Pico alto de adrenalina estilo loteria — Fique fora deste pregão e proteja a noite",
+      "ptD": "Recompensas imprevisíveis (resultados binários e apostas curtas) acionam o mesmo circuito de dopamina de caça-níqueis. Pular um cara ou coroa custa R$ 0 e preserva 100% da sua calma.",
+      "ptS": "\"Não preciso de uma roleta no fechamento para tornar a noite emocionante. Clareza calma vence adrenalina de cassino.\"",
+      "ptL": [
+        "Feche a aba da corretora até depois do sino de fechamento.",
+        "Silencie hoje comunidades de ostentação de prints.",
+        "Escolha uma recompensa real offline (treino, filme, refeição quente)."
+      ],
+      "deT": "Hohe Lotterie-Adrenalin-Spitze — Diese Schlussglocke aussetzen & Ruhe schützen",
+      "deD": "Zufallsbelohnungen wie Earnings-Sprünge aktivieren denselben Dopamin-Kreislauf wie Spielautomaten. Ein Münzwurf weniger kostet 0 € und erhält 100 % Ruhe. (Kein Finanzrat.)",
+      "deS": "„Ich brauche keinen Schlussglocken-Münzwurf für Spannung heute Abend. Klarheit schlägt Casino-Adrenalin.“",
+      "deL": [
+        "Broker-Tab bis nach der Schlussglocke schließen.",
+        "Screenshot-Feeds und Hype-Foren heute Abend stummschalten.",
+        "Eine echte Offline-Belohnung (Sport, Film, gutes Essen) als Ersatz wählen."
+      ],
+      "frT": "Pic d’adrénaline loterie — Laissez passer cette cloche et protégez votre soirée",
+      "frD": "Les gains aléatoires des résultats activent le même circuit dopaminergique que les machines à sous. Passer son tour coûte 0 € et préserve 100 % de sérénité. (Non un conseil financier.)",
+      "frS": "« Je n’ai pas besoin d’un pile ou face à la clôture pour animer ma soirée. »",
+      "frL": [
+        "Fermez l’application de courtage jusqu’après la cloche de clôture.",
+        "Coupez les fils de captures de gains ce soir.",
+        "Choisissez une vraie récompense hors ligne (sport, film, bon repas)."
+      ]
+    },
+    "mid": {
+      "enT": "Elevated Thrill Pull — Run the 10-Minute Cool-Off Before Touching Any Screen",
+      "enD": "Notice whether you are seeking a thoughtful process or simply curing afternoon boredom.",
+      "enS": "\"Boredom is a signal to take a walk, not a signal to press an urgent button.\"",
+      "enL": [
+        "Start the 10-minute cool-off timer above and step away from the desk.",
+        "Drink cold water and notice if the urgency drops by half.",
+        "Review your calm, non-urgent routine for the evening."
+      ],
+      "koT": "스릴 충동 상승 — 어떤 화면도 누르기 전 10분 쿨다운을 먼저 돌리세요",
+      "koD": "지금 필요한 것이 신중한 판단인지, 단순히 오후의 지루함 해소인지 구분해 보세요.",
+      "koS": "\"지루함은 산책하라는 신호이지, 급하게 버튼을 누르라는 신호가 아니다.\"",
+      "koL": [
+        "위 10분 쿨다운 타이머를 켜고 자리에서 잠시 일어나세요.",
+        "찬물 한 잔을 마시며 조급함이 절반으로 줄어드는지 관찰하세요.",
+        "오늘 저녁의 평온한 일상 루틴을 먼저 확인하세요."
+      ],
+      "zhT": "刺激冲动偏高 — 碰任何界面前先走完 10 分钟冷静锁",
+      "zhD": "先分清自己是在执行冷静流程，还是单纯想给无聊的下午找点刺激。",
+      "zhS": "“无聊是去散步的信号，不是冲动按按钮的信号。”",
+      "zhL": [
+        "启动上方 10 分钟冷静倒计时并离开书桌。",
+        "喝一杯冷水，观察紧迫感是否自然减半。",
+        "重新确认今晚轻松安稳的日常安排。"
+      ],
+      "jaT": "スリル衝動やや高め — 画面に触れる前に10分クールダウンを実行",
+      "jaD": "丁寧な判断をしたいのか、午後の退屈を紛らわせたいだけなのかを見極めましょう。",
+      "jaS": "「退屈は散歩する合図であって、急いでボタンを押す合図ではない。」",
+      "jaL": [
+        "上の10分タイマーを開始しデスクから少し離れる。",
+        "冷たい水を飲み、焦りが半分に減る感覚を観察する。",
+        "今夜の落ち着いたルーティンを先に確認する。"
+      ],
+      "esT": "Atracción elevada por emoción — Haz la pausa de 10 minutos antes de tocar pantallas",
+      "esD": "Observa si buscas un proceso reflexivo o simplemente curar el aburrimiento de la tarde.",
+      "esS": "\"El aburrimiento es señal de salir a caminar, no de pulsar un botón urgente.\"",
+      "esL": [
+        "Inicia el temporizador de enfriamiento de 10 minutos y apártate del escritorio.",
+        "Bebe agua fría y observa si la urgencia baja a la mitad.",
+        "Repasa tu rutina nocturna serena sin prisa."
+      ],
+      "ptT": "Atração elevada por emoção — Faça os 10 minutos de esfriamento antes da tela",
+      "ptD": "Observe se busca um processo pensado ou apenas curar tédio da tarde.",
+      "ptS": "\"Tédio é sinal para dar uma volta, não para apertar um botão urgente.\"",
+      "ptL": [
+        "Inicie o timer de 10 minutos acima e saia de perto da mesa.",
+        "Beba água fria e perceba a urgência cair pela metade.",
+        "Retome sua rotina calma da noite sem correria."
+      ],
+      "deT": "Erhöhter Nervenkitzel — Erst 10-Minuten-Cooldown laufen lassen",
+      "deD": "Prüfe kurz, ob du ruhig planst oder nur Nachmittags-Langeweile betäuben willst.",
+      "deS": "„Langeweile ist ein Signal für einen Spaziergang, nicht für einen Eil-Klick.“",
+      "deL": [
+        "Den 10-Minuten-Cooldown oben starten und kurz aufstehen.",
+        "Kaltes Wasser trinken und spüren, wie die Hektik halbiert wird.",
+        "Deine ruhige Abendroutine vorziehen."
+      ],
+      "frT": "Attraction du frisson élevée — Lancez d’abord le verrou de 10 minutes",
+      "frD": "Vérifiez si vous suivez un plan réfléchi ou si vous cherchez juste à tromper l’ennui.",
+      "frS": "« L’ennui est un signal pour marcher, pas pour appuyer sur un bouton urgent. »",
+      "frL": [
+        "Lancez le minuteur de 10 minutes ci-dessus et éloignez-vous du bureau.",
+        "Buvez un verre d’eau fraîche et observez la baisse d’urgence.",
+        "Recadrez votre soirée autour d’une routine apaisante."
+      ]
+    },
+    "high": {
+      "enT": "Calm Process Mindset — Unaffected by Closing-Bell Noise",
+      "enD": "You keep healthy separation between entertainment and personal boundaries.",
+      "enS": "\"Peaceful sleep is worth far more than a loud headline.\"",
+      "enL": [
+        "Keep market alerts muted after dinner.",
+        "Enjoy a screen-free wind-down tonight.",
+        "Celebrate choosing clarity over noise."
+      ],
+      "koT": "차분한 원칙 마인드 — 장 마감 소음에 흔들리지 않는 상태",
+      "koD": "오락적 스릴과 개인적 판단 경계를 건강하게 분리하고 있습니다.",
+      "koS": "\"평온한 숙면이 시끄러운 헤드라인보다 훨씬 값지다.\"",
+      "koL": [
+        "저녁 식사 이후 시세 알림을 계속 꺼 두세요.",
+        "오늘 밤 스크린 없는 편안한 휴식을 즐기세요.",
+        "소음 대신 평온을 선택한 자신을 격려하세요."
+      ],
+      "zhT": "沉稳原则心态 — 不被收盘倒计时噪音带偏",
+      "zhD": "你把娱乐刺激与理性边界分得很清楚。",
+      "zhS": "“安稳的睡眠远比喧嚣的行情头条珍贵。”",
+      "zhL": [
+        "晚饭后保持行情推送静音。",
+        "今晚享受无屏幕放松时光。",
+        "为自己选择清醒而非噪音点赞。"
+      ],
+      "jaT": "落ち着いたプロセス思考 — 引け間際ノイズに動じない状態",
+      "jaD": "娯楽のスリルと冷静な判断基準をしっかり分けられています。",
+      "jaS": "「穏やかな睡眠はどんな派手なヘッドラインより価値がある。」",
+      "jaL": [
+        "夕食後は相場通知をオフのまま保つ。",
+        "今夜は画面から離れてゆっくり休む。",
+        "ノイズより冷静さを選んだ自分を労う。"
+      ],
+      "esT": "Mentalidad de proceso en calma — Sin dejarte arrastrar por el cierre",
+      "esD": "Mantienes separación sana entre entretenimiento y tus propios límites.",
+      "esS": "\"Dormir en paz vale muchísimo más que un titular ruidoso.\"",
+      "esL": [
+        "Mantén silenciadas alertas de mercado tras cenar.",
+        "Disfruta un cierre nocturno sin pantallas.",
+        "Celebra elegir claridad por encima del ruido."
+      ],
+      "ptT": "Mentalidade calma de processo — Sem abalo pelo barulho do fechamento",
+      "ptD": "Você mantém separação saudável entre entretenimento e limites pessoais.",
+      "ptS": "\"Sono tranquilo vale muito mais do que qualquer manchete barulhenta.\"",
+      "ptL": [
+        "Mantenha alertas de mercado silenciados após o jantar.",
+        "Aproveite uma desaceleração sem telas hoje.",
+        "Comemore escolher lucidez acima do barulho."
+      ],
+      "deT": "Ruhiges Prozess-Mindset — Unbeeindruckt von Börsenhektik",
+      "deD": "Du trennst Unterhaltungs-Kicks sauber von ruhigen persönlichen Grenzen.",
+      "deS": "„Ruhiger Schlaf ist wertvoller als jede laute Schlagzeile.“",
+      "deL": [
+        "Marktalarme nach dem Abendessen stumm lassen.",
+        "Heute Abend bildschirmfrei abschalten.",
+        "Die ruhige Klarheit bewusst wertschätzen."
+      ],
+      "frT": "Esprit calme et méthodique — Imperméable au bruit de clôture",
+      "frD": "Vous séparez sainement le divertissement de vos décisions réfléchies.",
+      "frS": "« Un sommeil paisible vaut bien plus qu’un titre bruyant. »",
+      "frL": [
+        "Gardez les alertes de marché coupées après le dîner.",
+        "Profitez d’une soirée sans écran.",
+        "Appréciez votre choix de la sérénité."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Stock Earnings & Options Gamble Impulse Pause | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

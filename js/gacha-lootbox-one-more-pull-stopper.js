@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_gacha_stopper_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "pity_sunk_cost",
-    "en": "Pity-Counter Sunk Cost — Thinking \"I already spent 60 pulls, stopping now wastes all of them\"",
-    "ko": "천장 스택 매몰비용 — \"이미 60번 돌렸는데 지금 멈추면 다 버리는 기분\"",
-    "zh": "保底进度沉没成本 — 觉得“都垫了 60 抽了，现在停手前面全白费”",
-    "ja": "天井カウントのサンクコスト — 「もう60連したから今やめたら全部無駄」と感じる",
-    "de": "Pity-Counter-Sunk-Cost — „Ich bin schon bei 60 Pulls, jetzt aufzuhören wäre Verschwendung“",
-    "fr": "Coût irrécupérable du compteur — « J’ai déjà fait 60 tirages, arrêter serait tout gâcher »"
-  },
-  {
-    "id": "banner_fomo",
-    "en": "Limited-Banner FOMO — Artificial countdown timers creating panic that the item is gone forever",
-    "ko": "한정 배너 FOMO — 마감 카운트다운 때문에 놓치면 영영 못 얻을 것 같은 조급함",
-    "zh": "限定卡池倒计时 FOMO — 人工限时倒计时制造“错过再无”的紧迫焦虑",
-    "ja": "限定バナーFOMO — 終了カウントダウンで今引かないと永遠に手に入らないと焦る",
-    "de": "Limitierter-Banner-FOMO — Künstliche Countdowns erzeugen Panik, etwas für immer zu verpassen",
-    "fr": "FOMO de bannière limitée — Compte à rebours artificiel donnant peur de tout rater"
-  },
-  {
-    "id": "currency_obfuscation",
-    "en": "Virtual-Gem Abstraction — Gems/tickets hiding how much real money is leaving your bank card",
-    "ko": "가상 재화 착시 — 보석·티켓 단위가 실제 현금 지출 감각을 무디게 만듦",
-    "zh": "虚拟代币麻痹 — 钻石和抽卡券模糊了银行卡真实扣款的痛感",
-    "ja": "仮想通貨による金銭感覚麻痺 — 石やチケット表記で実際の出費額が見えにくい",
-    "de": "Virtuelle-Währungs-Nebel — Kristalle/Tickets verschleiern den echten Euro-Betrag",
-    "fr": "Brouillard des gemmes virtuelles — Les gemmes masquent le vrai montant en euros"
-  },
-  {
-    "id": "near_miss_rush",
-    "en": "Near-Miss Animation Rush — Flashing gold animations making you feel a win is \"due next\"",
-    "ko": "근접 실패 연출 흥분 — 화려한 뽑기 연출과 아슬아슬한 빗나감에 다음엔 꼭 뜰 것 같음",
-    "zh": "差一点动画刺激 — 闪光特效和擦肩而过让你觉得“下一发肯定出金”",
-    "ja": "ニアミス演出の興奮 — 派手な演出であと一歩の感覚が「次こそ出る」と錯覚させる",
-    "de": "Near-Miss-Effekt — Glitzer-Animationen suggerieren, der Treffer sei „jetzt fällig“",
-    "fr": "Effet presque-gagné — Les animations donnent l’illusion que le gros lot arrive au prochain"
-  },
-  {
-    "id": "post_pull_emptiness",
-    "en": "5-Minute Post-Pull Crash — Knowing the thrill fades minutes after getting the digital item",
-    "ko": "획득 5분 뒤 현타 — 막상 뽑고 나면 5분 만에 흥분이 식고 결제 내역만 남는 걸 앎",
-    "zh": "出货五分钟空虚 — 清楚抽到虚拟物品五分钟后兴奋就会消退，只剩账单",
-    "ja": "獲得5分後の虚無感 — 当てても数分で興奮が冷め、明細だけが残ると知っている",
-    "de": "5-Minuten-Leere danach — Wissen, dass der Kick Minuten nach dem Item verfliegt",
-    "fr": "Vide après 5 minutes — Savoir que l’euphorie retombe vite en laissant la facture"
-  }
-];
+    {
+      "id": "pity_sunk_cost",
+      "en": "Pity-Counter Sunk Cost — Thinking \"I already spent 60 pulls, stopping now wastes all of them\"",
+      "ko": "천장 스택 매몰비용 — \"이미 60번 돌렸는데 지금 멈추면 다 버리는 기분\"",
+      "zh": "保底进度沉没成本 — 觉得“都垫了 60 抽了，现在停手前面全白费”",
+      "ja": "天井カウントのサンクコスト — 「もう60連したから今やめたら全部無駄」と感じる",
+      "es": "Costo hundido de \"pity\" — Pensar \"ya gasté 60 tiradas, parar ahora desperdicia todo lo anterior\"",
+      "pt": "Custo afundado do \"pity\" — Pensar \"já gastei 60 giros, parar agora joga tudo fora\"",
+      "de": "Pity-Counter-Sunk-Cost — „Ich bin schon bei 60 Pulls, jetzt aufzuhören wäre Verschwendung“",
+      "fr": "Coût irrécupérable du compteur — « J’ai déjà fait 60 tirages, arrêter serait tout gâcher »"
+    },
+    {
+      "id": "banner_fomo",
+      "en": "Limited-Banner FOMO — Artificial countdown timers creating panic that the item is gone forever",
+      "ko": "한정 배너 FOMO — 마감 카운트다운 때문에 놓치면 영영 못 얻을 것 같은 조급함",
+      "zh": "限定卡池倒计时 FOMO — 人工限时倒计时制造“错过再无”的紧迫焦虑",
+      "ja": "限定バナーFOMO — 終了カウントダウンで今引かないと永遠に手に入らないと焦る",
+      "es": "FOMO de banner limitado — Cuentas regresivas artificiales creando pánico de que no volverá jamás",
+      "pt": "FOMO de banner limitado — Contagens regressivas artificiais gerando pânico de perder para sempre",
+      "de": "Limitierter-Banner-FOMO — Künstliche Countdowns erzeugen Panik, etwas für immer zu verpassen",
+      "fr": "FOMO de bannière limitée — Compte à rebours artificiel donnant peur de tout rater"
+    },
+    {
+      "id": "currency_obfuscation",
+      "en": "Virtual-Gem Abstraction — Gems/tickets hiding how much real money is leaving your bank card",
+      "ko": "가상 재화 착시 — 보석·티켓 단위가 실제 현금 지출 감각을 무디게 만듦",
+      "zh": "虚拟代币麻痹 — 钻石和抽卡券模糊了银行卡真实扣款的痛感",
+      "ja": "仮想通貨による金銭感覚麻痺 — 石やチケット表記で実際の出費額が見えにくい",
+      "es": "Cortina de gemas virtuales — Gemas y boletos ocultando cuánto dinero real sale de tu tarjeta",
+      "pt": "Cortina de gemas virtuais — Gemas e tickets escondendo quanto dinheiro real sai do cartão",
+      "de": "Virtuelle-Währungs-Nebel — Kristalle/Tickets verschleiern den echten Euro-Betrag",
+      "fr": "Brouillard des gemmes virtuelles — Les gemmes masquent le vrai montant en euros"
+    },
+    {
+      "id": "near_miss_rush",
+      "en": "Near-Miss Animation Rush — Flashing gold animations making you feel a win is \"due next\"",
+      "ko": "근접 실패 연출 흥분 — 화려한 뽑기 연출과 아슬아슬한 빗나감에 다음엔 꼭 뜰 것 같음",
+      "zh": "差一点动画刺激 — 闪光特效和擦肩而过让你觉得“下一发肯定出金”",
+      "ja": "ニアミス演出の興奮 — 派手な演出であと一歩の感覚が「次こそ出る」と錯覚させる",
+      "es": "Subidón de \"casi premio\" — Destellos dorados haciéndote sentir que el premio \"ya toca\"",
+      "pt": "Adrenalina do \"quase\" — Animações douradas fazendo parecer que a vitória \"está logo ali\"",
+      "de": "Near-Miss-Effekt — Glitzer-Animationen suggerieren, der Treffer sei „jetzt fällig“",
+      "fr": "Effet presque-gagné — Les animations donnent l’illusion que le gros lot arrive au prochain"
+    },
+    {
+      "id": "post_pull_emptiness",
+      "en": "5-Minute Post-Pull Crash — Knowing the thrill fades minutes after getting the digital item",
+      "ko": "획득 5분 뒤 현타 — 막상 뽑고 나면 5분 만에 흥분이 식고 결제 내역만 남는 걸 앎",
+      "zh": "出货五分钟空虚 — 清楚抽到虚拟物品五分钟后兴奋就会消退，只剩账单",
+      "ja": "獲得5分後の虚無感 — 当てても数分で興奮が冷め、明細だけが残ると知っている",
+      "es": "Bajón a los 5 minutos — Saber que la emoción se esfuma minutos después de obtener el ítem digital",
+      "pt": "Vazio em 5 minutos — Saber que a empolgação evapora minutos depois de ganhar o item digital",
+      "de": "5-Minuten-Leere danach — Wissen, dass der Kick Minuten nach dem Item verfliegt",
+      "fr": "Vide après 5 minutes — Savoir que l’euphorie retombe vite en laissant la facture"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Strong Near-Miss Trap — Close the Store & Convert Gems Back Into Real Money",
-    "koT": "강한 근접실패·천장 함정 — 상점을 닫고 가상 재화를 실제 현금으로 환산해 보세요",
-    "zhT": "强保底与差一点陷阱 — 立刻关闭商城，把钻石换算回真实账单",
-    "jaT": "強い天井・ニアミスの罠 — ショップを閉じ、石を現実の金額へ換算する",
-    "deT": "Starke Near-Miss-Falle — Shop schließen & Gems sofort in echte Euro umrechnen",
-    "frT": "Piège fort du presque-gagné — Fermez la boutique et reconvertissez les gemmes en euros réels",
-    "enD": "Gacha systems combine variable-ratio rewards, artificial scarcity, and virtual currency abstraction—precisely engineered to override calm spending limits.",
-    "koD": "가챠 시스템은 불규칙 보상, 인위적 마감 타이머, 가상 재화 단위를 결합해 이성적 예산 감각을 흐리도록 설계되어 있습니다. 지금 멈추는 것이 가장 현명한 승리입니다.",
-    "zhD": "抽卡机制结合了随机奖励、人工稀缺倒计时与虚拟货币抽象，专门用来削弱冷静预算感。现在关掉页面就是真正的赢。",
-    "jaD": "ガチャ設計はランダム報酬・人工的希少性・仮想通貨表記を組み合わせて予算感覚を鈍らせます。今画面を閉じるのが一番賢い勝利です。",
-    "deD": "Gacha-Systeme kombinieren Zufallsbelohnungen, künstliche Verknappung und Spielwährung gezielt gegen ruhige Budgets. Jetzt schließen ist ein echter Sieg.",
-    "frD": "Les mécaniques gacha combinent hasard, rareté artificielle et monnaie virtuelle pour contourner votre budget. Fermer maintenant est votre meilleure victoire.",
-    "enS": "\"The banner will rerun, and my real-world money buys real-world freedom. I am closing the shop right now.\"",
-    "koS": "\"배너는 언젠가 복각하지만 내 현실의 돈은 내 자유를 산다. 지금 당장 상점 창을 닫는다.\"",
-    "zhS": "“卡池总会复刻，而我的真金白银买的是现实自由。我现在就关掉充值页。”",
-    "jaS": "「限定はいつか復刻するが、現実のお金は自分の自由を守る。今すぐショップを閉じる。」",
-    "deS": "„Der Banner kommt wieder – mein echtes Geld kauft mir echte Freiheit. Ich schließe den Shop jetzt.“",
-    "frS": "« La bannière reviendra ; mon argent réel achète ma liberté réelle. Je ferme la boutique maintenant. »",
-    "enL": [
-      "Force-close the game and start the 5-minute cool-off lock above.",
-      "Remove saved one-tap payment cards from your app store settings.",
-      "Translate the top-up cost into something real (a great dinner, book, or savings transfer)."
-    ],
-    "koL": [
-      "게임을 종료하고 위 5분 쿨다운 타이머를 켜세요.",
-      "앱스토어에서 원탭 자동결제 카드 등록을 해제해 마찰을 만드세요.",
-      "추가 결제 금액으로 현실에서 살 수 있는 멋진 식사나 저축을 떠올려 보세요."
-    ],
-    "zhL": [
-      "立刻关闭游戏并启动上方 5 分钟冷静锁。",
-      "在应用商店移除免密一键支付，增加理性缓冲。",
-      "把这笔充值金额换算成一顿大餐、好书或真实储蓄。"
-    ],
-    "jaL": [
-      "ゲームを落とし上の5分クールダウンを開始する。",
-      "ストアのワンタップ決済を外して物理的なクッションを作る。",
-      "課金額で買える現実の美味しい食事や貯金へ換算してみる。"
-    ],
-    "deL": [
-      "Spiel schließen und den 5-Minuten-Cooldown oben starten.",
-      "One-Tap-Zahlungskarten aus dem App-Store entfernen.",
-      "Den Betrag in etwas Echtes umrechnen (gutes Essen, Buch, Rücklage)."
-    ],
-    "frL": [
-      "Fermez le jeu et lancez le verrou de 5 minutes ci-dessus.",
-      "Supprimez le paiement en un clic dans le store.",
-      "Traduisez ce montant en plaisir réel (bon restaurant, livre ou épargne)."
-    ]
-  },
-  "mid": {
-    "enT": "Rising Banner Pull — Apply a Hard 24-Hour Rule Before Any Top-Up",
-    "koT": "배너 유혹 상승 — 어떤 추가 결제든 24시간 보류 룰을 거세요",
-    "zhT": "卡池诱惑上升 — 任何充值一律执行 24 小时冷静期",
-    "jaT": "バナー誘惑やや上昇 — 課金前に24時間保留ルールを適用",
-    "deT": "Steigender Banner-Zug — Strikte 24-Stunden-Regel vor jedem Kauf",
-    "frT": "Attraction de bannière en hausse — Appliquez la règle des 24 heures",
-    "enD": "Enjoy the free game loop without letting FOMO timers speed up your wallet.",
-    "koD": "무료로 즐길 수 있는 재미만 누리고, 마감 타이머가 지갑 속도를 조종하지 못하게 하세요.",
-    "zhD": "享受免费游玩本身的乐趣，不让倒计时接管你的钱包。",
-    "jaD": "無料範囲の楽しさだけ味わい、タイマーに財布を急かされないようにしましょう。",
-    "deD": "Genieße den kostenlosen Teil, ohne dass Countdowns deine Geldbörse steuern.",
-    "frD": "Profitez du jeu gratuit sans laisser les comptes à rebours dicter vos dépenses.",
-    "enS": "\"Free-to-play patience beats impulse top-ups every month.\"",
-    "koS": "\"무과금의 여유가 매달 충동 결제를 이긴다.\"",
-    "zhS": "“佛系耐心每个月都能赢过冲动氪金。”",
-    "jaS": "「マイペースな楽しみ方が毎月の衝動課金に勝つ。」",
-    "deS": "„Entspannte Geduld schlägt jeden Impuls-Kauf.“",
-    "frS": "« La patience sereine bat toujours les recharges impulsives. »",
-    "enL": [
-      "Mute pull-bragging Discord/Reddit channels during banner week.",
-      "Set a strict $0 or fixed monthly cap written down offline.",
-      "Play for 15 minutes with zero visits to the store tab."
-    ],
-    "koL": [
-      "신규 배너 주간에는 뽑기 인증 게시판을 멀리하세요.",
-      "이번 달 게임 예산 상한(0원 또는 고정액)을 종이에 적어 두세요.",
-      "상점 탭을 열지 않고 순수 플레이만 15분 즐겨 보세요."
-    ],
-    "zhL": [
-      "新池子期间远离晒欧气社群与论坛。",
-      "离线写死本月零氪或固定低预算上限。",
-      "不点开商城页，纯粹体验 15 分钟游戏内容。"
-    ],
-    "jaL": [
-      "新バナー週はガチャ自慢SNSから距離を置く。",
-      "今月の予算上限（0円または固定額）を紙に明記する。",
-      "ショップを開かず純粋に15分だけ遊ぶ。"
-    ],
-    "deL": [
-      "Pull-Angeber-Foren in Banner-Wochen meiden.",
-      "Ein festes Monatslimit (oder 0 €) offline notieren.",
-      "15 Minuten spielen ohne den Shop-Tab zu öffnen."
-    ],
-    "frL": [
-      "Évitez les fils de tirages chanceux cette semaine.",
-      "Fixez hors ligne un plafond mensuel strict (ou 0 €).",
-      "Jouez 15 minutes sans jamais ouvrir l’onglet boutique."
-    ]
-  },
-  "high": {
-    "enT": "Budget-Safe Player — Enjoying Games Without Monetization Traps",
-    "koT": "예산 수호 게이머 — 과금 함정 없이 게임을 건강하게 즐기는 중",
-    "zhT": "预算稳健玩家 — 享受游戏乐趣而不掉入诱导陷阱",
-    "jaT": "予算安全プレイヤー — 課金トラップに乗らず健やかに楽しめています",
-    "deT": "Budget-sicherer Spieler — Spielspaß ohne Monetarisierungs-Falle",
-    "frT": "Joueur maître de son budget — Plaisir sans piège monétaire",
-    "enD": "You see right through dark-pattern timers and keep games purely fun.",
-    "koD": "다크패턴 타이머를 정확히 인식하며 게임을 순수한 여가로 지키고 있습니다.",
-    "zhD": "你能一眼看穿诱导设计，把游戏牢牢留在轻松娱乐范围内。",
-    "jaD": "ダークパターンを見抜き、ゲームを純粋な娯楽として保てています。",
-    "deD": "Du durchschaust Dark-Pattern-Timer und hältst Gaming entspannt.",
-    "frD": "Vous déjouez les pièges psychologiques et gardez le jeu léger.",
-    "enS": "\"I play the game—the monetization loop never plays me.\"",
-    "koS": "\"내가 게임을 즐길 뿐, 과금 설계가 나를 조종하지 못한다.\"",
-    "zhS": "“是我在玩游戏，绝不让付费机制玩弄我。”",
-    "jaS": "「自分がゲームを楽しむのであって、課金設計に遊ばれない。」",
-    "deS": "„Ich spiele das Spiel – die Monetarisierung spielt nicht mich.“",
-    "frS": "« Je joue au jeu, sa monétisation ne joue jamais avec moi. »",
-    "enL": [
-      "Keep one-tap billing disabled.",
-      "Celebrate saving money for real-life experiences.",
-      "Stay mindful when new limited events launch."
-    ],
-    "koL": [
-      "원탭 결제 해제를 계속 유지하세요.",
-      "아낀 예산으로 현실의 즐거운 경험을 선물하세요.",
-      "새 한정 이벤트 때도 지금의 평정심을 유지하세요."
-    ],
-    "zhL": [
-      "保持关闭一键免密扣款。",
-      "把省下的预算奖励给现实生活体验。",
-      "下次限定活动开启时继续保持清醒。"
-    ],
-    "jaL": [
-      "ワンタップ決済オフを維持する。",
-      "浮いたお金をリアルな楽しみへ回す。",
-      "次の限定イベントでも今の冷静さを保つ。"
-    ],
-    "deL": [
-      "One-Tap-Abrechnung ausgeschaltet lassen.",
-      "Gespartes Geld in echte Erlebnisse investieren.",
-      "Bei neuen Events genauso klar bleiben."
-    ],
-    "frL": [
-      "Gardez le paiement en un clic désactivé.",
-      "Réinvestissez l’argent économisé dans la vraie vie.",
-      "Restez aussi lucide lors du prochain événement limité."
-    ]
-  }
-};
+    "low": {
+      "enT": "Strong Near-Miss Trap — Close the Store & Convert Gems Back Into Real Money",
+      "enD": "Gacha systems combine variable-ratio rewards, artificial scarcity, and virtual currency abstraction—precisely engineered to override calm spending limits.",
+      "enS": "\"The banner will rerun, and my real-world money buys real-world freedom. I am closing the shop right now.\"",
+      "enL": [
+        "Force-close the game and start the 5-minute cool-off lock above.",
+        "Remove saved one-tap payment cards from your app store settings.",
+        "Translate the top-up cost into something real (a great dinner, book, or savings transfer)."
+      ],
+      "koT": "강한 근접실패·천장 함정 — 상점을 닫고 가상 재화를 실제 현금으로 환산해 보세요",
+      "koD": "가챠 시스템은 불규칙 보상, 인위적 마감 타이머, 가상 재화 단위를 결합해 이성적 예산 감각을 흐리도록 설계되어 있습니다. 지금 멈추는 것이 가장 현명한 승리입니다.",
+      "koS": "\"배너는 언젠가 복각하지만 내 현실의 돈은 내 자유를 산다. 지금 당장 상점 창을 닫는다.\"",
+      "koL": [
+        "게임을 종료하고 위 5분 쿨다운 타이머를 켜세요.",
+        "앱스토어에서 원탭 자동결제 카드 등록을 해제해 마찰을 만드세요.",
+        "추가 결제 금액으로 현실에서 살 수 있는 멋진 식사나 저축을 떠올려 보세요."
+      ],
+      "zhT": "强保底与差一点陷阱 — 立刻关闭商城，把钻石换算回真实账单",
+      "zhD": "抽卡机制结合了随机奖励、人工稀缺倒计时与虚拟货币抽象，专门用来削弱冷静预算感。现在关掉页面就是真正的赢。",
+      "zhS": "“卡池总会复刻，而我的真金白银买的是现实自由。我现在就关掉充值页。”",
+      "zhL": [
+        "立刻关闭游戏并启动上方 5 分钟冷静锁。",
+        "在应用商店移除免密一键支付，增加理性缓冲。",
+        "把这笔充值金额换算成一顿大餐、好书或真实储蓄。"
+      ],
+      "jaT": "強い天井・ニアミスの罠 — ショップを閉じ、石を現実の金額へ換算する",
+      "jaD": "ガチャ設計はランダム報酬・人工的希少性・仮想通貨表記を組み合わせて予算感覚を鈍らせます。今画面を閉じるのが一番賢い勝利です。",
+      "jaS": "「限定はいつか復刻するが、現実のお金は自分の自由を守る。今すぐショップを閉じる。」",
+      "jaL": [
+        "ゲームを落とし上の5分クールダウンを開始する。",
+        "ストアのワンタップ決済を外して物理的なクッションを作る。",
+        "課金額で買える現実の美味しい食事や貯金へ換算してみる。"
+      ],
+      "esT": "Trampa fuerte del \"casi premio\" — Cierra la tienda y convierte gemas en dinero real",
+      "esD": "Los sistemas gacha combinan recompensas variables, escasez artificial y moneda virtual, diseñados exactamente para saltar límites tranquilos de gasto.",
+      "esS": "\"El banner volverá, y mi dinero real compra libertad en el mundo real. Cierro la tienda ahora mismo.\"",
+      "esL": [
+        "Fuerza el cierre del juego e inicia el bloqueo de enfriamiento de 5 minutos arriba.",
+        "Elimina tarjetas guardadas con pago en un toque en tu tienda de aplicaciones.",
+        "Traduce el costo de la recarga en algo real (una buena cena, libro o ahorro)."
+      ],
+      "ptT": "Armadilha forte do \"quase ganho\" — Feche a loja e reconverta gemas em dinheiro real",
+      "ptD": "Sistemas gacha combinam recompensas variáveis, escassez artificial e abstração por moeda virtual — desenhados para atropelar limites calmos de gasto.",
+      "ptS": "\"O banner volta depois, e meu dinheiro real compra liberdade no mundo real. Estou fechando a loja agora.\"",
+      "ptL": [
+        "Force o fechamento do jogo e ative a trava de 5 minutos acima.",
+        "Remova cartões salvos de pagamento em 1 toque na loja de aplicativos.",
+        "Converta o valor da recarga em algo real (um bom jantar, livro ou reserva financeira)."
+      ],
+      "deT": "Starke Near-Miss-Falle — Shop schließen & Gems sofort in echte Euro umrechnen",
+      "deD": "Gacha-Systeme kombinieren Zufallsbelohnungen, künstliche Verknappung und Spielwährung gezielt gegen ruhige Budgets. Jetzt schließen ist ein echter Sieg.",
+      "deS": "„Der Banner kommt wieder – mein echtes Geld kauft mir echte Freiheit. Ich schließe den Shop jetzt.“",
+      "deL": [
+        "Spiel schließen und den 5-Minuten-Cooldown oben starten.",
+        "One-Tap-Zahlungskarten aus dem App-Store entfernen.",
+        "Den Betrag in etwas Echtes umrechnen (gutes Essen, Buch, Rücklage)."
+      ],
+      "frT": "Piège fort du presque-gagné — Fermez la boutique et reconvertissez les gemmes en euros réels",
+      "frD": "Les mécaniques gacha combinent hasard, rareté artificielle et monnaie virtuelle pour contourner votre budget. Fermer maintenant est votre meilleure victoire.",
+      "frS": "« La bannière reviendra ; mon argent réel achète ma liberté réelle. Je ferme la boutique maintenant. »",
+      "frL": [
+        "Fermez le jeu et lancez le verrou de 5 minutes ci-dessus.",
+        "Supprimez le paiement en un clic dans le store.",
+        "Traduisez ce montant en plaisir réel (bon restaurant, livre ou épargne)."
+      ]
+    },
+    "mid": {
+      "enT": "Rising Banner Pull — Apply a Hard 24-Hour Rule Before Any Top-Up",
+      "enD": "Enjoy the free game loop without letting FOMO timers speed up your wallet.",
+      "enS": "\"Free-to-play patience beats impulse top-ups every month.\"",
+      "enL": [
+        "Mute pull-bragging Discord/Reddit channels during banner week.",
+        "Set a strict $0 or fixed monthly cap written down offline.",
+        "Play for 15 minutes with zero visits to the store tab."
+      ],
+      "koT": "배너 유혹 상승 — 어떤 추가 결제든 24시간 보류 룰을 거세요",
+      "koD": "무료로 즐길 수 있는 재미만 누리고, 마감 타이머가 지갑 속도를 조종하지 못하게 하세요.",
+      "koS": "\"무과금의 여유가 매달 충동 결제를 이긴다.\"",
+      "koL": [
+        "신규 배너 주간에는 뽑기 인증 게시판을 멀리하세요.",
+        "이번 달 게임 예산 상한(0원 또는 고정액)을 종이에 적어 두세요.",
+        "상점 탭을 열지 않고 순수 플레이만 15분 즐겨 보세요."
+      ],
+      "zhT": "卡池诱惑上升 — 任何充值一律执行 24 小时冷静期",
+      "zhD": "享受免费游玩本身的乐趣，不让倒计时接管你的钱包。",
+      "zhS": "“佛系耐心每个月都能赢过冲动氪金。”",
+      "zhL": [
+        "新池子期间远离晒欧气社群与论坛。",
+        "离线写死本月零氪或固定低预算上限。",
+        "不点开商城页，纯粹体验 15 分钟游戏内容。"
+      ],
+      "jaT": "バナー誘惑やや上昇 — 課金前に24時間保留ルールを適用",
+      "jaD": "無料範囲の楽しさだけ味わい、タイマーに財布を急かされないようにしましょう。",
+      "jaS": "「マイペースな楽しみ方が毎月の衝動課金に勝つ。」",
+      "jaL": [
+        "新バナー週はガチャ自慢SNSから距離を置く。",
+        "今月の予算上限（0円または固定額）を紙に明記する。",
+        "ショップを開かず純粋に15分だけ遊ぶ。"
+      ],
+      "esT": "Atracción creciente del banner — Aplica regla estricta de 24 h antes de recargar",
+      "esD": "Disfruta la parte gratuita del juego sin dejar que relojes FOMO aceleren tu cartera.",
+      "esS": "\"La paciencia gratuita supera las recargas impulsivas cada mes.\"",
+      "esL": [
+        "Silencia canales de Discord/Reddit con capturas de tiradas durante semanas de banner.",
+        "Define un tope estricto de $0 o fijo mensual anotado fuera del juego.",
+        "Juega 15 minutos sin abrir la pestaña de tienda."
+      ],
+      "ptT": "Puxão crescente de banner — Aplique regra rígida de 24h antes de recarregar",
+      "ptD": "Curta o ciclo gratuito do jogo sem deixar contadores de FOMO apressarem sua carteira.",
+      "ptS": "\"Paciência gratuita vence recargas por impulso todo mês.\"",
+      "ptL": [
+        "Silencie canais de Discord/Reddit exibindo giros na semana do banner.",
+        "Anote no papel um teto mensal fixo ou R$ 0 estrito.",
+        "Jogue 15 minutos sem abrir a aba da loja."
+      ],
+      "deT": "Steigender Banner-Zug — Strikte 24-Stunden-Regel vor jedem Kauf",
+      "deD": "Genieße den kostenlosen Teil, ohne dass Countdowns deine Geldbörse steuern.",
+      "deS": "„Entspannte Geduld schlägt jeden Impuls-Kauf.“",
+      "deL": [
+        "Pull-Angeber-Foren in Banner-Wochen meiden.",
+        "Ein festes Monatslimit (oder 0 €) offline notieren.",
+        "15 Minuten spielen ohne den Shop-Tab zu öffnen."
+      ],
+      "frT": "Attraction de bannière en hausse — Appliquez la règle des 24 heures",
+      "frD": "Profitez du jeu gratuit sans laisser les comptes à rebours dicter vos dépenses.",
+      "frS": "« La patience sereine bat toujours les recharges impulsives. »",
+      "frL": [
+        "Évitez les fils de tirages chanceux cette semaine.",
+        "Fixez hors ligne un plafond mensuel strict (ou 0 €).",
+        "Jouez 15 minutes sans jamais ouvrir l’onglet boutique."
+      ]
+    },
+    "high": {
+      "enT": "Budget-Safe Player — Enjoying Games Without Monetization Traps",
+      "enD": "You see right through dark-pattern timers and keep games purely fun.",
+      "enS": "\"I play the game—the monetization loop never plays me.\"",
+      "enL": [
+        "Keep one-tap billing disabled.",
+        "Celebrate saving money for real-life experiences.",
+        "Stay mindful when new limited events launch."
+      ],
+      "koT": "예산 수호 게이머 — 과금 함정 없이 게임을 건강하게 즐기는 중",
+      "koD": "다크패턴 타이머를 정확히 인식하며 게임을 순수한 여가로 지키고 있습니다.",
+      "koS": "\"내가 게임을 즐길 뿐, 과금 설계가 나를 조종하지 못한다.\"",
+      "koL": [
+        "원탭 결제 해제를 계속 유지하세요.",
+        "아낀 예산으로 현실의 즐거운 경험을 선물하세요.",
+        "새 한정 이벤트 때도 지금의 평정심을 유지하세요."
+      ],
+      "zhT": "预算稳健玩家 — 享受游戏乐趣而不掉入诱导陷阱",
+      "zhD": "你能一眼看穿诱导设计，把游戏牢牢留在轻松娱乐范围内。",
+      "zhS": "“是我在玩游戏，绝不让付费机制玩弄我。”",
+      "zhL": [
+        "保持关闭一键免密扣款。",
+        "把省下的预算奖励给现实生活体验。",
+        "下次限定活动开启时继续保持清醒。"
+      ],
+      "jaT": "予算安全プレイヤー — 課金トラップに乗らず健やかに楽しめています",
+      "jaD": "ダークパターンを見抜き、ゲームを純粋な娯楽として保てています。",
+      "jaS": "「自分がゲームを楽しむのであって、課金設計に遊ばれない。」",
+      "jaL": [
+        "ワンタップ決済オフを維持する。",
+        "浮いたお金をリアルな楽しみへ回す。",
+        "次の限定イベントでも今の冷静さを保つ。"
+      ],
+      "esT": "Jugador con presupuesto seguro — Disfrutando juegos sin trampas",
+      "esD": "Ves a través de los contadores de patrón oscuro y mantienes el juego como puro ocio.",
+      "esS": "\"Yo juego el juego; el bucle de monetización jamás juega conmigo.\"",
+      "esL": [
+        "Mantén desactivada la facturación en un toque.",
+        "Celebra ahorrar dinero para vivencias reales.",
+        "Mantente atento cuando salgan eventos limitados nuevos."
+      ],
+      "ptT": "Jogador com orçamento protegido — Curtindo jogos sem armadilhas",
+      "ptD": "Você enxerga através dos contadores de design manipulativo e mantém o jogo só por diversão.",
+      "ptS": "\"Eu jogo o jogo — o ciclo de monetização nunca me joga.\"",
+      "ptL": [
+        "Mantenha compras em 1 toque desativadas.",
+        "Comemore guardar dinheiro para experiências da vida real.",
+        "Fique atento quando lançarem novos eventos limitados."
+      ],
+      "deT": "Budget-sicherer Spieler — Spielspaß ohne Monetarisierungs-Falle",
+      "deD": "Du durchschaust Dark-Pattern-Timer und hältst Gaming entspannt.",
+      "deS": "„Ich spiele das Spiel – die Monetarisierung spielt nicht mich.“",
+      "deL": [
+        "One-Tap-Abrechnung ausgeschaltet lassen.",
+        "Gespartes Geld in echte Erlebnisse investieren.",
+        "Bei neuen Events genauso klar bleiben."
+      ],
+      "frT": "Joueur maître de son budget — Plaisir sans piège monétaire",
+      "frD": "Vous déjouez les pièges psychologiques et gardez le jeu léger.",
+      "frS": "« Je joue au jeu, sa monétisation ne joue jamais avec moi. »",
+      "frL": [
+        "Gardez le paiement en un clic désactivé.",
+        "Réinvestissez l’argent économisé dans la vraie vie.",
+        "Restez aussi lucide lors du prochain événement limité."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Gacha & Lootbox \"One More Pull\" Sunk-Cost Stopper | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

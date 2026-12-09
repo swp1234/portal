@@ -436,204 +436,262 @@
   }
 };
   var AXES = [
-  {
-    "id": "someone_wrong",
-    "en": "\"Someone Is Wrong on the Internet\" Itch — Feeling physically unable to let a bad take stand",
-    "ko": "\"저 틀린 말을 그냥 둘 수 없어\" 충동 — 황당한 댓글을 반박하지 않으면 속이 터질 것 같음",
-    "zh": "“网上有人说错了”执念 — 看到离谱观点不反驳就浑身难受",
-    "ja": "「間違った意見を放置できない」衝動 — 反論しないと気が済まない",
-    "de": "„Jemand irrt im Internet“-Reflex — Schlechte Takes nicht stehen lassen können",
-    "fr": "« Quelqu’un a tort sur Internet » — Impossible de laisser passer un mauvais avis"
-  },
-  {
-    "id": "draft_rewriting",
-    "en": "Mental Debate Loop — Drafting sharp comebacks in the shower or while trying to work",
-    "ko": "머릿속 키배 루프 — 샤워하거나 일하면서도 더 통쾌한 반박 논리를 계속 짜고 있음",
-    "zh": "脑内吵架排练 — 洗澡或工作时还在构思更犀利的回怼金句",
-    "ja": "頭の中の論破ループ — 仕事中やシャワー中も反論を組み立ててしまう",
-    "de": "Mentale Debatte — Unter der Dusche noch schärfere Konter formulieren",
-    "fr": "Débat mental — Préparer des répliques cinglantes sous la douche ou au travail"
-  },
-  {
-    "id": "notification_spike",
-    "en": "Reply-Alert Adrenaline — Heart jumping every time the red notification dot lights up",
-    "ko": "대댓글 알림 아드레날린 — 빨간 알림 배지가 뜰 때마다 심장이 쿵쾅거림",
-    "zh": "红点回复肾上腺素 — 每次弹出回复小红点心率瞬间飙升",
-    "ja": "返信通知アドレナリン — 赤い通知バッジが点くたび心臓が跳ねる",
-    "de": "Antwort-Adrenalin — Herzschlag schnellt bei jedem roten Benachrichtigungspunkt hoch",
-    "fr": "Adrénaline de notification — Cœur qui saute à chaque pastille rouge de réponse"
-  },
-  {
-    "id": "bot_or_troll",
-    "en": "Zero-Faith Opponent — Suspect it’s a troll, engagement farmer, or bot who thrives on your anger",
-    "ko": "어그로·봇 의심 — 대화 의지가 전혀 없고 일부러 화나게 하려는 어그로·분노 낚시꾼 같음",
-    "zh": "疑似杠精/引战水军 — 对方根本不想沟通，纯靠激怒你赚互动流量",
-    "ja": "荒らし・煽りアカウント疑い — 対話ではなく怒りを引き出す目的の相手",
-    "de": "Troll- oder Bot-Verdacht — Gegner sucht Streit und Reichweite statt Dialog",
-    "fr": "Soupçon de troll ou bot — Profil qui cherche l’engagement par la colère, pas le dialogue"
-  },
-  {
-    "id": "real_life_spill",
-    "en": "Mood Spillover — Feeling tense toward real family, friends, or tasks after closing the app",
-    "ko": "현실 기분 오염 — 앱을 닫고 나서도 가족·친구·내 일에 괜히 날카로워짐",
-    "zh": "现实心情污染 — 关掉 App 后对身边家人朋友或工作莫名烦躁",
-    "ja": "現実への気分汚染 — アプリを閉じた後も身近な人や仕事にイライラが残る",
-    "de": "Alltags-Überschwappen — Nach dem Schließen gereizt gegen echte Menschen sein",
-    "fr": "Débordement réel — Rester tendu envers vos proches après avoir fermé l’app"
-  }
-];
+    {
+      "id": "someone_wrong",
+      "en": "\"Someone Is Wrong on the Internet\" Itch — Feeling physically unable to let a bad take stand",
+      "ko": "\"저 틀린 말을 그냥 둘 수 없어\" 충동 — 황당한 댓글을 반박하지 않으면 속이 터질 것 같음",
+      "zh": "“网上有人说错了”执念 — 看到离谱观点不反驳就浑身难受",
+      "ja": "「間違った意見を放置できない」衝動 — 反論しないと気が済まない",
+      "es": "Comezón de \"alguien está equivocado en internet\" — Sentirte incapaz de dejar pasar una mala opinión",
+      "pt": "Coceira de \"alguém está errado na internet\" — Sentir-se incapaz de deixar uma besteira passar",
+      "de": "„Jemand irrt im Internet“-Reflex — Schlechte Takes nicht stehen lassen können",
+      "fr": "« Quelqu’un a tort sur Internet » — Impossible de laisser passer un mauvais avis"
+    },
+    {
+      "id": "draft_rewriting",
+      "en": "Mental Debate Loop — Drafting sharp comebacks in the shower or while trying to work",
+      "ko": "머릿속 키배 루프 — 샤워하거나 일하면서도 더 통쾌한 반박 논리를 계속 짜고 있음",
+      "zh": "脑内吵架排练 — 洗澡或工作时还在构思更犀利的回怼金句",
+      "ja": "頭の中の論破ループ — 仕事中やシャワー中も反論を組み立ててしまう",
+      "es": "Bucle de debate mental — Redactar respuestas afiladas en la ducha o mientras intentas trabajar",
+      "pt": "Loop mental de debate — Ensaiar respostas afiadas no banho ou tentando trabalhar",
+      "de": "Mentale Debatte — Unter der Dusche noch schärfere Konter formulieren",
+      "fr": "Débat mental — Préparer des répliques cinglantes sous la douche ou au travail"
+    },
+    {
+      "id": "notification_spike",
+      "en": "Reply-Alert Adrenaline — Heart jumping every time the red notification dot lights up",
+      "ko": "대댓글 알림 아드레날린 — 빨간 알림 배지가 뜰 때마다 심장이 쿵쾅거림",
+      "zh": "红点回复肾上腺素 — 每次弹出回复小红点心率瞬间飙升",
+      "ja": "返信通知アドレナリン — 赤い通知バッジが点くたび心臓が跳ねる",
+      "es": "Adrenalina por notificación — El corazón da un salto cada vez que aparece el punto rojo",
+      "pt": "Pico de adrenalina no alerta — O coração dispara cada vez que surge a bolinha vermelha de resposta",
+      "de": "Antwort-Adrenalin — Herzschlag schnellt bei jedem roten Benachrichtigungspunkt hoch",
+      "fr": "Adrénaline de notification — Cœur qui saute à chaque pastille rouge de réponse"
+    },
+    {
+      "id": "bot_or_troll",
+      "en": "Zero-Faith Opponent — Suspect it’s a troll, engagement farmer, or bot who thrives on your anger",
+      "ko": "어그로·봇 의심 — 대화 의지가 전혀 없고 일부러 화나게 하려는 어그로·분노 낚시꾼 같음",
+      "zh": "疑似杠精/引战水军 — 对方根本不想沟通，纯靠激怒你赚互动流量",
+      "ja": "荒らし・煽りアカウント疑い — 対話ではなく怒りを引き出す目的の相手",
+      "es": "Oponente sin buena fe — Sospechar que es un troll, cazador de clics o bot que vive de tu rabia",
+      "pt": "Oponente sem boa-fé — Suspeitar que é troll, caçador de engajamento ou bot que lucra com sua raiva",
+      "de": "Troll- oder Bot-Verdacht — Gegner sucht Streit und Reichweite statt Dialog",
+      "fr": "Soupçon de troll ou bot — Profil qui cherche l’engagement par la colère, pas le dialogue"
+    },
+    {
+      "id": "real_life_spill",
+      "en": "Mood Spillover — Feeling tense toward real family, friends, or tasks after closing the app",
+      "ko": "현실 기분 오염 — 앱을 닫고 나서도 가족·친구·내 일에 괜히 날카로워짐",
+      "zh": "现实心情污染 — 关掉 App 后对身边家人朋友或工作莫名烦躁",
+      "ja": "現実への気分汚染 — アプリを閉じた後も身近な人や仕事にイライラが残る",
+      "es": "Contagio al mundo real — Sentirte tenso con familia, amistades o tareas tras cerrar la app",
+      "pt": "Transbordamento real — Ficar tenso com família, amigos ou trabalho depois de fechar o app",
+      "de": "Alltags-Überschwappen — Nach dem Schließen gereizt gegen echte Menschen sein",
+      "fr": "Débordement réel — Rester tendu envers vos proches après avoir fermé l’app"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Algorithm Hooked — Hit \"Discard Draft\", Mute Replies & Keep Your Peace",
-    "koT": "분노 알고리즘 포획 — 지금 \"작성 취소\" 누르고 내 시간과 혈압을 회수하세요",
-    "enD": "Research by Brady et al. (Science Advances) shows moral outrage spreads 20% faster per angry word because engagement algorithms reward heat, not truth. Deleting your draft is the only way you actually win.",
-    "koD": "브래디 박사 연구(Science Advances)에 따르면 온라인 플랫폼은 진실보다 분노·갈등 단어가 포함된 댓글을 훨씬 빠르게 확산시킵니다. 초안을 삭제하고 닫는 순간, 어그로가 아니라 당신이 이깁니다.",
-    "enS": "\"I do not donate free emotional labor and cortisol to strangers or outrage algorithms. Closing this tab is my victory.\"",
-    "koS": "\"나는 얼굴도 모르는 익명의 어그로와 분노 알고리즘에게 내 소중한 시간과 혈압을 무료로 기부하지 않는다. 탭을 닫는 지금 내가 이겼다.\"",
-    "enL": [
-      "Delete the unsent reply right now and tap \"Mute notifications\" on the thread.",
-      "Stand up, stretch your arms overhead, and take 3 slow exhales.",
-      "Redirect the next 15 minutes to a real person or project that actually matters to your life."
-    ],
-    "koL": [
-      "지금 작성 중인 댓글을 지우고 해당 글의 알림을 즉시 끄세요.",
-      "자리에서 일어나 기지개를 켜고 천천히 3번 길게 숨을 내쉬세요.",
-      "아낀 15분을 내 현실의 소중한 사람이나 목표에 투자하세요."
-    ],
-    "zhT": "已被愤怒算法捕获 — 立刻点“放弃草稿”、静音通知、拿回好心情",
-    "zhD": "PNAS 研究证明：每多一个愤怒词，帖子扩散率提升 20%，因为算法奖励冲突而非真相。删掉草稿关掉页面，才是你唯一真正赢下这一局的方式。",
-    "zhS": "“我绝不把宝贵的专注力和血压免费捐给陌生杠精和愤怒算法。关掉这个标签页，我赢了。”",
-    "zhL": [
-      "现在就删掉还没发出的反驳草稿，并静音该帖通知。",
-      "站起来伸个懒腰，缓慢长呼气 3 次。",
-      "把省下来的 15 分钟留给现实里真正重要的人或事。"
-    ],
-    "jaT": "怒りアルゴリズムに捕獲 — 今すぐ「下書き破棄」＆通知ミュートで勝ち逃げしましょう",
-    "jaD": "PNAS研究が示す通りSNSは真実より怒りや対立を拡散します。下書きを消して閉じる瞬間、煽りではなくあなたが勝利します。",
-    "jaS": "「見知らぬ相手と怒りアルゴリズムに、自分の時間と血圧を無料寄付しない。タブを閉じた今、私の勝ち。」",
-    "jaL": [
-      "書きかけの反論を今すぐ削除し、そのスレッドの通知をミュートします。",
-      "立ち上がって背伸びをし、ゆっくり3回長く息を吐きましょう。",
-      "取り戻した15分を現実の大切な人や目標に使いましょう。"
-    ],
-    "deT": "Vom Empörungs-Algorithmus geködert — „Entwurf verwerfen“ & Ruhe behalten",
-    "deD": "PNAS-Studien zeigen: Empörung verbreitet sich 20 % schneller pro Wutwort, weil Algorithmen Hitze belohnen. Den Entwurf zu löschen ist der einzige echte Sieg.",
-    "deS": "„Ich spende Fremden und Empörungs-Algorithmen weder meinen Blutdruck noch meine Lebenszeit. Tab schließen = gewonnen.“",
-    "deL": [
-      "Lösche die ungesendete Antwort sofort und schalte den Thread stumm.",
-      "Stehe auf, strecke dich und atme 3x langsam aus.",
-      "Schenke die nächsten 15 Minuten einem echten Menschen oder deinem eigenen Projekt."
-    ],
-    "frT": "Capturé par le rage-bait — Supprimez le brouillon et gardez votre paix",
-    "frD": "Des études PNAS montrent que l’indignation se propage 20 % plus vite par mot colérique. Effacer le brouillon et fermer l’onglet est la seule vraie victoire.",
-    "frS": "« Je ne fais pas don gratuit de ma tension ni de mon temps à des inconnus ou aux algorithmes. Fermer l’onglet, c’est gagner. »",
-    "frL": [
-      "Effacez la réponse non envoyée et coupez les notifications du fil.",
-      "Levez-vous, étirez-vous et faites 3 longues expirations.",
-      "Consacrez les 15 prochaines minutes à un proche ou un projet réel."
-    ]
-  },
-  "mid": {
-    "enT": "Elevated Irritation — Apply the \"Will This Matter in 48 Hours?\" Filter",
-    "koT": "짜증 상승 구간 — \"48시간 뒤에도 이게 중요할까?\" 필터를 적용하세요",
-    "enD": "You caught the hook early before losing an hour. Scroll past without commenting so the feed stops serving you rage bait.",
-    "koD": "1시간을 날리기 전에 낚시를 일찍 알아챘습니다. 댓글·싫어요조차 누르지 않고 지나가야 알고리즘이 비슷한 글을 멈춥니다.",
-    "enS": "\"Not every bad opinion on the internet requires my attendance.\"",
-    "koS": "\"인터넷의 모든 틀린 의견에 내가 출석 체크할 필요는 없다.\"",
-    "enL": [
-      "Do not comment, quote-repost, or even hover—scroll straight past.",
-      "Tap \"Not interested\" to retrain your recommendation feed.",
-      "Drink a glass of water and switch back to your own focus tab."
-    ],
-    "koL": [
-      "반박 댓글은 물론 인용·반응도 남기지 말고 그대로 지나치세요.",
-      "\"관심 없음\"을 눌러 추천 알고리즘을 차분하게 재학습시키세요.",
-      "물 한 잔 마시고 내 원래 작업 화면으로 돌아오세요."
-    ],
-    "zhT": "情绪升温临界点 — 套用“48 小时后还重要吗？”过滤器",
-    "zhD": "你在浪费 1 小时之前及时刹住了车，不留任何互动直接滑走才是最强降维打击。",
-    "zhS": "“网上不是每一句错话，都需要我亲自到场批改。”",
-    "zhL": [
-      "不评论、不转发、不停留——直接滑过。",
-      "点一下“不感兴趣”重新训练推荐流。",
-      "喝口水切回自己原本专注的页面。"
-    ],
-    "jaT": "イライラ上昇ゾーン — 「48時間後も重要か？」フィルターをかけましょう",
-    "jaD": "1時間を失う前に気づけました。無反応でスルーするのがアルゴリズムへの最強の対策です。",
-    "jaS": "「ネット上のすべての間違いに、自分が出席して訂正する必要はない。」",
-    "jaL": [
-      "コメントも引用もせず、そのままスクロールして通り過ぎます。",
-      "「興味なし」を押しておすすめ欄を整えましょう。",
-      "水をひと口飲んで自分の作業へ戻ります。"
-    ],
-    "deT": "Steigende Reizung — „Zählt das in 48 Stunden noch?“-Filter nutzen",
-    "deD": "Früh erkannt, bevor eine Stunde weg ist. Ohne Reaktion weiterscrollen hungert Rage-Bait aus.",
-    "deS": "„Nicht jede schlechte Meinung im Internet braucht meine Anwesenheit.“",
-    "deL": [
-      "Weder kommentieren noch zitieren – einfach weiterscrollen.",
-      "Auf „Kein Interesse“ tippen, um den Feed umzutrainieren.",
-      "Ein Glas Wasser trinken und zum eigenen Fokus zurückkehren."
-    ],
-    "frT": "Irritation montante — Appliquez le filtre « Est-ce important dans 48h ? »",
-    "frD": "Vous avez vu le piège avant de perdre une heure. Passer sans interagir coupe l’élan du rage-bait.",
-    "frS": "« Toutes les mauvaises opinions d’Internet n’exigent pas ma présence. »",
-    "frL": [
-      "Ne commentez ni ne citez — passez simplement.",
-      "Touchez « Pas intéressé » pour rééduquer le fil.",
-      "Buvez un verre d’eau et revenez à vos vraies tâches."
-    ]
-  },
-  "high": {
-    "enT": "Unshakeable Digital Calm — Immune to Outrage Farming",
-    "koT": "흔들리지 않는 디지털 평정심 — 분노 낚시에 면역된 상태",
-    "enD": "You protect your cognitive bandwidth like gold and spend energy only where real dialogue exists.",
-    "koD": "나의 인지 에너지를 금처럼 아끼며 진짜 의미 있는 대화에만 집중하고 있습니다.",
-    "enS": "\"My attention belongs to my life, not to engagement bait.\"",
-    "koS": "\"나의 주의력은 분노 낚시가 아니라 내 삶에 속한다.\"",
-    "enL": [
-      "Keep curating calm, high-signal feeds.",
-      "Mute rage-heavy keywords permanently.",
-      "Celebrate saving hours of mental clarity every week."
-    ],
-    "koL": [
-      "유익하고 차분한 피드 큐레이션을 계속 유지하세요.",
-      "분노 유발 키워드는 아예 뮤트 목록에 넣어 두세요.",
-      "매주 수 시간의 맑은 정신을 지켜내고 있음을 자축하세요."
-    ],
-    "zhT": "稳如磐石的数字定力 — 免疫引战流量陷阱",
-    "zhD": "你把认知带宽看得比黄金还珍贵，只把精力留给有价值的真实对话。",
-    "zhS": "“我的注意力属于我的生活，绝不属于流量饵料。”",
-    "zhL": [
-      "继续维护高质量、低噪音的关注列表。",
-      "把高频引战关键词直接加入屏蔽词。",
-      "欣喜于自己每周省下的数小时好心情。"
-    ],
-    "jaT": "揺るがないデジタル平常心 — 煽り投稿に完全耐性あり",
-    "jaD": "自分の集中力を大切に守り、本当に価値ある対話にだけ時間を使えています。",
-    "jaS": "「自分の注意力は煽り投稿ではなく、自分の人生のもの。」",
-    "jaL": [
-      "落ち着いた有益なタイムラインを保ちましょう。",
-      "怒りを煽るキーワードはミュート設定に入れておきます。",
-      "毎週何時間もの平穏を守れていることを誇ってください。"
-    ],
-    "deT": "Feste digitale Ruhe — Immun gegen Empörungs-Köder",
-    "deD": "Du schützt deine geistige Energie klug und investierst sie nur in echte Gespräche.",
-    "deS": "„Meine Aufmerksamkeit gehört meinem Leben, nicht dem Engagement-Köder.“",
-    "deL": [
-      "Pflege weiter ruhige, gehaltvolle Feeds.",
-      "Stummschalten für typische Wut-Schlagwörter beibehalten.",
-      "Genieße die gewonnene geistige Klarheit."
-    ],
-    "frT": "Calme numérique solide — Immunisé contre le rage-bait",
-    "frD": "Vous protégez votre bande passante mentale comme de l’or.",
-    "frS": "« Mon attention appartient à ma vie, pas aux appâts à colère. »",
-    "frL": [
-      "Continuez à curater des fils apaisants et utiles.",
-      "Gardez les mots-clés anxiogènes en sourdine.",
-      "Savourez des heures de clarté gagnées chaque semaine."
-    ]
-  }
-};
+    "low": {
+      "enT": "Algorithm Hooked — Hit \"Discard Draft\", Mute Replies & Keep Your Peace",
+      "enD": "Research by Brady et al. (Science Advances) shows moral outrage spreads 20% faster per angry word because engagement algorithms reward heat, not truth. Deleting your draft is the only way you actually win.",
+      "enS": "\"I do not donate free emotional labor and cortisol to strangers or outrage algorithms. Closing this tab is my victory.\"",
+      "enL": [
+        "Delete the unsent reply right now and tap \"Mute notifications\" on the thread.",
+        "Stand up, stretch your arms overhead, and take 3 slow exhales.",
+        "Redirect the next 15 minutes to a real person or project that actually matters to your life."
+      ],
+      "koT": "분노 알고리즘 포획 — 지금 \"작성 취소\" 누르고 내 시간과 혈압을 회수하세요",
+      "koD": "브래디 박사 연구(Science Advances)에 따르면 온라인 플랫폼은 진실보다 분노·갈등 단어가 포함된 댓글을 훨씬 빠르게 확산시킵니다. 초안을 삭제하고 닫는 순간, 어그로가 아니라 당신이 이깁니다.",
+      "koS": "\"나는 얼굴도 모르는 익명의 어그로와 분노 알고리즘에게 내 소중한 시간과 혈압을 무료로 기부하지 않는다. 탭을 닫는 지금 내가 이겼다.\"",
+      "koL": [
+        "지금 작성 중인 댓글을 지우고 해당 글의 알림을 즉시 끄세요.",
+        "자리에서 일어나 기지개를 켜고 천천히 3번 길게 숨을 내쉬세요.",
+        "아낀 15분을 내 현실의 소중한 사람이나 목표에 투자하세요."
+      ],
+      "zhT": "已被愤怒算法捕获 — 立刻点“放弃草稿”、静音通知、拿回好心情",
+      "zhD": "PNAS 研究证明：每多一个愤怒词，帖子扩散率提升 20%，因为算法奖励冲突而非真相。删掉草稿关掉页面，才是你唯一真正赢下这一局的方式。",
+      "zhS": "“我绝不把宝贵的专注力和血压免费捐给陌生杠精和愤怒算法。关掉这个标签页，我赢了。”",
+      "zhL": [
+        "现在就删掉还没发出的反驳草稿，并静音该帖通知。",
+        "站起来伸个懒腰，缓慢长呼气 3 次。",
+        "把省下来的 15 分钟留给现实里真正重要的人或事。"
+      ],
+      "jaT": "怒りアルゴリズムに捕獲 — 今すぐ「下書き破棄」＆通知ミュートで勝ち逃げしましょう",
+      "jaD": "PNAS研究が示す通りSNSは真実より怒りや対立を拡散します。下書きを消して閉じる瞬間、煽りではなくあなたが勝利します。",
+      "jaS": "「見知らぬ相手と怒りアルゴリズムに、自分の時間と血圧を無料寄付しない。タブを閉じた今、私の勝ち。」",
+      "jaL": [
+        "書きかけの反論を今すぐ削除し、そのスレッドの通知をミュートします。",
+        "立ち上がって背伸びをし、ゆっくり3回長く息を吐きましょう。",
+        "取り戻した15分を現実の大切な人や目標に使いましょう。"
+      ],
+      "esT": "Enganchado por el algoritmo — Pulsa \"Descartar borrador\", silencia y quédate con tu paz",
+      "esD": "Estudios de Brady et al. (Science Advances) muestran que la indignación moral se propaga 20% más rápido por cada palabra airada. Borrar tu borrador es la única forma real de ganar.",
+      "esS": "\"No regalo trabajo emocional ni cortisol gratis a desconocidos o algoritmos de ira. Cerrar esta pestaña es mi victoria.\"",
+      "esL": [
+        "Borra la respuesta sin enviar ahora mismo y pulsa \"Silenciar notificaciones\" en el hilo.",
+        "Ponte de pie, estira los brazos hacia arriba y haz 3 exhalaciones lentas.",
+        "Dedica los próximos 15 minutos a una persona o proyecto real que sí importa en tu vida."
+      ],
+      "ptT": "Fisgado pelo algoritmo — Toque em \"Descartar rascunho\", silencie e guarde sua paz",
+      "ptD": "Pesquisas de Brady et al. (Science Advances) mostram que indignação moral se espalha 20% mais rápido por palavra raivosa porque algoritmos premiam calor, não verdade. Apagar seu rascunho é o único jeito de vencer.",
+      "ptS": "\"Não doo trabalho emocional nem cortisol de graça para estranhos ou algoritmos de raiva. Fechar esta aba é minha vitória.\"",
+      "ptL": [
+        "Apague a resposta não enviada agora mesmo e toque em \"Silenciar notificações\" do tópico.",
+        "Levante-se, estique os braços para o alto e faça 3 expirações lentas.",
+        "Direcione os próximos 15 minutos a alguém ou algo real que importa na sua vida."
+      ],
+      "deT": "Vom Empörungs-Algorithmus geködert — „Entwurf verwerfen“ & Ruhe behalten",
+      "deD": "PNAS-Studien zeigen: Empörung verbreitet sich 20 % schneller pro Wutwort, weil Algorithmen Hitze belohnen. Den Entwurf zu löschen ist der einzige echte Sieg.",
+      "deS": "„Ich spende Fremden und Empörungs-Algorithmen weder meinen Blutdruck noch meine Lebenszeit. Tab schließen = gewonnen.“",
+      "deL": [
+        "Lösche die ungesendete Antwort sofort und schalte den Thread stumm.",
+        "Stehe auf, strecke dich und atme 3x langsam aus.",
+        "Schenke die nächsten 15 Minuten einem echten Menschen oder deinem eigenen Projekt."
+      ],
+      "frT": "Capturé par le rage-bait — Supprimez le brouillon et gardez votre paix",
+      "frD": "Des études PNAS montrent que l’indignation se propage 20 % plus vite par mot colérique. Effacer le brouillon et fermer l’onglet est la seule vraie victoire.",
+      "frS": "« Je ne fais pas don gratuit de ma tension ni de mon temps à des inconnus ou aux algorithmes. Fermer l’onglet, c’est gagner. »",
+      "frL": [
+        "Effacez la réponse non envoyée et coupez les notifications du fil.",
+        "Levez-vous, étirez-vous et faites 3 longues expirations.",
+        "Consacrez les 15 prochaines minutes à un proche ou un projet réel."
+      ]
+    },
+    "mid": {
+      "enT": "Elevated Irritation — Apply the \"Will This Matter in 48 Hours?\" Filter",
+      "enD": "You caught the hook early before losing an hour. Scroll past without commenting so the feed stops serving you rage bait.",
+      "enS": "\"Not every bad opinion on the internet requires my attendance.\"",
+      "enL": [
+        "Do not comment, quote-repost, or even hover—scroll straight past.",
+        "Tap \"Not interested\" to retrain your recommendation feed.",
+        "Drink a glass of water and switch back to your own focus tab."
+      ],
+      "koT": "짜증 상승 구간 — \"48시간 뒤에도 이게 중요할까?\" 필터를 적용하세요",
+      "koD": "1시간을 날리기 전에 낚시를 일찍 알아챘습니다. 댓글·싫어요조차 누르지 않고 지나가야 알고리즘이 비슷한 글을 멈춥니다.",
+      "koS": "\"인터넷의 모든 틀린 의견에 내가 출석 체크할 필요는 없다.\"",
+      "koL": [
+        "반박 댓글은 물론 인용·반응도 남기지 말고 그대로 지나치세요.",
+        "\"관심 없음\"을 눌러 추천 알고리즘을 차분하게 재학습시키세요.",
+        "물 한 잔 마시고 내 원래 작업 화면으로 돌아오세요."
+      ],
+      "zhT": "情绪升温临界点 — 套用“48 小时后还重要吗？”过滤器",
+      "zhD": "你在浪费 1 小时之前及时刹住了车，不留任何互动直接滑走才是最强降维打击。",
+      "zhS": "“网上不是每一句错话，都需要我亲自到场批改。”",
+      "zhL": [
+        "不评论、不转发、不停留——直接滑过。",
+        "点一下“不感兴趣”重新训练推荐流。",
+        "喝口水切回自己原本专注的页面。"
+      ],
+      "jaT": "イライラ上昇ゾーン — 「48時間後も重要か？」フィルターをかけましょう",
+      "jaD": "1時間を失う前に気づけました。無反応でスルーするのがアルゴリズムへの最強の対策です。",
+      "jaS": "「ネット上のすべての間違いに、自分が出席して訂正する必要はない。」",
+      "jaL": [
+        "コメントも引用もせず、そのままスクロールして通り過ぎます。",
+        "「興味なし」を押しておすすめ欄を整えましょう。",
+        "水をひと口飲んで自分の作業へ戻ります。"
+      ],
+      "esT": "Irritación elevada — Aplica el filtro \"¿Importará esto en 48 horas?\"",
+      "esD": "Detectaste el anzuelo a tiempo antes de perder una hora. Desliza de largo sin comentar para reeducar el feed.",
+      "esS": "\"No toda mala opinión en internet requiere mi asistencia.\"",
+      "esL": [
+        "No comentes, no cites ni te detengas encima; pasa directo de largo.",
+        "Pulsa \"No me interesa\" para reentrenar las recomendaciones.",
+        "Toma un vaso de agua y vuelve a tu propia pestaña de enfoque."
+      ],
+      "ptT": "Irritação elevada — Aplique o filtro \"Isso vai importar em 48 horas?\"",
+      "ptD": "Você notou o anzol cedo antes de perder uma hora. Passe direto sem comentar para o algoritmo parar de servir isca de raiva.",
+      "ptS": "\"Nem toda opinião ruim na internet precisa da minha presença.\"",
+      "ptL": [
+        "Não comente, não cite nem pare em cima — role direto adiante.",
+        "Toque em \"Não tenho interesse\" para retreinar suas recomendações.",
+        "Beba um copo de água e volte para sua própria aba de foco."
+      ],
+      "deT": "Steigende Reizung — „Zählt das in 48 Stunden noch?“-Filter nutzen",
+      "deD": "Früh erkannt, bevor eine Stunde weg ist. Ohne Reaktion weiterscrollen hungert Rage-Bait aus.",
+      "deS": "„Nicht jede schlechte Meinung im Internet braucht meine Anwesenheit.“",
+      "deL": [
+        "Weder kommentieren noch zitieren – einfach weiterscrollen.",
+        "Auf „Kein Interesse“ tippen, um den Feed umzutrainieren.",
+        "Ein Glas Wasser trinken und zum eigenen Fokus zurückkehren."
+      ],
+      "frT": "Irritation montante — Appliquez le filtre « Est-ce important dans 48h ? »",
+      "frD": "Vous avez vu le piège avant de perdre une heure. Passer sans interagir coupe l’élan du rage-bait.",
+      "frS": "« Toutes les mauvaises opinions d’Internet n’exigent pas ma présence. »",
+      "frL": [
+        "Ne commentez ni ne citez — passez simplement.",
+        "Touchez « Pas intéressé » pour rééduquer le fil.",
+        "Buvez un verre d’eau et revenez à vos vraies tâches."
+      ]
+    },
+    "high": {
+      "enT": "Unshakeable Digital Calm — Immune to Outrage Farming",
+      "enD": "You protect your cognitive bandwidth like gold and spend energy only where real dialogue exists.",
+      "enS": "\"My attention belongs to my life, not to engagement bait.\"",
+      "enL": [
+        "Keep curating calm, high-signal feeds.",
+        "Mute rage-heavy keywords permanently.",
+        "Celebrate saving hours of mental clarity every week."
+      ],
+      "koT": "흔들리지 않는 디지털 평정심 — 분노 낚시에 면역된 상태",
+      "koD": "나의 인지 에너지를 금처럼 아끼며 진짜 의미 있는 대화에만 집중하고 있습니다.",
+      "koS": "\"나의 주의력은 분노 낚시가 아니라 내 삶에 속한다.\"",
+      "koL": [
+        "유익하고 차분한 피드 큐레이션을 계속 유지하세요.",
+        "분노 유발 키워드는 아예 뮤트 목록에 넣어 두세요.",
+        "매주 수 시간의 맑은 정신을 지켜내고 있음을 자축하세요."
+      ],
+      "zhT": "稳如磐石的数字定力 — 免疫引战流量陷阱",
+      "zhD": "你把认知带宽看得比黄金还珍贵，只把精力留给有价值的真实对话。",
+      "zhS": "“我的注意力属于我的生活，绝不属于流量饵料。”",
+      "zhL": [
+        "继续维护高质量、低噪音的关注列表。",
+        "把高频引战关键词直接加入屏蔽词。",
+        "欣喜于自己每周省下的数小时好心情。"
+      ],
+      "jaT": "揺るがないデジタル平常心 — 煽り投稿に完全耐性あり",
+      "jaD": "自分の集中力を大切に守り、本当に価値ある対話にだけ時間を使えています。",
+      "jaS": "「自分の注意力は煽り投稿ではなく、自分の人生のもの。」",
+      "jaL": [
+        "落ち着いた有益なタイムラインを保ちましょう。",
+        "怒りを煽るキーワードはミュート設定に入れておきます。",
+        "毎週何時間もの平穏を守れていることを誇ってください。"
+      ],
+      "esT": "Calma digital inquebrantable — Inmune a granjas de indignación",
+      "esD": "Proteges tu ancho de banda cognitivo como oro y solo inviertes energía donde existe diálogo real.",
+      "esS": "\"Mi atención pertenece a mi vida, no a anzuelos de interacción.\"",
+      "esL": [
+        "Sigue seleccionando feeds tranquilos de alta señal.",
+        "Silencia palabras clave cargadas de rabia de forma permanente.",
+        "Celebra ahorrar horas de claridad mental cada semana."
+      ],
+      "ptT": "Calma digital inabalável — Imune a fazendas de indignação",
+      "ptD": "Você protege sua energia mental como ouro e só gasta força onde existe diálogo de verdade.",
+      "ptS": "\"Minha atenção pertence à minha vida, não a iscas de engajamento.\"",
+      "ptL": [
+        "Continue escolhendo feeds calmos e de alto sinal.",
+        "Silencie palavras-chave de raiva de forma permanente.",
+        "Comemore economizar horas de lucidez mental toda semana."
+      ],
+      "deT": "Feste digitale Ruhe — Immun gegen Empörungs-Köder",
+      "deD": "Du schützt deine geistige Energie klug und investierst sie nur in echte Gespräche.",
+      "deS": "„Meine Aufmerksamkeit gehört meinem Leben, nicht dem Engagement-Köder.“",
+      "deL": [
+        "Pflege weiter ruhige, gehaltvolle Feeds.",
+        "Stummschalten für typische Wut-Schlagwörter beibehalten.",
+        "Genieße die gewonnene geistige Klarheit."
+      ],
+      "frT": "Calme numérique solide — Immunisé contre le rage-bait",
+      "frD": "Vous protégez votre bande passante mentale comme de l’or.",
+      "frS": "« Mon attention appartient à ma vie, pas aux appâts à colère. »",
+      "frL": [
+        "Continuez à curater des fils apaisants et utiles.",
+        "Gardez les mots-clés anxiogènes en sourdine.",
+        "Savourez des heures de clarté gagnées chaque semaine."
+      ]
+    }
+  };
   var STORAGE_KEY = "dopabrain_comment_rage_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -644,7 +702,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {

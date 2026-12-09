@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_wth_habit_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "ruined_day_thought",
-    "en": "\"Today Is Ruined\" Framing — Treating one 5% slip as if 100% of the day is destroyed",
-    "ko": "“오늘은 이미 망했다” 사고 — 5% 이탈 1번을 하루 100% 실패로 간주함",
-    "zh": "“今天全毁了”思维 — 把一次 5% 的小偏离当成整天 100% 彻底失败",
-    "ja": "「今日は台無し」思考 — 5%のズレ1回で1日100%失敗したと決めつける",
-    "de": "„Heute ist ruiniert“-Denken — Einen 5-%-Ausrutscher als 100-%-Fehlschlag werten",
-    "fr": "Pensée « journée fichue » — Traiter un écart de 5 % comme un échec à 100 %"
-  },
-  {
-    "id": "monday_restart_trap",
-    "en": "\"I’ll Restart Fresh Monday\" — Using a future clean-slate date to justify bingeing right now",
-    "ko": "“월요일부터 다시 시작” 함정 — 미래의 새 출발을 핑계로 지금 더 무너지려 함",
-    "zh": "“下周一重新开始”陷阱 — 拿未来的完美起点当借口，纵容此刻彻底放飞",
-    "ja": "「月曜からやり直す」罠 — 未来の再スタートを言い訳に今さらに崩れようとする",
-    "de": "„Montag starte ich neu“-Falle — Ein Zukunftsdatum als Freifahrtschein für heute nutzen",
-    "fr": "Piège « je reprends lundi » — Utiliser lundi prochain comme excuse pour tout lâcher aujourd’hui"
-  },
-  {
-    "id": "streak_grief",
-    "en": "Broken-Streak Grief — Losing an app streak number makes continuing feel pointless",
-    "ko": "스트릭 깨짐 좌절 — 앱 연속 기록 숫자가 0이 되자 계속할 의미가 사라진 기분",
-    "zh": "连续打卡清零挫败 — 看到记录归零就觉得之前努力全白费不想继续",
-    "ja": "連続記録途切れの喪失感 — ストリークが0に戻った瞬間に続ける意欲が消える",
-    "de": "Streak-Trauer — Eine gerissene App-Serie lässt Weitermachen sinnlos erscheinen",
-    "fr": "Deuil de la série — Perdre un compteur de jours donne envie de tout abandonner"
-  },
-  {
-    "id": "guilt_rebound",
-    "en": "Guilt-Driven Rebound — Self-criticism creating stress that triggers even more impulse comfort",
-    "ko": "자책 반동 루프 — 스스로를 혼내다 생긴 스트레스로 또다시 충동 위로를 찾음",
-    "zh": "自责反弹循环 — 严厉苛责自己制造新压力，反而又想靠放纵缓解",
-    "ja": "自己嫌悪リバウンド — 自分を責めるストレスで余計に衝動行動を繰り返す",
-    "de": "Schuld-Rebound — Selbstkritik erzeugt Stress, der den nächsten Ausrutscher auslöst",
-    "fr": "Rebond par culpabilité — L’auto-critique crée un stress qui déclenche un nouvel écart"
-  },
-  {
-    "id": "zero_plan_b",
-    "en": "Missing 2-Minute Plan B — Having only a 100% version of your habit with no easy fallback",
-    "ko": "2분짜리 플랜 B 부재 — 100% 완벽 버전만 있고 피곤할 때 쓸 초미니 버전이 없음",
-    "zh": "缺少 2 分钟 B 计划 — 习惯只有满分版，没有疲惫时的极简保底版",
-    "ja": "2分プランB不在 — 100点版しかなく疲れた日用の超ミニ版を用意していない",
-    "de": "Kein 2-Minuten-Plan-B — Nur eine 100-%-Version der Gewohnheit ohne Minimal-Fallback",
-    "fr": "Absence de plan B 2 min — Seulement une version 100 %, sans mini-option les jours durs"
-  }
-];
+    {
+      "id": "ruined_day_thought",
+      "en": "\"Today Is Ruined\" Framing — Treating one 5% slip as if 100% of the day is destroyed",
+      "ko": "“오늘은 이미 망했다” 사고 — 5% 이탈 1번을 하루 100% 실패로 간주함",
+      "zh": "“今天全毁了”思维 — 把一次 5% 的小偏离当成整天 100% 彻底失败",
+      "ja": "「今日は台無し」思考 — 5%のズレ1回で1日100%失敗したと決めつける",
+      "es": "Pensar \"hoy ya se arruinó\" — Tratar un desvío del 5% como si el 100% del día estuviera perdido",
+      "pt": "Pensamento \"hoje já era\" — Tratar um deslize de 5% como se 100% do dia tivesse acabado",
+      "de": "„Heute ist ruiniert“-Denken — Einen 5-%-Ausrutscher als 100-%-Fehlschlag werten",
+      "fr": "Pensée « journée fichue » — Traiter un écart de 5 % comme un échec à 100 %"
+    },
+    {
+      "id": "monday_restart_trap",
+      "en": "\"I’ll Restart Fresh Monday\" — Using a future clean-slate date to justify bingeing right now",
+      "ko": "“월요일부터 다시 시작” 함정 — 미래의 새 출발을 핑계로 지금 더 무너지려 함",
+      "zh": "“下周一重新开始”陷阱 — 拿未来的完美起点当借口，纵容此刻彻底放飞",
+      "ja": "「月曜からやり直す」罠 — 未来の再スタートを言い訳に今さらに崩れようとする",
+      "es": "\"Empiezo limpio el lunes\" — Usar una fecha futura perfecta para justificar excederte ahora",
+      "pt": "\"Segunda eu recomeço\" — Usar uma data futura perfeita para justificar exagero hoje",
+      "de": "„Montag starte ich neu“-Falle — Ein Zukunftsdatum als Freifahrtschein für heute nutzen",
+      "fr": "Piège « je reprends lundi » — Utiliser lundi prochain comme excuse pour tout lâcher aujourd’hui"
+    },
+    {
+      "id": "streak_grief",
+      "en": "Broken-Streak Grief — Losing an app streak number makes continuing feel pointless",
+      "ko": "스트릭 깨짐 좌절 — 앱 연속 기록 숫자가 0이 되자 계속할 의미가 사라진 기분",
+      "zh": "连续打卡清零挫败 — 看到记录归零就觉得之前努力全白费不想继续",
+      "ja": "連続記録途切れの喪失感 — ストリークが0に戻った瞬間に続ける意欲が消える",
+      "es": "Duelo por racha rota — Perder el número de racha en una app hace que seguir parezca inútil",
+      "pt": "Luto pela sequência perdida — Perder o contador no app faz parecer inútil continuar",
+      "de": "Streak-Trauer — Eine gerissene App-Serie lässt Weitermachen sinnlos erscheinen",
+      "fr": "Deuil de la série — Perdre un compteur de jours donne envie de tout abandonner"
+    },
+    {
+      "id": "guilt_rebound",
+      "en": "Guilt-Driven Rebound — Self-criticism creating stress that triggers even more impulse comfort",
+      "ko": "자책 반동 루프 — 스스로를 혼내다 생긴 스트레스로 또다시 충동 위로를 찾음",
+      "zh": "自责反弹循环 — 严厉苛责自己制造新压力，反而又想靠放纵缓解",
+      "ja": "自己嫌悪リバウンド — 自分を責めるストレスで余計に衝動行動を繰り返す",
+      "es": "Rebote por culpa — La autocrítica genera estrés que dispara aún más búsqueda de alivio rápido",
+      "pt": "Rebote pela culpa — Autocrítica gera estresse que dispara ainda mais busca de conforto imediato",
+      "de": "Schuld-Rebound — Selbstkritik erzeugt Stress, der den nächsten Ausrutscher auslöst",
+      "fr": "Rebond par culpabilité — L’auto-critique crée un stress qui déclenche un nouvel écart"
+    },
+    {
+      "id": "zero_plan_b",
+      "en": "Missing 2-Minute Plan B — Having only a 100% version of your habit with no easy fallback",
+      "ko": "2분짜리 플랜 B 부재 — 100% 완벽 버전만 있고 피곤할 때 쓸 초미니 버전이 없음",
+      "zh": "缺少 2 分钟 B 计划 — 习惯只有满分版，没有疲惫时的极简保底版",
+      "ja": "2分プランB不在 — 100点版しかなく疲れた日用の超ミニ版を用意していない",
+      "es": "Sin Plan B de 2 minutos — Tener solo versión al 100% del hábito sin un mínimo fácil de respaldo",
+      "pt": "Sem Plano B de 2 minutos — Ter apenas a versão 100% do hábito sem piso mínimo fácil",
+      "de": "Kein 2-Minuten-Plan-B — Nur eine 100-%-Version der Gewohnheit ohne Minimal-Fallback",
+      "fr": "Absence de plan B 2 min — Seulement une version 100 %, sans mini-option les jours durs"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Active \"What-the-Hell Effect\" — Refuse the Domino Collapse & Win the Very Next Choice",
-    "koT": "‘에라 모르겠다 효과’ 작동 중 — 포기 도미노를 끊고 바로 다음 1개 선택만 이기세요",
-    "zhT": "“破罐破摔效应”正在发作 — 拦住多米诺骨牌，立刻赢下下一个微小选择",
-    "jaT": "「どうにでもなれ効果」発動中 — ドミノ崩れを止め、次の1選択だけ勝つ",
-    "deT": "Aktiver „Jetzt-ist-eh-egal“-Effekt — Domino stoppen & die nächste Wahl gewinnen",
-    "frT": "Effet « Tant pis » actif — Stoppez les dominos et gagnez le tout prochain choix",
-    "enD": "Psychologists Polivy & Herman named this the \"What-the-Hell Effect\": one small slip never ruins your progress—only the perfectionist reaction afterward does. Missing once is noise; returning on the very next choice is mastery.",
-    "koD": "심리학자 폴리비와 허먼이 명명한 \"에라 모르겠다 효과(What-the-Hell Effect)\"입니다. 작은 이탈 1번은 결코 성장을 망치지 않습니다—그 뒤의 완벽주의 포기만이 성장을 멈춥니다.",
-    "zhD": "心理学家称之为“破罐破摔效应”：一次小偏离从未毁掉你的进步，真正造成损失的是随后的完美主义放弃。下一次立刻回到轨道才是真正高手。",
-    "jaD": "心理学で「どうにでもなれ効果」と呼ばれます。1回の小さなズレは進歩を壊しません——壊すのはその後の完璧主義な全放棄だけです。",
-    "deD": "Psychologen nennen das den „What-the-Hell-Effekt“: Ein kleiner Ausrutscher ruiniert nichts – nur das anschließende Aufgeben tut es.",
-    "frD": "Les psychologues appellent cela l’effet « Tant pis » : un petit écart ne détruit jamais vos progrès, seul l’abandon perfectionniste qui suit le fait.",
-    "enS": "\"Dropping one plate does not mean smashing the whole kitchen. My streak isn’t perfection—it is returning calmly on the very next choice.\"",
-    "koS": "\"접시 하나를 떨어뜨렸다고 주방의 모든 그릇을 다 깰 필요는 없다. 나의 진짜 실력은 무결점이 아니라 바로 다음 선택에서 차분히 돌아오는 것이다.\"",
-    "zhS": "“摔碎一只盘子绝不需要把整间厨房都砸了。真正的自律不是零失误，而是在下一个选择立刻平稳回轨。”",
-    "jaS": "「お皿を1枚割ったからといってキッチン全部を壊す必要はない。本当の実力は完璧ではなく次の1選択で戻ることだ。」",
-    "deS": "„Ein zerbrochener Teller bedeutet nicht, die ganze Küche zu zerschlagen. Meine Stärke ist die ruhige Rückkehr bei der nächsten Wahl.“",
-    "frS": "« Casser une assiette ne veut pas dire détruire toute la cuisine. Ma vraie force est de revenir calmement au tout prochain choix. »",
-    "enL": [
-      "Drop self-criticism right now—treat the slip as neutral data, zero guilt.",
-      "Do a laughably tiny 2-minute \"floor\" version today (1 glass of water, 5-minute walk, 2 minutes of focus).",
-      "Aim for 80% monthly consistency (24/30 days) instead of fragile 100% streaks."
-    ],
-    "koL": [
-      "지금 즉시 자책을 멈추고 방금 이탈을 죄책감 없는 중립 데이터로 처리하세요.",
-      "오늘 안에 웃길 만큼 작은 2분 바닥 버전(물 한 잔, 5분 걷기, 2분 정리)을 바로 실행하세요.",
-      "깨지기 쉬운 100% 스트릭 대신 한 달 80%(30일 중 24일) 일관성을 목표로 삼으세요."
-    ],
-    "zhL": [
-      "立刻停止自责，把刚才的小偏离当成中性数据翻篇。",
-      "今天立刻完成一个轻松到发笑的 2 分钟底线版（喝杯水、走 5 分钟、整理 2 分钟）。",
-      "把目标从脆弱的 100% 连续打卡换成月度 80%（30 天做到 24 天）。"
-    ],
-    "jaL": [
-      "今すぐ自己批判を止め、ズレを中立データとして流す。",
-      "今日中に笑えるほど小さい2分版（水1杯・5分散歩・2分着手）を実行する。",
-      "脆い100%連続記録ではなく月間80%（30日中24日）を目標にする。"
-    ],
-    "deL": [
-      "Selbstkritik sofort beenden – den Ausrutscher als neutrales Datum verbuchen.",
-      "Heute noch eine winzige 2-Minuten-Minimalversion umsetzen (Glas Wasser, 5 Min. gehen).",
-      "Auf 80 % Monatskonstanz (24/30 Tage) statt fragile 100-%-Serien setzen."
-    ],
-    "frL": [
-      "Stoppez l’auto-critique maintenant : voyez l’écart comme une donnée neutre.",
-      "Faites aujourd’hui une version plancher minuscule de 2 minutes (verre d’eau, 5 min de marche).",
-      "Visez 80 % de régularité mensuelle (24/30 jours) plutôt qu’une série fragile à 100 %."
-    ]
-  },
-  "mid": {
-    "enT": "Wobbly Day — Activate Your 2-Minute Minimum Floor Version",
-    "koT": "흔들리는 하루 — 오늘의 2분 최소 바닥 버전을 가동하세요",
-    "zhT": "摇摆日 — 启用你的 2 分钟保底最小版本",
-    "jaT": "揺らぎの日 — 2分間の最低ライン版を発動しよう",
-    "deT": "Wackeliger Tag — Deine 2-Minuten-Minimalversion aktivieren",
-    "frT": "Journée instable — Activez votre version plancher de 2 minutes",
-    "enD": "On low-energy days, doing the 2-minute version keeps the identity alive effortlessly.",
-    "koD": "컨디션이 낮은 날에도 2분짜리 최소 버전만 해내면 습관 정체성이 끊기지 않고 이어집니다.",
-    "zhD": "精力偏低的日子，只要做到 2 分钟底线版就能轻松保住习惯惯性。",
-    "jaD": "低調な日でも2分の最小版をこなせば習慣アイデンティティは途切れません。",
-    "deD": "An schwachen Tagen hält die 2-Minuten-Version deine Gewohnheit mühelos lebendig.",
-    "frD": "Les jours bas, la version 2 minutes garde votre élan vivant sans effort.",
-    "enS": "\"Something tiny beats all-or-nothing every single week.\"",
-    "koS": "\"아주 작은 실행이 올오어나씽 완벽주의를 매주 이긴다.\"",
-    "zhS": "“微小行动每周都完胜全有或全无的完美主义。”",
-    "jaS": "「小さな1歩は毎週オールオアナッシング完璧主義に勝つ。」",
-    "deS": "„Etwas Winziges schlägt Alles-oder-nichts jede Woche.“",
-    "frS": "« Un petit geste bat le tout-ou-rien chaque semaine. »",
-    "enL": [
-      "Pick your easiest 2-minute fallback right now.",
-      "Celebrate showing up flexibly instead of waiting for Monday.",
-      "Protect tonight’s sleep so tomorrow feels lighter."
-    ],
-    "koL": [
-      "지금 당장 가장 쉬운 2분 대체 행동 1개를 실행하세요.",
-      "월요일을 기다리지 않고 유연하게 이어간 자신을 격려하세요.",
-      "내일이 가벼워지도록 오늘 밤 수면을 챙기세요."
-    ],
-    "zhL": [
-      "现在就完成最轻松的 2 分钟保底动作。",
-      "不必等到下周一，为灵活回轨的自己点赞。",
-      "保护今晚睡眠让明天更轻盈。"
-    ],
-    "jaL": [
-      "一番簡単な2分代替アクションを今すぐ実行する。",
-      "月曜を待たず柔軟に続けた自分を褒める。",
-      "明日が楽になるよう今夜の睡眠を守る。"
-    ],
-    "deL": [
-      "Jetzt sofort deinen leichtesten 2-Minuten-Schritt tun.",
-      "Flexibles Dranbleiben feiern statt auf Montag zu warten.",
-      "Heutigen Schlaf schützen für leichtere Energie morgen."
-    ],
-    "frL": [
-      "Faites tout de suite votre geste plancher le plus facile de 2 min.",
-      "Félicitez-vous de rester flexible sans attendre lundi.",
-      "Protégez votre sommeil ce soir pour un demain plus léger."
-    ]
-  },
-  "high": {
-    "enT": "Flexible Resilience — Sustainable 80% Mastery Active",
-    "koT": "유연한 회복탄력성 — 지속 가능한 80% 습관 마스터리",
-    "zhT": "弹性韧性在线 — 可持续 80% 习惯掌控力",
-    "jaT": "柔軟なレジリエンス — 持続可能な80%習慣マスタリー",
-    "deT": "Flexible Resilienz — Nachhaltige 80-%-Konstanz aktiv",
-    "frT": "Résilience flexible — Maîtrise durable des 80 % active",
-    "enD": "You bounce back from imperfect days without drama—the true hallmark of lifelong habits.",
-    "koD": "완벽하지 않은 날에도 죄책감 없이 담담히 복귀하는 평생 습관의 진짜 비결을 실천 중입니다.",
-    "zhD": "你能不带内耗地从不完美日子里平稳回轨，这正是终身好习惯的秘诀。",
-    "jaD": "不完全な日からも気負わず戻れる——一生続く習慣の本当の実力です。",
-    "deD": "Du kehrst nach unperfekten Tagen ohne Drama zurück – das Geheimnis echter Gewohnheiten.",
-    "frD": "Vous revenez calmement après les jours imparfaits : c’est la vraie clé des habitudes durables.",
-    "enS": "\"Consistency is built by gentle returns, never by rigid perfection.\"",
-    "koS": "\"꾸준함은 경직된 완벽이 아니라 부드러운 복귀들이 모여 완성된다.\"",
-    "zhS": "“真正的坚持由无数次温柔回轨铸就，从不靠紧绷满分。”",
-    "jaS": "「継続は硬直した完璧ではなく、優しい軌道修正の積み重ねでつくられる。」",
-    "deS": "„Konstanz entsteht durch sanfte Rückkehr, nie durch starre Perfektion.“",
-    "frS": "« La constance se bâtit par des retours doux, jamais par la perfection rigide. »",
-    "enL": [
-      "Keep your 2-minute fallback written down for busy weeks.",
-      "Celebrate total monthly reps, not unbroken streaks.",
-      "Share this gentle rule with someone stuck in Monday-restart loops."
-    ],
-    "koL": [
-      "바쁜 주간을 위해 2분 바닥 버전을 계속 유지하세요.",
-      "무결점 스트릭보다 월간 누적 횟수를 축하하세요.",
-      "월요일부터 다시 시작 루프에 지친 주변인과도 이 원칙을 나눠 보세요."
-    ],
-    "zhL": [
-      "为忙碌周保留你的 2 分钟保底选项。",
-      "庆祝月度总完成次数而非零中断记录。",
-      "继续享受轻松可持续的节奏。"
-    ],
-    "jaL": [
-      "忙しい週用の2分プランBを持ち続ける。",
-      "連続日数より月間合計回数を祝う。",
-      "穏やかで持続可能なペースを楽しみ続ける。"
-    ],
-    "deL": [
-      "Deine 2-Minuten-Option für volle Wochen bereithalten.",
-      "Gesamte Monatstage feiern statt ununterbrochene Streaks.",
-      "Diesen entspannten Ansatz langfristig beibehalten."
-    ],
-    "frL": [
-      "Gardez votre option 2 minutes pour les semaines chargées.",
-      "Célébrez le total mensuel plutôt que la série sans faute.",
-      "Continuez à cultiver cette régularité apaisée."
-    ]
-  }
-};
+    "low": {
+      "enT": "Active \"What-the-Hell Effect\" — Refuse the Domino Collapse & Win the Very Next Choice",
+      "enD": "Psychologists Polivy & Herman named this the \"What-the-Hell Effect\": one small slip never ruins your progress—only the perfectionist reaction afterward does. Missing once is noise; returning on the very next choice is mastery.",
+      "enS": "\"Dropping one plate does not mean smashing the whole kitchen. My streak isn’t perfection—it is returning calmly on the very next choice.\"",
+      "enL": [
+        "Drop self-criticism right now—treat the slip as neutral data, zero guilt.",
+        "Do a laughably tiny 2-minute \"floor\" version today (1 glass of water, 5-minute walk, 2 minutes of focus).",
+        "Aim for 80% monthly consistency (24/30 days) instead of fragile 100% streaks."
+      ],
+      "koT": "‘에라 모르겠다 효과’ 작동 중 — 포기 도미노를 끊고 바로 다음 1개 선택만 이기세요",
+      "koD": "심리학자 폴리비와 허먼이 명명한 \"에라 모르겠다 효과(What-the-Hell Effect)\"입니다. 작은 이탈 1번은 결코 성장을 망치지 않습니다—그 뒤의 완벽주의 포기만이 성장을 멈춥니다.",
+      "koS": "\"접시 하나를 떨어뜨렸다고 주방의 모든 그릇을 다 깰 필요는 없다. 나의 진짜 실력은 무결점이 아니라 바로 다음 선택에서 차분히 돌아오는 것이다.\"",
+      "koL": [
+        "지금 즉시 자책을 멈추고 방금 이탈을 죄책감 없는 중립 데이터로 처리하세요.",
+        "오늘 안에 웃길 만큼 작은 2분 바닥 버전(물 한 잔, 5분 걷기, 2분 정리)을 바로 실행하세요.",
+        "깨지기 쉬운 100% 스트릭 대신 한 달 80%(30일 중 24일) 일관성을 목표로 삼으세요."
+      ],
+      "zhT": "“破罐破摔效应”正在发作 — 拦住多米诺骨牌，立刻赢下下一个微小选择",
+      "zhD": "心理学家称之为“破罐破摔效应”：一次小偏离从未毁掉你的进步，真正造成损失的是随后的完美主义放弃。下一次立刻回到轨道才是真正高手。",
+      "zhS": "“摔碎一只盘子绝不需要把整间厨房都砸了。真正的自律不是零失误，而是在下一个选择立刻平稳回轨。”",
+      "zhL": [
+        "立刻停止自责，把刚才的小偏离当成中性数据翻篇。",
+        "今天立刻完成一个轻松到发笑的 2 分钟底线版（喝杯水、走 5 分钟、整理 2 分钟）。",
+        "把目标从脆弱的 100% 连续打卡换成月度 80%（30 天做到 24 天）。"
+      ],
+      "jaT": "「どうにでもなれ効果」発動中 — ドミノ崩れを止め、次の1選択だけ勝つ",
+      "jaD": "心理学で「どうにでもなれ効果」と呼ばれます。1回の小さなズレは進歩を壊しません——壊すのはその後の完璧主義な全放棄だけです。",
+      "jaS": "「お皿を1枚割ったからといってキッチン全部を壊す必要はない。本当の実力は完璧ではなく次の1選択で戻ることだ。」",
+      "jaL": [
+        "今すぐ自己批判を止め、ズレを中立データとして流す。",
+        "今日中に笑えるほど小さい2分版（水1杯・5分散歩・2分着手）を実行する。",
+        "脆い100%連続記録ではなく月間80%（30日中24日）を目標にする。"
+      ],
+      "esT": "Efecto \"ya qué importa\" activo — Frena el dominó y gana la siguiente elección",
+      "esD": "Polivy y Herman nombraron el efecto \"¿qué más da?\": un desliz pequeño jamás arruina tu avance; solo la reacción perfeccionista lo hace. Fallar una vez es ruido; volver en la siguiente elección es maestría.",
+      "esS": "\"Que se caiga un plato no significa romper toda la cocina. Mi constancia no es perfección: es volver tranquilo en la siguiente elección.\"",
+      "esL": [
+        "Suelta la autocrítica ahora mismo; trata el desliz como dato neutro con cero culpa.",
+        "Haz hoy una versión mínima casi ridícula de 2 minutos (1 vaso de agua, 5 min de paseo, 2 min de enfoque).",
+        "Apunta a 80% mensual (24/30 días) en vez de rachas frágiles del 100%."
+      ],
+      "ptT": "Efeito \"já que estraguei tudo\" ativo — Pare o dominó e vença a próxima escolha",
+      "ptD": "Polivy & Herman chamaram de \"efeito já que\": um deslize pequeno nunca apaga o progresso — só a reação perfeccionista faz isso. Falhar 1 vez é ruído; voltar na próxima escolha é maestria.",
+      "ptS": "\"Derrubar um prato não significa quebrar a cozinha inteira. Minha consistência não é perfeição — é voltar calmo na próxima escolha.\"",
+      "ptL": [
+        "Largue a autocrítica agora; trate o deslize como dado neutro, zero culpa.",
+        "Faça hoje uma versão mínima de 2 minutos (1 copo d’água, 5 min de caminhada, 2 min de foco).",
+        "Mire 80% de consistência no mês (24/30 dias) em vez de sequências frágeis de 100%."
+      ],
+      "deT": "Aktiver „Jetzt-ist-eh-egal“-Effekt — Domino stoppen & die nächste Wahl gewinnen",
+      "deD": "Psychologen nennen das den „What-the-Hell-Effekt“: Ein kleiner Ausrutscher ruiniert nichts – nur das anschließende Aufgeben tut es.",
+      "deS": "„Ein zerbrochener Teller bedeutet nicht, die ganze Küche zu zerschlagen. Meine Stärke ist die ruhige Rückkehr bei der nächsten Wahl.“",
+      "deL": [
+        "Selbstkritik sofort beenden – den Ausrutscher als neutrales Datum verbuchen.",
+        "Heute noch eine winzige 2-Minuten-Minimalversion umsetzen (Glas Wasser, 5 Min. gehen).",
+        "Auf 80 % Monatskonstanz (24/30 Tage) statt fragile 100-%-Serien setzen."
+      ],
+      "frT": "Effet « Tant pis » actif — Stoppez les dominos et gagnez le tout prochain choix",
+      "frD": "Les psychologues appellent cela l’effet « Tant pis » : un petit écart ne détruit jamais vos progrès, seul l’abandon perfectionniste qui suit le fait.",
+      "frS": "« Casser une assiette ne veut pas dire détruire toute la cuisine. Ma vraie force est de revenir calmement au tout prochain choix. »",
+      "frL": [
+        "Stoppez l’auto-critique maintenant : voyez l’écart comme une donnée neutre.",
+        "Faites aujourd’hui une version plancher minuscule de 2 minutes (verre d’eau, 5 min de marche).",
+        "Visez 80 % de régularité mensuelle (24/30 jours) plutôt qu’une série fragile à 100 %."
+      ]
+    },
+    "mid": {
+      "enT": "Wobbly Day — Activate Your 2-Minute Minimum Floor Version",
+      "enD": "On low-energy days, doing the 2-minute version keeps the identity alive effortlessly.",
+      "enS": "\"Something tiny beats all-or-nothing every single week.\"",
+      "enL": [
+        "Pick your easiest 2-minute fallback right now.",
+        "Celebrate showing up flexibly instead of waiting for Monday.",
+        "Protect tonight’s sleep so tomorrow feels lighter."
+      ],
+      "koT": "흔들리는 하루 — 오늘의 2분 최소 바닥 버전을 가동하세요",
+      "koD": "컨디션이 낮은 날에도 2분짜리 최소 버전만 해내면 습관 정체성이 끊기지 않고 이어집니다.",
+      "koS": "\"아주 작은 실행이 올오어나씽 완벽주의를 매주 이긴다.\"",
+      "koL": [
+        "지금 당장 가장 쉬운 2분 대체 행동 1개를 실행하세요.",
+        "월요일을 기다리지 않고 유연하게 이어간 자신을 격려하세요.",
+        "내일이 가벼워지도록 오늘 밤 수면을 챙기세요."
+      ],
+      "zhT": "摇摆日 — 启用你的 2 分钟保底最小版本",
+      "zhD": "精力偏低的日子，只要做到 2 分钟底线版就能轻松保住习惯惯性。",
+      "zhS": "“微小行动每周都完胜全有或全无的完美主义。”",
+      "zhL": [
+        "现在就完成最轻松的 2 分钟保底动作。",
+        "不必等到下周一，为灵活回轨的自己点赞。",
+        "保护今晚睡眠让明天更轻盈。"
+      ],
+      "jaT": "揺らぎの日 — 2分間の最低ライン版を発動しよう",
+      "jaD": "低調な日でも2分の最小版をこなせば習慣アイデンティティは途切れません。",
+      "jaS": "「小さな1歩は毎週オールオアナッシング完璧主義に勝つ。」",
+      "jaL": [
+        "一番簡単な2分代替アクションを今すぐ実行する。",
+        "月曜を待たず柔軟に続けた自分を褒める。",
+        "明日が楽になるよう今夜の睡眠を守る。"
+      ],
+      "esT": "Día tambaleante — Activa tu versión piso mínimo de 2 minutos",
+      "esD": "En días de poca energía, cumplir la versión de 2 minutos mantiene viva tu identidad sin esfuerzo.",
+      "esS": "\"Algo pequeño vence cada semana al todo o nada.\"",
+      "esL": [
+        "Elige ahora mismo tu respaldo más fácil de 2 minutos.",
+        "Celebra aparecer con flexibilidad en vez de esperar al lunes.",
+        "Cuida el sueño de esta noche para que mañana sea más ligero."
+      ],
+      "ptT": "Dia oscilante — Ative seu piso mínimo de 2 minutos",
+      "ptD": "Em dias de baixa energia, fazer a versão de 2 minutos mantém sua identidade viva sem esforço.",
+      "ptS": "\"Algo pequeno vence o tudo-ou-nada toda semana.\"",
+      "ptL": [
+        "Escolha agora seu plano B mais fácil de 2 minutos.",
+        "Comemore aparecer com flexibilidade em vez de esperar segunda-feira.",
+        "Proteja seu sono de hoje para amanhã ficar mais leve."
+      ],
+      "deT": "Wackeliger Tag — Deine 2-Minuten-Minimalversion aktivieren",
+      "deD": "An schwachen Tagen hält die 2-Minuten-Version deine Gewohnheit mühelos lebendig.",
+      "deS": "„Etwas Winziges schlägt Alles-oder-nichts jede Woche.“",
+      "deL": [
+        "Jetzt sofort deinen leichtesten 2-Minuten-Schritt tun.",
+        "Flexibles Dranbleiben feiern statt auf Montag zu warten.",
+        "Heutigen Schlaf schützen für leichtere Energie morgen."
+      ],
+      "frT": "Journée instable — Activez votre version plancher de 2 minutes",
+      "frD": "Les jours bas, la version 2 minutes garde votre élan vivant sans effort.",
+      "frS": "« Un petit geste bat le tout-ou-rien chaque semaine. »",
+      "frL": [
+        "Faites tout de suite votre geste plancher le plus facile de 2 min.",
+        "Félicitez-vous de rester flexible sans attendre lundi.",
+        "Protégez votre sommeil ce soir pour un demain plus léger."
+      ]
+    },
+    "high": {
+      "enT": "Flexible Resilience — Sustainable 80% Mastery Active",
+      "enD": "You bounce back from imperfect days without drama—the true hallmark of lifelong habits.",
+      "enS": "\"Consistency is built by gentle returns, never by rigid perfection.\"",
+      "enL": [
+        "Keep your 2-minute fallback written down for busy weeks.",
+        "Celebrate total monthly reps, not unbroken streaks.",
+        "Share this gentle rule with someone stuck in Monday-restart loops."
+      ],
+      "koT": "유연한 회복탄력성 — 지속 가능한 80% 습관 마스터리",
+      "koD": "완벽하지 않은 날에도 죄책감 없이 담담히 복귀하는 평생 습관의 진짜 비결을 실천 중입니다.",
+      "koS": "\"꾸준함은 경직된 완벽이 아니라 부드러운 복귀들이 모여 완성된다.\"",
+      "koL": [
+        "바쁜 주간을 위해 2분 바닥 버전을 계속 유지하세요.",
+        "무결점 스트릭보다 월간 누적 횟수를 축하하세요.",
+        "월요일부터 다시 시작 루프에 지친 주변인과도 이 원칙을 나눠 보세요."
+      ],
+      "zhT": "弹性韧性在线 — 可持续 80% 习惯掌控力",
+      "zhD": "你能不带内耗地从不完美日子里平稳回轨，这正是终身好习惯的秘诀。",
+      "zhS": "“真正的坚持由无数次温柔回轨铸就，从不靠紧绷满分。”",
+      "zhL": [
+        "为忙碌周保留你的 2 分钟保底选项。",
+        "庆祝月度总完成次数而非零中断记录。",
+        "继续享受轻松可持续的节奏。"
+      ],
+      "jaT": "柔軟なレジリエンス — 持続可能な80%習慣マスタリー",
+      "jaD": "不完全な日からも気負わず戻れる——一生続く習慣の本当の実力です。",
+      "jaS": "「継続は硬直した完璧ではなく、優しい軌道修正の積み重ねでつくられる。」",
+      "jaL": [
+        "忙しい週用の2分プランBを持ち続ける。",
+        "連続日数より月間合計回数を祝う。",
+        "穏やかで持続可能なペースを楽しみ続ける。"
+      ],
+      "esT": "Resiliencia flexible — Maestría sostenible del 80% activa",
+      "esD": "Te recuperas de días imperfectos sin drama: la verdadera marca de hábitos de por vida.",
+      "esS": "\"La constancia se construye con regresos amables, nunca con perfección rígida.\"",
+      "esL": [
+        "Ten anotado tu respaldo de 2 minutos para semanas ocupadas.",
+        "Celebra repeticiones mensuales totales, no rachas intactas.",
+        "Comparte esta regla amable con quien vive atrapado reiniciando cada lunes."
+      ],
+      "ptT": "Resiliência flexível — Maestria sustentável dos 80% ativa",
+      "ptD": "Você se recupera de dias imperfeitos sem drama — a marca real de hábitos para a vida toda.",
+      "ptS": "\"Consistência se constrói com retornos gentis, nunca com perfeição rígida.\"",
+      "ptL": [
+        "Deixe anotado seu piso de 2 minutos para semanas corridas.",
+        "Comemore repetições totais do mês, não sequências invictas.",
+        "Compartilhe essa regra leve com alguém preso ao ciclo da segunda-feira."
+      ],
+      "deT": "Flexible Resilienz — Nachhaltige 80-%-Konstanz aktiv",
+      "deD": "Du kehrst nach unperfekten Tagen ohne Drama zurück – das Geheimnis echter Gewohnheiten.",
+      "deS": "„Konstanz entsteht durch sanfte Rückkehr, nie durch starre Perfektion.“",
+      "deL": [
+        "Deine 2-Minuten-Option für volle Wochen bereithalten.",
+        "Gesamte Monatstage feiern statt ununterbrochene Streaks.",
+        "Diesen entspannten Ansatz langfristig beibehalten."
+      ],
+      "frT": "Résilience flexible — Maîtrise durable des 80 % active",
+      "frD": "Vous revenez calmement après les jours imparfaits : c’est la vraie clé des habitudes durables.",
+      "frS": "« La constance se bâtit par des retours doux, jamais par la perfection rigide. »",
+      "frL": [
+        "Gardez votre option 2 minutes pour les semaines chargées.",
+        "Célébrez le total mensuel plutôt que la série sans faute.",
+        "Continuez à cultiver cette régularité apaisée."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "\"What-the-Hell Effect\" All-or-Nothing Habit Slip Rescue | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_ragequit_lock_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "draft_heat",
-    "en": "Draft Heat — Your unsent message contains sarcasm, all-caps energy, or permanent bridge-burning lines",
-    "ko": "초안 과열 — 작성 중인 메시지에 비꼬기·감정 폭발·돌이킬 수 없는 표현이 담김",
-    "zh": "草稿过热 — 未发出的消息里满是讽刺、情绪宣泄或彻底撕破脸的措辞",
-    "ja": "下書きの過熱 — 皮肉や感情的な強い言葉、修復不能な表現が入っている",
-    "de": "Entwurfs-Hitze — Die Nachricht enthält Sarkasmus oder endgültige Brücken-Abbrüche",
-    "fr": "Surchauffe du brouillon — Votre message contient sarcasme ou rupture irréversible"
-  },
-  {
-    "id": "exit_leverage_missing",
-    "en": "Missing Exit Runway — Thinking about quitting today without checking savings, references, or next steps",
-    "ko": "퇴로 미점검 — 생활비·이직 준비·실업 조건도 살피지 않은 채 오늘 당장 던지려 함",
-    "zh": "退路未核对 — 没盘点储蓄、背调和下一步方案就想今天直接甩手走人",
-    "ja": "出口準備不足 — 貯蓄や次の選択肢を確認せず今日勢いで辞めようとしている",
-    "de": "Fehlende Absicherung — Kündigen wollen ohne Rücklagen, Zeugnis oder Plan B geprüft zu haben",
-    "fr": "Filet absent — Vouloir démissionner sur le champ sans vérifier épargne ni plan B"
-  },
-  {
-    "id": "physical_boiling",
-    "en": "Somatic Heat — Fast heartbeat, hot face, or clenched jaw right after a disrespectful message",
-    "ko": "신체 발열 반응 — 무례한 말 직후 심박 상승·얼굴 화끈거림·턱 힘 들어감",
-    "zh": "躯体沸腾 — 遭遇冒犯后心跳加速、脸颊发烫、牙关紧咬",
-    "ja": "身体のヒートアップ — 無礼な言動の直後に心拍上昇・顔のほてり・噛みしめがある",
-    "de": "Körperliche Hitze — Herzrasen, heißes Gesicht oder zusammengepresster Kiefer",
-    "fr": "Montée somatique — Cœur rapide, visage chaud ou mâchoire serrée après une remarque"
-  },
-  {
-    "id": "screenshot_permanence",
-    "en": "Permanent Written Record — Forgetting that heated Slack/email text can be forwarded out of context forever",
-    "ko": "영구 기록 망각 — 홧김에 보낸 메일·메신저가 맥락 없이 영구 캡처·공유될 수 있음을 놓침",
-    "zh": "忽略永久留痕 — 忘记气头上的文字会被截屏转发，脱离语境长期留存",
-    "ja": "永久記録の失念 — 怒りのチャットやメールが文脈抜きで転送され続けるリスクを忘れている",
-    "de": "Dauerhafte Spur — Vergessen, dass hitzige Mails kontextlos weitergeleitet werden können",
-    "fr": "Trace écrite permanente — Oublier qu’un e-mail impulsif peut être transféré hors contexte"
-  },
-  {
-    "id": "chronic_exhaustion",
-    "en": "Burnout Amplifier — Skipping breaks and sleep this week made today’s annoyance feel 3× heavier",
-    "ko": "번아웃 증폭 — 이번 주 누적된 수면 부족과 피로가 오늘의 짜증을 3배로 키움",
-    "zh": "倦怠放大器 — 本周长期缺觉过劳让今天的委屈感觉重了三倍",
-    "ja": "燃え尽き増幅 — 今週の睡眠不足と疲労が今日の不満を3倍重く見せている",
-    "de": "Burnout-Verstärker — Schlafmangel dieser Woche lässt den Ärger dreimal größer wirken",
-    "fr": "Amplificateur burn-out — L’épuisement de la semaine triple l’intensité de la contrariété"
-  }
-];
+    {
+      "id": "draft_heat",
+      "en": "Draft Heat — Your unsent message contains sarcasm, all-caps energy, or permanent bridge-burning lines",
+      "ko": "초안 과열 — 작성 중인 메시지에 비꼬기·감정 폭발·돌이킬 수 없는 표현이 담김",
+      "zh": "草稿过热 — 未发出的消息里满是讽刺、情绪宣泄或彻底撕破脸的措辞",
+      "ja": "下書きの過熱 — 皮肉や感情的な強い言葉、修復不能な表現が入っている",
+      "es": "Calor del borrador — Tu mensaje sin enviar lleva sarcasmo, mayúsculas o frases que queman puentes",
+      "pt": "Calor no rascunho — Sua mensagem não enviada tem sarcasmo, caixa alta ou cortes definitivos de pontes",
+      "de": "Entwurfs-Hitze — Die Nachricht enthält Sarkasmus oder endgültige Brücken-Abbrüche",
+      "fr": "Surchauffe du brouillon — Votre message contient sarcasme ou rupture irréversible"
+    },
+    {
+      "id": "exit_leverage_missing",
+      "en": "Missing Exit Runway — Thinking about quitting today without checking savings, references, or next steps",
+      "ko": "퇴로 미점검 — 생활비·이직 준비·실업 조건도 살피지 않은 채 오늘 당장 던지려 함",
+      "zh": "退路未核对 — 没盘点储蓄、背调和下一步方案就想今天直接甩手走人",
+      "ja": "出口準備不足 — 貯蓄や次の選択肢を確認せず今日勢いで辞めようとしている",
+      "es": "Falta de pista de salida — Pensar en renunciar hoy sin revisar ahorros, referencias ni próximos pasos",
+      "pt": "Sem pista de saída — Pensar em pedir demissão hoje sem checar reservas, referências ou próximos passos",
+      "de": "Fehlende Absicherung — Kündigen wollen ohne Rücklagen, Zeugnis oder Plan B geprüft zu haben",
+      "fr": "Filet absent — Vouloir démissionner sur le champ sans vérifier épargne ni plan B"
+    },
+    {
+      "id": "physical_boiling",
+      "en": "Somatic Heat — Fast heartbeat, hot face, or clenched jaw right after a disrespectful message",
+      "ko": "신체 발열 반응 — 무례한 말 직후 심박 상승·얼굴 화끈거림·턱 힘 들어감",
+      "zh": "躯体沸腾 — 遭遇冒犯后心跳加速、脸颊发烫、牙关紧咬",
+      "ja": "身体のヒートアップ — 無礼な言動の直後に心拍上昇・顔のほてり・噛みしめがある",
+      "es": "Calor somático — Pulso acelerado, cara caliente o mandíbula apretada tras un mensaje irrespetuoso",
+      "pt": "Fervura física — Coração disparado, rosto quente ou maxilar travado após mensagem desrespeitosa",
+      "de": "Körperliche Hitze — Herzrasen, heißes Gesicht oder zusammengepresster Kiefer",
+      "fr": "Montée somatique — Cœur rapide, visage chaud ou mâchoire serrée après une remarque"
+    },
+    {
+      "id": "screenshot_permanence",
+      "en": "Permanent Written Record — Forgetting that heated Slack/email text can be forwarded out of context forever",
+      "ko": "영구 기록 망각 — 홧김에 보낸 메일·메신저가 맥락 없이 영구 캡처·공유될 수 있음을 놓침",
+      "zh": "忽略永久留痕 — 忘记气头上的文字会被截屏转发，脱离语境长期留存",
+      "ja": "永久記録の失念 — 怒りのチャットやメールが文脈抜きで転送され続けるリスクを忘れている",
+      "es": "Registro escrito permanente — Olvidar que un texto airado por Slack/email puede reenviarse sin contexto",
+      "pt": "Registro escrito permanente — Esquecer que um texto quente no Slack/e-mail pode ser encaminhado para sempre",
+      "de": "Dauerhafte Spur — Vergessen, dass hitzige Mails kontextlos weitergeleitet werden können",
+      "fr": "Trace écrite permanente — Oublier qu’un e-mail impulsif peut être transféré hors contexte"
+    },
+    {
+      "id": "chronic_exhaustion",
+      "en": "Burnout Amplifier — Skipping breaks and sleep this week made today’s annoyance feel 3× heavier",
+      "ko": "번아웃 증폭 — 이번 주 누적된 수면 부족과 피로가 오늘의 짜증을 3배로 키움",
+      "zh": "倦怠放大器 — 本周长期缺觉过劳让今天的委屈感觉重了三倍",
+      "ja": "燃え尽き増幅 — 今週の睡眠不足と疲労が今日の不満を3倍重く見せている",
+      "es": "Amplificador de agotamiento — Saltarte pausas y descanso esta semana hace que la molestia pese 3x más",
+      "pt": "Amplificador do burnout — Pular pausas e sono esta semana deixou o atrito de hoje 3× mais pesado",
+      "de": "Burnout-Verstärker — Schlafmangel dieser Woche lässt den Ärger dreimal größer wirken",
+      "fr": "Amplificateur burn-out — L’épuisement de la semaine triple l’intensité de la contrariété"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Red-Zone Adrenaline — Do NOT Hit Send; Park the Draft for 24 Hours",
-    "koT": "분노 레드존 — 지금 절대 전송하지 말고 초안을 24시간 임시보관하세요",
-    "zhT": "愤怒红区 — 绝不点击发送，把草稿存进草稿箱冷静 24 小时",
-    "jaT": "怒りのレッドゾーン — 今は絶対送信せず、下書きを24時間寝かせる",
-    "deT": "Adrenalin-Rotbereich — NICHT senden; Entwurf 24 Stunden parken",
-    "frT": "Zone rouge adrénaline — N’envoyez RIEN ; laissez le brouillon reposer 24 heures",
-    "enD": "Quitting or clashing in an adrenaline spike hands all strategic leverage to the other side. Saving your raw draft privately and answering calmly tomorrow protects both your reputation and your options.",
-    "koD": "아드레날린이 치솟은 상태에서 분노 메일을 보내거나 충동 퇴사하면 협상 주도권과 명분을 모두 상대에게 넘겨주게 됩니다. 초안은 나만 보는 메모장에 옮겨 두고 내일 차분히 대응하세요.",
-    "zhD": "在肾上腺素飙升时发飙或裸辞，等于把所有筹码拱手让人。把怒气文字挪到私人备忘录，明天冷静出牌才能同时保住口碑与退路。",
-    "jaD": "怒りのピークで送信・退職すると交渉力も大義も相手に渡してしまいます。下書きを自分だけのメモへ移し、明日冷静に動くのが最大の戦略です。",
-    "deD": "Im Adrenalinrausch zu kündigen oder zu eskalieren gibt dem Gegenüber jeden Hebel. Den Rohentwurf privat parken und morgen kühl antworten schützt Ruf und Optionen.",
-    "frD": "Répondre ou démissionner sous le coup de la colère offre tout le levier à l’autre camp. Gardez le brouillon en privé et répondez à froid demain.",
-    "enS": "\"Thanks for flagging this. I want to review the details carefully and will follow up with a clear response tomorrow morning.\"",
-    "koS": "\"공유해 주신 내용 확인했습니다. 세부 사항을 차분히 검토한 뒤 내일 오전 중 명확히 회신드리겠습니다.\"",
-    "zhS": "“收到您提到的情况。我希望仔细核对细节后再作准确回复，明天上午给您明确答复。”",
-    "jaS": "「ご共有ありがとうございます。詳細をしっかり確認した上で、明日の午前中に明確にお返事いたします。」",
-    "deS": "„Danke für den Hinweis. Ich möchte die Details in Ruhe prüfen und melde mich morgen Vormittag klar zurück.“",
-    "frS": "« Merci pour ce retour. Je souhaite examiner les détails posément et vous répondrai clairement demain matin. »",
-    "enL": [
-      "Move the angry draft into a local offline note (clear the recipient line immediately!).",
-      "Run the 10-minute cool-off timer above and step away from your keyboard.",
-      "If leaving truly makes sense tomorrow, plan a strategic exit on YOUR terms—not out of panic."
-    ],
-    "koL": [
-      "분노 초안을 받는사람 칸에서 지워 오프라인 메모장으로 즉시 옮기세요.",
-      "위 10분 쿨다운 타이머를 켜고 키보드에서 손을 떼고 산책하세요.",
-      "내일 봐도 퇴사가 맞다면 홧김이 아니라 내 조건과 퇴로를 챙기는 전략적 퇴사를 설계하세요."
-    ],
-    "zhL": [
-      "立即清空收件人，把情绪草稿移到本地离线笔记里。",
-      "启动上方 10 分钟冷静锁，离开键盘走动透气。",
-      "如果明天依然决定离开，按对你最有利的条件体面规划离职。"
-    ],
-    "jaL": [
-      "宛先を今すぐ消し、怒りの文章をローカルメモへ移す。",
-      "上の10分タイマーを開始しキーボードから離れる。",
-      "明日見ても辞めるべきなら、感情ではなく自分の条件を守る戦略的撤退を計画する。"
-    ],
-    "deL": [
-      "Empfängerzeile sofort leeren und den Rohentwurf lokal parken.",
-      "10-Minuten-Cooldown oben starten und von der Tastatur weggehen.",
-      "Falls Kündigung morgen noch richtig erscheint, strategisch zu deinen Bedingungen planen."
-    ],
-    "frL": [
-      "Videz immédiatement le champ destinataire et déplacez le brouillon hors ligne.",
-      "Lancez les 10 minutes ci-dessus et quittez le clavier.",
-      "Si partir reste la bonne option demain, préparez une sortie stratégique à vos conditions."
-    ]
-  },
-  "mid": {
-    "enT": "High Friction — Switch From Defensive Emotion to Short Factual Bullet Points",
-    "koT": "마찰 높음 — 감정적 반박 대신 짧은 사실 중심 불릿으로 바꾸세요",
-    "zhT": "职场摩擦偏高 — 用简短客观要点替代情绪化辩解",
-    "jaT": "摩擦やや高め — 感情的反論をやめ短い事実ベース箇条書きへ変換",
-    "deT": "Hohe Reibung — Von Emotion auf kurze sachliche Stichpunkte wechseln",
-    "frT": "Forte friction — Passez de l’émotion à des faits courts et neutres",
-    "enD": "Short, factual, unemotional messages are nearly impossible to weaponize and show high executive composure.",
-    "koD": "짧고 사실에 기반한 담백한 메시지는 상대가 꼬투리 잡기 어렵고 프로페셔널한 평정심을 보여 줍니다.",
-    "zhD": "简短、客观、不带情绪的书面回应极难被曲解，反而彰显专业定力。",
-    "jaD": "短く事実に基づいた淡々とした返信は揚げ足を取られにくく、高いプロ意識を示します。",
-    "deD": "Kurze, sachliche Nachrichten lassen sich kaum angreifen und zeigen Souveränität.",
-    "frD": "Des messages courts, factuels et neutres sont inattaquables et montrent votre maîtrise.",
-    "enS": "\"To keep us aligned on scope and timeline, here are the two realistic options for this week…\"",
-    "koS": "\"일정과 범위를 명확히 맞추기 위해 이번 주 가능한 현실적 대안 2가지를 정리해 드립니다.\"",
-    "zhS": "“为了对齐本周范围与排期，以下列出两个切实可行的推进方案……”",
-    "jaS": "「範囲とスケジュールを揃えるため、今週対応可能な2つの現実案を整理します。」",
-    "deS": "„Um Umfang und Zeitplan sauber abzustimmen, hier die zwei realistischen Optionen für diese Woche…“",
-    "frS": "« Pour nous aligner sur le périmètre et les délais, voici les deux options réalistes cette semaine… »",
-    "enL": [
-      "Cut your draft length in half and remove every adjective.",
-      "Have a glass of water and re-read out loud once before sending.",
-      "Document key agreements calmly in writing."
-    ],
-    "koL": [
-      "초안 길이를 절반으로 줄이고 감정 형용사를 모두 삭제하세요.",
-      "물 한 잔 마신 뒤 소리 내어 한 번 읽고 보내세요.",
-      "핵심 합의 사항만 담백하게 기록으로 남기세요."
-    ],
-    "zhL": [
-      "把草稿删减一半，去掉所有情绪修饰词。",
-      "喝口水轻声读一遍确认语气平和再发。",
-      "冷静留存关键共识的书面记录。"
-    ],
-    "jaL": [
-      "下書きを半分に削り、感情的な形容詞をすべて外す。",
-      "水を飲んで一度声に出して読み返してから送る。",
-      "重要な合意点だけ淡々と文書で残す。"
-    ],
-    "deL": [
-      "Entwurf halbieren und alle emotionalen Adjektive streichen.",
-      "Wasser trinken und einmal laut vorlesen vor dem Senden.",
-      "Wichtige Absprachen sachlich schriftlich festhalten."
-    ],
-    "frL": [
-      "Réduisez votre brouillon de moitié et retirez les adjectifs émotionnels.",
-      "Buvez un verre d’eau et relisez à voix haute avant d’envoyer.",
-      "Consignez calmement les accords clés par écrit."
-    ]
-  },
-  "high": {
-    "enT": "Strategic Composure — Protecting Reputation & Career Leverage",
-    "koT": "전략적 평정심 — 평판과 커리어 주도권을 모두 지키는 상태",
-    "zhT": "战略定力在线 — 兼顾口碑与职业主动权",
-    "jaT": "戦略的な冷静さ — 評価とキャリア主導権を守れています",
-    "deT": "Strategische Gelassenheit — Ruf & Verhandlungsstärke geschützt",
-    "frT": "Maîtrise stratégique — Réputation et levier de carrière protégés",
-    "enD": "You are responding from long-term self-respect rather than short-term irritation.",
-    "koD": "순간의 짜증이 아닌 장기적 자기 존중과 전략적 시야에서 대응하고 있습니다.",
-    "zhD": "你在用长远眼光而非一时气愤来做职业决策。",
-    "jaD": "目先の苛立ちではなく長期的な自己尊重と戦略で動けています。",
-    "deD": "Du handelst aus langfristiger Selbstachtung statt kurzfristigem Ärger.",
-    "frD": "Vous agissez par respect durable de vous-même plutôt que par irritation.",
-    "enS": "\"Calm documentation and clear boundaries give me all the leverage.\"",
-    "koS": "\"차분한 기록과 분명한 경계선이 나에게 가장 큰 주도권을 준다.\"",
-    "zhS": "“冷静记录与清晰边界让我始终握有主动权。”",
-    "jaS": "「冷静な記録と明確な境界線が一番の主導権になる。」",
-    "deS": "„Sachliche Dokumentation und klare Grenzen geben mir jede Stärke.“",
-    "frS": "« Des faits posés et des limites claires me donnent tout le levier. »",
-    "enL": [
-      "End your workday on time tonight to replenish energy.",
-      "Keep your resume/portfolio casually updated once a quarter.",
-      "Protect your weekend recovery block."
-    ],
-    "koL": [
-      "오늘 저녁은 정시에 업무를 닫고 에너지를 채우세요.",
-      "분기마다 가볍게 이력서와 포트폴리오를 최신화해 여유를 확보하세요.",
-      "주말 회복 시간을 확실히 지키세요."
-    ],
-    "zhL": [
-      "今晚按时下班，及时补充精力。",
-      "每季度轻松更新一次简历与作品集保持底气。",
-      "守护好周末的完整恢复时间。"
-    ],
-    "jaL": [
-      "今夜は定時で仕事を閉じて体力を回復する。",
-      "四半期に一度だけ職務経歴を軽く更新し余裕を保つ。",
-      "週末の休息ブロックをしっかり守る。"
-    ],
-    "deL": [
-      "Heute pünktlich Feierabend machen und auftanken.",
-      "Lebenslauf entspannt einmal pro Quartal aktuell halten.",
-      "Dein Erholungs-Wochenende schützen."
-    ],
-    "frL": [
-      "Terminez à l’heure ce soir pour recharger vos batteries.",
-      "Gardez votre CV à jour une fois par trimestre sereinement.",
-      "Protégez votre temps de récupération du week-end."
-    ]
-  }
-};
+    "low": {
+      "enT": "Red-Zone Adrenaline — Do NOT Hit Send; Park the Draft for 24 Hours",
+      "enD": "Quitting or clashing in an adrenaline spike hands all strategic leverage to the other side. Saving your raw draft privately and answering calmly tomorrow protects both your reputation and your options.",
+      "enS": "\"Thanks for flagging this. I want to review the details carefully and will follow up with a clear response tomorrow morning.\"",
+      "enL": [
+        "Move the angry draft into a local offline note (clear the recipient line immediately!).",
+        "Run the 10-minute cool-off timer above and step away from your keyboard.",
+        "If leaving truly makes sense tomorrow, plan a strategic exit on YOUR terms—not out of panic."
+      ],
+      "koT": "분노 레드존 — 지금 절대 전송하지 말고 초안을 24시간 임시보관하세요",
+      "koD": "아드레날린이 치솟은 상태에서 분노 메일을 보내거나 충동 퇴사하면 협상 주도권과 명분을 모두 상대에게 넘겨주게 됩니다. 초안은 나만 보는 메모장에 옮겨 두고 내일 차분히 대응하세요.",
+      "koS": "\"공유해 주신 내용 확인했습니다. 세부 사항을 차분히 검토한 뒤 내일 오전 중 명확히 회신드리겠습니다.\"",
+      "koL": [
+        "분노 초안을 받는사람 칸에서 지워 오프라인 메모장으로 즉시 옮기세요.",
+        "위 10분 쿨다운 타이머를 켜고 키보드에서 손을 떼고 산책하세요.",
+        "내일 봐도 퇴사가 맞다면 홧김이 아니라 내 조건과 퇴로를 챙기는 전략적 퇴사를 설계하세요."
+      ],
+      "zhT": "愤怒红区 — 绝不点击发送，把草稿存进草稿箱冷静 24 小时",
+      "zhD": "在肾上腺素飙升时发飙或裸辞，等于把所有筹码拱手让人。把怒气文字挪到私人备忘录，明天冷静出牌才能同时保住口碑与退路。",
+      "zhS": "“收到您提到的情况。我希望仔细核对细节后再作准确回复，明天上午给您明确答复。”",
+      "zhL": [
+        "立即清空收件人，把情绪草稿移到本地离线笔记里。",
+        "启动上方 10 分钟冷静锁，离开键盘走动透气。",
+        "如果明天依然决定离开，按对你最有利的条件体面规划离职。"
+      ],
+      "jaT": "怒りのレッドゾーン — 今は絶対送信せず、下書きを24時間寝かせる",
+      "jaD": "怒りのピークで送信・退職すると交渉力も大義も相手に渡してしまいます。下書きを自分だけのメモへ移し、明日冷静に動くのが最大の戦略です。",
+      "jaS": "「ご共有ありがとうございます。詳細をしっかり確認した上で、明日の午前中に明確にお返事いたします。」",
+      "jaL": [
+        "宛先を今すぐ消し、怒りの文章をローカルメモへ移す。",
+        "上の10分タイマーを開始しキーボードから離れる。",
+        "明日見ても辞めるべきなら、感情ではなく自分の条件を守る戦略的撤退を計画する。"
+      ],
+      "esT": "Adrenalina en zona roja — NO pulses Enviar; estaciona el borrador 24 horas",
+      "esD": "Renunciar o chocar en pico de adrenalina entrega toda ventaja estratégica al otro lado. Guardar el texto crudo en privado y responder sereno mañana cuida tu reputación y tus opciones.",
+      "esS": "\"Gracias por avisar. Quiero revisar los detalles con cuidado y mañana por la mañana te comparto una respuesta clara.\"",
+      "esL": [
+        "Pasa el borrador airado a una nota local sin conexión (¡borra de inmediato el destinatario!).",
+        "Inicia arriba el temporizador de 10 minutos y apártate del teclado.",
+        "Si mañana sigue teniendo sentido marcharte, planea una salida estratégica bajo TUS condiciones, no por pánico."
+      ],
+      "ptT": "Adrenalina na zona vermelha — NÃO clique em Enviar; estacione o rascunho por 24h",
+      "ptD": "Pedir as contas ou bater boca no pico de adrenalina entrega toda vantagem estratégica ao outro lado. Salvar o desabafo no offline e responder calmo amanhã protege sua reputação e opções.",
+      "ptS": "\"Obrigado por sinalizar. Quero revisar os detalhes com atenção e retorno com uma resposta clara amanhã de manhã.\"",
+      "ptL": [
+        "Mova o rascunho irritado para uma nota local offline (apague o destinatário agora!).",
+        "Inicie o timer de 10 minutos acima e saia da frente do teclado.",
+        "Se sair ainda fizer sentido amanhã, planeje uma saída estratégica nos SEUS termos, nunca no pânico."
+      ],
+      "deT": "Adrenalin-Rotbereich — NICHT senden; Entwurf 24 Stunden parken",
+      "deD": "Im Adrenalinrausch zu kündigen oder zu eskalieren gibt dem Gegenüber jeden Hebel. Den Rohentwurf privat parken und morgen kühl antworten schützt Ruf und Optionen.",
+      "deS": "„Danke für den Hinweis. Ich möchte die Details in Ruhe prüfen und melde mich morgen Vormittag klar zurück.“",
+      "deL": [
+        "Empfängerzeile sofort leeren und den Rohentwurf lokal parken.",
+        "10-Minuten-Cooldown oben starten und von der Tastatur weggehen.",
+        "Falls Kündigung morgen noch richtig erscheint, strategisch zu deinen Bedingungen planen."
+      ],
+      "frT": "Zone rouge adrénaline — N’envoyez RIEN ; laissez le brouillon reposer 24 heures",
+      "frD": "Répondre ou démissionner sous le coup de la colère offre tout le levier à l’autre camp. Gardez le brouillon en privé et répondez à froid demain.",
+      "frS": "« Merci pour ce retour. Je souhaite examiner les détails posément et vous répondrai clairement demain matin. »",
+      "frL": [
+        "Videz immédiatement le champ destinataire et déplacez le brouillon hors ligne.",
+        "Lancez les 10 minutes ci-dessus et quittez le clavier.",
+        "Si partir reste la bonne option demain, préparez une sortie stratégique à vos conditions."
+      ]
+    },
+    "mid": {
+      "enT": "High Friction — Switch From Defensive Emotion to Short Factual Bullet Points",
+      "enD": "Short, factual, unemotional messages are nearly impossible to weaponize and show high executive composure.",
+      "enS": "\"To keep us aligned on scope and timeline, here are the two realistic options for this week…\"",
+      "enL": [
+        "Cut your draft length in half and remove every adjective.",
+        "Have a glass of water and re-read out loud once before sending.",
+        "Document key agreements calmly in writing."
+      ],
+      "koT": "마찰 높음 — 감정적 반박 대신 짧은 사실 중심 불릿으로 바꾸세요",
+      "koD": "짧고 사실에 기반한 담백한 메시지는 상대가 꼬투리 잡기 어렵고 프로페셔널한 평정심을 보여 줍니다.",
+      "koS": "\"일정과 범위를 명확히 맞추기 위해 이번 주 가능한 현실적 대안 2가지를 정리해 드립니다.\"",
+      "koL": [
+        "초안 길이를 절반으로 줄이고 감정 형용사를 모두 삭제하세요.",
+        "물 한 잔 마신 뒤 소리 내어 한 번 읽고 보내세요.",
+        "핵심 합의 사항만 담백하게 기록으로 남기세요."
+      ],
+      "zhT": "职场摩擦偏高 — 用简短客观要点替代情绪化辩解",
+      "zhD": "简短、客观、不带情绪的书面回应极难被曲解，反而彰显专业定力。",
+      "zhS": "“为了对齐本周范围与排期，以下列出两个切实可行的推进方案……”",
+      "zhL": [
+        "把草稿删减一半，去掉所有情绪修饰词。",
+        "喝口水轻声读一遍确认语气平和再发。",
+        "冷静留存关键共识的书面记录。"
+      ],
+      "jaT": "摩擦やや高め — 感情的反論をやめ短い事実ベース箇条書きへ変換",
+      "jaD": "短く事実に基づいた淡々とした返信は揚げ足を取られにくく、高いプロ意識を示します。",
+      "jaS": "「範囲とスケジュールを揃えるため、今週対応可能な2つの現実案を整理します。」",
+      "jaL": [
+        "下書きを半分に削り、感情的な形容詞をすべて外す。",
+        "水を飲んで一度声に出して読み返してから送る。",
+        "重要な合意点だけ淡々と文書で残す。"
+      ],
+      "esT": "Alta fricción — Cambia de emoción defensiva a viñetas cortas y objetivas",
+      "esD": "Los mensajes cortos, objetivos y sin emoción son casi imposibles de usar en tu contra y muestran gran temple ejecutivo.",
+      "esS": "\"Para mantenernos alineados en alcance y plazos, aquí tienes las dos opciones realistas para esta semana…\"",
+      "esL": [
+        "Recorta tu borrador a la mitad y quita todos los adjetivos.",
+        "Bebe agua y léelo en voz alta una vez antes de enviarlo.",
+        "Documenta acuerdos clave por escrito con serenidad."
+      ],
+      "ptT": "Atrito alto — Troque emoção defensiva por tópicos curtos e factuais",
+      "ptD": "Mensagens curtas, factuais e neutras são quase impossíveis de distorcer e mostram alta postura executiva.",
+      "ptS": "\"Para mantermos alinhamento de escopo e prazo, seguem as duas opções realistas para esta semana…\"",
+      "ptL": [
+        "Corte seu rascunho pela metade e remova todo adjetivo.",
+        "Tome água e leia em voz alta uma vez antes de enviar.",
+        "Registre acordos importantes por escrito com serenidade."
+      ],
+      "deT": "Hohe Reibung — Von Emotion auf kurze sachliche Stichpunkte wechseln",
+      "deD": "Kurze, sachliche Nachrichten lassen sich kaum angreifen und zeigen Souveränität.",
+      "deS": "„Um Umfang und Zeitplan sauber abzustimmen, hier die zwei realistischen Optionen für diese Woche…“",
+      "deL": [
+        "Entwurf halbieren und alle emotionalen Adjektive streichen.",
+        "Wasser trinken und einmal laut vorlesen vor dem Senden.",
+        "Wichtige Absprachen sachlich schriftlich festhalten."
+      ],
+      "frT": "Forte friction — Passez de l’émotion à des faits courts et neutres",
+      "frD": "Des messages courts, factuels et neutres sont inattaquables et montrent votre maîtrise.",
+      "frS": "« Pour nous aligner sur le périmètre et les délais, voici les deux options réalistes cette semaine… »",
+      "frL": [
+        "Réduisez votre brouillon de moitié et retirez les adjectifs émotionnels.",
+        "Buvez un verre d’eau et relisez à voix haute avant d’envoyer.",
+        "Consignez calmement les accords clés par écrit."
+      ]
+    },
+    "high": {
+      "enT": "Strategic Composure — Protecting Reputation & Career Leverage",
+      "enD": "You are responding from long-term self-respect rather than short-term irritation.",
+      "enS": "\"Calm documentation and clear boundaries give me all the leverage.\"",
+      "enL": [
+        "End your workday on time tonight to replenish energy.",
+        "Keep your resume/portfolio casually updated once a quarter.",
+        "Protect your weekend recovery block."
+      ],
+      "koT": "전략적 평정심 — 평판과 커리어 주도권을 모두 지키는 상태",
+      "koD": "순간의 짜증이 아닌 장기적 자기 존중과 전략적 시야에서 대응하고 있습니다.",
+      "koS": "\"차분한 기록과 분명한 경계선이 나에게 가장 큰 주도권을 준다.\"",
+      "koL": [
+        "오늘 저녁은 정시에 업무를 닫고 에너지를 채우세요.",
+        "분기마다 가볍게 이력서와 포트폴리오를 최신화해 여유를 확보하세요.",
+        "주말 회복 시간을 확실히 지키세요."
+      ],
+      "zhT": "战略定力在线 — 兼顾口碑与职业主动权",
+      "zhD": "你在用长远眼光而非一时气愤来做职业决策。",
+      "zhS": "“冷静记录与清晰边界让我始终握有主动权。”",
+      "zhL": [
+        "今晚按时下班，及时补充精力。",
+        "每季度轻松更新一次简历与作品集保持底气。",
+        "守护好周末的完整恢复时间。"
+      ],
+      "jaT": "戦略的な冷静さ — 評価とキャリア主導権を守れています",
+      "jaD": "目先の苛立ちではなく長期的な自己尊重と戦略で動けています。",
+      "jaS": "「冷静な記録と明確な境界線が一番の主導権になる。」",
+      "jaL": [
+        "今夜は定時で仕事を閉じて体力を回復する。",
+        "四半期に一度だけ職務経歴を軽く更新し余裕を保つ。",
+        "週末の休息ブロックをしっかり守る。"
+      ],
+      "esT": "Temple estratégico — Protegiendo reputación y margen profesional",
+      "esD": "Respondes desde el autorrespeto a largo plazo en vez del fastidio momentáneo.",
+      "esS": "\"La documentación tranquila y límites claros me dan toda la palanca.\"",
+      "esL": [
+        "Termina tu jornada laboral a tu hora hoy para recargar energía.",
+        "Mantén actualizado tu CV/portafolio una vez por trimestre sin prisa.",
+        "Protege tu bloque de descanso de fin de semana."
+      ],
+      "ptT": "Compostura estratégica — Protegendo reputação e alavanca de carreira",
+      "ptD": "Você responde a partir do autorrespeito de longo prazo em vez da irritação imediata.",
+      "ptS": "\"Documentação calma e limites claros colocam toda a alavanca do meu lado.\"",
+      "ptL": [
+        "Encerre seu expediente no horário hoje para repor energia.",
+        "Mantenha seu currículo/portfólio atualizado sem pressa uma vez por trimestre.",
+        "Proteja seu descanso no fim de semana."
+      ],
+      "deT": "Strategische Gelassenheit — Ruf & Verhandlungsstärke geschützt",
+      "deD": "Du handelst aus langfristiger Selbstachtung statt kurzfristigem Ärger.",
+      "deS": "„Sachliche Dokumentation und klare Grenzen geben mir jede Stärke.“",
+      "deL": [
+        "Heute pünktlich Feierabend machen und auftanken.",
+        "Lebenslauf entspannt einmal pro Quartal aktuell halten.",
+        "Dein Erholungs-Wochenende schützen."
+      ],
+      "frT": "Maîtrise stratégique — Réputation et levier de carrière protégés",
+      "frD": "Vous agissez par respect durable de vous-même plutôt que par irritation.",
+      "frS": "« Des faits posés et des limites claires me donnent tout le levier. »",
+      "frL": [
+        "Terminez à l’heure ce soir pour recharger vos batteries.",
+        "Gardez votre CV à jour une fois par trimestre sereinement.",
+        "Protégez votre temps de récupération du week-end."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Burnout Rage-Quit & Angry Message Cooldown Lock | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

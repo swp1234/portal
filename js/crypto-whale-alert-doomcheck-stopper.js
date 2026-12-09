@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_whale_doomcheck_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "reflex_unlock",
-    "en": "Micro-Pause Reflex — Opening the price app automatically at every red light, elevator, or bathroom break",
-    "ko": "틈새 반사 확인 — 신호등·엘리베이터·화장실 10초 틈마다 자동으로 시세 앱을 엶",
-    "zh": "间隙条件反射 — 等红灯、坐电梯的 10 秒空档手就自动点开行情",
-    "ja": "すきま反射チェック — 信号待ちやエレベーターの10秒で無意識に価格アプリを開く",
-    "de": "Mikropausen-Reflex — An jeder Ampel und im Aufzug öffnet der Daumen sofort die Kurs-App",
-    "fr": "Réflexe des micro-pauses — Ouvrir les cours machinalement à chaque feu rouge ou ascenseur"
-  },
-  {
-    "id": "ping_hijack",
-    "en": "Alert-Ping Hijack — Whale-alert, liquidation, and +/-3% push notifications breaking deep work",
-    "ko": "알림 핑 납치 — 고래 이동·급등락 푸시 알림이 업무 몰입을 수시로 끊음",
-    "zh": "推送劫持专注 — 巨鲸异动和 3% 波动提醒不断打断深度工作",
-    "ja": "通知ピンによる分断 — クジラ通知や3%変動アラートが深い集中を何度も断ち切る",
-    "de": "Alarm-Unterbrechungen — Whale-Alerts und 3%-Pings zerreißen jede Tiefenarbeit",
-    "fr": "Détournement par alertes — Les notifications de baleines et de ±3 % brisent votre focus"
-  },
-  {
-    "id": "wake_sleep_bookend",
-    "en": "Pillow Bookend — Checking prices within 60 seconds of waking and right before closing your eyes",
-    "ko": "기상·취침 시세 샌드위치 — 눈 뜨자마자 1분 내, 눈 감기 직전 마지막 화면이 차트임",
-    "zh": "早晚枕边盯盘 — 睁眼 60 秒内和闭眼前最后一秒看的都是价格",
-    "ja": "起床・就寝の価格サンドイッチ — 起きて60秒以内と寝る直前の画面がいつもチャート",
-    "de": "Kissen-Buchstützen — Erster Blick binnen 60s nach dem Aufwachen und letzter vor dem Schlaf",
-    "fr": "Encadrement au lit — Regarder les prix 60s après le réveil et juste avant de dormir"
-  },
-  {
-    "id": "mood_coupling",
-    "en": "Mood Coupling — A tiny +/-2% random wick instantly flipping your tone with friends or family",
-    "ko": "기분 실시간 연동 — 의미 없는 ±2% 움직임에도 가족·친구에게 내 말투가 바뀜",
-    "zh": "情绪实时绑定 — 随机 ±2% 波动就能瞬间改变你对家人的语气",
-    "ja": "気分のリアルタイム連動 — 意味のない±2%の揺れで家族や友人への口調が変わる",
-    "de": "Stimmungs-Kopplung — Ein zufälliger ±2%-Ausschlag kippt sofort deine Laune im Alltag",
-    "fr": "Couplage émotionnel — Un bruit de ±2 % change instantanément votre humeur avec vos proches"
-  },
-  {
-    "id": "zero_action_checks",
-    "en": "Zero-Action Refreshing — Checking 30+ times a day even when you have zero plan to act",
-    "ko": "무행동 새로고침 — 어차피 매매할 계획이 없는데도 하루 30번 넘게 새로고침함",
-    "zh": "无操作空刷 — 明明毫无操作计划，一天仍机械刷新 30 次以上",
-    "ja": "行動なきリロード — 売買する予定もないのに1日30回以上更新ボタンを押す",
-    "de": "Aktionsloses Aktualisieren — 30× täglich nachsehen, obwohl überhaupt kein Handeln geplant ist",
-    "fr": "Rafraîchissement à vide — Vérifier 30 fois par jour sans aucun plan d’action"
-  }
-];
+    {
+      "id": "reflex_unlock",
+      "en": "Micro-Pause Reflex — Opening the price app automatically at every red light, elevator, or bathroom break",
+      "ko": "틈새 반사 확인 — 신호등·엘리베이터·화장실 10초 틈마다 자동으로 시세 앱을 엶",
+      "zh": "间隙条件反射 — 等红灯、坐电梯的 10 秒空档手就自动点开行情",
+      "ja": "すきま反射チェック — 信号待ちやエレベーターの10秒で無意識に価格アプリを開く",
+      "es": "Reflejo en micropausas — Abrir precios automáticamente en cada semáforo, ascensor o baño",
+      "pt": "Reflexo em micropausas — Abrir preço no automático a cada semáforo, elevador ou ida ao banheiro",
+      "de": "Mikropausen-Reflex — An jeder Ampel und im Aufzug öffnet der Daumen sofort die Kurs-App",
+      "fr": "Réflexe des micro-pauses — Ouvrir les cours machinalement à chaque feu rouge ou ascenseur"
+    },
+    {
+      "id": "ping_hijack",
+      "en": "Alert-Ping Hijack — Whale-alert, liquidation, and +/-3% push notifications breaking deep work",
+      "ko": "알림 핑 납치 — 고래 이동·급등락 푸시 알림이 업무 몰입을 수시로 끊음",
+      "zh": "推送劫持专注 — 巨鲸异动和 3% 波动提醒不断打断深度工作",
+      "ja": "通知ピンによる分断 — クジラ通知や3%変動アラートが深い集中を何度も断ち切る",
+      "es": "Secuestro por alertas — Notificaciones de ballenas, liquidaciones o ±3% rompiendo el trabajo profundo",
+      "pt": "Sequestro por alertas — Notificações de baleias, liquidações e ±3% quebrando o foco profundo",
+      "de": "Alarm-Unterbrechungen — Whale-Alerts und 3%-Pings zerreißen jede Tiefenarbeit",
+      "fr": "Détournement par alertes — Les notifications de baleines et de ±3 % brisent votre focus"
+    },
+    {
+      "id": "wake_sleep_bookend",
+      "en": "Pillow Bookend — Checking prices within 60 seconds of waking and right before closing your eyes",
+      "ko": "기상·취침 시세 샌드위치 — 눈 뜨자마자 1분 내, 눈 감기 직전 마지막 화면이 차트임",
+      "zh": "早晚枕边盯盘 — 睁眼 60 秒内和闭眼前最后一秒看的都是价格",
+      "ja": "起床・就寝の価格サンドイッチ — 起きて60秒以内と寝る直前の画面がいつもチャート",
+      "es": "Extremos en la almohada — Revisar precios a los 60 s de despertar y justo antes de cerrar los ojos",
+      "pt": "Abertura e fechamento na cama — Checar preços 60s após acordar e logo antes de fechar os olhos",
+      "de": "Kissen-Buchstützen — Erster Blick binnen 60s nach dem Aufwachen und letzter vor dem Schlaf",
+      "fr": "Encadrement au lit — Regarder les prix 60s après le réveil et juste avant de dormir"
+    },
+    {
+      "id": "mood_coupling",
+      "en": "Mood Coupling — A tiny +/-2% random wick instantly flipping your tone with friends or family",
+      "ko": "기분 실시간 연동 — 의미 없는 ±2% 움직임에도 가족·친구에게 내 말투가 바뀜",
+      "zh": "情绪实时绑定 — 随机 ±2% 波动就能瞬间改变你对家人的语气",
+      "ja": "気分のリアルタイム連動 — 意味のない±2%の揺れで家族や友人への口調が変わる",
+      "es": "Acoplamiento del ánimo — Un movimiento azaroso del ±2% cambia al instante tu tono con familia o amigos",
+      "pt": "Humor acoplado — Um pavio aleatório de ±2% muda na hora seu tom com amigos e família",
+      "de": "Stimmungs-Kopplung — Ein zufälliger ±2%-Ausschlag kippt sofort deine Laune im Alltag",
+      "fr": "Couplage émotionnel — Un bruit de ±2 % change instantanément votre humeur avec vos proches"
+    },
+    {
+      "id": "zero_action_checks",
+      "en": "Zero-Action Refreshing — Checking 30+ times a day even when you have zero plan to act",
+      "ko": "무행동 새로고침 — 어차피 매매할 계획이 없는데도 하루 30번 넘게 새로고침함",
+      "zh": "无操作空刷 — 明明毫无操作计划，一天仍机械刷新 30 次以上",
+      "ja": "行動なきリロード — 売買する予定もないのに1日30回以上更新ボタンを押す",
+      "es": "Refrescos sin acción — Mirar más de 30 veces al día aun sin ningún plan real de operar",
+      "pt": "Atualizações sem ação — Checar 30+ vezes ao dia mesmo sem nenhum plano de agir",
+      "de": "Aktionsloses Aktualisieren — 30× täglich nachsehen, obwohl überhaupt kein Handeln geplant ist",
+      "fr": "Rafraîchissement à vide — Vérifier 30 fois par jour sans aucun plan d’action"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "High 24/7 Ticker Compulsion — Delete Home-Screen Widgets & Set a 2-Window Rule",
-    "koT": "강한 24시간 시세 강박 — 홈 화면 위젯을 지우고 하루 2회 창구 룰을 거세요",
-    "zhT": "高频 24/7 行情强迫 — 删除主屏组件并启用每日两次查看窗",
-    "jaT": "強い24時間チャート依存 — ウィジェット削除と1日2回ルールを今すぐ導入",
-    "deT": "Starker 24/7-Ticker-Zwang — Widgets löschen & 2-Fenster-Regel aktivieren",
-    "frT": "Compulsion 24/7 forte — Supprimez les widgets et passez à 2 créneaux fixes",
-    "enD": "Continuous micro-checking triggers constant context-switching penalties (~15–23 minutes per interruption) while adding zero edge to calm judgment.",
-    "koD": "수시로 시세를 확인하는 습관은 매번 15~23분의 주의력 전환 비용을 부과하면서도 판단의 질은 전혀 높이지 못합니다.",
-    "zhD": "高频微查看每次都会带来 15–23 分钟的注意力切换损耗，却对冷静判断毫无增益。",
-    "jaD": "頻繁な価格確認は毎回15〜23分の集中ロスを生むだけで、判断の質は一切上がりません。",
-    "deD": "Dauerhaftes Kurz-Prüfen kostet jedes Mal 15–23 Minuten Fokus-Wechselzeit ohne jeden Mehrwert.",
-    "frD": "Les micro-vérifications infligent 15 à 23 minutes de perte de focus chacune sans améliorer la lucidité.",
-    "enS": "\"Checking the price 40 times does not move the chart—it only taxes my focus and mood. Twice a day is plenty.\"",
-    "koS": "\"하루 40번 새로고침해도 차트는 바뀌지 않고 내 집중력과 기분만 깎인다. 하루 두 번이면 충분하다.\"",
-    "zhS": "“一天刷新 40 次改变不了行情，只会透支我的专注与心情。一天看两次足够了。”",
-    "jaS": "「1日40回更新してもチャートは動かず、自分の集中と機嫌だけが削れる。1日2回で十分だ。」",
-    "deS": "„40× Aktualisieren bewegt keinen Kurs – es kostet nur Fokus und Laune. Zweimal täglich reicht.“",
-    "frS": "« Rafraîchir 40 fois ne bouge pas le cours, cela taxe seulement mon focus. Deux fois par jour suffisent. »",
-    "enL": [
-      "Disable all +/-% price and whale-alert push notifications right now.",
-      "Remove ticker widgets from your lock screen and move the app to page 3.",
-      "Pick two fixed 5-minute check windows (e.g., 12:30 PM and 7:30 PM)."
-    ],
-    "koL": [
-      "지금 즉시 ±% 급등락 및 고래 이동 푸시 알림을 모두 끄세요.",
-      "잠금·홈 화면 시세 위젯을 삭제하고 앱을 3페이지 폴더로 옮기세요.",
-      "하루 고정 2회(예: 낮 12:30, 저녁 7:30) 5분 확인 창구만 지정하세요."
-    ],
-    "zhL": [
-      "立即关闭所有涨跌幅与巨鲸异动推送通知。",
-      "移除锁屏和主屏行情小组件，把应用移到第三屏文件夹。",
-      "固定每天两次 5 分钟查看窗（如 12:30 与 19:30）。"
-    ],
-    "jaL": [
-      "価格変動・クジラ通知のプッシュを今すぐ全オフにする。",
-      "ロック画面のウィジェットを外しアプリを3ページ目のフォルダへ移す。",
-      "1日2回の5分枠（例：12:30と19:30）だけに固定する。"
-    ],
-    "deL": [
-      "Alle Kurs- und Whale-Alert-Push-Nachrichten sofort deaktivieren.",
-      "Widgets vom Sperrbildschirm entfernen und die App auf Seite 3 verschieben.",
-      "Zwei feste 5-Minuten-Fenster (z. B. 12:30 & 19:30 Uhr) festlegen."
-    ],
-    "frL": [
-      "Désactivez immédiatement toutes les alertes push de prix et baleines.",
-      "Retirez les widgets et déplacez l’application sur la page 3.",
-      "Fixez deux créneaux de 5 minutes (ex. 12h30 et 19h30)."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Check Drift — Add a 1-Tap Friction Barrier During Work Hours",
-    "koT": "중간 수준 확인 습관 — 업무 시간 1단계 마찰 장벽만 추가하세요",
-    "zhT": "中度看盘漂移 — 工作时段加一层轻量阻力即可见效",
-    "jaT": "中程度のチェック癖 — 仕事時間帯にひと手間の摩擦を加えるだけで改善",
-    "deT": "Mittlerer Check-Drift — Eine kleine Reibungshürde im Arbeitstag setzen",
-    "frT": "Dérive modérée — Ajoutez une friction légère durant les heures de travail",
-    "enD": "A tiny friction step (logging out on mobile or hiding widgets) breaks 80% of autopilot checks effortlessly.",
-    "koD": "모바일 위젯 숨기기나 로그아웃 같은 작은 마찰 하나만으로 자동 확인의 80%가 사라집니다.",
-    "zhD": "隐藏小组件或退出登录这一步微阻力，就能轻松消掉 80% 的无意识点开。",
-    "jaD": "ウィジェット非表示やログアウトのひと手間で無意識チェックの8割が止まります。",
-    "deD": "Ein kleiner Reibungsschritt (Widget ausblenden) stoppt 80 % der Autopilot-Checks.",
-    "frD": "Une micro-friction (masquer le widget) coupe 80 % des consultations automatiques.",
-    "enS": "\"My deep-work hours belong to my craft, not to random 5-minute candles.\"",
-    "koS": "\"나의 몰입 시간은 5분봉 소음이 아니라 내 일과 삶에 속한다.\"",
-    "zhS": "“我的深度工作时间属于我的成长，而不是随机的五分钟K线。”",
-    "jaS": "「集中時間はランダムな5分足ではなく、自分の仕事と人生のもの。」",
-    "deS": "„Meine Fokusstunden gehören meiner Arbeit, nicht zufälligen 5-Minuten-Kerzen.“",
-    "frS": "« Mes heures de travail profond m’appartiennent, pas aux bougies de 5 minutes. »",
-    "enL": [
-      "Turn on Focus/Do-Not-Disturb during morning work blocks.",
-      "Keep your phone charging out of arm’s reach overnight.",
-      "Swap the micro-pause unlock for 2 deep breaths."
-    ],
-    "koL": [
-      "오전 집중 블록 동안 방해금지 모드를 켜 두세요.",
-      "밤에는 스마트폰을 침대에서 팔이 닿지 않는 곳에서 충전하세요.",
-      "틈새 시간 폰 확인을 깊은 호흡 2회로 바꿔 보세요."
-    ],
-    "zhL": [
-      "上午专注时段开启勿扰模式。",
-      "夜间把手机放在床边够不到的位置充电。",
-      "把等电梯时的解锁反射换成两次深呼吸。"
-    ],
-    "jaL": [
-      "午前の集中ブロック中は集中モードをオンにする。",
-      "夜はスマホをベッドから離して充電する。",
-      "すきま時間の画面確認を深呼吸2回に置き換える。"
-    ],
-    "deL": [
-      "Vormittags den Fokus-/Nicht-stören-Modus einschalten.",
-      "Das Handy nachts außer Reichweite laden.",
-      "Den Ampel-Reflex durch zwei ruhige Atemzüge ersetzen."
-    ],
-    "frL": [
-      "Activez Ne pas déranger durant vos blocs de travail du matin.",
-      "Chargez votre téléphone hors de portée la nuit.",
-      "Remplacez le réflexe de déverrouillage par deux respirations lentes."
-    ]
-  },
-  "high": {
-    "enT": "Protected Focus — Calm Digital Boundaries Intact",
-    "koT": "탄탄한 주의력 경계 — 24시간 소음에 휘둘리지 않는 상태",
-    "zhT": "专注力保护良好 — 远离 24/7 行情噪音干扰",
-    "jaT": "守られた集中力 — 24時間ノイズに振り回されない状態",
-    "deT": "Geschützter Fokus — Ruhige digitale Grenzen aktiv",
-    "frT": "Focus protégé — Limites numériques calmes intactes",
-    "enD": "Your attention stays anchored in real life rather than 24/7 ticker noise.",
-    "koD": "주의력이 24시간 시세 소음이 아니라 현실의 삶과 일에 단단히 놓여 있습니다.",
-    "zhD": "你的注意力稳稳扎根在现实生活而非全天候行情噪音里。",
-    "jaD": "注意力が価格ノイズではなく現実の生活と仕事にしっかり根づいています。",
-    "deD": "Deine Aufmerksamkeit ruht im echten Leben statt im 24/7-Kursrauschen.",
-    "frD": "Votre attention reste ancrée dans la vraie vie plutôt que dans les cours 24/7.",
-    "enS": "\"Attention is my scarcest asset; I spend it intentionally.\"",
-    "koS": "\"주의력은 나의 가장 귀한 자산이며, 내가 의도한 곳에만 쓴다.\"",
-    "zhS": "“注意力是我最稀缺的资产，我只把它花在值得的事上。”",
-    "jaS": "「注意力は最も希少な資産。意図した場所にだけ使う。」",
-    "deS": "„Aufmerksamkeit ist mein knappstes Gut – ich setze sie bewusst ein.“",
-    "frS": "« L’attention est ma ressource la plus rare ; je la dépense avec intention. »",
-    "enL": [
-      "Keep non-urgent financial alerts permanently muted.",
-      "Maintain your phone-free first 30 minutes each morning.",
-      "Share this focus habit during high-volatility weeks."
-    ],
-    "koL": [
-      "비긴급 시세 알림은 계속 꺼 둔 상태를 유지하세요.",
-      "아침 기상 후 첫 30분 무스크린 습관을 이어가세요.",
-      "시장 변동성이 큰 주간에도 현재 루틴을 지켜 내세요."
-    ],
-    "zhL": [
-      "保持非紧急行情推送永久静音。",
-      "坚持早晨起床前 30 分钟不看行情。",
-      "在高波动周里继续守护这份定力。"
-    ],
-    "jaL": [
-      "不要な価格アラートはずっとオフのまま維持する。",
-      "朝起きて30分間スマホを見ない習慣を続ける。",
-      "相場が荒れる週も今のペースを守り抜く。"
-    ],
-    "deL": [
-      "Unwichtige Kursalarme dauerhaft stumm lassen.",
-      "Die ersten 30 Minuten am Morgen bildschirmfrei halten.",
-      "Diese Ruhe auch in volatilen Wochen beibehalten."
-    ],
-    "frL": [
-      "Gardez les alertes non urgentes désactivées.",
-      "Préservez vos 30 premières minutes sans écran le matin.",
-      "Conservez cette discipline durant les semaines agitées."
-    ]
-  }
-};
+    "low": {
+      "enT": "High 24/7 Ticker Compulsion — Delete Home-Screen Widgets & Set a 2-Window Rule",
+      "enD": "Continuous micro-checking triggers constant context-switching penalties (~15–23 minutes per interruption) while adding zero edge to calm judgment.",
+      "enS": "\"Checking the price 40 times does not move the chart—it only taxes my focus and mood. Twice a day is plenty.\"",
+      "enL": [
+        "Disable all +/-% price and whale-alert push notifications right now.",
+        "Remove ticker widgets from your lock screen and move the app to page 3.",
+        "Pick two fixed 5-minute check windows (e.g., 12:30 PM and 7:30 PM)."
+      ],
+      "koT": "강한 24시간 시세 강박 — 홈 화면 위젯을 지우고 하루 2회 창구 룰을 거세요",
+      "koD": "수시로 시세를 확인하는 습관은 매번 15~23분의 주의력 전환 비용을 부과하면서도 판단의 질은 전혀 높이지 못합니다.",
+      "koS": "\"하루 40번 새로고침해도 차트는 바뀌지 않고 내 집중력과 기분만 깎인다. 하루 두 번이면 충분하다.\"",
+      "koL": [
+        "지금 즉시 ±% 급등락 및 고래 이동 푸시 알림을 모두 끄세요.",
+        "잠금·홈 화면 시세 위젯을 삭제하고 앱을 3페이지 폴더로 옮기세요.",
+        "하루 고정 2회(예: 낮 12:30, 저녁 7:30) 5분 확인 창구만 지정하세요."
+      ],
+      "zhT": "高频 24/7 行情强迫 — 删除主屏组件并启用每日两次查看窗",
+      "zhD": "高频微查看每次都会带来 15–23 分钟的注意力切换损耗，却对冷静判断毫无增益。",
+      "zhS": "“一天刷新 40 次改变不了行情，只会透支我的专注与心情。一天看两次足够了。”",
+      "zhL": [
+        "立即关闭所有涨跌幅与巨鲸异动推送通知。",
+        "移除锁屏和主屏行情小组件，把应用移到第三屏文件夹。",
+        "固定每天两次 5 分钟查看窗（如 12:30 与 19:30）。"
+      ],
+      "jaT": "強い24時間チャート依存 — ウィジェット削除と1日2回ルールを今すぐ導入",
+      "jaD": "頻繁な価格確認は毎回15〜23分の集中ロスを生むだけで、判断の質は一切上がりません。",
+      "jaS": "「1日40回更新してもチャートは動かず、自分の集中と機嫌だけが削れる。1日2回で十分だ。」",
+      "jaL": [
+        "価格変動・クジラ通知のプッシュを今すぐ全オフにする。",
+        "ロック画面のウィジェットを外しアプリを3ページ目のフォルダへ移す。",
+        "1日2回の5分枠（例：12:30と19:30）だけに固定する。"
+      ],
+      "esT": "Compulsión alta de ticker 24/7 — Borra widgets y fija regla de 2 ventanas",
+      "esD": "Las microrevisiones continuas generan costos constantes de cambio de contexto (~15–23 min por interrupción) sin aportar ventaja real.",
+      "esS": "\"Mirar el precio 40 veces no mueve el gráfico; solo cobra impuesto a mi foco y ánimo. Dos veces al día sobra.\"",
+      "esL": [
+        "Desactiva ya todas las alertas push de porcentaje ±% y ballenas.",
+        "Quita los widgets de la pantalla de bloqueo y manda la app a la página 3.",
+        "Fija dos ventanas exactas de 5 minutos (ej. 12:30 y 19:30)."
+      ],
+      "ptT": "Compulsão alta de ticker 24/7 — Apague widgets e defina regra de 2 janelas",
+      "ptD": "Microchecagens contínuas cobram pedágio constante de troca de contexto (~15–23 minutos por interrupção) sem melhorar seu julgamento.",
+      "ptS": "\"Checar o preço 40 vezes não move o gráfico — só taxa meu foco e humor. Duas vezes ao dia basta.\"",
+      "ptL": [
+        "Desative agora todos os pushs de variação ±% e alertas de baleias.",
+        "Remova widgets da tela de bloqueio e jogue o app para a página 3.",
+        "Escolha duas janelas fixas de 5 minutos (ex.: 12h30 e 19h30)."
+      ],
+      "deT": "Starker 24/7-Ticker-Zwang — Widgets löschen & 2-Fenster-Regel aktivieren",
+      "deD": "Dauerhaftes Kurz-Prüfen kostet jedes Mal 15–23 Minuten Fokus-Wechselzeit ohne jeden Mehrwert.",
+      "deS": "„40× Aktualisieren bewegt keinen Kurs – es kostet nur Fokus und Laune. Zweimal täglich reicht.“",
+      "deL": [
+        "Alle Kurs- und Whale-Alert-Push-Nachrichten sofort deaktivieren.",
+        "Widgets vom Sperrbildschirm entfernen und die App auf Seite 3 verschieben.",
+        "Zwei feste 5-Minuten-Fenster (z. B. 12:30 & 19:30 Uhr) festlegen."
+      ],
+      "frT": "Compulsion 24/7 forte — Supprimez les widgets et passez à 2 créneaux fixes",
+      "frD": "Les micro-vérifications infligent 15 à 23 minutes de perte de focus chacune sans améliorer la lucidité.",
+      "frS": "« Rafraîchir 40 fois ne bouge pas le cours, cela taxe seulement mon focus. Deux fois par jour suffisent. »",
+      "frL": [
+        "Désactivez immédiatement toutes les alertes push de prix et baleines.",
+        "Retirez les widgets et déplacez l’application sur la page 3.",
+        "Fixez deux créneaux de 5 minutes (ex. 12h30 et 19h30)."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Check Drift — Add a 1-Tap Friction Barrier During Work Hours",
+      "enD": "A tiny friction step (logging out on mobile or hiding widgets) breaks 80% of autopilot checks effortlessly.",
+      "enS": "\"My deep-work hours belong to my craft, not to random 5-minute candles.\"",
+      "enL": [
+        "Turn on Focus/Do-Not-Disturb during morning work blocks.",
+        "Keep your phone charging out of arm’s reach overnight.",
+        "Swap the micro-pause unlock for 2 deep breaths."
+      ],
+      "koT": "중간 수준 확인 습관 — 업무 시간 1단계 마찰 장벽만 추가하세요",
+      "koD": "모바일 위젯 숨기기나 로그아웃 같은 작은 마찰 하나만으로 자동 확인의 80%가 사라집니다.",
+      "koS": "\"나의 몰입 시간은 5분봉 소음이 아니라 내 일과 삶에 속한다.\"",
+      "koL": [
+        "오전 집중 블록 동안 방해금지 모드를 켜 두세요.",
+        "밤에는 스마트폰을 침대에서 팔이 닿지 않는 곳에서 충전하세요.",
+        "틈새 시간 폰 확인을 깊은 호흡 2회로 바꿔 보세요."
+      ],
+      "zhT": "中度看盘漂移 — 工作时段加一层轻量阻力即可见效",
+      "zhD": "隐藏小组件或退出登录这一步微阻力，就能轻松消掉 80% 的无意识点开。",
+      "zhS": "“我的深度工作时间属于我的成长，而不是随机的五分钟K线。”",
+      "zhL": [
+        "上午专注时段开启勿扰模式。",
+        "夜间把手机放在床边够不到的位置充电。",
+        "把等电梯时的解锁反射换成两次深呼吸。"
+      ],
+      "jaT": "中程度のチェック癖 — 仕事時間帯にひと手間の摩擦を加えるだけで改善",
+      "jaD": "ウィジェット非表示やログアウトのひと手間で無意識チェックの8割が止まります。",
+      "jaS": "「集中時間はランダムな5分足ではなく、自分の仕事と人生のもの。」",
+      "jaL": [
+        "午前の集中ブロック中は集中モードをオンにする。",
+        "夜はスマホをベッドから離して充電する。",
+        "すきま時間の画面確認を深呼吸2回に置き換える。"
+      ],
+      "esT": "Desvío moderado — Añade 1 barrera de fricción en horas laborales",
+      "esD": "Un pequeño paso de fricción (cerrar sesión en el móvil u ocultar widgets) corta 80% de los vistazos automáticos.",
+      "esS": "\"Mis horas de concentración pertenecen a mi oficio, no a velas aleatorias de 5 minutos.\"",
+      "esL": [
+        "Activa Modo Enfoque / No Molestar en tus bloques de trabajo de la mañana.",
+        "Deja cargando el móvil fuera del alcance de la mano por la noche.",
+        "Cambia el desbloqueo automático por 2 respiraciones profundas."
+      ],
+      "ptT": "Desvio moderado — Adicione barreira de 1 passo no horário de trabalho",
+      "ptD": "Uma pequena fricção (deslogar no celular ou esconder widgets) elimina 80% das checagens automáticas.",
+      "ptS": "\"Minhas horas de trabalho profundo pertencem ao meu ofício, não a candles aleatórios de 5 minutos.\"",
+      "ptL": [
+        "Ligue Modo Foco / Não Perturbe nos blocos da manhã.",
+        "Deixe o celular carregando fora do alcance à noite.",
+        "Troque a olhadinha na micropausa por 2 respirações fundas."
+      ],
+      "deT": "Mittlerer Check-Drift — Eine kleine Reibungshürde im Arbeitstag setzen",
+      "deD": "Ein kleiner Reibungsschritt (Widget ausblenden) stoppt 80 % der Autopilot-Checks.",
+      "deS": "„Meine Fokusstunden gehören meiner Arbeit, nicht zufälligen 5-Minuten-Kerzen.“",
+      "deL": [
+        "Vormittags den Fokus-/Nicht-stören-Modus einschalten.",
+        "Das Handy nachts außer Reichweite laden.",
+        "Den Ampel-Reflex durch zwei ruhige Atemzüge ersetzen."
+      ],
+      "frT": "Dérive modérée — Ajoutez une friction légère durant les heures de travail",
+      "frD": "Une micro-friction (masquer le widget) coupe 80 % des consultations automatiques.",
+      "frS": "« Mes heures de travail profond m’appartiennent, pas aux bougies de 5 minutes. »",
+      "frL": [
+        "Activez Ne pas déranger durant vos blocs de travail du matin.",
+        "Chargez votre téléphone hors de portée la nuit.",
+        "Remplacez le réflexe de déverrouillage par deux respirations lentes."
+      ]
+    },
+    "high": {
+      "enT": "Protected Focus — Calm Digital Boundaries Intact",
+      "enD": "Your attention stays anchored in real life rather than 24/7 ticker noise.",
+      "enS": "\"Attention is my scarcest asset; I spend it intentionally.\"",
+      "enL": [
+        "Keep non-urgent financial alerts permanently muted.",
+        "Maintain your phone-free first 30 minutes each morning.",
+        "Share this focus habit during high-volatility weeks."
+      ],
+      "koT": "탄탄한 주의력 경계 — 24시간 소음에 휘둘리지 않는 상태",
+      "koD": "주의력이 24시간 시세 소음이 아니라 현실의 삶과 일에 단단히 놓여 있습니다.",
+      "koS": "\"주의력은 나의 가장 귀한 자산이며, 내가 의도한 곳에만 쓴다.\"",
+      "koL": [
+        "비긴급 시세 알림은 계속 꺼 둔 상태를 유지하세요.",
+        "아침 기상 후 첫 30분 무스크린 습관을 이어가세요.",
+        "시장 변동성이 큰 주간에도 현재 루틴을 지켜 내세요."
+      ],
+      "zhT": "专注力保护良好 — 远离 24/7 行情噪音干扰",
+      "zhD": "你的注意力稳稳扎根在现实生活而非全天候行情噪音里。",
+      "zhS": "“注意力是我最稀缺的资产，我只把它花在值得的事上。”",
+      "zhL": [
+        "保持非紧急行情推送永久静音。",
+        "坚持早晨起床前 30 分钟不看行情。",
+        "在高波动周里继续守护这份定力。"
+      ],
+      "jaT": "守られた集中力 — 24時間ノイズに振り回されない状態",
+      "jaD": "注意力が価格ノイズではなく現実の生活と仕事にしっかり根づいています。",
+      "jaS": "「注意力は最も希少な資産。意図した場所にだけ使う。」",
+      "jaL": [
+        "不要な価格アラートはずっとオフのまま維持する。",
+        "朝起きて30分間スマホを見ない習慣を続ける。",
+        "相場が荒れる週も今のペースを守り抜く。"
+      ],
+      "esT": "Enfoque protegido — Límites digitales serenos intactos",
+      "esD": "Tu atención permanece anclada en la vida real y no en ruido continuo 24/7.",
+      "esS": "\"La atención es mi recurso más escaso; la invierto con intención.\"",
+      "esL": [
+        "Mantén permanentemente silenciadas alertas no urgentes.",
+        "Conserva tus primeros 30 minutos matutinos libres de teléfono.",
+        "Comparte este hábito en semanas de alta volatilidad."
+      ],
+      "ptT": "Foco protegido — Limites digitais calmos intactos",
+      "ptD": "Sua atenção permanece ancorada na vida real em vez de ruído 24/7.",
+      "ptS": "\"Atenção é meu bem mais escasso; eu gasto com intenção.\"",
+      "ptL": [
+        "Mantenha alertas financeiros não urgentes silenciados.",
+        "Preserve seus primeiros 30 minutos da manhã sem celular.",
+        "Compartilhe esse hábito em semanas mais turbulentas."
+      ],
+      "deT": "Geschützter Fokus — Ruhige digitale Grenzen aktiv",
+      "deD": "Deine Aufmerksamkeit ruht im echten Leben statt im 24/7-Kursrauschen.",
+      "deS": "„Aufmerksamkeit ist mein knappstes Gut – ich setze sie bewusst ein.“",
+      "deL": [
+        "Unwichtige Kursalarme dauerhaft stumm lassen.",
+        "Die ersten 30 Minuten am Morgen bildschirmfrei halten.",
+        "Diese Ruhe auch in volatilen Wochen beibehalten."
+      ],
+      "frT": "Focus protégé — Limites numériques calmes intactes",
+      "frD": "Votre attention reste ancrée dans la vraie vie plutôt que dans les cours 24/7.",
+      "frS": "« L’attention est ma ressource la plus rare ; je la dépense avec intention. »",
+      "frL": [
+        "Gardez les alertes non urgentes désactivées.",
+        "Préservez vos 30 premières minutes sans écran le matin.",
+        "Conservez cette discipline durant les semaines agitées."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "24/7 Crypto Ticker & Whale-Alert Doomcheck Stopper | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

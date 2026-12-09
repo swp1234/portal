@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_bnpl_trap_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "small_slice_bias",
-    "en": "Monthly-Slice Illusion — Looking only at \"$29/mo\" instead of feeling the full lump-sum price",
-    "ko": "월 납입금 착시 — 총액 대신 \"월 2~3만 원\"이라는 쪼개진 숫자만 보고 싸게 느낌",
-    "zh": "小额月供错觉 — 只盯着“每期 199”而不去感受全款总价的分量",
-    "ja": "月額スライス錯覚 — 総額ではなく「月々数千円」の小さな数字だけを見て安く感じる",
-    "de": "Monatsraten-Illusion — Nur „29 €/Monat“ sehen statt den echten Gesamtpreis zu spüren",
-    "fr": "Illusion mensuelle — Ne voir que « 29 €/mois » au lieu du vrai montant total"
-  },
-  {
-    "id": "future_self_tax",
-    "en": "Borrowing From Next Month — Assuming \"Future Me next month will easily cover it\"",
-    "ko": "미래의 나에게 떠넘기기 — \"다음 달 내가 알아서 갚겠지\"라며 부담을 미룸",
-    "zh": "透支下个月的自己 — 总觉得“下个月的我肯定轻松还得起”",
-    "ja": "来月の自分への先送り — 「来月の自分が何とか払えるはず」と楽観する",
-    "de": "Steuer aufs Zukunfts-Ich — Glauben, „nächsten Monat passt das schon irgendwie“",
-    "fr": "Taxe sur le moi futur — Croire que « le mois prochain ça passera tout seul »"
-  },
-  {
-    "id": "stacked_plans",
-    "en": "Invisible Stacking — Already having 3+ active installment or subscription payments running",
-    "ko": "보이지 않는 할부 누적 — 이미 진행 중인 할부·구독이 3개 이상 겹쳐 있음",
-    "zh": "隐形分期叠加 — 账单里其实已经叠加了 3 笔以上未结清的分期或订阅",
-    "ja": "見えない分割の積み上げ — すでに3件以上の分割払いやサブスクが走っている",
-    "de": "Unsichtbares Stapeln — Schon 3+ laufende Raten oder Abos gleichzeitig aktiv",
-    "fr": "Empilement invisible — Déjà 3 paiements fractionnés ou abonnements actifs"
-  },
-  {
-    "id": "cash_refusal_test",
-    "en": "Cash-Today Test — Knowing you would NOT buy this item if you had to pay full cash right now",
-    "ko": "현금 일시불 테스트 — 지금 당장 현금 일시불로 내야 한다면 절대 안 살 물건임",
-    "zh": "全款现金测试 — 明知如果此刻必须掏全款现金自己根本不会买",
-    "ja": "一括現金テスト — 今すぐ現金一括で払うなら絶対買わないと分かっている",
-    "de": "Barzahlungs-Test — Wissen, dass du es heute bar zum Vollpreis NICHT kaufen würdest",
-    "fr": "Test du paiement comptant — Savoir que vous ne l’achèteriez pas en cash aujourd’hui"
-  },
-  {
-    "id": "stress_checkout",
-    "en": "Emotional Relief Checkout — Buying after a stressful day purely for a quick mood lift",
-    "ko": "스트레스 해소 결제 — 짜증 난 하루를 보상받으려는 기분 전환용 결제임",
-    "zh": "情绪疗愈下单 — 劳累烦躁后单纯想靠下单那一刻的爽感回血",
-    "ja": "ストレス解消ポチり — 疲れた1日の気分転換として決済ボタンを押そうとしている",
-    "de": "Stress-Trost-Kauf — Nach einem harten Tag rein für den schnellen Stimmungs-Kick",
-    "fr": "Achat réconfort — Acheter après une journée pénible juste pour un pic d’humeur"
-  }
-];
+    {
+      "id": "small_slice_bias",
+      "en": "Monthly-Slice Illusion — Looking only at \"$29/mo\" instead of feeling the full lump-sum price",
+      "ko": "월 납입금 착시 — 총액 대신 \"월 2~3만 원\"이라는 쪼개진 숫자만 보고 싸게 느낌",
+      "zh": "小额月供错觉 — 只盯着“每期 199”而不去感受全款总价的分量",
+      "ja": "月額スライス錯覚 — 総額ではなく「月々数千円」の小さな数字だけを見て安く感じる",
+      "es": "Ilusión de cuota mensual — Mirar solo \"$29/mes\" en vez de sentir el precio total de golpe",
+      "pt": "Ilusão da parcela pequena — Olhar só \"12x de R$ 29\" em vez de sentir o preço cheio integral",
+      "de": "Monatsraten-Illusion — Nur „29 €/Monat“ sehen statt den echten Gesamtpreis zu spüren",
+      "fr": "Illusion mensuelle — Ne voir que « 29 €/mois » au lieu du vrai montant total"
+    },
+    {
+      "id": "future_self_tax",
+      "en": "Borrowing From Next Month — Assuming \"Future Me next month will easily cover it\"",
+      "ko": "미래의 나에게 떠넘기기 — \"다음 달 내가 알아서 갚겠지\"라며 부담을 미룸",
+      "zh": "透支下个月的自己 — 总觉得“下个月的我肯定轻松还得起”",
+      "ja": "来月の自分への先送り — 「来月の自分が何とか払えるはず」と楽観する",
+      "es": "Pedir prestado al mes próximo — Asumir que \"mi yo del próximo mes lo cubrirá fácil\"",
+      "pt": "Tomar do próximo mês — Assumir que \"o meu eu do mês que vem resolve fácil\"",
+      "de": "Steuer aufs Zukunfts-Ich — Glauben, „nächsten Monat passt das schon irgendwie“",
+      "fr": "Taxe sur le moi futur — Croire que « le mois prochain ça passera tout seul »"
+    },
+    {
+      "id": "stacked_plans",
+      "en": "Invisible Stacking — Already having 3+ active installment or subscription payments running",
+      "ko": "보이지 않는 할부 누적 — 이미 진행 중인 할부·구독이 3개 이상 겹쳐 있음",
+      "zh": "隐形分期叠加 — 账单里其实已经叠加了 3 笔以上未结清的分期或订阅",
+      "ja": "見えない分割の積み上げ — すでに3件以上の分割払いやサブスクが走っている",
+      "es": "Apilamiento invisible — Tener ya 3+ pagos a plazos o suscripciones corriendo a la vez",
+      "pt": "Acúmulo invisível — Já ter 3+ parcelamentos ou assinaturas ativas rodando ao mesmo tempo",
+      "de": "Unsichtbares Stapeln — Schon 3+ laufende Raten oder Abos gleichzeitig aktiv",
+      "fr": "Empilement invisible — Déjà 3 paiements fractionnés ou abonnements actifs"
+    },
+    {
+      "id": "cash_refusal_test",
+      "en": "Cash-Today Test — Knowing you would NOT buy this item if you had to pay full cash right now",
+      "ko": "현금 일시불 테스트 — 지금 당장 현금 일시불로 내야 한다면 절대 안 살 물건임",
+      "zh": "全款现金测试 — 明知如果此刻必须掏全款现金自己根本不会买",
+      "ja": "一括現金テスト — 今すぐ現金一括で払うなら絶対買わないと分かっている",
+      "es": "Prueba de pago hoy al contado — Saber que NO lo comprarías si tuvieras que pagarlo entero ahora",
+      "pt": "Teste do pagamento à vista hoje — Saber que NÃO compraria se tivesse de pagar cheio agora",
+      "de": "Barzahlungs-Test — Wissen, dass du es heute bar zum Vollpreis NICHT kaufen würdest",
+      "fr": "Test du paiement comptant — Savoir que vous ne l’achèteriez pas en cash aujourd’hui"
+    },
+    {
+      "id": "stress_checkout",
+      "en": "Emotional Relief Checkout — Buying after a stressful day purely for a quick mood lift",
+      "ko": "스트레스 해소 결제 — 짜증 난 하루를 보상받으려는 기분 전환용 결제임",
+      "zh": "情绪疗愈下单 — 劳累烦躁后单纯想靠下单那一刻的爽感回血",
+      "ja": "ストレス解消ポチり — 疲れた1日の気分転換として決済ボタンを押そうとしている",
+      "es": "Compra de alivio emocional — Pagar tras un mal día solo buscando subir el ánimo rápido",
+      "pt": "Compra de alívio emocional — Passar o cartão após dia estressante só para animar rápido",
+      "de": "Stress-Trost-Kauf — Nach einem harten Tag rein für den schnellen Stimmungs-Kick",
+      "fr": "Achat réconfort — Acheter après une journée pénible juste pour un pic d’humeur"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Strong Installment Illusion — Close Checkout & Apply the 24-Hour Full-Cash Test",
-    "koT": "강한 할부 착시 구간 — 결제를 닫고 24시간 일시불 테스트를 적용하세요",
-    "zhT": "强分期错觉区 — 立即关闭结账页，套用 24 小时全款测试",
-    "jaT": "強い分割錯覚ゾーン — 決済を閉じ24時間一括テストを適用",
-    "deT": "Starke Raten-Illusion — Warenkorb schließen & 24h-Vollpreis-Test anwenden",
-    "frT": "Forte illusion du fractionné — Fermez le panier et appliquez le test comptant 24h",
-    "enD": "Behavioral economist Drazen Prelec’s \"Pain of Paying\" research shows splitting a price into small future slices numbs your natural spending brake while quietly stacking next month’s stress.",
-    "koD": "행동경제학자 프렐렉의 \"지불의 고통(Pain of Paying)\" 연구에 따르면, 금액을 잘게 쪼개 미래로 미루면 뇌의 과소비 브레이크가 꺼지며 다음 달 고정 부담만 조용히 쌓입니다.",
-    "zhD": "行为经济学“支付痛感”研究表明，把全款拆成小额月供会直接麻痹消费刹车，悄悄把压力堆给下个月的自己。",
-    "jaD": "行動経済学の「支払いの痛み」研究では、分割表示が脳の自然なブレーキを麻痺させ翌月の固定負担だけを静かに増やすことが示されています。",
-    "deD": "Verhaltensökonomie zeigt: Kleine Zukunftsraten betäuben die natürliche Kaufbremse und stapeln leise Stress für den nächsten Monat.",
-    "frD": "La recherche sur la « douleur de payer » montre que fractionner un prix anesthésie le frein naturel tout en alourdissant le mois suivant.",
-    "enS": "\"If I would not happily pay the full price in cash today, a tiny monthly slice does not make it cheaper—I will wait 24 hours.\"",
-    "koS": "\"오늘 현금 일시불로 기꺼이 살 물건이 아니라면, 쪼개기 할부도 결코 싼 게 아니다. 24시간 보류한다.\"",
-    "zhS": "“如果今天让我全款现金我都不愿买，拆成每期一点点也绝不会变便宜——我先冷静 24 小时。”",
-    "jaS": "「今日一括現金で喜んで買わない物は、分割しても安くならない。まず24時間保留しよう。」",
-    "deS": "„Wenn ich es heute nicht gern voll bezahle, macht eine kleine Rate es nicht günstiger – ich warte 24 Stunden.“",
-    "frS": "« Si je ne l’achèterais pas volontiers comptant aujourd’hui, le fractionner ne le rend pas moins cher : j’attends 24h. »",
-    "enL": [
-      "Close the checkout tab and write the FULL lump-sum price + hours of work it costs on paper.",
-      "List your currently active installment plans so next month’s total is visible.",
-      "Wait 24 hours—most BNPL urges evaporate once the checkout glow fades."
-    ],
-    "koL": [
-      "결제 창을 닫고 총액 전체와 이를 벌기 위한 내 근무 시간을 종이에 적어 보세요.",
-      "현재 진행 중인 할부·구독 목록을 한 줄로 적어 다음 달 고정 지출을 눈으로 확인하세요.",
-      "24시간만 보류하세요—결제 직전 흥분이 식으면 80%는 사지 않게 됩니다."
-    ],
-    "zhL": [
-      "关掉结账页，在纸上写下商品全款总价以及折合你多少小时工作收入。",
-      "列出现有全部未结清分期，看清下个月已经预支了多少固定账单。",
-      "等待 24 小时——大部分冲动分期在情绪降温后会自动消失。"
-    ],
-    "jaL": [
-      "決済画面を閉じ、総額とそれを稼ぐ労働時間を紙に書く。",
-      "現在走っている分割・サブスク合計を一覧化して翌月負担を見える化する。",
-      "24時間待つだけで衝動分割の大半は自然に冷める。"
-    ],
-    "deL": [
-      "Checkout schließen und den echten Gesamtpreis + nötige Arbeitsstunden notieren.",
-      "Alle laufenden Raten kurz auflisten, damit die nächste Monatslast sichtbar wird.",
-      "24 Stunden warten – die meisten Impulskäufe verfliegen über Nacht."
-    ],
-    "frL": [
-      "Fermez le panier et notez le prix TOTAL + le nombre d’heures travaillées équivalent.",
-      "Listez vos mensualités déjà en cours pour voir la charge du mois prochain.",
-      "Attendez 24 heures : la majorité des envies fractionnées retombent."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Checkout Pull — Check Your Next-Month Cushion First",
-    "koT": "중간 구매 충동 — 다음 달 여유 자금을 먼저 확인하고 결정하세요",
-    "zhT": "中度结账冲动 — 先核对下月结余空间再作决定",
-    "jaT": "中程度の購入引き — 翌月の余裕枠を先に確認してから判断",
-    "deT": "Mittlerer Kaufzug — Erst den Puffer für nächsten Monat prüfen",
-    "frT": "Attraction modérée — Vérifiez d’abord votre marge du mois prochain",
-    "enD": "Pausing 10 minutes lets you decide from real utility rather than checkout convenience.",
-    "koD": "10분만 멈춰 서면 결제 편의가 아니라 실제 필요와 활용도 기준으로 선택할 수 있습니다.",
-    "zhD": "暂停 10 分钟，让你基于真实使用频率而非“免息方便”做选择。",
-    "jaD": "10分立ち止まることで、決済の手軽さではなく本当の必要度で選べます。",
-    "deD": "10 Minuten Pause lassen dich nach echtem Nutzen statt nach Bequemlichkeit entscheiden.",
-    "frD": "Dix minutes de recul permettent de choisir selon l’utilité réelle.",
-    "enS": "\"Future Me deserves an uncluttered paycheck.\"",
-    "koS": "\"다음 달의 나도 가벼운 월급날을 누릴 자격이 있다.\"",
-    "zhS": "“下个月的我也配拥有一张轻松无负担的账单。”",
-    "jaS": "「来月の自分にも、身軽で気持ちいい給料日を残そう。」",
-    "deS": "„Mein Zukunfts-Ich verdient einen freien, leichten Monat.“",
-    "frS": "« Mon moi du mois prochain mérite un budget léger et serein. »",
-    "enL": [
-      "Compare the full price against 1 thing you value more next month.",
-      "Sleep on it one night before committing.",
-      "Keep active installment slots capped at 1 or 0."
-    ],
-    "koL": [
-      "총액으로 다음 달 더 가치 있게 쓸 수 있는 경험 1가지와 비교해 보세요.",
-      "하룻밤 자고 내일 다시 확인하세요.",
-      "동시 진행 할부 개수를 최대 0~1개로 제한하세요."
-    ],
-    "zhL": [
-      "把全款金额和下个月你更想体验的 1 件事作对比。",
-      "睡一觉明天白天再决定。",
-      "给自己设定同时在跑的分期不超过 0–1 笔。"
-    ],
-    "jaL": [
-      "総額を来月もっと嬉しい体験1つと比較してみる。",
-      "一晩寝かせて翌朝に判断する。",
-      "同時分割の枠を0〜1件までに制限する。"
-    ],
-    "deL": [
-      "Den Gesamtpreis mit einer Sache vergleichen, die dir nächsten Monat wichtiger ist.",
-      "Eine Nacht darüber schlafen.",
-      "Laufende Raten dauerhaft auf 0–1 begrenzen."
-    ],
-    "frL": [
-      "Comparez le montant total à un projet qui compte plus le mois prochain.",
-      "Dormez dessus une nuit avant de valider.",
-      "Plafonnez vos paiements fractionnés simultanés à 0 ou 1."
-    ]
-  },
-  "high": {
-    "enT": "Clear Full-Price Awareness — Calm Spending Boundaries",
-    "koT": "명료한 총액 감각 — 건강한 소비 경계가 작동 중입니다",
-    "zhT": "全款体感清晰 — 消费边界稳健在线",
-    "jaT": "クリアな総額感覚 — 健全な支出境界が保たれています",
-    "deT": "Klares Gesamtpreis-Bewusstsein — Gesunde Ausgaben-Grenzen",
-    "frT": "Conscience claire du prix total — Limites d’achat saines",
-    "enD": "You look past monthly-slice marketing and protect your future freedom.",
-    "koD": "쪼개기 마케팅에 흔들리지 않고 미래의 여유를 건강하게 지키고 있습니다.",
-    "zhD": "你能一眼看穿分期营销，稳稳保护未来的财务松弛感。",
-    "jaD": "分割マーケティングに惑わされず未来の余裕を守れています。",
-    "deD": "Du schaust hinter Raten-Marketing und schützt deine finanzielle Ruhe.",
-    "frD": "Vous voyez clair au-delà des mensualités et protégez votre sérénité.",
-    "enS": "\"Clarity at checkout buys peace all month long.\"",
-    "koS": "\"결제 전의 명료함이 한 달 내내의 평온을 사 준다.\"",
-    "zhS": "“结账前的清醒，换来一整个月的松弛安稳。”",
-    "jaS": "「レジ前の冷静さが、1か月ずっと続く安心をくれる。」",
-    "deS": "„Klarheit an der Kasse kauft Ruhe für den ganzen Monat.“",
-    "frS": "« La lucidité avant de payer achète la paix pour tout le mois. »",
-    "enL": [
-      "Keep saved cards removed from impulse shopping apps.",
-      "Enjoy guilt-free planned purchases.",
-      "Review recurring subscriptions once a quarter."
-    ],
-    "koL": [
-      "쇼핑 앱 원클릭 카드 저장을 계속 꺼 두세요.",
-      "미리 계획한 소비는 죄책감 없이 즐기세요.",
-      "분기마다 정기 구독 목록을 한 번씩 정리하세요."
-    ],
-    "zhL": [
-      "继续保持购物软件关闭免密一键付。",
-      "坦然享受提前规划好的消费。",
-      "每季度清理一次自动续费订阅。"
-    ],
-    "jaL": [
-      "ワンクリック決済オフを継続する。",
-      "計画的な買い物は気持ちよく楽しむ。",
-      "四半期に一度サブスク一覧を点検する。"
-    ],
-    "deL": [
-      "Gespeicherte Karten aus Impuls-Apps entfernt lassen.",
-      "Geplante Käufe entspannt genießen.",
-      "Abos einmal pro Quartal kurz prüfen."
-    ],
-    "frL": [
-      "Gardez les cartes enregistrées supprimées des applis impulsives.",
-      "Profitez sereinement de vos achats planifiés.",
-      "Passez vos abonnements en revue chaque trimestre."
-    ]
-  }
-};
+    "low": {
+      "enT": "Strong Installment Illusion — Close Checkout & Apply the 24-Hour Full-Cash Test",
+      "enD": "Behavioral economist Drazen Prelec’s \"Pain of Paying\" research shows splitting a price into small future slices numbs your natural spending brake while quietly stacking next month’s stress.",
+      "enS": "\"If I would not happily pay the full price in cash today, a tiny monthly slice does not make it cheaper—I will wait 24 hours.\"",
+      "enL": [
+        "Close the checkout tab and write the FULL lump-sum price + hours of work it costs on paper.",
+        "List your currently active installment plans so next month’s total is visible.",
+        "Wait 24 hours—most BNPL urges evaporate once the checkout glow fades."
+      ],
+      "koT": "강한 할부 착시 구간 — 결제를 닫고 24시간 일시불 테스트를 적용하세요",
+      "koD": "행동경제학자 프렐렉의 \"지불의 고통(Pain of Paying)\" 연구에 따르면, 금액을 잘게 쪼개 미래로 미루면 뇌의 과소비 브레이크가 꺼지며 다음 달 고정 부담만 조용히 쌓입니다.",
+      "koS": "\"오늘 현금 일시불로 기꺼이 살 물건이 아니라면, 쪼개기 할부도 결코 싼 게 아니다. 24시간 보류한다.\"",
+      "koL": [
+        "결제 창을 닫고 총액 전체와 이를 벌기 위한 내 근무 시간을 종이에 적어 보세요.",
+        "현재 진행 중인 할부·구독 목록을 한 줄로 적어 다음 달 고정 지출을 눈으로 확인하세요.",
+        "24시간만 보류하세요—결제 직전 흥분이 식으면 80%는 사지 않게 됩니다."
+      ],
+      "zhT": "强分期错觉区 — 立即关闭结账页，套用 24 小时全款测试",
+      "zhD": "行为经济学“支付痛感”研究表明，把全款拆成小额月供会直接麻痹消费刹车，悄悄把压力堆给下个月的自己。",
+      "zhS": "“如果今天让我全款现金我都不愿买，拆成每期一点点也绝不会变便宜——我先冷静 24 小时。”",
+      "zhL": [
+        "关掉结账页，在纸上写下商品全款总价以及折合你多少小时工作收入。",
+        "列出现有全部未结清分期，看清下个月已经预支了多少固定账单。",
+        "等待 24 小时——大部分冲动分期在情绪降温后会自动消失。"
+      ],
+      "jaT": "強い分割錯覚ゾーン — 決済を閉じ24時間一括テストを適用",
+      "jaD": "行動経済学の「支払いの痛み」研究では、分割表示が脳の自然なブレーキを麻痺させ翌月の固定負担だけを静かに増やすことが示されています。",
+      "jaS": "「今日一括現金で喜んで買わない物は、分割しても安くならない。まず24時間保留しよう。」",
+      "jaL": [
+        "決済画面を閉じ、総額とそれを稼ぐ労働時間を紙に書く。",
+        "現在走っている分割・サブスク合計を一覧化して翌月負担を見える化する。",
+        "24時間待つだけで衝動分割の大半は自然に冷める。"
+      ],
+      "esT": "Fuerte ilusión de cuotas — Cierra el pago y aplica prueba de 24 h al contado",
+      "esD": "Drazen Prelec demostró en estudios del \"dolor de pagar\" que dividir un precio en mini cuotas futuras anestesia tu freno natural mientras acumula estrés del próximo mes.",
+      "esS": "\"Si no pagaría con gusto el precio completo al contado hoy, dividirlo en cuotas no lo hace barato; esperaré 24 horas.\"",
+      "esL": [
+        "Cierra la pestaña de pago y anota en papel el precio COMPLETO más las horas de trabajo que cuesta.",
+        "Lista tus planes a plazos activos hoy para ver la suma real del próximo mes.",
+        "Espera 24 horas; casi todos los impulsos BNPL desaparecen al apagarse el brillo de la tienda."
+      ],
+      "ptT": "Forte ilusão de parcelas — Feche o checkout e faça o teste de 24h do valor cheio",
+      "ptD": "Drazen Prelec mostrou em estudos sobre \"Dor de Pagar\" que fatiar o preço em pequenas parcelas futuras anestesia seu freio natural enquanto empilha estresse para o próximo mês.",
+      "ptS": "\"Se eu não pagaria feliz o valor integral à vista hoje, uma parcelinha pequena não deixa mais barato — vou esperar 24 horas.\"",
+      "ptL": [
+        "Feche o checkout e anote no papel o preço CHEIO + quantas horas de trabalho ele custa.",
+        "Liste seus parcelamentos já ativos para enxergar o total do próximo mês.",
+        "Espere 24 horas — quase todo impulso parcelado some quando a vitrine esfria."
+      ],
+      "deT": "Starke Raten-Illusion — Warenkorb schließen & 24h-Vollpreis-Test anwenden",
+      "deD": "Verhaltensökonomie zeigt: Kleine Zukunftsraten betäuben die natürliche Kaufbremse und stapeln leise Stress für den nächsten Monat.",
+      "deS": "„Wenn ich es heute nicht gern voll bezahle, macht eine kleine Rate es nicht günstiger – ich warte 24 Stunden.“",
+      "deL": [
+        "Checkout schließen und den echten Gesamtpreis + nötige Arbeitsstunden notieren.",
+        "Alle laufenden Raten kurz auflisten, damit die nächste Monatslast sichtbar wird.",
+        "24 Stunden warten – die meisten Impulskäufe verfliegen über Nacht."
+      ],
+      "frT": "Forte illusion du fractionné — Fermez le panier et appliquez le test comptant 24h",
+      "frD": "La recherche sur la « douleur de payer » montre que fractionner un prix anesthésie le frein naturel tout en alourdissant le mois suivant.",
+      "frS": "« Si je ne l’achèterais pas volontiers comptant aujourd’hui, le fractionner ne le rend pas moins cher : j’attends 24h. »",
+      "frL": [
+        "Fermez le panier et notez le prix TOTAL + le nombre d’heures travaillées équivalent.",
+        "Listez vos mensualités déjà en cours pour voir la charge du mois prochain.",
+        "Attendez 24 heures : la majorité des envies fractionnées retombent."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Checkout Pull — Check Your Next-Month Cushion First",
+      "enD": "Pausing 10 minutes lets you decide from real utility rather than checkout convenience.",
+      "enS": "\"Future Me deserves an uncluttered paycheck.\"",
+      "enL": [
+        "Compare the full price against 1 thing you value more next month.",
+        "Sleep on it one night before committing.",
+        "Keep active installment slots capped at 1 or 0."
+      ],
+      "koT": "중간 구매 충동 — 다음 달 여유 자금을 먼저 확인하고 결정하세요",
+      "koD": "10분만 멈춰 서면 결제 편의가 아니라 실제 필요와 활용도 기준으로 선택할 수 있습니다.",
+      "koS": "\"다음 달의 나도 가벼운 월급날을 누릴 자격이 있다.\"",
+      "koL": [
+        "총액으로 다음 달 더 가치 있게 쓸 수 있는 경험 1가지와 비교해 보세요.",
+        "하룻밤 자고 내일 다시 확인하세요.",
+        "동시 진행 할부 개수를 최대 0~1개로 제한하세요."
+      ],
+      "zhT": "中度结账冲动 — 先核对下月结余空间再作决定",
+      "zhD": "暂停 10 分钟，让你基于真实使用频率而非“免息方便”做选择。",
+      "zhS": "“下个月的我也配拥有一张轻松无负担的账单。”",
+      "zhL": [
+        "把全款金额和下个月你更想体验的 1 件事作对比。",
+        "睡一觉明天白天再决定。",
+        "给自己设定同时在跑的分期不超过 0–1 笔。"
+      ],
+      "jaT": "中程度の購入引き — 翌月の余裕枠を先に確認してから判断",
+      "jaD": "10分立ち止まることで、決済の手軽さではなく本当の必要度で選べます。",
+      "jaS": "「来月の自分にも、身軽で気持ちいい給料日を残そう。」",
+      "jaL": [
+        "総額を来月もっと嬉しい体験1つと比較してみる。",
+        "一晩寝かせて翌朝に判断する。",
+        "同時分割の枠を0〜1件までに制限する。"
+      ],
+      "esT": "Atracción moderada en caja — Revisa primero el colchón del mes próximo",
+      "esD": "Pausar 10 minutos te permite decidir por utilidad real y no por facilidad del botón.",
+      "esS": "\"Mi yo futuro merece un sueldo despejado de deudas previas.\"",
+      "esL": [
+        "Compara el precio total frente a 1 cosa que valorarás más el mes que viene.",
+        "Consúltalo con la almohada una noche antes de comprometerte.",
+        "Limita tus compras a plazos activas a 1 o 0."
+      ],
+      "ptT": "Puxão moderado no caixa — Cheque primeiro sua folga do próximo mês",
+      "ptD": "Pausar 10 minutos permite decidir pela utilidade real em vez da facilidade do botão.",
+      "ptS": "\"Meu eu futuro merece um salário livre de prestações acumuladas.\"",
+      "ptL": [
+        "Compare o valor total com 1 coisa que você valoriza mais no próximo mês.",
+        "Durma uma noite antes de assumir a parcela.",
+        "Limite parcelamentos ativos a no máximo 1 ou 0."
+      ],
+      "deT": "Mittlerer Kaufzug — Erst den Puffer für nächsten Monat prüfen",
+      "deD": "10 Minuten Pause lassen dich nach echtem Nutzen statt nach Bequemlichkeit entscheiden.",
+      "deS": "„Mein Zukunfts-Ich verdient einen freien, leichten Monat.“",
+      "deL": [
+        "Den Gesamtpreis mit einer Sache vergleichen, die dir nächsten Monat wichtiger ist.",
+        "Eine Nacht darüber schlafen.",
+        "Laufende Raten dauerhaft auf 0–1 begrenzen."
+      ],
+      "frT": "Attraction modérée — Vérifiez d’abord votre marge du mois prochain",
+      "frD": "Dix minutes de recul permettent de choisir selon l’utilité réelle.",
+      "frS": "« Mon moi du mois prochain mérite un budget léger et serein. »",
+      "frL": [
+        "Comparez le montant total à un projet qui compte plus le mois prochain.",
+        "Dormez dessus une nuit avant de valider.",
+        "Plafonnez vos paiements fractionnés simultanés à 0 ou 1."
+      ]
+    },
+    "high": {
+      "enT": "Clear Full-Price Awareness — Calm Spending Boundaries",
+      "enD": "You look past monthly-slice marketing and protect your future freedom.",
+      "enS": "\"Clarity at checkout buys peace all month long.\"",
+      "enL": [
+        "Keep saved cards removed from impulse shopping apps.",
+        "Enjoy guilt-free planned purchases.",
+        "Review recurring subscriptions once a quarter."
+      ],
+      "koT": "명료한 총액 감각 — 건강한 소비 경계가 작동 중입니다",
+      "koD": "쪼개기 마케팅에 흔들리지 않고 미래의 여유를 건강하게 지키고 있습니다.",
+      "koS": "\"결제 전의 명료함이 한 달 내내의 평온을 사 준다.\"",
+      "koL": [
+        "쇼핑 앱 원클릭 카드 저장을 계속 꺼 두세요.",
+        "미리 계획한 소비는 죄책감 없이 즐기세요.",
+        "분기마다 정기 구독 목록을 한 번씩 정리하세요."
+      ],
+      "zhT": "全款体感清晰 — 消费边界稳健在线",
+      "zhD": "你能一眼看穿分期营销，稳稳保护未来的财务松弛感。",
+      "zhS": "“结账前的清醒，换来一整个月的松弛安稳。”",
+      "zhL": [
+        "继续保持购物软件关闭免密一键付。",
+        "坦然享受提前规划好的消费。",
+        "每季度清理一次自动续费订阅。"
+      ],
+      "jaT": "クリアな総額感覚 — 健全な支出境界が保たれています",
+      "jaD": "分割マーケティングに惑わされず未来の余裕を守れています。",
+      "jaS": "「レジ前の冷静さが、1か月ずっと続く安心をくれる。」",
+      "jaL": [
+        "ワンクリック決済オフを継続する。",
+        "計画的な買い物は気持ちよく楽しむ。",
+        "四半期に一度サブスク一覧を点検する。"
+      ],
+      "esT": "Conciencia clara del precio real — Límites de gasto serenos",
+      "esD": "Miras más allá del marketing en cuotas y proteges tu libertad futura.",
+      "esS": "\"Claridad al pagar compra tranquilidad todo el mes.\"",
+      "esL": [
+        "Mantén quitadas las tarjetas guardadas en apps de compra impulsiva.",
+        "Disfruta compras planificadas sin culpa.",
+        "Revisa suscripciones fijas una vez por trimestre."
+      ],
+      "ptT": "Consciência clara do valor cheio — Limites calmos de gasto",
+      "ptD": "Você enxerga além do marketing de parcelas e protege sua liberdade futura.",
+      "ptS": "\"Clareza no checkout compra paz o mês inteiro.\"",
+      "ptL": [
+        "Mantenha cartões salvos removidos de apps de compra por impulso.",
+        "Aproveite compras planejadas sem culpa.",
+        "Revise assinaturas recorrentes uma vez por trimestre."
+      ],
+      "deT": "Klares Gesamtpreis-Bewusstsein — Gesunde Ausgaben-Grenzen",
+      "deD": "Du schaust hinter Raten-Marketing und schützt deine finanzielle Ruhe.",
+      "deS": "„Klarheit an der Kasse kauft Ruhe für den ganzen Monat.“",
+      "deL": [
+        "Gespeicherte Karten aus Impuls-Apps entfernt lassen.",
+        "Geplante Käufe entspannt genießen.",
+        "Abos einmal pro Quartal kurz prüfen."
+      ],
+      "frT": "Conscience claire du prix total — Limites d’achat saines",
+      "frD": "Vous voyez clair au-delà des mensualités et protégez votre sérénité.",
+      "frS": "« La lucidité avant de payer achète la paix pour tout le mois. »",
+      "frL": [
+        "Gardez les cartes enregistrées supprimées des applis impulsives.",
+        "Profitez sereinement de vos achats planifiés.",
+        "Passez vos abonnements en revue chaque trimestre."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "BNPL & Credit-Card Installment Pain-of-Paying Check | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

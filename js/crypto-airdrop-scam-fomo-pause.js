@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_airdrop_fomo_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "countdown_panic",
-    "en": "Fake-Clock Panic — Feeling like waiting 5 minutes means missing \"life-changing\" gains forever",
-    "ko": "마감 카운트다운 패닉 — 지금 5분 늦으면 인생 역전 기회를 영영 놓칠 것 같은 압박",
-    "zh": "倒计时恐慌 — 觉得多等 5 分钟就会永远错过“暴富机会”",
-    "ja": "カウントダウン焦り — 5分遅れたら一生のチャンスを逃す気がする",
-    "de": "Countdown-Panik — Gefühl, 5 Minuten Warten kosten die Chance des Lebens",
-    "fr": "Panique du compte à rebours — Croire que 5 minutes d’attente font tout rater"
-  },
-  {
-    "id": "influencer_herd",
-    "en": "Social-Proof Herd Rush — Seeing 50 viral replies screaming \"DON’T MISS THIS\" right now",
-    "ko": "군중 쏠림 압박 — \"지금 안 하면 바보\"라는 바이럴 댓글 수십 개에 마음이 급해짐",
-    "zh": "从众喊单轰炸 — 看到几十条“错过拍大腿”的转发评论立刻心慌",
-    "ja": "群集バイラル煽り — 「今やらないと損」という投稿連発に急かされる",
-    "de": "Herden-Hype — 50 virale Kommentare schreien „NICHT VERPASSEN“",
-    "fr": "Effet de meute viral — 50 réponses criant « NE RATEZ PAS ÇA »"
-  },
-  {
-    "id": "skipping_verify",
-    "en": "Verification Bypass — Skipping URL/domain checks because your heart is beating fast",
-    "ko": "검증 생략 충동 — 심장이 빨리 뛰어 공식 도메인·링크 확인도 건너뛰려 함",
-    "zh": "跳过核查冲动 — 心跳太快，连官方域名与来源真伪都懒得核对",
-    "ja": "確認スキップ衝動 — 焦りで公式URLやドメイン確認を飛ばしそうになる",
-    "de": "Prüfung überspringen — Vor lauter Hektik URL- und Quellen-Checks weglassen",
-    "fr": "Saut de vérification — Zapper la vérification du domaine sous le stress"
-  },
-  {
-    "id": "free_money_halo",
-    "en": "\"Free Money\" Halo — Lowering skepticism purely because an offer claims zero-effort rewards",
-    "ko": "공짜 보상 착시 — \"무료 에어드랍\"이란 단어 하나에 경계심이 급격히 풀림",
-    "zh": "“白捡红利”光环 — 一看到“免费空投”四个字防备心瞬间清零",
-    "ja": "無料報酬ハロー効果 — 「無料配布」の言葉だけで警戒心が緩む",
-    "de": "„Gratis-Geld“-Halo — Skepsis schmilzt allein wegen versprochener Gratis-Boni",
-    "fr": "Effet « argent gratuit » — Baisser sa garde devant une promesse sans effort"
-  },
-  {
-    "id": "sleep_tired_click",
-    "en": "Late-Night Fatigue Click — Clicking unfamiliar links while tired, distracted, or half-asleep",
-    "ko": "심야 피로 클릭 — 피곤하고 멍한 밤중에 낯선 링크를 무심코 누르려 함",
-    "zh": "深夜疲惫乱点 — 困倦分心时正准备点击来源不明的弹窗或链接",
-    "ja": "深夜の疲労クリック — 眠気や疲れの中で見慣れないリンクを押そうとしている",
-    "de": "Müder Spät-Klick — Müde und abgelenkt kurz davor, fremde Links zu öffnen",
-    "fr": "Clic fatigué tardif — Prêt à cliquer un lien inconnu à moitié endormi"
-  }
-];
+    {
+      "id": "countdown_panic",
+      "en": "Fake-Clock Panic — Feeling like waiting 5 minutes means missing \"life-changing\" gains forever",
+      "ko": "마감 카운트다운 패닉 — 지금 5분 늦으면 인생 역전 기회를 영영 놓칠 것 같은 압박",
+      "zh": "倒计时恐慌 — 觉得多等 5 分钟就会永远错过“暴富机会”",
+      "ja": "カウントダウン焦り — 5分遅れたら一生のチャンスを逃す気がする",
+      "es": "Pánico de reloj falso — Sentir que esperar 5 minutos significa perder ganancias \"únicas en la vida\"",
+      "pt": "Pânico de relógio falso — Sentir que esperar 5 minutos faz perder ganhos \"de mudar de vida\"",
+      "de": "Countdown-Panik — Gefühl, 5 Minuten Warten kosten die Chance des Lebens",
+      "fr": "Panique du compte à rebours — Croire que 5 minutes d’attente font tout rater"
+    },
+    {
+      "id": "influencer_herd",
+      "en": "Social-Proof Herd Rush — Seeing 50 viral replies screaming \"DON’T MISS THIS\" right now",
+      "ko": "군중 쏠림 압박 — \"지금 안 하면 바보\"라는 바이럴 댓글 수십 개에 마음이 급해짐",
+      "zh": "从众喊单轰炸 — 看到几十条“错过拍大腿”的转发评论立刻心慌",
+      "ja": "群集バイラル煽り — 「今やらないと損」という投稿連発に急かされる",
+      "es": "Efecto manada social — Ver 50 respuestas virales gritando \"NO TE LO PIERDAS\" ahora mismo",
+      "pt": "Corrida de manada social — Ver 50 respostas virais gritando \"NÃO PERCA ISSO\" agora mesmo",
+      "de": "Herden-Hype — 50 virale Kommentare schreien „NICHT VERPASSEN“",
+      "fr": "Effet de meute viral — 50 réponses criant « NE RATEZ PAS ÇA »"
+    },
+    {
+      "id": "skipping_verify",
+      "en": "Verification Bypass — Skipping URL/domain checks because your heart is beating fast",
+      "ko": "검증 생략 충동 — 심장이 빨리 뛰어 공식 도메인·링크 확인도 건너뛰려 함",
+      "zh": "跳过核查冲动 — 心跳太快，连官方域名与来源真伪都懒得核对",
+      "ja": "確認スキップ衝動 — 焦りで公式URLやドメイン確認を飛ばしそうになる",
+      "es": "Saltar verificación — Omitir revisar URL/dominio porque tu corazón late rápido",
+      "pt": "Pular verificação — Ignorar checagem de URL/domínio porque o coração está acelerado",
+      "de": "Prüfung überspringen — Vor lauter Hektik URL- und Quellen-Checks weglassen",
+      "fr": "Saut de vérification — Zapper la vérification du domaine sous le stress"
+    },
+    {
+      "id": "free_money_halo",
+      "en": "\"Free Money\" Halo — Lowering skepticism purely because an offer claims zero-effort rewards",
+      "ko": "공짜 보상 착시 — \"무료 에어드랍\"이란 단어 하나에 경계심이 급격히 풀림",
+      "zh": "“白捡红利”光环 — 一看到“免费空投”四个字防备心瞬间清零",
+      "ja": "無料報酬ハロー効果 — 「無料配布」の言葉だけで警戒心が緩む",
+      "es": "Halo de \"dinero gratis\" — Bajar el escepticismo solo porque promete recompensas sin esfuerzo",
+      "pt": "Ilusão de \"dinheiro fácil\" — Baixar a guarda só porque promete ganhos sem esforço",
+      "de": "„Gratis-Geld“-Halo — Skepsis schmilzt allein wegen versprochener Gratis-Boni",
+      "fr": "Effet « argent gratuit » — Baisser sa garde devant une promesse sans effort"
+    },
+    {
+      "id": "sleep_tired_click",
+      "en": "Late-Night Fatigue Click — Clicking unfamiliar links while tired, distracted, or half-asleep",
+      "ko": "심야 피로 클릭 — 피곤하고 멍한 밤중에 낯선 링크를 무심코 누르려 함",
+      "zh": "深夜疲惫乱点 — 困倦分心时正准备点击来源不明的弹窗或链接",
+      "ja": "深夜の疲労クリック — 眠気や疲れの中で見慣れないリンクを押そうとしている",
+      "es": "Clic cansado nocturno — Tocar enlaces desconocidos cansado, distraído o medio dormido",
+      "pt": "Clique cansado de madrugada — Clicar em links desconhecidos cansado, distraído ou com sono",
+      "de": "Müder Spät-Klick — Müde und abgelenkt kurz davor, fremde Links zu öffnen",
+      "fr": "Clic fatigué tardif — Prêt à cliquer un lien inconnu à moitié endormi"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "High Urgency Trap — Stop Clicking & Enforce a 5-Minute Verification Lock",
-    "koT": "강한 선착순 함정 — 클릭을 즉시 멈추고 5분 검증 잠금을 켜세요",
-    "zhT": "高强度紧迫陷阱 — 立即停手，执行 5 分钟冷静核查锁",
-    "jaT": "強い緊急トラップ — 今すぐクリックを止め5分検証ロックを起動",
-    "deT": "Starke Dringlichkeitsfalle — Sofort stoppen & 5-Minuten-Prüf-Lock setzen",
-    "frT": "Piège d’urgence fort — Stoppez tout clic et lancez 5 minutes de vérification",
-    "enD": "Social engineering and hype marketing deliberately hijack urgency to shut down prefrontal skepticism. Legitimate opportunities survive a 5-minute verification pause.",
-    "koD": "사회공학 피싱과 과장 마케팅은 의도적으로 \"지금 당장\"의 긴박감을 만들어 전전두엽 검증을 마비시킵니다. 진짜 기회는 5분 확인한다고 사라지지 않습니다.",
-    "zhD": "社会工程诈骗与夸大营销专门利用倒计时来关闭理性怀疑。真正靠谱的机会绝不会因为你冷静核对 5 分钟就消失。",
-    "jaD": "ソーシャルエンジニアリングや煽り施策は意図的に焦りを作り冷静な確認を奪います。本物の機会は5分確認しても消えません。",
-    "deD": "Social Engineering nutzt künstliche Eile gezielt gegen gesunde Skepsis. Seriöse Chancen überleben eine 5-Minuten-Prüfung problemlos.",
-    "frD": "L’ingénierie sociale exploite l’urgence artificielle pour couper votre sens critique. Une opportunité réelle survit toujours à 5 minutes de recul.",
-    "enS": "\"Anything demanding an instant blind click right now is a red flag, not an opportunity. I verify calmly or walk away.\"",
-    "koS": "\"지금 당장 검증 없이 누르라고 재촉하는 건 기회가 아니라 적신호다. 차분히 확인하거나 과감히 넘긴다.\"",
-    "zhS": "“任何逼我立刻闭眼点击的链接都是警报而不是机会。要么冷静核实，要么直接关掉。”",
-    "jaS": "「今すぐ確認抜きで押せと急かすものはチャンスではなく赤信号だ。冷静に確認するか潔く見送る。」",
-    "deS": "„Alles, was sofortiges blindes Klicken verlangt, ist ein Warnsignal – keine Chance. Ich prüfe in Ruhe oder gehe weiter.“",
-    "frS": "« Tout ce qui exige un clic aveugle immédiat est un signal d’alerte, pas une chance. Je vérifie à froid ou je passe. »",
-    "enL": [
-      "Start the 5-minute cool-off lock above and close the hurried link tab.",
-      "Never connect or sign anything from a reply thread—check official channels independently.",
-      "Remember: skipping 10 hyped offers costs $0; one rushed mistake can cost everything."
-    ],
-    "koL": [
-      "위 5분 쿨다운 잠금을 켜고 재촉하던 링크 탭을 닫으세요.",
-      "댓글·DM 링크에서 바로 연결하지 말고 공식 경로를 독립적으로 재확인하세요.",
-      "과장된 10개를 넘기는 비용은 0원이지만 성급한 클릭 1번의 비용은 치명적입니다."
-    ],
-    "zhL": [
-      "开启上方 5 分钟冷静锁，先关掉催促点击的页面标签。",
-      "绝不从评论区或私信链接直接操作，只通过独立官方渠道核实。",
-      "跳过十个炒作机会成本为零，一次冲动失误代价巨大。"
-    ],
-    "jaL": [
-      "上の5分ロックを開始し急かすタブを閉じる。",
-      "リプライやDMのリンクは使わず独立した公式ルートだけを確認する。",
-      "10個見送るコストは0円、1回の焦りミスのコストは甚大と思い出す。"
-    ],
-    "deL": [
-      "5-Minuten-Cooldown oben starten und den drängenden Tab schließen.",
-      "Nie über Kommentar-Links handeln – offizielle Quellen separat prüfen.",
-      "10 Hypes verpassen kostet 0 €; ein überstürzter Klick kann alles kosten."
-    ],
-    "frL": [
-      "Lancez les 5 minutes ci-dessus et fermez l’onglet pressant.",
-      "Ne passez jamais par un lien en commentaire : vérifiez séparément la source officielle.",
-      "Manquer 10 annonces coûte 0 € ; un clic précipité peut coûter très cher."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Hype Pull — Slow Down & Check Official Sources in Daylight",
-    "koT": "중간 하이프 자극 — 속도를 늦추고 밝은 낮에 공식 출처만 확인하세요",
-    "zhT": "中度炒作拉力 — 放慢节奏，留到清醒时核对官方来源",
-    "jaT": "中程度の煽り引き — スピードを落とし明るい時間に公式確認を",
-    "deT": "Mittlerer Hype-Zug — Tempo drosseln & bei klarem Kopf prüfen",
-    "frT": "Pression modérée — Ralentissez et vérifiez à tête reposée",
-    "enD": "Your caution is still active—keep it in the driver’s seat by pausing before clicking anything unfamiliar.",
-    "koD": "신중함이 살아 있습니다. 낯선 링크 앞에서 3분만 호흡을 고르면 판단이 선명해집니다.",
-    "zhD": "你的警惕心仍在，点击陌生页面前停 3 分钟就能看清全貌。",
-    "jaD": "慎重さは保てています。見慣れない画面の前で3分置けば判断が冴えます。",
-    "deD": "Deine Vorsicht ist noch wach – eine kurze Pause hält sie am Steuer.",
-    "frD": "Votre prudence reste active : une courte pause la garde aux commandes.",
-    "enS": "\"Calm verification beats hurried FOMO every time.\"",
-    "koS": "\"차분한 검증이 서두르는 FOMO를 언제나 이긴다.\"",
-    "zhS": "“冷静核查永远胜过慌忙追高。”",
-    "jaS": "「落ち着いた確認は焦りのFOMOにいつも勝つ。」",
-    "deS": "„Ruhige Prüfung schlägt hektische FOMO jedes Mal.“",
-    "frS": "« Une vérification calme bat toujours le FOMO pressé. »",
-    "enL": [
-      "Bookmark the topic to review tomorrow with fresh eyes.",
-      "Mute urgency-spam alert channels.",
-      "Keep security habits strict even when excited."
-    ],
-    "koL": [
-      "내일 맑은 정신으로 보도록 메모만 남기고 창을 닫으세요.",
-      "과장 속보 알림 채널을 뮤트하세요.",
-      "기대감이 클수록 보안 습관을 평소보다 더 엄격히 지키세요."
-    ],
-    "zhL": [
-      "先收藏明天清醒再看，不连夜操作。",
-      "静音频繁制造恐慌的快讯推送。",
-      "越兴奋时越坚持最严安全核查习惯。"
-    ],
-    "jaL": [
-      "明日クリアな頭で確認するようメモして閉じる。",
-      "煽り速報チャンネルをミュートする。",
-      "期待が大きい時ほど確認ルールを厳格に保つ。"
-    ],
-    "deL": [
-      "Thema für morgen bei klarem Kopf vormerken.",
-      "Dringlichkeits-Spam-Kanäle stummschalten.",
-      "Sicherheitsregeln gerade bei Begeisterung strikt einhalten."
-    ],
-    "frL": [
-      "Notez le sujet pour le vérifier demain à tête reposée.",
-      "Coupez les canaux d’alertes anxiogènes.",
-      "Gardez vos règles de prudence strictes même enthousiaste."
-    ]
-  },
-  "high": {
-    "enT": "Calm Skepticism — Immune to Artificial Urgency",
-    "koT": "단단한 냉철함 — 인위적 조급함에 흔들리지 않는 상태",
-    "zhT": "冷静理性在线 — 不受人为倒计时裹挟",
-    "jaT": "健全な冷静さ — 人工的な焦りに流されない状態",
-    "deT": "Gesunde Skepsis — Immun gegen künstliche Eile",
-    "frT": "Scepticisme serein — Imperméable à l’urgence artificielle",
-    "enD": "You treat countdown hype as a pause cue rather than a command.",
-    "koD": "카운트다운 과장 문구를 행동 명령이 아니라 \"멈춤 신호\"로 읽고 있습니다.",
-    "zhD": "你把倒计时炒作当成减速提示而非行动命令。",
-    "jaD": "カウントダウン煽りを行動命令ではなく停止サインとして読めています。",
-    "deD": "Du liest Countdown-Hype als Stopp-Signal statt als Befehl.",
-    "frD": "Vous lisez les comptes à rebours comme un signal de recul, pas un ordre.",
-    "enS": "\"My pace belongs to me—never to someone else’s countdown timer.\"",
-    "koS": "\"나의 속도는 내가 정하며, 타인의 카운트다운에 넘기지 않는다.\"",
-    "zhS": "“我的节奏由我自己掌控，绝不交给别人的倒计时。”",
-    "jaS": "「自分のペースは自分が決め、他人のタイマーに委ねない。」",
-    "deS": "„Mein Tempo bestimme ich selbst – nie ein fremder Countdown.“",
-    "frS": "« Mon rythme m’appartient, jamais à un compte à rebours extérieur. »",
-    "enL": [
-      "Keep verifying links from primary sources only.",
-      "Enjoy zero-stress focus away from hype feeds.",
-      "Share calm habits with friends during volatile cycles."
-    ],
-    "koL": [
-      "공식 출처만 확인하는 습관을 유지하세요.",
-      "과장 피드에서 벗어나 평온한 일상을 누리세요.",
-      "변동성이 큰 시기에도 현재의 차분함을 지켜 내세요."
-    ],
-    "zhL": [
-      "坚持仅通过一手官方渠道核验。",
-      "享受远离焦虑信息流的轻松专注。",
-      "在热闹周期里继续稳住节奏。"
-    ],
-    "jaL": [
-      "一次公式情報のみ確認する習慣を維持する。",
-      "煽りフィードから離れた穏やかな集中を楽しむ。",
-      "相場が騒がしい時期も今の冷静さを保つ。"
-    ],
-    "deL": [
-      "Links weiter nur über Primärquellen prüfen.",
-      "Ruhigen Fokus fernab von Hype-Feeds genießen.",
-      "Diese Besonnenheit auch in heißen Marktphasen halten."
-    ],
-    "frL": [
-      "Continuez à vérifier uniquement via les sources officielles.",
-      "Profitez d’un esprit calme loin du bruit.",
-      "Gardez cette lucidité lors des cycles agités."
-    ]
-  }
-};
+    "low": {
+      "enT": "High Urgency Trap — Stop Clicking & Enforce a 5-Minute Verification Lock",
+      "enD": "Social engineering and hype marketing deliberately hijack urgency to shut down prefrontal skepticism. Legitimate opportunities survive a 5-minute verification pause.",
+      "enS": "\"Anything demanding an instant blind click right now is a red flag, not an opportunity. I verify calmly or walk away.\"",
+      "enL": [
+        "Start the 5-minute cool-off lock above and close the hurried link tab.",
+        "Never connect or sign anything from a reply thread—check official channels independently.",
+        "Remember: skipping 10 hyped offers costs $0; one rushed mistake can cost everything."
+      ],
+      "koT": "강한 선착순 함정 — 클릭을 즉시 멈추고 5분 검증 잠금을 켜세요",
+      "koD": "사회공학 피싱과 과장 마케팅은 의도적으로 \"지금 당장\"의 긴박감을 만들어 전전두엽 검증을 마비시킵니다. 진짜 기회는 5분 확인한다고 사라지지 않습니다.",
+      "koS": "\"지금 당장 검증 없이 누르라고 재촉하는 건 기회가 아니라 적신호다. 차분히 확인하거나 과감히 넘긴다.\"",
+      "koL": [
+        "위 5분 쿨다운 잠금을 켜고 재촉하던 링크 탭을 닫으세요.",
+        "댓글·DM 링크에서 바로 연결하지 말고 공식 경로를 독립적으로 재확인하세요.",
+        "과장된 10개를 넘기는 비용은 0원이지만 성급한 클릭 1번의 비용은 치명적입니다."
+      ],
+      "zhT": "高强度紧迫陷阱 — 立即停手，执行 5 分钟冷静核查锁",
+      "zhD": "社会工程诈骗与夸大营销专门利用倒计时来关闭理性怀疑。真正靠谱的机会绝不会因为你冷静核对 5 分钟就消失。",
+      "zhS": "“任何逼我立刻闭眼点击的链接都是警报而不是机会。要么冷静核实，要么直接关掉。”",
+      "zhL": [
+        "开启上方 5 分钟冷静锁，先关掉催促点击的页面标签。",
+        "绝不从评论区或私信链接直接操作，只通过独立官方渠道核实。",
+        "跳过十个炒作机会成本为零，一次冲动失误代价巨大。"
+      ],
+      "jaT": "強い緊急トラップ — 今すぐクリックを止め5分検証ロックを起動",
+      "jaD": "ソーシャルエンジニアリングや煽り施策は意図的に焦りを作り冷静な確認を奪います。本物の機会は5分確認しても消えません。",
+      "jaS": "「今すぐ確認抜きで押せと急かすものはチャンスではなく赤信号だ。冷静に確認するか潔く見送る。」",
+      "jaL": [
+        "上の5分ロックを開始し急かすタブを閉じる。",
+        "リプライやDMのリンクは使わず独立した公式ルートだけを確認する。",
+        "10個見送るコストは0円、1回の焦りミスのコストは甚大と思い出す。"
+      ],
+      "esT": "Trampa de urgencia alta — Deja de hacer clic y aplica bloqueo de verificación de 5 min",
+      "esD": "La ingeniería social y el marketing agresivo secuestran la urgencia para apagar tu escepticismo prefrontal. Las oportunidades legítimas sobreviven 5 minutos de calma.",
+      "esS": "\"Cualquier enlace que exija un clic ciego al instante es bandera roja, no oportunidad. Verifico con calma o me alejo.\"",
+      "esL": [
+        "Inicia arriba el bloqueo de 5 minutos y cierra la pestaña apresurada.",
+        "No conectes ni firmes nada desde hilos de respuestas; verifica canales oficiales aparte.",
+        "Recuerda: dejar pasar 10 ofertas exageradas cuesta $0; un error con prisa puede costarlo todo."
+      ],
+      "ptT": "Armadilha alta de urgência — Pare de clicar e aplique trava de verificação de 5 min",
+      "ptD": "Engenharia social e hype sequestram a urgência de propósito para desligar o ceticismo pré-frontal. Oportunidades legítimas sobrevivem tranquilamente a 5 minutos de checagem.",
+      "ptS": "\"Tudo que exige clique imediato no escuro é sinal vermelho, não oportunidade. Eu verifico com calma ou vou embora.\"",
+      "ptL": [
+        "Inicie a trava de 5 minutos acima e feche a aba apressada.",
+        "Nunca conecte nem assine nada vindo de respostas virais; confira canais oficiais por conta própria.",
+        "Lembre: pular 10 ofertas barulhentas custa R$ 0; um erro apressado pode custar tudo."
+      ],
+      "deT": "Starke Dringlichkeitsfalle — Sofort stoppen & 5-Minuten-Prüf-Lock setzen",
+      "deD": "Social Engineering nutzt künstliche Eile gezielt gegen gesunde Skepsis. Seriöse Chancen überleben eine 5-Minuten-Prüfung problemlos.",
+      "deS": "„Alles, was sofortiges blindes Klicken verlangt, ist ein Warnsignal – keine Chance. Ich prüfe in Ruhe oder gehe weiter.“",
+      "deL": [
+        "5-Minuten-Cooldown oben starten und den drängenden Tab schließen.",
+        "Nie über Kommentar-Links handeln – offizielle Quellen separat prüfen.",
+        "10 Hypes verpassen kostet 0 €; ein überstürzter Klick kann alles kosten."
+      ],
+      "frT": "Piège d’urgence fort — Stoppez tout clic et lancez 5 minutes de vérification",
+      "frD": "L’ingénierie sociale exploite l’urgence artificielle pour couper votre sens critique. Une opportunité réelle survit toujours à 5 minutes de recul.",
+      "frS": "« Tout ce qui exige un clic aveugle immédiat est un signal d’alerte, pas une chance. Je vérifie à froid ou je passe. »",
+      "frL": [
+        "Lancez les 5 minutes ci-dessus et fermez l’onglet pressant.",
+        "Ne passez jamais par un lien en commentaire : vérifiez séparément la source officielle.",
+        "Manquer 10 annonces coûte 0 € ; un clic précipité peut coûter très cher."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Hype Pull — Slow Down & Check Official Sources in Daylight",
+      "enD": "Your caution is still active—keep it in the driver’s seat by pausing before clicking anything unfamiliar.",
+      "enS": "\"Calm verification beats hurried FOMO every time.\"",
+      "enL": [
+        "Bookmark the topic to review tomorrow with fresh eyes.",
+        "Mute urgency-spam alert channels.",
+        "Keep security habits strict even when excited."
+      ],
+      "koT": "중간 하이프 자극 — 속도를 늦추고 밝은 낮에 공식 출처만 확인하세요",
+      "koD": "신중함이 살아 있습니다. 낯선 링크 앞에서 3분만 호흡을 고르면 판단이 선명해집니다.",
+      "koS": "\"차분한 검증이 서두르는 FOMO를 언제나 이긴다.\"",
+      "koL": [
+        "내일 맑은 정신으로 보도록 메모만 남기고 창을 닫으세요.",
+        "과장 속보 알림 채널을 뮤트하세요.",
+        "기대감이 클수록 보안 습관을 평소보다 더 엄격히 지키세요."
+      ],
+      "zhT": "中度炒作拉力 — 放慢节奏，留到清醒时核对官方来源",
+      "zhD": "你的警惕心仍在，点击陌生页面前停 3 分钟就能看清全貌。",
+      "zhS": "“冷静核查永远胜过慌忙追高。”",
+      "zhL": [
+        "先收藏明天清醒再看，不连夜操作。",
+        "静音频繁制造恐慌的快讯推送。",
+        "越兴奋时越坚持最严安全核查习惯。"
+      ],
+      "jaT": "中程度の煽り引き — スピードを落とし明るい時間に公式確認を",
+      "jaD": "慎重さは保てています。見慣れない画面の前で3分置けば判断が冴えます。",
+      "jaS": "「落ち着いた確認は焦りのFOMOにいつも勝つ。」",
+      "jaL": [
+        "明日クリアな頭で確認するようメモして閉じる。",
+        "煽り速報チャンネルをミュートする。",
+        "期待が大きい時ほど確認ルールを厳格に保つ。"
+      ],
+      "esT": "Atracción moderada por hype — Baja el ritmo y verifica fuentes oficiales de día",
+      "esD": "Tu cautela sigue despierta; mantenla al volante pausando antes de abrir enlaces nuevos.",
+      "esS": "\"La verificación serena supera siempre al FOMO apurado.\"",
+      "esL": [
+        "Guarda el tema en marcadores para revisarlo mañana con mente fresca.",
+        "Silencia canales de alertas urgentes.",
+        "Mantén estrictos tus hábitos de seguridad incluso emocionado."
+      ],
+      "ptT": "Puxão moderado de hype — Desacelere e cheque fontes oficiais durante o dia",
+      "ptD": "Sua cautela ainda está ativa — mantenha-a no volante pausando antes de clicar em links desconhecidos.",
+      "ptS": "\"Verificação calma vence FOMO apressado sempre.\"",
+      "ptL": [
+        "Salve nos favoritos para checar amanhã com olhos descansados.",
+        "Silencie canais de alerta com spam de urgência.",
+        "Mantenha hábitos rígidos de segurança mesmo empolgado."
+      ],
+      "deT": "Mittlerer Hype-Zug — Tempo drosseln & bei klarem Kopf prüfen",
+      "deD": "Deine Vorsicht ist noch wach – eine kurze Pause hält sie am Steuer.",
+      "deS": "„Ruhige Prüfung schlägt hektische FOMO jedes Mal.“",
+      "deL": [
+        "Thema für morgen bei klarem Kopf vormerken.",
+        "Dringlichkeits-Spam-Kanäle stummschalten.",
+        "Sicherheitsregeln gerade bei Begeisterung strikt einhalten."
+      ],
+      "frT": "Pression modérée — Ralentissez et vérifiez à tête reposée",
+      "frD": "Votre prudence reste active : une courte pause la garde aux commandes.",
+      "frS": "« Une vérification calme bat toujours le FOMO pressé. »",
+      "frL": [
+        "Notez le sujet pour le vérifier demain à tête reposée.",
+        "Coupez les canaux d’alertes anxiogènes.",
+        "Gardez vos règles de prudence strictes même enthousiaste."
+      ]
+    },
+    "high": {
+      "enT": "Calm Skepticism — Immune to Artificial Urgency",
+      "enD": "You treat countdown hype as a pause cue rather than a command.",
+      "enS": "\"My pace belongs to me—never to someone else’s countdown timer.\"",
+      "enL": [
+        "Keep verifying links from primary sources only.",
+        "Enjoy zero-stress focus away from hype feeds.",
+        "Share calm habits with friends during volatile cycles."
+      ],
+      "koT": "단단한 냉철함 — 인위적 조급함에 흔들리지 않는 상태",
+      "koD": "카운트다운 과장 문구를 행동 명령이 아니라 \"멈춤 신호\"로 읽고 있습니다.",
+      "koS": "\"나의 속도는 내가 정하며, 타인의 카운트다운에 넘기지 않는다.\"",
+      "koL": [
+        "공식 출처만 확인하는 습관을 유지하세요.",
+        "과장 피드에서 벗어나 평온한 일상을 누리세요.",
+        "변동성이 큰 시기에도 현재의 차분함을 지켜 내세요."
+      ],
+      "zhT": "冷静理性在线 — 不受人为倒计时裹挟",
+      "zhD": "你把倒计时炒作当成减速提示而非行动命令。",
+      "zhS": "“我的节奏由我自己掌控，绝不交给别人的倒计时。”",
+      "zhL": [
+        "坚持仅通过一手官方渠道核验。",
+        "享受远离焦虑信息流的轻松专注。",
+        "在热闹周期里继续稳住节奏。"
+      ],
+      "jaT": "健全な冷静さ — 人工的な焦りに流されない状態",
+      "jaD": "カウントダウン煽りを行動命令ではなく停止サインとして読めています。",
+      "jaS": "「自分のペースは自分が決め、他人のタイマーに委ねない。」",
+      "jaL": [
+        "一次公式情報のみ確認する習慣を維持する。",
+        "煽りフィードから離れた穏やかな集中を楽しむ。",
+        "相場が騒がしい時期も今の冷静さを保つ。"
+      ],
+      "esT": "Escepticismo sereno — Inmune a urgencias artificiales",
+      "esD": "Tratas los contadores de hype como señal de pausa, nunca como una orden.",
+      "esS": "\"Mi ritmo es mío; nunca depende del cronómetro ajeno.\"",
+      "esL": [
+        "Sigue verificando enlaces únicamente en fuentes primarias.",
+        "Disfruta enfoque sin estrés lejos de feeds ruidosos.",
+        "Comparte hábitos tranquilos con amistades en ciclos volátiles."
+      ],
+      "ptT": "Ceticismo sereno — Imune a urgência artificial",
+      "ptD": "Você trata contadores regressivos de hype como sinal de pausa, nunca como ordem.",
+      "ptS": "\"Meu ritmo pertence a mim — nunca ao cronômetro dos outros.\"",
+      "ptL": [
+        "Continue conferindo links apenas em fontes oficiais primárias.",
+        "Curta foco sem estresse longe de feeds de hype.",
+        "Compartilhe hábitos calmos com amigos em ciclos voláteis."
+      ],
+      "deT": "Gesunde Skepsis — Immun gegen künstliche Eile",
+      "deD": "Du liest Countdown-Hype als Stopp-Signal statt als Befehl.",
+      "deS": "„Mein Tempo bestimme ich selbst – nie ein fremder Countdown.“",
+      "deL": [
+        "Links weiter nur über Primärquellen prüfen.",
+        "Ruhigen Fokus fernab von Hype-Feeds genießen.",
+        "Diese Besonnenheit auch in heißen Marktphasen halten."
+      ],
+      "frT": "Scepticisme serein — Imperméable à l’urgence artificielle",
+      "frD": "Vous lisez les comptes à rebours comme un signal de recul, pas un ordre.",
+      "frS": "« Mon rythme m’appartient, jamais à un compte à rebours extérieur. »",
+      "frL": [
+        "Continuez à vérifier uniquement via les sources officielles.",
+        "Profitez d’un esprit calme loin du bruit.",
+        "Gardez cette lucidité lors des cycles agités."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Crypto Airdrop & Presale Urgency FOMO Pause | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

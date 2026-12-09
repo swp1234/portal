@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_doom_news_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "breaking_pings",
-    "en": "Breaking-Alert Cortisol — Red banners and push alerts firing your fight-or-flight reflex hourly",
-    "ko": "속보 푸시 코르티솔 — 매시간 울리는 빨간 속보 알림이 교감신경을 자극함",
-    "zh": "突发推送皮质醇 — 每小时弹出的红色快讯不断拉响惊恐警报",
-    "ja": "速報通知コルチゾール — 1時間おきの赤い速報バナーが交感神経を刺激し続ける",
-    "de": "Eilmeldungs-Cortisol — Rote Banner und Pings triggern stündlich Alarm",
-    "fr": "Cortisol des alertes — Bandeaux rouges et pushs qui déclenchent l’alarme chaque heure"
-  },
-  {
-    "id": "same_story_loop",
-    "en": "Zero-New-Facts Refreshing — Reading 8 hot takes on the exact same bad story with zero new facts",
-    "ko": "동일 기사 8회 반복 — 새로운 사실은 없는데 같은 악재의 자극적 해석만 8개째 읽음",
-    "zh": "零增量重复刷 — 同一条坏消息刷了 8 篇情绪评论却没有任何新事实",
-    "ja": "新事実なき反復閲覧 — 同じ悪いニュースの過激な解説ばかり8本読み続ける",
-    "de": "Null-Neuigkeits-Schleife — 8 hitzige Kommentare zur selben schlechten Nachricht lesen",
-    "fr": "Boucle sans faits nouveaux — Lire 8 réactions chaudes sur la même mauvaise nouvelle"
-  },
-  {
-    "id": "helpless_weight",
-    "en": "Global Helplessness Weight — Carrying macro crises you cannot fix while neglecting your own day",
-    "ko": "거시적 무력감 — 내가 바꿀 수 없는 세계 위기를 떠안느라 정작 내 오늘 일상이 무너짐",
-    "zh": "宏观无力感 — 背负自己无力改变的全球危机，却顾不上眼前的正常生活",
-    "ja": "世界的無力感 — 自分が動かせない危機を背負い込み自分の今日が疎かになる",
-    "de": "Globale Ohnmacht — Krisen schultern, die du nicht lösen kannst, während dein Tag leidet",
-    "fr": "Impuissance globale — Porter des crises hors de portée en négligeant votre propre journée"
-  },
-  {
-    "id": "bedtime_doom",
-    "en": "Bedtime Doom Headlines — Reading crisis clips in bed right before trying to sleep",
-    "ko": "취침 직전 위기 뉴스 — 잠들기 직전 침대에서 재난·폭락·갈등 기사를 읽음",
-    "zh": "睡前刷灾难头条 — 关灯躺床前还在刷冲突、暴跌与危机短视频",
-    "ja": "就寝前の破滅ニュース — 眠る直前のベッドで危機や暴落の動画を観る",
-    "de": "Bett-Doomscrolling — Krisen-Clips direkt vorm Einschlafen im Bett lesen",
-    "fr": "Titres anxiogènes au lit — Lire des crises juste avant d’essayer de dormir"
-  },
-  {
-    "id": "outrage_click",
-    "en": "Outrage Headline Bait — Clicking extreme worst-case thumbnails engineered for clicks, not clarity",
-    "ko": "분노·공포 낚시 클릭 — 차분한 사실 대신 \"완전 붕괴·충격\" 같은 극단적 썸네일을 클릭함",
-    "zh": "极端标题党钩子 — 忍不住点开“彻底崩盘”“史上最惨”等专为点击率制造的封面",
-    "ja": "極端サムネの罠 — 冷静な事実より「完全崩壊・衝撃」など恐怖系サムネを踏んでしまう",
-    "de": "Empörungs-Köder — Extreme „Total-Crash“-Thumbnails klicken statt nüchterner Analysen",
-    "fr": "Appât à outrage — Cliquer des miniatures catastrophistes conçues pour le clic"
-  }
-];
+    {
+      "id": "breaking_pings",
+      "en": "Breaking-Alert Cortisol — Red banners and push alerts firing your fight-or-flight reflex hourly",
+      "ko": "속보 푸시 코르티솔 — 매시간 울리는 빨간 속보 알림이 교감신경을 자극함",
+      "zh": "突发推送皮质醇 — 每小时弹出的红色快讯不断拉响惊恐警报",
+      "ja": "速報通知コルチゾール — 1時間おきの赤い速報バナーが交感神経を刺激し続ける",
+      "es": "Cortisol de última hora — Banners rojos y alertas push disparando alerta de lucha/huida cada hora",
+      "pt": "Cortisol de plantão urgente — Tarjas vermelhas e alertas disparando luta ou fuga toda hora",
+      "de": "Eilmeldungs-Cortisol — Rote Banner und Pings triggern stündlich Alarm",
+      "fr": "Cortisol des alertes — Bandeaux rouges et pushs qui déclenchent l’alarme chaque heure"
+    },
+    {
+      "id": "same_story_loop",
+      "en": "Zero-New-Facts Refreshing — Reading 8 hot takes on the exact same bad story with zero new facts",
+      "ko": "동일 기사 8회 반복 — 새로운 사실은 없는데 같은 악재의 자극적 해석만 8개째 읽음",
+      "zh": "零增量重复刷 — 同一条坏消息刷了 8 篇情绪评论却没有任何新事实",
+      "ja": "新事実なき反復閲覧 — 同じ悪いニュースの過激な解説ばかり8本読み続ける",
+      "es": "Refrescar sin hechos nuevos — Leer 8 opiniones encendidas sobre la misma mala noticia sin datos nuevos",
+      "pt": "Reler sem fatos novos — Ler 8 opiniões acaloradas da mesma notícia ruim sem nenhum dado novo",
+      "de": "Null-Neuigkeits-Schleife — 8 hitzige Kommentare zur selben schlechten Nachricht lesen",
+      "fr": "Boucle sans faits nouveaux — Lire 8 réactions chaudes sur la même mauvaise nouvelle"
+    },
+    {
+      "id": "helpless_weight",
+      "en": "Global Helplessness Weight — Carrying macro crises you cannot fix while neglecting your own day",
+      "ko": "거시적 무력감 — 내가 바꿀 수 없는 세계 위기를 떠안느라 정작 내 오늘 일상이 무너짐",
+      "zh": "宏观无力感 — 背负自己无力改变的全球危机，却顾不上眼前的正常生活",
+      "ja": "世界的無力感 — 自分が動かせない危機を背負い込み自分の今日が疎かになる",
+      "es": "Peso global de impotencia — Cargar crisis mundiales que no puedes resolver descuidando tu propio día",
+      "pt": "Peso global de impotência — Carregar crises mundiais sem controle enquanto descuida do próprio dia",
+      "de": "Globale Ohnmacht — Krisen schultern, die du nicht lösen kannst, während dein Tag leidet",
+      "fr": "Impuissance globale — Porter des crises hors de portée en négligeant votre propre journée"
+    },
+    {
+      "id": "bedtime_doom",
+      "en": "Bedtime Doom Headlines — Reading crisis clips in bed right before trying to sleep",
+      "ko": "취침 직전 위기 뉴스 — 잠들기 직전 침대에서 재난·폭락·갈등 기사를 읽음",
+      "zh": "睡前刷灾难头条 — 关灯躺床前还在刷冲突、暴跌与危机短视频",
+      "ja": "就寝前の破滅ニュース — 眠る直前のベッドで危機や暴落の動画を観る",
+      "es": "Titulares catastróficos en la cama — Ver clips de crisis justo antes de intentar dormir",
+      "pt": "Manchetes sombrias na cama — Ver vídeos de crise logo antes de tentar dormir",
+      "de": "Bett-Doomscrolling — Krisen-Clips direkt vorm Einschlafen im Bett lesen",
+      "fr": "Titres anxiogènes au lit — Lire des crises juste avant d’essayer de dormir"
+    },
+    {
+      "id": "outrage_click",
+      "en": "Outrage Headline Bait — Clicking extreme worst-case thumbnails engineered for clicks, not clarity",
+      "ko": "분노·공포 낚시 클릭 — 차분한 사실 대신 \"완전 붕괴·충격\" 같은 극단적 썸네일을 클릭함",
+      "zh": "极端标题党钩子 — 忍不住点开“彻底崩盘”“史上最惨”等专为点击率制造的封面",
+      "ja": "極端サムネの罠 — 冷静な事実より「完全崩壊・衝撃」など恐怖系サムネを踏んでしまう",
+      "es": "Anzuelo de indignación — Hacer clic en miniaturas extremas diseñadas para clics, no claridad",
+      "pt": "Isca de indignação — Clicar em capas extremas feitas para cliques, não para clareza",
+      "de": "Empörungs-Köder — Extreme „Total-Crash“-Thumbnails klicken statt nüchterner Analysen",
+      "fr": "Appât à outrage — Cliquer des miniatures catastrophistes conçues pour le clic"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "News-Induced Threat Overload — Mute Breaking Pings & Switch to 1 Calm Daily Digest",
-    "koT": "뉴스 유발 위협 과부하 — 속보 알림을 끄고 하루 1회 텍스트 요약으로 전환하세요",
-    "zhT": "新闻过载皮质醇偏高 — 关闭突发推送，改为每日 1 次平静文字简报",
-    "jaT": "ニュース過負荷アラーム — 速報通知を止め1日1回のテキスト要約へ切替",
-    "deT": "News-Alarm-Überlastung — Eilmeldungen stummen & auf 1 ruhigen Digest wechseln",
-    "frT": "Surcharge anxieuse d’actualités — Coupez les alertes et passez à 1 résumé calme/jour",
-    "enD": "Research (McNaughton-Cassill; Buchanan et al.) shows just 3–5 minutes of doom-laden video news measurably spikes anxiety and gloom without making you better prepared. Reading one calm print/text summary once a day keeps you informed at 10% of the cortisol cost.",
-    "koD": "미디어 심리 연구에 따르면 자극적 위기 영상 뉴스를 단 3~5분만 시청해도 대비 능력은 늘지 않은 채 불안과 우울감이 유의미하게 상승합니다. 하루 1회 차분한 텍스트 요약으로 90%의 스트레스를 덜어내세요.",
-    "zhD": "心理学研究表明，仅刷 3–5 分钟灾难渲染新闻就会显著拉升焦虑，却不会提高你的应对能力。每天白天看一次克制文字简报，既知情又省下 90% 皮质醇消耗。",
-    "jaD": "研究では危機ニュースを3〜5分観るだけで備えは増えないのに不安が急増することが示されています。昼に1回、落ち着いた文章要約を読むだけで十分です。",
-    "deD": "Studien zeigen: Schon 3–5 Minuten Krisen-News steigern Angst messbar ohne besseren Nutzen. Ein ruhiger Text-Überblick tagsüber informiert bei 90 % weniger Stress.",
-    "frD": "Les études montrent que 3 à 5 minutes de flux anxiogène augmentent nettement l’angoisse sans mieux vous préparer. Un résumé écrit par jour suffit.",
-    "enS": "\"Staying informed requires 10 calm minutes of text at midday—not 3 hours of breaking-alert adrenaline.\"",
-    "koS": "\"세상을 아는 데는 3시간의 속보 아드레날린이 아니라, 낮 시간 10분의 차분한 텍스트 요약이면 충분하다.\"",
-    "zhS": "“保持知情只需要午间 10 分钟平静文字阅读，而不是三小时的突发警报肾上腺素。”",
-    "jaS": "「世の中を知るのに3時間の速報刺激はいらない。昼の10分の落ち着いた記事で十分だ。」",
-    "deS": "„Informiert bleiben braucht 10 ruhige Leseminuten mittags – keine 3 Stunden Eilmeldungs-Adrenalin.“",
-    "frS": "« Rester informé demande 10 minutes calmes à midi, pas 3 heures d’adrénaline en continu. »",
-    "enL": [
-      "Turn OFF all breaking-news push alerts on your phone right now.",
-      "Pick one fixed 10-minute midday text-only news window (never before 9 AM or after 8 PM).",
-      "Step outside for 5 minutes and remind your eyes that your immediate street is calm right now."
-    ],
-    "koL": [
-      "지금 당장 스마트폰의 모든 뉴스 속보 푸시 알림을 끄세요.",
-      "오전 9시 이전·저녁 8시 이후를 피해 낮 10분 텍스트 뉴스 창구 1개만 정하세요.",
-      "5분간 창밖이나 거리를 걸으며 지금 내 주변 일상이 평온함을 눈에 직접 보여 주세요."
-    ],
-    "zhL": [
-      "立即关闭手机上所有新闻快讯推送通知。",
-      "避开早 9 点前与晚 8 点后，只保留午间 10 分钟纯文字阅读窗。",
-      "出门走 5 分钟，让眼睛亲眼确认此刻身边环境安稳平静。"
-    ],
-    "jaL": [
-      "スマホの速報ニュース通知を今すぐ全オフにする。",
-      "朝9時前と夜20時以降を避け、昼10分のテキスト要約枠だけにする。",
-      "5分外を歩き、今自分の周りの世界が穏やかだと目で確認する。"
-    ],
-    "deL": [
-      "Alle Eilmeldungs-Pushes auf dem Handy sofort abschalten.",
-      "Ein festes 10-Minuten-Textfenster mittags wählen (nie vor 9 Uhr oder nach 20 Uhr).",
-      "5 Minuten nach draußen gehen und spüren, dass dein direktes Umfeld ruhig ist."
-    ],
-    "frL": [
-      "Désactivez immédiatement toutes les alertes push d’actualités.",
-      "Fixez un créneau texte de 10 min à midi (jamais avant 9h ni après 20h).",
-      "Sortez 5 minutes constater que votre environnement immédiat est paisible."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate News Drag — Swap Hot-Take Video Feeds for Calm Weekly Reading",
-    "koT": "중간 뉴스 피로 — 자극적 영상 속보 대신 차분한 주간 글 읽기로 바꾸세요",
-    "zhT": "中度新闻倦怠 — 用深度慢阅读替代情绪短视频快讯",
-    "jaT": "中程度のニュース疲れ — 過激動画より落ち着いた読み物へ切り替え",
-    "deT": "Mittlere News-Belastung — Von Hype-Clips auf ruhige Wochenlektüre wechseln",
-    "frT": "Fatigue modérée des infos — Remplacez les vidéos chaudes par une lecture calme",
-    "enD": "Switching from algorithmic video clips to slower written journalism drops emotional noise instantly.",
-    "koD": "알고리즘 영상 뉴스에서 차분한 텍스트 기사로 매체만 바꿔도 감정 피로가 확 줄어듭니다.",
-    "zhD": "从算法情绪短视频换成冷静图文报道，情绪噪音立刻减半。",
-    "jaD": "アルゴリズム動画から落ち着いたテキスト記事へ変えるだけで疲れが激減します。",
-    "deD": "Der Wechsel von lauten Clips zu ruhigen Texten senkt emotionalen Lärm sofort.",
-    "frD": "Passer des clips algorithmiques à des articles écrits calme vite le bruit mental.",
-    "enS": "\"I choose slow clarity over fast panic.\"",
-    "koS": "\"빠른 공포보다 느린 명료함을 선택한다.\"",
-    "zhS": "“我选择慢节奏的清醒，而非快节奏的恐慌。”",
-    "jaS": "「速いパニックより、ゆっくりした明晰さを選ぶ。」",
-    "deS": "„Ich wähle ruhige Klarheit statt schneller Panik.“",
-    "frS": "« Je choisis la clarté lente plutôt que la panique rapide. »",
-    "enL": [
-      "Mute doom-clickbait accounts on social media.",
-      "Keep news completely out of the bedroom.",
-      "Channel concern into 1 small concrete local kindness."
-    ],
-    "koL": [
-      "극단적 공포 썸네일 계정을 뮤트하세요.",
-      "침실에서는 어떤 뉴스도 열지 마세요.",
-      "막연한 걱정 대신 내 주변의 작은 선행·행동 1가지로 에너지를 쓰세요."
-    ],
-    "zhL": [
-      "静音惯用惊悚标题的营销号。",
-      "绝不把新闻带进卧室。",
-      "把无力担忧转化成身边 1 件微小具体的善意行动。"
-    ],
-    "jaL": [
-      "恐怖サムネ系アカウントをミュートする。",
-      "寝室にニュースを持ち込まない。",
-      "漠然とした不安を身近な小さな親切1つへ変える。"
-    ],
-    "deL": [
-      "Clickbait-Panik-Accounts stummschalten.",
-      "Nachrichten komplett aus dem Schlafzimmer halten.",
-      "Sorge in eine kleine konkrete Handlung vor Ort lenken."
-    ],
-    "frL": [
-      "Coupez les comptes putaclic catastrophistes.",
-      "Gardez les actualités hors de la chambre.",
-      "Transformez l’inquiétude en un geste concret autour de vous."
-    ]
-  },
-  "high": {
-    "enT": "Healthy Informed Balance — Calm Awareness Without Panic",
-    "koT": "건강한 정보 균형 — 공포 없이 차분히 세상을 읽는 상태",
-    "zhT": "理性知情平衡 — 了解世界而不被焦虑绑架",
-    "jaT": "健やかな情報バランス — 落ち着いて世の中を見渡せています",
-    "deT": "Gesunde News-Balance — Informiert ohne Panik",
-    "frT": "Équilibre d’information sain — Lucide sans angoisse",
-    "enD": "You stay aware of the world while protecting your nervous system for the people right in front of you.",
-    "koD": "세상의 흐름을 알면서도 눈앞의 삶과 신경계의 평온을 건강하게 지키고 있습니다.",
-    "zhD": "你既关注世界也守护好了自己的神经系统与眼前生活。",
-    "jaD": "世の中を知りつつ目の前の暮らしと心の平穏をしっかり守れています。",
-    "deD": "Du bleibst informiert und schützt zugleich deine Kraft für dein echtes Leben.",
-    "frD": "Vous restez informé tout en préservant votre énergie pour vos proches.",
-    "enS": "\"Calm citizens think clearer and help better than panicked ones.\"",
-    "koS": "\"공포에 휩쓸린 사람보다 평온한 사람이 더 선명하게 생각하고 세상을 돕는다.\"",
-    "zhS": "“平静清醒的人，远比惊慌失措的人更有力量把世界变好。”",
-    "jaS": "「パニックの人より落ち着いた人の方が、的確に考え周囲を助けられる。」",
-    "deS": "„Ruhige Menschen denken klarer und helfen wirksamer als panische.“",
-    "frS": "« Un esprit calme pense plus juste et aide mieux qu’un esprit paniqué. »",
-    "enL": [
-      "Keep news alerts turned off permanently.",
-      "Protect phone-free mornings and evenings.",
-      "Enjoy grounded focus on what you can build today."
-    ],
-    "koL": [
-      "뉴스 속보 푸시 해제를 계속 유지하세요.",
-      "아침·저녁 뉴스 없는 평온한 시간을 지켜 나가세요.",
-      "오늘 내가 직접 만들 수 있는 가치에 집중하세요."
-    ],
-    "zhL": [
-      "保持新闻突发推送永久关闭。",
-      "守护早晚不受新闻打扰的清净时光。",
-      "专注打磨今天你能亲手创造的美好。"
-    ],
-    "jaL": [
-      "速報通知オフを維持し続ける。",
-      "朝晩のニュースフリー時間を守る。",
-      "今日自分が築けることに集中する。"
-    ],
-    "deL": [
-      "News-Alerts dauerhaft ausgeschaltet lassen.",
-      "Morgen und Abend nachrichtenfrei schützen.",
-      "Fokus auf das richten, was du heute gestaltest."
-    ],
-    "frL": [
-      "Gardez les alertes infos coupées.",
-      "Préservez vos matins et soirées sans actualités.",
-      "Concentrez-vous sur ce que vous construisez aujourd’hui."
-    ]
-  }
-};
+    "low": {
+      "enT": "News-Induced Threat Overload — Mute Breaking Pings & Switch to 1 Calm Daily Digest",
+      "enD": "Research (McNaughton-Cassill; Buchanan et al.) shows just 3–5 minutes of doom-laden video news measurably spikes anxiety and gloom without making you better prepared. Reading one calm print/text summary once a day keeps you informed at 10% of the cortisol cost.",
+      "enS": "\"Staying informed requires 10 calm minutes of text at midday—not 3 hours of breaking-alert adrenaline.\"",
+      "enL": [
+        "Turn OFF all breaking-news push alerts on your phone right now.",
+        "Pick one fixed 10-minute midday text-only news window (never before 9 AM or after 8 PM).",
+        "Step outside for 5 minutes and remind your eyes that your immediate street is calm right now."
+      ],
+      "koT": "뉴스 유발 위협 과부하 — 속보 알림을 끄고 하루 1회 텍스트 요약으로 전환하세요",
+      "koD": "미디어 심리 연구에 따르면 자극적 위기 영상 뉴스를 단 3~5분만 시청해도 대비 능력은 늘지 않은 채 불안과 우울감이 유의미하게 상승합니다. 하루 1회 차분한 텍스트 요약으로 90%의 스트레스를 덜어내세요.",
+      "koS": "\"세상을 아는 데는 3시간의 속보 아드레날린이 아니라, 낮 시간 10분의 차분한 텍스트 요약이면 충분하다.\"",
+      "koL": [
+        "지금 당장 스마트폰의 모든 뉴스 속보 푸시 알림을 끄세요.",
+        "오전 9시 이전·저녁 8시 이후를 피해 낮 10분 텍스트 뉴스 창구 1개만 정하세요.",
+        "5분간 창밖이나 거리를 걸으며 지금 내 주변 일상이 평온함을 눈에 직접 보여 주세요."
+      ],
+      "zhT": "新闻过载皮质醇偏高 — 关闭突发推送，改为每日 1 次平静文字简报",
+      "zhD": "心理学研究表明，仅刷 3–5 分钟灾难渲染新闻就会显著拉升焦虑，却不会提高你的应对能力。每天白天看一次克制文字简报，既知情又省下 90% 皮质醇消耗。",
+      "zhS": "“保持知情只需要午间 10 分钟平静文字阅读，而不是三小时的突发警报肾上腺素。”",
+      "zhL": [
+        "立即关闭手机上所有新闻快讯推送通知。",
+        "避开早 9 点前与晚 8 点后，只保留午间 10 分钟纯文字阅读窗。",
+        "出门走 5 分钟，让眼睛亲眼确认此刻身边环境安稳平静。"
+      ],
+      "jaT": "ニュース過負荷アラーム — 速報通知を止め1日1回のテキスト要約へ切替",
+      "jaD": "研究では危機ニュースを3〜5分観るだけで備えは増えないのに不安が急増することが示されています。昼に1回、落ち着いた文章要約を読むだけで十分です。",
+      "jaS": "「世の中を知るのに3時間の速報刺激はいらない。昼の10分の落ち着いた記事で十分だ。」",
+      "jaL": [
+        "スマホの速報ニュース通知を今すぐ全オフにする。",
+        "朝9時前と夜20時以降を避け、昼10分のテキスト要約枠だけにする。",
+        "5分外を歩き、今自分の周りの世界が穏やかだと目で確認する。"
+      ],
+      "esT": "Sobrecarga por noticias alarmistas — Silencia alertas y pasa a 1 resumen tranquilo diario",
+      "esD": "Estudios (McNaughton-Cassill; Buchanan) prueban que solo 3–5 minutos de video informativo catastrófico elevan ansiedad sin prepararte mejor. Un resumen breve escrito al día cuesta 10% de cortisol.",
+      "esS": "\"Estar informado requiere 10 minutos tranquilos de texto al mediodía, no 3 horas de adrenalina por alertas urgentes.\"",
+      "esL": [
+        "Desactiva AHORA todas las notificaciones push de noticias de última hora en tu móvil.",
+        "Elige una sola ventana fija de 10 minutos al mediodía solo en texto (nunca antes de las 9 AM ni tras las 20:00).",
+        "Sal 5 minutos afuera y recuerda a tus ojos que tu calle inmediata está en calma ahora."
+      ],
+      "ptT": "Sobrecarga por noticiário de crise — Silencie alertas e adote 1 resumo calmo por dia",
+      "ptD": "Pesquisas (McNaughton-Cassill; Buchanan) mostram que 3–5 minutos de vídeo catastrófico elevam ansiedade sem informar melhor. Ler 1 resumo calmo em texto por dia custa só 10% do cortisol.",
+      "ptS": "\"Manter-se informado pede 10 minutos calmos de leitura ao meio-dia — não 3 horas de adrenalina com alertas de última hora.\"",
+      "ptL": [
+        "Desative AGORA todos os pushs de notícias urgentes no seu celular.",
+        "Escolha uma única janela de 10 minutos ao meio-dia só em texto (nunca antes das 9h nem após 20h).",
+        "Dê uma volta de 5 minutos lá fora e mostre aos olhos que sua rua imediata está tranquila agora."
+      ],
+      "deT": "News-Alarm-Überlastung — Eilmeldungen stummen & auf 1 ruhigen Digest wechseln",
+      "deD": "Studien zeigen: Schon 3–5 Minuten Krisen-News steigern Angst messbar ohne besseren Nutzen. Ein ruhiger Text-Überblick tagsüber informiert bei 90 % weniger Stress.",
+      "deS": "„Informiert bleiben braucht 10 ruhige Leseminuten mittags – keine 3 Stunden Eilmeldungs-Adrenalin.“",
+      "deL": [
+        "Alle Eilmeldungs-Pushes auf dem Handy sofort abschalten.",
+        "Ein festes 10-Minuten-Textfenster mittags wählen (nie vor 9 Uhr oder nach 20 Uhr).",
+        "5 Minuten nach draußen gehen und spüren, dass dein direktes Umfeld ruhig ist."
+      ],
+      "frT": "Surcharge anxieuse d’actualités — Coupez les alertes et passez à 1 résumé calme/jour",
+      "frD": "Les études montrent que 3 à 5 minutes de flux anxiogène augmentent nettement l’angoisse sans mieux vous préparer. Un résumé écrit par jour suffit.",
+      "frS": "« Rester informé demande 10 minutes calmes à midi, pas 3 heures d’adrénaline en continu. »",
+      "frL": [
+        "Désactivez immédiatement toutes les alertes push d’actualités.",
+        "Fixez un créneau texte de 10 min à midi (jamais avant 9h ni après 20h).",
+        "Sortez 5 minutes constater que votre environnement immédiat est paisible."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate News Drag — Swap Hot-Take Video Feeds for Calm Weekly Reading",
+      "enD": "Switching from algorithmic video clips to slower written journalism drops emotional noise instantly.",
+      "enS": "\"I choose slow clarity over fast panic.\"",
+      "enL": [
+        "Mute doom-clickbait accounts on social media.",
+        "Keep news completely out of the bedroom.",
+        "Channel concern into 1 small concrete local kindness."
+      ],
+      "koT": "중간 뉴스 피로 — 자극적 영상 속보 대신 차분한 주간 글 읽기로 바꾸세요",
+      "koD": "알고리즘 영상 뉴스에서 차분한 텍스트 기사로 매체만 바꿔도 감정 피로가 확 줄어듭니다.",
+      "koS": "\"빠른 공포보다 느린 명료함을 선택한다.\"",
+      "koL": [
+        "극단적 공포 썸네일 계정을 뮤트하세요.",
+        "침실에서는 어떤 뉴스도 열지 마세요.",
+        "막연한 걱정 대신 내 주변의 작은 선행·행동 1가지로 에너지를 쓰세요."
+      ],
+      "zhT": "中度新闻倦怠 — 用深度慢阅读替代情绪短视频快讯",
+      "zhD": "从算法情绪短视频换成冷静图文报道，情绪噪音立刻减半。",
+      "zhS": "“我选择慢节奏的清醒，而非快节奏的恐慌。”",
+      "zhL": [
+        "静音惯用惊悚标题的营销号。",
+        "绝不把新闻带进卧室。",
+        "把无力担忧转化成身边 1 件微小具体的善意行动。"
+      ],
+      "jaT": "中程度のニュース疲れ — 過激動画より落ち着いた読み物へ切り替え",
+      "jaD": "アルゴリズム動画から落ち着いたテキスト記事へ変えるだけで疲れが激減します。",
+      "jaS": "「速いパニックより、ゆっくりした明晰さを選ぶ。」",
+      "jaL": [
+        "恐怖サムネ系アカウントをミュートする。",
+        "寝室にニュースを持ち込まない。",
+        "漠然とした不安を身近な小さな親切1つへ変える。"
+      ],
+      "esT": "Arrastre moderado — Cambia videos de tertulia acalorada por lectura semanal serena",
+      "esD": "Pasar de clips algorítmicos de video a prensa escrita pausada reduce el ruido emocional al instante.",
+      "esS": "\"Elijo claridad lenta antes que pánico rápido.\"",
+      "esL": [
+        "Silencia cuentas de titulares sensacionalistas en redes.",
+        "Deja las noticias totalmente fuera del dormitorio.",
+        "Canaliza tu preocupación en 1 pequeño gesto amable local."
+      ],
+      "ptT": "Arrasto moderado — Troque vídeos exaltados por leitura calma periódica",
+      "ptD": "Migrar de cortes algorítmicos em vídeo para texto reflexivo derruba o ruído emocional na hora.",
+      "ptS": "\"Escolho clareza lenta em vez de pânico rápido.\"",
+      "ptL": [
+        "Silencie contas caça-cliques de desastre nas redes.",
+        "Deixe notícias totalmente fora do quarto.",
+        "Canalize a preocupação em 1 pequeno gesto local concreto."
+      ],
+      "deT": "Mittlere News-Belastung — Von Hype-Clips auf ruhige Wochenlektüre wechseln",
+      "deD": "Der Wechsel von lauten Clips zu ruhigen Texten senkt emotionalen Lärm sofort.",
+      "deS": "„Ich wähle ruhige Klarheit statt schneller Panik.“",
+      "deL": [
+        "Clickbait-Panik-Accounts stummschalten.",
+        "Nachrichten komplett aus dem Schlafzimmer halten.",
+        "Sorge in eine kleine konkrete Handlung vor Ort lenken."
+      ],
+      "frT": "Fatigue modérée des infos — Remplacez les vidéos chaudes par une lecture calme",
+      "frD": "Passer des clips algorithmiques à des articles écrits calme vite le bruit mental.",
+      "frS": "« Je choisis la clarté lente plutôt que la panique rapide. »",
+      "frL": [
+        "Coupez les comptes putaclic catastrophistes.",
+        "Gardez les actualités hors de la chambre.",
+        "Transformez l’inquiétude en un geste concret autour de vous."
+      ]
+    },
+    "high": {
+      "enT": "Healthy Informed Balance — Calm Awareness Without Panic",
+      "enD": "You stay aware of the world while protecting your nervous system for the people right in front of you.",
+      "enS": "\"Calm citizens think clearer and help better than panicked ones.\"",
+      "enL": [
+        "Keep news alerts turned off permanently.",
+        "Protect phone-free mornings and evenings.",
+        "Enjoy grounded focus on what you can build today."
+      ],
+      "koT": "건강한 정보 균형 — 공포 없이 차분히 세상을 읽는 상태",
+      "koD": "세상의 흐름을 알면서도 눈앞의 삶과 신경계의 평온을 건강하게 지키고 있습니다.",
+      "koS": "\"공포에 휩쓸린 사람보다 평온한 사람이 더 선명하게 생각하고 세상을 돕는다.\"",
+      "koL": [
+        "뉴스 속보 푸시 해제를 계속 유지하세요.",
+        "아침·저녁 뉴스 없는 평온한 시간을 지켜 나가세요.",
+        "오늘 내가 직접 만들 수 있는 가치에 집중하세요."
+      ],
+      "zhT": "理性知情平衡 — 了解世界而不被焦虑绑架",
+      "zhD": "你既关注世界也守护好了自己的神经系统与眼前生活。",
+      "zhS": "“平静清醒的人，远比惊慌失措的人更有力量把世界变好。”",
+      "zhL": [
+        "保持新闻突发推送永久关闭。",
+        "守护早晚不受新闻打扰的清净时光。",
+        "专注打磨今天你能亲手创造的美好。"
+      ],
+      "jaT": "健やかな情報バランス — 落ち着いて世の中を見渡せています",
+      "jaD": "世の中を知りつつ目の前の暮らしと心の平穏をしっかり守れています。",
+      "jaS": "「パニックの人より落ち着いた人の方が、的確に考え周囲を助けられる。」",
+      "jaL": [
+        "速報通知オフを維持し続ける。",
+        "朝晩のニュースフリー時間を守る。",
+        "今日自分が築けることに集中する。"
+      ],
+      "esT": "Equilibrio informado y sano — Conciencia serena sin pánico",
+      "esD": "Sigues al tanto del mundo cuidando tu sistema nervioso para las personas frente a ti.",
+      "esS": "\"Ciudadanos serenos piensan más claro y ayudan mejor que los asustados.\"",
+      "esL": [
+        "Mantén apagadas para siempre las alertas de noticias urgentes.",
+        "Protege mañanas y noches sin teléfono.",
+        "Disfruta enfoque en lo que sí puedes construir hoy."
+      ],
+      "ptT": "Equilíbrio informado saudável — Consciência calma sem pânico",
+      "ptD": "Você acompanha o mundo protegendo seu sistema nervoso para quem está perto de você.",
+      "ptS": "\"Pessoas calmas pensam mais claro e ajudam melhor do que pessoas em pânico.\"",
+      "ptL": [
+        "Mantenha alertas de plantão desligados para sempre.",
+        "Proteja manhãs e noites longe das telas.",
+        "Foque no que você pode construir hoje."
+      ],
+      "deT": "Gesunde News-Balance — Informiert ohne Panik",
+      "deD": "Du bleibst informiert und schützt zugleich deine Kraft für dein echtes Leben.",
+      "deS": "„Ruhige Menschen denken klarer und helfen wirksamer als panische.“",
+      "deL": [
+        "News-Alerts dauerhaft ausgeschaltet lassen.",
+        "Morgen und Abend nachrichtenfrei schützen.",
+        "Fokus auf das richten, was du heute gestaltest."
+      ],
+      "frT": "Équilibre d’information sain — Lucide sans angoisse",
+      "frD": "Vous restez informé tout en préservant votre énergie pour vos proches.",
+      "frS": "« Un esprit calme pense plus juste et aide mieux qu’un esprit paniqué. »",
+      "frL": [
+        "Gardez les alertes infos coupées.",
+        "Préservez vos matins et soirées sans actualités.",
+        "Concentrez-vous sur ce que vous construisez aujourd’hui."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Breaking Crisis-News & Doom-Headline Cortisol Detox | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

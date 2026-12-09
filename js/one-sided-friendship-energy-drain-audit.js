@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_onesided_friend_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "crisis_only_contact",
-    "en": "Crisis-Only Contact — Hearing from them mainly when they need venting, favors, or validation",
-    "ko": "필요할 때만 연락 — 하소연·부탁·위로가 필요할 때만 먼저 연락이 옴",
-    "zh": "有事才找 — 几乎只在倒苦水、求助或求夸奖时才想起联系你",
-    "ja": "困った時だけ連絡 — 愚痴・頼みごと・承認が必要な時だけ連絡が来る",
-    "de": "Nur-bei-Krise-Kontakt — Meldet sich fast nur zum Dampfablassen oder für Gefallen",
-    "fr": "Contact uniquement en crise — Ne donne signe de vie que pour se plaindre ou demander un service"
-  },
-  {
-    "id": "never_asks_back",
-    "en": "Zero Curious Questions — Talking for 45 minutes without once asking how your week went",
-    "ko": "되묻지 않는 대화 — 자기 이야기를 45분 쏟아내며 내 안부는 한 번도 묻지 않음",
-    "zh": "从不反问近况 — 倾诉 45 分钟却连一句“你最近怎么样”都不问",
-    "ja": "聞き返しゼロ — 自分の話を45分続けてこちらの近況を一度も尋ねない",
-    "de": "Keine Gegenfragen — 45 Minuten Monolog ohne einmal nach deiner Woche zu fragen",
-    "fr": "Zéro question en retour — Parler 45 minutes sans jamais demander comment vous allez"
-  },
-  {
-    "id": "post_hangout_fatigue",
-    "en": "Post-Meetup Hangover — Feeling noticeably heavier and drained instead of refreshed afterward",
-    "ko": "만남 후 방전 — 만나고 나면 즐겁기보다 에너지가 바닥나고 머리가 무거움",
-    "zh": "见面后精力掏空 — 每次聚完不是开心放松，而是格外疲惫发沉",
-    "ja": "会った後の強い疲労 — 楽しさより重だるさと電池切れ感が残る",
-    "de": "Treffen-Kater — Danach deutlich erschöpfter statt erfrischt nach Hause gehen",
-    "fr": "Épuisement après rencontre — Rentrer vidé plutôt que ressourcé après chaque échange"
-  },
-  {
-    "id": "initiation_burden",
-    "en": "90% Initiation Load — If you stop texting first, weeks pass with total silence",
-    "ko": "먼저 연락 전담 — 내가 먼저 안부를 끊으면 몇 주씩 연락이 뚝 끊김",
-    "zh": "单向维系负担 — 只要你停止主动发起，几周都不会有任何消息",
-    "ja": "こちらからの連絡依存 — 自分から送るのをやめると何週間も音沙汰がない",
-    "de": "90 % Initiativ-Last — Wenn du nicht zuerst schreibst, herrscht wochenlang Stille",
-    "fr": "90 % d’initiative — Si vous cessez d’écrire en premier, c’est le silence total"
-  },
-  {
-    "id": "guilt_stepping_back",
-    "en": "Rescue Guilt — Feeling guilty for matching their actual investment level",
-    "ko": "거리두기 죄책감 — 상대만큼만 에너지를 쓰려 해도 괜히 미안하고 불안함",
-    "zh": "降频内疚感 — 哪怕只是按对方同等投入去回应，也会莫名觉得愧疚",
-    "ja": "距離調整への罪悪感 — 相手と同等の温度感に合わせるだけで悪い気がしてしまう",
-    "de": "Abstand-Schuld — Schlechtes Gewissen, nur noch so viel zu investieren wie zurückkommt",
-    "fr": "Culpabilité du recul — Vous sentir coupable de simplement aligner votre effort sur le leur"
-  }
-];
+    {
+      "id": "crisis_only_contact",
+      "en": "Crisis-Only Contact — Hearing from them mainly when they need venting, favors, or validation",
+      "ko": "필요할 때만 연락 — 하소연·부탁·위로가 필요할 때만 먼저 연락이 옴",
+      "zh": "有事才找 — 几乎只在倒苦水、求助或求夸奖时才想起联系你",
+      "ja": "困った時だけ連絡 — 愚痴・頼みごと・承認が必要な時だけ連絡が来る",
+      "es": "Contacto solo en crisis — Aparecer principalmente cuando necesita desahogo, favores o validación",
+      "pt": "Contato só na crise — Aparecer principalmente quando precisa desabafar, pedir favor ou validação",
+      "de": "Nur-bei-Krise-Kontakt — Meldet sich fast nur zum Dampfablassen oder für Gefallen",
+      "fr": "Contact uniquement en crise — Ne donne signe de vie que pour se plaindre ou demander un service"
+    },
+    {
+      "id": "never_asks_back",
+      "en": "Zero Curious Questions — Talking for 45 minutes without once asking how your week went",
+      "ko": "되묻지 않는 대화 — 자기 이야기를 45분 쏟아내며 내 안부는 한 번도 묻지 않음",
+      "zh": "从不反问近况 — 倾诉 45 分钟却连一句“你最近怎么样”都不问",
+      "ja": "聞き返しゼロ — 自分の話を45分続けてこちらの近況を一度も尋ねない",
+      "es": "Cero preguntas genuinas — Hablar 45 minutos sin preguntar ni una vez cómo te fue en la semana",
+      "pt": "Zero perguntas de volta — Falar por 45 minutos sem perguntar uma vez como foi a sua semana",
+      "de": "Keine Gegenfragen — 45 Minuten Monolog ohne einmal nach deiner Woche zu fragen",
+      "fr": "Zéro question en retour — Parler 45 minutes sans jamais demander comment vous allez"
+    },
+    {
+      "id": "post_hangout_fatigue",
+      "en": "Post-Meetup Hangover — Feeling noticeably heavier and drained instead of refreshed afterward",
+      "ko": "만남 후 방전 — 만나고 나면 즐겁기보다 에너지가 바닥나고 머리가 무거움",
+      "zh": "见面后精力掏空 — 每次聚完不是开心放松，而是格外疲惫发沉",
+      "ja": "会った後の強い疲労 — 楽しさより重だるさと電池切れ感が残る",
+      "es": "Resaca tras verse — Quedarte notablemente pesado y agotado en vez de renovado al despedirse",
+      "pt": "Ressaca pós-encontro — Voltar visivelmente pesado e drenado em vez de recarregado",
+      "de": "Treffen-Kater — Danach deutlich erschöpfter statt erfrischt nach Hause gehen",
+      "fr": "Épuisement après rencontre — Rentrer vidé plutôt que ressourcé après chaque échange"
+    },
+    {
+      "id": "initiation_burden",
+      "en": "90% Initiation Load — If you stop texting first, weeks pass with total silence",
+      "ko": "먼저 연락 전담 — 내가 먼저 안부를 끊으면 몇 주씩 연락이 뚝 끊김",
+      "zh": "单向维系负担 — 只要你停止主动发起，几周都不会有任何消息",
+      "ja": "こちらからの連絡依存 — 自分から送るのをやめると何週間も音沙汰がない",
+      "es": "90% de la iniciativa — Si dejas de escribir primero, pasan semanas de silencio total",
+      "pt": "90% da iniciativa — Se você parar de chamar primeiro, passam semanas de silêncio total",
+      "de": "90 % Initiativ-Last — Wenn du nicht zuerst schreibst, herrscht wochenlang Stille",
+      "fr": "90 % d’initiative — Si vous cessez d’écrire en premier, c’est le silence total"
+    },
+    {
+      "id": "guilt_stepping_back",
+      "en": "Rescue Guilt — Feeling guilty for matching their actual investment level",
+      "ko": "거리두기 죄책감 — 상대만큼만 에너지를 쓰려 해도 괜히 미안하고 불안함",
+      "zh": "降频内疚感 — 哪怕只是按对方同等投入去回应，也会莫名觉得愧疚",
+      "ja": "距離調整への罪悪感 — 相手と同等の温度感に合わせるだけで悪い気がしてしまう",
+      "es": "Culpa al igualar nivel — Sentir culpa solo por corresponder a su nivel real de inversión",
+      "pt": "Culpa ao recuar — Sentir culpa só por espelhar o nível real de entrega da outra pessoa",
+      "de": "Abstand-Schuld — Schlechtes Gewissen, nur noch so viel zu investieren wie zurückkommt",
+      "fr": "Culpabilité du recul — Vous sentir coupable de simplement aligner votre effort sur le leur"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Severe One-Way Drain — Shift From Inner Circle to Polite Low-Bandwidth Tier",
-    "koT": "심한 일방적 소모 — 핵심 친밀권에서 정중한 저에너지 구간으로 옮기세요",
-    "zhT": "严重单向消耗 — 温和把关系从核心圈移至低耗能外圈",
-    "jaT": "強い一方的消耗 — 親密圏から穏やかな低エネルギー枠へ移動させる",
-    "deT": "Starker einseitiger Drain — Vom inneren Kreis in die ruhige Distanzstufe wechseln",
-    "frT": "Drainage unilatéral fort — Déplacez ce lien vers un cercle plus léger",
-    "enD": "Healthy adult friendships are mutual—not unpaid therapy contracts. You do not need a dramatic breakup speech; simply match energy calmly and save your deepest care for reciprocal people.",
-    "koD": "성인의 건강한 우정은 무급 상담 계약이 아니라 상호 온기입니다. 극적인 절교 선언 없이도 내 연락 빈도와 에너지 투입을 차분히 조절하면 평온이 돌아옵니다.",
-    "zhD": "健康的成年人友谊是双向滋养，而非免费情绪客服。无需激烈摊牌，只需平静降低投入频率，把深层心力留给真正珍惜你的人。",
-    "jaD": "大人の健やかな友情は無償カウンセリングではなく相互の温かさです。劇的な絶交は不要——連絡頻度と傾聴時間を静かに調整しましょう。",
-    "deD": "Gesunde Freundschaften sind gegenseitig, kein unbezahlter Krisendienst. Ohne großes Drama einfach Energie spiegeln und Tiefe für verlässliche Menschen sparen.",
-    "frD": "Une amitié saine est réciproque, pas une permanence gratuite. Sans drame, ajustez calmement votre disponibilité et gardez votre énergie pour les liens mutuels.",
-    "enS": "\"I care about you and hope things smooth out. I’m pretty low-bandwidth this week, so I only have 10 minutes to chat—let’s catch up lighter next month.\"",
-    "koS": "\"힘든 일 잘 풀리길 바래. 나도 이번 주엔 개인 에너지가 많이 부족해서 10분 정도만 짧게 들을 수 있어—다음에 서로 여유로울 때 가볍게 보자.\"",
-    "zhS": "“希望你的事顺利解决。我这周精力也比较见底，现在只有 10 分钟能聊——等下个月大家都轻松些再聚。”",
-    "jaS": "「うまく落ち着くといいね。私も今週かなり余裕が少なくて10分だけしか話せないんだ——また来月お互い余裕がある時に軽く話そう。」",
-    "deS": "„Ich hoffe, das klärt sich gut für dich. Meine Akkus sind diese Woche recht leer, ich habe gerade nur 10 Minuten – lass uns nächsten Monat entspannt quatschen.“",
-    "frS": "« J’espère que ça va s’arranger pour toi. Ma batterie est basse cette semaine, j’ai juste 10 minutes là — on se retrouve plus légèrement le mois prochain. »",
-    "enL": [
-      "Stop being the 100% initiator for 30 days and observe what happens neutrally.",
-      "Set a clear time cap before heavy venting calls (\"I have 15 minutes before dinner\").",
-      "Reinvest that freed evening into 1 friend who genuinely asks about your life."
-    ],
-    "koL": [
-      "30일간 먼저 연락하는 역할을 잠시 내려놓고 상대의 자연스러운 반응을 관찰하세요.",
-      "무거운 하소연 통화 전 시작부터 시간 상한(\"15분 뒤 약속 있어\")을 분명히 두세요.",
-      "아낀 저녁 시간을 내 안부를 진심으로 물어 주는 친구 1명에게 쓰세요."
-    ],
-    "zhL": [
-      "30 天内暂停单方面主动发起，中性观察关系的真实弹性。",
-      "接听重度倾诉前先明确时长上限（“我 15 分钟后还有事”）。",
-      "把省下的夜晚留给 1 位真心关心你近况的朋友。"
-    ],
-    "jaL": [
-      "30日間こちらからの発信を休み、相手の自然な動きを静かに観察する。",
-      "重い愚痴通話の前に「15分だけ話せるよ」と時間上限を先に伝える。",
-      "空いた時間を自分の近況を気にかけてくれる友人1人へ充てる。"
-    ],
-    "deL": [
-      "30 Tage nicht mehr allein initiieren und neutral beobachten.",
-      "Vor schweren Anrufen direkt ein Zeitlimit nennen („Ich habe 15 Minuten“).",
-      "Die freie Zeit in eine Person investieren, die wirklich nach dir fragt."
-    ],
-    "frL": [
-      "Cessez d’initier seul pendant 30 jours et observez calmement.",
-      "Fixez d’emblée une limite de temps avant un appel lourd (« j’ai 15 minutes »).",
-      "Offrez ce temps libéré à un ami qui prend vraiment de vos nouvelles."
-    ]
-  },
-  "mid": {
-    "enT": "Tilted Balance — Add Gentle Time Caps & Voice Your Own News Too",
-    "koT": "기울어진 균형 — 대화 시간 상한을 두고 내 이야기도 먼저 꺼내 보세요",
-    "zhT": "轻度失衡 — 加上温和时长边界，也坦然分享你的近况",
-    "jaT": "やや偏ったバランス — 時間上限を置き自分の話もシェアしてみる",
-    "deT": "Schiefe Balance — Sanfte Zeitlimits setzen & Eigenes einbringen",
-    "frT": "Équilibre penché — Posez une limite douce et partagez aussi votre actualité",
-    "enD": "Some friends are simply unaware they are monopolizing airtime until you gently claim space.",
-    "koD": "악의가 아니라 습관적으로 자기 이야기만 하는 친구도 많습니다. 부드럽게 내 몫의 대화 공간을 챙겨 보세요.",
-    "zhD": "有些朋友并非恶意，只是没察觉自己占满了话题。温和地分享你的近况往往就能拉回平衡。",
-    "jaD": "悪気なく話しすぎているだけの友人も多いものです。穏やかに自分の話も出してみましょう。",
-    "deD": "Manche Freunde merken gar nicht, dass sie den Raum füllen, bis du sanft deinen Platz einnimmst.",
-    "frD": "Certains amis ne réalisent pas qu’ils monopolisent la parole tant que vous ne reprenez pas doucement votre place.",
-    "enS": "\"I’d love to hear how that goes—and I’d also love 5 minutes to share something big happening on my side.\"",
-    "koS": "\"그 일 잘 되길 바래—나도 오늘 내 쪽에 있었던 큰 이야기 5분만 나누고 싶어!\"",
-    "zhS": "“祝你那边顺利——我也想花 5 分钟跟你分享一件我最近挺重要的小事。”",
-    "jaS": "「その件うまくいくといいね！実は私の方でも大きな話があって5分聞いてもらえる？」",
-    "deS": "„Ich drück die Daumen dafür – und ich würde dir gern auch kurz 5 Minuten von meinem Thema erzählen.“",
-    "frS": "« Je croise les doigts pour toi — et j’aimerais aussi prendre 5 minutes pour te raconter un sujet important de mon côté. »",
-    "enL": [
-      "Share one real update about your life early in the meetup.",
-      "Keep calls to a comfortable 20–30 min length.",
-      "Notice if they show genuine warmth when you speak."
-    ],
-    "koL": [
-      "만남 초반에 내 최근 근황 1가지를 먼저 자연스럽게 꺼내 보세요.",
-      "통화는 내가 편안한 20~30분 선에서 마무리하세요.",
-      "내가 말할 때 진심으로 귀 기울이는지 관찰하세요."
-    ],
-    "zhL": [
-      "见面开头就先自然分享 1 件你的近况。",
-      "把通话控制在舒适的 20–30 分钟内。",
-      "观察你开口时对方是否真心专注倾听。"
-    ],
-    "jaL": [
-      "会話の序盤で自分の近況を1つ自然に出してみる。",
-      "通話は心地よい20〜30分で切り上げる。",
-      "自分が話す時に相手が誠実に聴いてくれるか観察する。"
-    ],
-    "deL": [
-      "Früh im Treffen ein eigenes Update teilen.",
-      "Telefonate auf angenehme 20–30 Minuten begrenzen.",
-      "Achten, ob echtes Interesse zurückkommt, wenn du sprichst."
-    ],
-    "frL": [
-      "Partagez une nouvelle personnelle dès le début de la rencontre.",
-      "Limitez les appels à 20–30 minutes confortables.",
-      "Observez si l’autre vous écoute avec vraie chaleur."
-    ]
-  },
-  "high": {
-    "enT": "Mutual Reciprocal Friendship — Energizing & Balanced",
-    "koT": "건강한 상호 우정 — 서로 에너지를 채워 주는 균형 잡힌 관계",
-    "zhT": "双向滋养友谊 — 轻松互惠、彼此充能",
-    "jaT": "健やかな相互友情 — 互いに元気をもらえるバランス",
-    "deT": "Gegenseitige Freundschaft — Stärkend & ausgeglichen",
-    "frT": "Amitié réciproque — Ressourçante et équilibrée",
-    "enD": "Both people listen, initiate, and show up—this is the exact kind of friendship worth investing in.",
-    "koD": "서로 묻고 듣고 챙겨 주는 귀한 상호 관계입니다. 이런 인연에 시간을 아낌없이 투자하세요.",
-    "zhD": "双方都会倾听、主动与彼此托举——这正是值得深耕的宝贵情谊。",
-    "jaD": "互いに聴き合い気遣える貴重な関係です。こうしたご縁を大切に育てましょう。",
-    "deD": "Beide hören zu, melden sich und sind da – genau solche Freundschaften verdienen deine Zeit.",
-    "frD": "Chacun écoute, propose et répond présent : un lien précieux à cultiver.",
-    "enS": "\"I’m really grateful for how easy and mutual our friendship feels.\"",
-    "koS": "\"서로 편안하게 주고받을 수 있는 우리 우정이 참 고마워.\"",
-    "zhS": "“很珍惜我们这段轻松又彼此惦记的友谊。”",
-    "jaS": "「お互い自然体で支え合える関係に本当に感謝してるよ。」",
-    "deS": "„Ich bin echt dankbar dafür, wie leicht und gegenseitig unsere Freundschaft ist.“",
-    "frS": "« Je suis vraiment reconnaissant(e) de la simplicité et de la réciprocité de notre amitié. »",
-    "enL": [
-      "Tell them openly what you appreciate about them.",
-      "Keep regular low-pressure catch-ups on the calendar.",
-      "Protect your time for high-trust relationships like this."
-    ],
-    "koL": [
-      "고마운 점을 가볍게 말로 전해 보세요.",
-      "부담 없는 정기 안부 만남을 이어가세요.",
-      "신뢰가 높은 이런 관계에 에너지를 우선 배정하세요."
-    ],
-    "zhL": [
-      "大方告诉对方你很欣赏这份友谊。",
-      "保持轻松不费力的定期小聚。",
-      "把宝贵时间优先留给这样高信任的挚友。"
-    ],
-    "jaL": [
-      "感謝の気持ちをさらっと言葉にして伝える。",
-      "気負わない定期的な近況報告を続ける。",
-      "信頼できるこうした関係へ時間を優先配分する。"
-    ],
-    "deL": [
-      "Offen sagen, was du an der Freundschaft schätzt.",
-      "Lockere regelmäßige Treffen pflegen.",
-      "Deine Zeit bevorzugt für solche starken Bindungen nutzen."
-    ],
-    "frL": [
-      "Dites ouvertement ce que vous appréciez dans ce lien.",
-      "Gardez des rendez-vous simples et réguliers.",
-      "Réservez en priorité votre temps à ces amitiés solides."
-    ]
-  }
-};
+    "low": {
+      "enT": "Severe One-Way Drain — Shift From Inner Circle to Polite Low-Bandwidth Tier",
+      "enD": "Healthy adult friendships are mutual—not unpaid therapy contracts. You do not need a dramatic breakup speech; simply match energy calmly and save your deepest care for reciprocal people.",
+      "enS": "\"I care about you and hope things smooth out. I’m pretty low-bandwidth this week, so I only have 10 minutes to chat—let’s catch up lighter next month.\"",
+      "enL": [
+        "Stop being the 100% initiator for 30 days and observe what happens neutrally.",
+        "Set a clear time cap before heavy venting calls (\"I have 15 minutes before dinner\").",
+        "Reinvest that freed evening into 1 friend who genuinely asks about your life."
+      ],
+      "koT": "심한 일방적 소모 — 핵심 친밀권에서 정중한 저에너지 구간으로 옮기세요",
+      "koD": "성인의 건강한 우정은 무급 상담 계약이 아니라 상호 온기입니다. 극적인 절교 선언 없이도 내 연락 빈도와 에너지 투입을 차분히 조절하면 평온이 돌아옵니다.",
+      "koS": "\"힘든 일 잘 풀리길 바래. 나도 이번 주엔 개인 에너지가 많이 부족해서 10분 정도만 짧게 들을 수 있어—다음에 서로 여유로울 때 가볍게 보자.\"",
+      "koL": [
+        "30일간 먼저 연락하는 역할을 잠시 내려놓고 상대의 자연스러운 반응을 관찰하세요.",
+        "무거운 하소연 통화 전 시작부터 시간 상한(\"15분 뒤 약속 있어\")을 분명히 두세요.",
+        "아낀 저녁 시간을 내 안부를 진심으로 물어 주는 친구 1명에게 쓰세요."
+      ],
+      "zhT": "严重单向消耗 — 温和把关系从核心圈移至低耗能外圈",
+      "zhD": "健康的成年人友谊是双向滋养，而非免费情绪客服。无需激烈摊牌，只需平静降低投入频率，把深层心力留给真正珍惜你的人。",
+      "zhS": "“希望你的事顺利解决。我这周精力也比较见底，现在只有 10 分钟能聊——等下个月大家都轻松些再聚。”",
+      "zhL": [
+        "30 天内暂停单方面主动发起，中性观察关系的真实弹性。",
+        "接听重度倾诉前先明确时长上限（“我 15 分钟后还有事”）。",
+        "把省下的夜晚留给 1 位真心关心你近况的朋友。"
+      ],
+      "jaT": "強い一方的消耗 — 親密圏から穏やかな低エネルギー枠へ移動させる",
+      "jaD": "大人の健やかな友情は無償カウンセリングではなく相互の温かさです。劇的な絶交は不要——連絡頻度と傾聴時間を静かに調整しましょう。",
+      "jaS": "「うまく落ち着くといいね。私も今週かなり余裕が少なくて10分だけしか話せないんだ——また来月お互い余裕がある時に軽く話そう。」",
+      "jaL": [
+        "30日間こちらからの発信を休み、相手の自然な動きを静かに観察する。",
+        "重い愚痴通話の前に「15分だけ話せるよ」と時間上限を先に伝える。",
+        "空いた時間を自分の近況を気にかけてくれる友人1人へ充てる。"
+      ],
+      "esT": "Drenaje unilateral severo — Pasa de círculo íntimo a trato cordial de bajo consumo",
+      "esD": "Las amistades adultas sanas son mutuas, no contratos gratuitos de terapia. No hace falta una escena dramática: basta empatar energía con calma y guardar tu cuidado para vínculos recíprocos.",
+      "esS": "\"Te aprecio y espero que todo mejore. Esta semana ando con poca batería, así que solo tengo 10 minutos para charlar; nos vemos con más calma el próximo mes.\"",
+      "esL": [
+        "Deja de ser quien inicia el 100% durante 30 días y observa con neutralidad qué ocurre.",
+        "Pon un tope de tiempo claro antes de llamadas densas (\"tengo 15 min antes de cenar\").",
+        "Reinvierte esa tarde libre en 1 amistad que sí pregunta de verdad por tu vida."
+      ],
+      "ptT": "Dreno unilateral severo — Mude do círculo íntimo para faixa cordial de baixo desgaste",
+      "ptD": "Amizades adultas saudáveis são mútuas — não contratos gratuitos de terapia. Não precisa discurso dramático; basta espelhar energia com calma e guardar cuidado para quem retribui.",
+      "ptS": "\"Gosto de você e espero que tudo se ajeite. Estou com pouca bateria esta semana, então tenho só 10 minutos para falar — a gente se vê mais leve mês que vem.\"",
+      "ptL": [
+        "Pare de iniciar 100% dos contatos por 30 dias e observe com neutralidade.",
+        "Defina um tempo máximo antes de ligações pesadas (\"tenho 15 min antes do jantar\").",
+        "Reinvista essa noite livre em 1 amizade que pergunta genuinamente pela sua vida."
+      ],
+      "deT": "Starker einseitiger Drain — Vom inneren Kreis in die ruhige Distanzstufe wechseln",
+      "deD": "Gesunde Freundschaften sind gegenseitig, kein unbezahlter Krisendienst. Ohne großes Drama einfach Energie spiegeln und Tiefe für verlässliche Menschen sparen.",
+      "deS": "„Ich hoffe, das klärt sich gut für dich. Meine Akkus sind diese Woche recht leer, ich habe gerade nur 10 Minuten – lass uns nächsten Monat entspannt quatschen.“",
+      "deL": [
+        "30 Tage nicht mehr allein initiieren und neutral beobachten.",
+        "Vor schweren Anrufen direkt ein Zeitlimit nennen („Ich habe 15 Minuten“).",
+        "Die freie Zeit in eine Person investieren, die wirklich nach dir fragt."
+      ],
+      "frT": "Drainage unilatéral fort — Déplacez ce lien vers un cercle plus léger",
+      "frD": "Une amitié saine est réciproque, pas une permanence gratuite. Sans drame, ajustez calmement votre disponibilité et gardez votre énergie pour les liens mutuels.",
+      "frS": "« J’espère que ça va s’arranger pour toi. Ma batterie est basse cette semaine, j’ai juste 10 minutes là — on se retrouve plus légèrement le mois prochain. »",
+      "frL": [
+        "Cessez d’initier seul pendant 30 jours et observez calmement.",
+        "Fixez d’emblée une limite de temps avant un appel lourd (« j’ai 15 minutes »).",
+        "Offrez ce temps libéré à un ami qui prend vraiment de vos nouvelles."
+      ]
+    },
+    "mid": {
+      "enT": "Tilted Balance — Add Gentle Time Caps & Voice Your Own News Too",
+      "enD": "Some friends are simply unaware they are monopolizing airtime until you gently claim space.",
+      "enS": "\"I’d love to hear how that goes—and I’d also love 5 minutes to share something big happening on my side.\"",
+      "enL": [
+        "Share one real update about your life early in the meetup.",
+        "Keep calls to a comfortable 20–30 min length.",
+        "Notice if they show genuine warmth when you speak."
+      ],
+      "koT": "기울어진 균형 — 대화 시간 상한을 두고 내 이야기도 먼저 꺼내 보세요",
+      "koD": "악의가 아니라 습관적으로 자기 이야기만 하는 친구도 많습니다. 부드럽게 내 몫의 대화 공간을 챙겨 보세요.",
+      "koS": "\"그 일 잘 되길 바래—나도 오늘 내 쪽에 있었던 큰 이야기 5분만 나누고 싶어!\"",
+      "koL": [
+        "만남 초반에 내 최근 근황 1가지를 먼저 자연스럽게 꺼내 보세요.",
+        "통화는 내가 편안한 20~30분 선에서 마무리하세요.",
+        "내가 말할 때 진심으로 귀 기울이는지 관찰하세요."
+      ],
+      "zhT": "轻度失衡 — 加上温和时长边界，也坦然分享你的近况",
+      "zhD": "有些朋友并非恶意，只是没察觉自己占满了话题。温和地分享你的近况往往就能拉回平衡。",
+      "zhS": "“祝你那边顺利——我也想花 5 分钟跟你分享一件我最近挺重要的小事。”",
+      "zhL": [
+        "见面开头就先自然分享 1 件你的近况。",
+        "把通话控制在舒适的 20–30 分钟内。",
+        "观察你开口时对方是否真心专注倾听。"
+      ],
+      "jaT": "やや偏ったバランス — 時間上限を置き自分の話もシェアしてみる",
+      "jaD": "悪気なく話しすぎているだけの友人も多いものです。穏やかに自分の話も出してみましょう。",
+      "jaS": "「その件うまくいくといいね！実は私の方でも大きな話があって5分聞いてもらえる？」",
+      "jaL": [
+        "会話の序盤で自分の近況を1つ自然に出してみる。",
+        "通話は心地よい20〜30分で切り上げる。",
+        "自分が話す時に相手が誠実に聴いてくれるか観察する。"
+      ],
+      "esT": "Balanza inclinada — Pon límites de tiempo suaves y comparte también tus noticias",
+      "esD": "Algunas amistades ni notan que monopolizan el tiempo hasta que reclamas espacio con amabilidad.",
+      "esS": "\"Me encantará saber cómo va eso; y también me encantaría 5 minutos para contarte algo grande de mi lado.\"",
+      "esL": [
+        "Comparte una novedad real de tu vida al inicio del encuentro.",
+        "Mantén las llamadas en unos cómodos 20–30 minutos.",
+        "Observa si muestra calidez genuina cuando hablas tú."
+      ],
+      "ptT": "Balança inclinada — Coloque limites gentis de tempo e traga suas notícias também",
+      "ptD": "Algumas pessoas nem percebem que monopolizam a conversa até você ocupar espaço com delicadeza.",
+      "ptS": "\"Quero saber como isso vai ser — e também queria 5 minutos para contar uma novidade grande do meu lado.\"",
+      "ptL": [
+        "Compartilhe uma atualização real sua logo no começo do encontro.",
+        "Mantenha ligações num limite confortável de 20–30 minutos.",
+        "Note se há interesse genuíno quando você fala."
+      ],
+      "deT": "Schiefe Balance — Sanfte Zeitlimits setzen & Eigenes einbringen",
+      "deD": "Manche Freunde merken gar nicht, dass sie den Raum füllen, bis du sanft deinen Platz einnimmst.",
+      "deS": "„Ich drück die Daumen dafür – und ich würde dir gern auch kurz 5 Minuten von meinem Thema erzählen.“",
+      "deL": [
+        "Früh im Treffen ein eigenes Update teilen.",
+        "Telefonate auf angenehme 20–30 Minuten begrenzen.",
+        "Achten, ob echtes Interesse zurückkommt, wenn du sprichst."
+      ],
+      "frT": "Équilibre penché — Posez une limite douce et partagez aussi votre actualité",
+      "frD": "Certains amis ne réalisent pas qu’ils monopolisent la parole tant que vous ne reprenez pas doucement votre place.",
+      "frS": "« Je croise les doigts pour toi — et j’aimerais aussi prendre 5 minutes pour te raconter un sujet important de mon côté. »",
+      "frL": [
+        "Partagez une nouvelle personnelle dès le début de la rencontre.",
+        "Limitez les appels à 20–30 minutes confortables.",
+        "Observez si l’autre vous écoute avec vraie chaleur."
+      ]
+    },
+    "high": {
+      "enT": "Mutual Reciprocal Friendship — Energizing & Balanced",
+      "enD": "Both people listen, initiate, and show up—this is the exact kind of friendship worth investing in.",
+      "enS": "\"I’m really grateful for how easy and mutual our friendship feels.\"",
+      "enL": [
+        "Tell them openly what you appreciate about them.",
+        "Keep regular low-pressure catch-ups on the calendar.",
+        "Protect your time for high-trust relationships like this."
+      ],
+      "koT": "건강한 상호 우정 — 서로 에너지를 채워 주는 균형 잡힌 관계",
+      "koD": "서로 묻고 듣고 챙겨 주는 귀한 상호 관계입니다. 이런 인연에 시간을 아낌없이 투자하세요.",
+      "koS": "\"서로 편안하게 주고받을 수 있는 우리 우정이 참 고마워.\"",
+      "koL": [
+        "고마운 점을 가볍게 말로 전해 보세요.",
+        "부담 없는 정기 안부 만남을 이어가세요.",
+        "신뢰가 높은 이런 관계에 에너지를 우선 배정하세요."
+      ],
+      "zhT": "双向滋养友谊 — 轻松互惠、彼此充能",
+      "zhD": "双方都会倾听、主动与彼此托举——这正是值得深耕的宝贵情谊。",
+      "zhS": "“很珍惜我们这段轻松又彼此惦记的友谊。”",
+      "zhL": [
+        "大方告诉对方你很欣赏这份友谊。",
+        "保持轻松不费力的定期小聚。",
+        "把宝贵时间优先留给这样高信任的挚友。"
+      ],
+      "jaT": "健やかな相互友情 — 互いに元気をもらえるバランス",
+      "jaD": "互いに聴き合い気遣える貴重な関係です。こうしたご縁を大切に育てましょう。",
+      "jaS": "「お互い自然体で支え合える関係に本当に感謝してるよ。」",
+      "jaL": [
+        "感謝の気持ちをさらっと言葉にして伝える。",
+        "気負わない定期的な近況報告を続ける。",
+        "信頼できるこうした関係へ時間を優先配分する。"
+      ],
+      "esT": "Amistad mutua y recíproca — Energizante y equilibrada",
+      "esD": "Ambos escuchan, proponen y acompañan; justo el tipo de vínculo que merece tu tiempo.",
+      "esS": "\"Agradezco mucho lo fácil y recíproca que se siente nuestra amistad.\"",
+      "esL": [
+        "Dile abiertamente qué valoras de su amistad.",
+        "Mantén en calendario encuentros ligeros sin presión.",
+        "Protege tu tiempo para relaciones de alta confianza como esta."
+      ],
+      "ptT": "Amizade mútua e recíproca — Energizante e equilibrada",
+      "ptD": "Ambos escutam, chamam e estão presentes — exatamente o tipo de laço que vale o investimento.",
+      "ptS": "\"Sou muito grato pela leveza e reciprocidade da nossa amizade.\"",
+      "ptL": [
+        "Diga abertamente o que admira na pessoa.",
+        "Mantenha encontros leves e regulares na agenda.",
+        "Proteja seu tempo para vínculos de alta confiança assim."
+      ],
+      "deT": "Gegenseitige Freundschaft — Stärkend & ausgeglichen",
+      "deD": "Beide hören zu, melden sich und sind da – genau solche Freundschaften verdienen deine Zeit.",
+      "deS": "„Ich bin echt dankbar dafür, wie leicht und gegenseitig unsere Freundschaft ist.“",
+      "deL": [
+        "Offen sagen, was du an der Freundschaft schätzt.",
+        "Lockere regelmäßige Treffen pflegen.",
+        "Deine Zeit bevorzugt für solche starken Bindungen nutzen."
+      ],
+      "frT": "Amitié réciproque — Ressourçante et équilibrée",
+      "frD": "Chacun écoute, propose et répond présent : un lien précieux à cultiver.",
+      "frS": "« Je suis vraiment reconnaissant(e) de la simplicité et de la réciprocité de notre amitié. »",
+      "frL": [
+        "Dites ouvertement ce que vous appréciez dans ce lien.",
+        "Gardez des rendez-vous simples et réguliers.",
+        "Réservez en priorité votre temps à ces amitiés solides."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "One-Sided Friendship & Emotional-Dumping Drain Audit | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

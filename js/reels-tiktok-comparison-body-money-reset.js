@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_reels_comparison_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "unfiltered_vs_staged",
-    "en": "Behind-the-Scenes vs. Staged — Comparing your tired Tuesday evening to someone’s edited 12-second highlight",
-    "ko": "민낯 일상 vs 연출 12초 — 피곤한 내 화요일 저녁을 남의 조명·편집 12초와 비교함",
-    "zh": "素颜日常对比精修 12 秒 — 拿自己疲惫的周二傍晚对比别人打光剪辑的 12 秒高光",
-    "ja": "素の日常vs演出12秒 — 疲れた自分の火曜夜を他人の照明・編集済み12秒と比べてしまう",
-    "de": "Alltag vs. Inszenierung — Dein müder Dienstagabend gegen 12 perfekt ausgeleuchtete Sekunden",
-    "fr": "Quotidien brut vs 12s mises en scène — Comparer votre mardi fatigué à un extrait monté"
-  },
-  {
-    "id": "survivorship_wealth",
-    "en": "Viral Income Illusion — Assuming rare flex clips (\"22 and retired\") represent normal peers",
-    "ko": "과시성 수익 착시 — \"20대 월 수천\" 같은 극단적 바이럴 클립을 평범한 또래 기준으로 착각함",
-    "zh": "暴富幸存者错觉 — 把极少数炫富爆款当成同龄人的普通生活标准",
-    "ja": "バイラル収入錯覚 — ごく一部の豪華クリップを同世代の普通だと錯覚する",
-    "de": "Virale Einkommens-Illusion — Extreme Flex-Clips als normalen Maßstab Gleichaltriger nehmen",
-    "fr": "Illusion de richesse virale — Prendre des clips extrêmes pour la norme de votre génération"
-  },
-  {
-    "id": "filter_body_drift",
-    "en": "Beauty-Filter Drift — Feeling harsher about your real skin, body, or face right after scrolling",
-    "ko": "필터 외모 현타 — 숏폼을 끈 직후 거울 속 내 피부·체형·얼굴에 유독 가혹해짐",
-    "zh": "美颜滤镜落差 — 刷完短视频后对镜子里真实的皮肤与身材格外苛刻",
-    "ja": "加工フィルター落差 — 動画を見た直後、鏡の中の素の自分に急に厳しくなる",
-    "de": "Beauty-Filter-Verzerrung — Direkt nach dem Scrollen deutlich strenger mit dem eigenen Spiegelbild sein",
-    "fr": "Biais des filtres — Devenir soudain plus dur envers votre reflet juste après avoir scrollé"
-  },
-  {
-    "id": "algorithm_loop",
-    "en": "Envy-Bait Retention — Pausing 3 seconds on flex clips teaches the algorithm to serve 10 more",
-    "ko": "알고리즘 박탈감 루프 — 부러운 영상에 3초만 멈춰도 알고리즘이 비슷한 영상을 10개 더 띄움",
-    "zh": "算法精准投喂落差 — 在炫耀视频多停 3 秒，算法立刻再推送十条同类刺激",
-    "ja": "アルゴリズムの羨望ループ — 3秒見入るだけで同系統の自慢動画が10本連続で流れてくる",
-    "de": "Neid-Köder-Schleife — 3 Sekunden Zögern bringt den Algorithmus dazu, 10 weitere Flex-Clips zu zeigen",
-    "fr": "Boucle d’envie algorithmique — Hésiter 3 secondes suffit pour recevoir 10 clips de luxe de plus"
-  },
-  {
-    "id": "real_life_numbing",
-    "en": "Gratitude Numbing — Suddenly feeling bored with real achievements you were proud of yesterday",
-    "ko": "현실 만족감 마비 — 어제까지 뿌듯했던 내 진짜 성취와 일상이 갑자기 초라해 보임",
-    "zh": "现实满足感麻木 — 昨天还觉得踏实自豪的真实生活突然索然无味",
-    "ja": "現実の満足感マヒ — 昨日まで誇らしかった自分の日常が急に色褪せて見える",
-    "de": "Alltags-Abwertung — Echte Erfolge von gestern fühlen sich plötzlich klein an",
-    "fr": "Anesthésie de la gratitude — Vos vraies fiertés d’hier paraissent soudain fades"
-  }
-];
+    {
+      "id": "unfiltered_vs_staged",
+      "en": "Behind-the-Scenes vs. Staged — Comparing your tired Tuesday evening to someone’s edited 12-second highlight",
+      "ko": "민낯 일상 vs 연출 12초 — 피곤한 내 화요일 저녁을 남의 조명·편집 12초와 비교함",
+      "zh": "素颜日常对比精修 12 秒 — 拿自己疲惫的周二傍晚对比别人打光剪辑的 12 秒高光",
+      "ja": "素の日常vs演出12秒 — 疲れた自分の火曜夜を他人の照明・編集済み12秒と比べてしまう",
+      "es": "Vida real vs. escena armada — Comparar tu martes cansado con un clip editado de 12 segundos",
+      "pt": "Bastidor real vs. palco montado — Comparar sua terça cansada ao corte editado de 12 segundos",
+      "de": "Alltag vs. Inszenierung — Dein müder Dienstagabend gegen 12 perfekt ausgeleuchtete Sekunden",
+      "fr": "Quotidien brut vs 12s mises en scène — Comparer votre mardi fatigué à un extrait monté"
+    },
+    {
+      "id": "survivorship_wealth",
+      "en": "Viral Income Illusion — Assuming rare flex clips (\"22 and retired\") represent normal peers",
+      "ko": "과시성 수익 착시 — \"20대 월 수천\" 같은 극단적 바이럴 클립을 평범한 또래 기준으로 착각함",
+      "zh": "暴富幸存者错觉 — 把极少数炫富爆款当成同龄人的普通生活标准",
+      "ja": "バイラル収入錯覚 — ごく一部の豪華クリップを同世代の普通だと錯覚する",
+      "es": "Ilusión viral de ingresos — Asumir que clips raros (\"jubilado a los 22\") representan tu generación",
+      "pt": "Ilusão viral de renda — Achar que vídeos raros (\"aposentado aos 22\") representam colegas comuns",
+      "de": "Virale Einkommens-Illusion — Extreme Flex-Clips als normalen Maßstab Gleichaltriger nehmen",
+      "fr": "Illusion de richesse virale — Prendre des clips extrêmes pour la norme de votre génération"
+    },
+    {
+      "id": "filter_body_drift",
+      "en": "Beauty-Filter Drift — Feeling harsher about your real skin, body, or face right after scrolling",
+      "ko": "필터 외모 현타 — 숏폼을 끈 직후 거울 속 내 피부·체형·얼굴에 유독 가혹해짐",
+      "zh": "美颜滤镜落差 — 刷完短视频后对镜子里真实的皮肤与身材格外苛刻",
+      "ja": "加工フィルター落差 — 動画を見た直後、鏡の中の素の自分に急に厳しくなる",
+      "es": "Distorsión por filtros — Juzgar más duro tu piel, cuerpo o rostro real justo tras deslizar",
+      "pt": "Distorção por filtros — Criticar mais sua pele, corpo ou rosto real logo após rolar o feed",
+      "de": "Beauty-Filter-Verzerrung — Direkt nach dem Scrollen deutlich strenger mit dem eigenen Spiegelbild sein",
+      "fr": "Biais des filtres — Devenir soudain plus dur envers votre reflet juste après avoir scrollé"
+    },
+    {
+      "id": "algorithm_loop",
+      "en": "Envy-Bait Retention — Pausing 3 seconds on flex clips teaches the algorithm to serve 10 more",
+      "ko": "알고리즘 박탈감 루프 — 부러운 영상에 3초만 멈춰도 알고리즘이 비슷한 영상을 10개 더 띄움",
+      "zh": "算法精准投喂落差 — 在炫耀视频多停 3 秒，算法立刻再推送十条同类刺激",
+      "ja": "アルゴリズムの羨望ループ — 3秒見入るだけで同系統の自慢動画が10本連続で流れてくる",
+      "es": "Retención por envidia — Pausar 3 s en clips de lujo enseña al algoritmo a servir 10 más iguales",
+      "pt": "Retenção por inveja — Parar 3s em vídeos de ostentação ensina o algoritmo a mandar mais 10",
+      "de": "Neid-Köder-Schleife — 3 Sekunden Zögern bringt den Algorithmus dazu, 10 weitere Flex-Clips zu zeigen",
+      "fr": "Boucle d’envie algorithmique — Hésiter 3 secondes suffit pour recevoir 10 clips de luxe de plus"
+    },
+    {
+      "id": "real_life_numbing",
+      "en": "Gratitude Numbing — Suddenly feeling bored with real achievements you were proud of yesterday",
+      "ko": "현실 만족감 마비 — 어제까지 뿌듯했던 내 진짜 성취와 일상이 갑자기 초라해 보임",
+      "zh": "现实满足感麻木 — 昨天还觉得踏实自豪的真实生活突然索然无味",
+      "ja": "現実の満足感マヒ — 昨日まで誇らしかった自分の日常が急に色褪せて見える",
+      "es": "Anestesia de gratitud — Aburrirte de pronto de logros reales que ayer te llenaban de orgullo",
+      "pt": "Anestesia de gratidão — Desanimar de conquistas reais de ontem que antes davam orgulho",
+      "de": "Alltags-Abwertung — Echte Erfolge von gestern fühlen sich plötzlich klein an",
+      "fr": "Anesthésie de la gratitude — Vos vraies fiertés d’hier paraissent soudain fades"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Strong Algorithmic Distortion — Mute Flex Accounts & Re-Anchor in Real Life",
-    "koT": "강한 알고리즘 비교 현타 — 과시 계정을 정리하고 현실 감각으로 즉시 복귀하세요",
-    "zhT": "强算法攀比扭曲 — 静音炫耀账号，立刻回到真实生活锚点",
-    "jaT": "強いアルゴリズム比較ダメージ — 見栄系アカウントを整理し現実の感覚へ戻る",
-    "deT": "Starke Algorithmus-Verzerrung — Flex-Accounts stummen & in der Realität ankommen",
-    "frT": "Forte distorsion algorithmique — Coupez les comptes ostentatoires et revenez au réel",
-    "enD": "Short-form feeds rank for arousal, envy, and insecurity—not statistical reality. You are comparing your full unedited life to a commercialized highlight sample of the top 0.01% plus filters.",
-    "koD": "숏폼 알고리즘은 현실의 평균이 아니라 질투·불안·자극을 극대화하는 0.01% 연출본을 우선 노출합니다. 내 24시간 민낯과 타인의 상업용 12초 하이라이트를 비교하는 것은 공정한 게임이 아닙니다.",
-    "zhD": "短视频算法按焦虑与羡慕停留时长排序，而非真实统计分布。拿自己未剪辑的 24 小时去比商业精修的 0.01%，从一开始就不是公平比较。",
-    "jaD": "ショート動画のアルゴリズムは現実の平均ではなく、羨望や不安で手が止まる0.01%の演出映像を優先表示します。素の毎日と商業ハイライトを比べる必要はありません。",
-    "deD": "Kurzvideo-Feeds optimieren auf Neid und Verweildauer, nicht auf Realität. Dein ungeschnittener Alltag gegen gefilterte 0,01-%-Clips ist kein fairer Maßstab.",
-    "frD": "Les algorithmes maximisent l’envie et la rétention, jamais la réalité statistique. Comparer votre vraie vie aux 0,01 % filtrés est un jeu truqué.",
-    "enS": "\"My feed is a commercial highlight reel engineered for retention, not a mirror of normal life. I measure my pace against who I was last year.\"",
-    "koS": "\"내 피드는 체류 시간을 늘리려 설계된 상업용 하이라이트일 뿐 현실의 평균이 아니다. 나는 작년보다 나아진 내 속도로 나를 측정한다.\"",
-    "zhS": "“信息流是为了留存率设计的商业高光，不是正常生活的镜子。我只和去年的自己比配速。”",
-    "jaS": "「フィードは滞在時間を稼ぐ商業ハイライトであり現実の基準ではない。去年の自分と今の自分を比べよう。」",
-    "deS": "„Mein Feed ist ein kommerzielles Highlight-Reel für Klickzeit, kein Spiegel des echten Lebens.“",
-    "frS": "« Mon fil est une vitrine conçue pour capter mon attention, pas un miroir de la vraie vie. »",
-    "enL": [
-      "Tap \"Not Interested\" on 5 luxury-flex or beauty-comparison reels right now to retrain your feed.",
-      "Put the phone down for 15 minutes and notice 3 real physical people or spaces around you.",
-      "Write down 1 honest win from your real life this month."
-    ],
-    "koL": [
-      "지금 바로 과시·외모 비교 릴스 5개에 \"관심 없음\"을 눌러 알고리즘을 재훈련하세요.",
-      "15분간 폰을 내려놓고 내 주변의 실제 사람들과 공간을 바라보세요.",
-      "이번 달 내 현실에서 해낸 진짜 성취 1가지를 메모해 보세요."
-    ],
-    "zhL": [
-      "现在就对 5 条炫富或容貌焦虑视频点击“不感兴趣”，重训算法。",
-      "放下手机 15 分钟，看看身边真实的普通人与真实空间。",
-      "写下本月你在现实生活中完成的一件扎实小事。"
-    ],
-    "jaL": [
-      "見栄・外見比較の動画5本に「興味なし」を押しアルゴリズムを再教育する。",
-      "15分スマホを置き、現実の街や身の回りの景色に目を戻す。",
-      "今月のリアルな自分の小さな達成を1つ書き出す。"
-    ],
-    "deL": [
-      "Bei 5 Flex- oder Vergleichs-Reels sofort „Kein Interesse“ tippen.",
-      "Handy 15 Minuten weglegen und echte Umgebung wahrnehmen.",
-      "Einen echten persönlichen Fortschritt dieses Monats aufschreiben."
-    ],
-    "frL": [
-      "Cliquez « Pas intéressé » sur 5 vidéos de luxe ou comparaison pour rééduquer l’algorithme.",
-      "Posez le téléphone 15 minutes et regardez la vraie vie autour de vous.",
-      "Notez une vraie victoire personnelle de ce mois-ci."
-    ]
-  },
-  "mid": {
-    "enT": "Mild Highlight-Reel Haze — Curate Your Feed & Step Back Outdoors",
-    "koT": "가벼운 피드 피로 — 피드를 정리하고 현실 감각으로 전환하세요",
-    "zhT": "轻度信息流迷雾 — 清理关注列表，回到线下节奏",
-    "jaT": "軽度のフィード疲れ — フォローを整理して現実ペースへ切り替え",
-    "deT": "Leichter Feed-Nebel — Feed kuratieren & kurz rausgehen",
-    "frT": "Brume légère du fil — Nettoyez vos abonnements et aérez-vous",
-    "enD": "Your grounded perspective is intact; trimming 5 triggering accounts keeps your feed energizing.",
-    "koD": "현실 감각은 잘 유지되고 있습니다. 비교를 부르는 계정 5개만 정리해도 피드가 훨씬 편안해집니다.",
-    "zhD": "你的现实锚点很稳，取关 5 个制造焦虑的账号就能让刷手机恢复轻松。",
-    "jaD": "現実感覚は保たれています。比較を招くアカウントを5つ外すだけで楽になります。",
-    "deD": "Dein Bodenkontakt stimmt – 5 stressende Accounts entfolgen hält deinen Feed gesund.",
-    "frD": "Votre recul tient bon : désabonner 5 comptes anxiogènes suffira.",
-    "enS": "\"I curate what enters my eyes the same way I choose what I eat.\"",
-    "koS": "\"내 눈에 들어오는 피드도 내가 먹는 음식처럼 까다롭게 고른다.\"",
-    "zhS": "“我像挑选食物一样，认真筛选进入眼睛的信息流。”",
-    "jaS": "「食べるものを選ぶように、目に入れるフィードも自分で選ぶ。」",
-    "deS": "„Ich wähle meine Feeds so bewusst wie meine Ernährung.“",
-    "frS": "« Je choisis mes fils d’actualité avec autant de soin que ce que je mange. »",
-    "enL": [
-      "Unfollow 3 accounts that leave you feeling smaller.",
-      "Follow 2 craft, nature, or skill channels instead.",
-      "Take a 10-minute phone-free walk today."
-    ],
-    "koL": [
-      "보고 나면 기분이 작아지는 계정 3개를 오늘 언팔로우하세요.",
-      "대신 취미·자연·배움 채널 2개로 채워 보세요.",
-      "오늘 10분간 폰 없이 가볍게 산책해 보세요."
-    ],
-    "zhL": [
-      "今天取关 3 个让你越看越自卑的账号。",
-      "替换为 2 个手作、自然或实用技能频道。",
-      "今天进行一次 10 分钟不带手机的散步。"
-    ],
-    "jaL": [
-      "見ると気分が縮むアカウントを3つフォロー解除する。",
-      "代わりに自然・学び・趣味系を2つ加える。",
-      "今日10分だけスマホを持たずに歩く。"
-    ],
-    "deL": [
-      "3 Accounts entfolgen, die dich kleiner fühlen lassen.",
-      "2 Natur- oder Lernkanäle ergänzen.",
-      "Heute 10 Minuten ohne Handy spazieren gehen."
-    ],
-    "frL": [
-      "Désabonnez-vous de 3 comptes qui vous diminuent.",
-      "Ajoutez 2 chaînes nature ou apprentissage.",
-      "Marchez 10 minutes sans téléphone aujourd’hui."
-    ]
-  },
-  "high": {
-    "enT": "Grounded Self-Anchor — Clear Eyes Through the Algorithm",
-    "koT": "단단한 자기 앵커 — 알고리즘 착시를 꿰뚫어 보는 상태",
-    "zhT": "稳固自我锚点 — 看透算法滤镜不受动摇",
-    "jaT": "揺るがない自己軸 — アルゴリズムの錯覚を見抜けています",
-    "deT": "Geerdeter Selbst-Anker — Klare Sicht durch den Algorithmus",
-    "frT": "Ancrage personnel solide — Regard lucide face à l’algorithme",
-    "enD": "You enjoy media lightly without letting staged clips define your worth.",
-    "koD": "연출된 클립에 자존감을 맡기지 않고 미디어를 가볍고 건강하게 소비하고 있습니다.",
-    "zhD": "你能轻松看待短视频内容，不被精修画面左右自我评价。",
-    "jaD": "演出クリップに自分の価値を委ねず、メディアと健やかに付き合えています。",
-    "deD": "Du nutzt Medien entspannt, ohne deinen Wert an inszenierte Clips zu hängen.",
-    "frD": "Vous profitez des médias avec légèreté sans laisser les écrans dicter votre valeur.",
-    "enS": "\"Real life is lived in 3D, not inside a 9:16 highlight frame.\"",
-    "koS": "\"진짜 삶은 9:16 하이라이트 프레임이 아니라 입체적인 현실에서 살아간다.\"",
-    "zhS": "“真实人生是立体的，从不在 9:16 的精修画框里。”",
-    "jaS": "「本当の人生は9:16の切り抜き枠ではなく、リアルな今にある。」",
-    "deS": "„Echtes Leben findet in 3D statt, nicht im 9:16-Highlight-Rahmen.“",
-    "frS": "« La vraie vie se vit en 3D, pas dans un cadre 9:16. »",
-    "enL": [
-      "Keep short-form apps off your home screen.",
-      "Protect your morning from social feeds.",
-      "Invest energy in real-world friendships and craft."
-    ],
-    "koL": [
-      "숏폼 앱을 홈 화면에서 계속 치워 두세요.",
-      "아침 첫 30분은 피드 없이 나만의 리듬으로 시작하세요.",
-      "현실의 관계와 취미에 에너지를 이어가세요."
-    ],
-    "zhL": [
-      "继续把短视频应用移出主屏。",
-      "保护清晨前 30 分钟不被信息流打扰。",
-      "把精力留给真实世界的友谊与热爱。"
-    ],
-    "jaL": [
-      "ショート動画アプリをホーム画面から外したまま保つ。",
-      "朝の最初の30分をSNSから守る。",
-      "リアルな人間関係と趣味に時間を使う。"
-    ],
-    "deL": [
-      "Kurzvideo-Apps weiter vom Homescreen fernhalten.",
-      "Den Morgen feed-frei starten.",
-      "Energie in echte Freundschaften und Hobbys stecken."
-    ],
-    "frL": [
-      "Gardez les applis de vidéos courtes hors de l’écran d’accueil.",
-      "Protégez vos matins des fils sociaux.",
-      "Investissez dans vos liens réels."
-    ]
-  }
-};
+    "low": {
+      "enT": "Strong Algorithmic Distortion — Mute Flex Accounts & Re-Anchor in Real Life",
+      "enD": "Short-form feeds rank for arousal, envy, and insecurity—not statistical reality. You are comparing your full unedited life to a commercialized highlight sample of the top 0.01% plus filters.",
+      "enS": "\"My feed is a commercial highlight reel engineered for retention, not a mirror of normal life. I measure my pace against who I was last year.\"",
+      "enL": [
+        "Tap \"Not Interested\" on 5 luxury-flex or beauty-comparison reels right now to retrain your feed.",
+        "Put the phone down for 15 minutes and notice 3 real physical people or spaces around you.",
+        "Write down 1 honest win from your real life this month."
+      ],
+      "koT": "강한 알고리즘 비교 현타 — 과시 계정을 정리하고 현실 감각으로 즉시 복귀하세요",
+      "koD": "숏폼 알고리즘은 현실의 평균이 아니라 질투·불안·자극을 극대화하는 0.01% 연출본을 우선 노출합니다. 내 24시간 민낯과 타인의 상업용 12초 하이라이트를 비교하는 것은 공정한 게임이 아닙니다.",
+      "koS": "\"내 피드는 체류 시간을 늘리려 설계된 상업용 하이라이트일 뿐 현실의 평균이 아니다. 나는 작년보다 나아진 내 속도로 나를 측정한다.\"",
+      "koL": [
+        "지금 바로 과시·외모 비교 릴스 5개에 \"관심 없음\"을 눌러 알고리즘을 재훈련하세요.",
+        "15분간 폰을 내려놓고 내 주변의 실제 사람들과 공간을 바라보세요.",
+        "이번 달 내 현실에서 해낸 진짜 성취 1가지를 메모해 보세요."
+      ],
+      "zhT": "强算法攀比扭曲 — 静音炫耀账号，立刻回到真实生活锚点",
+      "zhD": "短视频算法按焦虑与羡慕停留时长排序，而非真实统计分布。拿自己未剪辑的 24 小时去比商业精修的 0.01%，从一开始就不是公平比较。",
+      "zhS": "“信息流是为了留存率设计的商业高光，不是正常生活的镜子。我只和去年的自己比配速。”",
+      "zhL": [
+        "现在就对 5 条炫富或容貌焦虑视频点击“不感兴趣”，重训算法。",
+        "放下手机 15 分钟，看看身边真实的普通人与真实空间。",
+        "写下本月你在现实生活中完成的一件扎实小事。"
+      ],
+      "jaT": "強いアルゴリズム比較ダメージ — 見栄系アカウントを整理し現実の感覚へ戻る",
+      "jaD": "ショート動画のアルゴリズムは現実の平均ではなく、羨望や不安で手が止まる0.01%の演出映像を優先表示します。素の毎日と商業ハイライトを比べる必要はありません。",
+      "jaS": "「フィードは滞在時間を稼ぐ商業ハイライトであり現実の基準ではない。去年の自分と今の自分を比べよう。」",
+      "jaL": [
+        "見栄・外見比較の動画5本に「興味なし」を押しアルゴリズムを再教育する。",
+        "15分スマホを置き、現実の街や身の回りの景色に目を戻す。",
+        "今月のリアルな自分の小さな達成を1つ書き出す。"
+      ],
+      "esT": "Distorsión algorítmica fuerte — Silencia cuentas de lujo y reánclate en la vida real",
+      "esD": "Los feeds cortos priorizan excitación, envidia e inseguridad, no estadística real. Comparas tu vida entera sin editar con una muestra comercial del 0.01% con filtros.",
+      "esS": "\"Mi feed es un escaparate comercial hecho para retener atención, no un espejo de la vida normal. Mido mi avance frente a quien fui el año pasado.\"",
+      "esL": [
+        "Pulsa \"No me interesa\" en 5 reels de lujo o comparación física ya para reentrenar el feed.",
+        "Deja el móvil 15 minutos y observa 3 personas o espacios físicos reales cerca de ti.",
+        "Anota 1 logro honesto de tu vida real este mes."
+      ],
+      "ptT": "Distorção algorítmica forte — Silencie contas de ostentação e reancore na vida real",
+      "ptD": "Feeds curtos ranqueiam por estímulo, inveja e insegurança — não realidade estatística. Você compara sua vida inteira sem edição a um comercial filtrado do 0,01%.",
+      "ptS": "\"Meu feed é uma vitrine comercial feita para prender atenção, não espelho da vida comum. Meço meu ritmo contra quem eu era no ano passado.\"",
+      "ptL": [
+        "Toque em \"Não tenho interesse\" em 5 reels de ostentação ou comparação corporal agora para retreinar o feed.",
+        "Largue o celular 15 minutos e repare em 3 pessoas ou espaços reais à sua volta.",
+        "Anote 1 conquista honesta da sua vida real neste mês."
+      ],
+      "deT": "Starke Algorithmus-Verzerrung — Flex-Accounts stummen & in der Realität ankommen",
+      "deD": "Kurzvideo-Feeds optimieren auf Neid und Verweildauer, nicht auf Realität. Dein ungeschnittener Alltag gegen gefilterte 0,01-%-Clips ist kein fairer Maßstab.",
+      "deS": "„Mein Feed ist ein kommerzielles Highlight-Reel für Klickzeit, kein Spiegel des echten Lebens.“",
+      "deL": [
+        "Bei 5 Flex- oder Vergleichs-Reels sofort „Kein Interesse“ tippen.",
+        "Handy 15 Minuten weglegen und echte Umgebung wahrnehmen.",
+        "Einen echten persönlichen Fortschritt dieses Monats aufschreiben."
+      ],
+      "frT": "Forte distorsion algorithmique — Coupez les comptes ostentatoires et revenez au réel",
+      "frD": "Les algorithmes maximisent l’envie et la rétention, jamais la réalité statistique. Comparer votre vraie vie aux 0,01 % filtrés est un jeu truqué.",
+      "frS": "« Mon fil est une vitrine conçue pour capter mon attention, pas un miroir de la vraie vie. »",
+      "frL": [
+        "Cliquez « Pas intéressé » sur 5 vidéos de luxe ou comparaison pour rééduquer l’algorithme.",
+        "Posez le téléphone 15 minutes et regardez la vraie vie autour de vous.",
+        "Notez une vraie victoire personnelle de ce mois-ci."
+      ]
+    },
+    "mid": {
+      "enT": "Mild Highlight-Reel Haze — Curate Your Feed & Step Back Outdoors",
+      "enD": "Your grounded perspective is intact; trimming 5 triggering accounts keeps your feed energizing.",
+      "enS": "\"I curate what enters my eyes the same way I choose what I eat.\"",
+      "enL": [
+        "Unfollow 3 accounts that leave you feeling smaller.",
+        "Follow 2 craft, nature, or skill channels instead.",
+        "Take a 10-minute phone-free walk today."
+      ],
+      "koT": "가벼운 피드 피로 — 피드를 정리하고 현실 감각으로 전환하세요",
+      "koD": "현실 감각은 잘 유지되고 있습니다. 비교를 부르는 계정 5개만 정리해도 피드가 훨씬 편안해집니다.",
+      "koS": "\"내 눈에 들어오는 피드도 내가 먹는 음식처럼 까다롭게 고른다.\"",
+      "koL": [
+        "보고 나면 기분이 작아지는 계정 3개를 오늘 언팔로우하세요.",
+        "대신 취미·자연·배움 채널 2개로 채워 보세요.",
+        "오늘 10분간 폰 없이 가볍게 산책해 보세요."
+      ],
+      "zhT": "轻度信息流迷雾 — 清理关注列表，回到线下节奏",
+      "zhD": "你的现实锚点很稳，取关 5 个制造焦虑的账号就能让刷手机恢复轻松。",
+      "zhS": "“我像挑选食物一样，认真筛选进入眼睛的信息流。”",
+      "zhL": [
+        "今天取关 3 个让你越看越自卑的账号。",
+        "替换为 2 个手作、自然或实用技能频道。",
+        "今天进行一次 10 分钟不带手机的散步。"
+      ],
+      "jaT": "軽度のフィード疲れ — フォローを整理して現実ペースへ切り替え",
+      "jaD": "現実感覚は保たれています。比較を招くアカウントを5つ外すだけで楽になります。",
+      "jaS": "「食べるものを選ぶように、目に入れるフィードも自分で選ぶ。」",
+      "jaL": [
+        "見ると気分が縮むアカウントを3つフォロー解除する。",
+        "代わりに自然・学び・趣味系を2つ加える。",
+        "今日10分だけスマホを持たずに歩く。"
+      ],
+      "esT": "Bruma leve de escaparate — Depura tu feed y sal al aire libre",
+      "esD": "Tu mirada con los pies en la tierra sigue intacta; podar 5 cuentas mantiene el feed sano.",
+      "esS": "\"Selecciono lo que entra por mis ojos igual que cuido lo que como.\"",
+      "esL": [
+        "Deja de seguir 3 cuentas que te dejan sintiéndote menor.",
+        "Sigue a cambio 2 canales de oficio, naturaleza o aprendizaje.",
+        "Da hoy una caminata de 10 minutos sin teléfono."
+      ],
+      "ptT": "Neblina leve de vitrine — Limpe o feed e dê uma volta lá fora",
+      "ptD": "Seu senso de realidade está intacto; podar 5 contas gatilho mantém o feed saudável.",
+      "ptS": "\"Seleciono o que entra pelos olhos do mesmo jeito que escolho o que como.\"",
+      "ptL": [
+        "Deixe de seguir 3 contas que te diminuem.",
+        "Siga 2 canais de ofício, natureza ou habilidade no lugar.",
+        "Faça uma caminhada de 10 minutos sem celular hoje."
+      ],
+      "deT": "Leichter Feed-Nebel — Feed kuratieren & kurz rausgehen",
+      "deD": "Dein Bodenkontakt stimmt – 5 stressende Accounts entfolgen hält deinen Feed gesund.",
+      "deS": "„Ich wähle meine Feeds so bewusst wie meine Ernährung.“",
+      "deL": [
+        "3 Accounts entfolgen, die dich kleiner fühlen lassen.",
+        "2 Natur- oder Lernkanäle ergänzen.",
+        "Heute 10 Minuten ohne Handy spazieren gehen."
+      ],
+      "frT": "Brume légère du fil — Nettoyez vos abonnements et aérez-vous",
+      "frD": "Votre recul tient bon : désabonner 5 comptes anxiogènes suffira.",
+      "frS": "« Je choisis mes fils d’actualité avec autant de soin que ce que je mange. »",
+      "frL": [
+        "Désabonnez-vous de 3 comptes qui vous diminuent.",
+        "Ajoutez 2 chaînes nature ou apprentissage.",
+        "Marchez 10 minutes sans téléphone aujourd’hui."
+      ]
+    },
+    "high": {
+      "enT": "Grounded Self-Anchor — Clear Eyes Through the Algorithm",
+      "enD": "You enjoy media lightly without letting staged clips define your worth.",
+      "enS": "\"Real life is lived in 3D, not inside a 9:16 highlight frame.\"",
+      "enL": [
+        "Keep short-form apps off your home screen.",
+        "Protect your morning from social feeds.",
+        "Invest energy in real-world friendships and craft."
+      ],
+      "koT": "단단한 자기 앵커 — 알고리즘 착시를 꿰뚫어 보는 상태",
+      "koD": "연출된 클립에 자존감을 맡기지 않고 미디어를 가볍고 건강하게 소비하고 있습니다.",
+      "koS": "\"진짜 삶은 9:16 하이라이트 프레임이 아니라 입체적인 현실에서 살아간다.\"",
+      "koL": [
+        "숏폼 앱을 홈 화면에서 계속 치워 두세요.",
+        "아침 첫 30분은 피드 없이 나만의 리듬으로 시작하세요.",
+        "현실의 관계와 취미에 에너지를 이어가세요."
+      ],
+      "zhT": "稳固自我锚点 — 看透算法滤镜不受动摇",
+      "zhD": "你能轻松看待短视频内容，不被精修画面左右自我评价。",
+      "zhS": "“真实人生是立体的，从不在 9:16 的精修画框里。”",
+      "zhL": [
+        "继续把短视频应用移出主屏。",
+        "保护清晨前 30 分钟不被信息流打扰。",
+        "把精力留给真实世界的友谊与热爱。"
+      ],
+      "jaT": "揺るがない自己軸 — アルゴリズムの錯覚を見抜けています",
+      "jaD": "演出クリップに自分の価値を委ねず、メディアと健やかに付き合えています。",
+      "jaS": "「本当の人生は9:16の切り抜き枠ではなく、リアルな今にある。」",
+      "jaL": [
+        "ショート動画アプリをホーム画面から外したまま保つ。",
+        "朝の最初の30分をSNSから守る。",
+        "リアルな人間関係と趣味に時間を使う。"
+      ],
+      "esT": "Autoancla firme — Mirada clara a través del algoritmo",
+      "esD": "Disfrutas los videos con ligereza sin dejar que clips guionizados definan tu valía.",
+      "esS": "\"La vida real se vive en 3D, no dentro de un marco vertical 9:16.\"",
+      "esL": [
+        "Mantén las apps de video corto fuera de tu pantalla principal.",
+        "Protege tus mañanas de los feeds sociales.",
+        "Invierte energía en amistades reales y oficio."
+      ],
+      "ptT": "Autoâncora firme — Olhar lúcido através do algoritmo",
+      "ptD": "Você curte mídia com leveza sem deixar vídeos montados definirem seu valor.",
+      "ptS": "\"A vida real acontece em 3D, não dentro de um quadro vertical 9:16.\"",
+      "ptL": [
+        "Mantenha apps de vídeo curto fora da tela inicial.",
+        "Proteja suas manhãs das redes sociais.",
+        "Invista energia em amizades reais e ofício."
+      ],
+      "deT": "Geerdeter Selbst-Anker — Klare Sicht durch den Algorithmus",
+      "deD": "Du nutzt Medien entspannt, ohne deinen Wert an inszenierte Clips zu hängen.",
+      "deS": "„Echtes Leben findet in 3D statt, nicht im 9:16-Highlight-Rahmen.“",
+      "deL": [
+        "Kurzvideo-Apps weiter vom Homescreen fernhalten.",
+        "Den Morgen feed-frei starten.",
+        "Energie in echte Freundschaften und Hobbys stecken."
+      ],
+      "frT": "Ancrage personnel solide — Regard lucide face à l’algorithme",
+      "frD": "Vous profitez des médias avec légèreté sans laisser les écrans dicter votre valeur.",
+      "frS": "« La vraie vie se vit en 3D, pas dans un cadre 9:16. »",
+      "frL": [
+        "Gardez les applis de vidéos courtes hors de l’écran d’accueil.",
+        "Protégez vos matins des fils sociaux.",
+        "Investissez dans vos liens réels."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Reels & TikTok Looks/Wealth Comparison Reality Reset | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');
