@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_typing_dots_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "bubble_stare",
-    "en": "Typing-Dot Fixation — Watching \"...\" appear and vanish, immediately imagining a harsh message",
-    "ko": "입력 중 주시 — \"...\"가 떴다 사라질 때마다 거절·비난 메시지를 상상함",
-    "zh": "紧盯输入状态 — 看到“正在输入”闪现又消失就立刻脑补坏消息",
-    "ja": "入力中マーク凝視 — 「入力中…」が出て消えるたび厳しい言葉を想像する",
-    "de": "Tippt-Punkte-Fixierung — „…“ erscheint und verschwindet, sofort Kopfkino",
-    "fr": "Fixation sur « … » — Voir la bulle apparaître puis disparaître et imaginer le pire"
-  },
-  {
-    "id": "online_tracking",
-    "en": "Online-Dot Tracking — Checking \"Active 4m ago\" while your message sits unanswered",
-    "ko": "접속 표시 확인 — 내 톡은 안 읽고 \"4분 전 활동\"이 뜬 걸 반복 확인함",
-    "zh": "盯梢在线状态 — 反复刷新“4 分钟前在线”却没回你消息",
-    "ja": "オンライン監視 — 未読のまま「4分前アクティブ」を何度も確認する",
-    "de": "Online-Status-Check — „Vor 4 Min. aktiv“ prüfen, während deine Nachricht offen bleibt",
-    "fr": "Suivi du statut en ligne — Vérifier « Actif il y a 4 min » sans réponse"
-  },
-  {
-    "id": "reread_own_text",
-    "en": "Self-Audit Rereading — Re-reading your own last message 6 times hunting for accidental offense",
-    "ko": "내 메시지 6번 재독 — 내가 보낸 마지막 문장에 실수가 없었는지 6번씩 다시 읽음",
-    "zh": "反复审查己方消息 — 把自己刚发的话重读六遍怀疑是不是语气不对",
-    "ja": "自分の文面6回読み返し — 送信済み文面を何度も読み直し失言探しをする",
-    "de": "Eigen-Text-Sezieren — Deine letzte Nachricht 6× lesen auf der Suche nach Fehlern",
-    "fr": "Relecture obsessionnelle — Relire votre dernier message 6 fois en cherchant une faute"
-  },
-  {
-    "id": "life_on_pause",
-    "en": "Life Frozen on Hold — Unable to focus on work, food, or a show until the phone buzzes",
-    "ko": "일상 일시정지 — 답장 진동이 울리기 전까지 일·식사·영상 아무것도 손에 안 잡힘",
-    "zh": "生活全面暂停 — 在手机震动前完全没法专心吃饭、工作或看剧",
-    "ja": "日常の一時停止 — 通知が鳴るまで仕事も食事も動画も手につかない",
-    "de": "Leben auf Pause — Kein Fokus auf Arbeit, Essen oder Film, bis es vibriert",
-    "fr": "Vie en pause — Impossible de travailler ou manger tant que le téléphone ne vibre pas"
-  },
-  {
-    "id": "premature_follow",
-    "en": "Premature Follow-Up Urge — Tempted to send \"?\" or \"sorry if I bothered you\" too soon",
-    "ko": "성급한 추가 톡 충동 — 너무 빨리 \"?\"나 \"바쁘면 괜찮아\"라고 덧붙이고 싶음",
-    "zh": "过早追问冲动 — 忍不住想立刻补发“？”或“是不是打扰你了”",
-    "ja": "早すぎる追い連絡衝動 — すぐに「？」や「忙しかったらごめん」を送りたくなる",
-    "de": "Voreiliges Nachhaken — Impuls, viel zu früh „?“ oder „Sorry, falls ich störe“ zu senden",
-    "fr": "Relance prématurée — Envie d’envoyer « ? » ou « désolé si je dérange » trop vite"
-  }
-];
+    {
+      "id": "bubble_stare",
+      "en": "Typing-Dot Fixation — Watching \"...\" appear and vanish, immediately imagining a harsh message",
+      "ko": "입력 중 주시 — \"...\"가 떴다 사라질 때마다 거절·비난 메시지를 상상함",
+      "zh": "紧盯输入状态 — 看到“正在输入”闪现又消失就立刻脑补坏消息",
+      "ja": "入力中マーク凝視 — 「入力中…」が出て消えるたび厳しい言葉を想像する",
+      "es": "Fijación en \"escribiendo...\" — Mirar aparecer y desaparecer los tres puntos imaginando una respuesta dura",
+      "pt": "Fixação no \"digitando...\" — Ver os pontinhos aparecerem e sumirem imaginando uma resposta dura",
+      "de": "Tippt-Punkte-Fixierung — „…“ erscheint und verschwindet, sofort Kopfkino",
+      "fr": "Fixation sur « … » — Voir la bulle apparaître puis disparaître et imaginer le pire"
+    },
+    {
+      "id": "online_tracking",
+      "en": "Online-Dot Tracking — Checking \"Active 4m ago\" while your message sits unanswered",
+      "ko": "접속 표시 확인 — 내 톡은 안 읽고 \"4분 전 활동\"이 뜬 걸 반복 확인함",
+      "zh": "盯梢在线状态 — 反复刷新“4 分钟前在线”却没回你消息",
+      "ja": "オンライン監視 — 未読のまま「4分前アクティブ」を何度も確認する",
+      "es": "Rastreo de estado \"En línea\" — Comprobar \"Activo hace 4 min\" mientras tu mensaje sigue esperando",
+      "pt": "Vigiar status \"Online\" — Checar \"Visto há 4 min\" enquanto sua mensagem segue sem resposta",
+      "de": "Online-Status-Check — „Vor 4 Min. aktiv“ prüfen, während deine Nachricht offen bleibt",
+      "fr": "Suivi du statut en ligne — Vérifier « Actif il y a 4 min » sans réponse"
+    },
+    {
+      "id": "reread_own_text",
+      "en": "Self-Audit Rereading — Re-reading your own last message 6 times hunting for accidental offense",
+      "ko": "내 메시지 6번 재독 — 내가 보낸 마지막 문장에 실수가 없었는지 6번씩 다시 읽음",
+      "zh": "反复审查己方消息 — 把自己刚发的话重读六遍怀疑是不是语气不对",
+      "ja": "自分の文面6回読み返し — 送信済み文面を何度も読み直し失言探しをする",
+      "es": "Autoauditoría ansiosa — Releer tu propio último mensaje 6 veces buscando una ofensa accidental",
+      "pt": "Releitura ansiosa — Reler sua última mensagem 6 vezes caçando alguma ofensa acidental",
+      "de": "Eigen-Text-Sezieren — Deine letzte Nachricht 6× lesen auf der Suche nach Fehlern",
+      "fr": "Relecture obsessionnelle — Relire votre dernier message 6 fois en cherchant une faute"
+    },
+    {
+      "id": "life_on_pause",
+      "en": "Life Frozen on Hold — Unable to focus on work, food, or a show until the phone buzzes",
+      "ko": "일상 일시정지 — 답장 진동이 울리기 전까지 일·식사·영상 아무것도 손에 안 잡힘",
+      "zh": "生活全面暂停 — 在手机震动前完全没法专心吃饭、工作或看剧",
+      "ja": "日常の一時停止 — 通知が鳴るまで仕事も食事も動画も手につかない",
+      "es": "Vida en pausa — Incapaz de concentrarte en trabajo, comida o serie hasta que vibre el móvil",
+      "pt": "Vida em pausa — Incapaz de focar no trabalho, comida ou série até o celular vibrar",
+      "de": "Leben auf Pause — Kein Fokus auf Arbeit, Essen oder Film, bis es vibriert",
+      "fr": "Vie en pause — Impossible de travailler ou manger tant que le téléphone ne vibre pas"
+    },
+    {
+      "id": "premature_follow",
+      "en": "Premature Follow-Up Urge — Tempted to send \"?\" or \"sorry if I bothered you\" too soon",
+      "ko": "성급한 추가 톡 충동 — 너무 빨리 \"?\"나 \"바쁘면 괜찮아\"라고 덧붙이고 싶음",
+      "zh": "过早追问冲动 — 忍不住想立刻补发“？”或“是不是打扰你了”",
+      "ja": "早すぎる追い連絡衝動 — すぐに「？」や「忙しかったらごめん」を送りたくなる",
+      "es": "Urgencia de seguimiento prematuro — Tentación de enviar \"?\" o \"perdón si molesté\" demasiado pronto",
+      "pt": "Impulso de cobrança precoce — Vontade de mandar \"?\" ou \"desculpa se incomodei\" cedo demais",
+      "de": "Voreiliges Nachhaken — Impuls, viel zu früh „?“ oder „Sorry, falls ich störe“ zu senden",
+      "fr": "Relance prématurée — Envie d’envoyer « ? » ou « désolé si je dérange » trop vite"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "High Chat Hypervigilance — Turn Off Active Status & Put Phone Out of Sight for 30 Min",
-    "koT": "높은 메신저 과각성 — 활동 표시를 끄고 30분간 폰을 시야에서 치우세요",
-    "zhT": "高频聊天框警觉 — 关闭在线状态，把手机移出视线 30 分钟",
-    "jaT": "高いチャット過覚醒 — オンライン表示を切りスマホを30分視界から外す",
-    "deT": "Hohe Chat-Hypervigilanz — Aktiv-Status aus & Handy 30 Min. außer Sicht",
-    "frT": "Hypervigilance chat élevée — Coupez le statut actif et éloignez le téléphone 30 min",
-    "enD": "Messaging UIs (\"typing...\", read receipts, green dots) were engineered to mimic slot-machine anticipation—not healthy human pacing. People get distracted mid-sentence dozens of times a day.",
-    "koD": "\"입력 중...\", 읽음 표시, 초록 접속불은 건강한 인간 속도가 아니라 기대 긴장감을 극대화하도록 설계된 UI입니다. 사람들은 하루에도 수십 번 문장을 쓰다 딴일에 불려 갑니다.",
-    "zhD": "“正在输入”、已读回执和绿点原本就会放大人脑的不确定焦灼。现实里大家每天打字打到一半被打断几十次再正常不过。",
-    "jaD": "「入力中…」やオンライン表示は不安な待機感を増幅します。人は日常で入力途中に何度も割り込みで手を止めるのが普通です。",
-    "deD": "Chat-Signale („tippt…“, grüner Punkt) verstärken Erwartungsstress künstlich. Menschen werden täglich dutzendfach mitten im Satz abgelenkt.",
-    "frD": "Les indicateurs « en train d’écrire… » amplifient artificiellement l’attente. On est interrompu dix fois par jour en plein message.",
-    "enS": "\"A delayed text is ordinary human busyness, not a hidden verdict. My calm does not sit inside someone else’s typing bubble.\"",
-    "koS": "\"답장 지연은 숨은 거절 판결이 아니라 평범한 일상의 분주함일 뿐이다. 내 평온을 타인의 입력 중 표시에 맡기지 않는다.\"",
-    "zhS": "“回复慢只是日常忙碌的常态，不是隐藏的否定判决。我的平静不由别人的输入框决定。”",
-    "jaS": "「返信の遅れは隠れた拒絶ではなく日常の忙しさ。私の平穏を相手の入力中マークに預けない。」",
-    "deS": "„Eine späte Antwort ist normaler Alltag, kein heimliches Urteil. Meine Ruhe hängt nicht an drei Punkten.“",
-    "frS": "« Un délai de réponse est juste le quotidien, pas un verdict. Ma paix ne dépend pas de trois petits points. »",
-    "enL": [
-      "Disable \"Show Activity Status\" / read receipts where possible to lower visual noise.",
-      "Place your phone in another room for 30 minutes and engage both hands in a real task.",
-      "Do NOT send a \"sorry if I bothered you\" follow-up; trust your original message."
-    ],
-    "koL": [
-      "가능한 앱에서 활동 상태·읽음 표시를 꺼 불필요한 자극을 줄이세요.",
-      "30분간 폰을 다른 방에 두고 양손을 쓰는 현실 활동(요리·산책·정리)에 몰입하세요.",
-      "\"미안해 바쁘지?\" 같은 추가 톡을 보내지 말고 원래 보낸 문장을 그대로 믿으세요."
-    ],
-    "zhL": [
-      "尽量关闭“在线状态/已读回执”减少无谓刺激。",
-      "把手机放到另一间屋 30 分钟，用双手去做一件真实事务。",
-      "绝不补发“打扰了吗”，相信你原本那条正常得体的消息。"
-    ],
-    "jaL": [
-      "可能なアプリでオンライン表示・既読通知をオフにする。",
-      "スマホを30分別室に置き、両手を使うリアルな作業に集中する。",
-      "「ごめん邪魔した？」と追いLINEせず、最初の文面を信頼して待つ。"
-    ],
-    "deL": [
-      "Aktiv-Status / Lesebestätigungen deaktivieren, um Rauschen zu senken.",
-      "Handy 30 Minuten ins Nebenzimmer legen und beide Hände real beschäftigen.",
-      "Kein „Sorry, falls ich störe“ hinterherschicken – deiner ersten Nachricht vertrauen."
-    ],
-    "frL": [
-      "Désactivez le statut « En ligne » et les confirmations de lecture si possible.",
-      "Posez le téléphone 30 min dans une autre pièce et occupez vos deux mains.",
-      "N’envoyez pas de relance « désolé si je dérange » : faites confiance à votre message."
-    ]
-  },
-  "mid": {
-    "enT": "Mild Waiting Jitters — Shift From Watching the Screen to Living Your Hour",
-    "koT": "가벼운 대기 초조함 — 화면 주시에서 지금 1시간의 내 삶으로 복귀하세요",
-    "zhT": "轻度等回复焦躁 — 把视线从屏幕拉回眼前的这一小时",
-    "jaT": "軽い返信待ちソワソワ — 画面監視から自分の1時間へ戻す",
-    "deT": "Leichte Warte-Unruhe — Vom Bildschirm zurück in deine Stunde",
-    "frT": "Légère impatience — Quittez l’écran pour vivre pleinement votre heure",
-    "enD": "Turning sound on once and setting the phone aside lets you enjoy your time without repeatedly checking.",
-    "koD": "알림만 켜 두고 폰을 멀리 두면 반복 확인 없이 내 시간을 편안히 즐길 수 있습니다.",
-    "zhD": "打开提示音后把手机放远，既不会漏掉消息也能安心做自己的事。",
-    "jaD": "通知だけ残してスマホを離せば、何度も見ずに自分の時間を楽しめます。",
-    "deD": "Ton kurz anlassen und das Handy weglegen beendet das ständige Nachsehen.",
-    "frD": "Laissez le son actif et posez le téléphone loin pour profiter de votre temps.",
-    "enS": "\"When they reply, I will see it—until then, this hour is mine.\"",
-    "koS": "\"답장이 오면 그때 보면 된다—그전까지 이 한 시간은 온전히 내 것이다.\"",
-    "zhS": "“消息来了自然会看到——在那之前，这一小时完全属于我。”",
-    "jaS": "「返事が来たらその時見ればいい——それまでの1時間は私のもの。」",
-    "deS": "„Wenn eine Antwort kommt, sehe ich sie – bis dahin gehört diese Stunde mir.“",
-    "frS": "« Quand la réponse arrivera, je la verrai ; d’ici là, cette heure m’appartient. »",
-    "enL": [
-      "Flip the phone face down out of arm’s reach.",
-      "Start a 20-minute show, book, or walk.",
-      "Notice how normal the reply feels once it arrives."
-    ],
-    "koL": [
-      "스마트폰을 뒤집어 팔이 닿지 않는 곳에 두세요.",
-      "20분짜리 영상·독서·산책을 바로 시작하세요.",
-      "막상 답장이 왔을 때 얼마나 평범했는지 가볍게 확인해 보세요."
-    ],
-    "zhL": [
-      "把手机倒扣放在伸手够不到的位置。",
-      "立刻开始 20 分钟阅读、追剧或散步。",
-      "等回复真正到来时，感受它其实多么平常。"
-    ],
-    "jaL": [
-      "スマホを伏せて手の届かない場所へ置く。",
-      "20分の読書・動画・散歩をすぐ始める。",
-      "返事が届いた時、実は普通の日常だったと確認する。"
-    ],
-    "deL": [
-      "Handy umgedreht außer Reichweite legen.",
-      "20 Minuten Buch, Serie oder Spaziergang starten.",
-      "Beobachten, wie harmlos die Antwort am Ende ist."
-    ],
-    "frL": [
-      "Posez le téléphone face cachée hors de portée.",
-      "Lancez 20 minutes de lecture, série ou marche.",
-      "Observez à quel point la réponse est finalement toute simple."
-    ]
-  },
-  "high": {
-    "enT": "Relaxed Async Rhythm — Healthy Digital Detachment",
-    "koT": "여유로운 비동기 리듬 — 건강한 메신저 거리감 유지 중",
-    "zhT": "松弛异步节奏 — 聊天边界从容健康",
-    "jaT": "穏やかな非同期ペース — 健全なチャット距離感です",
-    "deT": "Entspannter Async-Rhythmus — Gesunde Chat-Gelassenheit",
-    "frT": "Rythme asynchrone détendu — Recul numérique sain",
-    "enD": "You treat texting as asynchronous notes rather than a live alarm bell.",
-    "koD": "메신저를 실시간 비상벨이 아니라 여유로운 쪽지로 건강하게 다루고 있습니다.",
-    "zhD": "你把发消息当成从容的异步便签，而非实时警报铃。",
-    "jaD": "メッセージを緊急ベルではなく気楽なメモとして扱えています。",
-    "deD": "Du behandelst Chats als entspannte asynchrone Nachrichten statt als Alarm.",
-    "frD": "Vous vivez les messages comme des notes asynchrones, jamais comme une alarme.",
-    "enS": "\"Async messaging means both of us get to live our real lives in between.\"",
-    "koS": "\"비동기 대화는 서로가 각자의 현실을 온전히 살아갈 자유를 주는 방식이다.\"",
-    "zhS": "“异步消息意味着我们俩都能在回复间隙踏实过好各自的生活。”",
-    "jaS": "「非同期連絡は、お互いがリアルな日常を生きる自由を守る仕組み。」",
-    "deS": "„Asynchrones Schreiben schenkt uns beiden Freiheit für das echte Leben dazwischen.“",
-    "frS": "« L’asynchrone nous laisse à chacun la liberté de vivre pleinement entre deux messages. »",
-    "enL": [
-      "Keep non-urgent chat notifications batched.",
-      "Honor your own unhurried reply pace too.",
-      "Enjoy calm presence offline."
-    ],
-    "koL": [
-      "비긴급 메신저 알림 묶어보기를 유지하세요.",
-      "나 역시 서두르지 않는 편안한 답장 속도를 지키세요.",
-      "오프라인 현재의 평온을 즐기세요."
-    ],
-    "zhL": [
-      "继续保持非紧急聊天提醒静音或定时看。",
-      "同样尊重自己从容回复的节奏。",
-      "享受专注松弛的线下时光。"
-    ],
-    "jaL": [
-      "急ぎ以外の通知オフを保つ。",
-      "自分の返信ペースも穏やかに守る。",
-      "オフラインの今を心地よく味わう。"
-    ],
-    "deL": [
-      "Unwichtige Chat-Pings weiter bündeln.",
-      "Auch dein eigenes entspanntes Antworttempo wahren.",
-      "Offline-Präsenz genießen."
-    ],
-    "frL": [
-      "Gardez les notifications non urgentes groupées.",
-      "Honorez aussi votre propre rythme de réponse.",
-      "Profitez sereinement du hors-ligne."
-    ]
-  }
-};
+    "low": {
+      "enT": "High Chat Hypervigilance — Turn Off Active Status & Put Phone Out of Sight for 30 Min",
+      "enD": "Messaging UIs (\"typing...\", read receipts, green dots) were engineered to mimic slot-machine anticipation—not healthy human pacing. People get distracted mid-sentence dozens of times a day.",
+      "enS": "\"A delayed text is ordinary human busyness, not a hidden verdict. My calm does not sit inside someone else’s typing bubble.\"",
+      "enL": [
+        "Disable \"Show Activity Status\" / read receipts where possible to lower visual noise.",
+        "Place your phone in another room for 30 minutes and engage both hands in a real task.",
+        "Do NOT send a \"sorry if I bothered you\" follow-up; trust your original message."
+      ],
+      "koT": "높은 메신저 과각성 — 활동 표시를 끄고 30분간 폰을 시야에서 치우세요",
+      "koD": "\"입력 중...\", 읽음 표시, 초록 접속불은 건강한 인간 속도가 아니라 기대 긴장감을 극대화하도록 설계된 UI입니다. 사람들은 하루에도 수십 번 문장을 쓰다 딴일에 불려 갑니다.",
+      "koS": "\"답장 지연은 숨은 거절 판결이 아니라 평범한 일상의 분주함일 뿐이다. 내 평온을 타인의 입력 중 표시에 맡기지 않는다.\"",
+      "koL": [
+        "가능한 앱에서 활동 상태·읽음 표시를 꺼 불필요한 자극을 줄이세요.",
+        "30분간 폰을 다른 방에 두고 양손을 쓰는 현실 활동(요리·산책·정리)에 몰입하세요.",
+        "\"미안해 바쁘지?\" 같은 추가 톡을 보내지 말고 원래 보낸 문장을 그대로 믿으세요."
+      ],
+      "zhT": "高频聊天框警觉 — 关闭在线状态，把手机移出视线 30 分钟",
+      "zhD": "“正在输入”、已读回执和绿点原本就会放大人脑的不确定焦灼。现实里大家每天打字打到一半被打断几十次再正常不过。",
+      "zhS": "“回复慢只是日常忙碌的常态，不是隐藏的否定判决。我的平静不由别人的输入框决定。”",
+      "zhL": [
+        "尽量关闭“在线状态/已读回执”减少无谓刺激。",
+        "把手机放到另一间屋 30 分钟，用双手去做一件真实事务。",
+        "绝不补发“打扰了吗”，相信你原本那条正常得体的消息。"
+      ],
+      "jaT": "高いチャット過覚醒 — オンライン表示を切りスマホを30分視界から外す",
+      "jaD": "「入力中…」やオンライン表示は不安な待機感を増幅します。人は日常で入力途中に何度も割り込みで手を止めるのが普通です。",
+      "jaS": "「返信の遅れは隠れた拒絶ではなく日常の忙しさ。私の平穏を相手の入力中マークに預けない。」",
+      "jaL": [
+        "可能なアプリでオンライン表示・既読通知をオフにする。",
+        "スマホを30分別室に置き、両手を使うリアルな作業に集中する。",
+        "「ごめん邪魔した？」と追いLINEせず、最初の文面を信頼して待つ。"
+      ],
+      "esT": "Hipervigilancia alta de chat — Apaga estado activo y aparta el móvil 30 min",
+      "esD": "Las interfaces (\"escribiendo...\", vistos, puntos verdes) imitan la anticipación de tragamonedas, no el ritmo humano sano. Cualquiera se distrae a mitad de frase varias veces al día.",
+      "esS": "\"Una respuesta demorada es ocupación cotidiana común, no un veredicto oculto. Mi calma no vive dentro de los puntos de carga ajenos.\"",
+      "esL": [
+        "Desactiva \"Mostrar estado de actividad\" o confirmaciones de lectura si es posible para bajar el ruido visual.",
+        "Deja el teléfono en otra habitación 30 minutos y ocupa ambas manos en una tarea real.",
+        "NO envíes ningún \"perdón si molesté\"; confía en tu mensaje original."
+      ],
+      "ptT": "Hipervigilância alta de chat — Desative status ativo e afaste o celular por 30 min",
+      "ptD": "Interfaces (\"digitando...\", vistos, bolinha verde) imitam expectativa de caça-níquel, não o ritmo humano. Pessoas se distraem no meio de frases dezenas de vezes por dia.",
+      "ptS": "\"Demora para responder é correria humana comum, não um veredito oculto. Minha paz não mora dentro dos pontinhos de alguém.\"",
+      "ptL": [
+        "Desative \"Mostrar status de atividade\" ou confirmações de leitura se possível para reduzir ruído.",
+        "Deixe o celular em outro cômodo por 30 minutos e ocupe as duas mãos em algo real.",
+        "NÃO mande \"desculpa se incomodei\"; confie na sua mensagem original."
+      ],
+      "deT": "Hohe Chat-Hypervigilanz — Aktiv-Status aus & Handy 30 Min. außer Sicht",
+      "deD": "Chat-Signale („tippt…“, grüner Punkt) verstärken Erwartungsstress künstlich. Menschen werden täglich dutzendfach mitten im Satz abgelenkt.",
+      "deS": "„Eine späte Antwort ist normaler Alltag, kein heimliches Urteil. Meine Ruhe hängt nicht an drei Punkten.“",
+      "deL": [
+        "Aktiv-Status / Lesebestätigungen deaktivieren, um Rauschen zu senken.",
+        "Handy 30 Minuten ins Nebenzimmer legen und beide Hände real beschäftigen.",
+        "Kein „Sorry, falls ich störe“ hinterherschicken – deiner ersten Nachricht vertrauen."
+      ],
+      "frT": "Hypervigilance chat élevée — Coupez le statut actif et éloignez le téléphone 30 min",
+      "frD": "Les indicateurs « en train d’écrire… » amplifient artificiellement l’attente. On est interrompu dix fois par jour en plein message.",
+      "frS": "« Un délai de réponse est juste le quotidien, pas un verdict. Ma paix ne dépend pas de trois petits points. »",
+      "frL": [
+        "Désactivez le statut « En ligne » et les confirmations de lecture si possible.",
+        "Posez le téléphone 30 min dans une autre pièce et occupez vos deux mains.",
+        "N’envoyez pas de relance « désolé si je dérange » : faites confiance à votre message."
+      ]
+    },
+    "mid": {
+      "enT": "Mild Waiting Jitters — Shift From Watching the Screen to Living Your Hour",
+      "enD": "Turning sound on once and setting the phone aside lets you enjoy your time without repeatedly checking.",
+      "enS": "\"When they reply, I will see it—until then, this hour is mine.\"",
+      "enL": [
+        "Flip the phone face down out of arm’s reach.",
+        "Start a 20-minute show, book, or walk.",
+        "Notice how normal the reply feels once it arrives."
+      ],
+      "koT": "가벼운 대기 초조함 — 화면 주시에서 지금 1시간의 내 삶으로 복귀하세요",
+      "koD": "알림만 켜 두고 폰을 멀리 두면 반복 확인 없이 내 시간을 편안히 즐길 수 있습니다.",
+      "koS": "\"답장이 오면 그때 보면 된다—그전까지 이 한 시간은 온전히 내 것이다.\"",
+      "koL": [
+        "스마트폰을 뒤집어 팔이 닿지 않는 곳에 두세요.",
+        "20분짜리 영상·독서·산책을 바로 시작하세요.",
+        "막상 답장이 왔을 때 얼마나 평범했는지 가볍게 확인해 보세요."
+      ],
+      "zhT": "轻度等回复焦躁 — 把视线从屏幕拉回眼前的这一小时",
+      "zhD": "打开提示音后把手机放远，既不会漏掉消息也能安心做自己的事。",
+      "zhS": "“消息来了自然会看到——在那之前，这一小时完全属于我。”",
+      "zhL": [
+        "把手机倒扣放在伸手够不到的位置。",
+        "立刻开始 20 分钟阅读、追剧或散步。",
+        "等回复真正到来时，感受它其实多么平常。"
+      ],
+      "jaT": "軽い返信待ちソワソワ — 画面監視から自分の1時間へ戻す",
+      "jaD": "通知だけ残してスマホを離せば、何度も見ずに自分の時間を楽しめます。",
+      "jaS": "「返事が来たらその時見ればいい——それまでの1時間は私のもの。」",
+      "jaL": [
+        "スマホを伏せて手の届かない場所へ置く。",
+        "20分の読書・動画・散歩をすぐ始める。",
+        "返事が届いた時、実は普通の日常だったと確認する。"
+      ],
+      "esT": "Nervios leves de espera — Pasa de vigilar la pantalla a vivir tu hora",
+      "esD": "Dejar el sonido puesto una vez y apartar el teléfono te permite disfrutar tu hora sin mirar cada minuto.",
+      "esS": "\"Cuando responda lo veré; hasta entonces, esta hora es mía.\"",
+      "esL": [
+        "Voltea el móvil boca abajo fuera del alcance del brazo.",
+        "Empieza una serie de 20 minutos, libro o caminata.",
+        "Nota lo normal que se siente la respuesta cuando por fin llega."
+      ],
+      "ptT": "Tensão leve de espera — Saia da tela e volte a viver sua hora",
+      "ptD": "Deixar o som ligado uma vez e afastar o aparelho permite curtir seu tempo sem checar repetidamente.",
+      "ptS": "\"Quando responder eu vejo — até lá, esta hora é minha.\"",
+      "ptL": [
+        "Vire o celular com a tela para baixo fora do alcance do braço.",
+        "Comece 20 minutos de série, livro ou caminhada.",
+        "Observe como a resposta soa normal quando chega."
+      ],
+      "deT": "Leichte Warte-Unruhe — Vom Bildschirm zurück in deine Stunde",
+      "deD": "Ton kurz anlassen und das Handy weglegen beendet das ständige Nachsehen.",
+      "deS": "„Wenn eine Antwort kommt, sehe ich sie – bis dahin gehört diese Stunde mir.“",
+      "deL": [
+        "Handy umgedreht außer Reichweite legen.",
+        "20 Minuten Buch, Serie oder Spaziergang starten.",
+        "Beobachten, wie harmlos die Antwort am Ende ist."
+      ],
+      "frT": "Légère impatience — Quittez l’écran pour vivre pleinement votre heure",
+      "frD": "Laissez le son actif et posez le téléphone loin pour profiter de votre temps.",
+      "frS": "« Quand la réponse arrivera, je la verrai ; d’ici là, cette heure m’appartient. »",
+      "frL": [
+        "Posez le téléphone face cachée hors de portée.",
+        "Lancez 20 minutes de lecture, série ou marche.",
+        "Observez à quel point la réponse est finalement toute simple."
+      ]
+    },
+    "high": {
+      "enT": "Relaxed Async Rhythm — Healthy Digital Detachment",
+      "enD": "You treat texting as asynchronous notes rather than a live alarm bell.",
+      "enS": "\"Async messaging means both of us get to live our real lives in between.\"",
+      "enL": [
+        "Keep non-urgent chat notifications batched.",
+        "Honor your own unhurried reply pace too.",
+        "Enjoy calm presence offline."
+      ],
+      "koT": "여유로운 비동기 리듬 — 건강한 메신저 거리감 유지 중",
+      "koD": "메신저를 실시간 비상벨이 아니라 여유로운 쪽지로 건강하게 다루고 있습니다.",
+      "koS": "\"비동기 대화는 서로가 각자의 현실을 온전히 살아갈 자유를 주는 방식이다.\"",
+      "koL": [
+        "비긴급 메신저 알림 묶어보기를 유지하세요.",
+        "나 역시 서두르지 않는 편안한 답장 속도를 지키세요.",
+        "오프라인 현재의 평온을 즐기세요."
+      ],
+      "zhT": "松弛异步节奏 — 聊天边界从容健康",
+      "zhD": "你把发消息当成从容的异步便签，而非实时警报铃。",
+      "zhS": "“异步消息意味着我们俩都能在回复间隙踏实过好各自的生活。”",
+      "zhL": [
+        "继续保持非紧急聊天提醒静音或定时看。",
+        "同样尊重自己从容回复的节奏。",
+        "享受专注松弛的线下时光。"
+      ],
+      "jaT": "穏やかな非同期ペース — 健全なチャット距離感です",
+      "jaD": "メッセージを緊急ベルではなく気楽なメモとして扱えています。",
+      "jaS": "「非同期連絡は、お互いがリアルな日常を生きる自由を守る仕組み。」",
+      "jaL": [
+        "急ぎ以外の通知オフを保つ。",
+        "自分の返信ペースも穏やかに守る。",
+        "オフラインの今を心地よく味わう。"
+      ],
+      "esT": "Ritmo asíncrono relajado — Desapego digital sano",
+      "esD": "Tratas los mensajes como notas asíncronas y no como una sirena de alarma en vivo.",
+      "esS": "\"La mensajería asíncrona significa que ambos podemos vivir nuestra vida real entre mensajes.\"",
+      "esL": [
+        "Mantén agrupadas las notificaciones de chats no urgentes.",
+        "Respeta también tu propio ritmo tranquilo para responder.",
+        "Disfruta presencia serena fuera de línea."
+      ],
+      "ptT": "Ritmo assíncrono tranquilo — Desapego digital saudável",
+      "ptD": "Você trata mensagens como bilhetes assíncronos, não como sirene de emergência ao vivo.",
+      "ptS": "\"Mensagem assíncrona significa que nós dois podemos viver a vida real entre uma fala e outra.\"",
+      "ptL": [
+        "Mantenha notificações não urgentes em blocos ou silenciosas.",
+        "Respeite também seu próprio ritmo calmo de resposta.",
+        "Curta sua presença tranquila offline."
+      ],
+      "deT": "Entspannter Async-Rhythmus — Gesunde Chat-Gelassenheit",
+      "deD": "Du behandelst Chats als entspannte asynchrone Nachrichten statt als Alarm.",
+      "deS": "„Asynchrones Schreiben schenkt uns beiden Freiheit für das echte Leben dazwischen.“",
+      "deL": [
+        "Unwichtige Chat-Pings weiter bündeln.",
+        "Auch dein eigenes entspanntes Antworttempo wahren.",
+        "Offline-Präsenz genießen."
+      ],
+      "frT": "Rythme asynchrone détendu — Recul numérique sain",
+      "frD": "Vous vivez les messages comme des notes asynchrones, jamais comme une alarme.",
+      "frS": "« L’asynchrone nous laisse à chacun la liberté de vivre pleinement entre deux messages. »",
+      "frL": [
+        "Gardez les notifications non urgentes groupées.",
+        "Honorez aussi votre propre rythme de réponse.",
+        "Profitez sereinement du hors-ligne."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "Typing-Dots & Reply-Wait Texting Anxiety Calm | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

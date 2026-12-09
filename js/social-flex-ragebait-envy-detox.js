@@ -436,204 +436,262 @@
   }
 };
   var AXES = [
-  {
-    "id": "wealth_flex_sting",
-    "en": "Wealth & Success Flex — Seeing \"23-year-old retired millionaire\" clips and feeling suddenly behind",
-    "ko": "재력·성공 과시 박탈감 — \"20대 수십억 달성\" 같은 과시 숏폼을 보고 갑자기 초라해짐",
-    "zh": "炫富短片刺痛 — 刷到同龄人豪车豪宅或轻松月入十万瞬间觉得自己落后",
-    "ja": "成功・富裕自慢の刺さり — 同世代の贅沢投稿を見て自分が小さく感じる",
-    "de": "Luxus-Flex-Stich — Nach Reichtums-Clips fühlst du dich plötzlich abgehängt",
-    "fr": "Piqûre du flex de luxe — Vous sentir en retard après des vidéos de richesse"
-  },
-  {
-    "id": "rage_bait_heat",
-    "en": "Rage-Bait Outrage — Reading deliberately provocative takes or comment wars that spike blood pressure",
-    "ko": "분노유발(Rage-Bait) 갈등 — 일부러 싸움을 붙이는 혐오·갈라치기 글에 혈압이 오름",
-    "zh": "引战愤怒上头 — 明知是刻意挑起对立的帖子却气得血压升高",
-    "ja": "怒り誘発（レイジベイト）反応 — わざと煽る投稿と知りつつ腹が立つ",
-    "de": "Rage-Bait-Hitze — Polarierende Empörungs-Clips machen dich sofort wütend",
-    "fr": "Chaleur rage-bait — Bouillir devant des vidéos conçues pour provoquer la colère"
-  },
-  {
-    "id": "looks_lifestyle_envy",
-    "en": "Curated Looks & Travel Envy — Comparing your normal Tuesday to filtered luxury highlight reels",
-    "ko": "외모·여행 하이라이트 비교 — 필터와 연출이 가득한 남의 하이라이트와 내 평범한 화요일을 비교함",
-    "zh": "精致滤镜自卑 — 把别人精心剪辑的 15 秒高光拿来对比自己的普通日常",
-    "ja": "加工ハイライト比較 — 他人の15秒の演出と自分の普段の生活を比べてしまう",
-    "de": "Highlight-Reel-Neid — Kuratierte 15-Sek-Clips mit deinem Alltag vergleichen",
-    "fr": "Envie de vitrine — Comparer 15s de décor mis en scène à votre vrai quotidien"
-  },
-  {
-    "id": "comment_war_pull",
-    "en": "Comment-Section Quicksand — Spending 20 minutes reading angry strangers argue in replies",
-    "ko": "댓글창 늪 — 얼굴도 모르는 사람들의 싸움 댓글을 20분째 읽으며 감정이 상함",
-    "zh": "评论区拉扯冲动 — 忍不住点开争吵评论区越看心情越糟",
-    "ja": "荒れたコメント欄巡り — 攻撃的なコメントを読んで気分まで曇る",
-    "de": "Kommentar-Sog — Toxische Kommentarspalten öffnen und Energie verlieren",
-    "fr": "Aspiration des commentaires — Lire des débats toxiques qui gâchent votre humeur"
-  },
-  {
-    "id": "post_scroll_emptiness",
-    "en": "Post-Scroll Mood Drop — Closing the app feeling noticeably heavier than before opening it",
-    "ko": "시청 후 기분 급락 — 앱을 열기 전보다 닫은 뒤에 훨씬 무겁고 지친 기분이 듦",
-    "zh": "刷完后的空虚焦躁 — 明明想放松 10 分钟，关掉 App 后反而更累更焦虑",
-    "ja": "視聴後の虚無感 — 休憩のはずが閉じた後にかえって疲れている",
-    "de": "Leere nach dem Scrollen — Nach 10 Min Pause gestresster als vorher",
-    "fr": "Vide après le scroll — Plus tendu et vidé qu’avant d’ouvrir l’application"
-  }
-];
+    {
+      "id": "wealth_flex_sting",
+      "en": "Wealth & Success Flex — Seeing \"23-year-old retired millionaire\" clips and feeling suddenly behind",
+      "ko": "재력·성공 과시 박탈감 — \"20대 수십억 달성\" 같은 과시 숏폼을 보고 갑자기 초라해짐",
+      "zh": "炫富短片刺痛 — 刷到同龄人豪车豪宅或轻松月入十万瞬间觉得自己落后",
+      "ja": "成功・富裕自慢の刺さり — 同世代の贅沢投稿を見て自分が小さく感じる",
+      "es": "Presunción de riqueza — Ver clips de \"millonario a los 23\" y sentirte de pronto atrasado",
+      "pt": "Ostentação de riqueza — Ver vídeos de \"milionário aos 23\" e se sentir subitamente atrasado",
+      "de": "Luxus-Flex-Stich — Nach Reichtums-Clips fühlst du dich plötzlich abgehängt",
+      "fr": "Piqûre du flex de luxe — Vous sentir en retard après des vidéos de richesse"
+    },
+    {
+      "id": "rage_bait_heat",
+      "en": "Rage-Bait Outrage — Reading deliberately provocative takes or comment wars that spike blood pressure",
+      "ko": "분노유발(Rage-Bait) 갈등 — 일부러 싸움을 붙이는 혐오·갈라치기 글에 혈압이 오름",
+      "zh": "引战愤怒上头 — 明知是刻意挑起对立的帖子却气得血压升高",
+      "ja": "怒り誘発（レイジベイト）反応 — わざと煽る投稿と知りつつ腹が立つ",
+      "es": "Indignación por rage-bait — Leer opiniones provocadoras o peleas que te suben la presión",
+      "pt": "Raiva por rage-bait — Ler provocações deliberadas ou brigas que disparam sua pressão",
+      "de": "Rage-Bait-Hitze — Polarierende Empörungs-Clips machen dich sofort wütend",
+      "fr": "Chaleur rage-bait — Bouillir devant des vidéos conçues pour provoquer la colère"
+    },
+    {
+      "id": "looks_lifestyle_envy",
+      "en": "Curated Looks & Travel Envy — Comparing your normal Tuesday to filtered luxury highlight reels",
+      "ko": "외모·여행 하이라이트 비교 — 필터와 연출이 가득한 남의 하이라이트와 내 평범한 화요일을 비교함",
+      "zh": "精致滤镜自卑 — 把别人精心剪辑的 15 秒高光拿来对比自己的普通日常",
+      "ja": "加工ハイライト比較 — 他人の15秒の演出と自分の普段の生活を比べてしまう",
+      "es": "Envidia de imagen y viajes — Comparar tu martes normal con vidas editadas con filtro",
+      "pt": "Inveja de estética e viagens — Comparar sua terça comum com destaques cheios de filtro",
+      "de": "Highlight-Reel-Neid — Kuratierte 15-Sek-Clips mit deinem Alltag vergleichen",
+      "fr": "Envie de vitrine — Comparer 15s de décor mis en scène à votre vrai quotidien"
+    },
+    {
+      "id": "comment_war_pull",
+      "en": "Comment-Section Quicksand — Spending 20 minutes reading angry strangers argue in replies",
+      "ko": "댓글창 늪 — 얼굴도 모르는 사람들의 싸움 댓글을 20분째 읽으며 감정이 상함",
+      "zh": "评论区拉扯冲动 — 忍不住点开争吵评论区越看心情越糟",
+      "ja": "荒れたコメント欄巡り — 攻撃的なコメントを読んで気分まで曇る",
+      "es": "Arenas movedizas de comentarios — Pasar 20 minutos leyendo desconocidos furiosos discutiendo",
+      "pt": "Areia movediça dos comentários — Passar 20 minutos lendo estranhos irritados brigando",
+      "de": "Kommentar-Sog — Toxische Kommentarspalten öffnen und Energie verlieren",
+      "fr": "Aspiration des commentaires — Lire des débats toxiques qui gâchent votre humeur"
+    },
+    {
+      "id": "post_scroll_emptiness",
+      "en": "Post-Scroll Mood Drop — Closing the app feeling noticeably heavier than before opening it",
+      "ko": "시청 후 기분 급락 — 앱을 열기 전보다 닫은 뒤에 훨씬 무겁고 지친 기분이 듦",
+      "zh": "刷完后的空虚焦躁 — 明明想放松 10 分钟，关掉 App 后反而更累更焦虑",
+      "ja": "視聴後の虚無感 — 休憩のはずが閉じた後にかえって疲れている",
+      "es": "Bajón tras deslizar — Cerrar la app sintiéndote notablemente más pesado que al abrirla",
+      "pt": "Queda de humor pós-scroll — Fechar o app sentindo-se visivelmente mais pesado do que antes",
+      "de": "Leere nach dem Scrollen — Nach 10 Min Pause gestresster als vorher",
+      "fr": "Vide après le scroll — Plus tendu et vidé qu’avant d’ouvrir l’application"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Strong Algorithmic Hijack — Tap \"Not Interested\" & Step Back Into Real Life for 10 Min",
-    "koT": "강한 알고리즘 피랍 — 지금 \"관심 없음\"을 누르고 10분간 현실 감각으로 돌아오세요",
-    "enD": "Engagement algorithms intentionally boost envy and outrage because high-arousal negative emotions hold attention 2x longer than calm content. You are reacting to a staged business model, not real-world averages.",
-    "koD": "추천 알고리즘은 평온한 글보다 박탈감·분노 같은 고각성 부정 감정이 체류시간을 2배 늘리기 때문에 의도적으로 자극을 증폭합니다. 지금 흔들린 건 내 인생의 문제가 아니라 연출된 클릭 비즈니스 모델입니다.",
-    "enS": "\"Outrage and luxury flex clips are engineered to monetize my attention, not reflect reality. I refuse to donate my mood to a stranger’s engagement metric.\"",
-    "koS": "\"분노유발과 과시 숏폼은 현실 평균이 아니라 내 체류시간을 수익화하려는 연출일 뿐이다. 남의 조회수에 내 하루 기분을 기부하지 않는다.\"",
-    "enL": [
-      "Immediately tap \"Not Interested\" or mute the 3 accounts that trigger envy or anger most.",
-      "Never open comment sections on rage-bait posts—comments are where cortisol doubles.",
-      "Look around your physical room and name 3 real things you are grateful to have today."
-    ],
-    "koL": [
-      "박탈감·분노를 가장 자주 유발하는 계정 3곳에 지금 \"관심 없음 / 숨기기\"를 누르세요.",
-      "자극적인 게시물의 댓글창을 절대 열지 마세요(댓글창에서 분노 호르몬이 2배 치솟습니다).",
-      "화면에서 눈을 떼고 지금 내 방·주변의 진짜 현실 자산 3가지를 떠올려 보세요."
-    ],
-    "zhT": "信息流情绪过载 — 立刻启用 3 分钟现实滤镜并大清洗 5 个触发账号",
-    "zhD": "布雷迪等人的研究（Science Advances）证实：平台算法刻意放大“羡慕与愤怒”以延长停留。你的失落和怒火正是算法最想收割的产品。",
-    "zhS": "“我看到的不是真实人生，而是经过剪辑、租赁和算法筛选的 15 秒商业广告。我拒绝把今天的好心情免费送给流量生意。”",
-    "zhL": [
-      "立刻取关或静音今天让你感到嫉妒、自卑或暴躁的 5 个账号。",
-      "看到引战贴绝不点赞、不点踩、不评论——直接滑过并点“不感兴趣”。",
-      "放下手机看一看身边 3 件真实、踏实、属于你自己生活的美好事物。"
-    ],
-    "jaT": "アルゴリズム感情汚染 — 3分現実フィルターを起動し5アカウントをミュートしましょう",
-    "jaD": "Science Advancesの研究が示す通り、プラットフォームは滞在時間を伸ばすため羨望と怒りを意図的に増幅します。",
-    "jaS": "「見ているのは他人の現実ではなく、滞在時間を稼ぐために編集された15秒の広告だ。自分の今日の機嫌は渡さない。」",
-    "jaL": [
-      "今日モヤモヤや怒りを感じたアカウントを今すぐ5つミュート・解除します。",
-      "煽り投稿には反応もコメントもせず「興味なし」を押して素通りしましょう。",
-      "スマホを置き、自分の現実の暮らしにある心地よい事実を3つ確認します。"
-    ],
-    "deT": "Algorithmus-Überlastung — 3-Min-Realitätsfilter starten & 5 Trigger-Accounts stummschalten",
-    "deD": "Studien (Science Advances) zeigen: Algorithmen verstärken gezielt Neid und Empörung für mehr Verweildauer. Deine Laune ist das Geschäftsmodell.",
-    "deS": "„Was ich sehe, ist kein echtes Leben, sondern ein 15-Sekunden-Skript für Klicks. Meine Ruhe gebe ich dafür nicht her.“",
-    "deL": [
-      "Entfolge oder mute sofort 5 Accounts, die heute Neid oder Wut ausgelöst haben.",
-      "Nicht kommentieren oder diskutieren – sofort auf „Kein Interesse“ tippen.",
-      "Schau vom Bildschirm hoch und benenne 3 echte, gute Dinge in deinem realen Leben."
-    ],
-    "frT": "Surcharge algorithmique — Activez le filtre réalité 3 min et mutez 5 comptes",
-    "frD": "Les études (Science Advances) montrent que les algorithmes amplifient envie et colère pour capter votre temps. Votre humeur est le produit.",
-    "frS": "« Je ne regarde pas une vraie vie, mais un script de 15 secondes fait pour les clics. Je garde ma paix pour moi. »",
-    "frL": [
-      "Mettez en sourdine ou désabonnez-vous de 5 comptes anxiogènes dès maintenant.",
-      "Ne commentez jamais un rage-bait : touchez « Pas intéressé » et passez.",
-      "Levez les yeux de l’écran et notez 3 réalités concrètes dont vous êtes reconnaissant."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Feed Friction — Curate Your Feed Like Your Diet",
-    "koT": "중간 수준 피드 피로 — 식단처럼 알고리즘 피드를 의식적으로 정화하세요",
-    "enD": "Prune 5 noisy accounts and follow 5 calm craft/nature/learning creators to retrain your feed within 48 hours.",
-    "koD": "자극 계정 5개를 끊고 차분한 취미·배움·자연 계정 5개를 구독하면 48시간 만에 피드 공기가 달라집니다.",
-    "enS": "\"What I scroll daily becomes my emotional weather—so I curate it ruthlessly.\"",
-    "koS": "\"매일 소비하는 피드가 내 마음의 날씨가 된다. 그러니 과감히 걸러낸다.\"",
-    "enL": [
-      "Run a 2-minute unfollow sweep on accounts that leave you feeling \"less than\".",
-      "Avoid opening social feeds when tired or hungry.",
-      "Remember: nobody posts their debt, loneliness, or ordinary stress on a 15-second reel."
-    ],
-    "koL": [
-      "볼 때마다 기분이 가라앉는 계정을 2분만 투자해 정리하세요.",
-      "피곤하거나 배고플 땐 SNS 피드를 열지 마세요.",
-      "15초 과시 영상 뒤에 숨은 빚·불안·평범함은 아무도 올리지 않는다는 사실을 기억하세요."
-    ],
-    "zhT": "轻度比较疲劳 — 重新训练推荐流，少看“晒结果”多看“学技能”",
-    "zhD": "你能识破部分滤镜，但零星炫耀和争论仍在悄悄拉低日常幸福感。",
-    "zhS": "“我只允许让我平静、开心或学到东西的内容留在我的信息流里。”",
-    "zhL": [
-      "把容易引发比较的社交 App 放到手机第二页。",
-      "有意识地多点赞 5 条自然、科普或技能类内容洗刷算法。",
-      "每天留出一段无社交媒体的安静散步或阅读时间。"
-    ],
-    "jaT": "中程度の比較疲れ — おすすめ欄を学び・癒やし系へ再学習させましょう",
-    "jaD": "冷静に気づけていますが、断片的な自慢投稿が少しずつ気分を削っています。",
-    "jaS": "「自分を穏やかにしてくれるか、学びがある情報だけをタイムラインに残す。」",
-    "jaL": [
-      "比較しやすいSNSアプリをホーム画面から外します。",
-      "自然・学び・料理など心が落ち着く投稿を5ついいねして推薦を整えましょう。",
-      "毎日少しだけSNSを見ない静かな時間を確保してください。"
-    ],
-    "deT": "Moderate Vergleichsmüdigkeit — Trainiere deinen Feed neu auf Ruhe & Wissen",
-    "deD": "Du durchschaust vieles, aber einzelne Flex-Clips ziehen dennoch still an deiner Stimmung.",
-    "deS": "„In meinem Feed bleiben nur Inhalte, die mich ruhiger oder klüger machen.“",
-    "deL": [
-      "Verschiebe Vergleichs-Apps vom ersten Bildschirm.",
-      "Like bewusst 5 ruhige Lern- oder Natur-Beiträge, um den Feed zu reinigen.",
-      "Plane täglich eine kurze social-media-freie Pause ein."
-    ],
-    "frT": "Fatigue comparative modérée — Réentraînez votre fil vers le calme et l’utile",
-    "frD": "Vous gardez du recul, mais quelques clips de vitrine grignotent votre sérénité.",
-    "frS": "« Je ne garde dans mon fil que ce qui m’apaise ou m’apprend quelque chose. »",
-    "frL": [
-      "Déplacez les apps de comparaison hors de l’écran principal.",
-      "Aimez volontairement 5 contenus calmes ou éducatifs pour purifier l’algorithme.",
-      "Gardez un moment quotidien sans réseaux sociaux."
-    ]
-  },
-  "high": {
-    "enT": "Strong Algorithmic Immunity — Grounded in Your Own Lane",
-    "koT": "높은 알고리즘 면역력 — 나만의 속도와 기준을 단단히 지키고 있습니다",
-    "enD": "You spot staged flex and rage-bait instantly and keep your emotional peace intact.",
-    "koD": "연출된 과시와 분노 낚시를 단번에 간파하고 내 페이스를 안정적으로 지키고 있습니다.",
-    "enS": "\"Quiet real progress beats loud online performance every single time.\"",
-    "koS": "\"요란한 온라인 연출보다 조용한 현실의 성장이 언제나 이긴다.\"",
-    "enL": [
-      "Keep comment sections closed on heated topics.",
-      "Use social apps for creation or real friends, not passive comparison.",
-      "Revisit your own 2027 goals quarterly."
-    ],
-    "koL": [
-      "과열된 논쟁 글의 댓글창은 닫아 두는 습관을 유지하세요.",
-      "SNS를 수동 비교가 아니라 기록·진짜 친구 소통 도구로만 쓰세요.",
-      "분기마다 남이 아닌 \"어제의 나\"와만 비교해 보세요."
-    ],
-    "zhT": "高度算法免疫力 — 不为滤镜焦虑，不为引战买单",
-    "zhD": "你能一眼看穿流量剧本，把真实精力留给现实生活与自我成长。",
-    "zhS": "“真实踏实的人生，不需要在别人的 15 秒镜头里找存在感。”",
-    "zhL": [
-      "继续保持干净克制的关注列表。",
-      "专注打磨自己的真实节奏与长期目标。",
-      "把好心态传递给身边的真实朋友。"
-    ],
-    "jaT": "高いアルゴリズム耐性 — 演出や煽りに惑わされない確かな軸",
-    "jaD": "SNSの裏側を冷静に見抜き、自分の現実の幸福に集中できています。",
-    "jaS": "「自分の確かな暮らしは、誰かの15秒動画と比べる必要がない。」",
-    "jaL": [
-      "厳選された心地よいフォローリストを維持しましょう。",
-      "自分自身のペースと目標に集中し続けてください。",
-      "リアルな人との穏やかな時間を大切にしましょう。"
-    ],
-    "deT": "Hohe Algorithmus-Immunität — Frei von Neid- & Wut-Ködern",
-    "deD": "Du erkennst inszenierte Clips sofort und bleibst klar bei deinen eigenen Werten.",
-    "deS": "„Mein echtes Leben braucht keinen Vergleich mit 15-Sekunden-Inszenierungen.“",
-    "deL": [
-      "Halte deine ruhige, kuratierte Abo-Liste bei.",
-      "Bleibe bei deinen eigenen langfristigen Zielen.",
-      "Pflege echte Gespräche abseits des Feeds."
-    ],
-    "frT": "Forte immunité algorithmique — Insensible aux pièges d’envie et de colère",
-    "frD": "Vous repérez instantanément la mise en scène et restez centré sur votre vraie vie.",
-    "frS": "« Ma vraie vie n’a rien à prouver face à une mise en scène de 15 secondes. »",
-    "frL": [
-      "Conservez votre sélection d’abonnements apaisante.",
-      "Poursuivez vos propres objectifs à votre rythme.",
-      "Savourez des liens authentiques hors ligne."
-    ]
-  }
-};
+    "low": {
+      "enT": "Strong Algorithmic Hijack — Tap \"Not Interested\" & Step Back Into Real Life for 10 Min",
+      "enD": "Engagement algorithms intentionally boost envy and outrage because high-arousal negative emotions hold attention 2x longer than calm content. You are reacting to a staged business model, not real-world averages.",
+      "enS": "\"Outrage and luxury flex clips are engineered to monetize my attention, not reflect reality. I refuse to donate my mood to a stranger’s engagement metric.\"",
+      "enL": [
+        "Immediately tap \"Not Interested\" or mute the 3 accounts that trigger envy or anger most.",
+        "Never open comment sections on rage-bait posts—comments are where cortisol doubles.",
+        "Look around your physical room and name 3 real things you are grateful to have today."
+      ],
+      "koT": "강한 알고리즘 피랍 — 지금 \"관심 없음\"을 누르고 10분간 현실 감각으로 돌아오세요",
+      "koD": "추천 알고리즘은 평온한 글보다 박탈감·분노 같은 고각성 부정 감정이 체류시간을 2배 늘리기 때문에 의도적으로 자극을 증폭합니다. 지금 흔들린 건 내 인생의 문제가 아니라 연출된 클릭 비즈니스 모델입니다.",
+      "koS": "\"분노유발과 과시 숏폼은 현실 평균이 아니라 내 체류시간을 수익화하려는 연출일 뿐이다. 남의 조회수에 내 하루 기분을 기부하지 않는다.\"",
+      "koL": [
+        "박탈감·분노를 가장 자주 유발하는 계정 3곳에 지금 \"관심 없음 / 숨기기\"를 누르세요.",
+        "자극적인 게시물의 댓글창을 절대 열지 마세요(댓글창에서 분노 호르몬이 2배 치솟습니다).",
+        "화면에서 눈을 떼고 지금 내 방·주변의 진짜 현실 자산 3가지를 떠올려 보세요."
+      ],
+      "zhT": "信息流情绪过载 — 立刻启用 3 分钟现实滤镜并大清洗 5 个触发账号",
+      "zhD": "布雷迪等人的研究（Science Advances）证实：平台算法刻意放大“羡慕与愤怒”以延长停留。你的失落和怒火正是算法最想收割的产品。",
+      "zhS": "“我看到的不是真实人生，而是经过剪辑、租赁和算法筛选的 15 秒商业广告。我拒绝把今天的好心情免费送给流量生意。”",
+      "zhL": [
+        "立刻取关或静音今天让你感到嫉妒、自卑或暴躁的 5 个账号。",
+        "看到引战贴绝不点赞、不点踩、不评论——直接滑过并点“不感兴趣”。",
+        "放下手机看一看身边 3 件真实、踏实、属于你自己生活的美好事物。"
+      ],
+      "jaT": "アルゴリズム感情汚染 — 3分現実フィルターを起動し5アカウントをミュートしましょう",
+      "jaD": "Science Advancesの研究が示す通り、プラットフォームは滞在時間を伸ばすため羨望と怒りを意図的に増幅します。",
+      "jaS": "「見ているのは他人の現実ではなく、滞在時間を稼ぐために編集された15秒の広告だ。自分の今日の機嫌は渡さない。」",
+      "jaL": [
+        "今日モヤモヤや怒りを感じたアカウントを今すぐ5つミュート・解除します。",
+        "煽り投稿には反応もコメントもせず「興味なし」を押して素通りしましょう。",
+        "スマホを置き、自分の現実の暮らしにある心地よい事実を3つ確認します。"
+      ],
+      "esT": "Secuestro algorítmico alto — Pulsa \"No me interesa\" y vuelve al mundo real 10 min",
+      "esD": "Los algoritmos premian envidia e ira porque retienen atención el doble de tiempo. Estás reaccionando a un modelo de negocio guionizado, no a promedios reales.",
+      "esS": "\"Los clips de indignación y lujo están diseñados para monetizar mi atención, no para reflejar la realidad. Me niego a regalar mi ánimo.\"",
+      "esL": [
+        "Pulsa \"No me interesa\" o silencia ahora las 3 cuentas que más envidia o rabia te generan.",
+        "No abras nunca comentarios en publicaciones rage-bait: ahí se duplica el cortisol.",
+        "Mira tu habitación y nombra 3 cosas reales que hoy agradeces tener."
+      ],
+      "ptT": "Sequestro algorítmico forte — Toque em \"Não tenho interesse\" e volte ao real por 10 min",
+      "ptD": "Algoritmos impulsionam inveja e revolta porque prendem atenção 2x mais tempo. Você reage a um modelo de negócio encenado, não à realidade.",
+      "ptS": "\"Vídeos de ostentação e revolta são feitos para monetizar minha atenção, não para refletir a vida real. Recuso doar meu humor a métricas alheias.\"",
+      "ptL": [
+        "Toque em \"Não tenho interesse\" ou silencie agora as 3 contas que mais geram inveja ou raiva.",
+        "Nunca abra comentários em posts rage-bait — é ali que o cortisol dobra.",
+        "Olhe ao redor do seu ambiente real e cite 3 coisas boas que você tem hoje."
+      ],
+      "deT": "Algorithmus-Überlastung — 3-Min-Realitätsfilter starten & 5 Trigger-Accounts stummschalten",
+      "deD": "Studien (Science Advances) zeigen: Algorithmen verstärken gezielt Neid und Empörung für mehr Verweildauer. Deine Laune ist das Geschäftsmodell.",
+      "deS": "„Was ich sehe, ist kein echtes Leben, sondern ein 15-Sekunden-Skript für Klicks. Meine Ruhe gebe ich dafür nicht her.“",
+      "deL": [
+        "Entfolge oder mute sofort 5 Accounts, die heute Neid oder Wut ausgelöst haben.",
+        "Nicht kommentieren oder diskutieren – sofort auf „Kein Interesse“ tippen.",
+        "Schau vom Bildschirm hoch und benenne 3 echte, gute Dinge in deinem realen Leben."
+      ],
+      "frT": "Surcharge algorithmique — Activez le filtre réalité 3 min et mutez 5 comptes",
+      "frD": "Les études (Science Advances) montrent que les algorithmes amplifient envie et colère pour capter votre temps. Votre humeur est le produit.",
+      "frS": "« Je ne regarde pas une vraie vie, mais un script de 15 secondes fait pour les clics. Je garde ma paix pour moi. »",
+      "frL": [
+        "Mettez en sourdine ou désabonnez-vous de 5 comptes anxiogènes dès maintenant.",
+        "Ne commentez jamais un rage-bait : touchez « Pas intéressé » et passez.",
+        "Levez les yeux de l’écran et notez 3 réalités concrètes dont vous êtes reconnaissant."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Feed Friction — Curate Your Feed Like Your Diet",
+      "enD": "Prune 5 noisy accounts and follow 5 calm craft/nature/learning creators to retrain your feed within 48 hours.",
+      "enS": "\"What I scroll daily becomes my emotional weather—so I curate it ruthlessly.\"",
+      "enL": [
+        "Run a 2-minute unfollow sweep on accounts that leave you feeling \"less than\".",
+        "Avoid opening social feeds when tired or hungry.",
+        "Remember: nobody posts their debt, loneliness, or ordinary stress on a 15-second reel."
+      ],
+      "koT": "중간 수준 피드 피로 — 식단처럼 알고리즘 피드를 의식적으로 정화하세요",
+      "koD": "자극 계정 5개를 끊고 차분한 취미·배움·자연 계정 5개를 구독하면 48시간 만에 피드 공기가 달라집니다.",
+      "koS": "\"매일 소비하는 피드가 내 마음의 날씨가 된다. 그러니 과감히 걸러낸다.\"",
+      "koL": [
+        "볼 때마다 기분이 가라앉는 계정을 2분만 투자해 정리하세요.",
+        "피곤하거나 배고플 땐 SNS 피드를 열지 마세요.",
+        "15초 과시 영상 뒤에 숨은 빚·불안·평범함은 아무도 올리지 않는다는 사실을 기억하세요."
+      ],
+      "zhT": "轻度比较疲劳 — 重新训练推荐流，少看“晒结果”多看“学技能”",
+      "zhD": "你能识破部分滤镜，但零星炫耀和争论仍在悄悄拉低日常幸福感。",
+      "zhS": "“我只允许让我平静、开心或学到东西的内容留在我的信息流里。”",
+      "zhL": [
+        "把容易引发比较的社交 App 放到手机第二页。",
+        "有意识地多点赞 5 条自然、科普或技能类内容洗刷算法。",
+        "每天留出一段无社交媒体的安静散步或阅读时间。"
+      ],
+      "jaT": "中程度の比較疲れ — おすすめ欄を学び・癒やし系へ再学習させましょう",
+      "jaD": "冷静に気づけていますが、断片的な自慢投稿が少しずつ気分を削っています。",
+      "jaS": "「自分を穏やかにしてくれるか、学びがある情報だけをタイムラインに残す。」",
+      "jaL": [
+        "比較しやすいSNSアプリをホーム画面から外します。",
+        "自然・学び・料理など心が落ち着く投稿を5ついいねして推薦を整えましょう。",
+        "毎日少しだけSNSを見ない静かな時間を確保してください。"
+      ],
+      "esT": "Fricción moderada del feed — Depura tu feed como cuidas tu alimentación",
+      "esD": "Quita 5 cuentas ruidosas y sigue 5 creadores tranquilos de oficio o naturaleza para reentrenar el feed en 48 horas.",
+      "esS": "\"Lo que consumo a diario moldea mi clima emocional; por eso lo selecciono sin piedad.\"",
+      "esL": [
+        "Haz un barrido de 2 minutos dejando de seguir cuentas que te hacen sentir inferior.",
+        "Evita abrir redes sociales cuando tengas hambre o cansancio.",
+        "Recuerda: nadie publica sus deudas, soledad ni estrés común en un reel de 15 segundos."
+      ],
+      "ptT": "Atrito moderado no feed — Faça curadoria do feed como faz com sua dieta",
+      "ptD": "Remova 5 contas barulhentas e siga 5 criadores calmos de natureza ou ofício para retreinar o feed em 48 horas.",
+      "ptS": "\"O que eu rolo todo dia vira meu clima emocional — por isso escolho sem piedade.\"",
+      "ptL": [
+        "Faça uma limpa de 2 minutos deixando de seguir contas que te diminuem.",
+        "Evite abrir redes quando estiver com fome ou cansaço.",
+        "Lembre-se: ninguém posta dívidas, solidão ou estresse comum num reel de 15 segundos."
+      ],
+      "deT": "Moderate Vergleichsmüdigkeit — Trainiere deinen Feed neu auf Ruhe & Wissen",
+      "deD": "Du durchschaust vieles, aber einzelne Flex-Clips ziehen dennoch still an deiner Stimmung.",
+      "deS": "„In meinem Feed bleiben nur Inhalte, die mich ruhiger oder klüger machen.“",
+      "deL": [
+        "Verschiebe Vergleichs-Apps vom ersten Bildschirm.",
+        "Like bewusst 5 ruhige Lern- oder Natur-Beiträge, um den Feed zu reinigen.",
+        "Plane täglich eine kurze social-media-freie Pause ein."
+      ],
+      "frT": "Fatigue comparative modérée — Réentraînez votre fil vers le calme et l’utile",
+      "frD": "Vous gardez du recul, mais quelques clips de vitrine grignotent votre sérénité.",
+      "frS": "« Je ne garde dans mon fil que ce qui m’apaise ou m’apprend quelque chose. »",
+      "frL": [
+        "Déplacez les apps de comparaison hors de l’écran principal.",
+        "Aimez volontairement 5 contenus calmes ou éducatifs pour purifier l’algorithme.",
+        "Gardez un moment quotidien sans réseaux sociaux."
+      ]
+    },
+    "high": {
+      "enT": "Strong Algorithmic Immunity — Grounded in Your Own Lane",
+      "enD": "You spot staged flex and rage-bait instantly and keep your emotional peace intact.",
+      "enS": "\"Quiet real progress beats loud online performance every single time.\"",
+      "enL": [
+        "Keep comment sections closed on heated topics.",
+        "Use social apps for creation or real friends, not passive comparison.",
+        "Revisit your own 2027 goals quarterly."
+      ],
+      "koT": "높은 알고리즘 면역력 — 나만의 속도와 기준을 단단히 지키고 있습니다",
+      "koD": "연출된 과시와 분노 낚시를 단번에 간파하고 내 페이스를 안정적으로 지키고 있습니다.",
+      "koS": "\"요란한 온라인 연출보다 조용한 현실의 성장이 언제나 이긴다.\"",
+      "koL": [
+        "과열된 논쟁 글의 댓글창은 닫아 두는 습관을 유지하세요.",
+        "SNS를 수동 비교가 아니라 기록·진짜 친구 소통 도구로만 쓰세요.",
+        "분기마다 남이 아닌 \"어제의 나\"와만 비교해 보세요."
+      ],
+      "zhT": "高度算法免疫力 — 不为滤镜焦虑，不为引战买单",
+      "zhD": "你能一眼看穿流量剧本，把真实精力留给现实生活与自我成长。",
+      "zhS": "“真实踏实的人生，不需要在别人的 15 秒镜头里找存在感。”",
+      "zhL": [
+        "继续保持干净克制的关注列表。",
+        "专注打磨自己的真实节奏与长期目标。",
+        "把好心态传递给身边的真实朋友。"
+      ],
+      "jaT": "高いアルゴリズム耐性 — 演出や煽りに惑わされない確かな軸",
+      "jaD": "SNSの裏側を冷静に見抜き、自分の現実の幸福に集中できています。",
+      "jaS": "「自分の確かな暮らしは、誰かの15秒動画と比べる必要がない。」",
+      "jaL": [
+        "厳選された心地よいフォローリストを維持しましょう。",
+        "自分自身のペースと目標に集中し続けてください。",
+        "リアルな人との穏やかな時間を大切にしましょう。"
+      ],
+      "esT": "Inmunidad algorítmica sólida — Centrado en tu propio camino",
+      "esD": "Detectas al instante el teatro de ostentación y el rage-bait, preservando intacta tu calma.",
+      "esS": "\"El progreso real y silencioso vence siempre al espectáculo ruidoso en línea.\"",
+      "esL": [
+        "Mantén cerrados los comentarios en temas polarizantes.",
+        "Usa las redes para crear o ver amigos reales, no para compararte.",
+        "Revisa tus metas personales de 2027 cada trimestre."
+      ],
+      "ptT": "Imunidade algorítmica forte — Firme na sua própria jornada",
+      "ptD": "Você identifica encenações e rage-bait na hora e mantém sua paz intacta.",
+      "ptS": "\"Progresso real e silencioso vence qualquer performance barulhenta online.\"",
+      "ptL": [
+        "Deixe os comentários fechados em temas acalorados.",
+        "Use redes para criar ou falar com amigos reais, não para comparação passiva.",
+        "Revise suas metas de 2027 a cada trimestre."
+      ],
+      "deT": "Hohe Algorithmus-Immunität — Frei von Neid- & Wut-Ködern",
+      "deD": "Du erkennst inszenierte Clips sofort und bleibst klar bei deinen eigenen Werten.",
+      "deS": "„Mein echtes Leben braucht keinen Vergleich mit 15-Sekunden-Inszenierungen.“",
+      "deL": [
+        "Halte deine ruhige, kuratierte Abo-Liste bei.",
+        "Bleibe bei deinen eigenen langfristigen Zielen.",
+        "Pflege echte Gespräche abseits des Feeds."
+      ],
+      "frT": "Forte immunité algorithmique — Insensible aux pièges d’envie et de colère",
+      "frD": "Vous repérez instantanément la mise en scène et restez centré sur votre vraie vie.",
+      "frS": "« Ma vraie vie n’a rien à prouver face à une mise en scène de 15 secondes. »",
+      "frL": [
+        "Conservez votre sélection d’abonnements apaisante.",
+        "Poursuivez vos propres objectifs à votre rythme.",
+        "Savourez des liens authentiques hors ligne."
+      ]
+    }
+  };
   var STORAGE_KEY = "dopabrain_flex_ragebait_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -644,7 +702,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {

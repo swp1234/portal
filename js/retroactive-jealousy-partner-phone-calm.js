@@ -436,204 +436,262 @@
   }
 };
   var AXES = [
-  {
-    "id": "digital_detective",
-    "en": "Digital Detective Urge — Scanning likes, followers, or \"Active 5m ago\" timestamps for threats",
-    "ko": "디지털 탐정 충동 — 팔로워·좋아요·마지막 접속 시간을 샅샅이 뒤지며 단서를 찾음",
-    "zh": "数字侦探查岗 — 反复查看伴侣在线状态、粉丝列表或过往评论",
-    "ja": "デジタル探偵チェック — オンライン表示や過去のいいね・フォロワーを掘り起こす",
-    "de": "Digital-Detektiv — Online-Status, Follower oder alte Likes durchforsten",
-    "fr": "Détective numérique — Scruter le statut en ligne, abonnés ou anciens likes"
-  },
-  {
-    "id": "past_movie_loop",
-    "en": "Retroactive Past Loop — Replaying mental movies about their past relationships or exes",
-    "ko": "과거 연애 비교(소급 질투) — 연인의 과거 연애나 전 애인을 머릿속으로 반복 재생함",
-    "zh": "脑内循环前任画面 — 反复脑补伴侣过去感情细节导致越想越痛",
-    "ja": "過去映像の脳内再生 — 相手の過去の恋愛を想像して苦しくなる",
-    "de": "Vergangenheits-Kopfkino — Endlose Bilder über frühere Beziehungen",
-    "fr": "Film mental du passé — Imaginer en boucle les anciennes relations du partenaire"
-  },
-  {
-    "id": "reassurance_interrogation",
-    "en": "Interrogation Trap — Asking sharp, testing questions that make your partner defensive",
-    "ko": "심문형 확인 — 불안해서 날 선 질문이나 떠보기를 해 오히려 갈등을 만듦",
-    "zh": "反复盘问求证 — 不断追问细节求安心，却只能缓解 10 分钟",
-    "ja": "確認詰問ループ — 何度も確認しても10分後にはまた不安になる",
-    "de": "Rückversicherungs-Verhör — Immer wieder fragen für nur 10 Minuten Ruhe",
-    "fr": "Interrogatoire de réassurance — Poser sans cesse des questions qui ne calment que 10 min"
-  },
-  {
-    "id": "self_comparison",
-    "en": "Not-Enough Comparison — Comparing your looks, status, or charm to strangers online",
-    "ko": "자존감 비교 — SNS 속 타인이나 과거 인연과 나를 비교하며 위축됨",
-    "zh": "贬低式自我比较 — 在脑中拿自己与想象中的“完美前任”对比",
-    "ja": "自己否定の比較 — 頭の中の理想化された元恋人と自分を比べてしまう",
-    "de": "Abwertender Vergleich — Dich mit einem idealisierten Ex vergleichen",
-    "fr": "Comparaison dévalorisante — Vous comparer à un ex idéalisé dans votre tête"
-  },
-  {
-    "id": "mind_reading_worst",
-    "en": "Catastrophic Mind-Reading — Turning a 2-hour delayed reply into \"they are losing interest\"",
-    "ko": "최악의 독심술 — 답장이 2시간 늦어지면 \"마음이 식었다\"고 즉각 단정함",
-    "zh": "灾难化读心术 — 对方回复慢一点就瞬间脑补出轨或变心剧本",
-    "ja": "最悪の深読み — 返信が少し遅いだけで心変わりを決めつけてしまう",
-    "de": "Katastrophen-Gedankenlesen — Späte Antwort sofort als Untreue deuten",
-    "fr": "Lecture de pensée catastrophique — Voir une réponse lente comme une trahison"
-  }
-];
+    {
+      "id": "digital_detective",
+      "en": "Digital Detective Urge — Scanning likes, followers, or \"Active 5m ago\" timestamps for threats",
+      "ko": "디지털 탐정 충동 — 팔로워·좋아요·마지막 접속 시간을 샅샅이 뒤지며 단서를 찾음",
+      "zh": "数字侦探查岗 — 反复查看伴侣在线状态、粉丝列表或过往评论",
+      "ja": "デジタル探偵チェック — オンライン表示や過去のいいね・フォロワーを掘り起こす",
+      "es": "Impulso de detective digital — Revisar \"me gusta\", seguidores o \"Activo hace 5 min\" buscando amenazas",
+      "pt": "Impulso de detetive digital — Vasculhar curtidas, seguidores ou \"Online há 5 min\" procurando ameaças",
+      "de": "Digital-Detektiv — Online-Status, Follower oder alte Likes durchforsten",
+      "fr": "Détective numérique — Scruter le statut en ligne, abonnés ou anciens likes"
+    },
+    {
+      "id": "past_movie_loop",
+      "en": "Retroactive Past Loop — Replaying mental movies about their past relationships or exes",
+      "ko": "과거 연애 비교(소급 질투) — 연인의 과거 연애나 전 애인을 머릿속으로 반복 재생함",
+      "zh": "脑内循环前任画面 — 反复脑补伴侣过去感情细节导致越想越痛",
+      "ja": "過去映像の脳内再生 — 相手の過去の恋愛を想像して苦しくなる",
+      "es": "Bucle sobre el pasado — Reproducir películas mentales sobre sus exparejas o su historial",
+      "pt": "Loop sobre o passado — Reproduzir filmes mentais sobre ex-parceiros ou relacionamentos anteriores",
+      "de": "Vergangenheits-Kopfkino — Endlose Bilder über frühere Beziehungen",
+      "fr": "Film mental du passé — Imaginer en boucle les anciennes relations du partenaire"
+    },
+    {
+      "id": "reassurance_interrogation",
+      "en": "Interrogation Trap — Asking sharp, testing questions that make your partner defensive",
+      "ko": "심문형 확인 — 불안해서 날 선 질문이나 떠보기를 해 오히려 갈등을 만듦",
+      "zh": "反复盘问求证 — 不断追问细节求安心，却只能缓解 10 分钟",
+      "ja": "確認詰問ループ — 何度も確認しても10分後にはまた不安になる",
+      "es": "Trampa del interrogatorio — Hacer preguntas punzantes o de prueba que ponen a la defensiva",
+      "pt": "Armadilha do interrogatório — Fazer perguntas afiadas ou testes que deixam o parceiro na defensiva",
+      "de": "Rückversicherungs-Verhör — Immer wieder fragen für nur 10 Minuten Ruhe",
+      "fr": "Interrogatoire de réassurance — Poser sans cesse des questions qui ne calment que 10 min"
+    },
+    {
+      "id": "self_comparison",
+      "en": "Not-Enough Comparison — Comparing your looks, status, or charm to strangers online",
+      "ko": "자존감 비교 — SNS 속 타인이나 과거 인연과 나를 비교하며 위축됨",
+      "zh": "贬低式自我比较 — 在脑中拿自己与想象中的“完美前任”对比",
+      "ja": "自己否定の比較 — 頭の中の理想化された元恋人と自分を比べてしまう",
+      "es": "Comparación de insuficiencia — Comparar tu físico, estatus o encanto con desconocidos en redes",
+      "pt": "Comparação de insuficiência — Comparar sua aparência, status ou charme com estranhos online",
+      "de": "Abwertender Vergleich — Dich mit einem idealisierten Ex vergleichen",
+      "fr": "Comparaison dévalorisante — Vous comparer à un ex idéalisé dans votre tête"
+    },
+    {
+      "id": "mind_reading_worst",
+      "en": "Catastrophic Mind-Reading — Turning a 2-hour delayed reply into \"they are losing interest\"",
+      "ko": "최악의 독심술 — 답장이 2시간 늦어지면 \"마음이 식었다\"고 즉각 단정함",
+      "zh": "灾难化读心术 — 对方回复慢一点就瞬间脑补出轨或变心剧本",
+      "ja": "最悪の深読み — 返信が少し遅いだけで心変わりを決めつけてしまう",
+      "es": "Lectura mental catastrófica — Convertir una respuesta tardía de 2 horas en \"está perdiendo interés\"",
+      "pt": "Leitura mental catastrófica — Transformar uma demora de 2 horas em \"está perdendo o interesse\"",
+      "de": "Katastrophen-Gedankenlesen — Späte Antwort sofort als Untreue deuten",
+      "fr": "Lecture de pensée catastrophique — Voir une réponse lente comme une trahison"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "High Jealousy Spiral — Stop Checking Clues & Name the Vulnerable Need Directly",
-    "koT": "강한 질투·확인 루프 — 단서 추적을 멈추고 공격 대신 속마음을 부드럽게 말하세요",
-    "enD": "Checking likes or interrogating about the past gives 2 minutes of relief followed by 2 hours of stronger doubt. Naming your need warmly (\"I’m feeling a bit tender today\") invites real reassurance.",
-    "koD": "SNS 염탐과 과거 캐묻기는 2분 안심 뒤 2시간의 더 큰 의심을 부릅니다. 떠보기 대신 \"오늘 내가 조금 예민하고 안심받고 싶어\"라고 솔직히 말하면 오히려 관계가 깊어집니다.",
-    "enS": "\"Hey, my brain is running a little anxious story today—nothing you did wrong. Could we have a quick 5-minute hug or call later to reconnect?\"",
-    "koS": "\"네가 잘못한 건 전혀 아닌데 오늘 내 머릿속이 조금 불안한 상상을 하네. 이따 잠깐 통화하거나 안아 주면 금방 풀릴 것 같아.\"",
-    "enL": [
-      "Stop digital detective scrolling immediately—checking fuels obsession, never peace.",
-      "Separate fact (\"delayed reply 2 hours\") from story (\"losing interest\").",
-      "Wait 20 minutes before sending any charged text; choose a warm \"I-statement\" instead."
-    ],
-    "koL": [
-      "좋아요·접속시간 확인을 지금 당장 멈추세요(확인은 평화가 아니라 강박을 키웁니다).",
-      "사실(\"답장 2시간 지연\")과 상상(\"마음이 식음\")을 종이에 분리해 적어 보세요.",
-      "감정이 격한 카톡은 20분 보류하고, 비난 없는 \"나 전달법\" 1문장으로 바꿔 보내세요."
-    ],
-    "zhT": "高警觉嫉妒螺旋 — 立刻停止搜索查岗，先做 90 秒躯体落地",
-    "zhD": "罗伯特·莱希博士的 CBT 嫉妒研究指出：查手机和翻旧账会暂时减压却在长期不断喂大焦虑怪兽。今天放过屏幕，把注意力带回当下真实关系。",
-    "zhS": "“我选择相信此刻坐在我身边的真实伴侣，而不是大脑虚构出来的最坏剧本。我不通过查手机寻找安全感。”",
-    "zhL": [
-      "立刻退出所有社交页面，绝不翻看旧照、点赞或最后上线时间。",
-      "把“脑补猜测”与“真实事实”在纸上各写 1 行彻底分开。",
-      "需要拥抱或陪伴时，用温和不指责的语气直接表达需要。"
-    ],
-    "jaT": "過覚醒の嫉妬ループ — 今すぐ検索・監視を止め、90秒グラウンディングしてください",
-    "jaD": "リーヒー博士のCBT研究では、確認・監視行動は一時的安心と引き換えに不安ループを強めます。検索を止めることが最速の回復です。",
-    "jaS": "「頭の中の最悪の脚本ではなく、今そばにいる現実の相手を見る。監視ではなく穏やかな対話で安心を育てる。」",
-    "jaL": [
-      "今すぐプロフィールや過去の投稿を閉じ、深掘りを中止します。",
-      "「頭の中の想像」と「目の前の事実」を1行ずつ書き分けてください。",
-      "寂しい時は責めるのではなく「少しハグしてほしい」と素直に伝えましょう。"
-    ],
-    "deT": "Akute Eifersuchtsspirale — Sofort aufhören zu suchen & 90s erden",
-    "deD": "Robert Leahys KVT-Forschung zeigt: Kontrollieren beruhigt nur Minuten und füttert die Angst langfristig. Stoppe den Check-Loop jetzt.",
-    "deS": "„Ich reagiere auf meinen realen Partner im Heute, nicht auf einen fiktiven Film in meinem Kopf.“",
-    "deL": [
-      "Schließe sofort alle Profile, Follower-Listen und Online-Status-Anzeigen.",
-      "Trenne auf Papier 1 Fakt im Heute von 1 Angst-Story im Kopf.",
-      "Wenn du Nähe brauchst, bitte warm und ohne Vorwurf um eine Umarmung."
-    ],
-    "frT": "Spirale de jalousie aiguë — Stoppez les vérifications et ancrez-vous 90s",
-    "frD": "Les recherches TCC de Robert Leahy montrent que vérifier apaise 10 minutes mais renforce l’anxiété. Couper la recherche brise la boucle.",
-    "frS": "« Je choisis la réalité présente avec mon partenaire, pas les scénarios inventés par mon anxiété. »",
-    "frL": [
-      "Fermez immédiatement les profils, statuts en ligne et anciens posts.",
-      "Séparez par écrit 1 fait présent d’1 scénario imaginé.",
-      "Demandez calmement de la tendresse sans interrogatoire ni reproche."
-    ]
-  },
-  "mid": {
-    "enT": "Mild Insecurity Wave — Anchor One Present Fact & Drop Comparison",
-    "koT": "가벼운 불안 파도 — 현재의 현실 증거 1개에 닻을 내리고 비교를 놓으세요",
-    "enD": "Jealousy is often just a smoke alarm signaling \"I value this connection and feel tired today.\"",
-    "koD": "질투는 대개 \"이 관계가 소중하고 오늘 내가 좀 지쳤다\"는 신호일 뿐입니다.",
-    "enS": "\"The past is closed; the person choosing to be with me today is right here.\"",
-    "koS": "\"과거는 끝난 페이지이고, 오늘 나를 선택해 곁에 있는 현실만 진짜다.\"",
-    "enL": [
-      "Mute comparison-triggering social profiles.",
-      "Spend 10 minutes on something that builds your own confidence.",
-      "Share one warm appreciation with your partner tonight."
-    ],
-    "koL": [
-      "비교를 부르는 SNS 계정을 과감히 숨기세요.",
-      "내 자존감과 즐거움을 채우는 나만의 활동에 10분 투자하세요.",
-      "오늘 밤 연인에게 고마웠던 점 1가지를 먼저 따뜻하게 전해 보세요."
-    ],
-    "zhT": "轻中度不安波动 — 用“温和脆弱表达”替代试探盘问",
-    "zhD": "偶发不安全感很正常，温和说出感受比冷战或旁敲侧击更能拉近亲密距离。",
-    "zhS": "“我今天有点莫名不安，不是怀疑你，只是想抱抱你、听听你的声音。”",
-    "zhL": [
-      "关掉伴侣社交软件的在线状态提示。",
-      "觉察脑内对比出现时轻轻贴上“这是旧习惯”标签。",
-      "花 15 分钟做一件完全属于自己的快乐小事。"
-    ],
-    "jaT": "中程度の揺らぎ — 詮索の代わりに「穏やかな本音」を伝えましょう",
-    "jaD": "時々の不安は自然です。責めずに気持ちを分かち合う方が信頼が深まります。",
-    "jaS": "「少し不安な気持ちが出てるだけなんだ。責めたいんじゃなくて、ちょっとそばにいてほしいな。」",
-    "jaL": [
-      "オンライン表示や通知をオフにして刺激を減らしましょう。",
-      "過去比較が浮かんだら「思考の癖だ」と静かに名付けて流します。",
-      "15分間自分だけの好きな時間に集中して視点を戻しましょう。"
-    ],
-    "deT": "Moderate Unruhe — Warm & offen sprechen statt verhören",
-    "deD": "Gelegentliche Unsicherheit ist menschlich. Eine sanfte Bitte stärkt Vertrauen viel mehr als Testfragen.",
-    "deS": "„Ich merke gerade etwas Unsicherheit in mir – kein Vorwurf an dich, ich bräuchte nur kurz eine Umarmung.“",
-    "deL": [
-      "Schalte Aktivitätsstatus-Anzeigen aus.",
-      "Benenne Vergleichsgedanken ruhig als „nur ein Gedanke“.",
-      "Widme 15 Minuten deinem eigenen Hobby oder Fokus."
-    ],
-    "frT": "Inquiétude modérée — Exprimez votre besoin avec douceur plutôt que d’interroger",
-    "frD": "Un doute passager est humain. Demander de la chaleur simplement rapproche plus que les questions-pièges.",
-    "frS": "« Je ressens un petit pic d’insécurité aujourd’hui, rien contre toi, j’aurais juste besoin d’un câlin. »",
-    "frL": [
-      "Désactivez les indicateurs de présence en ligne.",
-      "Étiquetez les pensées comparatives comme un simple bruit mental.",
-      "Consacrez 15 minutes à une activité qui vous recentre."
-    ]
-  },
-  "high": {
-    "enT": "Secure Relationship Composure — Trust Without Surveillance",
-    "koT": "안정적인 관계 신뢰 — 감시 없이 편안한 친밀감",
-    "enD": "You handle normal relationship uncertainty without letting anxious checking erode connection.",
-    "koD": "불필요한 확인 강박 없이 건강한 신뢰와 자기 확신을 잘 지키고 있습니다.",
-    "enS": "\"Real security grows from self-trust and open warmth, not control.\"",
-    "koS": "\"진짜 안정감은 통제가 아니라 자기 신뢰와 솔직한 온기에서 자란다.\"",
-    "enL": [
-      "Keep open, blame-free check-ins as a normal habit.",
-      "Protect individual friendships and hobbies.",
-      "Notice that calm communication strengthens attraction."
-    ],
-    "koL": [
-      "비난 없는 솔직한 대화를 일상 습관으로 유지하세요.",
-      "연애 밖의 친구·취미 세계도 균형 있게 지키세요.",
-      "차분한 소통이 매력을 오래 지켜 준다는 걸 기억하세요."
-    ],
-    "zhT": "安全从容的信任感 — 立足当下，内心笃定",
-    "zhD": "你清楚过去不属于当下威胁，能够以稳定自信的姿态经营亲密关系。",
-    "zhS": "“今天彼此的选择与善意，远比任何过去的故事更重要。”",
-    "zhL": [
-      "珍惜当下真实相处的温暖瞬间。",
-      "继续保持彼此独立又互相尊重的边界。",
-      "欣赏自己能够稳住情绪的成熟度。"
-    ],
-    "jaT": "安定した信頼感 — 今の関係にしっかり根を下ろせています",
-    "jaD": "過去に振り回されず、今の誠実な関わりを信頼できています。",
-    "jaS": "「過去の物語より、今お互いを選び合っている現実が一番大切。」",
-    "jaL": [
-      "今の温かな時間を素直に楽しんでください。",
-      "互いの自由と信頼を大切にする姿勢を続けましょう。",
-      "落ち着いて感情を扱えている自分を誇ってください。"
-    ],
-    "deT": "Sicheres Vertrauen — Im Hier und Jetzt verankert",
-    "deD": "Du trennst Vergangenheit sauber von der Gegenwart und stärkst ruhige Nähe.",
-    "deS": "„Was zählt, ist wie wir heute miteinander umgehen.“",
-    "deL": [
-      "Genieße bewusste, handyfreie Qualitätszeit zusammen.",
-      "Halte gesunde Eigenständigkeit und Offenheit aufrecht.",
-      "Schätze deine ruhige emotionale Reife."
-    ],
-    "frT": "Confiance sereine — Ancré dans le présent",
-    "frD": "Vous distinguez clairement le passé du présent et cultivez une relation apaisée.",
-    "frS": "« Ce qui compte, c’est la bienveillance que nous choisissons aujourd’hui. »",
-    "frL": [
-      "Savourez des moments présents sans écrans.",
-      "Maintenez cet équilibre sain entre autonomie et proximité.",
-      "Félicitez-vous pour votre maturité émotionnelle."
-    ]
-  }
-};
+    "low": {
+      "enT": "High Jealousy Spiral — Stop Checking Clues & Name the Vulnerable Need Directly",
+      "enD": "Checking likes or interrogating about the past gives 2 minutes of relief followed by 2 hours of stronger doubt. Naming your need warmly (\"I’m feeling a bit tender today\") invites real reassurance.",
+      "enS": "\"Hey, my brain is running a little anxious story today—nothing you did wrong. Could we have a quick 5-minute hug or call later to reconnect?\"",
+      "enL": [
+        "Stop digital detective scrolling immediately—checking fuels obsession, never peace.",
+        "Separate fact (\"delayed reply 2 hours\") from story (\"losing interest\").",
+        "Wait 20 minutes before sending any charged text; choose a warm \"I-statement\" instead."
+      ],
+      "koT": "강한 질투·확인 루프 — 단서 추적을 멈추고 공격 대신 속마음을 부드럽게 말하세요",
+      "koD": "SNS 염탐과 과거 캐묻기는 2분 안심 뒤 2시간의 더 큰 의심을 부릅니다. 떠보기 대신 \"오늘 내가 조금 예민하고 안심받고 싶어\"라고 솔직히 말하면 오히려 관계가 깊어집니다.",
+      "koS": "\"네가 잘못한 건 전혀 아닌데 오늘 내 머릿속이 조금 불안한 상상을 하네. 이따 잠깐 통화하거나 안아 주면 금방 풀릴 것 같아.\"",
+      "koL": [
+        "좋아요·접속시간 확인을 지금 당장 멈추세요(확인은 평화가 아니라 강박을 키웁니다).",
+        "사실(\"답장 2시간 지연\")과 상상(\"마음이 식음\")을 종이에 분리해 적어 보세요.",
+        "감정이 격한 카톡은 20분 보류하고, 비난 없는 \"나 전달법\" 1문장으로 바꿔 보내세요."
+      ],
+      "zhT": "高警觉嫉妒螺旋 — 立刻停止搜索查岗，先做 90 秒躯体落地",
+      "zhD": "罗伯特·莱希博士的 CBT 嫉妒研究指出：查手机和翻旧账会暂时减压却在长期不断喂大焦虑怪兽。今天放过屏幕，把注意力带回当下真实关系。",
+      "zhS": "“我选择相信此刻坐在我身边的真实伴侣，而不是大脑虚构出来的最坏剧本。我不通过查手机寻找安全感。”",
+      "zhL": [
+        "立刻退出所有社交页面，绝不翻看旧照、点赞或最后上线时间。",
+        "把“脑补猜测”与“真实事实”在纸上各写 1 行彻底分开。",
+        "需要拥抱或陪伴时，用温和不指责的语气直接表达需要。"
+      ],
+      "jaT": "過覚醒の嫉妬ループ — 今すぐ検索・監視を止め、90秒グラウンディングしてください",
+      "jaD": "リーヒー博士のCBT研究では、確認・監視行動は一時的安心と引き換えに不安ループを強めます。検索を止めることが最速の回復です。",
+      "jaS": "「頭の中の最悪の脚本ではなく、今そばにいる現実の相手を見る。監視ではなく穏やかな対話で安心を育てる。」",
+      "jaL": [
+        "今すぐプロフィールや過去の投稿を閉じ、深掘りを中止します。",
+        "「頭の中の想像」と「目の前の事実」を1行ずつ書き分けてください。",
+        "寂しい時は責めるのではなく「少しハグしてほしい」と素直に伝えましょう。"
+      ],
+      "esT": "Espiral alta de celos — Deja de buscar pistas y nombra tu necesidad con calidez",
+      "esD": "Revisar \"me gusta\" o interrogar sobre el pasado da 2 minutos de alivio y 2 horas de mayor duda. Expresar tu vulnerabilidad (\"hoy estoy algo sensible\") invita tranquilidad real.",
+      "esS": "\"Oye, hoy mi cabeza está armando una historia ansiosa sin que hayas hecho nada malo. ¿Podemos darnos un abrazo o hablar 5 minutos más tarde?\"",
+      "esL": [
+        "Detén el escrutinio digital de inmediato: espiar alimenta la obsesión, nunca la calma.",
+        "Separa el hecho (\"tardó 2 horas en responder\") de la historia (\"ya no le intereso\").",
+        "Espera 20 minutos antes de mandar un mensaje tenso; elige un mensaje cálido en primera persona."
+      ],
+      "ptT": "Espiral alta de ciúme — Pare de procurar pistas e nomeie sua necessidade com afeto",
+      "ptD": "Checar curtidas ou interrogar sobre o passado dá 2 minutos de alívio seguidos por 2 horas de dúvida maior. Nomear sua necessidade com afeto convida segurança real.",
+      "ptS": "\"Ei, minha mente criou uma história ansiosa hoje — nada que você tenha feito. A gente pode se abraçar ou conversar 5 minutinhos mais tarde?\"",
+      "ptL": [
+        "Pare o rastreamento digital imediatamente — investigar alimenta obsessão, nunca paz.",
+        "Separe fato (\"demorou 2 horas\") de história (\"está perdendo o interesse\").",
+        "Espere 20 minutos antes de enviar qualquer mensagem carregada; prefira falar do que você sente."
+      ],
+      "deT": "Akute Eifersuchtsspirale — Sofort aufhören zu suchen & 90s erden",
+      "deD": "Robert Leahys KVT-Forschung zeigt: Kontrollieren beruhigt nur Minuten und füttert die Angst langfristig. Stoppe den Check-Loop jetzt.",
+      "deS": "„Ich reagiere auf meinen realen Partner im Heute, nicht auf einen fiktiven Film in meinem Kopf.“",
+      "deL": [
+        "Schließe sofort alle Profile, Follower-Listen und Online-Status-Anzeigen.",
+        "Trenne auf Papier 1 Fakt im Heute von 1 Angst-Story im Kopf.",
+        "Wenn du Nähe brauchst, bitte warm und ohne Vorwurf um eine Umarmung."
+      ],
+      "frT": "Spirale de jalousie aiguë — Stoppez les vérifications et ancrez-vous 90s",
+      "frD": "Les recherches TCC de Robert Leahy montrent que vérifier apaise 10 minutes mais renforce l’anxiété. Couper la recherche brise la boucle.",
+      "frS": "« Je choisis la réalité présente avec mon partenaire, pas les scénarios inventés par mon anxiété. »",
+      "frL": [
+        "Fermez immédiatement les profils, statuts en ligne et anciens posts.",
+        "Séparez par écrit 1 fait présent d’1 scénario imaginé.",
+        "Demandez calmement de la tendresse sans interrogatoire ni reproche."
+      ]
+    },
+    "mid": {
+      "enT": "Mild Insecurity Wave — Anchor One Present Fact & Drop Comparison",
+      "enD": "Jealousy is often just a smoke alarm signaling \"I value this connection and feel tired today.\"",
+      "enS": "\"The past is closed; the person choosing to be with me today is right here.\"",
+      "enL": [
+        "Mute comparison-triggering social profiles.",
+        "Spend 10 minutes on something that builds your own confidence.",
+        "Share one warm appreciation with your partner tonight."
+      ],
+      "koT": "가벼운 불안 파도 — 현재의 현실 증거 1개에 닻을 내리고 비교를 놓으세요",
+      "koD": "질투는 대개 \"이 관계가 소중하고 오늘 내가 좀 지쳤다\"는 신호일 뿐입니다.",
+      "koS": "\"과거는 끝난 페이지이고, 오늘 나를 선택해 곁에 있는 현실만 진짜다.\"",
+      "koL": [
+        "비교를 부르는 SNS 계정을 과감히 숨기세요.",
+        "내 자존감과 즐거움을 채우는 나만의 활동에 10분 투자하세요.",
+        "오늘 밤 연인에게 고마웠던 점 1가지를 먼저 따뜻하게 전해 보세요."
+      ],
+      "zhT": "轻中度不安波动 — 用“温和脆弱表达”替代试探盘问",
+      "zhD": "偶发不安全感很正常，温和说出感受比冷战或旁敲侧击更能拉近亲密距离。",
+      "zhS": "“我今天有点莫名不安，不是怀疑你，只是想抱抱你、听听你的声音。”",
+      "zhL": [
+        "关掉伴侣社交软件的在线状态提示。",
+        "觉察脑内对比出现时轻轻贴上“这是旧习惯”标签。",
+        "花 15 分钟做一件完全属于自己的快乐小事。"
+      ],
+      "jaT": "中程度の揺らぎ — 詮索の代わりに「穏やかな本音」を伝えましょう",
+      "jaD": "時々の不安は自然です。責めずに気持ちを分かち合う方が信頼が深まります。",
+      "jaS": "「少し不安な気持ちが出てるだけなんだ。責めたいんじゃなくて、ちょっとそばにいてほしいな。」",
+      "jaL": [
+        "オンライン表示や通知をオフにして刺激を減らしましょう。",
+        "過去比較が浮かんだら「思考の癖だ」と静かに名付けて流します。",
+        "15分間自分だけの好きな時間に集中して視点を戻しましょう。"
+      ],
+      "esT": "Ola leve de inseguridad — Ancla un hecho presente y suelta la comparación",
+      "esD": "Los celos suelen ser solo una alarma que dice \"valoro este vínculo y hoy estoy cansado\".",
+      "esS": "\"El pasado está cerrado; la persona que hoy elige estar conmigo está aquí ahora.\"",
+      "esL": [
+        "Silencia perfiles en redes que disparen comparación.",
+        "Dedica 10 minutos a algo que refuerce tu propia confianza.",
+        "Comparte hoy un gesto sincero de aprecio con tu pareja."
+      ],
+      "ptT": "Onda leve de insegurança — Ancore um fato do presente e solte a comparação",
+      "ptD": "O ciúme muitas vezes é apenas um alarme sinalizando \"valorizo essa relação e hoje estou cansado\".",
+      "ptS": "\"O passado está encerrado; a pessoa que escolhe estar comigo hoje está aqui agora.\"",
+      "ptL": [
+        "Silencie perfis que disparam comparação nas redes.",
+        "Dedique 10 minutos a algo que fortaleça sua própria confiança.",
+        "Compartilhe hoje um elogio ou carinho genuíno com seu parceiro."
+      ],
+      "deT": "Moderate Unruhe — Warm & offen sprechen statt verhören",
+      "deD": "Gelegentliche Unsicherheit ist menschlich. Eine sanfte Bitte stärkt Vertrauen viel mehr als Testfragen.",
+      "deS": "„Ich merke gerade etwas Unsicherheit in mir – kein Vorwurf an dich, ich bräuchte nur kurz eine Umarmung.“",
+      "deL": [
+        "Schalte Aktivitätsstatus-Anzeigen aus.",
+        "Benenne Vergleichsgedanken ruhig als „nur ein Gedanke“.",
+        "Widme 15 Minuten deinem eigenen Hobby oder Fokus."
+      ],
+      "frT": "Inquiétude modérée — Exprimez votre besoin avec douceur plutôt que d’interroger",
+      "frD": "Un doute passager est humain. Demander de la chaleur simplement rapproche plus que les questions-pièges.",
+      "frS": "« Je ressens un petit pic d’insécurité aujourd’hui, rien contre toi, j’aurais juste besoin d’un câlin. »",
+      "frL": [
+        "Désactivez les indicateurs de présence en ligne.",
+        "Étiquetez les pensées comparatives comme un simple bruit mental.",
+        "Consacrez 15 minutes à une activité qui vous recentre."
+      ]
+    },
+    "high": {
+      "enT": "Secure Relationship Composure — Trust Without Surveillance",
+      "enD": "You handle normal relationship uncertainty without letting anxious checking erode connection.",
+      "enS": "\"Real security grows from self-trust and open warmth, not control.\"",
+      "enL": [
+        "Keep open, blame-free check-ins as a normal habit.",
+        "Protect individual friendships and hobbies.",
+        "Notice that calm communication strengthens attraction."
+      ],
+      "koT": "안정적인 관계 신뢰 — 감시 없이 편안한 친밀감",
+      "koD": "불필요한 확인 강박 없이 건강한 신뢰와 자기 확신을 잘 지키고 있습니다.",
+      "koS": "\"진짜 안정감은 통제가 아니라 자기 신뢰와 솔직한 온기에서 자란다.\"",
+      "koL": [
+        "비난 없는 솔직한 대화를 일상 습관으로 유지하세요.",
+        "연애 밖의 친구·취미 세계도 균형 있게 지키세요.",
+        "차분한 소통이 매력을 오래 지켜 준다는 걸 기억하세요."
+      ],
+      "zhT": "安全从容的信任感 — 立足当下，内心笃定",
+      "zhD": "你清楚过去不属于当下威胁，能够以稳定自信的姿态经营亲密关系。",
+      "zhS": "“今天彼此的选择与善意，远比任何过去的故事更重要。”",
+      "zhL": [
+        "珍惜当下真实相处的温暖瞬间。",
+        "继续保持彼此独立又互相尊重的边界。",
+        "欣赏自己能够稳住情绪的成熟度。"
+      ],
+      "jaT": "安定した信頼感 — 今の関係にしっかり根を下ろせています",
+      "jaD": "過去に振り回されず、今の誠実な関わりを信頼できています。",
+      "jaS": "「過去の物語より、今お互いを選び合っている現実が一番大切。」",
+      "jaL": [
+        "今の温かな時間を素直に楽しんでください。",
+        "互いの自由と信頼を大切にする姿勢を続けましょう。",
+        "落ち着いて感情を扱えている自分を誇ってください。"
+      ],
+      "esT": "Serenidad relacional segura — Confianza sin vigilancia",
+      "esD": "Manejas la incertidumbre cotidiana sin dejar que el control ansioso desgaste el vínculo.",
+      "esS": "\"La seguridad real crece desde la autoconfianza y el diálogo abierto, no desde el control.\"",
+      "esL": [
+        "Mantén conversaciones abiertas sin reproches como hábito sano.",
+        "Cuida tus amistades y pasatiempos propios.",
+        "Observa cómo la calma comunicativa fortalece la atracción."
+      ],
+      "ptT": "Segurança relacional calma — Confiança sem vigilância",
+      "ptD": "Você lida com a incerteza normal sem deixar a checagem ansiosa corroer a conexão.",
+      "ptS": "\"Segurança real nasce da autoconfiança e do calor aberto, não do controle.\"",
+      "ptL": [
+        "Mantenha conversas abertas e sem culpa como hábito natural.",
+        "Proteja suas amizades e hobbies individuais.",
+        "Perceba como a comunicação calma fortalece a atração."
+      ],
+      "deT": "Sicheres Vertrauen — Im Hier und Jetzt verankert",
+      "deD": "Du trennst Vergangenheit sauber von der Gegenwart und stärkst ruhige Nähe.",
+      "deS": "„Was zählt, ist wie wir heute miteinander umgehen.“",
+      "deL": [
+        "Genieße bewusste, handyfreie Qualitätszeit zusammen.",
+        "Halte gesunde Eigenständigkeit und Offenheit aufrecht.",
+        "Schätze deine ruhige emotionale Reife."
+      ],
+      "frT": "Confiance sereine — Ancré dans le présent",
+      "frD": "Vous distinguez clairement le passé du présent et cultivez une relation apaisée.",
+      "frS": "« Ce qui compte, c’est la bienveillance que nous choisissons aujourd’hui. »",
+      "frL": [
+        "Savourez des moments présents sans écrans.",
+        "Maintenez cet équilibre sain entre autonomie et proximité.",
+        "Félicitez-vous pour votre maturité émotionnelle."
+      ]
+    }
+  };
   var STORAGE_KEY = "dopabrain_jealousy_calm_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -644,7 +702,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {

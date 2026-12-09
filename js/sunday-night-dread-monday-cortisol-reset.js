@@ -436,204 +436,262 @@
   }
 };
   var AXES = [
-  {
-    "id": "4pm_drop",
-    "en": "4 PM Mood Drop — Feeling a sudden heaviness as daylight fades on Sunday afternoon",
-    "ko": "오후 4시 기분 급락 — 일요일 해가 기울기 시작하면 갑자기 명치가 답답해짐",
-    "zh": "周日下午 4 点情绪骤降 — 太阳一落山胸口就开始莫名发闷",
-    "ja": "日曜16時の気分急落 — 夕方になると急に胸が重くなる",
-    "de": "16-Uhr-Stimmungstief — Am späten Sonntagnachmittag wird die Brust eng",
-    "fr": "Chute de 16h le dimanche — Poids sur la poitrine dès que le jour baisse"
-  },
-  {
-    "id": "inbox_fear",
-    "en": "Unopened-Inbox Dread — Worrying about vague Monday tasks without having them written down",
-    "ko": "미확인 업무 불안 — 구체적으로 적지 않은 월요일 할 일들이 머릿속에서 거대하게 부풀어 오름",
-    "zh": "未打开收件箱恐惧 — 没写下来的周一待办在脑中无限膨胀",
-    "ja": "未確認タスク不安 — 書き出していない月曜の仕事が頭の中で巨大化する",
-    "de": "Posteingang-Furcht — Unklare Montagsaufgaben blähen sich im Kopf riesig auf",
-    "fr": "Peur de la boîte mail — Tâches floues du lundi qui gonflent dans la tête"
-  },
-  {
-    "id": "weekend_guilt",
-    "en": "\"Wasted Weekend\" Guilt — Feeling stressed that you didn’t rest or accomplish \"enough\"",
-    "ko": "주말 허무감 — \"주말에 제대로 쉬지도, 생산적으로 보내지도 못했다\"는 자책감",
-    "zh": "“周末虚度”内疚 — 总觉得既没好好休息又没搞出什么成果",
-    "ja": "「週末を無駄にした」罪悪感 — 十分休めず成果もなかったと責めてしまう",
-    "de": "„Verschwendetes Wochenende“-Schuld — Gefühl, nicht genug erholt oder geschafft zu haben",
-    "fr": "Culpabilité du week-end — Impression de ne pas avoir assez profité ou reposé"
-  },
-  {
-    "id": "sunday_insomnia",
-    "en": "Sunday Night Insomnia — Tossing and turning specifically on Sunday night before the alarm",
-    "ko": "일요일 불면 — 평일엔 잘 자다가 유독 일요일 밤에만 잠이 안 오고 새벽에 깸",
-    "zh": "周日专属失眠 — 平时睡得不错，偏偏周日晚上翻来覆去睡不着",
-    "ja": "日曜限定の不眠 — 平日は眠れるのに日曜夜だけ寝つけず早朝に起きる",
-    "de": "Sonntags-Schlaflosigkeit — Ausgerechnet vor Montag lange wachliegen",
-    "fr": "Insomnie du dimanche — Tourner dans le lit uniquement la veille du lundi"
-  },
-  {
-    "id": "monday_cliff",
-    "en": "Zero Monday Pleasure — Treating Monday as pure punishment with nothing small to look forward to",
-    "ko": "월요일 즐거움 0% — 월요일에 기대할 작은 보상 하나 없이 순수한 고행으로만 느껴짐",
-    "zh": "周一快乐值为零 — 把周一当成纯粹受罚，没有任何小盼头",
-    "ja": "月曜の楽しみゼロ — 月曜に小さなご褒美がなく苦行にしか思えない",
-    "de": "Null Montagsfreude — Montag wirkt wie reine Pflicht ohne kleinen Lichtblick",
-    "fr": "Zéro plaisir le lundi — Voir le lundi comme une punition sans rien à attendre"
-  }
-];
+    {
+      "id": "4pm_drop",
+      "en": "4 PM Mood Drop — Feeling a sudden heaviness as daylight fades on Sunday afternoon",
+      "ko": "오후 4시 기분 급락 — 일요일 해가 기울기 시작하면 갑자기 명치가 답답해짐",
+      "zh": "周日下午 4 点情绪骤降 — 太阳一落山胸口就开始莫名发闷",
+      "ja": "日曜16時の気分急落 — 夕方になると急に胸が重くなる",
+      "es": "Bajón de las 16:00 — Sentir una pesadez repentina al caer la luz del domingo",
+      "pt": "Queda das 16h — Sentir um peso súbito quando a luz de domingo vai caindo",
+      "de": "16-Uhr-Stimmungstief — Am späten Sonntagnachmittag wird die Brust eng",
+      "fr": "Chute de 16h le dimanche — Poids sur la poitrine dès que le jour baisse"
+    },
+    {
+      "id": "inbox_fear",
+      "en": "Unopened-Inbox Dread — Worrying about vague Monday tasks without having them written down",
+      "ko": "미확인 업무 불안 — 구체적으로 적지 않은 월요일 할 일들이 머릿속에서 거대하게 부풀어 오름",
+      "zh": "未打开收件箱恐惧 — 没写下来的周一待办在脑中无限膨胀",
+      "ja": "未確認タスク不安 — 書き出していない月曜の仕事が頭の中で巨大化する",
+      "es": "Miedo a la bandeja cerrada — Preocuparte por tareas vagas del lunes sin haberlas anotado",
+      "pt": "Medo da caixa de entrada — Preocupar-se com tarefas vagas da segunda sem colocá-las no papel",
+      "de": "Posteingang-Furcht — Unklare Montagsaufgaben blähen sich im Kopf riesig auf",
+      "fr": "Peur de la boîte mail — Tâches floues du lundi qui gonflent dans la tête"
+    },
+    {
+      "id": "weekend_guilt",
+      "en": "\"Wasted Weekend\" Guilt — Feeling stressed that you didn’t rest or accomplish \"enough\"",
+      "ko": "주말 허무감 — \"주말에 제대로 쉬지도, 생산적으로 보내지도 못했다\"는 자책감",
+      "zh": "“周末虚度”内疚 — 总觉得既没好好休息又没搞出什么成果",
+      "ja": "「週末を無駄にした」罪悪感 — 十分休めず成果もなかったと責めてしまう",
+      "es": "Culpa de \"fin de semana perdido\" — Estresarte por sentir que no descansaste o lograste \"lo suficiente\"",
+      "pt": "Culpa do \"fim de semana perdido\" — Estressar por achar que não descansou nem produziu \"o bastante\"",
+      "de": "„Verschwendetes Wochenende“-Schuld — Gefühl, nicht genug erholt oder geschafft zu haben",
+      "fr": "Culpabilité du week-end — Impression de ne pas avoir assez profité ou reposé"
+    },
+    {
+      "id": "sunday_insomnia",
+      "en": "Sunday Night Insomnia — Tossing and turning specifically on Sunday night before the alarm",
+      "ko": "일요일 불면 — 평일엔 잘 자다가 유독 일요일 밤에만 잠이 안 오고 새벽에 깸",
+      "zh": "周日专属失眠 — 平时睡得不错，偏偏周日晚上翻来覆去睡不着",
+      "ja": "日曜限定の不眠 — 平日は眠れるのに日曜夜だけ寝つけず早朝に起きる",
+      "es": "Insomnio del domingo — Dar vueltas en la cama justo la noche previa a la alarma del lunes",
+      "pt": "Insônia de domingo — Rolar na cama especificamente na noite anterior ao alarme de segunda",
+      "de": "Sonntags-Schlaflosigkeit — Ausgerechnet vor Montag lange wachliegen",
+      "fr": "Insomnie du dimanche — Tourner dans le lit uniquement la veille du lundi"
+    },
+    {
+      "id": "monday_cliff",
+      "en": "Zero Monday Pleasure — Treating Monday as pure punishment with nothing small to look forward to",
+      "ko": "월요일 즐거움 0% — 월요일에 기대할 작은 보상 하나 없이 순수한 고행으로만 느껴짐",
+      "zh": "周一快乐值为零 — 把周一当成纯粹受罚，没有任何小盼头",
+      "ja": "月曜の楽しみゼロ — 月曜に小さなご褒美がなく苦行にしか思えない",
+      "es": "Cero disfrute el lunes — Tratar el lunes como puro castigo sin nada pequeño que esperar",
+      "pt": "Zero prazer na segunda — Tratar a segunda como castigo puro sem nada bom previsto",
+      "de": "Null Montagsfreude — Montag wirkt wie reine Pflicht ohne kleinen Lichtblick",
+      "fr": "Zéro plaisir le lundi — Voir le lundi comme une punition sans rien à attendre"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Strong Sunday Scaries — Park Monday on 1 Sticky Note & Claim a Warm Sunday Treat",
-    "koT": "강한 월요병 예기불안 — 월요일 할 일 1줄만 종이에 덜어 내고 오늘 저녁 작은 즐거움을 여세요",
-    "enD": "Anticipatory anxiety spikes because your brain tries to solve an undefined Monday inside a dark bedroom. Writing down just the FIRST 10-minute task closes the Zeigarnik open loop so you can actually rest.",
-    "koD": "예기불안은 정체불명의 월요일 전체를 머릿속에서 한꺼번에 해결하려 할 때 폭주합니다. 월요일 아침 첫 10분 행동 1줄만 종이에 적어 두면 뇌의 미완료 루프(자이가르닉 효과)가 닫히며 긴장이 급격히 내려갑니다.",
-    "enS": "\"Monday is handled by tomorrow’s rested me starting with one 10-minute task. Tonight still belongs 100% to Sunday.\"",
-    "koS": "\"월요일은 내일 잘 쉰 내가 첫 10분 행동 하나로 풀면 된다. 지금 이 저녁은 100% 나의 일요일이다.\"",
-    "enL": [
-      "Write ONLY your first 10-minute Monday opener on paper—then forbid yourself from checking work email.",
-      "Schedule one tiny Monday pleasure (favorite iced latte, warm lunch, or favorite playlist).",
-      "Take a warm shower and dim lights 45 minutes early to offset Sunday insomnia."
-    ],
-    "koL": [
-      "종이에 월요일 오전 첫 10분 행동 1줄만 적어 두고 업무 메일 확인을 금지하세요.",
-      "월요일에 즐길 작은 보상 1개(좋아하는 커피·점심·플레이리스트)를 미리 예약하세요.",
-      "일요일 불면을 막기 위해 따뜻한 샤워 후 평소보다 45분 일찍 조명을 낮추세요."
-    ],
-    "zhT": "明显周一恐惧症 — 只写 1 行“周一首个 10 分钟微任务”立刻夺回周日晚",
-    "zhD": "预期焦虑飙升是因为大脑试图在周日晚上的卧室里一口气解决模糊的整个周一。在纸上只写“周一早 9 点第 1 个 10 分钟小动作”，立刻关闭蔡格尼克未完成焦虑。",
-    "zhS": "“周一交给明天睡饱的我，从 1 个 10 分钟微任务轻松开局。今晚百分之百依然属于我的周日。”",
-    "zhL": [
-      "在纸上只写周一上午第一个 10 分钟开场小动作——随后禁止查看工作邮件。",
-      "提前给明天周一安排 1 件小确幸（喜欢的拿铁、暖心午餐或歌单）。",
-      "洗个热水澡，比平时提前 45 分钟调暗灯光预防周日失眠。"
-    ],
-    "jaT": "強いサザエさん症候群 — 「月曜最初の10分タスク」1行だけ紙に出し日曜夜を取り戻しましょう",
-    "jaD": "予期不安は曖昧な月曜全体を頭の中で抱え込むツァイガルニク効果で膨らみます。最初の10分行動を1行書くだけで脳の緊張は一気に下がります。",
-    "jaS": "「月曜は明日よく眠った自分が最初の10分タスクから始める。今夜はまだ100%私の日曜日。」",
-    "jaL": [
-      "紙に月曜9時の最初の10分行動だけ1行書き、仕事メール確認は禁止します。",
-      "月曜に楽しむ小さなご褒美（お気に入りのコーヒー・ランチ・音楽）を1つ予約しましょう。",
-      "日曜不眠を防ぐため温かいシャワーのあと普段より45分早く照明を落とします。"
-    ],
-    "deT": "Starke Sunday Scaries — Nur 1 Montags-Startaufgabe (10 Min) notieren & Abend zurückholen",
-    "deD": "Der Zeigarnik-Effekt hält undefinierte Montags-Sorgen aktiv. Sobald du exakt EINE 10-Minuten-Startaufgabe auf Papier parkst, entspannt das Gehirn spürbar.",
-    "deS": "„Montag löst morgen mein ausgeruhtes Ich mit einer 10-Minuten-Aufgabe. Heute Abend gehört noch zu 100 % dem Sonntag.“",
-    "deL": [
-      "Schreibe NUR deine erste 10-Minuten-Aufgabe für Montag 9 Uhr auf – dann keine Job-Mails mehr.",
-      "Plane für Montag eine kleine Freude ein (Lieblingskaffee, gutes Mittagessen, Playlist).",
-      "Dusche warm und dimme das Licht 45 Minuten früher gegen Sonntags-Schlaflosigkeit."
-    ],
-    "frT": "Fort blues du dimanche soir — Notez 1 micro-tâche de 10 min et reprenez votre soirée",
-    "frD": "L’effet Zeigarnik fait tourner un lundi flou en boucle. Écrire sur papier la TOUTE PREMIÈRE tâche de 10 minutes ferme la boucle et libère votre soirée.",
-    "frS": "« Lundi sera géré demain par un moi reposé avec une tâche de 10 minutes. Ce soir appartient encore à 100 % au dimanche. »",
-    "frL": [
-      "Notez UNIQUEMENT votre première action de 10 minutes à 9h lundi — zéro mail pro ensuite.",
-      "Prévoyez un petit plaisir lundi (café favori, bon déjeuner ou playlist).",
-      "Prenez une douche chaude et tamisez les lumières 45 min plus tôt."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Sunday Tension — Smooth the Transition With a 15-Min Reset",
-    "koT": "중간 월요병 긴장 — 15분 사전 준비로 월요일 진입 마찰을 낮추세요",
-    "enD": "A tiny bit of Sunday evening friction is normal. Laying out clothes/keys and one calm ritual removes Monday morning chaos.",
-    "koD": "일요일 저녁의 약간의 긴장은 자연스럽습니다. 15분만 미리 준비해 두면 월요일 아침의 급한 코르티솔 급등을 막을 수 있습니다.",
-    "enS": "\"A calm 15-minute prep gives me a peaceful evening AND a smooth Monday morning.\"",
-    "koS": "\"15분의 가벼운 준비가 편안한 일요일 밤과 부드러운 월요일 아침을 동시에 선물한다.\"",
-    "enL": [
-      "Prep tomorrow’s outfit, bag, or coffee setup in 5 minutes.",
-      "Enjoy a genuinely cozy Sunday night ritual (film, tea, stretch).",
-      "Keep Monday’s first hour meeting-light whenever possible."
-    ],
-    "koL": [
-      "내일 입을 옷·가방·커피 준비만 5분 만에 끝내 두세요.",
-      "차 한 잔·좋아하는 영화 등 일요일 밤만의 포근한 루틴을 즐기세요.",
-      "가능하다면 월요일 첫 1시간은 가벼운 워밍업으로 시작하세요."
-    ],
-    "zhT": "中度周日紧绷 — 用 15 分钟轻柔准备抹平周一早高峰摩擦",
-    "zhD": "一点周日晚上的紧绷很正常，花 15 分钟备好衣物钥匙就能消除明早皮质醇飙升。",
-    "zhS": "“15 分钟轻松准备，同时换来安稳的周日晚和丝滑的周一早。”",
-    "zhL": [
-      "5 分钟备好明天衣服、包或咖啡器具。",
-      "享受一个真正温暖治愈的周日晚仪式（好茶、电影或拉伸）。",
-      "尽量让周一第一小时保持低会议、轻启动节奏。"
-    ],
-    "jaT": "中程度の日曜緊張 — 15分の軽い準備で月曜朝の摩擦を減らしましょう",
-    "jaD": "少しの緊張は自然です。服や鍵だけ15分で整えておくと月曜朝の急なストレスを防げます。",
-    "jaS": "「15分の穏やかな準備が、心地よい日曜夜と滑らかな月曜朝を両方くれる。」",
-    "jaL": [
-      "明日の服・バッグ・コーヒー準備だけ5分で済ませておきます。",
-      "温かいお茶や映画など日曜夜らしいほっとする時間を楽しんでください。",
-      "可能なら月曜の最初の1時間は軽めのウォームアップにしましょう。"
-    ],
-    "deT": "Moderate Sonntags-Anspannung — 15-Min-Vorbereitung für einen weichen Start",
-    "deD": "Ein wenig Spannung ist normal. 15 Minuten Vorbereitung nehmen dem Montagmorgen die Schärfe.",
-    "deS": "„15 ruhige Minuten Vorbereitung schenken mir einen friedlichen Abend und leichten Start.“",
-    "deL": [
-      "Lege Kleidung, Tasche oder Kaffee-Setup in 5 Minuten bereit.",
-      "Genieße ein gemütliches Sonntagsritual (Tee, Film, kurzes Dehnen).",
-      "Halte die erste Montagsstunde wenn möglich meeting-leicht."
-    ],
-    "frT": "Tension modérée — 15 minutes de préparation douce pour lisser lundi matin",
-    "frD": "Une légère appréhension est normale : préparer l’essentiel en 15 min évite le rush du matin.",
-    "frS": "« 15 minutes de préparation calme m’offrent une belle soirée et un lundi fluide. »",
-    "frL": [
-      "Préparez tenue, sac ou café en 5 minutes.",
-      "Savourez un vrai rituel cocon ce dimanche soir (thé, film, étirements).",
-      "Gardez si possible la première heure de lundi légère en réunions."
-    ]
-  },
-  "high": {
-    "enT": "Peaceful Sunday Energy — Rested & Ready at Your Own Pace",
-    "koT": "평온한 일요일 에너지 — 여유롭게 한 주를 맞이할 준비 완료",
-    "enD": "You have separated weekend recovery from weekday pressure cleanly. Carry that steady rhythm into Monday.",
-    "koD": "주말의 회복과 평일의 압박을 건강하게 분리해 두었습니다. 이 차분한 리듬 그대로 월요일을 맞이하세요.",
-    "enS": "\"I enter the week rested, clear, and one calm step at a time.\"",
-    "koS": "\"충분히 쉰 맑은 마음으로 한 걸음씩 차분하게 한 주를 연다.\"",
-    "enL": [
-      "Savor the rest of your Sunday evening guilt-free.",
-      "Start Monday with water, sunlight, and your single opener task.",
-      "Protect one small evening pocket mid-week too."
-    ],
-    "koL": [
-      "남은 일요일 저녁을 죄책감 없이 온전히 만끽하세요.",
-      "월요일 아침 물 한 잔·햇빛·첫 10분 과제로 부드럽게 시작하세요.",
-      "수요일 저녁에도 작은 나만의 휴식 시간을 미리 확보해 두세요."
-    ],
-    "zhT": "安稳松弛的周日能量 — 休整到位，从容启程",
-    "zhD": "你已清晰隔开周末修复与工作日压力，带着这份平稳节奏迎接新一周吧。",
-    "zhS": "“我以休息充分、头脑清透的状态，一步一步从容开启新一周。”",
-    "zhL": [
-      "毫无愧疚地尽情享受剩余的周日晚时光。",
-      "明早从一杯水、阳光与第一件 10 分钟小事开始。",
-      "周三晚上也提前给自己留一小块轻松喘息时间。"
-    ],
-    "jaT": "穏やかな日曜エネルギー — しっかり休んで自分のペースで迎えています",
-    "jaD": "週末の回復と平日のプレッシャーを上手に分けられています。このまま穏やかに月曜へ進みましょう。",
-    "jaS": "「よく休んだ澄んだ心で、一歩ずつ落ち着いて一週間を開く。」",
-    "jaL": [
-      "残りの日曜夜を罪悪感なく存分に楽しんでください。",
-      "月曜朝は水・朝日・最初の10分タスクから軽やかに始めましょう。",
-      "水曜夜にも小さな自分の休息枠を予約しておくと安心です。"
-    ],
-    "deT": "Friedliche Sonntagsenergie — Ausgeruht & gelassen bereit",
-    "deD": "Du trennst Erholung und Arbeitsdruck sauber – nimm diesen ruhigen Rhythmus mit in den Montag.",
-    "deS": "„Ich starte ausgeruht, klar und Schritt für Schritt in die neue Woche.“",
-    "deL": [
-      "Genieße den Rest deines Sonntagabends ohne schlechtes Gewissen.",
-      "Starte Montag mit Wasser, Tageslicht und deiner 10-Min-Startaufgabe.",
-      "Schütze dir auch zur Wochenmitte einen kleinen ruhigen Abend."
-    ],
-    "frT": "Énergie sereine du dimanche — Reposé et prêt à votre rythme",
-    "frD": "Vous séparez sainement repos du week-end et semaine à venir.",
-    "frS": "« J’aborde la semaine reposé, lucide et un pas calme après l’autre. »",
-    "frL": [
-      "Savourez la fin de votre dimanche soir sans culpabilité.",
-      "Commencez lundi par eau, lumière du jour et votre micro-tâche.",
-      "Réservez aussi une petite pause calme en milieu de semaine."
-    ]
-  }
-};
+    "low": {
+      "enT": "Strong Sunday Scaries — Park Monday on 1 Sticky Note & Claim a Warm Sunday Treat",
+      "enD": "Anticipatory anxiety spikes because your brain tries to solve an undefined Monday inside a dark bedroom. Writing down just the FIRST 10-minute task closes the Zeigarnik open loop so you can actually rest.",
+      "enS": "\"Monday is handled by tomorrow’s rested me starting with one 10-minute task. Tonight still belongs 100% to Sunday.\"",
+      "enL": [
+        "Write ONLY your first 10-minute Monday opener on paper—then forbid yourself from checking work email.",
+        "Schedule one tiny Monday pleasure (favorite iced latte, warm lunch, or favorite playlist).",
+        "Take a warm shower and dim lights 45 minutes early to offset Sunday insomnia."
+      ],
+      "koT": "강한 월요병 예기불안 — 월요일 할 일 1줄만 종이에 덜어 내고 오늘 저녁 작은 즐거움을 여세요",
+      "koD": "예기불안은 정체불명의 월요일 전체를 머릿속에서 한꺼번에 해결하려 할 때 폭주합니다. 월요일 아침 첫 10분 행동 1줄만 종이에 적어 두면 뇌의 미완료 루프(자이가르닉 효과)가 닫히며 긴장이 급격히 내려갑니다.",
+      "koS": "\"월요일은 내일 잘 쉰 내가 첫 10분 행동 하나로 풀면 된다. 지금 이 저녁은 100% 나의 일요일이다.\"",
+      "koL": [
+        "종이에 월요일 오전 첫 10분 행동 1줄만 적어 두고 업무 메일 확인을 금지하세요.",
+        "월요일에 즐길 작은 보상 1개(좋아하는 커피·점심·플레이리스트)를 미리 예약하세요.",
+        "일요일 불면을 막기 위해 따뜻한 샤워 후 평소보다 45분 일찍 조명을 낮추세요."
+      ],
+      "zhT": "明显周一恐惧症 — 只写 1 行“周一首个 10 分钟微任务”立刻夺回周日晚",
+      "zhD": "预期焦虑飙升是因为大脑试图在周日晚上的卧室里一口气解决模糊的整个周一。在纸上只写“周一早 9 点第 1 个 10 分钟小动作”，立刻关闭蔡格尼克未完成焦虑。",
+      "zhS": "“周一交给明天睡饱的我，从 1 个 10 分钟微任务轻松开局。今晚百分之百依然属于我的周日。”",
+      "zhL": [
+        "在纸上只写周一上午第一个 10 分钟开场小动作——随后禁止查看工作邮件。",
+        "提前给明天周一安排 1 件小确幸（喜欢的拿铁、暖心午餐或歌单）。",
+        "洗个热水澡，比平时提前 45 分钟调暗灯光预防周日失眠。"
+      ],
+      "jaT": "強いサザエさん症候群 — 「月曜最初の10分タスク」1行だけ紙に出し日曜夜を取り戻しましょう",
+      "jaD": "予期不安は曖昧な月曜全体を頭の中で抱え込むツァイガルニク効果で膨らみます。最初の10分行動を1行書くだけで脳の緊張は一気に下がります。",
+      "jaS": "「月曜は明日よく眠った自分が最初の10分タスクから始める。今夜はまだ100%私の日曜日。」",
+      "jaL": [
+        "紙に月曜9時の最初の10分行動だけ1行書き、仕事メール確認は禁止します。",
+        "月曜に楽しむ小さなご褒美（お気に入りのコーヒー・ランチ・音楽）を1つ予約しましょう。",
+        "日曜不眠を防ぐため温かいシャワーのあと普段より45分早く照明を落とします。"
+      ],
+      "esT": "Fuerte ansiedad dominical — Estaciona el lunes en 1 nota y regálate algo cálido",
+      "esD": "La ansiedad anticipatoria sube porque tu cerebro intenta resolver un lunes indefinido a oscuras. Anotar solo la PRIMERA tarea de 10 minutos cierra el bucle abierto de Zeigarnik.",
+      "esS": "\"El lunes lo resolverá mi yo descansado empezando con una sola tarea de 10 minutos. Esta noche todavía pertenece al 100% al domingo.\"",
+      "esL": [
+        "Anota en papel SOLO tu primer paso de 10 minutos para el lunes y prohíbete abrir el correo.",
+        "Agenda un pequeño gusto el lunes (tu café favorito, almuerzo rico o buena lista musical).",
+        "Toma una ducha tibia y atenúa luces 45 minutos antes para frenar el insomnio dominical."
+      ],
+      "ptT": "Forte tensão de domingo — Estacione a segunda em 1 papel e crie um agrado hoje",
+      "ptD": "A ansiedade antecipatória dispara porque o cérebro tenta resolver uma segunda indefinida no escuro. Anotar só a PRIMEIRA tarefa de 10 minutos fecha o ciclo aberto.",
+      "ptS": "\"A segunda será resolvida pelo meu eu descansado começando com uma tarefa de 10 minutos. Hoje à noite ainda pertence 100% ao domingo.\"",
+      "ptL": [
+        "Anote no papel APENAS seu primeiro bloco de 10 minutos de segunda e não abra e-mail de trabalho.",
+        "Agende um pequeno prazer para amanhã (café especial, almoço gostoso ou playlist favorita).",
+        "Tome banho morno e reduza as luzes 45 minutos mais cedo para evitar insônia."
+      ],
+      "deT": "Starke Sunday Scaries — Nur 1 Montags-Startaufgabe (10 Min) notieren & Abend zurückholen",
+      "deD": "Der Zeigarnik-Effekt hält undefinierte Montags-Sorgen aktiv. Sobald du exakt EINE 10-Minuten-Startaufgabe auf Papier parkst, entspannt das Gehirn spürbar.",
+      "deS": "„Montag löst morgen mein ausgeruhtes Ich mit einer 10-Minuten-Aufgabe. Heute Abend gehört noch zu 100 % dem Sonntag.“",
+      "deL": [
+        "Schreibe NUR deine erste 10-Minuten-Aufgabe für Montag 9 Uhr auf – dann keine Job-Mails mehr.",
+        "Plane für Montag eine kleine Freude ein (Lieblingskaffee, gutes Mittagessen, Playlist).",
+        "Dusche warm und dimme das Licht 45 Minuten früher gegen Sonntags-Schlaflosigkeit."
+      ],
+      "frT": "Fort blues du dimanche soir — Notez 1 micro-tâche de 10 min et reprenez votre soirée",
+      "frD": "L’effet Zeigarnik fait tourner un lundi flou en boucle. Écrire sur papier la TOUTE PREMIÈRE tâche de 10 minutes ferme la boucle et libère votre soirée.",
+      "frS": "« Lundi sera géré demain par un moi reposé avec une tâche de 10 minutes. Ce soir appartient encore à 100 % au dimanche. »",
+      "frL": [
+        "Notez UNIQUEMENT votre première action de 10 minutes à 9h lundi — zéro mail pro ensuite.",
+        "Prévoyez un petit plaisir lundi (café favori, bon déjeuner ou playlist).",
+        "Prenez une douche chaude et tamisez les lumières 45 min plus tôt."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Sunday Tension — Smooth the Transition With a 15-Min Reset",
+      "enD": "A tiny bit of Sunday evening friction is normal. Laying out clothes/keys and one calm ritual removes Monday morning chaos.",
+      "enS": "\"A calm 15-minute prep gives me a peaceful evening AND a smooth Monday morning.\"",
+      "enL": [
+        "Prep tomorrow’s outfit, bag, or coffee setup in 5 minutes.",
+        "Enjoy a genuinely cozy Sunday night ritual (film, tea, stretch).",
+        "Keep Monday’s first hour meeting-light whenever possible."
+      ],
+      "koT": "중간 월요병 긴장 — 15분 사전 준비로 월요일 진입 마찰을 낮추세요",
+      "koD": "일요일 저녁의 약간의 긴장은 자연스럽습니다. 15분만 미리 준비해 두면 월요일 아침의 급한 코르티솔 급등을 막을 수 있습니다.",
+      "koS": "\"15분의 가벼운 준비가 편안한 일요일 밤과 부드러운 월요일 아침을 동시에 선물한다.\"",
+      "koL": [
+        "내일 입을 옷·가방·커피 준비만 5분 만에 끝내 두세요.",
+        "차 한 잔·좋아하는 영화 등 일요일 밤만의 포근한 루틴을 즐기세요.",
+        "가능하다면 월요일 첫 1시간은 가벼운 워밍업으로 시작하세요."
+      ],
+      "zhT": "中度周日紧绷 — 用 15 分钟轻柔准备抹平周一早高峰摩擦",
+      "zhD": "一点周日晚上的紧绷很正常，花 15 分钟备好衣物钥匙就能消除明早皮质醇飙升。",
+      "zhS": "“15 分钟轻松准备，同时换来安稳的周日晚和丝滑的周一早。”",
+      "zhL": [
+        "5 分钟备好明天衣服、包或咖啡器具。",
+        "享受一个真正温暖治愈的周日晚仪式（好茶、电影或拉伸）。",
+        "尽量让周一第一小时保持低会议、轻启动节奏。"
+      ],
+      "jaT": "中程度の日曜緊張 — 15分の軽い準備で月曜朝の摩擦を減らしましょう",
+      "jaD": "少しの緊張は自然です。服や鍵だけ15分で整えておくと月曜朝の急なストレスを防げます。",
+      "jaS": "「15分の穏やかな準備が、心地よい日曜夜と滑らかな月曜朝を両方くれる。」",
+      "jaL": [
+        "明日の服・バッグ・コーヒー準備だけ5分で済ませておきます。",
+        "温かいお茶や映画など日曜夜らしいほっとする時間を楽しんでください。",
+        "可能なら月曜の最初の1時間は軽めのウォームアップにしましょう。"
+      ],
+      "esT": "Tensión dominical moderada — Suaviza el paso con un reinicio de 15 minutos",
+      "esD": "Un poco de fricción el domingo por la tarde es normal. Dejar lista ropa/llaves quita el caos del lunes por la mañana.",
+      "esS": "\"Una preparación tranquila de 15 minutos me regala una noche en paz Y un lunes fluido.\"",
+      "esL": [
+        "Prepara en 5 minutos la ropa, bolso o café de mañana.",
+        "Disfruta un ritual acogedor real esta noche (película, té, estiramientos).",
+        "Deja la primera hora del lunes ligera de reuniones si te es posible."
+      ],
+      "ptT": "Tensão moderada de domingo — Suavize a transição com 15 minutos de preparo",
+      "ptD": "Um leve atrito no fim do domingo é normal. Separar roupa/chaves e ter um ritual calmo elimina o caos da manhã de segunda.",
+      "ptS": "\"Um preparo calmo de 15 minutos me garante uma noite serena E uma manhã tranquila na segunda.\"",
+      "ptL": [
+        "Separe em 5 minutos a roupa, mochila ou preparo do café de amanhã.",
+        "Aproveite um ritual aconchegante hoje à noite (filme, chá, alongamento).",
+        "Sempre que possível, mantenha a primeira hora da segunda sem reuniões."
+      ],
+      "deT": "Moderate Sonntags-Anspannung — 15-Min-Vorbereitung für einen weichen Start",
+      "deD": "Ein wenig Spannung ist normal. 15 Minuten Vorbereitung nehmen dem Montagmorgen die Schärfe.",
+      "deS": "„15 ruhige Minuten Vorbereitung schenken mir einen friedlichen Abend und leichten Start.“",
+      "deL": [
+        "Lege Kleidung, Tasche oder Kaffee-Setup in 5 Minuten bereit.",
+        "Genieße ein gemütliches Sonntagsritual (Tee, Film, kurzes Dehnen).",
+        "Halte die erste Montagsstunde wenn möglich meeting-leicht."
+      ],
+      "frT": "Tension modérée — 15 minutes de préparation douce pour lisser lundi matin",
+      "frD": "Une légère appréhension est normale : préparer l’essentiel en 15 min évite le rush du matin.",
+      "frS": "« 15 minutes de préparation calme m’offrent une belle soirée et un lundi fluide. »",
+      "frL": [
+        "Préparez tenue, sac ou café en 5 minutes.",
+        "Savourez un vrai rituel cocon ce dimanche soir (thé, film, étirements).",
+        "Gardez si possible la première heure de lundi légère en réunions."
+      ]
+    },
+    "high": {
+      "enT": "Peaceful Sunday Energy — Rested & Ready at Your Own Pace",
+      "enD": "You have separated weekend recovery from weekday pressure cleanly. Carry that steady rhythm into Monday.",
+      "enS": "\"I enter the week rested, clear, and one calm step at a time.\"",
+      "enL": [
+        "Savor the rest of your Sunday evening guilt-free.",
+        "Start Monday with water, sunlight, and your single opener task.",
+        "Protect one small evening pocket mid-week too."
+      ],
+      "koT": "평온한 일요일 에너지 — 여유롭게 한 주를 맞이할 준비 완료",
+      "koD": "주말의 회복과 평일의 압박을 건강하게 분리해 두었습니다. 이 차분한 리듬 그대로 월요일을 맞이하세요.",
+      "koS": "\"충분히 쉰 맑은 마음으로 한 걸음씩 차분하게 한 주를 연다.\"",
+      "koL": [
+        "남은 일요일 저녁을 죄책감 없이 온전히 만끽하세요.",
+        "월요일 아침 물 한 잔·햇빛·첫 10분 과제로 부드럽게 시작하세요.",
+        "수요일 저녁에도 작은 나만의 휴식 시간을 미리 확보해 두세요."
+      ],
+      "zhT": "安稳松弛的周日能量 — 休整到位，从容启程",
+      "zhD": "你已清晰隔开周末修复与工作日压力，带着这份平稳节奏迎接新一周吧。",
+      "zhS": "“我以休息充分、头脑清透的状态，一步一步从容开启新一周。”",
+      "zhL": [
+        "毫无愧疚地尽情享受剩余的周日晚时光。",
+        "明早从一杯水、阳光与第一件 10 分钟小事开始。",
+        "周三晚上也提前给自己留一小块轻松喘息时间。"
+      ],
+      "jaT": "穏やかな日曜エネルギー — しっかり休んで自分のペースで迎えています",
+      "jaD": "週末の回復と平日のプレッシャーを上手に分けられています。このまま穏やかに月曜へ進みましょう。",
+      "jaS": "「よく休んだ澄んだ心で、一歩ずつ落ち着いて一週間を開く。」",
+      "jaL": [
+        "残りの日曜夜を罪悪感なく存分に楽しんでください。",
+        "月曜朝は水・朝日・最初の10分タスクから軽やかに始めましょう。",
+        "水曜夜にも小さな自分の休息枠を予約しておくと安心です。"
+      ],
+      "esT": "Energía dominical en paz — Descansado y listo a tu ritmo",
+      "esD": "Separaste con claridad el descanso del fin de semana y la presión laboral. Lleva ese ritmo al lunes.",
+      "esS": "\"Entro a la semana descansado, claro y paso a paso.\"",
+      "esL": [
+        "Disfruta el resto de tu domingo por la noche sin culpa.",
+        "Empieza el lunes con agua, luz natural y tu única tarea de apertura.",
+        "Protege también un pequeño respiro entre semana."
+      ],
+      "ptT": "Energia dominical serena — Descansado e pronto no seu ritmo",
+      "ptD": "Você separou bem a recuperação do fim de semana da pressão semanal. Leve essa cadência para a segunda.",
+      "ptS": "\"Entro na semana descansado, lúcido e um passo calmo de cada vez.\"",
+      "ptL": [
+        "Curta o resto da noite de domingo sem culpa.",
+        "Comece a segunda com água, luz solar e sua única tarefa inicial.",
+        "Proteja também uma pequena pausa noturna no meio da semana."
+      ],
+      "deT": "Friedliche Sonntagsenergie — Ausgeruht & gelassen bereit",
+      "deD": "Du trennst Erholung und Arbeitsdruck sauber – nimm diesen ruhigen Rhythmus mit in den Montag.",
+      "deS": "„Ich starte ausgeruht, klar und Schritt für Schritt in die neue Woche.“",
+      "deL": [
+        "Genieße den Rest deines Sonntagabends ohne schlechtes Gewissen.",
+        "Starte Montag mit Wasser, Tageslicht und deiner 10-Min-Startaufgabe.",
+        "Schütze dir auch zur Wochenmitte einen kleinen ruhigen Abend."
+      ],
+      "frT": "Énergie sereine du dimanche — Reposé et prêt à votre rythme",
+      "frD": "Vous séparez sainement repos du week-end et semaine à venir.",
+      "frS": "« J’aborde la semaine reposé, lucide et un pas calme après l’autre. »",
+      "frL": [
+        "Savourez la fin de votre dimanche soir sans culpabilité.",
+        "Commencez lundi par eau, lumière du jour et votre micro-tâche.",
+        "Réservez aussi une petite pause calme en milieu de semaine."
+      ]
+    }
+  };
   var STORAGE_KEY = "dopabrain_sunday_scaries_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -644,7 +702,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {

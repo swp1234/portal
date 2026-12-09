@@ -436,204 +436,262 @@
   }
 };
   var AXES = [
-  {
-    "id": "emotional_numbness",
-    "en": "Quiet Detachment — Going through meetings and messages on autopilot without caring",
-    "ko": "조용한 정서적 이탈 — 겉으로는 출근·응답하지만 속으로는 텅 빈 오토파일럿 상태",
-    "zh": "情绪麻木空心感 — 表面照常打卡运转，内心却毫无波澜",
-    "ja": "感情の麻痺感 — 普通にこなしているのに心が空っぽに感じる",
-    "de": "Emotionale Taubheit — Äußerlich funktional, innerlich völlig leer",
-    "fr": "Engourdissement émotionnel — Fonctionnel en surface mais vidé à l’intérieur"
-  },
-  {
-    "id": "always_on_q4",
-    "en": "Always-On December Sprint — Feeling pressure to close every loop before Dec 31",
-    "ko": "12월 강박 스프린트 — 12월 31일 전에 모든 일을 끝내야 한다는 숨 막히는 압박",
-    "zh": "年末收尾连轴转 — 即使下班脑子里仍在跑 Q4 待办与汇报",
-    "ja": "年末タスク常時稼働 — 退勤後も締め業務が頭から離れない",
-    "de": "Q4-Dauerbetrieb — Auch nach Feierabend laufen Jahresend-To-dos weiter",
-    "fr": "Mode continu fin d’année — Tâches de bouclage en boucle même le soir"
-  },
-  {
-    "id": "rest_guilt",
-    "en": "Rest Guilt — Feeling lazy or anxious whenever you sit down without a screen or checklist",
-    "ko": "휴식 죄책감 — 아무것도 안 하고 쉬면 뒤처지는 것 같아 편히 쉬지 못함",
-    "zh": "休息内疚感 — 一坐下来发呆就觉得自己在浪费时间",
-    "ja": "休む罪悪感 — 何もしないで休むと怠けている気がして落ち着かない",
-    "de": "Schuldgefühle beim Ausruhen — Nichtstun fühlt sich wie Zeitverschwendung an",
-    "fr": "Culpabilité du repos — Impression de perdre son temps dès que vous soufflez"
-  },
-  {
-    "id": "cognitive_fog",
-    "en": "Decision Sluggishness — Even tiny choices (dinner, replies) feel disproportionately heavy",
-    "ko": "결정 피로와 뇌 피로 — 저녁 메뉴나 짧은 답장 같은 사소한 선택도 버거움",
-    "zh": "年末脑雾卡顿 — 读一封普通邮件也要反复看三遍才能看懂",
-    "ja": "年末ブレインフォグ — 短いメールを読むのにも頭が重く時間がかかる",
-    "de": "Jahresend-Nebel — Selbst einfache E-Mails kosten doppelte Konzentration",
-    "fr": "Brouillard cognitif — Même un simple e-mail demande un effort démesuré"
-  },
-  {
-    "id": "deferred_recovery",
-    "en": "Missing Transition Buffer — Planning to jump straight from Dec 31 exhaustion into Jan 1 goals",
-    "ko": "전환 버퍼 부재 — 12월 탈진 상태에서 회복 없이 바로 1월 새해 목표를 밀어붙이려 함",
-    "zh": "透支式延后恢复 — 一直哄自己“忙完这周/跨完年再好好睡”",
-    "ja": "回復の先送り — 「今年さえ乗り切れば休める」と限界を先延ばししている",
-    "de": "Aufgeschobene Erholung — Ständig sagen „nach dem Jahreswechsel ruhe ich mich aus“",
-    "fr": "Repos sans cesse reporté — Se promettre de récupérer seulement après les fêtes"
-  }
-];
+    {
+      "id": "emotional_numbness",
+      "en": "Quiet Detachment — Going through meetings and messages on autopilot without caring",
+      "ko": "조용한 정서적 이탈 — 겉으로는 출근·응답하지만 속으로는 텅 빈 오토파일럿 상태",
+      "zh": "情绪麻木空心感 — 表面照常打卡运转，内心却毫无波澜",
+      "ja": "感情の麻痺感 — 普通にこなしているのに心が空っぽに感じる",
+      "es": "Desapego silencioso — Pasar reuniones y mensajes en piloto automático sin sentir implicación",
+      "pt": "Desconexão silenciosa — Passar por reuniões e mensagens no automático sem se importar",
+      "de": "Emotionale Taubheit — Äußerlich funktional, innerlich völlig leer",
+      "fr": "Engourdissement émotionnel — Fonctionnel en surface mais vidé à l’intérieur"
+    },
+    {
+      "id": "always_on_q4",
+      "en": "Always-On December Sprint — Feeling pressure to close every loop before Dec 31",
+      "ko": "12월 강박 스프린트 — 12월 31일 전에 모든 일을 끝내야 한다는 숨 막히는 압박",
+      "zh": "年末收尾连轴转 — 即使下班脑子里仍在跑 Q4 待办与汇报",
+      "ja": "年末タスク常時稼働 — 退勤後も締め業務が頭から離れない",
+      "es": "Esprint siempre encendido de diciembre — Sentir presión por cerrar cada cabo antes del 31 dic",
+      "pt": "Sprint sem fim de dezembro — Sentir pressão para fechar toda pendência antes de 31 dez",
+      "de": "Q4-Dauerbetrieb — Auch nach Feierabend laufen Jahresend-To-dos weiter",
+      "fr": "Mode continu fin d’année — Tâches de bouclage en boucle même le soir"
+    },
+    {
+      "id": "rest_guilt",
+      "en": "Rest Guilt — Feeling lazy or anxious whenever you sit down without a screen or checklist",
+      "ko": "휴식 죄책감 — 아무것도 안 하고 쉬면 뒤처지는 것 같아 편히 쉬지 못함",
+      "zh": "休息内疚感 — 一坐下来发呆就觉得自己在浪费时间",
+      "ja": "休む罪悪感 — 何もしないで休むと怠けている気がして落ち着かない",
+      "es": "Culpa al descansar — Sentirte perezoso o ansioso al sentarte sin pantalla ni lista de tareas",
+      "pt": "Culpa por descansar — Sentir-se preguiçoso ou ansioso ao sentar sem tela nem lista",
+      "de": "Schuldgefühle beim Ausruhen — Nichtstun fühlt sich wie Zeitverschwendung an",
+      "fr": "Culpabilité du repos — Impression de perdre son temps dès que vous soufflez"
+    },
+    {
+      "id": "cognitive_fog",
+      "en": "Decision Sluggishness — Even tiny choices (dinner, replies) feel disproportionately heavy",
+      "ko": "결정 피로와 뇌 피로 — 저녁 메뉴나 짧은 답장 같은 사소한 선택도 버거움",
+      "zh": "年末脑雾卡顿 — 读一封普通邮件也要反复看三遍才能看懂",
+      "ja": "年末ブレインフォグ — 短いメールを読むのにも頭が重く時間がかかる",
+      "es": "Lentitud decisional — Hasta elegir la cena o contestar un mensaje pesa demasiado",
+      "pt": "Lentidão decisória — Até escolhas pequenas (jantar, respostas) parecem pesadas demais",
+      "de": "Jahresend-Nebel — Selbst einfache E-Mails kosten doppelte Konzentration",
+      "fr": "Brouillard cognitif — Même un simple e-mail demande un effort démesuré"
+    },
+    {
+      "id": "deferred_recovery",
+      "en": "Missing Transition Buffer — Planning to jump straight from Dec 31 exhaustion into Jan 1 goals",
+      "ko": "전환 버퍼 부재 — 12월 탈진 상태에서 회복 없이 바로 1월 새해 목표를 밀어붙이려 함",
+      "zh": "透支式延后恢复 — 一直哄自己“忙完这周/跨完年再好好睡”",
+      "ja": "回復の先送り — 「今年さえ乗り切れば休める」と限界を先延ばししている",
+      "es": "Falta de transición — Planear saltar directo del agotamiento del 31 dic a metas del 1 ene",
+      "pt": "Sem pausa de transição — Planejar pular direto da exaustão de 31 dez para metas de 1 jan",
+      "de": "Aufgeschobene Erholung — Ständig sagen „nach dem Jahreswechsel ruhe ich mich aus“",
+      "fr": "Repos sans cesse reporté — Se promettre de récupérer seulement après les fêtes"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Deep Quiet Burnout — Declare a 7-Day Year-End Decompression Buffer First",
-    "koT": "깊은 조용한 번아웃 — 새해 목표보다 7일 연말 디컴프레션 버퍼가 먼저입니다",
-    "enD": "Trying to design ambitious 2027 goals on an empty nervous system backfires. Shrink December to 3 must-do closures and schedule true zero-output rest first.",
-    "koD": "배터리가 바닥난 신경계로 2027년 계획을 세우면 작심삼일과 자책만 커집니다. 12월은 필수 마감 3개만 남기고 무자극 휴식부터 확보하세요.",
-    "enS": "\"To finish Q4 cleanly without dropping quality, I am deferring non-urgent items until January 6 and focusing strictly on our top two year-end deliverables.\"",
-    "koS": "\"연말 핵심 마무리의 완성도를 지키기 위해, 시급하지 않은 안건은 1월 첫째 주로 순연하고 최우선 과제 2건에 집중하겠습니다.\"",
-    "enL": [
-      "Move every non-critical task onto a \"Review Jan 8\" parking list today.",
-      "Protect 48 consecutive hours in late December with work chat notifications fully off.",
-      "Delay 2027 goal planning until after 3 nights of steady sleep."
-    ],
-    "koL": [
-      "비핵심 업무와 개인 할 일을 오늘 바로 \"1월 8일 재검토\" 보류함으로 옮기세요.",
-      "12월 말 최소 48시간은 업무 메신저 알림을 완전히 끄고 회복하세요.",
-      "2027년 신년 계획은 충분히 3일 이상 숙면한 뒤에 세우세요."
-    ],
-    "zhT": "重度年末静默倦怠 — 立刻启动 7 天低耗能减压坡道",
-    "zhD": "隐性倦怠最危险的地方在于你看起来仍在正常运转，直到跨年后彻底垮掉。现在砍掉 30% 非必要年末负担，才能轻装走进 2027。",
-    "zhS": "“十二月我只守住最核心的 2 件事，其余全部安心推迟到明年一月中旬。”",
-    "zhL": [
-      "今天立刻取消或推迟 2 项非必须的十二月社交或低价值任务。",
-      "连续 7 天每晚固定提前 30 分钟关掉工作与信息流。",
-      "每天安排 20 分钟毫无产出目的的散步、发呆或泡澡。"
-    ],
-    "jaT": "強い年末サイレント・バーンアウト — 今すぐ7日間の低負荷リカバリーを開始",
-    "jaD": "静かなバーンアウトは普段通り動けてしまうため気づきにくく、年明けに一気に崩れます。今すぐ非必須タスクを3割手放しましょう。",
-    "jaS": "「12月は本当に大事な2つだけを守り、残りは安心して1月中旬へ送る。」",
-    "jaL": [
-      "今日すぐ不要な年末予定や低優先タスクを2つキャンセル・延期します。",
-      "7日間連続で就寝30分前に仕事・SNSを完全終了しましょう。",
-      "毎日20分、成果を求めない散歩やぼーっとする時間を確保します。"
-    ],
-    "deT": "Starker stiller Jahresend-Burnout — Sofort 7-Tage-Entlastungsrampe starten",
-    "deD": "Stiller Burnout fällt kaum auf, weil du weiter funktionierst – bis im Januar gar nichts mehr geht. Streiche jetzt 30 % unnötiger Dezember-Pflichten.",
-    "deS": "„Im Dezember schütze ich nur meine 2 wichtigsten Dinge; alles andere darf ruhig bis Mitte Januar warten.“",
-    "deL": [
-      "Sage oder verschiebe heute 2 unwichtige Dezember-Verpflichtungen.",
-      "Schalte 7 Abende in Folge 30 Minuten früher komplett offline.",
-      "Plane täglich 20 Minuten absichtslose Ruhe ohne Produktivitätsdruck ein."
-    ],
-    "frT": "Burn-out silencieux intense — Lancez une rampe de décompression de 7 jours",
-    "frD": "Le burn-out silencieux se cache derrière une façade efficace avant l’effondrement de janvier. Allégez dès maintenant 30 % de votre charge de décembre.",
-    "frS": "« En décembre, je protège uniquement mes 2 priorités ; tout le reste peut attendre mi-janvier sans culpabilité. »",
-    "frL": [
-      "Annulez ou reportez aujourd’hui 2 obligations non essentielles de décembre.",
-      "Coupez travail et écrans 30 minutes plus tôt pendant 7 soirs.",
-      "Offrez-vous 20 minutes par jour de vrai calme sans objectif productif."
-    ]
-  },
-  "mid": {
-    "enT": "Moderate Q4 Strain — Trim 20% of December Noise & Add Daily Exhale Anchors",
-    "koT": "중간 수준 연말 피로 — 12월 일정 20%를 덜어내고 매일 15분 이완을 고정하세요",
-    "enD": "You are still functioning well, but silent fatigue is accumulating. Cutting one optional obligation per week protects your January momentum.",
-    "koD": "아직 일상 기능은 유지되지만 조용한 탈진이 쌓이고 있습니다. 매주 선택 일정 1개씩만 비워도 1월 컨디션이 확연히 달라집니다.",
-    "enS": "\"December is a bit packed on my end—can we catch up properly in mid-January when we both have breathing room?\"",
-    "koS": "\"12월 일정이 다소 빠듯해서, 서로 여유가 생기는 1월 중순에 편하게 다시 뵈어도 괜찮을까요?\"",
-    "enL": [
-      "Write a 3-item \"Done Enough for 2026\" list and celebrate what you survived.",
-      "Swap 15 minutes of evening news/scroll for warm light and zero-input rest.",
-      "Block a 2-hour buffer day before returning to full 2027 cadence."
-    ],
-    "koL": [
-      "\"2026년 이만하면 충분했다\" 완료 목록 3줄을 적고 한 해를 닫으세요.",
-      "저녁 뉴스·숏폼 15분을 따뜻한 조명 아래 무자극 휴식으로 바꾸세요.",
-      "2027년 첫 주 전에 최소 반나절의 전환 버퍼 시간을 미리 비워 두세요."
-    ],
-    "zhT": "中度年末能量漏水 — 守住底线睡眠并清理 1 项消耗源",
-    "zhD": "还能稳住局面，但十二月琐事正在悄悄透支开年精力。",
-    "zhS": "“我选择带着余电跨入 2027，而不是把电量榨干到 0%。”",
-    "zhL": [
-      "把十二月待办清单直接划掉三分之一。",
-      "周末至少留出半天彻底远离手机通知。",
-      "睡前喝温水、做 3 分钟肩颈拉伸卸下疲劳。"
-    ],
-    "jaT": "中程度の年末消耗 — 睡眠と1つの境界を守って余力を残しましょう",
-    "jaD": "大きく崩れてはいませんが、細かな年末用事がじわじわ体力を削っています。",
-    "jaS": "「バッテリー0%ではなく、余裕を残した状態で2027年を迎える。」",
-    "jaL": [
-      "12月のやる事リストから3分の1を思い切って削ります。",
-      "週末の半日は通知オフの静かな時間を確保しましょう。",
-      "寝る前3分の肩回しと温かい飲み物で1日を閉じます。"
-    ],
-    "deT": "Moderate Jahresend-Erschöpfung — Puffer schützen & 1 Energieräuber streichen",
-    "deD": "Du hältst den Kurs, aber Dezember-Kleinkram zehrt still an deinen Reserven.",
-    "deS": "„Ich starte mit Restenergie ins Jahr 2027 – nicht bei 0 %.“",
-    "deL": [
-      "Streiche ein Drittel deiner Dezember-To-do-Liste.",
-      "Halte mindestens einen halben Wochenendtag komplett ohne Push-Alarme frei.",
-      "Löse abends mit 3 Minuten Dehnen die Tagesanspannung."
-    ],
-    "frT": "Fatigue modérée de fin d’année — Protégez votre réserve d’énergie",
-    "frD": "Vous tenez bon, mais les micro-obligations de décembre grignotent votre réserve.",
-    "frS": "« Je choisis d’entrer en 2027 avec de l’énergie en réserve, pas à 0 %. »",
-    "frL": [
-      "Rayez un tiers de votre liste de décembre.",
-      "Gardez une demi-journée de week-end sans aucune notification.",
-      "Relâchez les tensions avec 3 minutes d’étirements le soir."
-    ]
-  },
-  "high": {
-    "enT": "Balanced Year-End Reserve — Close 2026 Gently & Enter 2027 Clear-Headed",
-    "koT": "안정적 연말 컨디션 — 2026년을 차분히 닫고 맑은 머리로 2027년을 맞으세요",
-    "enD": "Your energy boundaries are holding steady. Use a gentle closure review to lock in what worked in 2026.",
-    "koD": "연말 에너지 경계가 잘 지켜지고 있습니다. 가벼운 회고로 2026년에 잘 맞았던 루틴만 2027년으로 가져가세요.",
-    "enS": "\"Rest is part of finishing the year well, not a reward I have to earn.\"",
-    "koS": "\"휴식은 연말을 잘 마무리하는 필수 과정이지, 다 끝내야 받는 보상이 아니다.\"",
-    "enL": [
-      "List 3 things that gave you energy in 2026.",
-      "Pick 1 habit to leave behind in December.",
-      "Keep your first week of January intentionally 20% lighter."
-    ],
-    "koL": [
-      "2026년에 내 에너지를 채워 준 3가지를 기록하세요.",
-      "12월에 내려놓고 갈 습관 1가지를 고르세요.",
-      "1월 첫 주는 의도적으로 일정을 20% 가볍게 시작하세요."
-    ],
-    "zhT": "从容稳健的年末节奏 — 轻盈蓄力迎接 2027",
-    "zhD": "你很好地平衡了收尾与休养，正以充沛清透的状态迎接新年。",
-    "zhS": "“温柔收尾，就是给 2027 最好的开场白。”",
-    "zhL": [
-      "记录 3 件今年让你感到骄傲的小事。",
-      "继续守护规律作息与轻松社交边界。",
-      "安然享受年末慢下来的温度。"
-    ],
-    "jaT": "健やかな年末ペース — 軽やかに2027年へ進めています",
-    "jaD": "締めくくりと休息のバランスが良く、心地よく新年を迎えられそうです。",
-    "jaS": "「穏やかな締めくくりこそ、2027年への最高のスタート。」",
-    "jaL": [
-      "今年自分を褒めたい小さな出来事を3つ書き留めましょう。",
-      "心地よい睡眠と社交の境界をそのまま保ってください。",
-      "年末ならではの静かな余白をゆっくり楽しみましょう。"
-    ],
-    "deT": "Geerdeter Jahresausklang — Erholt bereit für 2027",
-    "deD": "Du balancierst Abschluss und Erholung hervorragend und gehst klar ins neue Jahr.",
-    "deS": "„Ein ruhiger Abschluss ist der beste Start in 2027.“",
-    "deL": [
-      "Notiere 3 kleine Dinge aus 2026, auf die du stolz bist.",
-      "Behalte deine gesunden Schlaf- und Freizeitgrenzen bei.",
-      "Genieße bewusste, entschleunigte Jahresendtage."
-    ],
-    "frT": "Fin d’année apaisée — Prêt pour 2027 en douceur",
-    "frD": "Vous équilibrez parfaitement clôture et récupération pour aborder la nouvelle année.",
-    "frS": "« Terminer l’année sereinement est le plus bel élan pour 2027. »",
-    "frL": [
-      "Notez 3 petites victoires de 2026 qui vous rendent fier.",
-      "Maintenez ce beau rythme de repos et de limites claires.",
-      "Savourez le calme de cette transition."
-    ]
-  }
-};
+    "low": {
+      "enT": "Deep Quiet Burnout — Declare a 7-Day Year-End Decompression Buffer First",
+      "enD": "Trying to design ambitious 2027 goals on an empty nervous system backfires. Shrink December to 3 must-do closures and schedule true zero-output rest first.",
+      "enS": "\"To finish Q4 cleanly without dropping quality, I am deferring non-urgent items until January 6 and focusing strictly on our top two year-end deliverables.\"",
+      "enL": [
+        "Move every non-critical task onto a \"Review Jan 8\" parking list today.",
+        "Protect 48 consecutive hours in late December with work chat notifications fully off.",
+        "Delay 2027 goal planning until after 3 nights of steady sleep."
+      ],
+      "koT": "깊은 조용한 번아웃 — 새해 목표보다 7일 연말 디컴프레션 버퍼가 먼저입니다",
+      "koD": "배터리가 바닥난 신경계로 2027년 계획을 세우면 작심삼일과 자책만 커집니다. 12월은 필수 마감 3개만 남기고 무자극 휴식부터 확보하세요.",
+      "koS": "\"연말 핵심 마무리의 완성도를 지키기 위해, 시급하지 않은 안건은 1월 첫째 주로 순연하고 최우선 과제 2건에 집중하겠습니다.\"",
+      "koL": [
+        "비핵심 업무와 개인 할 일을 오늘 바로 \"1월 8일 재검토\" 보류함으로 옮기세요.",
+        "12월 말 최소 48시간은 업무 메신저 알림을 완전히 끄고 회복하세요.",
+        "2027년 신년 계획은 충분히 3일 이상 숙면한 뒤에 세우세요."
+      ],
+      "zhT": "重度年末静默倦怠 — 立刻启动 7 天低耗能减压坡道",
+      "zhD": "隐性倦怠最危险的地方在于你看起来仍在正常运转，直到跨年后彻底垮掉。现在砍掉 30% 非必要年末负担，才能轻装走进 2027。",
+      "zhS": "“十二月我只守住最核心的 2 件事，其余全部安心推迟到明年一月中旬。”",
+      "zhL": [
+        "今天立刻取消或推迟 2 项非必须的十二月社交或低价值任务。",
+        "连续 7 天每晚固定提前 30 分钟关掉工作与信息流。",
+        "每天安排 20 分钟毫无产出目的的散步、发呆或泡澡。"
+      ],
+      "jaT": "強い年末サイレント・バーンアウト — 今すぐ7日間の低負荷リカバリーを開始",
+      "jaD": "静かなバーンアウトは普段通り動けてしまうため気づきにくく、年明けに一気に崩れます。今すぐ非必須タスクを3割手放しましょう。",
+      "jaS": "「12月は本当に大事な2つだけを守り、残りは安心して1月中旬へ送る。」",
+      "jaL": [
+        "今日すぐ不要な年末予定や低優先タスクを2つキャンセル・延期します。",
+        "7日間連続で就寝30分前に仕事・SNSを完全終了しましょう。",
+        "毎日20分、成果を求めない散歩やぼーっとする時間を確保します。"
+      ],
+      "esT": "Desgaste silencioso profundo — Declara primero 7 días de descompresión de fin de año",
+      "esD": "Diseñar metas ambiciosas para 2027 con el sistema nervioso vacío sale mal. Reduce diciembre a 3 cierres imprescindibles y programa primero descanso real sin productividad.",
+      "esS": "\"Para cerrar bien el Q4 sin bajar calidad, pospongo lo no urgente al 6 de enero y me centro estrictamente en nuestros dos entregables clave de fin de año.\"",
+      "esL": [
+        "Pasa hoy cada tarea no crítica a una lista de espera llamada \"Revisar 8 de enero\".",
+        "Protege 48 horas seguidas a fines de diciembre con notificaciones laborales apagadas.",
+        "Aplaza planear metas de 2027 hasta después de 3 noches seguidas de buen sueño."
+      ],
+      "ptT": "Burnout silencioso profundo — Declare primeiro 7 dias de descompressão de fim de ano",
+      "ptD": "Planejar metas ambiciosas para 2027 com o sistema nervoso vazio sai pela culatra. Encolha dezembro a 3 fechamentos essenciais e garanta descanso real primeiro.",
+      "ptS": "\"Para fechar bem o Q4 sem perder qualidade, estou adiando itens não urgentes para 6 de janeiro e focando apenas nas duas entregas principais de fim de ano.\"",
+      "ptL": [
+        "Mova hoje toda tarefa não crítica para uma lista \"Revisar em 8 de janeiro\".",
+        "Proteja 48 horas seguidas no fim de dezembro com notificações de trabalho desligadas.",
+        "Adie o planejamento de 2027 para depois de 3 noites seguidas de sono firme."
+      ],
+      "deT": "Starker stiller Jahresend-Burnout — Sofort 7-Tage-Entlastungsrampe starten",
+      "deD": "Stiller Burnout fällt kaum auf, weil du weiter funktionierst – bis im Januar gar nichts mehr geht. Streiche jetzt 30 % unnötiger Dezember-Pflichten.",
+      "deS": "„Im Dezember schütze ich nur meine 2 wichtigsten Dinge; alles andere darf ruhig bis Mitte Januar warten.“",
+      "deL": [
+        "Sage oder verschiebe heute 2 unwichtige Dezember-Verpflichtungen.",
+        "Schalte 7 Abende in Folge 30 Minuten früher komplett offline.",
+        "Plane täglich 20 Minuten absichtslose Ruhe ohne Produktivitätsdruck ein."
+      ],
+      "frT": "Burn-out silencieux intense — Lancez une rampe de décompression de 7 jours",
+      "frD": "Le burn-out silencieux se cache derrière une façade efficace avant l’effondrement de janvier. Allégez dès maintenant 30 % de votre charge de décembre.",
+      "frS": "« En décembre, je protège uniquement mes 2 priorités ; tout le reste peut attendre mi-janvier sans culpabilité. »",
+      "frL": [
+        "Annulez ou reportez aujourd’hui 2 obligations non essentielles de décembre.",
+        "Coupez travail et écrans 30 minutes plus tôt pendant 7 soirs.",
+        "Offrez-vous 20 minutes par jour de vrai calme sans objectif productif."
+      ]
+    },
+    "mid": {
+      "enT": "Moderate Q4 Strain — Trim 20% of December Noise & Add Daily Exhale Anchors",
+      "enD": "You are still functioning well, but silent fatigue is accumulating. Cutting one optional obligation per week protects your January momentum.",
+      "enS": "\"December is a bit packed on my end—can we catch up properly in mid-January when we both have breathing room?\"",
+      "enL": [
+        "Write a 3-item \"Done Enough for 2026\" list and celebrate what you survived.",
+        "Swap 15 minutes of evening news/scroll for warm light and zero-input rest.",
+        "Block a 2-hour buffer day before returning to full 2027 cadence."
+      ],
+      "koT": "중간 수준 연말 피로 — 12월 일정 20%를 덜어내고 매일 15분 이완을 고정하세요",
+      "koD": "아직 일상 기능은 유지되지만 조용한 탈진이 쌓이고 있습니다. 매주 선택 일정 1개씩만 비워도 1월 컨디션이 확연히 달라집니다.",
+      "koS": "\"12월 일정이 다소 빠듯해서, 서로 여유가 생기는 1월 중순에 편하게 다시 뵈어도 괜찮을까요?\"",
+      "koL": [
+        "\"2026년 이만하면 충분했다\" 완료 목록 3줄을 적고 한 해를 닫으세요.",
+        "저녁 뉴스·숏폼 15분을 따뜻한 조명 아래 무자극 휴식으로 바꾸세요.",
+        "2027년 첫 주 전에 최소 반나절의 전환 버퍼 시간을 미리 비워 두세요."
+      ],
+      "zhT": "中度年末能量漏水 — 守住底线睡眠并清理 1 项消耗源",
+      "zhD": "还能稳住局面，但十二月琐事正在悄悄透支开年精力。",
+      "zhS": "“我选择带着余电跨入 2027，而不是把电量榨干到 0%。”",
+      "zhL": [
+        "把十二月待办清单直接划掉三分之一。",
+        "周末至少留出半天彻底远离手机通知。",
+        "睡前喝温水、做 3 分钟肩颈拉伸卸下疲劳。"
+      ],
+      "jaT": "中程度の年末消耗 — 睡眠と1つの境界を守って余力を残しましょう",
+      "jaD": "大きく崩れてはいませんが、細かな年末用事がじわじわ体力を削っています。",
+      "jaS": "「バッテリー0%ではなく、余裕を残した状態で2027年を迎える。」",
+      "jaL": [
+        "12月のやる事リストから3分の1を思い切って削ります。",
+        "週末の半日は通知オフの静かな時間を確保しましょう。",
+        "寝る前3分の肩回しと温かい飲み物で1日を閉じます。"
+      ],
+      "esT": "Tensión moderada de fin de año — Recorta 20% del ruido de diciembre y respira",
+      "esD": "Sigues funcionando bien, pero se acumula fatiga silenciosa. Quitar un compromiso opcional por semana protege tu impulso de enero.",
+      "esS": "\"Mi diciembre viene algo cargado; ¿te parece si retomamos con calma a mediados de enero cuando tengamos aire?\"",
+      "esL": [
+        "Escribe una lista de 3 logros \"Suficiente por 2026\" y celebra lo que superaste.",
+        "Cambia 15 minutos nocturnos de noticias por luz cálida y descanso sin estímulos.",
+        "Bloquea un día colchón de 2 horas antes de volver al ritmo pleno de 2027."
+      ],
+      "ptT": "Tensão moderada de Q4 — Corte 20% do ruído de dezembro e adicione pausas diárias",
+      "ptD": "Você segue rendendo bem, mas a fadiga silenciosa está acumulando. Cortar um compromisso opcional por semana protege seu fôlego em janeiro.",
+      "ptS": "\"Meu dezembro está bem cheio por aqui — podemos retomar com calma em meados de janeiro quando ambos tivermos mais espaço?\"",
+      "ptL": [
+        "Escreva uma lista de 3 itens \"Já foi suficiente em 2026\" e celebre o que você superou.",
+        "Troque 15 minutos de notícias/scroll à noite por luz quente e descanso sem telas.",
+        "Bloqueie um bloco tampão de 2 horas antes de retomar o ritmo cheio de 2027."
+      ],
+      "deT": "Moderate Jahresend-Erschöpfung — Puffer schützen & 1 Energieräuber streichen",
+      "deD": "Du hältst den Kurs, aber Dezember-Kleinkram zehrt still an deinen Reserven.",
+      "deS": "„Ich starte mit Restenergie ins Jahr 2027 – nicht bei 0 %.“",
+      "deL": [
+        "Streiche ein Drittel deiner Dezember-To-do-Liste.",
+        "Halte mindestens einen halben Wochenendtag komplett ohne Push-Alarme frei.",
+        "Löse abends mit 3 Minuten Dehnen die Tagesanspannung."
+      ],
+      "frT": "Fatigue modérée de fin d’année — Protégez votre réserve d’énergie",
+      "frD": "Vous tenez bon, mais les micro-obligations de décembre grignotent votre réserve.",
+      "frS": "« Je choisis d’entrer en 2027 avec de l’énergie en réserve, pas à 0 %. »",
+      "frL": [
+        "Rayez un tiers de votre liste de décembre.",
+        "Gardez une demi-journée de week-end sans aucune notification.",
+        "Relâchez les tensions avec 3 minutes d’étirements le soir."
+      ]
+    },
+    "high": {
+      "enT": "Balanced Year-End Reserve — Close 2026 Gently & Enter 2027 Clear-Headed",
+      "enD": "Your energy boundaries are holding steady. Use a gentle closure review to lock in what worked in 2026.",
+      "enS": "\"Rest is part of finishing the year well, not a reward I have to earn.\"",
+      "enL": [
+        "List 3 things that gave you energy in 2026.",
+        "Pick 1 habit to leave behind in December.",
+        "Keep your first week of January intentionally 20% lighter."
+      ],
+      "koT": "안정적 연말 컨디션 — 2026년을 차분히 닫고 맑은 머리로 2027년을 맞으세요",
+      "koD": "연말 에너지 경계가 잘 지켜지고 있습니다. 가벼운 회고로 2026년에 잘 맞았던 루틴만 2027년으로 가져가세요.",
+      "koS": "\"휴식은 연말을 잘 마무리하는 필수 과정이지, 다 끝내야 받는 보상이 아니다.\"",
+      "koL": [
+        "2026년에 내 에너지를 채워 준 3가지를 기록하세요.",
+        "12월에 내려놓고 갈 습관 1가지를 고르세요.",
+        "1월 첫 주는 의도적으로 일정을 20% 가볍게 시작하세요."
+      ],
+      "zhT": "从容稳健的年末节奏 — 轻盈蓄力迎接 2027",
+      "zhD": "你很好地平衡了收尾与休养，正以充沛清透的状态迎接新年。",
+      "zhS": "“温柔收尾，就是给 2027 最好的开场白。”",
+      "zhL": [
+        "记录 3 件今年让你感到骄傲的小事。",
+        "继续守护规律作息与轻松社交边界。",
+        "安然享受年末慢下来的温度。"
+      ],
+      "jaT": "健やかな年末ペース — 軽やかに2027年へ進めています",
+      "jaD": "締めくくりと休息のバランスが良く、心地よく新年を迎えられそうです。",
+      "jaS": "「穏やかな締めくくりこそ、2027年への最高のスタート。」",
+      "jaL": [
+        "今年自分を褒めたい小さな出来事を3つ書き留めましょう。",
+        "心地よい睡眠と社交の境界をそのまま保ってください。",
+        "年末ならではの静かな余白をゆっくり楽しみましょう。"
+      ],
+      "esT": "Reserva equilibrada de fin de año — Cierra 2026 con calma y entra lúcido a 2027",
+      "esD": "Tus límites energéticos se mantienen firmes. Usa una revisión amable de cierre para consolidar lo que funcionó en 2026.",
+      "esS": "\"Descansar es parte de cerrar bien el año, no un premio que deba ganarme.\"",
+      "esL": [
+        "Anota 3 cosas que te dieron energía en 2026.",
+        "Elige 1 hábito para dejar atrás en diciembre.",
+        "Haz la primera semana de enero un 20% más ligera a propósito."
+      ],
+      "ptT": "Reserva equilibrada de fim de ano — Feche 2026 com calma e entre lúcido em 2027",
+      "ptD": "Seus limites de energia estão firmes. Faça uma revisão leve de encerramento para fixar o que funcionou em 2026.",
+      "ptS": "\"Descansar faz parte de fechar bem o ano, não é um prêmio que eu precise merecer.\"",
+      "ptL": [
+        "Liste 3 coisas que te deram energia em 2026.",
+        "Escolha 1 hábito para deixar para trás em dezembro.",
+        "Mantenha a primeira semana de janeiro 20% mais leve de propósito."
+      ],
+      "deT": "Geerdeter Jahresausklang — Erholt bereit für 2027",
+      "deD": "Du balancierst Abschluss und Erholung hervorragend und gehst klar ins neue Jahr.",
+      "deS": "„Ein ruhiger Abschluss ist der beste Start in 2027.“",
+      "deL": [
+        "Notiere 3 kleine Dinge aus 2026, auf die du stolz bist.",
+        "Behalte deine gesunden Schlaf- und Freizeitgrenzen bei.",
+        "Genieße bewusste, entschleunigte Jahresendtage."
+      ],
+      "frT": "Fin d’année apaisée — Prêt pour 2027 en douceur",
+      "frD": "Vous équilibrez parfaitement clôture et récupération pour aborder la nouvelle année.",
+      "frS": "« Terminer l’année sereinement est le plus bel élan pour 2027. »",
+      "frL": [
+        "Notez 3 petites victoires de 2026 qui vous rendent fier.",
+        "Maintenez ce beau rythme de repos et de limites claires.",
+        "Savourez le calme de cette transition."
+      ]
+    }
+  };
   var STORAGE_KEY = "dopabrain_quiet_burnout_2026_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +703,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_shorts_eject_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "purpose_hijack",
-    "en": "Original Purpose Hijack — Opened video for 1 specific lookup and forgot why 40 minutes ago",
-    "ko": "원래 목적 망각 — 2분 검색하러 들어왔는데 40분째 딴 쇼츠만 넘기고 있음",
-    "zh": "初衷被彻底劫持 — 原本只想查个小问题，结果 40 分钟前就忘了要干嘛",
-    "ja": "元の目的消失 — 1つ調べるつもりが40分前から別のショートを流し見している",
-    "de": "Ziel-Entführung — Für 1 kurze Suche geöffnet und seit 40 Min. im Feed verloren",
-    "fr": "But oublié — Ouvert pour une recherche de 2 min et perdu depuis 40 minutes"
-  },
-  {
-    "id": "autoplay_inertia",
-    "en": "Zero-Friction Autoplay — Watching the next recommended video purely because the 5-second countdown ran out",
-    "ko": "자동재생 관성 — 보고 싶어서가 아니라 5초 카운트다운이 끝나서 그대로 보고 있음",
-    "zh": "自动连播惯性 — 根本不算想看，只因 5 秒倒计时结束就顺着看了下去",
-    "ja": "自動再生の慣性 — 見たいわけではなく5秒カウント終了で流れてきた動画を観ている",
-    "de": "Autoplay-Trägheit — Das nächste Video läuft nur, weil der 5s-Countdown ablief",
-    "fr": "Inertie lecture auto — Regarder la suite uniquement car le compte à rebours de 5s a fini"
-  },
-  {
-    "id": "memory_blank",
-    "en": "Blank Recall — Unable to name 3 videos you watched in the last 30 minutes",
-    "ko": "기억 공백 — 방금 30분 동안 본 쇼츠 3개 제목도 기억나지 않음",
-    "zh": "记忆一片空白 — 刚刚刷完半小时，却连 3 条看过的内容都复述不出来",
-    "ja": "記憶の空白 — 直近30分で観た動画3本すら思い出せない",
-    "de": "Erinnerungslücke — Keine 3 Videos der letzten 30 Minuten mehr benennen können",
-    "fr": "Trou de mémoire — Incapable de citer 3 vidéos vues ces 30 dernières minutes"
-  },
-  {
-    "id": "numb_continuation",
-    "en": "Joyless Continuation — Not even entertained anymore, yet closing the tab feels oddly heavy",
-    "ko": "무미건조 지속 — 이미 재미도 없는데 창을 닫고 일어나는 동작만 유독 무거움",
-    "zh": "无趣硬刷 — 其实早就不觉得好看，但就是懒得抬手关掉窗口",
-    "ja": "楽しくないのに継続 — もう面白くないのにタブを閉じる一動作が重く感じる",
-    "de": "Freudloses Weitersehen — Gar kein Spaß mehr, aber Tab schließen wirkt seltsam schwer",
-    "fr": "Visionnage sans plaisir — Même plus amusé, mais fermer l’onglet semble pesant"
-  },
-  {
-    "id": "avoidance_buffer",
-    "en": "Task-Avoidance Buffer — Using noisy clips to avoid starting one mildly uncomfortable task",
-    "ko": "과제 회피 완충 — 살짝 부담되는 할 일 1개를 미루려 영상 소음으로 뇌를 덮고 있음",
-    "zh": "逃避任务挡板 — 用视频背景音盖住一件稍微让人不想开始的待办",
-    "ja": "タスク回避クッション — 少し面倒な用事から目を逸らすため動画を流し続けている",
-    "de": "Aufgaben-Puffer — Videos als Lärm-Schild vor einer leicht unangenehmen Aufgabe",
-    "fr": "Écran d’évitement — Utiliser le bruit vidéo pour repousser une petite tâche"
-  }
-];
+    {
+      "id": "purpose_hijack",
+      "en": "Original Purpose Hijack — Opened video for 1 specific lookup and forgot why 40 minutes ago",
+      "ko": "원래 목적 망각 — 2분 검색하러 들어왔는데 40분째 딴 쇼츠만 넘기고 있음",
+      "zh": "初衷被彻底劫持 — 原本只想查个小问题，结果 40 分钟前就忘了要干嘛",
+      "ja": "元の目的消失 — 1つ調べるつもりが40分前から別のショートを流し見している",
+      "es": "Secuestro del propósito inicial — Abriste un video por 1 consulta puntual y olvidaste qué era 40 min después",
+      "pt": "Sequestro do propósito inicial — Abriu para ver 1 coisa específica e esqueceu o porquê 40 min depois",
+      "de": "Ziel-Entführung — Für 1 kurze Suche geöffnet und seit 40 Min. im Feed verloren",
+      "fr": "But oublié — Ouvert pour une recherche de 2 min et perdu depuis 40 minutes"
+    },
+    {
+      "id": "autoplay_inertia",
+      "en": "Zero-Friction Autoplay — Watching the next recommended video purely because the 5-second countdown ran out",
+      "ko": "자동재생 관성 — 보고 싶어서가 아니라 5초 카운트다운이 끝나서 그대로 보고 있음",
+      "zh": "自动连播惯性 — 根本不算想看，只因 5 秒倒计时结束就顺着看了下去",
+      "ja": "自動再生の慣性 — 見たいわけではなく5秒カウント終了で流れてきた動画を観ている",
+      "es": "Reproducción automática sin freno — Ver el siguiente recomendado solo porque terminó la cuenta de 5 segundos",
+      "pt": "Reprodução automática sem freio — Assistir ao próximo só porque acabou a contagem de 5 segundos",
+      "de": "Autoplay-Trägheit — Das nächste Video läuft nur, weil der 5s-Countdown ablief",
+      "fr": "Inertie lecture auto — Regarder la suite uniquement car le compte à rebours de 5s a fini"
+    },
+    {
+      "id": "memory_blank",
+      "en": "Blank Recall — Unable to name 3 videos you watched in the last 30 minutes",
+      "ko": "기억 공백 — 방금 30분 동안 본 쇼츠 3개 제목도 기억나지 않음",
+      "zh": "记忆一片空白 — 刚刚刷完半小时，却连 3 条看过的内容都复述不出来",
+      "ja": "記憶の空白 — 直近30分で観た動画3本すら思い出せない",
+      "es": "Mente en blanco — Incapaz de nombrar 3 videos que viste en los últimos 30 minutos",
+      "pt": "Memória em branco — Incapaz de lembrar 3 vídeos que você viu nos últimos 30 minutos",
+      "de": "Erinnerungslücke — Keine 3 Videos der letzten 30 Minuten mehr benennen können",
+      "fr": "Trou de mémoire — Incapable de citer 3 vidéos vues ces 30 dernières minutes"
+    },
+    {
+      "id": "numb_continuation",
+      "en": "Joyless Continuation — Not even entertained anymore, yet closing the tab feels oddly heavy",
+      "ko": "무미건조 지속 — 이미 재미도 없는데 창을 닫고 일어나는 동작만 유독 무거움",
+      "zh": "无趣硬刷 — 其实早就不觉得好看，但就是懒得抬手关掉窗口",
+      "ja": "楽しくないのに継続 — もう面白くないのにタブを閉じる一動作が重く感じる",
+      "es": "Continuación sin placer — Ya ni siquiera te entretiene, pero cerrar la pestaña pesa extrañamente",
+      "pt": "Continuação anestesiada — Nem entretém mais, mas fechar a aba parece estranhamente pesado",
+      "de": "Freudloses Weitersehen — Gar kein Spaß mehr, aber Tab schließen wirkt seltsam schwer",
+      "fr": "Visionnage sans plaisir — Même plus amusé, mais fermer l’onglet semble pesant"
+    },
+    {
+      "id": "avoidance_buffer",
+      "en": "Task-Avoidance Buffer — Using noisy clips to avoid starting one mildly uncomfortable task",
+      "ko": "과제 회피 완충 — 살짝 부담되는 할 일 1개를 미루려 영상 소음으로 뇌를 덮고 있음",
+      "zh": "逃避任务挡板 — 用视频背景音盖住一件稍微让人不想开始的待办",
+      "ja": "タスク回避クッション — 少し面倒な用事から目を逸らすため動画を流し続けている",
+      "es": "Colchón de evitación — Usar clips ruidosos para evitar empezar una tarea levemente incómoda",
+      "pt": "Escudo de evitação — Usar vídeos barulhentos para adiar uma tarefa levemente desconfortável",
+      "de": "Aufgaben-Puffer — Videos als Lärm-Schild vor einer leicht unangenehmen Aufgabe",
+      "fr": "Écran d’évitement — Utiliser le bruit vidéo pour repousser une petite tâche"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Deep Autoplay Trance — Stand Up for 90 Seconds & Kill Autoplay Right Now",
-    "koT": "깊은 자동재생 트랜스 — 지금 즉시 자리에서 일어나 90초 쿨다운 후 자동재생을 끄세요",
-    "zhT": "深度自动连播黑洞 — 立刻起身 90 秒并顺手关闭自动播放",
-    "jaT": "深い自動再生トランス — 今すぐ立ち上がり90秒冷却＆自動再生オフ",
-    "deT": "Tiefe Autoplay-Trance — Sofort 90 Sekunden aufstehen & Autoplay aus",
-    "frT": "Transe lecture auto profonde — Levez-vous 90s et coupez l’autoplay maintenant",
-    "enD": "Autoplay removes the natural \"stopping cue\" your brain relies on to switch gears. One physical movement (standing up + closing the tab) breaks passive inertia far faster than mental self-scolding.",
-    "koD": "자동재생과 쇼츠 피드는 뇌가 행동을 전환할 때 필요한 \"종료 신호(Stopping Cue)\"를 제거합니다. 자책 대신 지금 당장 일어서서 창을 닫는 물리적 동작 1번이 가장 빠릅니다.",
-    "zhD": "自动连播刻意抹掉了大脑切换任务所需的“停止提示”。与其自责，不如立刻站起来伸个懒腰并关掉标签页。",
-    "jaD": "自動再生は脳が切り替えるための「終了キュー」を消します。自己嫌悪より今すぐ立ち上がりタブを閉じる物理動作1回が最速です。",
-    "deD": "Autoplay entfernt das natürliche Stoppsignal deines Gehirns. Einmal aufstehen und den Tab schließen wirkt zehnmal schneller als Selbstvorwürfe.",
-    "frD": "La lecture automatique supprime le signal d’arrêt naturel du cerveau. Vous lever et fermer l’onglet brise l’inertie instantanément.",
-    "enS": "\"I am not resting while half-watching autoplay—I am closing the tab now to either truly rest or take one 2-minute step.\"",
-    "koS": "\"자동재생을 멍하니 보는 건 진짜 휴식이 아니다. 지금 창을 닫고 제대로 쉬거나 2분짜리 첫 동작으로 넘어간다.\"",
-    "zhS": "“半梦半醒看自动连播根本不算休息——现在关掉标签页，要么痛快真休，要么做一件 2 分钟小事。”",
-    "jaS": "「自動再生を流し見するのは休息ではない。今タブを閉じて本当に休むか2分の行動へ移ろう。」",
-    "deS": "„Halbherziges Autoplay ist keine Erholung – ich schließe den Tab jetzt für echte Pause oder 2 Minuten Aktion.“",
-    "frS": "« Regarder l’autoplay à moitié n’est pas du repos : je ferme l’onglet pour vraiment souffler ou agir 2 minutes. »",
-    "enL": [
-      "Toggle YouTube Autoplay OFF right now so every video ends on a quiet screen.",
-      "Stand up, stretch overhead, and drink a glass of water during the 90s timer above.",
-      "Use Search-only bookmarks instead of opening the Home/Shorts feed."
-    ],
-    "koL": [
-      "지금 바로 유튜브 자동재생 토글을 꺼 모든 영상이 조용히 끝나게 만드세요.",
-      "위 90초 타이머 동안 일어나 기지개를 켜고 물 한 잔을 마시세요.",
-      "홈·쇼츠 피드 대신 검색창으로 바로 가는 습관으로 바꾸세요."
-    ],
-    "zhL": [
-      "现在就关闭自动播放开关，让每个视频结束时自然停在安静画面。",
-      "开启上方 90 秒计时，站起来拉伸并喝一杯水。",
-      "尽量直接搜索目标内容，少点开推荐首页和短视频入口。"
-    ],
-    "jaL": [
-      "今すぐ自動再生トグルをオフにし、動画終了時に静かに止まる設定へ。",
-      "上の90秒タイマー中に立って伸びをし水を1杯飲む。",
-      "ホーム・ショートタブではなく検索直行の使い方に切り替える。"
-    ],
-    "deL": [
-      "Autoplay jetzt ausschalten, damit jedes Video in Ruhe endet.",
-      "Während des 90s-Timers aufstehen, strecken und Wasser trinken.",
-      "Direkt suchen statt die Startseite oder Shorts zu öffnen."
-    ],
-    "frL": [
-      "Désactivez la lecture automatique maintenant pour restaurer un point d’arrêt.",
-      "Levez-vous, étirez-vous et buvez un verre d’eau pendant les 90s.",
-      "Accédez par recherche directe plutôt que par l’onglet Shorts."
-    ]
-  },
-  "mid": {
-    "enT": "Slipping Into Drift — Finish This Clip Only & Switch Gears",
-    "koT": "표류 시작 구간 — 지금 보던 클립 1개만 끝내고 바로 전환하세요",
-    "zhT": "开始滑向漫游 — 看完当前这一条立刻收手切换",
-    "jaT": "漂流しかけ — 今の1本だけで区切ってギアを切り替える",
-    "deT": "Beginnender Drift — Nur diesen Clip beenden & wechseln",
-    "frT": "Début de dérive — Finissez uniquement ce clip et changez d’activité",
-    "enD": "Catching the drift at minute 15 instead of minute 120 is a huge win.",
-    "koD": "2시간이 지나기 전 15분 만에 알아차린 것 자체가 큰 승리입니다.",
-    "zhD": "在第 15 分钟而不是第 120 分钟刹车，本身就是一次漂亮胜利。",
-    "jaD": "2時間溶かす前に15分で気づけたこと自体が大きな勝ちです。",
-    "deD": "Nach 15 statt 120 Minuten zu stoppen ist ein echter Erfolg.",
-    "frD": "Repérer la dérive à 15 minutes au lieu de 120 est déjà une vraie victoire.",
-    "enS": "\"This video ends, the tab closes, and my afternoon opens back up.\"",
-    "koS": "\"이 영상이 끝나면 탭을 닫고 내 오후 시간을 되찾는다.\"",
-    "zhS": "“这条看完就关标签，把剩下的时间还给自己。”",
-    "jaS": "「この1本が終わったらタブを閉じ、自分の時間を取り戻す。」",
-    "deS": "„Dieses Video endet, der Tab schließt, und mein Tag gehört wieder mir.“",
-    "frS": "« Cette vidéo finit, l’onglet se ferme et je récupère ma journée. »",
-    "enL": [
-      "Pause before the end-screen recommendations appear.",
-      "Write the 1 tiny verb you meant to do next.",
-      "Take 3 deep breaths away from the screen."
-    ],
-    "koL": [
-      "종료 추천 썸네일이 뜨기 전에 창을 닫으세요.",
-      "원래 하려던 다음 행동 1가지를 동사로 적어 보세요.",
-      "화면에서 눈을 떼고 3회 깊게 호흡하세요."
-    ],
-    "zhL": [
-      "在片尾推荐封面弹出前直接关掉页面。",
-      "写下你原本想做的下一个微小动词。",
-      "离开屏幕深呼吸三次重启节奏。"
-    ],
-    "jaL": [
-      "終了画面のおすすめサムネが出る前にタブを閉じる。",
-      "次にやる小さな1動詞を書き出す。",
-      "画面から目を離して3回深呼吸する。"
-    ],
-    "deL": [
-      "Tab schließen, bevor die Endcard-Vorschläge erscheinen.",
-      "Das eine kleine Verb notieren, das du eigentlich tun wolltest.",
-      "3 tiefe Atemzüge weg vom Bildschirm."
-    ],
-    "frL": [
-      "Fermez avant l’apparition des miniatures recommandées.",
-      "Écrivez le seul petit verbe que vous vouliez faire ensuite.",
-      "Prenez 3 grandes respirations loin de l’écran."
-    ]
-  },
-  "high": {
-    "enT": "Intentional Viewing — Clean Stop Cues Working",
-    "koT": "의도적 시청 — 깔끔한 종료 신호가 잘 작동 중입니다",
-    "zhT": "清醒按需观看 — 停止边界稳固有效",
-    "jaT": "意図的な視聴 — きれいな区切りが機能中",
-    "deT": "Bewusstes Nutzen — Klare Stoppsignale aktiv",
-    "frT": "Usage intentionnel — Vos points d’arrêt fonctionnent bien",
-    "enD": "You use video as a deliberate tool or treat without losing hours to the feed.",
-    "koD": "영상을 알고리즘에 끌려다니지 않고 필요한 도구와 즐거운 여가로만 사용하고 있습니다.",
-    "zhD": "你把视频当作主动工具或轻松点缀，不被信息流吞噬整晚。",
-    "jaD": "動画をアルゴリズム任せにせず意図的な道具・楽しみとして使えています。",
-    "deD": "Du nutzt Videos gezielt statt Stunden im Feed zu verlieren.",
-    "frD": "Vous utilisez la vidéo à bon escient sans perdre des heures dans le flux.",
-    "enS": "\"I choose what I watch—and I choose when it ends.\"",
-    "koS": "\"무엇을 볼지도, 언제 끝낼지도 오직 내가 결정한다.\"",
-    "zhS": "“看什么、何时停，全都由我自己说了算。”",
-    "jaS": "「何を観るかも、いつ終えるかも自分が選ぶ。」",
-    "deS": "„Ich wähle, was ich sehe – und wann es endet.“",
-    "frS": "« Je choisis ce que je regarde, et je choisis quand cela s’arrête. »",
-    "enL": [
-      "Keep Autoplay permanently OFF.",
-      "Enjoy deliberate long-form learning or cinema.",
-      "Guard your bedtime from short-form loops."
-    ],
-    "koL": [
-      "자동재생 끄기 설정을 계속 유지하세요.",
-      "긴 호흡의 배움이나 좋은 영화로 여가를 채우세요.",
-      "취침 전 1시간을 쇼츠로부터 지켜 내세요."
-    ],
-    "zhL": [
-      "保持自动播放永久关闭。",
-      "多享受完整长视频学习或一部好电影。",
-      "守住睡前 1 小时远离短视频。"
-    ],
-    "jaL": [
-      "自動再生オフをずっと維持する。",
-      "意図的な長尺コンテンツや映画を楽しむ。",
-      "就寝前の1時間をショート動画から守る。"
-    ],
-    "deL": [
-      "Autoplay dauerhaft aus lassen.",
-      "Bewusste Langformate oder Filme genießen.",
-      "Schlafenszeit vor Kurzvideo-Schleifen schützen."
-    ],
-    "frL": [
-      "Gardez la lecture automatique coupée.",
-      "Privilégiez des contenus longs choisis.",
-      "Protégez votre coucher des vidéos courtes."
-    ]
-  }
-};
+    "low": {
+      "enT": "Deep Autoplay Trance — Stand Up for 90 Seconds & Kill Autoplay Right Now",
+      "enD": "Autoplay removes the natural \"stopping cue\" your brain relies on to switch gears. One physical movement (standing up + closing the tab) breaks passive inertia far faster than mental self-scolding.",
+      "enS": "\"I am not resting while half-watching autoplay—I am closing the tab now to either truly rest or take one 2-minute step.\"",
+      "enL": [
+        "Toggle YouTube Autoplay OFF right now so every video ends on a quiet screen.",
+        "Stand up, stretch overhead, and drink a glass of water during the 90s timer above.",
+        "Use Search-only bookmarks instead of opening the Home/Shorts feed."
+      ],
+      "koT": "깊은 자동재생 트랜스 — 지금 즉시 자리에서 일어나 90초 쿨다운 후 자동재생을 끄세요",
+      "koD": "자동재생과 쇼츠 피드는 뇌가 행동을 전환할 때 필요한 \"종료 신호(Stopping Cue)\"를 제거합니다. 자책 대신 지금 당장 일어서서 창을 닫는 물리적 동작 1번이 가장 빠릅니다.",
+      "koS": "\"자동재생을 멍하니 보는 건 진짜 휴식이 아니다. 지금 창을 닫고 제대로 쉬거나 2분짜리 첫 동작으로 넘어간다.\"",
+      "koL": [
+        "지금 바로 유튜브 자동재생 토글을 꺼 모든 영상이 조용히 끝나게 만드세요.",
+        "위 90초 타이머 동안 일어나 기지개를 켜고 물 한 잔을 마시세요.",
+        "홈·쇼츠 피드 대신 검색창으로 바로 가는 습관으로 바꾸세요."
+      ],
+      "zhT": "深度自动连播黑洞 — 立刻起身 90 秒并顺手关闭自动播放",
+      "zhD": "自动连播刻意抹掉了大脑切换任务所需的“停止提示”。与其自责，不如立刻站起来伸个懒腰并关掉标签页。",
+      "zhS": "“半梦半醒看自动连播根本不算休息——现在关掉标签页，要么痛快真休，要么做一件 2 分钟小事。”",
+      "zhL": [
+        "现在就关闭自动播放开关，让每个视频结束时自然停在安静画面。",
+        "开启上方 90 秒计时，站起来拉伸并喝一杯水。",
+        "尽量直接搜索目标内容，少点开推荐首页和短视频入口。"
+      ],
+      "jaT": "深い自動再生トランス — 今すぐ立ち上がり90秒冷却＆自動再生オフ",
+      "jaD": "自動再生は脳が切り替えるための「終了キュー」を消します。自己嫌悪より今すぐ立ち上がりタブを閉じる物理動作1回が最速です。",
+      "jaS": "「自動再生を流し見するのは休息ではない。今タブを閉じて本当に休むか2分の行動へ移ろう。」",
+      "jaL": [
+        "今すぐ自動再生トグルをオフにし、動画終了時に静かに止まる設定へ。",
+        "上の90秒タイマー中に立って伸びをし水を1杯飲む。",
+        "ホーム・ショートタブではなく検索直行の使い方に切り替える。"
+      ],
+      "esT": "Trance profundo de autoplay — Ponte de pie 90 segundos y desactiva el autoplay ya",
+      "esD": "La reproducción automática elimina la señal natural de pausa que usa tu cerebro para cambiar de marcha. Un movimiento físico rompe la inercia mucho más rápido que regañarte.",
+      "esS": "\"No descanso viendo autoplay a medias; cierro la pestaña ahora para descansar de verdad o dar un paso de 2 minutos.\"",
+      "esL": [
+        "Desactiva AHORA MISMO la Reproducción automática en YouTube para que cada video termine en silencio.",
+        "Levántate, estira los brazos arriba y bebe un vaso de agua durante el temporizador de 90 s.",
+        "Usa marcadores directos al buscador en vez de entrar al feed de Inicio/Shorts."
+      ],
+      "ptT": "Transe fundo de autoplay — Levante-se por 90 segundos e desligue o autoplay agora",
+      "ptD": "O autoplay remove o sinal natural de parada que o cérebro usa para trocar de marcha. Um gesto físico quebra a inércia muito mais rápido que bronca mental.",
+      "ptS": "\"Não estou descansando assistindo autoplay no automático — fecho a aba agora para descansar de verdade ou dar um passo de 2 minutos.\"",
+      "ptL": [
+        "Desligue o Autoplay do YouTube AGORA para todo vídeo terminar numa tela parada.",
+        "Levante, espreguice para o alto e beba um copo de água durante o timer de 90s acima.",
+        "Use favoritos diretos da Busca em vez de abrir a aba Início ou Shorts."
+      ],
+      "deT": "Tiefe Autoplay-Trance — Sofort 90 Sekunden aufstehen & Autoplay aus",
+      "deD": "Autoplay entfernt das natürliche Stoppsignal deines Gehirns. Einmal aufstehen und den Tab schließen wirkt zehnmal schneller als Selbstvorwürfe.",
+      "deS": "„Halbherziges Autoplay ist keine Erholung – ich schließe den Tab jetzt für echte Pause oder 2 Minuten Aktion.“",
+      "deL": [
+        "Autoplay jetzt ausschalten, damit jedes Video in Ruhe endet.",
+        "Während des 90s-Timers aufstehen, strecken und Wasser trinken.",
+        "Direkt suchen statt die Startseite oder Shorts zu öffnen."
+      ],
+      "frT": "Transe lecture auto profonde — Levez-vous 90s et coupez l’autoplay maintenant",
+      "frD": "La lecture automatique supprime le signal d’arrêt naturel du cerveau. Vous lever et fermer l’onglet brise l’inertie instantanément.",
+      "frS": "« Regarder l’autoplay à moitié n’est pas du repos : je ferme l’onglet pour vraiment souffler ou agir 2 minutes. »",
+      "frL": [
+        "Désactivez la lecture automatique maintenant pour restaurer un point d’arrêt.",
+        "Levez-vous, étirez-vous et buvez un verre d’eau pendant les 90s.",
+        "Accédez par recherche directe plutôt que par l’onglet Shorts."
+      ]
+    },
+    "mid": {
+      "enT": "Slipping Into Drift — Finish This Clip Only & Switch Gears",
+      "enD": "Catching the drift at minute 15 instead of minute 120 is a huge win.",
+      "enS": "\"This video ends, the tab closes, and my afternoon opens back up.\"",
+      "enL": [
+        "Pause before the end-screen recommendations appear.",
+        "Write the 1 tiny verb you meant to do next.",
+        "Take 3 deep breaths away from the screen."
+      ],
+      "koT": "표류 시작 구간 — 지금 보던 클립 1개만 끝내고 바로 전환하세요",
+      "koD": "2시간이 지나기 전 15분 만에 알아차린 것 자체가 큰 승리입니다.",
+      "koS": "\"이 영상이 끝나면 탭을 닫고 내 오후 시간을 되찾는다.\"",
+      "koL": [
+        "종료 추천 썸네일이 뜨기 전에 창을 닫으세요.",
+        "원래 하려던 다음 행동 1가지를 동사로 적어 보세요.",
+        "화면에서 눈을 떼고 3회 깊게 호흡하세요."
+      ],
+      "zhT": "开始滑向漫游 — 看完当前这一条立刻收手切换",
+      "zhD": "在第 15 分钟而不是第 120 分钟刹车，本身就是一次漂亮胜利。",
+      "zhS": "“这条看完就关标签，把剩下的时间还给自己。”",
+      "zhL": [
+        "在片尾推荐封面弹出前直接关掉页面。",
+        "写下你原本想做的下一个微小动词。",
+        "离开屏幕深呼吸三次重启节奏。"
+      ],
+      "jaT": "漂流しかけ — 今の1本だけで区切ってギアを切り替える",
+      "jaD": "2時間溶かす前に15分で気づけたこと自体が大きな勝ちです。",
+      "jaS": "「この1本が終わったらタブを閉じ、自分の時間を取り戻す。」",
+      "jaL": [
+        "終了画面のおすすめサムネが出る前にタブを閉じる。",
+        "次にやる小さな1動詞を書き出す。",
+        "画面から目を離して3回深呼吸する。"
+      ],
+      "esT": "Deslizándose hacia el desvío — Termina solo este clip y cambia de actividad",
+      "esD": "Detectar el desvío al minuto 15 en lugar de al minuto 120 ya es una gran victoria.",
+      "esS": "\"Este video termina, la pestaña se cierra y mi tarde vuelve a abrirse.\"",
+      "esL": [
+        "Pausa antes de que salgan las miniaturas finales.",
+        "Escribe el único verbo pequeño que ibas a hacer después.",
+        "Respira hondo 3 veces lejos de la pantalla."
+      ],
+      "ptT": "Entrando no desvio — Termine só este vídeo e troque de marcha",
+      "ptD": "Perceber o desvio no minuto 15 em vez do minuto 120 é uma enorme vitória.",
+      "ptS": "\"Este vídeo acaba, a aba fecha e minha tarde volta a ser minha.\"",
+      "ptL": [
+        "Pause antes que as recomendações finais apareçam na tela.",
+        "Escreva o único verbo pequeno que você pretendia fazer em seguida.",
+        "Respire fundo 3 vezes longe da tela."
+      ],
+      "deT": "Beginnender Drift — Nur diesen Clip beenden & wechseln",
+      "deD": "Nach 15 statt 120 Minuten zu stoppen ist ein echter Erfolg.",
+      "deS": "„Dieses Video endet, der Tab schließt, und mein Tag gehört wieder mir.“",
+      "deL": [
+        "Tab schließen, bevor die Endcard-Vorschläge erscheinen.",
+        "Das eine kleine Verb notieren, das du eigentlich tun wolltest.",
+        "3 tiefe Atemzüge weg vom Bildschirm."
+      ],
+      "frT": "Début de dérive — Finissez uniquement ce clip et changez d’activité",
+      "frD": "Repérer la dérive à 15 minutes au lieu de 120 est déjà une vraie victoire.",
+      "frS": "« Cette vidéo finit, l’onglet se ferme et je récupère ma journée. »",
+      "frL": [
+        "Fermez avant l’apparition des miniatures recommandées.",
+        "Écrivez le seul petit verbe que vous vouliez faire ensuite.",
+        "Prenez 3 grandes respirations loin de l’écran."
+      ]
+    },
+    "high": {
+      "enT": "Intentional Viewing — Clean Stop Cues Working",
+      "enD": "You use video as a deliberate tool or treat without losing hours to the feed.",
+      "enS": "\"I choose what I watch—and I choose when it ends.\"",
+      "enL": [
+        "Keep Autoplay permanently OFF.",
+        "Enjoy deliberate long-form learning or cinema.",
+        "Guard your bedtime from short-form loops."
+      ],
+      "koT": "의도적 시청 — 깔끔한 종료 신호가 잘 작동 중입니다",
+      "koD": "영상을 알고리즘에 끌려다니지 않고 필요한 도구와 즐거운 여가로만 사용하고 있습니다.",
+      "koS": "\"무엇을 볼지도, 언제 끝낼지도 오직 내가 결정한다.\"",
+      "koL": [
+        "자동재생 끄기 설정을 계속 유지하세요.",
+        "긴 호흡의 배움이나 좋은 영화로 여가를 채우세요.",
+        "취침 전 1시간을 쇼츠로부터 지켜 내세요."
+      ],
+      "zhT": "清醒按需观看 — 停止边界稳固有效",
+      "zhD": "你把视频当作主动工具或轻松点缀，不被信息流吞噬整晚。",
+      "zhS": "“看什么、何时停，全都由我自己说了算。”",
+      "zhL": [
+        "保持自动播放永久关闭。",
+        "多享受完整长视频学习或一部好电影。",
+        "守住睡前 1 小时远离短视频。"
+      ],
+      "jaT": "意図的な視聴 — きれいな区切りが機能中",
+      "jaD": "動画をアルゴリズム任せにせず意図的な道具・楽しみとして使えています。",
+      "jaS": "「何を観るかも、いつ終えるかも自分が選ぶ。」",
+      "jaL": [
+        "自動再生オフをずっと維持する。",
+        "意図的な長尺コンテンツや映画を楽しむ。",
+        "就寝前の1時間をショート動画から守る。"
+      ],
+      "esT": "Consumo intencional — Señales limpias de cierre funcionando",
+      "esD": "Usas el video como herramienta o disfrute consciente sin perder horas en el feed.",
+      "esS": "\"Yo elijo qué veo y yo elijo cuándo termina.\"",
+      "esL": [
+        "Mantén la reproducción automática apagada siempre.",
+        "Disfruta aprendizaje largo o cine elegido con calma.",
+        "Protege tu hora de dormir frente a bucles cortos."
+      ],
+      "ptT": "Consumo intencional — Sinais claros de parada funcionando",
+      "ptD": "Você usa vídeo como ferramenta ou lazer consciente sem perder horas para o algoritmo.",
+      "ptS": "\"Eu escolho o que assisto — e escolho quando acaba.\"",
+      "ptL": [
+        "Mantenha o Autoplay permanentemente desligado.",
+        "Curta vídeos longos ou filmes escolhidos com intenção.",
+        "Proteja seu horário de dormir de loops curtos."
+      ],
+      "deT": "Bewusstes Nutzen — Klare Stoppsignale aktiv",
+      "deD": "Du nutzt Videos gezielt statt Stunden im Feed zu verlieren.",
+      "deS": "„Ich wähle, was ich sehe – und wann es endet.“",
+      "deL": [
+        "Autoplay dauerhaft aus lassen.",
+        "Bewusste Langformate oder Filme genießen.",
+        "Schlafenszeit vor Kurzvideo-Schleifen schützen."
+      ],
+      "frT": "Usage intentionnel — Vos points d’arrêt fonctionnent bien",
+      "frD": "Vous utilisez la vidéo à bon escient sans perdre des heures dans le flux.",
+      "frS": "« Je choisis ce que je regarde, et je choisis quand cela s’arrête. »",
+      "frL": [
+        "Gardez la lecture automatique coupée.",
+        "Privilégiez des contenus longs choisis.",
+        "Protégez votre coucher des vidéos courtes."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "YouTube Shorts & Autoplay 3-Hour Binge Ejector | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

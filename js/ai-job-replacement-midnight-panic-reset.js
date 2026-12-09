@@ -4,204 +4,262 @@
   var STORAGE_KEY = "dopabrain_ai_panic_v1";
   var SUPPORTED = ['en', 'ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'];
   var AXES = [
-  {
-    "id": "demo_catastrophe",
-    "en": "Viral-Demo Catastrophizing — Assuming one cherry-picked 30s AI clip eliminates whole careers next month",
-    "ko": "30초 데모 파국화 — 잘 편집된 30초 AI 시연 하나로 내 직무가 다음 달 사라질 거라 상상함",
-    "zh": "30 秒演示灾难化 — 看到精剪的 30 秒 AI 演示就觉得全行业下个月立刻消失",
-    "ja": "30秒デモの破滅視 — 編集された30秒AIデモを見て来月仕事が消えると思い込む",
-    "de": "Viral-Demo-Katastrophe — Aus einem 30s-Clip sofort das Ende ganzer Berufe ableiten",
-    "fr": "Catastrophisme de démo — Croire qu’un clip monté de 30s supprime tout un métier le mois prochain"
-  },
-  {
-    "id": "tool_fomo_burnout",
-    "en": "Tool-Churn Exhaustion — Feeling frantic because 15 new AI tools launched this week alone",
-    "ko": "신규 툴 FOMO 피로 — 매주 쏟아지는 AI 신기능 15개를 다 못 따라가서 뒤처진 기분",
-    "zh": "新工具追赶疲惫 — 每周冒出十几个新 AI 工具，生怕漏学一个就被淘汰",
-    "ja": "新ツール追従疲れ — 毎週出る多数のAIツールを追い切れず取り残された気分になる",
-    "de": "Tool-Flut-Erschöpfung — Panik, weil diese Woche schon wieder 15 neue KI-Tools erschienen",
-    "fr": "Épuisement des nouveaux outils — Paniquer face aux 15 nouveaux outils IA de la semaine"
-  },
-  {
-    "id": "human_value_blindness",
-    "en": "Forgetting Human Leverage — Overlooking judgment, accountability, trust, and messy context-solving",
-    "ko": "인간 강점 망각 — 책임·신뢰·현장 맥락 조율 같은 진짜 인간 역량을 과소평가함",
-    "zh": "忽略人类稀缺价值 — 忘了责任担当、复杂沟通、信任关系与真实场景判断有多难替代",
-    "ja": "人間の強み見落とし — 責任・信頼・複雑な文脈調整という人間ならではの価値を忘れる",
-    "de": "Blinder Fleck für Menschenstärke — Urteilskraft, Verantwortung und Vertrauen unterschätzen",
-    "fr": "Oubli de la valeur humaine — Sous-estimer jugement, responsabilité, confiance et contexte réel"
-  },
-  {
-    "id": "midnight_rumination",
-    "en": "Late-Night Career Doom — Spiraling about 2028 at 1 AM instead of sleeping and adapting calmly",
-    "ko": "새벽 1시 미래 반추 — 숙면 대신 새벽 1시에 2028년 실직 시나리오만 무한 시뮬레이션함",
-    "zh": "凌晨焦虑反刍 — 凌晨 1 点不睡觉，脑内反复预演 2028 年失业最坏剧本",
-    "ja": "深夜のキャリア反芻 — 眠らずに午前1時に数年後の最悪シナリオを想像し続ける",
-    "de": "Mitternachts-Grübeln — Um 1 Uhr nachts über 2028 grübeln statt ruhig zu schlafen",
-    "fr": "Rumination nocturne — Simuler les pires scénarios de 2028 à 1h au lieu de dormir"
-  },
-  {
-    "id": "paralysis_over_play",
-    "en": "Fear Paralysis — So anxious about AI that you avoid calmly testing even 1 helpful workflow",
-    "ko": "공포 마비 — AI가 두려워 오히려 내 업무를 돕는 실용 도구 1개조차 편하게 써 보지 못함",
-    "zh": "恐惧拖延麻痹 — 因为太焦虑反而排斥轻松上手哪怕 1 个真正省力的实用流程",
-    "ja": "恐怖によるフリーズ — 不安が強すぎて役立つワークフロー1つ試す気力さえ失っている",
-    "de": "Angst-Starre — So viel Sorge vor KI, dass selbst ein simples Praxis-Experiment blockiert",
-    "fr": "Paralysie par la peur — Trop anxieux pour tester sereinement ne serait-ce qu’un seul usage utile"
-  }
-];
+    {
+      "id": "demo_catastrophe",
+      "en": "Viral-Demo Catastrophizing — Assuming one cherry-picked 30s AI clip eliminates whole careers next month",
+      "ko": "30초 데모 파국화 — 잘 편집된 30초 AI 시연 하나로 내 직무가 다음 달 사라질 거라 상상함",
+      "zh": "30 秒演示灾难化 — 看到精剪的 30 秒 AI 演示就觉得全行业下个月立刻消失",
+      "ja": "30秒デモの破滅視 — 編集された30秒AIデモを見て来月仕事が消えると思い込む",
+      "es": "Catastrofismo por demos virales — Asumir que un clip de 30 s elimina profesiones enteras el próximo mes",
+      "pt": "Catastrofismo por demo viral — Assumir que um clipe editado de 30s acaba com carreiras mês que vem",
+      "de": "Viral-Demo-Katastrophe — Aus einem 30s-Clip sofort das Ende ganzer Berufe ableiten",
+      "fr": "Catastrophisme de démo — Croire qu’un clip monté de 30s supprime tout un métier le mois prochain"
+    },
+    {
+      "id": "tool_fomo_burnout",
+      "en": "Tool-Churn Exhaustion — Feeling frantic because 15 new AI tools launched this week alone",
+      "ko": "신규 툴 FOMO 피로 — 매주 쏟아지는 AI 신기능 15개를 다 못 따라가서 뒤처진 기분",
+      "zh": "新工具追赶疲惫 — 每周冒出十几个新 AI 工具，生怕漏学一个就被淘汰",
+      "ja": "新ツール追従疲れ — 毎週出る多数のAIツールを追い切れず取り残された気分になる",
+      "es": "Agotamiento por avalancha de herramientas — Angustiarte porque salieron 15 herramientas nuevas esta semana",
+      "pt": "Exaustão por excesso de ferramentas — Ficar frenético porque saíram 15 ferramentas de IA só nesta semana",
+      "de": "Tool-Flut-Erschöpfung — Panik, weil diese Woche schon wieder 15 neue KI-Tools erschienen",
+      "fr": "Épuisement des nouveaux outils — Paniquer face aux 15 nouveaux outils IA de la semaine"
+    },
+    {
+      "id": "human_value_blindness",
+      "en": "Forgetting Human Leverage — Overlooking judgment, accountability, trust, and messy context-solving",
+      "ko": "인간 강점 망각 — 책임·신뢰·현장 맥락 조율 같은 진짜 인간 역량을 과소평가함",
+      "zh": "忽略人类稀缺价值 — 忘了责任担当、复杂沟通、信任关系与真实场景判断有多难替代",
+      "ja": "人間の強み見落とし — 責任・信頼・複雑な文脈調整という人間ならではの価値を忘れる",
+      "es": "Olvidar el peso humano — Subestimar criterio, responsabilidad, confianza y resolución de contexto real",
+      "pt": "Esquecer a vantagem humana — Ignorar julgamento, responsabilidade, confiança e contexto real complexo",
+      "de": "Blinder Fleck für Menschenstärke — Urteilskraft, Verantwortung und Vertrauen unterschätzen",
+      "fr": "Oubli de la valeur humaine — Sous-estimer jugement, responsabilité, confiance et contexte réel"
+    },
+    {
+      "id": "midnight_rumination",
+      "en": "Late-Night Career Doom — Spiraling about 2028 at 1 AM instead of sleeping and adapting calmly",
+      "ko": "새벽 1시 미래 반추 — 숙면 대신 새벽 1시에 2028년 실직 시나리오만 무한 시뮬레이션함",
+      "zh": "凌晨焦虑反刍 — 凌晨 1 点不睡觉，脑内反复预演 2028 年失业最坏剧本",
+      "ja": "深夜のキャリア反芻 — 眠らずに午前1時に数年後の最悪シナリオを想像し続ける",
+      "es": "Pesimismo laboral nocturno — Dar vueltas a 2028 a la 1 AM en vez de dormir y adaptarte con calma",
+      "pt": "Ruminação de carreira à noite — Ficar em pânico com 2028 à 1h da manhã em vez de dormir e se adaptar com calma",
+      "de": "Mitternachts-Grübeln — Um 1 Uhr nachts über 2028 grübeln statt ruhig zu schlafen",
+      "fr": "Rumination nocturne — Simuler les pires scénarios de 2028 à 1h au lieu de dormir"
+    },
+    {
+      "id": "paralysis_over_play",
+      "en": "Fear Paralysis — So anxious about AI that you avoid calmly testing even 1 helpful workflow",
+      "ko": "공포 마비 — AI가 두려워 오히려 내 업무를 돕는 실용 도구 1개조차 편하게 써 보지 못함",
+      "zh": "恐惧拖延麻痹 — 因为太焦虑反而排斥轻松上手哪怕 1 个真正省力的实用流程",
+      "ja": "恐怖によるフリーズ — 不安が強すぎて役立つワークフロー1つ試す気力さえ失っている",
+      "es": "Parálisis por miedo — Estar tan tenso con la IA que evitas probar con calma 1 flujo útil",
+      "pt": "Paralisia pelo medo — Ficar tão ansioso com IA que evita testar com calma 1 fluxo prático",
+      "de": "Angst-Starre — So viel Sorge vor KI, dass selbst ein simples Praxis-Experiment blockiert",
+      "fr": "Paralysie par la peur — Trop anxieux pour tester sereinement ne serait-ce qu’un seul usage utile"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "High AI-Hype Panic — Close Tech Feeds Tonight & Focus on 1 Durable Human Edge",
-    "koT": "강한 AI 하이프 공포 — 오늘 밤 테크 피드를 닫고 흔들리지 않는 인간 역량 1개에 집중하세요",
-    "zhT": "强 AI 炒作恐慌 — 今晚关掉科技焦虑流，聚焦 1 项稀缺人类优势",
-    "jaT": "強いAI煽りパニック — 今夜はテックSNSを閉じ揺るがない人間の強み1つへ集中",
-    "deT": "Starke KI-Hype-Panik — Tech-Feeds heute schließen & auf 1 echte Stärke fokussieren",
-    "frT": "Forte panique hype IA — Coupez les fils tech ce soir et misez sur 1 atout humain durable",
-    "enD": "Viral social threads sell clicks with extreme claims (\"X is dead!\"). Real workplace change happens gradually through workflows where humans own taste, trust, accountability, and messy real-world tradeoffs.",
-    "koD": "바이럴 스레드는 \"OO 직군 완전 소멸!\" 같은 극단적 문구로 조회수를 팝니다. 실제 현장의 변화는 점진적이며, 취향·신뢰·책임·복잡한 이해관계 조율을 쥔 사람이 도구를 지휘합니다.",
-    "zhD": "爆款帖靠“某行业彻底完蛋”赚流量。真实职场演变是渐进的，握有品味、信任、责任与复杂权衡能力的人永远是驾驭工具的主角。",
-    "jaD": "SNSのバズ投稿は極端な言葉で閲覧を稼ぎます。実際の現場変化は段階的であり、信頼・責任・文脈判断を持つ人がツールを使いこなします。",
-    "deD": "Virale Threads leben von Extremen („Job X ist tot!“). Echter Wandel verläuft schrittweise – Menschen mit Urteilskraft, Vertrauen und Verantwortung führen die Tools.",
-    "frD": "Les fils viraux vendent du clic avec des annonces extrêmes. Sur le terrain, les humains garants du jugement, de la confiance et de la responsabilité pilotent les outils.",
-    "enS": "\"Viral 30-second demos do not erase human judgment, trust, or adaptability. Tonight I sleep; tomorrow I learn one practical step calmly.\"",
-    "koS": "\"30초 바이럴 데모가 인간의 판단력·신뢰·적응력을 지우지 못한다. 오늘 밤은 자고, 내일 낮에 실용적인 한 걸음만 차분히 익힌다.\"",
-    "zhS": "“30 秒爆款演示抹不掉人类的判断、信任与适应力。今晚安稳睡觉，明天白天从容学一个实用步骤。”",
-    "jaS": "「30秒のバズデモは人間の判断力も信頼も消さない。今夜は眠り、明日実用的な一歩を落ち着いて学ぼう。」",
-    "deS": "„Virale 30-Sekunden-Demos löschen weder Urteilskraft noch Vertrauen. Heute schlafe ich; morgen lerne ich ruhig einen praktischen Schritt.“",
-    "frS": "« Une démo virale de 30s n’efface ni le jugement ni la confiance humaine. Ce soir je dors ; demain j’apprends un pas concret calmement. »",
-    "enL": [
-      "Close AI-hype X/LinkedIn/YouTube threads tonight and get 7+ hours of sleep.",
-      "Ignore 95% of daily tool launches; pick ONLY 1 real repetitive task to experiment with next week.",
-      "Write down 2 human strengths you bring (relationships, domain nuance, ownership)."
-    ],
-    "koL": [
-      "오늘 밤 AI 종말·공포를 파는 SNS·유튜브 피드를 닫고 7시간 숙면을 챙기세요.",
-      "쏟아지는 신기능 95%는 무시하고, 다음 주 내 반복 업무 딱 1개에만 가볍게 적용해 보세요.",
-      "내가 가진 인간 고유의 강점 2가지(신뢰 관계·현장 맥락·책임감)를 적어 보세요."
-    ],
-    "zhL": [
-      "今晚关闭贩卖 AI 失业焦虑的社交动态，保证 7 小时好觉。",
-      "忽略 95% 的日常新工具噪音，下周只挑 1 个真实重复任务轻松试用。",
-      "写下你的 2 项人类核心壁垒（信任关系、行业直觉、拍板担当）。"
-    ],
-    "jaL": [
-      "今夜はAI恐怖を煽るSNSを閉じ7時間以上眠る。",
-      "日々の新ツール95%は無視し、来週自分の反復作業1つだけ軽く試す。",
-      "自分の人間ならではの強み2つ（信頼関係・現場勘・責任感）を書き出す。"
-    ],
-    "deL": [
-      "KI-Panik-Feeds heute Abend schließen und 7+ Stunden schlafen.",
-      "95 % der täglichen Tool-Launches ignorieren; nächste Woche nur 1 echte Routine testen.",
-      "2 menschliche Stärken notieren (Vertrauen, Fachkontext, Verantwortung)."
-    ],
-    "frL": [
-      "Fermez les fils anxiogènes IA ce soir et dormez 7h+.",
-      "Ignorez 95 % des lancements quotidiens ; testez juste 1 tâche répétitive la semaine prochaine.",
-      "Notez 2 forces humaines durables que vous apportez (confiance, nuance, responsabilité)."
-    ]
-  },
-  "mid": {
-    "enT": "Manageable Career Tension — Shift From Passive Scrolling to 20-Min Weekly Practice",
-    "koT": "관리 가능한 커리어 긴장 — 수동 뉴스 소비를 주 20분 실전 실험으로 바꾸세요",
-    "zhT": "可控职业紧迫感 — 把焦虑刷新闻换成每周 20 分钟实操",
-    "jaT": "扱いやすいキャリア緊張 — ニュース閲覧を週20分の実践へ切り替える",
-    "deT": "Steuerbare Spannung — Von News-Scrollen auf 20 Min. Praxis pro Woche",
-    "frT": "Tension gérable — Remplacez le scroll passif par 20 min de pratique/semaine",
-    "enD": "Twenty calm minutes of hands-on curiosity cures ten hours of passive anxiety.",
-    "koD": "직접 20분 가볍게 써 보는 경험이 10시간의 막연한 뉴스 불안을 단번에 없애 줍니다.",
-    "zhD": "亲手轻松体验 20 分钟，胜过焦虑刷 10 小时科技头条。",
-    "jaD": "20分の気軽な実験が、10時間の受け身なニュース不安を消してくれます。",
-    "deD": "20 entspannte Minuten Ausprobieren heilen 10 Stunden passives Grübeln.",
-    "frD": "Vingt minutes de curiosité pratique guérissent dix heures d’anxiété passive.",
-    "enS": "\"Curiosity shrinks fear; steady practice builds confidence.\"",
-    "koS": "\"호기심은 두려움을 줄이고, 가벼운 실전이 자신감을 키운다.\"",
-    "zhS": "“好奇心消解恐惧，温和实操建立底气。”",
-    "jaS": "「好奇心が恐れを小さくし、小さな実践が自信をつくる。」",
-    "deS": "„Neugier schrumpft Angst; ruhige Praxis baut Sicherheit.“",
-    "frS": "« La curiosité réduit la peur ; la pratique douce bâtit la confiance. »",
-    "enL": [
-      "Mute hype influencers who profit from panic.",
-      "Spend 20 calm minutes on Friday testing one practical shortcut.",
-      "Invest equally in human communication and rest."
-    ],
-    "koL": [
-      "공포를 조장하는 하이프 계정을 정리하세요.",
-      "금요일 20분만 투자해 실무에 도움 되는 작은 팁 1개를 시험해 보세요.",
-      "기술 학습만큼 인간관계와 휴식에도 균형 있게 투자하세요."
-    ],
-    "zhL": [
-      "取关靠制造危机感盈利的博主。",
-      "周五花 20 分钟轻松测试 1 个真实提效技巧。",
-      "把同样精力投入人际信任与深度休息。"
-    ],
-    "jaL": [
-      "恐怖で稼ぐインフルエンサーをミュートする。",
-      "金曜に20分だけ実務に役立つ小さな時短を試す。",
-      "技術だけでなく人との信頼や休養にも同じだけ投資する。"
-    ],
-    "deL": [
-      "Panik-Influencer stummschalten.",
-      "Freitags 20 ruhige Minuten eine echte Arbeitserleichterung testen.",
-      "Genauso in menschliche Beziehungen und Erholung investieren."
-    ],
-    "frL": [
-      "Coupez les influenceurs qui vendent la panique.",
-      "Testez 20 minutes vendredi un petit gain pratique concret.",
-      "Investissez autant dans vos liens humains et votre repos."
-    ]
-  },
-  "high": {
-    "enT": "Calm Adaptive Confidence — Steady Human Craft + Selective Tools",
-    "koT": "차분한 적응 자신감 — 탄탄한 본업 역량 + 선택적 도구 활용",
-    "zhT": "沉稳适应力在线 — 人类核心本领 + 理性选工具",
-    "jaT": "落ち着いた適応自信 — 人間の本質力と選択的ツール活用",
-    "deT": "Ruhige Anpassungsstärke — Solides Handwerk + gezielte Tools",
-    "frT": "Confiance adaptative sereine — Savoir-faire humain + outils choisis",
-    "enD": "You treat new tech as a calm lever rather than an existential threat.",
-    "koD": "신기술을 생존 위협이 아니라 나를 돕는 차분한 지렛대로 건강하게 다루고 있습니다.",
-    "zhD": "你把新技术视作从容杠杆而非生存威胁。",
-    "jaD": "新技術を脅威ではなく自分を助ける落ち着いた道具として扱えています。",
-    "deD": "Du nutzt neue Technik als ruhigen Hebel statt als Bedrohung.",
-    "frD": "Vous voyez la technologie comme un levier calme, jamais comme une menace.",
-    "enS": "\"Tools evolve every decade; calm judgment and human trust stay timeless.\"",
-    "koS": "\"도구는 매 10년마다 바뀌지만, 차분한 판단력과 인간의 신뢰는 변하지 않는다.\"",
-    "zhS": "“工具每隔几年迭代，而清醒判断与人与人的信任历久弥新。”",
-    "jaS": "「ツールは時代で変わるが、冷静な判断力と信頼は普遍の価値を持つ。」",
-    "deS": "„Tools wechseln alle paar Jahre – klares Urteil und Vertrauen bleiben zeitlos.“",
-    "frS": "« Les outils changent ; le jugement juste et la confiance humaine restent intemporels. »",
-    "enL": [
-      "Keep filtering out 95% of daily tech noise.",
-      "Mentor or collaborate warmly with peers.",
-      "Protect sustainable energy all year."
-    ],
-    "koL": [
-      "일일 테크 소음 95% 필터링을 계속 유지하세요.",
-      "동료들과 따뜻하게 협업하며 인간적 신뢰를 쌓으세요.",
-      "연중 지속 가능한 에너지 페이스를 지켜 나가세요."
-    ],
-    "zhL": [
-      "继续屏蔽 95% 的日常科技噪音。",
-      "与同行温暖协作，积累长久口碑。",
-      "全年保持可持续的精力节奏。"
-    ],
-    "jaL": [
-      "日々のテックノイズ95%を遮断し続ける。",
-      "仲間との温かい協働と信頼を深める。",
-      "年間を通じて持続可能なペースを守る。"
-    ],
-    "deL": [
-      "Weiter 95 % des täglichen Tech-Lärms ausblenden.",
-      "Warm mit Kollegen kooperieren und Wissen teilen.",
-      "Nachhaltige Energie das ganze Jahr schützen."
-    ],
-    "frL": [
-      "Continuez à filtrer 95 % du bruit tech quotidien.",
-      "Collaborez chaleureusement avec vos pairs.",
-      "Protégez votre énergie durablement toute l’année."
-    ]
-  }
-};
+    "low": {
+      "enT": "High AI-Hype Panic — Close Tech Feeds Tonight & Focus on 1 Durable Human Edge",
+      "enD": "Viral social threads sell clicks with extreme claims (\"X is dead!\"). Real workplace change happens gradually through workflows where humans own taste, trust, accountability, and messy real-world tradeoffs.",
+      "enS": "\"Viral 30-second demos do not erase human judgment, trust, or adaptability. Tonight I sleep; tomorrow I learn one practical step calmly.\"",
+      "enL": [
+        "Close AI-hype X/LinkedIn/YouTube threads tonight and get 7+ hours of sleep.",
+        "Ignore 95% of daily tool launches; pick ONLY 1 real repetitive task to experiment with next week.",
+        "Write down 2 human strengths you bring (relationships, domain nuance, ownership)."
+      ],
+      "koT": "강한 AI 하이프 공포 — 오늘 밤 테크 피드를 닫고 흔들리지 않는 인간 역량 1개에 집중하세요",
+      "koD": "바이럴 스레드는 \"OO 직군 완전 소멸!\" 같은 극단적 문구로 조회수를 팝니다. 실제 현장의 변화는 점진적이며, 취향·신뢰·책임·복잡한 이해관계 조율을 쥔 사람이 도구를 지휘합니다.",
+      "koS": "\"30초 바이럴 데모가 인간의 판단력·신뢰·적응력을 지우지 못한다. 오늘 밤은 자고, 내일 낮에 실용적인 한 걸음만 차분히 익힌다.\"",
+      "koL": [
+        "오늘 밤 AI 종말·공포를 파는 SNS·유튜브 피드를 닫고 7시간 숙면을 챙기세요.",
+        "쏟아지는 신기능 95%는 무시하고, 다음 주 내 반복 업무 딱 1개에만 가볍게 적용해 보세요.",
+        "내가 가진 인간 고유의 강점 2가지(신뢰 관계·현장 맥락·책임감)를 적어 보세요."
+      ],
+      "zhT": "强 AI 炒作恐慌 — 今晚关掉科技焦虑流，聚焦 1 项稀缺人类优势",
+      "zhD": "爆款帖靠“某行业彻底完蛋”赚流量。真实职场演变是渐进的，握有品味、信任、责任与复杂权衡能力的人永远是驾驭工具的主角。",
+      "zhS": "“30 秒爆款演示抹不掉人类的判断、信任与适应力。今晚安稳睡觉，明天白天从容学一个实用步骤。”",
+      "zhL": [
+        "今晚关闭贩卖 AI 失业焦虑的社交动态，保证 7 小时好觉。",
+        "忽略 95% 的日常新工具噪音，下周只挑 1 个真实重复任务轻松试用。",
+        "写下你的 2 项人类核心壁垒（信任关系、行业直觉、拍板担当）。"
+      ],
+      "jaT": "強いAI煽りパニック — 今夜はテックSNSを閉じ揺るがない人間の強み1つへ集中",
+      "jaD": "SNSのバズ投稿は極端な言葉で閲覧を稼ぎます。実際の現場変化は段階的であり、信頼・責任・文脈判断を持つ人がツールを使いこなします。",
+      "jaS": "「30秒のバズデモは人間の判断力も信頼も消さない。今夜は眠り、明日実用的な一歩を落ち着いて学ぼう。」",
+      "jaL": [
+        "今夜はAI恐怖を煽るSNSを閉じ7時間以上眠る。",
+        "日々の新ツール95%は無視し、来週自分の反復作業1つだけ軽く試す。",
+        "自分の人間ならではの強み2つ（信頼関係・現場勘・責任感）を書き出す。"
+      ],
+      "esT": "Pánico alto por ruido de IA — Cierra redes tech hoy y enfócate en 1 ventaja humana",
+      "esD": "Los hilos virales venden clics con titulares extremos (\"¡X murió!\"). El cambio real ocurre gradualmente en flujos donde las personas aportan criterio, confianza, responsabilidad y matices.",
+      "esS": "\"Las demos virales de 30 segundos no borran el criterio humano, la confianza ni la adaptabilidad. Hoy duermo; mañana pruebo un paso práctico con calma.\"",
+      "esL": [
+        "Cierra esta noche hilos alarmistas en X/LinkedIn/YouTube y duerme más de 7 horas.",
+        "Ignora el 95% de los lanzamientos diarios; elige SOLO 1 tarea repetitiva real para experimentar la próxima semana.",
+        "Anota 2 fortalezas humanas que aportas (vínculos, matiz de dominio, responsabilidad)."
+      ],
+      "ptT": "Pânico alto com hype de IA — Feche feeds de tecnologia hoje e foque em 1 força humana",
+      "ptD": "Threads virais vendem cliques com afirmações extremas (\"X acabou!\"). Mudanças reais no trabalho acontecem gradualmente onde humanos detêm critério, confiança e responsabilidade.",
+      "ptS": "\"Demos virais de 30 segundos não apagam julgamento humano, confiança ou adaptação. Hoje eu durmo; amanhã aprendo um passo prático com calma.\"",
+      "ptL": [
+        "Feche threads sensacionalistas de IA no X/LinkedIn/YouTube hoje e durma 7+ horas.",
+        "Ignore 95% dos lançamentos diários; escolha APENAS 1 tarefa repetitiva real para testar semana que vem.",
+        "Anote 2 forças humanas suas (relacionamentos, leitura de contexto, responsabilidade)."
+      ],
+      "deT": "Starke KI-Hype-Panik — Tech-Feeds heute schließen & auf 1 echte Stärke fokussieren",
+      "deD": "Virale Threads leben von Extremen („Job X ist tot!“). Echter Wandel verläuft schrittweise – Menschen mit Urteilskraft, Vertrauen und Verantwortung führen die Tools.",
+      "deS": "„Virale 30-Sekunden-Demos löschen weder Urteilskraft noch Vertrauen. Heute schlafe ich; morgen lerne ich ruhig einen praktischen Schritt.“",
+      "deL": [
+        "KI-Panik-Feeds heute Abend schließen und 7+ Stunden schlafen.",
+        "95 % der täglichen Tool-Launches ignorieren; nächste Woche nur 1 echte Routine testen.",
+        "2 menschliche Stärken notieren (Vertrauen, Fachkontext, Verantwortung)."
+      ],
+      "frT": "Forte panique hype IA — Coupez les fils tech ce soir et misez sur 1 atout humain durable",
+      "frD": "Les fils viraux vendent du clic avec des annonces extrêmes. Sur le terrain, les humains garants du jugement, de la confiance et de la responsabilité pilotent les outils.",
+      "frS": "« Une démo virale de 30s n’efface ni le jugement ni la confiance humaine. Ce soir je dors ; demain j’apprends un pas concret calmement. »",
+      "frL": [
+        "Fermez les fils anxiogènes IA ce soir et dormez 7h+.",
+        "Ignorez 95 % des lancements quotidiens ; testez juste 1 tâche répétitive la semaine prochaine.",
+        "Notez 2 forces humaines durables que vous apportez (confiance, nuance, responsabilité)."
+      ]
+    },
+    "mid": {
+      "enT": "Manageable Career Tension — Shift From Passive Scrolling to 20-Min Weekly Practice",
+      "enD": "Twenty calm minutes of hands-on curiosity cures ten hours of passive anxiety.",
+      "enS": "\"Curiosity shrinks fear; steady practice builds confidence.\"",
+      "enL": [
+        "Mute hype influencers who profit from panic.",
+        "Spend 20 calm minutes on Friday testing one practical shortcut.",
+        "Invest equally in human communication and rest."
+      ],
+      "koT": "관리 가능한 커리어 긴장 — 수동 뉴스 소비를 주 20분 실전 실험으로 바꾸세요",
+      "koD": "직접 20분 가볍게 써 보는 경험이 10시간의 막연한 뉴스 불안을 단번에 없애 줍니다.",
+      "koS": "\"호기심은 두려움을 줄이고, 가벼운 실전이 자신감을 키운다.\"",
+      "koL": [
+        "공포를 조장하는 하이프 계정을 정리하세요.",
+        "금요일 20분만 투자해 실무에 도움 되는 작은 팁 1개를 시험해 보세요.",
+        "기술 학습만큼 인간관계와 휴식에도 균형 있게 투자하세요."
+      ],
+      "zhT": "可控职业紧迫感 — 把焦虑刷新闻换成每周 20 分钟实操",
+      "zhD": "亲手轻松体验 20 分钟，胜过焦虑刷 10 小时科技头条。",
+      "zhS": "“好奇心消解恐惧，温和实操建立底气。”",
+      "zhL": [
+        "取关靠制造危机感盈利的博主。",
+        "周五花 20 分钟轻松测试 1 个真实提效技巧。",
+        "把同样精力投入人际信任与深度休息。"
+      ],
+      "jaT": "扱いやすいキャリア緊張 — ニュース閲覧を週20分の実践へ切り替える",
+      "jaD": "20分の気軽な実験が、10時間の受け身なニュース不安を消してくれます。",
+      "jaS": "「好奇心が恐れを小さくし、小さな実践が自信をつくる。」",
+      "jaL": [
+        "恐怖で稼ぐインフルエンサーをミュートする。",
+        "金曜に20分だけ実務に役立つ小さな時短を試す。",
+        "技術だけでなく人との信頼や休養にも同じだけ投資する。"
+      ],
+      "esT": "Tensión laboral manejable — Pasa del scroll pasivo a 20 min semanales de práctica",
+      "esD": "Veinte minutos serenos de curiosidad práctica curan diez horas de ansiedad pasiva.",
+      "esS": "\"La curiosidad encoge el miedo; la práctica constante construye confianza.\"",
+      "esL": [
+        "Silencia influencers alarmistas que lucran con el pánico.",
+        "Dedica 20 minutos tranquilos el viernes a probar un atajo útil real.",
+        "Invierte por igual en comunicación humana y descanso."
+      ],
+      "ptT": "Tensão profissional gerenciável — Troque scroll passivo por 20 min semanais de prática",
+      "ptD": "Vinte minutos calmos de curiosidade prática curam dez horas de ansiedade passiva.",
+      "ptS": "\"Curiosidade encolhe o medo; prática constante constrói segurança.\"",
+      "ptL": [
+        "Silencie influenciadores sensacionalistas que lucram com o medo.",
+        "Separe 20 minutos calmos na sexta para testar um atalho útil real.",
+        "Invista na mesma medida em comunicação humana e descanso."
+      ],
+      "deT": "Steuerbare Spannung — Von News-Scrollen auf 20 Min. Praxis pro Woche",
+      "deD": "20 entspannte Minuten Ausprobieren heilen 10 Stunden passives Grübeln.",
+      "deS": "„Neugier schrumpft Angst; ruhige Praxis baut Sicherheit.“",
+      "deL": [
+        "Panik-Influencer stummschalten.",
+        "Freitags 20 ruhige Minuten eine echte Arbeitserleichterung testen.",
+        "Genauso in menschliche Beziehungen und Erholung investieren."
+      ],
+      "frT": "Tension gérable — Remplacez le scroll passif par 20 min de pratique/semaine",
+      "frD": "Vingt minutes de curiosité pratique guérissent dix heures d’anxiété passive.",
+      "frS": "« La curiosité réduit la peur ; la pratique douce bâtit la confiance. »",
+      "frL": [
+        "Coupez les influenceurs qui vendent la panique.",
+        "Testez 20 minutes vendredi un petit gain pratique concret.",
+        "Investissez autant dans vos liens humains et votre repos."
+      ]
+    },
+    "high": {
+      "enT": "Calm Adaptive Confidence — Steady Human Craft + Selective Tools",
+      "enD": "You treat new tech as a calm lever rather than an existential threat.",
+      "enS": "\"Tools evolve every decade; calm judgment and human trust stay timeless.\"",
+      "enL": [
+        "Keep filtering out 95% of daily tech noise.",
+        "Mentor or collaborate warmly with peers.",
+        "Protect sustainable energy all year."
+      ],
+      "koT": "차분한 적응 자신감 — 탄탄한 본업 역량 + 선택적 도구 활용",
+      "koD": "신기술을 생존 위협이 아니라 나를 돕는 차분한 지렛대로 건강하게 다루고 있습니다.",
+      "koS": "\"도구는 매 10년마다 바뀌지만, 차분한 판단력과 인간의 신뢰는 변하지 않는다.\"",
+      "koL": [
+        "일일 테크 소음 95% 필터링을 계속 유지하세요.",
+        "동료들과 따뜻하게 협업하며 인간적 신뢰를 쌓으세요.",
+        "연중 지속 가능한 에너지 페이스를 지켜 나가세요."
+      ],
+      "zhT": "沉稳适应力在线 — 人类核心本领 + 理性选工具",
+      "zhD": "你把新技术视作从容杠杆而非生存威胁。",
+      "zhS": "“工具每隔几年迭代，而清醒判断与人与人的信任历久弥新。”",
+      "zhL": [
+        "继续屏蔽 95% 的日常科技噪音。",
+        "与同行温暖协作，积累长久口碑。",
+        "全年保持可持续的精力节奏。"
+      ],
+      "jaT": "落ち着いた適応自信 — 人間の本質力と選択的ツール活用",
+      "jaD": "新技術を脅威ではなく自分を助ける落ち着いた道具として扱えています。",
+      "jaS": "「ツールは時代で変わるが、冷静な判断力と信頼は普遍の価値を持つ。」",
+      "jaL": [
+        "日々のテックノイズ95%を遮断し続ける。",
+        "仲間との温かい協働と信頼を深める。",
+        "年間を通じて持続可能なペースを守る。"
+      ],
+      "esT": "Confianza adaptativa serena — Oficio humano sólido + herramientas selectivas",
+      "esD": "Tratas las nuevas tecnologías como una palanca tranquila y no como una amenaza existencial.",
+      "esS": "\"Las herramientas cambian cada década; el buen juicio y la confianza humana permanecen.\"",
+      "esL": [
+        "Sigue filtrando el 95% del ruido tecnológico diario.",
+        "Colabora o acompaña con calidez a tus colegas.",
+        "Protege una energía sostenible todo el año."
+      ],
+      "ptT": "Confiança adaptativa calma — Ofício humano firme + ferramentas seletivas",
+      "ptD": "Você trata novas tecnologias como alavanca tranquila em vez de ameaça existencial.",
+      "ptS": "\"Ferramentas mudam toda década; bom senso e confiança humana permanecem atemporais.\"",
+      "ptL": [
+        "Continue filtrando 95% do barulho diário sobre novidades.",
+        "Troque aprendizados e apoie colegas com calma.",
+        "Proteja sua energia sustentável ao longo do ano."
+      ],
+      "deT": "Ruhige Anpassungsstärke — Solides Handwerk + gezielte Tools",
+      "deD": "Du nutzt neue Technik als ruhigen Hebel statt als Bedrohung.",
+      "deS": "„Tools wechseln alle paar Jahre – klares Urteil und Vertrauen bleiben zeitlos.“",
+      "deL": [
+        "Weiter 95 % des täglichen Tech-Lärms ausblenden.",
+        "Warm mit Kollegen kooperieren und Wissen teilen.",
+        "Nachhaltige Energie das ganze Jahr schützen."
+      ],
+      "frT": "Confiance adaptative sereine — Savoir-faire humain + outils choisis",
+      "frD": "Vous voyez la technologie comme un levier calme, jamais comme une menace.",
+      "frS": "« Les outils changent ; le jugement juste et la confiance humaine restent intemporels. »",
+      "frL": [
+        "Continuez à filtrer 95 % du bruit tech quotidien.",
+        "Collaborez chaleureusement avec vos pairs.",
+        "Protégez votre énergie durablement toute l’année."
+      ]
+    }
+  };
   var UI = {
   "en": {
     "title": "AI Job-Replacement Midnight Panic Grounding Reset | DopaBrain",
@@ -635,7 +693,7 @@
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function detectLang() {
     var p = new URLSearchParams(window.location.search).get('lang');

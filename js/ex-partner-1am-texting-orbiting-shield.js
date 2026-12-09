@@ -436,204 +436,262 @@
   }
 };
   var AXES = [
-  {
-    "id": "euphoric_recall",
-    "en": "Euphoric Recall — Remembering only the highlight reel while forgetting why it ended",
-    "ko": "미화된 기억(유포릭 리콜) — 힘들었던 이유는 잊고 좋았던 장면만 영화처럼 떠오름",
-    "zh": "滤镜式美化回忆 — 脑中只回放甜蜜高光，忘了当初为何痛苦分开",
-    "ja": "美化された記憶 — 辛かった理由を忘れ、良かった場面だけ映画のように浮かぶ",
-    "de": "Euphoric Recall — Nur die Highlights erinnern und vergessen, warum es endete",
-    "fr": "Mémoire idéalisée — Ne revoir que les beaux moments en oubliant pourquoi c’est fini"
-  },
-  {
-    "id": "story_check_itch",
-    "en": "Profile / Story Checking Itch — Thinking \"just one quick peek won’t hurt\"",
-    "ko": "염탐 합리화 — \"딱 한 번만 프로필·스토리 보고 바로 닫으면 괜찮겠지\"라는 유혹",
-    "zh": "偷看动态侥幸心理 — 想着“只瞄一眼头像/动态就退出不会有事”",
-    "ja": "SNS監視の言い訳 — 「一瞬ストーリーを見るだけなら平気」と誘惑される",
-    "de": "Profil-Check-Jucken — Denken „ein kurzer Blick schadet schon nicht“",
-    "fr": "Envie de stalker — Se dire « juste un coup d’œil à sa story ne fera rien »"
-  },
-  {
-    "id": "night_loneliness",
-    "en": "Late-Night Cortisol & Loneliness — Quiet midnight hours magnifying emotional withdrawal",
-    "ko": "심야 외로움 증폭 — 조용한 새벽 시간대에 이별 금단 증상이 3배 강해짐",
-    "zh": "深夜孤独感放大 — 凌晨寂静让失恋戒断痛感瞬间放大三倍",
-    "ja": "深夜の孤独増幅 — 静かな真夜中に離脱感と寂しさが何倍にも膨らむ",
-    "de": "Nacht-Einsamkeit — Stille nach Mitternacht verstärkt den Trennungsschmerz",
-    "fr": "Solitude nocturne — Le calme de 1h du matin amplifie le manque par trois"
-  },
-  {
-    "id": "closure_fantasy",
-    "en": "Closure Fantasy — Believing one more conversation will suddenly erase the pain",
-    "ko": "마무리 환상 — 딱 한 번만 더 대화하면 억울함과 아픔이 깔끔히 사라질 것 같음",
-    "zh": "体面告别幻想 — 总觉得再深聊一次就能彻底释怀不再难过",
-    "ja": "綺麗な区切り幻想 — あと1回話せばスッキリ終われる気がしてしまう",
-    "de": "Abschluss-Fantasie — Glauben, ein letztes Gespräch lösche sofort den Schmerz",
-    "fr": "Fantasme de clôture — Croire qu’un dernier message effacera soudain la douleur"
-  },
-  {
-    "id": "music_alcohol_cue",
-    "en": "Emotional Trigger Cue — Sad songs, old photos, or a drink lowering your guard",
-    "ko": "감정 트리거 — 슬픈 노래·옛 사진·음주가 경계심을 순식간에 무너뜨림",
-    "zh": "情绪诱因叠加 — 伤感音乐、旧照片或微醺瞬间击穿理性防线",
-    "ja": "感情トリガー — 切ない曲・昔の写真・お酒が冷静な境界を一瞬で崩す",
-    "de": "Trigger-Reize — Traurige Musik, alte Fotos oder Alkohol senken die Hemmschwelle",
-    "fr": "Déclencheurs — Chansons tristes, vieilles photos ou alcool qui baissent votre garde"
-  }
-];
+    {
+      "id": "euphoric_recall",
+      "en": "Euphoric Recall — Remembering only the highlight reel while forgetting why it ended",
+      "ko": "미화된 기억(유포릭 리콜) — 힘들었던 이유는 잊고 좋았던 장면만 영화처럼 떠오름",
+      "zh": "滤镜式美化回忆 — 脑中只回放甜蜜高光，忘了当初为何痛苦分开",
+      "ja": "美化された記憶 — 辛かった理由を忘れ、良かった場面だけ映画のように浮かぶ",
+      "es": "Recuerdo eufórico — Recordar solo los mejores momentos olvidando por qué terminó",
+      "pt": "Lembrança eufórica — Recordar só os melhores momentos e esquecer por que terminou",
+      "de": "Euphoric Recall — Nur die Highlights erinnern und vergessen, warum es endete",
+      "fr": "Mémoire idéalisée — Ne revoir que les beaux moments en oubliant pourquoi c’est fini"
+    },
+    {
+      "id": "story_check_itch",
+      "en": "Profile / Story Checking Itch — Thinking \"just one quick peek won’t hurt\"",
+      "ko": "염탐 합리화 — \"딱 한 번만 프로필·스토리 보고 바로 닫으면 괜찮겠지\"라는 유혹",
+      "zh": "偷看动态侥幸心理 — 想着“只瞄一眼头像/动态就退出不会有事”",
+      "ja": "SNS監視の言い訳 — 「一瞬ストーリーを見るだけなら平気」と誘惑される",
+      "es": "Urgencia de mirar historias/perfil — Pensar \"un vistazo rápido no hace daño\"",
+      "pt": "Vontade de espiar stories/perfil — Pensar \"só uma olhadinha rápida não faz mal\"",
+      "de": "Profil-Check-Jucken — Denken „ein kurzer Blick schadet schon nicht“",
+      "fr": "Envie de stalker — Se dire « juste un coup d’œil à sa story ne fera rien »"
+    },
+    {
+      "id": "night_loneliness",
+      "en": "Late-Night Cortisol & Loneliness — Quiet midnight hours magnifying emotional withdrawal",
+      "ko": "심야 외로움 증폭 — 조용한 새벽 시간대에 이별 금단 증상이 3배 강해짐",
+      "zh": "深夜孤独感放大 — 凌晨寂静让失恋戒断痛感瞬间放大三倍",
+      "ja": "深夜の孤独増幅 — 静かな真夜中に離脱感と寂しさが何倍にも膨らむ",
+      "es": "Cortisol y soledad nocturna — La quietud de la medianoche amplificando la abstinencia emocional",
+      "pt": "Cortisol e solidão noturna — O silêncio da madrugada ampliando a abstinência emocional",
+      "de": "Nacht-Einsamkeit — Stille nach Mitternacht verstärkt den Trennungsschmerz",
+      "fr": "Solitude nocturne — Le calme de 1h du matin amplifie le manque par trois"
+    },
+    {
+      "id": "closure_fantasy",
+      "en": "Closure Fantasy — Believing one more conversation will suddenly erase the pain",
+      "ko": "마무리 환상 — 딱 한 번만 더 대화하면 억울함과 아픔이 깔끔히 사라질 것 같음",
+      "zh": "体面告别幻想 — 总觉得再深聊一次就能彻底释怀不再难过",
+      "ja": "綺麗な区切り幻想 — あと1回話せばスッキリ終われる気がしてしまう",
+      "es": "Fantasía de cierre — Creer que una charla más borrará el dolor de golpe",
+      "pt": "Fantasia de encerramento — Acreditar que mais uma conversa vai apagar a dor de repente",
+      "de": "Abschluss-Fantasie — Glauben, ein letztes Gespräch lösche sofort den Schmerz",
+      "fr": "Fantasme de clôture — Croire qu’un dernier message effacera soudain la douleur"
+    },
+    {
+      "id": "music_alcohol_cue",
+      "en": "Emotional Trigger Cue — Sad songs, old photos, or a drink lowering your guard",
+      "ko": "감정 트리거 — 슬픈 노래·옛 사진·음주가 경계심을 순식간에 무너뜨림",
+      "zh": "情绪诱因叠加 — 伤感音乐、旧照片或微醺瞬间击穿理性防线",
+      "ja": "感情トリガー — 切ない曲・昔の写真・お酒が冷静な境界を一瞬で崩す",
+      "es": "Detonante emocional — Canciones tristes, fotos antiguas o una copa bajando tus defensas",
+      "pt": "Gatilho emocional — Músicas tristes, fotos antigas ou bebida baixando sua guarda",
+      "de": "Trigger-Reize — Traurige Musik, alte Fotos oder Alkohol senken die Hemmschwelle",
+      "fr": "Déclencheurs — Chansons tristes, vieilles photos ou alcool qui baissent votre garde"
+    }
+  ];
   var TIERS = {
-  "low": {
-    "enT": "Acute Withdrawal Spike — Do NOT Send Tonight; Park Until 10 AM Tomorrow",
-    "koT": "급성 이별 금단 파도 — 오늘 밤 절대 보내지 말고 내일 오전 10시로 유예하세요",
-    "enD": "Neuroscientist Helen Fisher’s fMRI studies show romantic rejection activates the exact same dopamine withdrawal regions as physical craving. Delaying until 10 AM tomorrow lets prefrontal clarity return.",
-    "koD": "헬렌 피셔 박사의 뇌 fMRI 연구에 따르면 이별 직후의 갈망은 실제 중독 금단과 동일한 뇌 보상 회로를 자극합니다. 지금 당장 참는 게 아니라 \"내일 오전 10시에 다시 판단하기\"로 미루기만 해도 후회의 95%가 사라집니다.",
-    "enS": "\"I am not contacting them at 1 AM to soothe withdrawal pain. If I still truly want to say this at 10 AM in daylight after breakfast, I will re-evaluate then.\"",
-    "koS": "\"새벽의 금단 통증을 달래려고 연락하지 않는다. 내일 아침 10시 밝은 낮에 밥 먹고도 정말 보내야겠다면 그때 다시 판단하겠다.\"",
-    "enL": [
-      "Move your phone across the room or turn on Airplane Mode right now.",
-      "Write down 3 concrete reasons the relationship hurt or didn’t work—counter euphoric recall.",
-      "Drink warm water or splash cool water on your face to reset your vagus nerve in 60 seconds."
-    ],
-    "koL": [
-      "지금 당장 비행기 모드를 켜거나 스마트폰을 침대 밖으로 치우세요.",
-      "미화된 기억을 깨기 위해 관계가 힘들었던 현실적 이유 3가지를 메모장에 적으세요.",
-      "찬물 세수나 따뜻한 물 한 잔으로 60초 만에 교감신경 흥분을 낮추세요."
-    ],
-    "zhT": "急性戒断波峰 — 今晚绝不发送，把决定延后到明早 10 点阳光下",
-    "zhD": "海伦·费舍尔 fMRI 脑科学研究表明，失恋渴求激活与成瘾戒断相同的多巴胺回路。只要推迟到明早 10 点再决定，95% 的深夜后悔都会自动消失。",
-    "zhS": "“我不在凌晨 1 点为了止痛而联系对方。如果明早 10 点吃过早饭、晒着太阳我依然想发，到时再重新判断。”",
-    "zhL": [
-      "现在立刻开启飞行模式，或把手机放到床尾手臂够不到的地方。",
-      "写下 3 条当初关系真实让你痛苦或行不通的事实，打破回忆滤镜。",
-      "用冷水洗脸或喝温水，60 秒平复交感神经躁动。"
-    ],
-    "jaT": "急性の離脱波 — 今夜は絶対に送らず、翌朝10時の明るい時間帯へ延期してください",
-    "jaD": "ヘレン・フィッシャー博士のfMRI研究では、失恋直後の渇望は依存離脱と同じ脳領域を刺激します。翌朝10時まで待つだけで後悔の95%は消えます。",
-    "jaS": "「深夜1時の寂しさを紛らわすために連絡しない。明朝10時に朝食を食べてからでも本気で送りたいなら、その時判断する。」",
-    "jaL": [
-      "今すぐ機内モードにするか、スマホをベッドから離れた場所へ置きましょう。",
-      "美化記憶を覚ますため、関係が苦しかった現実的理由を3つ書き出します。",
-      "冷たい水で顔を洗うか温かい飲み物で60秒自律神経を落ち着かせましょう。"
-    ],
-    "deT": "Akute Entzugswelle — Heute Nacht NICHT schreiben; auf 10 Uhr morgen vertagen",
-    "deD": "Helen Fishers fMRI-Studien zeigen: Liebeskummer aktiviert dieselben Dopamin-Entzugsregionen wie Suchtverlangen. Bis 10 Uhr warten verhindert 95 % aller Reue-Nachrichten.",
-    "deS": "„Ich schreibe um 1 Uhr nachts nicht gegen Entzugsschmerz. Wenn ich es morgen um 10 Uhr bei Tageslicht wirklich noch will, entscheide ich dann.“",
-    "deL": [
-      "Aktiviere sofort den Flugmodus oder lege das Handy ans andere Ende des Raums.",
-      "Notiere 3 reale Gründe, warum die Beziehung wehtat – gegen Euphoric Recall.",
-      "Kaltes Wasser ins Gesicht oder warmes Wasser trinken beruhigt den Vagusnerv in 60s."
-    ],
-    "frT": "Pic de manque aigu — N’envoyez RIEN cette nuit ; reportez à 10h demain",
-    "frD": "Les études IRMf d’Helen Fisher montrent que le manque amoureux active les mêmes circuits que le sevrage. Reporter à 10h évite 95 % des regrets.",
-    "frS": "« Je n’écris pas à 1h du matin pour calmer un manque. Si je veux encore envoyer ce message demain à 10h au grand jour, j’aviserai alors. »",
-    "frL": [
-      "Passez en mode avion ou posez le téléphone loin du lit dès maintenant.",
-      "Écrivez 3 raisons concrètes pour lesquelles la relation faisait mal.",
-      "Passez de l’eau fraîche sur le visage pour calmer le système nerveux en 60s."
-    ]
-  },
-  "mid": {
-    "enT": "Manageable Pull — Mute Remaining Digital Triggers & Protect Sleep",
-    "koT": "관리 가능한 그리움 — 남은 디지털 트리거를 뮤트하고 수면부터 지키세요",
-    "enD": "Every profile check restarts the withdrawal clock by 48 hours. Removing visual triggers speeds healing dramatically.",
-    "koD": "프로필을 한 번 볼 때마다 뇌의 회복 시계가 48시간 뒤로 되감깁니다. 시각적 트리거를 숨기면 회복 속도가 눈에 띄게 빨라집니다.",
-    "enS": "\"Every night I don’t check their page is 24 hours closer to genuine peace.\"",
-    "koS": "\"오늘 밤 염탐하지 않고 잠든 하루가 진짜 평온으로 가는 가장 빠른 지름길이다.\"",
-    "enL": [
-      "Archive old chat threads and hide photo memories for 30 days.",
-      "Text a trusted friend instead whenever the urge spikes.",
-      "Play calming rain/white noise and let tonight pass."
-    ],
-    "koL": [
-      "예전 대화창과 사진첩 알림을 30일간 보이지 않게 보관함으로 옮기세요.",
-      "연락 충동이 올라올 땐 전 애인 대신 편한 친구에게 아무 말이나 보내세요.",
-      "편안한 빗소리·백색소음을 틀고 오늘 밤을 조용히 넘기세요."
-    ],
-    "zhT": "可控思念期 — 清理剩余数字诱因，优先保护今晚睡眠",
-    "zhD": "每偷看一次对方主页都会把情绪戒断时钟倒拨 48 小时，减少视觉触发能成倍加速痊愈。",
-    "zhS": "“每一个忍住不偷看的夜晚，都在让我离真正的平静更近 24 小时。”",
-    "zhL": [
-      "把旧聊天记录归档，暂时隐藏相册回忆提醒 30 天。",
-      "想倾诉时发消息给靠谱好友，而不是发给前任。",
-      "打开舒缓雨声或白噪音，温和度过今晚。"
-    ],
-    "jaT": "管理できる揺らぎ — 視覚トリガーをミュートし睡眠を守りましょう",
-    "jaD": "プロフィールを1度見るたびに回復の時計が48時間戻ります。視覚的刺激を減らすほど回復は早まります。",
-    "jaS": "「見ずに眠れた一晩ごとに、本当の平穏へ24時間近づいている。」",
-    "jaL": [
-      "過去のトーク履歴をアーカイブし、写真メモリ通知を30日オフにします。",
-      "連絡したくなったら元恋人ではなく信頼できる友人にメッセージしましょう。",
-      "雨音やホワイトノイズを流して静かに今夜を越えましょう。"
-    ],
-    "deT": "Steuerbares Ziehen — Digitale Trigger stummschalten & Schlaf schützen",
-    "deD": "Jeder Profil-Check setzt die Heilungsuhr um 48 Stunden zurück. Weniger visuelle Reize beschleunigen die Erholung massiv.",
-    "deS": "„Jede Nacht ohne Profil-Check bringt mich 24 Stunden näher an echten Frieden.“",
-    "deL": [
-      "Archiviere alte Chats und blende Foto-Erinnerungen für 30 Tage aus.",
-      "Schreibe stattdessen einem guten Freund, wenn die Welle kommt.",
-      "Starte beruhigenden Regen oder White Noise zum Einschlafen."
-    ],
-    "frT": "Élan gérable — Coupez les derniers déclencheurs et protégez votre sommeil",
-    "frD": "Chaque visite sur son profil recule la guérison de 48 heures. Supprimer les indices visuels accélère le calme.",
-    "frS": "« Chaque nuit sans consulter son profil me rapproche de 24h de ma paix. »",
-    "frL": [
-      "Archivez les anciens fils et masquez les souvenirs photo pendant 30 jours.",
-      "Écrivez plutôt à un ami de confiance si la vague monte.",
-      "Lancez un bruit blanc ou de pluie pour laisser passer la nuit."
-    ]
-  },
-  "high": {
-    "enT": "Strong Healing Boundary — Reclaiming Your Peace & Self-Respect",
-    "koT": "단단해진 회복 경계 — 나만의 평온과 자존감을 되찾고 있습니다",
-    "enD": "Your nervous system is detaching cleanly. Keep investing that energy back into your 2027 life.",
-    "koD": "신경계가 건강하게 분리되고 있습니다. 아낀 에너지를 온전히 나의 2027년에 투자하세요.",
-    "enS": "\"Closure comes from choosing myself every morning, not from one more text.\"",
-    "koS": "\"진짜 마무리는 상대의 답장이 아니라 매일 아침 나를 선택하는 태도에서 온다.\"",
-    "enL": [
-      "Celebrate your unbroken no-contact days.",
-      "Redirect evening energy into one hobby or workout.",
-      "Be gentle when anniversary waves pass through."
-    ],
-    "koL": [
-      "노컨택트를 지켜낸 날짜 자체를 스스로 칭찬해 주세요.",
-      "남는 저녁 에너지를 운동·취미·독서 중 1곳에 쏟으세요.",
-      "가끔 파도처럼 그리움이 스쳐도 자연스러운 과정으로 흘려보내세요."
-    ],
-    "zhT": "稳固断联边界 — 正在赢回平静与自我尊重",
-    "zhD": "你的神经系统正健康抽离，把省下的心力全部投资回自己的生活吧。",
-    "zhS": "“真正的释怀来自每天早晨选择自己，而不是再发一条消息。”",
-    "zhL": [
-      "肯定自己已经坚持下来的每一天断联。",
-      "把晚间精力投入运动、阅读或真正喜欢的爱好。",
-      "偶尔涌起回忆波浪时温柔接纳，让它自然流走。"
-    ],
-    "jaT": "強い回復境界 — 自分の平穏と自尊心を取り戻せています",
-    "jaD": "神経系が健全に切り離されつつあります。空いたエネルギーを自分のこれからへ注ぎましょう。",
-    "jaS": "「本当の区切りはもう1通の返信ではなく、毎朝自分を選ぶ姿勢から生まれる。」",
-    "jaL": [
-      "ノーコンタクトを守り抜いた日数を素直に褒めてください。",
-      "夜のエネルギーを運動や趣味に1つ投資しましょう。",
-      "たまに波が来ても自然な回復過程として穏やかに見送りましょう。"
-    ],
-    "deT": "Starke Heilungsgrenze — Du holst dir Ruhe & Selbstrespekt zurück",
-    "deD": "Dein Nervensystem löst sich sauber. Investiere die gewonnene Energie voll in dein eigenes Jahr.",
-    "deS": "„Abschluss entsteht dadurch, mich jeden Morgen selbst zu wählen – nicht durch noch eine Nachricht.“",
-    "deL": [
-      "Feiere deine bisherigen No-Contact-Tage bewusst.",
-      "Stecke freie Abendenergie in Sport oder ein echtes Hobby.",
-      "Bleibe freundlich zu dir, wenn Erinnerungen kurz vorbeiziehen."
-    ],
-    "frT": "Frontière de guérison solide — Vous reprenez votre paix",
-    "frD": "Votre système nerveux se détache sainement. Réinvestissez cette énergie dans votre vie.",
-    "frS": "« La vraie clôture vient du fait de me choisir chaque matin, pas d’un message de plus. »",
-    "frL": [
-      "Célébrez chaque jour de silence radio tenu.",
-      "Investissez vos soirées dans un sport ou un projet qui vous nourrit.",
-      "Accueillez les vagues passagères avec douceur."
-    ]
-  }
-};
+    "low": {
+      "enT": "Acute Withdrawal Spike — Do NOT Send Tonight; Park Until 10 AM Tomorrow",
+      "enD": "Neuroscientist Helen Fisher’s fMRI studies show romantic rejection activates the exact same dopamine withdrawal regions as physical craving. Delaying until 10 AM tomorrow lets prefrontal clarity return.",
+      "enS": "\"I am not contacting them at 1 AM to soothe withdrawal pain. If I still truly want to say this at 10 AM in daylight after breakfast, I will re-evaluate then.\"",
+      "enL": [
+        "Move your phone across the room or turn on Airplane Mode right now.",
+        "Write down 3 concrete reasons the relationship hurt or didn’t work—counter euphoric recall.",
+        "Drink warm water or splash cool water on your face to reset your vagus nerve in 60 seconds."
+      ],
+      "koT": "급성 이별 금단 파도 — 오늘 밤 절대 보내지 말고 내일 오전 10시로 유예하세요",
+      "koD": "헬렌 피셔 박사의 뇌 fMRI 연구에 따르면 이별 직후의 갈망은 실제 중독 금단과 동일한 뇌 보상 회로를 자극합니다. 지금 당장 참는 게 아니라 \"내일 오전 10시에 다시 판단하기\"로 미루기만 해도 후회의 95%가 사라집니다.",
+      "koS": "\"새벽의 금단 통증을 달래려고 연락하지 않는다. 내일 아침 10시 밝은 낮에 밥 먹고도 정말 보내야겠다면 그때 다시 판단하겠다.\"",
+      "koL": [
+        "지금 당장 비행기 모드를 켜거나 스마트폰을 침대 밖으로 치우세요.",
+        "미화된 기억을 깨기 위해 관계가 힘들었던 현실적 이유 3가지를 메모장에 적으세요.",
+        "찬물 세수나 따뜻한 물 한 잔으로 60초 만에 교감신경 흥분을 낮추세요."
+      ],
+      "zhT": "急性戒断波峰 — 今晚绝不发送，把决定延后到明早 10 点阳光下",
+      "zhD": "海伦·费舍尔 fMRI 脑科学研究表明，失恋渴求激活与成瘾戒断相同的多巴胺回路。只要推迟到明早 10 点再决定，95% 的深夜后悔都会自动消失。",
+      "zhS": "“我不在凌晨 1 点为了止痛而联系对方。如果明早 10 点吃过早饭、晒着太阳我依然想发，到时再重新判断。”",
+      "zhL": [
+        "现在立刻开启飞行模式，或把手机放到床尾手臂够不到的地方。",
+        "写下 3 条当初关系真实让你痛苦或行不通的事实，打破回忆滤镜。",
+        "用冷水洗脸或喝温水，60 秒平复交感神经躁动。"
+      ],
+      "jaT": "急性の離脱波 — 今夜は絶対に送らず、翌朝10時の明るい時間帯へ延期してください",
+      "jaD": "ヘレン・フィッシャー博士のfMRI研究では、失恋直後の渇望は依存離脱と同じ脳領域を刺激します。翌朝10時まで待つだけで後悔の95%は消えます。",
+      "jaS": "「深夜1時の寂しさを紛らわすために連絡しない。明朝10時に朝食を食べてからでも本気で送りたいなら、その時判断する。」",
+      "jaL": [
+        "今すぐ機内モードにするか、スマホをベッドから離れた場所へ置きましょう。",
+        "美化記憶を覚ますため、関係が苦しかった現実的理由を3つ書き出します。",
+        "冷たい水で顔を洗うか温かい飲み物で60秒自律神経を落ち着かせましょう。"
+      ],
+      "esT": "Pico agudo de abstinencia — NO escribas esta noche; espera hasta las 10 AM",
+      "esD": "Estudios de fMRI de Helen Fisher muestran que el rechazo activa las mismas áreas dopaminérgicas de abstinencia física. Posponer hasta las 10 AM devuelve claridad prefrontal.",
+      "esS": "\"No voy a escribirle a la 1 AM para calmar la abstinencia. Si mañana a las 10 AM, con luz del día y tras desayunar, aún quiero decirlo, lo reevaluaré entonces.\"",
+      "esL": [
+        "Deja el teléfono al otro lado de la habitación o activa el Modo Avión ahora mismo.",
+        "Anota 3 razones concretas por las que la relación dolió o no funcionó para frenar el recuerdo eufórico.",
+        "Toma agua tibia o salpica agua fresca en tu rostro para reiniciar el nervio vago en 60 segundos."
+      ],
+      "ptT": "Pico agudo de abstinência — NÃO mande nada hoje; adie até as 10h de amanhã",
+      "ptD": "Estudos de fMRI da neurocientista Helen Fisher mostram que a rejeição ativa as mesmas áreas de abstinência física. Adiar até as 10h devolve a clareza pré-frontal.",
+      "ptS": "\"Não vou mandar mensagem à 1h da manhã para aliviar abstinência. Se amanhã às 10h, à luz do dia e após o café, eu ainda quiser dizer isso, reavalio lá.\"",
+      "ptL": [
+        "Coloque o celular do outro lado do quarto ou ative o Modo Avião agora mesmo.",
+        "Escreva 3 razões concretas pelas quais a relação doeu ou não deu certo.",
+        "Beba água morna ou lave o rosto com água fria para acalmar o nervo vago em 60 segundos."
+      ],
+      "deT": "Akute Entzugswelle — Heute Nacht NICHT schreiben; auf 10 Uhr morgen vertagen",
+      "deD": "Helen Fishers fMRI-Studien zeigen: Liebeskummer aktiviert dieselben Dopamin-Entzugsregionen wie Suchtverlangen. Bis 10 Uhr warten verhindert 95 % aller Reue-Nachrichten.",
+      "deS": "„Ich schreibe um 1 Uhr nachts nicht gegen Entzugsschmerz. Wenn ich es morgen um 10 Uhr bei Tageslicht wirklich noch will, entscheide ich dann.“",
+      "deL": [
+        "Aktiviere sofort den Flugmodus oder lege das Handy ans andere Ende des Raums.",
+        "Notiere 3 reale Gründe, warum die Beziehung wehtat – gegen Euphoric Recall.",
+        "Kaltes Wasser ins Gesicht oder warmes Wasser trinken beruhigt den Vagusnerv in 60s."
+      ],
+      "frT": "Pic de manque aigu — N’envoyez RIEN cette nuit ; reportez à 10h demain",
+      "frD": "Les études IRMf d’Helen Fisher montrent que le manque amoureux active les mêmes circuits que le sevrage. Reporter à 10h évite 95 % des regrets.",
+      "frS": "« Je n’écris pas à 1h du matin pour calmer un manque. Si je veux encore envoyer ce message demain à 10h au grand jour, j’aviserai alors. »",
+      "frL": [
+        "Passez en mode avion ou posez le téléphone loin du lit dès maintenant.",
+        "Écrivez 3 raisons concrètes pour lesquelles la relation faisait mal.",
+        "Passez de l’eau fraîche sur le visage pour calmer le système nerveux en 60s."
+      ]
+    },
+    "mid": {
+      "enT": "Manageable Pull — Mute Remaining Digital Triggers & Protect Sleep",
+      "enD": "Every profile check restarts the withdrawal clock by 48 hours. Removing visual triggers speeds healing dramatically.",
+      "enS": "\"Every night I don’t check their page is 24 hours closer to genuine peace.\"",
+      "enL": [
+        "Archive old chat threads and hide photo memories for 30 days.",
+        "Text a trusted friend instead whenever the urge spikes.",
+        "Play calming rain/white noise and let tonight pass."
+      ],
+      "koT": "관리 가능한 그리움 — 남은 디지털 트리거를 뮤트하고 수면부터 지키세요",
+      "koD": "프로필을 한 번 볼 때마다 뇌의 회복 시계가 48시간 뒤로 되감깁니다. 시각적 트리거를 숨기면 회복 속도가 눈에 띄게 빨라집니다.",
+      "koS": "\"오늘 밤 염탐하지 않고 잠든 하루가 진짜 평온으로 가는 가장 빠른 지름길이다.\"",
+      "koL": [
+        "예전 대화창과 사진첩 알림을 30일간 보이지 않게 보관함으로 옮기세요.",
+        "연락 충동이 올라올 땐 전 애인 대신 편한 친구에게 아무 말이나 보내세요.",
+        "편안한 빗소리·백색소음을 틀고 오늘 밤을 조용히 넘기세요."
+      ],
+      "zhT": "可控思念期 — 清理剩余数字诱因，优先保护今晚睡眠",
+      "zhD": "每偷看一次对方主页都会把情绪戒断时钟倒拨 48 小时，减少视觉触发能成倍加速痊愈。",
+      "zhS": "“每一个忍住不偷看的夜晚，都在让我离真正的平静更近 24 小时。”",
+      "zhL": [
+        "把旧聊天记录归档，暂时隐藏相册回忆提醒 30 天。",
+        "想倾诉时发消息给靠谱好友，而不是发给前任。",
+        "打开舒缓雨声或白噪音，温和度过今晚。"
+      ],
+      "jaT": "管理できる揺らぎ — 視覚トリガーをミュートし睡眠を守りましょう",
+      "jaD": "プロフィールを1度見るたびに回復の時計が48時間戻ります。視覚的刺激を減らすほど回復は早まります。",
+      "jaS": "「見ずに眠れた一晩ごとに、本当の平穏へ24時間近づいている。」",
+      "jaL": [
+        "過去のトーク履歴をアーカイブし、写真メモリ通知を30日オフにします。",
+        "連絡したくなったら元恋人ではなく信頼できる友人にメッセージしましょう。",
+        "雨音やホワイトノイズを流して静かに今夜を越えましょう。"
+      ],
+      "esT": "Atracción manejable — Silencia detonantes digitales y protege tu descanso",
+      "esD": "Cada visita al perfil reinicia el reloj de abstinencia 48 horas. Quitar detonantes visuales acelera mucho la sanación.",
+      "esS": "\"Cada noche que no reviso su perfil estoy 24 horas más cerca de una paz real.\"",
+      "esL": [
+        "Archiva chats antiguos y oculta recuerdos de fotos durante 30 días.",
+        "Escribe a una amistad de confianza cada vez que suba el impulso.",
+        "Pon sonido de lluvia o ruido blanco y deja pasar esta noche."
+      ],
+      "ptT": "Impulso gerenciável — Silencie gatilhos digitais restantes e proteja seu sono",
+      "ptD": "Cada olhada no perfil reinicia o relógio da abstinência em 48 horas. Remover gatilhos visuais acelera muito a cura.",
+      "ptS": "\"Cada noite sem checar o perfil é 24 horas mais perto da paz genuína.\"",
+      "ptL": [
+        "Arquive conversas antigas e oculte lembranças de fotos por 30 dias.",
+        "Chame uma amizade de confiança sempre que a vontade bater.",
+        "Coloque som de chuva ou ruído branco e deixe a noite passar."
+      ],
+      "deT": "Steuerbares Ziehen — Digitale Trigger stummschalten & Schlaf schützen",
+      "deD": "Jeder Profil-Check setzt die Heilungsuhr um 48 Stunden zurück. Weniger visuelle Reize beschleunigen die Erholung massiv.",
+      "deS": "„Jede Nacht ohne Profil-Check bringt mich 24 Stunden näher an echten Frieden.“",
+      "deL": [
+        "Archiviere alte Chats und blende Foto-Erinnerungen für 30 Tage aus.",
+        "Schreibe stattdessen einem guten Freund, wenn die Welle kommt.",
+        "Starte beruhigenden Regen oder White Noise zum Einschlafen."
+      ],
+      "frT": "Élan gérable — Coupez les derniers déclencheurs et protégez votre sommeil",
+      "frD": "Chaque visite sur son profil recule la guérison de 48 heures. Supprimer les indices visuels accélère le calme.",
+      "frS": "« Chaque nuit sans consulter son profil me rapproche de 24h de ma paix. »",
+      "frL": [
+        "Archivez les anciens fils et masquez les souvenirs photo pendant 30 jours.",
+        "Écrivez plutôt à un ami de confiance si la vague monte.",
+        "Lancez un bruit blanc ou de pluie pour laisser passer la nuit."
+      ]
+    },
+    "high": {
+      "enT": "Strong Healing Boundary — Reclaiming Your Peace & Self-Respect",
+      "enD": "Your nervous system is detaching cleanly. Keep investing that energy back into your 2027 life.",
+      "enS": "\"Closure comes from choosing myself every morning, not from one more text.\"",
+      "enL": [
+        "Celebrate your unbroken no-contact days.",
+        "Redirect evening energy into one hobby or workout.",
+        "Be gentle when anniversary waves pass through."
+      ],
+      "koT": "단단해진 회복 경계 — 나만의 평온과 자존감을 되찾고 있습니다",
+      "koD": "신경계가 건강하게 분리되고 있습니다. 아낀 에너지를 온전히 나의 2027년에 투자하세요.",
+      "koS": "\"진짜 마무리는 상대의 답장이 아니라 매일 아침 나를 선택하는 태도에서 온다.\"",
+      "koL": [
+        "노컨택트를 지켜낸 날짜 자체를 스스로 칭찬해 주세요.",
+        "남는 저녁 에너지를 운동·취미·독서 중 1곳에 쏟으세요.",
+        "가끔 파도처럼 그리움이 스쳐도 자연스러운 과정으로 흘려보내세요."
+      ],
+      "zhT": "稳固断联边界 — 正在赢回平静与自我尊重",
+      "zhD": "你的神经系统正健康抽离，把省下的心力全部投资回自己的生活吧。",
+      "zhS": "“真正的释怀来自每天早晨选择自己，而不是再发一条消息。”",
+      "zhL": [
+        "肯定自己已经坚持下来的每一天断联。",
+        "把晚间精力投入运动、阅读或真正喜欢的爱好。",
+        "偶尔涌起回忆波浪时温柔接纳，让它自然流走。"
+      ],
+      "jaT": "強い回復境界 — 自分の平穏と自尊心を取り戻せています",
+      "jaD": "神経系が健全に切り離されつつあります。空いたエネルギーを自分のこれからへ注ぎましょう。",
+      "jaS": "「本当の区切りはもう1通の返信ではなく、毎朝自分を選ぶ姿勢から生まれる。」",
+      "jaL": [
+        "ノーコンタクトを守り抜いた日数を素直に褒めてください。",
+        "夜のエネルギーを運動や趣味に1つ投資しましょう。",
+        "たまに波が来ても自然な回復過程として穏やかに見送りましょう。"
+      ],
+      "esT": "Límite firme de sanación — Recuperando tu paz y autorrespeto",
+      "esD": "Tu sistema nervioso se está desenganchando con limpieza. Sigue invirtiendo esa energía en tu vida de 2027.",
+      "esS": "\"El cierre nace de elegirme cada mañana, no de enviar otro mensaje.\"",
+      "esL": [
+        "Celebra tus días seguidos de contacto cero.",
+        "Redirige la energía nocturna a un pasatiempo o entrenamiento.",
+        "Sé amable contigo cuando pasen olas por fechas especiales."
+      ],
+      "ptT": "Limite firme de cura — Recuperando sua paz e autorrespeito",
+      "ptD": "Seu sistema nervoso está se desvinculando com clareza. Continue investindo essa energia na sua vida de 2027.",
+      "ptS": "\"O encerramento vem de me escolher toda manhã, não de mais uma mensagem.\"",
+      "ptL": [
+        "Comemore seus dias seguidos de contato zero.",
+        "Direcione a energia da noite para um hobby ou treino.",
+        "Tenha gentileza consigo quando baterem saudades em datas marcantes."
+      ],
+      "deT": "Starke Heilungsgrenze — Du holst dir Ruhe & Selbstrespekt zurück",
+      "deD": "Dein Nervensystem löst sich sauber. Investiere die gewonnene Energie voll in dein eigenes Jahr.",
+      "deS": "„Abschluss entsteht dadurch, mich jeden Morgen selbst zu wählen – nicht durch noch eine Nachricht.“",
+      "deL": [
+        "Feiere deine bisherigen No-Contact-Tage bewusst.",
+        "Stecke freie Abendenergie in Sport oder ein echtes Hobby.",
+        "Bleibe freundlich zu dir, wenn Erinnerungen kurz vorbeiziehen."
+      ],
+      "frT": "Frontière de guérison solide — Vous reprenez votre paix",
+      "frD": "Votre système nerveux se détache sainement. Réinvestissez cette énergie dans votre vie.",
+      "frS": "« La vraie clôture vient du fait de me choisir chaque matin, pas d’un message de plus. »",
+      "frL": [
+        "Célébrez chaque jour de silence radio tenu.",
+        "Investissez vos soirées dans un sport ou un projet qui vous nourrit.",
+        "Accueillez les vagues passagères avec douceur."
+      ]
+    }
+  };
   var STORAGE_KEY = "dopabrain_ex_1am_shield_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -644,7 +702,7 @@
     var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) { return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || ''; }
   function sendSafeEvent(band) {
     if (typeof window.gtag === 'function') {
