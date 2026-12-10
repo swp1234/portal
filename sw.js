@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v33-zero-raw-adsense-and-cta-leaks';
+const CACHE_NAME = 'dopabrain-portal-v34-cross-promo-and-body-monetization';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
