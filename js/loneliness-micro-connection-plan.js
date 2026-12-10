@@ -173,16 +173,90 @@
     "stickyBtn": "自信ラダー →"
   },
   "es": {
-    "title": "Plan de Micro-Conexión (Soledad 5m) | DopaBrain",
-    "heroTitle": "Plan de Micro-Conexión",
-    "ctaBtn": "Crear mensaje cálido 5m",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planificador de Micro-Conexión de 5 Min para la Soledad | DopaBrain",
+    "heroTitle": "Planificador de Micro-Conexión para la Soledad y Desconexión",
+    "ctaBtn": "Crear mi Plan de Micro-Conexión de 5 Min",
+    "metaDesc": "Planificador gratuito en 12 idiomas contra el aislamiento. Detecta 5 barreras sociales en tu navegador y genera un mensaje cálido de 5 minutos sin incomodidad.",
+    "keywords": "plan micro conexion soledad, como escribir cuando te sientes solo, mensaje sin presion, superar aislamiento suave, dopabrain",
+    "kicker": "CALIDEZ SIN FRICCIÓN • CONEXIÓN EN 5 MIN",
+    "heroLead": "¿Te sientes solo pero demasiado agotado —o temes sonar incómodo— para organizar un plan largo? Evalúa 5 frenos sociales en local y envía un saludo ligero de 5 minutos.",
+    "chip1": "5 Barreras",
+    "chip2": "Guion Sin Incomodidad",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA QUÉ DIFICULTA DAR EL PRIMER PASO (1 = FÁCIL, 5 = BLOQUEADO)",
+    "step1Title": "¿Qué puntos de fricción te mantienen desconectado esta semana?",
+    "step1Sub": "La soledad es una señal natural de pertenencia, nunca un defecto personal. Todo permanece local.",
+    "inputLabel": "Opcional: 1 persona amable o tercer lugar tranquilo para conectar ligeramente (100 % local):",
+    "inputPlaceholder": "Ej.: Mandar a un amigo una foto rápida de un café o leer en una biblioteca tranquila",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CONEXIÓN SIN PRESIÓN",
+    "noteTitle": "Mi Ancla Suave de Conexión Esta Semana",
+    "meterLabel": "Margen de Apertura Social",
+    "scriptTitle": "Mensaje Cálido \"Me Acordé de Ti\" Sin Presión",
+    "stepsTitle": "3 Micro-Gestos Sociales (Sin Energía de Fiesta)",
+    "stickyTitle": "¿La ansiedad social hace que escribir primero se sienta difícil?",
+    "stickySub": "Ordena 6 pasos suaves en la Escalera TCC de Confianza Social",
+    "stickyBtn": "Escalera TCC →"
   },
   "pt": {
-    "title": "Plano de Micro-Conexão (Solidão 5m) | DopaBrain",
-    "heroTitle": "Plano de Micro-Conexão",
-    "ctaBtn": "Criar mensagem leve 5m",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planejador de Micro-Conexão de 5 Min para Solidão | DopaBrain",
+    "heroTitle": "Planejador de Micro-Conexão para Solidão e Desconexão",
+    "ctaBtn": "Gerar Plano de Micro-Conexão 5 Min",
+    "metaDesc": "Planejador gratuito em 12 idiomas contra o isolamento. Identifique 5 barreiras sociais localmente e gere uma mensagem leve de 5 minutos sem constrangimento.",
+    "keywords": "plano micro conexao solidao, como mandar mensagem sem parecer estranho, vencer isolamento social, dopabrain",
+    "kicker": "ACOLHIMENTO SEM ATRITO • CONEXÃO 5 MIN",
+    "heroLead": "Sentindo solidão, mas sem energia — ou com receio de parecer estranho — para marcar um encontro longo? Avalie 5 travas localmente e envie um oi leve de 5 minutos.",
+    "chip1": "5 Travas Sociais",
+    "chip2": "Texto Sem Constrangimento",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA O QUE DIFICULTA O CONTATO (1 = FÁCIL, 5 = TRAVADO)",
+    "step1Title": "Quais atritos estão mantendo você desconectado esta semana?",
+    "step1Sub": "A solidão é um sinal natural de pertencimento, nunca uma falha pessoal. Tudo fica no navegador.",
+    "inputLabel": "Opcional: 1 pessoa tranquila ou lugar acolhedor para se conectar esta semana (100 % local):",
+    "inputPlaceholder": "Ex.: Mandar a foto de um café para um amigo antigo ou sentar em uma livraria calma",
+    "resultBadge": "PASSO 2 • SEU PLANO DE CONEXÃO SEM PRESSÃO",
+    "noteTitle": "Minha Âncora Suave de Conexão na Semana",
+    "meterLabel": "Margem de Abertura Social",
+    "scriptTitle": "Mensagem Acolhedora \"Lembrei de Você\" Sem Pressão",
+    "stepsTitle": "3 Pequenos Passos de Conexão (Sem Precisar de Festa)",
+    "stickyTitle": "A ansiedade social deixa o primeiro contato tenso?",
+    "stickySub": "Explore 6 degraus gentis na Escada TCC de Confiança Social",
+    "stickyBtn": "Escada TCC →"
   },
   "de": {
     "title": "Einsamkeit: 5-Minuten-Mikro-Verbindungsplaner | DopaBrain",
@@ -300,7 +374,9 @@
     "zh": "高精力门槛 — 太累了，一想到约饭、长时间通话或出门聚会就打退堂鼓",
     "ja": "高エネルギーの壁 — 食事や長電話、長時間の集まりを計画する気力がない",
     "de": "Hohe Energiehürde — Zu erschöpft für lange Telefonate, Abendessen oder Treffen",
-    "fr": "Barrière d’effort — Trop fatigué(e) pour organiser dîners, appels longs ou sorties"
+    "fr": "Barrière d’effort — Trop fatigué(e) pour organiser dîners, appels longs ou sorties",
+    "es": "Barrera de gran esfuerzo — Estar demasiado cansado para organizar cenas, llamadas o salidas largas",
+    "pt": "Barreira de alto esforço — Cansaço demais para marcar jantares, ligações ou encontros longos"
   },
   {
     "id": "bother_fear",
@@ -309,7 +385,9 @@
     "zh": "害怕打扰别人 — 总觉得朋友很忙或者早就把自己忘了",
     "ja": "迷惑への恐れ — 相手は忙しすぎるか自分のことを忘れていると思い込む",
     "de": "Angst zu stören — Annahme, Freunde seien zu beschäftigt oder hätten einen vergessen",
-    "fr": "Peur de déranger — Supposer que les autres sont trop occupés ou vous ont oublié(e)"
+    "fr": "Peur de déranger — Supposer que les autres sont trop occupés ou vous ont oublié(e)",
+    "es": "Miedo a molestar — Suponer que tus amistades están muy ocupadas o se olvidaron de ti",
+    "pt": "Medo de incomodar — Presumir que amigos estão ocupados demais ou esqueceram de você"
   },
   {
     "id": "feed_sub",
@@ -318,7 +396,9 @@
     "zh": "被动刷屏代偿 — 不断刷社交动态想找存在感，结果越刷越空虚",
     "ja": "受け身SNS代償 — つながりを求めてタイムラインを見続け、逆に虚しくなる",
     "de": "Passiver Feed-Ersatz — Scrollen für Nähe, danach aber leerer fühlen als zuvor",
-    "fr": "Substitution passive — Scroller les réseaux pour se sentir proche, puis se sentir plus vide"
+    "fr": "Substitution passive — Scroller les réseaux pour se sentir proche, puis se sentir plus vide",
+    "es": "Sustituto pasivo en redes — Deslizar pantallas buscando cercanía, pero sintiendo más vacío",
+    "pt": "Substituição passiva no feed — Rolar redes sociais buscando conexão, mas sentindo mais vazio"
   },
   {
     "id": "mask_tired",
@@ -327,7 +407,9 @@
     "zh": "社交面具疲惫 — 懒得强颜欢笑寒暄，只想安静待在有人气的地方",
     "ja": "笑顔マスク疲れ — 無理に明るく振る舞う世間話に疲れ、一人を選びがち",
     "de": "Smalltalk-Maskenmüdigkeit — Erschöpft vom fröhlichen Überspielen statt ruhiger Gesellschaft",
-    "fr": "Fatigue du masque social — Épuisé(e) de faire bonne figure quand vous voulez juste une présence calme"
+    "fr": "Fatigue du masque social — Épuisé(e) de faire bonne figure quand vous voulez juste une présence calme",
+    "es": "Fatiga de charla superficial — Agotamiento por fingir entusiasmo cuando solo quieres calma",
+    "pt": "Cansaço de conversa fiada — Exaustão por fingir animação quando você só quer companhia calma"
   },
   {
     "id": "rusty_gap",
@@ -336,7 +418,9 @@
     "zh": "久未联系生疏感 — 隔太久没回复，不知道重新开口第一句该说什么",
     "ja": "空白期間の気まずさ — 間が空きすぎて今さらどう切り出せばいいかわからない",
     "de": "Zeitlücken-Hemmung — So lange nicht gemeldet, dass ein Neustart unangenehm wirkt",
-    "fr": "Gêne du silence prolongé — Avoir attendu si longtemps qu’il semble bizarre de réécrire"
+    "fr": "Gêne du silence prolongé — Avoir attendu si longtemps qu’il semble bizarre de réécrire",
+    "es": "Incomodidad por el tiempo pasado — Esperar tanto para responder que retomar se siente raro",
+    "pt": "Desconforto pelo tempo afastado — Demorar tanto para responder que recomeçar parece estranho"
   }
 ];
 
@@ -401,6 +485,26 @@
         "Passez 20 minutes dans un tiers-lieu calme (café, librairie, parc) pour ressentir une présence douce.",
         "Remplacez 15 minutes de scroll passif par 1 court mémo vocal ou vrai bonjour."
       ]
+    },
+    "es": {
+      "T": "Desgaste profundo por aislamiento — Empieza con 1 toque \"sin obligación de respuesta\"",
+      "D": "Estudios muestran que subestimamos cuánto alegran a un amigo los mensajes inesperados (Liu et al., 2022). Olvida planes grandes: envía una nota breve o pasa 20 minutos en compañía tranquila.",
+      "S": "«¡Hola! Hoy vi algo que me recordó a ti; cero presión por responder, solo quería desearte una semana amable.»",
+      "L": [
+        "Envía 1 mensaje, meme o foto \"sin necesidad de respuesta\" a alguien amable de tu vida.",
+        "Pasa 20 minutos en un \"tercer lugar\" tranquilo (café, librería, parque) para sentir presencia humana suave.",
+        "Cambia 15 minutos de desplazamiento pasivo en redes por 1 audio corto o saludo real."
+      ]
+    },
+    "pt": {
+      "T": "Fadiga profunda de isolamento — Comece com 1 toque \"sem precisar responder\"",
+      "D": "Pesquisas mostram que subestimamos o quanto amigos gostam de receber mensagens inesperadas (Liu et al., 2022). Pule grandes planos: mande uma nota gentil ou fique 20 min em um espaço acolhedor.",
+      "S": "«Oi! Lembrei de você hoje — zero pressão para responder agora, só torcendo para sua semana estar leve.»",
+      "L": [
+        "Envie 1 mensagem, meme ou foto \"sem obrigação de resposta\" para alguém gentil do seu círculo.",
+        "Fique 20 minutos em um \"terceiro lugar\" calmo (café, livraria, praça) para receber presença humana leve.",
+        "Troque 15 minutos de feed passivo por 1 áudio curto ou conversa real."
+      ]
     }
   },
   "mid": {
@@ -463,6 +567,26 @@
         "Échangez un vrai bonjour chaleureux avec un voisin, commerçant ou collègue aujourd’hui.",
         "Contactez en priorité 1 personne auprès de qui vous n’avez aucun rôle à jouer."
       ]
+    },
+    "es": {
+      "T": "Desconexión moderada — Fija un punto de contacto ligero y acotado",
+      "D": "Tienes buena capacidad social cuando baja la fricción del primer paso. Caminar juntos o tomar un té de 20 minutos agota mucho menos que una cena larga.",
+      "S": "«Me encantaría ponernos al día sin prisas — incluso una caminata o café de 20 minutos la próxima semana si tienes un hueco.»",
+      "L": [
+        "Propón un formato breve de 30 minutos (caminata o café) para que nadie termine agotado.",
+        "Saluda hoy con calidez genuina a un vecino, barista o compañero; las micro-interacciones mejoran el ánimo.",
+        "Escribe primero a 1 persona con quien no necesites ponerte ninguna máscara."
+      ]
+    },
+    "pt": {
+      "T": "Desconexão moderada — Ancore um encontro leve e com hora marcada",
+      "D": "Você tem boa capacidade social assim que vence a inércia inicial. Caminhar ou tomar um café de 20 minutos cansa muito menos do que um jantar longo.",
+      "S": "«Queria colocar o papo em dia sem correria — nem que seja uma caminhada ou café de 20 minutos na próxima semana!»",
+      "L": [
+        "Sugira um encontro delimitado de 30 minutos (caminhada ou café) para ninguém se esgotar.",
+        "Dê um oi sincero hoje ao vizinho, barista ou colega — microinterações elevam o humor.",
+        "Procure 1 pessoa que recarregue você em vez de exigir atuação."
+      ]
     }
   },
   "high": {
@@ -524,6 +648,26 @@
         "Envoyez cette semaine 1 mot de gratitude inattendu à quelqu’un qui compte.",
         "Préservez l’équilibre entre moments chaleureux et vraie recharge en solo.",
         "Gardez ce réflexe des petits messages doux lorsque les semaines redeviendront chargées."
+      ]
+    },
+    "es": {
+      "T": "Ritmo conectado y cálido — Cuida pequeños rituales constantes",
+      "D": "Tu sentido de pertenencia está bien nutrido ahora. Las amistades fluyen sin esfuerzo con dosis semanales breves mejor que con maratones esporádicos.",
+      "S": "«Qué gusto tener estos mensajes tan fáciles — ¡mantengamos pronto nuestro próximo café tranquilo!»",
+      "L": [
+        "Envía esta semana 1 nota inesperada de agradecimiento a alguien que valoras.",
+        "Equilibra los ratos sociales cálidos con tu descanso protegido a solas.",
+        "Recuerda lo bien que se siente un saludo breve cuando vuelvan las semanas ocupadas."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo conectado e acolhedor — Cultive pequenos rituais frequentes",
+      "D": "Seu senso de pertencimento está bem nutrido agora. Amizades permanecem leves com doses semanais pequenas em vez de maratonas raras.",
+      "S": "«Muito bom ter essa troca leve com você — vamos manter nosso próximo café tranquilo na agenda!»",
+      "L": [
+        "Envie esta semana 1 recado inesperado de carinho para alguém importante.",
+        "Equilibre encontros acolhedores com seu tempo protegido a sós.",
+        "Lembre-se de como pequenos contatos fazem bem quando a rotina voltar a apertar."
       ]
     }
   }

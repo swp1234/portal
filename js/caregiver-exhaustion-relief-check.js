@@ -171,16 +171,86 @@
     "stickyBtn": "ストレスチェック →"
   },
   "es": {
-    "title": "Plan de Alivio para Fatiga del Cuidador | DopaBrain",
-    "heroTitle": "Plan de Alivio para Fatiga del Cuidador",
-    "heroLead": "Evalúa 5 cargas de cuidado y prepara una petición concreta de descanso sin culpa.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planificador de Respiro y Apoyo para Cuidadores | DopaBrain",
+    "heroTitle": "Planificador de Agotamiento y Respiro para Cuidadores",
+    "heroLead": "¿Cuidando a padres, hijos o pareja casi en reserva y sintiendo culpa cada vez que paras? Audita 5 cargas en local y prepara un pedido de relevo fácil de aceptar.",
+    "metaDesc": "¿Cuidando a un familiar sin reservas y con culpa al descansar? Evalúa 5 cargas del cuidador en local y redacta una petición concreta de relevo.",
+    "kicker": "DESGASTE DEL CUIDADOR • RESPIRO SOSTENIBLE",
+    "chip1": "5 Cargas de Cuidado",
+    "chip2": "Pedido Concreto",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU CARGA ACTUAL DE CUIDADO (1 = APOYADO, 5 = SOBRECARGA SOLO)",
+    "step1Title": "¿Qué exigencias invisibles del cuidado pesan más ahora mismo?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato personal sale de aquí.",
+    "inputLabel": "Opcional: Una tarea concreta (compras, 1 hora de relevo, llamada) que puedo delegar esta semana (100 % local):",
+    "ctaBtn": "Crear Plan de Respiro del Cuidador",
+    "resultBadge": "PASO 2 • TU PLAN SOSTENIBLE Y SIN CULPA PARA CUIDAR",
+    "noteTitle": "Una Tarea Concreta para Delegar Esta Semana",
+    "meterLabel": "Reserva Sostenible del Cuidador",
+    "scriptTitle": "Petición de Relevo Clara y Fácil de Aceptar",
+    "stepsTitle": "3 Pasos Sostenibles para Proteger a Quien Cuida",
+    "stickyTitle": "¿Quieres revisar la carga de estrés crónico en tu cuerpo?",
+    "stickySub": "Haz después el Test gratuito de Estrés (60 segundos)",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Plano de Alívio para Fadiga do Cuidador | DopaBrain",
-    "heroTitle": "Plano de Alívio para Fadiga do Cuidador",
-    "heroLead": "Mapeie 5 sobrecargas de cuidado e monte um pedido objetivo de pausa sem culpa.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planejador de Exaustão e Respiro para Cuidadores | DopaBrain",
+    "heroTitle": "Planejador de Esgotamento e Respiro para Cuidadores",
+    "heroLead": "Cuidando de alguém querido no limite das forças e com culpa toda vez que descansa? Avalie 5 pesos localmente e prepare um pedido concreto de revezamento.",
+    "metaDesc": "Cuidando de pais, filhos ou parceiro quase sem reservas e com culpa ao descansar? Avalie 5 sobrecargas localmente e monte um pedido concreto de apoio.",
+    "kicker": "FADIGA DO CUIDADOR • RESPIRO SUSTENTÁVEL",
+    "chip1": "5 Cargas do Cuidado",
+    "chip2": "Pedido Objetivo",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUA CARGA DE CUIDADO ATUAL (1 = APOIADO, 5 = SOZINHO)",
+    "step1Title": "Quais exigências invisíveis do cuidado estão pesando mais agora?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Uma tarefa específica (mercado, 1 hora de companhia, ligação) para delegar na semana (100 % local):",
+    "ctaBtn": "Montar Meu Plano de Respiro",
+    "resultBadge": "PASSO 2 • SEU PLANO SEM CULPA DE SUSTENTAÇÃO DO CUIDADOR",
+    "noteTitle": "Uma Tarefa Prática para Passar Adiante na Semana",
+    "meterLabel": "Reserva de Sustentação do Cuidador",
+    "scriptTitle": "Pedido de Apoio Específico e Fácil de Aceitar",
+    "stepsTitle": "3 Movimentos Sustentáveis para Proteger Quem Cuida",
+    "stickyTitle": "Quer avaliar a carga de estresse crônico no seu corpo?",
+    "stickySub": "Faça grátis o Check-up de Estresse em 60 segundos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "Pflege-Erschöpfungscheck & Entlastungsplaner | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "默认独揽兜底 — 挂号、配药、饮食和跑腿全靠你一个人死扛没有备份人手",
     "ja": "単独ケア固定 — 通院・服薬・食事・手続きをバックアップなしで一人抱えている",
     "de": "Alleiniger Standard-Träger — Termine, Medikamente und Einkauf allein ohne Vertretung stemmen",
-    "fr": "Porteur(se) par défaut seul(e) — Rendez-vous, soins et repas gérés sans relais"
+    "fr": "Porteur(se) par défaut seul(e) — Rendez-vous, soins et repas gérés sans relais",
+    "es": "Carga en solitario por defecto — Llevar citas, medicinas y comidas sin relevo habitual",
+    "pt": "Responsável único por padrão — Assumir consultas, remédios e refeições sem reserva"
   },
   {
     "id": "rest_guilt",
@@ -307,7 +379,9 @@
     "zh": "休息深感愧疚 — 哪怕只想单独安静歇 30 分钟都会责怪自己自私",
     "ja": "休むことへの罪悪感 — 30分ひとりになるだけで自分が冷たい気がして落ち着かない",
     "de": "Ruheschuld — Sich egoistisch fühlen, sobald man 30 Minuten für sich selbst nimmt",
-    "fr": "Culpabilité du répit — Se sentir égoïste en prenant 30 minutes de calme pour soi"
+    "fr": "Culpabilité du répit — Se sentir égoïste en prenant 30 minutes de calme pour soi",
+    "es": "Culpa al parar — Sentir egoísmo cuando tomas 30 minutos de silencio propio",
+    "pt": "Culpa ao pausar — Sentir egoísmo sempre que se afasta 30 minutos para respirar"
   },
   {
     "id": "on_call_alert",
@@ -316,7 +390,9 @@
     "zh": "全年 24 小时待命神经 — 连睡觉时都不敢开静音、耳朵时刻竖着等呼唤",
     "ja": "24時間待機神経 — 眠るときも呼び出しに備えて電話音量を下げられず神経を張っている",
     "de": "24/7-Rufbereitschaft — Ohren offen und Handy laut lassen selbst beim Schlafversuch",
-    "fr": "Vigilance H24 — Garder le téléphone fort et l’oreille tendue même la nuit"
+    "fr": "Vigilance H24 — Garder le téléphone fort et l’oreille tendue même la nuit",
+    "es": "Alerta 24/7 — Mantener oído atento y móvil alto incluso al intentar dormir",
+    "pt": "Prontidão 24/7 — Ficar de ouvido em pé e celular alto até na hora de dormir"
   },
   {
     "id": "erased_self",
@@ -325,7 +401,9 @@
     "zh": "个人体检与社交长期延后 — 自己的看病、好好吃饭和老友见面拖了好几个月",
     "ja": "自分のケア後回し — 自身の通院・食事・友人との時間が何ヶ月も後回しになっている",
     "de": "Eigene Vorsorge gestrichen — Eigene Arzttermine, Mahlzeiten oder Freundschaften monatelang verschieben",
-    "fr": "Propre soin oublié — Repousser depuis des mois ses rendez-vous, repas ou amis"
+    "fr": "Propre soin oublié — Repousser depuis des mois ses rendez-vous, repas ou amis",
+    "es": "Autocuidado postergado — Saltarte tus chequeos médicos, comidas o amistades meses seguidos",
+    "pt": "Autocuidado adiado — Pular seus próprios exames, refeições ou amizades há meses"
   },
   {
     "id": "silent_grief",
@@ -334,7 +412,9 @@
     "zh": "无处安放的复杂悲伤委屈 — 满心心酸和委屈找不到安全窗口倾吐",
     "ja": "言えない哀しみと不満 — モヤモヤや喪失感を安心して吐き出せる相手がいない",
     "de": "Stiller Groll & Trauer — Schwierige Gefühle tragen ohne sicheren Ort zum Reden",
-    "fr": "Peine et rancœur tues — Porter des émotions lourdes sans oreille sûre pour déposer"
+    "fr": "Peine et rancœur tues — Porter des émotions lourdes sans oreille sûre pour déposer",
+    "es": "Duelo y cansancio callados — Cargar emociones difíciles sin nadie seguro con quien desahogarte",
+    "pt": "Luto e exaustão calados — Carregar sentimentos pesados sem ninguém seguro para desabafar"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Bloquez avant vendredi un soin ou temps de repos personnel que vous repoussiez.",
         "Explorez une ressource locale de répit, livraison ou groupe de soutien d’aidants."
       ]
+    },
+    "es": {
+      "T": "Desgaste crítico — Pasa de cargar solo a delegar tareas acotadas",
+      "D": "Estudios de cuidadores muestran que vigilar en solitario sin respiro programado daña tanto al cuidador como la calidad del cuidado. Pedir una tarea acotada facilita el «sí».",
+      "S": "«Necesito un respiro de 2 horas esta semana para mantenerme firme. ¿Podrías cubrir [horario o recado concreto] el jueves o el sábado?»",
+      "L": [
+        "Cambia el «estoy bien» por una tarea concreta de 60 minutos que alguien pueda asumir esta semana.",
+        "Reserva antes del viernes una cita médica propia o un descanso protegido pendiente.",
+        "Explora un servicio comunitario de apoyo, entregas a domicilio o grupo de cuidadores."
+      ]
+    },
+    "pt": {
+      "T": "Esgotamento crítico — Troque heroísmo solitário por delegação objetiva",
+      "D": "Estudos longitudinais mostram que vigília solitária sem pausa planejada adoece o cuidador e reduz a qualidade do cuidado. Pedir uma tarefa delimitada facilita muito o «sim».",
+      "S": "«Preciso de uma janela de 2 horas de respiro nesta semana para seguir firme. Você consegue cobrir [horário ou tarefa exata] na quinta ou no sábado?»",
+      "L": [
+        "Troque o vago «tá tudo bem» por 1 tarefa prática de 60 minutos que alguém possa assumir esta semana.",
+        "Agende até sexta-feira um cuidado de saúde seu adiado ou janela protegida de sono.",
+        "Busque um apoio comunitário, entrega por aplicativo ou grupo de cuidadores para ampliar sua rede."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Protégez 20 minutes quotidiennes rien que pour vous (marche, musique, thé, appel ami).",
         "Allégez vos exigences ménagères non vitales : simplifier les repas est une vraie stratégie."
       ]
+    },
+    "es": {
+      "T": "Tramo exigente — Asegura dos micro-respiros semanales fijos",
+      "D": "Estás sosteniendo muchísimo; crear pausas breves previsibles desde ya hará sostenible tu cuidado a largo plazo.",
+      "S": "«Descansar una hora forma parte del plan de cuidado, no le quita nada.»",
+      "L": [
+        "Ten una «Lista de Ayuda Fácil» (3 encargos pequeños) lista cuando alguien ofrezca mano.",
+        "Protege 20 minutos diarios puramente tuyos (caminar, música, té o llamar a alguien querido).",
+        "Baja exigencias no esenciales en casa — simplicidad práctica también es cuidar bien."
+      ]
+    },
+    "pt": {
+      "T": "Fase pesada — Trave dois blocos semanais fixos de microrrespiro",
+      "D": "Você tem se doado com enorme entrega; garantir pequenas pausas previsíveis agora preserva sua força no longo prazo.",
+      "S": "«Descansar uma hora faz parte do plano de cuidado — não é tirar de ninguém.»",
+      "L": [
+        "Deixe pronta uma «Lista de Ajuda Fácil» (3 tarefas rápidas) para quando alguém perguntar como ajudar.",
+        "Proteja 20 minutos por dia só para você (caminhada, música, chá ou conversa leve).",
+        "Reduza padrões domésticos não essenciais — simplicidade também é cuidado inteligente."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Maintenez vos tours de relais réguliers avant même que la fatigue monte.",
         "Gardez vivante une amitié ou activité personnelle en dehors du rôle d’aidant.",
         "Reconnaissez chaque semaine la valeur de votre présence stable et attentive."
+      ]
+    },
+    "es": {
+      "T": "Ritmo equilibrado de cuidado — Mantén abiertos los canales de relevo",
+      "D": "Has logrado límites y relevos más sanos alrededor del cuidado. Revisa mensualmente conforme cambien las necesidades.",
+      "S": "«Cuidar de forma sostenible también significa cuidar de quien cuida.»",
+      "L": [
+        "Mantén tus relevos regulares antes de que aparezca el agotamiento.",
+        "Conserva activa al menos una amistad o actividad personal fuera del rol.",
+        "Reconoce el valor de tu presencia serena y constante cada semana."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo equilibrado — Mantenha abertos os canais de apoio compartilhado",
+      "D": "Você construiu limites mais saudáveis ao redor do cuidado. Revise todo mês conforme as necessidades mudarem.",
+      "S": "«Cuidar de forma sustentável significa cuidar de quem cuida também.»",
+      "L": [
+        "Mantenha seus revezamentos regulares antes da exaustão voltar.",
+        "Preserve uma amizade pessoal ou ritual de prazer fora da rotina do cuidado.",
+        "Reconheça o valor da sua presença constante e afetuosa toda semana."
       ]
     }
   }

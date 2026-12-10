@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v37-popular-auto-ads-rebalance';
+const CACHE_NAME = 'dopabrain-portal-v38-wave-p6-personalize-es-pt';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

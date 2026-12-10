@@ -171,16 +171,86 @@
     "stickyBtn": "HSPテスト →"
   },
   "es": {
-    "title": "Planificador Laboral de Energía HSP | DopaBrain",
-    "heroTitle": "Planificador Laboral de Energía HSP",
-    "heroLead": "Mapea 5 estresores sensoriales de oficina y crea pausas discretas y límites claros.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planificador de Energía Laboral y Sensorial para PAS | DopaBrain",
+    "heroTitle": "Planificador de Energía y Presupuesto Sensorial Laboral (PAS)",
+    "heroLead": "¿Ruido de oficina, luces intensas y reuniones seguidas te dejan vacío a media tarde? Mapea 5 cargas sensoriales en local y diseña límites profesionales discretos.",
+    "metaDesc": "¿El ruido de oficina abierta, la luz fuerte y los chats seguidos te agotan a las 2 PM? Mapea 5 estresores laborales en local y arma guiones discretos de ritmo y límites.",
+    "kicker": "JORNADA ALTAMENTE SENSIBLE • PRESUPUESTO SENSORIAL",
+    "chip1": "5 Cargas Laborales",
+    "chip2": "Guiones Discretos",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • EVALÚA TU CARGA SENSORIAL EN EL TRABAJO (1 = CALMA, 5 = AGOTADORA)",
+    "step1Title": "¿Qué estímulos laborales consumen más rápido tu sistema nervioso?",
+    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Una micro-pausa sensorial de 5 min que puedo hacer a mitad del día (100 % local):",
+    "ctaBtn": "Crear mi Plan Laboral PAS",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE RITMO SENSORIAL EN EL TRABAJO",
+    "noteTitle": "Mi Micro-Descanso Sensorial de Mediodía (5 Min)",
+    "meterLabel": "Reserva Sensorial de la Jornada",
+    "scriptTitle": "Guion Profesional y Amable de Límite",
+    "stepsTitle": "3 Ajustes Discretos para una Jornada Más Serena",
+    "stickyTitle": "Explora tu perfil completo de Alta Sensibilidad (PAS)",
+    "stickySub": "Reflexión gratuita de 20 señales + sala privada de calma sensorial",
+    "stickyBtn": "Test PAS →"
   },
   "pt": {
-    "title": "Planejador de Energia no Trabalho HSP | DopaBrain",
-    "heroTitle": "Planejador de Energia no Trabalho HSP",
-    "heroLead": "Mapeie 5 estressores sensoriais do trabalho e crie pausas discretas e limites claros.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planejador de Energia e Orçamento Sensorial no Trabalho (PAS) | DopaBrain",
+    "heroTitle": "Planejador de Energia e Carga Sensorial no Trabalho (PAS)",
+    "heroLead": "Ruído de escritório, iluminação forte e reuniões seguidas drenam sua energia à tarde? Mapeie 5 cargas sensoriais localmente e crie roteiros discretos de ritmo.",
+    "metaDesc": "Barulho de escritório aberto, luz forte e chats sem parar drenam você até as 14h? Mapeie 5 estressores sensoriais localmente e crie limites profissionais discretos.",
+    "kicker": "ROTINA ALTAMENTE SENSÍVEL • ORÇAMENTO SENSORIAL",
+    "chip1": "5 Estressores Reais",
+    "chip2": "Roteiros Discretos",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUA CARGA SENSORIAL NO TRABALHO (1 = CALMO, 5 = EXAUSTIVO)",
+    "step1Title": "Quais estímulos profissionais drenam seu sistema nervoso mais rápido?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nenhum dado pessoal sai do aparelho.",
+    "inputLabel": "Opcional: Uma micropausa sensorial de 5 min que consigo fazer no meio do dia (100 % local):",
+    "ctaBtn": "Montar Meu Plano de Trabalho PAS",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE RITMO SENSORIAL NO TRABALHO",
+    "noteTitle": "Minha Âncora de Descompressão de 5 Min ao Meio-Dia",
+    "meterLabel": "Reserva Sensorial do Expediente",
+    "scriptTitle": "Script Profissional e Leve de Limite",
+    "stepsTitle": "3 Ajustes Discretos para um Dia Mais Tranquilo",
+    "stickyTitle": "Explore seu perfil completo de Alta Sensibilidade (PAS)",
+    "stickySub": "Autoavaliação gratuita de 20 sinais + sala privada de reset sensorial",
+    "stickyBtn": "Teste PAS →"
   },
   "de": {
     "title": "HSP-Arbeitsplatz-Energie- & Reizbudget-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "听觉过载 — 开放工位聊天声、键盘敲击声或此起彼伏的语音会议",
     "ja": "聴覚の過負荷 — オフィスの会話、打鍵音、あちこちの通話音が絶えない",
     "de": "Akustische Überlast — Großraum-Gespräche, Tastaturklappern oder parallele Calls",
-    "fr": "Surcharge acoustique — Discussions en open space, claviers ou appels simultanés"
+    "fr": "Surcharge acoustique — Discussions en open space, claviers ou appels simultanés",
+    "es": "Sobrecarga acústica — Charlas de oficina abierta, tecleos o llamadas simultáneas",
+    "pt": "Sobrecarga acústica — Conversas de escritório aberto, teclados ou chamadas sobrepostas"
   },
   {
     "id": "emotional_contagion",
@@ -307,7 +379,9 @@
     "zh": "团队情绪传染 — 极易吸收焦虑领导或紧绷同事在消息里的火药味",
     "ja": "感情の伝染 — ピリピリした上司やチャットの緊張した文面を吸い込んでしまう",
     "de": "Stimmungs-Übernahme — Angespannte Vorgesetzte oder hektischen Chat-Ton aufsaugen",
-    "fr": "Contagion émotionnelle — Absorber le stress des managers ou un ton tendu sur le chat"
+    "fr": "Contagion émotionnelle — Absorber le stress des managers ou un ton tendu sur le chat",
+    "es": "Contagio del humor del equipo — Absorber tensión de jefes o mensajes cortantes en chat",
+    "pt": "Contágio do clima da equipe — Absorver estresse de chefias ou tom tenso no chat"
   },
   {
     "id": "meeting_density",
@@ -316,7 +390,9 @@
     "zh": "会议过密 — 线上或线下会议一场接一场，毫无安静喘息空档",
     "ja": "会議の密集 — 休む間もなく連続するオンライン・対面ミーティング",
     "de": "Meeting-Dichte — Pausenlose Video- oder Präsenztermine ohne Ruhezone",
-    "fr": "Densité de réunions — Visios ou réunions enchaînées sans sas silencieux"
+    "fr": "Densité de réunions — Visios ou réunions enchaînées sans sas silencieux",
+    "es": "Cadena de reuniones — Videollamadas o juntas seguidas sin un margen de silencio",
+    "pt": "Maratona de reuniões — Chamadas de vídeo ou presenciais seguidas sem respiro silencioso"
   },
   {
     "id": "scrutiny_pressure",
@@ -325,7 +401,9 @@
     "zh": "注视与催促感 — 被实时盯屏、突发加急任务或强行催交进度",
     "ja": "監視・急かし圧 — 急な締切や画面共有しながらのリアルタイム作業",
     "de": "Beobachtungs- & Zeitdruck — Plötzliche Deadlines oder Live-Screensharing",
-    "fr": "Pression du regard/urgence — Échéances soudaines ou partage d’écran en direct"
+    "fr": "Pression du regard/urgence — Échéances soudaines ou partage d’écran en direct",
+    "es": "Presión de ser observado — Rendir bajo prisas súbitas o compartiendo pantalla en vivo",
+    "pt": "Pressão de exposição — Entregar sob prazos bruscos ou compartilhando tela ao vivo"
   },
   {
     "id": "visual_glare",
@@ -334,7 +412,9 @@
     "zh": "照明与屏幕刺眼 — 头顶惨白日光灯加上停不下来的桌面弹窗",
     "ja": "照明・画面の眩しさ — 強い蛍光灯と次々ポップアップする通知の刺激",
     "de": "Licht- & Bildschirmblendung — Grelles Deckenlicht und unruhige Pop-up-Meldungen",
-    "fr": "Éblouissement & pop-ups — Néons agressifs au plafond et alertes visuelles constantes"
+    "fr": "Éblouissement & pop-ups — Néons agressifs au plafond et alertes visuelles constantes",
+    "es": "Luz y destellos de pantalla — Fluorescentes duros o avisos visuales constantes",
+    "pt": "Luz forte e reflexo de tela — Lâmpadas frias intensas ou notificações visuais sem fim"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Transformez dès que possible un échange oral impromptu en mémo écrit clair.",
         "Utilisez un atténuateur discret en solo (bouchons, bruit brun ou écran plus chaud)."
       ]
+    },
+    "es": {
+      "T": "Desgaste sensorial alto — Instala márgenes de silencio y ventanas asíncronas",
+      "D": "El procesamiento profundo es una gran fortaleza laboral, pero sin amortiguadores sensoriales se agota rápido. Ajustes discretos protegen tanto tu calidad como tu energía nocturna.",
+      "S": "«Para darle a esto análisis a fondo, voy a trabajar sin chats durante 90 minutos y te paso actualización escrita a las 14:30.»",
+      "L": [
+        "Bloquea en agenda dos pausas de 10 minutos tras reuniones densas para pasar a un espacio tranquilo.",
+        "Convierte una llamada improvisada en un resumen breve por escrito siempre que sea posible.",
+        "Usa atenuación neutra (tapones, ruido marrón o luz más cálida de pantalla) en tareas individuales."
+      ]
+    },
+    "pt": {
+      "T": "Dreno sensorial alto — Instale janelas silenciosas e pausas entre reuniões",
+      "D": "Processamento profundo é um grande talento no trabalho, mas sem amortecedores sensoriais cansa depressa. Ajustes discretos protegem suas entregas e sua noite.",
+      "S": "«Para dar atenção minuciosa a isso, vou ficar 90 minutos em foco fechado e envio atualização por escrito às 14h30.»",
+      "L": [
+        "Bloqueie na agenda duas folgas de 10 minutos após reuniões pesadas para ir a um canto calmo.",
+        "Troque uma chamada de última hora por um resumo claro em tópicos por escrito quando possível.",
+        "Use atenuação neutra (protetores, ruído marrom ou tela mais morna) em tarefas individuais."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Désactivez les pop-ups non essentiels pour choisir quand consulter vos messages.",
         "Terminez la journée par 5 min de marche ou d’eau fraîche pour laisser le bureau derrière."
       ]
+    },
+    "es": {
+      "T": "Carga laboral moderada — Cuida tu franja pico y una pausa real al mediodía",
+      "D": "Tu jornada es manejable; añadir un breve descanso silencioso al mediodía evitará llegar vacío a la noche.",
+      "S": "«Trabajo mejor agrupando dudas rápidas — ¿las revisamos juntas a las 15:00?»",
+      "L": [
+        "Toma al menos 15 minutos de descanso a solas y en calma durante el almuerzo.",
+        "Desactiva ventanas emergentes no urgentes para elegir tú cuándo mirar.",
+        "Cierra la jornada con una caminata de 5 minutos o lavado de cara para dejar atrás la tensión."
+      ]
+    },
+    "pt": {
+      "T": "Carga moderada no trabalho — Proteja sua janela de pico e o respiro do almoço",
+      "D": "Seu expediente está administrável; incluir uma pausa silenciosa no meio do dia evita exaustão à noite.",
+      "S": "«Rendo melhor agrupando dúvidas rápidas — podemos revisar tudo junto às 15h?»",
+      "L": [
+        "Reserve pelo menos 15 minutos a sós e sem barulho na hora do almoço.",
+        "Desative pop-ups não críticos na área de trabalho para você escolher quando olhar.",
+        "Encerre o expediente com uma caminhada de 5 minutos ou lavando o rosto para virar a chave."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Équilibrez vos semaines entre temps d’échange et blocs solitaires calmes.",
         "Réutilisez des modèles polis pour les demandes récurrentes afin d’économiser votre énergie.",
         "Notez chaque vendredi quel petit réglage vous a procuré le plus de calme."
+      ]
+    },
+    "es": {
+      "T": "Jornada PAS equilibrada — Sostén este ritmo de baja fricción",
+      "D": "Tu dosificación sensorial y tus límites están funcionando muy bien. Sigue protegiendo bloques silenciosos donde brilla tu rigor.",
+      "S": "«Cuidar mi enfoque tranquilo me permite aportar claridad y serenidad al equipo.»",
+      "L": [
+        "Mantén equilibrados en tu semana los días colaborativos y los de trabajo individual.",
+        "Reutiliza plantillas escritas para pedidos repetitivos y ahorra energía emocional.",
+        "Revisa cada viernes qué pequeño ajuste te dio más calma."
+      ]
+    },
+    "pt": {
+      "T": "Expediente PAS equilibrado — Sustente seu ritmo de baixo atrito",
+      "D": "Sua gestão sensorial e seus limites estão funcionando bem. Continue protegendo blocos tranquilos onde sua atenção aos detalhes se destaca.",
+      "S": "«Proteger meu foco calmo me permite entregar raciocínio claro e presença serena à equipe.»",
+      "L": [
+        "Mantenha a semana equilibrada entre momentos de colaboração e blocos individuais.",
+        "Reaproveite modelos prontos de texto para demandas repetitivas e economize energia.",
+        "Observe toda sexta-feira qual pequeno ajuste deu mais paz no dia."
       ]
     }
   }

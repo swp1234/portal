@@ -171,16 +171,86 @@
     "stickyBtn": "脳トレ設計 →"
   },
   "es": {
-    "title": "Laboratorio de Cambio de Atención y Foco | DopaBrain",
-    "heroTitle": "Laboratorio de Cambio de Atención y Foco",
-    "heroLead": "Detecta 5 trampas de multitarea e instala un ritual de transición limpia de 60s.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Laboratorio de Cambio de Atención y Transición Limpia | DopaBrain",
+    "heroTitle": "Laboratorio de Cambio de Atención y Contexto",
+    "heroLead": "¿Agotado mentalmente después de saltar entre reuniones, chats y trabajo profundo? Audita 5 fugas por cambio de contexto en local e instala un cierre limpio de 60 segundos.",
+    "metaDesc": "¿Agotado tras saltar entre reuniones, chats y tareas profundas? Audita 5 trampas de cambio de contexto en local e instala un ritual de transición de 60 segundos.",
+    "kicker": "AGILIDAD EJECUTIVA • REDUCE EL RESIDUO ATENCIONAL",
+    "chip1": "5 Fugas de Contexto",
+    "chip2": "Pausa de 60s",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • EVALÚA TU FRICCIÓN AL CAMBIAR DE TAREA (1 = FLUIDO, 5 = SEVERO)",
+    "step1Title": "¿Dónde te está costando más energía el residuo atencional hoy?",
+    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador; nada sale de tu equipo.",
+    "inputLabel": "Opcional: La nota breve de \"estacionamiento\" que escribiré antes de mi próximo cambio (100 % local):",
+    "ctaBtn": "Crear Protocolo de Transición Limpia",
+    "resultBadge": "PASO 2 • TU PLAN ANTI-FATIGA POR CAMBIO DE CONTEXTO",
+    "noteTitle": "Mi Nota de Estacionamiento Limpio",
+    "meterLabel": "Índice de Continuidad Atencional",
+    "scriptTitle": "Límite para Proteger tus Bloques de Enfoque",
+    "stepsTitle": "3 Pasos para Limpiar el Residuo Mental Rápido",
+    "stickyTitle": "¿Quieres un calentamiento cognitivo de 5 minutos?",
+    "stickySub": "Crea una rutina rápida de memoria, lógica y agilidad mental",
+    "stickyBtn": "Entreno Mental →"
   },
   "pt": {
-    "title": "Laboratório de Troca de Atenção e Foco | DopaBrain",
-    "heroTitle": "Laboratório de Troca de Atenção e Foco",
-    "heroLead": "Audite 5 armadilhas de multitarefa e crie um ritual de transição limpa de 60s.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Laboratório de Troca de Atenção e Contexto | DopaBrain",
+    "heroTitle": "Laboratório de Troca de Atenção e Mudança de Contexto",
+    "heroLead": "Sentindo exaustão mental após alternar entre reuniões, mensagens e foco profundo? Audite 5 armadilhas localmente e crie um ritual de transição de 60 segundos.",
+    "metaDesc": "Esgotado depois de pular entre reuniões, chats e tarefas profundas? Audite 5 armadilhas de troca de contexto localmente e instale uma transição limpa de 60 segundos.",
+    "kicker": "AGILIDADE EXECUTIVA • CORTE O RESÍDUO DE ATENÇÃO",
+    "chip1": "5 Armadilhas de Troca",
+    "chip2": "Transição de 60s",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE O ATRITO AO TROCAR DE TAREFA (1 = SUAVE, 5 = SEVERO)",
+    "step1Title": "Onde o resíduo de atenção está consumindo mais energia hoje?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nenhum dado pessoal sai daqui.",
+    "inputLabel": "Opcional: A nota curta de \"estacionamento\" que escreverei antes da próxima troca (100 % local):",
+    "ctaBtn": "Montar Protocolo de Transição Limpa",
+    "resultBadge": "PASSO 2 • SEU PLANO DE RECUPERAÇÃO ENTRE CONTEXTOS",
+    "noteTitle": "Minha Próxima Nota de Estacionamento Limpo",
+    "meterLabel": "Índice de Continuidade da Atenção",
+    "scriptTitle": "Frase de Limite para Proteger Blocos de Foco",
+    "stepsTitle": "3 Passos para Limpar o Resíduo Mental Rapidamente",
+    "stickyTitle": "Quer um aquecimento cognitivo de 5 minutos?",
+    "stickySub": "Monte um treino sob medida de memória, lógica e atenção",
+    "stickyBtn": "Treino Cerebral →"
   },
   "de": {
     "title": "Aufmerksamkeits- & Kontextwechsel-Labor | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "秒回消息反射 — 一看到聊天红点就立刻放下深度工作去点开",
     "ja": "即レス反射 — 通知バッジが出るたびに深い作業を止めて返信してしまう",
     "de": "Sofort-Antwort-Reflex — Deep Work für jede neue Chat-Meldung abbrechen",
-    "fr": "Réflexe de réponse instantanée — Lâcher le travail profond à chaque notification"
+    "fr": "Réflexe de réponse instantanée — Lâcher le travail profond à chaque notification",
+    "es": "Reflejo de respuesta inmediata — Soltar trabajo profundo cada vez que suena un mensaje",
+    "pt": "Reflexo de resposta imediata — Largar foco profundo sempre que surge uma notificação"
   },
   {
     "id": "back_to_back",
@@ -307,7 +379,9 @@
     "zh": "零缓冲连续会议 — 一场会议结束零间隔直接切入下一项工作",
     "ja": "バッファなしの連続会議 — 通話直後に一息つかず次のタスクへ飛び込む",
     "de": "Pausenlose Meetings — Ohne Luft zu holen von Call zu Aufgabe springen",
-    "fr": "Réunions enchaînées sans sas — Passer d’un appel au dossier suivant sans souffler"
+    "fr": "Réunions enchaînées sans sas — Passer d’un appel au dossier suivant sans souffler",
+    "es": "Reuniones sin respiro — Saltar directo de una llamada a otra tarea sin pausa de transición",
+    "pt": "Reuniões coladas sem pausa — Pular de uma chamada direto para outra tarefa sem respiro"
   },
   {
     "id": "unfinished_exit",
@@ -316,7 +390,9 @@
     "zh": "仓促半途离开 — 做一半被叫走，却没写 1 句话记录“接下来做到哪”",
     "ja": "未完了のまま離脱 — 再開用1行メモを残さず別の仕事へ急いで移る",
     "de": "Abrupter Aufgabenausstieg — Mitten im Satz wechseln ohne 1-Zeilen-Notiz",
-    "fr": "Sortie de tâche brutale — Quitter en plein milieu sans noter la prochaine étape"
+    "fr": "Sortie de tâche brutale — Quitter en plein milieu sans noter la prochaine étape",
+    "es": "Salidas abruptas — Dejar una tarea a mitad de frase sin anotar una línea de reanudación",
+    "pt": "Saídas abruptas — Largar tarefas no meio sem deixar uma linha de retomada"
   },
   {
     "id": "dual_screen",
@@ -325,7 +401,9 @@
     "zh": "分屏多线程 — 主工作窗口旁边一直开着视频、资讯或邮箱",
     "ja": "マルチ画面並行 — メイン作業の横に動画・SNS・受信箱を開きっぱなし",
     "de": "Split-Screen-Multitasking — Video, Feed oder Postfach dauerhaft neben der Arbeit offen",
-    "fr": "Multitâche multi-fenêtres — Vidéo, fil ou boîte mail ouverts à côté du travail"
+    "fr": "Multitâche multi-fenêtres — Vidéo, fil ou boîte mail ouverts à côté du travail",
+    "es": "Multitarea en pantalla dividida — Tener vídeo, feed o bandeja abiertos junto al trabajo",
+    "pt": "Multitarefa em tela dividida — Manter vídeo, feed ou caixa de entrada abertos ao lado"
   },
   {
     "id": "micro_checks",
@@ -334,7 +412,9 @@
     "zh": "遇阻微切换 — 刚觉得有点难或无聊就下意识切标签页/拿手机",
     "ja": "退屈タブ切替 — 少し詰まるたび無意識に別タブやスマホを開いてしまう",
     "de": "Langeweile-Mikrowechsel — Reflexhaft einen neuen Tab öffnen, sobald es zäh wird",
-    "fr": "Micro-fuites d’ennui — Ouvrir un autre onglet dès qu’une tâche demande un effort"
+    "fr": "Micro-fuites d’ennui — Ouvrir un autre onglet dès qu’une tâche demande un effort",
+    "es": "Micro-cambios por tedio — Abrir una pestaña nueva en cuanto una tarea cuesta un poco",
+    "pt": "Microtrocas por tédio — Abrir nova aba por reflexo sempre que uma tarefa fica difícil"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Levez-vous ou expirez lentement 30 s pour marquer une frontière mentale nette.",
         "Regroupez petites tâches et mails dans deux plages dédiées aujourd’hui."
       ]
+    },
+    "es": {
+      "T": "Alto impuesto por cambios — Instala un margen de 60s \"Cerrar y Estacionar\"",
+      "D": "Los micro-cambios obligan a tu corteza prefrontal a recargar reglas una y otra vez. Una nota de estacionamiento de 60 segundos reduce el arrastre residual antes del siguiente bloque.",
+      "S": "«Entro a un bloque de enfoque de 45 minutos y responderé mensajes en bloque al terminar la hora.»",
+      "L": [
+        "Antes de cambiar, escribe 1 frase: \"Mi siguiente micro-acción al volver es ___.\"",
+        "Ponte de pie o exhala lento durante 30 segundos para marcar un límite mental limpio.",
+        "Agrupa tareas breves similares (correos, aprobaciones, trámites) en dos ventanas fijas hoy."
+      ]
+    },
+    "pt": {
+      "T": "Alta taxa por troca de contexto — Instale 60s de \"Fechar e Estacionar\"",
+      "D": "Microtrocas frequentes forçam o córtex pré-frontal a recarregar regras repetidamente. Uma nota de estacionamento de 60 segundos reduz o arrasto mental antes do próximo bloco.",
+      "S": "«Vou entrar em um bloco focado de 45 minutos e responder mensagens em lote na virada da hora.»",
+      "L": [
+        "Antes de trocar, escreva 1 frase: \"Minha próxima microação ao voltar é ___.\"",
+        "Levante-se ou solte o ar devagar por 30 segundos para criar um marco claro entre tarefas.",
+        "Agrupe tarefas leves semelhantes (e-mails, aprovações, admin) em duas janelas fixas hoje."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "N’affichez qu’une seule tâche active à la fois à l’écran.",
         "Prenez 2 minutes après chaque réunion pour noter les décisions avant de basculer."
       ]
+    },
+    "es": {
+      "T": "Fricción moderada — Agrupa revisiones reactivas dos veces al día",
+      "D": "Tu base de enfoque es sólida; agrupar mensajes reactivos recuperará notable claridad mental hacia la tarde.",
+      "S": "«Agrupar mis mensajes me permite responder mejor y proteger el trabajo profundo.»",
+      "L": [
+        "Silencia canales de chat no urgentes en tu próximo sprint de 30 minutos.",
+        "Deja visible en pantalla una sola tarea activa a la vez.",
+        "Usa 2 minutos tras cada reunión para capturar decisiones antes de pasar a otra cosa."
+      ]
+    },
+    "pt": {
+      "T": "Atrito moderado de transição — Agrupe checagens reativas duas vezes ao dia",
+      "D": "Sua base de foco é funcional; concentrar respostas em horários fixos vai devolver fôlego visível no fim da tarde.",
+      "S": "«Responder em blocos me ajuda a dar retornos melhores sem quebrar meu foco profundo.»",
+      "L": [
+        "Silencie canais não urgentes durante seu próximo bloco de trabalho de 30 minutos.",
+        "Deixe visível na tela apenas uma tarefa ativa por vez.",
+        "Reserve 2 minutos após cada reunião para registrar decisões antes de trocar de assunto."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Réservez votre meilleur créneau lucide à vos chantiers stratégiques.",
         "Notez un court mémo de fin de journée pour faciliter la reprise demain.",
         "Accordez-vous 5 minutes sans écran toutes les 60 à 90 minutes."
+      ]
+    },
+    "es": {
+      "T": "Fuerte continuidad ejecutiva — Sostén tu cadencia limpia de enfoque",
+      "D": "Estás minimizando bien el residuo atencional. Sigue cuidando inicios limpios y pausas breves intencionales entre modos cognitivos.",
+      "S": "«Las transiciones claras mantienen mi enfoque nítido y mis tardes más ligeras.»",
+      "L": [
+        "Reserva tu franja más despejada para trabajo estratégico.",
+        "Anota un breve cierre al final del día para arrancar sin fricción mañana.",
+        "Descansa la vista 5 minutos lejos de la pantalla cada 60–90 minutos."
+      ]
+    },
+    "pt": {
+      "T": "Boa continuidade executiva — Mantenha sua cadência limpa de foco",
+      "D": "Você já minimiza bem o resíduo atencional. Continue protegendo inícios claros e pausas breves intencionais entre modos mentais.",
+      "S": "«Transições limpas mantêm meu foco afiado e minhas noites mais leves.»",
+      "L": [
+        "Reserve seu período mais claro do dia para trabalho estratégico.",
+        "Anote um breve fechamento no fim do expediente para abrir amanhã sem atrito.",
+        "Faça uma pausa de 5 minutos longe da tela a cada 60–90 minutos."
       ]
     }
   }

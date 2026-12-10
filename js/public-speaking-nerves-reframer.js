@@ -171,16 +171,86 @@
     "stickyBtn": "ストレスチェック →"
   },
   "es": {
-    "title": "Kit de Calma para Hablar en Público | DopaBrain",
-    "heroTitle": "Kit de Calma para Hablar en Público",
-    "heroLead": "Reencuadra 5 nervios previos a presentar en energía serena y asegura tu frase inicial.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Kit Contra Nervios al Hablar en Público y Exponer | DopaBrain",
+    "heroTitle": "Kit para Calmar Nervios al Presentar y Hablar en Público",
+    "heroLead": "¿Pulso rápido o voz tensa antes de exponer, hacer una demo o una entrevista? Reencuadra 5 señales previas de adrenalina en local y asegura tus primeros 20 segundos.",
+    "metaDesc": "¿Corazón acelerado o voz temblorosa antes de una presentación o entrevista? Reencuadra 5 bucles de adrenalina en local y fija una apertura serena de 20s.",
+    "kicker": "ANSIEDAD ESCÉNICA • REENCUADRE DE ENERGÍA",
+    "chip1": "5 Señales Escénicas",
+    "chip2": "Reencuadre Positivo",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS NERVIOS ANTES DE HABLAR (1 = FIRME, 5 = ACELERADO)",
+    "step1Title": "¿Qué señales de nervios aparecen más antes de empezar a hablar?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de tu dispositivo.",
+    "inputLabel": "Opcional: Mi primera frase de apertura memorizada con calma (100 % local):",
+    "ctaBtn": "Crear mi Protocolo Previo al Escenario",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE 3 MINUTOS ANTES DE HABLAR",
+    "noteTitle": "Mi Frase Ancla de Inicio (Dila 20 % Más Lento)",
+    "meterLabel": "Compostura Previa a la Charla",
+    "scriptTitle": "Señal de Reencuadre: De Ansiedad a Entusiasmo",
+    "stepsTitle": "3 Pasos con Base Científica 3 Minutos Antes de Hablar",
+    "stickyTitle": "¿Quieres revisar tu nivel general de estrés corporal?",
+    "stickySub": "Haz después el Test gratuito de Estrés (60 segundos)",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Kit de Calma para Falar em Público | DopaBrain",
-    "heroTitle": "Kit de Calma para Falar em Público",
-    "heroLead": "Reenquadre 5 sinais de nervosismo em energia firme e garanta seus 20s iniciais.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Kit para Nervosismo ao Falar em Público e Apresentar | DopaBrain",
+    "heroTitle": "Kit de Calma para Falar em Público e Apresentações",
+    "heroLead": "Coração disparado ou voz presa antes de apresentar um projeto ou entrevista? Reenquadre 5 sinais prévios localmente e estabilize os primeiros 20 segundos.",
+    "metaDesc": "Coração acelerado ou voz tremendo antes de uma apresentação ou entrevista? Reenquadre 5 ciclos de adrenalina localmente e trave uma abertura calma de 20 segundos.",
+    "kicker": "ANSIEDADE DE DESEMPENHO • REENQUADRE DE ENERGIA",
+    "chip1": "5 Gatilhos de Palco",
+    "chip2": "Reenquadre Positivo",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEU NERVOSISMO PRÉ-FALA (1 = FIRME, 5 = ACELERADO)",
+    "step1Title": "Quais sinais de ansiedade mais aparecem antes de começar a falar?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Minha primeira frase de abertura tranquila memorizada (100 % local):",
+    "ctaBtn": "Montar Protocolo Pré-Apresentação",
+    "resultBadge": "PASSO 2 • SEU RESET DE BASTIDORES EM 3 MINUTOS",
+    "noteTitle": "Minha Frase-Âncora Inicial (Fale 20 % Mais Devagar)",
+    "meterLabel": "Índice de Compostura Antes de Falar",
+    "scriptTitle": "Virada de Ansiedade para Entusiasmo",
+    "stepsTitle": "3 Ações Baseadas em Ciência 3 Minutos Antes de Falar",
+    "stickyTitle": "Quer checar o nível geral de estresse no seu sistema nervoso?",
+    "stickySub": "Faça grátis o Check-up de Estresse em 60 segundos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "Lampenfieber- & Präsentations-Reset-Kit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "聚光灯幻觉 — 总觉得自己一丝小卡壳或脸红在全场看来被放大了十倍",
     "ja": "スポットライト効果の錯覚 — 小さな噛みや赤面が聴衆に10倍大きく見えている気がする",
     "de": "Spotlight-Illusion — Das Gefühl, jedes Zögern oder Erröten wirke im Raum 10-mal größer",
-    "fr": "Illusion du projecteur — Croire que la moindre hésitation paraît 10x énorme à la salle"
+    "fr": "Illusion du projecteur — Croire que la moindre hésitation paraît 10x énorme à la salle",
+    "es": "Ilusión del foco — Sentir que cualquier pausa breve o rubor se nota 10 veces más en la sala",
+    "pt": "Ilusão do holofote — Sentir que qualquer pausa ou rubor parece 10 vezes maior para a plateia"
   },
   {
     "id": "voice_adrenaline",
@@ -307,7 +379,9 @@
     "zh": "肾上腺素锁喉 — 呼吸浅快导致喉咙发紧、尾音打颤、越讲语速越飙升",
     "ja": "アドレナリンによる声の震え — 浅く速い呼吸で喉が詰まり早口になってしまう",
     "de": "Adrenalin-Enge in der Stimme — Flacher Atem schnürt Hals zu oder lässt Stimme zittern",
-    "fr": "Voix serrée par l’adrénaline — Respiration courte rendant la gorge nouée ou tremblante"
+    "fr": "Voix serrée par l’adrénaline — Respiration courte rendant la gorge nouée ou tremblante",
+    "es": "Voz tensa por adrenalina — Respiración rápida que aprieta la garganta o tiembla al inicio",
+    "pt": "Voz tensa por adrenalina — Respiração curta que aperta a garganta ou faz a voz oscilar"
   },
   {
     "id": "blank_mind_fear",
@@ -316,7 +390,9 @@
     "zh": "突发忘词断片恐慌 — 担心讲到半途突然彻底忘记背好的逐字稿",
     "ja": "頭が真っ白になる恐怖 — 覚えた台本をプレゼン途中でド忘れして止まる心配",
     "de": "Blackout-Angst — Sorge, mitten auf der Folie den auswendigen Text komplett zu verlieren",
-    "fr": "Peur du trou noir — Craindre d’oublier subitement le script appris au milieu du discours"
+    "fr": "Peur du trou noir — Craindre d’oublier subitement le script appris au milieu du discours",
+    "es": "Miedo a quedarse en blanco — Temer olvidar el texto exacto a mitad de la diapositiva",
+    "pt": "Medo de dar branco — Temer esquecer o roteiro exato no meio do slide"
   },
   {
     "id": "hostile_room",
@@ -325,7 +401,9 @@
     "zh": "替台下眼神脑补差评 — 把台下疲惫或面无表情的面孔自动脑补成不认可或挑刺",
     "ja": "聴衆の表情のネガティブ深読み — 無表情や疲れた顔を「不満・ダメ出し」と受け取る",
     "de": "Abwertung reinlesen — Neutrale oder müde Gesichter im Publikum als Ablehnung deuten",
-    "fr": "Procès d’intention — Interpréter les visages neutres ou fatigués comme une critique"
+    "fr": "Procès d’intention — Interpréter les visages neutres ou fatigués comme une critique",
+    "es": "Leer caras neutras como juicio — Interpretar rostros serios o cansados como desaprobación",
+    "pt": "Ler rostos neutros como crítica — Presumir que expressões cansadas ou sérias são reprovação"
   },
   {
     "id": "perfection_delivery",
@@ -334,7 +412,9 @@
     "zh": "零瑕疵表现执念 — 认为只要打一个磕巴整场分享就彻底毁掉了",
     "ja": "ノーミス完璧プレッシャー — 一度でも噛んだら発表全体が台無しになると信じ込む",
     "de": "Perfekte-Show-Zwang — Überzeugung, ein einziger Versprecher ruiniere die ganze Rede",
-    "fr": "Pression du sans-faute — Croire qu’un seul bafouillage gâche tout le message"
+    "fr": "Pression du sans-faute — Croire qu’un seul bafouillage gâche tout le message",
+    "es": "Presión de perfección — Creer que un tropiezo arruina todo el mensaje",
+    "pt": "Pressão por fala impecável — Achar que um pequeno tropeço estraga toda a apresentação"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Prononcez votre toute première phrase 20 % plus lentement, puis faites une vraie pause de 2 secondes.",
         "Ancrez votre regard sur un visage bienveillant et parlez comme à un(e) collègue."
       ]
+    },
+    "es": {
+      "T": "Adrenalina alta — Reencuadra como entusiasmo y desacelera los primeros 20s",
+      "D": "Alison Wood Brooks (Harvard) halló que decirte «estoy entusiasmado» rinde mejor que «tengo que calmarme», porque ambos estados comparten activación y solo cambia amenaza por oportunidad.",
+      "S": "«Este pulso rápido es oxígeno extra para mi voz. Estoy entusiasmado por ayudar a esta sala con una idea clara.»",
+      "L": [
+        "Haz 3 suspiros fisiológicos (dos inhalaciones cortas por nariz, una exhalación larga por boca) para soltar la garganta.",
+        "Di tu primera frase un 20 % más lento de lo normal y haz una pausa limpia de 2 segundos para respirar.",
+        "Busca un rostro amable en el público y habla como si ayudaras a un solo colega."
+      ]
+    },
+    "pt": {
+      "T": "Pico de adrenalina — Reenquadre como entusiasmo e desacelere os primeiros 20s",
+      "D": "Alison Wood Brooks (Harvard) demonstrou que dizer «estou empolgado» supera «preciso me acalmar» porque ambas as emoções têm alta energia — só muda a leitura de ameaça para oportunidade.",
+      "S": "«Meu coração batendo forte é oxigênio extra para minha voz. Estou animado para ajudar este grupo com uma ideia clara.»",
+      "L": [
+        "Faça 3 suspiros fisiológicos (duas puxadas curtas pelo nariz e uma expiração longa pela boca) para soltar a garganta.",
+        "Entregue a primeira frase 20 % mais devagar que o normal e faça uma pausa de 2 segundos para respirar.",
+        "Olhe para 1 rosto simpático na sala e fale como se ajudasse um colega próximo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Posez bien les deux pieds au sol et relâchez les épaules avant votre tour.",
         "Gardez sous les yeux une carte avec seulement 3 mots-clés comme filet de sûreté."
       ]
+    },
+    "es": {
+      "T": "Mariposas habituales — Ancla tu apertura y solo 3 puntos clave",
+      "D": "Una activación moderada da brillo y enfoque. Anclar la frase inicial y 3 ideas guía evita quedarse en blanco.",
+      "S": "«No necesito un libreto memorizado — solo guío al grupo por 3 puntos claros.»",
+      "L": [
+        "Tararea suave 15 segundos antes de salir para calentar las cuerdas vocales.",
+        "Apoya ambos pies firmes en el suelo y suelta los hombros antes de tu turno.",
+        "Lleva una tarjeta con solo 3 palabras clave para saber que no te perderás."
+      ]
+    },
+    "pt": {
+      "T": "Frio na barriga normal — Ancore sua abertura e 3 tópicos-chave",
+      "D": "Adrenalina moderada traz vivacidade e atenção. Ter a frase inicial e 3 marcos visuais impede qualquer branco.",
+      "S": "«Não preciso decorar cada palavra — só vou guiar a sala por 3 pontos claros.»",
+      "L": [
+        "Faça um murmúrio suave («hmm») por 15 segundos nos bastidores para aquecer a voz.",
+        "Plante os dois pés firmes no chão e solte os ombros antes de começar.",
+        "Tenha 3 palavras-chave visíveis para garantir que nunca perderá o fio."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Buvez une petite gorgée d’eau tempérée 2 minutes avant de parler.",
         "Faites une pause nette après votre idée phare pour la laisser infuser.",
         "Terminez sur une phrase finale affirmée plutôt que de laisser la voix s’éteindre."
+      ]
+    },
+    "es": {
+      "T": "Presencia firme de orador — Enfócate en el aporte y las pausas",
+      "D": "Tu compostura es sólida. Usa pausas breves tras cada idea clave para que el público la asimile sin esfuerzo.",
+      "S": "«Una pausa serena de 2 segundos suena segura, nunca incómoda.»",
+      "L": [
+        "Bebe agua a temperatura ambiente 2 minutos antes de empezar.",
+        "Haz una breve pausa tras tu mensaje principal para que resuene.",
+        "Cierra con una frase nítida en lugar de apagar la voz al final."
+      ]
+    },
+    "pt": {
+      "T": "Presença firme — Foque no valor da mensagem e em pausas naturais",
+      "D": "Sua compostura está sólida. Use pausas intencionais após ideias centrais para o público absorver sem esforço.",
+      "S": "«Uma pausa calma de 2 segundos transmite confiança, nunca insegurança.»",
+      "L": [
+        "Tome um gole de água em temperatura ambiente 2 minutos antes de começar.",
+        "Faça uma pausa curta logo após a conclusão principal para dar peso.",
+        "Termine com uma frase firme de encerramento sem deixar o final cair no vazio."
       ]
     }
   }

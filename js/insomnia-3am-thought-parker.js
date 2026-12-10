@@ -171,16 +171,86 @@
     "stickyBtn": "睡眠サウンド →"
   },
   "es": {
-    "title": "Despertar a las 3 AM y Calma CBT-I | DopaBrain",
-    "heroTitle": "Despertar a las 3 AM y Calma CBT-I",
-    "heroLead": "Aparca pensamientos nocturnos localmente y vuelve a dormir sin mirar el reloj.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Despertar a las 3 AM y Aparcamiento Mental TCC-I | DopaBrain",
+    "heroTitle": "Despertar a las 3 AM y Aparcamiento de Pensamientos",
+    "heroLead": "¿Muy despierto a las 3 de la mañana calculando horas mientras los problemas crecen? Aparca el bucle mental en local y aplica un protocolo TCC-I suave para volver a dormir.",
+    "metaDesc": "¿Despierto a las 3 AM mirando el reloj mientras todo parece enorme? Aparca pensamientos nocturnos en local y sigue un reinicio TCC-I para volver a dormir.",
+    "kicker": "DESPERTAR NOCTURNO • CALMA TCC-I",
+    "chip1": "5 Detonantes de 3 AM",
+    "chip2": "Reingreso TCC-I",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA QUÉ TE MANTIENE DESPIERTO AHORA (1 = CALMA, 5 = ALERTA)",
+    "step1Title": "¿Qué pasó justo después de despertarte en mitad de la noche?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Aparca aquí el pensamiento repetitivo #1 para soltarlo hasta la mañana (100 % local):",
+    "ctaBtn": "Aparcar Pensamiento e Iniciar Calma",
+    "resultBadge": "PASO 2 • TU PLAN SUAVE PARA VOLVER A DORMIR A LAS 3 AM",
+    "noteTitle": "Aparcado a Salvo Hasta la Mañana",
+    "meterLabel": "Índice de Calma para Volver a Dormir",
+    "scriptTitle": "Permiso de Descanso Sin Presión",
+    "stepsTitle": "3 Pasos TCC-I para Despertares de las 3 AM",
+    "stickyTitle": "¿Quieres ruido marrón suave o lluvia para aquietar la madrugada?",
+    "stickySub": "Abre gratis el Mezclador de Ruido Blanco con temporizador",
+    "stickyBtn": "Sonidos →"
   },
   "pt": {
-    "title": "Despertar às 3h e Estacionador Mental | DopaBrain",
-    "heroTitle": "Despertar às 3h e Estacionador Mental",
-    "heroLead": "Estacione pensamentos acelerados da madrugada e retome o sono com calma CBT-I.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Despertar às 3h da Manhã e Estacionamento Mental TCC-I | DopaBrain",
+    "heroTitle": "Despertar às 3h da Manhã e Cofre de Pensamentos",
+    "heroLead": "Bem acordado às 3h calculando horas enquanto qualquer problema parece enorme? Estacione o loop mental localmente e aplique um retorno calmo TCC-I ao sono.",
+    "metaDesc": "Acordado às 3h encarando o relógio enquanto problemas parecem gigantes? Estacione pensamentos localmente e siga um reset calmo de TCC-I para voltar a dormir.",
+    "kicker": "DESPERTAR DE MADRUGADA • CALMA TCC-I",
+    "chip1": "5 Gatilhos das 3h",
+    "chip2": "Retorno TCC-I",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA O QUE MANTÉM VOCÊ ACORDADO AGORA (1 = CALMO, 5 = LIGADO)",
+    "step1Title": "O que aconteceu logo após acordar no meio da noite?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nenhum dado pessoal sai do aparelho.",
+    "inputLabel": "Estacione aqui o pensamento repetitivo #1 até de manhã (100 % local):",
+    "ctaBtn": "Estacionar Pensamento e Acalmar",
+    "resultBadge": "PASSO 2 • SEU PLANO GENTIL PARA VOLTAR A DORMIR ÀS 3h",
+    "noteTitle": "Guardado em Segurança Até de Manhã",
+    "meterLabel": "Índice de Calma para Retorno ao Sono",
+    "scriptTitle": "Frase de Permissão para Descansar Sem Pressão",
+    "stepsTitle": "3 Movimentos TCC-I para Acordar às 3h",
+    "stickyTitle": "Quer ruído marrom suave ou chuva para acalmar a madrugada?",
+    "stickySub": "Abra grátis o Mixer de Ruído Branco com timer de sono",
+    "stickyBtn": "Sons Sono →"
   },
   "de": {
     "title": "3-Uhr-Wachliegen & Gedanken-Parkplatz (CBT-I) | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "盯钟表倒计时 — 一看表就忍不住算离闹钟响还剩几小时几分钟",
     "ja": "時計の逆算チェック — アラームまであと何時間眠れるか何度も時計を見る",
     "de": "Uhrzeit-Kopfrechnen — Berechnen, wie viele Stunden exakt bis zum Wecker bleiben",
-    "fr": "Calcul face au réveil — Compter combien d’heures exactes il reste avant l’alarme"
+    "fr": "Calcul face au réveil — Compter combien d’heures exactes il reste avant l’alarme",
+    "es": "Cuentas con el reloj — Calcular cuántas horas exactas faltan para la alarma",
+    "pt": "Contas no relógio — Calcular quantas horas exatas faltam para o despertador"
   },
   {
     "id": "phone_glow",
@@ -307,7 +379,9 @@
     "zh": "抓手机开亮屏 — 下意识伸手亮屏刷通知或资讯打断褪黑素",
     "ja": "スマホの眩しい光 — 無意識に明るい画面をつけて通知やSNSを見てしまう",
     "de": "Handy-Lichtreflex — Im Dunkeln zum grellen Smartphone greifen",
-    "fr": "Réflexe écran lumineux — Attraper le téléphone vif pour vérifier messages ou actus"
+    "fr": "Réflexe écran lumineux — Attraper le téléphone vif pour vérifier messages ou actus",
+    "es": "Reflejo de mirar el móvil — Agarrar la pantalla brillante para ver redes o mensajes",
+    "pt": "Reflexo do celular — Pegar a tela brilhante para rolar feed ou checar mensagens"
   },
   {
     "id": "problem_solving",
@@ -316,7 +390,9 @@
     "zh": "凌晨三点解难题 — 躺在被窝里提前排练明天谈判或解决生活烦事",
     "ja": "午前3時の問題解決モード — 布団の中で明日の対話や悩みをシミュレーションする",
     "de": "3-Uhr-Problemlösung — Im Bett Gespräche proben oder morgigen Stress lösen wollen",
-    "fr": "Résolution à 3h du matin — Répéter des discussions ou régler demain au fond du lit"
+    "fr": "Résolution à 3h du matin — Répéter des discussions ou régler demain au fond du lit",
+    "es": "Resolver problemas a las 3 AM — Ensayar charlas o solucionar el día desde la cama",
+    "pt": "Resolver problemas às 3h — Ensaiar conversas difíceis ou resolver amanhã na cama"
   },
   {
     "id": "sleep_effort",
@@ -325,7 +401,9 @@
     "zh": "强迫自己秒睡 — 因为睡不着而烦躁命令自己“必须马上睡着”",
     "ja": "無理やり寝ようとする焦り — 眠れない苛立ちから「今すぐ寝ろ」と自分に圧をかける",
     "de": "Schlaf erzwingen — Ungeduldig werden und sich befehlen, sofort einzuschlafen",
-    "fr": "Forcer le sommeil — S’énerver contre soi-même en exigeant de dormir tout de suite"
+    "fr": "Forcer le sommeil — S’énerver contre soi-même en exigeant de dormir tout de suite",
+    "es": "Forzar el sueño — Frustrarte y ordenarte dormir ya mismo",
+    "pt": "Forçar o sono — Ficar irritado e exigir que seu corpo durma imediatamente"
   },
   {
     "id": "body_heat",
@@ -334,7 +412,9 @@
     "zh": "身体发燥紧绷 — 咬牙切齿、被窝燥热或不停翻来覆去辗转",
     "ja": "体の火照り・こわばり — 噛みしめや寝苦しい暑さで何度も寝返りを打つ",
     "de": "Unruhe & Körperhitze — Fester Kiefer, zu warmes Bett oder ständiges Hin- und Herwälzen",
-    "fr": "Tension & chaleur corporelle — Mâchoire serrée, chaleur excessive ou retournements"
+    "fr": "Tension & chaleur corporelle — Mâchoire serrée, chaleur excessive ou retournements",
+    "es": "Tensión física e inquietud — Mandíbula apretada, calor o dar vueltas sin parar",
+    "pt": "Agitação corporal — Maxilar travado, calor no quarto ou se virar sem parar"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Faites 2 min de brassage cognitif : visualisez des objets neutres aléatoires (pomme, pont, nuage, lanterne).",
         "Si vous restez bien réveillé(e) après ~20 min, lisez quelques pages tranquilles à la lumière douce."
       ]
+    },
+    "es": {
+      "T": "Pico de alerta — Sal de la lucha (Regla TCC-I de los 20 minutos)",
+      "D": "Despertar breve entre ciclos de 90 minutos es biológicamente normal. Pelear por dormir dispara adrenalina; pasar a reposo sereno deja regresar la presión de sueño.",
+      "S": "«El descanso tranquilo horizontal igual repara mi cuerpo. No tengo que forzar el sueño; vuelve solo cuando suelto el reloj.»",
+      "L": [
+        "Voltea el reloj fuera de tu vista y deja el teléfono boca abajo al otro lado del cuarto.",
+        "Haz barajado cognitivo: visualiza objetos neutros al azar (manzana, puente, nube, farol) durante 2 minutos.",
+        "Si sigues despierto tras ~20 minutos, siéntate con luz muy tenue y un libro tranquilo hasta sentir párpados pesados."
+      ]
+    },
+    "pt": {
+      "T": "Pico de alerta — Saia da luta (Regra TCC-I dos 20 minutos)",
+      "D": "Despertares breves entre ciclos de 90 minutos são biologicamente normais. Brigar para dormir libera adrenalina; aceitar repouso tranquilo traz a sonolência de volta.",
+      "S": "«O repouso silencioso deitado também restaura meu corpo. Não preciso forçar o sono — o cérebro volta quando paro de vigiar o relógio.»",
+      "L": [
+        "Vire o relógio para longe e deixe o celular virado para baixo do outro lado do quarto.",
+        "Experimente embaralhamento cognitivo: imagine objetos neutros aleatórios (maçã, ponte, nuvem, lanterna) por 2 min.",
+        "Se continuar bem acordado após ~20 minutos, sente-se em luz bem baixa com leitura calma até pesar as pálpebras."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Sortez légèrement un pied de la couette pour faire baisser doucement la température.",
         "Gardez les paupières souples et fermées sans revérifier l’heure."
       ]
+    },
+    "es": {
+      "T": "Despertar ligero — Aparca la idea y enfría tu sistema nervioso",
+      "D": "Tu sueño sigue cerca. Soltar el análisis y alargar la exhalación suele devolverte al descanso en 10–15 minutos.",
+      "S": "«Esta idea ya quedó anotada para las 9 AM. Ahora mi único trabajo es respirar suave.»",
+      "L": [
+        "Relaja mandíbula y hombros y exhala 2 tiempos más largo de lo que inhalas por 6 respiraciones.",
+        "Saca un pie ligeramente de la manta para bajar suavemente la temperatura central.",
+        "Mantén ojos cerrados con suavidad sin volver a mirar la hora."
+      ]
+    },
+    "pt": {
+      "T": "Vigília leve — Estacione o pensamento e esfrie o sistema nervoso",
+      "D": "Sua pressão de sono ainda está perto. Largar a tentativa de resolver coisas e alongar a expiração costuma trazer o sono em 10–15 minutos.",
+      "S": "«Esse pensamento está salvo para as 9h. Agora meu único trabalho é respirar devagar.»",
+      "L": [
+        "Solte o maxilar, abaixe os ombros e solte o ar 2 tempos mais longo que a inspiração por 6 ciclos.",
+        "Deixe um pé levemente fora do cobertor para ajudar o corpo a esfriar.",
+        "Mantenha os olhos suavemente fechados sem conferir a hora de novo."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Éteignez votre écran tout de suite pour préserver votre mélatonine.",
         "Laissez votre respiration trouver d’elle-même son rythme lent.",
         "Évoquez un lieu calme familier sans rien à prévoir jusqu’au matin."
+      ]
+    },
+    "es": {
+      "T": "Transición nocturna tranquila — Deja que la somnolencia te lleve",
+      "D": "Frenaste el despertar a tiempo antes de que creciera la tensión. Apaga la pantalla ya y disfruta un descanso sin presión.",
+      "S": "«Despertar brevemente entre ciclos es normal; vuelvo a dormir con facilidad.»",
+      "L": [
+        "Bloquea la pantalla ahora mismo para cuidar la melatonina.",
+        "Deja que tu respiración siga su ritmo lento y automático.",
+        "Imagina un lugar sereno y conocido sin nada que hacer hasta el amanecer."
+      ]
+    },
+    "pt": {
+      "T": "Transição tranquila na madrugada — Deixe a sonolência levar você",
+      "D": "Você percebeu o despertar cedo antes do estresse subir. Feche a tela agora e aproveite o descanso sem cobrança.",
+      "S": "«Acordar brevemente entre ciclos é natural; volto a adormecer com facilidade.»",
+      "L": [
+        "Bloqueie a tela imediatamente para preservar sua melatonina.",
+        "Deixe a respiração encontrar seu ritmo lento e automático.",
+        "Visualize um lugar calmo e familiar sem nenhuma tarefa até o amanhecer."
       ]
     }
   }

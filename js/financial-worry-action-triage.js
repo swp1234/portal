@@ -171,16 +171,86 @@
     "stickyBtn": "ストレスチェック →"
   },
   "es": {
-    "title": "Triaje de Estrés Financiero y Calma | DopaBrain",
-    "heroTitle": "Triaje de Estrés Financiero y Calma",
-    "heroLead": "Separa pasos reales de dinero de los bucles nocturnos de ansiedad en 60 segundos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Triaje de Ansiedad Financiera y Pasos Prácticos | DopaBrain",
+    "heroTitle": "Triaje de Estrés Financiero y Acción Tranquila",
+    "heroLead": "¿Calculando gastos de madrugada o evitando mirar cuentas por angustia? Separa acciones controlables de miedos catastróficos en local en solo 60 segundos.",
+    "metaDesc": "¿Despierto haciendo cuentas o evitando abrir la app del banco por miedo? Separa pasos económicos manejables de bucles catastróficos en local en 60 segundos.",
+    "kicker": "ALIVIO DE ESTRÉS ECONÓMICO • TRIAJE DE ACCIÓN",
+    "chip1": "5 Focos de Tensión",
+    "chip2": "Triaje de 1 Paso",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU TENSIÓN FINANCIERA ACTUAL (1 = BAJA, 5 = ALTA)",
+    "step1Title": "¿Qué patrones de preocupación económica están generando más tensión hoy?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato financiero sale de aquí.",
+    "inputLabel": "Opcional: Un paso práctico de 10 minutos que puedo hacer mañana con luz del día (100 % local):",
+    "ctaBtn": "Crear mi Triaje de Calma Financiera",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CALMA ANTE PREOCUPACIÓN ECONÓMICA",
+    "noteTitle": "Mi Acción Práctica de 10 Minutos de Día",
+    "meterLabel": "Índice de Calma y Claridad Financiera",
+    "scriptTitle": "Límite Nocturno Contra Preocupación de Dinero",
+    "stepsTitle": "3 Pasos Concretos para Cambiar Angustia por Claridad",
+    "stickyTitle": "¿Quieres medir cómo afecta el estrés económico a tu sistema nervioso?",
+    "stickySub": "Haz después el Test gratuito de Estrés (60 segundos)",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Triagem de Estresse Financeiro | DopaBrain",
-    "heroTitle": "Triagem de Estresse Financeiro",
-    "heroLead": "Separe ações financeiras práticas dos ciclos noturnos de ansiedade em 60 segundos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Triagem de Estresse Financeiro e Ação Prática | DopaBrain",
+    "heroTitle": "Triagem de Estresse Financeiro e Ação Tranquila",
+    "heroLead": "Fazendo contas de madrugada ou adiando olhar faturas por aperto no peito? Separe passos controláveis de medos catastróficos localmente em 60 segundos.",
+    "metaDesc": "Acordando no meio da noite fazendo contas ou evitando abrir o aplicativo do banco por medo? Separe passos práticos de espirais catastróficas localmente em 60 segundos.",
+    "kicker": "ALÍVIO DE ANSIEDADE FINANCEIRA • TRIAGEM DE AÇÃO",
+    "chip1": "5 Gatilhos Financeiros",
+    "chip2": "Triagem de 1 Passo",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • MEÇA SEUS SINAIS DE ESTRESSE FINANCEIRO (1 = BAIXO, 5 = ALTO)",
+    "step1Title": "Quais padrões de preocupação com dinheiro estão pesando mais agora?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nenhum dado financeiro é enviado.",
+    "inputLabel": "Opcional: Uma tarefa objetiva de 10 minutos que farei à luz do dia amanhã (100 % local):",
+    "ctaBtn": "Gerar Minha Triagem de Calma Financeira",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CLAREZA E CALMA FINANCEIRA",
+    "noteTitle": "Minha Ação Diurna de 10 Minutos",
+    "meterLabel": "Índice de Calma e Clareza Financeira",
+    "scriptTitle": "Limite Noturno Contra Ruminação de Dinheiro",
+    "stepsTitle": "3 Passos Práticos para Trocar Pavor por Clareza",
+    "stickyTitle": "Quer medir como o estresse financeiro afeta seu sistema nervoso?",
+    "stickySub": "Faça grátis o Check-up de Estresse em 60 segundos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "Finanzstress- & Geldsorgen-Triage (60 Sek.) | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "鸵鸟式逃避 — 害怕面对结果，迟迟不敢打开网银、账单或信用卡软件",
     "ja": "ダチョウ回避 — 現実を見るのが怖くて銀行アプリや明細を開くのを先延ばしにする",
     "de": "Vogel-Strauß-Vermeidung — Banking-App, Kontostand oder Rechnungen aus Angst meiden",
-    "fr": "Évitement de l’autruche — Repousser l’ouverture de l’appli bancaire ou des factures"
+    "fr": "Évitement de l’autruche — Repousser l’ouverture de l’appli bancaire ou des factures",
+    "es": "Evitación tipo avestruz — Postergar abrir el banco, recibos o estados de cuenta por temor",
+    "pt": "Evitação avestruz — Adiar abrir o aplicativo do banco, faturas ou extratos por medo"
   },
   {
     "id": "late_night_math",
@@ -307,7 +379,9 @@
     "zh": "深夜床上心算 — 半夜躺着在毫无办法解决的时刻反复推演最坏数字",
     "ja": "深夜の布団内計算 — 何も動けない真夜中に最悪の数字ばかり頭で計算し続ける",
     "de": "Mitternachts-Kopfrechnen — Im Bett Worst-Case-Zahlen wälzen, obwohl nichts lösbar ist",
-    "fr": "Calculs de minuit — Ressasser les pires scénarios chiffrés au lit sans issue possible"
+    "fr": "Calculs de minuit — Ressasser les pires scénarios chiffrés au lit sans issue possible",
+    "es": "Cuentas de medianoche — Repetir peores escenarios en la cama cuando nada se puede resolver",
+    "pt": "Contas de madrugada — Ficar simulando piores cenários na cama quando nada se resolve ali"
   },
   {
     "id": "income_comparison",
@@ -316,7 +390,9 @@
     "zh": "同辈消费比较 — 刷完朋友圈或社交动态的精致生活就焦虑自己落后太多",
     "ja": "SNS・周囲との資産比較 — 他人の暮らしぶりを見て出遅れた焦りが膨らむ",
     "de": "Wohlstandsvergleich — Sich nach Social-Media-Einblicken abgehängt und gedrängt fühlen",
-    "fr": "Comparaison sociale — Se sentir en retard après avoir vu le train de vie des autres"
+    "fr": "Comparaison sociale — Se sentir en retard après avoir vu le train de vie des autres",
+    "es": "Comparación patrimonial — Sentirte atrás al ver estilos de vida ajenos en redes",
+    "pt": "Comparação de renda — Sentir-se para trás ao ver padrões de vida alheios nas redes"
   },
   {
     "id": "impulse_relief",
@@ -325,7 +401,9 @@
     "zh": "情绪安慰消费 — 疲惫时靠买点小东西麻醉减压，付完钱又开始愧疚自责",
     "ja": "ストレス解消買いループ — 疲れを紛らわす小さな散財のあと強い罪悪感が来る",
     "de": "Frustkauf-Schleife — Kleine Käufe gegen Erschöpfung, gefolgt von schlechtem Gewissen",
-    "fr": "Achats réconfort suivis de gêne — Petits achats pour calmer l’épuisement puis culpabilité"
+    "fr": "Achats réconfort suivis de gêne — Petits achats pour calmer l’épuisement puis culpabilité",
+    "es": "Gasto para aliviar estrés — Pequeñas compras impulsivas por cansancio seguidas de culpa",
+    "pt": "Gasto para aliviar tensão — Comprinhas de conveniência por exaustão seguidas de culpa"
   },
   {
     "id": "unclear_numbers",
@@ -334,7 +412,9 @@
     "zh": "账目基准模糊 — 自己并不清楚每月刚性必需开支和可选开支的准确界线",
     "ja": "固定費ラインが曖昧 — 毎月の絶対必要な支出と選択的支出の正確な境界がぼやけている",
     "de": "Unklare Basisdaten — Feste Grundkosten vs. freiwillige Ausgaben nicht genau kennen",
-    "fr": "Repères budgétaires flous — Ignorer l’écart exact entre besoins vitaux et extras"
+    "fr": "Repères budgétaires flous — Ignorer l’écart exact entre besoins vitaux et extras",
+    "es": "Base poco clara — No distinguir con exactitud tus gastos fijos esenciales de los opcionales",
+    "pt": "Base nebulosa — Não saber exatamente quanto são seus essenciais mensais vs. opcionais"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Choisissez une petite victoire pour demain matin (résilier un abonnement inutile, appeler un service).",
         "Bannissez les calculs après 21h : notez le chiffre sur papier et refermez le carnet."
       ]
+    },
+    "es": {
+      "T": "Niebla alta por dinero — Reduce el problema a una cifra diurna clara",
+      "D": "La economía conductual muestra que evitar los números dispara más ansiedad que conocer el dato exacto. No necesitas resolver 5 años esta noche — solo 10 minutos tranquilos de día.",
+      "S": "«Ningún problema financiero se ha resuelto a medianoche. Mañana a las 10 AM dedicaré 10 minutos serenos a un paso concreto.»",
+      "L": [
+        "Anota SOLO tus 4 gastos esenciales mínimos al mes (vivienda, comida, servicios, transporte).",
+        "Elige una victoria breve para mañana por la mañana (cancelar una suscripción sin uso o llamar a un proveedor).",
+        "Prohíbe hacer cuentas después de las 9 PM — apunta la cifra en papel y cierra la libreta."
+      ]
+    },
+    "pt": {
+      "T": "Névoa alta com dinheiro — Encolha o problema para um número à luz do dia",
+      "D": "Estudos de finanças comportamentais mostram que evitar números gera mais ansiedade do que saber o valor exato. Você não precisa de um plano de 5 anos à noite — só 10 minutos calmos de dia.",
+      "S": "«Nenhum problema financeiro foi resolvido à meia-noite. Amanhã às 10h vou dedicar 10 minutos serenos a um passo prático.»",
+      "L": [
+        "Anote APENAS seus 4 custos mensais básicos de sobrevivência (moradia, comida, contas essenciais, transporte).",
+        "Escolha uma pequena vitória para amanhã cedo (cancelar uma assinatura parada ou ligar para negociar).",
+        "Proíba contas após as 21h — registre a dúvida no papel e feche o caderno."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Automatisez alertes et échéances pour libérer totalement votre charge mentale.",
         "Remplacez l’achat réflexe de fatigue par une règle d’attente de 24 heures."
       ]
+    },
+    "es": {
+      "T": "Tensión manejable — Fija una cita semanal de 15 minutos con tus cuentas",
+      "D": "Ya tienes conciencia de tus finanzas, pero preocupaciones sueltas invaden tu foco diario. Darles un horario fijo semanal evita que secuestren toda la semana.",
+      "S": "«El dinero pertenece a mi revisión semanal de 15 minutos, no a cada rato libre de la semana.»",
+      "L": [
+        "Agenda una cita fija semanal de 15 minutos con café o té para revisar cuentas con calma.",
+        "Automatiza alertas de vencimiento para descargar tu memoria.",
+        "Sustituye una app de compras por estrés con la regla de esperar 24 horas en lista de deseos."
+      ]
+    },
+    "pt": {
+      "T": "Tensão administrável — Marque um encontro semanal de 15 min com suas finanças",
+      "D": "Você tem boa noção financeira, mas preocupações soltas vazam para o foco do dia. Dar um horário fixo na semana impede que invadam todas as tardes.",
+      "S": "«Assuntos de dinheiro pertencem à minha revisão de 15 minutos na semana, não a todo instante livre.»",
+      "L": [
+        "Reserve um bloco semanal recorrente de 15 minutos com café ou chá para olhar tudo em paz.",
+        "Ative lembretes automáticos de contas para zerar o peso na memória.",
+        "Troque um impulso de compra por cansaço pela regra de esperar 24 horas na lista de desejos."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Mettez à jour en 5 min une fois par mois votre aperçu de charges essentielles.",
         "Coupez les fils financiers anxiogènes qui nourrissent l’urgence artificielle.",
         "Reconnaissez un domaine concret où vos habitudes régulières vous protègent déjà."
+      ]
+    },
+    "es": {
+      "T": "Calma financiera firme — Deja que tus sistemas simples trabajen por ti",
+      "D": "Tu relación emocional con el dinero es estable y proactiva. Mantén rutinas ligeras y cuídate del ruido comparativo.",
+      "S": "«Mi plan financiero refleja mi vida real, no el escaparate ajeno.»",
+      "L": [
+        "Actualiza en 5 minutos una vez al mes el resumen de tus gastos esenciales.",
+        "Silencia cuentas de redes que disparen comparaciones o urgencia innecesaria.",
+        "Reconoce un área concreta donde tus hábitos constantes ya te dieron tranquilidad."
+      ]
+    },
+    "pt": {
+      "T": "Calma financeira consistente — Deixe sistemas simples fazerem o trabalho pesado",
+      "D": "Sua relação emocional com dinheiro está firme e proativa. Mantenha rotinas leves e bloqueie o ruído de comparação.",
+      "S": "«Meu plano financeiro combina com minha vida real, não com o palco editado de outra pessoa.»",
+      "L": [
+        "Atualize seu resumo mensal de essenciais em 5 minutos uma vez por mês.",
+        "Silencie perfis financeiros que geram comparação ou urgência desnecessária.",
+        "Reconheça uma área prática em que seus hábitos constantes já protegeram você."
       ]
     }
   }

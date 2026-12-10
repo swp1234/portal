@@ -171,16 +171,86 @@
     "stickyBtn": "未来の自分 →"
   },
   "es": {
-    "title": "Matriz de Claridad para Decisiones Laborales | DopaBrain",
-    "heroTitle": "Matriz de Claridad para Decisiones Laborales",
-    "heroLead": "Evalúa 5 ejes de claridad profesional y diseña una prueba sin riesgo de 14 días.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Matriz de Claridad para Decisiones de Carrera | DopaBrain",
+    "heroTitle": "Matriz de Claridad para Decisiones Clave de Carrera",
+    "heroLead": "¿Dudando entre quedarte, pivotar o tomar una oferta mientras analizas cada riesgo? Evalúa 5 dimensiones laborales en local y define un experimento seguro de 14 días.",
+    "metaDesc": "¿Indeciso entre quedarte, cambiar de rumbo o aceptar una oferta? Evalúa 5 ejes de decisión laboral en local y diseña una prueba real de 14 días de bajo riesgo.",
+    "kicker": "ENCRUCIJADA LABORAL • MATRIZ DE VALORES Y ENERGÍA",
+    "chip1": "5 Ejes de Decisión",
+    "chip2": "Prueba de 14 Días",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE LA NIEBLA EN TU DECISIÓN LABORAL (1 = CLARA, 5 = CONFUSA)",
+    "step1Title": "¿Qué está nublando tu decisión profesional ahora mismo?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato laboral sale de aquí.",
+    "inputLabel": "Opcional: La ÚNICA pregunta real que puedo probar en los próximos 14 días (100 % local):",
+    "ctaBtn": "Construir mi Plan de Claridad Laboral",
+    "resultBadge": "PASO 2 • TU PLAN DE CLARIDAD Y PRUEBA DE CARRERA",
+    "noteTitle": "Mi Prueba de Evidencia Real en 14 Días",
+    "meterLabel": "Preparación para Decidir con Claridad",
+    "scriptTitle": "Marco Anti-Arrepentimiento para Decidir",
+    "stepsTitle": "3 Pasos Estructurados para Pasar de Dar Vueltas a Evidencia",
+    "stickyTitle": "¿Curiosidad por lo que tus prioridades futuras señalan?",
+    "stickySub": "Explora gratis el Perfil de Tu Yo Futuro",
+    "stickyBtn": "Yo Futuro →"
   },
   "pt": {
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
     "title": "Matriz de Clareza para Decisões de Carreira | DopaBrain",
-    "heroTitle": "Matriz de Clareza para Decisões de Carreira",
-    "heroLead": "Avalie 5 eixos de decisão profissional e crie um teste de baixo risco em 14 dias.",
-    "back": "← Wellness Lab"
+    "heroTitle": "Matriz de Clareza para Decisões Importantes de Carreira",
+    "heroLead": "Em dúvida entre ficar, pivotar ou aceitar uma nova vaga enquanto pensa em cada risco? Avalie 5 dimensões localmente e crie um teste real de 14 dias.",
+    "metaDesc": "Dividido entre ficar, mudar de área ou aceitar uma proposta? Avalie 5 eixos de decisão profissional localmente e defina um teste de 14 dias de baixo risco.",
+    "kicker": "ENCRUZILHADA PROFISSIONAL • MATRIZ DE VALORES E ENERGIA",
+    "chip1": "5 Eixos de Decisão",
+    "chip2": "Teste de 14 Dias",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE A NÉVOA DA DECISÃO ATUAL (1 = CLARA, 5 = CONFUSA)",
+    "step1Title": "O que está nublando sua decisão profissional neste momento?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada profissional é enviado.",
+    "inputLabel": "Opcional: A ÚNICA dúvida concreta que posso testar nos próximos 14 dias (100 % local):",
+    "ctaBtn": "Montar Plano de Clareza Profissional",
+    "resultBadge": "PASSO 2 • SEU PLANO DE CLAREZA E EXPERIMENTO DE CARREIRA",
+    "noteTitle": "Meu Teste de Evidência Real em 14 Dias",
+    "meterLabel": "Prontidão para Decidir com Clareza",
+    "scriptTitle": "Enquadramento Antiarrependimento para Decidir",
+    "stepsTitle": "3 Passos Práticos para Sair da Ruminação Rumo a Dados",
+    "stickyTitle": "Quer descobrir o que suas prioridades futuras apontam?",
+    "stickySub": "Explore grátis o Perfil do Seu Eu Futuro",
+    "stickyBtn": "Eu Futuro →"
   },
   "de": {
     "title": "Karriere-Entscheidungs-Klarheitsmatrix | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "沉没成本牵绊 — 留下来主要是舍不得已投入的年资，而非未来契合度",
     "ja": "サンクコスト執着 — 今後の適性より「これまでかけた年数」が惜しくて離れられない",
     "de": "Sunk-Cost-Sog — Bleiben vor allem wegen investierter Jahre statt künftiger Passung",
-    "fr": "Coûts irrécupérables — Rester surtout pour les années passées plutôt que pour l’avenir"
+    "fr": "Coûts irrécupérables — Rester surtout pour les années passées plutôt que pour l’avenir",
+    "es": "Peso del costo hundido — Quedarte sobre todo por los años invertidos y no por encaje futuro",
+    "pt": "Peso do custo afundado — Ficar mais pelos anos já investidos do que pelo encaixe futuro"
   },
   {
     "id": "status_pressure",
@@ -307,7 +379,9 @@
     "zh": "外界体面杂音 — 把头衔光环和他人期待看得比日常消耗更重",
     "ja": "他人の目・体裁圧 — 毎日のエネルギーより肩書きや周囲の期待を気にしすぎる",
     "de": "Status-Rauschen von außen — Prestige und fremde Erwartungen über Tagesenergie stellen",
-    "fr": "Bruit de statut social — Placer prestige ou regard d’autrui avant votre énergie réelle"
+    "fr": "Bruit de statut social — Placer prestige ou regard d’autrui avant votre énergie réelle",
+    "es": "Ruido de estatus externo — Poner prestigio o expectativas ajenas por encima de tu energía diaria",
+    "pt": "Ruído de status externo — Pesar prestígio ou opinião alheia acima da sua energia diária"
   },
   {
     "id": "energy_mismatch",
@@ -316,7 +390,9 @@
     "zh": "核心工作慢性耗竭 — 不是短期加班忙，而是每天核心任务本身在吸干你",
     "ja": "日常業務の慢性消耗 — 一時的な繁忙期ではなく中心業務そのもので毎日消耗している",
     "de": "Chronischer Energieräuber — Kernaufgaben laugen dauerhaft aus, nicht nur Spitzenzeiten",
-    "fr": "Usure de fond quotidienne — Le cœur même du poste vous épuise durablement"
+    "fr": "Usure de fond quotidienne — Le cœur même du poste vous épuise durablement",
+    "es": "Desgaste crónico — Sentirte vaciado por las tareas centrales del rol, no solo por una mala semana",
+    "pt": "Dreno crônico de energia — Esgotar-se com as tarefas centrais da rotina, não só num pico pontual"
   },
   {
     "id": "missing_data",
@@ -325,7 +401,9 @@
     "zh": "只空想不调研 — 只在脑内推演利弊，还没和圈内人聊过真实情况",
     "ja": "検証なき頭内シミュレーション — 現場の人に聞いたり試したりせず頭だけで悩んでいる",
     "de": "Grübeln statt Testen — Im Kopf durchspielen, ohne mit Insidern gesprochen zu haben",
-    "fr": "Imaginer au lieu d’enquêter — Tourner en rond sans parler à des gens du domaine"
+    "fr": "Imaginer au lieu d’enquêter — Tourner en rond sans parler à des gens du domaine",
+    "es": "Imaginar en vez de contrastar — Dar vueltas mentales sin hablar con gente que ya está dentro",
+    "pt": "Imaginar em vez de testar — Ruminar hipóteses sem conversar com quem já atua na área"
   },
   {
     "id": "all_or_nothing",
@@ -334,7 +412,9 @@
     "zh": "终身定型恐惧 — 把下一步看得像签下一份不可逆的终身卖身契",
     "ja": "やり直し不可の恐怖 — 次の決断を一度きりの取り返しがつかない契約のように感じる",
     "de": "Endgültigkeits-Angst — Den nächsten Schritt wie einen unumkehrbaren Lebensvertrag sehen",
-    "fr": "Peur de l’irréversible — Voir le prochain pas comme un engagement figé à vie"
+    "fr": "Peur de l’irréversible — Voir le prochain pas comme un engagement figé à vie",
+    "es": "Miedo a decisión irreversible — Tratar el siguiente paso como un contrato vitalicio sin vuelta atrás",
+    "pt": "Medo de escolha permanente — Tratar o próximo passo como um contrato definitivo irreversível"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Planifiez deux échanges de 15 min avec des personnes déjà sur la piste envisagée.",
         "Fixez une date de revue à J+14 pour cesser de décider chaque soir dans le vide."
       ]
+    },
+    "es": {
+      "T": "Niebla decisoria alta — Cambia la rumiación por un prototipo de 14 días",
+      "D": "Elegir carrera paraliza cuando intentas resolver 5 años en abstracto. Conseguir 2 datos reales en 14 días convierte la angustia en comparación clara.",
+      "S": "«No necesito garantía a 10 años; solo necesito evidencia suficiente para elegir los próximos 12 meses con solidez.»",
+      "L": [
+        "Haz dos columnas honestas: qué te da energía semanal vs. qué te agota con cualquier jefe.",
+        "Agenda dos charlas breves de 15 minutos con personas dentro del rol objetivo antes de decidir.",
+        "Fija una fecha clara de revisión dentro de 14 días para dejar de rumiar cada noche."
+      ]
+    },
+    "pt": {
+      "T": "Névoa decisória alta — Troque ruminação abstrata por um protótipo de 14 dias",
+      "D": "Decisões de carreira paralisam quando você tenta adivinhar 5 anos só de cabeça. Coletar 2 dados reais em 14 dias transforma ansiedade em comparação objetiva.",
+      "S": "«Não preciso de garantia para 10 anos — só preciso de evidência real para escolher bem os próximos 12 meses.»",
+      "L": [
+        "Escreva duas colunas sinceras: o que recarrega sua semana vs. o que drena você em qualquer chefia.",
+        "Agende duas conversas informais de 15 min com pessoas que já vivem o caminho desejado.",
+        "Marque uma data exata de decisão daqui a 14 dias para parar de sofrer toda noite."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Levez cette semaine la plus grande zone d’ombre avec une vraie question ciblée.",
         "Notez un point d’étape à 6 mois pour vous rappeler que rien n’est figé."
       ]
+    },
+    "es": {
+      "T": "Claridad emergente — Pon a prueba tu mejor opción frente a energía y crecimiento",
+      "D": "Tus prioridades están aclarándose. Probar tus supuestos con un plan de respaldo te dará confianza serena.",
+      "S": "«Un paso reversible respaldado por conversaciones reales supera quedarme congelado por miedo.»",
+      "L": [
+        "Puntúa del 1 al 5 tus dos mejores opciones en energía diaria, aprendizaje, salario y autonomía.",
+        "Identifica tu mayor incógnita y resuélvela esta semana con un correo o pregunta directa.",
+        "Define cómo evaluarás la decisión a los 6 meses para recordar que sigue siendo adaptable."
+      ]
+    },
+    "pt": {
+      "T": "Clareza emergente — Teste sua opção principal contra energia e crescimento",
+      "D": "Suas prioridades estão ficando nítidas. Validar suas premissas com um plano B concreto trará confiança tranquila.",
+      "S": "«Um passo reversível apoiado em conversas reais vale mais do que permanecer paralisado pelo medo.»",
+      "L": [
+        "Dê notas de 1 a 5 às duas principais opções em energia diária, aprendizado, renda e autonomia.",
+        "Identifique a maior dúvida aberta e responda com uma pergunta ou mensagem concreta esta semana.",
+        "Defina um critério de revisão em 6 meses para lembrar que o caminho continua ajustável."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Posez la première démarche concrète sous 48 h (candidature, négociation ou recadrage du poste).",
         "Coupez la veille d’autres offres une fois décidé(e) pour éviter le doute inutile.",
         "Programmez un bilan à 90 jours pour évaluer le ressenti réel sur le terrain."
+      ]
+    },
+    "es": {
+      "T": "Alta claridad de decisión — Comprométete con calma con tu siguiente etapa",
+      "D": "Has separado el ruido externo de tus valores reales y tienes perspectiva sólida. Da el paso con serenidad y dales pista limpia a los próximos meses.",
+      "S": "«Tomé una decisión informada con la mejor claridad de hoy, y podré ajustar conforme aprenda.»",
+      "L": [
+        "Ejecuta el primer trámite concreto (postular, negociar o rediseñar tu rol) en menos de 48 horas.",
+        "Deja de mirar ofertas alternativas una vez que decidas para aquietar la duda posterior.",
+        "Programa un recordatorio a 90 días para evaluar cómo se siente en la práctica."
+      ]
+    },
+    "pt": {
+      "T": "Alta clareza decisória — Comprometa-se com calma com seu próximo capítulo",
+      "D": "Você separou o barulho externo dos seus valores reais e reuniu boa perspectiva. Avance com tranquilidade e dê espaço para o novo ciclo.",
+      "S": "«Fiz uma escolha bem informada com a clareza de hoje, e posso ajustar à medida que aprendo.»",
+      "L": [
+        "Dê o primeiro passo prático (candidatar, negociar ou ajustar escopo atual) em até 48 horas.",
+        "Pare de olhar vagas paralelas depois de decidir para evitar dúvida pós-escolha.",
+        "Marque um balanço em 90 dias para avaliar como a rotina realmente se sente na prática."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "睡眠サウンド →"
   },
   "es": {
-    "title": "Bóveda Nocturna para Vaciar la Mente | DopaBrain",
-    "heroTitle": "Bóveda Nocturna para Vaciar la Mente",
-    "heroLead": "Audita 5 bucles mentales nocturnos y guarda tus pendientes hasta la mañana.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Bóveda Nocturna para Mente Acelerada Antes de Dormir | DopaBrain",
+    "heroTitle": "Bóveda Nocturna para Descargar Pensamientos Antes de Dormir",
+    "heroLead": "¿Tocas la almohada y tu cerebro empieza a enumerar pendientes y recuerdos incómodos? Evalúa 5 bucles nocturnos en local y apárcalos con calma hasta mañana.",
+    "metaDesc": "¿Apoyas la cabeza y tu mente repasa errores y pendientes de mañana? Audita 5 bucles nocturnos en local y déjalos guardados con seguridad hasta el amanecer.",
+    "kicker": "DESCARGA MENTAL NOCTURNA • 100 % PRIVADO",
+    "chip1": "5 Bucles Nocturnos",
+    "chip2": "Aparcamiento Matinal",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • EVALÚA EL RUIDO MENTAL DE ESTA NOCHE (1 = CALMA, 5 = ACELERADO)",
+    "step1Title": "¿Qué mantiene girando tu mente a la hora de dormir hoy?",
+    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador; nada personal sale de aquí.",
+    "inputLabel": "Aparca aquí el pensamiento #1 de mañana para que tu cerebro suelte esta noche (100 % local):",
+    "ctaBtn": "Guardar Pensamientos Hasta Mañana",
+    "resultBadge": "PASO 2 • DESCARGA MENTAL NOCTURNA COMPLETADA",
+    "noteTitle": "Guardado a Salvo Hasta Mañana por la Mañana",
+    "meterLabel": "Calma Cognitiva Antes de Dormir",
+    "scriptTitle": "Señal Nocturna de Cierre Mental",
+    "stepsTitle": "3 Gestos Suaves Tras Cerrar tu Bóveda Nocturna",
+    "stickyTitle": "¿Quieres lluvia suave o ruido marrón para conciliar el sueño?",
+    "stickySub": "Abre gratis el Mezclador de Ruido Blanco para Dormir",
+    "stickyBtn": "Sonidos →"
   },
   "pt": {
-    "title": "Cofre Mental Pré-Sono para Esvaziar Ideias | DopaBrain",
-    "heroTitle": "Cofre Mental Pré-Sono para Esvaziar Ideias",
-    "heroLead": "Mapeie 5 ciclos de pensamentos noturnos e estacione preocupações até amanhã.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Cofre Noturno para Mente Acelerada Antes de Dormir | DopaBrain",
+    "heroTitle": "Cofre Noturno de Pensamentos Acelerados Antes de Dormir",
+    "heroLead": "Bota a cabeça no travesseiro e a mente lista cada erro passado e tarefa de amanhã? Avalie 5 ciclos noturnos localmente e estacione tudo até a manhã.",
+    "metaDesc": "Encosta a cabeça no travesseiro e o cérebro dispara memórias e tarefas de amanhã? Audite 5 ciclos noturnos localmente e estacione tudo até de manhã.",
+    "kicker": "DESCARREGO MENTAL NOTURNO • COFRE 100 % LOCAL",
+    "chip1": "5 Ciclos Noturnos",
+    "chip2": "Estacionamento Matinal",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE O BARULHO MENTAL DESTA NOITE (1 = CALMO, 5 = ACELERADO)",
+    "step1Title": "O que está mantendo sua mente girando na hora de deitar hoje?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Estacione aqui o pensamento #1 de amanhã para sua mente soltar hoje (100 % local):",
+    "ctaBtn": "Trancar Pensamentos Até Amanhã",
+    "resultBadge": "PASSO 2 • DESCARGA MENTAL NOTURNA CONCLUÍDA",
+    "noteTitle": "Estacionado com Segurança Até Amanhã de Manhã",
+    "meterLabel": "Silêncio Cognitivo Noturno",
+    "scriptTitle": "Sinal de Encerramento Mental da Noite",
+    "stepsTitle": "3 Passos Suaves Após Fechar Seu Cofre",
+    "stickyTitle": "Quer chuva leve ou ruído marrom para adormecer?",
+    "stickySub": "Abra grátis o Mixer de Ruído Branco Noturno",
+    "stickyBtn": "Sons Sono →"
   },
   "de": {
     "title": "Gedanken-Tresor vor dem Einschlafen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "明日待办彩排 — 生怕明天忘了，一直在脑子里默背任务表",
     "ja": "明日の予定リハーサル — 忘れないように頭の中で何度もタスクを反芻する",
     "de": "Morgen-To-do-Probe — Aufgaben im Kopf wiederholen, um nichts zu vergessen",
-    "fr": "Répétition du programme de demain — Réciter la liste pour ne rien oublier"
+    "fr": "Répétition du programme de demain — Réciter la liste pour ne rien oublier",
+    "es": "Ensayo de pendientes de mañana — Repetir tareas mentalmente para no olvidarlas",
+    "pt": "Ensaio das tarefas de amanhã — Repetir listas na cabeça para não esquecer nada"
   },
   {
     "id": "social_replay",
@@ -307,7 +379,9 @@
     "zh": "尴尬对话回放 — 反复重写白天下意识说出口的话或表情",
     "ja": "会話の気まずい再生 — 昼に言った言葉や反応を頭の中で何度も修正する",
     "de": "Peinliche Gesprächs-Wiederholung — Gesagtes von heute gedanklich endlos neu schneiden",
-    "fr": "Rediffusion sociale — Rééditer en boucle ce que vous avez dit plus tôt"
+    "fr": "Rediffusion sociale — Rééditer en boucle ce que vous avez dit plus tôt",
+    "es": "Repetición de charlas incómodas — Re-editar algo que dijiste durante el día",
+    "pt": "Replay de conversas — Ficar reeditando na mente algo que você disse mais cedo"
   },
   {
     "id": "clock_pressure",
@@ -316,7 +390,9 @@
     "zh": "算睡眠时长焦虑 — “要是现在睡着还能睡 X 小时……”反复看表心算",
     "ja": "睡眠時間の逆算不安 — 「今寝たらあと何時間眠れるか」時計を見て計算する",
     "de": "Schlafzeit-Rechenstress — Ständig rechnen: „Wenn ich jetzt schlafe, bleiben X Stunden…“",
-    "fr": "Calcul anxieux du sommeil — Compter les heures restantes si vous vous endormez là"
+    "fr": "Calcul anxieux du sommeil — Compter les heures restantes si vous vous endormez là",
+    "es": "Cálculo de horas de sueño — Contar «si me duermo ahora alcanzo X horas…»",
+    "pt": "Matemática do relógio — Ficar calculando «se dormir agora terei X horas…»"
   },
   {
     "id": "late_scrolling",
@@ -325,7 +401,9 @@
     "zh": "关灯前强刺激刷屏 — 临睡前还在刷刺激新闻或短视频流",
     "ja": "消灯直前までのスマホ刺激 — 寝る直前まで刺激の強いニュースやSNSを見る",
     "de": "Spätes Bildschirm-Scrollen — Kurz vorm Lichtaus noch aufwühlende Feeds lesen",
-    "fr": "Écran stimulant tardif — Scroller actualités vives ou réseaux juste avant d’éteindre"
+    "fr": "Écran stimulant tardif — Scroller actualités vives ou réseaux juste avant d’éteindre",
+    "es": "Estímulo de pantalla tardío — Leer noticias o redes intensas justo antes de apagar la luz",
+    "pt": "Tela intensa antes de deitar — Ler notícias ou feeds agitados logo antes de apagar a luz"
   },
   {
     "id": "unresolved_worry",
@@ -334,7 +412,9 @@
     "zh": "黑夜无解“万一” — 关了灯后在黑暗里试图想通人生大难题",
     "ja": "暗闇での「もしも」思考 — 真っ暗な中で答えの出ない大きな悩みを解こうとする",
     "de": "Offene „Was wäre wenn“-Schleifen — Im Dunkeln große Lebensfragen lösen wollen",
-    "fr": "Boucles « Et si… » nocturnes — Tenter de résoudre de grands dilemmes dans le noir"
+    "fr": "Boucles « Et si… » nocturnes — Tenter de résoudre de grands dilemmes dans le noir",
+    "es": "Bucles abiertos de «¿y si…?» — Intentar resolver grandes dilemas de vida a oscuras",
+    "pt": "Ciclos de «e se…?» — Tentar resolver grandes questões da vida no escuro da cama"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Coupez les écrans et faites 60 secondes d’expiration longue (4 s inspir / 6 s expir).",
         "Pratiquez le brassage cognitif : visualisez des images neutres sans lien (pomme, banc, nuage, lanterne)."
       ]
+    },
+    "es": {
+      "T": "Mente nocturna acelerada — Descarga en papel y cambia a barajado cognitivo",
+      "D": "Scullin et al. (2018) demostraron que anotar una lista concreta 5 min antes de dormir acelera el sueño al cortar el ensayo mental.",
+      "S": "«Todo cabo suelto ya quedó guardado para mañana por la mañana. Nada se resuelve a oscuras esta noche.»",
+      "L": [
+        "Gira el reloj fuera de tu vista: mirar la hora dispara alertas de vigilia.",
+        "Atenúa pantallas y haz 60 segundos de respiración lenta (4 inhalar / 6 exhalar).",
+        "Usa «barajado cognitivo»: imagina objetos neutros al azar (manzana, banco, nube, farol) para cortar el análisis."
+      ]
+    },
+    "pt": {
+      "T": "Mente noturna acelerada — Despeje no papel e use embaralhamento cognitivo",
+      "D": "Pesquisa de Scullin et al. (2018) mostrou que escrever tarefas concretas por 5 min antes de deitar reduz o tempo até dormir ao encerrar o ensaio mental.",
+      "S": "«Cada pendência está anotada para amanhã cedo. Nada precisa ser resolvido no escuro hoje.»",
+      "L": [
+        "Vire o relógio para longe da vista — checar horas eleva hormônios de alerta.",
+        "Reduza luzes e faça 60 segundos de respiração calma (4 seg inspirando / 6 seg soltando).",
+        "Pratique «embaralhamento cognitivo»: visualize objetos neutros aleatórios (maçã, ponte, nuvem, lanterna) para distrair a lógica."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Accompagnez la transition avec un son doux ou quelques pages de livre papier.",
         "Relâchez épaules, mâchoire et langue à chaque lente expiration."
       ]
+    },
+    "es": {
+      "T": "Charla mental leve — Cierra el día con una señal clara de descanso",
+      "D": "Tu cerebro solo pide una señal de «cerrado por hoy». Anotar el primer paso de mañana libera el estado de alerta residual.",
+      "S": "«Hoy terminó; el primer paso de mañana ya espera a salvo en mi lista.»",
+      "L": [
+        "Deja el móvil cargando al otro lado del cuarto antes de acostarte.",
+        "Usa sonido ambiente suave o lee 5 páginas en papel ligero para bajar revoluciones.",
+        "Afloja hombros y separa la lengua del paladar al exhalar."
+      ]
+    },
+    "pt": {
+      "T": "Tagarelice mental leve — Feche o dia com um sinal claro de pausa",
+      "D": "Sua mente só precisa de um aviso claro de «encerrado por hoje». Anotar o primeiro passo da manhã desfaz o alerta residual suavemente.",
+      "S": "«Hoje acabou; o primeiro passo de amanhã já está guardado em segurança na lista.»",
+      "L": [
+        "Coloque o celular carregando do outro lado do quarto antes de deitar.",
+        "Combine som ambiente baixo ou 5 páginas leves em papel para desacelerar.",
+        "Solte os ombros e desencoste a língua do céu da boca ao expirar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez la chambre fraîche, sombre et silencieuse.",
         "Laissez venir le sommeil naturellement sans chercher à le forcer.",
         "Ne rouvrez votre note demain qu’après votre premier verre d’eau."
+      ]
+    },
+    "es": {
+      "T": "Mente serena antes de dormir — Disfruta un descanso profundo",
+      "D": "Tu transición nocturna está tranquila y ordenada hoy. Sigue honrando ese puente suave entre cerrar el día y dormir.",
+      "S": "«Mi mente está tranquila y lista para un descanso profundo y natural.»",
+      "L": [
+        "Mantén el cuarto fresco, oscuro y silencioso.",
+        "Deja llegar el sueño de forma natural sin forzarlo.",
+        "Vuelve a tu nota aparcada mañana solo después de tomar agua al despertar."
+      ]
+    },
+    "pt": {
+      "T": "Mente calma antes de dormir — Aproveite um descanso restaurador",
+      "D": "Sua transição para o sono está leve e silenciosa hoje. Continue honrando essa passagem gentil entre o fim do dia e a cama.",
+      "S": "«Minha mente está tranquila e pronta para um sono profundo e natural hoje.»",
+      "L": [
+        "Mantenha o quarto fresco, escuro e silencioso.",
+        "Deixe o sono chegar naturalmente sem forçar.",
+        "Abra sua nota estacionada amanhã somente após seu primeiro copo de água."
       ]
     }
   }

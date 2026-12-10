@@ -171,16 +171,86 @@
     "stickyBtn": "デトックスへ →"
   },
   "es": {
-    "title": "Auditoría de Notificaciones y Calma Digital | DopaBrain",
-    "heroTitle": "Auditoría de Notificaciones y Calma Digital",
-    "heroLead": "Detecta 5 fugas de atención en tu móvil y silencia el 80 % del ruido en 3 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoría de Alertas del Móvil y Calma Digital | DopaBrain",
+    "heroTitle": "Auditoría de Notificaciones del Móvil y Calma Digital",
+    "heroLead": "¿Mente dispersa antes del mediodía por puntitos rojos y vibraciones? Evalúa 5 fugas de atención en tu móvil en local y apaga el 80 % del ruido en 3 minutos.",
+    "metaDesc": "¿Disperso antes de mediodía por globos rojos y vibraciones? Audita 5 fugas de notificación en local y silencia el 80 % del ruido digital en 3 minutos.",
+    "kicker": "MINIMALISMO DIGITAL • HIGIENE DE NOTIFICACIONES",
+    "chip1": "5 Fugas de Alerta",
+    "chip2": "Ajuste en 3 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS INTERRUPCIONES DIARIAS DEL MÓVIL (1 = CALMA, 5 = CONSTANTE)",
+    "step1Title": "¿Qué avisos del teléfono secuestran tu atención sin permiso?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: 3 apps no humanas cuyas notificaciones apagaré AHORA mismo (100 % local):",
+    "ctaBtn": "Crear Plan de Móvil en Calma (3 Min)",
+    "resultBadge": "PASO 2 • TU ARQUITECTURA DE NOTIFICACIONES EN CALMA",
+    "noteTitle": "Primeras 3 Apps para Silenciar Hoy",
+    "meterLabel": "Puntuación de Santuario Atencional",
+    "scriptTitle": "Regla de Notificaciones «Solo Humanos»",
+    "stepsTitle": "3 Ajustes Inmediatos que Reducen el Estrés Diario",
+    "stickyTitle": "¿Listo para probar 30 minutos tranquilos sin mirar el teléfono?",
+    "stickySub": "Inicia gratis el Temporizador de Desconexión Digital",
+    "stickyBtn": "Timer Détox →"
   },
   "pt": {
-    "title": "Auditoria de Notificações e Calma Digital | DopaBrain",
-    "heroTitle": "Auditoria de Notificações e Calma Digital",
-    "heroLead": "Mapeie 5 distrações do celular e silencie 80% do ruído de alertas em 3 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoria de Notificações do Celular e Calma Digital | DopaBrain",
+    "heroTitle": "Auditoria de Notificações do Celular e Calma Digital",
+    "heroLead": "Sentindo a mente fragmentada antes mesmo do almoço com vibrações e pontinhos vermelhos? Audite 5 drenos localmente e corte 80 % do ruído em 3 minutos.",
+    "metaDesc": "Disperso antes do meio-dia por bolinhas vermelhas e alertas? Audite 5 vazamentos de atenção localmente e silencie 80 % do barulho em 3 minutos.",
+    "kicker": "MINIMALISMO DIGITAL • HIGIENE DE ALERTAS",
+    "chip1": "5 Vazamentos de Alerta",
+    "chip2": "Ajustes em 3 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • MEÇA SUAS INTERRUPÇÕES NO CELULAR (1 = CALMO, 5 = CONSTANTE)",
+    "step1Title": "Quais alertas do telefone sequestram seu foco sem pedir licença?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: 3 apps não humanos cujas notificações vou desligar AGORA (100 % local):",
+    "ctaBtn": "Gerar Plano de Celular Calmo (3 Min)",
+    "resultBadge": "PASSO 2 • SUA ARQUITETURA DE NOTIFICAÇÕES CALMAS",
+    "noteTitle": "Primeiros 3 Apps para Silenciar Hoje",
+    "meterLabel": "Índice de Santuário de Atenção",
+    "scriptTitle": "Regra de Alertas «Somente Humanos»",
+    "stepsTitle": "3 Ajustes Imediatos que Cortam o Estresse Diário",
+    "stickyTitle": "Pronto para testar 30 minutos leves longe do celular?",
+    "stickySub": "Inicie grátis o Timer de Detox Digital",
+    "stickyBtn": "Timer Detox →"
   },
   "de": {
     "title": "Smartphone-Meldungs- & Digital-Ruhe-Audit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "算法推荐与营销轰炸 — 电商促销、资讯弹窗、外卖和点赞全天叮咚不停",
     "ja": "アルゴリズム通知乱発 — 通販セール・ニュース・SNSいいね通知が一日中鳴り続ける",
     "de": "Algorithmus-Pushs — Promo-, News-, Liefer- und Social-Apps brummen den ganzen Tag",
-    "fr": "Alertes algorithmiques — Promos, actus, livraisons et likes vibrent non-stop"
+    "fr": "Alertes algorithmiques — Promos, actus, livraisons et likes vibrent non-stop",
+    "es": "Empujones algorítmicos — Apps de ofertas, noticias, envíos o redes vibrando todo el día",
+    "pt": "Notificações algorítmicas — Apps de loja, notícias, entrega e redes vibrando o dia inteiro"
   },
   {
     "id": "red_badges",
@@ -307,7 +379,9 @@
     "zh": "小红点数字强迫 — 每次一解锁屏幕看到未读角标心里就一阵微焦虑",
     "ja": "赤いバッジの圧 — ロック解除のたびに未読数字が目に入り無意識に焦らされる",
     "de": "Rote-Punkte-Sog — Ungelesene Zähler erzeugen bei jedem Entsperren leichten Druck",
-    "fr": "Pression des pastilles rouges — Chaque compteur non lu crée une micro-urgence au déverrouillage"
+    "fr": "Pression des pastilles rouges — Chaque compteur non lu crée une micro-urgence au déverrouillage",
+    "es": "Imán de globos rojos — Contadores sin leer generando micro-urgencia cada vez que desbloqueas",
+    "pt": "Ímã das bolinhas vermelhas — Números não lidos gerando urgência sutil ao desbloquear"
   },
   {
     "id": "desk_presence",
@@ -316,7 +390,9 @@
     "zh": "手机正放桌边 — 工作时始终屏幕朝上放在键盘旁随时亮起",
     "ja": "机上の常時露出 — 作業中ずっとキーボード横に画面を上にして置いている",
     "de": "Handy auf dem Tisch — Display liegt während der Arbeit griffbereit neben der Tastatur",
-    "fr": "Téléphone posé face visible — Écran posé à côté du clavier pendant tout le travail"
+    "fr": "Téléphone posé face visible — Écran posé à côté du clavier pendant tout le travail",
+    "es": "Móvil sobre la mesa — Pantalla boca arriba al lado del teclado mientras intentas concentrarte",
+    "pt": "Celular na mesa — Tela virada para cima ao lado do teclado durante o trabalho"
   },
   {
     "id": "phantom_check",
@@ -325,7 +401,9 @@
     "zh": "无意识“幻觉解锁” — 等电梯、等加载哪怕只空 10 秒就条件反射摸手机",
     "ja": "反射ロック解除 — エレベーターや待ち時間の10秒すら無意識に画面を開いてしまう",
     "de": "Phantom-Entsperren — Bei jeder 10-Sekunden-Pause reflexhaft zum Handy greifen",
-    "fr": "Déverrouillage réflexe — Attraper le mobile dès la moindre attente de 10 secondes"
+    "fr": "Déverrouillage réflexe — Attraper le mobile dès la moindre attente de 10 secondes",
+    "es": "Desbloqueo reflejo — Tomar el teléfono en cada espera de 10 segundos o ascensor",
+    "pt": "Desbloqueio automático — Pegar o celular em qualquer fila de 10 segundos ou elevador"
   },
   {
     "id": "evening_pings",
@@ -334,7 +412,9 @@
     "zh": "夜间零静音宵禁 — 晚上九点半后群聊和工作邮件依然频频亮屏",
     "ja": "夜間おやすみ設定なし — 夜21時以降もグループチャットやメールで画面が光り続ける",
     "de": "Keine Ruhezeiten — Gruppenchats und Mails leuchten auch nach 21 Uhr ständig auf",
-    "fr": "Pas d’heures calmes — Groupes et e-mails continuent d’allumer l’écran après 21h"
+    "fr": "Pas d’heures calmes — Groupes et e-mails continuent d’allumer l’écran après 21h",
+    "es": "Sin horario de silencio — Chats grupales y correos iluminando la pantalla tras las 9 PM",
+    "pt": "Sem horário silencioso — Grupos e e-mails piscando a tela depois das 21h"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Programmez le mode Concentration et un résumé différé en journée puis dès 21h30.",
         "Rangez votre mobile dans une autre pièce ou un tiroir pendant votre tâche majeure du jour."
       ]
+    },
+    "es": {
+      "T": "Ruido alto de alertas — Aplica hoy la limpieza «Solo Humanos»",
+      "D": "Estudios sobre \"fuga cognitiva\" muestran que incluso tener el móvil visible boca abajo reduce la memoria operativa, y cada aviso fragmenta el enfoque 15–23 min.",
+      "S": "«Mi teléfono trabaja en mi horario. Solo personas reales y alarmas de agenda pueden interrumpir mi enfoque.»",
+      "L": [
+        "Apaga tiras, sonidos y globos rojos de toda app de compras, noticias, redes y juegos (toma 2 min).",
+        "Activa Resumen Programado o Modo Concentración en jornada laboral y tras las 21:30.",
+        "Deja el móvil boca abajo en otra habitación o cajón durante tu tarea #1 del día."
+      ]
+    },
+    "pt": {
+      "T": "Barulho alto de alertas — Faça agora a limpeza «Somente Humanos»",
+      "D": "Pesquisas de \"dreno cerebral\" mostram que até um celular visível sobre a mesa reduz memória de trabalho, e notificações fragmentam o foco por 15–23 min.",
+      "S": "«Meu celular obedece ao meu relógio. Apenas pessoas reais e alarmes de agenda podem interromper meu foco.»",
+      "L": [
+        "Desligue banners, sons e bolinhas vermelhas de lojas, notícias, redes e jogos (leva 2 minutos).",
+        "Ative Resumo Agendado / Modo Foco durante blocos de trabalho e após as 21h30.",
+        "Coloque o aparelho virado para baixo em outro cômodo ou gaveta durante sua tarefa #1."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Mettez en sourdine les conversations de groupe non urgentes en gardant les VIP actifs.",
         "Éloignez les applis tentantes hors du premier écran d’accueil."
       ]
+    },
+    "es": {
+      "T": "Calma parcial — Silencia grupos y oculta globos rojos",
+      "D": "Ya filtraste bastante ruido, pero puntos rojos y chats grupales aún roban miradas. Limpiar insignias en 60 segundos se siente sorprendentemente sereno.",
+      "S": "«Reviso mensajes con intención en mis horas fijas en vez de reaccionar a cada punto rojo.»",
+      "L": [
+        "Quita los contadores rojos en correo y mensajería — revísalos 3 veces fijas al día.",
+        "Silencia chats grupales no urgentes manteniendo avisos de personas VIP.",
+        "Saca las apps más tentadoras de la primera pantalla hacia una carpeta."
+      ]
+    },
+    "pt": {
+      "T": "Silêncio parcial — Agrupe conversas de grupo e esconda bolinhas vermelhas",
+      "D": "Você já cortou parte do ruído, mas selos vermelhos e grupos ativos ainda puxam olhares rápidos. Limpar selos em 60s traz alívio imediato.",
+      "S": "«Checo mensagens de propósito nos meus horários, em vez de reagir a cada ponto vermelho.»",
+      "L": [
+        "Desative os números vermelhos de não lidas no e-mail e mensagens — olhe 3 vezes fixas ao dia.",
+        "Silencie grupos não urgentes mantendo contatos diretos importantes liberados.",
+        "Tire redes sociais da primeira tela e mova para uma pasta interna."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Refusez par défaut les notifications à chaque installation d’une nouvelle appli.",
         "Gardez le chargeur loin de l’oreiller dans la chambre.",
         "Préservez chaque jour au moins un repas ou une marche sans téléphone."
+      ]
+    },
+    "es": {
+      "T": "Arquitectura digital serena — Disfruta un entorno limpio",
+      "D": "Tu higiene digital es excelente. Revisa apps nuevas una vez al mes para evitar que vuelvan avisos promocionales.",
+      "S": "«Dispositivos silenciosos abren espacio para pensar con claridad y sin prisa.»",
+      "L": [
+        "Pulsa «No permitir» por defecto cada vez que instales una app nueva.",
+        "Carga el teléfono lejos de la almohada por la noche.",
+        "Protege una comida o caminata diaria totalmente sin pantallas."
+      ]
+    },
+    "pt": {
+      "T": "Arquitetura digital calma — Aproveite um ambiente limpo",
+      "D": "Sua higiene digital está afiada. Revise aplicativos recém-instalados uma vez por mês para impedir alertas promocionais de voltarem.",
+      "S": "«Aparelhos silenciosos abrem espaço para raciocínio claro e sem pressa.»",
+      "L": [
+        "Toque em «Não Permitir» por padrão sempre que um app novo pedir permissão.",
+        "Mantenha o carregador longe da cabeceira da cama.",
+        "Proteja uma refeição ou caminhada totalmente sem telas todos os dias."
       ]
     }
   }

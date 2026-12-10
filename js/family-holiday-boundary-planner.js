@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Plan de Límites para Reuniones Familiares | DopaBrain",
-    "heroTitle": "Plan de Límites para Reuniones Familiares",
-    "heroLead": "Anticipa 5 roces familiares y lleva frases amables para cambiar de tema sin discutir.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planificador de Límites en Reuniones Familiares y Fiestas | DopaBrain",
+    "heroTitle": "Planificador de Límites para Reuniones Familiares y Fiestas",
+    "heroLead": "¿Preocupado por preguntas incómodas, roles antiguos o presiones por culpa en reuniones próximas? Mapea 5 puntos de fricción en local y lleva salidas corteses listas.",
+    "metaDesc": "¿Temes preguntas indiscretas, viejos roles familiares o chantaje emocional en reuniones? Mapea 5 fricciones previsibles en local y lleva salidas amables listas.",
+    "kicker": "REUNIONES FAMILIARES • PLAN DE LÍMITES",
+    "chip1": "5 Fricciones Familiares",
+    "chip2": "Salidas Amables",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • DETECTA FRICCIONES PROBABLES (1 = RARA, 5 = SEGURA)",
+    "step1Title": "¿Qué dinámicas familiares recurrentes drenan más tu calma?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún detalle sale de tu equipo.",
+    "inputLabel": "Opcional: Mi horario planeado de entrada/salida o espacio breve de respiro (100 % local):",
+    "ctaBtn": "Construir mi Plan de Límites Familiares",
+    "resultBadge": "PASO 2 • TU GUÍA DE SERENIDAD EN REUNIONES",
+    "noteTitle": "Mi Salida Pactada y Ancla de Respiro",
+    "meterLabel": "Margen de Autonomía Emocional",
+    "scriptTitle": "Guion Amable de Cambio de Tema (Sin Discutir)",
+    "stepsTitle": "3 Pasos Serenos Antes y Durante la Reunión",
+    "stickyTitle": "¿Las reuniones ruidosas saturan tu sistema nervioso?",
+    "stickySub": "Descubre tu perfil en el Test gratuito de Alta Sensibilidad",
+    "stickyBtn": "Test PAS →"
   },
   "pt": {
-    "title": "Plano de Limites para Reuniões de Família | DopaBrain",
-    "heroTitle": "Plano de Limites para Reuniões de Família",
-    "heroLead": "Mapeie 5 gatilhos familiares e prepare saídas gentis sem entrar em discussões.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planejador de Limites em Encontros de Família e Festas | DopaBrain",
+    "heroTitle": "Planejador de Limites para Reuniões Familiares e Festas",
+    "heroLead": "Receoso com perguntas indiscretas, papéis antigos ou pressão por culpa nos próximos encontros? Mapeie 5 atritos localmente e leve roteiros elegantes de saída.",
+    "metaDesc": "Receio de perguntas invasivas, antigos papéis familiares ou chantagem emocional nas festas? Mapeie 5 atritos previsíveis localmente e leve saídas gentis prontas.",
+    "kicker": "ENCONTROS EM FAMÍLIA • PLANO DE LIMITES",
+    "chip1": "5 Gatilhos Familiares",
+    "chip2": "Roteiros Elegantes",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • IDENTIFIQUE ATRITOS PROVÁVEIS (1 = RARO, 5 = CERTO)",
+    "step1Title": "Quais dinâmicas familiares repetitivas drenam mais sua paz?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nenhum dado pessoal é enviado.",
+    "inputLabel": "Opcional: Meu horário combinado de chegada/saída ou pausa rápida a sós (100 % local):",
+    "ctaBtn": "Montar Meu Plano Familiar de Limites",
+    "resultBadge": "PASSO 2 • SEU GUIA DE CALMA PARA ENCONTROS EM FAMÍLIA",
+    "noteTitle": "Minha Janela Combinada de Saída e Respiro",
+    "meterLabel": "Margem de Autonomia Emocional",
+    "scriptTitle": "Roteiro Gentil de Troca de Assunto (Sem Brigar)",
+    "stepsTitle": "3 Movimentos Calmos Antes e Durante a Reunião",
+    "stickyTitle": "Salas cheias de família sobrecarregam seu sistema nervoso?",
+    "stickySub": "Veja seu perfil gratuito no Teste de Alta Sensibilidade (PAS)",
+    "stickyBtn": "Teste PAS →"
   },
   "de": {
     "title": "Familientreffen- & Feiertags-Grenzen-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "越界隐私盘问 — 对事业、婚姻、外貌或收入指手画脚的不请自来点评",
     "ja": "踏み込んだ私生活質問 — 仕事・結婚・体型・年収への頼んでいない口出し",
     "de": "Übergriffige Lebensfragen — Ungefragte Kommentare zu Job, Ehe, Körper oder Geld",
-    "fr": "Questions intrusives — Remarques non demandées sur carrière, couple, corps ou salaire"
+    "fr": "Questions intrusives — Remarques non demandées sur carrière, couple, corps ou salaire",
+    "es": "Preguntas intrusivas — Comentarios no pedidos sobre pareja, cuerpo, carrera o dinero",
+    "pt": "Perguntas invasivas — Comentários sem filtro sobre trabalho, corpo, casamento ou dinheiro"
   },
   {
     "id": "old_role_pull",
@@ -307,7 +379,9 @@
     "zh": "退回童年旧角色 — 一进门不自觉又被拉回“和事佬”或“受气包”定位",
     "ja": "昔の役割への逆戻り — 実家に入るとつい「聞き分け良い子・調整役」に戻ってしまう",
     "de": "Rückfall in Kindheitsrollen — Automatisch wieder Friedensstifter oder Sündenbock werden",
-    "fr": "Régression de rôle d’enfant — Glisser malgré soi dans le rôle de médiateur ou bouc émissaire"
+    "fr": "Régression de rôle d’enfant — Glisser malgré soi dans le rôle de médiateur ou bouc émissaire",
+    "es": "Regresión a roles antiguos — Sentir que te empujan otra vez al rol de mediador o chivo expiatorio",
+    "pt": "Regressão a papéis antigos — Sentir-se puxado de volta ao papel de apaziguador ou alvo"
   },
   {
     "id": "guilt_leverage",
@@ -316,7 +390,9 @@
     "zh": "亲情愧疚捆绑 — 为了维持表面和气，被迫晚走或勉强自己答应过分要求",
     "ja": "義務・罪悪感プレッシャー — 場を壊さないため無理して長く居たり引き受けすぎる",
     "de": "Pflicht- & Schuldgefühle — Subtiler Druck, länger zu bleiben oder Grenzen zu dehnen",
-    "fr": "Pression de culpabilité — Sentiment diffus de devoir rester tard ou tout accepter par paix"
+    "fr": "Pression de culpabilité — Sentiment diffus de devoir rester tard ou tout accepter par paix",
+    "es": "Presión por obligación y culpa — Insistencia para quedarte más o ceder «por mantener la paz»",
+    "pt": "Culpa e obrigação — Pressão sutil para ficar além do limite ou ceder «para não dar briga»"
   },
   {
     "id": "trapped_logistics",
@@ -325,7 +401,9 @@
     "zh": "交通住宿无退路 — 与亲戚拼车或借宿一室，彻底缺乏自己随时离开的空间",
     "ja": "退路のない移動手段 — 相乗りや宿泊で一人になってクールダウンする場所がない",
     "de": "Keine eigene Abreise — Mitfahrgelegenheit oder Übernachtung ohne Rückzugsraum",
-    "fr": "Logistique sans issue — Covoiturage ou nuit sur place sans sas personnel"
+    "fr": "Logistique sans issue — Covoiturage ou nuit sur place sans sas personnel",
+    "es": "Sin salida independiente — Compartir coche o quedarte sin espacio privado para respirar",
+    "pt": "Sem saída própria — Depender de carona ou hospedagem sem espaço reservado de pausa"
   },
   {
     "id": "unspoken_tension",
@@ -334,7 +412,9 @@
     "zh": "如履薄冰盯气氛 — 餐桌上一直神经紧绷观察所有人脸色，生怕争吵爆发",
     "ja": "空気監視の緊張 — 喧嘩が起きないよう食卓の機嫌をずっと見張ってしまう",
     "de": "Auf rohen Eiern gehen — Dauernd Stimmungen scannen, um Streit abzufangen",
-    "fr": "Marcher sur des œufs — Surveiller chaque humeur à table pour désamorcer les conflits"
+    "fr": "Marcher sur des œufs — Surveiller chaque humeur à table pour désamorcer les conflits",
+    "es": "Caminar sobre cáscaras — Vigilar el humor de la mesa para evitar discusiones",
+    "pt": "Pisar em ovos — Monitorar o humor alheio na mesa para evitar conflitos"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Utilisez le « pivot poli » : 1 formule chaleureuse + 1 question immédiate sur l’autre ou le repas.",
         "Accordez-vous 10 minutes d’air seul(e) ou une petite course à mi-parcours."
       ]
+    },
+    "es": {
+      "T": "Estrés familiar alto — Asegura tu logística y usa giros breves y amables",
+      "D": "Murray Bowen mostró que los viejos triángulos familiares se activan más cuando estás cansado y sin salida. Visitas cortas y respuestas neutras protegen tu paz sin drama.",
+      "S": "«¡Gracias por preguntar! Ese tema prefiero dejarlo tranquilo por ahora — cuéntame qué tal va tu jardín / tu último viaje.»",
+      "L": [
+        "Organiza tu propio transporte o ventana clara desde el inicio («Podemos estar de 2 a 5 PM»).",
+        "Usa el «Giro Amable»: 1 reconocimiento breve + 1 pregunta inmediata sobre la otra persona o la comida.",
+        "Programa una caminata a solas de 10 minutos o un recado breve a mitad de la reunión."
+      ]
+    },
+    "pt": {
+      "T": "Estresse familiar alto — Garanta logística própria e use desvios gentis",
+      "D": "Murray Bowen mostrou que velhos triângulos familiares reativam rápido quando você está cansado e sem rota de saída. Visitas curtas e respostas neutras protegem sua paz sem drama.",
+      "S": "«Obrigado por perguntar! Estou deixando esse capítulo quieto por enquanto — me conta como anda sua viagem / seu projeto!»",
+      "L": [
+        "Garanta transporte próprio ou horário combinado desde o início («Ficamos das 14h às 17h!»).",
+        "Use o «Desvio Simpático»: 1 resposta curta + 1 pergunta imediata sobre a outra pessoa ou sobre a comida.",
+        "Faça uma caminhada a sós de 10 minutos na varanda ou quarteirão no meio do encontro."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Asseyez-vous près de la personne qui vous apaise le plus.",
         "Bloquez votre soirée juste après sans aucune obligation pour récupérer au calme."
       ]
+    },
+    "es": {
+      "T": "Fricción previsible — Lleva dos guiones listos y una rutina posterior",
+      "D": "La mayor parte de la reunión puede ir bien si dejas de intentar ganar debates o arreglar ánimos ajenos.",
+      "S": "«Es una forma interesante de verlo — voy por un vaso de agua, ¿te traigo algo?»",
+      "L": [
+        "Decide antes qué 2 temas quedan fuera de debate sin excepción.",
+        "Siéntate cerca del familiar o amigo que más serenidad te transmita.",
+        "Reserva una noche tranquila sin compromisos justo después para descomprimir."
+      ]
+    },
+    "pt": {
+      "T": "Atrito previsível — Leve dois roteiros na manga e um plano pós-evento",
+      "D": "Boa parte do encontro pode ser agradável se você parar de tentar vencer debates ou consertar o humor de todos.",
+      "S": "«Interessante esse ponto de vista — vou buscar uma água, quer que traga algo para você?»",
+      "L": [
+        "Decida antes quais 2 assuntos não entram em discussão de jeito nenhum.",
+        "Sente-se perto do parente ou amigo com quem você se sente mais seguro.",
+        "Deixe a noite seguinte sem obrigações para descansar em paz."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Apportez un sujet léger ou une petite activité conviviale à partager.",
         "Conservez de brèves micro-pauses au fil de la journée.",
         "Gardez en mémoire avant de repartir un moment sincère de chaleur partagée."
+      ]
+    },
+    "es": {
+      "T": "Presencia adulta serena — Disfruta el encuentro sin absorber tensiones",
+      "D": "Llegas con buena diferenciación emocional. Mantén tu ritmo propio y disfruta los momentos genuinamente cálidos.",
+      "S": "«Puedo estar presente y cercano manteniendo mis propias decisiones de adulto.»",
+      "L": [
+        "Lleva una anécdota ligera o actividad sencilla compartida.",
+        "Haz micro-pausas breves para mantener la energía estable todo el día.",
+        "Registra al menos un momento sincero de afecto antes de volver a casa."
+      ]
+    },
+    "pt": {
+      "T": "Presença adulta firme — Aproveite o encontro sem absorver tensões",
+      "D": "Você chega com ótima diferenciação emocional. Mantenha seu ritmo e curta os momentos verdadeiramente bons.",
+      "S": "«Posso ser afetuoso e presente mantendo total firmeza nas minhas escolhas adultas.»",
+      "L": [
+        "Leve uma pauta leve ou atividade descontraída em grupo.",
+        "Faça micropausas curtas ao longo do dia para manter o fôlego.",
+        "Perceba um momento genuíno de afeto antes de voltar para casa."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "タイマーを開く →"
   },
   "es": {
-    "title": "Auditoría de Deep Work y Distracción | DopaBrain",
-    "heroTitle": "Auditoría de Deep Work y Distracción",
-    "heroLead": "Evalúa 5 palancas previas al foco y lanza un bloque limpio de 25 o 50 min.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoría de Fricción para Trabajo Profundo | DopaBrain",
+    "heroTitle": "Auditoría de Preparación y Fricción para Trabajo Profundo",
+    "heroLead": "¿Te sientas a producir pero se te escapan 40 minutos en micro-distracciones? Puntúa 5 factores previos en local y arranca un bloque limpio de 25 o 50 minutos.",
+    "metaDesc": "¿Te sientas a trabajar y pierdes 40 minutos en pequeñas distracciones? Evalúa 5 palancas previas en local y lanza un bloque limpio de 25 o 50 minutos.",
+    "kicker": "LISTA PREVIA • ENFOQUE SIN FRICCIÓN",
+    "chip1": "5 Palancas Previas",
+    "chip2": "Bloque 25m / 50m",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE LA FRICCIÓN DE DISTRACCIÓN (1 = DESPEJADO, 5 = ALTA FRICCIÓN)",
+    "step1Title": "¿Qué puntos de fricción están bloqueando tu trabajo profundo ahora?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de tu equipo.",
+    "inputLabel": "Opcional: El entregable exacto que terminaré antes de mirar el teléfono (100 % local):",
+    "ctaBtn": "Lanzar Plan de Trabajo Profundo",
+    "resultBadge": "PASO 2 • TU LISTA DE DESPEGUE PARA TRABAJO PROFUNDO",
+    "noteTitle": "Mi Entregable Concreto del Bloque",
+    "meterLabel": "Preparación para Trabajo Profundo",
+    "scriptTitle": "Compromiso Breve Antes de Empezar",
+    "stepsTitle": "3 Ajustes Previos Antes de Pulsar el Temporizador",
+    "stickyTitle": "¿Listo para correr tu bloque de enfoque ahora mismo?",
+    "stickySub": "Abre gratis el Temporizador de Desconexión y Enfoque con descansos",
+    "stickyBtn": "Abrir Timer →"
   },
   "pt": {
-    "title": "Auditoria de Deep Work e Fricção de Foco | DopaBrain",
-    "heroTitle": "Auditoria de Deep Work e Fricção de Foco",
-    "heroLead": "Avalie 5 fatores de prontidão e inicie um bloco limpo de 25 ou 50 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoria de Preparação para Trabalho Profundo | DopaBrain",
+    "heroTitle": "Auditoria de Atrito e Prontidão para Trabalho Profundo",
+    "heroLead": "Senta para produzir mas escorrega 40 minutos em pequenas distrações? Avalie 5 fatores localmente e comece um bloco limpo de 25 ou 50 minutos.",
+    "metaDesc": "Senta para trabalhar e perde 40 minutos em pequenas distrações? Avalie 5 travas prévias localmente e inicie um bloco limpo de 25 ou 50 minutos.",
+    "kicker": "CHECKLIST PRÉ-VOO • FOCO SEM ATRITO",
+    "chip1": "5 Alavancas Prévias",
+    "chip2": "Bloco 25m / 50m",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • MEÇA O ATRITO DE DISTRAÇÃO (1 = LIMPO, 5 = ALTO ATRITO)",
+    "step1Title": "Quais atritos estão travando seu trabalho profundo agora?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada é enviado a servidores.",
+    "inputLabel": "Opcional: A entrega exata que vou concluir antes de checar o celular (100 % local):",
+    "ctaBtn": "Gerar Plano de Trabalho Profundo",
+    "resultBadge": "PASSO 2 • SEU CHECKLIST DE DECOLAGEM DE FOCO",
+    "noteTitle": "Minha Entrega Concreta do Bloco",
+    "meterLabel": "Prontidão para Foco Profundo",
+    "scriptTitle": "Frase de Compromisso Pré-Sessão",
+    "stepsTitle": "3 Ajustes Rápidos Antes de Ligar o Timer",
+    "stickyTitle": "Pronto para iniciar seu bloco focado agora?",
+    "stickySub": "Abra grátis o Timer de Desconexão com pausas integradas",
+    "stickyBtn": "Abrir Timer →"
   },
   "de": {
     "title": "Deep-Work-Bereitschafts- & Ablenkungs-Audit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "目标过于宽泛 — 只想“做一下项目”，没有具体可见的完成线",
     "ja": "ゴールが曖昧 — 目に見える小さな完了ラインなしで漠然と始める",
     "de": "Vages Ziel — Sich an „das Projekt“ setzen ohne sichtbare kleine Ziellinie",
-    "fr": "Objectif flou — S’asseoir pour « avancer sur le projet » sans livrable précis"
+    "fr": "Objectif flou — S’asseoir pour « avancer sur le projet » sans livrable précis",
+    "es": "Meta difusa — Sentarte a «avanzar el proyecto» sin una línea de llegada visible",
+    "pt": "Meta vaga — Sentar para «adiantar o projeto» sem linha de chegada visível"
   },
   {
     "id": "phone_proximity",
@@ -307,7 +379,9 @@
     "zh": "手机近在咫尺 — 屏幕就在桌面视线内，诱惑一直在线",
     "ja": "スマホが視界内 — 机の上にスマホが見えていて無意識に手が伸びる",
     "de": "Handy in Reichweite — Smartphone sichtbar auf dem Tisch als stille Versuchung",
-    "fr": "Téléphone à portée de main — Smartphone visible sur le bureau qui tente en continu"
+    "fr": "Téléphone à portée de main — Smartphone visible sur le bureau qui tente en continu",
+    "es": "Móvil al alcance — Tener el teléfono visible sobre la mesa tentando cada minuto",
+    "pt": "Celular por perto — Deixar o aparelho à vista na mesa criando tentação passiva"
   },
   {
     "id": "energy_dip",
@@ -316,7 +390,9 @@
     "zh": "生理低谷 — 饿着肚子、缺水或饭后犯困时强行做重脑力活",
     "ja": "身体的エネルギー低下 — 空腹・水分不足・食後の眠気で重い作業に入る",
     "de": "Biologisches Tief — Hungrig, durstig oder nach dem Essen an schwere Aufgaben gehen",
-    "fr": "Creux biologique — Attaquer un gros travail en ayant faim, soif ou sommeil"
+    "fr": "Creux biologique — Attaquer un gros travail en ayant faim, soif ou sommeil",
+    "es": "Bajón biológico — Empezar tareas exigentes con hambre, sed o pesadez tras comer",
+    "pt": "Queda biológica — Iniciar tarefa pesada com fome, desidratado ou sonolento pós-refeição"
   },
   {
     "id": "perfection_freeze",
@@ -325,7 +401,9 @@
     "zh": "初稿完美主义 — 总要求第一遍就写得无懈可击导致下不了笔",
     "ja": "初稿の完璧主義 — 最初から完成度の高いアウトプットを出そうとして止まる",
     "de": "Ersten-Entwurf-Perfektionismus — Druck, sofort perfekte Qualität liefern zu müssen",
-    "fr": "Perfectionnisme du 1er jet — Pression de produire tout de suite quelque chose de parfait"
+    "fr": "Perfectionnisme du 1er jet — Pression de produire tout de suite quelque chose de parfait",
+    "es": "Perfeccionismo de primer borrador — Exigirte un resultado pulido desde el minuto uno",
+    "pt": "Perfeccionismo no rascunho — Exigir resultado perfeito logo na primeira tentativa"
   },
   {
     "id": "interruption_risk",
@@ -334,7 +412,9 @@
     "zh": "时段未设保护 — 日历和群聊完全敞开，随时可能被打断",
     "ja": "無防備な時間帯 — チャットや呼びかけでいつでも中断され得る状態",
     "de": "Ungeschützte Zeit — Offener Kalender oder Chat lädt Unterbrechungen ein",
-    "fr": "Créneau non protégé — Messagerie et agenda ouverts à toute interruption"
+    "fr": "Créneau non protégé — Messagerie et agenda ouverts à toute interruption",
+    "es": "Tiempo sin blindar — Chat y calendario abiertos invitando interrupciones constantes",
+    "pt": "Tempo desprotegido — Chat e agenda abertos convidando interrupções no meio do bloco"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Rédigez une liste brute ou un premier jet sans rien corriger avant la sonnerie.",
         "Lancez un minuteur de 10 min : arrêtez sans culpabiliser ou prolongez de 15 min si ça coule."
       ]
+    },
+    "es": {
+      "T": "Fricción alta — Reduce el arranque a 10 minutos de borrador imperfecto",
+      "D": "Cuando la fricción es alta, el entorno vence a la fuerza de voluntad. Baja la barra a 10 minutos sin editar y aparta el móvil de tu vista primero.",
+      "S": "«Solo necesito 10 minutos imperfectos para romper la inercia; luego el impulso hace el resto.»",
+      "L": [
+        "Lleva el teléfono a otra habitación o dentro de una mochila cerrada durante los próximos 15 min.",
+        "Escribe una lista fea o un párrafo en bruto — prohíbete editar hasta que suene la alarma.",
+        "Pon un temporizador de arranque de 10 minutos; decide al sonar si paras tranquilo o sigues 15 más."
+      ]
+    },
+    "pt": {
+      "T": "Atrito alto — Encolha o início para 10 minutos de rascunho feio",
+      "D": "Quando o atrito está alto, o ambiente vence a força de vontade. Reduza a meta para 10 minutos imperfeitos e tire o celular do campo de visão primeiro.",
+      "S": "«Só preciso de 10 minutos imperfeitos para quebrar a inércia; depois o embalo me carrega.»",
+      "L": [
+        "Coloque o celular em outro cômodo ou dentro da bolsa fechada pelos próximos 15 minutos.",
+        "Escreva tópicos crus ou um primeiro parágrafo sem polir — proibido editar antes do alarme.",
+        "Use um timer inicial de 10 minutos; ao tocar, pare sem culpa ou estenda por mais 15 se fluir."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Activez Ne pas déranger et fermez les onglets de messagerie.",
         "Levez-vous et étirez-vous pendant les 5 minutes de pause au lieu de scroller."
       ]
+    },
+    "es": {
+      "T": "Base sólida — Fija un sprint de 25 minutos con un único entregable",
+      "D": "Estás a un límite pequeño de entrar en ritmo fluido. Define tu entregable exacto de 25 minutos y silencia avisos antes de iniciar.",
+      "S": "«25 minutos limpios en un solo entregable y después 5 minutos reales lejos de pantallas.»",
+      "L": [
+        "Escribe exactamente qué resultado visible quieres tener al minuto 25.",
+        "Activa No Molestar y cierra pestañas de mensajería hasta que suene la campana.",
+        "Levántate a estirar en tus 5 minutos de pausa en lugar de abrir redes."
+      ]
+    },
+    "pt": {
+      "T": "Base sólida — Trave um sprint de 25 minutos para uma única entrega",
+      "D": "Você está a um pequeno limite do fluxo constante. Defina a entrega exata dos 25 minutos e silencie alertas antes de começar.",
+      "S": "«25 minutos limpos em uma única entrega e depois 5 minutos reais longe das telas.»",
+      "L": [
+        "Defina qual resultado visível exato quer ver pronto em 25 minutos.",
+        "Ative o Não Perturbe e feche abas de mensagens até o timer tocar.",
+        "Levante e alongue na pausa de 5 minutos em vez de rolar o feed."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Attaquez d’emblée les 20 % les plus exigeants de votre livrable.",
         "Notez les idées parasites sur un papier à côté sans quitter votre tâche.",
         "Récompensez la fin du bloc par 10 min de marche, lumière ou hydratation."
+      ]
+    },
+    "es": {
+      "T": "Preparación óptima — Corre un bloque profundo de 45–50 minutos",
+      "D": "Tu meta, energía y entorno están alineados. Protege una franja continua de 45–50 minutos para tu trabajo de mayor impacto.",
+      "S": "«Todo está listo; protejo los próximos 50 minutos para trabajar con calma y precisión.»",
+      "L": [
+        "Empieza de inmediato por el 20 % más exigente de tu entregable.",
+        "Ten una hoja al lado para anotar ideas sueltas sin salir del enfoque.",
+        "Premia el cierre con 10 minutos de caminata, luz natural o agua."
+      ]
+    },
+    "pt": {
+      "T": "Prontidão máxima — Rode um bloco profundo de 45–50 minutos",
+      "D": "Objetivo, energia e ambiente estão alinhados. Proteja 45–50 minutos ininterruptos para sua entrega de maior valor.",
+      "S": "«Tudo pronto — protejo os próximos 50 minutos para produzir com calma e qualidade.»",
+      "L": [
+        "Comece de imediato pelos 20 % mais difíceis e importantes da entrega.",
+        "Mantenha um rascunho ao lado para anotar ideias passageiras sem sair do foco.",
+        "Recompense a conclusão com 10 minutos de caminhada, luz natural ou água."
       ]
     }
   }

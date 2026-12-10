@@ -171,16 +171,86 @@
     "stickyBtn": "ストレスチェック →"
   },
   "es": {
-    "title": "Decodificador de Autosabotaje y Procrastinación | DopaBrain",
-    "heroTitle": "Decodificador de Autosabotaje y Procrastinación",
-    "heroLead": "Descifra 5 bucles protectores de autosabotaje y elige un micro-paso seguro de 3 min.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Decodificador de Patrones de Autosabotaje y Postergación | DopaBrain",
+    "heroTitle": "Decodificador de Autosabotaje y Postergación",
+    "heroLead": "¿Pierdes impulso justo cuando algo empieza a salir bien o buscas excusas antes de avanzar? Decodifica 5 bucles protectores en local y da un micro-paso seguro.",
+    "metaDesc": "¿Te frenas justo cuando un objetivo empieza a ir bien o discutes antes de la cercanía? Decodifica 5 bucles protectores en local y elige un micro-paso seguro.",
+    "kicker": "HÁBITOS PROTECTORES • DECODIFICADOR DE AUTOSABOTAJE",
+    "chip1": "5 Bucles Protectores",
+    "chip2": "Micro-Paso Seguro",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • DETECTA TUS SEÑALES DE AUTOSABOTAJE (1 = RARO, 5 = FUERTE)",
+    "step1Title": "¿Qué bucle protector está frenando tu avance ahora mismo?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de tu equipo.",
+    "inputLabel": "Opcional: El micro-paso de 3 minutos que puedo hacer incluso sintiéndome imperfecto (100 % local):",
+    "ctaBtn": "Decodificar Patrón y Siguiente Paso",
+    "resultBadge": "PASO 2 • TU REENCUADRE DEL PATRÓN PROTECTOR",
+    "noteTitle": "Mi Paso Seguro Imperfecto de 3 Minutos",
+    "meterLabel": "Claridad de Impulso hacia Adelante",
+    "scriptTitle": "Frase Compasiva para Cortar el Bucle",
+    "stepsTitle": "3 Formas Serenas de Superar el Autosabotaje",
+    "stickyTitle": "¿Quieres revisar la carga de estrés detrás de esta duda?",
+    "stickySub": "Haz el Test gratuito de Estrés (2 min) y tu plan de reinicio",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Decodificador de Autossabotagem | DopaBrain",
-    "heroTitle": "Decodificador de Autossabotagem",
-    "heroLead": "Decodifique 5 ciclos protetores de autossabotagem e escolha um micro-passo de 3 min.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Decodificador de Padrões de Autossabotagem | DopaBrain",
+    "heroTitle": "Decodificador de Autossabotagem e Procrastinação",
+    "heroLead": "Perde o ritmo justo quando algo começa a funcionar bem? Decodifique 5 ciclos de autoproteção localmente e escolha um micropasso seguro para avançar.",
+    "metaDesc": "Trava bem quando uma meta começa a dar certo ou cria atrito antes da proximidade? Decodifique 5 ciclos protetores localmente e escolha um micropasso seguro.",
+    "kicker": "HÁBITOS PROTETORES • DECODIFICADOR DE AUTOSSABOTAGEM",
+    "chip1": "5 Ciclos Protetores",
+    "chip2": "Micropasso Seguro",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • IDENTIFIQUE SEUS SINAIS ATIVOS (1 = RARO, 5 = FORTE)",
+    "step1Title": "Qual ciclo protetor está desacelerando seu progresso agora?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nenhum dado pessoal sai daqui.",
+    "inputLabel": "Opcional: O passo de 3 minutos que consigo fazer mesmo sem me sentir perfeito (100 % local):",
+    "ctaBtn": "Decodificar Padrão e Próximo Passo",
+    "resultBadge": "PASSO 2 • REENQUADRAMENTO DO SEU PADRÃO PROTETOR",
+    "noteTitle": "Meu Passo Seguro Imperfeito de 3 Minutos",
+    "meterLabel": "Clareza de Impulso para Frente",
+    "scriptTitle": "Frase Compassiva de Interrupção do Ciclo",
+    "stepsTitle": "3 Maneiras Realistas de Atravessar a Autossabotagem",
+    "stickyTitle": "Quer medir o estresse por trás da hesitação?",
+    "stickySub": "Faça o Check-up de Estresse gratuito em 2 minutos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "Selbstsabotage- & Prokrastinations-Decoder | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "顺利期踩刹车 — 一切刚走上正轨反而莫名不安、开始磨洋工或找茬",
     "ja": "上限ブレーキ — 順調に進み出した途端に落ち着かなくなりペースを落とす",
     "de": "Erfolgs-Unbehagen — Schwung verlieren, sobald es eigentlich gut läuft",
-    "fr": "Plafond de confort — Ralentir ou créer du flou dès que les choses vont bien"
+    "fr": "Plafond de confort — Ralentir ou créer du flou dès que les choses vont bien",
+    "es": "Incomodidad ante el éxito — Perder fuerza o crear fricción justo cuando todo va bien",
+    "pt": "Desconforto com o sucesso — Perder gás ou gerar atrito bem quando tudo vai bem"
   },
   {
     "id": "perfection_delay",
@@ -307,7 +379,9 @@
     "zh": "完美主义拖延 — 死等“绝佳状态或万全方案”，一直拖到死线压头",
     "ja": "完璧主義の先送り — 「理想の気分・完璧な計画」を待ち続けて締切直前になる",
     "de": "Perfektionismus-Stau — Auf die „ideale Stimmung“ warten, bis Fristen drängen",
-    "fr": "Attente du parfait — Repousser faute de conditions parfaites jusqu’à l’urgence"
+    "fr": "Attente du parfait — Repousser faute de conditions parfaites jusqu’à l’urgence",
+    "es": "Freno perfeccionista — Esperar el «ánimo ideal» o plan perfecto hasta rozar la fecha límite",
+    "pt": "Trava perfeccionista — Esperar o «clima ideal» ou plano perfeito até o prazo apertar"
   },
   {
     "id": "self_handicap",
@@ -316,7 +390,9 @@
     "zh": "故意留短时间 — 临近截止才动手，这样哪怕失败也有“只是时间不够”作盾牌",
     "ja": "時間不足の自己ハンデ — 失敗の傷を避けるため無意識にギリギリまで残す",
     "de": "Spätes Selbst-Handicap — Zu wenig Zeit lassen, damit Scheitern harmloser wirkt",
-    "fr": "Auto-handicap final — Garder trop peu de temps pour protéger son ego en cas d’échec"
+    "fr": "Auto-handicap final — Garder trop peu de temps pour protéger son ego en cas d’échec",
+    "es": "Autolimitación de último minuto — Dejar poco tiempo para que fallar duela menos",
+    "pt": "Autolimitação de última hora — Deixar pouco tempo para que o erro pareça menos pessoal"
   },
   {
     "id": "novelty_escape",
@@ -325,7 +401,9 @@
     "zh": "新点子逃生舱 — 原项目一到攻坚难点，立刻兴奋地开辟新坑",
     "ja": "新企画への逃避 — 今の課題が難しくなると真新しいアイデアへ飛びつく",
     "de": "Glanzobjekt-Umweg — Sobald das aktuelle Projekt zäh wird, etwas Neues starten",
-    "fr": "Fuite vers la nouveauté — Lancer un projet neuf dès que l’actuel devient exigeant"
+    "fr": "Fuite vers la nouveauté — Lancer un projet neuf dès que l’actuel devient exigeant",
+    "es": "Desvío hacia lo nuevo — Empezar otro proyecto brillante en cuanto el actual se complica",
+    "pt": "Fuga para a novidade — Começar um projeto novo sempre que o atual fica difícil"
   },
   {
     "id": "harsh_self_talk",
@@ -334,7 +412,9 @@
     "zh": "失误全盘否定 — 漏掉一天习惯就自暴自弃认定“彻底毁了”",
     "ja": "1回のミスで全否定 — 1日抜けただけで「もう全部台無しだ」と諦める",
     "de": "Scham nach Ausrutscher — Einen verpassten Tag als „alles ruiniert“ bewerten",
-    "fr": "Tout-ou-rien punitif — Transformer un petit écart en « j’ai tout gâché »"
+    "fr": "Tout-ou-rien punitif — Transformer un petit écart en « j’ai tout gâché »",
+    "es": "Espiral de culpa tras un tropiezo — Convertir un día flojo en «ya lo arruiné todo»",
+    "pt": "Espiral de vergonha após deslize — Transformar um dia falho em «estraguei tudo»"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Lancez 3 minutes de brouillon volontairement imparfait — zéro retouche.",
         "Célébrez le fait d’avoir démarré une fois plutôt qu’une série sans faute."
       ]
+    },
+    "es": {
+      "T": "Bucle protector activo — Lee la resistencia como búsqueda de seguridad, no pereza",
+      "D": "El autosabotaje suele protegerte del juicio, la exposición o la decepción. Bajar la apuesta a un borrador feo de 3 minutos mantiene tu sistema nervioso tranquilo mientras avanzas.",
+      "S": "«Esta duda es un hábito antiguo de protección, no un veredicto sobre mi capacidad. Puedo dar un paso diminuto e imperfecto ahora mismo.»",
+      "L": [
+        "Nombra el miedo sin juzgarte (\"Una parte de mí teme que no quede bastante bien\") en vez de criticarte.",
+        "Pon un temporizador de 3 minutos para hacer una versión en bruto a propósito — cero edición.",
+        "Celebra haber aparecido hoy en vez de exigir una racha perfecta."
+      ]
+    },
+    "pt": {
+      "T": "Ciclo protetor ativo — Leia a resistência como busca de segurança, não preguiça",
+      "D": "A autossabotagem costuma proteger você de julgamento, exposição ou decepção. Baixar a régua para um rascunho cru de 3 minutos acalma o sistema nervoso enquanto avança.",
+      "S": "«Essa hesitação é um hábito antigo de segurança, não uma sentença sobre minha capacidade. Posso dar um passo pequeno e imperfeito agora.»",
+      "L": [
+        "Nomeie o medo de forma neutra (\"Parte de mim teme não ser suficiente\") em vez de se atacar.",
+        "Marque 3 minutos para produzir um rascunho intencionalmente feio — sem editar nada.",
+        "Comemore ter comparecido hoje em vez de exigir uma sequência impecável."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Fermez un onglet ou appli de fuite avant de lancer le minuteur.",
         "Validez avec douceur les 5 premières minutes accomplies."
       ]
+    },
+    "es": {
+      "T": "Bucle de fricción leve — Reduce el primer paso y corta vías de escape",
+      "D": "Tienes dirección clara con pausas perfeccionistas puntuales. Definir un pequeño hito visible rompe el ciclo antes de que crezca la postergación.",
+      "S": "«El avance vence al pulido; la versión 0.1 es la única puerta hacia la 1.0.»",
+      "L": [
+        "Parte la tarea evitada en una apertura de 5 minutos con meta clara.",
+        "Cierra una pestaña o app de escape antes de encender el temporizador.",
+        "Reconócete con amabilidad al completar esos primeros 5 minutos."
+      ]
+    },
+    "pt": {
+      "T": "Ciclo leve de atrito — Encolha o passo inicial e feche rotas de fuga",
+      "D": "Você tem direção clara, com travas perfeccionistas pontuais. Definir um marco pequeno e visível quebra o ciclo antes que a procrastinação cresça.",
+      "S": "«Progresso vence polimento; a versão 0.1 é a única porta para a versão 1.0.»",
+      "L": [
+        "Divida a tarefa evitada em uma abertura de 5 minutos com chegada visível.",
+        "Feche uma aba ou aplicativo de fuga antes de iniciar o timer.",
+        "Trate-se com gentileza ao concluir os primeiros 5 minutos."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Finalisez un jalon concret cette semaine sans sur-peaufiner.",
         "Gardez un mini carnet de petites victoires prouvées contre le doute futur.",
         "Reposez-vous volontairement après coup pour associer progrès et plaisir."
+      ]
+    },
+    "es": {
+      "T": "Alta autoconfianza y constancia — Cuídate del pensamiento todo o nada",
+      "D": "Tus acciones están alineadas con tus metas hoy. Trata los días flojos como datos normales, nunca como motivo para abandonar tu impulso.",
+      "S": "«Cumplo pequeñas promesas conmigo mismo con serenidad, un día a la vez.»",
+      "L": [
+        "Elige un hito valioso para entregar esta semana sin pulirlo de más.",
+        "Guarda una breve lista de logros terminados para contrarrestar futuras dudas.",
+        "Descansa de verdad al concluir para que avanzar se sienta gratificante."
+      ]
+    },
+    "pt": {
+      "T": "Alta autoconfiança e entrega — Vigie o pensamento tudo-ou-nada",
+      "D": "Suas ações estão alinhadas às suas metas agora. Continue tratando dias mais fracos como dados normais, não como motivo para desistir.",
+      "S": "«Cumpro pequenas promessas comigo com tranquilidade, um dia de cada vez.»",
+      "L": [
+        "Escolha um marco significativo para entregar esta semana sem lapidar em excesso.",
+        "Anote pequenas vitórias concluídas para rebater dúvidas futuras.",
+        "Descanse de verdade ao finalizar para que progredir pareça recompensador."
       ]
     }
   }

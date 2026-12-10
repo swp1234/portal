@@ -173,16 +173,90 @@
     "stickyBtn": "職場トリアージ →"
   },
   "es": {
-    "title": "Reinicio de Ansiedad del Domingo (15m) | DopaBrain",
-    "heroTitle": "Reinicio del Domingo",
-    "ctaBtn": "Crear plan de 15 minutos",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Reinicio de 15 Min para la Ansiedad del Domingo y Lunes | DopaBrain",
+    "heroTitle": "Reinicio de 15 Min para la Ansiedad del Domingo y el Lunes",
+    "ctaBtn": "Crear mi Reinicio de 15 Min para el Domingo",
+    "metaDesc": "¿Nudo en el estómago cada domingo a las 4 PM al pensar en el lunes? Evalúa 5 detonantes en local y recupera tu noche con un vaciado mental de 15 min y tu Paso #1 del lunes.",
+    "keywords": "ansiedad domingo por la noche, miedo al lunes, reinicio domingo 15 minutos, calma laboral, dopabrain",
+    "kicker": "RECUPERA EL DOMINGO • REINICIO DE 15 MIN",
+    "heroLead": "¿Sientes pesadez cada domingo por la tarde mientras se acerca el lunes? Evalúa 5 disparadores anticipatorios en local para cerrar pendientes en 15 minutos y disfrutar tu noche.",
+    "chip1": "5 Detonantes del Domingo",
+    "chip2": "Plan #1 del Lunes",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE LAS SEÑALES DEL DOMINGO (1 = TRANQUILO, 5 = PESADEZ ALTA)",
+    "step1Title": "¿Qué te está robando la calma del domingo en este momento?",
+    "step1Sub": "Tu plan permanece 100 % local en tu navegador; ningún detalle laboral sale de tu dispositivo.",
+    "inputLabel": "Opcional: El ÚNICO primer micro-paso que haré el lunes a las 9 AM (100 % local):",
+    "inputPlaceholder": "Ej.: Revisar mis 3 prioridades con café durante 10 min antes de abrir chats",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CALMA PARA EL DOMINGO NOCHE",
+    "noteTitle": "Mi Primer Paso Claro del Lunes a las 9 AM",
+    "meterLabel": "Margen de Paz del Domingo Noche",
+    "scriptTitle": "Límite Mental para Proteger el Resto del Fin de Semana",
+    "stepsTitle": "3 Pasos para Cerrar el Bucle de Anticipación en 15 Min",
+    "stickyTitle": "¿La carga semanal sigue invadiendo tus fines de semana?",
+    "stickySub": "Usa el Triaje de Estrés Laboral y Cierre en 10 Minutos",
+    "stickyBtn": "Triaje Laboral →"
   },
   "pt": {
-    "title": "Reset da Ansiedade de Domingo (15m) | DopaBrain",
-    "heroTitle": "Reset de Domingo (15m)",
-    "ctaBtn": "Criar plano de 15 minutos",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Reset de 15 Min para Síndrome do Domingo e Segunda | DopaBrain",
+    "heroTitle": "Reset de 15 Min para Síndrome do Domingo e Ansiedade de Segunda",
+    "ctaBtn": "Montar Reset de Domingo de 15 Min",
+    "metaDesc": "Aperto no peito todo domingo às 16h pensando na segunda? Avalie 5 gatilhos localmente e recupere a noite com um esvaziamento mental de 15 min e seu Passo #1 de segunda.",
+    "keywords": "ansiedade de domingo a noite, medo da segunda feira, reset domingo 15 minutos, dopabrain",
+    "kicker": "RECUPERE A NOITE DE DOMINGO • RESET 15 MIN",
+    "heroLead": "Sente um nó no estômago todo domingo à tarde com a chegada da segunda? Avalie 5 gatilhos localmente para fechar pendências em 15 minutos e aproveitar sua noite.",
+    "chip1": "5 Gatilhos do Domingo",
+    "chip2": "Prioridade #1 da Segunda",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE A TENSÃO DE DOMINGO (1 = EM PAZ, 5 = PESO ALTO)",
+    "step1Title": "O que está roubando sua tranquilidade neste domingo?",
+    "step1Sub": "Seu plano fica 100 % local no navegador; nenhum dado de trabalho é enviado.",
+    "inputLabel": "Opcional: O ÚNICO pequeno passo inicial que farei segunda às 9h (100 % local):",
+    "inputPlaceholder": "Ex.: Revisar minhas 3 prioridades com café por 10 min antes de abrir mensagens",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CALMA PARA DOMINGO À NOITE",
+    "noteTitle": "Meu Primeiro Passo Claro de Segunda às 9h",
+    "meterLabel": "Margem de Paz no Domingo à Noite",
+    "scriptTitle": "Limite Mental para Proteger o Resto do Fim de Semana",
+    "stepsTitle": "3 Movimentos para Fechar a Preocupação em 15 Minutos",
+    "stickyTitle": "A carga da semana continua invadindo seu fim de semana?",
+    "stickySub": "Abra a Triagem de Estresse no Trabalho e Ritual de Encerramento",
+    "stickyBtn": "Triagem Trabalho →"
   },
   "de": {
     "title": "Sunday Scaries & Montag-Angst: 15-Min-Reset | DopaBrain",
@@ -300,7 +374,9 @@
     "zh": "模糊的周一迷雾 — 脑子里一团乱麻，却没有明确的第一步动作",
     "ja": "ぼんやりした月曜の霧 — 明確な第一歩がなく曖昧なタスクの山だけ浮かぶ",
     "de": "Vager Montagsnebel — Grübeln über einen unscharfen Aufgabenberg ohne ersten Schritt",
-    "fr": "Brouillard du lundi — Ruminer une pile floue de tâches sans premier pas concret"
+    "fr": "Brouillard du lundi — Ruminer une pile floue de tâches sans premier pas concret",
+    "es": "Niebla vaga del lunes — Preocuparte por una montaña difusa en vez de 1 primer paso claro",
+    "pt": "Névoa da segunda-feira — Preocupar-se com uma pilha vaga de tarefas sem 1º passo claro"
   },
   {
     "id": "rest_deficit",
@@ -309,7 +385,9 @@
     "zh": "周末未真正休息 — 周六日忙于琐事或刷手机，根本没充到电",
     "ja": "回復できていない休日 — 用事やスマホ閲覧で終わり休んだ実感がない",
     "de": "Unerholtes Wochenende — Erledigungen und Scrollen statt echter Erholung",
-    "fr": "Week-end non réparateur — Courses et écrans sans véritable pause mentale"
+    "fr": "Week-end non réparateur — Courses et écrans sans véritable pause mentale",
+    "es": "Fin de semana sin descanso real — Pasar sábado y domingo en recados o pantallas sin pausa",
+    "pt": "Fim de semana sem descanso — Gastar sábado e domingo em tarefas ou telas sem repouso real"
   },
   {
     "id": "dread_event",
@@ -318,7 +396,9 @@
     "zh": "畏惧的单一日程 — 某一个周一会议或截止日期染黑了整个傍晚",
     "ja": "重い予定が1つ — 月曜の苦手な会議や締切1件が夕方全体を覆う",
     "de": "Ein gefürchteter Termin — Ein einzelnes Meeting oder eine Frist verdirbt den Abend",
-    "fr": "Un rendez-vous redouté — Une seule réunion ou échéance assombrit toute la soirée"
+    "fr": "Un rendez-vous redouté — Une seule réunion ou échéance assombrit toute la soirée",
+    "es": "Una reunión o entrega temida — Un único pendiente tenso tiñendo toda la tarde",
+    "pt": "Uma reunião ou prazo temido — Um único evento tenso manchando a noite inteira"
   },
   {
     "id": "inbox_peek",
@@ -327,7 +407,9 @@
     "zh": "强迫性偷看工作消息 — “随便看一眼”邮件/群聊结果瞬间心率升高",
     "ja": "仕事メールの覗き見 — 「念のため」と開いてしまいコルチゾールが急上昇",
     "de": "Zwanghafter Arbeits-Mail-Check — „Nur kurz schauen“ treibt den Stress hoch",
-    "fr": "Coup d’œil aux messages pro — Ouvrir « juste pour voir » et faire grimper le cortisol"
+    "fr": "Coup d’œil aux messages pro — Ouvrir « juste pour voir » et faire grimper le cortisol",
+    "es": "Espiar el correo laboral — Abrir mensajes «solo por ver» y disparar el cortisol",
+    "pt": "Espiar e-mail do trabalho — Checar mensagens «só para ver» e disparar o cortisol"
   },
   {
     "id": "social_jetlag",
@@ -336,7 +418,9 @@
     "zh": "周末作息时差 — 熬夜晚睡又晚起，一想到周一早起闹钟就发怵",
     "ja": "休日の睡眠時差 — 夜更かし・朝寝坊で月曜朝の目覚まし時計が怖い",
     "de": "Wochenend-Schlafjetlag — Spät wach bleiben und vor dem frühen Montagswecker grauen",
-    "fr": "Décalage horaire social — Veiller tard et redouter le réveil précoce du lundi"
+    "fr": "Décalage horaire social — Veiller tard et redouter le réveil précoce du lundi",
+    "es": "Desfase de sueño del finde — Trasnochar y temer la alarma temprana del lunes",
+    "pt": "Jet lag social no fim de semana — Dormir tarde e temer o despertador cedo na segunda"
   }
 ];
 
@@ -401,6 +485,26 @@
         "Fermez totalement e-mails et messagerie pro jusqu’à lundi — zéro « petit coup d’œil ».",
         "Ancrez votre soirée avec 1 vrai plaisir sans écran ni travail (douche chaude, bon repas, coucher tôt)."
       ]
+    },
+    "es": {
+      "T": "Tensión alta del domingo — Vaciado de 10 min en papel y corte total",
+      "D": "La ansiedad anticipatoria crece con tareas difusas girando en la memoria de trabajo. Escribir durante 10 minutos el primer paso del lunes permite que tu cerebro deje de ensayarlo toda la noche.",
+      "S": "«Preocuparme el domingo por la noche no resuelve el lunes; solo me cobra dos veces. Ya anoté mi primer paso de las 9 AM y el resto de esta noche es mío.»",
+      "L": [
+        "Pon un temporizador de 10 min: descarga todas tus preocupaciones del lunes en papel, rodea SOLO 1 primer paso y guarda la hoja.",
+        "Cierra correo y chats de trabajo por completo hasta el inicio del lunes — cero «vistazos rápidos».",
+        "Ancla la noche con 1 ritual realmente grato ajeno al trabajo (ducha tibia, cena favorita o descanso temprano)."
+      ]
+    },
+    "pt": {
+      "T": "Peso alto de domingo — Despejo de 10 min no papel e corte total",
+      "D": "A ansiedade antecipatória prospera em pendências vagas rodando na memória de trabalho. Gastar 10 minutos anotando o primeiro passo de segunda faz o cérebro parar de ensaiar a noite toda.",
+      "S": "«Preocupar-me domingo à noite não resolve a segunda — só me cobra duas vezes. Anotei meu passo das 9h e o resto da noite pertence a mim.»",
+      "L": [
+        "Marque 10 minutos: despeje todas as preocupações de segunda no papel, circule APENAS 1 passo inicial e guarde a folha fora da vista.",
+        "Feche e-mail e chats profissionais até o horário de início na segunda — sem «espiadinhas».",
+        "Ancore a noite com 1 ritual realmente prazeroso fora do trabalho (banho quente, jantar bom ou sono mais cedo)."
+      ]
     }
   },
   "mid": {
@@ -463,6 +567,26 @@
         "Tamisez les écrans 45 minutes plus tôt ce soir pour adoucir le réveil.",
         "Prévoyez un petit moment agréable pour lundi midi afin d’alléger la journée."
       ]
+    },
+    "es": {
+      "T": "Inquietud leve del domingo — Prepara un ancla sencilla para la mañana",
+      "D": "Eliminar dos pequeñas decisiones del lunes por la mañana (ropa, bolso, primera tarea) transforma la inquietud en preparación tranquila.",
+      "S": "«El lunes ya quedó preparado de forma simple; puedo relajarme por completo en lo que queda del domingo.»",
+      "L": [
+        "Deja lista la ropa o mochila y elige tu prioridad #1 en 5 minutos.",
+        "Baja el brillo de las pantallas 45 minutos antes hoy para suavizar el despertar del lunes.",
+        "Planea algo breve y agradable para la tarde del lunes para que el día no sea solo carga."
+      ]
+    },
+    "pt": {
+      "T": "Inquietação leve de domingo — Prepare uma âncora fácil para amanhã",
+      "D": "Remover duas pequenas decisões da manhã de segunda (roupa, bolsa, primeira tarefa) transforma inquietação em tranquilidade.",
+      "S": "«Minha segunda já está encaminhada de forma simples; posso relaxar por completo no resto do domingo.»",
+      "L": [
+        "Separe roupa/bolsa e defina sua prioridade #1 da manhã em 5 minutos.",
+        "Diminua as telas 45 minutos mais cedo hoje para suavizar o alarme de segunda.",
+        "Planeje um pequeno momento agradável para o almoço ou tarde de segunda."
+      ]
     }
   },
   "high": {
@@ -524,6 +648,26 @@
         "Gardez les 30 premières minutes du lundi à l’abri de la boîte de réception.",
         "Protégez vos dimanches soirs comme sas régulier de récupération calme.",
         "Prolongez simplement votre routine matinale apaisée dès lundi matin."
+      ]
+    },
+    "es": {
+      "T": "Base tranquila de domingo — Protege este límite de fin de semana",
+      "D": "Tu recuperación y claridad para el lunes están en buen equilibrio. Sigue protegiendo transiciones tranquilas para iniciar la semana con calma.",
+      "S": "«Entro a la nueva semana descansado, claro en mi primer paso y firme en mi ritmo.»",
+      "L": [
+        "Mantén los primeros 30 minutos del lunes libres de bandeja reactiva cuando sea posible.",
+        "Protege las noches de domingo como zona de recarga sin presión.",
+        "Conserva tu rutina de arranque tranquilo al comenzar el lunes."
+      ]
+    },
+    "pt": {
+      "T": "Base tranquila de domingo — Proteja seu limite de fim de semana",
+      "D": "Seu descanso e clareza para segunda estão bem equilibrados. Continue protegendo essa transição calma para começar a semana no controle.",
+      "S": "«Entro na nova semana descansado, claro no primeiro passo e no meu próprio ritmo.»",
+      "L": [
+        "Proteja os primeiros 30 minutos da segunda sem reagir de imediato a e-mails, sempre que possível.",
+        "Preserve as noites de domingo como área fixa de recarga sem pressão.",
+        "Leve seu ritual matinal calmo para o início da segunda-feira."
       ]
     }
   }

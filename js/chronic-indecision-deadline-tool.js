@@ -171,16 +171,86 @@
     "stickyBtn": "脳タイプ診断 →"
   },
   "es": {
-    "title": "Herramienta contra Indecisión Crónica | DopaBrain",
-    "heroTitle": "Herramienta contra Indecisión Crónica",
-    "heroLead": "Rompe la parálisis por análisis en decisiones reversibles con límite de 10 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Herramienta de Límite contra la Indecisión Crónica | DopaBrain",
+    "heroTitle": "Herramienta de Plazo para Indecisión Crónica (Puerta Reversible)",
+    "heroLead": "¿Comparando decenas de reseñas por una decisión cotidiana reversible? Evalúa 5 trampas de indecisión en local y cierra con la regla de lo «suficientemente bueno».",
+    "metaDesc": "¿Comparando 14 pestañas por horas en una elección reversible cotidiana? Evalúa 5 trampas de parálisis por análisis en local y aplica un límite práctico.",
+    "kicker": "PARÁLISIS POR ANÁLISIS • PUERTA DE DOBLE VÍA",
+    "chip1": "5 Trampas Mentales",
+    "chip2": "Regla Puerta Reversible",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • DETECTA QUÉ CONGELA ESTA ELECCIÓN (1 = LIGERO, 5 = BLOQUEADO)",
+    "step1Title": "¿Por qué sigue dando vueltas esta decisión sin cerrarse?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: La decisión que cerraré con una opción «suficientemente buena» en 15 min (100 % local):",
+    "ctaBtn": "Desbloquear mi Plazo de Decisión",
+    "resultBadge": "PASO 2 • TU PROTOCOLO ANTIPARÁLISIS PARA DECIDIR",
+    "noteTitle": "Decisión para Cerrar en 15 Minutos",
+    "meterLabel": "Índice de Impulso Decisorio",
+    "scriptTitle": "Mantra de Cierre Satisfactorio",
+    "stepsTitle": "3 Pasos Rápidos para Cortar la Parálisis por Análisis",
+    "stickyTitle": "¿Curiosidad por cómo equilibra tu mente lógica e intuición?",
+    "stickySub": "Haz gratis el Test de Tipo Cerebral en 60 segundos",
+    "stickyBtn": "Tipo Cerebral →"
   },
   "pt": {
-    "title": "Ferramenta contra Indecisão Crônica | DopaBrain",
-    "heroTitle": "Ferramenta contra Indecisão Crônica",
-    "heroLead": "Quebre a paralisia de análise em escolhas reversíveis com regra de 10 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Ferramenta de Prazo para Indecisão Crônica | DopaBrain",
+    "heroTitle": "Ferramenta de Prazo para Indecisão Crônica (Porta Reversível)",
+    "heroLead": "Comparando avaliações por horas sobre uma decisão comum e reversível? Audite 5 armadilhas localmente e decida com clareza pela regra do «bom o suficiente».",
+    "metaDesc": "Comparando 14 abas por horas em uma escolha simples e reversível? Avalie 5 armadilhas de paralisia por análise localmente e feche com prazo objetivo.",
+    "kicker": "PARALISIA POR ANÁLISE • PORTA DE MÃO DUPLA",
+    "chip1": "5 Armadilhas Mentais",
+    "chip2": "Regra Porta Dupla",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA O QUE TRAVA ESTA ESCOLHA (1 = LEVE, 5 = TRAVADA)",
+    "step1Title": "Por que essa decisão continua girando na cabeça sem fechar?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal sai do aparelho.",
+    "inputLabel": "Opcional: A escolha que vou encerrar com uma opção «boa o bastante» em 15 min (100 % local):",
+    "ctaBtn": "Definir Meu Prazo de Decisão",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO ANTIPARALISIA DECISÓRIA",
+    "noteTitle": "Decisão para Encerrar em 15 Minutos",
+    "meterLabel": "Índice de Impulso Decisório",
+    "scriptTitle": "Lema de Fechamento Satisfatório",
+    "stepsTitle": "3 Movimentos Rápidos para Vencer a Paralisia por Análise",
+    "stickyTitle": "Quer saber como sua mente equilibra lógica e intuição?",
+    "stickySub": "Faça grátis o Quiz de Tipo Cerebral em 60 segundos",
+    "stickyBtn": "Tipo Cerebral →"
   },
   "de": {
     "title": "Chronische Unentschlossenheit & Zwei-Wege-Tür-Deadline | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "无穷比较标签页 — 明明前两个候选就够好了，却忍不住继续搜评价",
     "ja": "比較タブの無限増殖 — 条件を満たす候補が2つあるのに延々とレビューを探し続ける",
     "de": "Endlose Vergleichstabs — Weiter Testberichte öffnen, obwohl schon 2 Optionen passen",
-    "fr": "Inflation d’onglets — Continuer de comparer alors que 2 options conviennent déjà"
+    "fr": "Inflation d’onglets — Continuer de comparer alors que 2 options conviennent déjà",
+    "es": "Pestañas infinitas — Seguir abriendo reseñas incluso cuando 2 opciones ya cumplen todo",
+    "pt": "Abas infinitas — Continuar lendo avaliações mesmo com 2 opções já atendendo tudo"
   },
   {
     "id": "regret_fear",
@@ -307,7 +379,9 @@
     "zh": "提前预支后悔 — 极度害怕没选的 B 方案其实比 A 方案好那么 5%",
     "ja": "先取り後悔の恐怖 — 選ばなかったB案が5%良かったらどうしようと固まる",
     "de": "Vorweggenommene Reue — Angst, Option B könnte 5 % besser sein als Option A",
-    "fr": "Peur du regret anticipé — Redouter que l’option B soit 5 % meilleure que la A"
+    "fr": "Peur du regret anticipé — Redouter que l’option B soit 5 % meilleure que la A",
+    "es": "Miedo anticipado a equivocarte — Temer que la opción B resulte un 5 % mejor que la A",
+    "pt": "Medo de arrependimento — Temer que a opção B seja 5 % melhor que a opção A"
   },
   {
     "id": "reversible_blindness",
@@ -316,7 +390,9 @@
     "zh": "把可逆当成终身制 — 对随时能改换或退订的小决策耗费终身大事般精力",
     "ja": "やり直せる選択の過大評価 — 後から変更可能な選択を一生の決断のように重く悩む",
     "de": "Umkehrbares überschätzen — Kleinigkeiten abwägen, als wären sie unumkehrbar",
-    "fr": "Confondre réversible et définitif — Peser un petit choix comme un engagement à vie"
+    "fr": "Confondre réversible et définitif — Peser un petit choix comme un engagement à vie",
+    "es": "Tratar lo reversible como eterno — Sufrir por una elección cotidiana como si fuera irreversible",
+    "pt": "Tratar escolha reversível como definitiva — Sofrer numa escolha simples como se fosse para sempre"
   },
   {
     "id": "poll_everyone",
@@ -325,7 +401,9 @@
     "zh": "四处问意见更乱 — 问了一圈四个朋友，听完各自标准反而彻底拿不定主意",
     "ja": "意見聞きすぎ迷子 — 友人4人に相談して逆に基準がバラバラになり混乱する",
     "de": "Zweifel-Crowdsourcing — 4 Freunde fragen und am Ende noch verwirrter sein",
-    "fr": "Sondage en boucle — Demander à 4 proches et finir encore plus perdu(e)"
+    "fr": "Sondage en boucle — Demander à 4 proches et finir encore plus perdu(e)",
+    "es": "Encuestar dudas — Pedir opinión a 4 amigos distintos y quedar aún más confundido",
+    "pt": "Terceirizar a dúvida — Perguntar a 4 amigos e ficar com mais confusão ainda"
   },
   {
     "id": "no_cutoff",
@@ -334,7 +412,9 @@
     "zh": "毫无拍板截止时限 — 一直悬而未决，整整一周平白占着大脑内存",
     "ja": "締切ライン不在 — いつ決めるか決めないため一週間ずっと頭のRAMを占領する",
     "de": "Keine Entscheidungsfrist — Wahl offenlassen, bis sie tagelang den Kopf blockiert",
-    "fr": "Zéro date limite — Laisser le choix ouvert et encombrer son esprit toute la semaine"
+    "fr": "Zéro date limite — Laisser le choix ouvert et encombrer son esprit toute la semaine",
+    "es": "Cero límite de tiempo — Dejar la elección abierta toda la semana gastando memoria mental",
+    "pt": "Sem prazo limite — Deixar a escolha aberta indefinidamente drenando RAM mental"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Lancez un minuteur de 10 min ; à la sonnerie, validez un finaliste qui coche ces 2 critères.",
         "Fermez aussitôt tous les onglets comparatifs — interdiction de relire des avis ensuite."
       ]
+    },
+    "es": {
+      "T": "Parálisis maximizadora — Lanza la moneda y usa corte de 10 minutos",
+      "D": "Barry Schwartz demostró que quienes buscan la opción perfecta sienten más agotamiento y arrepentimiento que quienes eligen la primera opción que cumple sus 2 criterios clave.",
+      "S": "«Esta es una puerta reversible de doble sentido. Elegir algo bueno ahora y recuperar 2 horas de paz vale más que buscar un 3 % extra.»",
+      "L": [
+        "Escribe SOLO 2 criterios no negociables (ej. presupuesto + fecha) y descarta el resto.",
+        "Pon un temporizador de 10 minutos; al sonar, cierra la primera finalista que cumpla ambos.",
+        "Cierra todas las pestañas de comparación al instante y no mires reseñas después de decidir."
+      ]
+    },
+    "pt": {
+      "T": "Paralisia maximizadora — Corte com prazo rígido de 10 minutos",
+      "D": "Barry Schwartz mostrou que «maximizadores» obcecados pela escolha perfeita relatam mais cansaço e arrependimento do que quem escolhe o primeiro item que atende aos 2 critérios principais.",
+      "S": "«Essa porta é reversível de mão dupla. Escolher uma boa opção agora e ganhar 2 horas de paz vence caçar 3 % de perfeição.»",
+      "L": [
+        "Anote APENAS 2 critérios inegociáveis (ex.: preço + prazo) e elimine o resto.",
+        "Marque 10 minutos no timer; ao tocar, trave a finalista que cumpre ambos.",
+        "Feche todas as abas comparativas na hora e não olhe mais avaliações depois."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Demandez-vous « Quelle option génère le moins de friction cette semaine ? » et prenez-la.",
         "Tenez une règle stricte de 48 h sans seconde recherche après validation."
       ]
+    },
+    "es": {
+      "T": "Arrastre de opciones — Reduce a 2 finalistas y desempata por simplicidad",
+      "D": "Ya tienes información suficiente; solo falta una regla limpia de cierre. Quédate con dos y elige la que genere menos fricción.",
+      "S": "«Cuando dos opciones rinden casi igual, cualquiera sirve; el verdadero triunfo es cerrar el tema.»",
+      "L": [
+        "Elimina todas excepto tus 2 mejores finalistas ahora mismo.",
+        "Pregunta: «¿Cuál opción da menos fricción esta semana?» y elígela.",
+        "Comprométete a 48 horas sin cuestionar tu elección tras confirmar."
+      ]
+    },
+    "pt": {
+      "T": "Arrasto de opções — Reduza para duas finalistas e use critério de desempate",
+      "D": "Você já tem dados suficientes; só falta uma regra limpa de parada. Corte para duas e escolha pela leveza.",
+      "S": "«Quando duas opções têm 10 % de diferença, qualquer uma funciona — a vitória real é fechar a escolha.»",
+      "L": [
+        "Apague todas menos as 2 finalistas imediatas.",
+        "Pergunte: «Qual gera menos atrito esta semana?» e feche nela.",
+        "Assuma 48 horas sem revisar ou duvidar após confirmar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez des choix par défaut fiables pour repas, trajets et achats courants.",
         "Maintenez un plafond de 5 minutes sous votre seuil budgétaire courant.",
         "Savourez l’esprit léger que procurent ces boucles rapidement fermées."
+      ]
+    },
+    "es": {
+      "T": "Ritmo decisorio ágil — Sigue protegiendo tu ancho de banda mental",
+      "D": "Ajustas bien tu esfuerzo al peso real de cada elección. Guarda el análisis profundo solo para decisiones realmente irreversibles.",
+      "S": "«Decido rápido lo reversible y guardo mi energía para lo que de verdad cambia mi vida.»",
+      "L": [
+        "Mantén elecciones por defecto para comidas, viajes y compras pequeñas.",
+        "Usa tope de 5 minutos en gastos menores bajo tu umbral habitual.",
+        "Nota lo liviana que se siente la mente al cerrar pendientes."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo decisório ágil — Continue protegendo sua energia mental",
+      "D": "Você ajusta bem o esforço de análise ao risco real. Reserve pesquisa longa apenas para decisões verdadeiramente irreversíveis.",
+      "S": "«Decido rápido o que é reversível e guardo foco profundo para escolhas que importam de verdade.»",
+      "L": [
+        "Mantenha escolhas padrão para refeições, rotas e compras rotineiras.",
+        "Use teto de 5 minutos para pequenas compras abaixo do seu limite definido.",
+        "Repare como a mente fica mais leve com poucas abas abertas."
       ]
     }
   }

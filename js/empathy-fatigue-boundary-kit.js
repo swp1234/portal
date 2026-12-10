@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Kit de Fatiga por Empatía y Límites | DopaBrain",
-    "heroTitle": "Kit de Fatiga por Empatía y Límites",
-    "heroLead": "Audita 5 fugas de sobrecarga empática y crea límites cálidos sin culpa.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Kit de Fatiga por Empatía y Límites al Cuidar | DopaBrain",
+    "heroTitle": "Kit de Fatiga por Empatía y Límites Saludables",
+    "heroLead": "¿Cargas con las emociones ajenas hasta quedar vacío o resentido? Evalúa 5 fugas de empatía en local y arma respuestas cálidas con fronteras claras y sin culpa.",
+    "metaDesc": "¿Absorbes el estrés de todos hasta sentirte agotado o resentido en silencio? Audita 5 fugas de empatía en local y crea límites cálidos sin culpa.",
+    "kicker": "COMPASIÓN SOSTENIBLE • KIT DE LÍMITES",
+    "chip1": "5 Fugas de Empatía",
+    "chip2": "Límites Sin Culpa",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU SOBRECARGA EMPÁTICA (1 = FIRME, 5 = ABSORBIENDO TODO)",
+    "step1Title": "¿Cómo están agotando tu reserva las emociones de los demás?",
+    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador; ningún dato sale de tu equipo.",
+    "inputLabel": "Opcional: Un límite cálido que practicaré esta semana sin dar mil explicaciones (100 % local):",
+    "ctaBtn": "Crear mi Kit de Límites de Empatía",
+    "resultBadge": "PASO 2 • TU PLAN DE COMPASIÓN SOSTENIBLE",
+    "noteTitle": "Mi Práctica de Límite Cálido Esta Semana",
+    "meterLabel": "Reserva de Autonomía Emocional",
+    "scriptTitle": "Guion de Cuidado Cálido Sin Cargar con Todo",
+    "stepsTitle": "3 Giros para Pasar de Esponja Emocional a Ancla Serena",
+    "stickyTitle": "¿Te intriga qué tan sensible es tu sistema nervioso ante otros?",
+    "stickySub": "Haz después el Test gratuito de Alta Sensibilidad (PAS)",
+    "stickyBtn": "Test PAS →"
   },
   "pt": {
-    "title": "Kit de Fadiga de Empatia e Limites | DopaBrain",
-    "heroTitle": "Kit de Fadiga de Empatia e Limites",
-    "heroLead": "Identifique 5 fugas de sobrecarga empática e crie limites afetuosos sem culpa.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Kit de Fadiga de Empatia e Limites para Quem Cuida | DopaBrain",
+    "heroTitle": "Kit de Fadiga por Empatia e Limites Saudáveis",
+    "heroLead": "Absorve a carga emocional dos outros até se sentir drenado ou irritado em silêncio? Avalie 5 excessos de empatia localmente e monte respostas afetuosas com fronteiras claras.",
+    "metaDesc": "Absorvendo o estresse de todo mundo até ficar anestesiado ou ressentido? Audite 5 vazamentos de empatia localmente e crie limites gentis sem culpa.",
+    "kicker": "COMPAIXÃO SUSTENTÁVEL • KIT DE LIMITES",
+    "chip1": "5 Vazamentos Empáticos",
+    "chip2": "Limites Sem Culpa",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE A SOBRECARGA EMPÁTICA (1 = ENRAIZADO, 5 = ABSORVENDO TUDO)",
+    "step1Title": "Como as emoções alheias estão drenando sua reserva agora?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Um limite afetuoso que vou praticar esta semana sem me justificar demais (100 % local):",
+    "ctaBtn": "Montar Meu Kit de Limites Empáticos",
+    "resultBadge": "PASSO 2 • SEU PLANO DE COMPAIXÃO SUSTENTÁVEL",
+    "noteTitle": "Minha Prática de Limite Afetuoso na Semana",
+    "meterLabel": "Reserva de Autonomia Emocional",
+    "scriptTitle": "Fala de Apoio Acolhedor Sem Carregar o Peso Todo",
+    "stepsTitle": "3 Viradas de Esponja Emocional para Âncora Segura",
+    "stickyTitle": "Quer entender o quanto seu sistema nervoso sente o clima alheio?",
+    "stickySub": "Faça grátis o Perfil de Alta Sensibilidade (PAS)",
+    "stickyBtn": "Teste PAS →"
   },
   "de": {
     "title": "Empathie-Müdigkeits- & Fürsorge-Grenzen-Kit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "情绪海绵效应 — 聊完几小时脑子里还一直背着朋友或同事的坏心情",
     "ja": "感情の吸収スポンジ — 会話の後も相手の不機嫌や落ち込みを何時間も引きずる",
     "de": "Stimmungs-Aufsaugen — Schlechte Laune von Freunden oder Kollegen stundenlang mittragen",
-    "fr": "Éponge émotionnelle — Garder des heures durant l’humeur lourde d’un proche ou collègue"
+    "fr": "Éponge émotionnelle — Garder des heures durant l’humeur lourde d’un proche ou collègue",
+    "es": "Absorción del ánimo — Cargar durante horas con el mal humor de un amigo o compañero",
+    "pt": "Absorção de humor — Carregar por horas o mau humor de um amigo ou colega"
   },
   {
     "id": "unsolicited_fixer",
@@ -307,7 +379,9 @@
     "zh": "自动救火队长 — 连对方没求你帮忙解决的事，也忍不住觉得是自己责任",
     "ja": "おせっかい救済モード — 頼まれてもいない問題まで自分が解決すべきだと感じる",
     "de": "Automatischer Retter-Modus — Sich verantwortlich fühlen, fremde Probleme unaufgefordert zu lösen",
-    "fr": "Mode sauveur automatique — Se sentir responsable de régler des soucis non demandés"
+    "fr": "Mode sauveur automatique — Se sentir responsable de régler des soucis non demandés",
+    "es": "Modo rescatista automático — Sentirte obligado a resolver problemas que nadie te pidió",
+    "pt": "Modo salvador automático — Sentir obrigação de consertar problemas que ninguém pediu para resolver"
   },
   {
     "id": "one_way_venting",
@@ -316,7 +390,9 @@
     "zh": "无上限吐苦水通话 — 自己都累透了还硬撑着听完漫长抱怨，不敢顾及自己容量",
     "ja": "際限ない愚痴聞き — 自分が限界でも相手の長話を受け止め続けて枯渇する",
     "de": "Endlose Auskotz-Gespräche — Über die eigene Erschöpfung hinaus zuhören",
-    "fr": "Déversoir sans fin — Écouter bien au-delà de votre propre épuisement"
+    "fr": "Déversoir sans fin — Écouter bien au-delà de votre propre épuisement",
+    "es": "Desahogos sin límite — Escuchar más allá de tu cansancio sin revisar tu capacidad",
+    "pt": "Desabafos sem limite — Ouvir além da exaustão sem consultar sua própria bateria"
   },
   {
     "id": "guilt_on_rest",
@@ -325,7 +401,9 @@
     "zh": "休息即愧疚感 — 只要想到身边有人在受苦，自己一歇着就觉得自私",
     "ja": "休む罪悪感 — 周りが大変なときに自分が休むとわがままな気がして落ち着かない",
     "de": "Selbstfürsorge-Schuld — Sich egoistisch fühlen, wenn man ruht, während andere kämpfen",
-    "fr": "Culpabilité du repos — Se sentir égoïste de souffler quand quelqu’un d’autre va mal"
+    "fr": "Culpabilité du repos — Se sentir égoïste de souffler quand quelqu’un d’autre va mal",
+    "es": "Culpa al descansar — Sentir egoísmo si te cuidas mientras alguien cercano lo pasa mal",
+    "pt": "Culpa ao descansar — Sentir egoísmo por pausar quando alguém próximo está sofrendo"
   },
   {
     "id": "quiet_resentment",
@@ -334,7 +412,9 @@
     "zh": "沉默委屈累积 — 长期不说出自己的需要，慢慢变得烦躁或彻底冷感",
     "ja": "静かな不満の蓄積 — 自分の望みを言えないまま少しずつ冷淡・イライラが増す",
     "de": "Leiser Groll — Reizbar oder taub werden, weil eigene Bedürfnisse ungesagt bleiben",
-    "fr": "Rancœur silencieuse — Devenir irritable ou indifférent(e) faute d’avoir dit ses besoins"
+    "fr": "Rancœur silencieuse — Devenir irritable ou indifférent(e) faute d’avoir dit ses besoins",
+    "es": "Resentimiento silencioso — Volverte irritable o distante porque tus propias necesidades callaron",
+    "pt": "Ressentimento silencioso — Ficar irritado ou distante porque suas necessidades não foram ditas"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Demandez avant de conseiller : « Tu veux plutôt une écoute simple ou qu’on cherche des pistes ? »",
         "Protégez 1 heure entière cette semaine où personne n’attend rien de vous."
       ]
+    },
+    "es": {
+      "T": "Reserva empática agotada — Pasa de rescatar a acompañar con compasión",
+      "D": "La neurociencia distingue el malestar empático (absorber el dolor hasta colapsar) de la compasión sostenible (cuidado cálido con límites claros). Recargarte protege tu bondad.",
+      "S": "«Me importa mucho lo que estás pasando, y hoy estoy sin batería; ¿podemos hablar 15 minutos mañana cuando sí pueda escucharte bien?»",
+      "L": [
+        "Tras conversaciones intensas, lávate las manos o sacude los hombros 60 segundos pensando «su emoción es suya».",
+        "Pregunta antes de aconsejar: «¿Ahora prefieres que solo te escuche o buscamos ideas juntos?»",
+        "Protege esta semana una hora totalmente libre en la que nadie espere nada de ti."
+      ]
+    },
+    "pt": {
+      "T": "Reserva empática esgotada — Saia do resgate para a presença compassiva",
+      "D": "A neurociência diferencia sofrimento empático (absorver a dor até desligar) de compaixão sustentável (cuidado gentil com fronteiras claras). Recarregar protege sua bondade.",
+      "S": "«Me importo muito com o que você está vivendo, mas hoje estou sem fôlego — podemos conversar 15 minutos amanhã com presença real?»",
+      "L": [
+        "Após conversas pesadas, lave as mãos ou solte os ombros por 60 segundos marcando «o sentimento é do outro».",
+        "Pergunte antes de orientar: «Você quer só desabafar agora ou pensar em soluções juntos?»",
+        "Proteja uma hora inteira sem compromissos na semana em que ninguém precise de nada de você."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Vérifiez une fois l’après-midi les tensions de vos épaules ou de votre poitrine.",
         "Équilibrez le soutien donné en vous appuyant vous aussi sur une personne de confiance."
       ]
+    },
+    "es": {
+      "T": "Tensión empática moderada — Define desde el inicio tu ventana de escucha",
+      "D": "Tu calidez es una gran virtud; poner un límite de tiempo amable antes de charlas pesadas evita el resentimiento.",
+      "S": "«Con gusto te escucho — tengo unos 20 minutos antes de desconectar para descansar.»",
+      "L": [
+        "Comparte con amabilidad tu tiempo disponible al empezar llamadas de apoyo.",
+        "Revisa una vez cada tarde si estás acumulando tensión en hombros o pecho.",
+        "Equilibra dar sostén dejando que alguien de confianza te apoye a ti también."
+      ]
+    },
+    "pt": {
+      "T": "Sobrecarga moderada — Combine antes a janela de escuta",
+      "D": "Seu acolhimento é uma grande força; colocar contornos gentis de tempo antes de conversas pesadas evita ressentimento.",
+      "S": "«Quero muito saber como você está — tenho cerca de 20 minutos antes de fechar o dia.»",
+      "L": [
+        "Avise com leveza quanto tempo você tem logo no início da conversa de apoio.",
+        "Observe a tensão do seu corpo uma vez por tarde.",
+        "Equilibre apoiar os outros permitindo que uma pessoa confiável também apoie você."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuez de montrer des limites claires et aimables : cela autorise aussi l’autre à être vrai.",
         "Conservez vos courts sas entre soin/travail et détente personnelle.",
         "Notez chaque semaine une activité source de joie qui remplit votre propre réserve."
+      ]
+    },
+    "es": {
+      "T": "Compasión enraizada — Calidez sostenible con límites claros",
+      "D": "Cuidas a los demás sin perder tu propio centro emocional. Sigue honrando tus pausas para que tu empatía siga alegre y firme.",
+      "S": "«Puedo ofrecer un espacio cálido respetando al mismo tiempo mis propios límites de energía.»",
+      "L": [
+        "Sigue modelando límites claros y amables; enseña a otros que también pueden ser sinceros.",
+        "Mantén rituales breves de transición entre el cuidado y tu descanso personal.",
+        "Nota una actividad semanal que disfrutas y te vuelve a llenar el tanque."
+      ]
+    },
+    "pt": {
+      "T": "Compaixão equilibrada — Acolhimento sustentável com limites claros",
+      "D": "Você oferece cuidado sem perder o próprio eixo emocional. Continue honrando seus rituais de recarga para manter a empatia leve e firme.",
+      "S": "«Consigo acolher bem os outros respeitando meus próprios limites de energia.»",
+      "L": [
+        "Continue dando exemplo de limites gentis e claros; isso dá permissão para o outro ser sincero também.",
+        "Mantenha pequenos rituais de transição entre o cuidado e seu descanso pessoal.",
+        "Valorize uma atividade semanal prazerosa que reabasteça sua própria fonte."
       ]
     }
   }

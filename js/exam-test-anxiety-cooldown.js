@@ -171,16 +171,86 @@
     "stickyBtn": "ストレスチェック →"
   },
   "es": {
-    "title": "Lab de Calma para Ansiedad de Exámenes | DopaBrain",
-    "heroTitle": "Lab de Calma para Ansiedad de Exámenes",
-    "heroLead": "Libera tu memoria de trabajo ante exámenes con un reseteo de 3 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Laboratorio de Calma para Exámenes y Memoria Operativa | DopaBrain",
+    "heroTitle": "Laboratorio de Calma y Memoria para Exámenes y Certificaciones",
+    "heroLead": "¿Sientes que se borra lo que estudiaste semanas apenas empieza el reloj? Puntúa 5 señales de bloqueo en local y aplica una puesta a punto de 3 minutos.",
+    "metaDesc": "¿Se te pone la mente en blanco al iniciar el cronómetro del examen aunque estudiaste semanas? Evalúa 5 interferencias en local y aplica un reinicio de 3 minutos.",
+    "kicker": "ANSIEDAD ANTE EXÁMENES • RESCATE DE MEMORIA",
+    "chip1": "5 Bloqueos de Examen",
+    "chip2": "Enfriamiento 3 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU ANSIEDAD PREVIA AL EXAMEN (1 = SERENO, 5 = EN BLANCO)",
+    "step1Title": "¿Qué está interfiriendo más con tu recuerdo durante los exámenes?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Un tema concreto que ya domino bien para empezar con confianza (100 % local):",
+    "ctaBtn": "Crear Plan de Calma para el Examen",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE RECUPERACIÓN EN DÍA DE EXAMEN",
+    "noteTitle": "Mi Tema Ancla de Confianza",
+    "meterLabel": "Claridad de Memoria de Trabajo",
+    "scriptTitle": "Reencuadre Cognitivo Previo al Examen",
+    "stepsTitle": "3 Pasos Respaldados por Ciencia Antes y Durante la Prueba",
+    "stickyTitle": "¿Quieres revisar tu nivel general de estrés al estudiar?",
+    "stickySub": "Haz después el Test gratuito de Estrés (60 segundos)",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Lab de Calma para Ansiedade em Provas | DopaBrain",
-    "heroTitle": "Lab de Calma para Ansiedade em Provas",
-    "heroLead": "Destrave a memória de trabalho na hora da prova com um cooldown de 3 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Laboratório de Calma para Provas e Concursos | DopaBrain",
+    "heroTitle": "Laboratório de Calma e Memória para Provas e Certificações",
+    "heroLead": "Dá um branco no assunto que estudou semanas inteiras assim que a prova começa? Avalie 5 sinais de interferência localmente e faça um reset de 3 minutos.",
+    "metaDesc": "Dá branco no conteúdo estudado por semanas assim que começa o cronômetro? Avalie 5 interferências localmente e rode um resgate de memória de trabalho em 3 minutos.",
+    "kicker": "ANSIEDADE DE PROVA • RESGATE DA MEMÓRIA DE TRABALHO",
+    "chip1": "5 Interferências",
+    "chip2": "Reset de 3 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SINAIS PRÉ-PROVA (1 = CALMO, 5 = DANDO BRANCO)",
+    "step1Title": "O que mais atrapalha sua lembrança durante provas?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Um tema que já domino bem para largar com confiança (100 % local):",
+    "ctaBtn": "Montar Meu Plano de Calma para Prova",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE RECUPERAÇÃO NO DIA DA PROVA",
+    "noteTitle": "Meu Tópico-Âncora de Confiança",
+    "meterLabel": "Clareza da Memória de Trabalho",
+    "scriptTitle": "Frase de Reenquadre Cognitivo Pré-Prova",
+    "stepsTitle": "3 Ações Baseadas em Pesquisa Antes e Durante a Prova",
+    "stickyTitle": "Quer checar sua base geral de estresse nos estudos?",
+    "stickySub": "Faça grátis o Check-up de Estresse em 60 segundos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "Prüfungsangst- & Gedächtnis-Cooldown-Labor | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "挂科灾难循环抢占记忆 — 一边读题目一边脑子里反复回放“万一考不过怎么办”",
     "ja": "失敗心配ループの割り込み — 問題文を読みながら「落ちたらどうしよう」が何度も割り込む",
     "de": "Grübelschleife kapert Speicher — Beim Lesen der Frage ständig „Was, wenn ich durchfalle?“ denken",
-    "fr": "Piratage par la peur d’échouer — Lire l’énoncé tout en pensant « et si je rate ? »"
+    "fr": "Piratage par la peur d’échouer — Lire l’énoncé tout en pensant « et si je rate ? »",
+    "es": "Secuestro por miedo — Repetir «¿y si suspendo?» mientras intentas leer la pregunta",
+    "pt": "Sequestro pela preocupação — Pensar «e se eu reprovar?» enquanto tenta ler a questão"
   },
   {
     "id": "clock_panic",
@@ -307,7 +379,9 @@
     "zh": "盯倒计时恐慌 — 每做完一道小题都要抬头看还剩几分钟然后一阵发慌",
     "ja": "時計チェック強迫 — 1問解くたびに残り時間を気にして焦りが増す",
     "de": "Uhr-Tunnelblick — Nach jeder einzelnen Frage nervös auf die Restminuten schauen",
-    "fr": "Panique du chronomètre — Vérifier les minutes restantes après chaque question"
+    "fr": "Panique du chronomètre — Vérifier les minutes restantes après chaque question",
+    "es": "Visión de túnel con el reloj — Mirar los minutos restantes tras cada sola pregunta",
+    "pt": "Túnel no relógio — Conferir o tempo restante após absolutamente cada questão"
   },
   {
     "id": "hard_q_stall",
@@ -316,7 +390,9 @@
     "zh": "死磕难题动弹不得 — 在一道偏难题目上卡死 6 分钟不肯先跳，挤压后面简单题时间",
     "ja": "難問での足止め — 難しい1問に印をつけて飛ばせず6分以上粘って時間を失う",
     "de": "Festbeißen an schweren Fragen — 6 Minuten an einer harten Aufgabe kleben statt zu markieren",
-    "fr": "Blocage sur question dure — Rester bloqué(e) 6 min au lieu de marquer et passer"
+    "fr": "Blocage sur question dure — Rester bloqué(e) 6 min au lieu de marquer et passer",
+    "es": "Parálisis en pregunta difícil — Quedarte 6 minutos atascado en una sola en vez de marcarla",
+    "pt": "Trava em questão difícil — Ficar 6 minutos preso numa difícil em vez de pular e marcar"
   },
   {
     "id": "cram_exhaustion",
@@ -325,7 +401,9 @@
     "zh": "考前通宵欠觉 — 临阵熬夜强背导致上场早上大脑发昏提取迟钝",
     "ja": "前日の徹夜疲労 — 一夜漬けの睡眠不足で試験当日の頭の回転が鈍っている",
     "de": "Lern-Schlafschuld — Spätes Pauken macht den Abruf am Prüfungsmorgen träge",
-    "fr": "Dette de sommeil veille d’examen — Révisions nocturnes rendant l’esprit embrumé le matin"
+    "fr": "Dette de sommeil veille d’examen — Révisions nocturnes rendant l’esprit embrumé le matin",
+    "es": "Deuda de sueño previa — Trasnochar repasando y llegar con niebla mental al examen",
+    "pt": "Falta de sono pré-prova — Virar a noite decorando e chegar com névoa mental pela manhã"
   },
   {
     "id": "physical_rush",
@@ -334,7 +412,9 @@
     "zh": "心跳急促看字发虚 — 胸口紧喘不上气，导致原本简单的题干都看着像天书",
     "ja": "動悸・浅い呼吸 — 胸が苦しくて簡単な問題文まで意味が頭に入ってこない",
     "de": "Herzrasen & flacher Atem — Enge in der Brust lässt simple Sätze verwirrend wirken",
-    "fr": "Cœur rapide & souffle court — Gorge nouée rendant même les consignes simples confuses"
+    "fr": "Cœur rapide & souffle court — Gorge nouée rendant même les consignes simples confuses",
+    "es": "Pulso rápido y aire corto — Tensión física que hace confusos enunciados sencillos",
+    "pt": "Batimento acelerado e fôlego curto — Tensão física confundindo enunciados simples"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Règle des 2 passages : marquez toute question bloquant >60 s au tour 1, traitez-la au tour 2.",
         "Expirez lentement deux fois avant les longs énoncés complexes."
       ]
+    },
+    "es": {
+      "T": "Interferencia alta — Descarga el miedo en papel y usa la regla de 2 pasadas",
+      "D": "Sian Beilock (U. de Chicago) demostró que la ansiedad roba memoria operativa, no conocimiento. Escribir tus miedos 5 min antes libera espacio mental y mejora el desempeño.",
+      "S": "«El conocimiento ya está guardado. Mi único trabajo los primeros 10 minutos es recoger aciertos fáciles y calentar la mente.»",
+      "L": [
+        "Haz un vaciado expresivo de 3 minutos en papel borrador antes de entrar al examen.",
+        "Usa la Regla de 2 Pasadas: marca cualquier pregunta de >60s en la Pasada 1 y vuelve sereno en la Pasada 2.",
+        "Haz 2 exhalaciones largas antes de leer enunciados densos de varios pasos."
+      ]
+    },
+    "pt": {
+      "T": "Interferência alta — Despeje a preocupação no papel e aplique 2 passadas",
+      "D": "A cientista cognitiva Sian Beilock mostrou que a ansiedade de prova sequestra memória operacional, não o conhecimento real. Escrever medos por 5 min antes da prova melhora o desempenho.",
+      "S": "«O conteúdo já está guardado aqui. Meu único trabalho nos primeiros 10 minutos é garantir os acertos fáceis e aquecer o cérebro.»",
+      "L": [
+        "Faça um despejo rápido de 3 minutos num rascunho antes do início para esvaziar medos.",
+        "Use a Regra das 2 Passadas: pule qualquer questão >60s na 1ª passada e volte com calma na 2ª.",
+        "Solte o ar devagar 2 vezes antes de ler enunciados longos de várias etapas."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Lisez d’abord la dernière phrase interrogative des longs énoncés.",
         "Protégez une nuit complète la veille : le sommeil consolide bien mieux que le bachotage tardif."
       ]
+    },
+    "es": {
+      "T": "Nervios moderados — Marca puntos de control de ritmo",
+      "D": "Una pizca de adrenalina afina la atención. Mirar el reloj solo cada 25 % de preguntas mantiene un flujo tranquilo.",
+      "S": "«Una pregunta difícil jamás define todo el examen — la marco y sigo avanzando.»",
+      "L": [
+        "Anota 3 horarios de referencia (25 %, 50 %, 75 %) en la esquina del borrador.",
+        "Lee primero la frase final de la pregunta para saber exactamente qué pide.",
+        "Protege una noche entera de sueño la víspera — consolida mucho mejor que estudiar de madrugada."
+      ]
+    },
+    "pt": {
+      "T": "Nervosismo moderado — Marque pontos de checagem de ritmo",
+      "D": "Adrenalina leve aguça o foco. Olhar o relógio apenas a cada 25 % da prova mantém o ritmo firme sem pânico.",
+      "S": "«Uma questão difícil nunca define a prova inteira — eu marco para depois e sigo avançando.»",
+      "L": [
+        "Anote 3 horários de referência no canto do rascunho.",
+        "Leia a última frase do enunciado primeiro para saber exatamente o que estão pedindo.",
+        "Proteja uma noite completa de sono na véspera — o sono consolida memória muito melhor que madrugada."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Parcourez rapidement l’ensemble en 2 minutes au départ pour repérer vos points forts.",
         "Ne modifiez votre première réponse qu’en cas d’erreur de lecture avérée.",
         "Hydratez-vous légèrement et détendez la mâchoire entre deux parties."
+      ]
+    },
+    "es": {
+      "T": "Compostura firme — Confía en tu preparación y ejecución limpia",
+      "D": "Tu enfoque y ritmo están sólidos. Sigue respirando estable y revisa al final solo los ítems marcados.",
+      "S": "«Ritmo parejo, lectura clara, una sola pregunta a la vez.»",
+      "L": [
+        "Dedica los primeros 2 minutos a un vistazo rápido para ubicar bloques familiares.",
+        "No cambies tu primera respuesta salvo que detectes un error claro de lectura.",
+        "Hidrátate ligeramente y relaja la mandíbula entre secciones."
+      ]
+    },
+    "pt": {
+      "T": "Compostura sólida — Confie na sua preparação e execute com clareza",
+      "D": "Seu foco e controle de tempo estão firmes. Continue respirando tranquilo e revise no final apenas o que marcou.",
+      "S": "«Ritmo constante, leitura precisa, uma questão por vez.»",
+      "L": [
+        "Comece com uma leitura rápida de 2 minutos para identificar partes familiares.",
+        "Evite trocar a primeira resposta a menos que encontre erro claro de interpretação.",
+        "Hidrate-se um pouco e relaxe o maxilar entre os blocos."
       ]
     }
   }

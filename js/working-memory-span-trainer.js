@@ -171,16 +171,86 @@
     "stickyBtn": "脳タイプ診断 →"
   },
   "es": {
-    "title": "Entrenador de Memoria de Trabajo y Foco | DopaBrain",
-    "heroTitle": "Entrenador de Memoria de Trabajo y Foco",
-    "heroLead": "Audita 5 fugas de memoria operativa y diseña un bloque de foco limpio de 15 min.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Entrenador de Memoria de Trabajo y Enfoque | DopaBrain",
+    "heroTitle": "Entrenador de Memoria de Trabajo y Amplitud de Enfoque",
+    "heroLead": "¿Pierdes el hilo a mitad de frase o relees el mismo párrafo tres veces? Audita 5 drenajes de memoria operativa en local y lanza un bloque limpio de 15 minutos.",
+    "metaDesc": "¿Pierdes el hilo a mitad de frase o relees el mismo párrafo tres veces? Audita 5 fugas de memoria de trabajo en local y arma un sprint limpio de 15 minutos.",
+    "kicker": "ANCHO DE BANDA COGNITIVO • CALIBRACIÓN 2 MIN",
+    "chip1": "5 Fugas de Memoria",
+    "chip2": "Sprint de 15 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • EVALÚA TU CARGA ACTUAL DE MEMORIA (1 = ÁGIL, 5 = SATURADA)",
+    "step1Title": "¿Qué está saturando tu memoria de trabajo en este momento?",
+    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador; no se envía ningún dato.",
+    "inputLabel": "Opcional: La ÚNICA tarea concreta que terminaré en mi próximo bloque de 15 min (100 % local):",
+    "ctaBtn": "Crear mi Protocolo de Enfoque",
+    "resultBadge": "PASO 2 • TU PLAN DE MEMORIA DE TRABAJO Y ENFOQUE",
+    "noteTitle": "Mi Único Objetivo para los Próximos 15 Minutos",
+    "meterLabel": "Margen de Memoria Operativa",
+    "scriptTitle": "Declaración de Anclaje Monotarea",
+    "stepsTitle": "3 Pasos Inmediatos para Liberar RAM Mental",
+    "stickyTitle": "¿Curiosidad por cómo operan tus fortalezas cognitivas?",
+    "stickySub": "Haz después el Perfil gratuito de Tipo de Cerebro (2 min)",
+    "stickyBtn": "Tipo Cerebral →"
   },
   "pt": {
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
     "title": "Treinador de Memória de Trabalho e Foco | DopaBrain",
-    "heroTitle": "Treinador de Memória de Trabalho e Foco",
-    "heroLead": "Mapeie 5 drenos da memória operacional e monte um sprint de foco de 15 minutos.",
-    "back": "← Wellness Lab"
+    "heroTitle": "Treinador de Memória de Trabalho e Duração do Foco",
+    "heroLead": "Perdendo o raciocínio no meio da frase ou relendo o mesmo parágrafo três vezes? Audite 5 drenos da memória de trabalho localmente e monte um bloco limpo de 15 minutos.",
+    "metaDesc": "Perde o fio da meada no meio da frase ou relê o mesmo parágrafo três vezes? Audite 5 drenos da memória operacional localmente e rode um bloco de foco de 15 min.",
+    "kicker": "LARGURA COGNITIVA • CALIBRAÇÃO 2 MIN",
+    "chip1": "5 Drenos de Memória",
+    "chip2": "Foco de 15 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUA CARGA DE MEMÓRIA ATUAL (1 = LEVE, 5 = LOTADA)",
+    "step1Title": "O que está saturando sua memória de trabalho agora?",
+    "step1Sub": "Suas respostas permanecem 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: A ÚNICA tarefa que vou concluir no próximo bloco de 15 min (100 % local):",
+    "ctaBtn": "Montar Protocolo de Amplitude de Foco",
+    "resultBadge": "PASSO 2 • SEU PLANO DE MEMÓRIA OPERACIONAL E FOCO",
+    "noteTitle": "Meu Alvo Único para os Próximos 15 Minutos",
+    "meterLabel": "Folga de Memória de Trabalho",
+    "scriptTitle": "Frase-Âncora de Tarefa Única",
+    "stepsTitle": "3 Ações Imediatas para Liberar RAM Mental",
+    "stickyTitle": "Quer descobrir como seus pontos fortes cognitivos funcionam?",
+    "stickySub": "Faça o Perfil gratuito de Tipo Cerebral em 2 minutos",
+    "stickyBtn": "Tipo Cerebral →"
   },
   "de": {
     "title": "Arbeitsgedächtnis- & Fokusspannen-Trainer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "多标签页过载 — 同时在 5 个以上应用、消息和未完成任务间来回切",
     "ja": "タブ開きすぎ過負荷 — 5個以上のアプリや未完了タスクを同時並行で往復",
     "de": "Offene-Tabs-Überlast — Zwischen 5+ Apps, Chats und offenen Aufgaben springen",
-    "fr": "Surcharge d’onglets — Jongler entre 5+ applis, messages et tâches ouvertes"
+    "fr": "Surcharge d’onglets — Jongler entre 5+ applis, messages et tâches ouvertes",
+    "es": "Saturación de pestañas — Saltar entre 5 o más apps, mensajes o tareas abiertas a la vez",
+    "pt": "Excesso de abas — Alternar entre 5+ aplicativos, mensagens ou tarefas inacabadas ao mesmo tempo"
   },
   {
     "id": "notification_chime",
@@ -307,7 +379,9 @@
     "zh": "通知碎片化 — 每几分钟查看一次弹窗提示，深度思考被不断切碎",
     "ja": "通知の細切れ干渉 — 数分ごとの通知確認で深い思考の糸が切れる",
     "de": "Benachrichtigungs-Fragmentierung — Alle paar Minuten Pings prüfen und Faden verlieren",
-    "fr": "Alertes fragmentées — Vérifier chaque ping et casser le fil de réflexion"
+    "fr": "Alertes fragmentées — Vérifier chaque ping et casser le fil de réflexion",
+    "es": "Fragmentación por alertas — Mirar avisos cada pocos minutos y cortar el hilo profundo",
+    "pt": "Fragmentação por alertas — Olhar notificações a cada poucos minutos e perder o fio profundo"
   },
   {
     "id": "mental_to_do",
@@ -316,7 +390,9 @@
     "zh": "全靠脑子死记琐事 — 不愿落笔记录，一直在心里默念怕忘掉",
     "ja": "脳内付箋の抱え込み — メモに書かず頭の中で覚え続けようとして消耗",
     "de": "Ungeschriebene Kopf-Notizen — Alles im Kopf behalten wollen statt auszulagern",
-    "fr": "Post-its mentaux non notés — Tout garder en tête au lieu de poser par écrit"
+    "fr": "Post-its mentaux non notés — Tout garder en tête au lieu de poser par écrit",
+    "es": "Notas adhesivas mentales — Intentar retener recados sueltos dentro de la cabeza",
+    "pt": "Post-its mentais não anotados — Tentar segurar pendências soltas dentro da cabeça"
   },
   {
     "id": "visual_clutter",
@@ -325,7 +401,9 @@
     "zh": "环境感官杂音 — 周围人声、杂乱桌面或自动播放窗口持续抢走余光",
     "ja": "環境ノイズの干渉 — 周囲の話し声・散らかった机・再生中画面が視線を奪う",
     "de": "Umgebungsrauschen — Stimmen, Chaos auf dem Schreibtisch oder Autoplay-Tabs",
-    "fr": "Bruit visuel et sonore — Discussions, bureau encombré ou vidéos en arrière-plan"
+    "fr": "Bruit visuel et sonore — Discussions, bureau encombré ou vidéos en arrière-plan",
+    "es": "Ruido ambiental — Voces de fondo, desorden visual o pestañas con reproducción automática",
+    "pt": "Ruído ambiental — Conversas de fundo, bagunça visual ou vídeos em segundo plano"
   },
   {
     "id": "fatigue_fog",
@@ -334,7 +412,9 @@
     "zh": "持续盯屏疲劳 — 连续看屏幕超过 90 分钟不喝水也不让眼睛歇会儿",
     "ja": "連続画面疲労 — 90分以上水分や目の休憩なしで画面を見続けている",
     "de": "Dauerbildschirm-Müdigkeit — Über 90 Minuten durcharbeiten ohne Wasser oder Augenpause",
-    "fr": "Fatigue d’écran prolongée — Plus de 90 min sans eau ni vraie pause visuelle"
+    "fr": "Fatigue d’écran prolongée — Plus de 90 min sans eau ni vraie pause visuelle",
+    "es": "Fatiga continua de pantalla — Pasar de 90 minutos seguidos sin agua ni descanso visual",
+    "pt": "Fadiga prolongada de tela — Passar de 90 minutos sem beber água ou descansar a vista"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Fermez tous les onglets inutiles et posez votre téléphone hors de portée 15 minutes.",
         "Buvez un verre d’eau, regardez à 6 mètres pendant 20 s, puis lancez uniquement l’action choisie."
       ]
+    },
+    "es": {
+      "T": "Memoria de trabajo saturada — Vacía cabos sueltos antes de empezar",
+      "D": "La memoria operativa humana sostiene apenas unos 4 bloques activos. Intentar enfocarte cargando pendientes mentales y avisos en vivo agota la atención rápidamente.",
+      "S": "«Mi mente es para pensar, no para almacenar. Estaciono cada pensamiento suelto en papel y protejo un bloque limpio de 15 minutos.»",
+      "L": [
+        "Anota todo pendiente que insiste en volver en una sola hoja para que tu mente deje de repasarlo.",
+        "Cierra pestañas ajenas y deja el móvil boca abajo fuera del alcance durante 15 minutos.",
+        "Bebe un vaso de agua, mira a 6 metros durante 20 segundos y arranca solo esa única tarea."
+      ]
+    },
+    "pt": {
+      "T": "Memória de trabalho saturada — Externalize pendências antes de começar",
+      "D": "A memória operacional humana sustenta cerca de 4 blocos por vez. Tentar focar equilibrando tarefas soltas e alertas vivos esgota sua atenção depressa.",
+      "S": "«Meu cérebro serve para pensar, não para ser arquivo. Estaciono cada ideia solta no papel e protejo 15 minutos em tarefa única.»",
+      "L": [
+        "Escreva cada pendência insistente em uma única folha de rascunho para parar de ensaiá-la.",
+        "Feche abas sem relação e deixe o celular virado para baixo fora do alcance por 15 minutos.",
+        "Beba um copo de água, olhe a 6 metros de distância por 20 segundos e comece só a tarefa escolhida."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Groupez vos réponses aux messages en une seule vérification après le minuteur.",
         "Notez votre point exact de reprise avant de vous étirer 3 minutes."
       ]
+    },
+    "es": {
+      "T": "Carga cognitiva moderada — Recorta una fuente de fricción para fluir",
+      "D": "Tienes buena capacidad disponible, pero pequeños cambios en segundo plano dejan residuo atencional entre pasos.",
+      "S": "«Una ventana, un bloque de 15 minutos, cero multitarea — y luego una pausa limpia de 3 minutos.»",
+      "L": [
+        "Usa modo pantalla completa en una sola ventana durante los próximos 15 minutos.",
+        "Agrupa las respuestas de mensajes en una revisión fija al sonar el temporizador.",
+        "Anota tu punto exacto de pausa antes de levantarte 3 minutos a estirar."
+      ]
+    },
+    "pt": {
+      "T": "Carga cognitiva moderada — Corte uma fonte de atrito para fluir melhor",
+      "D": "Você tem boa capacidade mental livre, mas trocas pequenas em segundo plano deixam resíduo entre etapas.",
+      "S": "«Uma janela, um bloco de 15 minutos, zero multitarefa — depois uma pausa real de 3 minutos.»",
+      "L": [
+        "Use tela cheia em apenas uma janela de trabalho pelos próximos 15 minutos.",
+        "Agrupe respostas de mensagens em um único bloco após o alarme.",
+        "Anote exatamente onde parou antes de fazer uma pausa de 3 minutos para alongar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Attaquez tout de suite votre tâche d’analyse ou de création majeure pendant 25–45 min.",
         "Gardez les notifications en pause jusqu’au premier jet de votre jalon.",
         "Préservez cet élan avec 5 minutes de vraie pause loin des écrans ensuite."
+      ]
+    },
+    "es": {
+      "T": "Alta claridad operativa — Ventana ideal para trabajo profundo",
+      "D": "Tu espacio cognitivo está despejado y estable. Aprovecha esta ventana sin fricción para tu tarea más creativa o analítica antes de abrir la bandeja.",
+      "S": "«Tengo la mente despejada ahora mismo; invierto esta franja pico en lo que más importa.»",
+      "L": [
+        "Empieza de inmediato por la tarea analítica o creativa de mayor impacto durante 25–45 min.",
+        "Mantén las notificaciones pausadas hasta completar el primer hito.",
+        "Protege este ritmo después con una pausa breve de 5 min lejos de pantallas."
+      ]
+    },
+    "pt": {
+      "T": "Alta clareza operacional — Janela excelente para trabalho profundo",
+      "D": "Seu espaço mental está limpo e estável. Aproveite esta janela de baixo atrito para seu trabalho analítico ou criativo principal antes das mensagens.",
+      "S": "«Minha mente está nítida agora — vou investir esse pico de foco no que realmente importa.»",
+      "L": [
+        "Comece direto na sua tarefa criativa ou analítica de maior impacto por 25–45 minutos.",
+        "Mantenha notificações silenciadas até concluir o primeiro rascunho ou marco.",
+        "Proteja esse ritmo com 5 minutos longe de telas ao encerrar o bloco."
       ]
     }
   }

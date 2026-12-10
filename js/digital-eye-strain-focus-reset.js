@@ -171,16 +171,86 @@
     "stickyBtn": "色彩チェック →"
   },
   "es": {
-    "title": "Reset de Fatiga Visual 20-20-20 y Foco | DopaBrain",
-    "heroTitle": "Reset de Fatiga Visual 20-20-20 y Foco",
-    "heroLead": "Audita 5 factores de fatiga por pantalla y realiza un descanso visual panorámico de 60s.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Fatiga Visual Digital y Reinicio 20-20-20 | DopaBrain",
+    "heroTitle": "Fatiga Visual Digital y Reinicio Panorámico 20-20-20",
+    "heroLead": "¿Ojos cansados, tensión frontal o niebla de tarde tras pantallas cercanas? Evalúa 5 cargas ergonómicas en local y haz un reseteo visual de 60 segundos.",
+    "metaDesc": "¿Ojos secos, ceño tenso o niebla mental tras horas frente a la pantalla? Audita 5 factores visuales en local y ejecuta un reinicio panorámico de 60 segundos.",
+    "kicker": "FATIGA VISUAL • REINICIO DE ENFOQUE 20-20-20",
+    "chip1": "5 Cargas Visuales",
+    "chip2": "Regla 20-20-20",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • AUDITA PANTALLA Y FATIGA OCULAR (1 = BAJA, 5 = ALTA)",
+    "step1Title": "¿Qué está cargando más tu vista y enfoque visual ahora?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: El punto lejano (a 6 m o más) que miraré cada 20 minutos (100 % local):",
+    "ctaBtn": "Generar Reinicio de Enfoque Visual",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE DESCANSO VISUAL DE 60s",
+    "noteTitle": "Mi Punto Focal Lejano 20-20-20",
+    "meterLabel": "Confort y Nitidez Visual",
+    "scriptTitle": "Guía de 60 Segundos en Visión Panorámica",
+    "stepsTitle": "3 Pasos Inmediatos para Aliviar la Fatiga de Pantalla",
+    "stickyTitle": "¿Quieres probar tu sensibilidad al contraste de color?",
+    "stickySub": "Prueba gratis el Chequeo de Sensibilidad Cromática",
+    "stickyBtn": "Test de Color →"
   },
   "pt": {
-    "title": "Reset de Fadiga Visual 20-20-20 e Foco | DopaBrain",
-    "heroTitle": "Reset de Fadiga Visual 20-20-20 e Foco",
-    "heroLead": "Audite 5 estressores de tela e faça um descanso visual panorâmico de 60 segundos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Fadiga Ocular Digital e Reset de Foco 20-20-20 | DopaBrain",
+    "heroTitle": "Fadiga Ocular Digital e Reset Panorâmico 20-20-20",
+    "heroLead": "Olhos ressecados, tensão na testa ou cansaço à tarde após horas de tela? Avalie 5 cargas visuais localmente e faça um alívio panorâmico de 60 segundos.",
+    "metaDesc": "Olhos secos, testa tensa ou névoa mental após horas de tela de perto? Audite 5 estressores ergonômicos localmente e faça um reset panorâmico de 60 segundos.",
+    "kicker": "CANSAÇO VISUAL • RESET DE FOCO 20-20-20",
+    "chip1": "5 Fatores Visuais",
+    "chip2": "Regra 20-20-20",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUA FADIGA DE TELA E VISÃO (1 = LEVE, 5 = ALTA)",
+    "step1Title": "O que está cansando seus olhos e seu foco visual agora?",
+    "step1Sub": "Suas respostas permanecem 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: O ponto distante (6 m+) para o qual vou olhar a cada 20 minutos (100 % local):",
+    "ctaBtn": "Gerar Reset de Foco Visual",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE RECUPERAÇÃO VISUAL DE 60s",
+    "noteTitle": "Meu Ponto Focal Distante 20-20-20",
+    "meterLabel": "Conforto e Clareza Visual",
+    "scriptTitle": "Guia de 60 Segundos em Visão Panorâmica",
+    "stepsTitle": "3 Ações Imediatas para Aliviar o Cansaço de Tela",
+    "stickyTitle": "Quer testar sua sensibilidade a contraste e cores?",
+    "stickySub": "Experimente grátis o Teste de Sensibilidade de Cores",
+    "stickyBtn": "Teste Cores →"
   },
   "de": {
     "title": "Digitale Augenbelastung & 20-20-20 Fokus-Reset | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "久盯近距屏幕 — 连续 45 分钟以上未向远处眺望放松眼肌",
     "ja": "長時間の近距離注視 — 45分以上遠くを見ずに画面を見続けている",
     "de": "Langer Nahfokus — Über 45 Minuten ohne Fernblick auf den Bildschirm starren",
-    "fr": "Fixation proche prolongée — Fixer l’écran 45 min+ sans regarder au loin"
+    "fr": "Fixation proche prolongée — Fixer l’écran 45 min+ sans regarder au loin",
+    "es": "Enfoque cercano continuo — Mirar la pantalla 45+ minutos sin mirar a lo lejos",
+    "pt": "Foco próximo ininterrupto — Encarar a tela por 45+ minutos sem olhar para longe"
   },
   {
     "id": "low_blink",
@@ -307,7 +379,9 @@
     "zh": "眨眼变少干涩 — 觉得眼球发干磨砂或对着小字不停眯眼皱眉",
     "ja": "まばたき減少・乾燥 — 目のゴロゴロ感や小さな文字への眉間の力みがある",
     "de": "Weniger Blinzeln & Trockenheit — Sandiges Gefühl oder Zusammenkneifen bei kleiner Schrift",
-    "fr": "Clignements réduits — Yeux secs, sensation de sable ou plissement sur petits textes"
+    "fr": "Clignements réduits — Yeux secs, sensation de sable ou plissement sur petits textes",
+    "es": "Menor parpadeo y sequedad — Sensación arenosa, cansancio o entrecerrar los ojos al leer",
+    "pt": "Pouco piscar e ressecamento — Sensação de areia nos olhos ou apertar a vista em textos pequenos"
   },
   {
     "id": "glare_contrast",
@@ -316,7 +390,9 @@
     "zh": "强反光或明暗差 — 黑屋看亮屏或窗外顶光在屏幕产生刺眼反光",
     "ja": "眩しさ・明暗差 — 暗い部屋で明るい画面を見る、または照明の映り込みが強い",
     "de": "Blenden & Kontraststress — Heller Monitor im dunklen Raum oder Fensterreflexion",
-    "fr": "Reflets & contrastes forts — Écran vif dans pièce sombre ou reflets directs"
+    "fr": "Reflets & contrastes forts — Écran vif dans pièce sombre ou reflets directs",
+    "es": "Deslumbramiento o cuarto oscuro — Pantalla brillante a oscuras o reflejo de ventana detrás",
+    "pt": "Reflexo forte ou quarto escuro — Tela muito clara no escuro ou brilho direto de janela"
   },
   {
     "id": "close_distance",
@@ -325,7 +401,9 @@
     "zh": "贴屏太近 — 屏幕比一臂距离还近，或低头把手机凑到下巴处",
     "ja": "画面との距離が近すぎ — 腕の長さより近く画面やスマホを見つめている",
     "de": "Zu geringer Abstand — Bildschirm näher als Armlänge oder Handy direkt vorm Kinn",
-    "fr": "Distance trop courte — Écran plus proche qu’une longueur de bras"
+    "fr": "Distance trop courte — Écran plus proche qu’une longueur de bras",
+    "es": "Inclinarte muy cerca — Pantalla a menos de un brazo o móvil pegado al rostro",
+    "pt": "Distância curta demais — Tela mais perto que um braço estendido ou celular colado no rosto"
   },
   {
     "id": "neck_jaw_lock",
@@ -334,7 +412,9 @@
     "zh": "头前倾颈紧绷 — 一专注就脖子前伸、咬紧牙关或紧锁眉头",
     "ja": "前のめり・顎のこわばり — 画面に集中すると首が前に出て肩や歯を噛みしめる",
     "de": "Kopf-vor-Spannung — Angespannte Schultern, fester Kiefer oder gerunzelte Stirn",
-    "fr": "Tension cou & mâchoire — Épaules remontées, mâchoire serrée ou front crispé"
+    "fr": "Tension cou & mâchoire — Épaules remontées, mâchoire serrée ou front crispé",
+    "es": "Tensión cervical y mandibular — Hombros, mandíbula o entrecejo rígidos frente al monitor",
+    "pt": "Tensão de pescoço e mandíbula — Ombros elevados, maxilar travado ou testa franzida na tela"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Passez le zoom navigateur à 110–125 % et ajustez la luminosité à la pièce.",
         "Relâchez épaules et mâchoire puis reculez l’écran à bonne longueur de bras."
       ]
+    },
+    "es": {
+      "T": "Fatiga visual alta — Haz ya un reinicio panorámico de 60 segundos",
+      "D": "El enfoque cercano sostenido bloquea el músculo ciliar y estrecha la alerta nerviosa. Ampliar la mirada a un punto lejano relaja la vista y la visión en túnel mental a la vez.",
+      "S": "«Suavizo el entrecejo, parpadeo despacio 10 veces, miro a 6 metros 20 segundos y noto los bordes laterales sin mover los ojos.»",
+      "L": [
+        "Mira un punto a al menos 6 metros de distancia durante 20 segundos completos y parpadea lento 10 veces.",
+        "Sube el zoom del navegador a 110–125 % e iguala el brillo de pantalla con la luz del cuarto.",
+        "Suelta hombros y mandíbula y coloca la pantalla a distancia de un brazo."
+      ]
+    },
+    "pt": {
+      "T": "Fadiga visual alta — Faça um reset panorâmico de 60 segundos agora",
+      "D": "Foco próximo prolongado trava a musculatura ocular e estreita o estado de alerta. Abrir o olhar para longe relaxa os olhos e a visão em túnel mental juntos.",
+      "S": "«Suavizo a testa, pisco devagar 10 vezes, olho a 6 metros por 20 segundos e percebo as bordas laterais sem mover os olhos.»",
+      "L": [
+        "Olhe para algo a pelo menos 6 metros de distância por 20 segundos inteiros e faça 10 piscadas completas.",
+        "Aumente o zoom do navegador para 110–125 % e equipare o brilho da tela à luz do ambiente.",
+        "Solte os ombros, relaxe o maxilar e mantenha o monitor à distância de um braço."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Activez une teinte d’écran plus chaude 2 heures avant le coucher.",
         "Gardez un verre d’eau sur le bureau pour penser à hydrater et cligner des yeux."
       ]
+    },
+    "es": {
+      "T": "Tensión moderada — Ancla pausas 20-20-20 a descansos naturales",
+      "D": "Tu ergonomía visual es aceptable; unir breves descansos a distancia con tragos de agua mantendrá tu tarde mucho más nítida.",
+      "S": "«Cada trago de agua es mi señal para mirar lejos y relajar la vista.»",
+      "L": [
+        "Mira lejos 20 segundos cada vez que guardes un archivo o termine una llamada.",
+        "Activa tono cálido nocturno en pantalla 2 horas antes de dormir.",
+        "Ten un vaso pequeño de agua junto a tu mesa para recordar hidratarte y parpadear."
+      ]
+    },
+    "pt": {
+      "T": "Tensão moderada — Conecte pausas 20-20-20 a intervalos naturais",
+      "D": "Sua ergonomia está razoável; combinar olhares distantes rápidos com goles de água deixa o foco da tarde muito mais nítido.",
+      "S": "«Cada gole de água é meu lembrete para olhar longe e descansar os olhos.»",
+      "L": [
+        "Olhe para longe por 20 segundos sempre que salvar um arquivo ou encerrar uma chamada.",
+        "Ative o filtro de cor morna à noite 2 horas antes de deitar.",
+        "Deixe um copo de água na mesa para incentivar hidratação e piscadas."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conservez votre repère 20-20-20 pendant vos sessions denses.",
         "Prenez 5 minutes de lumière naturelle vers la mi-journée.",
         "Évitez les écrans brillants de près dans les 30 dernières minutes avant le sommeil."
+      ]
+    },
+    "es": {
+      "T": "Ergonomía visual cómoda — Sostén tu ritmo de cuidado ocular",
+      "D": "Tu iluminación, distancia y pausas apoyan bien el enfoque visual. Sigue protegiendo breves ratos de luz natural al día.",
+      "S": "«Ojos descansados mantienen mi mente serena y estable toda la tarde.»",
+      "L": [
+        "Conserva el hábito 20-20-20 en bloques largos de trabajo.",
+        "Toma 5 minutos de luz natural cerca del mediodía.",
+        "Evita pantallas brillantes de cerca en los últimos 30 minutos antes de dormir."
+      ]
+    },
+    "pt": {
+      "T": "Ergonomia visual confortável — Mantenha seu ritmo limpo de descanso",
+      "D": "Sua iluminação, distância e pausas sustentam bem a clareza visual. Continue protegendo breves intervalos à luz natural.",
+      "S": "«Olhos descansados mantêm minha mente calma e firme a tarde toda.»",
+      "L": [
+        "Mantenha o hábito 20-20-20 nos blocos longos de foco.",
+        "Faça uma pausa de 5 minutos com luz natural por volta do meio-dia.",
+        "Evite telas muito claras de perto nos últimos 30 minutos antes de dormir."
       ]
     }
   }

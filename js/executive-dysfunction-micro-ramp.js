@@ -171,16 +171,86 @@
     "stickyBtn": "集中監査へ →"
   },
   "es": {
-    "title": "Rampa de Inicio de 90s (Disfunción Ejecutiva) | DopaBrain",
-    "heroTitle": "Rampa de Inicio de 90s (Disfunción Ejecutiva)",
-    "heroLead": "Supera 5 bloqueos de inicio de tareas con una micro-rampa sin culpa de 90 segundos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Micro-Rampa de 90s para Disfunción Ejecutiva e Inercia | DopaBrain",
+    "heroTitle": "Micro-Rampa de 90s para Disfunción Ejecutiva y Parálisis",
+    "heroLead": "¿Frente a una tarea simple durante horas sin poder arrancar aunque de verdad quieras? Evalúa 5 bloqueos de activación en local y diseña un despegue de 90 segundos.",
+    "metaDesc": "¿Mirando una tarea sencilla dos horas sin lograr empezar aunque quieras? Evalúa 5 bloqueos de inicio en local y genera una rampa suave de 90 segundos.",
+    "kicker": "INICIO DE TAREA • MICRO-RAMPA SIN MURO",
+    "chip1": "5 Bloqueos de Inicio",
+    "chip2": "Micro-Rampa 90s",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • IDENTIFICA EL MURO INVISIBLE (1 = BAJO, 5 = BLOQUEO TOTAL)",
+    "step1Title": "¿Qué vuelve casi imposible los primeros 60 segundos ahora mismo?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de tu dispositivo.",
+    "inputLabel": "Opcional: El primer movimiento físico ridículamente pequeño de 30s (100 % local):",
+    "ctaBtn": "Crear Micro-Rampa de 90 Segundos",
+    "resultBadge": "PASO 2 • TU SECUENCIA DE DESPEGUE SIN MURO",
+    "noteTitle": "Mi Primer Movimiento Físico de 30 Segundos",
+    "meterLabel": "Facilidad de Arranque",
+    "scriptTitle": "Permiso Anti-Parálisis",
+    "stepsTitle": "3 Pasos Sin Culpa para Romper la Parálisis de Tarea",
+    "stickyTitle": "¿Necesitas más apoyo para fricción de enfoque y TDAH?",
+    "stickySub": "Abre la Auditoría de Fricción TDAH y Micro-Arranque",
+    "stickyBtn": "Auditoría TDAH →"
   },
   "pt": {
-    "title": "Micro-Rampa de Início 90s (Disfunção Executiva) | DopaBrain",
-    "heroTitle": "Micro-Rampa de Início 90s (Disfunção Executiva)",
-    "heroLead": "Identifique 5 travas para começar tarefas e monte uma rampa leve de 90 segundos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Microrrampa de 90s para Disfunção Executiva e Inércia | DopaBrain",
+    "heroTitle": "Microrrampa de 90s para Disfunção Executiva e Paralisia",
+    "heroLead": "Olhando para uma tarefa simples por horas sem conseguir começar mesmo querendo? Avalie 5 travas localmente e crie uma partida sem atrito em 90 segundos.",
+    "metaDesc": "Encarando uma tarefa simples por duas horas sem conseguir começar mesmo querendo? Avalie 5 bloqueios localmente e monte uma rampa suave de 90 segundos.",
+    "kicker": "INICIAÇÃO DE TAREFAS • MICRORRAMPA SEM MURO",
+    "chip1": "5 Travas de Início",
+    "chip2": "Microrrampa 90s",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • IDENTIFIQUE O MURO INVISÍVEL (1 = LEVE, 5 = TRAVADO)",
+    "step1Title": "O que está tornando os primeiros 60 segundos quase impossíveis agora?",
+    "step1Sub": "Suas respostas permanecem 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: O primeiro movimento físico absurdamente pequeno de 30s (100 % local):",
+    "ctaBtn": "Montar Microrrampa de 90 Segundos",
+    "resultBadge": "PASSO 2 • SUA SEQUÊNCIA DE PARTIDA SEM ATOLAMENTO",
+    "noteTitle": "Meu Primeiro Movimento Físico de 30 Segundos",
+    "meterLabel": "Facilidade de Arranque",
+    "scriptTitle": "Permissão Antiparalisia",
+    "stepsTitle": "3 Passos Sem Culpa para Quebrar a Paralisia da Tarefa",
+    "stickyTitle": "Quer mais apoio prático para atrito de foco e TDAH?",
+    "stickySub": "Abra a Auditoria de Atrito TDAH e Microinício",
+    "stickyBtn": "Auditoria TDAH →"
   },
   "de": {
     "title": "Exekutive Blockade: 90-Sekunden-Mikro-Rampe | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "未切分的大块任务 — 一想到“一团 15 个隐藏子步骤”就大脑宕机",
     "ja": "未分解の巨大な塊 — 隠れた15の細かな工程が一つの重い塊に見えている",
     "de": "Unzerteilter Aufgabenberg — 15 versteckte Teilschritte wirken wie ein riesiger Block",
-    "fr": "Bloc compact non découpé — 15 sous-étapes floues compressées en une montagne"
+    "fr": "Bloc compact non découpé — 15 sous-étapes floues compressées en une montagne",
+    "es": "Bloque sin trocear — Ver 15 sub-pasos ocultos aplastados bajo un solo título abrumador",
+    "pt": "Bloco sem fatiar — Enxergar 15 subetapas ocultas esmagadas num único rótulo pesado"
   },
   {
     "id": "emotional_dread",
@@ -307,7 +379,9 @@
     "zh": "情绪畏难墙 — 把任务自动联想到无聊、被批评或过去挫败",
     "ja": "感情的な壁 — 退屈・評価・過去の失敗記憶が作業と結びついて手が止まる",
     "de": "Emotionale Wand — Aufgabe verknüpft sich mit Langeweile, Kritik oder Frust",
-    "fr": "Mur émotionnel — Tâche associée à l’ennui, au jugement ou à une vieille frustration"
+    "fr": "Mur émotionnel — Tâche associée à l’ennui, au jugement ou à une vieille frustration",
+    "es": "Muro emocional — Asociar la tarea con aburrimiento, crítica o frustración previa",
+    "pt": "Muro emocional — Associar a tarefa a tédio, crítica ou frustração antiga"
   },
   {
     "id": "zero_dopamine",
@@ -316,7 +390,9 @@
     "zh": "低兴趣枯燥感 — 事情干巴巴毫无反馈，大脑不断去抓别的刺激",
     "ja": "興味・報酬の欠乏 — 単調すぎて脳が別の手っ取り早い刺激を探し続ける",
     "de": "Fehlender Reiz / Dopamin — Aufgabe wirkt zäh trocken, das Gehirn sucht Ablenkung",
-    "fr": "Déficit de stimulation — Tâche trop sèche, le cerveau cherche une récompense rapide"
+    "fr": "Déficit de stimulation — Tâche trop sèche, le cerveau cherche une récompense rapide",
+    "es": "Estímulo plano — La tarea se siente árida y el cerebro busca cualquier chispa rápida",
+    "pt": "Estímulo zerado — A tarefa parece seca demais e o cérebro busca qualquer distração rápida"
   },
   {
     "id": "setup_friction",
@@ -325,7 +401,9 @@
     "zh": "启动环境摩擦 — 文件找不到、桌面太乱、还要登录验证把人劝退",
     "ja": "準備の摩擦 — ファイル探し・ログイン・散らかった机で開始前に力尽きる",
     "de": "Vorbereitungsreibung — Datei suchen, Login-Hürde oder unruhiger Schreibtisch bremsen",
-    "fr": "Friction de mise en place — Fichier introuvable, mot de passe ou bureau en désordre"
+    "fr": "Friction de mise en place — Fichier introuvable, mot de passe ou bureau en désordre",
+    "es": "Fricción de preparación — Archivo perdido, mesa desordenada o clave pendiente bloqueando todo",
+    "pt": "Atrito de preparo — Arquivo sumido, mesa bagunçada ou senha travando a entrada imediata"
   },
   {
     "id": "time_blindness",
@@ -334,7 +412,9 @@
     "zh": "时长未知感 — 不清楚只要 10 分钟还是得耗 3 小时，干脆一拖再拖",
     "ja": "所要時間の不透明さ — 10分で終わるか3時間かかるか読めず先延ばしになる",
     "de": "Zeit-Unsicherheit — Unklar, ob es 10 Minuten oder 3 Stunden dauert",
-    "fr": "Flou temporel — Ne pas savoir si cela prend 10 min ou 3h paralyse le démarrage"
+    "fr": "Flou temporel — Ne pas savoir si cela prend 10 min ou 3h paralyse le démarrage",
+    "es": "Incertidumbre de tiempo — No saber si lleva 10 minutos o 3 horas y postergar sin fin",
+    "pt": "Cegueira temporal — Não saber se leva 10 minutos ou 3 horas e adiar indefinidamente"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Ajoutez un fond sonore rythmé sans paroles ou une présence en parallèle douce.",
         "Lancez un minuteur joueur de 5 min « juste pour voir » sans exiger le bout."
       ]
+    },
+    "es": {
+      "T": "Parálisis total de inicio — Separa «abrir» de «hacer»",
+      "D": "La parálisis ejecutiva no es pereza moral; es un cuello de botella de energía de activación. Hacer que la meta sea solo abrir el archivo o ponerte de pie esquiva la respuesta de amenaza.",
+      "S": "«Mi único trabajo durante 90 segundos es preparar, no terminar. En cuanto esté abierto, tengo permiso total para pausar.»",
+      "L": [
+        "Haz ÚNICAMENTE la preparación física (abrir pestaña, ponerte calzado, dejar el cuaderno en mesa) y detente si quieres.",
+        "Añade acompañamiento silencioso o música instrumental animada para subir la activación base.",
+        "Pon un temporizador ligero de 5 minutos «a ver hasta dónde llego», sin presión de terminar."
+      ]
+    },
+    "pt": {
+      "T": "Paralisia total na largada — Separe «abrir» de «fazer»",
+      "D": "Paralisia executiva não é falha moral — é gargalo de energia de ativação. Tornar a meta literalmente só abrir o arquivo ou ficar de pé desarma a resposta de ameaça.",
+      "S": "«Meu único trabalho nos próximos 90 segundos é preparar, não concluir. Depois que abrir, tenho permissão total para pausar.»",
+      "L": [
+        "Faça APENAS o preparo físico (abrir a aba, calçar o tênis, colocar a vasilha na pia) e pare se quiser.",
+        "Adicione companhia silenciosa (body doubling) ou áudio instrumental animado para elevar a base.",
+        "Ligue um timer leve de 5 minutos «só para ver até onde vai» — sem cobrança de terminar."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Commencez par celle de 2 min la plus facile pour déclencher le mouvement.",
         "Associez l’effort à une boisson agréable ou une ambiance apaisante."
       ]
+    },
+    "es": {
+      "T": "Fricción moderada — Divide en tres escalones de 5 minutos",
+      "D": "En cuanto ves el primer paso concreto de 5 minutos, el impulso te llevará con suavidad por el resto.",
+      "S": "«Pasos pequeños y visibles vencen siempre a las intenciones heroicas.»",
+      "L": [
+        "Anota 3 micro-pasos que tomen menos de 5 minutos cada uno.",
+        "Empieza por el paso más fácil de 2 minutos para encender el movimiento.",
+        "Acompaña la tarea con una bebida agradable o señal cómoda en tu escritorio."
+      ]
+    },
+    "pt": {
+      "T": "Atrito moderado — Fatie em três degraus de 5 minutos",
+      "D": "Assim que você enxerga o primeiro passo concreto de 5 minutos, o embalo conduz o restante com suavidade.",
+      "S": "«Passos pequenos e visíveis vencem intenções heroicas gigantes todas as vezes.»",
+      "L": [
+        "Escreva 3 micropassos em que cada um leve menos de 5 minutos.",
+        "Comece pelo degrau mais fácil de 2 minutos para gerar tração.",
+        "Combine a tarefa com uma bebida gostosa ou sinal acolhedor na mesa."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Lancez immédiatement un bloc focus de 20 minutes.",
         "Cochez visiblement votre premier micro-jalon pour activer la récompense.",
         "Rangez l’espace 1 min après coup pour garder demain tout aussi fluide."
+      ]
+    },
+    "es": {
+      "T": "Baja fricción — Despega directo hacia tu primer sprint",
+      "D": "La energía de activación ya juega a tu favor. Entra ahora mientras la inercia es mínima.",
+      "S": "«Arranco con fluidez ahora mismo — progreso antes que perfección.»",
+      "L": [
+        "Inicia de inmediato un bloque de enfoque de 20 minutos.",
+        "Marca de forma visible tu primer micro-hito para darte una señal clara de avance.",
+        "Deja el espacio despejado para facilitar también el arranque de mañana."
+      ]
+    },
+    "pt": {
+      "T": "Baixo atrito — Decole direto no seu primeiro sprint",
+      "D": "A energia de ativação já está a seu favor. Mergulhe agora enquanto a inércia está leve.",
+      "S": "«Estou começando com leveza agora — progresso acima de perfeição.»",
+      "L": [
+        "Comece um bloco de 20 minutos de foco imediatamente.",
+        "Marque o primeiro micromarco visivelmente para registrar recompensa limpa.",
+        "Deixe a mesa livre para facilitar a largada de amanhã também."
       ]
     }
   }

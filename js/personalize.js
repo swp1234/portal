@@ -106,7 +106,7 @@
 
         // Morning: boost fortune / motivation
         if (context.period === 'morning') {
-            context.boostIds.push('affirmation', 'daily-tarot');
+            context.boostIds.push('affirmation', 'fortune-cookie');
             context.boostCats.push('fortune');
         }
 
@@ -117,7 +117,7 @@
 
         // Friday evening / weekend: games & fun
         if ((dow === 5 && hour >= 17) || dow === 0 || dow === 6) {
-            context.boostIds.push('puzzle-2048', 'reaction-test', 'animal-personality');
+            context.boostIds.push('puzzle-2048', 'iq-test', 'animal-personality');
             context.boostCats.push('quiz');
         }
 
@@ -131,23 +131,23 @@
         // Valentine's (Feb 1-14)
         if (month === 2 && day <= 14) {
             context.season = 'valentine';
-            context.boostIds.push('attachment-style', 'valentine', 'mbti-tips');
+            context.boostIds.push('attachment-style', 'valentine', 'animal-personality');
         }
 
         // Lunar New Year (late Jan ~ early Feb, approximate)
         if ((month === 1 && day >= 20) || (month === 2 && day <= 10)) {
-            context.boostIds.push('daily-tarot', 'lottery');
+            context.boostIds.push('fortune-cookie', 'lottery');
         }
 
         // Summer (Jul-Aug): light/fun content
         if (month === 7 || month === 8) {
             context.boostCats.push('quiz');
-            context.boostIds.push('puzzle-2048', 'reaction-test');
+            context.boostIds.push('puzzle-2048', 'color-blindness');
         }
 
         // Chuseok / Thanksgiving area (Sep)
         if (month === 9) {
-            context.boostIds.push('daily-tarot', 'future-self');
+            context.boostIds.push('fortune-cookie', 'future-self');
         }
 
         return context;
