@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v35-zero-curated-body-leaks';
+const CACHE_NAME = 'dopabrain-portal-v36-zero-tool-suspended-leaks';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

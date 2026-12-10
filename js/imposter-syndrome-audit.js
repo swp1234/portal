@@ -437,10 +437,10 @@
     if (inp) inp.placeholder = d.placeholder;
     document.getElementById('langSelect').value = currentLang;
     document.getElementById('backLink')?.setAttribute('href', '/portal/tools/?lang=' + currentLang);
-    document.getElementById('bridgeWork')?.setAttribute('href', '/work-style/?lang=' + currentLang + '&source=imposter_audit_bridge');
+    document.getElementById('bridgeWork')?.setAttribute('href', '/portal/tools/cognitive-load-calculator.html?lang=' + currentLang + '&source=imposter_audit_bridge');
     document.getElementById('bridgeCbt')?.setAttribute('href', '/portal/tools/cognitive-distortion-reframer.html?lang=' + currentLang + '&source=imposter_audit_bridge');
     document.getElementById('bridgeProc')?.setAttribute('href', '/portal/tools/procrastination-root-decoder.html?lang=' + currentLang + '&source=imposter_audit_bridge');
-    document.querySelector('.revenue-sticky-cta')?.setAttribute('href', '/work-style/?lang=' + currentLang + '&source=imposter_audit_sticky');
+    document.querySelector('.revenue-sticky-cta')?.setAttribute('href', '/portal/tools/cognitive-load-calculator.html?lang=' + currentLang + '&source=imposter_audit_sticky');
     renderScenarios();
     if (!document.getElementById('resultCard').hidden) calculate(false);
   }

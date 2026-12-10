@@ -410,10 +410,10 @@
   function updateLinks() {
     var lang = currentLang;
     document.getElementById('backLink')?.setAttribute('href', '/portal/tools/?lang=' + lang);
-    document.getElementById('bridgePomo')?.setAttribute('href', '/pomodoro-timer/?lang=' + lang + '&source=procrastination_decoder_bridge');
+    document.getElementById('bridgePomo')?.setAttribute('href', '/detox-timer/?lang=' + lang + '&source=procrastination_decoder_bridge');
     document.getElementById('bridgeCog')?.setAttribute('href', '/portal/tools/cognitive-load-calculator.html?lang=' + lang + '&source=procrastination_decoder_bridge');
     document.getElementById('bridgeDopa')?.setAttribute('href', '/portal/tools/dopamine-detox-protocol.html?lang=' + lang + '&source=procrastination_decoder_bridge');
-    document.querySelector('.revenue-sticky-cta')?.setAttribute('href', '/pomodoro-timer/?lang=' + lang + '&source=procrastination_decoder_sticky');
+    document.querySelector('.revenue-sticky-cta')?.setAttribute('href', '/detox-timer/?lang=' + lang + '&source=procrastination_decoder_sticky');
   }
 
   function applyLanguage(lang) {
