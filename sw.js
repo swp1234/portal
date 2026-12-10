@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v31-wave8-20-es-pt-blogs';
+const CACHE_NAME = 'dopabrain-portal-v32-universal-ad-loader';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

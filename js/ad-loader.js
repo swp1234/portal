@@ -4,10 +4,12 @@
 (function() {
     'use strict';
 
-    var VERSION = '2026-12-08-direct-tools-bounce-and-spam-ref';
+    var VERSION = '2026-12-10-universal-bot-and-direct-bounce-guard';
     var SCAN_GUARD_DELAY_MS = 8000;
     var DIRECT_BLOG_DELAY_MS = 3000;
     var DIRECT_TOOLS_DELAY_MS = 3000;
+    var DIRECT_DESKTOP_DELAY_MS = 6000;
+    var DIRECT_MOBILE_DELAY_MS = 2500;
     var SPAM_REFERRER_HOSTS = ['aocr.org', 'gipkd.com', 'serpcraft.online', 'scriblihelp.com'];
     var CLIENT_ID = 'ca-pub-3600813755953882';
     var ADSENSE_SRC = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + CLIENT_ID;
@@ -73,6 +75,15 @@
             host.slice(-6) === '.local';
     }
 
+    function isAutomatedBrowser() {
+        try {
+            if (navigator && navigator.webdriver === true) return true;
+            var ua = String((navigator && navigator.userAgent) || '');
+            if (/HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium/i.test(ua)) return true;
+        } catch(e) {}
+        return false;
+    }
+
     function isSpamReferrer() {
         if (!document.referrer) return false;
         try {
@@ -102,6 +113,10 @@
     function isDirectToolsBounceRisk() {
         var path = window.location.pathname;
         return path.indexOf('/portal/tools/') === 0 && !document.referrer;
+    }
+
+    function isDirectAppBounceRisk() {
+        return !document.referrer;
     }
 
     function requestAdsense(reason) {
@@ -153,6 +168,12 @@
         return;
     }
 
+    if (isAutomatedBrowser()) {
+        window.__dopabrainAdsenseLoadState.delayed = true;
+        window.__dopabrainAdsenseLoadState.delayReason = 'automated_browser_guard';
+        return;
+    }
+
     if (isSpamReferrer()) {
         window.__dopabrainAdsenseLoadState.delayed = true;
         window.__dopabrainAdsenseLoadState.delayReason = 'spam_referrer_guard';
@@ -189,6 +210,7 @@
     }
 
     if (isDirectBlogBounceRisk()) {
+        var blogDelayMs = getDeviceType() === 'desktop' ? DIRECT_DESKTOP_DELAY_MS : DIRECT_BLOG_DELAY_MS;
         window.__dopabrainAdsenseLoadState.delayed = true;
         window.__dopabrainAdsenseLoadState.delayReason = 'direct_blog_bounce_guard';
 
@@ -199,12 +221,13 @@
         });
 
         window.setTimeout(function() {
-            requestWhenVisible('direct_blog_visible_3000');
-        }, DIRECT_BLOG_DELAY_MS);
+            requestWhenVisible('direct_blog_visible_' + blogDelayMs);
+        }, blogDelayMs);
         return;
     }
 
     if (isDirectToolsBounceRisk()) {
+        var toolsDelayMs = getDeviceType() === 'desktop' ? DIRECT_DESKTOP_DELAY_MS : DIRECT_TOOLS_DELAY_MS;
         window.__dopabrainAdsenseLoadState.delayed = true;
         window.__dopabrainAdsenseLoadState.delayReason = 'direct_tools_bounce_guard';
 
@@ -215,8 +238,27 @@
         });
 
         window.setTimeout(function() {
-            requestWhenVisible('direct_tools_visible_3000');
-        }, DIRECT_TOOLS_DELAY_MS);
+            requestWhenVisible('direct_tools_visible_' + toolsDelayMs);
+        }, toolsDelayMs);
+        return;
+    }
+
+    if (isDirectAppBounceRisk()) {
+        var isDesktopDirect = getDeviceType() === 'desktop';
+        var appDelayMs = isDesktopDirect ? DIRECT_DESKTOP_DELAY_MS : DIRECT_MOBILE_DELAY_MS;
+        var prefix = isDesktopDirect ? 'direct_desktop' : 'direct_mobile';
+        window.__dopabrainAdsenseLoadState.delayed = true;
+        window.__dopabrainAdsenseLoadState.delayReason = prefix + '_bounce_guard';
+
+        ['scroll', 'click', 'keydown', 'touchstart', 'pointerdown'].forEach(function(evtName) {
+            document.addEventListener(evtName, function() {
+                requestAdsense(prefix + '_interaction_' + evtName);
+            }, { once: true, passive: true });
+        });
+
+        window.setTimeout(function() {
+            requestWhenVisible(prefix + '_visible_' + appDelayMs);
+        }, appDelayMs);
         return;
     }
 
