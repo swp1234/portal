@@ -66,7 +66,7 @@ const APP_DATA = [
         tags: ['타이머', '디톡스', '집중', '생산성', 'timer', 'detox', 'focus', 'productivity', 'screentime'],
         url: 'https://dopabrain.com/detox-timer/',
         isNew: false,
-        isPopular: false,
+        isPopular: true,
         popularity: 3,
         i18n: {
             en: { name: 'Digital Detox Timer', shortDesc: 'Screen time manager' },
@@ -93,7 +93,7 @@ const APP_DATA = [
         tags: ['운세', '꿈해몽', '타로', '별자리', 'fortune', 'dream', 'horoscope', 'tarot', 'zodiac'],
         url: 'https://dopabrain.com/dream-fortune/',
         isNew: false,
-        isPopular: true,
+        isPopular: false,
         popularity: 84,
         i18n: {
             en: { name: 'Dream & Fortune', shortDesc: 'AI dream reading & horoscope' },
@@ -201,7 +201,7 @@ const APP_DATA = [
         tags: ['MBTI', '성격', '궁합', '심리테스트', 'personality', 'compatibility', 'test', 'types'],
         url: 'https://dopabrain.com/mbti-tips/',
         isNew: false,
-        isPopular: true,
+        isPopular: false,
         popularity: 80,
         i18n: {
             en: { name: 'MBTI Compatibility', shortDesc: 'MBTI type analysis & tips' },
@@ -228,7 +228,7 @@ const APP_DATA = [
         tags: ['백색소음', '수면', '집중', '명상', 'ASMR', 'whitenoise', 'sleep', 'relaxation', 'sound', 'ambient'],
         url: 'https://dopabrain.com/white-noise/',
         isNew: false,
-        isPopular: false,
+        isPopular: true,
         popularity: 15,
         i18n: {
             en: { name: 'White Noise Player', shortDesc: 'Focus & sleep sounds' },
@@ -336,7 +336,7 @@ const APP_DATA = [
         tags: ['게임', '아케이드', '우주', '캐주얼', 'Flappy', 'game', 'arcade', 'space', 'casual', 'runner'],
         url: 'https://dopabrain.com/sky-runner/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 28,
         i18n: {
             en: { name: 'Sky Runner', shortDesc: 'Space flight arcade game' },
@@ -363,7 +363,7 @@ const APP_DATA = [
         tags: ['심리테스트', '감정', '성격', '바이럴', 'HSP', '감정온도', 'emotion', 'test', 'personality', 'psychology'],
         url: 'https://dopabrain.com/emotion-temp/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 70,
         i18n: {
             en: { name: 'Emotion Temperature', shortDesc: "What's your emotion temp?" },
@@ -390,7 +390,7 @@ const APP_DATA = [
         tags: ['MBTI', '연애', '궁합', '심리테스트', '연애스타일', 'love', 'romance', 'compatibility', 'dating', 'relationship'],
         url: 'https://dopabrain.com/mbti-love/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 88,
         i18n: {
             en: { name: 'MBTI Love Match', shortDesc: "What's your love style? 💕" },
@@ -471,7 +471,7 @@ const APP_DATA = [
         tags: ['게임', '아케이드', '타이밍', '블록', '캐주얼', '타워', 'game', 'arcade', 'stacking', 'puzzle', 'casual'],
         url: 'https://dopabrain.com/stack-tower/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 55,
         i18n: {
             en: { name: 'Stack Tower', shortDesc: 'Timing block stacking game' },
@@ -580,7 +580,7 @@ const APP_DATA = [
         tags: ['이모지', '머지', '진화', '퍼즐', '게임', '2048', '캐주얼', 'emoji', 'merge', 'puzzle', 'game', 'casual'],
         url: 'https://dopabrain.com/emoji-merge/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 55,
         i18n: {
             en: { name: 'Emoji Merge', shortDesc: 'Emoji evolution puzzle game' },
@@ -661,7 +661,7 @@ const APP_DATA = [
         tags: ['게임', '클리커', '방치형', 'RPG', '던전', '캐주얼', 'game', 'idle', 'clicker', 'rpg', 'adventure'],
         url: 'https://dopabrain.com/idle-clicker/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 60,
         i18n: {
             en: { name: 'Dungeon Clicker', shortDesc: 'Idle RPG dungeon game' },
@@ -823,7 +823,7 @@ const APP_DATA = [
         tags: ['게임', '퍼즐', '숫자', '2048', '캐주얼', 'game', 'puzzle', '2048', 'number', 'math'],
         url: 'https://dopabrain.com/number-puzzle/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 20,
         i18n: {
             en: { name: 'Number Puzzle 2048', shortDesc: '2048 number game' },
@@ -1039,7 +1039,7 @@ const APP_DATA = [
         tags: ['타이머', '포모도로', '생산성', '집중', '시간관리', 'pomodoro', 'timer', 'productivity', 'focus', 'time management'],
         url: 'https://dopabrain.com/pomodoro-timer/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 85,
         i18n: {
             en: { name: 'Pomodoro Timer', shortDesc: 'Productivity boost timer' },
@@ -1768,7 +1768,7 @@ const APP_DATA = [
         tags: ['색상', '성격', '심리', 'color', 'personality'],
         url: 'https://dopabrain.com/color-personality/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 91,
         i18n: {
             en: { name: 'Color Personality Test', shortDesc: 'Discover your personality color' },
@@ -1958,7 +1958,7 @@ const APP_DATA = [
         tags: ['색각', '테스트', '색맹', '색 구별', 'color', 'blindness', 'vision', 'sensitivity'],
         url: 'https://dopabrain.com/color-blindness/',
         isNew: true,
-        isPopular: false,
+        isPopular: true,
         popularity: 3,
         i18n: {
             en: { name: 'Color Sensitivity Test', shortDesc: 'Find the different color' },
@@ -2120,7 +2120,7 @@ const APP_DATA = [
         tags: ['다크코어', 'dark triad', '성격', '나르시시즘', 'dark core', 'personality'],
         url: 'https://dopabrain.com/dark-core/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 93,
         i18n: {
             en: { name: 'Dark Core Test', shortDesc: 'How dark is your personality?' },
@@ -2201,7 +2201,7 @@ const APP_DATA = [
         tags: ['감정나이', 'emotional age', '감정지능', '성숙도', 'EQ', 'maturity'],
         url: 'https://dopabrain.com/emotional-age/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 89,
         i18n: {
             en: { name: 'Emotional Age Test', shortDesc: 'How old are your emotions?' },
@@ -2444,7 +2444,7 @@ const APP_DATA = [
         tags: ['MBTI', 'coffee', '커피', 'personality', '성격', 'cafe'],
         url: 'https://dopabrain.com/mbti-coffee/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 40,
         i18n: {
             en: { name: 'MBTI Coffee Test', shortDesc: 'Which coffee matches your MBTI?' },
@@ -2525,7 +2525,7 @@ const APP_DATA = [
         tags: ['직장인', 'work style', '업무', '리더', '실행', '창의', '분석', '관계'],
         url: 'https://dopabrain.com/work-style/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 87,
         i18n: {
             en: { name: 'Work Style Test', shortDesc: 'What\'s your work style?' },
@@ -2606,7 +2606,7 @@ const APP_DATA = [
         tags: ['도파민', '뇌과학', '성격', '테스트', 'dopamine', 'brain', 'personality', 'quiz'],
         url: 'https://dopabrain.com/dopamine-type/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 87,
         i18n: {
             en: { name: 'Dopamine Type Test', shortDesc: 'Brain reward system analysis' },
@@ -2687,7 +2687,7 @@ const APP_DATA = [
         tags: ['불안', '심리', 'anxiety', 'anxiety type', 'worry', 'mental health', 'psychology test'],
         url: 'https://dopabrain.com/anxiety-type/',
         isNew: true,
-        isPopular: true,
+        isPopular: false,
         popularity: 71,
         i18n: {
             en: { name: 'Anxiety Type Test', shortDesc: 'What Kind of Worrier Are You?' },
