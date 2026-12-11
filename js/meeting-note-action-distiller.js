@@ -171,16 +171,86 @@
     "stickyBtn": "25分集中 →"
   },
   "es": {
-    "title": "Destilador de Decisiones y Acciones en 3 Minutos | DopaBrain",
-    "heroTitle": "Destilador de Decisiones y Acciones en 3 Minutos",
-    "heroLead": "Elimina la niebla tras reuniones con un resumen claro de Decisión, Responsable y Fecha.",
-    "back": "← Wellness Lab"
+    "title": "Resumen de Claridad y Acciones en 3 Minutos Posreunión | DopaBrain",
+    "metaDesc": "¿Sales de 4 reuniones con apuntes desordenados sin saber quién hace qué? Audita 5 fugas de claridad y redacta un cierre en 3 líneas: Decisión / Responsable / Fecha.",
+    "kicker": "CLARIDAD LABORAL • DESTILADOR DE ACCIONES POSREUNIÓN",
+    "heroTitle": "Destilador de Claridad y Acciones en 3 Minutos Posreunión",
+    "heroLead": "¿Acabas el día con notas caóticas de 4 llamadas sin dueño ni plazo claro? Detecta 5 fugas de niebla y fija un cierre de 3 líneas al terminar.",
+    "chip1": "5 Fugas de claridad",
+    "chip2": "Cierre en 3 líneas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • REVISA TUS FUGAS TRAS REUNIONES (1 = NÍTIDO, 5 = CONFUSO)",
+    "step1Title": "¿Qué convierte las llamadas en ruido pendiente en tu cabeza?",
+    "step1Sub": "Tus respuestas permanecen 100% locales en tu navegador.",
+    "inputLabel": "Opcional: La ÚNICA acción + fecha que realmente es mía tras mi última reunión:",
+    "ctaBtn": "Generar mi plantilla de cierre en 3 minutos",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE REUNIONES SIN NIEBLA",
+    "noteTitle": "Mi acción confirmada como responsable",
+    "meterLabel": "Claridad de acuerdos de reunión",
+    "scriptTitle": "Plantilla de seguimiento alineado en 3 líneas",
+    "stepsTitle": "3 hábitos que reducen a la mitad repreguntas y carga mental",
+    "stickyTitle": "¿Listo para despachar tu acción clave en 25 minutos enfocados?",
+    "stickySub": "Abre gratis el Temporizador Pomodoro",
+    "stickyBtn": "Iniciar foco →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Destilador de Decisões e Ações Pós-Reunião (3 Min) | DopaBrain",
-    "heroTitle": "Destilador de Decisões e Ações Pós-Reunião (3 Min)",
-    "heroLead": "Limpe a névoa mental após chamadas com 3 linhas de Decisão, Dono e Prazo.",
-    "back": "← Wellness Lab"
+    "title": "Destilador de Clareza e Ações em 3 Min Pós-Reunião | DopaBrain",
+    "metaDesc": "Saindo de 4 reuniões com anotações confusas sem saber quem entrega o quê? Audite 5 vazamentos e feche um resumo de 3 linhas: Decisão / Dono / Prazo.",
+    "kicker": "CLAREZA NO TRABALHO • DESTILADOR DE AÇÕES PÓS-REUNIÃO",
+    "heroTitle": "Destilador de Clareza e Ações em 3 Minutos Pós-Reunião",
+    "heroLead": "Fechando 4 reuniões com bloco de notas gigante e zero dono claro por tarefa? Mapeie 5 fugas de clareza e envie um resumo de 3 linhas.",
+    "chip1": "5 Fugas de clareza",
+    "chip2": "Resumo de 3 linhas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS VAZAMENTOS PÓS-CALL (1 = NÍTIDO, 5 = NEBULOSO)",
+    "step1Title": "O que transforma reuniões em entulho mental acumulado depois?",
+    "step1Sub": "Suas respostas permanecem 100% privadas no navegador local.",
+    "inputLabel": "Opcional: A ÚNICA entrega + prazo sob minha responsabilidade da última call:",
+    "ctaBtn": "Gerar meu resumo de clareza em 3 minutos",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE AÇÕES SEM NÉVOA",
+    "noteTitle": "Minha entrega confirmada como dono",
+    "meterLabel": "Clareza de ações pós-reunião",
+    "scriptTitle": "Modelo de alinhamento em 3 linhas",
+    "stepsTitle": "3 hábitos que cortam retrabalho e reuniões repetidas pela metade",
+    "stickyTitle": "Pronto para resolver sua principal ação em 25 minutos focados?",
+    "stickySub": "Abra o Timer Pomodoro gratuito",
+    "stickyBtn": "Iniciar foco →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "3-Minuten Nach-dem-Meeting Klärungs- & Action-Extraktor | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "连轴无缝接力——还没写下2行纪要，一秒没歇直接点进下一个视频会",
     "ja": "連続会議の隙間ゼロ——2行まとめる間もなく次の通話へ飛び込んでいる",
     "de": "Null Pause nach Calls: sofort ins nächste Zoom springen vor 2 Zeilen Recap",
-    "fr": "Enchaînement sans 3 min de sas : sauter dans l’appel suivant avant de noter 2 points"
+    "fr": "Enchaînement sans 3 min de sas : sauter dans l’appel suivant avant de noter 2 points",
+    "es": "Sin buffer de 3 minutos — Saltar directo a la siguiente llamada sin escribir 2 puntos",
+    "pt": "Zero pausa pós-call de 3 min — Entrar na próxima chamada antes de anotar 2 tópicos"
   },
   {
     "id": "verbatim_transcript_mess",
@@ -307,7 +379,9 @@
     "zh": "流水账速记混乱——把大家聊的废话全打下来，反而看不清最终拍板了什么",
     "ja": "文字起こしメモ——会話全部を書き取るせいで最終決定が埋もれる",
     "de": "Textwand-Protokoll: alles mittippen, ohne finale Beschlüsse hervorzuheben",
-    "fr": "Notes fleuves mot à mot noyant les vraies décisions prises"
+    "fr": "Notes fleuves mot à mot noyant les vraies décisions prises",
+    "es": "Muros de transcripción — Escribir todo lo hablado sin resaltar decisiones finales",
+    "pt": "Muro de transcrição — Digitar tudo o que foi dito sem destacar decisões"
   },
   {
     "id": "orphan_action_items",
@@ -316,7 +390,9 @@
     "zh": "“改天大家推动一下”无主任务——散会只有虚无愿望，没有1个人名和截止日期",
     "ja": "「みんなで進めよう」の持ち主不在——担当名と期日のない曖昧な誓いで終わる",
     "de": "Waisen-Aufgaben („Wir sollten mal…“) ohne benannte Person und Datum",
-    "fr": "Tâches orphelines (« il faudrait qu’on… ») sans responsable nommé ni date"
+    "fr": "Tâches orphelines (« il faudrait qu’on… ») sans responsable nommé ni date",
+    "es": "Tareas huérfanas — Salir con \"habría que...\" en lugar de 1 nombre y 1 fecha",
+    "pt": "Tarefas órfãs (\"devíamos...\") — Sair com vontades vagas sem 1 dono e data"
   },
   {
     "id": "unwritten_memory",
@@ -325,7 +401,9 @@
     "zh": "高估疲惫脑容量——连续5个会后还自信觉得“周五那事儿我肯定记得”，从不记进清单",
     "ja": "疲れた記憶への過信——5本会議のあと「金曜の件は覚えているはず」とメモしない",
     "de": "Müdem Gedächtnis trauen: nach 5 Calls nicht notieren, was bis Freitag ansteht",
-    "fr": "Faire confiance à sa mémoire fatiguée après 5 appels sans rien noter"
+    "fr": "Faire confiance à sa mémoire fatiguée après 5 appels sans rien noter",
+    "es": "Confiar en memoria cansada — Creer \"me acuerdo el viernes\" tras 5 llamadas seguidas",
+    "pt": "Confiar na memória cansada — Achar \"vou lembrar na sexta\" após 5 calls"
   },
   {
     "id": "silent_confusion",
@@ -334,7 +412,9 @@
     "zh": "礼貌性陪笑点头——第58分钟其实完全没听清范围或优先级，却不好意思问直接散会",
     "ja": "曖昧な愛想うなずき——終了2分前に優先度や範囲が曖昧なまま黙って会議を出る",
     "de": "Höfliches Nicken bei Minute 58, obwohl Ziel und Priorität unklar geblieben sind",
-    "fr": "Hocher poliment la tête à la 58e minute malgré un flou total sur la priorité"
+    "fr": "Hocher poliment la tête à la 58e minute malgré un flou total sur la priorité",
+    "es": "Asentir por cortesía — Callar al minuto 58 cuando el alcance o prioridad queda borroso",
+    "pt": "Concordar por educação — Ficar quieto no minuto 58 com escopo ainda confuso"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Ne noter que Décisions et Actions (jamais de transcription complète) dans un seul carnet",
         "Quitter l’écran 60 secondes entre deux appels pour purger le résidu d’attention"
       ]
+    },
+    "es": {
+      "T": "Niebla alta — Termina 3 minutos antes y envía 3 líneas Decisión / Dueño / Fecha",
+      "D": "La carga cognitiva muestra que compromisos verbales sin anotar consumen RAM mental toda la tarde. Dedicar 180 segundos a fijar Decisión + Responsable + Fecha vacía la mente enseguida.",
+      "S": "\"Resumen rápido en 3 líneas para seguir alineados: 1) Decidido: [X] · 2) Próximo paso: [Responsable -> Tarea antes de Fecha] · 3) Pendientes abiertos: [Y]. ¡Me avisan si falta algo!\"",
+      "L": [
+        "Reserva los últimos 3 minutos de cada reunión para confirmar: \"¿Quién lleva qué y para cuándo?\".",
+        "Registra solo Decisiones y Acciones (salta citas textuales) en UNA bandeja única.",
+        "Aléjate 60 segundos de la pantalla entre llamadas para limpiar residuo mental."
+      ]
+    },
+    "pt": {
+      "T": "Névoa alta pós-call — Encerre 3 min antes e mande 3 linhas Decisão / Dono / Prazo",
+      "D": "Estudos de carga cognitiva mostram que combinados falados sem registro consomem memória de trabalho a tarde inteira. Gastar 180s anotando Decisão + Responsável + Data libera sua mente na hora.",
+      "S": "\"Resumo rápido em 3 linhas para alinharmos: 1) Decidido: [X] · 2) Próximo passo: [Dono -> Entrega até Data] · 3) Estacionado: [Y]. Avisem se faltou algo!\"",
+      "L": [
+        "Guarde os 3 minutos finais de toda reunião para perguntar: \"Só confirmando — quem entrega o quê e até quando?\".",
+        "Anote apenas Decisões e Ações (pule falas literais) num único lugar de entrada.",
+        "Afaste os olhos da tela por 60s entre chamadas para limpar resíduo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Mettre tout de suite vos propres actions en gras ou étoilées",
         "Archiver le brouillon brut dès que les tâches sont transférées dans votre liste"
       ]
+    },
+    "es": {
+      "T": "Casi claro — Añade responsable con nombre y fecha a cada acción",
+      "D": "Tus notas son buenas; sumar fecha explícita evita el 90% de mensajes de seguimiento.",
+      "S": "\"Sin dueño + sin fecha = todavía no es una acción ejecutable.\"",
+      "L": [
+        "Agenda llamadas de 25 o 50 minutos con cierre incluido.",
+        "Resalta tus acciones propias en negrita al instante.",
+        "Archiva notas brutas en cuanto pases las tareas a tu lista."
+      ]
+    },
+    "pt": {
+      "T": "Quase nítido — Acrescente dono nomeado + data em toda linha de ação",
+      "D": "Suas notas já funcionam; colocar data evita quase toda cobrança posterior.",
+      "S": "\"Sem dono + sem prazo = ainda não virou ação de verdade.\"",
+      "L": [
+        "Use blocos padrão de 25 ou 50 min para embutir fechamento.",
+        "Destaque suas entregas em negrito na hora.",
+        "Arquive notas brutas assim que mover ações para sua lista."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer à montrer l’exemple avec ce format bref en 3 lignes",
         "Protéger vos blocs de travail profond entre les plages d’appels",
         "Décliner ou passer en asynchrone les réunions sans objectif décisionnel clair"
+      ]
+    },
+    "es": {
+      "T": "Claridad ejecutiva limpia — Cero arrastre mental entre llamadas",
+      "D": "Tus cierres estructurados ahorran horas de confusión a ti y al equipo.",
+      "S": "\"Tres líneas precisas tras una llamada ahorran tres reuniones extra la próxima semana.\"",
+      "L": [
+        "Sigue modelando resúmenes breves en 3 líneas.",
+        "Protege bloques de foco entre ventanas de llamadas.",
+        "Declina citas sin objetivo de decisión claro."
+      ]
+    },
+    "pt": {
+      "T": "Clareza executiva afiada — Zero entulho de reuniões",
+      "D": "Seus fechamentos poupam horas de retrabalho seu e do time.",
+      "S": "\"Três linhas claras após uma call poupam três reuniões extras semana que vem.\"",
+      "L": [
+        "Continue dando o exemplo de resumos enxutos em 3 linhas.",
+        "Proteja blocos de foco entre janelas de chamadas.",
+        "Recuse convites sem pauta ou decisão clara."
       ]
     }
   }

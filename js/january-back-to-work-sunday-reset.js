@@ -155,74 +155,82 @@
     "metaDesc": "正月休み明けのメール山積みと初出社の重さを、2時間トリアージで穏やかに整えます。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Plan de Regreso Sereno al Primer Lunes Laboral de 2027 | DopaBrain",
+    "metaDesc": "¿Temes el primer lunes de enero, 300 correos acumulados y el choque posvacacional? Bloquea 2 horas de triaje en el Día 1 y prepara tu domingo sin agobio.",
+    "kicker": "REINICIO DE ENERO 2027 • PRIMER LUNES DE VUELTA",
+    "heroTitle": "Plan para un Regreso Sereno al Trabajo en Enero 2027",
+    "heroLead": "¿Pesa el primer día laboral de enero con bandeja llena y horario desfasado? Prepara un bloque privado de 2 horas para el Día 1 y un domingo sereno.",
+    "chip1": "5 Choques de retorno",
+    "chip2": "Rampa Día 1 de 2h",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU TENSIÓN ANTES DE VOLVER EN ENERO (1 = LISTO, 5 = PESADO)",
+    "step1Title": "¿Qué hace más duro volver a la rutina completa de 2027 ahora?",
+    "step1Sub": "Tus datos quedan 100% locales en tu navegador.",
+    "inputLabel": "Opcional: Mi ÚNICA prioridad real del Día 1 (dejando el resto para el martes):",
+    "ctaBtn": "Crear mi plan sereno de regreso",
+    "resultBadge": "PASO 2 • TU PROTOCOLO SERENO PARA EL DÍA 1 DE 2027",
+    "noteTitle": "Mi único imprescindible del Día 1",
+    "meterLabel": "Índice de temple en el regreso",
+    "scriptTitle": "Mensaje claro de límite ante avalancha en bandeja el Día 1",
+    "stepsTitle": "3 pasos para una primera semana laboral de 2027 sin pánico",
+    "stickyTitle": "Ordena una primera semana realista y con poco estrés para 2027",
+    "stickySub": "Abre gratis el Planificador de Rutinas",
+    "stickyBtn": "Planificador →",
     "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
     "shareBtn": "Compartir herramienta",
     "faqTitle": "Preguntas frecuentes",
     "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Guion copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Plan de Regreso Calmo al Trabajo — Primer Lunes 2027 | DopaBrain",
-    "heroTitle": "Plan de Regreso Calmo al Trabajo — Primer Lunes 2027",
-    "heroLead": "Supera el choque posvacacional y la bandeja llena con un triaje de 2 horas y ritmo sostenible.",
-    "metaDesc": "Supera el choque posvacacional y la bandeja llena con un triaje de 2 horas y ritmo sostenible."
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Plano Calmo de Retorno na Primeira Segunda de 2027 | DopaBrain",
+    "metaDesc": "Receoso com a primeira segunda-feira de janeiro, 300 e-mails acumulados e choque pós-férias? Proteja um bloco de triagem de 2h no Dia 1 e acalme o domingo.",
+    "kicker": "RETORNO DE JANEIRO 2027 • PRIMEIRA SEGUNDA DE VOLTA",
+    "heroTitle": "Plano de Retorno Calmo ao Trabalho em Janeiro 2027",
+    "heroLead": "A primeira segunda-feira de janeiro assusta com caixa cheia e sono atrasado? Garanta uma triagem de 2h protegida no Dia 1 e desacelere o domingo.",
+    "chip1": "5 Choques de retorno",
+    "chip2": "Rampa de 2h no Dia 1",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU PESO AO VOLTAR EM JANEIRO (1 = PRONTO, 5 = TENSO)",
+    "step1Title": "O que torna a volta à rotina completa de 2027 mais pesada agora?",
+    "step1Sub": "Tudo fica 100% no navegador local.",
+    "inputLabel": "Opcional: Minha ÚNICA tarefa indispensável no Dia 1 (o resto fica para terça):",
+    "ctaBtn": "Gerar meu plano calmo de volta em janeiro",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE RETORNO SEM PÂNICO EM 2027",
+    "noteTitle": "Minha única prioridade do Dia 1",
+    "meterLabel": "Índice de serenidade na volta",
+    "scriptTitle": "Aviso calmo de triagem para caixa cheia no Dia 1",
+    "stepsTitle": "3 atitudes para uma primeira semana de trabalho tranquila em 2027",
+    "stickyTitle": "Organize uma primeira semana leve e realista em 2027",
+    "stickySub": "Abra o Planejador de Rotina gratuito",
+    "stickyBtn": "Planejador →",
     "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
     "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
     "privacy": "Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Roteiro copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Volta ao Trabalho Calma — Primeira Segunda de 2027 | DopaBrain",
-    "heroTitle": "Volta ao Trabalho Calma — Primeira Segunda de 2027",
-    "heroLead": "Vença o choque pós-feriado e a caixa cheia com triagem de 2 horas e ritmo leve na semana 1.",
-    "metaDesc": "Vença o choque pós-feriado e a caixa cheia com triagem de 2 horas e ritmo leve na semana 1."
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -435,6 +443,7 @@
     "metaDesc": "Tatil sonrası e-posta yığınını ve ilk hafta stresini 2 saatlik sakin planla yönetin."
   }
 };
+
   var AXES = [
   {
     "id": "inbox_avalanche",
@@ -443,7 +452,9 @@
     "zh": "收件箱雪崩恐惧 — 脑补假期堆积的几百条消息全都等着秒回",
     "ja": "受信トレイ雪崩恐怖 — 連休中に溜まった大量の連絡へ即返信せねばと焦る",
     "de": "Postfach-Lawinenangst — Hunderte Feiertagsnachrichten im Kopf, die sofortige Antworten fordern",
-    "fr": "Angoisse de l’avalanche d’e-mails — Imaginer des centaines de messages exigeant une réponse immédiate"
+    "fr": "Angoisse de l’avalanche d’e-mails — Imaginer des centaines de messages exigeant une réponse immédiate",
+    "es": "Temor a la avalancha de correos — Imaginar cientos de mensajes exigiendo respuesta ya",
+    "pt": "Avalanche na caixa de entrada — Imaginar centenas de mensagens pedindo resposta na hora"
   },
   {
     "id": "sleep_shift_shock",
@@ -452,7 +463,9 @@
     "zh": "假期睡眠时差冲击 — 放假晚睡两小时，一想到周一早七点闹钟就发怵",
     "ja": "連休の睡眠時差ショック — 2時間夜更かしが続いた後の朝7時アラームが怖い",
     "de": "Feiertags-Schlafversatz — Zwei Stunden später geschlafen und Angst vor dem 7-Uhr-Wecker",
-    "fr": "Choc de décalage de sommeil — Couchers tardifs des vacances et peur du réveil à 7h"
+    "fr": "Choc de décalage de sommeil — Couchers tardifs des vacances et peur du réveil à 7h",
+    "es": "Desfase de sueño — Haberse dormido 2 horas más tarde y temer el despertador a las 7 AM",
+    "pt": "Fuso do recesso — Dormido 2h mais tarde na folga e temer o alarme das 7h"
   },
   {
     "id": "jan_mega_expectations",
@@ -461,7 +474,9 @@
     "zh": "首周英雄综合征 — 要求自己开工第一天就拿出 110% 满格输出",
     "ja": "初週ヒーロー症候群 — 仕事始め初日から110%の最高効率を出さねばと思う",
     "de": "Woche-1-Heldensyndrom — Erwartung, am allerersten Tag sofort 110 % Leistung zu liefern",
-    "fr": "Syndrome du héros semaine 1 — Vouloir tourner à 110 % dès le tout premier jour"
+    "fr": "Syndrome du héros semaine 1 — Vouloir tourner à 110 % dès le tout premier jour",
+    "es": "Síndrome del héroe — Exigirte rendir al 110% desde el primer día",
+    "pt": "Síndrome de herói da 1ª semana — Cobrar 110% de entrega logo no Dia 1"
   },
   {
     "id": "meeting_pack",
@@ -470,7 +485,9 @@
     "zh": "连环启动会轰炸 — 日历被 Q1 启动会塞满，根本没空整理工作",
     "ja": "キックオフ会議詰め込み — Q1会議だらけで肝心の整理時間がゼロ",
     "de": "Dichte Kickoff-Wand — Kalender voller Q1-Meetings ohne eine Minute zum Aufholen",
-    "fr": "Tunnel de réunions de rentrée — Agenda saturé de kickoffs T1 sans créneau de tri"
+    "fr": "Tunnel de réunions de rentrée — Agenda saturé de kickoffs T1 sans créneau de tri",
+    "es": "Agenda llena de arranques — Reuniones pegadas desde primera hora sin margen para ordenar",
+    "pt": "Agenda socada de alinhamentos — Reuniões de abertura sem tempo para organizar pendências"
   },
   {
     "id": "sunday_dread_spike",
@@ -479,9 +496,12 @@
     "zh": "新年首个周日焦虑 — 周日下午起胸口发紧，想到新一年正式开工就失眠",
     "ja": "新年初のサザエさん症候群 — 日曜午後から胸が重く眠れなくなる",
     "de": "Erster Sonntags-Blues — Enge in der Brust am Sonntagnachmittag vor dem Jahresstart",
-    "fr": "Blues du premier dimanche — Poitrine serrée dimanche après-midi avant la reprise officielle"
+    "fr": "Blues du premier dimanche — Poitrine serrée dimanche après-midi avant la reprise officielle",
+    "es": "Nudo del primer domingo — Presión en el pecho la tarde anterior a empezar el año",
+    "pt": "Aperto no 1º domingo — Tensão na tarde de domingo antes de o ano começar de verdade"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Re-Entry Shock — Block a 2-Hour Private Triage Window & Aim for 70% Day-1 Pace",
@@ -531,6 +551,22 @@
       "Bloquez 9h–11h en « Tri T1 » dans votre agenda avant toute réponse.",
       "Lisez votre boîte des PLUS RÉCENTS aux plus anciens (la moitié des vieux fils est déjà réglée).",
       "Préparez tenue, sac et 3 priorités dimanche après-midi, puis fermez le dossier travail."
+    ],
+    "esT": "Choque alto de regreso — Bloquea 2 horas de triaje privado y apunta al 70% el Día 1",
+    "esD": "Intentar vaciar dos semanas de correos antes de comer quema tu batería el primer día. Protege 2 horas leyendo de lo más reciente a lo viejo y trata el lunes como rampa de encendido.",
+    "esS": "\"¡Feliz Año! Hoy por la mañana estoy ordenando mensajes pendientes y respondo con detalle los temas no urgentes antes del miércoles.\"",
+    "esL": [
+      "Bloquea 9:00–11:00 AM en tu agenda como \"Triaje Q1\" antes de contestar nada.",
+      "Lee la bandeja DE LO MÁS NUEVO A LO ANTIGUO (la mitad de hilos viejos ya se resolvieron solos).",
+      "Deja listos ropa, mochila y 3 líneas de arranque el domingo tarde y desconecta del todo."
+    ],
+    "ptT": "Choque alto de retorno — Bloqueie 2h de triagem privada e mire 70% de ritmo no Dia 1",
+    "ptD": "Tentar zerar duas semanas de mensagens até meio-dia queima sua energia já na estreia. Reserve 2 horas lendo dos mais novos para os antigos e trate a segunda como aquecimento.",
+    "ptS": "\"Feliz Ano Novo! Estou fazendo triagem das mensagens acumuladas hoje de manhã e retorno detalhes dos itens não urgentes até quarta.\"",
+    "ptL": [
+      "Trave 9h–11h na agenda como \"Triagem Q1\" antes de sair respondendo tudo.",
+      "Leia a caixa de entrada DO MAIS RECENTE PARA O ANTIGO (metade já se resolveu sozinha).",
+      "Deixe roupa, mochila e 3 linhas do Dia 1 prontas na tarde de domingo e feche o assunto trabalho."
     ]
   },
   "mid": {
@@ -581,6 +617,22 @@
       "Démarrez votre sas de détente 30 minutes plus tôt la veille.",
       "Choisissez une petite victoire faisable avant le déjeuner du jour 1.",
       "Gardez lundi soir léger, sans heures supplémentaires."
+    ],
+    "esT": "Nervios normales de transición — Adelanta el sueño 30 min y limita el lunes a 3 metas",
+    "esD": "Un cierre suave el domingo y una lista corta de 3 puntos convierten la tensión en ritmo estable.",
+    "esS": "\"El lunes es para orientarse con claridad, no para resolver todo el trimestre en 8 horas.\"",
+    "esL": [
+      "Inicia tu cierre nocturno 30 minutos antes la víspera.",
+      "Elige 1 logro corto para completar antes de almorzar.",
+      "Mantén la tarde del lunes liviana y sin horas extra."
+    ],
+    "ptT": "Frio normal de transição — Antecipe 30 min do sono e limite segunda a 3 metas",
+    "ptD": "Desacelerar no domingo e fechar uma lista curta de 3 prioridades dá ritmo rápido.",
+    "ptS": "\"Segunda serve para orientação e clareza — não para entregar todo o trimestre em 8 horas.\"",
+    "ptL": [
+      "Comece a desligar as luzes 30 minutos mais cedo na véspera.",
+      "Escolha 1 vitória pequena para finalizar antes do almoço no Dia 1.",
+      "Deixe segunda à noite leve e sem hora extra."
     ]
   },
   "high": {
@@ -631,9 +683,26 @@
       "Protégez 2 blocs de concentration dans votre agenda cette semaine.",
       "Savourez cette reprise en douceur.",
       "Faites un point sur votre niveau d’énergie mercredi après-midi."
+    ],
+    "esT": "Arranque sereno 2027 — Ritmo realista y límites claros en semana 1",
+    "esD": "Tienes expectativas equilibradas para empezar el año. Cuida tus bloques de foco.",
+    "esS": "\"Una rampa constante supera a una carrera frenética: así ritmo todo 2027.\"",
+    "esL": [
+      "Reserva 2 bloques fijos de concentración en la primera semana.",
+      "Celebra volver al flujo sin apuros.",
+      "Revisa tu nivel de energía el miércoles por la tarde."
+    ],
+    "ptT": "Largada tranquila em 2027 — Ritmo equilibrado na semana 1",
+    "ptD": "Suas expectativas para a retomada estão saudáveis. Proteja seus blocos de foco.",
+    "ptS": "\"Subida constante vence arranque desesperado — é assim que doso 2027 inteiro.\"",
+    "ptL": [
+      "Mantenha 2 blocos de foco na agenda da semana 1.",
+      "Comemore retomar o ritmo sem desespero.",
+      "Cheque sua energia na quarta à tarde."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_jan_reentry_2027_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +714,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

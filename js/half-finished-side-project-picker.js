@@ -171,16 +171,86 @@
     "stickyBtn": "25分スプリント →"
   },
   "es": {
-    "title": "Selector de Proyectos a Medias (Regla 1 Activo) | DopaBrain",
-    "heroTitle": "Selector de Proyectos a Medias (Regla 1 Activo)",
-    "heroLead": "Frena el salto de ideas: aparca borradores sin culpa y termina 1 versión v1 en 14 días.",
-    "back": "← Wellness Lab"
+    "title": "Selector de Proyectos Personales a Medias y Regla de 1 Meta Activa | DopaBrain",
+    "metaDesc": "¿Acumulas 7 proyectos o borradores a medio hacer y saltas al nº 8 cuando el nº 1 se vuelve tedioso? Aparca 6 sin culpa y elige 1 versión v1 para lanzar en 14 días.",
+    "kicker": "ENFOQUE CREADOR • SELECTOR DE PROYECTOS Y REGLA DE LANZAR 1",
+    "heroTitle": "Selector de Proyectos a Medias y Regla de Un Solo Proyecto",
+    "heroLead": "¿Tienes 7 proyectos a mitad de camino y saltas a una idea nueva en cuanto llega el trabajo pesado? Aparca 6 sin culpa y elige 1 para publicar su v1 en 14 días.",
+    "chip1": "5 Fugas de dispersión",
+    "chip2": "Meta de cierre 14 días",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • REVISA TUS SALTOS DE PROYECTO (1 = TERMINO, 5 = DISPERSO)",
+    "step1Title": "¿Por qué tus proyectos prometedores se atascan al llegar al 60%?",
+    "step1Sub": "Tus datos quedan 100% en tu navegador local.",
+    "inputLabel": "Opcional: El ÚNICO proyecto que bloqueo para terminar una pequeña v1 primero:",
+    "ctaBtn": "Fijar mi plan de lanzamiento de 1 proyecto",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE LANZAMIENTO EN 14 DÍAS",
+    "noteTitle": "Mi proyecto nº 1 bloqueado para terminar",
+    "meterLabel": "Impulso de cierre",
+    "scriptTitle": "Tu regla del baúl de ideas brillantes",
+    "stepsTitle": "3 reglas de creador que convierten borradores en lanzamientos",
+    "stickyTitle": "¿Listo para dedicar 25 minutos enfocados a tu proyecto nº 1 ahora?",
+    "stickySub": "Abre gratis el Temporizador de Enfoque 25 min",
+    "stickyBtn": "Iniciar sprint →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Seletor de Projetos Pela Metade (Regra 1 Ativo) | DopaBrain",
-    "heroTitle": "Seletor de Projetos Pela Metade (Regra 1 Ativo)",
-    "heroLead": "Pare de pular de ideia em ideia e feche 1 projeto v1 enxuto em 14 dias.",
-    "back": "← Wellness Lab"
+    "title": "Seletor de Projetos Paralelos Inacabados e Regra de 1 Foco | DopaBrain",
+    "metaDesc": "Sentado em 7 projetos pela metade e pulando para a ideia nº 8 sempre que o nº 1 fica chato? Estacione 6 sem culpa e lance 1 versão enxuta em 14 dias.",
+    "kicker": "FOCO CRIADOR • SELETOR DE PROJETOS E REGRA DE LANÇAR 1",
+    "heroTitle": "Seletor de Projetos Inacabados e Regra de Um Projeto Ativo",
+    "heroLead": "Com 7 rascunhos pela metade e pulando para a novidade nº 8 quando bate o meio tedioso? Pause 6 sem culpa e escolha 1 para publicar em 14 dias.",
+    "chip1": "5 Desvios de brilho",
+    "chip2": "Trava de entrega 14d",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AUDITE SEUS PULOS ENTRE PROJETOS (1 = ENTREGO, 5 = DISPERSO)",
+    "step1Title": "Por que projetos promissores costumam travar nos 60%?",
+    "step1Sub": "Tudo permanece 100% no seu navegador local.",
+    "inputLabel": "Opcional: O ÚNICO projeto que travo agora para entregar uma v1 pequena primeiro:",
+    "ctaBtn": "Travar meu plano de entrega de 1 projeto",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE ENTREGA EM 14 DIAS",
+    "noteTitle": "Meu projeto nº 1 travado para finalizar",
+    "meterLabel": "Ritmo de finalização",
+    "scriptTitle": "Sua regra do cofre de ideias novas",
+    "stepsTitle": "3 regras práticas que transformam rascunhos em entregas reais",
+    "stickyTitle": "Pronto para investir 25 minutos focados no seu projeto nº 1 agora?",
+    "stickySub": "Abra o Timer gratuito de 25 Minutos",
+    "stickyBtn": "Iniciar sprint →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Halbfertige Nebenprojekte sortieren & 1-Ziel-Regel | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "逃避枯燥中段——刚结束新鲜搭建、轮到调Bug与打磨收尾那周就去开新仓库",
     "ja": "退屈な中盤からの逃避——初期の興奮が終わりバグ取りや仕上げの週に別案を始める",
     "de": "Flucht vor der zähen Mitte: neues Repo starten, sobald Feinschliff und Debugging anstehen",
-    "fr": "Fuir le milieu fastidieux : ouvrir un nouveau projet dès que commencent finition et débogage"
+    "fr": "Fuir le milieu fastidieux : ouvrir un nouveau projet dès que commencent finition et débogage",
+    "es": "Huida de la mitad aburrida — Abrir otra carpeta justo la semana en que toca pulir fallos",
+    "pt": "Fuga do meio entediante — Abrir outra ideia bem na semana de polimento e ajustes"
   },
   {
     "id": "no_wip_limit",
@@ -307,7 +379,9 @@
     "zh": "零在制上限——同一周里妄想同时推进5个心头好，结果年底0个完成",
     "ja": "同時進行の上限ゼロ——同じ週に5つの個人目標を同時に進めようとして全滅する",
     "de": "Kein WIP-Limit: 5 große Nebenziele gleichzeitig anschieben und null beenden",
-    "fr": "Aucune limite d’en-cours : vouloir avancer 5 projets la même semaine et n’en finir aucun"
+    "fr": "Aucune limite d’en-cours : vouloir avancer 5 projets la même semaine et n’en finir aucun",
+    "es": "Cero límite de trabajo paralelo — Empujar 5 metas grandes a la vez y no acabar ninguna",
+    "pt": "Zero limite paralelo — Tentar avançar 5 metas grandes juntas sem concluir nenhuma"
   },
   {
     "id": "scope_ballooning",
@@ -316,7 +390,9 @@
     "zh": "v1功能无限膨胀——把原本两周末能搞定的小点子加戏加成了半年巨兽",
     "ja": "v1の肥大化——週末2回で作れるはずの案を半年規模の巨大計画へ膨らませて挫折する",
     "de": "v1-Aufblähung: aus einer 2-Wochenend-Idee ein 6-Monats-Perfektionsmonster bauen",
-    "fr": "Dérive de v1 : transformer une idée de 2 week-ends en chantier perfectionniste de 6 mois"
+    "fr": "Dérive de v1 : transformer une idée de 2 week-ends en chantier perfectionniste de 6 mois",
+    "es": "Inflado de alcance v1 — Convertir algo de 2 fines de semana en un monstruo de 6 meses",
+    "pt": "Inchaço da v1 — Transformar algo de 2 fins de semana num monstro perfeccionista"
   },
   {
     "id": "fear_of_publishing",
@@ -325,7 +401,9 @@
     "zh": "发布露怯恐惧——以“还不够好”为借口只在本地永远擦拭打磨，怕被真实用户评价",
     "ja": "公開への恐れ——批判を恐れて「まだ完璧じゃない」とローカルで永遠に磨き続ける",
     "de": "Veröffentlichungsangst: ewig lokal polieren, damit niemand das fertige Werk bewerten kann",
-    "fr": "Peur de publier : peaufiner à l’infini en privé pour éviter le jugement réel"
+    "fr": "Peur de publier : peaufiner à l’infini en privé pour éviter le jugement réel",
+    "es": "Miedo a publicar — Pulir en privado para siempre evitando cualquier crítica externa",
+    "pt": "Medo de publicar — Polir no privado para sempre para evitar qualquer julgamento"
   },
   {
     "id": "unparked_ideas",
@@ -334,7 +412,9 @@
     "zh": "怕灵感跑掉——手里没有可信赖的“以后再做灵感库”，生出新点子就立刻动手怕忘了",
     "ja": "アイデア消滅不安——信頼できる「あとでやる保管庫」がなく思いつき次第手を出してしまう",
     "de": "Verlustangst bei neuen Ideen: sofort loslegen statt im verlässlichen „Später-Tresor“ parken",
-    "fr": "Peur de perdre une idée : démarrer tout de suite faute d’un coffre « À faire plus tard »"
+    "fr": "Peur de perdre une idée : démarrer tout de suite faute d’un coffre « À faire plus tard »",
+    "es": "Temor a perder nuevas chispas — Saltar de inmediato por falta de un \"Baúl para Después\"",
+    "pt": "Medo de perder ideias novas — Pular já porque falta um \"Cofre para Depois\" confiável"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Diviser par deux le périmètre de la v1 du projet #1 pour qu’il sorte en 14 jours",
         "Coller une « Définition du Fini » visible sur le bureau et avancer 25 min par jour jusqu’au lancement"
       ]
+    },
+    "es": {
+      "T": "Dispersión severa — Archiva todo salvo 1 v1 mínima de 14 días",
+      "D": "Terminar un proyecto imperfecto al 80% aporta diez veces más aprendizaje y confianza que diez carpetas al 60% en el disco.",
+      "S": "\"Cada nueva idea entra directa a mi Baúl por 14 días — no muere, solo hace fila detrás de mi entrega nº 1.\"",
+      "L": [
+        "Mueve hoy el resto de carpetas a una carpeta única \"_EN_PAUSA_14_DIAS\".",
+        "Recorta a la mitad el alcance de la v1 de tu proyecto nº 1 para lanzarlo en 14 días.",
+        "Pon una nota visible de \"Definición de Terminado\" y trabaja 25 minutos al día hasta cerrarlo."
+      ]
+    },
+    "pt": {
+      "T": "Dispersão alta — Arquive tudo menos 1 v1 enxuta de 14 dias",
+      "D": "Concluir um projeto imperfeito em 80% gera dez vezes mais confiança e retorno real do que dez pastas paradas em 60% no computador.",
+      "S": "\"Cada ideia nova vai direto para meu Cofre por 14 dias — não morreu, só entrou na fila atrás do meu projeto nº 1.\"",
+      "L": [
+        "Mova todas as outras pastas hoje para \"_PAUSADO_POR_14_DIAS\".",
+        "Corte pela metade o escopo v1 do projeto nº 1 para caber dentro de 14 dias.",
+        "Deixe um post-it visível com \"Critério de Pronto\" e trabalhe 25 min por dia até publicar."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Fixer un mini-jalon livrable en 1h ce week-end",
         "Partager une courte capture d’avancement pour créer de l’élan"
       ]
+    },
+    "es": {
+      "T": "Atracción leve por novedades — Regla estricta de 1 proyecto activo y baúl de ideas",
+      "D": "Anotar chispas nuevas sin cambiar de contexto te permite concluir rápido.",
+      "S": "\"Termino una cosa pequeña antes de abrir la siguiente.\"",
+      "L": [
+        "Usa un archivo plano único de \"Ideas para Después\".",
+        "Fija un hito de cierre de fin de semana en 1 hora.",
+        "Comparte una captura breve de avance para ganar impulso."
+      ]
+    },
+    "pt": {
+      "T": "Desvio leve por novidades — Regra rígida de 1 projeto ativo + cofre de ideias",
+      "D": "Capturar faíscas num arquivo sem trocar de contexto acelera suas entregas.",
+      "S": "\"Finalizo uma entrega pequena antes de abrir a próxima.\"",
+      "L": [
+        "Mantenha 1 único arquivo simples \"Ideias Futuras\".",
+        "Defina um marco de 1 hora no fim de semana para fechar etapa.",
+        "Compartilhe uma prévia rápida para sustentar embalo."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Célébrer votre dernier jalon réellement publié",
         "Choisir uniquement 1 amélioration suivante à partir des retours réels",
         "Maintenir vos projets actifs à 1 ou 2 maximum"
+      ]
+    },
+    "es": {
+      "T": "Ritmo sólido de cierre — Disciplina limpia de foco",
+      "D": "Proteges tu energía lanzando versiones v1 chicas antes de ampliar alcance.",
+      "S": "\"Algo pequeño publicado vence a algo gigante imaginado.\"",
+      "L": [
+        "Celebra tu último hito terminado.",
+        "Elige solo 1 mejora basada en uso real.",
+        "Mantén trabajo simultáneo en 1–2 metas máximo."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo forte de conclusão — Boa disciplina de escopo",
+      "D": "Você protege foco entregando v1 enxutas antes de crescer o projeto.",
+      "S": "\"Pequeno publicado ganha de gigante imaginado.\"",
+      "L": [
+        "Comemore sua última entrega concluída.",
+        "Escolha apenas 1 próximo ajuste a partir de retorno real.",
+        "Mantenha o paralelo travado em 1–2 frentes."
       ]
     }
   }

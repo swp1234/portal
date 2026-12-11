@@ -163,16 +163,86 @@
     "stickyBtn": "感情承認ラボ →"
   },
   "es": {
-    "title": "Acompañante Suave para Olas de Duelo | DopaBrain",
-    "heroTitle": "Acompañante de Duelo",
-    "ctaBtn": "Crear plan suave de hoy",
-    "back": "← Wellness Lab"
+    "title": "Acompañante Sereno para Duelo, Pérdida y Olas Pesadas | DopaBrain",
+    "metaDesc": "Evalúa con delicadeza tu capacidad emocional de hoy con el Modelo Dual del Duelo en tu navegador, sin plazos rígidos ni positividad forzada.",
+    "keywords": "duelo y perdida, acompanamiento duelo, modelo dual del duelo, olas de duelo, dopabrain",
+    "kicker": "CUIDADO AMABLE EN EL DUELO • MODELO DUAL",
+    "heroTitle": "Acompañante Sereno para Duelo y Olas de Pérdida",
+    "heroLead": "El duelo no sigue etapas ordenadas: llega en olas impredecibles. Revisa con suavidad tu energía de hoy en tu navegador y elige un cuidado sin presión.",
+    "chip1": "Ritmo Dual-Process",
+    "chip2": "Cero plazos forzados",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE EL PESO DE LA OLA HOY (1 = SUAVE, 5 = MUY PESADA)",
+    "step1Title": "¿Qué tan pesada se siente hoy la ola de pérdida o cambio?",
+    "step1Sub": "Ve a tu propio ritmo. Todo permanece privado en tu dispositivo.",
+    "inputLabel": "Opcional: 1 permiso amable o recuerdo que quiero honrar hoy (100% local):",
+    "inputPlaceholder": "Ejemplo: Hoy basta con tomar agua, descansar temprano y recordar sin apuro",
+    "ctaBtn": "Crear mi plan amable de cuidado para hoy",
+    "resultBadge": "PASO 2 • TU ANCLA SERENA DE CUIDADO PARA HOY",
+    "noteTitle": "Mi permiso amable para el día de hoy",
+    "meterLabel": "Capacidad emocional disponible hoy",
+    "scriptTitle": "Límite amable cuando no hay energía para dar explicaciones",
+    "stepsTitle": "3 apoyos suaves y sin exigencias para hoy",
+    "stickyTitle": "¿Cansado de frases hechas como \"todo pasa por algo\"?",
+    "stickySub": "Cambia lugares comunes por validación emocional honesta",
+    "stickyBtn": "Validación honesta →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Companheiro Gentil para Ondas de Luto | DopaBrain",
-    "heroTitle": "Companheiro de Luto",
-    "ctaBtn": "Criar cuidado gentil",
-    "back": "← Wellness Lab"
+    "title": "Companheiro Gentil para Luto, Perda e Ondas Pesadas | DopaBrain",
+    "metaDesc": "Cheque com delicadeza sua capacidade emocional hoje usando o Modelo Dual do Luto localmente — sem prazos rígidos ou otimismo forçado.",
+    "keywords": "luto e perda, acompanhamento luto, modelo dual do luto, ondas de luto, dopabrain",
+    "kicker": "CUIDADO GENTIL NO LUTO • MODELO DUAL",
+    "heroTitle": "Companheiro Gentil para Luto e Ondas de Perda",
+    "heroLead": "O luto não segue fases lineares — chega em ondas imprevisíveis. Cheque com calma sua energia hoje no navegador e escolha uma âncora sem cobrança.",
+    "chip1": "Ritmo Dual-Process",
+    "chip2": "Zero prazos rígidos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA O PESO DA ONDA HOJE (1 = SUAVE, 5 = MUITO PESADA)",
+    "step1Title": "O quanto a onda de perda ou mudança está pesando hoje?",
+    "step1Sub": "Siga no seu tempo. Tudo fica apenas no seu aparelho.",
+    "inputLabel": "Opcional: 1 permissão gentil ou lembrança que quero guardar hoje (100% local):",
+    "inputPlaceholder": "Exemplo: Hoje já basta beber água, deitar cedo e sentir saudade sem pressa",
+    "ctaBtn": "Montar meu cuidado leve para hoje",
+    "resultBadge": "PASSO 2 • SUA ÂNCORA SUAVE DE CUIDADO HOJE",
+    "noteTitle": "Minha permissão gentil para hoje",
+    "meterLabel": "Capacidade emocional disponível hoje",
+    "scriptTitle": "Limite gentil quando faltar fôlego para explicar tudo",
+    "stepsTitle": "3 apoios sem pressão para o dia de hoje",
+    "stickyTitle": "Cansado de ouvirem dizer \"tudo acontece por um motivo\"?",
+    "stickySub": "Troque frases prontas por validação emocional sincera",
+    "stickyBtn": "Ir para Validação →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -275,6 +345,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "wave_heaviness",
@@ -283,7 +354,9 @@
     "zh": "突如其来的悲伤浪潮 — 某段记忆、旋律或日期突然带来阵痛",
     "ja": "突然の悲しみの波 — ふとした記憶や曲、日付で胸がぎゅっと痛む",
     "de": "Plötzliche Trauerwellen — Erinnerungen, Lieder oder Daten schmerzen plötzlich",
-    "fr": "Vagues soudaines — Un souvenir, une chanson ou une date ravive la douleur"
+    "fr": "Vagues soudaines — Un souvenir, une chanson ou une date ravive la douleur",
+    "es": "Olas repentinas — Recuerdos, canciones o fechas que traen dolor agudo de pronto",
+    "pt": "Ondas repentinas — Lembranças, músicas ou datas trazendo aperto súbito"
   },
   {
     "id": "grief_fog",
@@ -292,7 +365,9 @@
     "zh": "哀伤迷雾与健忘 — 容易忘掉小事，感觉迟钝或抽离",
     "ja": "グリーフ・ブレイン — 小さなことを忘れ、頭がぼんやりして現実感が薄い",
     "de": "Trauer-Nebel — Kleine Dinge vergessen, sich langsam oder abgetrennt fühlen",
-    "fr": "Brouillard du deuil — Oublis du quotidien, impression de lenteur ou de détachement"
+    "fr": "Brouillard du deuil — Oublis du quotidien, impression de lenteur ou de détachement",
+    "es": "Niebla del duelo — Olvidos pequeños, lentitud mental o sensación de desconexión",
+    "pt": "Névoa do luto — Esquecimentos leves, lentidão ou sensação de distância"
   },
   {
     "id": "social_mask",
@@ -301,7 +376,9 @@
     "zh": "“假装坚强”的疲惫 — 反复向人报平安或硬撑笑容耗尽心力",
     "ja": "「気丈に振る舞う」疲れ — 近況報告や大丈夫なふりで気力が削られる",
     "de": "Erschöpfung vom „Starksein“ — Updates geben und Lächeln kostet alle Kraft",
-    "fr": "Fatigue de « tenir bon » — Donner des nouvelles et faire bonne figure vous épuise"
+    "fr": "Fatigue de « tenir bon » — Donner des nouvelles et faire bonne figure vous épuise",
+    "es": "Agotamiento de \"ser fuerte\" — Cansancio de dar partes diarios o fingir normalidad",
+    "pt": "Cansaço de \"ser forte\" — Exaustão por atualizar pessoas ou fingir que está bem"
   },
   {
     "id": "body_ache",
@@ -310,7 +387,9 @@
     "zh": "身体沉重感 — 胸闷、睡眠浅或食欲明显改变",
     "ja": "身体の重だるさ — 胸の締め付け、浅い眠り、食欲の変化",
     "de": "Körperliche Schwere — Enge in der Brust, unruhiger Schlaf oder Appetitwandel",
-    "fr": "Lourdeur physique — Poitrine serrée, sommeil agité ou appétit perturbé"
+    "fr": "Lourdeur physique — Poitrine serrée, sommeil agité ou appétit perturbé",
+    "es": "Peso físico — Opresión en el pecho, sueño inquieto o cambios de apetito",
+    "pt": "Peso físico — Aperto no peito, sono agitado ou mudança de apetite"
   },
   {
     "id": "guilt_timeline",
@@ -319,9 +398,12 @@
     "zh": "被催促“走出来”的压力 — 因仍在难过而自责或感到被评判",
     "ja": "「もう乗り越えるべき」という圧力 — まだ辛い自分を責めてしまう",
     "de": "Druck zum „Weitermachen“ — Sich rückständig fühlen, weil Trauer noch da ist",
-    "fr": "Pression de « passer à autre chose » — Se sentir jugé ou coupable d’avoir encore mal"
+    "fr": "Pression de « passer à autre chose » — Se sentir jugé ou coupable d’avoir encore mal",
+    "es": "Presión por \"superarlo\" — Sentir prisa externa o juicio por seguir en duelo",
+    "pt": "Pressão para \"seguir em frente\" — Sentir cobrança por ainda viver o luto"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Heavy Loss Wave — Bare-Minimum Shelter Mode Today",
@@ -371,6 +453,22 @@
       "Réduisez la journée à 3 essentiels : boire, manger chaud, dormir tôt.",
       "Laissez la vague passer 10 min sans jugement, puis enveloppez-vous de chaleur.",
       "Reportez toute obligation demandant de faire semblant d’aller bien."
+    ],
+    "esT": "Ola pesada hoy — Activa modo refugio mínimo y sin exigencias",
+    "esD": "Cuando golpea una ola fuerte, tu única tarea es resguardo físico básico: no rendir, no dar explicaciones ni forzar lecciones positivas. Las olas siempre suben y luego ceden.",
+    "esS": "\"Gracias por acordarte de mí. Hoy es un día de ola pesada, así que descanso desconectado — te escribo cuando tenga más energía.\"",
+    "esL": [
+      "Reduce la lista de hoy a 3 básicos: agua, una comida tibia y descanso temprano.",
+      "Permítete sentir la ola 10 minutos sin juzgarla y luego abrígate o toma una ducha tibia.",
+      "Declina compromisos sociales que te obliguen a sonreír por encima del dolor."
+    ],
+    "ptT": "Onda pesada hoje — Ative modo abrigo mínimo e descanso",
+    "ptD": "Quando bate uma onda intensa, seu único trabalho é cuidado físico básico — não produtividade, explicações ou positividade forçada. Ondas sempre sobem e depois baixam.",
+    "ptS": "\"Obrigado pelo carinho. Hoje está mais pesado por aqui, então estou descansando offline — retorno assim que tiver mais fôlego.\"",
+    "ptL": [
+      "Reduza o dia a 3 básicos: água, uma refeição morna e dormir cedo.",
+      "Sinta a onda por 10 minutos sem se julgar e depois busque um cobertor ou banho quente.",
+      "Cancele encontros sociais em que precisaria forçar sorrisos hoje."
     ]
   },
   "mid": {
@@ -421,6 +519,22 @@
       "Accordez 10 min à l’écriture ou au souvenir, puis revenez à un petit réconfort simple.",
       "Acceptez un petit coup de main pratique d’une personne de confiance.",
       "Relâchez toute culpabilité si un instant de légèreté ou de rire apparaît."
+    ],
+    "esT": "Día oscilante — Alterna recuerdo breve con pausas cotidianas reparadoras",
+    "esD": "El Modelo Dual muestra que un duelo sano oscila naturalmente entre contactar la pérdida y tomar descansos en la vida diaria; ninguno borra al otro.",
+    "esS": "\"Voy día a día: me haría bien caminar tranquilo o tomar un té juntos sin tener que hablar solo de temas pesados.\"",
+    "esL": [
+      "Dedica 10 minutos conscientes a recordar o escribir y pasa luego a un gesto cotidiano amable.",
+      "Acepta 1 favor práctico pequeño de alguien seguro en lugar de cargar todo solo.",
+      "Suelta la culpa si hoy aparece un breve momento de calma o sonrisa."
+    ],
+    "ptT": "Dia oscilante — Alterne lembrança breve com pausas comuns restauradoras",
+    "ptD": "Estudos do Modelo Dual mostram que o luto saudável oscila entre sentir a perda e respirar na vida cotidiana; um lado não apaga o outro.",
+    "ptS": "\"Estou indo um dia de cada vez — aceitaria muito uma caminhada calma ou chá sem precisar falar só do assunto pesado.\"",
+    "ptL": [
+      "Separe 10 minutos intencionais para lembrar ou escrever, depois volte a um conforto simples.",
+      "Aceite 1 ajuda prática pequena de alguém seguro em vez de carregar tudo sozinho.",
+      "Solte a culpa caso surja um instante leve ou de riso hoje."
     ]
   },
   "high": {
@@ -471,9 +585,26 @@
       "Offrez-vous sans culpabilité une petite activité qui vous ressource.",
       "Honorez un souvenir précieux par un geste calme si cela vous réchauffe.",
       "Rappelez-vous que si une vague plus forte revient plus tard, c’est normal."
+    ],
+    "esT": "Marea más serena — Llevas el afecto adelante con suelo firme",
+    "esD": "La marea de hoy se siente más estable. El duelo no encoge porque falte amor, sino porque la vida vuelve a crecer alrededor.",
+    "esS": "\"Hoy se siente un poco más estable y agradezco los momentos serenos para seguir caminando.\"",
+    "esL": [
+      "Haz una cosa pequeña que disfrutes sin sentir culpa.",
+      "Honra un recuerdo valioso en un gesto íntimo si te reconforta.",
+      "Recuerda que si otro mes regresa una ola pesada es natural, nunca un retroceso."
+    ],
+    "ptT": "Maré mais tranquila — Carregando o afeto com chão firme",
+    "ptD": "Hoje parece um pouco mais sereno. O luto alivia não por falta de amor, mas porque a vida aos poucos cresce em volta.",
+    "ptS": "\"Hoje está um pouco mais estável e agradeço os instantes calmos que me sustentam.\"",
+    "ptL": [
+      "Faça algo pequeno e gostoso para você sem culpa.",
+      "Homenageie uma lembrança querida num gesto sereno se aquecer o coração.",
+      "Lembre que se voltar uma onda forte mês que vem é normal — não é retrocesso."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_grief_wave_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

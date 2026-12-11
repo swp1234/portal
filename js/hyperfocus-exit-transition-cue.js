@@ -163,16 +163,82 @@
     "stickyBtn": "ドーパミン診断 →"
   },
   "es": {
-    "title": "Guía de Salida Suave del Hiperfoco TDAH | DopaBrain",
-    "heroTitle": "Guía de Salida Suave del Hiperfoco TDAH",
-    "heroLead": "Sal del hiperfoco sin fricción usando una nota puente de 1 línea y rampa de 5 min.",
-    "back": "← Wellness Lab"
+    "title": "Salida Suave del Hiperfoco TDAH y Señal de Transición | DopaBrain",
+    "metaDesc": "¿Enganchado 4 horas en una madriguera olvidando agua, comida y sueño porque parar duele? Construye una rampa amable de salida en 3 pasos en tu navegador.",
+    "kicker": "TDAH Y NEUROENFOQUE • SALIDA DE HIPERFOCO Y TRANSICIÓN",
+    "heroTitle": "Guía para Salir del Hiperfoco TDAH sin Fricción",
+    "heroLead": "¿Atrapado horas sin beber agua ni dormir porque detener el flujo frustra muchísimo? Crea una rampa amable de 3 pasos con nota de regreso.",
+    "chip1": "5 Trampas de bloqueo",
+    "chip2": "Rampa en 3 pasos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU ENGANCHE EN HIPERFOCO (1 = FLEXIBLE, 5 = PEGADO)",
+    "step1Title": "¿Qué hace más difícil soltar una sesión intensa de concentración?",
+    "step1Sub": "Tus datos permanecen 100% privados en tu navegador local.",
+    "inputLabel": "Opcional: Mi \"nota miga de pan\" en 1 línea para confiar en retomar mañana (100% local):",
+    "ctaBtn": "Crear mi rampa amable de salida",
+    "resultBadge": "PASO 2 • TU PROTOCOLO SIN DOLOR PARA SALIR DEL HIPERFOCO",
+    "noteTitle": "Mi ancla de regreso (\"miga de pan\")",
+    "meterLabel": "Flexibilidad de transición",
+    "scriptTitle": "Frase puente amable para cerrar bloque",
+    "stepsTitle": "3 pasos con \"migas de pan\" para salir del hiperfoco profundo",
+    "stickyTitle": "¿Te intriga cómo tu ritmo de dopamina dispara estos picos de enfoque?",
+    "stickySub": "Haz gratis el Test de Tipo de Dopamina",
+    "stickyBtn": "Tipo de dopamina →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Guia de Saída Suave do Hiperfoco TDAH | DopaBrain",
-    "heroTitle": "Guia de Saída Suave do Hiperfoco TDAH",
-    "heroLead": "Saia do hiperfoco com tranquilidade usando uma nota de retomada e aviso de 5 min.",
-    "back": "← Wellness Lab"
+    "title": "Rampa de Saída do Hiperfoco TDAH e Transição Suave | DopaBrain",
+    "metaDesc": "Preso há 4 horas num assunto esquecendo água, almoço e sono porque parar parece doer? Monte localmente uma rampa gentil de saída em 3 passos.",
+    "kicker": "TDAH & NEUROFOCO • SAÍDA DO HIPERFOCO E TRANSIÇÃO",
+    "heroTitle": "Guia de Saída do Hiperfoco TDAH sem Atrito",
+    "heroLead": "Preso horas seguidas esquecendo água e horário porque parar dá irritação imediata? Construa uma saída suave em 3 passos com nota de retomada.",
+    "chip1": "5 Travas de imersão",
+    "chip2": "Rampa em 3 passos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU TRAVAMENTO NO HIPERFOCO (1 = FLEXÍVEL, 5 = GRUDADO)",
+    "step1Title": "O que torna mais difícil encerrar um bloco intenso de concentração?",
+    "step1Sub": "Tudo fica 100% privado no navegador local.",
+    "inputLabel": "Opcional: Minha nota curta de retomada (\"migalha\") para continuar amanhã sem perder o fio:",
+    "ctaBtn": "Montar minha rampa suave de saída",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO INDOLOR DE SAÍDA DO HIPERFOCO",
+    "noteTitle": "Minha âncora de retorno (\"migalha\")",
+    "meterLabel": "Flexibilidade de transição",
+    "scriptTitle": "Frase ponte gentil de encerramento",
+    "stepsTitle": "3 passos com nota de retorno para sair do hiperfoco fundo",
+    "stickyTitle": "Quer descobrir como seu perfil de dopamina gera esses picos de imersão?",
+    "stickySub": "Faça o Teste gratuito de Tipo de Dopamina",
+    "stickyBtn": "Tipo de dopamina →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "fear_losing_thread",
@@ -285,7 +352,9 @@
     "zh": "怕思路断掉的焦虑 — 担心“现在停下来明天全忘了”于是不敢关窗口",
     "ja": "思考喪失への恐れ — 「今止めたら頭の中の構想が全部消える」と離れられない",
     "de": "Angst vor Fadenverlust — „Wenn ich stoppe, vergesse ich alles wieder“",
-    "fr": "Peur de perdre le fil — Refuser d’arrêter de peur d’oublier toute sa pensée"
+    "fr": "Peur de perdre le fil — Refuser d’arrêter de peur d’oublier toute sa pensée",
+    "es": "Miedo a perder el hilo — Negarte a parar porque \"si lo dejo ahora olvido todo\"",
+    "pt": "Medo de perder o fio — Recusar parar achando \"se eu largar agora apaga tudo da mente\""
   },
   {
     "id": "body_signal_blind",
@@ -294,7 +363,9 @@
     "zh": "屏蔽身体信号 — 几个小时没察觉饥饿、口渴、肩痛或去洗手间",
     "ja": "身体サインの遮断 — 空腹・喉の渇き・肩こり・トイレに何時間も気づかない",
     "de": "Körper-Blindheit — Hunger, Durst und Nackenschmerz stundenlang ausblenden",
-    "fr": "Cécité aux signaux corporels — Oublier faim, soif, posture pendant des heures"
+    "fr": "Cécité aux signaux corporels — Oublier faim, soif, posture pendant des heures",
+    "es": "Ceguera corporal — Ignorar sed, hambre, dolor postural o baño durante horas",
+    "pt": "Cegueira aos sinais do corpo — Ignorar sede, fome e postura travada por horas"
   },
   {
     "id": "alarm_dismiss_reflex",
@@ -303,7 +374,9 @@
     "zh": "无意识划掉闹钟 — 定时器响了看都不看直接按掉继续干",
     "ja": "アラーム自動スヌーズ — タイマーを見ずに無意識で止めて作業を続行",
     "de": "Auto-Schlummern — Timer ohne Hinsehen sofort wegdrücken",
-    "fr": "Arrêt réflexe des alarmes — Couper le minuteur sans même lever les yeux"
+    "fr": "Arrêt réflexe des alarmes — Couper le minuteur sans même lever les yeux",
+    "es": "Apagar alarmas en automático — Desactivar el aviso sin siquiera levantar la vista",
+    "pt": "Desligar alarme no automático — Apertar soneca no relógio sem nem tirar o olho da tela"
   },
   {
     "id": "late_night_spiral",
@@ -312,7 +385,9 @@
     "zh": "深夜兔子洞 — 晚上 11 点半想“顺便调个小问题”结果干到凌晨两点半",
     "ja": "深夜の沼落ち — 23時半に「ちょっとだけ」と始めて気づけば深夜2時半",
     "de": "Mitternachts-Kaninchenbau — Um 23:30 „kurz was fixen“ und um 2:30 aufblicken",
-    "fr": "Tunnel nocturne — « Juste 5 minutes » à 23 h 30 et relever la tête à 2 h 30"
+    "fr": "Tunnel nocturne — « Juste 5 minutes » à 23 h 30 et relever la tête à 2 h 30",
+    "es": "Madriguera nocturna — Empezar un \"ajuste rápido\" a las 23:30 y ver que son las 2:30 AM",
+    "pt": "Toca da madrugada — Começar \"só um ajuste\" às 23h30 e olhar o relógio às 2h30"
   },
   {
     "id": "abrupt_stop_irritation",
@@ -321,9 +396,12 @@
     "zh": "被打断后的急躁冲动 — 被硬生生拉出心流时感到猛然烦躁",
     "ja": "急停止のイライラ — 急に中断されると強い焦りや苛立ちが湧く",
     "de": "Abbruch-Gereiztheit — Plötzlicher Frust bei kaltem Herausreißen",
-    "fr": "Irritation d’arrêt brutal — Frustration vive si l’on vous coupe d’un coup"
+    "fr": "Irritation d’arrêt brutal — Frustration vive si l’on vous coupe d’un coup",
+    "es": "Furia ante corte brusco — Sentir frustración intensa cuando alguien te interrumpe en seco",
+    "pt": "Irritação com corte seco — Sentir explosão de estresse ao ser interrompido do nada"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Deep Lock-In — Use a 5-Min Warning Chime + 1-Line Breadcrumb Note + Physical Cue",
@@ -373,6 +451,22 @@
       "Réglez une pré-alarme 5 min avant la fin dédiée uniquement au mémo de reprise.",
       "Écrivez 1 phrase exacte (« Ensuite : revoir section 2 »), puis fermez l’onglet.",
       "Levez-vous, buvez un grand verre d’eau et lancez une musique de transition."
+    ],
+    "esT": "Inmersión profunda — Aviso a -5 min + nota de regreso en 1 línea + puente físico",
+    "esD": "La investigación en función ejecutiva TDAH muestra que el cerebro se aferra al hiperfoco por alto costo de cambio y temor a perder el contexto. Dejar escrita la línea exacta donde seguir tranquiliza la mente.",
+    "esS": "\"Mi próximo paso exacto ya quedó guardado por escrito: parar ahora cuida mi energía de mañana, no rompe mi flujo.\"",
+    "esL": [
+      "Usa doble aviso: una campana suave 5 minutos antes para escribir tu nota de regreso antes del cierre final.",
+      "Anota 1 frase concreta (\"Siguiente: editar párrafo 2\") y cierra la tapa o pestaña.",
+      "Une la salida a un cambio físico: ponte de pie, bebe un vaso lleno de agua y pon 1 canción puente."
+    ],
+    "ptT": "Imersão travada — Use alerta -5 min + nota curta de retomada + ponte física",
+    "ptD": "Pesquisas de função executiva no TDAH mostram que o cérebro gruda no hiperfoco pelo alto custo de troca e medo de perder o contexto. Escrever a linha exata de retorno libera o freio.",
+    "ptS": "\"Meu próximo passo exato já está salvo por escrito — parar agora protege minha energia de amanhã, não quebra meu ritmo.\"",
+    "ptL": [
+      "Configure alerta duplo: um aviso leve 5 minutos antes para anotar sua retomada antes da parada total.",
+      "Escreva 1 frase concreta de onde voltar (\"Próximo: revisar seção 2\") e feche o notebook ou aba.",
+      "Cole a saída a um gesto sensorial: levante, tome um copo cheio de água e toque 1 música de transição."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Gardez de l’eau près de vous et levez-vous toutes les 90 minutes.",
       "Évitez d’ouvrir de nouveaux sujets d’exploration après 22 h.",
       "Demandez à vos proches un préavis de 5 min avant une interruption."
+    ],
+    "esT": "Adherencia moderada — Deja botella visible y marcador de cierre en 5 min",
+    "esD": "Tu capacidad de enfoque es un talento real; sumar 5 minutos de aterrizaje la vuelve sostenible.",
+    "esS": "\"Escribo la miga de pan, bebo agua y me levanto suave.\"",
+    "esL": [
+      "Deja agua a mano y ponte de pie cada 90 minutos.",
+      "Evita abrir pestañas o problemas nuevos tras las 22:00.",
+      "Pide en casa avisos con 5 minutos de antelación antes de cambiar de actividad."
+    ],
+    "ptT": "Grude moderado — Garrafa d’água visível e pista de pouso de 5 minutos",
+    "ptD": "Seu foco intenso é um grande trunfo; 5 minutos de desaceleração mantêm tudo sustentável.",
+    "ptS": "\"Anoto onde parei, bebo água e levanto com calma.\"",
+    "ptL": [
+      "Mantenha água por perto e levante a cada 90 minutos.",
+      "Evite abrir tópicos ou abas novas após as 22h.",
+      "Combine com quem mora com você um aviso de 5 min antes de interromper."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Conservez votre mémo 1 ligne à la fin de chaque sprint créatif.",
       "Protégez vos horaires de décompression du soir.",
       "Profitez de pauses sans culpabilité après chaque bloc intense."
+    ],
+    "esT": "Enfoque profundo equilibrado — Flujo fuerte con salidas sanas",
+    "esD": "Aprovechas concentración intensa respetando hambre, agua y descanso.",
+    "esS": "\"El enfoque profundo brilla más cuando convive con descansos amables.\"",
+    "esL": [
+      "Sigue usando notas de retorno al cerrar bloques creativos.",
+      "Protege tus horas nocturnas de desconexión.",
+      "Disfruta tu descanso sin culpa tras terminar."
+    ],
+    "ptT": "Hiperfoco equilibrado — Fluxo intenso com boas saídas",
+    "ptD": "Você aproveita concentração profunda sem ignorar fome, sede ou sono.",
+    "ptS": "\"Foco fundo rende muito mais quando caminha com descanso.\"",
+    "ptL": [
+      "Continue deixando notas de retomada ao fim de blocos criativos.",
+      "Proteja seu horário de desaceleração à noite.",
+      "Descanse sem culpa após entregas focadas."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_hyperfocus_exit_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

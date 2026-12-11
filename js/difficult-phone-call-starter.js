@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Guion de 2 Minutos contra la Ansiedad de Llamar por Teléfono | DopaBrain",
-    "heroTitle": "Guion de 2 Minutos contra la Ansiedad de Llamar por Teléfono",
-    "heroLead": "Supera el bloqueo al marcar con una tarjeta de apertura clara de 10 segundos.",
-    "back": "← Wellness Lab"
+    "title": "Ansiedad por Llamadas Telefónicas y Guion de Inicio en 2 Minutos | DopaBrain",
+    "metaDesc": "¿Llevas semanas aplazando una llamada de 3 minutos por miedo a quedarte en blanco? Audita 5 bloqueos en tu navegador y arma un guion claro de 2 líneas para llamar con calma.",
+    "kicker": "CALMA AL COMUNICAR • ANSIEDAD TELEFÓNICA Y GUION DE INICIO",
+    "heroTitle": "Guion para Superar la Ansiedad al Llamar por Teléfono",
+    "heroLead": "¿Aplazas llamadas breves durante semanas por miedo a trabarte al empezar? Detecta 5 bloqueos en tu navegador y lleva una tarjeta clara de apertura de 2 líneas.",
+    "chip1": "5 Bloqueos al llamar",
+    "chip2": "Apertura en 2 líneas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU FRICCIÓN ANTES DE MARCAR (1 = FÁCIL, 5 = LO EVITO DÍAS)",
+    "step1Title": "¿Qué vuelve más difícil pulsar el botón verde de llamada?",
+    "step1Sub": "Tus datos permanecen 100% privados en tu navegador local.",
+    "inputLabel": "Opcional: El objetivo exacto de esta llamada (nombre, nº de gestión o duda — 100% local):",
+    "ctaBtn": "Crear mi tarjeta de apertura de llamada",
+    "resultBadge": "PASO 2 • TU TARJETA SERENA PARA LLAMAR SIN BLOQUEO",
+    "noteTitle": "Mi meta en 1 línea (leer directo)",
+    "meterLabel": "Confianza para marcar",
+    "scriptTitle": "Guion exacto para los primeros 10 segundos",
+    "stepsTitle": "3 trucos sencillos que disuelven el miedo a llamar rápido",
+    "stickyTitle": "¿Notas tensión física residual tras gestiones difíciles?",
+    "stickySub": "Mide tu nivel de estrés en 2 minutos gratis",
+    "stickyBtn": "Test de estrés →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Roteiro de 2 Minutos contra Ansiedade de Ligar | DopaBrain",
-    "heroTitle": "Roteiro de 2 Minutos contra Ansiedade de Ligar",
-    "heroLead": "Vença o travamento antes de discar com um cartão de abertura pronto.",
-    "back": "← Wellness Lab"
+    "title": "Ansiedade para Ligar e Roteiro de Abertura em 2 Minutos | DopaBrain",
+    "metaDesc": "Adiando uma ligação de 3 minutos há semanas com medo de travar na primeira frase? Mapeie 5 bloqueios localmente e monte um roteiro de 2 linhas para discar tranquilo.",
+    "kicker": "COMUNICAÇÃO CALMA • ANSIEDADE AO TELEFONE E ROTEIRO",
+    "heroTitle": "Roteiro contra Ansiedade de Ligar por Telefone",
+    "heroLead": "Empurrando uma ligação curta com a barriga por medo de dar branco? Audite 5 travas no navegador e leve uma abertura pronta de 2 linhas.",
+    "chip1": "5 Travas ao ligar",
+    "chip2": "Abertura em 2 linhas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU ATRITO ANTES DE DISCAR (1 = FÁCIL, 5 = ADIO HÁ DIAS)",
+    "step1Title": "O que torna apertar o botão verde de chamada mais pesado?",
+    "step1Sub": "Suas respostas ficam 100% locais no navegador — nada é enviado.",
+    "inputLabel": "Opcional: A 1 coisa exata que preciso resolver nesta ligação (100% local):",
+    "ctaBtn": "Montar meu cartão de abertura de chamada",
+    "resultBadge": "PASSO 2 • SEU CARTÃO DE ABERTURA CALMA NO TELEFONE",
+    "noteTitle": "Minha meta em 1 linha (ler direto)",
+    "meterLabel": "Confiança ao discar",
+    "scriptTitle": "Fala exata dos primeiros 10 segundos",
+    "stepsTitle": "3 truques simples que dissolvem o medo de ligar",
+    "stickyTitle": "Sentindo tensão corporal acumulada após tarefas difíceis?",
+    "stickySub": "Cheque seu nível de estresse gratuitamente em 2 min",
+    "stickyBtn": "Check-up →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Telefonangst überwinden: 2-Minuten-Einstiegssatz-Karte | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "开场第一句话就打结卡壳——怕说出“您好，请问我找……”瞬间舌头打架",
     "ja": "最初の一言フリーズ——「もしもし、〇〇の件でお電話したのですが…」で噛みそうで怖い",
     "de": "Erster-Satz-Stottern: Sorge, bei „Hallo, ich rufe an wegen…“ zu stolpern",
-    "fr": "Blocage dès la 1re phrase : craindre de bafouiller dès « Bonjour, j’appelle pour… »"
+    "fr": "Blocage dès la 1re phrase : craindre de bafouiller dès « Bonjour, j’appelle pour… »",
+    "es": "Bloqueo en la primera frase — Temer tropezar con \"Hola, llamaba por...\"",
+    "pt": "Trava na primeira frase — Medo de gaguejar em \"Oi, estou ligando sobre...\""
   },
   {
     "id": "no_visual_cues",
@@ -307,7 +379,9 @@
     "zh": "看不见对方表情没底——听不到画面只有纯声音不知道对方是烦了还是懂了",
     "ja": "表情が見えない不安——声だけで相手の反応や機嫌を読み取れない緊張感",
     "de": "Fehlende Mimik des Gegenübers macht die Einschätzung der Reaktion unsicher",
-    "fr": "Absence de repères visuels : ne pas voir le visage rend l’échange plus tendu"
+    "fr": "Absence de repères visuels : ne pas voir le visage rend l’échange plus tendu",
+    "es": "Sin pistas visuales — Sentirte tenso al no ver la expresión de la otra persona",
+    "pt": "Sem pistas visuais — Tensão por não enxergar a expressão de quem atende"
   },
   {
     "id": "unexpected_question",
@@ -316,7 +390,9 @@
     "zh": "最怕对方反问突发问题——万一问到没查在手边的订单号或日期直接傻眼",
     "ja": "不意の質問恐怖——手元にない番号や日程を急に聞かれたら固まりそうで怖い",
     "de": "Kurvenball-Angst vor einer plötzlichen Rückfrage ohne sofortige Antwort",
-    "fr": "Peur de la question surprise à laquelle je n’ai pas la réponse sous la main"
+    "fr": "Peur de la question surprise à laquelle je n’ai pas la réponse sous la main",
+    "es": "Miedo a preguntas inesperadas — Temer algo cuya respuesta no tengas a mano",
+    "pt": "Medo de pergunta surpresa — Receio de não ter a resposta pronta na hora"
   },
   {
     "id": "overhead_listeners",
@@ -325,7 +401,9 @@
     "zh": "旁边有人听着特别不自在——在工位或合租室友旁边打电话总觉得像上台演讲",
     "ja": "周囲の耳が気になる——職場や同居人が近くにいる空間で話すのが恥ずかしい",
     "de": "Zuhörer in der Nähe: sich beobachtet fühlen, wenn Kollegen oder Mitbewohner mithören",
-    "fr": "Crainte d’être entendu par des collègues ou proches autour de soi"
+    "fr": "Crainte d’être entendu par des collègues ou proches autour de soi",
+    "es": "Ser escuchado cerca — Sentir incomodidad si colegas o familia están alrededor",
+    "pt": "Medo de ouvirem perto — Vergonha de conversar perto de colegas ou casa cheia"
   },
   {
     "id": "avoidance_snowball",
@@ -334,7 +412,9 @@
     "zh": "拖越久雪球滚越大——正因为拖了三周没打，现在觉得更沉重开不了口",
     "ja": "先延ばし雪だるま——3週間放置したせいで今さらさらに掛けづらくなっている",
     "de": "3-Wochen-Schneeball: je länger aufgeschoben, desto schwerer wirkt der Anruf",
-    "fr": "Boule de neige de 3 semaines : plus on a reporté, plus passer l’appel paraît lourd"
+    "fr": "Boule de neige de 3 semaines : plus on a reporté, plus passer l’appel paraît lourd",
+    "es": "Bola de nieve de 3 semanas — Postergar tanto que ahora pesa el doble",
+    "pt": "Bola de neve de 3 semanas — Adiar tanto que a ligação parece bem mais pesada"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Avoir sous les yeux objectif, agenda et numéro de dossier avant de composer",
         "Compter 3-2-1 et appuyer avant que votre cerveau n’invente un report ; savourer le soulagement aussitôt"
       ]
+    },
+    "es": {
+      "T": "Miedo intenso a llamar — Ponte de pie, lee 2 líneas literales y marca en 3-2-1",
+      "D": "La terapia cognitivo-conductual muestra que la evitación crece por la incertidumbre anticipada, no por los 90 segundos reales de charla. Leer tu apertura escrito mientras estás de pie relaja el diafragma y quita carga mental.",
+      "S": "\"Hola, me llamo [Nombre]. Llamo por [meta en 1 línea]: ¿podría indicarme cómo gestionarlo? (Y si preguntan algo imprevisto: Déjeme verificarlo y vuelvo a llamar en un momento, gracias.)\"",
+      "L": [
+        "Sal a un pasillo o cuarto tranquilo y quédate de pie al marcar para liberar la respiración.",
+        "Ten abiertos delante tu meta de 1 línea, calendario y número de expediente.",
+        "Cuenta 3-2-1 y pulsa Llamar antes de pensarlo dos veces; disfruta el alivio inmediato al colgar."
+      ]
+    },
+    "pt": {
+      "T": "Receio forte de ligar — Fique de pé, leia 2 linhas prontas e disque em 3-2-1",
+      "D": "Princípios da TCC mostram que a evitação cresce pela incerteza antecipada, não pelos 90 segundos reais da conversa. Ler sua abertura escrita em pé abre a respiração e tira o peso da memória.",
+      "S": "\"Oi, meu nome é [Nome]. Estou ligando para [meta em 1 linha] — você consegue me orientar? (E se surgir algo inesperado: Deixa eu checar aqui e retorno em seguida, obrigado!)\"",
+      "L": [
+        "Vá para um corredor ou quarto reservado e fique de pé ao discar para soltar o fôlego.",
+        "Deixe sua meta de 1 linha, agenda e protocolo abertos bem na sua frente.",
+        "Conte 3-2-1 e toque em Ligar antes do cérebro inventar desculpas; comemore o alívio logo após desligar."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Utiliser haut-parleur ou écouteurs afin de garder les mains libres pour noter",
         "S’offrir un café ou un grand étirement juste après avoir raccroché"
       ]
+    },
+    "es": {
+      "T": "Fricción leve — Agrupa 2 llamadas cortas en una franja de 10 minutos",
+      "D": "En cuanto haces la llamada nº 1, la inercia hace que la segunda salga sin esfuerzo.",
+      "S": "\"Anoto 2 puntos, me pongo de pie y resuelvo ambas llamadas en 10 minutos.\"",
+      "L": [
+        "Escribe 2 guiones breves antes de discar para no olvidar nada.",
+        "Usa altavoz o auriculares para tener manos libres y tomar nota.",
+        "Premia el cierre con agua, café o un estiramiento al colgar."
+      ]
+    },
+    "pt": {
+      "T": "Atrito leve — Agrupe 2 ligações rápidas num bloco de 10 minutos",
+      "D": "Depois da primeira chamada, o embalo leva você direto pela segunda sem peso.",
+      "S": "\"2 tópicos anotados, postura de pé e resolvo as duas em 10 minutos.\"",
+      "L": [
+        "Anote 2 pontos objetivos antes de discar para não pular nada.",
+        "Use viva-voz ou fone para deixar as mãos livres para anotações.",
+        "Recompense-se com um café ou alongamento assim que desligar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Recaler brièvement dates ou numéros avant de raccrocher",
         "Garder un stylo à portée pour les références de suivi",
         "Apprécier de régler en 2 min ce qui demanderait 10 e-mails"
+      ]
+    },
+    "es": {
+      "T": "Comunicación telefónica fluida — Presencia clara y serena",
+      "D": "Manejas llamadas en vivo con soltura. Sigue usando aperturas breves para ahorrar tiempo.",
+      "S": "\"Apertura directa, tono cordial y solución rápida.\"",
+      "L": [
+        "Confirma fechas o códigos brevemente antes de despedirte.",
+        "Ten papel o notas a mano para códigos de confirmación.",
+        "Disfruta resolver en 2 minutos lo que llevaría 10 correos."
+      ]
+    },
+    "pt": {
+      "T": "Boa desenvoltura ao telefone — Voz clara e firme",
+      "D": "Você lida bem com ligações diretas. Mantenha aberturas enxutas para ganhar tempo.",
+      "S": "\"Abertura clara, tom gentil, resolução rápida.\"",
+      "L": [
+        "Confirme datas ou números brevemente antes de encerrar.",
+        "Tenha notas prontas para códigos de atendimento.",
+        "Curta resolver em 2 minutos o que levaria 10 e-mails."
       ]
     }
   }

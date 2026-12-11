@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Preparación Calma para Citas Médicas | DopaBrain",
-    "heroTitle": "Preparación Calma para Citas Médicas",
-    "heroLead": "Alivia los nervios en la sala de espera y lleva 2 preguntas claras anotadas.",
-    "back": "← Wellness Lab"
+    "title": "Preparación Serena para Citas Médicas y Chequeos | DopaBrain",
+    "metaDesc": "¿Evitas revisiones médicas por nervios en la sala de espera o te quedas en blanco al entrar? Ordena 5 temores y lleva tus 2 preguntas anotadas en el móvil.",
+    "kicker": "ANSIEDAD EN CONSULTA • CALMA EN SALA DE ESPERA",
+    "heroTitle": "Guía de Calma para Consultas Médicas y Chequeos",
+    "heroLead": "¿Sube tu pulso en la sala de espera o olvidas tus preguntas cuando entra el médico? Prepara en tu navegador 5 nervios frecuentes y lleva tu nota breve.",
+    "chip1": "5 Nervios de visita",
+    "chip2": "Nota de 3 puntos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TUS NERVIOS ANTES DE LA CITA (1 = SERENO, 5 = LA EVITO)",
+    "step1Title": "¿Qué parte de las citas médicas o controles te genera más tensión?",
+    "step1Sub": "Tus respuestas permanecen 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: Mis 2 preguntas o síntomas clave para leer directo del móvil en consulta:",
+    "ctaBtn": "Crear mi kit de calma para la cita",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CALMA EN SALA Y CONSULTORIO",
+    "noteTitle": "Mi nota de preguntas para leer tranquilo",
+    "meterLabel": "Serenidad para la consulta",
+    "scriptTitle": "Frase inicial sincera y útil para tu profesional",
+    "stepsTitle": "3 pasos de calma desde la sala de espera hasta salir",
+    "stickyTitle": "¿Quieres medir también tu carga general de estrés diario?",
+    "stickySub": "Haz gratis el Test de Estrés en 60 segundos",
+    "stickyBtn": "Test de estrés →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Preparo Calmo para Consultas e Exames | DopaBrain",
-    "heroTitle": "Preparo Calmo para Consultas e Exames",
-    "heroLead": "Reduza a ansiedade na sala de espera e leve 2 perguntas objetivas anotadas.",
-    "back": "← Wellness Lab"
+    "title": "Preparação Calma para Consultas Médicas e Check-ups | DopaBrain",
+    "metaDesc": "Adiando exames de rotina ou sentindo o coração disparar na recepção e dando branco na sala? Organize 5 receios e leve suas 2 perguntas anotadas.",
+    "kicker": "ANSIEDADE EM CONSULTAS • CALMA NA SALA DE ESPERA",
+    "heroTitle": "Preparação Calma para Consultas Médicas e Check-ups",
+    "heroLead": "Pressão sobe na sala de espera ou fogem todas as perguntas quando o médico entra? Mapeie 5 nervosismos localmente e leve um roteiro curto de perguntas.",
+    "chip1": "5 Gatilhos na consulta",
+    "chip2": "Roteiro de 3 pontos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU NERVOSISMO NA CONSULTA (1 = FIRME, 5 = EVITO MARCAR)",
+    "step1Title": "O que torna consultas médicas ou odontológicas mais tensas para você?",
+    "step1Sub": "Tudo permanece 100% privado no navegador local.",
+    "inputLabel": "Opcional: As 2 principais dúvidas ou sintomas para ler do celular na sala (100% local):",
+    "ctaBtn": "Gerar meu kit de calma na consulta",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CALMA NA SALA DE ESPERA",
+    "noteTitle": "Minha lista de perguntas na sala (ler tranquilo)",
+    "meterLabel": "Estabilidade para a consulta",
+    "scriptTitle": "Frase de abertura sincera e prática para o profissional",
+    "stepsTitle": "3 apoios da recepção até o retorno de resultados",
+    "stickyTitle": "Quer medir também seu nível geral de estresse de base?",
+    "stickySub": "Faça o Check-up de Estresse em 60 segundos",
+    "stickyBtn": "Check-up →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Arztbesuch & Wartezimmer-Angst ruhig vorbereiten | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "白大褂候诊心率飙升——刚坐进大厅血压心率就开始往上窜",
     "ja": "白衣高血圧・待合ドキドキ — ロビーに座った瞬間から脈拍と血圧が跳ね上がる",
     "de": "Weißkittel-Puls — Blutdruck und Herzschlag steigen schon in der Lobby",
-    "fr": "Pouls blouse blanche — Tension et rythme cardiaque qui montent dès la salle d’attente"
+    "fr": "Pouls blouse blanche — Tension et rythme cardiaque qui montent dès la salle d’attente",
+    "es": "Pulso de \"bata blanca\" — Presión y latidos subiendo apenas te sientas en recepción",
+    "pt": "Efeito do \"jaleco branco\" — Pressão e pulso subindo assim que senta na recepção"
   },
   {
     "id": "symptom_googling",
@@ -307,7 +379,9 @@
     "zh": "诊前狂搜症状贴——检查前一晚把吓人的最坏病例论坛全翻一遍",
     "ja": "前夜の症状検索 — 診察前夜に最悪のケースばかりのネット記事を読み漁る",
     "de": "Vorab-Symptom-Googeln — Am Vorabend Schreckens-Foren durchlesen",
-    "fr": "Recherche anxiogène la veille — Lire les pires scénarios sur Internet avant l’examen"
+    "fr": "Recherche anxiogène la veille — Lire les pires scénarios sur Internet avant l’examen",
+    "es": "Buscar síntomas antes — Leer foros con los peores escenarios la noche anterior",
+    "pt": "Pesquisar sintomas antes — Ler fóruns alarmistas na véspera do exame"
   },
   {
     "id": "blank_in_room",
@@ -316,7 +390,9 @@
     "zh": "进诊室瞬间断片——医生一进来就觉得时间紧，把最关键的问题全忘了",
     "ja": "診察室で頭真っ白 — 先生を前にすると焦って一番聞きたかった質問が飛ぶ",
     "de": "Sprechzimmer-Blackout — Hauptfragen vergessen oder gehetzt fühlen",
-    "fr": "Trou noir au cabinet — Oublier ses questions essentielles dès que le médecin entre"
+    "fr": "Trou noir au cabinet — Oublier ses questions essentielles dès que le médecin entre",
+    "es": "Mente en blanco dentro — Olvidar tus dudas o sentir apuro al entrar el profesional",
+    "pt": "Branco dentro da sala — Esquecer dúvidas ou sentir pressa quando o médico chega"
   },
   {
     "id": "avoidance_delay",
@@ -325,7 +401,9 @@
     "zh": "拖延常规体检——因为莫名害怕，把简单洗牙或年度复查一拖再拖",
     "ja": "定期検診の先送り — 漠然とした怖さで歯のメンテや年1回の検査を遅らせる",
     "de": "Vorsorge aufschieben — Zahnarzt oder Jahrescheck aus diffusem Unbehagen vertagen",
-    "fr": "Reporter les bilans — Repousser dentiste ou contrôle annuel par appréhension floue"
+    "fr": "Reporter les bilans — Repousser dentiste ou contrôle annuel par appréhension floue",
+    "es": "Postergar chequeos anuales — Aplazar revisiones dentales o generales por temor vago",
+    "pt": "Adiar check-ups de rotina — Empurrar exames anuais simples por receio vago"
   },
   {
     "id": "results_waiting",
@@ -334,7 +412,9 @@
     "zh": "反复刷化验报告——医生还没解读，就对着化验单上下箭头干着急",
     "ja": "検査結果待ちソワソワ — 医師の説明前にマイページを何度も更新して不安になる",
     "de": "Befund-Aktualisieren — Ständig Laborportale prüfen vor dem Arztgespräch",
-    "fr": "Rafraîchir les résultats — Guetter le portail labo sans attendre l’avis médical"
+    "fr": "Rafraîchir les résultats — Guetter le portail labo sans attendre l’avis médical",
+    "es": "Ansiedad esperando resultados — Refrescar el portal de laboratorio sin parar antes de consulta",
+    "pt": "Ansiedade esperando laudo — Atualizar resultados sem parar antes da explicação médica"
   }
 ];
 
@@ -399,6 +479,26 @@
         "En salle d’attente, décroisez les jambes, relâchez les épaules et faites 6 respirations lentes 4/6 avant les constantes.",
         "Prévoyez une douce récompense juste après la sortie (bon café, pâtisserie ou balade calme)."
       ]
+    },
+    "es": {
+      "T": "Nervios altos en consulta — Nómbralo al entrar y lleva tus notas escritas",
+      "D": "Los profesionales ven ansiedad de \"bata blanca\" cada día y agradecen que lo digas desde el minuto uno: bajan el ritmo, explican cada paso y te dejan respirar antes de tomar signos.",
+      "S": "\"¡Hola! Suelo ponerme algo nervioso en las citas médicas, así que anoté 2 dudas rápidas en el móvil — ¿podría explicarme cada paso tranquilo mientras avanzamos?\"",
+      "L": [
+        "Corta toda búsqueda de síntomas 24 horas antes y guarda tus dudas solo para la consulta.",
+        "En recepción descruza piernas, baja hombros y haz 6 respiraciones lentas (4 entra / 6 sale) antes de la presión.",
+        "Planea un pequeño premio agradable justo al terminar (café, dulce o paseo tranquilo)."
+      ]
+    },
+    "pt": {
+      "T": "Nervosismo alto na consulta — Avise logo no começo e leve anotações escritas",
+      "D": "Profissionais de saúde atendem síndrome do jaleco branco todos os dias e agradecem quando o paciente avisa: eles desaceleram, explicam cada passo e deixam você respirar antes de medir pressão.",
+      "S": "\"Oi! Costumo ficar um pouco nervoso em consultas médicas, então anotei 2 dúvidas no celular — você consegue ir me explicando cada etapa com calma?\"",
+      "L": [
+        "Corte pesquisas de sintomas no Google 24h antes — guarde perguntas apenas para a consulta.",
+        "Na sala de espera, descruce as pernas, solte os ombros e faça 6 ciclos lentos de 4-entra / 6-sai antes da triagem.",
+        "Planeje uma pequena recompensa logo após sair (café gostoso ou caminhada calma)."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Demandez avant de partir : « Quels sont les 1 à 2 points clés à retenir ? »",
         "Fixez le prochain rendez-vous de suivi directement au secrétariat."
       ]
+    },
+    "es": {
+      "T": "Cosquilleo manejable — Lleva lista breve de 2 líneas",
+      "D": "Tener tus preguntas escritas quita presión de memoria y garantiza salir con claridad.",
+      "S": "\"Cuidar mi salud preventiva con revisiones regulares es autorespeto tranquilo.\"",
+      "L": [
+        "Llega 10 minutos antes para evitar prisas al registrarte.",
+        "Pregunta al cierre: \"¿Cuáles son los 1–2 puntos clave que debo recordar?\".",
+        "Deja agendado el siguiente control al salir para olvidarte del trámite."
+      ]
+    },
+    "pt": {
+      "T": "Friozinho controlável — Leve checklist de 2 linhas no celular",
+      "D": "Anotar as dúvidas principais tira o peso da memória e evita sair com perguntas faltando.",
+      "S": "\"Comparecer aos exames de rotina é um gesto calmo de cuidado comigo.\"",
+      "L": [
+        "Chegue 10 minutos antes para não entrar com adrenalina de corrida.",
+        "Pergunte no fechamento: \"Quais são os 1–2 pontos principais para eu lembrar?\".",
+        "Já agende o próximo retorno na saída para não precisar pensar nisso depois."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez une fiche privée à jour de vos traitements et dates clés.",
         "Savourez d’avoir accompli votre suivi santé.",
         "Offrez-vous une pause agréable après la visite."
+      ]
+    },
+    "es": {
+      "T": "Enfoque sereno de cuidado preventivo — Ordenado y tranquilo",
+      "D": "Ves los controles como mantenimiento rutinario, no emergencias. Sigue usando notas concisas.",
+      "S": "\"La información clara trae tranquilidad y acción serena.\"",
+      "L": [
+        "Guarda en tus notas privadas una lista actualizada de medicamentos o fechas.",
+        "Respira profundo y valora haber cumplido con tu chequeo.",
+        "Regálate una pausa amable tras la visita."
+      ]
+    },
+    "pt": {
+      "T": "Postura tranquila de prevenção — Organizado e sereno",
+      "D": "Você trata check-ups como manutenção comum, sem alarme desnecessário.",
+      "S": "\"Informação traz clareza e ação tranquila.\"",
+      "L": [
+        "Mantenha numa nota privada a lista atual de medicações e exames.",
+        "Respire fundo e comemore ter cumprido seu cuidado preventivo.",
+        "Curta uma pausa leve depois do atendimento."
       ]
     }
   }

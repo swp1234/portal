@@ -155,74 +155,82 @@
     "metaDesc": "1月の禁酒・間食・スマホ断ちで起きる夜の衝動を10分間のアージサーフィンで乗り切ります。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Surfeador de Impulsos en 10 Minutos para Retos de Enero 2027 | DopaBrain",
+    "metaDesc": "¿Haciendo Enero Sin Alcohol, Sin Azúcar o Sin Pantallas en 2027? Detecta 5 detonantes nocturnos y supera la ola de 10 minutos con un guion de urge-surfing en local.",
+    "kicker": "REINICIO DE ENERO 2027 • SURFEADOR DE IMPULSOS EN 10 MIN",
+    "heroTitle": "Guía de Surfeo de Impulsos para Retos de Enero 2027",
+    "heroLead": "¿Cumpliendo Enero Sin Alcohol, Sin Azúcar o Sin Scroll? Identifica 5 detonantes de la tarde y atraviesa la ola de deseo de 10 minutos con una respuesta serena.",
+    "chip1": "5 Detonantes de deseo",
+    "chip2": "Protocolo ola 10 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE QUÉ IMPULSA EL ANTOJO ESTA TARDE (1 = CALMO, 5 = MUY FUERTE)",
+    "step1Title": "¿Qué está empujándote a romper tu meta de enero ahora mismo?",
+    "step1Sub": "Tus datos quedan 100% en tu navegador local.",
+    "inputLabel": "Opcional: Mi reemplazo sensorial de 10 minutos esta noche (agua con gas, té, paseo corto):",
+    "ctaBtn": "Iniciar mi plan de surfeo de 10 min",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE SURFEO DE IMPULSOS EN 10 MINUTOS",
+    "noteTitle": "Mi señal de reemplazo para esta noche",
+    "meterLabel": "Índice de temple y control ante la ola",
+    "scriptTitle": "Guion consciente de Urge-Surfing (sin luchar contra la ola)",
+    "stepsTitle": "3 movimientos con respaldo clínico para atravesar una ola nocturna",
+    "stickyTitle": "¿Notas que los impulsos suben justo en tardes de mucho estrés?",
+    "stickySub": "Revisa tu carga de estrés en 5 ejes (Gratis, 2 min)",
+    "stickyBtn": "Test de estrés →",
     "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
     "shareBtn": "Compartir herramienta",
     "faqTitle": "Preguntas frecuentes",
     "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Guion copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Dry January y Surf de Impulsos de 10 Min (2027) | DopaBrain",
-    "heroTitle": "Dry January y Surf de Impulsos de 10 Min (2027)",
-    "heroLead": "Supera antojos nocturnos de alcohol, azúcar o pantallas con un guion probado de 10 minutos.",
-    "metaDesc": "Supera antojos nocturnos de alcohol, azúcar o pantallas con un guion probado de 10 minutos."
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Surfador de Impulsos em 10 Min para Janeiro Seco 2027 | DopaBrain",
+    "metaDesc": "Fazendo Janeiro Sem Álcool, Sem Açúcar ou Detox de Telas em 2027? Identifique 5 gatilhos noturnos e atravesse a onda de 10 minutos localmente.",
+    "kicker": "RESET DE JANEIRO 2027 • ONDA DE IMPULSOS EM 10 MIN",
+    "heroTitle": "Guia de Surf de Impulsos para Metas de Janeiro 2027",
+    "heroLead": "No desafio Janeiro Sem Álcool, Sem Açúcar ou Sem Feed? Mapeie 5 gatilhos da noite e surfe a onda de desejo de 10 minutos sem quebrar sua meta.",
+    "chip1": "5 Gatilhos de fissura",
+    "chip2": "Onda de 10 minutos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEUS GATILHOS NOTURNOS AGORA (1 = CALMO, 5 = PUXÃO FORTE)",
+    "step1Title": "O que está puxando a vontade de furar seu propósito hoje?",
+    "step1Sub": "Suas respostas ficam 100% locais no navegador.",
+    "inputLabel": "Opcional: Meu substituto imediato de 10 min hoje (água com gás, chá, volta de 5 min):",
+    "ctaBtn": "Iniciar meu plano de surf de 10 min",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE SURF DE IMPULSOS",
+    "noteTitle": "Meu substituto de hoje à noite",
+    "meterLabel": "Índice de calma sobre a onda",
+    "scriptTitle": "Fala de Urge-Surfing (surfar sem travar guerra interna)",
+    "stepsTitle": "3 atitudes com base clínica para atravessar a fissura da noite",
+    "stickyTitle": "Percebe a fissura subindo em noites de muito estresse?",
+    "stickySub": "Cheque sua carga em 5 eixos (Grátis, 2 min)",
+    "stickyBtn": "Check-up →",
     "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
     "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
     "privacy": "Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Roteiro copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Dry January e Surf de Impulsos 10 Min (2027) | DopaBrain",
-    "heroTitle": "Dry January e Surf de Impulsos 10 Min (2027)",
-    "heroLead": "Atravesse vontades noturnas de álcool, açúcar ou telas com a técnica local de 10 minutos.",
-    "metaDesc": "Atravesse vontades noturnas de álcool, açúcar ou telas com a técnica local de 10 minutos."
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -435,6 +443,7 @@
     "metaDesc": "Akşam alışkanlık dürtülerini 10 dakikalık farkındalık dalgasıyla sakin biçimde aşın."
   }
 };
+
   var AXES = [
   {
     "id": "five_pm_transition",
@@ -443,7 +452,9 @@
     "zh": "下午五点下班切换反射 — 习惯用酒、夜宵或刷屏标记“今天结束了”",
     "ja": "夕方5時の退勤反射 — 「一日終わり」の合図としてお酒・間食・SNSに手が伸びる",
     "de": "17-Uhr-Feierabend-Reflex — Automatischer Griff zu Drink, Snack oder Feed als Abschluss-Signal",
-    "fr": "Réflexe de décompression à 17h — Verre, grignotage ou scroll pour marquer la fin de journée"
+    "fr": "Réflexe de décompression à 17h — Verre, grignotage ou scroll pour marquer la fin de journée",
+    "es": "Reflejo de las 17:00 — Buscar copa, dulce o pantalla para marcar \"se acabó el trabajo\"",
+    "pt": "Reflexo das 17h — Buscar bebida, doce ou tela para marcar o fim do expediente"
   },
   {
     "id": "halt_load",
@@ -452,7 +463,9 @@
     "zh": "HALT 负荷叠加 — 饥饿、烦躁、孤独或疲惫把普通习惯触发放大两倍",
     "ja": "HALT負荷の蓄積 — 空腹・怒り・孤独・疲労が重なり衝動が通常の2倍になる",
     "de": "HALT-Überlastung — Hunger, Ärger, Einsamkeit oder Müdigkeit verstärken jeden Reiz",
-    "fr": "Surcharge HALT — Faim, colère, solitude ou fatigue qui doublent l’intensité de l’envie"
+    "fr": "Surcharge HALT — Faim, colère, solitude ou fatigue qui doublent l’intensité de l’envie",
+    "es": "Sobrecarga HALT — Hambre, enfado, soledad o cansancio amplificando un hábito común",
+    "pt": "Sobrecarga HALT — Fome, raiva, solidão ou cansaço ampliando um gatilho comum"
   },
   {
     "id": "social_mirroring",
@@ -461,7 +474,9 @@
     "zh": "社交镜像压力 — 别人在喝或在吃时，空手坐着觉得尴尬",
     "ja": "周囲への同調プレッシャー — 周りが飲んだり食べたりする中、手持ち無沙汰で気まずい",
     "de": "Soziales Spiegeln — Unbehagen mit leeren Händen, wenn andere trinken oder snacken",
-    "fr": "Effet miroir social — Malaise d’avoir les mains vides quand les autres boivent ou grignotent"
+    "fr": "Effet miroir social — Malaise d’avoir les mains vides quand les autres boivent ou grignotent",
+    "es": "Espejo social — Sentirte raro con las manos vacías cuando otros beben o pican algo",
+    "pt": "Espelho social — Estranhar ficar de mão vazia quando o grupo bebe ou petisca"
   },
   {
     "id": "emotional_numbing",
@@ -470,7 +485,9 @@
     "zh": "情绪麻痹拉力 — 烦躁劳累后渴望立刻按下“一键关机”的即时刺激",
     "ja": "感情マヒへの欲求 — つらい一日を即座に忘れさせる強い刺激を欲しがる",
     "de": "Stress-Betäubungszug — Wunsch nach einem sofortigen Aus-Schalter nach einem nervigen Tag",
-    "fr": "Envie d’anesthésie émotionnelle — Chercher un bouton off immédiat après une journée pénible"
+    "fr": "Envie d’anesthésie émotionnelle — Chercher un bouton off immédiat après une journée pénible",
+    "es": "Anestesia rápida — Querer apagar de golpe el fastidio de un día pesado",
+    "pt": "Anestesia de estresse — Buscar alívio instantâneo após um dia irritante"
   },
   {
     "id": "forever_pressure",
@@ -479,9 +496,12 @@
     "zh": "“30 天太漫长”压迫感 — 总想着整个月而非只过好今晚",
     "ja": "「30日は長すぎる」圧迫感 — 今夜一日ではなく残り1か月全体を想像して疲れる",
     "de": "„30 Tage sind zu lang“-Druck — An den ganzen Monat statt nur an heute Abend denken",
-    "fr": "Pression du « 30 jours, c’est trop long » — Penser à tout le mois au lieu de ce soir seulement"
+    "fr": "Pression du « 30 jours, c’est trop long » — Penser à tout le mois au lieu de ce soir seulement",
+    "es": "Agobio de \"30 días\" — Pensar en todo el mes entero en lugar de cuidar solo hoy",
+    "pt": "Peso de \"30 dias inteiros\" — Pensar no mês todo em vez de atravessar só hoje"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Peak Craving Wave — Delay 10 Minutes, Change Sensory Input & Surf the Crest",
@@ -531,6 +551,22 @@
       "Vérifiez d’abord HALT (faim/fatigue) avec un grand verre d’eau ou une collation réelle.",
       "Lancez un simple minuteur de 10 minutes au lieu de penser à « pour toujours ».",
       "Changez de pièce ou passez de l’eau fraîche sur le visage pour casser le pilote automatique."
+    ],
+    "esT": "Pico de impulso — Pospón 10 minutos, cambia estímulo físico y surfea la cresta",
+    "esD": "Los estudios de Urge-Surfing de Alan Marlatt muestran que los deseos intensos alcanzan su pico y bajan solos en 10–15 minutos cuando se observan sin ceder.",
+    "esS": "\"Este impulso es una ola de 10 minutos, no una orden de emergencia. Me sirvo mi bebida fría, pongo el reloj en 10 minutos y observo cómo baja la tensión.\"",
+    "esL": [
+      "Revisa HALT ahora: come un bocado proteico o tibio y bebe un vaso lleno de agua.",
+      "Pon un temporizador de \"decido en 10 minutos\": solo postergas, no luchas para siempre.",
+      "Cambia de habitación o refréscate la cara con agua fría para cortar el piloto automático."
+    ],
+    "ptT": "Pico da onda — Adie 10 minutos, mude o estímulo sensorial e surfe a descida",
+    "ptD": "A pesquisa de Urge-Surfing de Alan Marlatt mostra que impulsos agudos sobem e caem naturalmente em 10–15 minutos quando observados sem agir.",
+    "ptS": "\"Essa vontade é uma onda de 10 minutos, não uma ordem. Pego minha bebida gelada, ligo o timer de 10 minutos e observo a tensão ceder.\"",
+    "ptL": [
+      "Cheque HALT agora: coma algo com proteína ou beba um copo cheio de água primeiro.",
+      "Ative um timer de 10 minutos (\"decido depois\"): você só está adiando, não travando uma guerra eterna.",
+      "Mude de cômodo ou lave o rosto com água fria para quebrar o piloto automático."
     ]
   },
   "mid": {
@@ -581,6 +617,22 @@
       "Gardez une boisson sans alcool ou infusion fraîche bien en vue.",
       "Avancez mentalement de 12 heures pour ressentir votre forme demain à 7h.",
       "Concentrez-vous uniquement sur « juste ce soir » plutôt que sur 30 jours."
+    ],
+    "esT": "Tirón manejable — Ten lista tu bebida o ritual sustituto a las 17:00",
+    "esD": "Casi todos los deslices ocurren en la transición de 30 minutos entre trabajo y cena. Tener un reemplazo tangible ahorra fuerza de voluntad.",
+    "esS": "\"No me privo esta noche: cambio 10 minutos de impulso por despertar ligero mañana.\"",
+    "esL": [
+      "Ten fría y a la vista tu bebida sin alcohol o infusión preferida.",
+      "Proyecta 12 horas adelante: visualiza cómo se sentirán tus 7:00 AM.",
+      "Piensa estrictamente en \"solo hoy\" sin contar los 30 días."
+    ],
+    "ptT": "Puxão controlável — Deixe seu ritual substituto pronto já às 17h",
+    "ptD": "Quase todo deslize acontece nos 30 minutos entre o trabalho e o jantar. Ter troca pronta poupa força de vontade.",
+    "ptS": "\"Não estou me punindo hoje — estou trocando 10 minutos de fissura por acordar leve amanhã.\"",
+    "ptL": [
+      "Deixe sua bebida zero-álcool ou chá favorito já gelado e visível.",
+      "Avance o filme 12 horas: imagine sua disposição às 7h de amanhã.",
+      "Foque apenas em \"só hoje\", sem carregar o peso do mês inteiro."
     ]
   },
   "high": {
@@ -631,9 +683,26 @@
       "Notez une amélioration concrète de sommeil ou d’énergie cette semaine.",
       "Réinvestissez l’argent économisé dans une expérience saine et joyeuse.",
       "En cas de symptômes physiques de sevrage, consultez toujours un médecin."
+    ],
+    "esT": "Inercia firme de cambio — Nuevo circuito de recompensa tomando fuerza",
+    "esD": "Tu cerebro comprueba que noches más calmas traen mejor sueño y energía matinal.",
+    "esS": "\"Cada mañana despejada confirma que mi nuevo ritmo de 2027 funciona.\"",
+    "esL": [
+      "Anota una mejora concreta de sueño o ánimo de esta semana.",
+      "Destina parte de lo ahorrado a una experiencia agradable.",
+      "Si notas síntomas físicos de abstinencia, consulta siempre a un profesional médico."
+    ],
+    "ptT": "Embalo firme no hábito — Novo ciclo de recompensa se firmando",
+    "ptD": "Seu cérebro já associa noites mais calmas a sono fundo e manhãs com energia.",
+    "ptS": "\"Cada manhã clara prova que meu ritmo de 2027 funciona.\"",
+    "ptL": [
+      "Anote um ganho claro de sono ou humor sentido nesta semana.",
+      "Reinvista parte do valor economizado em uma experiência gostosa.",
+      "Se houver sintomas físicos de abstinência, procure sempre orientação médica."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_dry_jan_urge_2027_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +714,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

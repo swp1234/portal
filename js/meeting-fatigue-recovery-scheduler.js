@@ -171,16 +171,86 @@
     "stickyBtn": "バーンアウト診断 →"
   },
   "es": {
-    "title": "Planificador contra Fatiga de Reuniones | DopaBrain",
-    "heroTitle": "Planificador contra Fatiga de Reuniones",
-    "heroLead": "Evalúa 5 causas de fatiga por videollamadas y diseña pausas de 5 minutos entre citas.",
-    "back": "← Wellness Lab"
+    "title": "Programador de Recuperación tras Fatiga de Videollamadas | DopaBrain",
+    "metaDesc": "¿Agotado después de videollamadas seguidas aunque apenas hablaras? Evalúa 5 causas probadas de fatiga Zoom y diseña pausas de 5 minutos entre reuniones.",
+    "kicker": "DESGASTE EN TRABAJO REMOTO • RECUPERACIÓN TRAS REUNIONES",
+    "heroTitle": "Plan de Recuperación ante Fatiga por Videollamadas",
+    "heroLead": "¿Exhausto tras reuniones virtuales en cadena aunque apenas hayas intervenido? Audita 5 causas probadas de fatiga de pantalla y fija colchones de 5 min.",
+    "chip1": "5 Drenajes de video",
+    "chip2": "Pausa de 5 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU FATIGA POR REUNIONES HOY (1 = BAJA, 5 = EXTREMA)",
+    "step1Title": "¿Qué aspectos de las videollamadas desgastan más tu cerebro?",
+    "step1Sub": "Tus datos permanecen 100% locales en tu navegador.",
+    "inputLabel": "Opcional: Una reunión recurrente para acortar 10 min, pasar a solo audio o volver asíncrona:",
+    "ctaBtn": "Crear mi plan de recuperación de reuniones",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE RECUPERACIÓN ENTRE VIDEOLLAMADAS",
+    "noteTitle": "Reunión candidata a simplificar en agenda",
+    "meterLabel": "Reserva cognitiva posreunión",
+    "scriptTitle": "Frase amable para apagar cámara o pasar a nota escrita",
+    "stepsTitle": "3 reinicios con respaldo científico entre videollamadas",
+    "stickyTitle": "¿Las reuniones en cadena te están empujando hacia burnout profundo?",
+    "stickySub": "Haz gratis el Test de Riesgo de Burnout en 90s",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Recuperação de Fadiga de Reuniões | DopaBrain",
-    "heroTitle": "Recuperação de Fadiga de Reuniões",
-    "heroLead": "Mapeie 5 gatilhos de cansaço em videochamadas e crie pausas de 5 minutos entre elas.",
-    "back": "← Wellness Lab"
+    "title": "Agendador de Recuperação de Fadiga em Videochamadas | DopaBrain",
+    "metaDesc": "Esgotado após chamadas seguidas mesmo falando pouco? Audite 5 gatilhos comprovados de fadiga em vídeo e monte intervalos de 5 minutos entre reuniões.",
+    "kicker": "DESGASTE REMOTO • RECUPERAÇÃO ENTRE REUNIÕES",
+    "heroTitle": "Plano de Recuperação contra Fadiga de Videochamadas",
+    "heroLead": "Exausto após uma sequência de chamadas de vídeo mesmo quase sem falar? Mapeie 5 desgastes provados localmente e crie pausas de 5 min entre blocos.",
+    "chip1": "5 Drenos em vídeo",
+    "chip2": "Intervalo de 5 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA FADIGA EM REUNIÕES HOJE (1 = LEVE, 5 = EXTREMA)",
+    "step1Title": "Quais fatores das chamadas virtuais mais esgotam sua mente?",
+    "step1Sub": "Tudo fica 100% no navegador local.",
+    "inputLabel": "Opcional: Uma reunião recorrente para encurtar 10 min, fazer só em áudio ou virar texto:",
+    "ctaBtn": "Montar meu plano de recuperação de calls",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO ENTRE VIDEOCHAMADAS",
+    "noteTitle": "Alvo de simplificação na agenda",
+    "meterLabel": "Reserva cognitiva pós-chamada",
+    "scriptTitle": "Fala elegante para câmera fechada ou formato assíncrono",
+    "stepsTitle": "3 pausas baseadas em evidência entre videochamadas",
+    "stickyTitle": "Reuniões empilhadas estão empurrando você para burnout?",
+    "stickySub": "Faça o Teste de Burnout gratuito em 90s",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Videocall- & Meeting-Fatigue-Erholungsplaner | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "自拍镜面耗神 — 开会全程余光一直在盯角落里自己的摄像头小画面",
     "ja": "自撮りミラー負荷 — 会議中ずっと画面内の自分の表情や写りを意識し続ける",
     "de": "Selbstansicht-Spiegellast — Ständig die eigene kleine Kamera-Kachel beobachten",
-    "fr": "Charge du miroir caméra — Surveiller en continu votre propre vignette à l’écran"
+    "fr": "Charge du miroir caméra — Surveiller en continu votre propre vignette à l’écran",
+    "es": "Carga del espejo propio — Mirar tu propia miniatura de cámara durante toda la llamada",
+    "pt": "Peso da própria câmera — Ficar se vigiando na tela pequena durante toda a call"
   },
   {
     "id": "zero_buffers",
@@ -307,7 +379,9 @@
     "zh": "零间隔背靠背排满 — 上一场刚挂断 0 分钟就秒进下一场会议",
     "ja": "バッファなしの連続予約 — 1つ終わった0分後にそのまま次の会議へ入室する",
     "de": "Nahtlose Termindichte — Direkt mit 0 Minuten Abstand von Call zu Call springen",
-    "fr": "Enchaînement sans sas — Passer d’une visio à l’autre avec zéro minute d’écart"
+    "fr": "Enchaînement sans sas — Passer d’une visio à l’autre avec zéro minute d’écart",
+    "es": "Sin colchones entre salas — Saltar de una llamada a otra con cero minutos en medio",
+    "pt": "Zero folga entre calls — Pular de uma sala direto para outra sem nenhum minuto livre"
   },
   {
     "id": "physical_freeze",
@@ -316,7 +390,9 @@
     "zh": "镜头框僵坐锁死 — 为了不出镜头画面，一坐数小时一动不敢动",
     "ja": "カメラ枠への身体固定 — 画角から外れないよう何時間も同じ姿勢で固まっている",
     "de": "Kamera-Sitzstarre — Stundenlang starr im engen Bildausschnitt verharren",
-    "fr": "Immobilisme devant l’objectif — Rester figé(e) des heures dans le cadre caméra"
+    "fr": "Immobilisme devant l’objectif — Rester figé(e) des heures dans le cadre caméra",
+    "es": "Inmovilidad frente al encuadre — Mantenerte rígido horas dentro del recuadro de cámara",
+    "pt": "Imobilidade na câmera — Ficar travado horas no mesmo enquadramento sem levantar"
   },
   {
     "id": "nonverbal_strain",
@@ -325,7 +401,9 @@
     "zh": "九宫格近距眼神压 — 近距离直视一屏幕人脸，不得不更用力点头给表情反馈",
     "ja": "グリッド視線＆リアクション過多 — 複数の近距離の顔を見ながら大げさに頷き続ける",
     "de": "Grid-Blickkontakt-Überlast — Viele nahe Gesichter scannen und übertrieben nicken",
-    "fr": "Surcharge du regard en grille — Scruter plusieurs visages proches en sur-hochant la tête"
+    "fr": "Surcharge du regard en grille — Scruter plusieurs visages proches en sur-hochant la tête",
+    "es": "Sobrecarga visual de cuadrícula — Mirar caras en primer plano y asentir más que en persona",
+    "pt": "Excesso de rostos perto — Escanear várias câmeras e gesticular mais que ao vivo"
   },
   {
     "id": "status_bloat",
@@ -334,7 +412,9 @@
     "zh": "低自主性汇报会 — 大量原本 2 分钟文字就能看完的例行同步却得坐满全场",
     "ja": "報告だけの定例会過多 — テキスト2分で済む共有のために長時間出席し続ける",
     "de": "Reine Status-Calls — Wiederkehrende Runden absitzen, die eine 2-Min-Notiz wären",
-    "fr": "Réunions de statut inutiles — Subir des points qu’une note de 2 min remplacerait"
+    "fr": "Réunions de statut inutiles — Subir des points qu’une note de 2 min remplacerait",
+    "es": "Llamadas de estatus vacías — Asistir a reportes que cabrían en 2 líneas escritas",
+    "pt": "Calls de status vazias — Ficar em atualizações recorrentes que cabiam em 2 linhas escritas"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Réglez vos invitations par défaut sur 25 ou 50 min pour préserver 5 à 10 min loin de l’écran.",
         "Passez au moins un appel passif cette semaine en audio seul en restant debout ou en marchant."
       ]
+    },
+    "es": {
+      "T": "Agotamiento severo — Añade pausas de 5 minutos y oculta tu vista propia ya",
+      "D": "Estudios de Stanford sobre fatiga de videoconferencias muestran que verse a uno mismo, mirar rostros de cerca y no moverse elevan el estrés. Tres ajustes mecánicos bajan el desgaste hoy mismo.",
+      "S": "\"Estaré escuchando atento con la cámara apagada los próximos 20 minutos mientras tomo notas para llegar fresco a la revisión de la tarde.\"",
+      "L": [
+        "Pulsa ahora mismo \"Ocultar vista propia\" de forma permanente en Zoom, Meet o Teams.",
+        "Configura invitaciones por defecto de 25 o 50 minutos para caminar 5–10 min sin pantalla entre salas.",
+        "Pasa al menos una llamada de baja interacción esta semana a solo audio mientras caminas."
+      ]
+    },
+    "pt": {
+      "T": "Exaustão alta em vídeo — Insira intervalos de 5 min e oculte sua visualização já",
+      "D": "Pesquisa de Stanford sobre Zoom Fatigue prova que vigiar sua própria imagem, rostos muito perto e ficar imóvel disparam estresse rapidamente. Pequenos ajustes mecânicos cortam o desgaste hoje.",
+      "S": "\"Vou seguir acompanhando atento com a câmera fechada nos próximos 20 minutos enquanto anoto para chegar inteiro na reunião da tarde.\"",
+      "L": [
+        "Ative agora \"Ocultar minha visualização\" em definitivo no Zoom, Meet ou Teams.",
+        "Padronize convites de 25 ou 50 minutos para garantir 5–10 min de caminhada longe da tela entre calls.",
+        "Converta pelo menos uma call passiva desta semana para só áudio andando pelo quarto."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Verrouillez chaque jour un bloc de 90 minutes « Sans réunion » dans votre agenda.",
         "Réduisez la fenêtre visio d’environ 20 % pour adoucir la proximité des visages."
       ]
+    },
+    "es": {
+      "T": "Desgaste moderado — Agrupa llamadas y protege un bloque continuo",
+      "D": "Tu volumen de reuniones es llevadero, pero dispersarlas rompe el foco profundo. Juntarlas y descansar ojos 3 minutos devuelve energía vespertina.",
+      "S": "\"¿Podríamos juntar nuestro chequeo rápido en la llamada de 15 min del jueves para dejar libre la mañana del miércoles?\"",
+      "L": [
+        "Mira a 6 metros de distancia de la pantalla por 60 segundos al cerrar cada llamada.",
+        "Protege un bloque diario de 90 minutos sin reuniones en el calendario.",
+        "Reduce un 20% el tamaño de ventana para ver los rostros más lejos."
+      ]
+    },
+    "pt": {
+      "T": "Desgaste moderado — Agrupe calls e proteja um bloco fundo",
+      "D": "O volume é administrável, mas reuniões picadas quebram a concentração. Agrupar blocos devolve energia à tarde.",
+      "S": "\"Conseguimos juntar esse alinhamento na janela de 15 min de quinta para ambos ficarem com quarta livre?\"",
+      "L": [
+        "Olhe a 6 metros de distância por 60 segundos após cada chamada.",
+        "Bloqueie 90 minutos diários como \"Sem Reuniões\" na agenda.",
+        "Diminua em 20% a janela do vídeo para afastar os rostos na tela."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Partagez 3 lignes en amont avant chaque point pour diviser la durée par deux.",
         "Restez debout ou étirez-vous lors des points faciles en audio.",
         "Passez en revue chaque mois les réunions récurrentes pour supprimer celles obsolètes."
+      ]
+    },
+    "es": {
+      "T": "Ritmo sostenible de llamadas — Sigue cuidando la cultura asíncrona",
+      "D": "Tu agenda protege bien tu recuperación mental. Mantén agendas claras y pausas sin pantalla.",
+      "S": "\"Notas claras por escrito hacen nuestras charlas en vivo más cortas y energizantes.\"",
+      "L": [
+        "Comparte resúmenes previos de 3 líneas para acortar llamadas a la mitad.",
+        "Estira o escucha de pie en revisiones donde no hace falta pantalla.",
+        "Revisa citas recurrentes una vez al mes y da de baja las obsoletas."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo saudável de calls — Continue defendendo foco assíncrono",
+      "D": "Sua agenda protege bem a recuperação cognitiva.",
+      "S": "\"Notas prévias objetivas tornam nossas conversas ao vivo mais curtas e leves.\"",
+      "L": [
+        "Envie resumos de 3 linhas antes das reuniões para cortar duração pela metade.",
+        "Alongue ou ouça em pé em alinhamentos leves.",
+        "Revise convites recorrentes todo mês e cancele os obsoletos."
       ]
     }
   }

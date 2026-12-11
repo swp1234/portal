@@ -171,16 +171,86 @@
     "stickyBtn": "不安診断 →"
   },
   "es": {
-    "title": "Kit de Calma para Ansiedad al Conducir en Autopista | DopaBrain",
-    "heroTitle": "Kit de Calma para Ansiedad al Conducir en Autopista",
-    "heroLead": "Prepara antes de arrancar tu plan de carril derecho y práctica gradual de 1 salida.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Calma para Ansiedad en Autopista y Puentes | DopaBrain",
+    "metaDesc": "¿Sudan las manos en incorporaciones rápidas, puentes o carriles de autopista? Prepara ANTES de conducir tu plan de carril derecho y salidas graduales en local.",
+    "kicker": "ALIVIO DE ANSIEDAD • KIT DE CALMA EN AUTOPISTA Y PUENTES",
+    "heroTitle": "Kit de Calma contra Ansiedad al Conducir en Autopista",
+    "heroLead": "¿Se tensan los hombros en accesos rápidos, puentes o tráfico de autopista? Audita 5 detonantes ANTES de arrancar y diseña tu plan de carril derecho y salidas cortas.",
+    "chip1": "5 Detonantes viales",
+    "chip2": "Escalera de salidas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • REVISA TUS DETONANTES AL CONDUCIR (¡PREPARA CON EL COCHE ESTACIONADO!)",
+    "step1Title": "¿Qué situación en carretera dispara más tensión antes o durante el trayecto?",
+    "step1Sub": "Tus datos quedan 100% privados en tu navegador local.",
+    "inputLabel": "Opcional: Un tramo corto de 1 salida que pueda practicar una mañana tranquila (100% local):",
+    "ctaBtn": "Crear mi plan previo y escalera de salidas",
+    "resultBadge": "PASO 2 • TU PLAN PREVIO DE ANCLAJE Y EXPOSICIÓN GRADUAL",
+    "noteTitle": "Mi ruta corta de práctica de 1 salida",
+    "meterLabel": "Preparación serena al volante",
+    "scriptTitle": "Frase de anclaje en el volante antes de salir",
+    "stepsTitle": "3 hábitos seguros con respaldo TCC para recuperar confianza vial",
+    "stickyTitle": "¿Quieres ver cómo reacciona tu sistema nervioso ante espacios sin salida rápida?",
+    "stickySub": "Haz gratis el Test de Tipo de Ansiedad",
+    "stickyBtn": "Test de ansiedad →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Calma para Medo de Dirigir em Rodovias e Pontes | DopaBrain",
-    "heroTitle": "Kit de Calma para Medo de Dirigir em Rodovias e Pontes",
-    "heroLead": "Monte antes de sair um plano seguro de faixa direita e exposição gradual de 1 saída.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Calma para Ansiedade em Rodovia e Pontes | DopaBrain",
+    "metaDesc": "Mãos suando em alças de acesso, pontes ou faixas rápidas? Mapeie 5 gatilhos ANTES de dirigir e monte um plano gradual pela faixa da direita e saídas próximas.",
+    "kicker": "ALÍVIO DE ANSIEDADE • CALMA EM RODOVIA E PONTES",
+    "heroTitle": "Kit de Calma para Ansiedade ao Dirigir em Rodovia",
+    "heroLead": "Ombros travando em acessos rápidos, pontes altas ou trânsito veloz? Audite 5 gatilhos com o carro parado e planeje trechos curtos seguros pela direita.",
+    "chip1": "5 Gatilhos na via",
+    "chip2": "Escada de saídas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS GATILHOS NA ESTRADA (PREPARE COM O CARRO PARADO!)",
+    "step1Title": "Que situação no trânsito dispara mais tensão antes ou durante o percurso?",
+    "step1Sub": "Suas respostas ficam 100% no navegador local.",
+    "inputLabel": "Opcional: Um treino curto de apenas 1 saída numa manhã tranquila (100% local):",
+    "ctaBtn": "Gerar meu plano pré-direção e escada de saídas",
+    "resultBadge": "PASSO 2 • SEU PLANO DE ATERRAMENTO E EXPOSIÇÃO GRADUAL",
+    "noteTitle": "Minha rota leve de treino com 1 saída",
+    "meterLabel": "Prontidão calma ao volante",
+    "scriptTitle": "Lembrete firme no volante antes de arrancar",
+    "stepsTitle": "3 hábitos seguros de TCC para retomar confiança na rodovia",
+    "stickyTitle": "Quer mapear como seu corpo responde ao medo de ficar sem saída?",
+    "stickySub": "Faça o Teste gratuito de Tipo de Ansiedade",
+    "stickyBtn": "Tipo de ansiedade →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Autobahn-, Brücken- & Tunnel-Fahrangst sicher meistern | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "两个高速出口之间的“困住无路可停”恐慌——总怕万一心慌想立刻靠边停却没出口",
     "ja": "出口間の閉じ込め不安——「もしパニックになったらすぐ路肩に停められないのでは」と怖い",
     "de": "Ausfahrten-Falle: Angst „Was, wenn ich nervös werde und nicht sofort anhalten kann?“",
-    "fr": "Peur entre deux sorties : craindre de paniquer sans pouvoir se garer aussitôt"
+    "fr": "Peur entre deux sorties : craindre de paniquer sans pouvoir se garer aussitôt",
+    "es": "Miedo entre salidas — Pensar \"¿y si me da pánico y no puedo apartarme enseguida?\"",
+    "pt": "Medo entre saídas — Pensar \"e se eu passar mal sem acostamento imediato?\""
   },
   {
     "id": "merge_fast_lanes",
@@ -307,7 +379,9 @@
     "zh": "高速匝道加速并线与大货车压迫——旁边大卡车或快车道疾驰而过时两肩死死耸起",
     "ja": "合流と大型トラック緊張——合流車線や大きなトラックの横で肩がガチガチに固まる",
     "de": "Hohe Geschwindigkeiten beim Einfädeln & neben schweren Lkw verkrampfte Schultern",
-    "fr": "Insertion rapide et poids lourds : épaules crispées au milieu du trafic rapide"
+    "fr": "Insertion rapide et poids lourds : épaules crispées au milieu du trafic rapide",
+    "es": "Incorporaciones rápidas y camiones — Tensarte junto a tráfico veloz o vehículos pesados",
+    "pt": "Faixas rápidas e caminhões — Travar ombros perto de caminhões ou velocidade alta"
   },
   {
     "id": "bridges_tunnels",
@@ -316,7 +390,9 @@
     "zh": "跨水高架大桥与长隧道视觉窄化——面对高落差或长封闭隧道突然头晕发怵",
     "ja": "長い橋・高架・トンネル——高い場所や閉鎖された長い車線で視界が狭まりクラッとする",
     "de": "Brücken, Überführungen & Tunnel lösen Höhen- oder Enge-Schwindel aus",
-    "fr": "Ponts, viaducs et tunnels : vertige ou sensation d’étouffement en voie fermée"
+    "fr": "Ponts, viaducs et tunnels : vertige ou sensation d’étouffement en voie fermée",
+    "es": "Puentes, pasos elevados y túneles — Sentir mareo o hiperalerta por altura o encierro",
+    "pt": "Pontes, viadutos e túneis — Tontura ou alerta máximo em alturas ou vias fechadas"
   },
   {
     "id": "white_knuckle_grip",
@@ -325,7 +401,9 @@
     "zh": "手掌发白死扣方向盘 + 悄悄憋气——越紧张握得越死、呼吸浅到自己毫无察觉",
     "ja": "白くなるほどハンドル強握＆浅い呼吸——無意識に力んで息を止めている",
     "de": "Verkrampfte Knöchel am Lenkrad & flaches Luftanhalten ohne es zu merken",
-    "fr": "Mains crispées à blanc sur le volant et souffle coupé sans même s’en rendre compte"
+    "fr": "Mains crispées à blanc sur le volant et souffle coupé sans même s’en rendre compte",
+    "es": "Agarre rígido y apnea — Apretar el volante con fuerza conteniendo el aire sin notarlo",
+    "pt": "Mão travada no volante — Segurar com força e prender a respiração sem perceber"
   },
   {
     "id": "avoidance_shrink",
@@ -334,7 +412,9 @@
     "zh": "行车活动半径越缩越小——宁可多绕小路45分钟甚至干脆取消出门只求逃避上快速路",
     "ja": "行動範囲の縮小——高速を避けて45分遠回りしたり外出自体を控えるようになってきた",
     "de": "Schrumpfender Fahrradius: 45-Min-Umwege fahren oder Fahrten ganz absagen",
-    "fr": "Rayon de conduite réduit : accepter 45 min de détour ou annuler des déplacements"
+    "fr": "Rayon de conduite réduit : accepter 45 min de détour ou annuler des déplacements",
+    "es": "Radio de conducción reducido — Dar rodeos de 45 min o cancelar viajes por seguridad",
+    "pt": "Raio reduzido de direção — Fazer desvios de 45 min ou evitar trajetos para ficar seguro"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Desserrer légèrement les doigts sur le volant, relâcher les épaules et regarder loin au centre de sa voie",
         "Pratiquer un dimanche matin très calme sur juste 1 sortie d’autoroute et célébrer cette étape"
       ]
+    },
+    "es": {
+      "T": "Nervios altos al conducir — Practica 1 salida en hora tranquila, carril derecho y aire fresco (solo planifica estacionado)",
+      "D": "La exposición gradual TCC (Taylor et al.) muestra que evitar el volante agranda el miedo, mientras trayectos breves de 1 salida con poco tráfico y hombros relajados reentrenan el sistema nervioso. Planifica siempre estacionado y nunca mires pantallas en marcha.",
+      "S": "\"Me mantengo tranquilo en el carril derecho a velocidad segura, suavizo las manos, exhalo lento y la próxima salida siempre está cerca.\"",
+      "L": [
+        "Antes de quitar Parking: pon solo voz en el GPS, dirige aire fresco hacia el rostro y elige un pódcast tranquilo.",
+        "Afloja un poco el agarre del volante, baja los hombros y mira suave hacia el centro lejano de tu carril.",
+        "Practica un domingo temprano un tramo corto de 1 sola salida y celebra el logro para ampliar tu radio poco a poco."
+      ]
+    },
+    "pt": {
+      "T": "Tensão alta na via — Faça treinos curtos de 1 saída em horário vazio, faixa direita e ar frio (planeje só parado!)",
+      "D": "A terapia cognitivo-comportamental para direção (Taylor et al.) mostra que evitar o volante alimenta o medo, enquanto percursos curtos com pouco movimento e ombros soltos reeducam o corpo. Configure tudo parado — jamais olhe tela dirigindo.",
+      "S": "\"Sigo tranquilo na faixa da direita em velocidade segura, solto a pegada, expiro devagar e a próxima saída está sempre perto.\"",
+      "L": [
+        "Antes de engatar a marcha: deixe GPS só em áudio, direcione ar frio no rosto e ponha um podcast calmo.",
+        "Afrouxe a mão no volante, solte os ombros e leve o olhar suave lá na frente da sua faixa.",
+        "Treine num domingo cedo um trecho de apenas 1 saída e comemore o avanço gradual."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Partir 10 min en avance pour ne jamais ajouter d’adrénaline horaire",
         "Garder de l’eau fraîche à portée pour les feux rouges ou aires d’arrêt"
       ]
+    },
+    "es": {
+      "T": "Tensión manejable — Revisa la ruta de antemano y quédate en tu carril cómodo",
+      "D": "Saber exactamente qué carril seguir antes de salir elimina el 80% de la prisa de último segundo.",
+      "S": "\"Sin prisa por igualar carriles rápidos: conducir estable y predecible es lo más seguro.\"",
+      "L": [
+        "Consulta incorporaciones complicadas en el mapa mientras estás en casa.",
+        "Sal 10 minutos antes para que la prisa no dispare adrenalina.",
+        "Lleva agua fresca para descansos o paradas seguras."
+      ]
+    },
+    "pt": {
+      "T": "Nervosismo controlável — Veja o mapa antes e assuma a faixa da direita",
+      "D": "Saber com antecedência em qual faixa ficar elimina quase todo estresse de última hora.",
+      "S": "\"Sem pressa para acompanhar faixa rápida — dirigir constante e previsível é mais seguro.\"",
+      "L": [
+        "Visualize alças de acesso difíceis no mapa ainda estacionado em casa.",
+        "Saia 10 minutos mais cedo para evitar adrenalina por atraso.",
+        "Mantenha água fresca acessível para paradas de descanso."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Maintenir vos distances de sécurité généreuses",
         "Faire une pause d’étirement de 5 min toutes les 2h sur longs trajets",
         "Profiter en sécurité de vos musiques ou livres audio"
+      ]
+    },
+    "es": {
+      "T": "Conductor sereno y seguro — Atención calma y distancia prudente",
+      "D": "Mantienes postura suelta, respiración fluida y amplia distancia de seguridad.",
+      "S": "\"Atención calma y distancia generosa hacen cada viaje suave.\"",
+      "L": [
+        "Sigue cuidando amplios márgenes de distancia.",
+        "Haz pausas de 5 minutos para estirar cada 2 horas en viajes largos.",
+        "Disfruta audio tranquilo manteniendo atención plena en la vía."
+      ]
+    },
+    "pt": {
+      "T": "Direção confiante e calma — Boa postura e folga segura",
+      "D": "Você preserva respiração tranquila e distância segura na estrada.",
+      "S": "\"Atenção serena e boa distância tornam qualquer trajeto leve.\"",
+      "L": [
+        "Continue mantendo folga generosa para o carro da frente.",
+        "Faça pausas rápidas a cada 2 horas em viagens longas.",
+        "Aproveite música calma sempre com foco na pista."
       ]
     }
   }

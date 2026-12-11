@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Plan de Calma y Silencio para Grupos de Chat Abrumadores | DopaBrain",
-    "heroTitle": "Plan de Calma y Silencio para Grupos de Chat Abrumadores",
-    "heroLead": "Silencia grupos ruidosos sin culpa con la regla de los últimos 5 mensajes y aviso amable.",
-    "back": "← Wellness Lab"
+    "title": "Plan para Silenciar Chats Grupales Saturados con Tacto | DopaBrain",
+    "metaDesc": "¿Despiertas con 148 mensajes sin leer, discusiones calientes o caos en chats familiares? Audita 5 desgastes y arma tu rutina de silencio sin drama ni peleas.",
+    "kicker": "RELACIONES DIGITALES • LÍMITES Y SILENCIO EN CHATS GRUPALES",
+    "heroTitle": "Plan para Silenciar Chats Grupales sin Drama ni Culpa",
+    "heroLead": "¿Amaneces con 150 mensajes acumulados o debates tensos en grupos de trabajo o familia? Mapea 5 drenajes y configura un ritmo de silencio limpio sin roces.",
+    "chip1": "5 Drenajes de grupo",
+    "chip2": "Silencio y resumen",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU ESTRÉS EN CHATS GRUPALES (1 = EN PAZ, 5 = SATURADO)",
+    "step1Title": "¿Qué hace que los grupos activos vacíen tu batería mental?",
+    "step1Sub": "Tus respuestas son 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: El ÚNICO grupo ruidoso que silenciaré hoy para mirar solo 1 vez al día:",
+    "ctaBtn": "Crear mi límite tranquilo para chats grupales",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE GRUPOS SIN DRAMA",
+    "noteTitle": "Mi chat silenciado para resumen diario",
+    "meterLabel": "Tranquilidad de mensajería",
+    "scriptTitle": "Frase amable de baja disponibilidad o salida sin drama",
+    "stepsTitle": "3 pasos digitales que cortan el ruido grupal con elegancia",
+    "stickyTitle": "Revisa cómo las alertas digitales constantes elevan tu estrés diario.",
+    "stickySub": "Haz el Test gratuito de Estrés en 2 minutos",
+    "stickyBtn": "Test de estrés →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Plano de Calma e Silêncio para Grupos de Chat Barulhentos | DopaBrain",
-    "heroTitle": "Plano de Calma e Silêncio para Grupos de Chat Barulhentos",
-    "heroLead": "Silencie grupos lotados sem culpa usando a regra das últimas 5 mensagens e aviso gentil.",
-    "back": "← Wellness Lab"
+    "title": "Plano para Silenciar Grupos Barulhentos com Elegância | DopaBrain",
+    "metaDesc": "Acordando com 148 mensagens não lidas, discussões acaloradas ou caos em grupos de família? Audite 5 gatilhos e ajuste rotina de mudo sem climão.",
+    "kicker": "CONVÍVIO DIGITAL • LIMITE E SILÊNCIO EM GRUPOS DE MENSAGEM",
+    "heroTitle": "Plano para Silenciar Grupos Barulhentos sem Climão",
+    "heroLead": "Acordando com 150 mensagens ou discussões cansativas em grupos? Mapeie 5 desgastes locais e adote um ritmo calmo sem queimar pontes.",
+    "chip1": "5 Drenos de grupo",
+    "chip2": "Mudo e checagem única",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS SINAIS DE CANSAÇO EM GRUPOS (1 = EM PAZ, 5 = VIBRANDO)",
+    "step1Title": "O que faz grupos muito ativos drenarem sua bateria mental?",
+    "step1Sub": "Suas respostas ficam 100% no navegador local.",
+    "inputLabel": "Opcional: O ÚNICO grupo barulhento que vou silenciar hoje para ver 1x ao dia:",
+    "ctaBtn": "Gerar meu limite calmo para grupos",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE GRUPOS SEM DRAMA",
+    "noteTitle": "Meu grupo silenciado em modo resumo",
+    "meterLabel": "Paz nas mensagens",
+    "scriptTitle": "Aviso leve de baixa disponibilidade ou saída sem atrito",
+    "stepsTitle": "3 ajustes digitais que silenciam o caos em grupos com elegância",
+    "stickyTitle": "Veja como alertas digitais frequentes afetam sua carga de estresse.",
+    "stickySub": "Faça o Check-up de Estresse gratuito em 2 min",
+    "stickyBtn": "Check-up →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Gruppenchat-Überflutung & höfliche Stummschalt-Grenzen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "连环40条刷屏——工作或吃饭时手机为无关闲聊不停震动",
     "ja": "40件連投の洪水 — 仕事や食事中に雑談でスマホが鳴り止まない",
     "de": "40er-Ping-Wellen — Dauerbrummen beim Arbeiten oder Essen wegen Smalltalk",
-    "fr": "Rafales de 40 alertes — Téléphone qui vibre non-stop pendant le travail ou le dîner"
+    "fr": "Rafales de 40 alertes — Téléphone qui vibre non-stop pendant le travail ou le dîner",
+    "es": "Ráfagas de 40 avisos — El móvil vibra sin parar en trabajo o cena por charlas triviales",
+    "pt": "Rajadas de 40 alertas — Celular vibrando sem parar no trabalho ou jantar"
   },
   {
     "id": "political_drama_bait",
@@ -307,7 +379,9 @@
     "zh": "争论/站队诱饵——看着阴阳怪气的争执上演，怕被卷进去表态",
     "ja": "議論・火種の罠 — ギスギスした応酬を見て巻き込まれないか緊張する",
     "de": "Debatten-Köder — Passiv-aggressiven Streits zusehen und hineingezogen werden",
-    "fr": "Appât à polémiques — Voir monter des joutes passives-agressives et craindre d’y être mêlé"
+    "fr": "Appât à polémiques — Voir monter des joutes passives-agressives et craindre d’y être mêlé",
+    "es": "Debates encendidos — Discusiones pasivo-agresivas que intentan arrastrarte a opinar",
+    "pt": "Iscas de debate quente — Discussões acesas tentando puxar sua resposta"
   },
   {
     "id": "read_every_line_guilt",
@@ -316,7 +390,9 @@
     "zh": "爬楼强迫症——觉得必须把错过的180条聊天一字不漏全看完",
     "ja": "未読完読の義務感 — 見逃した180件を全部上から読まないと落ち着かない",
     "de": "Nachlese-Zwang — Sich verpflichtet fühlen, alle 180 verpassten Zeilen zu lesen",
-    "fr": "Culpabilité du fil — Se sentir obligé de remonter et lire les 180 messages ratés"
+    "fr": "Culpabilité du fil — Se sentir obligé de remonter et lire les 180 messages ratés",
+    "es": "Culpa por no leer todo — Sentir obligación de leer palabra por palabra 180 mensajes viejos",
+    "pt": "Culpa de ler tudo atrás — Sentir obrigação de ler 180 mensagens acumuladas"
   },
   {
     "id": "emoji_validation_pressure",
@@ -325,7 +401,9 @@
     "zh": "秒回点赞压力——担心每张照片不点表情回应就会得罪人",
     "ja": "即レス・リアクション圧 — 全写真に絵文字を押さないと怒られそうで怖い",
     "de": "Reaktions-Druck — Sorge, ohne Emoji auf jedes Foto unhöflich zu wirken",
-    "fr": "Pression de réaction — Crainte qu’on vous en veuille si vous ne réagissez pas à chaque photo"
+    "fr": "Pression de réaction — Crainte qu’on vous en veuille si vous ne réagissez pas à chaque photo",
+    "es": "Presión de reacción instantánea — Temer molestia si no reaccionas con emoji a cada foto",
+    "pt": "Pressão de reação imediata — Medo de acharem ruim se não reagir a toda foto"
   },
   {
     "id": "afraid_to_exit",
@@ -334,7 +412,9 @@
     "zh": "怕退群提示尴尬——为了不弹出“某某已退出”，硬着头皮留在死群/消耗群",
     "ja": "退室通知への恐怖 — 「退会しました」が出るのが気まずくて不毛な群に残る",
     "de": "Austritts-Angst — Aus Sorge vor der Austritts-Meldung in toxischen Gruppen bleiben",
-    "fr": "Peur de quitter — Rester piégé dans un groupe épuisant pour éviter la notif de départ"
+    "fr": "Peur de quitter — Rester piégé dans un groupe épuisant pour éviter la notif de départ",
+    "es": "Miedo a salir de chats muertos — Seguir atrapado para evitar el aviso público de salida",
+    "pt": "Receio de sair de grupos parados — Ficar preso só para não aparecer aviso de saída"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Règle des 5 derniers messages : survolez juste le bas de l’écran ; ce qui vous concerne arrivera par @mention ou MP.",
         "Abstenez-vous à 100 % des débats tendus de groupe : un silence posé consomme zéro énergie."
       ]
+    },
+    "es": {
+      "T": "Saturación alta — Silencia para siempre, archiva y aplica la regla de \"últimos 5 mensajes\"",
+      "D": "Los chats grupales son transmisiones asincrónicas, no emergencias en vivo. Silenciar avisos permanentemente y leer solo el último tramo cuida tu paz sin descuidar amistades 1 a 1.",
+      "S": "\"¡Hola a todos! Últimamente dejo el móvil en silencio por trabajo y foco, así que responderé lento por grupos — si necesitan algo puntual escríbanme por privado cuando quieran!\"",
+      "L": [
+        "Silencia los grupos ruidosos \"para siempre\" (no solo 8 horas), quita globos numéricos y revisa solo 1 vez al día.",
+        "Aplica la regla de los \"Últimos 5 mensajes\": mira solo la pantalla final; si algo te incumbe te mencionarán o escribirán directo.",
+        "Evita entrar al 100% en debates tensos grupales: el silencio ahorra energía y cuida tu dignidad."
+      ]
+    },
+    "pt": {
+      "T": "Cansaço alto — Silencie para sempre, arquive e adote a regra das \"5 últimas mensagens\"",
+      "D": "Grupos de mensagem são fluxos assíncronos, não plantão de emergência. Silenciar notificações de vez e parar de ler 150 mensagens antigas preserva sua calma e suas conversas individuais.",
+      "S": "\"Oi pessoal! Tenho deixado o celular no silencioso para focar no trabalho, então vou responder bem devagar nos grupos — se precisarem de algo direto, podem chamar no privado!\"",
+      "L": [
+        "Silencie grupos barulhentos permanentemente, desligue contadores de bolinha e olhe só 1 vez ao dia.",
+        "Use a regra das \"5 últimas mensagens\": leia apenas o final da tela — se for urgente com você, alguém marca ou chama no privado.",
+        "Recuse 100% de debates inflamados em grupo: o silêncio poupa energia e evita desgaste."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Un simple émoji de réaction suffit au lieu d’une réponse forcée.",
         "Quittez discrètement les groupes d’événements passés après 2 semaines."
       ]
+    },
+    "es": {
+      "T": "Ruido moderado — Silencia salas activas y prioriza mensajes 1 a 1",
+      "D": "Silenciar grupos te permite disfrutar a tus amigos cuando realmente tienes energía.",
+      "S": "\"Avisos silenciados, afecto intacto.\"",
+      "L": [
+        "Silencia chats con más de 15 mensajes diarios.",
+        "Usa una sola reacción rápida cuando baste en lugar de conversación larga.",
+        "Sal con calma de grupos de eventos terminados tras dos semanas."
+      ]
+    },
+    "pt": {
+      "T": "Barulho moderado — Silencie os mais ativos e priorize conversas 1:1",
+      "D": "Silenciar alertas deixa você curtir os amigos quando realmente estiver com bateria.",
+      "S": "\"Notificações mudas, carinho preservado.\"",
+      "L": [
+        "Silencie grupos que passam de 15 mensagens diárias.",
+        "Use uma reação rápida quando bastar em vez de alongar papo forçado.",
+        "Saia com leveza de grupos temporários após o evento terminar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez des alertes de groupe strictement sélectives.",
         "Privilégiez de vrais échanges 1:1 ou cafés.",
         "Triez chaque mois vos discussions archivées."
+      ]
+    },
+    "es": {
+      "T": "Límites digitales sanos — Mensajería intencional",
+      "D": "Conectas bajo tus términos sin fatiga constante por notificaciones.",
+      "S": "\"Mi teléfono solo suena por personas y momentos que elijo.\"",
+      "L": [
+        "Mantén alertas grupales selectivas.",
+        "Cultiva audios o cafés más profundos uno a uno.",
+        "Depura chats archivados una vez al mes."
+      ]
+    },
+    "pt": {
+      "T": "Limites digitais tranquilos — Mensagens com escolha",
+      "D": "Você se conecta no seu ritmo sem fadiga constante de vibrações.",
+      "S": "\"Meu celular me chama apenas para o que eu escolho.\"",
+      "L": [
+        "Mantenha alertas de grupos seletivos.",
+        "Valorize encontros e áudios individuais.",
+        "Revise grupos arquivados uma vez por mês."
       ]
     }
   }

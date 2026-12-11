@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Revisión Semanal de Claridad Mental en 10 Minutos | DopaBrain",
-    "heroTitle": "Revisión Semanal de Claridad Mental en 10 Minutos",
-    "heroLead": "Vacía pendientes mentales el domingo y define tus 3 prioridades semanales.",
-    "back": "← Wellness Lab"
+    "title": "Revisión Semanal Dominical de 10 Minutos para Claridad Mental | DopaBrain",
+    "metaDesc": "¿Empiezas cada lunes sintiendo atraso antes de las 9 AM? Haz una limpieza semanal de 10 minutos sobre 5 bucles abiertos para arrancar la semana ligero y claro.",
+    "kicker": "HIGIENE COGNITIVA • REVISIÓN SEMANAL DE 10 MINUTOS",
+    "heroTitle": "Revisión Semanal de 10 Minutos para Claridad Mental",
+    "heroLead": "¿Arrancas cada lunes ya cansado antes de las 9:00 AM? Haz un vaciado mental semanal de 10 minutos sobre 5 frentes abiertas para planear ligero.",
+    "chip1": "5 Frentes abiertas",
+    "chip2": "Revisión 10 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • AUDITA TU CARGA MENTAL ACUMULADA (1 = DESPEJADO, 5 = LLENO)",
+    "step1Title": "¿Qué desorden invisible ya está pesando sobre tu próxima semana?",
+    "step1Sub": "Tus respuestas son 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: Los 3 logros concretos que convertirían la próxima semana en un éxito:",
+    "ctaBtn": "Generar mi plan semanal de 10 minutos",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DOMINICAL DE 10 MINUTOS",
+    "noteTitle": "Mis 3 logros clave de la próxima semana",
+    "meterLabel": "Claridad cognitiva semanal",
+    "scriptTitle": "Ancla serena para la mañana del lunes",
+    "stepsTitle": "3 pasos semanales que eliminan el caos del lunes",
+    "stickyTitle": "¿Quieres revisar si la saturación semanal se acerca al desgaste o burnout?",
+    "stickySub": "Haz gratis el Test de Burnout en 2 minutos",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Revisão Semanal de Clareza Mental em 10 Minutos | DopaBrain",
-    "heroTitle": "Revisão Semanal de Clareza Mental em 10 Minutos",
-    "heroLead": "Limpe pendências da semana no domingo e defina suas 3 prioridades reais.",
-    "back": "← Wellness Lab"
+    "title": "Revisão Dominical de 10 Minutos para Clareza Mental | DopaBrain",
+    "metaDesc": "Começando toda segunda-feira atrasado antes mesmo das 9h? Faça uma faxina mental de 10 minutos em 5 frentes abertas para iniciar a semana leve.",
+    "kicker": "HIGIENE COGNITIVA • REVISÃO SEMANAL DE 10 MINUTOS",
+    "heroTitle": "Revisão Semanal de 10 Minutos para Clareza Mental",
+    "heroLead": "Começando toda segunda já cansado antes das 9h da manhã? Rode uma limpeza mental semanal de 10 minutos sobre 5 pontas soltas localmente.",
+    "chip1": "5 Pontas soltas",
+    "chip2": "Revisão de 10 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AUDITE SUA BAGUNÇA MENTAL ACUMULADA (1 = LIMPO, 5 = CHEIO)",
+    "step1Title": "Qual acúmulo invisível já está pesando sobre sua próxima semana?",
+    "step1Sub": "Tudo fica 100% privado no navegador local.",
+    "inputLabel": "Opcional: As 3 entregas que fariam da próxima semana uma vitória real (100% local):",
+    "ctaBtn": "Montar meu plano semanal de 10 minutos",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DOMINICAL DE CLAREZA",
+    "noteTitle": "Minhas 3 vitórias da próxima semana",
+    "meterLabel": "Clareza cognitiva semanal",
+    "scriptTitle": "Âncora calma para a manhã de segunda-feira",
+    "stepsTitle": "3 movimentos semanais que cortam o caos de segunda-feira",
+    "stickyTitle": "Quer checar se o acúmulo semanal está virando burnout?",
+    "stickySub": "Faça o Teste de Burnout gratuito em 2 min",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Sonntags-10-Min-Mental-Clarity & Wochenrückblick | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "大脑兼职记事本——把15件以上待办全硬记在脑子里，没落进一张可信赖清单",
     "ja": "頭の中のToDo抱え込み——15個以上の雑用をメモせず記憶だけで保持している",
     "de": "Kopf-To-do-Stau: 15+ Erledigungen im Gedächtnis statt auf einer verlässlichen Liste",
-    "fr": "Surcharge mentale : garder 15+ tâches en tête faute d’une liste unique fiable"
+    "fr": "Surcharge mentale : garder 15+ tâches en tête faute d’une liste unique fiable",
+    "es": "Lista en la cabeza — Sostener 15+ recados mentales en vez de volcarlos en un solo sitio",
+    "pt": "Lista na cabeça — Segurar 15+ pendências na memória em vez de um lugar confiável"
   },
   {
     "id": "overbooked_calendar",
@@ -307,7 +379,9 @@
     "zh": "零呼吸日历——会议接龙排到爆满，真正做大事和喘口气的时间全被挤没了",
     "ja": "余白のない予定表——会議の連続で実務や休息の枠が押し潰されている",
     "de": "Übervoller Kalender ohne Lücken für tiefe Arbeit oder echte Pause",
-    "fr": "Agenda saturé de réunions ne laissant aucun créneau pour travailler ou souffler"
+    "fr": "Agenda saturé de réunions ne laissant aucun créneau pour travailler ou souffler",
+    "es": "Calendario sin margen — Citas pegadas sin espacio ni para trabajar ni para respirar",
+    "pt": "Agenda sem margem — Reuniões coladas sem espaço para executar nem descansar"
   },
   {
     "id": "unanswered_inbox_guilt",
@@ -316,7 +390,9 @@
     "zh": "未回复愧疚债——十多条已读未回的消息一直像小刺一样扎在心头",
     "ja": "未返信の罪悪感——読んだまま返せていない10件以上の連絡がずっと心に引っかかる",
     "de": "Ungelesene/offene Nachrichten-Schuld: 10+ halbe Threads nagen im Hintergrund",
-    "fr": "Dette de réponses : 10+ messages lus et laissés en suspens génèrent une gêne"
+    "fr": "Dette de réponses : 10+ messages lus et laissés en suspens génèrent une gêne",
+    "es": "Culpa por hilos sin leer — 10+ mensajes a medias generando ruido silencioso",
+    "pt": "Culpa de mensagens pendentes — 10+ conversas pela metade gerando peso"
   },
   {
     "id": "missing_top3_focus",
@@ -325,7 +401,9 @@
     "zh": "万物皆紧急——没有锚定每周前3优先事项，周一谁催得凶就先给谁灭火",
     "ja": "優先順位の迷子——トップ3が決まっておらず月曜朝は声の大きい依頼に流される",
     "de": "Alles-ist-dringend-Nebel: Montagmorgen direkt auf den lautesten Ping reagieren",
-    "fr": "Tout est urgent : démarrer lundi sans Top 3 en réagissant au premier message"
+    "fr": "Tout est urgent : démarrer lundi sans Top 3 en réagissant au premier message",
+    "es": "Todo parece urgente — Empezar el lunes apagando fuegos del que grita más fuerte",
+    "pt": "Tudo parece urgente — Começar segunda reagindo a quem chama mais alto"
   },
   {
     "id": "skipped_recovery_slot",
@@ -334,7 +412,9 @@
     "zh": "从未把休息写进日程——总想着“忙完这阵再休息”，结果每周耗干电",
     "ja": "回復枠の未予約——「余裕ができたら休もう」と思い続け毎週ガス欠になる",
     "de": "Ungeplante Erholung: „Pause falls Zeit bleibt“ statt feste Schutzblöcke",
-    "fr": "Repos jamais bloqué : espérer souffler « si possible » et finir vidé chaque semaine"
+    "fr": "Repos jamais bloqué : espérer souffler « si possible » et finir vidé chaque semaine",
+    "es": "Descanso sin agendar — Esperar descansar \"si sobra tiempo\" en vez de bloquearlo antes",
+    "pt": "Recarga sem horário — Torcer para descansar \"se sobrar tempo\" em vez de marcar antes"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Min 4–7 : Surligner UNIQUEMENT 3 victoires de la semaine et les bloquer à l’agenda",
         "Min 7–10 : Annuler, déléguer ou reporter 2 engagements mineurs et verrouiller 2 temps de repos"
       ]
+    },
+    "es": {
+      "T": "Carga acumulada alta — Vaciado de 10 min y recorte de 3 compromisos menores",
+      "D": "La teoría de carga cognitiva recuerda que el cerebro sirve para tener ideas, no para guardar 30 recordatorios sueltos. Diez minutos el domingo vaciando pendientes y eligiendo 3 logros bajan muchísimo el estrés del lunes.",
+      "S": "\"Vacío mi mente en una página, elijo 3 logros reales y aplazo o rechazo el resto ruidoso.\"",
+      "L": [
+        "Minutos 0–4: Anota cada trámite, correo y preocupación suelta en una sola hoja.",
+        "Minutos 4–7: Marca SOLO 3 victorias semanales reales y bloquéales espacio en agenda primero.",
+        "Minutos 7–10: Cancela, delega o pospón 2 cosas de bajo valor y reserva 2 pausas de descanso."
+      ]
+    },
+    "pt": {
+      "T": "Acúmulo alto — Despejo mental de 10 min e corte de 3 compromissos menores",
+      "D": "Teoria de carga cognitiva e GTD lembram que seu cérebro foi feito para criar ideias, não guardar 30 recados soltos. Dez minutos no domingo escolhendo 3 vitórias derrubam o estresse da segunda.",
+      "S": "\"Esvazio a cabeça numa folha, escolho 3 vitórias reais e corto ou adio o resto barulhento.\"",
+      "L": [
+        "Minutos 0–4: Despeje toda tarefa solta, e-mail e pendência numa única lista.",
+        "Minutos 4–7: Escolha APENAS 3 vitórias reais da semana e reserve bloco na agenda antes de tudo.",
+        "Minutos 7–10: Cancele, delegue ou adie 2 itens de baixo impacto e marque 2 blocos de descanso."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Répondre ou archiver 3 messages en attente en 3 minutes chrono",
         "Planifier dès maintenant une activité plaisante de récupération en milieu de semaine"
       ]
+    },
+    "es": {
+      "T": "Ruido moderado — Fija tus 3 logros y un bloque protegido de descanso",
+      "D": "Tu sistema ya sostiene lo clave; elegir el domingo el primer bloque del lunes quita mañanas reactivas.",
+      "S": "\"Dejo definido el primer bloque de 60 minutos del lunes antes de terminar el domingo.\"",
+      "L": [
+        "Anota en un post-it el bloque nº 1 de la mañana del lunes.",
+        "Responde o archiva 3 mensajes pendientes en 3 minutos.",
+        "Agenda una actividad placentera de recarga a mitad de semana."
+      ]
+    },
+    "pt": {
+      "T": "Ruído moderado — Trave suas 3 vitórias e uma âncora de descanso",
+      "D": "Seu sistema funciona bem; definir no domingo o primeiro bloco da segunda evita manhãs reativas.",
+      "S": "\"Deixo definido o primeiro bloco de 60 min de segunda antes de o domingo terminar.\"",
+      "L": [
+        "Escreva o bloco nº 1 de segunda num lembrete simples.",
+        "Responda ou arquive 3 pendências curtas em 3 minutos.",
+        "Marque um programa leve de recarga no meio da semana."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Célébrer 2 vraies avancées de la semaine passée avant de planifier la suivante",
         "Continuer à préserver des plages libres entre vos réunions",
         "Rester généreux sur votre sommeil et vos temps déconnectés"
+      ]
+    },
+    "es": {
+      "T": "Claridad semanal nítida — Ritmo intencional y sostenible",
+      "D": "Arrancas la semana ligero, enfocado y con buenos límites. Sigue cuidando esta práctica de 10 minutos.",
+      "S": "\"Claridad primero, ejecución tranquila toda la semana.\"",
+      "L": [
+        "Reconoce 2 logros reales de la semana pasada antes de planear la nueva.",
+        "Mantén espacios en blanco entre reuniones.",
+        "Sigue cuidando sueño y tiempo desconectado."
+      ]
+    },
+    "pt": {
+      "T": "Clareza semanal afiada — Ritmo leve e intencional",
+      "D": "Você começa a semana com espaço livre e foco claro.",
+      "S": "\"Clareza primeiro, execução calma a semana toda.\"",
+      "L": [
+        "Comemore 2 avanços reais da semana passada antes de planejar a próxima.",
+        "Mantenha respiros em branco entre reuniões.",
+        "Siga generoso com sono e horas desconectadas."
       ]
     }
   }

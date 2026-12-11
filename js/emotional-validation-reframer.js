@@ -161,16 +161,86 @@
     "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
-    "title": "Reencuadre de Positividad Tóxica y Validación | DopaBrain",
-    "heroTitle": "Positividad Tóxica y Validación",
-    "ctaBtn": "Generar validación honesta",
-    "back": "← Wellness Lab"
+    "title": "Reencuadre de Positividad Tóxica y Validación Emocional | DopaBrain",
+    "metaDesc": "Reemplaza frases como \"solo buenas vibras\" o \"otros están peor\" por validación emocional honesta y aceptación práctica en tu navegador.",
+    "keywords": "positividad toxica, validacion emocional, aceptar emociones dificiles, agilidad emocional, dopabrain",
+    "kicker": "AGILIDAD EMOCIONAL Y VALIDACIÓN HONESTA",
+    "heroTitle": "Reencuadre contra Positividad Tóxica y Validación Emocional",
+    "heroLead": "Forzar \"buena cara\" o repetir \"otros la pasan peor\" amplifica la vergüenza y el bloqueo. Evalúa 5 hábitos de invalidación para practicar aceptación honesta.",
+    "chip1": "5 Trampas de invalidación",
+    "chip2": "Validación honesta",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • REVISA PATRONES DE AUTOINVALIDACIÓN (1 = RARO, 5 = FRECUENTE)",
+    "step1Title": "¿Con qué frecuencia te presionas para \"estar positivo\" sobre emociones reales?",
+    "step1Sub": "Tu reflexión queda 100% privada en tu navegador.",
+    "inputLabel": "Opcional: 1 emoción difícil que me doy permiso de nombrar con honestidad hoy (100% local):",
+    "inputPlaceholder": "Ejemplo: Estoy realmente decepcionado por cómo terminó ese proyecto, y tengo derecho",
+    "ctaBtn": "Generar mi ancla de validación honesta",
+    "resultBadge": "PASO 2 • TU ANCLA DE VALIDACIÓN EMOCIONAL",
+    "noteTitle": "La emoción honesta que me permito hoy",
+    "meterLabel": "Permiso emocional sano",
+    "scriptTitle": "Frase de validación realista (sin positividad forzada)",
+    "stepsTitle": "3 cambios de agilidad emocional para hoy",
+    "stickyTitle": "¿Una voz interna dura juzga lo que sientes?",
+    "stickySub": "Reencuadra la autocrítica en el Laboratorio de Autocompasión",
+    "stickyBtn": "Ir al laboratorio →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Reenquadrador de Positividade Tóxica e Validação | DopaBrain",
-    "heroTitle": "Positividade Tóxica e Validação",
-    "ctaBtn": "Gerar validação honesta",
-    "back": "← Wellness Lab"
+    "title": "Reenquadramento de Positividade Tóxica e Validação Emocional | DopaBrain",
+    "metaDesc": "Troque frases como \"só boas vibrações\" ou \"outros estão piores\" por validação emocional honesta e acolhimento realista no seu navegador.",
+    "keywords": "positividade toxica, validacao emocional, acolher emocoes dificeis, agilidade emocional, dopabrain",
+    "kicker": "AGILIDADE EMOCIONAL E VALIDAÇÃO HONESTA",
+    "heroTitle": "Reenquadramento de Positividade Tóxica e Validação Emocional",
+    "heroLead": "Forçar otimismo ou dizer a si mesmo \"não devia reclamar\" aumenta culpa e anestesia. Avalie 5 hábitos de autoinvalidação e adote falas reais.",
+    "chip1": "5 Armadilhas de negação",
+    "chip2": "Validação honesta",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • OBSERVE SINAIS DE AUTOINVALIDAÇÃO (1 = RARO, 5 = FREQUENTE)",
+    "step1Title": "Com que frequência você se cobra \"pensar positivo\" por cima de sentimentos reais?",
+    "step1Sub": "Sua reflexão fica 100% privada no navegador.",
+    "inputLabel": "Opcional: 1 sentimento difícil que me dou permissão de nomear com verdade hoje:",
+    "inputPlaceholder": "Exemplo: Estou realmente frustrado com o fim daquele projeto, e tudo bem sentir isso",
+    "ctaBtn": "Gerar meu reframe de validação realista",
+    "resultBadge": "PASSO 2 • SUA ÂNCORA DE VALIDAÇÃO EMOCIONAL",
+    "noteTitle": "O sentimento honesto que acolho hoje",
+    "meterLabel": "Permissão emocional saudável",
+    "scriptTitle": "Declaração realista de validação (sem otimismo forçado)",
+    "stepsTitle": "3 movimentos de agilidade emocional hoje",
+    "stickyTitle": "Uma voz interna severa julgando o que você sente?",
+    "stickySub": "Transforme autocrítica no Laboratório de Autocompaixão",
+    "stickyBtn": "Ir ao laboratório →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "Toxische Positivität & Emotionale Validierung | DopaBrain",
@@ -271,6 +341,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "minimize",
@@ -279,7 +350,9 @@
     "zh": "比较式贬低 — “别人比我惨多了，我没资格抱怨”",
     "ja": "比較による過小評価 — 「もっと大変な人もいるのに弱音を吐いてはいけない」",
     "de": "Vergleichendes Kleinreden — „Anderen geht es schlechter, ich darf nicht klagen“",
-    "fr": "Minimisation par comparaison — « D’autres ont pire, je ne devrais pas me plaindre »"
+    "fr": "Minimisation par comparaison — « D’autres ont pire, je ne devrais pas me plaindre »",
+    "es": "Minimización comparativa — \"Hay gente mucho peor, no debería quejarme\"",
+    "pt": "Minimização comparativa — \"Tem gente muito pior, não posso reclamar\""
   },
   {
     "id": "silver_lining",
@@ -288,7 +361,9 @@
     "zh": "过早找意义 — 还没来得及难过，就急着强迫自己“从中吸取教训”",
     "ja": "早すぎるポジティブ変換 — 傷つきを感じる前に無理やり「学び」を探してしまう",
     "de": "Voreiliger Silberstreif — Sofort eine „Lektion“ suchen, bevor man Schmerz fühlen darf",
-    "fr": "Positivité précipitée — Chercher vite « la leçon » avant même de ressentir la peine"
+    "fr": "Positivité précipitée — Chercher vite « la leçon » avant même de ressentir la peine",
+    "es": "Lección apresurada — Correr a buscar \"el lado bueno\" antes de sentir la pena",
+    "pt": "Lição apressada — Correr para achar \"lado positivo\" antes mesmo de sentir a dor"
   },
   {
     "id": "hide_mask",
@@ -297,7 +372,9 @@
     "zh": "微笑面具 — 明明快崩溃了，嘴上还是脱口而出“我没事！”",
     "ja": "笑顔の仮面 — 限界に近いときでも反射的に「大丈夫！」と答えてしまう",
     "de": "Lächel-Maske — Automatisch „Mir geht’s gut!“ sagen, obwohl alles zu viel ist",
-    "fr": "Masque souriant — Répondre « Ça va ! » par automatisme alors qu’on est submergé"
+    "fr": "Masque souriant — Répondre « Ça va ! » par automatisme alors qu’on est submergé",
+    "es": "Máscara sonriente — Responder \"¡todo bien!\" en automático estando desbordado",
+    "pt": "Máscara sorridente — Dizer \"tudo ótimo!\" no automático mesmo sobrecarregado"
   },
   {
     "id": "guilt_sad",
@@ -306,7 +383,9 @@
     "zh": "因负面情绪愧疚 — 把难过、生气或疲惫当成个人软弱",
     "ja": "ネガティブ感情への罪悪感 — 悲しみや怒りを自分の弱さ・欠点のように感じる",
     "de": "Schuld bei schweren Gefühlen — Traurigkeit oder Wut als persönliche Schwäche werten",
-    "fr": "Culpabilité d’émotions négatives — Voir la tristesse ou la colère comme une faiblesse"
+    "fr": "Culpabilité d’émotions négatives — Voir la tristesse ou la colère comme une faiblesse",
+    "es": "Culpa por sentir malestar — Tratar tristeza o enojo como debilidad personal",
+    "pt": "Culpa por sentir dor — Tratar tristeza ou raiva como fraqueza pessoal"
   },
   {
     "id": "numb_out",
@@ -315,9 +394,12 @@
     "zh": "情绪麻木 — 反复把真实感受压下去，直到整个人变得空洞麻木",
     "ja": "感情の麻痺 — 気持ちを押し込め続けた結果、何も感じにくくなっている",
     "de": "Gefühlstaubheit — Gefühle so lange wegdrücken, bis alles nur noch flach wirkt",
-    "fr": "Engourdissement — Refouler ses ressentis jusqu’à ne plus rien sentir de net"
+    "fr": "Engourdissement — Refouler ses ressentis jusqu’à ne plus rien sentir de net",
+    "es": "Entumecimiento emocional — Tapar lo incómodo hasta sentir todo apagado",
+    "pt": "Anestesia emocional — Engolir emoções até tudo parecer cinza e sem graça"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Toxic-Positivity Pressure — Drop the Mask Safely",
@@ -367,6 +449,22 @@
       "Remplacez « Au moins… » par « C’est vraiment dur ici, et mon ressenti a du sens. »",
       "Nommez l’émotion précisément (déçu, seul, vidé — pas juste « mal »).",
       "Accordez 5 minutes d’accueil honnête sans chercher à réparer ni consoler de force."
+    ],
+    "esT": "Fuerte presión de positividad tóxica — Baja la máscara con seguridad",
+    "esD": "Reprimir emociones difíciles consume enorme energía y genera bloqueo. Nombrar el dolor con honestidad no es pesimismo: es la forma en que las emociones se procesan.",
+    "esS": "\"Esto duele de verdad ahora mismo y no necesito forzarle una moraleja hoy. Duelo y esperanza pueden convivir.\"",
+    "esL": [
+      "Cambia \"Al menos...\" por \"Esto es realmente difícil ahora y tiene sentido que me sienta así\".",
+      "Nombra la emoción exacta (decepción, soledad, agotamiento — no solo \"mal\").",
+      "Permítete sentir 5 minutos sin corregirte, debatir ni animarte a la fuerza."
+    ],
+    "ptT": "Alta cobrança de positividade tóxica — Tire a máscara com segurança",
+    "ptD": "Reprimir emoções difíceis consome energia imensa e leva à dormência. Nomear a dor com verdade não é pessimismo — é como o sistema nervoso metaboliza vivências.",
+    "ptS": "\"Isso dói de verdade agora e não preciso inventar um lado bom hoje. Tristeza e esperança cabem juntas.\"",
+    "ptL": [
+      "Troque \"Pelo menos...\" por \"Isso está difícil de verdade agora, e faz sentido eu me sentir assim\".",
+      "Nomeie a emoção específica (frustração, solidão, exaustão — em vez de apenas \"mal\").",
+      "Permita 5 minutos de sentimento honesto sem se corrigir nem forçar ânimo."
     ]
   },
   "mid": {
@@ -417,6 +515,22 @@
       "Remplacez « Je ne devrais pas ressentir ça » par « Je remarque que je ressens… »",
       "Confiez la vraie réponse à un proche de confiance au lieu de « Ça va ».",
       "Traitez les émotions comme une météo utile, jamais comme un ordre ou un défaut."
+    ],
+    "esT": "Validación mixta — Practica la honestidad del \"Y además\"",
+    "esD": "Aceptas tus emociones en teoría, pero bajo estrés te apuras por estar bien rápido. Cambiar \"pero\" por \"y\" abre flexibilidad real.",
+    "esS": "\"Agradezco lo que sí funciona Y estoy agotado por lo que cuesta hoy. Ambas cosas son ciertas.\"",
+    "esL": [
+      "Frena antes de decir \"No debería sentir esto\"; cámbialo por \"Noto que siento...\".",
+      "Cuéntale la verdad sin filtros a una amistad de confianza en lugar de \"¡todo bien!\".",
+      "Lee las emociones como datos del clima interno, nunca como fallas morales."
+    ],
+    "ptT": "Validação mista — Pratique a sinceridade do \"E também\"",
+    "ptD": "Você entende emoções na teoria, mas no estresse se cobra virar a página depressa. Trocar \"mas\" por \"e\" destrava leveza.",
+    "ptS": "\"Sou grato pelo que funciona E estou exausto pelo que pesa hoje. As duas verdades existem.\"",
+    "ptL": [
+      "Note quando pensar \"Não devia sentir isso\" e troque para \"Percebo que estou sentindo...\".",
+      "Conte a verdade sem filtro a um amigo seguro em vez do automático \"tudo bem!\".",
+      "Trate emoções como dados climáticos internos, nunca como defeito de caráter."
     ]
   },
   "high": {
@@ -467,9 +581,26 @@
       "Continuez les formulations « et » pour accueillir les émotions complexes.",
       "Offrez cette écoute honnête à vos proches (« C’est vraiment dur, je suis là »).",
       "Accordez un court temps d’accueil lors des grands changements de vie."
+    ],
+    "esT": "Buena agilidad emocional — Autovalidación honesta y firme",
+    "esD": "Dejas espacio a emociones difíciles sin fingir optimismo falso. Sigue sosteniendo esa honestidad serena.",
+    "esS": "\"Cada emoción trae información sin definir todo mi futuro. Puedo sentir esto con honestidad y seguir adelante.\"",
+    "esL": [
+      "Sigue usando frases con \"y\" para sostener sentimientos complejos con calma.",
+      "Modela validación real con amigos (\"Qué duro suena eso — aquí estoy contigo\").",
+      "Haz chequeos breves cuando grandes cambios mezclen alivio y pena."
+    ],
+    "ptT": "Agilidade emocional sólida — Autovalidação lúcida e gentil",
+    "ptD": "Você acolhe emoções difíceis sem falsos discursos otimistas.",
+    "ptS": "\"Toda emoção traz informação sem ditar todo o meu futuro. Posso sentir isso com verdade e seguir em paz.\"",
+    "ptL": [
+      "Mantenha declarações de \"e\" para sustentar sentimentos mistos.",
+      "Pratique validação genuína com pessoas queridas (\"Isso pesa mesmo — estou aqui com você\").",
+      "Faça pausas breves de escuta sempre que mudanças grandes trouxerem emoções mistas."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_emo_val_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

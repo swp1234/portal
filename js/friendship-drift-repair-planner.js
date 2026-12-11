@@ -171,16 +171,86 @@
     "stickyBtn": "愛着診断 →"
   },
   "es": {
-    "title": "Plan para Reconectar con Viejos Amigos | DopaBrain",
-    "heroTitle": "Plan para Reconectar con Viejos Amigos",
-    "heroLead": "Supera la culpa por el tiempo pasado con mensajes cálidos sin presión de respuesta.",
-    "back": "← Wellness Lab"
+    "title": "Plan para Retomar Contacto con Amistades sin Incomodidad | DopaBrain",
+    "metaDesc": "¿Quieres escribir a una amistad a la que hace 8 meses no contactas pero te frena la culpa de haber tardado? Audita 5 mitos y copia un mensaje amable en 2 líneas.",
+    "kicker": "AMISTADES ADULTAS • RECONECTAR SIN INCOMODIDAD",
+    "heroTitle": "Plan para Retomar el Contacto con una Amistad sin Presión",
+    "heroLead": "¿Quieres saludar a un amigo tras meses sin hablar pero te frena el \"qué pensará\"? Desmonta 5 mitos frecuentes y copia un mensaje cálido sin compromisos.",
+    "chip1": "5 Mitos de distancia",
+    "chip2": "Textos en 2 líneas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE QUÉ FRENA ESE MENSAJE (1 = FÁCIL, 5 = ME FRENA MUCHO)",
+    "step1Title": "¿Qué vuelve escribir después de un tiempo más difícil de lo que realmente es?",
+    "step1Sub": "Tus datos permanecen 100% en tu navegador.",
+    "inputLabel": "Opcional: Inicial o nombre de 1 amistad + el pequeño detalle que me recordó a ella hoy:",
+    "ctaBtn": "Redactar mi mensaje sin presión",
+    "resultBadge": "PASO 2 • TU KIT CÁLIDO PARA RECONECTAR",
+    "noteTitle": "Amistad y chispa del recuerdo",
+    "meterLabel": "Disposición para reconectar",
+    "scriptTitle": "Mensaje breve sin presión (\"pensaba en ti\")",
+    "stepsTitle": "3 verdades respaldadas por estudios sobre escribir primero",
+    "stickyTitle": "¿Te intriga cómo influye tu estilo de apego en tus amistades adultas?",
+    "stickySub": "Haz gratis el Test de Estilo de Apego",
+    "stickyBtn": "Test de apego →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Plano para Reconectar Velhas Amizades | DopaBrain",
-    "heroTitle": "Plano para Reconectar Velhas Amizades",
-    "heroLead": "Deixe a culpa pelo sumiço de lado e envie uma mensagem leve e calorosa em 2 linhas.",
-    "back": "← Wellness Lab"
+    "title": "Plano para Retomar Amizades Distantes sem Climão | DopaBrain",
+    "metaDesc": "Quer mandar oi para um amigo com quem não fala há meses, mas trava por culpa da demora? Desmonte 5 mitos e copie uma mensagem leve de 2 linhas.",
+    "kicker": "AMIZADES NA VIDA ADULTA • RECONECTAR SEM PRESSÃO",
+    "heroTitle": "Plano para Retomar Contato com Amizades sem Climão",
+    "heroLead": "Com vontade de falar com um amigo antigo após meses longe, mas travado pela culpa? Avalie 5 mitos locais e envie um oi leve e sem cobrança.",
+    "chip1": "5 Mitos da distância",
+    "chip2": "Mensagens de 2 linhas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • VEJA O QUE SEGURA SUA MENSAGEM (1 = FÁCIL, 5 = TRAVANDO)",
+    "step1Title": "O que faz mandar mensagem após um tempo parecer mais difícil do que é?",
+    "step1Sub": "Suas respostas ficam 100% locais no navegador.",
+    "inputLabel": "Opcional: Nome ou inicial de 1 amigo + o detalhe pequeno que lembrou vocês hoje:",
+    "ctaBtn": "Gerar meu plano leve de reaproximação",
+    "resultBadge": "PASSO 2 • SEU KIT AFETUOSO DE RECONEXÃO",
+    "noteTitle": "Amigo e faísca de lembrança",
+    "meterLabel": "Prontidão para reconectar",
+    "scriptTitle": "Texto de 2 linhas sem cobrança (\"lembrei de você\")",
+    "stepsTitle": "3 verdades comprovadas sobre dar o primeiro oi",
+    "stickyTitle": "Curioso sobre como seu estilo de apego molda suas amizades?",
+    "stickySub": "Faça o Teste gratuito de Estilo de Apego",
+    "stickyBtn": "Teste de apego →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Freundschaften auffrischen: Entspannte Wiederaufnahme | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“太久没联系肯定生气了吧”罪责错觉——误以为沉默几个月代表对方怨你冷漠",
     "ja": "「遅すぎた」罪悪感——連絡が途絶えて半年経ったから相手は怒っているはずと思い込む",
     "de": "Spät-Scham: „Es ist zu lange her — die Person ist sicher enttäuscht von mir“",
-    "fr": "Honte du retard : croire qu’après tant de mois sans nouvelles, l’autre vous en veut"
+    "fr": "Honte du retard : croire qu’après tant de mois sans nouvelles, l’autre vous en veut",
+    "es": "Vergüenza por la demora — Pensar \"ya pasó demasiado tiempo, seguro le molesta\"",
+    "pt": "Vergonha pela demora — Achar que \"passou tempo demais e a pessoa está chateada\""
   },
   {
     "id": "underestimate_joy",
@@ -307,7 +379,9 @@
     "zh": "低估对方收到问候的惊喜度——总担心突然发一条短消息显得很突兀打扰人",
     "ja": "喜ばれ方の過小評価——突然の短いメッセージは迷惑や唐突に映るだろうと遠慮する",
     "de": "Wärme unterschätzen: denken, ein kurzes Hallo wirke aufdringlich oder unerwünscht",
-    "fr": "Sous-estimer la joie de l’autre : penser qu’un bref coucou va déranger"
+    "fr": "Sous-estimer la joie de l’autre : penser qu’un bref coucou va déranger",
+    "es": "Subestimar la alegría ajena — Asumir que un saludo breve parecerá molesto o intrusivo",
+    "pt": "Subestimar o carinho — Presumir que um oi rápido vai incomodar ou soar estranho"
   },
   {
     "id": "big_catchup_pressure",
@@ -316,7 +390,9 @@
     "zh": "“要么约大餐长聊三小时、要么别联系”的全有全无包袱——不敢只发两句小问候",
     "ja": "「久々なら3時間ご飯に行かないと」という完璧主義——2行だけの連絡を軽く見すぎる",
     "de": "Entweder-3-Stunden-Treffen-oder-nichts-Druck statt einer schlichten 2-Satz-Nachricht",
-    "fr": "Tout ou rien : croire qu’il faut bloquer un dîner de 3h plutôt qu’un texte de 2 lignes"
+    "fr": "Tout ou rien : croire qu’il faut bloquer un dîner de 3h plutôt qu’un texte de 2 lignes",
+    "es": "Presión de \"ponerse al día\" — Creer que debes pactar cena de 3 horas en vez de 2 líneas",
+    "pt": "Pressão do \"tudo ou nada\" — Achar que precisa marcar jantar longo em vez de mandar 2 linhas"
   },
   {
     "id": "life_stage_gap",
@@ -325,7 +401,9 @@
     "zh": "人生步调错位慌张——换了城市、岗位或步入家庭后，怕彼此早就聊不到一块儿",
     "ja": "ライフステージのズレ不安——仕事や住む街、家族構成が変わって話が合うか迷う",
     "de": "Verschiedene Lebensphasen: Sorge, nach Umzug oder Jobwechsel kein gemeinsames Thema zu haben",
-    "fr": "Décalage de vie : craindre de ne plus rien avoir à se dire après un changement de cap"
+    "fr": "Décalage de vie : craindre de ne plus rien avoir à se dire après un changement de cap",
+    "es": "Etapas de vida distintas — No saber de qué hablar tras cambios de ciudad, empleo o familia",
+    "pt": "Fases de vida diferentes — Insegurança sobre assunto após mudanças de trabalho ou rotina"
   },
   {
     "id": "scorekeeping_fear",
@@ -334,7 +412,9 @@
     "zh": "暗暗计算谁先主动——默默想着“上次明明是我先约的”，于是彼此越拖越远",
     "ja": "「前回は自分から誘った」という貸し借り勘定——相手からの連絡待ちで疎遠になる",
     "de": "Wer-hat-zuletzt-geschrieben-Rechnen statt aus echtem Impuls zu schreiben",
-    "fr": "Comptes d’apothicaire : attendre que l’autre écrive en premier par fierté ou doute"
+    "fr": "Comptes d’apothicaire : attendre que l’autre écrive en premier par fierté ou doute",
+    "es": "Contabilidad de quién escribió último — Esperar que dé el primer paso por inseguridad",
+    "pt": "Placar de quem chamou por último — Esperar o outro chamar por insegurança quieta"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Ajouter « aucune pression pour répondre » pour en faire un cadeau et non une corvée",
         "Appuyer sur Envoyer en moins de 60 secondes avant de trop corriger et tout effacer"
       ]
+    },
+    "es": {
+      "T": "Exceso de vueltas — Envía hoy un mensaje de 2 líneas \"sin apuro por responder\"",
+      "D": "El estudio de Peggy Liu et al. (2022, JPSP) mostró que subestimamos sistemáticamente cuánto alegra a un viejo amigo recibir un mensaje breve inesperado — ¡especialmente tras mucho silencio!",
+      "S": "\"¡Hola [Nombre]! Acabo de ver [detalle] y me acordé enseguida de ti — cero prisa en contestar, ¡solo esperaba que la vida te esté tratando bonito!\"",
+      "L": [
+        "Salta la disculpa pesada (\"perdón por ser tan mal amigo\") y abre directo con el recuerdo cordial.",
+        "Añade \"sin prisa por responder\" para que llegue como regalo y no como tarea.",
+        "Pulsa enviar en menos de 60 segundos antes de que el perfeccionismo te frene."
+      ]
+    },
+    "pt": {
+      "T": "Pensando demais no climão — Mande hoje o texto de 2 linhas \"sem pressa para responder\"",
+      "D": "Pesquisa de Peggy Liu et al. (2022, JPSP) provou que subestimamos o quanto amigos antigos ficam felizes com um oi curto e inesperado — especialmente depois de bastante tempo sem falar.",
+      "S": "\"Oi [Nome]! Acabei de ver [detalhe] e lembrei de você na hora — zero pressa para responder, só desejando que sua semana esteja leve!\"",
+      "L": [
+        "Pule o pedido de desculpa pesado (\"desculpa sumir\") e comece direto com afeto e a lembrança.",
+        "Inclua \"sem pressão para responder rápido\" para soar presente, não cobrança.",
+        "Aperte enviar em 60 segundos antes da autocrítica editar até apagar."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Si la réponse est chaleureuse, proposer une marche de 15 min ou un café express",
         "Renouveler ce micro-geste une fois par mois avec 1 ami qui vous manque"
       ]
+    },
+    "es": {
+      "T": "Buena intención lista — Haz el primer paso chiquito y ligero",
+      "D": "Ya valoras el vínculo; bajar la vara a un meme, foto o audio corto hace facilísimo retomar.",
+      "S": "\"Vi esto y sonreí recordando nuestras charlas — si algún día de este mes te encaja un café o llamada de 15 min, ¡me encantaría!\"",
+      "L": [
+        "Manda una chispa breve (foto, enlace o chiste compartido) que se disfrute en 10 segundos.",
+        "Propón algo sencillo (caminata corta o café de 15 min) si responde con entusiasmo.",
+        "Repite una vez al mes con 1 amigo que extrañes: los microgestos mantienen amistades décadas."
+      ]
+    },
+    "pt": {
+      "T": "Boa intenção pronta — Deixe o primeiro passo leve e curto",
+      "D": "Baixar a régua de um reencontro enorme para uma foto, meme ou áudio rápido destrava tudo.",
+      "S": "\"Vi isso e ri lembrando da gente — se algum dia neste mês topar um café ou papo de 15 min, vai ser ótimo!\"",
+      "L": [
+        "Envie uma faísca leve (foto, piada ou artigo) que leve 10 segundos para curtir.",
+        "Sugira algo simples (café de 15 min ou caminhada curta) se o retorno for caloroso.",
+        "Repita 1 vez por mês com alguém de quem sinta saudade."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer à écrire brièvement dès qu’un ami traverse votre esprit",
         "Célébrer ces amitiés qui reprennent exactement là où elles s’étaient posées",
         "Profiter de la vraie chaleur humaine que votre élan crée aujourd’hui"
+      ]
+    },
+    "es": {
+      "T": "Constructor generoso de vínculos — Sigue sembrando saludos breves",
+      "D": "Ser quien saluda con calidez sin llevar marcador es una gran virtud en la vida adulta.",
+      "S": "\"Un saludo cálido inesperado es el pegamento discreto de las amistades largas.\"",
+      "L": [
+        "Sigue enviando breves mensajes cuando alguien te venga a la mente.",
+        "Disfruta amistades que retoman el hilo fácil tras épocas ocupadas.",
+        "Comparte calidez genuina hoy."
+      ]
+    },
+    "pt": {
+      "T": "Construtor generoso de amizades — Siga espalhando ois afetuosos",
+      "D": "Ser o amigo que chama sem medir placar é raro e valioso na vida adulta.",
+      "S": "\"Lembranças leves e inesperadas são a cola silenciosa de amizades duradouras.\"",
+      "L": [
+        "Continue mandando mensagens curtas quando lembrar de alguém.",
+        "Valorize amizades que retomam naturalmente após períodos corridos.",
+        "Curta o calor real que você cria hoje."
       ]
     }
   }

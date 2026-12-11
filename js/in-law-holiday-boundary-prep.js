@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Kit de Límites y Frases para Reuniones Familiares | DopaBrain",
-    "heroTitle": "Kit de Límites y Frases para Reuniones Familiares",
-    "heroLead": "Prepara 3 respuestas amables y un límite de tiempo para visitas sin drama.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Frases para Límites en Reuniones Familiares y Fiestas | DopaBrain",
+    "metaDesc": "¿Temes preguntas invasivas sobre pareja, empleo, dinero o crianza en cenas familiares? Audita 5 detonantes y prepara 3 salidas cálidas sin discutir + hora de salida.",
+    "kicker": "LÍMITES FAMILIARES • FRASES PARA REUNIONES Y FIESTAS",
+    "heroTitle": "Kit de Frases para Límites en Reuniones Familiares",
+    "heroLead": "¿Te tensan preguntas entrometidas sobre matrimonio, ingresos o hijos en comidas familiares? Audita 5 roces y lleva 3 desvíos cálidos sin peleas ni desgaste.",
+    "chip1": "5 Detonantes familiares",
+    "chip2": "3 Desvíos serenos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TUS DETONANTES FAMILIARES (1 = RELAJADO, 5 = LO TEMO)",
+    "step1Title": "¿Qué vacía más rápido tu batería emocional en eventos familiares?",
+    "step1Sub": "Tus datos permanecen 100% locales en tu navegador.",
+    "inputLabel": "Opcional: Mi horario límite de visita + 1 frase amable para cambiar de tema:",
+    "ctaBtn": "Preparar mi kit de calma familiar",
+    "resultBadge": "PASO 2 • TU PLAN DE LÍMITES FAMILIARES SIN DRAMA",
+    "noteTitle": "Mi tope horario y desvío de tema",
+    "meterLabel": "Colchón emocional para la reunión",
+    "scriptTitle": "Frase cálida \"Sonrío + Desvío + Cambio de tema\" (cero discusión)",
+    "stepsTitle": "3 pasos tranquilos para cuidar tu paz en cualquier mesa familiar",
+    "stickyTitle": "¿Las reuniones ruidosas de varias horas también saturan tus sentidos?",
+    "stickySub": "Revisa tu perfil sensorial HSP en 2 minutos",
+    "stickyBtn": "Test HSP →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Limites e Frases para Reuniões de Família | DopaBrain",
-    "heroTitle": "Kit de Limites e Frases para Reuniões de Família",
-    "heroLead": "Leve 3 respostas elegantes e um horário de saída combinado sem estresse.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Frases para Limites em Reuniões de Família e Festas | DopaBrain",
+    "metaDesc": "Receio de perguntas invasivas sobre casamento, carreira, filhos ou dinheiro nos encontros de família? Prepare 3 saídas elegantes sem briga + horário de saída.",
+    "kicker": "LIMITES EM FAMÍLIA • FRASES PARA REUNIÕES E FESTAS",
+    "heroTitle": "Kit de Frases para Limites em Encontros de Família",
+    "heroLead": "Com receio de perguntas invasivas sobre trabalho, salário ou vida pessoal nos almoços de família? Audite 5 gatilhos e leve 3 desvios gentis sem discussão.",
+    "chip1": "5 Gatilhos em família",
+    "chip2": "3 Desvios elegantes",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS GATILHOS EM EVENTOS FAMILIARES (1 = TRANQUILO, 5 = TENSO)",
+    "step1Title": "O que esgota mais depressa sua bateria emocional em encontros familiares?",
+    "step1Sub": "Suas respostas ficam 100% no navegador local.",
+    "inputLabel": "Opcional: Minha janela de horário combinada + 1 frase gentil para mudar de assunto:",
+    "ctaBtn": "Gerar meu kit de calma em família",
+    "resultBadge": "PASSO 2 • SEU PLANO DE LIMITES FAMILIARES SEM ATRITO",
+    "noteTitle": "Meu limite de horário e troca de assunto",
+    "meterLabel": "Amortecimento emocional no encontro",
+    "scriptTitle": "Frase leve \"Sorrio + Desvio + Puxo outro tema\" (zero briga)",
+    "stepsTitle": "3 movimentos calmos que preservam sua paz na mesa familiar",
+    "stickyTitle": "Encontros barulhentos de várias horas também sobrecarregam seus sentidos?",
+    "stickySub": "Veja seu perfil HSP gratuito em 2 minutos",
+    "stickyBtn": "Teste HSP →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Familienfeiern & Feiertage: Freundliche Abwehr-Sätze | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "隐私盘问连环炮——没边界感地追问婚姻、催生、体重或薪资",
     "ja": "プライベート尋問 — 結婚・子ども・体型・年収への無遠慮な質問",
     "de": "Indiskrete Lebens-Verhöre — Fragen zu Ehe, Kindern, Gewicht oder Gehalt",
-    "fr": "Interrogatoire privé — Questions insistantes sur mariage, enfants, poids ou salaire"
+    "fr": "Interrogatoire privé — Questions insistantes sur mariage, enfants, poids ou salaire",
+    "es": "Interrogatorios invasivos — Preguntas no pedidas sobre bodas, hijos, peso o salario",
+    "pt": "Sabatinas invasivas — Perguntas fora de hora sobre casamento, filhos, peso ou salário"
   },
   {
     "id": "unending_visit_window",
@@ -307,7 +379,9 @@
     "zh": "没头没尾的久坐——没定离场时间，硬熬到所有人筋疲力尽",
     "ja": "終わりの見えない滞在 — 帰宅時間を決めず全員が疲れ切るまで居続ける",
     "de": "Offenes Ende — Ohne Abfahrtszeit bleiben, bis alle erschöpft sind",
-    "fr": "Visite sans fin — Arriver sans heure de départ claire jusqu’à épuisement"
+    "fr": "Visite sans fin — Arriver sans heure de départ claire jusqu’à épuisement",
+    "es": "Visitas sin hora de fin — Llegar sin salida fijada hasta terminar agotados",
+    "pt": "Estadia sem hora para acabar — Chegar sem combinar saída até todos esgotarem"
   },
   {
     "id": "old_family_role_pull",
@@ -316,7 +390,9 @@
     "zh": "退行回青春期——不到20分钟就莫名触发小时候的防御委屈情绪",
     "ja": "思春期モードへの逆戻り — 20分もしないうちに昔の反発心や萎縮が蘇る",
     "de": "Rückfall-Falle — Nach 20 Minuten wieder in alte Teenie-Abwehr rutschen",
-    "fr": "Piège de régression — Retomber en 20 minutes dans les vieux réflexes défensifs d’ado"
+    "fr": "Piège de régression — Retomber en 20 minutes dans les vieux réflexes défensifs d’ado",
+    "es": "Regresión a viejo rol — Volver a reacciones adolescentes defensivas a los 20 minutos",
+    "pt": "Regressão ao papel antigo — Cair em defensivas antigas depois de 20 minutos na sala"
   },
   {
     "id": "debate_baiting",
@@ -325,7 +401,9 @@
     "zh": "敏感辩论钓鱼——故意挑起代际冲突、社会或家事争端逼人吵架",
     "ja": "論争への釣り針 — 政治や世代論など言い争いを誘う挑発ネタ",
     "de": "Streit-Köder — Politik oder Generationen-Kritik, die Konflikte provoziert",
-    "fr": "Appâts polémiques — Politique ou jugements générationnels faits pour provoquer"
+    "fr": "Appâts polémiques — Politique ou jugements générationnels faits pour provoquer",
+    "es": "Anzuelos de debate — Comentarios de política o críticas generacionales buscando pelea",
+    "pt": "Iscas de debate aceso — Cutucadas sobre política ou escolhas buscando discussão"
   },
   {
     "id": "zero_breathing_breaks",
@@ -334,7 +412,9 @@
     "zh": "零透气缝隙——在餐桌旁连坐4小时没起身出去吸口空气",
     "ja": "息抜きゼロ — 外の空気を吸うこともなく4時間テーブルに釘付け",
     "de": "Keine Atempausen — 4 Stunden am Tisch sitzen, ohne kurz frische Luft zu schnappen",
-    "fr": "Aucune micro-pause — Rester cloué 4 heures à table sans sortir respirer"
+    "fr": "Aucune micro-pause — Rester cloué 4 heures à table sans sortir respirer",
+    "es": "Cero micropausas — Pasar 4 horas pegado a la mesa sin salir a tomar aire",
+    "pt": "Sem micropausas — Ficar 4 horas preso na mesa sem sair para respirar ar puro"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Pratiquez « Sourire + non-réponse brève + question curieuse sur eux » pour ne jamais vous justifier ni débattre.",
         "Prenez deux pauses sensorielles de 5 minutes (débarrasser, prendre l’air, vous passer les poignets à l’eau fraîche)."
       ]
+    },
+    "es": {
+      "T": "Tensión alta — Define tope de tiempo + lleva 2 cambios amables de tema",
+      "D": "Especialistas en límites familiares (Tawwab, 2021) destacan que poner límites no exige convencer a familiares de cambiar, sino decidir con calma cuánto tiempo te quedas y qué temas no debates.",
+      "S": "\"¡Gracias por preguntar! Ese capítulo lo dejamos reservado por ahora — por cierto, ¿qué tal salió aquel viaje / tu jardín?\"",
+      "L": [
+        "Anuncia tu hora de salida con calidez apenas llegues (\"Qué gusto verlos — hoy salimos a las 17:00\").",
+        "Aplica \"Sonrisa + No-respuesta breve + Pregunta amable\" para no justificar ni debatir de más.",
+        "Toma dos respiros sensoriales de 5 minutos (ayudar en cocina, salir al patio o lavarte manos con agua fresca)."
+      ]
+    },
+    "pt": {
+      "T": "Tensão alta no encontro — Feche horário para ir embora + leve 2 desvios gentis",
+      "D": "Especialistas em limites familiares (Tawwab, 2021) lembram que limite não depende de convencer parentes a mudarem — depende só de decidir com calma quanto tempo ficar e que temas não debater.",
+      "S": "\"Obrigado pelo carinho! Essa parte estamos guardando no privado por enquanto — a propósito, como ficou aquela sua viagem / horta?\"",
+      "L": [
+        "Avise o horário de saída com leveza logo na chegada (\"Que bom ver vocês — às 17h precisamos ir!\").",
+        "Use \"Sorriso + Resposta curta neutra + Pergunta curiosa sobre outra coisa\" sem se justificar demais.",
+        "Faça duas micropausas de 5 minutos (ajudar a recolher louça, ir à varanda ou lavar o rosto/mãos com água fria)."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Convenez d’un signal discret avec votre partenaire pour lever l’ancre.",
         "Gardez la soirée post-réunion entièrement libre de tout engagement."
       ]
+    },
+    "es": {
+      "T": "Fricción manejable — Planifica un paseo corto y noche libre después",
+      "D": "Buena parte del encuentro es grata; un cambio de tema suave y descanso posterior protegen tu humor.",
+      "S": "\"Me mantengo cordial, esquivo anzuelos y me despido mientras la energía siga alta.\"",
+      "L": [
+        "Propón caminar 10 minutos por la calle después de comer.",
+        "Acuerda con tu pareja una señal discreta de \"vamos cerrando\".",
+        "Deja la noche posterior totalmente libre de compromisos."
+      ]
+    },
+    "pt": {
+      "T": "Atrito leve — Combine caminhada breve e noite livre depois",
+      "D": "Grande parte do encontro flui bem; ter um desvio na manga e folga à noite protege o humor.",
+      "S": "\"Fico gentil, não mordo isca e saio enquanto o clima ainda está ótimo.\"",
+      "L": [
+        "Sugira dar uma volta de 10 minutos no quarteirão após o almoço.",
+        "Combine com seu par um sinal discreto de hora de encerrar.",
+        "Deixe a noite pós-encontro completamente livre de tarefas."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Cultivez une curiosité chaleureuse entre générations.",
         "Dosez la durée pour que chacun parte avec le sourire.",
         "Savourez un retour au calme sans pression."
+      ]
+    },
+    "es": {
+      "T": "Ritmo familiar relajado — Cercanía cálida con límites sanos",
+      "D": "Transitas encuentros familiares con temple y buen trato.",
+      "S": "\"Presente, amable y respetando mi propia energía.\"",
+      "L": [
+        "Comparte curiosidad genuina entre generaciones.",
+        "Mantén visitas bien medidas para irte sonriendo.",
+        "Disfruta descanso tranquilo al volver."
+      ]
+    },
+    "pt": {
+      "T": "Convívio leve em família — Afeto com limites saudáveis",
+      "D": "Você atravessa almoços e festas com equilíbrio e bom humor.",
+      "S": "\"Presente, gentil e respeitando meu limite de energia.\"",
+      "L": [
+        "Mantenha curiosidade afetuosa entre gerações.",
+        "Paute visitas bem dosadas para sair ainda bem.",
+        "Aproveite descanso leve depois."
       ]
     }
   }

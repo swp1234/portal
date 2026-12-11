@@ -171,16 +171,86 @@
     "stickyBtn": "サウンドへ →"
   },
   "es": {
-    "title": "Protocolo de Calma para Miedo a Volar y Turbulencias | DopaBrain",
-    "heroTitle": "Protocolo de Calma para Miedo a Volar y Turbulencias",
-    "heroLead": "Aplaca los nervios en vuelo con anclas físicas reales y respiración en asiento.",
-    "back": "← Wellness Lab"
+    "title": "Protocolo de Calma ante Ansiedad de Vuelo y Turbulencias | DopaBrain",
+    "metaDesc": "¿Aprietas el reposabrazos con cada bache o ruido de cabina? Audita 5 detonantes antes de volar y guarda offline el principio físico de la gelatina + ancla respiratoria.",
+    "kicker": "CALMA AL VIAJAR • PROTOCOLO DE VUELO Y TURBULENCIAS",
+    "heroTitle": "Protocolo de Calma ante Vuelos y Turbulencias",
+    "heroLead": "¿Te tensas ante cada bache del avión o sonido nuevo de cabina? Prepara ANTES de despegar tu ancla de física del aire, audio offline y respiración lenta.",
+    "chip1": "5 Detonantes de vuelo",
+    "chip2": "Física de turbulencia",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TUS NERVIOS AL VOLAR (1 = RELAJADO, 5 = AGARRANDO EL ASIENTO)",
+    "step1Title": "¿Qué momento del vuelo dispara mayor subida de adrenalina?",
+    "step1Sub": "Tus respuestas son 100% locales en tu navegador.",
+    "inputLabel": "Opcional: Un recurso offline (lista, peli o snack) que descargaré antes de embarcar:",
+    "ctaBtn": "Crear mi tarjeta de calma en vuelo",
+    "resultBadge": "PASO 2 • TU TARJETA DE ANCLAJE EN VUELO Y TURBULENCIAS",
+    "noteTitle": "Mi ancla offline descargada para cabina",
+    "meterLabel": "Calma lista para volar",
+    "scriptTitle": "Mantra realista ante baches de turbulencia",
+    "stepsTitle": "3 reinicios rápidos en el asiento al empezar las turbulencias",
+    "stickyTitle": "¿Quieres ruido marrón continuo para cubrir sonidos nuevos de cabina?",
+    "stickySub": "Prueba gratis el Generador de Ruido Blanco y Marrón",
+    "stickyBtn": "Abrir audio →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
     "title": "Protocolo de Calma para Medo de Voar e Turbulência | DopaBrain",
-    "heroTitle": "Protocolo de Calma para Medo de Voar e Turbulência",
-    "heroLead": "Reduza a ansiedade no avião com fatos de voo e respiração guiada no assento.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Segurando firme no braço da poltrona a cada sacudida ou barulho da cabine? Mapeie 5 gatilhos e leve offline a analogia da gelatina + âncora respiratória.",
+    "kicker": "CALMA EM VIAGENS • PROTOCOLO DE VOO E TURBULÊNCIA",
+    "heroTitle": "Protocolo de Calma para Medo de Voo e Turbulência",
+    "heroLead": "Aperto no peito a cada balanço ou barulho diferente no avião? Prepare ANTES do embarque áudio offline, respiração calma e leitura física real da turbulência.",
+    "chip1": "5 Gatilhos no voo",
+    "chip2": "Física da turbulência",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS GATILHOS DE VOO (1 = RELAXADO, 5 = TRAVADO NA POLTRONA)",
+    "step1Title": "Que parte da viagem aérea dispara mais adrenalina?",
+    "step1Sub": "Tudo permanece 100% privado no navegador local.",
+    "inputLabel": "Opcional: Um item offline (áudio, filme ou lanche) que vou baixar antes do embarque:",
+    "ctaBtn": "Gerar meu cartão de calma para o voo",
+    "resultBadge": "PASSO 2 • SEU CARTÃO DE ATERRAMENTO EM VOO",
+    "noteTitle": "Minha âncora offline de cabine",
+    "meterLabel": "Prontidão calma no voo",
+    "scriptTitle": "Lembrete realista para horas de turbulência",
+    "stepsTitle": "3 ajustes rápidos na poltrona quando a turbulência começa",
+    "stickyTitle": "Quer ruído marrom constante para mascarar sons da cabine?",
+    "stickySub": "Abra grátis o Gerador de Ruído Branco e Marrom",
+    "stickyBtn": "Abrir sons →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Flugangst & Turbulenzen ruhig erden: Bord-Protokoll | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "颠簸坠落误觉——把气浪颠簸当成飞机要往下掉，而不是在托住翅膀的空气波浪上行驶",
     "ja": "乱気流の落下錯覚——気流の揺れを「空気の波乗り」ではなく「落ちる危険」と感じてしまう",
     "de": "Turbulenz-Angst: Wackeln als „Abstürzen“ spüren statt als Fahren auf festen Luftwellen",
-    "fr": "Peur des turbulences : vivre les secousses comme une chute au lieu de vagues d’air portantes"
+    "fr": "Peur des turbulences : vivre les secousses comme une chute au lieu de vagues d’air portantes",
+    "es": "Miedo a turbulencias — Sentir que el avión cae en lugar de rodar sobre ondas de aire",
+    "pt": "Medo da turbulência — Sentir como se o avião estivesse caindo em vez de passando em ondas de ar"
   },
   {
     "id": "cabin_sound_hypervigilance",
@@ -307,7 +379,9 @@
     "zh": "过度紧盯各种声响——引擎音调微变、安全带叮咚声、襟翼伸缩声全拿来当报警铃扫听",
     "ja": "音の過警戒——エンジン音の変化・チャイム・フラップ作動音のたびに異常ではないか身構える",
     "de": "Geräusch-Hypervigilanz bei jedem Triebwerkston, Gong oder Klappengeräusch",
-    "fr": "Hypervigilance sonore à chaque variation de moteur, carillon ou bruit de volets"
+    "fr": "Hypervigilance sonore à chaque variation de moteur, carillon ou bruit de volets",
+    "es": "Hipervigilancia de sonidos — Escanear cada cambio del motor, timbre o movimiento de alas",
+    "pt": "Hipervigilância sonora — Ficar atento a cada som de turbina, sino ou flap da asa"
   },
   {
     "id": "closed_door_claustro",
@@ -316,7 +390,9 @@
     "zh": "舱门锁死封闭局促感——廊桥撤走舱门一扣死，突然意识到“下不去”就开始胸闷",
     "ja": "密閉ドアの閉塞感——搭乗ドアが閉まった瞬間に降りられない意識が湧き息苦しくなる",
     "de": "Geschlossene-Tür-Beklemmung direkt nach dem Verriegeln vor dem Zurücksetzen",
-    "fr": "Sensation d’enfermement dès que la porte de l’appareil se verrouille avant le repoussage"
+    "fr": "Sensation d’enfermement dès que la porte de l’appareil se verrouille avant le repoussage",
+    "es": "Encierro al cerrar puerta — Sentir inquietud apenas cierran la puerta de cabina",
+    "pt": "Aperto após fechar a porta — Desconforto assim que a porta da aeronave trava"
   },
   {
     "id": "takeoff_surge",
@@ -325,7 +401,9 @@
     "zh": "跑道加速起飞仰角推背感——发动机全功率起跳爬升那几十秒心跳狂飙",
     "ja": "離陸の加速G——滑走から急上昇へ移る数十秒でアドレナリンが一気に跳ね上がる",
     "de": "Startbahn-Schub & Steigflug lösen starkes Herzrasen in den ersten Minuten aus",
-    "fr": "Poussée au décollage et montée initiale qui font bondir le rythme cardiaque"
+    "fr": "Poussée au décollage et montée initiale qui font bondir le rythme cardiaque",
+    "es": "Aceleración del despegue — Pulso acelerado durante la carrera en pista y ascenso inicial",
+    "pt": "Arrancada da decolagem — Coração disparando na corrida da pista e subida inicial"
   },
   {
     "id": "pre_trip_dread",
@@ -334,7 +412,9 @@
     "zh": "出发前几天就开始提前焦虑——还没到机场，脑子里已经预先害怕了无数次",
     "ja": "出発数日前からの予期不安——空港へ行く何日も前から飛行の心配で眠りが浅くなる",
     "de": "Tage vorher beginnende Vorab-Angst schon lange vor dem Weg zum Flughafen",
-    "fr": "Appréhension des jours avant le vol perturbant déjà le sommeil avant l’aéroport"
+    "fr": "Appréhension des jours avant le vol perturbant déjà le sommeil avant l’aéroport",
+    "es": "Anticipación previa — Preocuparte por el vuelo días antes de ir al aeropuerto",
+    "pt": "Antecipação pré-viagem — Ficar apreensivo com o voo dias antes de embarcar"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Observer le calme des hôtesses et stewards servant calmement boissons ou discussions",
         "Lancer un contenu familier téléchargé et tracer votre nom de la main non dominante durant les secousses"
       ]
+    },
+    "es": {
+      "T": "Nervios intensos — Repite \"Incómodo ≠ Peligroso\" + física de gelatina + manos abiertas",
+      "D": "La psicología aeronáutica recuerda que el aire a 800 km/h sostiene las alas con la densidad de una gelatina espesa: la turbulencia es asfalto irregular en el cielo, molesta al cuerpo pero rutinaria para la estructura.",
+      "S": "\"La turbulencia es incómoda, no insegura. Igual que un barco en agua picada o un auto en empedrado, el aire sostiene firmes las alas.\"",
+      "L": [
+        "Coloca las palmas abiertas hacia arriba sobre las piernas (soltar el reposabrazos envía señal física de seguridad).",
+        "Observa a la tripulación servir bebidas o charlar con naturalidad: distinguen al instante lo normal.",
+        "Pon tu audio offline favorito y prueba escribir tu nombre con la mano no dominante durante baches."
+      ]
+    },
+    "pt": {
+      "T": "Nervos altos no voo — Ancore em \"Desconfortável ≠ Perigoso\" + física da gelatina + mãos abertas",
+      "D": "A psicologia aeronáutica explica que o ar a 800 km/h sustenta as asas quase como gelatina densa: turbulência é só estrada esburacada no ar — desconfortável, porém rotineira para o projeto do avião.",
+      "S": "\"Turbulência é desconfortável, não insegura. Como um barco em mar mexido ou carro em paralelepípedo, o ar sustenta firme as asas.\"",
+      "L": [
+        "Abra as palmas para cima sobre as coxas (soltar o braço da poltrona sinaliza segurança à amígdala).",
+        "Observe os comissários conversando ou servindo tranquilos — o corpo deles conhece movimentos normais.",
+        "Coloque áudio offline confortável e tente escrever seu nome com a outra mão durante sacudidas para ocupar a memória."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Éviter café ou alcool avant l’embarquement pour ne pas accélérer le pouls",
         "Boire de l’eau fraîche par petites gorgées au décollage et à l’atterrissage"
       ]
+    },
+    "es": {
+      "T": "Nervios moderados — Descarga media tranquila y elige asiento sobre el ala o pasillo",
+      "D": "Los asientos justo sobre las alas sienten menos cabeceo y el audio conocido suaviza el despegue.",
+      "S": "\"Los baches pasan en minutos; el cinturón y mi respiración me sostienen estable.\"",
+      "L": [
+        "Elige fila sobre las alas (menor oscilación) o pasillo para más aire.",
+        "Evita café o alcohol justo antes de embarcar si aceleran tu pulso.",
+        "Bebe sorbos de agua fría durante ascenso y descenso."
+      ]
+    },
+    "pt": {
+      "T": "Apreensão leve — Baixe mídia calma antes e escolha assento na asa ou corredor",
+      "D": "Poltronas na altura das asas balançam menos e um áudio familiar suaviza a decolagem.",
+      "S": "\"Sacudidas passam em minutos; meu cinto e minha respiração mantêm calma.\"",
+      "L": [
+        "Prefira assento sobre a asa (menor inclinação) ou corredor para sensação de espaço.",
+        "Evite café forte ou álcool antes de voar se acelerarem seu coração.",
+        "Tome goles lentos de água fria na subida e descida."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Bien rester hydraté tout au long des vols longs",
         "Étirer doucement les mollets dans l’allée quand le signal est éteint",
         "Profiter tranquillement de livres ou podcasts téléchargés"
+      ]
+    },
+    "es": {
+      "T": "Viajero sereno — Rutina tranquila en cabina",
+      "D": "Manejas los cambios del vuelo con calma y ritmo constante.",
+      "S": "\"Volar es mi franja tranquila de lectura y descanso sin conexión.\"",
+      "L": [
+        "Hidrátate bien en vuelos largos.",
+        "Estira pantorrillas en el pasillo cuando la señal esté apagada.",
+        "Disfruta libros o pódcast descargados en paz."
+      ]
+    },
+    "pt": {
+      "T": "Passageiro tranquilo — Boa rotina de voo",
+      "D": "Você lida com naturalidade com os movimentos e sons da cabine.",
+      "S": "\"Voar é minha janela calma offline para leitura e descanso.\"",
+      "L": [
+        "Mantenha-se hidratado em voos longos.",
+        "Alongue as panturrilhas no corredor com o sinal desligado.",
+        "Curta livros ou podcasts baixados em paz."
       ]
     }
   }

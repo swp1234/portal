@@ -163,16 +163,82 @@
     "stickyBtn": "タイマー開始 →"
   },
   "es": {
-    "title": "Calentamiento Cognitivo de Enfoque en 2 Minutos | DopaBrain",
-    "heroTitle": "Calentamiento Cognitivo de Enfoque en 2 Minutos",
-    "heroLead": "Limpia el residuo atencional y prepara tu mente para trabajo profundo.",
-    "back": "← Wellness Lab"
+    "title": "Calentamiento Cognitivo de 2 Minutos para Enfoque Profundo | DopaBrain",
+    "metaDesc": "Saltar de chats ruidosos directo a análisis profundo deja \"residuo de atención\" por 20+ minutos. Audita 5 fugas de enfoque y ejecuta un calentamiento de 120 segundos.",
+    "kicker": "ENTRENAMIENTO MENTAL • CALENTAMIENTO ATENCIONAL DE 2 MIN",
+    "heroTitle": "Calentamiento Cognitivo y Preparación de Enfoque en 2 Minutos",
+    "heroLead": "Saltar de notificaciones ruidosas directo a pensar profundo deja residuo mental por 20+ minutos. Detecta 5 fugas de atención y despeja la mente en 120 segundos.",
+    "chip1": "5 Fugas de enfoque",
+    "chip2": "Preparación 2 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU RESIDUO ATENCIONAL PREVIO (1 = ENFOCADO, 5 = DISPERSO)",
+    "step1Title": "¿Qué está consumiendo memoria de trabajo antes de empezar?",
+    "step1Sub": "Tus datos quedan 100% locales en tu navegador.",
+    "inputLabel": "Opcional: El único tema o problema para el que preparo mi mente ahora (100% local):",
+    "ctaBtn": "Crear mi calentamiento mental de 2 minutos",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE PREPARACIÓN COGNITIVA DE 2 MINUTOS",
+    "noteTitle": "Objetivo único de esta sesión",
+    "meterLabel": "Preparación para trabajo profundo",
+    "scriptTitle": "Señal de arranque previa a la sesión",
+    "stepsTitle": "3 pasos rápidos para limpiar residuo atencional en 120 segundos",
+    "stickyTitle": "¿Mente lista? Activa ahora un bloque de cuenta atrás enfocado",
+    "stickySub": "Abre gratis el Temporizador Pomodoro",
+    "stickyBtn": "Iniciar bloque →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Aquecimento Cognitivo de Foco em 2 Minutos | DopaBrain",
-    "heroTitle": "Aquecimento Cognitivo de Foco em 2 Minutos",
-    "heroLead": "Limpe o resíduo de atenção e entre em foco profundo em 120 segundos.",
-    "back": "← Wellness Lab"
+    "title": "Aquecimento Cognitivo de 2 Minutos para Foco Profundo | DopaBrain",
+    "metaDesc": "Pular direto de chats agitados para trabalho denso deixa \"resíduo de atenção\" por 20+ minutos. Audite 5 vazamentos e faça um aquecimento de 120 segundos.",
+    "kicker": "TREINO COGNITIVO • AQUECIMENTO DE ATENÇÃO EM 2 MIN",
+    "heroTitle": "Aquecimento Cognitivo e Preparo de Foco em 2 Minutos",
+    "heroLead": "Sair de mensagens agitadas direto para raciocínio profundo deixa resíduo atencional por 20+ minutos. Mapeie 5 vazamentos e limpe a memória de trabalho em 120s.",
+    "chip1": "5 Vazamentos de foco",
+    "chip2": "Primer de 2 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU RESÍDUO DE ATENÇÃO ANTES DO BLOCO (1 = FOCADO, 5 = DISPERSO)",
+    "step1Title": "O que está roubando memória RAM mental antes de você começar?",
+    "step1Sub": "Tudo permanece 100% privado no navegador local.",
+    "inputLabel": "Opcional: O único tema ou problema para o qual estou preparando o cérebro agora:",
+    "ctaBtn": "Gerar meu aquecimento de foco de 2 minutos",
+    "resultBadge": "PASSO 2 • SEU PRIMER COGNITIVO DE 2 MINUTOS",
+    "noteTitle": "Alvo travado da sessão",
+    "meterLabel": "Prontidão para foco profundo",
+    "scriptTitle": "Comando de largada da sessão",
+    "stepsTitle": "3 passos rápidos para limpar resíduo mental em 120 segundos",
+    "stickyTitle": "Cérebro aquecido? Entre agora num bloco com contagem regressiva",
+    "stickySub": "Abra o Timer Pomodoro gratuito em seguida",
+    "stickyBtn": "Iniciar timer →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "unfinished_chat_loop",
@@ -285,7 +352,9 @@
     "zh": "未了消息残影 — 脑海还在回味刚读的邮件或聊天回复",
     "ja": "未処理チャットの残像 — さっき見た連絡や返信文が頭に残っている",
     "de": "Offener Chat-Rest — Gedanken kreisen um gerade gelesene Nachrichten",
-    "fr": "Résidu de messagerie — Un message ou e-mail récent tourne encore en tête"
+    "fr": "Résidu de messagerie — Un message ou e-mail récent tourne encore en tête",
+    "es": "Residuo de chats abiertos — Seguir repasando mentalmente un correo recién leído",
+    "pt": "Resíduo de mensagens — Ficar reprocessando um e-mail ou chat recém-lido"
   },
   {
     "id": "visual_desk_clutter",
@@ -294,7 +363,9 @@
     "zh": "屏幕视觉杂音 — 15+ 浏览器标签与红点角标争夺视线",
     "ja": "画面の視覚ノイズ — 15個以上のタブと通知バッジが視界に入っている",
     "de": "Visuelles Tab-Chaos — 15+ Tabs und rote Badges konkurrieren um den Blick",
-    "fr": "Encombrement visuel — 15+ onglets et pastilles attirent le regard"
+    "fr": "Encombrement visuel — 15+ onglets et pastilles attirent le regard",
+    "es": "Desorden visual en pantalla — 15+ pestañas y avisos compitiendo por tus ojos",
+    "pt": "Poluição visual na tela — 15+ abas e emblemas disputando sua visão"
   },
   {
     "id": "undefined_first_move",
@@ -303,7 +374,9 @@
     "zh": "起手动作模糊 — 知道主题却没想好前 60 秒先敲什么",
     "ja": "最初の一手が曖昧 — テーマは決まっていても最初の60秒の作業が不明確",
     "de": "Unklarer erster Zug — Thema bekannt, aber die ersten 60 Sekunden sind vage",
-    "fr": "Premier geste flou — Sujet connu mais les 60 premières secondes restent vagues"
+    "fr": "Premier geste flou — Sujet connu mais les 60 premières secondes restent vagues",
+    "es": "Primer paso difuso — Saber el tema general sin tener clara la acción de 60 segundos",
+    "pt": "Primeiro passo vago — Saber o assunto sem definir a primeira ação de 60s"
   },
   {
     "id": "jittery_tempo",
@@ -312,7 +385,9 @@
     "zh": "急躁浅呼吸节律 — 刚匆忙切换过来，呼吸又浅又快",
     "ja": "焦りの浅い呼吸 — 慌ただしい切替直後で呼吸が速く落ち着かない",
     "de": "Gehetztes Tempo — Flache, schnelle Atmung nach hektischem Aufgabenwechsel",
-    "fr": "Rythme agité — Respiration courte et rapide après avoir couru"
+    "fr": "Rythme agité — Respiration courte et rapide après avoir couru",
+    "es": "Agitación residual — Respiración rápida tras ir corriendo entre tareas previas",
+    "pt": "Ritmo agitado — Respiração curta após correr de uma tarefa para outra"
   },
   {
     "id": "phone_in_sight",
@@ -321,9 +396,12 @@
     "zh": "手机留在视线内 — 智能手机屏幕朝上放在余光所及之处",
     "ja": "視界内のスマホ — デスクの上にスマホが表向きで置かれている",
     "de": "Handy im Sichtfeld — Smartphone liegt griffbereit im peripheren Blick",
-    "fr": "Téléphone visible — Smartphone posé face visible dans le champ visuel"
+    "fr": "Téléphone visible — Smartphone posé face visible dans le champ visuel",
+    "es": "Móvil a la vista — Teléfono boca arriba dentro de tu visión periférica",
+    "pt": "Celular no campo de visão — Aparelho virado para cima ao lado do teclado"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Attention Residue — Run Full 2-Minute RAM Flush Before Starting",
@@ -373,6 +451,22 @@
       "Notez toute tâche en suspens sur un pense-bête pour libérer la mémoire de travail.",
       "Éloignez le téléphone de votre vue et passez votre fenêtre en plein écran.",
       "Fixez un point 30 s en respirant lentement, puis tapez la toute première ligne."
+    ],
+    "esT": "Residuo atencional alto — Haz limpieza completa de 2 minutos antes de empezar",
+    "esD": "Los estudios de Sophie Leroy sobre residuo de atención muestran que cambiar de tarea sin cerrar cabos abiertos reduce notablemente el rendimiento. Limpiar vista y notas en 120s despeja tu mesa mental.",
+    "esS": "\"Anoto cualquier pendiente suelto en papel, guardo el móvil, fijo la vista 30 segundos y empiezo.\"",
+    "esL": [
+      "Anota cualquier recado pendiente en un post-it para que la memoria deje de repetirlo.",
+      "Guarda el teléfono fuera de vista y pon la ventana de trabajo a pantalla completa.",
+      "Fija la mirada tranquila en un punto 30 segundos respirando lento y escribe la línea 1."
+    ],
+    "ptT": "Resíduo alto de atenção — Faça limpeza completa de 2 minutos antes de começar",
+    "ptD": "Pesquisas de Sophie Leroy sobre resíduo de atenção mostram que pular entre tarefas sem fechar pontas soltas derruba o foco. Um flush de 120s limpa sua bancada mental.",
+    "ptS": "\"Estaciono cada pensamento solto no papel, escondo o celular, fixo o olhar por 30 segundos e começo.\"",
+    "ptL": [
+      "Anote qualquer pendência num post-it para a memória parar de repetir o lembrete.",
+      "Tire o celular de vista e coloque a janela de trabalho em tela cheia.",
+      "Sustente o olhar calmo num ponto por 30 segundos respirando devagar e digite a linha 1."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Réduisez les fenêtres annexes en une fois.",
       "Nommez précisément la toute première action de 2 minutes.",
       "Lancez un bloc minuté de 25 à 45 minutes."
+    ],
+    "esT": "Dispersión moderada — Pantalla completa y primer paso en 60 segundos",
+    "esD": "Estás muy cerca del flujo: ocultar pestañas sobrantes y nombrar tu primer movimiento desbloquea la concentración.",
+    "esS": "\"Una ventana a pantalla completa, una primera frase exacta.\"",
+    "esL": [
+      "Minimiza las ventanas ajenas en un grupo aparte.",
+      "Nombra la acción exacta de los primeros 2 minutos.",
+      "Activa un temporizador limpio de 25–45 minutos."
+    ],
+    "ptT": "Dispersão moderada — Tela cheia e 1º passo definido em 60s",
+    "ptD": "Você está perto do foco: esconder abas extras e nomear o primeiro passo libera concentração rápida.",
+    "ptS": "\"Uma janela em tela cheia, uma primeira frase exata.\"",
+    "ptL": [
+      "Recolha janelas extras em um grupo minimizado.",
+      "Nomeie a ação concreta dos próximos 2 minutos.",
+      "Ligue um timer limpo de 25 a 45 minutos."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Attaquez immédiatement par le morceau le plus exigeant.",
       "Notez les questions annexes pour après le bloc.",
       "Marchez 5 min sans écran à la fin du minuteur."
+    ],
+    "esT": "Mente despejada — Entra directo al trabajo profundo",
+    "esD": "Residuo mínimo detectado. Arranca el reloj y entra en flujo sin sobreprepararte.",
+    "esS": "\"Empiezo ahora y protejo los próximos 45 minutos.\"",
+    "esL": [
+      "Ataca primero el punto más exigente.",
+      "Anota dudas en un margen para revisarlas tras el bloque.",
+      "Camina 5 minutos sin pantalla al sonar la campana."
+    ],
+    "ptT": "Foco limpo — Entre direto no trabalho profundo",
+    "ptD": "Resíduo mínimo detectado. Dispare o cronômetro e comece sem enrolação.",
+    "ptS": "\"Começo agora e protejo os próximos 45 minutos.\"",
+    "ptL": [
+      "Comece logo pela parte mais desafiadora.",
+      "Anote dúvidas rápidas para ver depois do bloco.",
+      "Dê uma volta de 5 minutos sem telas ao fim do bloco."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_focus_warmup_drill_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Filtro Culpa Falsa vs. Responsabilidad | DopaBrain",
-    "heroTitle": "Filtro de Culpa Falsa",
-    "ctaBtn": "Separar culpa y responsabilidad",
-    "back": "← Wellness Lab"
+    "title": "Filtro de Culpa Falsa vs. Responsabilidad Real | DopaBrain",
+    "metaDesc": "Distingue la responsabilidad sana de 5 trampas de culpa heredada (descansar, poner límites, mal humor ajeno) en tu navegador local.",
+    "keywords": "culpa falsa vs culpa sana, dejar de sentir culpa por descansar, culpa al poner limites, filtro responsabilidad, dopabrain",
+    "kicker": "SOLTAR CULPA FALSA • INTEGRIDAD CLARA",
+    "heroTitle": "Filtro entre Culpa Falsa y Responsabilidad Real",
+    "heroLead": "¿Sientes culpa aplastante solo por descansar, decir no o no arreglar el mal humor ajeno? Evalúa 5 trampas de culpa falsa y separa lo que sí te corresponde.",
+    "chip1": "5 Trampas de culpa",
+    "chip2": "Señal de soltar",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • DETECTA SEÑALES DE CULPA FALSA (1 = LIBRE, 5 = PESADA)",
+    "step1Title": "¿Qué pesos de culpa injusta estás cargando ahora mismo?",
+    "step1Sub": "La culpa sana dice \"falté a mi valor y puedo reparar\". La falsa castiga límites normales.",
+    "inputLabel": "Opcional: 1 peso de culpa injusta que decido soltar hoy (100% local):",
+    "inputPlaceholder": "Ejemplo: Sentirme culpable por tomarme el domingo libre en lugar de contestar cosas no urgentes",
+    "ctaBtn": "Filtrar culpa y armar plan de liberación",
+    "resultBadge": "PASO 2 • TU VEREDICTO DE CULPA VS. RESPONSABILIDAD",
+    "noteTitle": "El peso injusto que suelto hoy",
+    "meterLabel": "Libertad frente a culpa falsa",
+    "scriptTitle": "Chequeo realista cuando golpea la culpa falsa",
+    "stepsTitle": "3 pasos para soltar culpas heredadas o injustas",
+    "stickyTitle": "¿Sientes a menudo que debes gestionar las emociones de todos?",
+    "stickySub": "Haz la Auditoría de Codependencia e Interdependencia",
+    "stickyBtn": "Ir a auditoría →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Filtro Culpa Falsa vs. Responsabilidade | DopaBrain",
-    "heroTitle": "Filtro de Culpa Falsa",
-    "ctaBtn": "Separar culpa real",
-    "back": "← Wellness Lab"
+    "title": "Filtro entre Culpa Falsa e Responsabilidade Real | DopaBrain",
+    "metaDesc": "Separe responsabilidade saudável de 5 armadilhas de culpa herdada (descansar, impor limites, humor dos outros) diretamente no seu navegador.",
+    "keywords": "culpa falsa vs responsabilidade, parar de sentir culpa por descansar, culpa apos limites, dopabrain",
+    "kicker": "SOLTAR CULPA FALSA • INTEGRIDADE LIMPA",
+    "heroTitle": "Filtro de Culpa Falsa e Responsabilidade Real",
+    "heroLead": "Esmagado pela culpa só por descansar, dizer não ou não consertar o mau humor alheio? Audite 5 armadilhas de culpa falsa e devolva o que não é seu.",
+    "chip1": "5 Armadilhas de culpa",
+    "chip2": "Comando para soltar",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • VEJA SINAIS DE CULPA FALSA AGORA (1 = LIVRE, 5 = PESADA)",
+    "step1Title": "Quais pesos injustos de culpa você anda carregando agora?",
+    "step1Sub": "Culpa saudável aponta um valor quebrado para reparar; culpa falsa pune limites normais.",
+    "inputLabel": "Opcional: 1 culpa injusta que escolho deixar no chão hoje (100% local):",
+    "inputPlaceholder": "Exemplo: Culpa por tirar o domingo livre em vez de responder recados não urgentes",
+    "ctaBtn": "Filtrar culpa e gerar plano de alívio",
+    "resultBadge": "PASSO 2 • SEU VEREDICTO DE CULPA VS. RESPONSABILIDADE",
+    "noteTitle": "O peso injusto que solto hoje",
+    "meterLabel": "Liberdade frente à culpa falsa",
+    "scriptTitle": "Teste de realidade quando a culpa falsa bater",
+    "stepsTitle": "3 passos para soltar culpas injustas ou antigas",
+    "stickyTitle": "Sente com frequência que precisa gerenciar o humor de todo mundo?",
+    "stickySub": "Faça a Auditoria de Codependência e Interdependência",
+    "stickyBtn": "Ir para auditoria →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "Falsche Schuld vs. Verantwortung-Filter | DopaBrain",
@@ -147,6 +217,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "no_guilt",
@@ -155,7 +226,9 @@
     "zh": "拒绝内疚感 — 仅仅因为礼貌推掉额外请求就觉得自己“很自私”",
     "ja": "断る罪悪感 — 丁寧に断っただけなのに自分が冷たい・わがままだと感じる",
     "de": "Grenzen-Schuldgefühl — Sich „egoistisch“ fühlen, nur weil man eine Bitte ablehnt",
-    "fr": "Culpabilité de dire non — Se sentir « égoïste » simplement pour avoir refusé un service"
+    "fr": "Culpabilité de dire non — Se sentir « égoïste » simplement pour avoir refusé un service",
+    "es": "Culpa al poner límites — Sentirte \"egoísta\" solo por rechazar un favor extra",
+    "pt": "Culpa ao impor limites — Sentir-se \"egoísta\" apenas por recusar um favor extra"
   },
   {
     "id": "rest_guilt",
@@ -164,7 +237,9 @@
     "zh": "休息内疚感 — 只要坐下来放松充电就焦虑不安，觉得自己不配休息",
     "ja": "休む罪悪感 — 何もせず休んでいると怠けている気がして落ち着かない",
     "de": "Ruhe-Schuldgefühl — Unruhe oder schlechtes Gewissen beim Ausruhen",
-    "fr": "Culpabilité du repos — Anxiété dès que vous vous posez pour récupérer"
+    "fr": "Culpabilité du repos — Anxiété dès que vous vous posez pour récupérer",
+    "es": "Culpa por descansar — Sentir ansiedad o poco mérito cuando paras a recargarte",
+    "pt": "Culpa ao descansar — Ansiedade ou sensação de não merecer ao parar para recarregar"
   },
   {
     "id": "mood_guilt",
@@ -173,7 +248,9 @@
     "zh": "他人情绪包揽 — 另一个成年人失望或压力大时，自动觉得是自己的错",
     "ja": "他人の機嫌への罪悪感 — 他の大人が不機嫌や落ち込みを見せると自分のせいに思える",
     "de": "Schuld für fremde Stimmung — Sich schuldig fühlen, wenn ein anderer Erwachsener enttäuscht ist",
-    "fr": "Culpabilité face à l’humeur d’autrui — Vous sentir en faute dès qu’un autre adulte est déçu"
+    "fr": "Culpabilité face à l’humeur d’autrui — Vous sentir en faute dès qu’un autre adulte est déçu",
+    "es": "Culpa por emociones ajenas — Sentirte responsable si otro adulto está molesto o estresado",
+    "pt": "Culpa pelo humor alheio — Sentir que errou quando outro adulto fica frustrado"
   },
   {
     "id": "hindsight",
@@ -182,7 +259,9 @@
     "zh": "事后诸葛自责 — 拿着今天才有的信息去严厉审判当年不知情的自己",
     "ja": "後知恵での自己批判 — 当時は知らなかった情報で過去の自分を厳しく責める",
     "de": "Unfaire Rückblick-Schuld — Das frühere Ich mit heutigem Wissen hart verurteilen",
-    "fr": "Culpabilité rétrospective — Juger votre passé avec des informations que vous n’aviez pas"
+    "fr": "Culpabilité rétrospective — Juger votre passé avec des informations que vous n’aviez pas",
+    "es": "Culpa injusta retroactiva — Juzgar a tu yo pasado con datos que entonces no tenías",
+    "pt": "Culpa injusta do passado — Julgar seu eu de antes com informações que só tem hoje"
   },
   {
     "id": "outgrow",
@@ -191,9 +270,12 @@
     "zh": "成长变化内疚 — 因为优先级、习惯或精力边界改变而对旧期待感到抱歉",
     "ja": "変化への罪悪感 — 優先順位や体力限界が変わった今の自分を申し訳なく思う",
     "de": "Entwicklungs-Schuld — Sich schuldig fühlen, weil sich Prioritäten oder Grenzen geändert haben",
-    "fr": "Culpabilité d’évoluer — Vous sentir coupable que vos priorités ou limites aient changé"
+    "fr": "Culpabilité d’évoluer — Vous sentir coupable que vos priorités ou limites aient changé",
+    "es": "Culpa al cambiar — Sentirte culpable por cambiar prioridades, hábitos o límites de energía",
+    "pt": "Culpa por amadurecer — Sentir culpa ao mudar prioridades, hábitos ou limites"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Heavy False-Guilt Overload — Apply the Two-Question Integrity Test",
@@ -243,6 +325,22 @@
       "Posez 2 questions factuelles : (1) Ai-je nui volontairement ? (2) Une réparation réelle s’impose-t-elle ? Sinon, étiquetez « Fausse culpabilité ».",
       "Laissez l’inconfort passer 10 minutes SANS annuler votre limite.",
       "Offrez à votre passé la même bienveillance qu’à un ami proche."
+    ],
+    "esT": "Sobrecarga de culpa falsa — Aplica la prueba de dos preguntas de integridad",
+    "esD": "Cargas deuda emocional que nunca contrajiste. Decepcionar la expectativa ajena NO equivale a herir a alguien: permite límites humanos normales sin autocastigo.",
+    "esS": "\"¿Actué con crueldad o rompí una promesa? No: solo respeté un límite humano razonable. La decepción ajena es soportable y no tengo por qué castigarme.\"",
+    "esL": [
+      "Haz dos preguntas de hechos: (1) ¿Dañé a alguien adrede? (2) ¿Hace falta una reparación real? Si ambas son no, nómbrala \"Culpa Falsa\".",
+      "Deja que la incomodidad de culpa repose 10 minutos de fondo SIN deshacer tu límite.",
+      "Ten con tu yo pasado la misma compasión que darías a un amigo cercano."
+    ],
+    "ptT": "Excesso de culpa falsa — Aplique o teste das duas perguntas de integridade",
+    "ptD": "Você carrega dívida emocional que não contraiu. Frustrar uma preferência alheia NÃO é machucar alguém — sustente limites humanos normais sem autopunição.",
+    "ptS": "\"Agi com crueldade ou quebrei promessa? Não — apenas respeitei um limite humano justo. Frustração é administrável e não exige punição.\"",
+    "ptL": [
+      "Pergunte dois fatos: (1) Feri alguém de propósito? (2) Existe reparo objetivo pendente? Se ambos forem não, rotule como \"Culpa Falsa\".",
+      "Sustente o desconforto leve da culpa por 10 minutos SEM voltar atrás no limite combinado.",
+      "Ofereça ao seu eu do passado a mesma graça que daria a um amigo querido."
     ]
   },
   "mid": {
@@ -293,6 +391,22 @@
       "Si une petite erreur existe, réparez simplement une fois et refermez le dossier.",
       "Planifiez 30 minutes de repos sans culpabilité cette semaine.",
       "Remarquez quand la « culpabilité » n’est que le signe d’une nouvelle habitude saine."
+    ],
+    "esT": "Señales mixtas — Separa reparación limpia de sobre-responsabilidad",
+    "esD": "Parte de tu incomodidad nace de tu cuidado y conciencia. Conserva la integridad real y suelta la autoflagelación.",
+    "esS": "\"Asumo lo que sí es mío con limpieza y suelto la obligación de gestionar cómo reaccionan otros a mis límites.\"",
+    "esL": [
+      "Si hubo un error pequeño real, haz 1 reparación concreta y cierra el ciclo sin rumiar.",
+      "Practica 30 minutos de descanso sin culpa esta semana como mantenimiento del sistema nervioso.",
+      "Distingue cuándo la \"culpa\" es solo falta de costumbre de un hábito más sano."
+    ],
+    "ptT": "Sinais mistos — Separe reparo limpo de excesso de responsabilidade",
+    "ptD": "Parte do incômodo vem do seu senso de cuidado. Guarde a responsabilidade justa e solte o excesso.",
+    "ptS": "\"Assumo limpo a minha parte e solto o peso de controlar como os outros reagem aos meus limites.\"",
+    "ptL": [
+      "Se houve erro real pequeno, faça 1 ajuste direto e encerre sem ruminação.",
+      "Pratique 30 minutos de descanso sem culpa nesta semana como cuidado básico.",
+      "Note quando a \"culpa\" é apenas estranhamento diante de um hábito mais saudável."
     ]
   },
   "high": {
@@ -343,9 +457,26 @@
       "Gardez le réflexe rapide des 2 questions factuelles.",
       "Incarnez un repos serein et des limites claires autour de vous.",
       "Faites confiance aux choix simples et honnêtes plutôt qu’aux longues excuses."
+    ],
+    "esT": "Responsabilidad clara — Integridad sin autocastigo",
+    "esD": "Distingues con nitidez valores reales de culpas heredadas o manipuladoras.",
+    "esS": "\"Valoro mucho la integridad, y cuidar mi descanso y límites es parte de ser confiable.\"",
+    "esL": [
+      "Sigue usando chequeos breves de hechos cuando aparezcan viejos ecos de culpa.",
+      "Modela descanso sano y límites claros a tu alrededor.",
+      "Celebra decisiones directas en lugar de justificarte por ansiedad."
+    ],
+    "ptT": "Responsabilidade limpa — Integridade sem autoataque",
+    "ptD": "Você diferencia bem valores reais de culpas herdadas ou manipulativas.",
+    "ptS": "\"Prezo pela integridade, e respeitar meu descanso e limites faz parte de ser confiável.\"",
+    "ptL": [
+      "Continue aplicando checagens de fatos sempre que ecoarem culpas antigas.",
+      "Dê exemplo de descanso tranquilo e limites claros ao redor.",
+      "Prefira escolhas simples e sinceras em vez de explicações ansiosas."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_guilt_filter_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -357,7 +488,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

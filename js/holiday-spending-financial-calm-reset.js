@@ -155,74 +155,82 @@
     "metaDesc": "年末の交際費や1月のカード請求不安を整理し、3バケットの安心予算プランを作ります。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Culpa por Gastos de Fin de Año y Calma Financiera 2027 | DopaBrain",
+    "metaDesc": "¿Sientes presión de regalos en diciembre, fatiga por precios o temor al extracto de enero? Ordena 5 bucles de estrés financiero en un plan simple de 3 bloques.",
+    "kicker": "BIENESTAR FINANCIERO 2026–2027 • GASTOS Y CALMA ECONÓMICA",
+    "heroTitle": "Plan de Calma Financiera ante Gastos de Fin de Año 2027",
+    "heroLead": "¿Presión por regalos de diciembre, inflación o miedo a mirar la tarjeta en enero? Revisa 5 bucles de estrés económico y arma tu presupuesto sereno en 3 cubos.",
+    "chip1": "5 Bucles de dinero",
+    "chip2": "Plan de 3 bloques",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU ESTRÉS FINANCIERO DE FIN DE AÑO (1 = SERENO, 5 = ALTO)",
+    "step1Title": "¿Dónde presiona más el bolsillo ahora mismo?",
+    "step1Sub": "Tus datos nunca salen de tu navegador local.",
+    "inputLabel": "Opcional: Un tope de gasto o cancelación de suscripción que haré esta semana:",
+    "ctaBtn": "Crear mi plan de calma financiera 2027",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CLARIDAD ECONÓMICA SIN CULPA",
+    "noteTitle": "Mi límite financiero concreto esta semana",
+    "meterLabel": "Índice de calma y claridad financiera",
+    "scriptTitle": "Guion amable sin incomodidad para regalos o cenas",
+    "stepsTitle": "3 pasos para calmar la ansiedad económica en 15 minutos",
+    "stickyTitle": "Mira cómo el estrés financiero impacta tu carga global de tensión",
+    "stickySub": "Haz gratis el Test de Estrés en 2 minutos",
+    "stickyBtn": "Test de estrés →",
     "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
     "shareBtn": "Compartir herramienta",
     "faqTitle": "Preguntas frecuentes",
     "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Guion copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Calma Financiera Fin de Año y Presupuesto 2027 | DopaBrain",
-    "heroTitle": "Calma Financiera Fin de Año y Presupuesto 2027",
-    "heroLead": "Reduce la culpa por gastos navideños y organiza un plan tranquilo de 3 bloques para 2027.",
-    "metaDesc": "Reduce la culpa por gastos navideños y organiza un plan tranquilo de 3 bloques para 2027."
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Culpa nos Gastos de Fim de Ano e Calma Financeira 2027 | DopaBrain",
+    "metaDesc": "Sentindo pressão de presentes em dezembro, aperto de preços ou receio da fatura de janeiro? Organize 5 ciclos de estresse num plano simples de 3 potes.",
+    "kicker": "SAÚDE FINANCEIRA 2026–2027 • GASTOS E CALMA COM DINHEIRO",
+    "heroTitle": "Plano de Calma Financeira nos Gastos de Fim de Ano 2027",
+    "heroLead": "Pressão por presentes de fim de ano, inflação ou receio de abrir o app do banco em janeiro? Mapeie 5 gatilhos localmente e organize 3 potes simples.",
+    "chip1": "5 Ciclos de estresse",
+    "chip2": "Plano de 3 potes",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS SINAIS DE APERTO FINANCEIRO (1 = CALMO, 5 = ALTO)",
+    "step1Title": "Onde a pressão financeira está pesando mais agora?",
+    "step1Sub": "Suas respostas permanecem 100% no navegador local.",
+    "inputLabel": "Opcional: Um teto de gasto ou corte de assinatura que farei esta semana (100% local):",
+    "ctaBtn": "Gerar meu plano de calma financeira 2027",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CLAREZA FINANCEIRA SEM CULPA",
+    "noteTitle": "Meu limite financeiro concreto",
+    "meterLabel": "Índice de calma e clareza financeira",
+    "scriptTitle": "Fala leve e sem climão para combinar presentes ou jantares",
+    "stepsTitle": "3 ações para acalmar a ansiedade financeira em 15 minutos",
+    "stickyTitle": "Veja como o estresse financeiro soma na sua carga geral",
+    "stickySub": "Faça o Check-up de Estresse gratuito em 2 min",
+    "stickyBtn": "Check-up →",
     "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
     "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
     "privacy": "Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Roteiro copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Calma Financeira Fim de Ano e Plano 2027 | DopaBrain",
-    "heroTitle": "Calma Financeira Fim de Ano e Plano 2027",
-    "heroLead": "Alivie a ansiedade dos gastos de dezembro e crie um plano local de 3 blocos para 2027.",
-    "metaDesc": "Alivie a ansiedade dos gastos de dezembro e crie um plano local de 3 blocos para 2027."
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -435,6 +443,7 @@
     "metaDesc": "Aralık harcama stresini ve Ocak fatura kaygısını 3 bölmeli sakin planla azaltın."
   }
 };
+
   var AXES = [
   {
     "id": "statement_avoidance",
@@ -443,7 +452,9 @@
     "zh": "账单鸵鸟效应 — 年末花完不敢点开银行和信用卡账单",
     "ja": "明細ダチョウ効果 — 年末の出費が怖くてカード明細を開けない",
     "de": "Kontoauszug-Vermeidung — Angst, nach den Feiertagen den Kontostand zu öffnen",
-    "fr": "Effet autruche bancaire — Peur d’ouvrir le relevé de carte après les fêtes"
+    "fr": "Effet autruche bancaire — Peur d’ouvrir le relevé de carte après les fêtes",
+    "es": "Efecto avestruz — Evitar abrir la app del banco por miedo a ver el saldo de diciembre",
+    "pt": "Efeito avestruz — Evitar abrir o aplicativo do banco por medo do total de dezembro"
   },
   {
     "id": "gift_comparison",
@@ -452,7 +463,9 @@
     "zh": "送礼面子攀比 — 怕显得小气而超出预算买礼物或请客",
     "ja": "ギフト・交際費の見栄 — ケチに見られたくなくて予算を超えてしまう",
     "de": "Geschenk-Vergleich — Aus Höflichkeit mehr ausgeben als geplant",
-    "fr": "Pression des cadeaux — Dépasser son budget par peur de paraître radin"
+    "fr": "Pression des cadeaux — Dépasser son budget par peur de paraître radin",
+    "es": "Presión de regalos y encuentros — Gastar de más por igualar expectativas ajenas",
+    "pt": "Pressão por presentes e festas — Gastar além da conta para acompanhar os outros"
   },
   {
     "id": "inflation_fatigue",
@@ -461,7 +474,9 @@
     "zh": "物价疲惫感 — 感觉今年过节样样更贵，心里隐隐发慌",
     "ja": "物価高疲れ — 例年より何でも高く感じ、漠然とした焦りがある",
     "de": "Preis-Erschöpfung — Gefühl, alles sei spürbar teurer geworden",
-    "fr": "Fatigue inflation — Impression que tout coûte plus cher, tension sourde"
+    "fr": "Fatigue inflation — Impression que tout coûte plus cher, tension sourde",
+    "es": "Fatiga del costo de vida — Tensión constante por compras diarias, alquiler y tarifas",
+    "pt": "Fadiga do custo de vida — Tensão constante com mercado, moradia e preços altos"
   },
   {
     "id": "late_night_spiral",
@@ -470,7 +485,9 @@
     "zh": "深夜算账焦虑 — 躺床上脑补一月账单压力越想越睡不着",
     "ja": "深夜のお金不安 — 布団の中で1月の引き落としを想像して眠れない",
     "de": "Nächtliches Geldgrübeln — Im Bett über Januar-Rechnungen wachliegen",
-    "fr": "Angoisse nocturne — Ruminer les factures de janvier au lit"
+    "fr": "Angoisse nocturne — Ruminer les factures de janvier au lit",
+    "es": "Cuentas catastróficas a las 2 AM — Hacer sumas de miedo en la cabeza en vez de papel",
+    "pt": "Contas às 2h da manhã — Fazer previsões trágicas na cabeça em vez do papel"
   },
   {
     "id": "post_purchase_guilt",
@@ -479,9 +496,12 @@
     "zh": "消费后强烈自责 — 买完本该开心的东西却被愧疚感淹没",
     "ja": "購入後の強い罪悪感 — 楽しいはずの出費のあとに自己嫌悪が押し寄せる",
     "de": "Kaufreue & Schuld — Selbstvorwürfe statt Freude nach Feiertagsausgaben",
-    "fr": "Culpabilité post-achat — Regrets lourds après des dépenses festives"
+    "fr": "Culpabilité post-achat — Regrets lourds après des dépenses festives",
+    "es": "Resaca de culpa al gastar — Castigarte por compras pasadas en lugar de ajustar hacia adelante",
+    "pt": "Ressaca de culpa pós-gasto — Se culpar por compras antigas em vez de ajustar o mês"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Money Tension — Replace Vague Dread With a 10-Minute Numbers Snapshot",
@@ -531,6 +551,22 @@
       "Regardez calmement le total demain en journée pendant 5 minutes avec une boisson chaude.",
       "Prévoyez une « semaine douce petit budget » en janvier pour rééquilibrer sereinement.",
       "Coupez 2 abonnements dormants dès aujourd’hui."
+    ],
+    "esT": "Tensión alta — Cambia el miedo vago por una foto real de números en 10 minutos",
+    "esD": "Los números ocultos siempre parecen el doble de graves en la mente que en papel. Mirarlos 10 minutos con luz del día y armar 3 bloques para enero baja de inmediato la alerta.",
+    "esS": "\"Este año estoy simplificando gastos y cuidando tranquilidad: ¿te parece si omitimos regalos grandes y solo nos vemos a tomar un café o hacemos amigo secreto de tope bajo?\"",
+    "esL": [
+      "Abre la app bancaria 10 minutos a plena luz del día (nunca de madrugada) y anota totales reales.",
+      "Cancela ahora mismo 2 suscripciones sin uso para liberar flujo inmediato en 2027.",
+      "Divide enero en 3 bloques simples: Esenciales, Colchón/Deuda mínima y Gustos sin culpa."
+    ],
+    "ptT": "Tensão alta — Troque o medo vago por um retrato dos números em 10 minutos",
+    "ptD": "Números não vistos parecem 2x piores na cabeça do que no papel. Olhar o extrato por 10 minutos de dia e dividir janeiro em 3 potes reduz o alerta na hora.",
+    "ptS": "\"Estou mantendo esse fim de ano bem simples por aqui — topa pular troca de presentes caros e só tomar um café juntos ou fazer amigo oculto com limite baixinho?\"",
+    "ptL": [
+      "Abra os apps bancários por 10 minutos à luz do dia (nunca de madrugada) e anote os totais exatos.",
+      "Cancele agora 2 assinaturas paradas para ganhar alívio imediato no caixa de 2027.",
+      "Monte janeiro em 3 potes: Essenciais, Dívida/Reserva e Lazer sem culpa."
     ]
   },
   "mid": {
@@ -581,6 +617,22 @@
       "Fixez un plafond clair et serein pour les derniers achats.",
       "Offrez-vous 10 jours sans achats impulsifs début janvier.",
       "Souvenez-vous : les meilleurs souvenirs ne dépendent pas du prix."
+    ],
+    "esT": "Aprieto manejable — Fija un tope previo y automatiza un ajuste de enero",
+    "esD": "Tener un techo claro en diciembre quita culpa al decidir y protege la calma en enero.",
+    "esS": "\"Este año priorizo una meta tranquila de ahorro 2027, así que mantengo un tope fijo este mes.\"",
+    "esL": [
+      "Aplica regla de espera de 24 horas antes de compras online no esenciales.",
+      "Agenda una revisión financiera rápida de 15 minutos cada domingo.",
+      "Programa el 2 de enero aunque sea una transferencia automática pequeña para crear inercia."
+    ],
+    "ptT": "Aperto controlável — Trave um teto agora e automatize um ajuste em janeiro",
+    "ptD": "Definir um teto visível para dezembro elimina culpa na hora das compras.",
+    "ptS": "\"Estou focando numa meta calma de reserva para 2027, então fechei um orçamento fixo para festas.\"",
+    "ptL": [
+      "Use regra de espera de 24 horas para qualquer carrinho online não essencial.",
+      "Faça uma checagem dominical de 15 minutos das contas uma vez por semana.",
+      "Automatize no dia 2 de janeiro até um valor pequeno semanal para criar ritmo."
     ]
   },
   "high": {
@@ -631,9 +683,26 @@
       "Conservez votre suivi simple et apaisé.",
       "Notez une astuce réussie à réutiliser l’an prochain.",
       "Profitez de chaque moment chaleureux l’esprit léger."
+    ],
+    "esT": "Temple financiero sólido — Límites claros rumbo a 2027",
+    "esD": "Tu gasto acompaña tus valores sin espirales de vergüenza. Haz una limpieza rápida de renovaciones anuales.",
+    "esS": "\"Claridad gana a perfección: cada revisión serena refuerza mi confianza financiera.\"",
+    "esL": [
+      "Revisa renovaciones automáticas anuales antes del 31 de diciembre.",
+      "Fija un pequeño presupuesto alegre sin culpa para enero.",
+      "Revisa tu fondo de imprevistos una vez por trimestre."
+    ],
+    "ptT": "Equilíbrio financeiro sólido — Limites claros rumo a 2027",
+    "ptD": "Seu consumo conversa com seus valores sem culpa. Revise assinaturas anuais antes da virada.",
+    "ptS": "\"Clareza vence perfeição — cada revisão calma fortalece minha segurança.\"",
+    "ptL": [
+      "Audite renovações automáticas anuais antes de 31 de dezembro.",
+      "Separe um pequeno orçamento alegre para janeiro sem culpa.",
+      "Revise sua reserva de emergência trimestralmente."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_holiday_money_2026_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +714,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v40-wave-p8-wave11-es-pt-storycards';
+const CACHE_NAME = 'dopabrain-portal-v41-wave-p9-wave12-es-pt';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
