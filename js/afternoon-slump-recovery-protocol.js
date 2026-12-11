@@ -171,16 +171,86 @@
     "stickyBtn": "10分休息音 →"
   },
   "es": {
-    "title": "Protocolo de Recuperación para el Bajón de las 3 PM | DopaBrain",
-    "heroTitle": "Protocolo de Recuperación para el Bajón de las 3 PM",
-    "heroLead": "Supera la somnolencia vespertina sin café tarde con caminata y descanso NSDR de 10 min.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planificador de Bajón de las 3 PM y Recuperación NSDR 10 Min | DopaBrain",
+    "heroTitle": "Planificador de Bajón de las 3 PM y Recuperación NSDR 10 Min",
+    "heroLead": "¿Chocas contra un muro cada tarde entre las 2 y las 4 PM? Audita 5 detonantes circadianos y metabólicos en local y arma un reseteo de 10 min sin cafeína.",
+    "metaDesc": "¿Te quedas sin energía cada tarde entre las 2 y 4 PM? Evalúa 5 causas circadianas en local y crea un protocolo NSDR o de luz solar de 10 minutos sin cafeína.",
+    "kicker": "CIENCIA DE LA ENERGÍA • RECUPERACIÓN 3 PM Y NSDR 10 MIN",
+    "chip1": "5 Causas del Bajón",
+    "chip2": "Plan NSDR 10 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU BAJÓN DE ENERGÍA DE 2–4 PM (1 = ESTABLE, 5 = DESPLOME)",
+    "step1Title": "¿Qué hace que tu enfoque vespertino caiga en picado?",
+    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Mi pausa de recarga de 10 min sin cafeína a las 2:30 PM (100 % local):",
+    "ctaBtn": "Crear mi Protocolo de Recuperación de las 3 PM",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE RECARGA SIN CAFEÍNA A LAS 3 PM",
+    "noteTitle": "Mi Recarga Programada a las 2:30 PM",
+    "meterLabel": "Estabilidad de Energía Vespertina",
+    "scriptTitle": "Señal de Reinicio Tras el Almuerzo",
+    "stepsTitle": "3 Formas Rápidas de Superar el Bajón Sin Arruinar Tu Sueño Nocturno",
+    "stickyTitle": "¿Quieres ruido marrón suave para 10 minutos de descanso NSDR con ojos cerrados?",
+    "stickySub": "Abre gratis el Mezclador de Ruido Blanco para descansar 10 min",
+    "stickyBtn": "Audio 10m →"
   },
   "pt": {
-    "title": "Protocolo de Recuperação para a Queda das 15h | DopaBrain",
-    "heroTitle": "Protocolo de Recuperação para a Queda das 15h",
-    "heroLead": "Vença o cansaço pós-almoço sem café tarde com caminhada leve e NSDR de 10 min.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planejador de Queda das 15h e Recuperação NSDR 10 Min | DopaBrain",
+    "heroTitle": "Planejador de Queda das 15h e Recuperação NSDR de 10 Min",
+    "heroLead": "Sente o foco despencar toda tarde entre 14h e 16h? Audite 5 gatilhos circadianos e metabólicos localmente e crie uma recarga de 10 min sem cafeína.",
+    "metaDesc": "Bate um muro toda tarde entre 14h e 16h? Audite 5 causas circadianas localmente e monte um protocolo NSDR ou de luz natural de 10 minutos sem cafeína.",
+    "kicker": "CIÊNCIA DA ENERGIA • QUEDA DAS 15H E RECUPERAÇÃO NSDR",
+    "chip1": "5 Causas da Queda",
+    "chip2": "Plano NSDR 10 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEU PADRÃO DE QUEDA 14H–16H (1 = FIRME, 5 = EXAUSTO)",
+    "step1Title": "O que faz sua concentração despencar no meio da tarde?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Minha pausa de recarga de 10 min sem cafeína às 14h30 (100 % local):",
+    "ctaBtn": "Montar Protocolo de Recuperação das 15h",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE RECARGA DAS 15H SEM CAFEÍNA",
+    "noteTitle": "Minha Recarga Agendada para 14h30",
+    "meterLabel": "Estabilidade de Energia à Tarde",
+    "scriptTitle": "Sinal de Reset Pós-Almoço",
+    "stepsTitle": "3 Formas Rápidas de Vencer o Sono da Tarde Sem Estragar a Noite",
+    "stickyTitle": "Quer ruído marrom leve para 10 minutos de NSDR de olhos fechados?",
+    "stickySub": "Abra grátis o Mixer de Ruído Branco para descanso de 10 min",
+    "stickyBtn": "Som 10m →"
   },
   "de": {
     "title": "15-Uhr-Energietief & 10-Minuten-NSDR-Erholungsplan | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "精制碳水午餐飙升 — 缺蛋白与膳食纤维，全是白面、白米或甜饮",
     "ja": "精製糖質ランチ急騰 — タンパク質・食物繊維なしで麺・白米・甘い飲料中心",
     "de": "Kurzkettiger Carbs-Lunch — Pasta, weißer Reis oder Süßes ohne Eiweiß/Ballaststoffe",
-    "fr": "Déjeuner trop glucidique — Pâtes, riz blanc ou boissons sucrées pauvres en protéines/fibres"
+    "fr": "Déjeuner trop glucidique — Pâtes, riz blanc ou boissons sucrées pauvres en protéines/fibres",
+    "es": "Pico por carbohidratos refinados — Almuerzo de pasta, arroz blanco o dulces sin proteína ni fibra",
+    "pt": "Pico glicêmico no almoço — Massa, arroz branco ou doce sem proteína e fibras"
   },
   {
     "id": "zero_lunch_walk",
@@ -307,7 +379,9 @@
     "zh": "吃完立刻黏回椅子 — 饭后连 5 分钟站立或散步都没走",
     "ja": "食後すぐデスク張り付き — 昼食後に5分も歩かず椅子へ座り込む",
     "de": "Sofort wieder am Schreibtisch — Nach dem Essen keine 5 Minuten Stehen oder Gehen",
-    "fr": "Retour immédiat au siège — Zéro 5 minutes de marche ou station debout après le repas"
+    "fr": "Retour immédiat au siège — Zéro 5 minutes de marche ou station debout après le repas",
+    "es": "Tarde pegado a la silla — Cero caminata o estar de pie 5 minutos después de comer",
+    "pt": "Tarde travada na cadeira — Zero caminhada de 5 minutos após o almoço"
   },
   {
     "id": "heavy_task_at_trough",
@@ -316,7 +390,9 @@
     "zh": "在生理低谷硬啃重活 — 偏偏把高难度深度写作排进下午 3 点",
     "ja": "最低谷に重労働配置 — 生体リズムの谷間に最難関の執筆・分析を入れてしまう",
     "de": "Schwere Aufgabe um 15 Uhr — Anspruchsvollstes Schreiben mitten ins biologische Tief legen",
-    "fr": "Tâche lourde à 15h — Programmer la rédaction analytique en plein creux circadien"
+    "fr": "Tâche lourde à 15h — Programmer la rédaction analytique en plein creux circadien",
+    "es": "Tarea equivocada a las 3 PM — Programar análisis denso justo en el valle circadiano natural",
+    "pt": "Tarefa errada às 15h — Agendar escrita ou análise pesada bem no vale circadiano"
   },
   {
     "id": "scroll_break_trap",
@@ -325,7 +401,9 @@
     "zh": "假性手机“休息” — 午休全在刷信息流，眼睛大脑一刻没停",
     "ja": "偽のスマホ休憩 — 昼休み中タイムラインを見て目と脳を休ませていない",
     "de": "Falsche Handy-Pause — In der Pause durch Feeds scrollen statt Augen & Kopf zu erholen",
-    "fr": "Fausse pause écran — Scroller les fils à midi au lieu de reposer yeux et cerveau"
+    "fr": "Fausse pause écran — Scroller les fils à midi au lieu de reposer yeux et cerveau",
+    "es": "Pausa falsa con el móvil — Mirar redes al comer en vez de dejar descansar mente y ojos",
+    "pt": "Pausa falsa no celular — Rolar feeds no almoço sem descansar visão nem cérebro"
   },
   {
     "id": "sleep_debt_carryover",
@@ -334,7 +412,9 @@
     "zh": "不足 7 小时睡眠欠债 — 带着累计缺觉撑到下午两三点彻底反扑",
     "ja": "7時間未満の睡眠負債 — 積み上がった寝不足が14時台に一気に押し寄せる",
     "de": "Unter-7h-Schlafschuld — Mit aufgestautem Defizit ins 14-Uhr-Fenster starten",
-    "fr": "Dette sous 7h de sommeil — Arriver à 14h déjà vidé(e) par le manque de sommeil"
+    "fr": "Dette sous 7h de sommeil — Arriver à 14h déjà vidé(e) par le manque de sommeil",
+    "es": "Arrastre de menos de 7 h de sueño — Llegar a las 2 PM ya con deuda acumulada",
+    "pt": "Dívida de sono (<7h) — Chegar às 14h já rodando no prejuízo acumulado"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Si le coup de barre arrive vers 14h30, fermez les yeux 10 min avec expirations lentes (max 20 min).",
         "Placez tâches légères ou appels de 14h30 à 16h et gardez le travail profond le matin."
       ]
+    },
+    "es": {
+      "T": "Bajón profundo a las 3 PM — Une 10 min de caminata + 10 min de NSDR ojos cerrados",
+      "D": "La biología circadiana produce un descenso natural de alerta 7–8 horas tras despertar, amplificado por almuerzos altos en carbohidratos. Caminar 10 minutos aplana la glucosa y 10 minutos de descanso profundo sin sueño (NSDR) restauran la mente sin cafeína tardía.",
+      "S": "«Diez minutos de luz solar tras comer más diez minutos en silencio con ojos cerrados rinden más que un café doble a las 3 PM.»",
+      "L": [
+        "Prioriza proteína y verdura al almorzar y camina a paso ágil 8–10 minutos justo después.",
+        "Si llega el sueño sobre las 2:30 PM, cierra los ojos 10 minutos exhalando lento (sin móvil, máximo 20 min).",
+        "Mueve tareas ligeras, respuestas o llamadas al tramo 2:30–4:00 PM y deja el trabajo profundo para la mañana."
+      ]
+    },
+    "pt": {
+      "T": "Queda forte às 15h — Combine 10 min de caminhada pós-almoço + 10 min de NSDR",
+      "D": "O ritmo circadiano traz uma queda natural de alerta 7–8 horas após acordar, ampliada por carboidratos simples. Caminhar 10 min estabiliza a glicose e 10 min de NSDR recuperam o foco sem cafeína tardia.",
+      "S": "«Dez minutos de luz natural após o almoço mais dez minutos de olhos fechados valem mais que um café duplo às 15h.»",
+      "L": [
+        "Coma proteína e folhas primeiro no almoço e caminhe em passo leve por 8–10 minutos logo depois.",
+        "Se o sono bater perto das 14h30, feche os olhos por 10 minutos expirando devagar (sem celular, máximo 20 min).",
+        "Deixe respostas leves e reuniões para a faixa das 14h30–16h e guarde foco pesado para a manhã."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Prenez 5 minutes dehors ou près d’une fenêtre lumineuse à 14h30.",
         "Tenez-vous debout 15 minutes lors d’un point d’après-midi."
       ]
+    },
+    "es": {
+      "T": "Descenso vespertino leve — Suma proteína y 5 minutos de aire libre",
+      "D": "Tu energía base se sostiene bien; un poco de luz natural y agua por la tarde mantienen la mente nítida.",
+      "S": "«Salgo 5 minutos a ver luz natural y tomo agua a las 2:30 PM.»",
+      "L": [
+        "Añade proteína o frutos secos al almuerzo para estabilizar la tarde.",
+        "Asómate afuera o junto a una ventana iluminada 5 minutos a las 2:30 PM.",
+        "Trabaja de pie 15 minutos durante revisiones de la tarde."
+      ]
+    },
+    "pt": {
+      "T": "Queda leve à tarde — Adicione proteína e 5 minutos ao ar livre",
+      "D": "Sua energia base aguenta bem; um pouco de luz natural e água à tarde mantêm o foco nítido.",
+      "S": "«Saio 5 minutos para ver a luz do dia e tomo água às 14h30.»",
+      "L": [
+        "Inclua proteína ou castanhas no almoço para estabilizar a energia.",
+        "Vá para fora ou perto de uma janela clara por 5 minutos às 14h30.",
+        "Fique em pé por 15 minutos durante reuniões ou revisões da tarde."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Préservez vos nuits régulières d’environ 7h30+.",
         "Gardez la réflexion exigeante sur votre pic matinal.",
         "Hydratez-vous l’après-midi sans caféine."
+      ]
+    },
+    "es": {
+      "T": "Energía estable todo el día — Buena sintonía circadiana",
+      "D": "Tu descanso, alimentación y horarios respaldan la vitalidad vespertina sin recurrir a estimulantes tarde.",
+      "S": "«Trabajo a favor de mi ritmo biológico en lugar de luchar contra él.»",
+      "L": [
+        "Sigue protegiendo 7,5+ horas regulares de sueño.",
+        "Continúa uniendo el análisis profundo con tu pico matinal.",
+        "Mantén hidratación libre de cafeína por la tarde."
+      ]
+    },
+    "pt": {
+      "T": "Energia estável o dia todo — Ótimo alinhamento circadiano",
+      "D": "Seu sono, alimentação e horários sustentam vitalidade à tarde sem depender de estimulantes tardios.",
+      "S": "«Trabalho junto com meu ritmo biológico em vez de brigar contra ele.»",
+      "L": [
+        "Continue protegendo 7,5+ horas consistentes de sono.",
+        "Siga combinando tarefas complexas com seu pico da manhã.",
+        "Hidrate-se sem cafeína no período da tarde."
       ]
     }
   }

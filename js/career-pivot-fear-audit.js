@@ -171,16 +171,86 @@
     "stickyBtn": "未来の自分 →"
   },
   "es": {
-    "title": "Auditoría de Miedo al Cambio Profesional | DopaBrain",
-    "heroTitle": "Auditoría de Miedo al Cambio Profesional",
-    "heroLead": "Separa el sesgo de costo hundido y diseña un experimento laboral de 30 días.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoría de Miedo al Cambio de Carrera y Prototipo 30 Días | DopaBrain",
+    "heroTitle": "Auditoría de Miedo al Cambio de Carrera e Incertidumbre",
+    "heroLead": "¿Bloqueado entre aguantar donde te desgastas o saltar al vacío sin red? Separa miedos imaginarios de datos reales en local y prueba un giro en 30 días sin renunciar.",
+    "metaDesc": "¿Atrapado entre un puesto que agota y el terror de empezar de cero? Separa límites reales del sesgo de costo hundido en local y diseña un experimento de 30 días sin riesgo.",
+    "kicker": "CLARIDAD PROFESIONAL • CAMBIO DE CARRERA SIN SALTO AL VACÍO",
+    "chip1": "5 Miedos al Giro",
+    "chip2": "Prueba de 30 Días",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU FRICCIÓN DE CAMBIO LABORAL (1 = CLARO, 5 = PARALIZADO)",
+    "step1Title": "¿Qué temor te deja bloqueado entre quedarte y girar de carrera?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Un rol o habilidad cercana que podría probar 30 días sin dejar mi empleo (100 % local):",
+    "ctaBtn": "Crear mi Mapa de Giro de Bajo Riesgo (30 Días)",
+    "resultBadge": "PASO 2 • TU PROTOTIPO PROFESIONAL DE 30 DÍAS Y BAJO RIESGO",
+    "noteTitle": "Mi Prototipo de 30 Días Sin Renunciar",
+    "meterLabel": "Preparación para Transición Profesional",
+    "scriptTitle": "Mensaje Corto Para Pedir un Café Informativo",
+    "stepsTitle": "3 Prototipos Prácticos Que Sustituyen el Pánico del Salto al Vacío",
+    "stickyTitle": "¿Quieres aclarar hacia qué versión tuya a 10 años estás construyendo?",
+    "stickySub": "Haz gratis la Reflexión de Tu Yo Futuro",
+    "stickyBtn": "Yo Futuro →"
   },
   "pt": {
-    "title": "Auditoria de Medo de Transição de Carreira | DopaBrain",
-    "heroTitle": "Auditoria de Medo de Transição de Carreira",
-    "heroLead": "Separe o medo de recomeçar e planeje um teste de carreira sem risco em 30 dias.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoria de Medo na Transição de Carreira e Protótipo 30 Dias | DopaBrain",
+    "heroTitle": "Auditoria de Medo na Mudança de Carreira e Incerteza",
+    "heroLead": "Travado entre permanecer onde drena sua energia e o medo de largar tudo? Separe travas reais de custo afundado localmente e teste caminhos em 30 dias sem pedir demissão.",
+    "metaDesc": "Preso entre um cargo que esgota e o pavor de recomeçar do zero? Separe limites reais de medo de custo afundado localmente e desenhe um teste seguro de 30 dias.",
+    "kicker": "CLAREZA DE CARREIRA • TRANSIÇÃO SEM SALTO NO ESCURO",
+    "chip1": "5 Medos da Virada",
+    "chip2": "Teste de 30 Dias",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE O ATRITO NA TRANSIÇÃO (1 = CLARO, 5 = PARALISADO)",
+    "step1Title": "Qual medo mantém você empacado entre ficar e mudar de rota?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Uma área vizinha ou habilidade que posso testar por 30 dias sem sair do emprego (100 % local):",
+    "ctaBtn": "Montar Mapa Seguro de Virada em 30 Dias",
+    "resultBadge": "PASSO 2 • SEU PROTÓTIPO DE CARREIRA EM 30 DIAS",
+    "noteTitle": "Meu Teste de 30 Dias Sem Pedir Demissão",
+    "meterLabel": "Prontidão para Transição Profissional",
+    "scriptTitle": "Mensagem Leve para Pedir Bate-Papo de 15 Min",
+    "stepsTitle": "3 Protótipos Reais Que Substituem o Pânico de Largada",
+    "stickyTitle": "Quer enxergar melhor a direção de 10 anos que você está construindo?",
+    "stickySub": "Experimente grátis o Perfil do Seu Eu Futuro",
+    "stickyBtn": "Eu Futuro →"
   },
   "de": {
     "title": "Karrierewechsel- & Neustart-Angst Realitätscheck | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "沉没成本执念——觉得“都干了这么多年/学了这专业，不能轻易换”",
     "ja": "サンクコスト思考——「長年築いた経歴がもったいなくて変えられない」",
     "de": "Sunk-Cost-Falle („Nach all den Jahren Studium/Beruf darf ich nicht wechseln“)",
-    "fr": "Piège des coûts irrécupérables (« j’ai déjà investi tant d’années ici »)"
+    "fr": "Piège des coûts irrécupérables (« j’ai déjà investi tant d’années ici »)",
+    "es": "Identidad por costo hundido — Pensar «invertí 6 años en esto, ya no puedo cambiar»",
+    "pt": "Identidade por custo afundado — Achar «gastei 6 anos nisso, não posso mudar agora»"
   },
   {
     "id": "all_or_nothing_leap",
@@ -307,7 +379,9 @@
     "zh": "全有或全无幻觉——以为改行就必须一夜裸辞、切断全部退路",
     "ja": "全か無かの錯覚——転身は退職して背水の陣を敷くしかないと思い込む",
     "de": "Alles-oder-nichts-Illusion: Wechsel ginge nur per blindem Sofort-Ausstieg",
-    "fr": "Illusion du tout ou rien : croire qu’il faut démissionner du jour au lendemain"
+    "fr": "Illusion du tout ou rien : croire qu’il faut démissionner du jour au lendemain",
+    "es": "Ilusión del salto al vacío — Creer que pivotar exige renunciar de golpe sin red",
+    "pt": "Ilusão do penhasco — Acreditar que transição exige pedir demissão no escuro de um dia pro outro"
   },
   {
     "id": "status_loss_dread",
@@ -316,7 +390,9 @@
     "zh": "头衔与面子焦虑——担心平级转换或从头学起会被同行或家人看轻",
     "ja": "肩書き・体裁への不安——横滑りや再スタートを周囲がどう見るか怖い",
     "de": "Status- & Titel-Angst: Was denken Kollegen oder Familie bei einem Seitenschritt?",
-    "fr": "Peur de perte de statut ou du regard des pairs lors d’un pas de côté"
+    "fr": "Peur de perte de statut ou du regard des pairs lors d’un pas de côté",
+    "es": "Miedo a perder estatus — Temer qué opinarán colegas o familia de un movimiento lateral",
+    "pt": "Medo por título e status — Preocupar-se com o que colegas ou família dirão de uma mudança lateral"
   },
   {
     "id": "financial_fog",
@@ -325,7 +401,9 @@
     "zh": "财务迷雾——没算过最低生活维持月数，只剩下模糊的金钱恐慌",
     "ja": "資金の見通し不明——生活防衛資金が何ヶ月分あるか計算せず漠然と怯える",
     "de": "Finanzieller Nebel: ohne klares Puffer-Wissen wächst reine Gelspanik",
-    "fr": "Flou financier : panique diffuse faute d’avoir chiffré sa réserve exacte"
+    "fr": "Flou financier : panique diffuse faute d’avoir chiffré sa réserve exacte",
+    "es": "Colchón sin calcular — Sentir pánico financiero sin saber tus meses exactos de margen",
+    "pt": "Reserva não mapeada — Sentir pânico financeiro sem calcular sua margem exata de 6 meses"
   },
   {
     "id": "zero_real_data",
@@ -334,7 +412,9 @@
     "zh": "纸上谈兵内耗——只敢在网上刷吐槽帖，从未和2位真实从业者聊过",
     "ja": "頭の中だけの堂々巡り——ネットの評判だけ見て現役2人にすら話を聞いていない",
     "de": "Kopfkino statt Realität: Jobtitel googeln statt mit 2 Praktikern sprechen",
-    "fr": "Boucle mentale sans données réelles : lire des forums sans parler à 2 pros"
+    "fr": "Boucle mentale sans données réelles : lire des forums sans parler à 2 pros",
+    "es": "Solo imaginación — Leer vacantes sin hablar con 2 profesionales que ya estén dentro",
+    "pt": "Só imaginação — Pesquisar cargos sozinho sem conversar com 2 profissionais da área"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Lister 3 compétences transférables déjà acquises (on repart souvent à 70 %, pas à zéro)",
         "Tester un micro-projet le soir ou 2 échanges de 15 min avant toute décision majeure"
       ]
+    },
+    "es": {
+      "T": "Parálisis alta — Cambia «renunciar ya» por dos cafés virtuales de 15 minutos",
+      "D": "El diseño de vida de Stanford (Burnett y Evans) demuestra que la claridad profesional nace de prototipos reales breves, no de pensar en abstracto. Dos charlas de 15 min enseñan 10x más que 50 horas buscando ofertas.",
+      "S": "«Hola [Nombre], admiro tu paso hacia [rol]. Estoy explorando cómo trasladar mi base en [habilidad] — ¿tendrías 15 minutos la próxima semana para 2 dudas rápidas?»",
+      "L": [
+        "Calcula una vez tu presupuesto mínimo mensual y colchón real para transformar el miedo difuso en cifra clara.",
+        "Lista 3 habilidades transferibles que ya dominas — un giro reutiliza el 70 % de tu oficio previo, no el 0 %.",
+        "Haz un mini-proyecto de prueba de 30 días por tardes/fines de semana o 2 charlas informativas antes de mover nada grande."
+      ]
+    },
+    "pt": {
+      "T": "Paralisia alta — Troque «largar tudo» por dois bate-papos rápidos de 15 min",
+      "D": "Pesquisa de Life Design em Stanford (Burnett & Evans) prova que clareza vem de pequenos protótipos práticos no mundo real, não de ruminação infinita. Duas conversas de 15 min revelam 10x mais que 50 horas olhando vagas.",
+      "S": "«Oi [Nome], admiro sua trajetória até [área]. Estou avaliando como minha base em [habilidade] se conecta com isso — você teria 15 minutos na próxima semana para 2 perguntas rápidas?»",
+      "L": [
+        "Calcule uma vez seu custo mensal básico e reserva real para transformar pavor vago em número concreto.",
+        "Liste 3 competências transferíveis que já tem — transições reaproveitam ~70 % da bagagem anterior.",
+        "Faça um miniprojeto de 30 dias à noite/fim de semana ou 2 conversas exploratórias antes de qualquer passo brusco."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Reformuler votre profil autour des résultats concrets plutôt que des anciens titres",
         "Évaluer chaque semaine si cette piste vous redonne réellement de l’énergie"
       ]
+    },
+    "es": {
+      "T": "Exploración activa — Crea una muestra tangible de trabajo en 30 días",
+      "D": "Conoces bien tus opciones; convertir curiosidad en un ejemplo visible dispara la confianza.",
+      "S": "«Probar en pequeño, recoger feedback real y mantener estable mi base financiera.»",
+      "L": [
+        "Construye 1 caso práctico corto (público o privado) mostrando la habilidad deseada.",
+        "Actualiza tu perfil destacando logros medibles antes que títulos antiguos.",
+        "Observa cada semana si explorar ese tema te da energía o solo suena bonito."
+      ]
+    },
+    "pt": {
+      "T": "Exploração ativa — Crie uma prova prática de portfólio em 30 dias",
+      "D": "Você conhece bem suas opções; transformar curiosidade em um pequeno projeto concreto eleva rápido a confiança.",
+      "S": "«Testar pequeno, colher retorno real e manter minha base financeira tranquila.»",
+      "L": [
+        "Produza 1 estudo de caso simples demonstrando a nova habilidade.",
+        "Reescreva o currículo focado em entregas e resultados em vez de cargos antigos.",
+        "Observe semanalmente se a nova rota realmente energiza você na prática."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Entretenir vos relations bienveillantes au-delà de votre secteur actuel",
         "Espacer les entretiens pour préserver recul et énergie",
         "Négocier le périmètre réel du poste avec autant de soin que la rémunération"
+      ]
+    },
+    "es": {
+      "T": "Claridad firme de transición — Listo para pasos intencionales",
+      "D": "Tus finanzas, curiosidad y datos reales están bien equilibrados. Avanza con paso firme.",
+      "S": "«Cada etapa profesional suma habilidades compuestas — doy el giro desde fortaleza.»",
+      "L": [
+        "Sigue cultivando contactos cordiales en distintas industrias.",
+        "Espacia entrevistas para proteger energía y criterio.",
+        "Negocia alcance y equipo con tanto cuidado como el salario."
+      ]
+    },
+    "pt": {
+      "T": "Clareza sólida de transição — Pronto para passos consistentes",
+      "D": "Finanças, curiosidade e dados do mercado estão equilibrados. Avance com serenidade.",
+      "S": "«Cada etapa soma repertório composto — estou mudando a partir de força real.»",
+      "L": [
+        "Continue cultivando boas pontes entre setores diferentes.",
+        "Espaceie entrevistas para proteger clareza e energia.",
+        "Negocie escopo e autonomia com tanto cuidado quanto remuneração."
       ]
     }
   }

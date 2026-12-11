@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Escudo Contra Scope Creep Freelance | DopaBrain",
-    "heroTitle": "Escudo Contra Scope Creep Freelance",
-    "heroLead": "Convierte “pequeños favores” sin pagar en opciones claras de presupuesto adicional.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Escudo Contra Cambios de Alcance Freelance (Scope Creep) | DopaBrain",
+    "heroTitle": "Escudo de Límites Contra Cambios de Alcance con Clientes",
+    "heroLead": "¿Ese «favor chiquito» terminó añadiendo horas sin cobrar a tu proyecto? Evalúa 5 fugas de alcance en local y copia respuestas amables con Opción A / Opción B.",
+    "metaDesc": "¿Un «pequeño retoque rápido» sumó 8 horas gratis a tu proyecto cerrado? Audita 5 fugas de alcance y copia respuestas cálidas con presupuesto extra en local.",
+    "kicker": "TRABAJO INDEPENDIENTE • LÍMITES CONTRA SCOPE CREEP",
+    "chip1": "5 Fugas de Alcance",
+    "chip2": "Guion Amable Extra",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • AUDITA TUS FUGAS DE ALCANCE ACTUALES (1 = CLARO, 5 = FILTRÁNDOSE)",
+    "step1Title": "¿Cómo se están colando extras sin cobrar en tu proyecto actual?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: El «pequeño extra» exacto que te acaban de pedir (100 % local):",
+    "ctaBtn": "Generar mi Respuesta Amable de Alcance",
+    "resultBadge": "PASO 2 • TU PROTOCOLO AMABLE DE ORDEN DE CAMBIO",
+    "noteTitle": "Pedido Fuera de Alcance",
+    "meterLabel": "Protección de Alcance y Margen",
+    "scriptTitle": "Respuesta Cálida y Profesional «Sí, Y Aquí Tienes Las Opciones»",
+    "stepsTitle": "3 Hábitos Que Frenan el Scope Creep Sin Incomodidad",
+    "stickyTitle": "¿Dar extras mal pagados te está llevando al agotamiento freelance?",
+    "stickySub": "Haz gratis el Test de Burnout en 2 Minutos",
+    "stickyBtn": "Test Burnout →"
   },
   "pt": {
-    "title": "Escudo Contra Scope Creep Freelance | DopaBrain",
-    "heroTitle": "Escudo Contra Scope Creep Freelance",
-    "heroLead": "Transforme “ajustezinhos” grátis em propostas educadas de aditivo sem clima chato.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Escudo Contra Aumento de Escopo Freelance (Scope Creep) | DopaBrain",
+    "heroTitle": "Escudo de Limites Contra Mudança de Escopo com Clientes",
+    "heroLead": "Aquele «favorzinho rápido» já virou horas grátis num projeto de valor fechado? Audite 5 vazamentos localmente e copie respostas elegantes para precificar adicionais.",
+    "metaDesc": "Um «ajustezinho rápido» adicionou 8 horas sem pagamento ao projeto fechado? Audite 5 vazamentos de escopo e copie respostas gentis com Opção A / B localmente.",
+    "kicker": "TRABALHO INDEPENDENTE • ESCUDO DE ESCOPO",
+    "chip1": "5 Vazamentos de Escopo",
+    "chip2": "Script Adicional Gentil",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEUS VAZAMENTOS DE ESCOPO (1 = CLARO, 5 = VAZANDO)",
+    "step1Title": "Como pedidos extras não pagos estão entrando no seu projeto atual?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: O «pequeno extra» exato que o cliente acabou de pedir (100 % local):",
+    "ctaBtn": "Gerar Minha Resposta Elegante de Escopo",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO GENTIL DE ADITIVO DE ESCOPO",
+    "noteTitle": "Pedido Fora do Escopo Combinado",
+    "meterLabel": "Proteção de Escopo e Margem",
+    "scriptTitle": "Resposta Gentil e Profissional «Sim, E Temos Duas Opções»",
+    "stepsTitle": "3 Hábitos Que Barraram Scope Creep Sem Constrangimento",
+    "stickyTitle": "Entregar extras sem receber está empurrando você para o burnout?",
+    "stickySub": "Faça grátis o Teste de Burnout em 2 Minutos",
+    "stickyBtn": "Teste Burnout →"
   },
   "de": {
     "title": "Freelancer Scope-Creep-Schutz & höfliche Nachberechnung | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“顺手之劳”心软反射——嫌谈钱尴尬，顺手替客户免费多干两小时活",
     "ja": "「ちょっとの手間だし」反射——見積もりを出すのが気まずく2時間作業を無償で呑む",
     "de": "„Kleiner Gefallen“-Reflex: 2-Std.-Änderungen gratis machen, weil Nachfordern unangenehm wirkt",
-    "fr": "Réflexe « petit service » : absorber 2h gratuites par gêne de chiffrer"
+    "fr": "Réflexe « petit service » : absorber 2h gratuites par gêne de chiffrer",
+    "es": "Reflejo de «favor rápido» — Regalar cambios de 2 horas por vergüenza a cotizarlos",
+    "pt": "Reflexo do «favor rápido» — Absorver ajustes de 2 horas de graça por vergonha de cobrar"
   },
   {
     "id": "unlimited_revision_fog",
@@ -307,7 +379,9 @@
     "zh": "改稿次数边界模糊——合同里没写清“微调润色”和“全盘推翻重做”的界线",
     "ja": "修正範囲の曖昧さ——軽微な調整と方向性変更の線引きが書面にない",
     "de": "Unklares Korrekturlimit: keine Grenze zwischen Feinschliff und Komplett-Neustart",
-    "fr": "Flou sur les retouches : aucune ligne écrite entre finition et refonte totale"
+    "fr": "Flou sur les retouches : aucune ligne écrite entre finition et refonte totale",
+    "es": "Límite difuso de revisiones — Sin línea escrita entre pulir Ronda 2 y cambiar todo el rumbo",
+    "pt": "Revisões mal definidas — Sem regra clara diferenciando polimento de uma direção totalmente nova"
   },
   {
     "id": "verbal_call_additions",
@@ -316,7 +390,9 @@
     "zh": "口头会议满口答应——视频会里顺口答应新需求，事后没发书面变更确认邮件",
     "ja": "通話中の口頭承諾——MTGで即座に引き受けた追加分をメールで合意記録していない",
     "de": "Mündliche Call-Zusagen ohne kurze schriftliche Scope-Bestätigung per Mail",
-    "fr": "Accords oraux en visio sans récapitulatif écrit d’impact sur le périmètre"
+    "fr": "Accords oraux en visio sans récapitulatif écrit d’impact sur le périmètre",
+    "es": "Pedidos verbales en llamada — Aceptar en videollamada sin resumir impacto en correo",
+    "pt": "Pedidos soltos em call — Concordar na reunião sem mandar resumo por e-mail depois"
   },
   {
     "id": "fear_of_losing_client",
@@ -325,7 +401,9 @@
     "zh": "丢单恐惧——怕提加钱就会得罪甲方、以后不再找自己续单而一味让步",
     "ja": "失注への恐れ——追加費用を伝えると次回の発注が途切れると思い過剰奉仕する",
     "de": "Verlustangst: Zusatzkosten nicht nennen aus Sorge vor ausbleibenden Folgeaufträgen",
-    "fr": "Peur de perdre le client : sur-donner de crainte de ne pas être réembauché"
+    "fr": "Peur de perdre le client : sur-donner de crainte de ne pas être réembauché",
+    "es": "Miedo a perder al cliente — Regalar de más pensando que no volverá si cobras extras",
+    "pt": "Medo de perder o cliente — Entregar além do combinado achando que cobrar extra afasta recontratação"
   },
   {
     "id": "deadline_compression",
@@ -334,7 +412,9 @@
     "zh": "总量增加却没延后交期——活变多了死扛原定周五交货，只能熬夜填坑",
     "ja": "納期据え置き——作業量は増えたのに納品日を延ばさず夜作業で穴埋めしている",
     "de": "Starre Deadline: mehr Lieferumfang akzeptieren, ohne das Enddatum mitzuschieben",
-    "fr": "Délai figé : accepter plus de livrables sans repousser la date de rendu"
+    "fr": "Délai figé : accepter plus de livrables sans repousser la date de rendu",
+    "es": "Fecha intacta pese a más trabajo — Sumar entregables sin mover el plazo de entrega",
+    "pt": "Prazo congelado com mais entrega — Aceitar demanda nova sem estender a data final"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Envoyer un récapitulatif mail en 3 points après chaque appel (livrables et tours de retouches)",
         "Inclure une ligne tarifaire claire pour tout ajout ou tour supplémentaire dans chaque futur devis"
       ]
+    },
+    "es": {
+      "T": "Scope creep activo — Cambia a «¡Encantado de sumarlo! + Opción A / Opción B»",
+      "D": "Los buenos clientes respetan límites comerciales claros; presentar extras como mejora opcional («Sí, y…») protege la relación y tu tarifa por hora.",
+      "S": "«¡Qué buena idea! Como estos puntos quedan fuera del acuerdo Fase 1, podemos (A) sumarlos como complemento rápido (+$X / +2 días) o (B) entregar Fase 1 el viernes y pasarlos a Fase 2 — ¿cuál prefieres?»",
+      "L": [
+        "Responde siempre primero con calidez («¡Buena idea!»), y ofrece Opción A (extra de pago) vs. Opción B (Fase 2).",
+        "Manda resumen en 3 puntos por correo tras cada llamada listando entregables y rondas.",
+        "Incluye siempre la línea «Cambios o módulos adicionales se cotizan a $X/h» en futuras propuestas."
+      ]
+    },
+    "pt": {
+      "T": "Vazamento ativo — Adote «Adoraria incluir + Opção A / Opção B»",
+      "D": "Bons clientes respeitam limites comerciais claros; enquadrar pedidos extras como adicional positivo («Sim, e…») protege tanto a confiança quanto seu valor por hora.",
+      "S": "«Adorei a ideia! Como esses itens ficam fora do combinado da Fase 1, podemos (A) adicionar agora como complemento (+R$ X / +2 dias) ou (B) entregar a Fase 1 sexta-feira e abrir a Fase 2 com isso — qual prefere?»",
+      "L": [
+        "Responda sempre primeiro com simpatia («Ótima ideia!»), depois apresente Opção A (aditivo pago) vs Opção B (Fase 2).",
+        "Envie um resumo de 3 tópicos por e-mail após toda call confirmando escopo e rodadas.",
+        "Coloque linha clara de «Revisões/itens adicionais cobrados à parte a R$ X/h» em toda proposta."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Lier tout livrable supplémentaire à un décalage calendaire proportionnel",
         "Rappeler le cadre avant d’entamer un 3e tour de retouches"
       ]
+    },
+    "es": {
+      "T": "Deriva ocasional — Usa plantilla de 2 opciones en tus respuestas",
+      "D": "Un breve resumen Fase 1 vs. Fase 2 frena el 80 % de los extras accidentales con amabilidad.",
+      "S": "«¡Con gusto lo incluimos como pequeño extra de Fase 2 apenas cerremos el hito del viernes!»",
+      "L": [
+        "Anota todo pedido fuera de alcance en una lista visible de «Fase 2».",
+        "Vincula siempre cada entregable extra a un ajuste proporcional de fecha.",
+        "Revisa el número de ronda antes de abrir una tercera revisión."
+      ]
+    },
+    "pt": {
+      "T": "Desvio pontual — Use um modelo pronto de 2 opções nas respostas",
+      "D": "Um resumo curto de Fase 1 vs. Fase 2 resolve 80 % dos pedidos acidentais com cordialidade.",
+      "S": "«Com prazer incluímos isso como aditivo da Fase 2 assim que fecharmos a entrega de sexta!»",
+      "L": [
+        "Registre qualquer pedido fora do combinado numa lista visível de «Fase 2».",
+        "Amarre sempre cada entrega nova a um ajuste proporcional de prazo.",
+        "Confira quantas rodadas já foram antes de abrir a 3ª revisão."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Réutiliser votre en-tête de périmètre clair sur chaque devis",
         "Conserver un mini-menu d’options Phase 2 prêt à proposer",
         "Préserver des jours tampons entre deux sprints clients"
+      ]
+    },
+    "es": {
+      "T": "Gestión limpia de alcance — Margen independiente sostenible",
+      "D": "Propuestas claras y opciones serenas mantienen contentos a clientes y tus tardes libres.",
+      "S": "«El alcance claro hace durar las buenas relaciones con clientes.»",
+      "L": [
+        "Reutiliza tu encabezado claro de alcance en cada presupuesto.",
+        "Ten un menú listo de extras para Fase 2.",
+        "Protege días colchón entre proyectos."
+      ]
+    },
+    "pt": {
+      "T": "Gestão limpa de escopo — Margem autônoma sustentável",
+      "D": "Propostas claras e opções serenas mantêm clientes satisfeitos e suas noites livres.",
+      "S": "«Escopo claro faz boas parcerias com clientes durarem muito mais.»",
+      "L": [
+        "Reaproveite seu cabeçalho claro de escopo em todo orçamento.",
+        "Mantenha um menu pronto de melhorias para Fase 2.",
+        "Proteja dias de respiro entre projetos."
       ]
     }
   }

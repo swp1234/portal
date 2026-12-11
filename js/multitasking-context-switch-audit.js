@@ -171,16 +171,86 @@
     "stickyBtn": "45分集中 →"
   },
   "es": {
-    "title": "Auditoría de Cambio de Contexto y Enfoque Monotarea | DopaBrain",
-    "heroTitle": "Auditoría de Cambio de Contexto y Enfoque Monotarea",
-    "heroLead": "Reduce el coste de interrupciones con bloques monotarea de 45 min y libreta de captura.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoría de Multitarea y Plan Monohilo | DopaBrain",
+    "heroTitle": "Auditoría de Cambio de Contexto en Multitarea y Plan Monohilo",
+    "heroLead": "¿8 horas saltando entre chats y tareas sin acabar lo clave? Diagnostica 5 fugas de residuo atencional en local y protege 3 bloques limpios de enfoque.",
+    "metaDesc": "¿Ocupado 8 horas seguidas pero terminando casi nada importante? Audita 5 fugas por cambio de contexto en local y pasa a 3 bloques limpios de una sola tarea.",
+    "kicker": "TRABAJO PROFUNDO • RECUPERACIÓN MONOHILO",
+    "chip1": "5 Fugas de Cambio",
+    "chip2": "3 Bloques Monohilo",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS FUGAS DE CAMBIO DE CONTEXTO (1 = MONOHILO, 5 = PING-PONG)",
+    "step1Title": "¿Dónde te está devorando el día el cambio rápido de tareas?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Mi ÚNICO bloque protegido de 45 min mañana por la mañana (100 % local):",
+    "ctaBtn": "Crear mi Horario Monohilo de Enfoque",
+    "resultBadge": "PASO 2 • TU PROTOCOLO MONOHILO SIN RESIDUO ATENCIONAL",
+    "noteTitle": "Mi Hilo Protegido de 45 Minutos",
+    "meterLabel": "Claridad Monohilo",
+    "scriptTitle": "Mensaje de Estado de 2 Líneas Para el Equipo",
+    "stepsTitle": "3 Hábitos Que Reducen a la Mitad el Costo de Cambiar de Contexto",
+    "stickyTitle": "Ejecuta un sprint de una sola tarea sin distracciones ahora mismo.",
+    "stickySub": "Abrir Temporizador Pomodoro de Enfoque",
+    "stickyBtn": "Empezar Bloque →"
   },
   "pt": {
-    "title": "Auditoria de Troca de Contexto e Foco em Tarefa Única | DopaBrain",
-    "heroTitle": "Auditoria de Troca de Contexto e Foco em Tarefa Única",
-    "heroLead": "Elimine o resíduo de atenção com blocos de 45 min sem interrupções e bloco de captura.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoria de Multitarefa e Plano de Foco Único | DopaBrain",
+    "heroTitle": "Auditoria de Multitarefa e Planejador de Tarefa Única",
+    "heroLead": "8 horas ocupado sem avançar no que realmente importa? Mapeie 5 vazamentos de atenção localmente e proteja 3 blocos de foco em linha única.",
+    "metaDesc": "Ocupado 8 horas seguidas sem concluir quase nada importante? Audite 5 vazamentos de troca de contexto localmente e passe para 3 blocos limpos de tarefa única.",
+    "kicker": "FOCO PROFUNDO • TROCA DE CONTEXTO E THREAD ÚNICA",
+    "chip1": "5 Vazamentos de Troca",
+    "chip2": "3 Blocos Únicos",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUAS TROCAS DE CONTEXTO (1 = ÚNICA TAREFA, 5 = PINGUE-PONGUE)",
+    "step1Title": "Onde as trocas rápidas de tarefa estão engolindo seu dia em silêncio?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Meu ÚNICO bloco protegido de 45 min amanhã cedo (100 % local):",
+    "ctaBtn": "Montar Agenda de Foco Único",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE THREAD ÚNICA SEM RESÍDUO",
+    "noteTitle": "Meu Bloco Protegido de 45 Minutos",
+    "meterLabel": "Clareza de Foco Único",
+    "scriptTitle": "Status Curto de Bloco Focado Para a Equipe",
+    "stepsTitle": "3 Hábitos Que Cortam pela Metade o Custo da Troca de Contexto",
+    "stickyTitle": "Rode um sprint focado em tarefa única sem distrações agora.",
+    "stickySub": "Abrir Timer Pomodoro Gratuito",
+    "stickyBtn": "Iniciar Foco →"
   },
   "de": {
     "title": "Multitasking-Wechselkosten-Audit & Single-Thread-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "每5–10分钟就切换去看看聊天软件或邮件红点",
     "ja": "5〜10分おきにチャットや通知をチラ見してしまう",
     "de": "Alle 5–10 Min. kurzer Blick in Chat, Slack oder E-Mails",
-    "fr": "Vérifier chat ou e-mails toutes les 5 à 10 minutes"
+    "fr": "Vérifier chat ou e-mails toutes les 5 à 10 minutes",
+    "es": "Espiar el chat cada 6 min — Cortar trabajo profundo 30 veces al día por mensajes no urgentes",
+    "pt": "Espiar chat a cada 6 min — Interromper foco profundo 30x ao dia por recados não urgentes"
   },
   {
     "id": "dual_monitor_distraction",
@@ -307,7 +379,9 @@
     "zh": "副屏开着参考信息或聊天，不断把余光拉偏",
     "ja": "サブ画面のチャットやSNSが常に視界に入り集中が逸れる",
     "de": "Zweitbildschirm-Chats oder Feeds ziehen ständig den Blick ab",
-    "fr": "Écran secondaire avec chat ou flux qui capte le regard en continu"
+    "fr": "Écran secondaire avec chat ou flux qui capte le regard en continu",
+    "es": "Tentación de segunda pantalla — Dejar bandeja, noticias o vídeo abiertos junto a tu tarea",
+    "pt": "Tentação da segunda tela — Deixar e-mail, notícias ou vídeo abertos ao lado do trabalho"
   },
   {
     "id": "mid_task_errands",
@@ -316,7 +390,9 @@
     "zh": "写到一半想起“查个快递/改个小图”就立刻跳出主线",
     "ja": "作業途中に別件を思い出すとすぐ脱線して手を出してしまう",
     "de": "Mitten in der Aufgabe spontan Kleinkram dazwischenschieben",
-    "fr": "Couper sa tâche en cours pour une broutille qui passe par la tête"
+    "fr": "Couper sa tâche en cours pour une broutille qui passe par la tête",
+    "es": "Recados impulsivos a mitad — Parar a medio párrafo para pagar una factura o contestar chat",
+    "pt": "Pendências impulsivas no meio — Parar no meio de um parágrafo para pagar boleto ou responder"
   },
   {
     "id": "zero_parking_pad",
@@ -325,7 +401,9 @@
     "zh": "脑海冒出杂念直接切窗口查，没用纸笔先记下来",
     "ja": "浮かんだ雑念を紙に逃がさず、すぐ別タブで調べてしまう",
     "de": "Kein Papier-Parkplatz: Spontane Ideen werden sofort gegoogelt",
-    "fr": "Aucun bloc-notes papier : chaque idée entraîne un nouvel onglet"
+    "fr": "Aucun bloc-notes papier : chaque idée entraîne un nouvel onglet",
+    "es": "Sin libreta de captura — Saltar de ventana en cuanto aparece una idea suelta",
+    "pt": "Sem bloquinho de captura — Trocar de tela na hora sempre que surge uma ideia aleatória"
   },
   {
     "id": "unbatched_admin",
@@ -334,7 +412,9 @@
     "zh": "零碎审批、表格填报和私信散落在全天每个小时",
     "ja": "雑務・承認・返信を1日中バラバラに差し込んで処理する",
     "de": "Kleinst-Admin & Rückfragen über jede Stunde des Tages verteilt",
-    "fr": "Tâches administratives et messages éparpillés sur chaque heure"
+    "fr": "Tâches administratives et messages éparpillés sur chaque heure",
+    "es": "Caos de micro-trámites — Mezclar recados de 2 minutos en tu pico energético de la mañana",
+    "pt": "Admin picotado — Misturar microtarefas de 2 minutos no seu pico de energia da manhã"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Tenir 1 bloc de 45 min par jour avec 1 seule fenêtre et le chat fermé",
         "Noter 1 ligne de point de reprise avant toute pause forcée"
       ]
+    },
+    "es": {
+      "T": "Impuesto alto por cambio — Protege 1 bloque matinal de 45 min + libreta física al lado",
+      "D": "Sophie Leroy y Gloria Mark demostraron que cada interrupción cuesta 15–23 min para recuperar profundidad. Proteger solo dos bloques diarios de 45 min en tarea única duplica la entrega real.",
+      "S": "«Enfocado en [Proyecto] hasta las 10:30 AM (avisos en pausa) — respondo todos los mensajes juntos a las 10:30.»",
+      "L": [
+        "Ten una hoja física «Aparcamiento» junto al teclado: anota en 3 palabras cualquier idea suelta en vez de cambiar de ventana.",
+        "Cierra Slack/correo 45 min y agrupa TODAS las respuestas breves luego en un bloque de 15 min.",
+        "Termina cada bloque escribiendo 1 línea («Siguiente micro-paso: …») para retomar después sin fricción."
+      ]
+    },
+    "pt": {
+      "T": "Taxa alta de troca — Blinde 1 bloco de 45 min cedo + bloquinho de papel ao lado",
+      "D": "Pesquisas de Sophie Leroy e Gloria Mark mostram que cada interrupção exige 15–23 min para retomar profundidade. Proteger dois blocos de 45 min por dia em tarefa única dobra a entrega real.",
+      "S": "«Focado em [Projeto] até 10h30 (notificações pausadas) — respondo todas as mensagens às 10h30!»",
+      "L": [
+        "Deixe um bloquinho de papel ao lado do teclado: anote ideias aleatórias em 3 palavras sem trocar de aba.",
+        "Feche chat e e-mail por 45 min, depois responda tudo de uma vez numa janela de 15 min.",
+        "Termine cada bloco anotando 1 linha («Próximo micropasso: …») para retomar sem atrito."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Travailler en mode plein écran sur les dossiers principaux",
         "Prendre 60 secondes de clôture entre deux gros sujets"
       ]
+    },
+    "es": {
+      "T": "Cambio moderado — Agrupa tareas administrativas en dos horarios diarios",
+      "D": "Sacar pequeños avisos de tu pico de la mañana libera fluidez continua al instante.",
+      "S": "«Trabajo profundo primero, bloque de mensajes después.»",
+      "L": [
+        "Silencia avisos de escritorio durante el enfoque de mañana.",
+        "Estaciona ideas laterales en papel hasta el descanso.",
+        "Mantén una sola app activa en pantalla completa."
+      ]
+    },
+    "pt": {
+      "T": "Troca moderada — Agrupe pequenas tarefas admin em duas janelas do dia",
+      "D": "Tirar pingos pequenos do seu pico matinal destrava fluxo contínuo imediatamente.",
+      "S": "«Foco profundo primeiro, respostas em lote depois.»",
+      "L": [
+        "Silencie pop-ups da área de trabalho durante a manhã.",
+        "Anote ideias paralelas no papel até o intervalo.",
+        "Use apenas um aplicativo aberto em tela cheia."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver la première heure de la journée pour le livrable clé",
         "Clôturer la journée par une note claire pour reprendre le lendemain",
         "Protéger votre agenda contre les réunions fragmentées inutiles"
+      ]
+    },
+    "es": {
+      "T": "Dominio monohilo — Enfoque limpio y de alto impacto",
+      "D": "Tus límites protegen el pensamiento profundo y tardes más despejadas.",
+      "S": "«Una tarea a la vez termina el doble de rápido.»",
+      "L": [
+        "Sigue defendiendo tu bloque matinal de enfoque.",
+        "Continúa agrupando correo y chat de forma limpia.",
+        "Protege pausas breves offline entre bloques."
+      ]
+    },
+    "pt": {
+      "T": "Maestria em tarefa única — Foco limpo e alto impacto",
+      "D": "Suas fronteiras protegem o raciocínio profundo e noites tranquilas.",
+      "S": "«Uma coisa de cada vez termina duas vezes mais rápido.»",
+      "L": [
+        "Continue defendendo seu bloco matinal de foco.",
+        "Mantenha chats e e-mails agrupados com clareza.",
+        "Proteja pausas curtas longe de telas entre blocos."
       ]
     }
   }

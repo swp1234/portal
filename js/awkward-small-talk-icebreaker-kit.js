@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Kit de Calma para Charlas Incómodas y Fiestas | DopaBrain",
-    "heroTitle": "Kit de Calma para Charlas Incómodas y Fiestas",
-    "heroLead": "Lleva 3 preguntas naturales, una anécdota corta y una salida amable sin presión.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Kit Contra Charlas Incómodas y Rompehielos de Fiestas | DopaBrain",
+    "heroTitle": "Kit de Calma Para Charlas Informales y Rompehielos Sin Presión",
+    "heroLead": "¿Te quedas en blanco tras preguntar el clima o el trabajo? Evalúa 5 trabas sociales en local y llévate 3 preguntas amables y una salida elegante en el bolsillo.",
+    "metaDesc": "¿Temes reuniones, cócteles o silencios en el ascensor porque quedas en blanco tras «¿y a qué te dedicas?»? Prepara 3 aperturas curiosas y salidas amables en local.",
+    "kicker": "SOLTURA SOCIAL • KIT PARA CHARLAS Y REUNIONES",
+    "chip1": "5 Trampas de Charla",
+    "chip2": "3 Preguntas Cálidas",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU FRICCIÓN EN CHARLAS BREVES (1 = FÁCIL, 5 = INCÓMODO)",
+    "step1Title": "¿Qué hace que eventos casuales o encuentros rápidos te agoten?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Algo breve y ameno (serie, viaje, receta o afición) para contar si preguntan «¿qué hay de nuevo?» (100 % local):",
+    "ctaBtn": "Crear mi Tarjeta de Charla Ligera y Salida Amable",
+    "resultBadge": "PASO 2 • TU TARJETA DE BOLSILLO SIN PRESIÓN SOCIAL",
+    "noteTitle": "Mi Historia Lista Para «¿Qué Tal Todo?»",
+    "meterLabel": "Soltura en Conversación Informal",
+    "scriptTitle": "3 Aperturas Sencillas + 1 Salida Amable",
+    "stepsTitle": "3 Trucos de Escucha Que Generan Simpatía Sin Esfuerzo",
+    "stickyTitle": "¿Los salones ruidosos vacían tu batería social más rápido que la media?",
+    "stickySub": "Haz gratis el Test de Alta Sensibilidad (PAS) en 2 Min",
+    "stickyBtn": "Test PAS →"
   },
   "pt": {
-    "title": "Kit de Calma para Conversas de Festa e Networking | DopaBrain",
-    "heroTitle": "Kit de Calma para Conversas de Festa e Networking",
-    "heroLead": "Prepare 3 perguntas leves, uma novidade rápida e uma despedida elegante sem travar.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Kit Para Quebra-Gelo e Conversa Informal Sem Constrangimento | DopaBrain",
+    "heroTitle": "Kit de Calma Para Conversa Informal e Quebra-Gelo em Eventos",
+    "heroLead": "Dá branco depois de perguntar sobre trabalho ou clima em festas e encontros? Avalie 5 atritos localmente e leve no bolso 3 perguntas gentis + saída elegante.",
+    "metaDesc": "Receio de festas, eventos ou silêncios no elevador porque dá branco após «o que você faz?»? Prepare 3 aberturas curiosas e uma saída elegante localmente.",
+    "kicker": "LEVEZA SOCIAL • KIT DE QUEBRA-GELO E FESTAS",
+    "chip1": "5 Travas de Papo",
+    "chip2": "3 Aberturas Leves",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEU ATRITO EM CONVERSAS LEVES (1 = FÁCIL, 5 = ESTRANHO)",
+    "step1Title": "O que torna festas ou conversas rápidas tão cansativas para você?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Uma novidade leve (série, viagem, comida ou hobby) pronta se perguntarem «e as novidades?» (100 % local):",
+    "ctaBtn": "Montar Meu Cartão de Papo Leve e Saída Elegante",
+    "resultBadge": "PASSO 2 • SEU CARTÃO DE BOLSO SEM PRESSÃO SOCIAL",
+    "noteTitle": "Minha História Pronta Para «E as Novidades?»",
+    "meterLabel": "Conforto em Conversa Informal",
+    "scriptTitle": "3 Aberturas Naturais + 1 Saída Elegante",
+    "stepsTitle": "3 Truques de Escuta Que Criam Simpatia Sem Esforço",
+    "stickyTitle": "Salas cheias esvaziam sua bateria social mais rápido que a média?",
+    "stickySub": "Faça grátis o Teste de Alta Sensibilidade (PAS) em 2 Min",
+    "stickyBtn": "Teste PAS →"
   },
   "de": {
     "title": "Small-Talk- & Party-Gesprächskit ohne Peinlichkeit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“你好”之后秒冷场——问完干哪行或今天天气后脑子直接断片接不上话",
     "ja": "挨拶のあと即フリーズ——仕事や天気を聞いたあとに次の話題が出ず焦る",
     "de": "Leere nach „Hallo“: nach Job- oder Wetterfrage fällt kein weiteres Thema ein",
-    "fr": "Trou noir après « Bonjour » : plus d’idée après la question sur le métier ou la météo"
+    "fr": "Trou noir après « Bonjour » : plus d’idée après la question sur le métier ou la météo",
+    "es": "Blanco tras el «Hola» — Quedarte sin tema después de preguntar por trabajo o clima",
+    "pt": "Branco após o «Oi» — Ficar sem assunto depois de perguntar sobre trabalho ou tempo"
   },
   {
     "id": "impress_pressure",
@@ -307,7 +379,9 @@
     "zh": "想表现得幽默健谈的压力——硬逼自己当个“有趣的人”，忘了只要真心好奇就够了",
     "ja": "面白く話さねばという重圧——純粋に聴くより「魅力的に話さなきゃ」と力んでしまう",
     "de": "Druck, originell zu wirken: performen wollen statt einfach neugierig zuzuhören",
-    "fr": "Pression d’avoir l’air brillant au lieu d’être simplement curieux de l’autre"
+    "fr": "Pression d’avoir l’air brillant au lieu d’être simplement curieux de l’autre",
+    "es": "Presión por sonar brillante — Intentar lucir ingenioso en vez de mostrar curiosidad sincera",
+    "pt": "Pressão para impressionar — Tentar soar interessante em vez de só ser curioso"
   },
   {
     "id": "stuck_in_loop",
@@ -316,7 +390,9 @@
     "zh": "找不到退场话术——被聊了40分钟不想继续的话题却不知道怎么礼貌抽身去拿杯水",
     "ja": "抜け出し方が分からない——1人の会話に40分捕まっても自然な切り上げ方が浮かばない",
     "de": "Kein eleganter Ausstieg: 40 Min. in einem Gespräch feststecken ohne höflichen Übergang",
-    "fr": "Coincé dans un échange : rester 40 min faute de phrase polie pour s’éclipser"
+    "fr": "Coincé dans un échange : rester 40 min faute de phrase polie pour s’éclipser",
+    "es": "Sin salida cortés — Quedar atrapado 40 minutos en una misma charla sin saber cómo retirarte",
+    "pt": "Sem saída educada — Ficar preso 40 minutos num papo sem saber como sair com leveza"
   },
   {
     "id": "whats_new_freeze",
@@ -325,7 +401,9 @@
     "zh": "一被问“最近忙啥呢”就僵住——只会干巴巴回一句“就那样、瞎忙”然后陷入沉默",
     "ja": "「最近どう？」で思考停止——用意がなく「まあ忙しいですね」だけで会話が止まる",
     "de": "Blockade bei „Was gibt’s Neues?“ — reflexhaft „Ach, viel zu tun“ murmeln",
-    "fr": "Panne sèche à « Quoi de neuf ? » : répondre juste « pas mal débordé »"
+    "fr": "Panne sèche à « Quoi de neuf ? » : répondre juste « pas mal débordé »",
+    "es": "Bloqueo ante «¿Qué hay de nuevo?» — Decir «nada, mucho trabajo» por no recordar nada fresco",
+    "pt": "Trava no «E as novidades?» — Responder só «correria» por dar branco na hora"
   },
   {
     "id": "post_party_replay",
@@ -334,7 +412,9 @@
     "zh": "回家路上逐帧复盘——聚会散场坐在车里反复审问自己刚才每句话是不是说蠢了",
     "ja": "帰り道の一人反省会——帰宅途中に自分が言ったひと言を全部検閲して落ち込む",
     "de": "Heimweg-Grübeln: jeden gesagten Satz auf der Rückfahrt zerlegen",
-    "fr": "Relecture critique au retour : analyser chaque phrase prononcée pendant le trajet"
+    "fr": "Relecture critique au retour : analyser chaque phrase prononcée pendant le trajet",
+    "es": "Autocrítica de regreso a casa — Analizar cada frase dicha durante todo el trayecto",
+    "pt": "Replay pós-festa na volta — Ficar analisando cada frase que você falou no caminho de casa"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Préparer en poche 1 mini-réponse simple pour « Quoi de neuf ? » sans vous figer",
         "Fixer un plafond calme de 60–90 min et utiliser votre phrase de sortie dès que l’énergie baisse"
       ]
+    },
+    "es": {
+      "T": "Mucha tensión en charlas — Sé curioso (no brillante) y lleva 2 preguntas + 1 salida amable",
+      "D": "Estudios de Harvard (Huang et al.) prueban que quienes hacen preguntas de seguimiento cálidas resultan mucho más simpáticos que quienes buscan impresionar con anécdotas.",
+      "S": "Aperturas: «¿De qué conoces al anfitrión?» / «¿Qué fue lo mejor de tu semana hasta ahora?» · Salida: «¡Qué gusto conocerte! Voy a servirme algo fresco y saludar a un par de personas, ¡disfruta la tarde!»",
+      "L": [
+        "Haz una pregunta sobre el contexto compartido (comida, música, lugar o cómo conocen al anfitrión) + un seguimiento («¡Qué bien! ¿Y cómo empezaste con eso?»).",
+        "Lleva preparada tu frase de 1 línea para «¿qué hay de nuevo?» para nunca quedar en blanco.",
+        "Ponte un límite sereno de 60–90 min en el evento y usa tu salida amable sin culpa si baja tu batería."
+      ]
+    },
+    "pt": {
+      "T": "Tensão alta no papo leve — Seja interessado (não brilhante) e leve 2 aberturas + 1 saída",
+      "D": "Pesquisa de Harvard (Huang et al.) comprovou que pessoas que fazem boas perguntas de acompanhamento agradam muito mais do que quem tenta impressionar com grandes histórias.",
+      "S": "Aberturas: «Como você conhece quem organizou?» / «Qual foi o ponto alto da sua semana até aqui?» · Saída: «Muito bom te conhecer! Vou pegar uma bebida e cumprimentar mais algumas pessoas — aproveita o evento!»",
+      "L": [
+        "Faça 1 pergunta sobre o contexto em comum (comida, música, lugar ou anfitrião) + 1 continuação curiosa («Que legal! Como começou com isso?»).",
+        "Leve pronta sua resposta curta de 1 linha para «e as novidades?» para nunca travar.",
+        "Defina um limite tranquilo de 60–90 min no evento e use sua saída gentil sem culpa quando a bateria cair."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Employer le prénom de votre interlocuteur une fois naturellement",
         "Couper court à l’auto-critique sur le trajet du retour"
       ]
+    },
+    "es": {
+      "T": "Bastante cómodo — Suma una pregunta curiosa y una salida limpia",
+      "D": "Conectas bien en cuanto arranca la charla; tener lista la despedida quita el 90 % del cansancio.",
+      "S": "«La curiosidad cálida abre charlas; la honestidad amable las cierra bien.»",
+      "L": [
+        "Acércate a otros invitados que estén solos cerca de la mesa de bebidas — agradecen charlar.",
+        "Usa el nombre de la persona una vez con naturalidad.",
+        "Corta la autocrítica de regreso a casa."
+      ]
+    },
+    "pt": {
+      "T": "Quase à vontade — Adicione uma boa pergunta de retorno e uma saída limpa",
+      "D": "Você conversa bem depois que embala; ter uma frase de saída pronta elimina 90 % da fadiga social.",
+      "S": "«Curiosidade gentil abre conversas; honestidade simpática encerra bem.»",
+      "L": [
+        "Procure outros convidados sozinhos perto da mesa de lanches — são os mais abertos a conversar.",
+        "Use o nome da pessoa uma vez naturalmente durante o papo.",
+        "Pule a autocrítica pós-festa no caminho de volta."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Mettre discrètement en relation deux invités discrets partageant un intérêt",
         "Protéger vos plages de recharge calme après les grosses semaines sociales",
         "Continuer à savourer la curiosité authentique au quotidien"
+      ]
+    },
+    "es": {
+      "T": "Conector cálido natural — Sencillo, curioso y en calma",
+      "D": "Tu curiosidad relajada hace sentir cómodos al instante a quienes te rodean.",
+      "S": "«La conexión real empieza con notar y escuchar con calidez.»",
+      "L": [
+        "Presenta entre sí a dos personas tranquilas cuando notes gustos en común.",
+        "Protege tiempo de recarga tras semanas muy sociales.",
+        "Disfruta tu curiosidad genuina del día a día."
+      ]
+    },
+    "pt": {
+      "T": "Conector acolhedor natural — Leve, curioso e tranquilo",
+      "D": "Sua curiosidade descontraída deixa qualquer pessoa à vontade em instantes.",
+      "S": "«Conexão verdadeira começa em perceber e ouvir com simpatia.»",
+      "L": [
+        "Apresente dois convidados mais quietos entre si quando perceber algo em comum.",
+        "Proteja tempo de recarga após semanas cheias de eventos.",
+        "Aproveite sua curiosidade genuína no dia a dia."
       ]
     }
   }

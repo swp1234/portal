@@ -171,16 +171,86 @@
     "stickyBtn": "雨音を再生 →"
   },
   "es": {
-    "title": "Planificador de Siesta Energética de 20 Minutos | DopaBrain",
-    "heroTitle": "Planificador de Siesta Energética de 20 Minutos",
-    "heroLead": "Evita despertar aturdido con la ventana exacta de 20 min antes de las 14:00 y luz al despertar.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planificador de Siesta de 20 Minutos Sin Inercia del Sueño | DopaBrain",
+    "heroTitle": "Planificador de Siesta Power Nap de 20 Minutos Sin Aturdimiento",
+    "heroLead": "¿Te levantas de la siesta más espeso que antes y luego te desvelas a medianoche? Ajusta en local la ventana precisa de 20 min en Fase 2 antes de las 2 PM.",
+    "metaDesc": "¿Despiertas de la siesta más pesado y aturdido que antes — y luego no duermes de noche? Fija tu ventana exacta de 20 min antes de las 2 PM en local.",
+    "kicker": "ENERGÍA CIRCADIANA • SIESTA RÁPIDA DE 20 MIN",
+    "chip1": "5 Errores de Siesta",
+    "chip2": "Ventana 20 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS HÁBITOS DE SIESTA (1 = DESPEJADO, 5 = ATURDIDO)",
+    "step1Title": "¿Qué suele hacer que tu siesta de tarde salga al revés?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Mi horario ideal de siesta de 20 min antes de las 2 PM + luz al despertar (100 % local):",
+    "ctaBtn": "Crear mi Plan de Power Nap Sin Aturdimiento",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE SIESTA DE 20 MIN SIN INERCIA",
+    "noteTitle": "Mi Ventana Óptima de Siesta Rápida",
+    "meterLabel": "Claridad Tras la Siesta",
+    "scriptTitle": "Fórmula de Siesta de 20 Min / Coffee-Nap",
+    "stepsTitle": "3 Reglas de la NASA y Cronobiología para Siestas Nítidas",
+    "stickyTitle": "¿Quieres combinar tu siesta de 20 minutos con lluvia suave o ruido rosa?",
+    "stickySub": "Abre gratis el Sonido Calmante para Siesta",
+    "stickyBtn": "Sonido Siesta →"
   },
   "pt": {
-    "title": "Planejador de Cochilo Power Nap de 20 Minutos | DopaBrain",
-    "heroTitle": "Planejador de Cochilo Power Nap de 20 Minutos",
-    "heroLead": "Evite a inércia do sono com a janela de 20 minutos antes das 14h e café-nap opcional.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planejador de Cochilo Power Nap de 20 Min Sem Groguice | DopaBrain",
+    "heroTitle": "Planejador de Power Nap de 20 Minutos Sem Inércia do Sono",
+    "heroLead": "Acorda do cochilo da tarde mais lento que antes e perde o sono à noite? Ajuste localmente sua janela de 20 min (Estágio 2) antes das 14h.",
+    "metaDesc": "Acorda da soneca da tarde mais grogue e pesado do que antes — e depois não dorme à meia-noite? Trave a janela exata de 20 min antes das 14h localmente.",
+    "kicker": "ENERGIA CIRCADIANA • POWER NAP 20 MIN",
+    "chip1": "5 Erros no Cochilo",
+    "chip2": "Janela de 20 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEUS HÁBITOS DE COCHILO (1 = DISPOSTO, 5 = GROGUE)",
+    "step1Title": "O que costuma fazer seu cochilo da tarde sair pela culatra?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Minha janela ideal de 20 min antes das 14h + luz ao acordar (100 % local):",
+    "ctaBtn": "Montar Plano de Power Nap Sem Groguice",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE POWER NAP DE 20 MIN",
+    "noteTitle": "Minha Janela Ideal de Cochilo",
+    "meterLabel": "Índice de Disposição Pós-Cochilo",
+    "scriptTitle": "Fórmula de Power Nap 20 Min / Coffee-Nap",
+    "stepsTitle": "3 Regras da NASA e Cronobiologia para Cochilos Nítidos",
+    "stickyTitle": "Quer combinar seu cochilo de 20 min com chuva leve ou ruído rosa?",
+    "stickySub": "Abra grátis a Paisagem Sonora para Soneca",
+    "stickyBtn": "Som Soneca →"
   },
   "de": {
     "title": "20-Minuten-Powernap- & Schlafträgheits-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "跌入45分钟深睡陷阱 — 睡足40～60分钟正好从深度慢波睡眠中被惊醒，昏沉翻倍",
     "ja": "45分の深い眠り罠 — 40〜60分寝て徐波睡眠の真っ最中に起きひどくぼんやりする",
     "de": "45-Minuten-Falle — Nach 40–60 Min. mitten aus dem Tiefschlaf gerissen aufwachen",
-    "fr": "Piège des 45 minutes — Dormir 40–60 min et se réveiller en plein sommeil lent profond"
+    "fr": "Piège des 45 minutes — Dormir 40–60 min et se réveiller en plein sommeil lent profond",
+    "es": "Trampa de los 45 minutos — Dormir 40–60 min y despertar justo en sueño profundo lento",
+    "pt": "Armadilha dos 45 minutos — Cochilar 40–60 min e acordar no meio do sono profundo"
   },
   {
     "id": "late_4pm_nap",
@@ -307,7 +379,9 @@
     "zh": "下午4–5点才补觉 — 透支夜间腺苷睡眠驱动力，直接毁掉当晚入睡",
     "ja": "16〜17時の遅い昼寝 — 夜の眠気（アデノシン圧）を使い切って深夜に眠れなくなる",
     "de": "Spätes 16–17-Uhr-Nickerchen — Verbraucht Schlafdruck und ruiniert die Nachtruhe",
-    "fr": "Sieste tardive à 16h–17h — Épuise la pression d’adénosine et gâche le coucher"
+    "fr": "Sieste tardive à 16h–17h — Épuise la pression d’adénosine et gâche le coucher",
+    "es": "Siesta tardía a las 4–5 PM — Robar presión nocturna de adenosina y arruinar la medianoche",
+    "pt": "Cochilo tardio às 16h–17h — Roubar pressão de sono noturna e estragar a meia-noite"
   },
   {
     "id": "zero_fall_asleep_pad",
@@ -316,7 +390,9 @@
     "zh": "没留5分钟入睡缓冲 — 一上闹钟定20分钟就焦虑“赶紧睡着！”反而失眠",
     "ja": "5分の入眠余白なし — 20分タイマーと同時に「今すぐ寝なきゃ」と焦って眠れない",
     "de": "Kein 5-Min-Ankommen — 20-Min-Timer stellen und verkrampft „Sofort einschlafen!“ denken",
-    "fr": "Zéro sas d’endormissement — Mettre 20 min et stresser de devoir dormir à la seconde"
+    "fr": "Zéro sas d’endormissement — Mettre 20 min et stresser de devoir dormir à la seconde",
+    "es": "Sin margen de 5 min — Poner 20 min y estresarte pensando «¡tengo que dormirme YA!»",
+    "pt": "Sem margem de 5 min — Marcar 20 min e se estressar pensando «preciso apagar AGORA!»"
   },
   {
     "id": "dark_bed_trap",
@@ -325,7 +401,9 @@
     "zh": "彻底拉黑钻被窝陷阱 — 钻进厚被子按掉闹钟直接昏睡90分钟",
     "ja": "本気ベッド潜り込み罠 — 暗い部屋で布団をかぶりアラームを止めて90分寝てしまう",
     "de": "Dunkel-Bett-Falle — Unter die dicke Decke kriechen, Schlummer drücken und 90 Min. schlafen",
-    "fr": "Piège couette & obscurité — Se glisser sous la couette noire et dormir 90 minutes"
+    "fr": "Piège couette & obscurité — Se glisser sous la couette noire et dormir 90 minutes",
+    "es": "Trampa de cama oscura y pijama — Meterte bajo mantas pesadas y dormir 90 minutos",
+    "pt": "Armadilha do quarto escuro — Entrar sob cobertores pesados e dormir 90 minutos"
   },
   {
     "id": "zero_wake_light",
@@ -334,7 +412,9 @@
     "zh": "铃响后赖在原位 — 不见亮光不喝水继续躺沙发刷15分钟手机越刷越困",
     "ja": "起床後に横になったまま — 光も水も取らずソファで15分スマホを見て余計だるくなる",
     "de": "Nach Wecker liegenbleiben — 15 Min. auf dem Sofa scrollen statt Licht und Wasser",
-    "fr": "Rester allongé(e) au réveil — Scroller 15 min sur le canapé sans lumière ni eau"
+    "fr": "Rester allongé(e) au réveil — Scroller 15 min sur le canapé sans lumière ni eau",
+    "es": "Quedarte acostado tras la alarma — Mirar el móvil 15 minutos en vez de luz brillante y agua",
+    "pt": "Ficar deitado após o alarme — Rolar celular no sofá em vez de luz clara e água"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Option « Coffee Nap » (avant 14h) : buvez un petit café juste avant de fermer les yeux pour vous réveiller net à 20 min.",
         "Levez-vous dès la sonnerie, buvez de l’eau fraîche et regardez la lumière du jour 60 secondes."
       ]
+    },
+    "es": {
+      "T": "Inercia fuerte — Limita a 20–25 min antes de las 2 PM (o Coffee-Nap) + luz al despertar",
+      "D": "Estudios de la NASA (Rosekind) y cronobiología (Brooks & Lack) prueban que 10–20 min elevan alerta y memoria 2–3 horas sin aturdimiento, mientras 40–60 min cortan sueño profundo.",
+      "S": "«Alarma de 25 min (5 min para soltar + 20 min de reposo) antes de las 2 PM — incluso descansar con ojos cerrados ya recupera el 70 % del beneficio.»",
+      "L": [
+        "Limita el total a 20–25 minutos (5 min para acomodarte + 15–20 min ligeros) y NUNCA después de las 2–3 PM.",
+        "Coffee-Nap opcional (antes de 2 PM): toma un café pequeño justo antes de acostarte; hace efecto justo al sonar la alarma de 20 min.",
+        "Levántate al instante al sonar, bebe agua fresca y mira luz natural 60 segundos."
+      ]
+    },
+    "pt": {
+      "T": "Groguice alta — Trave em 20–25 min antes das 14h (ou Coffee-Nap) + luz ao acordar",
+      "D": "Estudos da NASA (Rosekind) e de inércia do sono (Brooks & Lack) mostram que 10–20 min elevam alerta e memória por 2–3 horas sem groguice, ao contrário de 40–60 min.",
+      "S": "«Timer de 25 min (5 min para desacelerar + 20 min de cochilo) antes das 14h — mesmo repousar em silêncio de olhos fechados já entrega 70 % do efeito.»",
+      "L": [
+        "Mantenha o timer total em 20–25 minutos e NUNCA cochile depois das 14h–15h.",
+        "Opcional «Coffee Nap» (antes das 14h): tome um cafezinho logo antes de deitar — a cafeína age exatamente ao tocar o alarme de 20 min.",
+        "Levante na hora do toque, beba água fresca e exponha os olhos à luz natural por 60 segundos."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Rappelez-vous que fermer les yeux 20 min calme le cerveau même sans dormir profondément.",
         "Observez sur 3 jours si dormir après 14h retarde votre endormissement."
       ]
+    },
+    "es": {
+      "T": "Buen ritmo de siesta — Tope en 25 min + 60s de luz brillante al despertar",
+      "D": "Parar antes de la frontera de 30 minutos mantiene tardes nítidas y noches con sueño.",
+      "S": "«Corta, temprana y despertar con luz — claridad vespertina sin robar sueño nocturno.»",
+      "L": [
+        "Descansa algo reclinado en sofá o sillón en vez de meterte bajo edredones.",
+        "Recuerda que cerrar los ojos en calma funciona aunque no te duermas del todo.",
+        "Vigila si dormir tras las 2 PM retrasa tu sueño nocturno."
+      ]
+    },
+    "pt": {
+      "T": "Bom ritmo de soneca — Limite em 25 min e use 60s de luz clara ao acordar",
+      "D": "Parar antes da marca de 30 minutos garante tarde produtiva e sono preservado à noite.",
+      "S": "«Curto, cedo e despertar iluminado — clareza à tarde sem roubar sono à noite.»",
+      "L": [
+        "Descanse reclinado no sofá ou poltrona em vez de entrar fundo nos cobertores da cama.",
+        "Lembre que descanso calmo de olhos fechados já recarrega mesmo sem apagar totalmente.",
+        "Observe se cochilar depois das 14h atrasa sua sonolência à noite."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Préservez votre créneau avant 14h.",
         "Conservez hydratation et lumière naturelle au lever.",
         "Profitez d’une concentration nette jusqu’en fin d’après-midi."
+      ]
+    },
+    "es": {
+      "T": "Maestro de la siesta corta — Recarga limpia de tarde",
+      "D": "Tu horario y duración aciertan con el punto óptimo circadiano sin esfuerzo.",
+      "S": "«Veinte minutos conscientes desbloquean tres horas de enfoque limpio.»",
+      "L": [
+        "Sigue cuidando tu ventana previa a las 2 PM.",
+        "Acompaña el despertar con agua y luz natural.",
+        "Disfruta una tarde despejada y constante."
+      ]
+    },
+    "pt": {
+      "T": "Mestre do Power Nap — Recarga precisa à tarde",
+      "D": "Seu horário e duração acertam o ponto ideal do ciclo circadiano sem esforço.",
+      "S": "«Vinte minutos bem medidos destravam três horas de foco limpo à tarde.»",
+      "L": [
+        "Preserve sua janela antes das 14h.",
+        "Combine o despertar com hidratação e claridade.",
+        "Aproveite foco contínuo até o fim do dia."
       ]
     }
   }

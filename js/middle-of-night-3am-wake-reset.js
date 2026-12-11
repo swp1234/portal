@@ -171,16 +171,86 @@
     "stickyBtn": "睡眠サウンド →"
   },
   "es": {
-    "title": "Protocolo de Calma para Despertares a las 3 AM | DopaBrain",
-    "heroTitle": "Protocolo de Calma para Despertares a las 3 AM",
-    "heroLead": "Deja de mirar el reloj con reglas CBT-I y barajado cognitivo de 2 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Reinicio TCC-I para Despertar a las 3 AM y Mirar el Reloj | DopaBrain",
+    "heroTitle": "Reinicio para Despertar a las 3 AM y Dejar de Vigilar el Reloj",
+    "heroLead": "¿Desvelado a las 3:14 AM contando cuántas horas te quedan hasta el despertador? Audita 5 trampas de vigilia en local y vuelve a dormir con TCC-I.",
+    "metaDesc": "¿Despierto a las 3:14 AM calculando horas antes de la alarma? Audita 5 trampas nocturnas en local y aplica un protocolo TCC-I sereno para volver a dormir.",
+    "kicker": "CIENCIA TCC-I • DESPERTAR A LAS 3 AM",
+    "chip1": "5 Trampas de Vigilia",
+    "chip2": "Plan TCC-I 3 AM",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS HÁBITOS AL DESPERTAR A LAS 3 AM (1 = RARO, 5 = CADA NOCHE)",
+    "step1Title": "¿Qué convierte un micro-despertar normal en una hora de frustración?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Mi ancla aburrida y sin pantallas a las 3 AM (libro, audio o barajado cognitivo — 100 % local):",
+    "ctaBtn": "Crear mi Plan Tranquilo para Volver a Dormir a las 3 AM",
+    "resultBadge": "PASO 2 • TU PROTOCOLO TCC-I PARA LAS 3 AM",
+    "noteTitle": "Mi Plan Sin Pantallas para las 3 AM",
+    "meterLabel": "Facilidad Nocturna de Sueño",
+    "scriptTitle": "Frase de Calma para las 3 AM",
+    "stepsTitle": "3 Pasos TCC-I Que Quitan la Presión al Despertar de Madrugada",
+    "stickyTitle": "¿Quieres lluvia continua o ruido marrón suave para suavizar el silencio de las 3 AM?",
+    "stickySub": "Abre gratis el Mezclador de Lluvia y Ruido Marrón",
+    "stickyBtn": "Sonidos →"
   },
   "pt": {
-    "title": "Protocolo de Calma para Acordar às 3 da Manhã | DopaBrain",
-    "heroTitle": "Protocolo de Calma para Acordar às 3 da Manhã",
-    "heroLead": "Pare de calcular horas no relógio com CBT-I e embaralhamento cognitivo.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Reset TCC-I para Acordar às 3h e Ficar Olhando o Relógio | DopaBrain",
+    "heroTitle": "Reset para Despertar às 3h da Manhã e Parar de Olhar o Relógio",
+    "heroLead": "Bem acordado às 3h14 calculando quanto resta antes do alarme? Audite 5 armadilhas noturnas localmente e volte ao sono com passos TCC-I.",
+    "metaDesc": "Acordado às 3h14 calculando quantas horas faltam até o despertador? Audite 5 armadilhas noturnas localmente e aplique um protocolo TCC-I calmo para voltar a dormir.",
+    "kicker": "CIÊNCIA TCC-I • RESET PARA ACORDAR ÀS 3H",
+    "chip1": "5 Armadilhas das 3h",
+    "chip2": "Plano TCC-I 3h",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEUS HÁBITOS AO ACORDAR ÀS 3H (1 = RARO, 5 = TODA NOITE)",
+    "step1Title": "O que transforma um breve despertar normal em uma hora de tensão?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Minha âncora entediante e sem tela às 3h (livro leve, áudio ou jogo mental — 100 % local):",
+    "ctaBtn": "Montar Plano Calmo de Retorno ao Sono (3h)",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO TCC-I PARA MADRUGADA",
+    "noteTitle": "Meu Plano Sem Tela às 3h",
+    "meterLabel": "Facilidade de Retorno ao Sono",
+    "scriptTitle": "Sinal de Acolhimento para as 3h",
+    "stepsTitle": "3 Passos TCC-I Que Tiram a Pressão ao Acordar de Madrugada",
+    "stickyTitle": "Quer chuva suave ou ruído marrom contínuo para suavizar o silêncio das 3h?",
+    "stickySub": "Abra grátis o Mixer de Chuva e Ruído Marrom",
+    "stickyBtn": "Sons Sono →"
   },
   "de": {
     "title": "3-Uhr-Nachts-Aufwachen & Uhr-Check-Stopp | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "看钟倒推心算恐慌 — 摸起手机看一眼时间立刻焦虑“完蛋，只剩 3 小时 40 分钟了！”",
     "ja": "時計逆算パニック — スマホ時計を見て「あと3時間40分しかない！」と焦り出す",
     "de": "Uhr-Rechenpanik — Aufs Handy schauen und rechnen „Nur noch 3 Std. 40 Min. übrig!“",
-    "fr": "Panique du calcul d’heure — Regarder l’heure et compter « plus que 3h40 ! »"
+    "fr": "Panique du calcul d’heure — Regarder l’heure et compter « plus que 3h40 ! »",
+    "es": "Cuentas con el reloj — Mirar la hora en el móvil y calcular «¡solo quedan 3 h 40 m!»",
+    "pt": "Matemática no relógio — Conferir a hora e calcular «só restam 3h40!»"
   },
   {
     "id": "blue_light_check",
@@ -307,7 +379,9 @@
     "zh": "借口“困了就关”偷看手机 — 点亮屏幕翻新闻或消息结果把睡意彻底照散",
     "ja": "ちょいスマホ閲覧 — 「また眠くなるまで」とニュースやSNSを開いて目が冴える",
     "de": "Kurzer Handy-Blick — News oder Nachrichten öffnen „bis ich wieder müde werde“",
-    "fr": "Coup d’œil rapide au mobile — Ouvrir actus ou messages « en attendant de me rendormir »"
+    "fr": "Coup d’œil rapide au mobile — Ouvrir actus ou messages « en attendant de me rendormir »",
+    "es": "Vistazo rápido al móvil — Abrir noticias o mensajes «mientras me vuelve el sueño»",
+    "pt": "Espiadinha no celular — Abrir notícias ou mensagens «até dar sono de novo»"
   },
   {
     "id": "trying_too_hard",
@@ -316,7 +390,9 @@
     "zh": "咬牙强迫赶快入睡 — 在被窝里焦躁翻身命令自己“赶紧给我睡着”",
     "ja": "無理やり眠ろうと力む — 「早く寝ないと明日がまずい」と焦って布団で緊張する",
     "de": "Schlaf erzwingen — Sich wütend hin- und herwerfen und Schlaf herbeibefehlen",
-    "fr": "Forcer le sommeil — Se retourner agacé(e) en vous ordonnant de dormir vite"
+    "fr": "Forcer le sommeil — Se retourner agacé(e) en vous ordonnant de dormir vite",
+    "es": "Forzar el sueño — Dar vueltas con rabia intentando obligarte a dormir",
+    "pt": "Forçar dormir — Rolar irritado tentando mandar o corpo dormir à força"
   },
   {
     "id": "three_am_problem_solving",
@@ -325,7 +401,9 @@
     "zh": "凌晨三点复盘人生难题 — 趁前额叶断电的黑夜偏去想通工作、金钱或感情大事",
     "ja": "午前3時の人生会議 — 理性の前頭葉が休んでいる深夜に仕事・お金・悩みを解こうとする",
     "de": "3-Uhr-Lebensprüfung — Job- oder Geldsorgen lösen wollen, während der Präfrontalkortex schläft",
-    "fr": "Bilans existentiels à 3h — Résoudre travail ou finances quand le cortex rationnel dort"
+    "fr": "Bilans existentiels à 3h — Résoudre travail ou finances quand le cortex rationnel dort",
+    "es": "Auditorías de vida a las 3 AM — Resolver trabajo o dinero con la corteza racional apagada",
+    "pt": "Resolver a vida às 3h — Querer solucionar trabalho e contas com o cérebro cansado"
   },
   {
     "id": "late_alcohol_or_heat",
@@ -334,7 +412,9 @@
     "zh": "卧室燥热或睡前小酌 — 室温过暖或酒精代谢导致下半夜睡眠碎成几段",
     "ja": "部屋の暑さ・寝酒 — 高めの室温や遅いアルコールが夜半過ぎの眠りを分断する",
     "de": "Warmes Zimmer / später Alkohol — Überhitzter Raum oder Alkohol zerhacken die zweite Nachthälfte",
-    "fr": "Chaleur ou alcool tardif — Chambre trop chaude ou verre tardif fragmentant la fin de nuit"
+    "fr": "Chaleur ou alcool tardif — Chambre trop chaude ou verre tardif fragmentant la fin de nuit",
+    "es": "Cuarto caluroso o copa tardía — Dormitorio caliente o alcohol fragmentando el segundo tramo",
+    "pt": "Quarto quente ou bebida tardia — Calor no quarto ou álcool picotando o sono da madrugada"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Brassage cognitif : prenez un mot neutre (ex. JARDIN) et imaginez 3 objets sans lien par lettre pour couper le fil anxieux.",
         "Si vous restez bien réveillé(e) après ~20 min, lisez quelques pages tranquilles sous lampe douce avant de vous recoucher."
       ]
+    },
+    "es": {
+      "T": "Bucle alto a las 3 AM — Oculta el reloj y haz 2 min de Barajado Cognitivo",
+      "D": "La TCC-I muestra que micro-despertares de 1–2 min entre ciclos son normales; mirar la hora y preocuparse es lo que libera adrenalina. Voltear el reloj y usar el barajado cognitivo de Luc Beaudoin facilita volver al sueño.",
+      "S": "«Despertar breve es normal. Descansar en silencio a oscuras sigue reparando mi cuerpo — sin reloj, sin móvil y sin resolver la vida a las 3 AM.»",
+      "L": [
+        "Gira el reloj lejos y nunca mires la hora en cama — confía en tu alarma matinal.",
+        "Haz Barajado Cognitivo: elige una palabra neutra (ej. «JARDÍN») e imagina 3 objetos al azar por letra para cortar la lógica ansiosa.",
+        "Si sigues despierto y tenso tras ~20 min, siéntate con luz tenue leyendo un libro tranquilo hasta que pesen los párpados."
+      ]
+    },
+    "pt": {
+      "T": "Alerta alto às 3h — Esconda o relógio e faça 2 min de Embaralhamento Cognitivo",
+      "D": "A TCC para Insônia mostra que breves despertares de 1–2 min entre ciclos são normais; olhar o relógio e se frustrar é o que libera adrenalina. Virar o relógio e embaralhar imagens neutras devolve o sono.",
+      "S": "«Breves despertares são normais. Repousar quieto no escuro continua restaurando meu corpo — sem relógio, sem celular, sem resolver a vida às 3h.»",
+      "L": [
+        "Vire o relógio para longe e não olhe as horas na cama — confie no alarme da manhã.",
+        "Pratique Embaralhamento Cognitivo: escolha uma palavra neutra (ex.: «JARDIM») e visualize 3 objetos aleatórios por letra para interromper preocupações.",
+        "Se continuar bem acordado e agitado após ~20 min, sente-se com luz bem baixa lendo papel leve até sentir os olhos pesarem."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Évitez l’alcool dans les 3 heures précédant le coucher.",
         "Enchaînez 4 à 6 longues expirations lentes au lieu de regarder l’heure."
       ]
+    },
+    "es": {
+      "T": "Despertares ocasionales a las 3 AM — Cuarto fresco y cero miradas al reloj",
+      "D": "Ajustes ambientales simples hacen que los despertares entre ciclos duren apenas minutos.",
+      "S": "«Cuarto fresco, reloj oculto, exhalación lenta.»",
+      "L": [
+        "Mantén el dormitorio fresco (18–20 °C) y oscuro.",
+        "Evita alcohol 3 horas antes de dormir para no fragmentar el sueño REM.",
+        "Haz 4–6 exhalaciones lentas en vez de tocar el teléfono."
+      ]
+    },
+    "pt": {
+      "T": "Despertares ocasionais às 3h — Quarto fresco e zero olhadas no relógio",
+      "D": "Ajustes simples de ambiente mantêm os intervalos entre ciclos curtos e serenos.",
+      "S": "«Quarto fresco, relógio escondido, respiração lenta.»",
+      "L": [
+        "Mantenha o quarto fresco (18–20 °C) e escuro.",
+        "Evite álcool nas 3 horas antes de dormir para proteger o sono REM.",
+        "Faça 4–6 expirações lentas em vez de pegar o celular."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez votre heure de lever fixe et la lumière du matin.",
         "Maintenez les écrans hors du lit.",
         "Accueillez calmement une nuit plus légère à l’occasion sans compenser à l’excès."
+      ]
+    },
+    "es": {
+      "T": "Sueño continuo estable — Buena confianza nocturna",
+      "D": "Tu actitud relajada protege muy bien la continuidad del descanso. Sigue cuidando una hora fija de despertar.",
+      "S": "«El sueño llega solo cuando dejo de perseguirlo.»",
+      "L": [
+        "Mantén horario regular al despertar y luz natural matinal.",
+        "Deja las pantallas fuera de la cama.",
+        "No sobrecompenses tras alguna noche ocasionalmente ligera."
+      ]
+    },
+    "pt": {
+      "T": "Sono contínuo estável — Confiança saudável para dormir",
+      "D": "Sua relação tranquila com o sono protege bem o descanso contínuo. Continue firme no horário de acordar.",
+      "S": "«O sono vem naturalmente quando paro de correr atrás dele.»",
+      "L": [
+        "Mantenha horário constante para levantar e luz natural cedo.",
+        "Conserve telas fora da cama.",
+        "Encare eventuais noites mais leves sem tentar compensar à força."
       ]
     }
   }

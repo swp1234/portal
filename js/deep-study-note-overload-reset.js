@@ -171,16 +171,86 @@
     "stickyBtn": "25分学習 →"
   },
   "es": {
-    "title": "Reset de Sobrecarga de Apuntes y Recuerdo Activo | DopaBrain",
-    "heroTitle": "Reset de Sobrecarga de Apuntes y Recuerdo Activo",
-    "heroLead": "Cambia el subrayado pasivo por bloques 20/5 a libro cerrado y repaso espaciado 1-3-7.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Reinicio de Estudio y Recuerdo Activo Sin Subrayar Todo | DopaBrain",
+    "heroTitle": "Reinicio de Sobrecarga de Apuntes y Recuerdo Activo al Estudiar",
+    "heroLead": "¿Llenas páginas de rotulador fosforescente pero olvidas todo el día del examen? Audita 5 ilusiones pasivas en local y aplica el método 20/5 de Recuerdo Activo.",
+    "metaDesc": "¿Subrayas el 80 % del libro y luego quedas en blanco en el examen? Audita 5 ilusiones de estudio pasivo en local y usa el bucle rápido de 3 Preguntas de Recuerdo Activo.",
+    "kicker": "CLARIDAD DE APRENDIZAJE • RECUERDO ACTIVO",
+    "chip1": "5 Ilusiones Pasivas",
+    "chip2": "Bucle 3 Preguntas",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS TRAMPAS DE ESTUDIO PASIVO (1 = ACTIVO, 5 = SOLO RELEER)",
+    "step1Title": "¿Qué hace que horas de estudio se evaporen antes del examen?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: El ÚNICO concepto que explicaré hoy a libro cerrado en 3 frases simples (100 % local):",
+    "ctaBtn": "Crear mi Bucle de Estudio por Recuerdo Activo",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE RECUERDO ACTIVO DE ALTA RETENCIÓN",
+    "noteTitle": "Mi Concepto para Explicar a Libro Cerrado",
+    "meterLabel": "Eficiencia de Retención",
+    "scriptTitle": "Guía Feynman de 3 Preguntas a Libro Cerrado",
+    "stepsTitle": "3 Cambios Con Base Científica (Dunlosky et al.) Que Duplican el Recuerdo",
+    "stickyTitle": "Haz ya un bloque de 20 min de estudio + 5 min a libro cerrado.",
+    "stickySub": "Abrir Temporizador Pomodoro de Estudio",
+    "stickyBtn": "Bloque Estudio →"
   },
   "pt": {
-    "title": "Reset de Sobrecarga de Anotações e Recordação Ativa | DopaBrain",
-    "heroTitle": "Reset de Sobrecarga de Anotações e Recordação Ativa",
-    "heroLead": "Troque releitura passiva pelo ciclo 20/5 de livro fechado e revisão espaçada 1-3-7.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Reset de Sobrecarga de Resumos e Recordação Ativa | DopaBrain",
+    "heroTitle": "Reset de Excesso de Anotações e Recordação Ativa nos Estudos",
+    "heroLead": "Gasta horas pintando apostilas e copiando slides, mas trava na hora da prova? Identifique 5 ilusões passivas localmente e aplique o ciclo 20/5 de Recordação Ativa.",
+    "metaDesc": "Marca-texto em 80 % da página e ainda dá branco no dia da prova? Audite 5 ilusões do estudo passivo localmente e aplique o ciclo de Recordação Ativa.",
+    "kicker": "CLAREZA NO ESTUDO • RECORDAÇÃO ATIVA",
+    "chip1": "5 Ilusões Passivas",
+    "chip2": "Ciclo 3 Perguntas",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEUS HÁBITOS PASSIVOS DE ESTUDO (1 = ATIVO, 5 = SÓ RELER)",
+    "step1Title": "O que faz horas de estudo evaporarem antes da prova?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: O ÚNICO conceito que vou explicar hoje de livro fechado em 3 frases simples (100 % local):",
+    "ctaBtn": "Montar Ciclo de Recordação Ativa",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE ALTA RETENÇÃO POR RECORDAÇÃO ATIVA",
+    "noteTitle": "Meu Tópico para Explicar Sem Olhar",
+    "meterLabel": "Eficiência de Retenção",
+    "scriptTitle": "Roteiro Feynman de 3 Perguntas Sem Consultar",
+    "stepsTitle": "3 Viradas Científicas (Dunlosky et al.) Que Dobram a Retenção",
+    "stickyTitle": "Rode agora um bloco de 20 min de estudo + 5 min de livro fechado.",
+    "stickySub": "Abrir Timer Pomodoro Gratuito para Estudos",
+    "stickyBtn": "Sprint Estudo →"
   },
   "de": {
     "title": "Notizen-Flut stoppen: Active-Recall-Lernreset | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "看书用荧光笔一路划到底，整页都是重点等于没重点",
     "ja": "蛍光ペンでページ全体を塗りつぶして満足してしまう",
     "de": "Halbe Seiten bunt markieren — alles wirkt wichtig, nichts sticht heraus",
-    "fr": "Surligner des pages entières sans hiérarchiser l’essentiel"
+    "fr": "Surligner des pages entières sans hiérarchiser l’essentiel",
+    "es": "Subrayado arcoíris — Pintar párrafos enteros en amarillo en piloto automático",
+    "pt": "Marca-texto arco-íris — Pintar parágrafos inteiros no piloto automático"
   },
   {
     "id": "verbatim_copying",
@@ -307,7 +379,9 @@
     "zh": "把原文一字不改抄成精致漂亮笔记，大脑却没动过脑筋",
     "ja": "教科書を綺麗に丸写しするだけで頭を使っていない",
     "de": "Schönes wörtliches Abschreiben ohne eigenes Durchdenken",
-    "fr": "Recopier mot à mot au propre sans reformuler ni tester sa compréhension"
+    "fr": "Recopier mot à mot au propre sans reformuler ni tester sa compréhension",
+    "es": "Copiado literal bonito — Pasar horas transcribiendo diapositivas sin ponerte a prueba",
+    "pt": "Cópia fiel bonita — Passar horas transcrevendo slides sem testar a memória"
   },
   {
     "id": "familiarity_illusion",
@@ -316,7 +390,9 @@
     "zh": "反反复复重读同一章，越看越眼熟就误以为已经彻底记住",
     "ja": "同じ箇所を何度も読み返して「見覚え」を「理解」と錯覚する",
     "de": "Vertrautheits-Illusion durch wiederholtes Lesen („Kenn ich schon“)",
-    "fr": "Illusion de maîtrise par relecture répétée (« je reconnais donc je sais »)"
+    "fr": "Illusion de maîtrise par relecture répétée (« je reconnais donc je sais »)",
+    "es": "Ilusión de familiaridad al releer — Confundir «esto me suena» con «lo sé explicar en frío»",
+    "pt": "Ilusão da releitura — Confundir «isso parece familiar» com «consigo explicar sem colar»"
   },
   {
     "id": "marathon_cramming",
@@ -325,7 +401,9 @@
     "zh": "临近截止前连熬几个小时死记硬背，过两天几乎全部清零",
     "ja": "一夜漬けの丸暗記に頼り、数日後にはほとんど抜け落ちる",
     "de": "Stundenlanges Pauken am Stück statt verteilter Intervalle",
-    "fr": "Bachotage marathon de dernière minute aussitôt oublié"
+    "fr": "Bachotage marathon de dernière minute aussitôt oublié",
+    "es": "Maratón de una sola noche — Estudiar 6 h seguidas en vez de 3 sesiones cortas espaciadas",
+    "pt": "Maratona de véspera — Estudar 6h de uma vez em vez de 3 sessões curtas espaçadas"
   },
   {
     "id": "zero_blank_sheet",
@@ -334,7 +412,9 @@
     "zh": "合上书拿白纸自测太有挫败感，所以从不尝试闭卷复述",
     "ja": "思い出せないストレスを避けて、白紙に書き出すテストをしない",
     "de": "Kein geschlossenes Blatt: Selbsttest wird wegen Mühe vermieden",
-    "fr": "Éviter la feuille blanche à livre fermé par peur du trou de mémoire"
+    "fr": "Éviter la feuille blanche à livre fermé par peur du trou de mémoire",
+    "es": "No cerrar nunca el libro — Evitar la incomodidad leve de responder en hoja en blanco",
+    "pt": "Nunca fechar o livro — Evitar o desconforto leve de se testar numa folha em branco"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Ne rouvrir le cours que pour vérifier les trous exacts de mémoire",
         "Planifier trois brefs rappels espacés à J+1, J+3 et J+7"
       ]
+    },
+    "es": {
+      "T": "Alta ilusión pasiva — Cambia relectura por ciclo 20/5 a libro cerrado y repaso 1-3-7",
+      "D": "El metaanálisis clásico de Dunlosky ubicó subrayar y releer entre las técnicas de MENOR utilidad, mientras autoevaluarse (Recuerdo Activo) y espaciar repasos lograron la MAYOR eficacia en toda materia.",
+      "S": "«Cierro el libro: 1) ¿Cuál es la idea central en 1 frase simple? 2) ¿Cómo o por qué funciona? 3) Un ejemplo concreto — y abro SOLO para cubrir huecos.»",
+      "L": [
+        "Tras cada 20 min de lectura o clase, cierra apuntes 5 minutos y escribe todo lo que recuerdes en hoja sucia.",
+        "Convierte títulos en Preguntas en el margen en lugar de copiar respuestas literales.",
+        "Repasa tus 3 preguntas más difíciles el Día 1, Día 3 y Día 7 (toma 5 minutos y fija memoria duradera)."
+      ]
+    },
+    "pt": {
+      "T": "Ilusão passiva alta — Troque releitura por ciclo 20/5 de livro fechado e revisão 1-3-7",
+      "D": "A meta-análise clássica de Dunlosky colocou grifar e reler entre as técnicas MENOS eficazes, enquanto Prática de Recuperação (Recordação Ativa) e Prática Espaçada lideraram em todas as matérias.",
+      "S": "«Feche o material: 1) Qual a ideia central em 1 frase simples? 2) Por que funciona? 3) Dê 1 exemplo prático — e só abra depois para preencher lacunas.»",
+      "L": [
+        "A cada 20 min de leitura ou aula, feche tudo por 5 minutos e rabisque no papel o que lembrar de cabeça.",
+        "Transforme títulos de slides em Perguntas na margem em vez de copiar parágrafos.",
+        "Revise suas 3 perguntas mais difíceis no Dia 1, Dia 3 e Dia 7 (5 min bastam para fixar longo prazo)."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Rédiger directement les fiches en format Question / Réponse",
         "Trouver un exemple concret personnel pour chaque nouvelle notion"
       ]
+    },
+    "es": {
+      "T": "Hábitos mixtos — Suma 5 minutos a libro cerrado al terminar cada sesión",
+      "D": "Ese esfuerzo breve de recuperación crea conexiones mucho más fuertes que 30 minutos releyendo.",
+      "S": "«Recuperar con esfuerzo hoy es recordar sin estrés en el examen.»",
+      "L": [
+        "Limita el subrayado a máximo 1 frase clave por página.",
+        "Evalúate antes de volver a leer un capítulo.",
+        "Explica en voz alta un tema difícil mientras caminas."
+      ]
+    },
+    "pt": {
+      "T": "Hábitos mistos — Adicione 5 minutos sem consulta ao fim de cada bloco",
+      "D": "Esse esforço curto de resgate cria caminhos neurais mais fortes do que 30 minutos relendo.",
+      "S": "«Esforço para lembrar hoje garante lembrança leve na prova.»",
+      "L": [
+        "Limite o marca-texto a no máximo 1 frase por página.",
+        "Teste-se antes de reler um capítulo.",
+        "Explique em voz alta um conceito difícil enquanto caminha."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver le rythme de rappels à J+1, J+3, J+7 et J+14",
         "Tester la règle de Feynman en expliquant chaque sujet en 3 phrases simples",
         "Regrouper les points délicats pour un mini-quiz ciblé le week-end"
+      ]
+    },
+    "es": {
+      "T": "Experto en recuerdo activo — Alta retención y menos estrés",
+      "D": "Tus hábitos de práctica espaciada y evocación maximizan aprendizaje sin trasnochar.",
+      "S": "«Autoevaluarse es para aprender, no solo para medir.»",
+      "L": [
+        "Sigue espaciando tarjetas difíciles en intervalos 1-3-7-14.",
+        "Mezcla tipos de problemas relacionados (intercalado).",
+        "Protege el sueño tras sesiones intensas de estudio."
+      ]
+    },
+    "pt": {
+      "T": "Domínio de recordação ativa — Alta retenção com menos desgaste",
+      "D": "Seus hábitos de espaçamento e auto-teste maximizam aprendizado sem virar noites.",
+      "S": "«Testar é uma forma de aprender — não apenas de medir.»",
+      "L": [
+        "Continue espaçando tópicos difíceis em 1-3-7-14 dias.",
+        "Misture tipos de exercícios parecidos na prática.",
+        "Proteja boas noites de sono após sessões pesadas de estudo."
       ]
     }
   }

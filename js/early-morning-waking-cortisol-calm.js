@@ -171,16 +171,86 @@
     "stickyBtn": "ストレスチェック →"
   },
   "es": {
-    "title": "Reset de Despertar Temprano 5 AM y Cortisol Matutino | DopaBrain",
-    "heroTitle": "Reset de Despertar Temprano 5 AM y Cortisol Matutino",
-    "heroLead": "Calma la angustia al despertar entendiendo el pico matutino de cortisol en 10 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Reinicio de Ansiedad a las 5 AM y Cortisol Matinal | DopaBrain",
+    "heroTitle": "Reinicio para Despertar a las 5 AM y Ansiedad por Cortisol Matinal",
+    "heroLead": "¿Abres los ojos a las 5 AM con palpitaciones y nudo en el pecho antes del despertador? Comprende el pico fisiológico de cortisol en local y estabiliza tus primeros 10 min.",
+    "metaDesc": "¿Despiertas a las 5 AM con el pecho latiendo y angustia súbita antes de la alarma? Entiende la Respuesta de Cortisol al Despertar en local y calma tus primeros 10 minutos.",
+    "kicker": "CALMA MATINAL • DESPERTAR 5 AM Y PICO DE CORTISOL",
+    "chip1": "5 Detonantes 5 AM",
+    "chip2": "Reinicio 10 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS SEÑALES DE ANGUSTIA MATINAL (1 = CALMA, 5 = ACELERADO)",
+    "step1Title": "¿Qué amplifica esa opresión repentina entre las 5 y 6 AM?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Un ancla física tranquila en los primeros 5 min tras despertar (100 % local):",
+    "ctaBtn": "Crear mi Reinicio Matinal de Cortisol (10 Min)",
+    "resultBadge": "PASO 2 • TU PROTOCOLO TRANQUILO DE 10 MIN AL DESPERTAR",
+    "noteTitle": "Mi Ancla Física de los Primeros 5 Minutos",
+    "meterLabel": "Estabilidad Matinal del Sistema Nervioso",
+    "scriptTitle": "Reencuadre Biológico de la Angustia Matinal",
+    "stepsTitle": "3 Pasos Rápidos para Acompañar la Ola de Cortisol al Amanecer",
+    "stickyTitle": "¿Quieres revisar si el estrés crónico está disparando tu cortisol matinal?",
+    "stickySub": "Haz gratis el Test de Estrés en 2 Minutos",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Reset de Acordar às 5h e Cortisol Matinal | DopaBrain",
-    "heroTitle": "Reset de Acordar às 5h e Cortisol Matinal",
-    "heroLead": "Acalme o aperto no peito ao acordar com protocolo de 10 minutos para o pico de cortisol.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Reset para Despertar às 5h e Ansiedade de Cortisol Matinal | DopaBrain",
+    "heroTitle": "Reset para Despertar às 5h e Ansiedade de Cortisol Matinal",
+    "heroLead": "Acorda às 5h da manhã com peito apertado e angústia súbita antes do despertador? Entenda a Resposta do Cortisol ao Acordar localmente e estabilize seus primeiros 10 min.",
+    "metaDesc": "Acorda às 5h da manhã com o coração disparado e aperto no peito antes mesmo do alarme? Entenda o Pico Matinal de Cortisol localmente e acalme seus primeiros 10 minutos.",
+    "kicker": "CALMA MATINAL • ACORDAR ÀS 5H E CORTISOL MATINAL",
+    "chip1": "5 Gatilhos das 5h",
+    "chip2": "Reset de 10 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUA ANSIEDADE LOGO AO ACORDAR (1 = CALMO, 5 = ACELERADO)",
+    "step1Title": "O que amplifica esse aperto súbito às 5h–6h da manhã?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Uma âncora física calma nos primeiros 5 min ao acordar (100 % local):",
+    "ctaBtn": "Montar Reset Matinal de Cortisol (10 Min)",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO CALMO DE 10 MIN PELA MANHÃ",
+    "noteTitle": "Minha Âncora Física nos Primeiros 5 Minutos",
+    "meterLabel": "Estabilidade Matinal do Sistema Nervioso",
+    "scriptTitle": "Reenquadramento Biológico do Aperto Matinal",
+    "stepsTitle": "3 Ações Rápidas para Atravessar a Onda de Cortisol Matinal",
+    "stickyTitle": "Quer verificar se o estresse crônico está amplificando o cortisol da manhã?",
+    "stickySub": "Faça grátis o Check-up de Estresse em 2 Minutos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "5-Uhr-Früherwachen & Morgen-Cortisol-Reset | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "凌晨5点赖床滑手机 — 还躺着就把时事新闻、工作群或剩余睡眠看一遍",
     "ja": "朝5時の布団スマホ — 横になったままニュース・仕事メール・残り時間を見てしまう",
     "de": "Handy im Bett um 5 Uhr — Liegend News, Arbeitsmails oder Restschlafzeit prüfen",
-    "fr": "Téléphone au lit à 5h — Regarder actus, e-mails pro ou calcul d’heures encore allongé(e)"
+    "fr": "Téléphone au lit à 5h — Regarder actus, e-mails pro ou calcul d’heures encore allongé(e)",
+    "es": "Móvil en la cama a las 5 AM — Mirar noticias, correos de trabajo o el reloj aún tumbado",
+    "pt": "Celular na cama às 5h — Ler notícias, e-mail de trabalho ou calcular horas ainda deitado"
   },
   {
     "id": "empty_stomach_coffee",
@@ -307,7 +379,9 @@
     "zh": "醒来空腹灌咖啡 — 直接把咖啡因叠在皮质醇高峰期上猛踩油门",
     "ja": "起床直後の空腹コーヒー — コルチゾールのピークにカフェインを重ねて動悸を上げる",
     "de": "Sofort-Kaffee auf leeren Magen — Koffein direkt auf den morgendlichen Cortisol-Peak gießen",
-    "fr": "Café à jeun dès le lever — Ajouter la caféine en plein pic matinal de cortisol"
+    "fr": "Café à jeun dès le lever — Ajouter la caféine en plein pic matinal de cortisol",
+    "es": "Café inmediato en ayunas — Sumar cafeína justo encima del pico máximo de cortisol matinal",
+    "pt": "Café imediato em jejum — Somar cafeína exatamente em cima do pico natural de cortisol"
   },
   {
     "id": "blood_sugar_alcohol",
@@ -316,7 +390,9 @@
     "zh": "晚餐酒精或深夜甜食 — 引发凌晨4–5点血糖波动与皮质醇反跳惊醒",
     "ja": "夜のアルコール・遅い糖質 — 朝4〜5時の血糖変動と覚醒リバウンドを引き起こす",
     "de": "Abend-Alkohol oder spätes Süßes — Löst um 4–5 Uhr einen Blutzucker-/Cortisol-Rückstoß aus",
-    "fr": "Alcool ou sucre tardif le soir — Provoque un rebond glycémique/cortisol vers 4h–5h"
+    "fr": "Alcool ou sucre tardif le soir — Provoque un rebond glycémique/cortisol vers 4h–5h",
+    "es": "Alcohol nocturno o dulce tardío — Rebote glucémico y de cortisol entre 4 y 5 AM",
+    "pt": "Álcool à noite ou açúcar tarde — Rebote de glicemia e cortisol às 4h–5h da manhã"
   },
   {
     "id": "horizontal_worry",
@@ -325,7 +401,9 @@
     "zh": "躺平在床空转烦恼 — 呆躺不动却放任大脑把今天的事往惨处演练",
     "ja": "横になったまま心配リハーサル — 動かず布団で今日の難題を頭の中で膨らませる",
     "de": "Starr liegend grübeln — Im Bett bleiben, während der Kopf Probleme katastrophisiert",
-    "fr": "Ruminer allongé(e) — Rester immobile dans les draps pendant que l’esprit dramatise la journée"
+    "fr": "Ruminer allongé(e) — Rester immobile dans les draps pendant que l’esprit dramatise la journée",
+    "es": "Repasar problemas inmóvil — Quedarte tumbado en silencio mientras la mente fabrica desastres",
+    "pt": "Ruminar deitado imóvel — Ficar parado na cama enquanto a mente inventa catástrofes"
   },
   {
     "id": "dread_mislabel",
@@ -334,7 +412,9 @@
     "zh": "把正常生理误认为出事 — 一觉得心跳快就吓唬自己“肯定有大事不对劲”",
     "ja": "生理現象の危険視 — 自然な起床ホルモンの高まりを「何か重大な危機だ」と誤解する",
     "de": "Biologie als Gefahr deuten — Denken „Mein Herz pocht, also muss etwas Schlimmes sein“",
-    "fr": "Prendre la biologie pour un danger — Croire « mon cœur bat vite, donc quelque chose va mal »"
+    "fr": "Prendre la biologie pour un danger — Croire « mon cœur bat vite, donc quelque chose va mal »",
+    "es": "Confundir biología con peligro — Pensar «el corazón late fuerte, algo terrible va a pasar»",
+    "pt": "Ler biologia como perigo — Pensar «meu coração disparou, então algo horrível aconteceu»"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Buvez un grand verre d’eau et passez de l’eau fraîche sur le visage avant de toucher aux actualités.",
         "Prenez une petite bouchée protéinée et attendez 45 à 60 min avant le premier café."
       ]
+    },
+    "es": {
+      "T": "Ola fuerte matinal — Etiquétala «es biología», hidrátate y retrasa el café 60 min",
+      "D": "La neuroendocrinología muestra que la Respuesta de Cortisol al Despertar (CAR) sube el cortisol 35–60 % al alba para activar el cuerpo. Con estrés, esa química normal parece pánico salvo que la etiquetes neutro y la descargues con agua y movimiento suave.",
+      "S": "«Este latido en el pecho es solo mi ola natural de cortisol despertándome — no una emergencia. Sube y baja en 20 minutos.»",
+      "L": [
+        "Si ya estás bien despierto a <45 min de la alarma, levántate con calma en vez de quedarte acostado rumiando.",
+        "Bebe un vaso entero de agua, refresca la cara y abre cortinas antes de tocar correo o noticias.",
+        "Come un pequeño bocado con proteína y espera 45–60 min antes del café para no duplicar el pico."
+      ]
+    },
+    "pt": {
+      "T": "Onda forte ao despertar — Nomeie como «biologia normal», hidrate-se e adie o café em 60 min",
+      "D": "A neuroendocrinologia mostra que o Pico Matinal de Cortisol (CAR) eleva o hormônio em 35–60 % ao amanhecer para ligar o corpo. Sob estresse, isso parece pânico se você não nomear de forma neutra e descarregar com água e movimento leve.",
+      "S": "«Esse aperto no peito é apenas minha onda natural de cortisol ligando o corpo — não uma emergência. Ela atinge o pico e baixa em 20 minutos.»",
+      "L": [
+        "Se acordou bem perto do despertador (<45 min), levante-se devagar em vez de ficar imóvel ensaiando problemas.",
+        "Beba um copo cheio de água, lave o rosto e abra a janela antes de tocar em e-mail ou notícias.",
+        "Faça um pequeno lanche proteico e espere 45–60 minutos antes do café para não dobrar o pico de cortisol."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Faites 60 secondes de rotations d’épaules ou d’étirements doux.",
         "Notez sur 3 jours si l’alcool en soirée déclenche des réveils plus tôt à 5h."
       ]
+    },
+    "es": {
+      "T": "Inquietud matinal leve — Cambia el móvil en cama por agua y 3 min de luz",
+      "D": "Retrasar avisos laborales solo 20 minutos mantiene estable tu curva matinal en lugar de ansiosa.",
+      "S": "«Agua, luz natural y exhalación lenta — los mensajes pueden esperar 20 minutos.»",
+      "L": [
+        "Carga el teléfono lejos de la almohada.",
+        "Haz 60 segundos de giros de hombros o estiramiento suave.",
+        "Observa si el alcohol nocturno adelanta tus despertares a las 5 AM."
+      ]
+    },
+    "pt": {
+      "T": "Tensão matinal moderada — Troque o celular na cama por água e 3 min de luz",
+      "D": "Atrasar alertas de trabalho por apenas 20 minutos mantém seu cortisol matinal estável em vez de ansioso.",
+      "S": "«Água, luz natural, expiração longa — mensagens podem esperar 20 minutos.»",
+      "L": [
+        "Carregue o celular longe do travesseiro.",
+        "Faça 60 segundos de giro nos ombros ou alongamento suave.",
+        "Observe se bebidas alcoólicas à noite provocam despertares mais cedo às 5h."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Poursuivez lumière du jour et hydratation au réveil.",
         "Préservez 15 premières minutes sans écran.",
         "Gardez une heure de lever régulière toute la semaine."
+      ]
+    },
+    "es": {
+      "T": "Arranque matinal sereno — Curva estable y mente despejada",
+      "D": "Tus primeras señales del día trabajan en armonía con tu ritmo biológico.",
+      "S": "«Diez minutos calmos al despertar marcan el tono de todo el día.»",
+      "L": [
+        "Sigue priorizando luz natural e hidratación al levantarte.",
+        "Protege tus primeros 15 minutos sin pantallas.",
+        "Mantén un horario regular para despertar toda la semana."
+      ]
+    },
+    "pt": {
+      "T": "Início de dia sereno — Curva de cortisol estável e mente clara",
+      "D": "Seus sinais da manhã operam em sintonia com sua biologia circadiana.",
+      "S": "«Primeiros 10 minutos tranquilos dão o tom para o dia inteiro.»",
+      "L": [
+        "Continue priorizando luz natural e hidratação logo ao acordar.",
+        "Proteja os primeiros 15 minutos sem telas.",
+        "Mantenha horário regular de despertar durante a semana."
       ]
     }
   }

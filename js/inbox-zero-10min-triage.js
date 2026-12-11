@@ -171,16 +171,86 @@
     "stickyBtn": "10分スプリント →"
   },
   "es": {
-    "title": "Triaje Rápido de 10 Minutos para Bandeja Saturada | DopaBrain",
-    "heroTitle": "Triaje Rápido de 10 Minutos para Bandeja Saturada",
-    "heroLead": "Rompe el bloqueo de correos acumulados con 4 categorías y respuestas de 2 frases.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Triaje de 10 Min para Bandeja de Correo y Mensajes | DopaBrain",
+    "heroTitle": "Triaje de 10 Minutos para Sobrecarga de Correo y Mensajes",
+    "heroLead": "¿Frente a cientos de correos acumulados y mensajes pendientes que te paralizan por culpa? Resuelve lo clave en 10 min con 4 cubos claros en tu navegador.",
+    "metaDesc": "¿Mirando 1,400 correos sin leer y 12 chats pendientes hasta quedar bloqueado? Aplica en local un triaje rápido de 10 minutos en 4 cubos sin perfeccionismo.",
+    "kicker": "HIGIENE DE ENFOQUE • TRIAJE DE BANDEJA EN 10 MIN",
+    "chip1": "5 Trampas de Bandeja",
+    "chip2": "Triaje 4 Cubos",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU SOBRECARGA DE BANDEJA (1 = DESPEJADA, 5 = ENTERRADO)",
+    "step1Title": "¿Qué convierte tu bandeja de entrada en una fuente diaria de angustia?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Una respuesta evitada que enviaré hoy en 2 frases honestas (100 % local):",
+    "ctaBtn": "Crear mi Protocolo de Triaje de 10 Min",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE ALIVIO DE BANDEJA EN 10 MIN",
+    "noteTitle": "Primera Respuesta de 2 Frases por Enviar",
+    "meterLabel": "Control de Bandeja de Entrada",
+    "scriptTitle": "Apertura Amable Para Respuestas Atrasadas (Sin Culpa)",
+    "stepsTitle": "La Secuencia 10-Min de 4 Cubos",
+    "stickyTitle": "¿Listo para correr un bloque cronometrado de 10 minutos ahora?",
+    "stickySub": "Abre gratis el Temporizador Sin Distracciones",
+    "stickyBtn": "Timer 10 Min →"
   },
   "pt": {
-    "title": "Triagem de 10 Minutos para Caixa de Entrada Lotada | DopaBrain",
-    "heroTitle": "Triagem de 10 Minutos para Caixa de Entrada Lotada",
-    "heroLead": "Destrave e-mails acumulados com 4 categorias simples e respostas curtas.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Triagem de 10 Min para Caixa de E-mail e Mensagens Lotadas | DopaBrain",
+    "heroTitle": "Triagem de 10 Minutos para Sobrecarga de E-mail e Mensagens",
+    "heroLead": "Travado olhando centenas de e-mails não lidos e chats atrasados por culpa? Limpe o essencial em 10 minutos com 4 baldes simples direto no navegador.",
+    "metaDesc": "Encarando 1.400 e-mails não lidos e 12 chats pendentes até travar de culpa? Faça uma triagem de 10 minutos em 4 baldes localmente sem perfeccionismo.",
+    "kicker": "HIGIENE DE FOCO • TRIAGEM DA CAIXA DE ENTRADA 10 MIN",
+    "chip1": "5 Armadilhas na Caixa",
+    "chip2": "Triagem 4 Baldes",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUA SOBRECARGA NA CAIXA DE ENTRADA (1 = LIMPA, 5 = SOTERRADO)",
+    "step1Title": "O que transforma sua caixa de mensagens em fonte diária de tensão?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Uma resposta adiada que vou enviar hoje em 2 frases diretas (100 % local):",
+    "ctaBtn": "Montar Protocolo de Triagem em 10 Min",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE ALÍVIO DE CAIXA EM 10 MIN",
+    "noteTitle": "Primeira Resposta de 2 Frases para Despachar",
+    "meterLabel": "Índice de Controle da Caixa de Entrada",
+    "scriptTitle": "Abertura Leve para Resposta Atrasada (Sem Culpa)",
+    "stepsTitle": "Sequência de 10 Minutos em 4 Baldes",
+    "stickyTitle": "Pronto para rodar um sprint cronometrado de 10 minutos agora?",
+    "stickySub": "Abra grátis o Timer Livre de Distrações",
+    "stickyBtn": "Timer 10 Min →"
   },
   "de": {
     "title": "10-Minuten-Posteingang- & Nachrichten-Triage | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "把“已读不标待办”的收件箱直接当成任务清单在看",
     "ja": "受信箱をそのままToDoリスト代わりにして何度も見返す",
     "de": "Posteingang als To-do-Liste nutzen und immer wieder lesen",
-    "fr": "Utiliser la boîte de réception comme to-do list permanente"
+    "fr": "Utiliser la boîte de réception comme to-do list permanente",
+    "es": "Bandeja como lista de tareas — Dejar 80 correos abiertos como «recordatorios» hasta confundir todo",
+    "pt": "Caixa de entrada como lista — Deixar 80 e-mails abertos de lembrete até tudo virar ruído"
   },
   {
     "id": "perfect_reply_stall",
@@ -307,7 +379,9 @@
     "zh": "因为想写一段满分长回复而把简单邮件一拖再拖",
     "ja": "丁寧すぎる長文を書こうとして簡単な返信を先延ばしにする",
     "de": "Einfache Mails aus Perfektionismus tagelang aufschieben",
-    "fr": "Reporter des réponses simples par souci de perfection"
+    "fr": "Reporter des réponses simples par souci de perfection",
+    "es": "Perfeccionismo al redactar — Retrasar una respuesta de 2 líneas esperando «tiempo para escribir bien»",
+    "pt": "Perfeccionismo no texto — Adiar uma resposta de 2 linhas esperando «tempo para caprichar»"
   },
   {
     "id": "promo_noise",
@@ -316,7 +390,9 @@
     "zh": "促销邮件、订阅周报与群消息淹没了真正重要的沟通",
     "ja": "メルマガ・プロモ通知に重要な連絡が埋もれている",
     "de": "Newsletter & Promo-Mails begraben wichtige Nachrichten",
-    "fr": "Newsletters et promos noient les messages vraiment importants"
+    "fr": "Newsletters et promos noient les messages vraiment importants",
+    "es": "Avalancha de boletines — Dejar que 40 promos diarias entierren 3 mensajes reales",
+    "pt": "Avalanche de promoções — Deixar 40 newsletters diárias enterrarem 3 recados humanos reais"
   },
   {
     "id": "all_day_tab",
@@ -325,7 +401,9 @@
     "zh": "工作时一直常开邮箱和聊天窗口，新红点一亮就点开",
     "ja": "作業中ずっとメール・チャットタブを開きっぱなしで即反応する",
     "de": "Mail-Tab läuft den ganzen Tag offen & zieht ständig Blicke",
-    "fr": "Onglet mail/chat ouvert en continu avec interruption immédiate"
+    "fr": "Onglet mail/chat ouvert en continu avec interruption immédiate",
+    "es": "Pestaña siempre abierta — Revisar cada 9 minutos y partir el trabajo profundo",
+    "pt": "Aba aberta o dia inteiro — Conferir a cada 9 minutos e picotar seu foco profundo"
   },
   {
     "id": "late_reply_shame",
@@ -334,7 +412,9 @@
     "zh": "回复晚了觉得不好意思，越内疚越不敢打开对话框",
     "ja": "返信が遅れた罪悪感でメッセージを開くのがさらに怖くなる",
     "de": "Schuldgefühl wegen später Antwort blockiert das Öffnen",
-    "fr": "Honte d’avoir tardé à répondre qui empêche même d’ouvrir"
+    "fr": "Honte d’avoir tardé à répondre qui empêche même d’ouvrir",
+    "es": "Espiral de vergüenza al tardar — Sentir tanta culpa tras 4 días que prefieres no contestar",
+    "pt": "Culpa pelo atraso — Ficar tão constrangido após 4 dias que evita responder de vez"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Min 4–7 : Envoyer 3 réponses rapides de 2 phrases maximum",
         "Min 8–10 : Noter 3 actions réelles ailleurs puis fermer l’onglet mail"
       ]
+    },
+    "es": {
+      "T": "Parálisis de bandeja — Archiva en bloque >14 días y envía hoy una respuesta de 2 frases",
+      "D": "Estudios de Kushlev y Dunn demuestran que revisar correo en 2–3 tandas fijas reduce notablemente el estrés frente a vigilarlo continuamente.",
+      "S": "«¡Gracias por tu paciencia! Aquí va la actualización rápida: [2 frases claras]. Avísame si el jueves te viene bien.»",
+      "L": [
+        "Min 1–3: Busca y archiva en bloque boletines o promociones no leídas con más de 14 días (cero culpa).",
+        "Min 4–7: Responde 3 mensajes cortos en <=2 frases cada uno — enviado vence a perfecto.",
+        "Min 8–10: Pasa los temas largos a una lista de 3 acciones y cierra la pestaña del correo."
+      ]
+    },
+    "pt": {
+      "T": "Paralisia na caixa — Arquive em massa acima de 14 dias e envie 1 resposta de 2 frases",
+      "D": "Estudo de Kushlev & Dunn comprovou que checar e-mails em apenas 2–3 blocos por dia reduz de forma clara o estresse diário comparado ao monitoramento contínuo.",
+      "S": "«Obrigado pela paciência! Segue o retorno rápido: [2 frases claras]. Me avise se quinta-feira funciona para você.»",
+      "L": [
+        "Min 1–3: Pesquise e arquive em lote promoções e newsletters antigas com +14 dias (zero culpa).",
+        "Min 4–7: Responda 3 mensagens rápidas em <=2 frases cada — feito vence perfeito.",
+        "Min 8–10: Passe pendências complexas para uma lista de 3 tarefas e feche a aba do e-mail."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Se désabonner de 3 newsletters inutiles chaque semaine",
         "Traiter ou archiver immédiatement tout message prenant moins de 2 min"
       ]
+    },
+    "es": {
+      "T": "Acumulación ocasional — Agrupa revisiones en 2 horarios diarios y date de baja en 5 listas",
+      "D": "Un pequeño límite de horarios elimina el 80 % de la fricción con tu bandeja.",
+      "S": "«Dos tandas al día, 2 frases en lugar de ensayos y pestaña cerrada entre bloques.»",
+      "L": [
+        "Revisa correo a las 11 AM y 4 PM en vez de nada más abrir a las 8:30 AM.",
+        "Cancela suscripción de 3 listas ruidosas cada viernes.",
+        "Desactiva ventanas emergentes durante bloques de enfoque."
+      ]
+    },
+    "pt": {
+      "T": "Acúmulo pontual — Concentre leituras em 2 janelas por dia e saia de 5 listas",
+      "D": "Uma cerca simples de horário corta 80 % do desgaste com e-mails e chats.",
+      "S": "«Duas checagens ao dia, 2 frases em vez de redação longa e aba fechada entre blocos.»",
+      "L": [
+        "Abra e-mail às 11h e às 16h em vez de logo ao acordar às 8h30.",
+        "Cancele 3 newsletters barulhentas toda sexta-feira.",
+        "Desative avisos na tela durante blocos de foco."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Maintenir les créneaux regroupés et notifications coupées",
         "Sortir les tâches de plus de 10 min vers votre liste dédiée",
         "Ajuster vos filtres automatiques une fois par mois"
+      ]
+    },
+    "es": {
+      "T": "Ritmo limpio de comunicación — Poco ruido y alto enfoque",
+      "D": "Tu bandeja trabaja a tu servicio en lugar de dictar tu ánimo diario.",
+      "S": "«Mi atención pertenece al trabajo importante, no a avisos en tiempo real.»",
+      "L": [
+        "Mantén notificaciones silenciadas en mañanas de trabajo profundo.",
+        "Conserva respuestas breves y cordiales.",
+        "Revisa suscripciones una vez al trimestre."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo limpo de comunicação — Pouco ruído e foco alto",
+      "D": "Sua caixa de entrada trabalha para você em vez de mandar no seu humor.",
+      "S": "«Minha atenção pertence ao trabalho relevante, não a alertas em tempo real.»",
+      "L": [
+        "Mantenha alertas silenciados nas manhãs de foco profundo.",
+        "Preserve respostas objetivas e gentis.",
+        "Revise assinaturas uma vez por trimestre."
       ]
     }
   }

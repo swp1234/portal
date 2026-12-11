@@ -171,16 +171,86 @@
     "stickyBtn": "雨音を再生 →"
   },
   "es": {
-    "title": "Plan de Recuperación de Sueño tras Cena Tardía | DopaBrain",
-    "heroTitle": "Plan de Recuperación de Sueño tras Cena Tardía",
-    "heroLead": "Alivia la pesadez nocturna con 10 min de paseo suave, descanso lado izquierdo y cero culpa.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Plan de Descanso Tras Cena Pesada o Tardía | DopaBrain",
+    "heroTitle": "Plan de Recuperación de Sueño Tras Cena Tardía o Pesada",
+    "heroLead": "¿Comiste tarde o abundante y ahora notas calor o pesadez al acostarte? Sigue una caminata suave de 10 min, descanso sobre el lado izquierdo y cero culpa en local.",
+    "metaDesc": "¿Cenaste tarde o pesado y sientes calor, pesadez o incomodidad al tumbarte? Aplica un paseo suave de 10 min, postura lateral izquierda y plan sin culpa en local.",
+    "kicker": "DIGESTIÓN Y DESCANSO NOCTURNO • CENA TARDÍA SIN CULPA",
+    "chip1": "5 Errores Nocturnos",
+    "chip2": "Alivio en 3 Pasos",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA QUÉ INCOMODA TU DESCANSO HOY (1 = LIGERO, 5 = PESADO)",
+    "step1Title": "¿Cómo afectó la cena tardía o pesada a tu noche de hoy?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: El bocado proteico sencillo a las 5:30 PM mañana para no llegar famélico a las 10 PM (100 % local):",
+    "ctaBtn": "Crear mi Plan de Alivio Hoy y Prevención Mañana",
+    "resultBadge": "PASO 2 • TU TRANSICIÓN SUAVE DE DIGESTIÓN A SUEÑO",
+    "noteTitle": "Mi Refuerzo de Mañana a las 5:30 PM",
+    "meterLabel": "Confort Digestivo Nocturno",
+    "scriptTitle": "Mantra de Cierre Sin Culpa Esta Noche",
+    "stepsTitle": "3 Gestos Físicos Suaves Antes de Acostarte Hoy",
+    "stickyTitle": "¿Quieres audio suave de lluvia mientras descansas erguido 20 minutos?",
+    "stickySub": "Abre gratis el Mezclador de Lluvia y Ruido Marrón",
+    "stickyBtn": "Audio Lluvia →"
   },
   "pt": {
-    "title": "Plano de Sono Após Jantar Tardio ou Pesado | DopaBrain",
-    "heroTitle": "Plano de Sono Após Jantar Tardio ou Pesado",
-    "heroLead": "Alivie desconforto noturno com caminhada leve de 10 min, lado esquerdo e zero culpa.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Plano de Recuperação de Sono Pós-Jantar Tardio ou Pesado | DopaBrain",
+    "heroTitle": "Plano de Recuperação do Sono Após Jantar Tardio ou Pesado",
+    "heroLead": "Jantou tarde ou comeu algo pesado e agora sente desconforto ao deitar reto? Faça caminhada suave de 10 min, deite sobre o lado esquerdo e zere a culpa localmente.",
+    "metaDesc": "Comeu tarde ou pesado à noite e está sentindo calor ou desconforto ao deitar? Use caminhada leve de 10 min, apoio no lado esquerdo e plano sem culpa localmente.",
+    "kicker": "DIGESTÃO E REPOUSO • JANTAR TARDIO SEM CULPA",
+    "chip1": "5 Fatores Noturnos",
+    "chip2": "Alívio em 3 Passos",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE O DESCONFORTO DE HOJE À NOITE (1 = LEVE, 5 = PESADO)",
+    "step1Title": "Como a refeição tardia ou pesada afetou sua desaceleração hoje?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Meu lanche leve de proteína às 17h30 amanhã para não chegar morrendo de fome às 22h (100 % local):",
+    "ctaBtn": "Montar Plano de Conforto Hoje + Amanhã",
+    "resultBadge": "PASSO 2 • SUA TRANSIÇÃO GENTIL DA DIGESTÃO AO SONO",
+    "noteTitle": "Meu Lanche-Ponte das 17h30 para Amanhã",
+    "meterLabel": "Conforto Digestivo Noturno",
+    "scriptTitle": "Lema Sem Culpa para Esta Noite",
+    "stepsTitle": "3 Movimentos Físicos Suaves Antes de Deitar Hoje",
+    "stickyTitle": "Quer áudio calmo de chuva enquanto descansa sentado por 20 minutos?",
+    "stickySub": "Abra grátis o Mixer de Chuva e Ruído Marrom",
+    "stickyBtn": "Ouvir Chuva →"
   },
   "de": {
     "title": "Spätes Abendessen & Schlaf-Erholungsplan | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "饱腹不到 60 分钟立刻平躺 — 胃压升高引发顶心、反流不适",
     "ja": "食後60分以内の水平就寝 — 重い食事のすぐ後に横になり胃が苦しい",
     "de": "Zu früh flach hinlegen — Unter 60 Min. nach großem Essen ins Bett gehen",
-    "fr": "Allongé(e) trop vite — Se coucher à plat moins de 60 min après un gros repas"
+    "fr": "Allongé(e) trop vite — Se coucher à plat moins de 60 min après un gros repas",
+    "es": "Acostarte plano muy pronto — Ir directo a la cama en menos de 60 minutos tras cenar fuerte",
+    "pt": "Deitar reto cedo demais — Ir direto para a cama antes de 60 min após comer pesado"
   },
   {
     "id": "spicy_fatty_alcohol",
@@ -307,7 +379,9 @@
     "zh": "偏油腻、辛辣或晚间小酒 — 拉高夜间核心体温与静息心率",
     "ja": "脂っこい・辛い食事や寝酒 — 深部体温と心拍数が上がって眠りが浅くなる",
     "de": "Deftig / scharf / Alkohol — Treibt Kerntemperatur und Nachtpuls hoch",
-    "fr": "Riche / épicé / alcool tardif — Fait monter température interne et rythme cardiaque"
+    "fr": "Riche / épicé / alcool tardif — Fait monter température interne et rythme cardiaque",
+    "es": "Comida grasa, picante o copa tardía — Elevar calor corporal y pulso en mitad de la noche",
+    "pt": "Prato gorduroso, picante ou bebida — Elevar temperatura corporal e batimentos à noite"
   },
   {
     "id": "food_guilt_spiral",
@@ -316,7 +390,9 @@
     "zh": "吃撑后反复内疚自责 — 后悔吃太晚又叠了一层皮质醇睡不着",
     "ja": "食後の自己嫌悪ループ — 「食べすぎた」と後悔して余計に目が冴える",
     "de": "Essens-Schuldschleife — Sich wegen spätem Essen fertigmacht und Cortisol oben draufpackt",
-    "fr": "Boucle de culpabilité — S’en vouloir d’avoir mangé tard et ajouter du stress au ventre plein"
+    "fr": "Boucle de culpabilité — S’en vouloir d’avoir mangé tard et ajouter du stress au ventre plein",
+    "es": "Culpa nocturna por comer tarde — Regañarte por cenar tarde y sumar cortisol a la pesadez",
+    "pt": "Culpa por comer tarde — Se criticar depois de comer e somar cortisol ao estufamento"
   },
   {
     "id": "skipped_afternoon_fuel",
@@ -325,7 +401,9 @@
     "zh": "下午饿过了头没垫餐 — 下班晚上九十点饿坏了报复性狂吃",
     "ja": "昼〜夕方の栄養不足 — 午後を我慢して21時半の猛烈な空腹を招く",
     "de": "Nachmittags zu wenig gegessen — Abends um 21:30 Uhr ausgehungert nach Hause kommen",
-    "fr": "Sous-alimenté(e) l’après-midi — Rentrer affamé(e) à 21h30 et manger deux fois trop"
+    "fr": "Sous-alimenté(e) l’après-midi — Rentrer affamé(e) à 21h30 et manger deux fois trop",
+    "es": "Comer poco por la tarde — Saltarte la merienda y llegar con hambre voraz a las 9:30 PM",
+    "pt": "Pular energia à tarde — Ignorar lanche da tarde e chegar faminto às 21h30"
   },
   {
     "id": "warm_room_restless",
@@ -334,7 +412,9 @@
     "zh": "卧室捂热闷汗 — 消化发热加上厚被子半夜 2 点闷醒",
     "ja": "暑い寝室 — 消化熱と厚手の布団が重なり夜中2時に目が覚める",
     "de": "Zu warmes Zimmer — Verdauungswärme plus dicke Decke weckt um 2 Uhr nachts",
-    "fr": "Chambre trop chaude — Chaleur digestive plus couette épaisse réveillant à 2h"
+    "fr": "Chambre trop chaude — Chaleur digestive plus couette épaisse réveillant à 2h",
+    "es": "Cuarto caluroso — Calor digestivo más mantas gruesas provocando despertares a las 2 AM",
+    "pt": "Quarto abafado — Calor da digestão mais cobertor quente gerando despertares às 2h"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Attendez 45–60 min avant de vous coucher tout à plat ; relevez un peu le buste et démarrez côté gauche.",
         "Baissez la chambre de 1–2 °C ce soir et prévoyez une petite collation demain vers 17h30."
       ]
+    },
+    "es": {
+      "T": "Carga digestiva alta — Camina 10 min, toma agua tibia, lado izquierdo y cuarto fresco",
+      "D": "Digerir una cena abundante sube la temperatura central y la presión gástrica al acostarte plano. Un paseo lento de 10 min, torso algo elevado, iniciar sobre el lado izquierdo y cero culpa mejoran muchísimo la noche.",
+      "S": "«Cenar tarde una noche es parte de vivir — la culpa sube el cortisol, mientras un paseo suave y un cuarto fresco ayudan a descansar limpio.»",
+      "L": [
+        "Camina despacio 10 minutos por casa (u ordena algo ligero de pie) y toma un poco de agua tibia o manzanilla/jengibre sin teína.",
+        "Espera 45–60 minutos antes de tumbarte plano; eleva ligeramente el torso y empieza descansando sobre tu lado izquierdo.",
+        "Enfría el dormitorio 1–2 °C esta noche para compensar el calor digestivo y prepara una merienda a las 5:30 PM mañana."
+      ]
+    },
+    "pt": {
+      "T": "Digestão pesada — Caminhe 10 min, tome água morna, deite no lado esquerdo e refresque o quarto",
+      "D": "Digerir refeição grande eleva temperatura corporal e pressão estomacal quando você deita reto. Caminhar devagar por 10 min, elevar levemente o tronco, iniciar do lado esquerdo e largar a culpa suavizam muito a noite.",
+      "S": "«Jantar tarde um dia faz parte da vida — culpa sobe cortisol, enquanto caminhada leve e quarto fresco ajudam meu corpo a digerir e descansar bem.»",
+      "L": [
+        "Faça 10 minutos de caminhada calma em casa (ou arrumação leve em pé) e tome pequenos goles de água morna ou chá de camomila/gengibre sem cafeína.",
+        "Espere 45–60 minutos antes de deitar totalmente reto; eleve um pouco o tronco e comece sobre o lado esquerdo.",
+        "Refresque o quarto em 1–2 °C hoje para compensar o calor digestivo e já garanta um lanche às 17h30 amanhã."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Évitez d’avaler un grand verre d’eau glacée juste avant de vous allonger.",
         "Gardez un petit-déjeuner léger et hydratant demain matin."
       ]
+    },
+    "es": {
+      "T": "Pesadez moderada — Pausa erguido 10 min + cuarto fresco y lado izquierdo",
+      "D": "Un margen breve sentado y sábanas frescas ayudan a bajar la temperatura central para dormir hondo.",
+      "S": "«Digestión serena, almohada fresca, cero culpa.»",
+      "L": [
+        "Quédate erguido leyendo o escuchando lluvia 20 minutos.",
+        "Evita beber grandes vasos de agua fría justo antes de acostarte.",
+        "Mantén el desayuno de mañana ligero e hidratante."
+      ]
+    },
+    "pt": {
+      "T": "Estufamento leve — Intervalo sentado de 10 min + quarto fresco e lado esquerdo",
+      "D": "Uma pausa curta na vertical e lençóis frescos ajudam o corpo a esfriar e entrar em sono profundo.",
+      "S": "«Digestão calma, travesseiro fresco, zero culpa.»",
+      "L": [
+        "Fique sentado ou em pé lendo ou ouvindo chuva por 20 minutos.",
+        "Evite beber grandes copos de água gelada logo antes de deitar.",
+        "Deixe o café da manhã de amanhã leve e hidratante."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez une petite collation protéinée pour 17h les jours chargés.",
         "Utilisez une tisane chaude comme signal de fin de cuisine.",
         "Conservez la chambre fraîche et tamisée."
+      ]
+    },
+    "es": {
+      "T": "Cena equilibrada — Ritmo nocturno reparador",
+      "D": "Terminar la cena 2–3 horas antes de acostarte mantiene el pulso nocturno bajo y el sueño REM limpio.",
+      "S": "«Comer estable de día evita el hambre voraz de medianoche.»",
+      "L": [
+        "Ten un tentempié fijo con proteína sobre las 5 PM en días pesados.",
+        "Usa una infusión tibia como señal de cierre de cocina.",
+        "Conserva el dormitorio fresco y con luz tenue."
+      ]
+    },
+    "pt": {
+      "T": "Alimentação noturna equilibrada — Ritmo de sono restaurador",
+      "D": "Terminar o jantar 2–3 horas antes de dormir mantém os batimentos baixos e o sono REM reparador.",
+      "S": "«Energia firme durante o dia evita fome intensa de madrugada.»",
+      "L": [
+        "Tenha um lanche proteico prático por volta das 17h nos dias corridos.",
+        "Use um chá morno sem cafeína como sinal de cozinha fechada.",
+        "Mantenha o quarto fresco e escuro."
       ]
     }
   }

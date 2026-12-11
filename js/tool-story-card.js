@@ -476,6 +476,51 @@
         takeaway: planSub
       });
     }
+    if (slug === 'color-blindness') {
+      var cbScore = getText('score-number') || '0';
+      var cbLvl = getText('stat-level') || '1';
+      var cbCorrect = getText('stat-correct') || '0';
+      var cbTitle = getText('result-title') || h1;
+      var cbDesc = getText('result-desc') || 'Chromatic JND discrimination profile built locally.';
+      var cbPct = Math.max(0, Math.min(100, parseInt(cbScore, 10) || 0));
+      var cbLvlPct = Math.min(100, Math.round((parseInt(cbLvl, 10) || 1) * 4));
+      return Object.assign(base, {
+        emoji: '🎨',
+        accent: '#00cec9',
+        accent2: '#0984e3',
+        headline: cbTitle,
+        subtitle: cbDesc,
+        metrics: [
+          { label: 'Sensitivity Score', pct: cbPct, valueText: cbScore + '/100', color: '#2dd4bf' },
+          { label: 'Level Reached', pct: cbLvlPct, valueText: 'Lv.' + cbLvl + ' (' + cbCorrect + '✓)', color: '#38bdf8' }
+        ],
+        takeawayLabel: 'COLOR PERCEPTION',
+        takeaway: cbDesc
+      });
+    }
+    if (slug === 'white-noise') {
+      var activeEls = document.querySelectorAll('.sound-card.active .sound-name');
+      var activeNames = [];
+      for (var sIdx = 0; sIdx < activeEls.length; sIdx++) {
+        var sName = (activeEls[sIdx].textContent || '').trim();
+        if (sName) activeNames.push(sName);
+      }
+      var timerText = getText('timer-display') || '∞';
+      var layerCount = activeNames.length || 1;
+      return Object.assign(base, {
+        emoji: '🌙',
+        accent: '#8b5cf6',
+        accent2: '#38bdf8',
+        headline: activeNames.length ? activeNames.slice(0, 3).join(' + ') : 'Calm Ambient Soundscape',
+        subtitle: 'Custom browser-local acoustic mix for deep sleep and focus.',
+        metrics: [
+          { label: 'Active Layers', pct: Math.min(100, Math.max(25, activeNames.length * 25)), valueText: layerCount + ' Sound(s)', color: '#a78bfa' },
+          { label: 'Sleep Timer', pct: 85, valueText: timerText, color: '#38bdf8' }
+        ],
+        takeawayLabel: 'ACOUSTIC ROUTINE',
+        takeaway: 'Consistent pink/brown sound masking helps smooth sudden ambient noise spikes.'
+      });
+    }
     return Object.assign(base, {
       emoji: '✨',
       headline: getText('verdictTitle') || h1,

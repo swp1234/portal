@@ -171,16 +171,86 @@
     "stickyBtn": "脳ウォームアップ →"
   },
   "es": {
-    "title": "Laboratorio de Memoria de Nombres y Conversaciones | DopaBrain",
-    "heroTitle": "Laboratorio de Memoria de Nombres y Conversaciones",
-    "heroLead": "Deja de olvidar nombres a los 3 segundos con el método de atención y eco.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Entrenador de Memoria para Nombres y Charlas | DopaBrain",
+    "heroTitle": "Laboratorio de Memoria para Recordar Nombres y Conversaciones",
+    "heroLead": "¿Se te borra el nombre tres segundos después de dar la mano? Casi siempre es atención dividida, no mala memoria. Audita 5 fugas en local y fija nombres con LIRA.",
+    "metaDesc": "¿Olvidas el nombre a los 3 segundos de saludar? Suele ser fuga de atención, no mala memoria. Audita 5 fallos en local y aplica el método LIRA de 3 pasos.",
+    "kicker": "ENTRENAMIENTO MENTAL • MEMORIA DE NOMBRES Y CONVERSACIONES",
+    "chip1": "5 Fugas al Oír",
+    "chip2": "Método LIRA",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA POR QUÉ SE ESCAPAN LOS NOMBRES (1 = NÍTIDO, 5 = BLANCO)",
+    "step1Title": "¿Qué pasa en los 3 segundos en que alguien se presenta?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Practica 1 asociación vívida para un nombre que quieres recordar esta semana (100 % local):",
+    "ctaBtn": "Crear mi Protocolo Diario de Memoria de Nombres",
+    "resultBadge": "PASO 2 • TU PROTOCOLO LIRA DE 3 PASOS PARA FIJAR NOMBRES",
+    "noteTitle": "Mi Gancho Visual de Práctica",
+    "meterLabel": "Enfoque Activo al Codificar",
+    "scriptTitle": "Frase Elegante Para Volver a Preguntar el Nombre",
+    "stepsTitle": "3 Hábitos Científicos Que Graban Nombres a Largo Plazo",
+    "stickyTitle": "¿Quieres seguir ejercitando memoria visual y patrones?",
+    "stickySub": "Prueba gratis el Calentamiento Visual e IQ",
+    "stickyBtn": "Entreno Mental →"
   },
   "pt": {
-    "title": "Laboratório de Memória para Nomes e Conversas | DopaBrain",
-    "heroTitle": "Laboratório de Memória para Nomes e Conversas",
-    "heroLead": "Pare de esquecer nomes em 3 segundos com o método de repetição e âncora visual.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Treinador de Memória para Nomes e Conversas | DopaBrain",
+    "heroTitle": "Laboratório Prático de Memória para Nomes e Conversas",
+    "heroLead": "Esquece o nome três segundos depois da apresentação? Quase sempre é atenção dividida na hora, não memória fraca. Audite 5 deslizes localmente e use o método LIRA.",
+    "metaDesc": "Esquece o nome da pessoa 3 segundos após apertar a mão? Em geral é falha de atenção, não memória ruim. Audite 5 desvios localmente e aplique o método LIRA.",
+    "kicker": "TREINO CEREBRAL • LEMBRANÇA DE NOMES E CONVERSAS",
+    "chip1": "5 Fugas de Atenção",
+    "chip2": "Trava LIRA",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA POR QUE NOMES FOGEM (1 = NÍTIDO, 5 = BRANCO TOTAL)",
+    "step1Title": "O que costuma acontecer nos 3 segundos em que alguém se apresenta?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Treine 1 associação visual para um nome que quer lembrar na semana (100 % local):",
+    "ctaBtn": "Montar Protocolo de Memória de Nomes",
+    "resultBadge": "PASSO 2 • SEU MÉTODO LIRA DE 3 PASSOS",
+    "noteTitle": "Meu Gancho Prático de Memória",
+    "meterLabel": "Foco Ativo na Codificação",
+    "scriptTitle": "Frase Elegante para Perguntar o Nome de Novo",
+    "stepsTitle": "3 Hábitos Científicos Para Fixar Nomes na Memória",
+    "stickyTitle": "Quer continuar aquecendo memória visual e lógica?",
+    "stickySub": "Experimente grátis o Aquecimento Visual e QI",
+    "stickyBtn": "Treino Cerebral →"
   },
   "de": {
     "title": "Namen- & Gesprächsgedächtnis-Warm-up-Labor | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "注意力自我劫持——对方开口报名字时，我正忙着在脑子里默背我待会儿怎么自我介绍",
     "ja": "自己紹介リハーサル——相手が名乗っている最中に自分の返答を頭の中で準備している",
     "de": "Eigen-Fokus-Falle: während der andere seinen Namen sagt, im Kopf die eigene Antwort proben",
-    "fr": "Détournement interne : préparer ma propre présentation pendant qu’on me dit son prénom"
+    "fr": "Détournement interne : préparer ma propre présentation pendant qu’on me dit son prénom",
+    "es": "Secuestro por autofoco — Pensar qué voy a responder mientras el otro dice su nombre",
+    "pt": "Autofoco na hora errada — Pensar no que vai responder enquanto a pessoa diz o nome"
   },
   {
     "id": "zero_verbal_echo",
@@ -307,7 +379,9 @@
     "zh": "零开口复述——只含糊微笑点点头说“幸会”，没立刻把对方名字自然念一遍",
     "ja": "無反復あいさつ——「はじめまして」と頷くだけで相手の名前を声に出して繰り返さない",
     "de": "Nur stumm Nicken: „Schön, Sie kennenzulernen“ sagen, ohne den Namen einmal auszusprechen",
-    "fr": "Hochement muet : dire « enchanté » sans jamais répéter le prénom à voix haute"
+    "fr": "Hochement muet : dire « enchanté » sans jamais répéter le prénom à voix haute",
+    "es": "Solo asentir en silencio — Decir «Mucho gusto» sin repetir su nombre una vez",
+    "pt": "Só acenar em silêncio — Dizer «Prazer» sem repetir o nome da pessoa uma única vez"
   },
   {
     "id": "no_visual_anchor",
@@ -316,7 +390,9 @@
     "zh": "只进耳朵不过画面——听到几个音节却没有把名字和长相特点、职业或意象挂钩",
     "ja": "音だけで素通り——顔の特徴・職業・イメージと結びつけず音節だけ聞き流す",
     "de": "Reiner Klang ohne Bild: Silben hören ohne Verknüpfung zu Beruf, Detail oder Bild",
-    "fr": "Son abstrait seul : entendre les syllabes sans les relier à un trait ou contexte"
+    "fr": "Son abstrait seul : entendre les syllabes sans les relier à un trait ou contexte",
+    "es": "Sonido sin imagen — Oír sílabas sueltas sin unirlas a un detalle, rol o rasgo",
+    "pt": "Som solto sem gancho — Ouvir sílabas sem associar a um detalhe, profissão ou imagem"
   },
   {
     "id": "group_batch_overload",
@@ -325,7 +401,9 @@
     "zh": "多人轰炸过载——一桌五六个人连环介绍时贪多想全记住，结果一个没留住",
     "ja": "グループ一斉紹介の過負荷——5人まとめて紹介されて全員覚えようとし結局ゼロになる",
     "de": "5er-Gruppen-Overload: einen ganzen Tisch auf einmal kennenlernen ohne 2 Anker zu setzen",
-    "fr": "Surcharge en groupe : se faire présenter 5 personnes d’un coup sans choisir 2 ancres"
+    "fr": "Surcharge en groupe : se faire présenter 5 personnes d’un coup sans choisir 2 ancres",
+    "es": "Ráfaga de 5 personas — Conocer toda una mesa a la vez sin fijar 2 anclas primero",
+    "pt": "Enxurrada de 5 pessoas — Conhecer uma mesa inteira de uma vez sem escolher 2 âncoras"
   },
   {
     "id": "no_goodbye_recall",
@@ -334,7 +412,9 @@
     "zh": "跳过告别二次提取——聊完分别时没再顺带叫一声对方名字加深记忆巩固",
     "ja": "お別れ時の再呼び出し省略——最後に名前をもう一度呼ばずに別れてしまう",
     "de": "Kein Abschieds-Abruf: das Gespräch beenden, ohne den Namen zum Abschied nochmals zu nutzen",
-    "fr": "Oubli du rappel final : quitter l’échange sans réutiliser le prénom pour dire au revoir"
+    "fr": "Oubli du rappel final : quitter l’échange sans réutiliser le prénom pour dire au revoir",
+    "es": "Sin eco al despedirse — Irte de la charla sin usar su nombre una última vez",
+    "pt": "Sem eco na despedida — Sair da conversa sem dizer o nome da pessoa uma última vez"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Répéter le prénom aussitôt (« Ravi de vous voir, Camille ! ») et l’associer à un trait ou sujet",
         "Réutiliser le prénom en disant au revoir : ce rappel à 10 minutes scelle la mémoire"
       ]
+    },
+    "es": {
+      "T": "Fuga al codificar — Repite al instante + gancho visual + eco al despedirte",
+      "D": "La paradoja «Baker/panadero» prueba que recordamos contexto significativo («panadero») muchísimo mejor que etiquetas sueltas («Sr. Baker»). Repetir el nombre al instante con un rasgo triplica el recuerdo.",
+      "S": "«Quiero recordar bien tu nombre — ¿me lo repites una vez más? ¡Gracias, [Nombre]!»",
+      "L": [
+        "Escucha al 100 % durante esos 2 segundos — pausa ensayar tu propia presentación.",
+        "Repite el nombre de inmediato con naturalidad («¡Encantado, Sofía!») y asócialo a un tema o imagen.",
+        "Úsalo una vez al despedirte — recuperar tras 10 minutos fija el rastro duradero."
+      ]
+    },
+    "pt": {
+      "T": "Falha de atenção na escuta — Repita na hora + imagem + eco ao se despedir",
+      "D": "Psicólogos chamam de paradoxo «Baker/padeiro»: o cérebro guarda contexto vivo («é padeiro») bem melhor que rótulos secos («Sr. Baker»). Repetir o nome na hora ligado a 1 detalhe triplica a lembrança.",
+      "S": "«Quero gravar seu nome direitinho — pode me lembrar só mais uma vez? Obrigado, [Nome]!»",
+      "L": [
+        "Ouça 100 % nos 2 segundos da apresentação — pause ensaiar sua própria fala.",
+        "Repita o nome naturalmente na resposta («Prazer, Lucas!») e ligue a 1 detalhe visual ou assunto.",
+        "Use o nome uma vez ao se despedir — resgatar após 10 minutos fixa na memória."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "En groupe, viser 2 ou 3 prénoms solides plutôt que vouloir retenir toute la salle",
         "Relire votre note express juste avant de revoir ce cercle"
       ]
+    },
+    "es": {
+      "T": "Buen recuerdo social — Añade una nota privada de 10s tras el evento",
+      "D": "Captas bien en uno a uno; anotar 3 palabras privadas al salir de grupos consolida nombres sin esfuerzo.",
+      "S": "«Escuchar limpio, repetir una vez y anotar 1 detalle después.»",
+      "L": [
+        "Haz una pregunta curiosa justo después de oír su nombre.",
+        "En salas grandes prioriza fijar bien 2–3 nombres en vez de estresarte por 10.",
+        "Revisa tu nota breve justo antes de volver a ver a ese grupo."
+      ]
+    },
+    "pt": {
+      "T": "Boa memória social — Adicione 10s de anotação privada após encontros",
+      "D": "Você pega bem em conversas 1:1; anotar 3 palavras em privado após grupos consolida tudo sem esforço.",
+      "S": "«Ouvir presente, repetir uma vez, anotar 1 detalhe depois.»",
+      "L": [
+        "Faça uma pergunta curiosa logo após ouvir o nome.",
+        "Em grupos grandes, foque em gravar 2–3 nomes bem em vez de tentar 10 de uma vez.",
+        "Dê uma olhada na nota antes de reencontrar aquele grupo."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer d’employer les prénoms naturellement lors de vos suivis",
         "Associer chaque prénom à un sujet qui tient à cœur à la personne",
         "Entretenir la mémoire de travail avec lecture et jeux de motifs"
+      ]
+    },
+    "es": {
+      "T": "Memoria social nítida — Presencia cálida y buen hábito",
+      "D": "Recordar nombres y detalles hace sentir vistas a las personas. Disfruta ese superpoder amable.",
+      "S": "«La presencia es el secreto de la memoria sin esfuerzo.»",
+      "L": [
+        "Sigue usando recuerdo espaciado en reencuentros.",
+        "Asocia cada nombre a un tema que les entusiasme.",
+        "Entrena tu memoria de trabajo con lectura y patrones visuales."
+      ]
+    },
+    "pt": {
+      "T": "Memória social afiada — Presença atenta e hábito sólido",
+      "D": "Lembrar nomes e pequenos detalhes faz as pessoas se sentirem valorizadas.",
+      "S": "«Presença verdadeira é o segredo da memória sem esforço.»",
+      "L": [
+        "Continue praticando resgate espaçado em reencontros.",
+        "Ligue o nome da pessoa a um tema de que ela goste.",
+        "Treine memória de trabalho com leitura e jogos de padrão."
       ]
     }
   }

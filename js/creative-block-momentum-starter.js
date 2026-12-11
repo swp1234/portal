@@ -171,16 +171,86 @@
     "stickyBtn": "7分集中音 →"
   },
   "es": {
-    "title": "Arrancador contra Bloqueo Creativo | DopaBrain",
-    "heroTitle": "Arrancador contra Bloqueo Creativo",
-    "heroLead": "Silencia al editor interno y rompe la página en blanco en un sprint de 5 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Arranque Contra Bloqueo Creativo y Página en Blanco | DopaBrain",
+    "heroTitle": "Arranque Contra Bloqueo Creativo y Página en Blanco",
+    "heroLead": "¿Atrapado mirando el cursor mientras tu editor interno destruye cada línea antes de nacer? Diagnostica 5 frenos en local y arranca con un borrador libre de 5 minutos.",
+    "metaDesc": "¿Frente al cursor parpadeando en un documento en blanco porque tu editor interno borra cada primera frase? Diagnostica 5 bloqueos en local y saca un borrador de 5 min.",
+    "kicker": "BLOQUEO CREATIVO • IMPULSO CON PRIMER BORRADOR",
+    "chip1": "5 Frenos Creativos",
+    "chip2": "Borrador Feo 5 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • DETECTA QUÉ CONGELA TU FLUJO CREATIVO (1 = FLUIDO, 5 = BLOQUEADO)",
+    "step1Title": "¿Qué trampa de fricción mantiene la página en blanco ahora mismo?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Escribe aquí 1 frase o idea intencionalmente imperfecta para romper el hielo (100 % local):",
+    "ctaBtn": "Desbloquear mi Sprint Creativo de 5 Min",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE IMPULSO CREATIVO",
+    "noteTitle": "Línea Semilla Ya Iniciada (¡Página en Blanco Rota!)",
+    "meterLabel": "Índice de Impulso Creativo",
+    "scriptTitle": "Pausa del Editor Interno",
+    "stepsTitle": "3 Pasos Rápidos Para Separar Crear de Editar",
+    "stickyTitle": "¿Listo para 10 minutos seguidos sin pulsar la tecla de borrar?",
+    "stickySub": "Abre gratis el Temporizador de Enfoque 10 Min",
+    "stickyBtn": "Sprint 10 Min →"
   },
   "pt": {
-    "title": "Destravador de Bloqueio Criativo | DopaBrain",
-    "heroTitle": "Destravador de Bloqueio Criativo",
-    "heroLead": "Desligue o crítico interno e quebre a página em branco com um rascunho de 5 minutos.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Impulso Contra Bloqueio Criativo e Página em Branco | DopaBrain",
+    "heroTitle": "Arranque Contra Bloqueio Criativo e Página em Branco",
+    "heroLead": "Encarando a tela vazia enquanto seu crítico interno reprova cada frase antes mesmo de sair? Identifique 5 travas localmente e destrave um rascunho de 5 minutos.",
+    "metaDesc": "Parado olhando o cursor piscar no documento vazio porque o crítico interno apaga toda primeira linha? Diagnostique 5 travas localmente e escreva um rascunho em 5 minutos.",
+    "kicker": "BLOQUEIO CRIATIVO • RASCUNHO IMPERFEITO 5 MIN",
+    "chip1": "5 Travas Criativas",
+    "chip2": "Rascunho Livre 5m",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • IDENTIFIQUE O QUE TRAVA SUA CRIAÇÃO (1 = FLUINDO, 5 = TRAVADO)",
+    "step1Title": "Qual armadilha está deixando a página em branco neste momento?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Escreva 1 frase ou tópico propositalmente imperfeito agora mesmo (100 % local):",
+    "ctaBtn": "Destravar Meu Sprint Criativo de 5 Min",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE IMPULSO CRIATIVO",
+    "noteTitle": "Semente Já Iniciada (Página em Branco Quebrada!)",
+    "meterLabel": "Índice de Tração Criativa",
+    "scriptTitle": "Comando de Pausa para o Crítico Interno",
+    "stepsTitle": "3 Movimentos Rápidos para Separar Criar de Editar",
+    "stickyTitle": "Pronto para rodar 10 minutos sem encostar na tecla Backspace?",
+    "stickySub": "Abra grátis o Timer de Foco Pomodoro",
+    "stickyBtn": "Sprint 10 Min →"
   },
   "de": {
     "title": "Kreativblockade-Löser & Leere-Seite-Starter | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "刚写出第一句话就在心里挑刺、忍不住按退格重改",
     "ja": "1行書くたびに脳内でダメ出しして消してしまう",
     "de": "Vorzeitiges Redigieren: jeden ersten Satz sofort wieder löschen",
-    "fr": "Édition prématurée : corriger ou effacer dès la première phrase"
+    "fr": "Édition prématurée : corriger ou effacer dès la première phrase",
+    "es": "Edición prematura — Juzgar y borrar cada frase antes de terminar siquiera el primer párrafo",
+    "pt": "Edição precoce — Julgar e apagar cada frase antes mesmo de terminar o primeiro parágrafo"
   },
   {
     "id": "vague_scope",
@@ -307,7 +379,9 @@
     "zh": "题目太大太泛（比如“写一篇很棒的东西”），无从下口",
     "ja": "テーマが広すぎて（「良い作品を作る」など）どこから手をつけるか曖昧",
     "de": "Vages Riesenziel („etwas Tolles machen“) ohne klaren Einstieg",
-    "fr": "Cadre trop flou (« faire un chef-d’œuvre ») sans angle d’attaque"
+    "fr": "Cadre trop flou (« faire un chef-d’œuvre ») sans angle d’attaque",
+    "es": "Alcance gigante — Intentar visualizar toda la obra maestra en vez de una esquina pequeña",
+    "pt": "Escopo gigante — Tentar enxergar a obra pronta inteira em vez de uma única peça pequena"
   },
   {
     "id": "taste_gap",
@@ -316,7 +390,9 @@
     "zh": "自己的审美眼界太高，讨厌刚开始写出来那么“丑”的初稿",
     "ja": "理想の完成度が高すぎて、未熟な初稿を見るのがつらい",
     "de": "Geschmacks-Lücke: der raue Entwurf wirkt neben Idealen peinlich",
-    "fr": "Écart avec son propre goût : supporter difficilement un brouillon imparfait"
+    "fr": "Écart avec son propre goût : supporter difficilement un brouillon imparfait",
+    "es": "Brecha entre gusto y práctica — Comparar tu borrador crudo con la décima revisión publicada de otros",
+    "pt": "Abismo gosto vs. prática — Comparar seu rascunho cru com a 10ª versão polida de outra pessoa"
   },
   {
     "id": "input_drought",
@@ -325,7 +401,9 @@
     "zh": "脑子已经空转疲惫，却没有先去散步或补充真实素材输入",
     "ja": "インプット切れや脳疲労のまま無理にひねり出そうとしている",
     "de": "Input-Dürre: leerer Kopf ohne frische Beobachtung oder Bewegung",
-    "fr": "Panne d’inspiration par manque de recharge ou d’observation réelle"
+    "fr": "Panne d’inspiration par manque de recharge ou d’observation réelle",
+    "es": "Tanque vacío / desgaste — Intentar producir ideas sin caminatas, lectura o juego reciente",
+    "pt": "Tanque vazio — Tentar gerar ideias novas sem caminhadas, leitura ou lazer recente"
   },
   {
     "id": "audience_fear",
@@ -334,7 +412,9 @@
     "zh": "下笔前就总在脑补“别人或甲方看到会不会觉得很蠢”",
     "ja": "公開する前から「他人に変だと思われないか」を気にして固まる",
     "de": "Publikumsangst („Was denken andere?“) blockiert die Rohfassung",
-    "fr": "Peur du regard des autres dès le brouillon privé"
+    "fr": "Peur du regard des autres dès le brouillon privé",
+    "es": "Críticos imaginarios — Escribir a la defensiva para escépticos en lugar de un amigo curioso",
+    "pt": "Críticos imaginários — Criar na defensiva pensando em julgadores em vez de um amigo curioso"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Réduire l’objectif à une seule micro-partie (ex. juste le 2e paragraphe)",
         "Marcher 5 min sans téléphone avant d’attaquer directement par le milieu"
       ]
+    },
+    "es": {
+      "T": "Bloqueo por editor interno — Prohíbe borrar 7 minutos y escribe «mal» a propósito",
+      "D": "Estudios de neuroimagen sobre improvisación (Charles Limb) muestran que el monitor crítico (DLPFC) apaga la creatividad cuando intentas crear y editar a la vez. Date permiso para un borrador terrible: siempre puedes pulir una página ya escrita.",
+      "S": "«Mi trabajo los próximos 7 minutos no es hacerlo brillante — mi trabajo es hacerlo existir.»",
+      "L": [
+        "Abre un archivo llamado «BORRADOR FEO — NADIE LO VE» y escribe 5 puntos crudos sin usar Retroceso.",
+        "Reduce el blanco a 1 esquina diminuta (una intro de 3 líneas, un boceto o una función mínima).",
+        "Sal a caminar 5 minutos sin móvil después; la incubación destraba ángulos sola."
+      ]
+    },
+    "pt": {
+      "T": "Crítico interno travado — Proíba Backspace por 7 minutos e escreva «feio» de propósito",
+      "D": "Neuroimagens de improvisação e criação (Charles Limb) mostram que a área crítica (DLPFC) desliga o fluxo criativo quando criação e edição rodam juntas. Permita um primeiro rascunho ruim — é muito fácil lapidar algo que já existe.",
+      "S": "«Meu trabalho nos próximos 7 minutos não é ficar brilhante — é existir no papel.»",
+      "L": [
+        "Abra um arquivo chamado «RASCUNHO FEIO — NINGUÉM VÊ» e digite 5 tópicos crus sem apagar nada.",
+        "Encolha a meta para um cantinho mínimo (introdução de 3 linhas, rascunho de tela ou função base).",
+        "Faça depois uma caminhada de 5 minutos sem celular — a incubação resolve nós sozinha."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Sauter l’introduction et démarrer directement par la scène du milieu",
         "Contrainte légère : trouver 5 ébauches imparfaites en 10 minutes"
       ]
+    },
+    "es": {
+      "T": "Fricción moderada — Cuéntaselo en voz alta a un amigo primero",
+      "D": "Tienes ideas listas justo debajo de la rigidez. Cambiar el «tono formal» por «contárselo con un café a un amigo» suelta todo en 60 segundos.",
+      "S": "«Escribo como si enviara una nota de voz útil a una amistad curiosa.»",
+      "L": [
+        "Empieza por la mitad — salta la introducción y crea primero la parte que más te interesa.",
+        "Ponte una restricción lúdica (solo 3 viñetas, timer de 10 minutos o 2 colores).",
+        "Guarda la edición para una pasada totalmente separada al menos 30 minutos después."
+      ]
+    },
+    "pt": {
+      "T": "Atrito leve — Explique em voz alta para um amigo primeiro",
+      "D": "Boas ideias já estão logo abaixo da rigidez. Trocar a «voz de palestra formal» por «contar tomando café com um amigo» destrava em 60 segundos.",
+      "S": "«Escrevo como quem manda um áudio útil para um amigo curioso.»",
+      "L": [
+        "Comece pelo meio — pule a introdução e crie primeiro a parte que acha mais interessante.",
+        "Crie uma regra divertida (só 3 tópicos, timer de 10 minutos ou 2 cores).",
+        "Guarde a revisão para uma sessão separada pelo menos 30 minutos depois."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Couper sa séance en notant la piste précise du lendemain",
         "Nourrir chaque semaine une sortie ou lecture gratuite sans objectif",
         "Séparer sur des créneaux distincts l’élan brut et l’édition exigeante"
+      ]
+    },
+    "es": {
+      "T": "Canal creativo abierto — Aprovecha la ola y deja un gancho para mañana",
+      "D": "Tu flujo generativo avanza con fuerza. Detente cuando aún sepas qué sigue (Puente de Hemingway) para arrancar sin esfuerzo mañana.",
+      "S": "«Crear con libertad primero, editar con amabilidad después.»",
+      "L": [
+        "Protege esta ventana de 30–45 minutos lejos de notificaciones.",
+        "Antes de parar, deja 1 línea cruda indicando dónde retomas mañana.",
+        "Alimenta tu mente luego con curiosidad — paseo, lectura o música distinta."
+      ]
+    },
+    "pt": {
+      "T": "Canal criativo aberto — Surfe a onda e deixe um gancho para amanhã",
+      "D": "Seu fluxo está rendendo bem. Pare ainda sabendo qual é a próxima frase (Ponte de Hemingway) para retomar sem esforço amanhã.",
+      "S": "«Criar com liberdade primeiro, lapidar com gentileza depois.»",
+      "L": [
+        "Proteja essa janela de 30–45 minutos sem notificações.",
+        "Antes de parar, deixe 1 linha solta indicando onde continua amanhã.",
+        "Abasteça sua criatividade depois com caminhada, música ou leitura fora do trabalho."
       ]
     }
   }

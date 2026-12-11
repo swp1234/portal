@@ -171,16 +171,86 @@
     "stickyBtn": "リラックス音 →"
   },
   "es": {
-    "title": "Planificador Realista de Detox de Dopamina 48h | DopaBrain",
-    "heroTitle": "Planificador Realista de Detox de Dopamina 48h",
-    "heroLead": "Evalúa bucles de sobreestimulación y diseña un fin de semana analógico sostenible.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planificador Realista de Detox de Dopamina (48 Horas) | DopaBrain",
+    "heroTitle": "Planificador Realista de Detox de Dopamina en Fin de Semana (48 h)",
+    "heroLead": "¿Harto de ayunos digitales extremos que duran medio sábado? Evalúa 5 bucles de recompensa rápida en local y diseña un fin de semana sereno que sí disfrutes.",
+    "metaDesc": "¿Cansado de retos extremos que fallan el sábado al mediodía? Audita 5 bucles de hiperestímulo en local y arma un reseteo sostenible de 48 h para el fin de semana.",
+    "kicker": "REINICIO DIGITAL • DETOX DE DOPAMINA REALISTA 48H",
+    "chip1": "5 Bucles de Estímulo",
+    "chip2": "Tarjeta Relevo 48h",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS BUCLES DE HIPERESTÍMULO SEMANALES (1 = CALMA, 5 = COMPULSIVO)",
+    "step1Title": "¿Qué hábitos de recompensa inmediata secuestran más tu atención?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Una actividad sin pantallas que de verdad me ilusiona este finde (100 % local):",
+    "ctaBtn": "Crear mi Plan de Reinicio de Dopamina 48 h",
+    "resultBadge": "PASO 2 • TU PROTOCOLO REALISTA DE DETOX 48 HORAS",
+    "noteTitle": "Mi Ancla Offline del Fin de Semana",
+    "meterLabel": "Calma Basal de Atención",
+    "scriptTitle": "Compromiso Amable de Fin de Semana",
+    "stepsTitle": "3 Reglas Realistas Que Hacen Sostenible un Reinicio de 48 h",
+    "stickyTitle": "¿Curiosidad por cómo afecta la sobreestimulación digital a tu estrés?",
+    "stickySub": "Haz después el Test gratuito de Estrés (2 min)",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Planejador Realista de Detox de Dopamina 48h | DopaBrain",
-    "heroTitle": "Planejador Realista de Detox de Dopamina 48h",
-    "heroLead": "Avalie loops de superestimulação e monte um fim de semana de reset sustentável.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Planejador Realista de Detox de Dopamina de 48h | DopaBrain",
+    "heroTitle": "Planejador Realista de Detox de Dopamina no Fim de Semana (48h)",
+    "heroLead": "Cansado de promessas extremas que desabam no sábado de manhã? Avalie 5 loops de estímulo rápido localmente e monte um fim de semana leve que realmente funcione.",
+    "metaDesc": "Cansado de desafios radicais que falham já no sábado ao meio-dia? Audite 5 ciclos de hiperestímulo localmente e monte um reset sustentável de 48 horas no fim de semana.",
+    "kicker": "RESET DIGITAL • DETOX DE DOPAMINA REALISTA 48H",
+    "chip1": "5 Ciclos de Estímulo",
+    "chip2": "Trocas 48h",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEUS LOOPS SEMANAIS DE ESTÍMULO (1 = CALMO, 5 = COMPULSIVO)",
+    "step1Title": "Quais hábitos de recompensa rápida sequestram mais sua atenção?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Uma atividade offline que realmente quero aproveitar no fim de semana (100 % local):",
+    "ctaBtn": "Montar Meu Reset de Dopamina de 48h",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO REALISTA DE DETOX EM 48 HORAS",
+    "noteTitle": "Minha Âncora Offline do Fim de Semana",
+    "meterLabel": "Calma Basal da Atenção",
+    "scriptTitle": "Combinado de Fim de Semana Consigo Mesmo",
+    "stepsTitle": "3 Regras Realistas Para o Reset de 48 Horas Funcionar",
+    "stickyTitle": "Quer ver como o excesso de telas impacta seu estresse geral?",
+    "stickySub": "Faça grátis o Check-up de Estresse em 2 minutos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "48h Realistischer Dopamin-Detox-Wochenendplaner | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“就再刷一条”变成连续1小时以上的短视频",
     "ja": "「あと1本だけ」でショート動画が1時間以上続く",
     "de": "„Nur noch ein Video“ wird zu über 1 Std. Shorts/Reels",
-    "fr": "« Encore une vidéo » dérive en plus d’1h de formats courts"
+    "fr": "« Encore une vidéo » dérive en plus d’1h de formats courts",
+    "es": "Bucle infinito de vídeo corto — Abrir Shorts/Reels/TikTok «2 minutos» y perder una hora",
+    "pt": "Loop infinito de vídeo curto — Abrir Shorts/Reels/TikTok por «2 min» e perder 1 hora"
   },
   {
     "id": "morning_bed_scroll",
@@ -307,7 +379,9 @@
     "zh": "起床后还在床上就直接滑手机15分钟以上",
     "ja": "朝起きてベッドの中で15分以上スマホを見る",
     "de": "Morgens im Bett vor dem Aufstehen >15 Min. scrollen",
-    "fr": "Scroller au lit plus de 15 min avant même de se lever"
+    "fr": "Scroller au lit plus de 15 min avant même de se lever",
+    "es": "Scroll en los primeros 5 min — Mirar redes antes siquiera de levantarte de la cama",
+    "pt": "Scroll nos primeiros 5 min — Olhar redes na cama antes mesmo de pisar no chão"
   },
   {
     "id": "double_screen_habit",
@@ -316,7 +390,9 @@
     "zh": "看剧或听歌时必须同时刷手机“双屏刺激”",
     "ja": "動画を見ながらスマホも触る「ダブル画面」習慣",
     "de": "Zweitbildschirm-Gewohnheit (Serie schauen + Handy checken)",
-    "fr": "Réflexe double écran (regarder une série en scrollant)"
+    "fr": "Réflexe double écran (regarder une série en scrollant)",
+    "es": "Inquietud de doble pantalla — Deslizar el móvil mientras ves series o comes",
+    "pt": "Inquietação de duas telas — Rolar o celular enquanto assiste TV ou faz refeições"
   },
   {
     "id": "boredom_allergy",
@@ -325,7 +401,9 @@
     "zh": "哪怕排队30秒无聊也要立刻掏出手机填满",
     "ja": "30秒の待ち時間・退屈にも耐えられずスマホを出す",
     "de": "Langeweile-Allergie (bei jeder 30-Sek.-Pause ans Handy)",
-    "fr": "Intolérance à l’ennui (sortir le téléphone au moindre creux de 30s)"
+    "fr": "Intolérance à l’ennui (sortir le téléphone au moindre creux de 30s)",
+    "es": "Cero tolerancia al aburrimiento — Agarrar la pantalla en cada espera de 30 segundos",
+    "pt": "Zero tolerância ao tédio — Pegar a tela em qualquer fila ou pausa de 30 segundos"
   },
   {
     "id": "late_night_revenge",
@@ -334,7 +412,9 @@
     "zh": "为了报复性熬夜补偿，睡前越困越继续刷屏幕",
     "ja": "リベンジ夜更かしで眠くても就寝前に見続ける",
     "de": "Revenge-Bedtime-Prokrastination trotz Müdigkeit spätabends",
-    "fr": "Procrastination du coucher par vengeance tardive devant l’écran"
+    "fr": "Procrastination du coucher par vengeance tardive devant l’écran",
+    "es": "Scroll nocturno de revancha — Retrasar el sueño buscando novedad sin sentido",
+    "pt": "Scroll de vingança noturno — Atrasar o sono buscando novidade sem fim"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Préparer 3 activités analogiques prêtes sur la table",
         "Sanctuariser 2h sans flux samedi et dimanche matin"
       ]
+    },
+    "es": {
+      "T": "Deuda alta de estímulos — Haz un reinicio de fricción estructurado de 48 horas",
+      "D": "La neurociencia conductual (Lembke, 2021) muestra que estímulos digitales intensos suben temporalmente tu umbral de placer, volviendo planos paseos o lectura. 48 horas con fricción y sustitutos analógicos devuelven la curiosidad rápido.",
+      "S": "«No me estoy castigando — solo limpio el ruido 48 horas para que la vida tranquila vuelva a sentirse vívida.»",
+      "L": [
+        "Cierra sesión en apps de vídeo corto el viernes a las 9 PM y pon la pantalla en Escala de Grises.",
+        "Carga el teléfono fuera del dormitorio y usa un despertador simple.",
+        "Llena el sábado por la mañana con un plan analógico grato (caminata, café con libro en papel, cocina o música)."
+      ]
+    },
+    "pt": {
+      "T": "Dívida alta de estímulos — Rode um reset estruturado de atrito por 48 horas",
+      "D": "A neurociência comportamental (Lembke, 2021) mostra que estímulos digitais intensos elevam seu limiar de prazer, deixando passeios e leitura sem graça. Reduzir por 48h com trocas offline agradáveis restaura o prazer simples depressa.",
+      "S": "«Não estou me punindo — estou silenciando feeds por 48 horas para a vida calma voltar a ter cor e gosto.»",
+      "L": [
+        "Saia da conta nos apps de vídeo curto na sexta às 21h e mude a tela para Escala de Cinza.",
+        "Carregue o celular fora do quarto e use um despertador simples.",
+        "Preencha a manhã de sábado com 1 atividade analógica gostosa (caminhada, café com livro, cozinhar ou música)."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Passer les 90 premières minutes du samedi sans écran",
         "Faire une marche hebdomadaire de 20 min sans écouteurs"
       ]
+    },
+    "es": {
+      "T": "Deriva moderada de pantallas — Protege dos ventanas fijas sin móvil",
+      "D": "Tus hábitos son manejables; blindar mañanas y noches sin redes reinicia tu atención sin abstinencia rígida.",
+      "S": "«Cero feeds antes del desayuno, cero feeds después de las 10 PM.»",
+      "L": [
+        "Deja el teléfono en otro cuarto durante el café de sábado y domingo.",
+        "Quita accesos directos de scroll infinito de tu pantalla principal.",
+        "Guarda el móvil en el bolso al caminar para dejar vagar la mente."
+      ]
+    },
+    "pt": {
+      "T": "Desvio moderado — Blinde duas janelas fixas livres de feed",
+      "D": "Seus hábitos são controláveis; proteger manhãs e noites sem tela reinicia a atenção sem radicalismo.",
+      "S": "«Zero feed antes do café da manhã, zero feed depois das 22h.»",
+      "L": [
+        "Deixe o celular em outro cômodo durante o café de sábado e domingo.",
+        "Remova atalhos de rolagem infinita da primeira tela do aparelho.",
+        "Guarde o telefone na bolsa durante caminhadas para a mente descansar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver une matinée hebdomadaire sans écran ni programme",
         "Investir ce temps calme dans des activités à vraie satisfaction finale",
         "En semaine chargée, privilégier le sommeil à la compensation par écran"
+      ]
+    },
+    "es": {
+      "T": "Equilibrio digital sano — Mantén límites semanales ligeros",
+      "D": "Tu atención basal es firme. Conserva una mañana offline cada semana para mantener claridad y creatividad.",
+      "S": "«Protejo una mañana tranquila sin pantallas cada semana.»",
+      "L": [
+        "Mantén silenciadas notificaciones de apps no humanas.",
+        "Sigue priorizando movimiento y charlas cara a cara.",
+        "Usa temporizadores cortos cuando entres en redes con propósito."
+      ]
+    },
+    "pt": {
+      "T": "Equilíbrio digital saudável — Mantenha cercas leves semanais",
+      "D": "Sua atenção basal está firme. Preserve uma manhã offline toda semana para criatividade e calma.",
+      "S": "«Protejo uma manhã calma sem telas toda semana.»",
+      "L": [
+        "Mantenha silenciados os alertas de aplicativos não humanos.",
+        "Continue priorizando movimento ao ar livre e conversas reais.",
+        "Use timers curtos e conscientes ao abrir redes sociais."
       ]
     }
   }

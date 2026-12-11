@@ -171,16 +171,86 @@
     "stickyBtn": "睡眠サウンド →"
   },
   "es": {
-    "title": "Plan de Carga Fuera de la Cama y Cambio Analógico 15 Min | DopaBrain",
-    "heroTitle": "Plan de Carga Fuera de la Cama y Cambio Analógico 15 Min",
-    "heroLead": "Deja el scroll nocturno sin fuerza de voluntad cargando el móvil lejos y leyendo 15 min.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Cargador Lejos de la Cama y Cambio Analógico de 15 Min | DopaBrain",
+    "heroTitle": "Cargador Lejos de la Cama y Cambio Analógico de 15 Minutos",
+    "heroLead": "¿Dices «solo 5 minutos» bajo las sábanas y terminas viendo la 1:20 AM? Diagnostica 5 trampas junto a la almohada en local y crea un sustituto analógico placentero.",
+    "metaDesc": "¿Prometes «solo 5 minutos de Reels» en la cama y miras la hora a la 1:20 AM? Audita 5 trampas nocturnas en local y diseña un relevo analógico de 15 minutos sin fuerza de voluntad.",
+    "kicker": "HIGIENE DEL SUEÑO • CARGA FUERA DE LA CAMA Y RELEVO ANALÓGICO",
+    "chip1": "5 Trampas de Almohada",
+    "chip2": "Cambio Analógico 15m",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS TRAMPAS DE PANTALLA EN LA CAMA (1 = LIBRE, 5 = DESVELO)",
+    "step1Title": "¿Qué sigue trayendo el móvil encima de la almohada cada noche?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Mi relevo analógico grato de 15 min + el sitio exacto donde cargará el móvil (100 % local):",
+    "ctaBtn": "Crear mi Cambio Nocturno Sin Móvil",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CAMA SIN PANTALLAS SIN ESFUERZO",
+    "noteTitle": "Mi Relevo Analógico para Esta Noche",
+    "meterLabel": "Calma del Dormitorio",
+    "scriptTitle": "Señal de las 10 PM «Estacionar y Cambiar»",
+    "stepsTitle": "3 Ajustes de Entorno Que Ganan al Scroll Nocturno Sin Fuerza de Voluntad",
+    "stickyTitle": "Pon un temporizador de 30 min de lluvia o ruido marrón y deja el móvil cargando lejos.",
+    "stickySub": "Abrir Reproductor Gratuito de Lluvia y Ruido Blanco",
+    "stickyBtn": "Audio Nocturno →"
   },
   "pt": {
-    "title": "Plano de Celular Longe da Cama & Troca Analógica 15 Min | DopaBrain",
-    "heroTitle": "Plano de Celular Longe da Cama & Troca Analógica 15 Min",
-    "heroLead": "Pare de rolar o feed de madrugada carregando o celular distante com ritual analógico.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Carregador Longe da Cama e Troca Analógica de 15 Min | DopaBrain",
+    "heroTitle": "Carregador Longe da Cama e Troca Analógica de 15 Minutos",
+    "heroLead": "Promete «só 5 minutos» na cama e de repente já é 1h20? Avalie 5 armadilhas ao lado do travesseiro localmente e monte uma substituição sem força de vontade.",
+    "metaDesc": "Promete «só 5 minutinhos de Reels» na cama e pisca à 1h20 da manhã? Audite 5 gatilhos noturnos localmente e crie uma troca analógica gostosa de 15 min.",
+    "kicker": "HIGIENE DO SONO • CELULAR LONGE DA CAMA E TROCA ANALÓGICA",
+    "chip1": "5 Armadilhas na Cama",
+    "chip2": "Troca Analógica 15m",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE AS ARMADILHAS DE TELA NA CAMA (1 = LIVRE, 5 = TELA TARDE)",
+    "step1Title": "O que continua puxando seu celular para cima do travesseiro toda noite?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Minha troca analógica gostosa de 15 min hoje + local onde o celular vai carregar (100 % local):",
+    "ctaBtn": "Montar Troca Noturna Sem Celular",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO NOTURNO SEM DEPENDER DE FORÇA DE VONTADE",
+    "noteTitle": "Minha Troca Analógica de Hoje à Noite",
+    "meterLabel": "Índice de Calma do Quarto",
+    "scriptTitle": "Sinal das 22h «Conectar Longe e Trocar»",
+    "stepsTitle": "3 Ajustes Físicos Que Vencem o Scroll Noturno Sem Esforço",
+    "stickyTitle": "Ligue um timer de 30 min de chuva ou ruído marrom e deixe o celular longe da cama.",
+    "stickySub": "Abrir Player Gratuito de Chuva e Ruído Branco",
+    "stickyBtn": "Som Noturno →"
   },
   "de": {
     "title": "Handy-freies Bett & 15-Min-Analog-Tausch-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "充电线伸手就够到 — 手机就躺在离枕头 15 厘米处勾引你“只看一眼”",
     "ja": "手が届く充電器 — 枕元15cmにケーブルがあり無意識に「ちょっと確認」してしまう",
     "de": "Ladekabel in Armreichweite — Handy liegt 15 cm vom Kissen und lockt zum „kurzen Check“",
-    "fr": "Chargeur à portée de main — Téléphone à 15 cm de l’oreiller qui invite au « petit coup d’œil »"
+    "fr": "Chargeur à portée de main — Téléphone à 15 cm de l’oreiller qui invite au « petit coup d’œil »",
+    "es": "Cable al alcance de la mano — Móvil a 15 cm de la almohada rogando «un vistazo rápido»",
+    "pt": "Cabo ao alcance do braço — Celular a um palmo do travesseiro pedindo «só uma espiada»"
   },
   {
     "id": "phone_as_alarm_excuse",
@@ -307,7 +379,9 @@
     "zh": "拿“要当闹钟”当借口 — 因为舍不得花几十块买独立小闹钟只好放床头",
     "ja": "目覚まし代わりの言い訳 — 置き時計がないせいで枕元にスマホを置くしかない",
     "de": "„Es ist mein Wecker“-Ausrede — Kein separater Wecker da, also bleibt das Handy am Bett",
-    "fr": "Excuse du réveil — Garder le téléphone au lit faute d’un simple réveil indépendant"
+    "fr": "Excuse du réveil — Garder le téléphone au lit faute d’un simple réveil indépendant",
+    "es": "Excusa de «es mi despertador» — Tener el móvil en cama por no usar un reloj simple de 10 $",
+    "pt": "Desculpa do «é meu alarme» — Deixar o aparelho na cama por falta de um despertador barato"
   },
   {
     "id": "no_cozy_replacement",
@@ -316,7 +390,9 @@
     "zh": "干盯着天花板发呆 — 放下手机却没备好舒服替代品，无聊三分钟又拿回来",
     "ja": "楽しい代替習慣なし — スマホを置いても代わりの本や音声がなく退屈でまた開く",
     "de": "Kein gemütlicher Ersatz — Handy weglegen, aber aus purer Langeweile sofort wieder holen",
-    "fr": "Aucun substitut apaisant — Poser l’écran face au vide ennuyeux puis le reprendre aussitôt"
+    "fr": "Aucun substitut apaisant — Poser l’écran face au vide ennuyeux puis le reprendre aussitôt",
+    "es": "Mirar el techo sin sustituto — Dejar el teléfono sin tener nada ameno y analógico listo",
+    "pt": "Olhar para o teto sem opção — Largar o celular sem nenhum substituto agradável pronto"
   },
   {
     "id": "autoplay_short_video",
@@ -325,7 +401,9 @@
     "zh": "无限连播短视频流 — 该分泌褪黑素的夜晚却持续被高刺激算法投喂多巴胺",
     "ja": "無限自動再生フィード — メラトニンが出る時間帯に強い刺激動画を浴び続ける",
     "de": "Endlos-Autoplay — Algorithmus-Clips feuern Dopamin genau dann, wenn Melatonin steigen soll",
-    "fr": "Défilement infini — Les vidéos enchaînées relancent la dopamine à l’heure de la mélatonine"
+    "fr": "Défilement infini — Les vidéos enchaînées relancent la dopamine à l’heure de la mélatonine",
+    "es": "Reproducción automática infinita — Vídeos cortos disparando dopamina justo al subir la melatonina",
+    "pt": "Autoplay infinito — Vídeos curtos soltando dopamina exatamente na hora da melatonina"
   },
   {
     "id": "morning_bed_scroll",
@@ -334,7 +412,9 @@
     "zh": "早上赖床连刷半小时 — 一天还没下地就先在被窝里刷得疲惫麻木",
     "ja": "朝ベッドで30分閲覧 — 起き上がる前からタイムラインに絡め取られて疲れる",
     "de": "30 Min. Morgenscroll — Schon vorm Aufstehen im Bett in Feeds verheddern und erschöpfen",
-    "fr": "Scroll matinal de 30 min — Démarrer chaque journée épuisé(e) avant même de poser le pied au sol"
+    "fr": "Scroll matinal de 30 min — Démarrer chaque journée épuisé(e) avant même de poser le pied au sol",
+    "es": "Scroll matinal de 30 min — Empezar cada mañana enredado en feeds antes de pisar el suelo",
+    "pt": "Scroll matinal de 30 min — Começar todo dia preso no feed antes de levantar da cama"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Posez UN vrai plaisir analogique sur votre table de nuit (roman léger, liseuse lumière chaude ou audio minuté).",
         "Programmez le passage automatique en niveaux de gris 45 min avant le coucher."
       ]
+    },
+    "es": {
+      "T": "Fuerte imán nocturno — Aleja el cargador 2,5 metros y deja un relevo grato en la mesa",
+      "D": "La neurociencia del sueño (Chang et al.) muestra que pantallas brillantes antes de dormir retrasan la melatonina y acortan el REM. El entorno vence a la voluntad: cargar el móvil lejos + dejar un libro ligero o audio con temporizador corta el hábito sin esfuerzo.",
+      "S": "«A las 10:30 PM mi móvil duerme en la cómoda — y yo gano 15 minutos cómodos de lectura en luz tenue o audio de lluvia.»",
+      "L": [
+        "Mueve el cable de carga al otro extremo del cuarto (o fuera, usando un despertador simple) para que mirar exija levantarse.",
+        "Deja en la mesita UN sustituto realmente apetecible (novela ligera, e-reader en luz cálida tenue o audiolibro con apagado).",
+        "Activa Escala de Grises automática + Descanso 45 minutos antes de acostarte para volver aburrido el feed."
+      ]
+    },
+    "pt": {
+      "T": "Forte puxão noturno — Mova o carregador para 2,5 m longe e deixe uma troca gostosa pronta",
+      "D": "Estudos do sono (Chang et al.) provam que telas interativas à noite atrasam melatonina e cortam o sono REM. Ambiente vence força de vontade: carregar longe da cama + livro leve ou áudio com timer resolve sem atrito.",
+      "S": "«Às 22h30 meu celular vai dormir longe da cama — e eu ganho 15 minutos gostosos de livro leve ou som de chuva.»",
+      "L": [
+        "Mude o carregador para o outro lado do quarto (ou fora dele com um despertador simples) — obrigando a levantar para pegar.",
+        "Deixe na mesa de cabeceira UMA troca prazerosa já posicionada (livro leve em papel, e-reader em luz baixa ou áudio com timer).",
+        "Ative Escala de Cinza automática + Modo Sono 45 minutos antes de deitar para o feed perder graça na hora."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Lancez podcast calme ou pluie AVANT de vous glisser sous les draps.",
         "Savourez des réveils clairs sans bruit numérique immédiat."
       ]
+    },
+    "es": {
+      "T": "Casi libre de pantallas — Añade escala de grises y deja el móvil boca abajo lejos",
+      "D": "Unos pocos pasos de distancia física devuelven 30+ minutos extra de sueño profundo cada noche.",
+      "S": "«Fuera del alcance del brazo, fuera del piloto automático nocturno.»",
+      "L": [
+        "Activa Escala de Grises nocturna a las 10 PM.",
+        "Prepara tu pódcast o lluvia suave ANTES de meterte bajo las sábanas.",
+        "Disfruta despertar sin ruido inmediato de notificaciones."
+      ]
+    },
+    "pt": {
+      "T": "Quase sem telas — Ative tons de cinza e deixe o celular longe e virado",
+      "D": "Alguns metros de distância física devolvem 30+ minutos extras de sono profundo por noite.",
+      "S": "«Fora do alcance da mão, fora do piloto automático da madrugada.»",
+      "L": [
+        "Ligue Escala de Cinza automática às 22h.",
+        "Escolha seu áudio calmo ou chuva ANTES de deitar.",
+        "Curta acordar sem barulho imediato de redes logo cedo."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez le téléphone en charge hors de portée.",
         "Conservez un livre léger agréable sur la table de chevet.",
         "Profitez de matins plus nets et sereins."
+      ]
+    },
+    "es": {
+      "T": "Dormitorio santuario — Cierre nocturno limpio y reparador",
+      "D": "Tu habitación asocia la cama de inmediato con sueño profundo todas las noches.",
+      "S": "«Mi cama está reservada para dormir y descansar de verdad.»",
+      "L": [
+        "Mantén el cargador fuera del alcance desde la almohada.",
+        "Conserva un libro ligero en la mesita de noche.",
+        "Disfruta mañanas más despejadas y serenas."
+      ]
+    },
+    "pt": {
+      "T": "Quarto santuário — Desaceleração limpa e restauradora",
+      "D": "Seu quarto sinaliza descanso imediato ao cérebro todas as noites.",
+      "S": "«Minha cama é reservada para sono e repouso verdadeiro.»",
+      "L": [
+        "Mantenha o carregador longe do travesseiro.",
+        "Guarde uma leitura leve na cabeceira.",
+        "Aproveite manhãs mais nítidas e tranquilas."
       ]
     }
   }

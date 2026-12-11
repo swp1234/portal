@@ -392,6 +392,7 @@
     var EN_WORK_RE = /\b(?:your|my|the|stays?|browser|device|uploaded|tracked|step\s*[123]|moves|steps|build|generate|calculate|decode|filter|cool\s+down|run\s+safety|rate\s+each|slide\s+|tap\s+every|choose\s+the|pick\s+a|select\s+the|today['’]?s?|grounded|permission|reframe|anchor|protecting|margin|reserve|capacity|freedom|stability|statement|boundary|guilt-free|self-soothing|ready-to-send|zero-pressure|gentle|unfair|honest|present-time|present-room|prefrontal|autonomy|reconnection|emotional|nervous\s+system|friction|blueprint|toolkit)\b/i;
     var WORK_KEYS = { step1Sub: 1, resultBadge: 1, stepsTitle: 1, scriptTitle: 1, noteTitle: 1, meterLabel: 1, ctaBtn: 1, buildBtn: 1 };
     var EN_LEAD_RE = /\b(?:your|locally|browser|private|seconds|minutes|generate|check|rate|identify|calm|build|spot|stop|track|feeling|tired|stuck|find|turn|decode|audit|separate|measure|distinguish|free|anxiety|burnout|stress|boundaries|anger|guilt|loneliness|sunday|monday|pause|reset|plan|script|overwhelm|nervous|emotion|energy|sleep|focus|trigger)\b/i;
+    var FOREIGN_LATIN_RE = /(?:^|\s)(?:de|del|para|con|sin|com|sem|em|por|y|les|des|pour|sans|mit|und|der|die|das)\s/i;
     var leadsCache = null;
     var leadsPromise = null;
 
@@ -522,10 +523,12 @@
             if (TOOL_CHROME_I18N[loc]) {
                 if (titleText) {
                     var h1El = document.querySelector('[data-i18n="heroTitle"]');
-                    if (h1El && /^[A-Za-z0-9\s&().,:'’–—/-]+$/.test((h1El.textContent || '').trim())) {
+                    var curH1 = h1El ? (h1El.textContent || '').trim() : '';
+                    if (h1El && /^[A-Za-z0-9\s&().,:'’–—/-]+$/.test(curH1) && !FOREIGN_LATIN_RE.test(curH1)) {
                         h1El.textContent = titleText;
                     }
-                    if (/^[A-Za-z0-9\s&().,:'’–—|/+-]+$/.test((document.title || '').trim())) {
+                    var curDocTitle = (document.title || '').trim();
+                    if (/^[A-Za-z0-9\s&().,:'’–—|/+-]+$/.test(curDocTitle) && !FOREIGN_LATIN_RE.test(curDocTitle)) {
                         document.title = titleText + ' | DopaBrain';
                     }
                 }

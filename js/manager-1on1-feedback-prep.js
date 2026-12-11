@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Preparador Calmo para 1:1 y Feedback Laboral | DopaBrain",
-    "heroTitle": "Preparador Calmo para 1:1 y Feedback Laboral",
-    "heroLead": "Convierte los nervios del 1:1 en una agenda de 3 puntos y respuestas serenas.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Preparación Calma para Reuniones 1:1 y Feedback | DopaBrain",
+    "heroTitle": "Preparación Tranquila para Reuniones 1:1 y Feedback con Jefatura",
+    "heroLead": "¿Te tensas cada vez que aparece una reunión 1:1 o revisión? Convierte la incertidumbre en 3 puntos concretos y respuestas sin defensividad en tu navegador.",
+    "metaDesc": "¿Se te cierra el estómago al ver una 1:1 o evaluación en agenda? Transforma nervios vagos en una agenda clara de 3 puntos y respuestas serenas en local.",
+    "kicker": "CALMA LABORAL • PREPARACIÓN 1:1 Y FEEDBACK",
+    "chip1": "5 Trampas de 1:1",
+    "chip2": "Agenda 3 Puntos",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TUS DETONANTES DE TENSIÓN EN 1:1 (1 = CALMA, 5 = TENSO)",
+    "step1Title": "¿Qué vuelve pesadas o estresantes las reuniones individuales?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Un bloqueo o ajuste de prioridades que quiero aclarar (100 % local):",
+    "ctaBtn": "Crear mi Agenda y Guion 1:1",
+    "resultBadge": "PASO 2 • TU GUÍA DE CALMA PARA REUNIÓN 1:1",
+    "noteTitle": "Mi Prioridad Clave a Aclarar",
+    "meterLabel": "Claridad y Serenidad en 1:1",
+    "scriptTitle": "Respuesta Serena Ante Feedback y Priorización",
+    "stepsTitle": "3 Pasos Que Convierten la 1:1 de Interrogatorio en Alianza",
+    "stickyTitle": "¿Quieres medir tu carga general de estrés laboral en 2 minutos?",
+    "stickySub": "Haz gratis el Test de Estrés en 2 Minutos",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Preparador Calmo para 1:1 e Feedback | DopaBrain",
-    "heroTitle": "Preparador Calmo para 1:1 e Feedback",
-    "heroLead": "Transforme a ansiedade de reuniões 1:1 em pauta de 3 pontos e respostas tranquilas.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Preparação Calma para 1:1 com Gestor e Feedback | DopaBrain",
+    "heroTitle": "Preparo Tranquilo para Reunião 1:1 com Gestor e Feedback",
+    "heroLead": "Fica tenso toda vez que aparece um 1:1 ou conversa rápida no calendário? Transforme incerteza em pauta de 3 tópicos e respostas calmas no seu navegador.",
+    "metaDesc": "Aperto no estômago sempre que surge um 1:1 ou avaliação na agenda? Transforme ansiedade vaga em uma pauta objetiva de 3 pontos e respostas sem defensividade localmente.",
+    "kicker": "CALMA NO TRABALHO • PREPARO PARA 1:1 E FEEDBACK",
+    "chip1": "5 Gatilhos de 1:1",
+    "chip2": "Pauta 3 Tópicos",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUA TENSÃO EM 1:1 (1 = CALMO, 5 = TENSO)",
+    "step1Title": "O que torna as conversas 1:1 desgastantes ou estressantes?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Um gargalo ou troca de prioridade que quero esclarecer (100 % local):",
+    "ctaBtn": "Montar Pauta e Script Calmo de 1:1",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO DE CLAREZA PARA A REUNIÃO 1:1",
+    "noteTitle": "Minha Prioridade Chave Para Alinhar",
+    "meterLabel": "Índice de Compostura e Clareza no 1:1",
+    "scriptTitle": "Fala Não-Defensiva de Feedback e Priorização",
+    "stepsTitle": "3 Movimentos Que Transformam 1:1 de Sabatina em Parceria",
+    "stickyTitle": "Quer medir sua carga geral de estresse no trabalho em 2 minutos?",
+    "stickySub": "Faça grátis o Check-up de Estresse em 2 Minutos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "1:1-Gespräch & Feedback-Vorbereitung ohne Stress | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "日程通知恐慌化——只要看到“聊一下”，就立刻默认自己要挨批",
     "ja": "予定通知の破局解釈——「少し話せますか」を見た瞬間怒られると決めつける",
     "de": "Kalender-Kopfkino: bei „Kurzer Call“ sofort denken, man habe Ärger",
-    "fr": "Catastropher l’invitation : lire « Point rapide » et croire aussitôt à un reproche"
+    "fr": "Catastropher l’invitation : lire « Point rapide » et croire aussitôt à un reproche",
+    "es": "Leer mente en invitaciones — Ver «Charla rápida» y asumir al instante que estás en problemas",
+    "pt": "Catastrofizar convites — Ver «Bate-papo rápido» e presumir na hora que deu algo errado"
   },
   {
     "id": "no_written_agenda",
@@ -307,7 +379,9 @@
     "zh": "空手进会——没带3行书面议程，只能被动等待对方发问考自己",
     "ja": "手ぶら参加——3行の議題を持たず受け身で質問攻めを待つだけになる",
     "de": "Mit leeren Händen reingehen und passiv auf Fragen warten statt 3 Punkte mitzubringen",
-    "fr": "Arriver les mains vides sans 3 points écrits et subir les questions"
+    "fr": "Arriver les mains vides sans 3 points écrits et subir les questions",
+    "es": "Entrar sin pauta — Esperar pasivamente preguntas en vez de llevar 3 puntos claros",
+    "pt": "Entrar sem pauta — Ficar esperando perguntas passivamente em vez de levar 3 tópicos"
   },
   {
     "id": "defensive_spike",
@@ -316,7 +390,9 @@
     "zh": "瞬间防御反射——还没听完核心意见就急着解释原因证明自己没错",
     "ja": "即座の防衛反応——指摘の核を聞く前に慌てて言い訳や事情説明を始める",
     "de": "Sofort-Verteidigung: noch während Kritik geäußert wird, hastig rechtfertigen",
-    "fr": "Réflexe défensif immédiat : se justifier avant même d’avoir écouté le fond"
+    "fr": "Réflexe défensif immédiat : se justifier avant même d’avoir écouté le fond",
+    "es": "Defensividad inmediata — Apresurarte a justificarte antes de oír el punto central",
+    "pt": "Defensividade imediata — Correr para se explicar antes mesmo de ouvir a essência da crítica"
   },
   {
     "id": "hidden_overload",
@@ -325,7 +401,9 @@
     "zh": "隐瞒工作超载——明明压了6件事快喘不过气，嘴上还顺口说“都没问题！”",
     "ja": "過負荷の隠蔽——6件抱えて限界なのに反射的に「大丈夫です」と言ってしまう",
     "de": "Überlastung verstecken: mit 6 Prioritäten absaufen und trotzdem „Alles super!“ sagen",
-    "fr": "Cacher la surcharge : dire « tout va bien ! » tout en noyant sous 6 priorités"
+    "fr": "Cacher la surcharge : dire « tout va bien ! » tout en noyant sous 6 priorités",
+    "es": "Ocultar saturación — Decir «¡todo bien!» mientras te ahogas con 6 prioridades",
+    "pt": "Esconder sobrecarga — Dizer «tudo certo!» enquanto se afoga com 6 prioridades"
   },
   {
     "id": "zero_next_step",
@@ -334,7 +412,9 @@
     "zh": "模糊散场——聊完关掉会议后仍不清楚下周到底哪1件事权重最高",
     "ja": "曖昧な終わり方——話したのに来週いちばん優先すべき1件が不明確なまま",
     "de": "Unklarer Abschluss: Gespräch endet ohne klare Top-1-Priorität für nächste Woche",
-    "fr": "Conclusion floue : quitter l’appel sans savoir quelle est la priorité n°1"
+    "fr": "Conclusion floue : quitter l’appel sans savoir quelle est la priorité n°1",
+    "es": "Cierre difuso — Salir sin saber qué importa realmente antes de la próxima semana",
+    "pt": "Fechamento vago — Sair sem clareza do que realmente é prioridade até a semana que vem"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Face à une critique, expirer d’abord puis dire : « Utile, je vais voir comment l’intégrer. »",
         "Conclure en reformulant à voix haute les 1 ou 2 priorités retenues"
       ]
+    },
+    "es": {
+      "T": "Tensión alta en 1:1 — Lleva una nota breve de 3 puntos (Logro / Bloqueo / Prioridad)",
+      "D": "La psicología organizacional muestra que llevar una agenda compartida breve saca al cerebro del rol amenazado hacia rol de socio activo — eliminando sorpresas.",
+      "S": "«Gracias por ese punto — lo anoto para aplicarlo bien. Teniendo X e Y esta semana, ¿cuál prefieres que vaya primero?»",
+      "L": [
+        "Envía 3 puntos 2 horas antes: 1 Logro, 1 Bloqueo o compensación, 1 Pregunta de avance.",
+        "Si recibes feedback exigente, exhala una vez y di: «Ayuda saberlo — déjame pensar cómo aplicarlo bien.»",
+        "Cierra repitiendo en voz alta las 1–2 prioridades pactadas para evitar ambigüedades."
+      ]
+    },
+    "pt": {
+      "T": "Tensão alta no 1:1 — Leve uma nota de 3 pontos (Entrega / Gargalo / Prioridade)",
+      "D": "A psicologia organizacional mostra que levar uma pauta curta tira seu cérebro do modo ameaçado e coloca em postura de parceiro ativo — cortando ansiedade de emboscada.",
+      "S": "«Obrigado por essa visão — vou anotar para aplicar certinho. Com X e Y na minha semana, qual deve ficar como prioridade nº 1?»",
+      "L": [
+        "Envie 3 tópicos 2 horas antes: 1 Entrega, 1 Gargalo ou troca de escopo, 1 Pergunta de evolução.",
+        "Ao ouvir feedback duro, solte o ar devagar uma vez e diga: «Faz sentido — vou pensar como ajustar na prática.»",
+        "Encerre repetindo em voz alta as 1–2 prioridades combinadas para nada ficar vago."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Poser une question de projection carrière une fois par mois",
         "Noter les actions convenues juste après l’appel"
       ]
+    },
+    "es": {
+      "T": "Base sólida — Añade preguntas explícitas de priorización",
+      "D": "Manejas bien la reunión; visibilizar compensaciones de carga a tiempo evita desgaste silencioso.",
+      "S": "«La claridad vence a suponer — alinear prioridades a tiempo protege el enfoque.»",
+      "L": [
+        "Guarda una nota semanal de logros para que las evaluaciones tomen 5 minutos.",
+        "Haz una pregunta sobre proyección profesional una vez al mes.",
+        "Anota acuerdos justo al terminar la llamada."
+      ]
+    },
+    "pt": {
+      "T": "Boa base — Inclua perguntas explícitas de troca de prioridade",
+      "D": "Você conduz bem as conversas; colocar limites de capacidade cedo evita burnout silencioso.",
+      "S": "«Clareza vence suposição — alinhar trocas cedo protege o foco.»",
+      "L": [
+        "Mantenha uma lista semanal de vitórias para facilitar ciclos de avaliação.",
+        "Faça uma pergunta de visão de médio prazo uma vez por mês.",
+        "Registre os combinados logo ao encerrar a chamada."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer les brèves notes écrites envoyées en amont",
         "Utiliser les 1:1 pour ajuster le périmètre et la visibilité de vos projets",
         "Valoriser aussi les apports de vos collègues aux côtés des vôtres"
+      ]
+    },
+    "es": {
+      "T": "Mentalidad de socio confiable — Serena, proactiva y clara",
+      "D": "Tu preparación y calma hacen las 1:1 productivas para ambos lados.",
+      "S": "«El feedback es información para el oficio, nunca un juicio sobre mi valor.»",
+      "L": [
+        "Sigue enviando resúmenes previos breves y claros.",
+        "Usa el 1:1 para alinear alcance y visibilidad.",
+        "Reconoce también logros del equipo junto a los tuyos."
+      ]
+    },
+    "pt": {
+      "T": "Postura de parceiro confiável — Serena, proativa e clara",
+      "D": "Sua preparação e calma tornam os 1:1 realmente produtivos para os dois lados.",
+      "S": "«Feedback é dado de trabalho, nunca um veredicto sobre meu valor.»",
+      "L": [
+        "Continue enviando pré-leituras objetivas.",
+        "Use o 1:1 para alinhar escopo e visibilidade.",
+        "Reconheça conquistas de colegas junto com as suas."
       ]
     }
   }

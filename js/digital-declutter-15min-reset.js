@@ -171,16 +171,86 @@
     "stickyBtn": "15分タイマー →"
   },
   "es": {
-    "title": "Limpieza Digital de 15 Minutos (Pestañas y Escritorio) | DopaBrain",
-    "heroTitle": "Limpieza Digital de 15 Minutos (Pestañas y Escritorio)",
-    "heroLead": "Cierra 50 pestañas sin miedo a perder nada con el barrido de archivo en 3 zonas.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Limpieza Digital de 15 Min y 50 Pestañas Abiertas | DopaBrain",
+    "heroTitle": "Reinicio Digital de 15 Minutos: Escritorio, Móvil y 50 Pestañas",
+    "heroLead": "¿Casi 50 pestañas abiertas, decenas de capturas sueltas e iconos rojos cada vez que desbloqueas? Haz una limpieza en 3 zonas en 15 minutos sin borrar nada por miedo.",
+    "metaDesc": "¿47 pestañas abiertas, 200 capturas en el escritorio y globos rojos subiendo el estrés cada vez que abres el portátil? Barrido sin miedo de 3 zonas en 15 min en local.",
+    "kicker": "CALMA VISUAL • LIMPIEZA DIGITAL EN 15 MIN",
+    "chip1": "5 Fugas Visuales",
+    "chip2": "Barrido 15 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU DESORDEN DIGITAL VISUAL (1 = LIMPIO, 5 = CAOS)",
+    "step1Title": "¿Qué desorden digital genera estrés visual cada vez que enciendes la pantalla?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: La 1 zona saturada que despejaré primero en los próximos 5 min (100 % local):",
+    "ctaBtn": "Crear mi Barrido Digital de 15 Minutos",
+    "resultBadge": "PASO 2 • TU SECUENCIA DE LIMPIEZA EN 15 MIN SIN MIEDO A PERDER NADA",
+    "noteTitle": "Mi Primera Zona de 5 Minutos",
+    "meterLabel": "Calma Visual Digital",
+    "scriptTitle": "Regla de Archivo Cero Pérdidas",
+    "stepsTitle": "El Barrido Digital 5-5-5 (Pestañas / Escritorio / Pantalla Móvil)",
+    "stickyTitle": "¿Quieres un temporizador nítido de 15 minutos para empezar ahora?",
+    "stickySub": "Inicia gratis el Temporizador de Enfoque 15 Min",
+    "stickyBtn": "Timer 15 Min →"
   },
   "pt": {
-    "title": "Limpeza Digital de 15 Minutos (Abas e Área de Trabalho) | DopaBrain",
-    "heroTitle": "Limpeza Digital de 15 Minutos (Abas e Área de Trabalho)",
-    "heroLead": "Organize 50 abas e arquivos soltos sem medo de apagar nada em 3 etapas.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Organização Digital de 15 Min e Limpeza de 50 Abas | DopaBrain",
+    "heroTitle": "Reset Digital de 15 Minutos: Área de Trabalho, Celular e 50 Abas",
+    "heroLead": "Dezenas de abas abertas, área de trabalho cheia de arquivos e selos vermelhos toda vez que abre o aparelho? Faça uma limpeza 5-5-5 em 15 min sem perder nada.",
+    "metaDesc": "47 abas abertas, 200 capturas na área de trabalho e bolinhas vermelhas elevando o estresse sempre que liga a tela? Varredura sem medo de 3 áreas em 15 min localmente.",
+    "kicker": "CLAREZA VISUAL • LIMPEZA DIGITAL DE 15 MIN",
+    "chip1": "5 Excessos Visuais",
+    "chip2": "Varredura 15 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SUA BAGUNÇA VISUAL DIGITAL (1 = LIMPA, 5 = CAÓTICA)",
+    "step1Title": "Qual excesso digital gera estresse visual assim que você abre a tela?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: A 1 área bagunçada que vou limpar primeiro nos próximos 5 min (100 % local):",
+    "ctaBtn": "Montar Minha Varredura Digital de 15 Min",
+    "resultBadge": "PASSO 2 • SUA SEQUÊNCIA DE 15 MIN SEM MEDO DE APAGAR",
+    "noteTitle": "Meu Alvo Inicial de 5 Minutos",
+    "meterLabel": "Clareza Visual Digital",
+    "scriptTitle": "Regra de Arquivo Sem Perdas",
+    "stepsTitle": "Varredura Digital 5-5-5 (Abas / Área de Trabalho / Celular)",
+    "stickyTitle": "Quer um timer limpo de 15 minutos para fazer sua limpeza agora?",
+    "stickySub": "Abra grátis o Timer de Foco de 15 Minutos",
+    "stickyBtn": "Timer 15 Min →"
   },
   "de": {
     "title": "15-Minuten-Digital-Declutter & 50-Tabs-Reset | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“以后可能会看”的网页长期堆了20个以上标签页",
     "ja": "「あとで読む」タブが20個以上開きっぱなし",
     "de": "Tab-Horten: 20+ „Später lesen“-Tabs dauerhaft offen",
-    "fr": "Plus de 20 onglets « à lire plus tard » ouverts en permanence"
+    "fr": "Plus de 20 onglets « à lire plus tard » ouverts en permanence",
+    "es": "Más de 40 pestañas abiertas — Guardar artículos sin leer meses enteros como «recordatorios de culpa»",
+    "pt": "Mais de 40 abas abertas — Manter artigos não lidos por meses como lembretes de culpa"
   },
   {
     "id": "desktop_screenshot_pile",
@@ -307,7 +379,9 @@
     "zh": "桌面堆满未命名截图和临时下载文件",
     "ja": "デスクトップに未整理のスクショや仮ファイルが山積み",
     "de": "Schreibtisch voller unbenannter Screenshots & Downloads",
-    "fr": "Bureau envahi de captures d’écran et fichiers temporaires"
+    "fr": "Bureau envahi de captures d’écran et fichiers temporaires",
+    "es": "Avalancha en el escritorio — Más de 100 capturas sin título tapando todo el fondo",
+    "pt": "Avalanche na área de trabalho — Mais de 100 prints soltos cobrindo a tela"
   },
   {
     "id": "phone_home_chaos",
@@ -316,7 +390,9 @@
     "zh": "手机首屏混杂红色角标与各种消磨时间App",
     "ja": "スマホのホーム画面が未読バッジと娯楽アプリだらけ",
     "de": "Handy-Startbildschirm voller roter Badges & Ablenkungs-Apps",
-    "fr": "Écran d’accueil rempli de pastilles rouges et d’apps chronophages"
+    "fr": "Écran d’accueil rempli de pastilles rouges et d’apps chronophages",
+    "es": "Primera pantalla del móvil saturada — 30 apps coloridas y globos rojos compitiendo",
+    "pt": "Tela inicial do celular lotada — 30 ícones coloridos e bolinhas vermelhas disputando olhar"
   },
   {
     "id": "photo_download_bloat",
@@ -325,7 +401,9 @@
     "zh": "相册与下载目录积压几百张重复或无用图片",
     "ja": "写真・ダウンロードフォルダに重複画像が数百件たまっている",
     "de": "Foto- & Download-Ordner mit Hunderten Duplikaten überfüllt",
-    "fr": "Dossier téléchargements/photos encombré de doublons inutiles"
+    "fr": "Dossier téléchargements/photos encombré de doublons inutiles",
+    "es": "Descargas desbordadas — Perder 5 minutos buscando cada PDF o adjunto",
+    "pt": "Downloads transbordando — Perder 5 minutos procurando qualquer PDF ou anexo"
   },
   {
     "id": "fear_of_deleting",
@@ -334,7 +412,9 @@
     "zh": "害怕丢失重要资料而迟迟不敢一键关闭窗口",
     "ja": "大事な情報を失うのが怖くてタブやファイルを閉じられない",
     "de": "Angst vorm Löschen blockiert das Schließen alter Fenster",
-    "fr": "Peur de perdre une info qui empêche de fermer ou d’archiver"
+    "fr": "Peur de perdre une info qui empêche de fermer ou d’archiver",
+    "es": "Miedo a borrar — Acumular enlaces y archivos por si «algún día hace falta»",
+    "pt": "Medo de apagar — Guardar tudo pelo «vai que um dia eu precise desse link»"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Min 6–10 : Glisser tout le bureau dans un seul dossier « Bureau-Archive »",
         "Min 11–15 : Ne garder que les outils utiles sur l’écran 1 du téléphone"
       ]
+    },
+    "es": {
+      "T": "Sobrecarga visual alta — No borres nada: archiva todo en una carpeta fechada en 15 min",
+      "D": "Estudios de atención visual (McMains & Kastner) prueban que elementos en competencia reducen capacidad mental. Mover todo a UNA carpeta «Archivo-2026» elimina por completo el miedo a perder archivos.",
+      "S": "«Archivo todo, no borro nada — cero pérdidas y escritorio despejado al instante.»",
+      "L": [
+        "Min 0–5 (Navegador): Guarda todas las pestañas en una carpeta de marcadores con fecha y deja máximo 3 activas.",
+        "Min 5–10 (Escritorio): Crea una carpeta «Escritorio-Archivo», selecciona los archivos sueltos y muévelos todos dentro.",
+        "Min 10–15 (Móvil): Saca apps distractoras de la pantalla 1 y apaga los globos rojos no humanos."
+      ]
+    },
+    "pt": {
+      "T": "Sobrecarga visual alta — Não apague nada: arquive em lote numa pasta datada em 15 min",
+      "D": "Pesquisas de atenção visual (McMains & Kastner) comprovam que poluição visual concorre pelo seu processamento mental. Jogar tudo em UMA pasta «Arquivo-2026» elimina o medo de deletar.",
+      "S": "«Arquivar tudo, apagar nada — zero perda e tela limpa em instantes.»",
+      "L": [
+        "Min 0–5 (Navegador): Salve todas as abas em uma pasta de favoritos datada e feche deixando no máximo 3 abas.",
+        "Min 5–10 (Área de trabalho): Crie uma pasta «Arquivo-Desktop», selecione todos os itens soltos e mova para dentro.",
+        "Min 10–15 (Celular): Tire aplicativos distrativos da tela 1 e desligue bolinhas vermelhas de bots."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Couper les pastilles rouges des apps non essentielles",
         "Vider le dossier Téléchargements chaque vendredi en 5 minutes"
       ]
+    },
+    "es": {
+      "T": "Polvo digital leve — Barrido semanal de 5 minutos los viernes",
+      "D": "Tu entorno ya está bastante limpio; un hábito fijo de viernes evita que vuelvan a acumularse pestañas.",
+      "S": "«Pantalla despejada el viernes = mente tranquila el lunes.»",
+      "L": [
+        "Limita las pestañas abiertas del navegador a un máximo de 10.",
+        "Vacía Descargas hacia una carpeta mensual cada viernes.",
+        "Mantén tu fondo de escritorio sereno y casi vacío."
+      ]
+    },
+    "pt": {
+      "T": "Poeira digital leve — Faça uma varredura de 5 minutos toda sexta-feira",
+      "D": "Seu espaço já está quase organizado; um pequeno hábito às sextas impede o acúmulo de voltar.",
+      "S": "«Tela limpa na sexta = foco calmo na segunda.»",
+      "L": [
+        "Limite as abas abertas no navegador a no máximo 10.",
+        "Esvazie Downloads para uma pasta mensal toda sexta.",
+        "Conserve a área de trabalho serena e quase vazia."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Garder le rituel des 30 secondes le soir pour fermer l’inutile",
         "Purger les anciens favoris une fois par trimestre",
         "Séparer strictement projets actifs et archives"
+      ]
+    },
+    "es": {
+      "T": "Orden digital minimalista — Espacio ágil, sereno y limpio",
+      "D": "Tu entorno digital limpio protege activamente tu memoria operativa y calma diaria.",
+      "S": "«Cada pestaña cerrada devuelve espacio mental en silencio.»",
+      "L": [
+        "Sigue disfrutando del enfoque en una sola ventana limpia.",
+        "Haz una revisión trimestral rápida de apps y suscripciones.",
+        "Protege una primera pantalla móvil tranquila."
+      ]
+    },
+    "pt": {
+      "T": "Minimalismo digital limpo — Espaço ágil e tranquilo",
+      "D": "Seu ambiente digital limpo protege ativamente sua memória de trabalho e serenidade.",
+      "S": "«Cada aba fechada devolve espaço mental silencioso.»",
+      "L": [
+        "Continue aproveitando o foco em uma única janela limpa.",
+        "Faça uma revisão trimestral rápida de apps e assinaturas.",
+        "Preserve uma primeira tela calma no celular."
       ]
     }
   }

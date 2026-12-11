@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Kit de Calma Post-Entrevista y Espera | DopaBrain",
-    "heroTitle": "Kit de Calma Post-Entrevista y Espera",
-    "heroLead": "Detén la repetición mental tras entrevistas y el estrés de esperar respuesta.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Calma Post-Entrevista Laboral y Espera Sin Rumiación | DopaBrain",
+    "heroTitle": "Kit de Calma Post-Entrevista y Espera de Resultados",
+    "heroLead": "¿Repasando una frase torpe sin parar mientras recargas tu correo cada 10 minutos? Extrae 2 aprendizajes útiles en 5 min y cierra el bucle mental en local.",
+    "metaDesc": "¿Repitiendo una respuesta imperfecta 3 días mientras actualizas el correo cada 10 minutos? Separa aprendizaje breve de 5 min de la autocrítica en local.",
+    "kicker": "POST-ENTREVISTA • CALMA EN LA ESPERA",
+    "chip1": "5 Bucles Post-Charla",
+    "chip2": "Cierre en 5 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU RUMIACIÓN TRAS LA ENTREVISTA (1 = LIGERO, 5 = EN BUCLE)",
+    "step1Title": "¿Qué pensamientos tras la entrevista están agotando tu semana?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: 1 cosa que salió bien + 1 ajuste breve para futuras entrevistas (100 % local):",
+    "ctaBtn": "Cerrar mi Bucle Post-Entrevista",
+    "resultBadge": "PASO 2 • TU PLAN DE CIERRE LIMPIO POST-ENTREVISTA",
+    "noteTitle": "Balance Equilibrado en 2 Líneas",
+    "meterLabel": "Ecuanimidad Post-Entrevista",
+    "scriptTitle": "Frase de Cierre Mental Limpio",
+    "stepsTitle": "3 Pasos Serenos Mientras Esperas Respuesta de Selección",
+    "stickyTitle": "¿La incertidumbre laboral mantiene tenso tu sistema nervioso?",
+    "stickySub": "Haz gratis el Test de Estrés en 60 segundos",
+    "stickyBtn": "Test Estrés →"
   },
   "pt": {
-    "title": "Kit de Calma Pós-Entrevista de Emprego | DopaBrain",
-    "heroTitle": "Kit de Calma Pós-Entrevista de Emprego",
-    "heroLead": "Encerre o loop de autocrítica pós-entrevista e a ansiedade pela resposta.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Kit de Calma Pós-Entrevista de Emprego e Espera | DopaBrain",
+    "heroTitle": "Kit de Calma Pós-Entrevista e Espera de Resultado",
+    "heroLead": "Repetindo uma resposta na cabeça sem parar enquanto checa e-mail a cada 10 minutos? Extraia 2 notas práticas em 5 min e feche o loop mental localmente.",
+    "metaDesc": "Repassando uma resposta imperfeita há 3 dias enquanto atualiza o e-mail a cada 10 minutos? Separe 5 minutos de aprendizado útil da autocrítica localmente.",
+    "kicker": "PÓS-ENTREVISTA • CALMA NO PERÍODO DE ESPERA",
+    "chip1": "5 Loops Pós-Entrevista",
+    "chip2": "Balanço de 5 Min",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE A RUMINAÇÃO PÓS-ENTREVISTA (1 = LEVE, 5 = EM LOOP)",
+    "step1Title": "Quais pensamentos após a entrevista estão drenando sua semana?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: 1 ponto que foi muito bem + 1 ajuste simples para próximas entrevistas (100 % local):",
+    "ctaBtn": "Encerrar Loop Pós-Entrevista",
+    "resultBadge": "PASSO 2 • SEU PLANO LIMPO DE FECHAMENTO PÓS-ENTREVISTA",
+    "noteTitle": "Síntese Equilibrada em 2 Linhas",
+    "meterLabel": "Equanimidade Pós-Entrevista",
+    "scriptTitle": "Frase de Encerramento Mental Limpo",
+    "stepsTitle": "3 Movimentos Calmos Enquanto Aguarda o Retorno",
+    "stickyTitle": "A incerteza do processo seletivo está deixando seu corpo tenso?",
+    "stickySub": "Faça grátis o Check-up de Estresse em 60 segundos",
+    "stickyBtn": "Check Estresse →"
   },
   "de": {
     "title": "Nach dem Vorstellungsgespräch: Grübeln & Warten beruhigen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "高光黑历史回放——自动抹掉答得好的9题，单曲循环略卡壳的那1句",
     "ja": "失敗ハイライト再生——上手く答えた9問を忘れ、噛んだ1文だけ無限再生する",
     "de": "Fauxpas-Endlosschleife: 9 gute Antworten vergessen, 1 Stolperer endlos abspielen",
-    "fr": "Boucle sélective : oublier 9 bonnes réponses pour rejouer 1 phrase hésitante"
+    "fr": "Boucle sélective : oublier 9 bonnes réponses pour rejouer 1 phrase hésitante",
+    "es": "Repetición selectiva — Reproducir 1 respuesta floja borrando las 9 que diste bien",
+    "pt": "Replay seletivo — Repetir 1 resposta imperfeita apagando as 9 que você mandou bem"
   },
   {
     "id": "inbox_refresh",
@@ -307,7 +379,9 @@
     "zh": "强迫性刷新收件箱——一天解锁手机查看邮件几十次",
     "ja": "受信箱の連続更新——合否メールが来ていないか1日何十回もスマホを見る",
     "de": "Postfach-Zwang: Dutzende Male täglich Mails und Handy checken",
-    "fr": "Réflexe d’actualisation : vérifier mails et notifications des dizaines de fois"
+    "fr": "Réflexe d’actualisation : vérifier mails et notifications des dizaines de fois",
+    "es": "Reflejo de actualizar bandeja — Mirar correo y teléfono decenas de veces al día",
+    "pt": "Reflexo de atualizar e-mail — Conferir caixa e notificações dezenas de vezes ao dia"
   },
   {
     "id": "mind_reading_panel",
@@ -316,7 +390,9 @@
     "zh": "读心术脑补面试官——把对方疲惫或平常面孔直接翻译成“完蛋了我挂了”",
     "ja": "面接官の表情深読み——疲れた無表情を「不採用確定のサイン」と解釈する",
     "de": "Gedankenlesen: neutrales Gesicht eines müden Interviewers als Absage deuten",
-    "fr": "Lecture de pensée : prendre le visage neutre ou fatigué du jury pour un rejet sûr"
+    "fr": "Lecture de pensée : prendre le visage neutre ou fatigué du jury pour un rejet sûr",
+    "es": "Leer caras neutras — Interpretar el gesto cansado del entrevistador como rechazo seguro",
+    "pt": "Leitura mental do painel — Achar que um rosto cansado do entrevistador significa reprovação"
   },
   {
     "id": "all_eggs_basket",
@@ -325,7 +401,9 @@
     "zh": "单一结果孤注一掷——把全部情绪价值和未来人生押注在这一轮结果上",
     "ja": "1社に全賭け——この1枠の合否に自分の全価値と未来を背負わせている",
     "de": "Alles auf eine Karte: eigene Stimmung komplett an diese eine Stelle hängen",
-    "fr": "Tout miser sur une seule issue en liant toute son estime à ce poste unique"
+    "fr": "Tout miser sur une seule issue en liant toute son estime à ce poste unique",
+    "es": "Todo en una sola carta — Colgar tu ánimo entero y tu futuro de esa única vacante",
+    "pt": "Tudo em uma única vaga — Pendurar todo o seu humor e futuro nessa única entrevista"
   },
   {
     "id": "delayed_silences",
@@ -334,7 +412,9 @@
     "zh": "把“流程安静”灾难化——才静了三四天就脑补惨剧，忽略HR内部签字慢",
     "ja": "沈黙の破局視——4日連絡がないだけで社内調整の遅れではなく落選と決めつける",
     "de": "Schweigen katastrophisieren: 4 stille Tage als Desaster statt langsamer HR-Freigabe",
-    "fr": "Catastropher le silence : voir 4 jours sans nouvelles comme un échec et non de la lenteur RH"
+    "fr": "Catastropher le silence : voir 4 jours sans nouvelles comme un échec et non de la lenteur RH",
+    "es": "Catastrofismo ante silencios — Pensar que 4 días sin noticias es desastre y no agenda lenta de RR. HH.",
+    "pt": "Catastrofizar silêncios — Achar que 4 dias sem resposta é rejeição e não agenda lenta de RH"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Limiter la boîte mail à 2 vérifications fixes (11h et 16h)",
         "Faire ce soir une activité physique ou plaisante 100 % hors recherche d’emploi"
       ]
+    },
+    "es": {
+      "T": "Bucle intenso post-entrevista — Archiva el balance y recupera tu día",
+      "D": "Estudios de procesamiento post-evento muestran que repasar charlas sociales amplifica fallos percibidos y oculta aciertos. Además, las contrataciones dependen mucho de presupuesto y tiempos internos ajenos a ti.",
+      "S": "«Hice mi parte en esa sala. Repasar frases no acelera la agenda del comité — hoy vuelve a pertenecer a mi vida.»",
+      "L": [
+        "Anota 1 acierto + 1 ajuste en 2 minutos y declara oficialmente CERRADO el análisis.",
+        "Limita revisar correo a 2 horarios fijos (11 AM y 4 PM) en vez de cada 10 minutos.",
+        "Haz hoy una actividad física o grata totalmente ajena al empleo para cortar la espera en vilo."
+      ]
+    },
+    "pt": {
+      "T": "Loop intenso pós-entrevista — Arquive o balanço e retome seu dia",
+      "D": "Pesquisas sobre processamento pós-evento mostram que rever conversas amplia erros percebidos e apaga acertos. Além disso, contratações dependem muito de orçamento e agenda interna fora do seu controle.",
+      "S": "«Fiz minha parte naquela sala. Ficar reeditando respostas não muda o calendário do RH — hoje volta a pertencer à minha vida.»",
+      "L": [
+        "Anote 1 ponto forte + 1 ajuste em 2 minutos e declare o balanço oficialmente ENCERRADO.",
+        "Limite checar e-mail para 2 horários fixos (11h e 16h) em vez de a cada 10 minutos.",
+        "Faça hoje uma atividade física ou prazerosa fora de trabalho para quebrar a espera tensa."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Placer un rappel calme de relance polie après 7 jours ouvrés",
         "Maintenir intactes vos habitudes de sommeil, sport et sorties"
       ]
+    },
+    "es": {
+      "T": "Espera algo inquieta — Agrupa el correo y mantén tu ritmo",
+      "D": "Conservas buena perspectiva; mantener otras gestiones leves evita que una sola vacante secuestre tu ánimo.",
+      "S": "«Los procesos de selección van lentos; el silencio es logística, no veredicto.»",
+      "L": [
+        "Envía una nota breve de agradecimiento si aplica, y suelta.",
+        "Pon un recordatorio sereno tras 7 días hábiles para consultar con cortesía.",
+        "Mantén intactos sueño, ejercicio y planes sociales toda la semana."
+      ]
+    },
+    "pt": {
+      "T": "Espera moderada — Agrupe checagens e mantenha seu ritmo",
+      "D": "Você tem boa perspectiva; manter outros passos leves em paralelo evita ficar refém de uma só resposta.",
+      "S": "«Processos seletivos são lentos por natureza; silêncio é logística, não veredicto.»",
+      "L": [
+        "Envie uma nota breve de agradecimento se couber e siga em frente.",
+        "Marque um lembrete calmo na agenda para cobrar retorno educadamente após 7 dias úteis.",
+        "Mantenha sono, exercício e encontros com amigos intactos na semana."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Archiver vos notes en 2 lignes dans votre carnet d’entretiens",
         "Reconnaître la clarté avec laquelle vous avez présenté votre travail",
         "Bien vous reposer pour aborder le prochain échange avec fraîcheur"
+      ]
+    },
+    "es": {
+      "T": "Ecuanimidad sólida — Mentalidad de largo plazo",
+      "D": "Vives las entrevistas como conversaciones mutuas, no juicios personales. Sigue así mientras llegan respuestas.",
+      "S": "«Cada entrevista afina mi claridad sobre el equipo y rol exactos que quiero.»",
+      "L": [
+        "Guarda tus 2 notas en un registro reutilizable de entrevistas.",
+        "Reconócete haber explicado tu trabajo con claridad.",
+        "Descansa bien para llevar energía fresca a tu próxima charla."
+      ]
+    },
+    "pt": {
+      "T": "Equanimidade sólida — Mentalidade firme de longo prazo",
+      "D": "Você encara entrevistas como conversas de mão dupla, não julgamentos pessoais. Continue assim.",
+      "S": "«Cada entrevista afina minha clareza sobre o time e papel exatos que eu busco.»",
+      "L": [
+        "Salve suas 2 notas num diário reaproveitável de preparo.",
+        "Reconheça ter apresentado seu trabalho com clareza.",
+        "Descanse bem para levar energia renovada à próxima conversa."
       ]
     }
   }

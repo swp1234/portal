@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Auditoría de Sobrecarga y \"No\" Amable | DopaBrain",
-    "heroTitle": "Auditoría de Sobrecarga y \"No\" Amable",
-    "heroLead": "Frena el exceso de compromisos y usa frases claras y amables para decir no.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoría de Agenda Sobrecargada y «No» Amable | DopaBrain",
+    "heroTitle": "Auditoría de Sobrecarga en Agenda y Guiones de «No» Amable",
+    "heroLead": "¿Aceptas todo el mes que viene porque el calendario luce vacío y luego sufres al llegar lunes? Evalúa 5 trampas del «sí» automático en local y protege tu tiempo.",
+    "metaDesc": "¿Dices «sí» al mes próximo porque se ve vacío y luego colapsas cuando llega la semana? Audita 5 trampas en local y copia respuestas respetuosas para declinar.",
+    "kicker": "AGENDA SATURADA • ARTE DEL «NO» AMABLE",
+    "chip1": "5 Trampas del Sí",
+    "chip2": "Guiones de «No»",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • DETECTA POR QUÉ SE DESBORDA TU AGENDA (1 = RARO, 5 = CADA SEMANA)",
+    "step1Title": "¿Qué hábitos de «sí» automático están desplazando tus prioridades reales?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Un compromiso opcional que declinaré o reprogramaré esta semana con tacto (100 % local):",
+    "ctaBtn": "Auditar Carga y Crear «No» Amable",
+    "resultBadge": "PASO 2 • TU KIT DE PROTECCIÓN DE AGENDA Y DECLINACIÓN AMABLE",
+    "noteTitle": "Compromiso a Recuperar Esta Semana",
+    "meterLabel": "Margen de Respiro en Agenda",
+    "scriptTitle": "Guion de «No» Cálido Sin Dar Mil Excusas",
+    "stepsTitle": "3 Hábitos Para Dejar de Sobrecargar Tu Yo Futuro",
+    "stickyTitle": "¿Aceptar de más te está llevando cerca del burnout crónico?",
+    "stickySub": "Haz gratis el Test de Burnout en 90 segundos",
+    "stickyBtn": "Test Burnout →"
   },
   "pt": {
-    "title": "Auditoria de Agenda Cheia e \"Não\" Gentil | DopaBrain",
-    "heroTitle": "Auditoria de Agenda Cheia e \"Não\" Gentil",
-    "heroLead": "Evite dizer sim por impulso e use respostas gentis para proteger sua semana.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Auditoria de Agenda Lotada e «Não» Elegante | DopaBrain",
+    "heroTitle": "Auditoria de Hipercompromisso na Agenda e «Não» Gentil",
+    "heroLead": "Aceita compromissos para o mês que vem porque está vazio e depois trava quando a semana começa? Avalie 5 armadilhas localmente e proteja seu fôlego.",
+    "metaDesc": "Diz «sim» ao próximo mês porque a agenda parece vazia e depois se afoga quando a semana chega? Audite 5 armadilhas localmente e copie recusas gentis.",
+    "kicker": "AGENDA SOBRECARREGADA • «NÃO» ELEGANTE",
+    "chip1": "5 Armadilhas do Sim",
+    "chip2": "Scripts de «Não»",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA POR QUE SUA AGENDA TRANSBORDA (1 = RARO, 5 = TODA SEMANA)",
+    "step1Title": "Quais hábitos de «sim» automático estão atropelando suas prioridades?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Um compromisso opcional que vou recusar ou remarcar com elegância esta semana (100 % local):",
+    "ctaBtn": "Auditar Carga e Gerar «Não» Gentil",
+    "resultBadge": "PASSO 2 • SEU KIT DE PROTEÇÃO DE AGENDA E RECUSA GENTIL",
+    "noteTitle": "Compromisso Para Liberar Nesta Semana",
+    "meterLabel": "Índice de Folga na Agenda",
+    "scriptTitle": "Script de «Não» Acolhedor Sem Se Explicar Demais",
+    "stepsTitle": "3 Hábitos Para Parar de Lotar Seu Eu Futuro",
+    "stickyTitle": "Aceitar tudo está deixando você perto do burnout?",
+    "stickySub": "Faça grátis o Teste de Burnout em 90 segundos",
+    "stickyBtn": "Teste Burnout →"
   },
   "de": {
     "title": "Kalender-Überlastung & Höflich „Nein“ sagen Audit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“未来的我”幻觉——总觉得下个月的我一定会魔法般清闲又有精神",
     "ja": "未来の自分錯覚——来月の自分はなぜか暇で体力も余っていると思い込む",
     "de": "Zukunfts-Ich-Illusion: glauben, im nächsten Monat sei man magisch frei und ausgeruht",
-    "fr": "Illusion du moi futur : croire que le mois prochain vous aurez soudain tout votre temps"
+    "fr": "Illusion du moi futur : croire que le mois prochain vous aurez soudain tout votre temps",
+    "es": "Ilusión del yo futuro — Suponer que el mes próximo tendrás magia y tiempo libre infinito",
+    "pt": "Ilusão do eu futuro — Presumir que você do próximo mês terá tempo infinito sobrando"
   },
   {
     "id": "instant_yes_reflex",
@@ -307,7 +379,9 @@
     "zh": "当场秒答应反射——没低头核对实际日历和体力，就条件反射回“没问题”",
     "ja": "反射的即答OK——手帳や体力残量を見ないままその場で「いいですよ」と答える",
     "de": "Sofort-Ja-Reflex: zusagen, bevor Kalender und Energie überhaupt geprüft wurden",
-    "fr": "Réflexe du oui instantané avant même de vérifier votre agenda ou votre énergie"
+    "fr": "Réflexe du oui instantané avant même de vérifier votre agenda ou votre énergie",
+    "es": "Reflejo de «sí» al instante — Aceptar en el acto sin mirar agenda ni energía real",
+    "pt": "Reflexo de «sim» imediato — Topar na hora antes de checar agenda e energia reais"
   },
   {
     "id": "over_explaining",
@@ -316,7 +390,9 @@
     "zh": "愧疚式疯狂解释——拒绝别人时写一大段长理由，结果给对方留出讨价还价的空子",
     "ja": "罪悪感の長文言い訳——断る時に長い理由を書いてしまい相手に交渉の隙を与える",
     "de": "Über-Erklären aus Schuldgefühl: lange Ausreden laden zum Nachverhandeln ein",
-    "fr": "Sur-justification par culpabilité qui invite l’autre à insister ou négocier"
+    "fr": "Sur-justification par culpabilité qui invite l’autre à insister ou négocier",
+    "es": "Culpa y excusas largas — Escribir párrafos de disculpa que invitan a insistirte",
+    "pt": "Explicação excessiva por culpa — Escrever desculpas longas que abrem brecha para insistirem"
   },
   {
     "id": "zero_buffer_blocks",
@@ -325,7 +401,9 @@
     "zh": "密不透风排期——事情一件紧挨一件排满，半点交通延误或喘息缓冲都没留",
     "ja": "余白ゼロのぎっしり予定——移動や遅延・休息のバッファなしでタスクを詰め込む",
     "de": "Nahtlos verplanter Kalender ohne Puffer für Verzögerungen oder Durchatmen",
-    "fr": "Agenda collé-serré sans la moindre marge pour imprévus ou respiration"
+    "fr": "Agenda collé-serré sans la moindre marge pour imprévus ou respiration",
+    "es": "Agenda pared con pared — Encadenar tareas sin margen para imprevistos",
+    "pt": "Agenda colada parede a parede — Marcar tudo seguido sem folga para atrasos"
   },
   {
     "id": "invisible_favors",
@@ -334,7 +412,9 @@
     "zh": "低估“小忙”体积——口头说是“10分钟小忙”，做起来每次稳吃掉2小时",
     "ja": "「10分の軽い頼み事」錯覚——引き受けるたびに毎回2時間コースに化ける",
     "de": "Versteckte Zeitfresser: „kurze 10-Min-Gefallen“, die jedes Mal 2 Stunden fressen",
-    "fr": "Faveurs chronophages : les « petits services de 10 min » qui mangent 2 heures"
+    "fr": "Faveurs chronophages : les « petits services de 10 min » qui mangent 2 heures",
+    "es": "Favores de «10 minutitos» — Aceptar mini-favores que siempre consumen 2 horas",
+    "pt": "Favores de «10 minutinhos» — Aceitar favores pequenos que viram 2 horas de trabalho"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Appliquer le « Test de Demain » : si vous redouteriez de le faire demain, refusez pour le mois prochain",
         "Annuler ou reporter avant vendredi 1 engagement peu prioritaire de cette semaine"
       ]
+    },
+    "es": {
+      "T": "Sobrecarga crónica — Pausa 24 horas antes de aceptar y recorta 1 ítem hoy",
+      "D": "Zauberman y Lynch (2005) llamaron a esto el «Efecto Sí-Maldición»: el futuro lejano siempre parece espacioso hasta que llega. Nunca respondas en el acto; pausa 24 horas y pregúntate si dirías sí si fuera MAÑANA.",
+      "S": "«¡Muchísimas gracias por pensar en mí! Tengo esta etapa completamente llena y debo pasar esta vez para cumplir bien con lo actual — ¡les deseo un gran encuentro!»",
+      "L": [
+        "Adopta la frase colchón de 24 h: «Déjame revisar mi agenda y te confirmo mañana.»",
+        "Usa el «Test de Mañana»: si te daría pereza hacerlo mañana, di no también para el mes próximo.",
+        "Renegocia o baja 1 compromiso de baja prioridad ya agendado esta semana antes del viernes."
+      ]
+    },
+    "pt": {
+      "T": "Agenda cronicamente lotada — Regra de pausa de 24h e corte 1 item hoje",
+      "D": "Economistas comportamentais chamam isso de «Efeito Sim-Que-Droga» (Zauberman & Lynch, 2005): meses futuros sempre parecem cheios de tempo até chegarem. Nunca responda na hora — espere 24h e teste se aceitaria se fosse AMANHÃ.",
+      "S": "«Muito obrigado mesmo por lembrar de mim! Minha agenda está fechada no momento, então vou precisar declinar desta vez para honrar meus compromissos atuais — sucesso no encontro!»",
+      "L": [
+        "Adote a frase de respiro 24h: «Vou conferir minha agenda e te retorno amanhã.»",
+        "Aplique o «Teste do Amanhã»: se você não toparia fazer isso amanhã, recuse também para o mês que vem.",
+        "Renegocie ou cancele 1 compromisso de baixa prioridade desta semana antes de sexta."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Limiter vos messages de refus à 2 phrases chaleureuses sans sur-expliquer",
         "Auditer une fois par mois vos engagements récurrents pour clore ceux qui sont dépassés"
       ]
+    },
+    "es": {
+      "T": "Agenda justa — Tope diario de citas y conserva 20 % libre",
+      "D": "Proteges lo principal, pero pequeños favores sueltos van comiendo tu margen. Bloquear huecos visibles evita el exceso.",
+      "S": "«No puedo tomar el proyecto completo esta semana, pero sí pasarte un apunte rápido el miércoles.»",
+      "L": [
+        "Bloquea un 20 % visible de «respiro/desborde» en tu calendario semanal.",
+        "Mantén tus negativas amables en menos de 2 frases, sin dar mil excusas.",
+        "Revisa compromisos recurrentes al mes y cierra lo que ya cumplió ciclo."
+      ]
+    },
+    "pt": {
+      "T": "Agenda apertada — Limite compromissos diários e proteja 20 % de folga",
+      "D": "Você protege prioridades maiores, mas favores pontuais roem sua margem. Bloquear janelas visíveis impede sobrecarga.",
+      "S": "«Não consigo assumir o escopo inteiro nesta semana, mas posso mandar uma dica rápida de 5 minutos na quarta.»",
+      "L": [
+        "Bloqueie 20 % visíveis de «folga/imprevistos» no calendário semanal.",
+        "Mantenha recusas gentis em até 2 frases — nunca se justifique demais.",
+        "Revise compromissos recorrentes todo mês e encerre os que já passaram da fase."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver le temps de réflexion de 24h avant tout nouvel accord",
         "Protéger en premier lieu vos plages de repos et de travail profond",
         "Savourer une qualité calme et posée sur un nombre choisi de priorités"
+      ]
+    },
+    "es": {
+      "T": "Custodia intencional del tiempo — Límites firmes y alto impacto",
+      "D": "Tu «sí» vale de verdad porque proteges honestamente tu ancho de banda.",
+      "S": "«Cada no claro protege la calidad de mi sí más importante.»",
+      "L": [
+        "Mantén tu pausa de 24 h antes de aceptar compromisos nuevos.",
+        "Blinda primero descanso y trabajo profundo.",
+        "Disfruta entregar calidad serena en menos metas mejor elegidas."
+      ]
+    },
+    "pt": {
+      "T": "Gestão intencional da agenda — Limites fortes e alto impacto",
+      "D": "Seu «sim» tem peso real porque você respeita sua capacidade de verdade.",
+      "S": "«Cada não claro protege a qualidade do meu sim mais importante.»",
+      "L": [
+        "Continue checando com pausa de 24h antes de aceitar novidades.",
+        "Blinde primeiro seu descanso e blocos de foco profundo.",
+        "Aproveite entregar qualidade calma em menos frentes bem escolhidas."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Planificador de Calma y Red de Seguridad ante Despidos | DopaBrain",
-    "heroTitle": "Planificador de Calma y Red de Seguridad ante Despidos",
-    "heroLead": "Convierte la incertidumbre laboral en un plan práctico de 7 días 100 % local.",
-    "back": "← Wellness Lab"
+    "skip": "Ir a la herramienta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Frase copiada!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Plan de Seguridad Ante Ansiedad por Despidos | DopaBrain",
+    "heroTitle": "Planificador de Calma y Red de Seguridad Ante Miedo a Despidos",
+    "heroLead": "¿Noticias de reestructuras y rumores te quitan el sueño? Convierte la angustia impotente en una red concreta de 7 días en tu navegador sin alarmar a nadie.",
+    "metaDesc": "¿Los rumores y titulares de recortes te mantienen en vilo? Convierte el miedo en una red práctica de 7 días (logros guardados, colchón claro y contactos) en local.",
+    "kicker": "RESILIENCIA LABORAL • RED DE SEGURIDAD 7 DÍAS",
+    "chip1": "5 Bucles de Miedo",
+    "chip2": "Red Segura 7 Días",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU ESTRÉS POR INESTABILIDAD LABORAL (1 = FIRME, 5 = ESPIRAL)",
+    "step1Title": "¿Qué amplifica ahora mismo tu ansiedad sobre la seguridad del empleo?",
+    "step1Sub": "Tus respuestas quedan 100 % privadas en tu navegador; ningún dato sale de aquí.",
+    "inputLabel": "Opcional: Una acción concreta de respaldo que puedo terminar en 30 min esta semana (100 % local):",
+    "ctaBtn": "Crear mi Plan de Red de Seguridad (7 Días)",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE RESILIENCIA LABORAL EN 7 DÍAS",
+    "noteTitle": "Mi Acción Concreta de 30 Minutos",
+    "meterLabel": "Calma de Preparación Laboral",
+    "scriptTitle": "Mensaje Cordial Para Reactivar Contactos Sin Urgencia",
+    "stepsTitle": "3 Pasos Que Devuelven el Control y Reducen el Miedo al Despido",
+    "stickyTitle": "¿La vigilancia constante te está acercando al agotamiento crónico?",
+    "stickySub": "Haz gratis el Test de Burnout en 2 Minutos",
+    "stickyBtn": "Test Burnout →"
   },
   "pt": {
-    "title": "Planejador de Calma e Rede de Segurança contra Demissões | DopaBrain",
-    "heroTitle": "Planejador de Calma e Rede de Segurança contra Demissões",
-    "heroLead": "Transforme medo de demissão em um plano prático de 7 dias no navegador.",
-    "back": "← Wellness Lab"
+    "skip": "Ir para a ferramenta",
+    "back": "← Wellness Lab",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar frase",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Referências psicológicas",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Frase copiada!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo",
+    "title": "Plano de Segurança Contra Ansiedade por Demissão | DopaBrain",
+    "heroTitle": "Planejador de Calma e Rede de Segurança Contra Medo de Demissão",
+    "heroLead": "Notícias de cortes e boatos internos deixando o estômago embrulhado? Converta insegurança passiva em plano concreto de 7 dias 100 % privado no navegador.",
+    "metaDesc": "Rumores e manchetes de cortes estão tirando sua paz? Transforme o medo em uma rede de segurança prática de 7 dias (conquistas salvas, caixa claro e contatos) localmente.",
+    "kicker": "RESILIÊNCIA PROFISSIONAL • REDE DE SEGURANÇA 7 DIAS",
+    "chip1": "5 Loops de Medo",
+    "chip2": "Rede Segura 7 Dias",
+    "chip3": "100 % Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEU ESTRESSE DE INSEGURANÇA (1 = ESTÁVEL, 5 = EM ESPIRAL)",
+    "step1Title": "O que está amplificando sua insegurança no trabalho agora?",
+    "step1Sub": "Suas respostas ficam 100 % privadas no navegador; nada pessoal é enviado.",
+    "inputLabel": "Opcional: Uma ação prática de proteção que posso concluir em 30 min na semana (100 % local):",
+    "ctaBtn": "Montar Rede de Segurança de 7 Dias",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE ESTABILIDADE EM 7 DIAS",
+    "noteTitle": "Minha Ação Prática de 30 Minutos",
+    "meterLabel": "Índice de Preparo e Calma",
+    "scriptTitle": "Mensagem Leve Para Reaquecer Contatos Sem Pedir Nada",
+    "stepsTitle": "3 Ações Práticas Que Devolvem Controle e Baixam o Pavor",
+    "stickyTitle": "A hipervigilância constante está levando você ao burnout?",
+    "stickySub": "Faça grátis o Teste de Burnout em 2 Minutos",
+    "stickyBtn": "Teste Burnout →"
   },
   "de": {
     "title": "Jobunsicherheit & Kündigungsangst 7-Tage-Sicherheitsnetz | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "深夜猛刷匿名职场论坛和裁员八卦，越刷胃越紧",
     "ja": "深夜まで匿名掲示板やリストラ速報を見続けて不安を増やす",
     "de": "Spätabends anonyme Gerüchte-Foren & Entlassungsnews doomscrollen",
-    "fr": "Scroller tard le soir sur les forums anonymes et rumeurs de coupes"
+    "fr": "Scroller tard le soir sur les forums anonymes et rumeurs de coupes",
+    "es": "Leer foros de rumores de noche — Refrescar noticias y tablones anónimos antes de dormir",
+    "pt": "Fóruns de boatos à noite — Atualizar notícias de cortes e fóruns anônimos de madrugada"
   },
   {
     "id": "unbacked_wins",
@@ -307,7 +379,9 @@
     "zh": "个人电脑里没有任何自己近年关键成果与数据的备份笔记",
     "ja": "自身の成果や数値実績を手元メモに全く控え残していない",
     "de": "Kein privates Logbuch meiner eigenen messbaren Arbeitserfolge",
-    "fr": "Aucune trace personnelle de mes réalisations et chiffres clés"
+    "fr": "Aucune trace personnelle de mes réalisations et chiffres clés",
+    "es": "Logros sin respaldo propio — No tener copia personal de tus hitos ni resultados medibles",
+    "pt": "Conquistas não registradas — Não ter arquivo pessoal com suas entregas e métricas"
   },
   {
     "id": "unknown_runway",
@@ -316,7 +390,9 @@
     "zh": "从没认真算过存款真正够撑几个月的极简生活跑道",
     "ja": "生活防衛資金で何ヶ月暮らせるか計算せず感覚だけで怖がる",
     "de": "Unklare Finanz-Reichweite: Lebenshaltungskosten pro Monat nicht berechnet",
-    "fr": "Trésorerie floue faute d’avoir calculé mes vrais mois de réserve"
+    "fr": "Trésorerie floue faute d’avoir calculé mes vrais mois de réserve",
+    "es": "Margen financiero difuso — Adivinar cuentas en lugar de saber meses exactos de respaldo",
+    "pt": "Fôlego financeiro vago — Chutar valores sem saber exatamente quantos meses cobre sua reserva"
   },
   {
     "id": "overwork_shield",
@@ -325,7 +401,9 @@
     "zh": "恐慌性每天拼命加班到12小时，误以为累垮自己就能买平安",
     "ja": "「長時間残業で尽くせば切られない」と思い込み体力を削る",
     "de": "Panik-Überstunden (12-Std.-Tage) in der Hoffnung auf Immunität",
-    "fr": "S’épuiser en heures sup par réflexe de survie en croyant acheter la sécurité"
+    "fr": "S’épuiser en heures sup par réflexe de survie en croyant acheter la sécurité",
+    "es": "Sobretrabajo por pánico — Meter 12 horas creyendo que el agotamiento da inmunidad",
+    "pt": "Trabalhar 12h por medo — Achar que exaustão extrema protege contra reestruturações"
   },
   {
     "id": "isolated_network",
@@ -334,7 +412,9 @@
     "zh": "平时完全不联系外界同行，只怕真出事才开口求人会特别尴尬",
     "ja": "普段の繋がりがなく、非常時だけ急に連絡するのが気まずい",
     "de": "Brachliegendes Netzwerk: Kontaktaufnahme nur in Notfällen wirkt unangenehm",
-    "fr": "Réseau en sommeil : appréhension à recontacter uniquement en urgence"
+    "fr": "Réseau en sommeil : appréhension à recontacter uniquement en urgence",
+    "es": "Red dormida — Sentir incomodidad por escribir a excompañeros solo en crisis",
+    "pt": "Rede adormecida — Sentir vergonha de procurar antigos colegas só na emergência"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Calculer noir sur blanc votre budget vital mensuel et vos vrais mois de réserve",
         "Envoyer cette semaine 2 messages chaleureux sans demande à d’anciens pairs"
       ]
+    },
+    "es": {
+      "T": "Miedo elevado — Silencia foros de rumores y arma tu red en 3 pasos esta semana",
+      "D": "La psicología ocupacional muestra que la incertidumbre eleva más el cortisol que una mala noticia clara porque falta un Plan B concreto. Armar tu respaldo personal devuelve sensación de agencia al instante.",
+      "S": "«¡Hola [Nombre]! Vi tu publicación reciente y recordé aquel proyecto juntos — ¿hacemos un café o llamada de 15 min el mes que viene para ponernos al día?»",
+      "L": [
+        "Guarda en tu archivo personal tus 5 mayores logros medibles (sin información confidencial, solo habilidades e impacto público).",
+        "Calcula una vez tu presupuesto mínimo mensual y cuántos meses cubre tu reserva.",
+        "Envía esta semana 2 mensajes afectuosos sin pedir nada a excompañeros de trabajo."
+      ]
+    },
+    "pt": {
+      "T": "Medo elevado — Silencie fóruns de boatos e monte sua rede em 3 passos nesta semana",
+      "D": "A psicologia ocupacional mostra que incerteza prolongada gera mais cortisol do que uma notícia ruim concreta por falta de Plano B. Ter contingência própria devolve senso de controle imediatamente.",
+      "S": "«Oi [Nome]! Vi sua atualização e lembrei daquele projeto nosso — topa um papo rápido de 15 min no próximo mês para colocarmos a conversa em dia?»",
+      "L": [
+        "Salve um registro pessoal com suas 5 maiores entregas mensuráveis (sem dados sigilosos da empresa, apenas resultados e habilidades).",
+        "Calcule uma única vez seu orçamento mínimo mensal e quantos meses sua reserva cobre.",
+        "Envie 2 mensagens sinceras sem pedir nada para ex-colegas de trabalho nesta semana."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Bannir les forums anxiogènes après 20h",
         "Préserver votre sommeil et efficacité (s’épuiser ne protège aucun poste)"
       ]
+    },
+    "es": {
+      "T": "Alerta prudente — Actualiza logros en tu CV y limita noticias a 1 vez al día",
+      "D": "Tienes buen suelo; actualizar métricas cada trimestre evita correr ante cualquier cambio.",
+      "S": "«Prepararse con calma en días tranquilos impide que los titulares roben mi paz.»",
+      "L": [
+        "Actualiza LinkedIn/CV con 2 resultados recientes.",
+        "Deja de mirar foros anónimos de despidos después de las 8 PM.",
+        "Protege sueño y visibilidad clara — desgastarte en silencio no blinda tu puesto."
+      ]
+    },
+    "pt": {
+      "T": "Atenção prudente — Atualize conquistas no currículo e limite notícias a 1x ao dia",
+      "D": "Sua base é sólida; atualizar resultados a cada trimestre evita correria de última hora.",
+      "S": "«Preparo tranquilo em dias calmos impede que manchetes sequestrem minha paz.»",
+      "L": [
+        "Atualize LinkedIn e currículo com 2 resultados concretos recentes.",
+        "Pare de checar fóruns anônimos de cortes após as 20h.",
+        "Proteja sono e visibilidade real — exaustão silenciosa não protege emprego."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver votre mise à jour trimestrielle de réalisations",
         "Cultiver vos amitiés professionnelles sans intérêt immédiat",
         "Investir votre énergie dans vos savoir-faire à fort levier"
+      ]
+    },
+    "es": {
+      "T": "Resiliente y preparado — Alta claridad ante contingencias",
+      "D": "Tus finanzas, logros y relaciones te dan verdadera libertad de opciones.",
+      "S": "«Mis habilidades y mi red me pertenecen — no dependen de un solo organigrama.»",
+      "L": [
+        "Mantén al día tu registro trimestral de logros.",
+        "Sigue cuidando amistades genuinas en tu sector.",
+        "Invierte tu energía en trabajo de alto valor."
+      ]
+    },
+    "pt": {
+      "T": "Resiliente e pronto — Ótima clareza de contingência",
+      "D": "Suas finanças, portfólio e relacionamentos dão liberdade real de escolha.",
+      "S": "«Minhas habilidades e contatos pertencem a mim — não a um único organograma.»",
+      "L": [
+        "Mantenha seu diário trimestral de entregas atualizado.",
+        "Continue nutrindo amizades verdadeiras na área.",
+        "Invista energia no trabalho que traz impacto real."
       ]
     }
   }
