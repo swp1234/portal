@@ -163,16 +163,82 @@
     "stickyBtn": "脳チェック →"
   },
   "es": {
-    "title": "Checklist de Claridad para Niebla Mental Vespertina | DopaBrain",
-    "heroTitle": "Checklist de Claridad para Niebla Mental Vespertina",
-    "heroLead": "Audita hidratación, aire, pestañas y vista para un reinicio cognitivo en 15 min.",
-    "back": "← Wellness Lab"
+    "title": "Lista de Claridad Mental contra la Niebla Mental Vespertina | DopaBrain",
+    "metaDesc": "¿Relees la misma frase cuatro veces con pesadez visual? Revisa 5 causas cotidianas de niebla mental — agua, aire viciado, glucosa, pestañas y vista — en 15 minutos.",
+    "kicker": "CLARIDAD COGNITIVA • REINICIO DE NIEBLA MENTAL",
+    "heroTitle": "Lista de Claridad para Despejar la Niebla Mental",
+    "heroLead": "¿Relees la misma frase cuatro veces con ojos pesados? Audita 5 detonantes cotidianos — hidratación, aire viciado, picos de glucosa, multitarea y fatiga visual — en 15 minutos.",
+    "chip1": "5 Detonantes de niebla",
+    "chip2": "Reinicio en 15 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TUS FACTORES DE NIEBLA MENTAL AHORA (1 = DESPEJADO, 5 = DENSA)",
+    "step1Title": "¿Qué desgastes físicos o del entorno te están nublando ahora mismo?",
+    "step1Sub": "Tus datos permanecen 100% privados en tu navegador local.",
+    "inputLabel": "Opcional: La única tarea prioritaria para la que quiero recuperar claridad (100% local):",
+    "ctaBtn": "Generar mi protocolo de claridad de 15 minutos",
+    "resultBadge": "PASO 2 • TU REINICIO COGNITIVO DE 15 MINUTOS",
+    "noteTitle": "Próximo objetivo con mente despejada",
+    "meterLabel": "Nivel actual de claridad mental",
+    "scriptTitle": "Guía rápida de reinicio físico en 15 minutos",
+    "stepsTitle": "3 pasos rápidos con respaldo práctico para despejar la mente",
+    "stickyTitle": "¿Quieres probar tu agilidad visual al despejar la niebla mental?",
+    "stickySub": "Haz el reto visual gratuito de Patrones e IQ",
+    "stickyBtn": "Prueba cognitiva →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
     "title": "Checklist de Clareza contra Névoa Mental à Tarde | DopaBrain",
-    "heroTitle": "Checklist de Clareza contra Névoa Mental à Tarde",
-    "heroLead": "Verifique água, ventilação, foco e cansaço visual para um reset de 15 minutos.",
-    "back": "← Wellness Lab"
+    "metaDesc": "Relendo a mesma frase quatro vezes com os olhos pesados? Cheque 5 gatilhos diários da névoa mental — água, ar parado, glicose, abas e visão — para um reset em 15 minutos.",
+    "kicker": "CLAREZA COGNITIVA • RESET DE NÉVOA MENTAL",
+    "heroTitle": "Checklist de Clareza para Dissolver a Névoa Mental",
+    "heroLead": "Relendo a mesma linha quatro vezes sem absorver nada? Audite 5 gatilhos não clínicos — hidratação, ar fechado, queda glicêmica, abas e visão — em 15 minutos.",
+    "chip1": "5 Gatilhos de névoa",
+    "chip2": "Reset de 15 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS DE NÉVOA AGORA (1 = LÍMPIDO, 5 = DENSA)",
+    "step1Title": "Quais desgastes físicos ou do ambiente estão travando seu foco agora?",
+    "step1Sub": "Suas respostas ficam 100% locais no seu navegador.",
+    "inputLabel": "Opcional: A tarefa principal para a qual quero recuperar clareza agora (100% local):",
+    "ctaBtn": "Gerar meu protocolo de clareza de 15 min",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CLAREZA EM 15 MINUTOS",
+    "noteTitle": "Próxima meta com a mente limpa",
+    "meterLabel": "Clareza mental atual",
+    "scriptTitle": "Comando físico rápido de 15 minutos",
+    "stepsTitle": "3 ações rápidas para dissipar a névoa mental diária",
+    "stickyTitle": "Quer testar sua nitidez lógica assim que a névoa baixar?",
+    "stickySub": "Experimente o desafio visual gratuito de Padrões e QI",
+    "stickyBtn": "Checar mente →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "dehydration_drag",
@@ -285,7 +352,9 @@
     "zh": "轻度缺水 — 过去4小时内喝纯水不足2杯",
     "ja": "軽度の水分不足 — 過去4時間で水をコップ2杯未満しか飲んでいない",
     "de": "Leichte Dehydrierung — Weniger als 2 Gläser Wasser in den letzten 4 Stunden",
-    "fr": "Déshydratation légère — Moins de 2 verres d’eau pure depuis 4 heures"
+    "fr": "Déshydratation légère — Moins de 2 verres d’eau pure depuis 4 heures",
+    "es": "Deshidratación leve — Menos de 2 vasos de agua pura en las últimas 4 horas",
+    "pt": "Desidratação leve — Menos de 2 copos de água pura nas últimas 4 horas"
   },
   {
     "id": "co2_stale_room",
@@ -294,7 +363,9 @@
     "zh": "室内空气沉闷 — 长时间待在二氧化碳偏高、缺乏日光的密闭房间",
     "ja": "室内の換気不足 — 窓を閉め切りCO₂がこもって自然光が少ない環境",
     "de": "Verbrauchte Raumluft — Geschlossener Raum mit hohem CO₂ und wenig Tageslicht",
-    "fr": "Air intérieur confiné — Pièce fermée, CO₂ élevé et manque de lumière du jour"
+    "fr": "Air intérieur confiné — Pièce fermée, CO₂ élevé et manque de lumière du jour",
+    "es": "Aire interior cargado — Horas en sala cerrada con CO₂ alto y poca luz natural",
+    "pt": "Ar fechado no ambiente — Sala fechada com CO₂ acumulado e pouca luz natural"
   },
   {
     "id": "heavy_carb_crash",
@@ -303,7 +374,9 @@
     "zh": "餐后血糖波动 — 精致碳水午餐后直接久坐不动",
     "ja": "食後の血糖スイング — 精製糖質の昼食後すぐデスクに座り続けている",
     "de": "Nachmittags-Blutzuckertief — Schwere Mittagsmahlzeit mit direktem Sitzen",
-    "fr": "Creux glycémique post-repas — Déjeuner riche en sucres rapides puis immobilité"
+    "fr": "Creux glycémique post-repas — Déjeuner riche en sucres rapides puis immobilité",
+    "es": "Bajón tras almuerzo pesado — Comida rica en harinas seguida de inmovilidad en silla",
+    "pt": "Queda pós-almoço — Refeição pesada em carboidratos seguida de horas sentado"
   },
   {
     "id": "tab_switch_overload",
@@ -312,7 +385,9 @@
     "zh": "上下文切换过载 — 开着20+标签页且消息提醒不断",
     "ja": "コンテキスト切替疲労 — 20個以上のタブと絶え間ない通知に晒されている",
     "de": "Kontextwechsel-Erschöpfung — 20+ offene Tabs und ständige Nachrichten-Pings",
-    "fr": "Surcharge de contexte — 20+ onglets ouverts et notifications incessantes"
+    "fr": "Surcharge de contexte — 20+ onglets ouverts et notifications incessantes",
+    "es": "Saturación por cambio de contexto — Más de 20 pestañas y alertas sin pausa",
+    "pt": "Excesso de troca de abas — Mais de 20 abas abertas e notificações sem parar"
   },
   {
     "id": "near_screen_strain",
@@ -321,9 +396,12 @@
     "zh": "近距离视觉疲劳 — 连续盯近处屏幕超过2小时未远眺",
     "ja": "近距離の眼精疲労 — 2時間以上遠くを見ず画面だけを凝視している",
     "de": "Bildschirm-Tunnelblick — Über 2 Stunden Nahfokus ohne Blick in die Ferne",
-    "fr": "Fatigue visuelle de près — Plus de 2 h d’écran sans regard au loin"
+    "fr": "Fatigue visuelle de près — Plus de 2 h d’écran sans regard au loin",
+    "es": "Fatiga de visión cercana — Mirar una pantalla cerca 2+ horas sin mirar a lo lejos",
+    "pt": "Fadiga de visão próxima — Ficar 2+ horas na tela sem olhar para o horizonte"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Heavy Fog Load — Step Away for a Full 15-Minute Sensory & Oxygen Reset",
@@ -373,6 +451,22 @@
       "Buvez immédiatement 350 à 500 ml d’eau fraîche.",
       "Ouvrez la fenêtre ou marchez 5 min dehors en portant le regard au loin.",
       "À votre retour, fermez les onglets superflus pour ne garder qu’une seule fenêtre."
+    ],
+    "esT": "Carga densa de niebla — Haz un reinicio de oxígeno y agua de 15 minutos",
+    "esD": "Incluso un 1–2% de deshidratación y CO₂ interior por encima de 1.000 ppm reducen la velocidad mental (Allen et al., Harvard Chan School). Agua, aire fresco y caminar 5 minutos superan a otro café.",
+    "esS": "\"Cierro pestañas sobrantes, bebo un vaso grande de agua, abro la ventana y camino 5 minutos antes de seguir leyendo.\"",
+    "esL": [
+      "Bebe 350–500 ml de agua fresca de inmediato.",
+      "Abre una ventana o sal 5 minutos a caminar mirando un punto lejano.",
+      "Cierra todas las pestañas sobrantes hasta dejar solo una ventana limpia."
+    ],
+    "ptT": "Névoa intensa — Faça um reset completo de oxigênio e água de 15 minutos",
+    "ptD": "Mesmo 1–2% de desidratação e acúmulo de CO₂ acima de 1.000 ppm desaceleram o raciocínio (Allen et al., Harvard Chan School). Água, ar fresco e 5 min de caminhada ajudam mais que mais café.",
+    "ptS": "\"Fecho abas extras, tomo um copo cheio de água, abro a janela e caminho 5 minutos antes de reler qualquer linha.\"",
+    "ptL": [
+      "Beba 350–500 ml de água fresca imediatamente.",
+      "Abra uma janela ou dê uma volta de 5 minutos olhando para longe.",
+      "Feche abas não essenciais até restar apenas 1 janela limpa."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Buvez un grand verre d’eau et relâchez nuque et épaules.",
       "Appliquez la règle 20-20-20 en fixant un point lointain par la fenêtre.",
       "Coupez les notifications pour les 45 prochaines minutes."
+    ],
+    "esT": "Bruma moderada — Haz una pausa de 5 minutos con agua y vista al horizonte",
+    "esD": "Tu mente muestra fatiga leve por pantalla continua. Hidratarte y relajar cuello y enfoque visual devuelven nitidez enseguida.",
+    "esS": "\"Agua, postura erguida, mirar lejos 20 segundos y volver a una sola tarea.\"",
+    "esL": [
+      "Toma un vaso lleno de agua y suelta hombros y cuello.",
+      "Aplica la regla 20-20-20 mirando por una ventana.",
+      "Silencia notificaciones durante los próximos 45 minutos."
+    ],
+    "ptT": "Neblina moderada — Pausa de 5 minutos com água e horizonte",
+    "ptD": "Seu cérebro está levemente cansado de tela contínua. Hidratação e foco visual à distância restauram a nitidez.",
+    "ptS": "\"Água, postura solta, 20 segundos olhando para longe e retorno a uma tarefa.\"",
+    "ptL": [
+      "Beba um copo de água e solte pescoço e ombros.",
+      "Aplique a regra 20-20-20 olhando pela janela.",
+      "Silencie notificações pelos próximos 45 minutos."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Protégez ces 60 minutes des e-mails administratifs de routine.",
       "Gardez de l’eau à portée de main pour maintenir ce niveau.",
       "Prévoyez une courte pause active après 90 minutes."
+    ],
+    "esT": "Mente despejada — Ventana óptima para pensamiento profundo",
+    "esD": "Tu hidratación, aireación y atención están alineadas. Aprovecha este tramo para tu trabajo analítico o creativo más exigente.",
+    "esS": "\"Invierto esta hora lúcida en el problema de mayor impacto.\"",
+    "esL": [
+      "Protege estos 60 minutos de correos rutinarios.",
+      "Ten agua a mano para sostener el nivel.",
+      "Programa una breve pausa de movimiento a los 90 minutos."
+    ],
+    "ptT": "Clareza afiada — Janela ideal para foco profundo",
+    "ptD": "Hidratação, oxigenação e atenção estão bem ajustadas. Ataque o desafio analítico mais importante agora.",
+    "ptS": "\"Uso essa janela limpa no meu problema de maior impacto.\"",
+    "ptL": [
+      "Proteja estes 60 minutos de e-mails rotineiros.",
+      "Mantenha água por perto para sustentar o ritmo.",
+      "Agende uma breve pausa corporal em 90 minutos."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_brain_fog_clarity_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

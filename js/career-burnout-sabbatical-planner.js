@@ -171,16 +171,86 @@
     "stickyBtn": "バーンアウト診断 →"
   },
   "es": {
-    "title": "Plan de Micro-Sabático y Burnout Laboral | DopaBrain",
-    "heroTitle": "Plan de Micro-Sabático y Burnout Laboral",
-    "heroLead": "Distingue el agotamiento de un cambio de carrera y diseña un descanso real sin conexión.",
-    "back": "← Wellness Lab"
+    "title": "Planificador de Burnout Laboral y Micro-Sabático | DopaBrain",
+    "metaDesc": "¿No sabes si necesitas cambiar de carrera o solo descanso real? Audita 5 señales de desgaste laboral y diseña un micro-sabático de 72 horas a 2 semanas.",
+    "kicker": "MESETA LABORAL • PLAN DE MICRO-SABÁTICO",
+    "heroTitle": "Planificador contra el Burnout y Micro-Sabático Laboral",
+    "heroLead": "¿Dudas si cambiar de trabajo o simplemente descansar de verdad? Audita 5 señales de desgaste en tu navegador y diseña una pausa real antes de decidir cambios bruscos.",
+    "chip1": "5 Drenajes laborales",
+    "chip2": "Descanso vs cambio",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU AGOTAMIENTO PROFESIONAL (1 = FRESCO, 5 = VACÍO)",
+    "step1Title": "¿Qué está vaciando silenciosamente tu motivación en el trabajo?",
+    "step1Sub": "Tus datos permanecen 100% privados en tu navegador local.",
+    "inputLabel": "Opcional: Una ventana realista de descanso (puente, 3 días o semana libre) pronto:",
+    "ctaBtn": "Diagnosticar desgaste y planear pausa",
+    "resultBadge": "PASO 2 • TU HOJA DE RUTA DE RECUPERACIÓN PROFESIONAL",
+    "noteTitle": "Ventana protegida de micro-sabático",
+    "meterLabel": "Vitalidad y alineación laboral",
+    "scriptTitle": "Mensaje limpio de ausencia y desconexión",
+    "stepsTitle": "3 pasos inteligentes antes de tomar una gran decisión de carrera",
+    "stickyTitle": "¿Quieres medir tu puntaje completo en agotamiento, cinismo y eficacia?",
+    "stickySub": "Haz el Test gratuito de Burnout para fijar tu línea base",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Planejador de Micro-Sabático e Carreira | DopaBrain",
-    "heroTitle": "Planejador de Micro-Sabático e Carreira",
-    "heroLead": "Diferencie exaustão de desalinhamento profissional e planeje um reset desconectado.",
-    "back": "← Wellness Lab"
+    "title": "Planejador de Burnout na Carreira e Micro-Sabático | DopaBrain",
+    "metaDesc": "Em dúvida se precisa mudar de carreira ou apenas de descanso real? Avalie 5 sinais de exaustão no trabalho e monte uma pausa de 72h a 2 semanas.",
+    "kicker": "ESTAGNAÇÃO NA CARREIRA • PLANO DE MICRO-SABÁTICO",
+    "heroTitle": "Planejador de Burnout na Carreira e Micro-Sabático",
+    "heroLead": "Não sabe se precisa trocar de carreira ou só descansar de verdade? Mapeie 5 sinais de desgaste localmente e planeje uma pausa genuína antes de decisões radicais.",
+    "chip1": "5 Drenos na carreira",
+    "chip2": "Descanso vs mudança",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AUDITE SEUS SINAIS DE EXAUSTÃO LABORAL (1 = FRESCO, 5 = ESGOTADO)",
+    "step1Title": "O que vem drenando sua motivação profissional em silêncio hoje?",
+    "step1Sub": "Suas respostas ficam 100% no navegador local — zero envio de dados.",
+    "inputLabel": "Opcional: Uma janela realista de descanso (feriado, 3 dias ou férias curtas) em breve:",
+    "ctaBtn": "Diagnosticar desgaste e planejar pausa",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO DE RECUPERAÇÃO NA CARREIRA",
+    "noteTitle": "Janela protegida de micro-sabático",
+    "meterLabel": "Energia e alinhamento profissional",
+    "scriptTitle": "Mensagem clara de folga e desconexão",
+    "stepsTitle": "3 passos inteligentes antes de dar qualquer guinada de carreira",
+    "stickyTitle": "Quer medir exaustão, cinismo e eficácia profissional completos?",
+    "stickySub": "Faça gratuitamente o Teste de Burnout",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Karriere-Burnout & Mikro-Sabbatical-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "慢性倦怠冷漠 — 对曾经很在乎的项目变得彻底麻木或提不起丝毫兴致",
     "ja": "慢性的なシニシズム・無感動 — 以前好きだった仕事にも意味や熱意を感じない",
     "de": "Chronischer Zynismus — Abgestumpft oder taub gegenüber einst wichtigen Projekten",
-    "fr": "Cynisme chronique — Indifférence ou anesthésie face aux projets autrefois motivants"
+    "fr": "Cynisme chronique — Indifférence ou anesthésie face aux projets autrefois motivants",
+    "es": "Cinismo crónico — Sentirte desapegado o indiferente hacia proyectos que antes te importaban",
+    "pt": "Cinismo crônico — Sentir indiferença ou frieza diante de projetos que antes importavam"
   },
   {
     "id": "value_mismatch",
@@ -307,7 +379,9 @@
     "zh": "价值与优势错位 — 一周大部分精力花在完全违背自己天赋的事上",
     "ja": "価値観・強みの不一致 — 自分の強みと噛み合わない業務が1週間の大半を占める",
     "de": "Werte-Reibung — Die Woche vor allem mit Aufgaben gegen die eigenen Stärken verbringen",
-    "fr": "Désaccord de valeurs — Passer la semaine sur des tâches contraires à vos forces"
+    "fr": "Désaccord de valeurs — Passer la semaine sur des tâches contraires à vos forces",
+    "es": "Fricción de valores — Pasar casi toda la semana en tareas que chocan con tus fortalezas",
+    "pt": "Atrito de valores — Passar a semana em tarefas que colidem com seus pontos fortes"
   },
   {
     "id": "zero_unplug",
@@ -316,7 +390,9 @@
     "zh": "从未真正离线 — 晚上、周末甚至休假时手还是忍不住打开工作群聊",
     "ja": "完全オフライン不在 — 夜・週末・休暇中も仕事のチャットを覗き続けてしまう",
     "de": "Nie wirklich offline — Abends, am Wochenende oder im Urlaub im Job-Chat bleiben",
-    "fr": "Jamais vraiment déconnecté(e) — Vérifier les messages pro le soir, week-end ou congés"
+    "fr": "Jamais vraiment déconnecté(e) — Vérifier les messages pro le soir, week-end ou congés",
+    "es": "Nunca desconectado del todo — Revisar mensajes de trabajo en tardes, findes o vacaciones",
+    "pt": "Nunca realmente offline — Checar mensagens do trabalho à noite, fim de semana ou folga"
   },
   {
     "id": "growth_stall",
@@ -325,7 +401,9 @@
     "zh": "学习停滞高原 — 超过 12 个月机械重复熟练流程，手艺毫无新长进",
     "ja": "成長の停滞期 — 1年以上新しい学びがなく慣れた作業の繰り返しだけになっている",
     "de": "Lern-Plateau — Über 12 Monate Routine abspulen ohne fachliche Weiterentwicklung",
-    "fr": "Plateau d’apprentissage — Répéter les mêmes tâches depuis 12 mois+ sans progresser"
+    "fr": "Plateau d’apprentissage — Répéter les mêmes tâches depuis 12 mois+ sans progresser",
+    "es": "Meseta de aprendizaje — Repetir tareas conocidas más de 12 meses sin crecer en tu oficio",
+    "pt": "Estagnação de aprendizado — Repetir as mesmas entregas há 12+ meses sem evolução"
   },
   {
     "id": "decision_escape",
@@ -334,7 +412,9 @@
     "zh": "逃避型刷招聘 — 半夜刷招聘网站纯粹为了获得瞬间的心理逃生安慰",
     "ja": "逃避的な転職サイト巡回 — 本気の手続きより今夜の息苦しさ逃れで求人を眺める",
     "de": "Flucht-Fantasie — Um Mitternacht Jobportale browsen nur für kurzfristige Erleichterung",
-    "fr": "Rêve d’évasion tardif — Parcourir les offres d’emploi la nuit juste pour souffler un instant"
+    "fr": "Rêve d’évasion tardif — Parcourir les offres d’emploi la nuit juste pour souffler un instant",
+    "es": "Fantasía de escape — Mirar ofertas de empleo a medianoche solo por alivio emocional rápido",
+    "pt": "Fantasia de fuga — Abrir vagas de madrugada apenas para sentir alívio momentâneo"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Jour 1 : repos total ; Jour 2 : plein air et mouvement ; Jour 3 SEULEMENT : notez 3 ajustements souhaités.",
         "Une fois le sommeil rétabli, séparez « surcharge/management » de « mauvais métier »."
       ]
+    },
+    "es": {
+      "T": "Agotamiento profundo — Descansa primero y decide después (nunca pivotes en vacío)",
+      "D": "La investigación de Christina Maslach advierte que una mente agotada confunde necesidad de reposo con fracaso vocacional. Toma un micro-sabático real de 72 horas sin conexión antes de decisiones irreversibles.",
+      "S": "\"Estaré completamente desconectado del [Fecha] al [Fecha] para recargar. [Compañero/a] cubre urgencias y retomo con claridad el [Fecha de vuelta].\"",
+      "L": [
+        "Reserva una pausa de 3–4 días sin conexión en los próximos 30 días y quita el chat laboral del teléfono.",
+        "Dedica el Día 1 a descansar pasivamente, el Día 2 al aire libre y recién en el Día 3 anota qué quieres más/menos.",
+        "Distingue \"mala carga o cultura\" de \"profesión equivocada\" una vez recuperado el sueño."
+      ]
+    },
+    "pt": {
+      "T": "Exaustão profunda — Descanse primeiro, decida depois (nunca mude no vazio)",
+      "D": "A pesquisa de Christina Maslach alerta que cérebros esgotados confundem falta de descanso com erro total de carreira. Faça 72 horas realmente desconectado antes de decisões definitivas.",
+      "S": "\"Estarei totalmente offline de [Data] a [Data] para recarregar. [Colega] cobre urgências e retorno com energia em [Data de volta].\"",
+      "L": [
+        "Marque 3 a 4 dias desconectado nos próximos 30 dias e remova o chat do trabalho do celular.",
+        "No Dia 1 descanse sem metas, no Dia 2 vá ao ar livre e só no Dia 3 liste o que quer manter ou cortar.",
+        "Separe \"carga/cultura ruim\" de \"profissão errada\" apenas com o sono regularizado."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Proposez au prochain point individuel un petit projet stimulant pour vos compétences.",
         "Verrouillez 4 soirées totalement hors travail par semaine pour ranimer votre curiosité."
       ]
+    },
+    "es": {
+      "T": "Meseta y fricción — Haz un experimento de rediseño laboral de 2 semanas",
+      "D": "Aún tienes reserva, pero la monotonía o los límites difusos erosionan tu gusto. Ajustar el 20% de tu alcance semanal aclara si crecer aquí o planificar salida.",
+      "S": "\"Me gustaría dedicar el 20% del próximo mes a [proyecto o habilidad de alto impacto] y simplificar [tarea repetitiva de bajo valor].\"",
+      "L": [
+        "Registra tu nivel de energía tras cada tarea principal durante 5 días laborales.",
+        "Propón una mejora de alcance o reto de aprendizaje en tu próximo 1 a 1.",
+        "Protege cierre estricto 4 tardes por semana para que vuelva la curiosidad fuera del trabajo."
+      ]
+    },
+    "pt": {
+      "T": "Estagnação e atrito — Rode um teste de redesenho de escopo por 2 semanas",
+      "D": "Você ainda tem fôlego, mas rotina repetitiva e limites borrados minam a satisfação. Ajustar 20% do escopo semanal revela se vale ficar ou planejar transição.",
+      "S": "\"Gostaria de dedicar 20% do próximo mês a [projeto de alto impacto] e simplificar [rotina de baixo retorno].\"",
+      "L": [
+        "Anote sua energia (alta/baixa) após cada tarefa grande por 5 dias úteis.",
+        "Proponha uma melhoria de escopo ou desafio de aprendizado no próximo 1:1.",
+        "Proteja horário firme de desligamento 4 noites por semana."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Bloquez dès maintenant un week-end de 3 jours de recharge par trimestre à l’agenda.",
         "Entretenez chaque saison une compétence apprise par pure curiosité.",
         "Relisez vos priorités de carrière tous les 6 mois à tête reposée."
+      ]
+    },
+    "es": {
+      "T": "Buena vitalidad profesional — Mantén mini-reinicios trimestrales",
+      "D": "Tu alineación y tus pausas funcionan bien. Agenda descansos trimestrales por adelantado antes de acumular cansancio.",
+      "S": "\"Las carreras sostenibles se apoyan en recuperación planificada, no en esperar al colapso.\"",
+      "L": [
+        "Bloquea un fin de semana largo de recarga cada trimestre en tu calendario anual.",
+        "Cultiva una habilidad nueva por curiosidad cada temporada.",
+        "Revisa tus valores profesionales cada 6 meses estando tranquilo y descansado."
+      ]
+    },
+    "pt": {
+      "T": "Vitalidade sólida na carreira — Mantenha mini-pausas trimestrais",
+      "D": "Seu alinhamento e rotina de descanso estão funcionando bem. Agende pausas preventivas antes de sentir fadiga.",
+      "S": "\"Carreiras sustentáveis nascem de descanso planejado, não de parar à força.\"",
+      "L": [
+        "Bloqueie um fim de semana prolongado de recarga por trimestre na agenda do ano.",
+        "Mantenha uma habilidade guiada por curiosidade viva em cada estação.",
+        "Revise seus valores profissionais semestralmente com a mente descansada."
       ]
     }
   }

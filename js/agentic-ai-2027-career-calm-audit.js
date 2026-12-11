@@ -155,74 +155,82 @@
     "metaDesc": "AIニュースの焦りを整理し、2027年に活きる3つの人間ならではの強みと実践計画を作ります。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Auditoría de Calma Laboral y Ventaja Humana ante la IA 2027 | DopaBrain",
+    "metaDesc": "¿Abrumado por los titulares sobre IA agéntica en 2027 y el miedo a quedar obsoleto? Separa el ruido alarmista de la adaptación práctica en tu navegador.",
+    "kicker": "RESILIENCIA PROFESIONAL 2027 • AUDITORÍA DE VENTAJA HUMANA",
+    "heroTitle": "Auditoría de Ansiedad Laboral ante la IA y Ventaja Humana",
+    "heroLead": "¿Abrumado por los titulares sobre IA agéntica en 2027 y el miedo a quedar obsoleto? Separa el ruido alarmista de la adaptación práctica y mapea 3 fortalezas humanas clave.",
+    "chip1": "5 Bucles de ansiedad IA",
+    "chip2": "3 Movimientos humanos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • EVALÚA TU RUIDO MENTAL ANTE EL RITMO DE LA IA (1 = SERENO, 5 = SATURADO)",
+    "step1Title": "¿Cómo está afectando el cambio rápido de la IA a tu calma profesional?",
+    "step1Sub": "Tus respuestas permanecen 100% privadas en tu navegador — nunca salen datos fuera.",
+    "inputLabel": "Opcional: Una habilidad humana de alto criterio (juicio, empatía, criterio de negocio) para pulir este trimestre:",
+    "ctaBtn": "Crear mi plan de calma y ventaja humana 2027",
+    "resultBadge": "PASO 2 • TU HOJA DE RUTA DE SERENIDAD Y AGENCIA LABORAL",
+    "noteTitle": "Mi ventaja humana prioritaria en 2027",
+    "meterLabel": "Índice de agencia y calma profesional",
+    "scriptTitle": "Reencuadre realista frente a titulares alarmistas",
+    "stepsTitle": "3 pasos prácticos para mantener calma y alto valor en 2027",
+    "stickyTitle": "Descubre cómo potenciar tu estilo natural de trabajo en 2027",
+    "stickySub": "Haz el test gratuito de Estilo de Trabajo",
+    "stickyBtn": "Estilo laboral →",
     "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
     "shareBtn": "Compartir herramienta",
     "faqTitle": "Preguntas frecuentes",
     "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Guion copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Auditoría de Ansiedad Laboral IA 2027 | DopaBrain",
-    "heroTitle": "Auditoría de Ansiedad Laboral IA 2027",
-    "heroLead": "Separa el ruido alarmista de la adaptación real y mapea 3 fortalezas humanas clave para 2027.",
-    "metaDesc": "Separa el ruido alarmista de la adaptación real y mapea 3 fortalezas humanas clave para 2027."
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Auditoria de Calma Profissional e Diferencial Humano na Era da IA 2027 | DopaBrain",
+    "metaDesc": "Sobrecarregado com manchetes sobre IA agêntica e medo de obsolescência? Separe exagero midiático de adaptação prática e mapeie 3 forças humanas.",
+    "kicker": "RESILIÊNCIA PROFISSIONAL 2027 • DIFERENCIAL HUMANO NA ERA IA",
+    "heroTitle": "Auditoria de Ansiedade na Carreira com IA e Diferencial Humano",
+    "heroLead": "Sobrecarregado com manchetes sobre IA agêntica e medo de obsolescência? Separe exagero midiático de adaptação prática e mapeie 3 forças humanas insubstituíveis.",
+    "chip1": "5 Ciclos de ansiedade IA",
+    "chip2": "3 Ações humanas chave",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS DE PRESSÃO COM A IA (1 = CALMO, 5 = EM ESPIRAL)",
+    "step1Title": "Como a velocidade da IA está afetando sua tranquilidade na carreira hoje?",
+    "step1Sub": "Suas respostas ficam 100% privadas no seu navegador — nada é enviado.",
+    "inputLabel": "Opcional: Uma habilidade humana de alta confiança (julgamento, empatia, contexto) para afiar agora:",
+    "ctaBtn": "Gerar meu plano de calma e foco humano 2027",
+    "resultBadge": "PASSO 2 • SEU MAPA DE SERENIDADE E AGÊNCIA NA ERA DA IA",
+    "noteTitle": "Meu diferencial humano para 2027",
+    "meterLabel": "Índice de calma e autonomia profissional",
+    "scriptTitle": "Reenquadramento lúcido contra manchetes catastróficas",
+    "stepsTitle": "3 passos práticos para manter calma e relevância em 2027",
+    "stickyTitle": "Descubra como alavancar seu estilo natural de trabalho em 2027",
+    "stickySub": "Faça a avaliação gratuita de Estilo de Trabalho",
+    "stickyBtn": "Estilo de Trabalho →",
     "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
     "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
     "privacy": "Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Roteiro copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Auditoria de Ansiedade de Carreira IA 2027 | DopaBrain",
-    "heroTitle": "Auditoria de Ansiedade de Carreira IA 2027",
-    "heroLead": "Filtre o pânico das manchetes de IA e mapeie 3 forças humanas insubstituíveis para 2027.",
-    "metaDesc": "Filtre o pânico das manchetes de IA e mapeie 3 forças humanas insubstituíveis para 2027."
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -435,6 +443,7 @@
     "metaDesc": "Yapay zeka başlık stresini filtreleyin ve 2027 için 3 insani güçlü yönünüzü belirleyin."
   }
 };
+
   var AXES = [
   {
     "id": "fomo_tool_fatigue",
@@ -443,7 +452,9 @@
     "zh": "AI 工具更新 FOMO — 每天都有新模型新代理，感觉学不完就落伍",
     "ja": "AIツール追い疲れ — 毎日の新モデル・新ツールに追いつけない焦り",
     "de": "AI-Tool-FOMO — Jeden Tag neue Modelle, Gefühl ständig hinterherzuhinken",
-    "fr": "FOMO des outils IA — Nouveaux modèles chaque jour, peur d’être dépassé"
+    "fr": "FOMO des outils IA — Nouveaux modèles chaque jour, peur d’être dépassé",
+    "es": "FOMO por lanzamientos — Sentirte atrasado cada semana que aparece un nuevo agente de IA",
+    "pt": "FOMO de ferramentas — Sentir-se para trás toda semana quando surge uma nova IA"
   },
   {
     "id": "replacement_dread",
@@ -452,7 +463,9 @@
     "zh": "被替代恐慌 — 隐约担心自己的核心岗位在 2027 会被自动化取代",
     "ja": "代替への不安 — 自分の仕事が2027年に自動化されるのではと不安になる",
     "de": "Ersetzungsangst — Sorge, dass der eigene Beruf durch Agenten automatisiert wird",
-    "fr": "Peur d’être remplacé — Crainte que votre métier soit automatisé en 2027"
+    "fr": "Peur d’être remplacé — Crainte que votre métier soit automatisé en 2027",
+    "es": "Espiral de reemplazo total — Asumir que la automatización borra tu rol entero de golpe",
+    "pt": "Espiral de substituição — Presumir que a automação elimina todo o seu cargo da noite para o dia"
   },
   {
     "id": "headline_doomscroll",
@@ -461,7 +474,9 @@
     "zh": "末日标题焦虑 — 频繁刷裁员与“AI 淘汰人类”爆款贴越看越慌",
     "ja": "不安ニュース巡回 — 「AIが仕事を奪う」系の煽り記事を読み続けて疲れる",
     "de": "KI-Doomscrolling — Endlos Schlagzeilen über Jobverlust und Umbruch lesen",
-    "fr": "Doomscrolling IA — Lire sans fin des titres alarmistes sur l’emploi"
+    "fr": "Doomscrolling IA — Lire sans fin des titres alarmistes sur l’emploi",
+    "es": "Consumo nocturno de alarma — Leer hilos apocalípticos tarde por la noche en vez de descansar",
+    "pt": "Feed catastrófico noturno — Ler threads alarmistas à noite em vez de descansar"
   },
   {
     "id": "identity_erosion",
@@ -470,7 +485,9 @@
     "zh": "价值感迷茫 — 不确定除执行速度和写代码/文案外自己不可替代在哪",
     "ja": "自分の強み迷子 — 作業スピード以外に自分の人間的価値がどこにあるか迷う",
     "de": "Identitäts-Zweifel — Unsicher, was jenseits reiner Ausführungsgeschwindigkeit zählt",
-    "fr": "Doute de valeur — Incertain de votre avantage humain au-delà de l’exécution rapide"
+    "fr": "Doute de valeur — Incertain de votre avantage humain au-delà de l’exécution rapide",
+    "es": "Duda de identidad artesanal — Cuestionar si tus años de criterio siguen teniendo valor",
+    "pt": "Dúvida de valor profissional — Questionar se anos de experiência ainda importam"
   },
   {
     "id": "passive_freeze",
@@ -479,9 +496,12 @@
     "zh": "焦虑性僵住 — 越担心越不敢动手实践，陷入观望与内耗",
     "ja": "不安フリーズ — 焦るほど手が止まり、試す前に疲れてしまう",
     "de": "Lähmung durch Sorge — Vor lauter Angst gar nicht erst spielerisch ausprobieren",
-    "fr": "Paralysie anxieuse — Trop inquiet pour expérimenter concrètement"
+    "fr": "Paralysie anxieuse — Trop inquiet pour expérimenter concrètement",
+    "es": "Parálisis ante 100 herramientas — Sentir tanta saturación que no pruebas con calma ni 1 flujo",
+    "pt": "Paralisia de aprendizado — Tanta sobrecarga com 100 apps que você não testa 1 fluxo com calma"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High AI-Headline Overload — Mute Hype Feeds & Anchor One Weekly Workflow Experiment",
@@ -531,6 +551,22 @@
       "Coupez les comptes alarmistes sur l’IA ; gardez 1 veille calme par semaine.",
       "Notez 3 atouts humains irremplaçables dans votre rôle (confiance, arbitrage, lien).",
       "Testez tranquillement 1 outil mature sur 1 tâche répétitive de 20 min cette semaine."
+    ],
+    "esT": "Saturación alta por titulares — Silencia el ruido y prueba 1 flujo semanal con calma",
+    "esD": "Leer titulares alarmistas sin parar dispara el cortisol sin enseñar habilidades reales. Cortar feeds de hype y probar 1 flujo práctico por semana devuelve el control.",
+    "esS": "\"No necesito perseguir cada demo semanal de IA. Mi valor une criterio de dominio, responsabilidad humana y uso sereno de 2 herramientas fiables.\"",
+    "esL": [
+      "Silencia cuentas alarmistas de IA durante 14 días y lee solo un resumen sereno a la semana.",
+      "Elige UNA tarea repetitiva y prueba 1 flujo estable durante 30 minutos.",
+      "Anota 3 partes de tu trabajo que exigen confianza, ética o criterio contextual humano."
+    ],
+    "ptT": "Sobrecarga de manchetes — Silencie feeds alarmistas e teste 1 fluxo semanal",
+    "ptD": "Ler alarmismo sem parar sobe o cortisol sem ensinar habilidade prática. Cortar o hype e testar um fluxo útil por semana devolve senso de controle.",
+    "ptS": "\"Não preciso correr atrás de toda demo semanal de IA. Meu valor soma julgamento de domínio, responsabilidade e 2 ferramentas confiáveis.\"",
+    "ptL": [
+      "Silencie contas sensacionalistas de IA por 14 dias e acompanhe apenas 1 resumo calmo semanal.",
+      "Escolha UMA tarefa repetitiva e teste 1 fluxo estável de IA por 30 minutos.",
+      "Liste 3 partes do seu trabalho que dependem de confiança humana, ética e contexto."
     ]
   },
   "mid": {
@@ -581,6 +617,22 @@
       "Approfondissez seulement 1 à 2 outils vraiment utiles à votre métier.",
       "Partagez 1 petite astuce pratique avec vos collègues.",
       "Continuez à investir dans vos relations et votre expertise métier."
+    ],
+    "esT": "Curiosidad equilibrada — Convierte la información en práctica serena",
+    "esD": "Estás atento a los cambios de 2027; dedicar un bloque fijo de 45 minutos los viernes basta para avanzar sin estrés.",
+    "esS": "\"La automatización redacta borradores; el criterio humano, las relaciones y el gusto deciden el resultado final.\"",
+    "esL": [
+      "Aplica la regla 1-por-1: aprende solo herramientas que resuelvan un cuello de botella actual.",
+      "Invierte por igual en comunicación humana y profundidad de tu oficio.",
+      "Registra cada mes 1 mejora concreta de tiempo ahorrado."
+    ],
+    "ptT": "Curiosidade equilibrada — Transforme leitura em prática tranquila",
+    "ptD": "Você acompanha as mudanças sem pânico; reservar 45 minutos às sextas para testes mantém você à frente com leveza.",
+    "ptS": "\"Automação gera rascunhos; critério humano, relacionamentos e bom gosto assinam o resultado final.\"",
+    "ptL": [
+      "Adote a regra 1-entra-1-sai: aprenda só ferramentas que resolvam um gargalo real hoje.",
+      "Invista igualmente em comunicação humana e profundidade na sua área.",
+      "Registre mensalmente 1 ganho prático de eficiência no seu portfólio."
     ]
   },
   "high": {
@@ -631,9 +683,26 @@
       "Gardez une révision trimestrielle calme de vos outils.",
       "Misez votre temps sur la réflexion profonde et les relations humaines.",
       "Partagez votre sérénité autour de vous."
+    ],
+    "esT": "Agencia serena ante la IA — Mentalidad de dirección humana",
+    "esD": "Combinas adaptación tecnológica tranquila con criterio humano claro y límites sanos.",
+    "esS": "\"Las herramientas cambian rápido; pensar con claridad y construir confianza rinden toda la vida.\"",
+    "esL": [
+      "Comparte un consejo práctico de flujo con alguien de tu equipo esta semana.",
+      "Protege bloques de pensamiento profundo sin pantallas.",
+      "Revisa tus habilidades centrales cada trimestre con calma."
+    ],
+    "ptT": "Agência serena na era da IA — Postura de orquestrador lúcido",
+    "ptD": "Você une adaptação tecnológica calma, limites saudáveis e julgamento humano sólido.",
+    "ptS": "\"Ferramentas mudam rápido; clareza de pensamento e confiança acumulam para sempre.\"",
+    "ptL": [
+      "Compartilhe 1 dica prática de fluxo com um colega nesta semana.",
+      "Proteja blocos sem tela para raciocínio profundo.",
+      "Revise suas competências essenciais a cada trimestre."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_ai_career_2027_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +714,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

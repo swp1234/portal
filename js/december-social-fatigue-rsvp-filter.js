@@ -155,74 +155,82 @@
     "metaDesc": "年末の誘いをソーシャルバッテリーで判定し、角の立たない辞退・60分参加フレーズを作成します。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Filtro de Fatiga Social de Diciembre y Respuestas RSVP Amables | DopaBrain",
+    "metaDesc": "¿Saturado de cenas de empresa, reuniones y fiestas de fin de año? Evalúa cada invitación según tu batería social y copia excusas cálidas sin culpa ni rodeos.",
+    "kicker": "LÍMITES DE FIN DE AÑO • FILTRO DE FATIGA SOCIAL Y RSVP",
+    "heroTitle": "Filtro de Fatiga Social de Diciembre y RSVP Amable",
+    "heroLead": "¿Agotado entre cenas navideñas, reencuentros y eventos seguidos? Evalúa cada invitación frente a tu batería social y copia respuestas cálidas de rechazo o visita de 60 min.",
+    "chip1": "5 Drenajes de batería",
+    "chip2": "Respuestas amables",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU BATERÍA SOCIAL ANTES DE CONFIRMAR (1 = CON ENERGÍA, 5 = VACÍA)",
+    "step1Title": "¿Qué tan pesado sientes tu calendario social de diciembre y Año Nuevo?",
+    "step1Sub": "Tus datos permanecen 100% privados en tu navegador local.",
+    "inputLabel": "Opcional: El evento al que quiero decir no con afecto o acortar (100% local):",
+    "ctaBtn": "Ver veredicto RSVP y guion amable",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE BATERÍA SOCIAL PARA EVENTOS",
+    "noteTitle": "Evento en evaluación",
+    "meterLabel": "Reserva de batería social en diciembre",
+    "scriptTitle": "Respuesta RSVP cálida y sin culpa (sin dar mil explicaciones)",
+    "stepsTitle": "3 pasos para disfrutar diciembre sin resaca social",
+    "stickyTitle": "¿Los locales ruidosos y fiestas con mucha gente te agotan rápido?",
+    "stickySub": "Revisa tu perfil sensorial HSP (Gratis, 3 min)",
+    "stickyBtn": "Test HSP →",
     "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
     "shareBtn": "Compartir herramienta",
     "faqTitle": "Preguntas frecuentes",
     "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Guion copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Filtro de Fatiga Social de Diciembre y RSVP Amable | DopaBrain",
-    "heroTitle": "Filtro de Fatiga Social de Diciembre y RSVP Amable",
-    "heroLead": "Evalúa invitaciones festivas según tu batería social y copia respuestas cálidas sin culpa.",
-    "metaDesc": "Evalúa invitaciones festivas según tu batería social y copia respuestas cálidas sin culpa."
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Filtro de Fadiga Social de Dezembro e Respostas RSVP Gentis | DopaBrain",
+    "metaDesc": "Saturado com confraternizações, amigos ocultos e jantares seguidos? Avalie o peso na sua bateria social e copie recusas afetuosas ou plano de 60 min.",
+    "kicker": "LIMITES DE FIM DE ANO • FILTRO DE FADIGA SOCIAL & RSVP",
+    "heroTitle": "Filtro de Fadiga Social de Dezembro e RSVP Gentil",
+    "heroLead": "Exausto de tanta festa de firma, reencontro e jantar seguido? Compare cada convite com sua bateria social e copie recusas leves sem culpa ou textos longos.",
+    "chip1": "5 Drenos sociais",
+    "chip2": "Recusas afetuosas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SUA BATERIA ANTES DE DIZER SIM (1 = ANIMADO, 5 = ESGOTADO)",
+    "step1Title": "O quanto sua agenda social de fim de ano está pesando agora?",
+    "step1Sub": "Tudo fica 100% privado no navegador local.",
+    "inputLabel": "Opcional: Aquele 1 encontro que quero recusar com carinho ou encurtar (100% local):",
+    "ctaBtn": "Gerar veredito RSVP e mensagem gentil",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE BATERIA SOCIAL DE FIM DE ANO",
+    "noteTitle": "Evento em análise",
+    "meterLabel": "Reserva social em dezembro",
+    "scriptTitle": "Mensagem gentil e sem culpa (zero textão explicativo)",
+    "stepsTitle": "3 jeitos de curtir encontros de fim de ano sem ressaca social",
+    "stickyTitle": "Festas barulhentas e cheias drenam sua energia depressa?",
+    "stickySub": "Veja seu perfil sensorial HSP gratuito (3 min)",
+    "stickyBtn": "Teste HSP →",
     "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
     "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
     "privacy": "Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Roteiro copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Filtro de Fadiga Social de Dezembro e RSVP Educado | DopaBrain",
-    "heroTitle": "Filtro de Fadiga Social de Dezembro e RSVP Educado",
-    "heroLead": "Avalie convites de fim de ano pela sua bateria social e copie recusas gentis sem culpa.",
-    "metaDesc": "Avalie convites de fim de ano pela sua bateria social e copie recusas gentis sem culpa."
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -435,6 +443,7 @@
     "metaDesc": "Yıl sonu davetlerini sosyal pilinize göre ölçün ve suçluluk duymadan nazik yanıt kopyalayın."
   }
 };
+
   var AXES = [
   {
     "id": "back_to_back",
@@ -443,7 +452,9 @@
     "zh": "聚会连轴排满 — 连续几晚应酬聚餐，毫无喘息缓冲",
     "ja": "忘年会・集まりの連戦 — 連日の予定で休む隙間がない",
     "de": "Termine Schlag auf Schlag — Keine Erholungspuffer zwischen Weihnachtsfeiern",
-    "fr": "Sorties enchaînées — Dîners et fêtes sans aucune soirée de récupération"
+    "fr": "Sorties enchaînées — Dîners et fêtes sans aucune soirée de récupération",
+    "es": "Noches seguidas sin respiro — Dos o más salidas en la misma semana sin noche libre",
+    "pt": "Noites seguidas sem folga — Dois ou mais eventos na semana sem noite de descanso"
   },
   {
     "id": "obligation_yes",
@@ -452,7 +463,9 @@
     "zh": "人情勉强答应 — 心里很累却怕扫兴而不好意思婉拒",
     "ja": "義理での無理な承諾 — 疲れているのに断りづらくてOKしてしまう",
     "de": "Pflicht-Ja — Zusagen aus schlechtem Gewissen statt echter Lust",
-    "fr": "Oui par obligation — Accepter par culpabilité alors que vous êtes épuisé"
+    "fr": "Oui par obligation — Accepter par culpabilité alors que vous êtes épuisé",
+    "es": "Sí por culpa o compromiso — Asistir solo por no decepcionar más que por ganas reales",
+    "pt": "Sim por culpa — Confirmar presença só para não decepcionar em vez de vontade real"
   },
   {
     "id": "noise_sensory",
@@ -461,7 +474,9 @@
     "zh": "高噪音感官过载 — 餐厅喧闹、灯光与寒暄让你不到 1 小时就头痛",
     "ja": "騒音・感覚過負荷 — 賑やかな会場や大人数の会話ですぐ消耗する",
     "de": "Lärm- & Reizüberflutung — Laute Räume und Smalltalk rauben rasch Kraft",
-    "fr": "Surcharge sensorielle — Bruit, foule et small talk qui vident en une heure"
+    "fr": "Surcharge sensorielle — Bruit, foule et small talk qui vident en une heure",
+    "es": "Local ruidoso o muy lleno — Restaurantes estruendosos y luces duras que te vacían rápido",
+    "pt": "Medo de lugar barulhento — Restaurantes altos e cheios que esgotam rápido"
   },
   {
     "id": "masking_load",
@@ -470,7 +485,9 @@
     "zh": "强颜欢笑伪装 — 整晚都要维持热情开朗的面具非常耗电",
     "ja": "笑顔のマスキング疲労 — ずっと明るく振る舞い続けるのがしんどい",
     "de": "Masking-Last — Den ganzen Abend gute Laune spielen erschöpft massiv",
-    "fr": "Charge de masque social — Jouer l’enthousiasme toute la soirée vous épuise"
+    "fr": "Charge de masque social — Jouer l’enthousiasme toute la soirée vous épuise",
+    "es": "Esfuerzo alto de máscara — Sentir que debes sostener charla ligera 3+ horas seguidas",
+    "pt": "Esforço alto de máscara — Ter que sustentar papo animado por 3+ horas seguidas"
   },
   {
     "id": "next_day_crash",
@@ -479,9 +496,12 @@
     "zh": "次日社交宿醉 — 聚会结束后第二天整个人彻底瘫痪不想说话",
     "ja": "翌日の社交二日酔い — 翌日は誰とも話せないほどぐったりする",
     "de": "Sozialer Kater — Am nächsten Tag völlig erschöpft und reizbar",
-    "fr": "Gueule de bois sociale — Complètement vidé et silencieux le lendemain"
+    "fr": "Gueule de bois sociale — Complètement vidé et silencieux le lendemain",
+    "es": "Resaca al día siguiente — Perder todo el fin de semana o tu sueño para recuperarte",
+    "pt": "Ressaca no dia seguinte — Perder o fim de semana inteiro para recuperar o sono"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Battery Critical — Send a Warm Decline & Protect a Quiet Recovery Evening",
@@ -531,6 +551,22 @@
       "Déclinez aujourd’hui 2 sorties d’obligation avec ce message simple.",
       "Bloquez une soirée calme après chaque grand rassemblement.",
       "Fixez-vous une règle douce de 90 minutes pour les événements incontournables."
+    ],
+    "esT": "Batería crítica — Envía un rechazo cálido y protege una noche tranquila en casa",
+    "esD": "Ir agotado y con fastidio no beneficia a nadie. Una negativa breve y amable sin excusas inventadas cuida tanto la amistad como tu calma.",
+    "esS": "\"¡Muchas gracias por invitarme! Esta semana estoy manteniendo la agenda muy liviana para recargar, así que esta vez me la pierdo — pásenlo genial y tomamos un café tranquilo en enero.\"",
+    "esL": [
+      "Declina con afecto y sin largas justificaciones defensivas.",
+      "Propón un café 1 a 1 en enero solo a quienes de verdad quieres ver.",
+      "Protege al menos 2 noches completamente libres de planes cada semana de diciembre."
+    ],
+    "ptT": "Bateria crítica — Mande uma recusa afetuosa e proteja uma noite em paz",
+    "ptD": "Aparecer exausto e irritado não ajuda ninguém. Uma recusa breve e carinhosa sem desculpas mirabolantes preserva tanto a amizade quanto seu descanso.",
+    "ptS": "\"Muito obrigado pelo convite! Estou deixando minha semana bem leve para recarregar, então vou ficar de fora dessa vez — aproveitem muito, e vamos marcar um café calmo em janeiro!\"",
+    "ptL": [
+      "Recuse com carinho e sem se justificar demais nem inventar histórias.",
+      "Sugira café tranquilo 1 a 1 em janeiro só para quem você realmente quer reencontrar.",
+      "Proteja pelo menos 2 noites totalmente vazias por semana em dezembro."
     ]
   },
   "mid": {
@@ -581,6 +617,22 @@
       "Annoncez simplement votre heure de départ dès l’arrivée.",
       "Prenez une pause de 5 minutes au calme au milieu de la soirée.",
       "Privilégiez les petits comités chaleureux aux foules bruyantes."
+    ],
+    "esT": "Batería amarilla — Usa la estrategia de \"visita de 60 minutos\"",
+    "esD": "Tienes energía para saludar con cariño, brindar un rato y marcharte a gusto antes de que suba el cansancio.",
+    "esS": "\"Me encantaría pasar de 18:30 a 19:30 para saludar y brindar por el año antes de volver temprano a casa.\"",
+    "esL": [
+      "Anuncia tu hora de salida al llegar para irte con total naturalidad.",
+      "Ve por tu cuenta para controlar exactamente tu horario de regreso.",
+      "Reserva 20 minutos silenciosos al llegar a casa para bajar revoluciones."
+    ],
+    "ptT": "Bateria amarela — Use a tática da \"aparição rápida de 60 minutos\"",
+    "ptD": "Você tem fôlego para abraçar amigos, brindar e sair elegante antes do barulho pesar.",
+    "ptS": "\"Vou adorar passar das 18h30 às 19h30 para dar um abraço e brindar o ano antes de voltar cedo para casa!\"",
+    "ptL": [
+      "Avise seu horário de saída já na chegada para sair sem climão.",
+      "Vá com transporte próprio para ter autonomia de voltar na hora combinada.",
+      "Guarde 20 minutos de silêncio ao chegar em casa para desacelerar."
     ]
   },
   "high": {
@@ -631,9 +683,26 @@
       "Profitez pleinement des moments choisis.",
       "Gardez vos respirations calmes entre deux sorties.",
       "Poursuivez cet équilibre lumineux en 2027."
+    ],
+    "esT": "Batería social sana — Disfruta conexiones intencionales de fin de año",
+    "esD": "Tu energía está firme. Prioriza las 2–3 reuniones que de verdad te nutren.",
+    "esS": "\"Estar presente con alegría una hora vale más que aguantar cuatro horas agotado.\"",
+    "esL": [
+      "En fiestas grandes busca charlas tranquilas uno a uno.",
+      "Hidrátate y sal 3 minutos a tomar aire si sube mucho el ruido.",
+      "Deja sin apuros la mañana siguiente."
+    ],
+    "ptT": "Bateria social saudável — Aproveite encontros escolhidos com calma",
+    "ptD": "Sua energia está firme. Priorize os 2–3 encontros que realmente enchem seu copo.",
+    "ptS": "\"Presença verdadeira por uma hora vale mais do que quatro horas esgotado.\"",
+    "ptL": [
+      "Em festas grandes busque boas conversas individuais.",
+      "Beba água e respire 3 minutos fora se o som subir demais.",
+      "Deixe a manhã seguinte leve e sem pressa."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_dec_rsvp_2026_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +714,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

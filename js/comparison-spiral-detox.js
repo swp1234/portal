@@ -163,16 +163,82 @@
     "stickyBtn": "今日の言葉 →"
   },
   "es": {
-    "title": "Lab de Desconexión de Comparación Social | DopaBrain",
-    "heroTitle": "Lab de Desconexión de Comparación Social",
-    "heroLead": "Audita 5 detonantes de comparación social y vuelve a anclarte en tu propio ritmo.",
-    "back": "← Wellness Lab"
+    "title": "Laboratorio contra la Espiral de Comparación Social | DopaBrain",
+    "metaDesc": "¿Te sientes atrasado en la vida tras ver vitrinas ajenas en redes? Audita 5 detonantes de comparación en tu navegador y vuelve a tu propia línea temporal.",
+    "kicker": "COMPARACIÓN SOCIAL • DESINTOXICACIÓN Y ANCLAJE",
+    "heroTitle": "Guía para Salir de la Espiral de Comparación Social",
+    "heroLead": "¿Sientes que vas tarde en la vida tras ver logros editados en redes? Audita 5 detonantes de comparación localmente y vuelve a tu propio ritmo real.",
+    "chip1": "5 Detonantes de comparación",
+    "chip2": "Ancla en tu propio ritmo",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • DETECTA QUÉ DISPARA LA COMPARACIÓN HOY (1 = CALMO, 5 = EN ESPIRAL)",
+    "step1Title": "¿Dónde está desviando tu atención la comparación injusta hoy?",
+    "step1Sub": "Tus datos permanecen 100% en tu navegador local.",
+    "inputLabel": "Opcional: Un avance real que logré en los últimos 12 meses (100% local):",
+    "ctaBtn": "Detener mi espiral de comparación",
+    "resultBadge": "PASO 2 • TU PLAN DE ANCLAJE EN TU PROPIO CARRIL",
+    "noteTitle": "Evidencia real de mi progreso en 12 meses",
+    "meterLabel": "Anclaje en brújula interna",
+    "scriptTitle": "Frase de reencuadre y perspectiva",
+    "stepsTitle": "3 pasos inmediatos para salir de la comparación",
+    "stickyTitle": "¿Quieres un refuerzo diario realista de autocompasión?",
+    "stickySub": "Abre la tarjeta de Afirmación Diaria en seguida",
+    "stickyBtn": "Afirmación →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Laboratório Detox de Comparação Social | DopaBrain",
-    "heroTitle": "Laboratório Detox de Comparação Social",
-    "heroLead": "Identifique 5 gatilhos de comparação social e retome o foco no seu próprio ritmo.",
-    "back": "← Wellness Lab"
+    "title": "Laboratório contra a Espiral de Comparação Social | DopaBrain",
+    "metaDesc": "Sentindo-se atrasado na vida após rolar vitrines perfeitas nas redes? Audite 5 gatilhos de comparação localmente e retome a sua própria linha do tempo.",
+    "kicker": "COMPARAÇÃO SOCIAL • DETOX E ATERRAMENTO",
+    "heroTitle": "Guia para Sair da Espiral de Comparação Social",
+    "heroLead": "Sentindo que está ficando para trás após ver vitrines nas redes? Mapeie 5 gatilhos de comparação localmente e ancore de volta na sua trajetória real.",
+    "chip1": "5 Gatilhos de comparação",
+    "chip2": "Âncora na própria linha",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • IDENTIFIQUE GATILHOS ATIVOS HOJE (1 = CALMO, 5 = EM ESPIRAL)",
+    "step1Title": "Onde a comparação injusta está tirando o foco da sua própria vida?",
+    "step1Sub": "Tudo fica 100% privado no navegador local.",
+    "inputLabel": "Opcional: Um sinal real de crescimento meu nos últimos 12 meses (100% local):",
+    "ctaBtn": "Interromper espiral de comparação",
+    "resultBadge": "PASSO 2 • SEU PLANO DE VOLTA À PRÓPRIA PISTA",
+    "noteTitle": "Evidência real do meu avanço em 12 meses",
+    "meterLabel": "Firmeza na bússola interna",
+    "scriptTitle": "Frase para recentrar a perspectiva",
+    "stepsTitle": "3 atitudes imediatas para sair da comparação",
+    "stickyTitle": "Quer uma âncora diária realista de autocompaixão?",
+    "stickySub": "Abra seu cartão de Afirmação Diária em seguida",
+    "stickyBtn": "Afirmação →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "highlight_reel",
@@ -285,7 +352,9 @@
     "zh": "高光滤镜失真 — 拿自己凌乱真实的幕后过程直接对比别人精修后的成片",
     "ja": "ハイライト歪曲 — 自分のリアルな試行錯誤と他人の編集済みハイライトを比べてしまう",
     "de": "Highlight-Reel-Verzerrung — Dein echtes Chaos mit kuratierten Posts vergleichen",
-    "fr": "Biais des moments forts — Comparer vos coulisses réelles aux vitrines choisies des autres"
+    "fr": "Biais des moments forts — Comparer vos coulisses réelles aux vitrines choisies des autres",
+    "es": "Distorsión del escaparate — Comparar tu detrás de cámaras real con 3 segundos editados ajenos",
+    "pt": "Distorção de vitrine — Comparar seus bastidores reais com destaques editados alheios"
   },
   {
     "id": "age_timeline",
@@ -294,7 +363,9 @@
     "zh": "武断的年龄时间线 — 对照同龄人买房、升职或婚恋进度觉得自己“太晚了”",
     "ja": "年齢・時期への焦り — 同世代のキャリアや節目を基準に「もう遅い」と感じてしまう",
     "de": "Willkürliche Alters-Deadlines — Sich gegenüber Gleichaltrigen „zu spät“ fühlen",
-    "fr": "Échéances d’âge arbitraires — Se juger « en retard » par rapport au calendrier d’autrui"
+    "fr": "Échéances d’âge arbitraires — Se juger « en retard » par rapport au calendrier d’autrui",
+    "es": "Plazos arbitrarios de edad — Sentir que vas \"tarde\" respecto a hitos de tus pares",
+    "pt": "Prazos arbitrários de idade — Sentir que está \"atrasado\" perto de colegas"
   },
   {
     "id": "envy_as_shame",
@@ -303,7 +374,9 @@
     "zh": "把羡慕转化为自责 — 不把羡慕当成内在需求线索，反而用来抨击自己",
     "ja": "羨望の自己攻撃化 — 羨ましさを本音のヒントではなく自分責めに使ってしまう",
     "de": "Neid in Selbstkritik drehen — Sich abwerten statt Wünsche als Hinweis zu lesen",
-    "fr": "Retourner l’envie contre soi — Se critiquer plutôt que d’y lire un désir personnel"
+    "fr": "Retourner l’envie contre soi — Se critiquer plutôt que d’y lire un désir personnel",
+    "es": "Convertir envidia en autocastigo — Juzgarte duro en vez de leer qué valor te señala",
+    "pt": "Inveja virando autocrítica — Atacar-se em vez de ler o desejo que ela revela"
   },
   {
     "id": "doomscroll_check",
@@ -312,7 +385,9 @@
     "zh": "疲惫或孤单时刷动态 — 状态本低时随手打开主页，看完只觉心情更糟",
     "ja": "疲れ・孤独時のフィード閲覧 — 元気がない時にSNSを開きさらに落ち込んでしまう",
     "de": "Passives Feed-Checken — Müde oder einsam scrollen und sich danach schlechter fühlen",
-    "fr": "Navigation passive — Ouvrir les fils par fatigue ou solitude et ressortir vidé"
+    "fr": "Navigation passive — Ouvrir les fils par fatigue ou solitude et ressortir vidé",
+    "es": "Revisión pasiva agotado — Abrir redes cansado o solo y cerrar sintiéndote peor",
+    "pt": "Rolagem passiva no cansaço — Abrir feeds cansado ou sozinho e sair pior"
   },
   {
     "id": "scorekeeping",
@@ -321,9 +396,12 @@
     "zh": "依赖外部计分板 — 主要靠看得见的粉丝数、赞美或头衔衡量自我价值",
     "ja": "外部指標への依存 — 数字やフォロワー・他人からの称賛だけで自己価値を測ってしまう",
     "de": "Externe Bewertungsskala — Selbstwert fast nur über sichtbare Zahlen oder Lob messen",
-    "fr": "Scoreboard externe — Mesurer sa valeur surtout aux métriques ou applaudissements"
+    "fr": "Scoreboard externe — Mesurer sa valeur surtout aux métriques ou applaudissements",
+    "es": "Contabilidad externa — Medir tu valía casi solo por métricas o aplausos visibles",
+    "pt": "Placar de validação externa — Medir valor próprio quase só por números ou elogios"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Active Comparison Spiral — Mute the Trigger & Translate Envy into Clarity",
@@ -373,6 +451,22 @@
       "Mettez discrètement en sourdine 3 comptes qui vous vident systématiquement.",
       "Demandez-vous : « Quelle valeur précise ce sentiment me montre-t-il pour ma propre voie ? »",
       "Agissez 10 min sur un petit objectif personnel au lieu de regarder ailleurs."
+    ],
+    "esT": "Espiral activa — Silencia el detonante y traduce la envidia en dirección",
+    "esD": "La comparación ascendente dispara insuficiencia porque ves cumbres editadas sin los sacrificios detrás. Bajar ruido 24 horas devuelve perspectiva rápidamente.",
+    "esS": "\"Comparo mi vida completa y sin editar con 3 segundos elegidos de otro. Mi calendario solo tiene que servirme a mí.\"",
+    "esL": [
+      "Silencia temporalmente 3 cuentas que siempre te dejan vacío (es discreto y reversible).",
+      "Pregúntate: \"¿Qué valor concreto señala esta punzada que quiero cultivar en mi propio camino?\".",
+      "Actúa 10 minutos en una meta pequeña tuya en lugar de mirar vitrinas ajenas."
+    ],
+    "ptT": "Espiral ativa — Silencie gatilhos e traduza inveja em clareza",
+    "ptD": "Comparação para cima dispara insuficiência porque você enxerga só o auge alheio sem os bastidores. Desacelerar 24 horas restaura a perspectiva.",
+    "ptS": "\"Estou comparando minha vida inteira sem edição com 3 segundos selecionados de alguém. Meu tempo só precisa caber em mim.\"",
+    "ptL": [
+      "Silencie por alguns dias 3 perfis que sempre drenam seu ânimo (é discreto e reversível).",
+      "Pergunte: \"Qual valor meu esse incômodo está apontando que quero construir na minha pista?\".",
+      "Aja 10 minutos em uma meta sua antes de abrir qualquer rede."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Retirez les réseaux de l’écran d’accueil principal de votre téléphone.",
       "Comparez votre chemin à vous-même il y a 6 mois, pas à des inconnus en ligne.",
       "Notez ce soir 1 effort sincère dont vous êtes fier aujourd’hui."
+    ],
+    "esT": "Punzón ocasional — Pasa de espectador a creador de tu propio ritmo",
+    "esD": "Ya tienes buen criterio; reducir el scroll pasivo en horas de cansancio protegerá mucho tu confianza.",
+    "esS": "\"La inspiración da energía; la comparación encoge. Elijo lo que nutre mi propio oficio.\"",
+    "esL": [
+      "Saca las apps sociales de la primera pantalla de inicio.",
+      "Mide tu avance contra quien eras hace 6 meses, no contra desconocidos.",
+      "Cierra la noche anotando 1 esfuerzo genuino del que te sientas orgulloso hoy."
+    ],
+    "ptT": "Aperto ocasional — Troque plateia passiva por ação própria",
+    "ptD": "Você tem boa autopercepção; cortar feeds nas horas de cansaço protege muito sua autoconfiança.",
+    "ptS": "\"Inspiração dá energia; comparação encolhe. Escolho o que fortalece meu próprio caminho.\"",
+    "ptL": [
+      "Tire redes sociais da primeira tela inicial do celular.",
+      "Compare sua evolução com quem você era há 6 meses, não com estranhos.",
+      "Termine o dia anotando 1 esforço genuíno seu que valeu a pena hoje."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Continuez à suivre ceux qui partagent le vrai cheminement plutôt que la perfection.",
       "Réjouissez-vous sincèrement pour vos amis : l’abondance apaise.",
       "Protégez des loisirs hors ligne vécus pour la joie seule, sans métriques."
+    ],
+    "esT": "Firmeza en tu propio camino — Sigue anclado a tus valores",
+    "esD": "Miras logros de pares con perspectiva sana y respeto propio. Sigue eligiendo referentes honestos.",
+    "esS": "\"El logro de otra persona no reduce mi espacio: también hay sitio para mi ruta.\"",
+    "esL": [
+      "Sigue a creadores que muestren procesos honestos y no perfección.",
+      "Alégrate genuinamente por un avance ajeno: refuerza la mente de abundancia.",
+      "Cuida hobbies semanales offline solo por disfrute y sin métricas."
+    ],
+    "ptT": "Firmeza na própria trajetória — Ancorado nos seus valores",
+    "ptD": "Você acompanha marcos de colegas com serenidade e autorrespeito.",
+    "ptS": "\"A conquista de alguém não diminui meu espaço — há lugar para o meu caminho também.\"",
+    "ptL": [
+      "Acompanhe quem compartilha processo real em vez de perfeição.",
+      "Torça de verdade pela vitória de amigos — abundância reduz comparação.",
+      "Mantenha hobbies semanais offline sem números ou audiência."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_comparison_detox_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

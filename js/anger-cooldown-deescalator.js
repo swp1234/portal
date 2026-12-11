@@ -163,16 +163,86 @@
     "stickyBtn": "NVCビルダー →"
   },
   "es": {
-    "title": "Desescalador de Ira y Frustración (90s) | DopaBrain",
-    "heroTitle": "Desescalador de Ira (90s)",
-    "ctaBtn": "Enfriar y crear límite",
-    "back": "← Wellness Lab"
+    "title": "Desescalador de Ira e Irritabilidad en 90 Segundos | DopaBrain",
+    "metaDesc": "Evalúa 5 detonantes ocultos detrás del enojo y construye un guion firme y sereno de límites sin enviar mensajes impulsivos.",
+    "keywords": "control de ira 90 segundos, iceberg del enojo, establecer limites sin gritar, calmar irritabilidad, dopabrain",
+    "kicker": "ICEBERG DEL ENOJO Y ENFRIAMIENTO EN 90 SEGUNDOS",
+    "heroTitle": "Desescalador de Ira e Irritabilidad en 90 Segundos",
+    "heroLead": "¿Notas el pecho caliente, la mandíbula tensa o estás por enviar un mensaje cortante? Identifica 5 causas ocultas para enfriar el pico y expresar tu límite con calma.",
+    "chip1": "5 Motores del enojo",
+    "chip2": "Guion sin arrepentimientos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE QUÉ ALIMENTA EL CALOR AHORA (1 = BAJO, 5 = HIRVIENDO)",
+    "step1Title": "¿Qué señales ocultas están avivando tu enojo o irritabilidad?",
+    "step1Sub": "La ira suele proteger una herida o un límite. Todo permanece estrictamente local.",
+    "inputLabel": "Opcional: 1 límite o necesidad real que mi enojo intenta proteger (100% local):",
+    "inputPlaceholder": "Ejemplo: Necesito que se respete mi tiempo de fin de semana sin avisos de último minuto",
+    "ctaBtn": "Enfriar el impulso y redactar límite firme",
+    "resultBadge": "PASO 2 • TU PLAN DE DESESCALADA SERENA Y FIRME",
+    "noteTitle": "La necesidad central que protege mi enojo",
+    "meterLabel": "Margen prefrontal de calma",
+    "scriptTitle": "Declaración de límite firme y sin explosiones",
+    "stepsTitle": "3 movimientos físicos para disipar la descarga en 90 segundos",
+    "stickyTitle": "¿Necesitas un diálogo estructurado en 4 pasos para resolver el roce?",
+    "stickySub": "Construye un guion Observación-Sentimiento-Necesidad-Petición (CNV)",
+    "stickyBtn": "Guion CNV →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Desescalador de Raiva e Frustração (90s) | DopaBrain",
-    "heroTitle": "Desescalador de Raiva",
-    "ctaBtn": "Esfriar e criar limite",
-    "back": "← Wellness Lab"
+    "title": "Desacelerador de Raiva e Irritação em 90 Segundos | DopaBrain",
+    "metaDesc": "Avalie 5 gatilhos ocultos por trás da irritação e monte um roteiro firme e calmo de limites sem mensagens impulsivas.",
+    "keywords": "controle da raiva 90 segundos, iceberg da raiva, impor limites sem gritar, acalmar irritação, dopabrain",
+    "kicker": "ICEBERG DA RAIVA & RESFRIAMENTO EM 90 SEGUNDOS",
+    "heroTitle": "Desacelerador de Raiva e Irritação em 90 Segundos",
+    "heroLead": "Peito esquentando, mandíbula travada ou prestes a mandar uma resposta dura? Avalie 5 combustíveis da raiva localmente e defenda seu limite com clareza.",
+    "chip1": "5 Gatilhos da raiva",
+    "chip2": "Roteiro sem arrependimento",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • VEJA O QUE ALIMENTA A TENSÃO AGORA (1 = LEVE, 5 = FERVENDO)",
+    "step1Title": "Quais sinais ocultos estão alimentando sua raiva ou irritação agora?",
+    "step1Sub": "A raiva muitas vezes protege um limite ferido. Tudo fica apenas no seu dispositivo.",
+    "inputLabel": "Opcional: 1 limite ou necessidade real que minha raiva tenta proteger (100% local):",
+    "inputPlaceholder": "Exemplo: Preciso que meu fim de semana seja respeitado sem pedidos em cima da hora",
+    "ctaBtn": "Esfriar a tensão e gerar limite firme",
+    "resultBadge": "PASSO 2 • SEU PLANO DE DESESCALADA CALMA E FIRME",
+    "noteTitle": "A necessidade central por trás da minha raiva",
+    "meterLabel": "Margem pré-frontal de calma",
+    "scriptTitle": "Fala de limite firme e sem explosão",
+    "stepsTitle": "3 ações físicas para baixar a adrenalina em 90 segundos",
+    "stickyTitle": "Precisa de uma conversa estruturada em 4 partes para resolver o conflito?",
+    "stickySub": "Monte um roteiro Observação-Sentimento-Necessidade-Pedido (CNV)",
+    "stickyBtn": "Construtor CNV →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -275,6 +345,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "crossed_limit",
@@ -283,7 +354,9 @@
     "zh": "边界被踩踏 — 别人无视了你明确提过的约定、底线或偏好",
     "ja": "境界の侵害 — 伝えていた約束やルール、基準を軽んじられた",
     "de": "Überschrittene Grenze — Jemand hat eine klare Absprache oder Grenze ignoriert",
-    "fr": "Limite franchie — Quelqu’un a ignoré une règle ou un accord pourtant clair"
+    "fr": "Limite franchie — Quelqu’un a ignoré une règle ou un accord pourtant clair",
+    "es": "Límite traspasado — Alguien ignoró un acuerdo claro, tu tiempo o una preferencia",
+    "pt": "Limite ultrapassado — Alguém ignorou um combinado claro ou sua preferência"
   },
   {
     "id": "stacked_resent",
@@ -292,7 +365,9 @@
     "zh": "压抑委屈累计 — 连续忍下 5 次小不满，终于在第 6 次彻底引爆",
     "ja": "溜まった不満 — 小さな違和感を5回飲み込み6回目で限界を迎えた",
     "de": "Angestauter Groll — Fünf kleine Ärger heruntergeschluckt, beim sechsten platzt es",
-    "fr": "Rancœur accumulée — Avoir encaissé 5 petites frustrations avant d’exploser à la 6e"
+    "fr": "Rancœur accumulée — Avoir encaissé 5 petites frustrations avant d’exploser à la 6e",
+    "es": "Resentimiento acumulado — Tragar 5 molestias pequeñas hasta que estalla la sexta",
+    "pt": "Ressentimento empilhado — Engolir 5 incômodos pequenos até explodir no sexto"
   },
   {
     "id": "exhausted_fuse",
@@ -301,7 +376,9 @@
     "zh": "体力缓冲见底 — 此前本就饿着、缺觉或过度消耗，耐心见底",
     "ja": "体力の消耗 — 空腹・睡眠不足・疲労が重なり余裕のメモリが底をついている",
     "de": "Leerer Geduldsakku — Hungrig, übermüdet oder schon vorab überreizt",
-    "fr": "Fusible physique épuisé — Faim, manque de sommeil ou surcharge antérieure"
+    "fr": "Fusible physique épuisé — Faim, manque de sommeil ou surcharge antérieure",
+    "es": "Mecha física agotada — Hambre, falta de sueño o saturación previa al incidente",
+    "pt": "Pavio físico curto — Fome, pouco sono ou sobrecarga antes do atrito"
   },
   {
     "id": "disrespect",
@@ -310,7 +387,9 @@
     "zh": "感到被轻视或甩锅 — 察觉到敷衍、居高临下或不公平指责",
     "ja": "軽視・理不尽な非難 — 見下す態度や不当な責任転嫁への強い防衛反応",
     "de": "Abwertung oder Schuldzuweisung — Herablassung, unfairer Vorwurf oder Vertrauensbruch",
-    "fr": "Mépris ou reproche injuste — Sensation d’être rabaissé ou accusé à tort"
+    "fr": "Mépris ou reproche injuste — Sensation d’être rabaissé ou accusé à tort",
+    "es": "Sentirse menospreciado o culpado injustamente — Percibir tono displicente o ruptura de confianza",
+    "pt": "Desrespeito ou culpa injusta — Perceber tom condescendente ou quebra de confiança"
   },
   {
     "id": "helpless",
@@ -319,9 +398,12 @@
     "zh": "无力与失控感 — 身处不公平境地却找不到立刻改观的方法",
     "ja": "無力感・コントロール喪失 — 不公平な状況ですぐ解決できず行き場がない",
     "de": "Ohnmacht & Kontrollverlust — In einer unfairen Lage ohne schnelle Lösung stecken",
-    "fr": "Impuissance — Sentiment d’être coincé dans une situation injuste sans issue rapide"
+    "fr": "Impuissance — Sentiment d’être coincé dans une situation injuste sans issue rapide",
+    "es": "Impotencia o falta de control — Sentirte atrapado en algo injusto sin salida rápida",
+    "pt": "Sensação de impotência — Sentir-se preso numa situação injusta sem saída rápida"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Red-Hot Surge — Pause All Replies & Discharge Adrenaline First",
@@ -371,6 +453,22 @@
       "Passez de l’eau fraîche sur le visage ou les poignets pour ralentir le rythme cardiaque.",
       "Évacuez le trop-plein physique : 2 min de marche vive, appui contre un mur ou secouer les mains.",
       "N’envoyez jamais un brouillon rédigé le pouls accéléré : gardez-le en notes privées."
+    ],
+    "esT": "Pico de calor intenso — Pausa respuestas y descarga adrenalina primero",
+    "esD": "Tu sistema simpático está inundado de energía de lucha. Responder ahora entrega tu poder; apartarte 15 minutos te permite hablar con autoridad serena.",
+    "esS": "\"Ahora mismo estoy demasiado caliente para conversar bien y no quiero decir algo injusto. Me tomo 20 minutos para enfriarme y luego lo vemos con claridad.\"",
+    "esL": [
+      "Refresca rostro o muñecas con agua fría (activa el reflejo de inmersión para bajar pulsaciones).",
+      "Quema el exceso físico en 2 minutos: camina rápido, empuja una pared o sacude brazos.",
+      "NO envíes ningún borrador escrito con el pulso acelerado; guárdalo solo en notas."
+    ],
+    "ptT": "Pico de calor intenso — Pause respostas e descarregue a adrenalina primeiro",
+    "ptD": "Seu sistema simpático está em modo luta. Responder agora faz perder clareza; afastar-se 15 minutos devolve autoridade calma.",
+    "ptS": "\"Estou agitado demais agora para ter uma conversa justa. Vou dar uma pausa de 20 minutos e volto para alinharmos isso com calma.\"",
+    "ptL": [
+      "Jogue água fria no rosto ou pulsos (ativa o reflexo de mergulho e desacelera os batimentos).",
+      "Descarregue o excesso físico em 2 minutos: caminhada rápida, apoio na parede ou soltar os braços.",
+      "NÃO envie rascunhos escritos com o coração disparado — salve apenas nas notas."
     ]
   },
   "mid": {
@@ -421,6 +519,22 @@
       "Vérifiez HALT (Faim, Colère, Solitude, Fatigue) avant de décider d’en parler ce soir ou demain.",
       "Ralentissez votre débit de 20 % et relâchez les épaules pour plus d’impact.",
       "Concentrez-vous sur 1 règle concrète pour la suite plutôt que de rejuger le passé."
+    ],
+    "esT": "Frustración en aumento — Traduce el fastidio en un límite concreto",
+    "esD": "Tienes control suficiente para evitar el estallido mientras honras que algo sí te molestó. Firmeza no exige levantar la voz.",
+    "esS": "\"Quiero ser directo contigo: cuando ocurrió [conducta], cruzó un límite para mí. De ahora en adelante necesito [cambio concreto].\"",
+    "esL": [
+      "Revisa si estás cansado o con hambre antes de decidir hablar hoy o mañana.",
+      "Habla un 20% más lento y relaja los hombros: la calma transmite más peso.",
+      "Céntrate en 1 regla práctica hacia adelante en lugar de reabrir todo el pasado."
+    ],
+    "ptT": "Irritação crescente — Traduza o incômodo em um limite objetivo",
+    "ptD": "Você tem controle para evitar explosões sem engolir algo que realmente incomodou. Firmeza não precisa de volume alto.",
+    "ptS": "\"Quero ser direto com você: quando [comportamento] aconteceu, passou do meu limite. Daqui para frente preciso de [ajuste claro].\"",
+    "ptL": [
+      "Cheque fome e cansaço antes de decidir conversar hoje ou amanhã.",
+      "Fale 20% mais devagar e solte os ombros — voz calma sustenta mais firmeza.",
+      "Foque em 1 combinado prático futuro em vez de listar erros antigos."
     ]
   },
   "high": {
@@ -471,9 +585,26 @@
       "Signalez calmement les petits décalages avant qu’ils ne se répètent trois fois.",
       "Accueillez une mâchoire serrée comme une donnée utile, non une menace.",
       "Protégez repos et transitions pour garder une bonne marge de patience."
+    ],
+    "esT": "Claridad serena — Firmeza directa y respetuosa",
+    "esD": "Tu sistema nervioso está estable para defender límites sin agresión ni defensividad. Atiende roces pequeños a tiempo.",
+    "esS": "\"Un aviso rápido para cuidar nuestra dinámica: funciono mejor cuando acordamos [expectativa] con antelación.\"",
+    "esL": [
+      "Expresa pequeños desajustes con calma antes de que se repitan tres veces.",
+      "Toma la tensión temprana de mandíbula como señal útil, no como amenaza.",
+      "Cuida tu descanso para mantener larga tu tolerancia diaria."
+    ],
+    "ptT": "Clareza tranquila — Autodefesa respeitosa e direta",
+    "ptD": "Seu sistema nervoso está firme para proteger limites sem atacar nem se defender demais.",
+    "ptS": "\"Um alinhamento rápido para fluir melhor entre nós: funciono melhor quando combinamos [expectativa] antes.\"",
+    "ptL": [
+      "Comunique pequenos desvios cedo antes que virem mágoa acumulada.",
+      "Use a tensão leve na mandíbula como dado útil do corpo.",
+      "Proteja sono e pausas para manter seu pavio longo."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_anger_cool_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

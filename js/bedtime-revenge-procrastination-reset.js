@@ -161,16 +161,82 @@
     "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
-    "title": "Reset de Procrastinación Nocturna | DopaBrain",
-    "heroTitle": "Reset de Procrastinación Nocturna",
-    "heroLead": "Detecta 5 vacíos de autonomía diurna y recupera ocio sin culpa antes de las 10 PM.",
-    "back": "← Wellness Lab"
+    "title": "Planificador contra la Procrastinación Nocturna de Venganza | DopaBrain",
+    "metaDesc": "¿Te quedas hasta tarde mirando el móvil pese al cansancio porque la noche es tu única hora tranquila? Mapea 5 brechas diurnas y recupera ocio real más temprano.",
+    "kicker": "PROCRASTINACIÓN NOCTURNA DE VENGANZA • RESET DE AUTONOMÍA",
+    "heroTitle": "Plan para Revertir la Procrastinación Nocturna de Venganza",
+    "heroLead": "¿Te quedas hasta tarde haciendo scroll agotado porque la noche es tu única hora propia? Detecta 5 déficits de autonomía diurna y recupera ocio sin culpa antes de dormir.",
+    "chip1": "5 Brechas de autonomía",
+    "chip2": "Canje de ocio diurno",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • DETECTA POR QUÉ PROTEGES LAS HORAS DE MADRUGADA (1 = RARO, 5 = CADA NOCHE)",
+    "step1Title": "¿Qué hace que trasnochar agotado se sienta extrañamente reparador hoy?",
+    "step1Sub": "Tus respuestas quedan 100% privadas en tu navegador — nunca se envía nada.",
+    "inputLabel": "Opcional: Un bloque de 25 minutos \"solo para mí\" sin culpa que moveré ANTES de las 22:00:",
+    "ctaBtn": "Crear mi plan de descanso y autonomía",
+    "resultBadge": "PASO 2 • TU PLAN DE DESCANSO CON AUTONOMÍA DIURNA",
+    "noteTitle": "Mi bloque protegido \"solo para mí\" antes de las 22:00",
+    "meterLabel": "Armonía entre autonomía diurna y sueño",
+    "scriptTitle": "Frase amable de permiso para cerrar el día",
+    "stepsTitle": "3 pasos compasivos para frenar la procrastinación nocturna",
+    "stickyTitle": "¿Prefieres un sonido envolvente de 15 minutos en lugar de clips infinitos?",
+    "stickySub": "Abre gratis el mezclador de Ruido Blanco y Lluvia",
+    "stickyBtn": "Sonidos →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Reset de Procrastinação do Sono | DopaBrain",
-    "heroTitle": "Reset de Procrastinação do Sono",
-    "heroLead": "Mapeie 5 lacunas de autonomia diurna e recupere lazer sem culpa antes das 22h.",
-    "back": "← Wellness Lab"
+    "title": "Plano contra a Procrastinação de Vingança na Hora de Dormir | DopaBrain",
+    "metaDesc": "Fica acordado no celular mesmo exausto porque a madrugada parece sua única hora livre? Mapeie 5 lacunas diurnas e recupere lazer real mais cedo.",
+    "kicker": "PROCRASTINAÇÃO NOTURNA • RESET DE AUTONOMIA",
+    "heroTitle": "Plano para Reverter a Procrastinação Noturna de Vingança",
+    "heroLead": "Virando a noite no celular mesmo exausto porque a madrugada é a única hora só sua? Identifique 5 lacunas de autonomia diurna e resgate lazer sem culpa antes das 22h.",
+    "chip1": "5 Lacunas de autonomia",
+    "chip2": "Troca por lazer diurno",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • VEJA POR QUE VOCÊ DEFENDE A MADRUGADA (1 = RARO, 5 = TODA NOITE)",
+    "step1Title": "O que torna ficar acordado além do cansaço tão tentador neste momento?",
+    "step1Sub": "Suas respostas ficam 100% no navegador local — nada sai do aparelho.",
+    "inputLabel": "Opcional: Um bloco de 25 min \"só meu\" sem culpa para mover para ANTES das 22h amanhã:",
+    "ctaBtn": "Criar meu plano de noite e autonomia",
+    "resultBadge": "PASSO 2 • SEU PLANO DE RECUPERAÇÃO COM AUTONOMIA PRIMEIRO",
+    "noteTitle": "Meu bloco protegido \"só meu\" antes das 22h",
+    "meterLabel": "Equilíbrio entre autonomia diurna e sono",
+    "scriptTitle": "Frase gentil de permissão para encerrar o dia",
+    "stepsTitle": "3 atitudes gentis contra a procrastinação noturna",
+    "stickyTitle": "Quer trocar feeds infinitos por uma trilha aconchegante de 15 minutos?",
+    "stickySub": "Abra o mixer gratuito de Ruído Branco e Sons de Sono",
+    "stickyBtn": "Sons para dormir →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "Revenge-Bedtime-Procrastination-Reset | DopaBrain",
@@ -273,6 +339,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "zero_day_leisure",
@@ -281,7 +348,9 @@
     "zh": "白天零自主时间 — 清醒时段全被工作、家务或他人需求占满",
     "ja": "日中の自分時間ゼロ — 起きている時間が仕事・家事・他人の用事で埋まっている",
     "de": "Null Tages-Autonomie — Jede wache Stunde gehört Arbeit, Haushalt oder anderen",
-    "fr": "Zéro temps à soi le jour — Toute la journée appartient au travail ou aux autres"
+    "fr": "Zéro temps à soi le jour — Toute la journée appartient au travail ou aux autres",
+    "es": "Cero tiempo propio de día — Cada hora despierta pertenece al trabajo, casa u otras personas",
+    "pt": "Zero tempo próprio de dia — Todas as horas acordadas servem ao trabalho ou aos outros"
   },
   {
     "id": "transition_friction",
@@ -290,7 +359,9 @@
     "zh": "睡前洗漱阻力 — 一想到刷牙、护肤、收拾就觉得累而故意拖着不去睡",
     "ja": "就寝準備のハードル — 歯磨きや片付けが億劫でベッドに行くのを先延ばしにする",
     "de": "Abend-Routine-Hürde — Zähneputzen und Aufräumen fühlen sich abends zu mühsam an",
-    "fr": "Friction du rituel — Repousser le coucher parce que se brosser les dents ou ranger pèse"
+    "fr": "Friction du rituel — Repousser le coucher parce que se brosser les dents ou ranger pèse",
+    "es": "Muro de rutina nocturna — Postergar ir a la cama porque cepillarse o recoger da pereza",
+    "pt": "Fricção do ritual noturno — Adiar a cama porque escovar os dentes e arrumar dá canseira"
   },
   {
     "id": "dread_tomorrow",
@@ -299,7 +370,9 @@
     "zh": "推迟明天到来 — 潜意识里不想太快迎来明天早上的压力与待办",
     "ja": "明日を先延ばし — 寝てしまうと明日の朝と予定がすぐ来る気がして起きてしまう",
     "de": "Morgen hinauszögern — Wach bleiben, damit die Pflichten von morgen später beginnen",
-    "fr": "Retarder demain — Rester éveillé pour repousser l’arrivée des obligations du matin"
+    "fr": "Retarder demain — Rester éveillé pour repousser l’arrivée des obligations du matin",
+    "es": "Aplazar el mañana — Quedarte despierto para retrasar las obligaciones de la mañana",
+    "pt": "Adiar o dia seguinte — Ficar acordado para atrasar a chegada das obrigações de amanhã"
   },
   {
     "id": "low_energy_scroll",
@@ -308,7 +381,9 @@
     "zh": "低耗能被动刷屏 — 太累了无力做真实爱好，只能机械划短视频消磨时间",
     "ja": "低エネルギーの受動スクロール — 本来の趣味をする気力がなく短い動画を見続けてしまう",
     "de": "Passives Scrollen — Zu erschöpft für echte Hobbys, also endlos kurze Videos schauen",
-    "fr": "Scroll passif par fatigue — Trop épuisé pour un vrai loisir, défilement sans fin"
+    "fr": "Scroll passif par fatigue — Trop épuisé pour un vrai loisir, défilement sans fin",
+    "es": "Desfile pasivo de dopamina — Demasiado cansado para hobbies reales, caes en videos cortos",
+    "pt": "Deriva passiva de dopamina — Cansado para hobbies reais, você cai em vídeos curtos infinitos"
   },
   {
     "id": "guilty_enjoyment",
@@ -317,9 +392,12 @@
     "zh": "白天休息负罪感 — 总觉得只有等别人都睡了才“有资格”彻底放松",
     "ja": "日中の休息への罪悪感 — 周りが寝静まってからでないと休む資格がないと感じる",
     "de": "Schuldgefühl bei Tagespause — Gefühl, erst entspannen zu dürfen, wenn alle schlafen",
-    "fr": "Culpabilité de se poser le jour — Impression de ne mériter la détente qu’une fois tout le monde couché"
+    "fr": "Culpabilité de se poser le jour — Impression de ne mériter la détente qu’une fois tout le monde couché",
+    "es": "Culpa al descansar de día — Sentir que solo \"mereces\" ocio cuando los demás ya duermen",
+    "pt": "Culpa no descanso diurno — Sentir que só \"merece\" relaxar quando todo mundo dormiu"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Strong Autonomy Hunger — Stop Fighting Bedtime & Move Leisure Earlier",
@@ -369,6 +447,22 @@
       "Bloquez 25 minutes non négociables sans corvées entre 20 h et 22 h.",
       "Faites la routine salle de bain 45 min avant de dormir pour annuler la friction.",
       "Remplacez les flux infinis au lit par un plaisir fini (1 épisode audio ou 1 chapitre)."
+    ],
+    "esT": "Fuerte hambre de autonomía — Adelanta el ocio en lugar de luchar con la almohada",
+    "esD": "La investigadora Floor Kroese mostró que esta procrastinación nocturna casi nunca es pereza: es falta de autonomía diurna. Mover 25 minutos de ocio sin culpa antes de las 22:00 ataca la raíz.",
+    "esS": "\"Merezco tiempo libre real estando despierto para disfrutarlo — no robado al sueño de mañana.\"",
+    "esL": [
+      "Reserva un bloque innegociable de 25 minutos \"fuera de servicio\" entre 20:00 y 22:00 sin tareas domésticas.",
+      "Haz tu higiene nocturna 45 minutos ANTES de querer dormir para eliminar la fricción final.",
+      "Cambia el scroll infinito en la cama por algo con fin claro (1 episodio de pódcast, 1 capítulo o audio suave)."
+    ],
+    "ptT": "Fome alta de autonomia — Traga o lazer para mais cedo em vez de brigar com o sono",
+    "ptD": "A pesquisadora Floor Kroese mostrou que adiar a hora de dormir raramente é preguiça — é esgotamento após um dia sem autonomia. Garantir 25 minutos de lazer sem culpa antes das 22h resolve a raiz.",
+    "ptS": "\"Eu mereço tempo livre real acordado para aproveitar — não roubado do sono de amanhã.\"",
+    "ptL": [
+      "Separe um bloco inegociável de 25 minutos sem obrigações entre 20h e 22h.",
+      "Faça escovação e rotina noturna 45 minutos ANTES da hora de deitar para zerar a fricção.",
+      "Troque feeds infinitos na cama por algo com fim definido (1 episódio de podcast ou 1 capítulo)."
     ]
   },
   "mid": {
@@ -419,6 +513,22 @@
       "Programmez un carillon doux 30 min avant l’extinction visée.",
       "Branchez le téléphone à 2 mètres du lit et passez à une lampe chaude.",
       "Avancez le coucher de 15 minutes seulement cette semaine."
+    ],
+    "esT": "Desvío vespertino — Añade un ritual finito y agradable de cierre",
+    "esD": "Tienes algo de espacio propio, pero el scroll pasivo borra la línea de cierre del día. Un ritual corto convierte acostarse en recompensa.",
+    "esS": "\"Cerrar el día a buena hora es un regalo para mi yo de mañana, no un castigo.\"",
+    "esL": [
+      "Pon una alarma amable de cierre 30 minutos antes de apagar la luz.",
+      "Carga el teléfono a dos metros de la cama y pasa a luz cálida.",
+      "Adelanta la hora de dormir solo 15 minutos esta semana en lugar de buscar cambios bruscos."
+    ],
+    "ptT": "Deriva noturna — Crie um ritual curto e acolhedor de fechamento",
+    "ptD": "Você até tem espaço pessoal, mas a rolagem passiva apaga a linha de chegada do dia.",
+    "ptS": "\"Encerrar meu dia numa hora acolhedora é um presente para o meu eu de amanhã.\"",
+    "ptL": [
+      "Coloque um aviso gentil 30 minutos antes da meta de apagar as luzes.",
+      "Deixe o carregador do celular longe da cama e use abajur morno.",
+      "Adiante o sono em apenas 15 minutos nesta semana sem tentar saltos bruscos."
     ]
   },
   "high": {
@@ -469,9 +579,26 @@
       "Continuez à préserver au moins une bulle personnelle en journée.",
       "Observez la clarté mentale gagnée après une vraie nuit complète.",
       "Savourez vos 20 minutes sans écran ce soir."
+    ],
+    "esT": "Equilibrio sano entre autonomía y sueño — Sigue cuidando tu respiro diurno",
+    "esD": "Tu día incluye suficiente espacio personal para que dormir se sienta reparador y no una obligación.",
+    "esS": "\"Como disfruto pequeños espacios de día, recibo la noche con paz.\"",
+    "esL": [
+      "Sigue protegiendo al menos una pausa pequeña de disfrute durante la jornada.",
+      "Observa cuánta claridad ganas tras dormir completo.",
+      "Disfruta tus últimos 20 minutos sin pantallas esta noche."
+    ],
+    "ptT": "Bom equilíbrio entre autonomia e sono — Continue protegendo respiros diurnos",
+    "ptD": "Suas horas acordadas têm autonomia suficiente para que dormir pareça alívio e não perda.",
+    "ptS": "\"Como garanto pequenas alegrias de dia, recebo o sono em paz à noite.\"",
+    "ptL": [
+      "Continue protegendo um pequeno momento seu durante o dia.",
+      "Perceba como a clareza do dia seguinte melhora com uma noite inteira.",
+      "Aproveite 20 minutos sem telas antes de apagar a luz."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_bedtime_revenge_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

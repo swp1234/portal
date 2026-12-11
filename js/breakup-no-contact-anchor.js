@@ -163,16 +163,82 @@
     "stickyBtn": "愛着診断 →"
   },
   "es": {
-    "title": "Ancla de Contacto Cero tras Ruptura | DopaBrain",
-    "heroTitle": "Ancla de Contacto Cero tras Ruptura",
-    "heroLead": "Supera el impulso nocturno de escribir o revisar redes con un ancla de realidad.",
-    "back": "← Wellness Lab"
+    "title": "Ancla Emocional para Mantener el Contacto Cero tras una Ruptura | DopaBrain",
+    "metaDesc": "¿Tentado de escribirle a tu ex a medianoche o revisar su perfil una vez más? Surfea la ola de abstinencia de 15 minutos con un ancla realista y privada.",
+    "kicker": "DUELO DE RUPTURA • ANCLA DE CONTACTO CERO",
+    "heroTitle": "Plan de Anclaje y Contacto Cero tras una Ruptura",
+    "heroLead": "¿Tentado de escribir a tu ex de noche o mirar sus historias otra vez? Supera el pico de 15 minutos en tu navegador con un ancla honesta que cuide tu dignidad.",
+    "chip1": "5 Detonantes de contacto",
+    "chip2": "Ola de 15 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE QUÉ DISPARA EL IMPULSO AHORA (1 = SERENO, 5 = MUY FUERTE)",
+    "step1Title": "¿Qué te está empujando hacia escribir o espiar redes ahora mismo?",
+    "step1Sub": "Tus datos nunca salen de tu navegador local.",
+    "inputLabel": "Opcional: 1 razón honesta por la que terminó (mi ancla para noches difíciles, 100% local):",
+    "ctaBtn": "Fijar mi ancla de 15 minutos",
+    "resultBadge": "PASO 2 • TU PLAN DE CONTENCIÓN Y CONTACTO CERO",
+    "noteTitle": "Mi ancla de realidad (leer antes de escribir)",
+    "meterLabel": "Estabilidad y autorespeto emocional",
+    "scriptTitle": "Frase de respeto propio para surfear el impulso",
+    "stepsTitle": "3 pasos compasivos cuando el impulso alcanza su pico",
+    "stickyTitle": "¿Quieres entender por qué las rupturas disparan tanta urgencia de contacto?",
+    "stickySub": "Explora tu estilo afectivo con el Test gratuito de Apego",
+    "stickyBtn": "Test de apego →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Âncora de Contato Zero Pós-Término | DopaBrain",
-    "heroTitle": "Âncora de Contato Zero Pós-Término",
-    "heroLead": "Atravesse o impulso de mandar mensagem ou checar redes com calma em 15 minutos.",
-    "back": "← Wellness Lab"
+    "title": "Âncora Emocional de Contato Zero Pós-Término | DopaBrain",
+    "metaDesc": "Tentado a mandar mensagem para o ex de madrugada ou checar o perfil só mais uma vez? Atravesse a onda de 15 minutos localmente com uma âncora de realidade.",
+    "kicker": "RECUPERAÇÃO PÓS-TÉRMINO • ÂNCORA DE CONTATO ZERO",
+    "heroTitle": "Plano de Âncora Emocional e Contato Zero no Término",
+    "heroLead": "Quase mandando mensagem de madrugada ou espiando os stories mais uma vez? Atravesse o pico de abstinência de 15 minutos com proteção emocional privada.",
+    "chip1": "5 Gatilhos de contato",
+    "chip2": "Onda de 15 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA O QUE PUXA O IMPULSO AGORA (1 = CALMO, 5 = INTENSO)",
+    "step1Title": "O que está puxando você para checar o perfil ou escrever agora?",
+    "step1Sub": "Suas respostas ficam 100% no navegador local — zero dados enviados.",
+    "inputLabel": "Opcional: 1 motivo honesto pelo qual terminou (minha âncora para noites difíceis):",
+    "ctaBtn": "Ancorar meu reset de impulso de 15 min",
+    "resultBadge": "PASSO 2 • SEU PLANO DE ATERRAMENTO E CONTATO ZERO",
+    "noteTitle": "Minha âncora de realidade (ler antes de digitar)",
+    "meterLabel": "Firmeza e autorrespeito emocional",
+    "scriptTitle": "Frase de autorrespeito para surfar o impulso",
+    "stepsTitle": "3 atitudes gentis no pico da vontade de escrever",
+    "stickyTitle": "Quer entender por que términos geram impulsos tão intensos de reaproximação?",
+    "stickySub": "Explore seu padrão no Teste gratuito de Estilo de Apego",
+    "stickyBtn": "Teste de apego →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "late_night_loneliness",
@@ -285,7 +352,9 @@
     "zh": "深夜安静放大 — 晚上 10 点后日常喧嚣停下时，思念与联系冲动骤然涌来",
     "ja": "夜22時以降の静寂ショック — 日中の予定が止まる夜に急激に寂しさと連絡欲が強まる",
     "de": "Abendliche Stille — Nach 22 Uhr ohne Ablenkung schlägt das Vermissen voll zu",
-    "fr": "Pic du soir calme — L’envie frappe fort après 22 h quand les distractions cessent"
+    "fr": "Pic du soir calme — L’envie frappe fort après 22 h quand les distractions cessent",
+    "es": "Silencio nocturno — El impulso golpea más fuerte tras las 22:00 sin distracciones",
+    "pt": "Pico no silêncio noturno — A vontade bate mais forte após 22h sem distrações"
   },
   {
     "id": "euphoric_recall",
@@ -294,7 +363,9 @@
     "zh": "滤镜怀旧记忆 — 脑海反复回放少数甜蜜画面，却把当时受过伤的真实原因全忘了",
     "ja": "美化記憶バイアス — 傷ついた理由は忘れ、良かった数場面だけを繰り返し再生してしまう",
     "de": "Verklärte Erinnerung — Nur die Highlight-Momente abspielen und den Schmerz vergessen",
-    "fr": "Mémoire sélective — Revoir uniquement les beaux moments en oubliant la douleur"
+    "fr": "Mémoire sélective — Revoir uniquement les beaux moments en oubliant la douleur",
+    "es": "Memoria selectiva — Recordar solo los mejores momentos y olvidar por qué dolió",
+    "pt": "Lembrança idealizada — Recordar só os bons momentos e esquecer o que machucava"
   },
   {
     "id": "profile_checking",
@@ -303,7 +374,9 @@
     "zh": "数字脚印偷看 — 忍不住看限时动态、点赞记录或“最后在线时间”",
     "ja": "SNS足跡チェック — ストーリー・いいね・最終オンライン時刻を覗いてしまう",
     "de": "Digitales Krümelsuchen — Storys, Likes oder „Zuletzt online“-Zeitstempel checken",
-    "fr": "Vérification numérique — Guetter stories, mentions j’aime ou statut en ligne"
+    "fr": "Vérification numérique — Guetter stories, mentions j’aime ou statut en ligne",
+    "es": "Rastreo digital — Mirar historias, me gusta o última hora de conexión",
+    "pt": "Checagem digital — Olhar stories, curtidas ou horário de \"visto por último\""
   },
   {
     "id": "closure_fantasy",
@@ -312,7 +385,9 @@
     "zh": "“最后再聊清一次”幻想 — 相信只要再发一条坦诚消息就能 magically 彻底释怀",
     "ja": "最後の話し合い幻想 — もう一度だけ綺麗に話せば魔法のように区切りがつくと思う",
     "de": "Abschluss-Fantasie — Glauben, eine einzige perfekte Nachricht bringe endlich Frieden",
-    "fr": "Fantasme du dernier message — Croire qu’une discussion suffira pour clore d’un coup"
+    "fr": "Fantasme du dernier message — Croire qu’une discussion suffira pour clore d’un coup",
+    "es": "Fantasía de cierre mágico — Creer que un último mensaje traerá paz definitiva",
+    "pt": "Fantasia da última conversa — Acreditar que uma mensagem vai dar fechamento mágico"
   },
   {
     "id": "dopamine_habit",
@@ -321,9 +396,12 @@
     "zh": "发消息习惯空缺 — 比起具体某个人，只是不习惯日常琐事少了一个固定分享对象",
     "ja": "連絡習慣の空白 — 特別な未練より、日常の小ネタを送る習慣がぽっかり空いて寂しい",
     "de": "Schreibgewohnheits-Reflex — Einfach die tägliche Routine des Teilens vermissen",
-    "fr": "Réflexe d’habitude — Manque de la simple routine de partager les petits moments"
+    "fr": "Réflexe d’habitude — Manque de la simple routine de partager les petits moments",
+    "es": "Reflejo de hábito — Echar de menos compartir pequeños detalles diarios por chat",
+    "pt": "Reflexo do hábito diário — Sentir falta da rotina de mandar pequenas coisas do dia"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Peak Withdrawal Wave — Do Not Text Tonight; Surf 15 Minutes First",
@@ -373,6 +451,22 @@
       "Écrivez votre message dans une note privée (jamais dans la discussion) et attendez 24 h.",
       "Mettez ses fils et profils en sourdine pour éviter les apparitions par surprise.",
       "Écrivez plutôt à un ami de confiance pour vous changer les idées tout de suite."
+    ],
+    "esT": "Pico de abstinencia — No escribas esta noche; surfea primero 15 minutos",
+    "esD": "Estudios de neuroimagen (Fisher et al., 2010) muestran que el rechazo activa los mismos circuitos de recompensa que una abstinencia física. Cada vistazo reinicia el contador al Día 0; esperar 15 minutos deja pasar la ola química.",
+    "esS": "\"Echar de menos es una ola normal del sistema nervioso, no prueba de que deba volver. Puedo esperar 24 horas antes de decidir nada.\"",
+    "esL": [
+      "Escribe lo que quieres decir en una app privada de Notas (nunca en el chat) y espera 24 horas.",
+      "Silencia o archiva su chat y perfil para evitar emboscadas al hacer scroll.",
+      "Escribe mejor a una amistad segura (\"Necesito distracción rápida: cuéntame algo bueno de tu semana\")."
+    ],
+    "ptT": "Pico de abstinência — Não escreva hoje à noite; atravesse 15 minutos primeiro",
+    "ptD": "Pesquisas de neuroimagem (Fisher et al., 2010) mostram que a rejeição ativa o mesmo circuito de desejo da abstinência. Cada espiada no perfil zera a contagem; esperar 15 minutos deixa o pico químico cair.",
+    "ptS": "\"Sentir saudade é uma onda normal do sistema nervoso, não sinal de que devo voltar. Posso esperar 24 horas antes de decidir.\"",
+    "ptL": [
+      "Escreva o desabafo num aplicativo privado de Notas (nunca no chat) e espere 24 horas.",
+      "Silencie ou arquive a conversa e os perfis para evitar gatilhos ao abrir o celular.",
+      "Mande mensagem para um amigo seguro (\"Preciso de distração rápida — me conta algo leve da sua semana!\")."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Remplacez l’ancien créneau d’échanges par un podcast apprécié ou une promenade.",
       "Relisez votre ancrage réel dès que la nostalgie enjolivée revient.",
       "Planifiez un petit plaisir hors ligne rien que pour vous ce week-end."
+    ],
+    "esT": "Ola pasajera de nostalgia — Redirige el hueco del hábito diario",
+    "esD": "Tu claridad racional vuelve; gran parte del tirón es una franja vacía del día (café matinal, trayecto). Dos micro-rituales nuevos aceleran la calma.",
+    "esS": "\"Puedo honrar los buenos recuerdos confiando en las razones honestas por las que seguí adelante.\"",
+    "esL": [
+      "Ocupa la franja horaria en que solían hablar con un pódcast o caminata.",
+      "Relee tu ancla realista cada vez que vuelva la idealización.",
+      "Agenda un pequeño plan agradable offline para este fin de semana."
+    ],
+    "ptT": "Onda passageira de nostalgia — Redirecione o vazio do hábito",
+    "ptD": "Sua clareza racional está voltando; o puxão maior agora é uma rotina diária sem substituto.",
+    "ptS": "\"Posso respeitar boas lembranças confiando nos motivos honestos que me trouxeram até aqui.\"",
+    "ptL": [
+      "Preencha o horário antigo de mensagens com podcast favorito ou caminhada.",
+      "Releia sua âncora de realidade sempre que bater a lembrança idealizada.",
+      "Planeje um pequeno programa offline agradável no fim de semana."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Reconnaissez combien vous êtes déjà plus serein qu’il y a deux semaines.",
       "Maintenez des limites nettes sur les réseaux jusqu’à complète cicatrisation.",
       "Orientez cette énergie neuve vers un projet personnel mis en attente."
+    ],
+    "esT": "Estabilidad emocional firme — Avance real de recuperación",
+    "esD": "Observas olas pasajeras con dignidad sin actuar por impulso. Sigue invirtiendo esa energía en amistades, salud y proyectos.",
+    "esS": "\"Mi paz y mi dignidad valen mucho más que un alivio momentáneo.\"",
+    "esL": [
+      "Reconoce cuánto más sereno te sientes respecto a hace dos semanas.",
+      "Mantén limpios los límites digitales mientras termina el duelo.",
+      "Canaliza el espacio mental hacia una meta personal postergada."
+    ],
+    "ptT": "Aterramento emocional firme — Progresso real de cura",
+    "ptD": "Você observa ondas passageiras com serenidade sem agir no impulso. Siga investindo em amizades e projetos seus.",
+    "ptS": "\"Minha paz e autorrespeito valem mais que um alívio momentâneo.\"",
+    "ptL": [
+      "Reconheça o quanto está mais tranquilo do que há duas semanas.",
+      "Mantenha limites digitais limpos enquanto o ciclo fecha.",
+      "Direcione sua energia livre para uma curiosidade ou meta adiada."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_breakup_anchor_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

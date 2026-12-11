@@ -161,16 +161,82 @@
     "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
-    "title": "Plan de Sesión Body Doubling (TDAH) | DopaBrain",
-    "heroTitle": "Plan de Sesión Body Doubling (TDAH)",
-    "heroLead": "Supera el bloqueo al iniciar tareas con un sprint guiado de 25 minutos acompañado.",
-    "back": "← Wellness Lab"
+    "title": "Planificador de Sesión Body Doubling (TDAH) | DopaBrain",
+    "metaDesc": "¿Te cuesta empezar tareas aburridas a solas aunque duren 20 minutos? Evalúa 5 bloqueos de inicio en tu navegador y diseña un sprint acompañado de 25 minutos.",
+    "kicker": "ENFOQUE TDAH • PREPARACIÓN DE SESIÓN BODY DOUBLING",
+    "heroTitle": "Planificador de Sesión Body Doubling para TDAH",
+    "heroLead": "¿Te cuesta empezar tareas aburridas a solas aunque duren 20 minutos? Evalúa 5 bloqueos de inicio en tu navegador y diseña un sprint acompañado de 25 minutos.",
+    "chip1": "5 Bloqueos de inicio",
+    "chip2": "Tarjeta sprint 25 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU FRICCIÓN AL INICIAR A SOLAS (1 = FÁCIL, 5 = CONGELADO)",
+    "step1Title": "¿Qué bloquea más tu mente cuando trabajas sin compañía?",
+    "step1Sub": "Tus respuestas son 100% privadas en tu navegador: nunca se envía nada fuera.",
+    "inputLabel": "Opcional: Mi 1 objetivo concreto de 25 minutos para anunciar al inicio (100% local):",
+    "ctaBtn": "Crear mi plan sprint de Body Doubling",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE BODY DOUBLING DE 25 MINUTOS",
+    "noteTitle": "Mi declaración de inicio (un resultado claro)",
+    "meterLabel": "Impulso para arrancar la sesión",
+    "scriptTitle": "Guion breve de 2 líneas para check-in acompañado",
+    "stepsTitle": "3 pasos efectivos para que el Body Doubling funcione",
+    "stickyTitle": "¿Listo para activar tu temporizador silencioso de 25 minutos ahora mismo?",
+    "stickySub": "Abre ahora el temporizador Pomodoro gratuito",
+    "stickyBtn": "Iniciar 25m →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Preparador de Sessão Body Doubling | DopaBrain",
-    "heroTitle": "Preparador de Sessão Body Doubling",
-    "heroLead": "Quebre a paralisia ao iniciar tarefas sozinho com um sprint simples de 25 minutos.",
-    "back": "← Wellness Lab"
+    "title": "Planejador de Sessão Body Doubling (TDAH) | DopaBrain",
+    "metaDesc": "Travando para começar tarefas chatas sozinho mesmo sabendo que levam 20 minutos? Avalie 5 bloqueios locais e monte um sprint guiado de 25 minutos.",
+    "kicker": "FOCO TDAH • PREPARAÇÃO DE SESSÃO BODY DOUBLING",
+    "heroTitle": "Planejador de Sessão Body Doubling para TDAH",
+    "heroLead": "Travando para começar tarefas chatas sozinho mesmo sabendo que levam 20 minutos? Avalie 5 bloqueios locais e monte um sprint guiado de 25 minutos.",
+    "chip1": "5 Travas de início",
+    "chip2": "Cartão sprint 25 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA FRICÇÃO AO INICIAR SOZINHO (1 = FÁCIL, 5 = PARALISADO)",
+    "step1Title": "O que mais trava seu cérebro ao trabalhar sozinho numa tarefa?",
+    "step1Sub": "Suas respostas ficam 100% privadas no seu navegador — nada sai do dispositivo.",
+    "inputLabel": "Opcional: Minha 1 meta concreta de 25 minutos para anunciar no check-in (100% local):",
+    "ctaBtn": "Montar meu plano de sprint Body Doubling",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO BODY DOUBLING DE 25 MINUTOS",
+    "noteTitle": "Minha declaração de check-in (uma entrega clara)",
+    "meterLabel": "Impulso de início da sessão",
+    "scriptTitle": "Roteiro rápido de 2 linhas para check-in em dupla",
+    "stepsTitle": "3 ações comprovadas que destravam o Body Doubling",
+    "stickyTitle": "Pronto para iniciar seu cronômetro focado de 25 minutos agora?",
+    "stickySub": "Abra o Timer Pomodoro gratuito em seguida",
+    "stickyBtn": "Iniciar 25m →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "ADHS Body-Doubling-Session-Planer | DopaBrain",
@@ -273,6 +339,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "blank_start_wall",
@@ -281,7 +348,9 @@
     "zh": "目标过于模糊 — 只写了“收拾房间”而不是一个可见的微步骤",
     "ja": "曖昧なタスクの壁 — 「部屋を片付ける」など大きすぎて最初の1手が見えない",
     "de": "Vage Aufgabenwand — „Zimmer aufräumen“ statt eines konkreten Mini-Schritts",
-    "fr": "Tâche trop vague — S’asseoir devant « ranger » au lieu d’une micro-étape claire"
+    "fr": "Tâche trop vague — S’asseoir devant « ranger » au lieu d’une micro-étape claire",
+    "es": "Muro de tarea vaga — Sentarte con \"ordenar el cuarto\" en lugar de un micropaso visible",
+    "pt": "Muro da tarefa vaga — Sentar pensando em \"arrumar tudo\" em vez de um micropasso claro"
   },
   {
     "id": "time_blindness",
@@ -290,7 +359,9 @@
     "zh": "时间盲区 — 还没点开正事文件，先刷了 45 分钟手机也没察觉",
     "ja": "時間盲（タイムブラインド） — ファイルを開く前に45分経っているのに気づかない",
     "de": "Zeitblindheit — 45 Minuten scrollen, bevor die eigentliche Datei überhaupt offen ist",
-    "fr": "Cécité temporelle — Laisser filer 45 minutes avant même d’ouvrir le bon fichier"
+    "fr": "Cécité temporelle — Laisser filer 45 minutes avant même d’ouvrir le bon fichier",
+    "es": "Ceguera temporal — Perder 45 minutos haciendo scroll antes de abrir el archivo real",
+    "pt": "Cegueira temporal — Perder 45 minutos no feed antes sequer de abrir o arquivo"
   },
   {
     "id": "low_dopamine_chore",
@@ -299,7 +370,9 @@
     "zh": "枯燥行政阻力 — 表格、邮件或琐事毫无即时成就反馈，极难启动",
     "ja": "退屈な事務作業の重さ — 書類・メール・雑務など即時報酬がないと動き出せない",
     "de": "Trockener Papierkram — E-Mails, Formulare oder Routinen ohne direkten Dopamin-Anreiz",
-    "fr": "Corvée sans dopamine — E-mails ou papiers sans récompense immédiate"
+    "fr": "Corvée sans dopamine — E-mails ou papiers sans récompense immédiate",
+    "es": "Fricción por rutina aburrida — Trámites, correos o tareas sin recompensa inmediata",
+    "pt": "Arrasto de tarefa chata — Burocracia, e-mails ou obrigações sem recompensa imediata"
   },
   {
     "id": "distraction_drift",
@@ -308,7 +381,9 @@
     "zh": "中途切走神 — 刚开头 3 分钟就忍不住跳去不相关标签页",
     "ja": "作業中のタブ脱線 — 始めて3分で別の関係ないタブに飛んでしまう",
     "de": "Tab-Drift mittendrin — Drei Minuten nach Start schon in fremde Tabs abbiegen",
-    "fr": "Dérive d’onglets — Sauter vers un autre onglet 3 minutes après avoir commencé"
+    "fr": "Dérive d’onglets — Sauter vers un autre onglet 3 minutes après avoir commencé",
+    "es": "Salto de pestañas a mitad — Cambiar a pestañas irrelevantes a los 3 minutos de empezar",
+    "pt": "Fuga de abas no meio — Pular para abas aleatórias 3 minutos após começar"
   },
   {
     "id": "isolation_slump",
@@ -317,9 +392,12 @@
     "zh": "独处静默低谷 — 一个人闷头坐在安静房间里缺乏温和的外部同伴感",
     "ja": "ひとり空間の失速 — 静かな部屋で孤独に作業すると適度な緊張感が保てない",
     "de": "Stille-Allein-Einbruch — Allein im ruhigen Zimmer fehlt ein sanfter sozialer Anker",
-    "fr": "Creux de solitude — Travailler seul en silence prive d’un léger cadre social"
+    "fr": "Creux de solitude — Travailler seul en silence prive d’un léger cadre social",
+    "es": "Aislamiento en silencio — Trabajar completamente a solas reduce el anclaje social suave",
+    "pt": "Isolamento silencioso — Trabalhar sozinho no silêncio reduz a ancoragem social leve"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Solo Friction — Use Structured 2-Min Check-In + 25-Min Parallel Work",
@@ -369,6 +447,22 @@
       "Avant de lancer le chrono de 25 min, n’ouvrez QUE le document ou l’onglet nécessaire.",
       "Travaillez avec un binôme en sourdine, un stream d’étude ou dans un café.",
       "Faites le point à la 25e minute : même 60 % d’avancement brise le blocage."
+    ],
+    "esT": "Fricción alta a solas — Usa check-in de 2 min + 25 min en paralelo",
+    "esD": "El Body Doubling ofrece un ancla social amable y sin juicios que reduce el bloqueo de inicio y la ceguera temporal, ya sea en llamada en silencio, en un café o en una sala virtual.",
+    "esS": "\"¡Hola! Durante los próximos 25 minutos mi ÚNICO objetivo es [una tarea concreta]. Vuelvo a :30 para contarte cómo quedó.\"",
+    "esL": [
+      "Abre SOLO el documento o pestaña necesaria ANTES de pulsar el temporizador de 25 minutos.",
+      "Conéctate con alguien en llamada muda, un stream de estudio o una mesa de café tranquila.",
+      "Celebra cerrar al minuto 25: incluso avanzar un 60% ya rompe el muro de evitación."
+    ],
+    "ptT": "Alta fricção sozinho — Use check-in de 2 min + 25 min em paralelo",
+    "ptD": "O Body Doubling oferece uma âncora social leve e sem julgamentos que reduz a paralisia inicial e a cegueira temporal — por chamada no mudo, café ou sala virtual.",
+    "ptS": "\"Oi! Nos próximos 25 minutos minha ÚNICA meta é [uma tarefa concreta]. Volto às :30 com um resumo rápido!\"",
+    "ptL": [
+      "Abra APENAS o documento ou aba necessária ANTES de ligar o timer de 25 minutos.",
+      "Pareie com um amigo no mudo, live study-with-me ou mesa tranquila em cafeteria.",
+      "Comemore o check-out no minuto 25 — até 60% feito já quebra o bloqueio de evitação."
     ]
   },
   "mid": {
@@ -419,6 +513,22 @@
       "Réduisez la cible pour qu’elle tienne aisément en 25 minutes.",
       "Posez le téléphone hors de portée jusqu’à la pause de 5 minutes.",
       "Enchaînez deux blocs de 25 minutes séparés par 5 minutes d’étirements."
+    ],
+    "esT": "Desvío moderado — Añade cuenta atrás visible y revisión a mitad",
+    "esD": "Arrancas bien cuando la meta es concreta; mantener un reloj visible y un mensaje breve de cierre evita abrir otras pestañas.",
+    "esS": "\"Una pestaña abierta, 25 minutos visibles y un mensaje rápido al sonar la campana.\"",
+    "esL": [
+      "Reduce tu meta para que quepa claramente dentro de 25 minutos.",
+      "Deja el teléfono fuera de alcance hasta el descanso de 5 minutos.",
+      "Encadena dos bloques de 25 minutos con un estiramiento breve entre ambos."
+    ],
+    "ptT": "Desvio moderado — Adicione contagem visível e checagem rápida",
+    "ptD": "Você começa quando o alvo é concreto; manter um timer visível e check-out por texto evita fugir para outras abas.",
+    "ptS": "\"Uma aba aberta, 25 minutos visíveis, check-in rápido quando o alarme tocar.\"",
+    "ptL": [
+      "Encolha a meta para caber com folga em 25 minutos.",
+      "Deixe o celular longe do alcance até a pausa de 5 minutos.",
+      "Empilhe dois blocos de 25 minutos com alongamento leve no intervalo."
     ]
   },
   "high": {
@@ -469,9 +579,26 @@
       "Regroupez l’administratif hebdomadaire sur un créneau fixe le vendredi.",
       "Partagez vos petites victoires avec un binôme.",
       "Profitez ensuite d’un bureau dégagé et d’une soirée libre."
+    ],
+    "esT": "Flujo sólido de ejecución — Usa el Body Doubling como impulso extra",
+    "esD": "Tu capacidad de arranque es estable. Reserva el acompañamiento para días de tareas administrativas pesadas.",
+    "esS": "\"La presencia paralela convierte tareas pesadas en logros sencillos de 25 minutos.\"",
+    "esL": [
+      "Agrupa trámites aburridos semanales en una sola hora de Body Doubling los viernes.",
+      "Comparte pequeños logros con un compañero para mantener el ritmo ligero.",
+      "Disfruta tu escritorio despejado al terminar."
+    ],
+    "ptT": "Bom ritmo de execução — Use o Body Doubling como acelerador bônus",
+    "ptD": "Seu arranque está firme. Guarde sessões em dupla para dias de burocracia chata quando quiser mais leveza.",
+    "ptS": "\"Presença paralela transforma tarefas chatas em vitórias fáceis de 25 minutos.\"",
+    "ptL": [
+      "Agrupe tarefas chatas da semana em 1 hora de Body Doubling na sexta.",
+      "Troque vitórias rápidas com um parceiro para manter o embalo divertido.",
+      "Curta sua mesa limpa e noite tranquila depois."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_body_doubling_prep_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

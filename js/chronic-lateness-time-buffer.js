@@ -161,16 +161,82 @@
     "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
-    "title": "Planificador de Margen de Salida contra la Ceguera Temporal | DopaBrain",
-    "heroTitle": "Planificador de Margen de Salida contra la Ceguera Temporal",
-    "heroLead": "Evita llegar 10 min tarde calculando hacia atrás los minutos ocultos de transición.",
-    "back": "← Wellness Lab"
+    "title": "Planificador de Ceguera Temporal y Margen de Salida | DopaBrain",
+    "metaDesc": "¿Siempre llegas 10 minutos tarde porque \"una cosita rápida más\" se comió tu margen? Audita 5 trampas de falacia de planificación y calcula tu hora real de salida.",
+    "kicker": "FUNCIÓN EJECUTIVA • CEGUERA TEMPORAL Y MARGEN DE SALIDA",
+    "heroTitle": "Planificador contra la Ceguera Temporal y Salidas con Margen",
+    "heroLead": "¿Llegas 10 minutos tarde casi siempre porque \"algo rápido antes de salir\" se tragó tu margen? Audita 5 trampas del tiempo y arma tu cuenta atrás de salida.",
+    "chip1": "5 Trampas de tiempo",
+    "chip2": "Margen hacia atrás",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • DETECTA DÓNDE SE FUGAN TUS MINUTOS (1 = PUNTUAL, 5 = SIEMPRE APURADO)",
+    "step1Title": "¿Dónde desaparecen esos 12 minutos ocultos antes de cruzar la puerta?",
+    "step1Sub": "Tus datos quedan 100% locales en tu navegador.",
+    "inputLabel": "Opcional: Mi próxima cita y mi hora real de \"zapatos puestos\" (100% local):",
+    "ctaBtn": "Calcular mi margen realista de salida",
+    "resultBadge": "PASO 2 • TU PROTOCOLO ANTI-CEGUERA TEMPORAL DE SALIDA",
+    "noteTitle": "Mi hora firme de \"puerta cerrada\"",
+    "meterLabel": "Calma y margen de llegada",
+    "scriptTitle": "Regla de cero tareas de último minuto",
+    "stepsTitle": "3 soluciones rápidas para la ceguera temporal y las prisas",
+    "stickyTitle": "¿Quieres un reloj visible para hacer tangible el tiempo de preparación?",
+    "stickySub": "Abre gratis el Temporizador de Cuenta Atrás Visible",
+    "stickyBtn": "Abrir reloj →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Planejador de Margem de Saída contra Cegueira Temporal | DopaBrain",
-    "heroTitle": "Planejador de Margem de Saída contra Cegueira Temporal",
-    "heroLead": "Pare de se atrasar 10 min somando transições invisíveis e alarmes reversos.",
-    "back": "← Wellness Lab"
+    "title": "Planejador contra Cegueira Temporal e Margem de Saída | DopaBrain",
+    "metaDesc": "Sempre chegando 10 minutos atrasado porque \"só mais uma coisinha\" comeu seu tempo? Audite 5 armadilhas de planejamento e monte sua rotina regressiva de saída.",
+    "kicker": "FUNÇÃO EXECUTIVA • CEGUEIRA TEMPORAL E MARGEM DE SAÍDA",
+    "heroTitle": "Planejador contra Cegueira Temporal e Margem de Saída",
+    "heroLead": "Sempre correndo 10 minutos atrasado porque \"algo rapidinho\" engoliu sua margem? Mapeie 5 armadilhas temporais localmente e construa saída sem correria.",
+    "chip1": "5 Armadilhas do tempo",
+    "chip2": "Margem regressiva",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • VEJA ONDE OS MINUTOS SOMEM ANTES DE SAIR (1 = NO PRAZO, 5 = CORRENDO)",
+    "step1Title": "Onde desaparecem os 12 minutos escondidos antes de fechar a porta?",
+    "step1Sub": "Tudo fica 100% privado no seu navegador local.",
+    "inputLabel": "Opcional: Meu próximo compromisso e hora real de sair com calçado (100% local):",
+    "ctaBtn": "Calcular minha margem regressiva de saída",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO ANTI-ATRASO E MARGEM REAL",
+    "noteTitle": "Minha hora firme de \"sair pela porta\"",
+    "meterLabel": "Calma e folga na chegada",
+    "scriptTitle": "Regra de zero tarefas nos últimos minutos",
+    "stepsTitle": "3 ajustes rápidos contra cegueira temporal e atraso crônico",
+    "stickyTitle": "Quer um relógio visível para tornar o tempo de preparo concreto?",
+    "stickySub": "Abra o Temporizador Visível gratuito em seguida",
+    "stickyBtn": "Abrir timer →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "Zeitblindheit & Realistischer Abfahrts-Puffer-Planer | DopaBrain",
@@ -273,6 +339,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "best_case_commute",
@@ -281,7 +348,9 @@
     "zh": "按最理想路况估算 — 总拿最快一次 20 分钟算时间，而不是平均 32 分钟",
     "ja": "最短記録で計算 — 平均32分ではなく、一番早かった20分を基準にしてしまう",
     "de": "Best-Case-Fahrtzeit — Mit dem Rekordwert von 20 Min. statt realer 32 Min. rechnen",
-    "fr": "Calcul idéal — Compter 20 min de trajet record au lieu des 32 min habituelles"
+    "fr": "Calcul idéal — Compter 20 min de trajet record au lieu des 32 min habituelles",
+    "es": "Cálculo del mejor tráfico posible — Usar el récord de 20 min en vez del promedio real de 32 min",
+    "pt": "Conta do melhor trânsito — Usar o recorde de 20 min em vez da média real de 32 min"
   },
   {
     "id": "one_more_task_trap",
@@ -290,7 +359,9 @@
     "zh": "“只要 2 分钟”陷阱 — 出门前 6 分钟还要顺手洗碗或回一封邮件",
     "ja": "「あと2分だけ」の罠 — 出発6分前に洗い物やメール返信を始めてしまう",
     "de": "„Nur 2 Minuten“-Falle — 6 Min. vor Abfahrt noch schnell abspülen oder mailen",
-    "fr": "Piège du « juste 2 min » — Lancer la vaisselle ou un e-mail 6 min avant de partir"
+    "fr": "Piège du « juste 2 min » — Lancer la vaisselle ou un e-mail 6 min avant de partir",
+    "es": "Trampa de \"solo 2 minutos\" — Empezar platos o un correo 6 minutos antes de salir",
+    "pt": "Armadilha do \"só 2 minutinhos\" — Começar louça ou e-mail 6 minutos antes de sair"
   },
   {
     "id": "invisible_transitions",
@@ -299,7 +370,9 @@
     "zh": "隐形衔接耗时 — 漏算找钥匙、等电梯、停车和走到门口的时间",
     "ja": "見えない移動ロス — 鍵探し・エレベーター待ち・駐車・徒歩の分数を抜かす",
     "de": "Unsichtbare Übergänge — Schlüssel, Aufzug, Parken und Fußweg vergessen",
-    "fr": "Transitions invisibles — Oublier clés, ascenseur, stationnement et marche d’entrée"
+    "fr": "Transitions invisibles — Oublier clés, ascenseur, stationnement et marche d’entrée",
+    "es": "Minutos invisibles de transición — Olvidar llaves, ascensor, aparcar y caminar a la entrada",
+    "pt": "Minutos invisíveis de transição — Esquecer chaves, elevador, vaga e caminhada até a porta"
   },
   {
     "id": "clock_blind_prep",
@@ -308,7 +381,9 @@
     "zh": "缺少中段提醒铃 — 准备过程中没有“提前 15 分钟停手”声音提示",
     "ja": "準備中のアラーム不在 — 15分前の「作業ストップ通知」なしで支度してしまう",
     "de": "Ohne Vorwarn-Signal — Sich fertig machen ohne 15-Minuten-Warnton",
-    "fr": "Préparation sans repère — Se préparer sans alarme de rappel à -15 minutes"
+    "fr": "Préparation sans repère — Se préparer sans alarme de rappel à -15 minutes",
+    "es": "Preparación sin alarma intermedia — Vestirte sin un aviso sonoro a 15 minutos de salir",
+    "pt": "Preparo sem alarme no meio — Arrumar-se sem um toque de aviso 15 min antes"
   },
   {
     "id": "waiting_boredom_dread",
@@ -317,9 +392,12 @@
     "zh": "抗拒早到等待 — 为了不想早到干等 5 分钟，下意识拖延出门",
     "ja": "早着きへの退屈感 — 5分待つのが退屈で、無意識に出発を遅らせてしまう",
     "de": "Angst vor dem Warten — Abfahrt verzögern, um nicht 5 Min. ruhig warten zu müssen",
-    "fr": "Peur d’attendre tôt — Retarder le départ pour éviter 5 minutes d’attente calme"
+    "fr": "Peur d’attendre tôt — Retarder le départ pour éviter 5 minutes d’attente calme",
+    "es": "Miedo a llegar temprano — Retrasar la salida para evitar 5 minutos de espera tranquila",
+    "pt": "Medo de chegar cedo — Adiar a saída para não esperar 5 minutos em silêncio"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Strong Time Blindness — Add +15 Min Hidden-Transition Buffer & Two Audio Chimes",
@@ -369,6 +447,22 @@
       "Ajoutez +15 min fixes à chaque temps GPS (clés, chaussures, parking, marche).",
       "Réglez 2 alarmes nommées : « Tout stopper & préparer » (-20 min) et « Sortir MAINTENANT » (-5 min).",
       "Emportez un petit plaisir de 10 min (livre, podcast) pour apprécier d’arriver en avance."
+    ],
+    "esT": "Ceguera temporal marcada — Suma +15 min de transición y dos avisos sonoros",
+    "esD": "La investigación sobre Falacia de Planificación (Kahneman y Tversky) muestra que calculamos el escenario ideal olvidando llaves, ascensor y aparcamiento. Planificar hacia atrás para llegar 10 min antes con un pódcast elimina el cortisol de correr.",
+    "esS": "\"Cero tareas nuevas en los últimos 15 minutos — prefiero leer tranquilo 8 minutos antes que correr sin aliento.\"",
+    "esL": [
+      "Suma +15 minutos fijos a cualquier estimado del GPS por calzado, llaves, ascensor y entrada.",
+      "Pon 2 alarmas con etiqueta: \"Soltar todo y empacar\" (-20 min) y \"Cerrar puerta YA\" (-5 min).",
+      "Lleva un gusto breve para esos 10 minutos de margen (libro, pódcast o café)."
+    ],
+    "ptT": "Cegueira temporal forte — Adicione +15 min de transição e dois alarmes claros",
+    "ptD": "A pesquisa da Falácia do Planejamento (Kahneman & Tversky) mostra que estimamos o cenário perfeito esquecendo chaves, elevador e estacionamento. Planejar de trás para frente mirando chegar 10 min antes corta a correria.",
+    "ptS": "\"Zero tarefas novas nos últimos 15 minutos — prefiro ler tranquilo 8 minutos antes do que correr sem fôlego.\"",
+    "ptL": [
+      "Some +15 minutos fixos a qualquer tempo de GPS para sapatos, chaves, elevador e caminhada.",
+      "Configure 2 alarmes nomeados: \"Parar tudo e arrumar mochila\" (-20 min) e \"Passar pela porta AGORA\" (-5 min).",
+      "Leve uma recompensa curta para os 10 min de folga (podcast, música ou café)."
     ]
   },
   "mid": {
@@ -419,6 +513,22 @@
       "Regroupez clés, portefeuille et écouteurs sur un plateau près de l’entrée.",
       "Basez-vous sur la durée moyenne réelle, jamais sur le meilleur trajet.",
       "Gardez une marge de 10 min dans l’agenda avant chaque rendez-vous."
+    ],
+    "esT": "Apuro ocasional al final — Prepara bolso junto a la puerta y fija aviso a -15 min",
+    "esD": "Tu cálculo suele acercarse; eliminar los 5 minutos finales buscando llaves o cartera vuelve fluida la salida.",
+    "esS": "\"Llaves y bolso junto a la puerta la noche anterior; cero tareas nuevas 15 minutos antes.\"",
+    "esL": [
+      "Deja cartera, llaves y cargador en una sola bandeja junto a la salida.",
+      "Usa tiempo promedio real de trayecto y nunca el mínimo histórico.",
+      "Guarda un colchón de 10 minutos entre llamadas o traslados."
+    ],
+    "ptT": "Correria ocasional no final — Deixe tudo perto da porta e use aviso de 15 min",
+    "ptD": "Seu cálculo quase fecha; eliminar os 5 minutos finais procurando chaves deixa tudo leve.",
+    "ptS": "\"Chaves e mochila na porta na véspera; nenhuma tarefa nova faltando 15 minutos.\"",
+    "ptL": [
+      "Centralize carteira, chaves e carregador numa bandeja fixa na saída.",
+      "Use o tempo médio real de trajeto em vez do melhor tempo da semana.",
+      "Reserve 10 minutos de respiro entre reuniões ou compromissos."
     ]
   },
   "high": {
@@ -469,9 +579,26 @@
       "Continuez à savourer vos 5–10 min de marge à l’arrivée.",
       "Utilisez ces minutes calmes pour respirer plutôt que vérifier vos e-mails.",
       "Partagez gentiment des horaires réalistes lors des sorties de groupe."
+    ],
+    "esT": "Ritmo puntual y sereno — Margen generoso de tiempo",
+    "esD": "Llegar sin prisas protege tu sistema nervioso y marca un tono calmo en cada encuentro.",
+    "esS": "\"Llego sereno, respiro una vez y empiezo claro.\"",
+    "esL": [
+      "Sigue disfrutando tus colchones de 5–10 minutos al llegar.",
+      "Usa los minutos tempranos para respirar tranquilo antes de mirar correos.",
+      "Comparte hábitos realistas de horario al coordinar planes en grupo."
+    ],
+    "ptT": "Ritmo pontual e tranquilo — Boa margem de tempo",
+    "ptD": "Chegar sem pressa protege seu sistema nervoso e traz presença calma para cada encontro.",
+    "ptS": "\"Chego calmo, respiro fundo uma vez e começo inteiro.\"",
+    "ptL": [
+      "Continue preservando seus 5–10 minutos de folga na chegada.",
+      "Use os minutos iniciais para respirar em vez de checar e-mails correndo.",
+      "Ajude grupos a estimarem horários reais com margem."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_time_buffer_planner_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

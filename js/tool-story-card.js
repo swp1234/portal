@@ -521,6 +521,101 @@
         takeaway: 'Consistent pink/brown sound masking helps smooth sudden ambient noise spikes.'
       });
     }
+    if (slug === 'kpop-position') {
+      var kpTitle = getText('result-title') || getText('result-en') || 'K-Pop Role Archetype';
+      var kpSub = getText('result-subtitle') || 'Stage & creative chemistry profile from 12 scenarios.';
+      var kpDesc = getText('result-desc') || kpSub;
+      var kpEmoji = getText('result-emoji') || '🎤';
+      var barRows = document.querySelectorAll('#spectrum-bars > *');
+      var kpMetrics = [];
+      for (var bIdx = 0; bIdx < barRows.length && kpMetrics.length < 3; bIdx++) {
+        var rowText = (barRows[bIdx].textContent || '').replace(/\s+/g, ' ').trim();
+        var pctMatch = rowText.match(/(\d{1,3})\s*%/);
+        var pctVal = pctMatch ? Math.max(10, Math.min(100, parseInt(pctMatch[1], 10))) : 78;
+        var labelPart = rowText.replace(/\d{1,3}\s*%/, '').trim() || ('Role Axis ' + (kpMetrics.length + 1));
+        kpMetrics.push({
+          label: labelPart.slice(0, 26),
+          pct: pctVal,
+          valueText: pctVal + '%',
+          color: ['#ec4899', '#a855f7', '#38bdf8'][kpMetrics.length]
+        });
+      }
+      if (!kpMetrics.length) {
+        kpMetrics.push({ label: 'Stage Presence', pct: 88, valueText: 'High', color: '#ec4899' });
+        kpMetrics.push({ label: 'Team Synergy', pct: 82, valueText: 'Active', color: '#a855f7' });
+      }
+      return Object.assign(base, {
+        emoji: kpEmoji,
+        accent: '#e91e63',
+        accent2: '#8b5cf6',
+        headline: kpTitle,
+        subtitle: kpSub,
+        metrics: kpMetrics,
+        takeawayLabel: 'ROLE SNAPSHOT',
+        takeaway: kpDesc
+      });
+    }
+    if (slug === 'detox-timer') {
+      var dtTitle = getText('complete-title') || 'Digital Detox Session';
+      var dtMsg = getText('complete-message') || 'Browser-local screen-free focus & dopamine reset checkpoint.';
+      var dtTime = getText('result-time') || getText('total-time') || '25m';
+      var dtStreak = getText('result-streak') || getText('total-sessions') || '1';
+      var dtRate = getText('success-rate') || '100%';
+      return Object.assign(base, {
+        emoji: '🌿',
+        accent: '#00b894',
+        accent2: '#0984e3',
+        headline: dtTitle,
+        subtitle: dtMsg,
+        metrics: [
+          { label: 'Focus Duration', pct: 90, valueText: dtTime, color: '#00b894' },
+          { label: 'Streak / Sessions', pct: 82, valueText: String(dtStreak), color: '#38bdf8' },
+          { label: 'Completion Rate', pct: Math.max(15, Math.min(100, parseInt(dtRate, 10) || 100)), valueText: dtRate, color: '#a855f7' }
+        ],
+        takeawayLabel: 'ATTENTION RESTORATION',
+        takeaway: 'Screen-free focus blocks reduce variable-reward arousal and restore directed attention.'
+      });
+    }
+    if (slug === 'fortune-cookie') {
+      var fcText = getText('fortune-text') || 'Your daily clarity prompt awaits.';
+      var fcNum = getText('lucky-number') || '7';
+      var fcColor = getText('lucky-color') || 'Gold';
+      var fcMood = getText('lucky-mood') || 'Calm';
+      var fcCount = getText('cookie-count') || '1';
+      return Object.assign(base, {
+        emoji: '🥠',
+        accent: '#f59e0b',
+        accent2: '#ec4899',
+        headline: fcMood + ' Fortune #' + fcNum,
+        subtitle: fcText,
+        metrics: [
+          { label: 'Lucky Number', pct: 85, valueText: '#' + fcNum, color: '#f59e0b' },
+          { label: 'Daily Color', pct: 80, valueText: fcColor, color: '#ec4899' },
+          { label: 'Cookies Opened', pct: Math.min(100, Math.max(25, (parseInt(fcCount, 10) || 1) * 20)), valueText: String(fcCount), color: '#38bdf8' }
+        ],
+        takeawayLabel: 'DAILY REFLECTION',
+        takeaway: fcText
+      });
+    }
+    if (slug === 'animal-personality') {
+      var apTitle = getText('resultTitle') || h1 || 'Spirit Animal Archetype';
+      var apSub = getText('resultSubtitle') || 'Wilderness temperament & social instinct profile.';
+      var apDesc = getText('resultCharacteristics') || apSub;
+      var apEmoji = getText('resultAnimalIcon') || '🦊';
+      return Object.assign(base, {
+        emoji: apEmoji,
+        accent: '#10b981',
+        accent2: '#6366f1',
+        headline: apTitle,
+        subtitle: apSub,
+        metrics: [
+          { label: 'Instinct Clarity', pct: 88, valueText: 'High', color: '#10b981' },
+          { label: 'Pack Synergy', pct: 84, valueText: 'Balanced', color: '#818cf8' }
+        ],
+        takeawayLabel: 'ARCHETYPE INSIGHT',
+        takeaway: apDesc
+      });
+    }
     return Object.assign(base, {
       emoji: '✨',
       headline: getText('verdictTitle') || h1,

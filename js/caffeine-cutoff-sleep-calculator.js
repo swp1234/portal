@@ -163,16 +163,82 @@
     "stickyBtn": "睡眠サウンド →"
   },
   "es": {
-    "title": "Planificador de Corte de Cafeína y Sueño Profundo | DopaBrain",
-    "heroTitle": "Planificador de Corte de Cafeína y Sueño Profundo",
-    "heroLead": "Protege tu sueño reparador ajustando tu hora límite según la vida media de la cafeína.",
-    "back": "← Wellness Lab"
+    "title": "Hora Límite de Cafeína y Plan de Sueño Profundo | DopaBrain",
+    "metaDesc": "¿Te duermes sin problema tras un café a las 16:00 pero despiertas poco descansado? Revisa 5 hábitos ocultos con la cafeína y fija tu ventana segura de sueño profundo.",
+    "kicker": "CIENCIA DEL SUEÑO • VIDA MEDIA DE LA CAFEÍNA Y HORA LÍMITE",
+    "heroTitle": "Calculadora de Corte de Cafeína y Sueño Profundo",
+    "heroLead": "¿Te duermes rápido tras un café a media tarde pero amaneces espeso? Audita 5 trampas ocultas de cafeína en tu navegador y protege tu fase de sueño profundo.",
+    "chip1": "5 Trampas de cafeína",
+    "chip2": "Regla de vida media",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • REVISA TUS HÁBITOS DIARIOS DE CAFEÍNA (1 = LIMPIO, 5 = ALTO IMPACTO)",
+    "step1Title": "¿Cómo podría la cafeína residual estar adelgazando tu sueño profundo?",
+    "step1Sub": "Todo permanece 100% privado en tu navegador local.",
+    "inputLabel": "Opcional: Mi hora ideal de dormir y mi límite para el último café (100% local):",
+    "ctaBtn": "Calcular mi protocolo de cafeína y sueño",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE HORARIO DE CAFEÍNA",
+    "noteTitle": "Mi ancla personal de hora límite",
+    "meterLabel": "Protección del sueño profundo",
+    "scriptTitle": "Alternativa práctica para la tarde",
+    "stepsTitle": "3 reglas con respaldo científico para dormir más profundo",
+    "stickyTitle": "¿Listo para cuidar el sueño de ondas lentas de esta noche?",
+    "stickySub": "Abre el mezclador gratuito de Lluvia y Ruido Marrón",
+    "stickyBtn": "Sonidos para dormir →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Planejador de Horário Limite de Cafeína e Sono | DopaBrain",
-    "heroTitle": "Planejador de Horário Limite de Cafeína e Sono",
-    "heroLead": "Proteja seu sono profundo auditando fontes ocultas de cafeína à tarde.",
-    "back": "← Wellness Lab"
+    "title": "Horário de Corte da Cafeína e Plano de Sono Profundo | DopaBrain",
+    "metaDesc": "Dorme normal após um café às 16h, mas acorda cansado? Audite 5 armadilhas ocultas da cafeína e defina sua janela segura para sono profundo.",
+    "kicker": "CIÊNCIA DO SONO • MEIA-VIDA E CORTE DA CAFEÍNA",
+    "heroTitle": "Calculadora de Corte da Cafeína para Sono Profundo",
+    "heroLead": "Pega no sono fácil após um café à tarde mas acorda sem energia? Audite 5 fontes ocultas localmente e defina sua janela segura de corte.",
+    "chip1": "5 Armadilhas de cafeína",
+    "chip2": "Regra de meia-vida",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS HÁBITOS DIÁRIOS DE CAFEÍNA (1 = LIMPO, 5 = ALTO IMPACTO)",
+    "step1Title": "Como a cafeína residual pode estar afinando seu sono profundo?",
+    "step1Sub": "Suas respostas ficam 100% privadas no seu navegador.",
+    "inputLabel": "Opcional: Minha meta de horário para dormir e corte do último café (100% local):",
+    "ctaBtn": "Montar meu protocolo de cafeína e sono",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE HORÁRIO DA CAFEÍNA",
+    "noteTitle": "Meu horário-limite pessoal",
+    "meterLabel": "Segurança do sono profundo",
+    "scriptTitle": "Troca prática para a tarde",
+    "stepsTitle": "3 regras baseadas em evidência para dormir melhor",
+    "stickyTitle": "Pronto para proteger seu sono profundo de ondas lentas hoje à noite?",
+    "stickySub": "Abra o mixer gratuito de Chuva e Ruído Marrom",
+    "stickyBtn": "Sons do sono →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "late_afternoon_cup",
@@ -285,7 +352,9 @@
     "zh": "下午 2 点后摄入咖啡或能量饮料 — 睡前 8–10 小时内仍有咖啡因",
     "ja": "14時以降のコーヒー・エナドリ — 就寝8〜10時間以内にカフェイン摂取",
     "de": "Kaffee/Energy ab 14 Uhr — Koffein innerhalb von 8–10 Stunden vor dem Schlafen",
-    "fr": "Café ou boisson énergisante après 14 h — Prise à moins de 8–10 h du coucher"
+    "fr": "Café ou boisson énergisante après 14 h — Prise à moins de 8–10 h du coucher",
+    "es": "Café o bebida energética tras las 14:00 — Cafeína a menos de 8–10 horas de dormir",
+    "pt": "Café ou energético após 14h — Cafeína a menos de 8–10 horas da hora de dormir"
   },
   {
     "id": "instant_wake_coffee",
@@ -294,7 +363,9 @@
     "zh": "醒后 10 分钟内立刻喝浓咖啡 — 还没先喝水就用咖啡因冲刺",
     "ja": "起床10分以内のコーヒー — 水を飲む前に濃いコーヒーから1日を開始",
     "de": "Sofort-Kaffee beim Aufwachen — Starker Kaffee in den ersten 10 Min vor Wasser",
-    "fr": "Café dès les 10 premières min — Boire un café fort au réveil avant même de s’hydrater"
+    "fr": "Café dès les 10 premières min — Boire un café fort au réveil avant même de s’hydrater",
+    "es": "Café inmediato al despertar — Tomar café fuerte en los primeros 10 minutos antes de beber agua",
+    "pt": "Café nos primeiros 10 min — Tomar café forte logo ao acordar antes de beber água"
   },
   {
     "id": "hidden_caffeine_sources",
@@ -303,7 +374,9 @@
     "zh": "午后隐形咖啡因 — 较晚时间喝绿茶、红茶、可乐、黑巧或运动补剂",
     "ja": "夕方の隠れカフェイン — 緑茶・紅茶・コーラ・高カカオチョコやサプリ",
     "de": "Versteckte Nachmittagsquellen — Grüner/schwarzer Tee, Cola, dunkle Schokolade spät",
-    "fr": "Sources cachées tardives — Thé vert/noir, cola, chocolat noir ou booster"
+    "fr": "Sources cachées tardives — Thé vert/noir, cola, chocolat noir ou booster",
+    "es": "Fuentes ocultas por la tarde — Té verde/negro, refresco de cola, chocolate negro o preentreno",
+    "pt": "Fontes ocultas à tarde — Chá verde/preto, refrigerante de cola ou chocolate amargo tarde"
   },
   {
     "id": "unrestorative_sleep",
@@ -312,7 +385,9 @@
     "zh": "睡够 7–8 小时仍晨起发懵 — 入睡没问题但醒来总还要靠咖啡提神",
     "ja": "7〜8時間寝ても朝だるい — 寝付きは良いのに起床後にまたコーヒーが必要になる",
     "de": "Müde trotz 7–8 Std Schlaf — Schnell einschlafen, doch morgens benommen aufwachen",
-    "fr": "Fatigué malgré 7–8 h de sommeil — S’endormir bien mais se réveiller embrumé"
+    "fr": "Fatigué malgré 7–8 h de sommeil — S’endormir bien mais se réveiller embrumé",
+    "es": "Cansancio pese a 7–8 horas — Dormir corrido pero despertar pesado pidiendo más cafeína",
+    "pt": "Acordar cansado com 7–8h — Dormir direto, mas levantar pesado pedindo mais café"
   },
   {
     "id": "high_daily_dose",
@@ -321,9 +396,12 @@
     "zh": "每日总量偏高（300mg+） — 一天 3 杯以上且提神边际效应递减",
     "ja": "1日300mg超の積み上げ — 3杯以上飲んでも覚醒の効きが薄れてきている",
     "de": "300 mg+ Tagesdosis — 3+ große Kaffees oder Dosen bei sinkender Wirkung",
-    "fr": "Cumul quotidien 300 mg+ — 3+ grands cafés pour un éveil de moins en moins net"
+    "fr": "Cumul quotidien 300 mg+ — 3+ grands cafés pour un éveil de moins en moins net",
+    "es": "Subida sobre 300 mg diarios — 3+ cafés grandes o energéticos buscando menos efecto cada vez",
+    "pt": "Escalada acima de 300 mg/dia — 3+ cafés grandes ou latas com retorno cada vez menor"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Sleep-Depth Drain — Shift Your Cutoff 9–10 Hours Before Bedtime",
@@ -373,6 +451,22 @@
       "Pendant 7 jours, avancez la dernière prise à 9–10 h avant le coucher et observez vos réveils.",
       "Buvez un grand verre d’eau au lever et attendez 45–60 min avant la première tasse.",
       "Remplacez le café de 15 h par un décaféiné glacé, une infusion ou 10 min de marche."
+    ],
+    "esT": "Fuerte recorte de sueño profundo — Adelanta tu corte 9–10 horas antes de dormir",
+    "esD": "La farmacología del sueño (Drake et al., 2013; Gardiner et al., 2023) muestra una vida media de 5–7 horas: el 25% de un café de las 15:00 sigue bloqueando la adenosina a las 23:00 y recorta el sueño profundo un 15–20%.",
+    "esS": "\"Disfruto el café real antes de las 13:30; por la tarde paso limpio a descafeinado, rooibos o agua con gas.\"",
+    "esL": [
+      "Adelanta tu último café con cafeína al menos 9–10 horas antes de acostarte durante 7 días y compara tu claridad al despertar.",
+      "Bebe primero un vaso de agua al levantarte y espera 45–60 minutos antes de la primera taza.",
+      "Cambia el café de las 15:00 por descafeinado con hielo, infusión de menta o 10 minutos de caminata."
+    ],
+    "ptT": "Alta perda de sono profundo — Antecipe o corte para 9–10 horas antes de dormir",
+    "ptD": "Estudos de farmacologia do sono (Drake et al., 2013; Gardiner et al., 2023) mostram meia-vida de 5–7h: 25% de um café às 15h ainda bloqueia receptores de adenosina às 23h, reduzindo o sono profundo mesmo quando você adormece.",
+    "ptS": "\"Curto café de verdade antes das 13h30; à tarde troco limpo para descafeinado, rooibos ou água com gás.\"",
+    "ptL": [
+      "Mova sua última dose de cafeína para 9–10h antes de deitar por 7 dias e compare sua disposição matinal.",
+      "Beba um copo cheio de água ao acordar e aguarde 45–60 minutos antes da 1ª xícara.",
+      "Troque o ritual das 15h por descafeinado gelado, chá de hortelã ou caminhada de 10 minutos."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Optez pour un mi-déca ou un simple shot le midi.",
       "Surveillez la caféine cachée le soir (matcha, chocolat noir, cola).",
       "Accompagnez chaque café d’un grand verre d’eau."
+    ],
+    "esT": "Arrastre residual moderado — Recorta fuentes ocultas de la tarde",
+    "esD": "Tu café matinal es sano; ajustar tés, colas o chocolates tardíos mejorará de forma visible la profundidad del descanso.",
+    "esS": "\"Mitad descafeinado al mediodía, cero cafeína después de las 14:00.\"",
+    "esL": [
+      "Pide mitad descafeinado o un solo shot en el almuerzo.",
+      "Vigila cafeína oculta por la noche en matcha, chocolate negro y colas.",
+      "Acompaña cada taza de café con agua."
+    ],
+    "ptT": "Arrasto moderado — Corte cafeína escondida no fim da tarde",
+    "ptD": "Seu hábito matinal vai bem; limpar fontes ocultas à tarde (chás, cola, chocolate amargo) aprofunda bastante o sono.",
+    "ptS": "\"Meio-a-meio no almoço, zero cafeína depois das 14h.\"",
+    "ptL": [
+      "Peça espresso simples ou descafeinado parcial após o almoço.",
+      "Observe matcha, chocolate amargo e refrigerantes à noite.",
+      "Beba um copo de água junto de cada café."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Conservez votre limite matinale régulière.",
       "Gardez une heure de lever stable pour ancrer votre rythme.",
       "Profitez d’infusions sans caféine après le dîner."
+    ],
+    "esT": "Ritmo de cafeína respetuoso con el sueño — Recuperación limpia de adenosina",
+    "esD": "Tu horario protege bien el sueño profundo. Disfruta el café de mañana sin escalada vespertina.",
+    "esS": "\"Alegría en la mañana, calma en la noche.\"",
+    "esL": [
+      "Mantén constante tu hora límite matinal.",
+      "Conserva horarios regulares de despertar para estabilizar el cortisol.",
+      "Disfruta infusiones sin cafeína tras la cena."
+    ],
+    "ptT": "Ritmo amigo do sono — Limpeza natural de adenosina",
+    "ptD": "Seu horário protege muito bem o sono reparador. Siga aproveitando o café da manhã sem exagero à tarde.",
+    "ptS": "\"Energia de manhã, calma à noite.\"",
+    "ptL": [
+      "Mantenha consistente o horário-limite diário.",
+      "Sustente horários parecidos para acordar todos os dias.",
+      "Aproveite chás sem cafeína após o jantar."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_caffeine_cutoff_calc_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

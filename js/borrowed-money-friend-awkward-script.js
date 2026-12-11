@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Guiones para Pedir Dinero Prestado sin Incomodidad | DopaBrain",
-    "heroTitle": "Guiones para Pedir Dinero Prestado sin Incomodidad",
-    "heroLead": "Copia recordatorios amables y claros para cobrar gastos compartidos sin dañar la amistad.",
-    "back": "← Wellness Lab"
+    "title": "Pedir Dinero Prestado de Vuelta sin Incomodidad | DopaBrain",
+    "metaDesc": "¿Llevas semanas esperando que un amigo devuelva una cena compartida o un préstamo? Copia recordatorios amables sin vergüenza ni tensión en la amistad.",
+    "kicker": "CLARIDAD EN AMISTAD • RECORDAR DINERO PRESTADO CON TACTO",
+    "heroTitle": "Cómo Pedir Dinero Prestado sin Dañar la Amistad",
+    "heroLead": "¿Llevas semanas esperando que un amigo te pague una cuenta compartida o un préstamo corto? Copia mensajes amables y directos sin rencor silencioso.",
+    "chip1": "5 Fricciones de cobro",
+    "chip2": "Guiones en 3 tonos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU INCOMODIDAD AL RECORDAR EL PAGO (1 = CLARO, 5 = BLOQUEADO)",
+    "step1Title": "¿Qué hace tan incómodo enviar un simple recordatorio de pago?",
+    "step1Sub": "Tus respuestas son 100% locales en tu navegador — nunca se envían datos personales.",
+    "inputLabel": "Opcional: Motivo y monto para que el recordatorio salga natural y preciso (100% local):",
+    "ctaBtn": "Generar mi mensaje amable de cobro",
+    "resultBadge": "PASO 2 • TU GUION DE RECORDATORIO SIN INCOMODIDAD",
+    "noteTitle": "Concepto y monto concreto",
+    "meterLabel": "Claridad de límites financieros",
+    "scriptTitle": "Mensaje ligero y sin reproches (copiar y enviar)",
+    "stepsTitle": "3 principios para cuidar tanto tu bolsillo como la amistad",
+    "stickyTitle": "¿Sientes estrés acumulado por temas de dinero o vínculos ahora mismo?",
+    "stickySub": "Haz el Check-up rápido de Estrés en 2 minutos",
+    "stickyBtn": "Test de estrés →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Textos para Cobrar Dinheiro Emprestado sem Climão | DopaBrain",
-    "heroTitle": "Textos para Cobrar Dinheiro Emprestado sem Climão",
-    "heroLead": "Envie lembretes leves e objetivos para receber contas divididas preservando a amizade.",
-    "back": "← Wellness Lab"
+    "title": "Cobrar Dinheiro Emprestado de Amigo sem Climão | DopaBrain",
+    "metaDesc": "Esperando há semanas um amigo pagar uma conta dividida ou empréstimo rápido? Copie lembretes leves, claros e sem ressentimento silencioso.",
+    "kicker": "CLAREZA NAS RELAÇÕES • COBRAR AMIGO SEM CONSTRANGIMENTO",
+    "heroTitle": "Como Pedir Dinheiro Emprestado de Volta sem Climão",
+    "heroLead": "Esperando há semanas um amigo acertar um racha ou empréstimo curto sem saber como mandar mensagem? Copie lembretes leves e diretos sem ferir a amizade.",
+    "chip1": "5 Travas ao cobrar",
+    "chip2": "Textos em 3 níveis",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AVALIE SEU DESCONFORTO AO COBRAR (1 = TRANQUILO, 5 = TRAVADO)",
+    "step1Title": "O que torna enviar um simples lembrete de pagamento tão desconfortável?",
+    "step1Sub": "Suas respostas ficam 100% privadas no navegador — nada é enviado.",
+    "inputLabel": "Opcional: Motivo e valor exato para deixar o lembrete leve e objetivo (100% local):",
+    "ctaBtn": "Gerar minha mensagem leve de lembrete",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO DE LEMBRETE SEM CLIMÃO",
+    "noteTitle": "Item e valor específico",
+    "meterLabel": "Clareza nos limites financeiros",
+    "scriptTitle": "Mensagem leve e sem culpa (copiar e enviar)",
+    "stepsTitle": "3 princípios que protegem seu bolso e a amizade",
+    "stickyTitle": "Sentindo estresse acumulado com dinheiro ou relações hoje?",
+    "stickySub": "Faça o Check-up de Estresse gratuito em 2 min",
+    "stickyBtn": "Check-up →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Verliehenes Geld von Freunden charmant zurückfordern | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "怕显得“小气计较”——担心友好提醒一下就像斤斤计较",
     "ja": "「細かい人」と思われそう — 催促するとケチに見えるのではと不安",
     "de": "Angst, „kleinlich“ zu wirken — Sorge, wie ein Pfennigfuchser dazustehen",
-    "fr": "Peur de paraître « radin » — Crainte qu’un rappel aimable passe pour de la mesquinerie"
+    "fr": "Peur de paraître « radin » — Crainte qu’un rappel aimable passe pour de la mesquinerie",
+    "es": "Miedo a parecer \"tacaño\" — Temer que un recordatorio amable dé imagen de mezquino",
+    "pt": "Medo de parecer \"mão de vaca\" — Receio de que cobrar passe imagem mesquinha"
   },
   {
     "id": "silent_resentment",
@@ -307,7 +379,9 @@
     "zh": "默默憋成怨气——嘴上不说，心里却悄悄疏远不想再约对方",
     "ja": "無言のモヤモヤ蓄積 — 何も言えないまま相手と会うのを避け始める",
     "de": "Stiller Groll — Nichts sagen, aber Treffen innerlich meiden",
-    "fr": "Rancœur silencieuse — Ne rien dire tout en évitant doucement les sorties"
+    "fr": "Rancœur silencieuse — Ne rien dire tout en évitant doucement les sorties",
+    "es": "Rencor en silencio — No decir nada mientras evitas quedar con esa persona",
+    "pt": "Ressentimento silencioso — Não falar nada e começar a evitar encontros"
   },
   {
     "id": "missing_payment_link",
@@ -316,7 +390,9 @@
     "zh": "转账阻力大——只提欠钱却没直接附收款码或账号，对方顺手又忘了",
     "ja": "送金情報の手間 — 金額だけ伝えて口座・Payリンクを書かず相手がまた忘れる",
     "de": "Hohe Reibung beim Zahlen — Schuld erwähnen ohne direkten Zahlungslink/IBAN",
-    "fr": "Friction de paiement — Évoquer la somme sans joindre directement RIB/Paylib/Wero"
+    "fr": "Friction de paiement — Évoquer la somme sans joindre directement RIB/Paylib/Wero",
+    "es": "Fricción para pagar — Mencionar la deuda sin incluir tu alias o datos bancarios exactos",
+    "pt": "Atrito na hora de pagar — Lembrar o valor sem mandar logo sua chave Pix/conta"
   },
   {
     "id": "repeated_forgetting",
@@ -325,7 +401,9 @@
     "zh": "二次催促的尴尬——上次说“今晚就转”，过了一周又石沉大海",
     "ja": "2回目の気まずさ — 「今日送るね」から1週間経っても音沙汰がない",
     "de": "Zweite Erinnerung peinlich — Nach „Schick ich heute Abend“ passierte eine Woche nichts",
-    "fr": "Malaise de 2e relance — « Je te fais ça ce soir » dit il y a huit jours et oublié"
+    "fr": "Malaise de 2e relance — « Je te fais ça ce soir » dit il y a huit jours et oublié",
+    "es": "Incomodidad tras el segundo olvido — Dijo \"te lo paso hoy\" hace una semana y lo olvidó",
+    "pt": "Climão no 2º lembrete — Disse \"mando hoje à noite\" há dias e esqueceu de novo"
   },
   {
     "id": "future_lending_guilt",
@@ -334,7 +412,9 @@
     "zh": "重复借钱陷阱——上一笔还没清，同一个人再来借时不好意思拒绝",
     "ja": "リピート貸出の罠 — 前回が未精算なのに同じ相手からまた頼まれ断れない",
     "de": "Wiederholungs-Falle — Schwer Nein sagen können, wenn dieselbe Person erneut fragt",
-    "fr": "Piège du nouvel emprunt — Peine à refuser alors que le précédent n’est pas réglé"
+    "fr": "Piège du nouvel emprunt — Peine à refuser alors que le précédent n’est pas réglé",
+    "es": "Trampa de préstamo repetido — Dificultad para decir no cuando vuelve a pedir dinero",
+    "pt": "Armadilha de empréstimo repetido — Dificuldade em dizer não se pedir de novo"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Incluez toujours le montant exact ET votre lien/RIB dans le même message pour lever toute friction.",
         "Après 2 relances douces, proposez un échelonnement calme (« moitié vendredi, moitié semaine prochaine ? ») et mettez les prêts en pause."
       ]
+    },
+    "es": {
+      "T": "Alta incomodidad — Envía 1 texto ligero con el monto exacto y tu método de pago",
+      "D": "Nueve de cada diez veces fue simple olvido; callar daña más la amistad que un recordatorio breve con tu enlace o cuenta lista para pagar en un toque.",
+      "S": "\"¡Hola [Nombre]! Espero que vaya genial tu semana — te dejo un toque rápido con los [$X] de [cena/entradas] cuando puedas. Te paso mi cuenta/alias por aquí para hacerlo fácil: [Datos]. ¡Gracias!\"",
+      "L": [
+        "Asume despiste y no mala intención: tono cordial, práctico y máximo 2 líneas.",
+        "Incluye SIEMPRE la cifra exacta y tu enlace/cuenta en el mismo mensaje para quitar fricción.",
+        "Si tras dos avisos amables no llega, propón dividirlo en dos fechas y frena nuevos préstamos."
+      ]
+    },
+    "pt": {
+      "T": "Alto desconforto — Mande 1 mensagem leve com valor exato e chave de pagamento",
+      "D": "Na maioria das vezes a pessoa só esqueceu; guardar mágoa desgasta bem mais a amizade do que um aviso simples já com sua chave Pix.",
+      "S": "\"Oi [Nome]! Tudo bem por aí? Passando só para lembrar daqueles [R$ X] de [rolê/ingresso] quando puder! Deixo meu Pix aqui para facilitar: [Chave]. Valeu demais!\"",
+      "L": [
+        "Presuma esquecimento e não má-fé: tom leve, direto e no máximo 2 linhas.",
+        "Inclua SEMPRE o valor exato e seu Pix/conta na mesma mensagem para zerar o atrito.",
+        "Se passar de 2 lembretes, sugira dividir em duas parcelas e pause novos empréstimos."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Envoyez en journée plutôt que tard le soir.",
         "Remerciez chaleureusement dès réception pour clore l’échange."
       ]
+    },
+    "es": {
+      "T": "Duda ligera — Envía el importe exacto y los datos de pago en una frase casual",
+      "D": "Poner el pago a un clic hace que casi todos los olvidos se resuelvan en la misma hora.",
+      "S": "\"¡Buenas! Estoy cerrando mis gastos del mes — ¿me pasas cuando tengas un momento los [$X] de [concepto]? [Cuenta/Alias] ¡Mil gracias!\"",
+      "L": [
+        "Apóyate en \"estoy cerrando cuentas del mes\" para que suene neutro y rutinario.",
+        "Escríbelo en horario diurno cuando pueda abrir su app bancaria.",
+        "Agradece con naturalidad al recibirlo para cerrar el tema sin tensión."
+      ]
+    },
+    "pt": {
+      "T": "Hesitação leve — Junte valor e Pix numa frase casual de organização",
+      "D": "Facilitar o pagamento em um toque resolve quase todos os esquecimentos no mesmo dia.",
+      "S": "\"Oi! Fechando minhas contas do mês aqui — consegue me mandar os [R$ X] de [item] quando tiver um minutinho? Pix: [Chave]. Obrigado!\"",
+      "L": [
+        "Use \"fechando contas do mês\" para tirar qualquer peso pessoal do pedido.",
+        "Mande em horário comercial quando for fácil abrir o app do banco.",
+        "Agradeça normalmente ao receber para fechar o assunto com leveza."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Envoyez la demande dans les 24 heures tant que tout est frais.",
         "Ne prêtez que des sommes avec lesquelles vous êtes serein.",
         "Gardez toujours un ton léger et direct."
+      ]
+    },
+    "es": {
+      "T": "Límites financieros sanos — Amistades transparentes y sin rencores",
+      "D": "Normalizas dividir gastos con claridad para que el dinero nunca desgaste buenos vínculos.",
+      "S": "\"Cuentas claras conservan amistades largas.\"",
+      "L": [
+        "Manda la solicitud del reparto dentro de las primeras 24 horas.",
+        "Presta solo cantidades que realmente no desestabilicen tus finanzas.",
+        "Mantén siempre un tono ligero y directo."
+      ]
+    },
+    "pt": {
+      "T": "Limites financeiros claros — Amizades leves e sem mágoas ocultas",
+      "D": "Você trata divisões com transparência para que dinheiro nunca estrague boas relações.",
+      "S": "\"Contas claras preservam amizades longas.\"",
+      "L": [
+        "Envie o valor da divisão em até 24 horas enquanto tudo está fresco.",
+        "Empreste apenas valores com os quais você realmente se sente tranquilo.",
+        "Mantenha o tom objetivo e amigável."
       ]
     }
   }

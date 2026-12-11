@@ -163,16 +163,82 @@
     "stickyBtn": "愛の言語診断 →"
   },
   "es": {
-    "title": "Constructor de Reparación y Disculpa Serena | DopaBrain",
-    "heroTitle": "Constructor de Reparación y Disculpa Serena",
-    "heroLead": "Audita 5 fricciones y redacta un mensaje de reparación claro y sin actitud defensiva.",
-    "back": "← Wellness Lab"
+    "title": "Constructor de Reparación de Conflictos y Disculpas | DopaBrain",
+    "metaDesc": "¿Quieres reparar una tensión con pareja, amistad o colega sin caer en excusas defensivas ni culpa excesiva? Redacta una reparación clara en 3 partes.",
+    "kicker": "REPARACIÓN DE VÍNCULOS • RESPONSABILIDAD SERENA",
+    "heroTitle": "Constructor de Disculpas y Reparación Serena de Conflictos",
+    "heroLead": "¿Quieres arreglar un roce con tu pareja, amistad o compañero sin poner excusas ni hundirte en culpa? Ordena 5 puntos de fricción y redacta una reparación limpia.",
+    "chip1": "5 Revisiones de reparación",
+    "chip2": "Guion sin defensas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE LA TENSIÓN ACTUAL DEL CONFLICTO (1 = SERENO, 5 = CALIENTE)",
+    "step1Title": "¿Qué dificulta ahora mismo cerrar este roce con limpieza?",
+    "step1Sub": "Tus datos nunca salen de tu navegador local.",
+    "inputLabel": "Opcional: El ÚNICO impacto concreto que quiero reconocer sin peros (100% local):",
+    "ctaBtn": "Redactar mi mensaje sereno de reparación",
+    "resultBadge": "PASO 2 • TU PLAN DE REPARACIÓN EN 3 PARTES",
+    "noteTitle": "Impacto concreto que asumo",
+    "meterLabel": "Calma lista para reparar",
+    "scriptTitle": "Guion adaptable de reparación sin defensividad",
+    "stepsTitle": "3 pasos respaldados para una reparación limpia",
+    "stickyTitle": "¿Te interesa ver cómo tú y otros sienten mayor comprensión afectiva?",
+    "stickySub": "Explora el Test gratuito de Lenguajes del Amor",
+    "stickyBtn": "Lenguajes del amor →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Construtor de Reparo de Conflito e Desculpa | DopaBrain",
-    "heroTitle": "Construtor de Reparo de Conflito e Desculpa",
-    "heroLead": "Audite 5 pontos de atrito e crie uma mensagem de reparo clara e sem defensiva.",
-    "back": "← Wellness Lab"
+    "title": "Construtor de Reparação de Conflitos e Desculpas | DopaBrain",
+    "metaDesc": "Quer reparar um atrito com parceiro, amigo ou colega sem cair na defensiva nem se humilhar em culpa? Monte localmente uma mensagem clara em 3 partes.",
+    "kicker": "REPARAÇÃO DE VÍNCULOS • RESPONSABILIDADE SERENA",
+    "heroTitle": "Construtor de Desculpas e Reparação Serena de Conflitos",
+    "heroLead": "Quer resolver um desgaste com parceiro, amizade ou colega sem desculpas defensivas nem excesso de culpa? Mapeie 5 pontos de atrito e escreva uma reparação limpa.",
+    "chip1": "5 Checagens de reparo",
+    "chip2": "Roteiro sem defensiva",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA A TENSÃO ATUAL DO ATRITO (1 = CALMO, 5 = AQUECIDO)",
+    "step1Title": "O que está dificultando reparar essa conversa com clareza?",
+    "step1Sub": "Suas respostas permanecem 100% no navegador local.",
+    "inputLabel": "Opcional: O ÚNICO impacto específico que quero reconhecer limpo (100% local):",
+    "ctaBtn": "Escrever meu roteiro calmo de reparação",
+    "resultBadge": "PASSO 2 • SEU PLANO DE REPARAÇÃO EM 3 PARTES",
+    "noteTitle": "Impacto específico que assumo",
+    "meterLabel": "Prontidão calma para reparar",
+    "scriptTitle": "Roteiro adaptável sem defensividade",
+    "stepsTitle": "3 passos consistentes para uma reparação verdadeira",
+    "stickyTitle": "Quer descobrir como você e outras pessoas se sentem mais compreendidas?",
+    "stickySub": "Faça o Teste gratuito de Linguagens do Amor",
+    "stickyBtn": "Linguagens do amor →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "flooding_heat",
@@ -285,7 +352,9 @@
     "zh": "情绪淹没感 — 心跳加快，迫切想立刻辩白“我其实不是那个意思”",
     "ja": "感情の洪水 — 鼓動が速く「そういうつもりじゃなかった」と即座に弁解したくなる",
     "de": "Emotionale Überflutung — Herzrasen, sofortiger Impuls die eigene Absicht zu verteidigen",
-    "fr": "Débordement émotionnel — Cœur rapide, besoin pressant de justifier votre intention"
+    "fr": "Débordement émotionnel — Cœur rapide, besoin pressant de justifier votre intention",
+    "es": "Inundación emocional — Pulso acelerado y urgencia defensiva de justificar tu intención ya",
+    "pt": "Inundação emocional — Coração acelerado e pressa defensiva de justificar sua intenção"
   },
   {
     "id": "but_reflex",
@@ -294,7 +363,9 @@
     "zh": "“不好意思，但是……”反射 — 刚道歉完立刻接转折借口，把诚意抵消掉",
     "ja": "「ごめん、でも…」反射 — 謝罪の直後に言い訳を添えて誠意を打ち消してしまう",
     "de": "Der „Sorry, aber…“-Reflex — Nachgeschobene Ausreden entkräften die Anerkennung",
-    "fr": "Réflexe du « désolé, mais… » — Ajouter une excuse qui annule la reconnaissance"
+    "fr": "Réflexe du « désolé, mais… » — Ajouter une excuse qui annule la reconnaissance",
+    "es": "Reflejo de \"Perdón, pero...\" — Añadir excusas que borran el reconocimiento",
+    "pt": "Reflexo do \"Desculpa, mas...\" — Colocar justificativas que anulam o pedido"
   },
   {
     "id": "shame_collapse",
@@ -303,7 +374,9 @@
     "zh": "过度自责崩溃 — 滑向“我真是个糟糕透顶的人”，反逼着对方来安慰你",
     "ja": "過剰自責の崩壊 — 「全部自分が悪いダメ人間」と崩れ相手に慰めを求めてしまう",
     "de": "Scham-Kollaps — In „Ich bin furchtbar“ kippen, sodass das Gegenüber trösten muss",
-    "fr": "Effondrement culpabilisant — « Je suis nul » au point que l’autre doive vous consoler"
+    "fr": "Effondrement culpabilisant — « Je suis nul » au point que l’autre doive vous consoler",
+    "es": "Colapso en sobre-disculpa — Hundirte en \"soy lo peor\" obligando al otro a consolarte",
+    "pt": "Colapso na culpa excessiva — Dizer \"eu sou péssimo\" fazendo o outro ter que consolar você"
   },
   {
     "id": "mind_reading",
@@ -312,7 +385,9 @@
     "zh": "最坏意图读心 — 把一次紧张摩擦当成“对方根本不在乎”的铁证",
     "ja": "最悪の意図推測 — 一度の摩擦を「相手はもう大切にしていない証拠」と拡大解釈する",
     "de": "Unterstellung böser Absicht — Einen angespannten Moment als Beweis für Gleichgültigkeit sehen",
-    "fr": "Prêter la pire intention — Prendre un désaccord pour la preuve d’un désintérêt total"
+    "fr": "Prêter la pire intention — Prendre un désaccord pour la preuve d’un désintérêt total",
+    "es": "Asumir la peor intención — Tomar un momento tenso como prueba de que no le importas",
+    "pt": "Ler a pior intenção — Tratar um momento tenso como prova de falta de afeto"
   },
   {
     "id": "vague_fix",
@@ -321,9 +396,12 @@
     "zh": "缺少“下次改变动作” — 光说了对不起却没说明下次遇到同样事会怎么做",
     "ja": "再発防止の欠如 — 謝るだけで「次回具体的にどう変えるか」が抜けている",
     "de": "Fehlender nächster Schritt — Entschuldigen ohne zu benennen, was künftig anders läuft",
-    "fr": "Absence d’action future — S’excuser sans préciser ce qui changera la prochaine fois"
+    "fr": "Absence d’action future — S’excuser sans préciser ce qui changera la prochaine fois",
+    "es": "Sin acción hacia delante — Pedir perdón sin acordar qué cambiará la próxima vez",
+    "pt": "Sem plano para a próxima — Pedir desculpas sem combinar o que muda daqui para frente"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Emotional Heat — Take a 20-Minute Physiological Cool-Down First",
@@ -373,6 +451,22 @@
       "Faites une pause de 20 min sans répéter de contre-arguments : marchez ou respirez lentement.",
       "Commencez sans « mais » : nommez l’impact concret et validez le ressenti de l’autre.",
       "Proposez 1 ajustement précis pour la suite et demandez ce qui l’aiderait."
+    ],
+    "esT": "Calor emocional alto — Pide primero una pausa fisiológica de 20 minutos",
+    "esD": "La investigación de Gottman muestra que reparar en plena inundación casi nunca funciona. Acordar 20 minutos exactos protege a ambos y vuelve mucho más fácil escuchar.",
+    "esS": "\"Me importa nuestro vínculo y quiero escucharte bien, no reaccionar a la defensiva. Necesito 20 minutos para enfriarme y vuelvo a las [hora] listo para conversar.\"",
+    "esL": [
+      "Pausa 20 minutos sin ensayar discusiones en tu cabeza: camina, bebe agua fresca o exhala lento.",
+      "Abre asumiendo responsabilidad sin \"pero\": nombra el impacto concreto y valida cómo se sintió.",
+      "Propón una acción distinta para la próxima vez y pregunta qué le ayudaría."
+    ],
+    "ptT": "Calor emocional alto — Peça primeiro uma pausa fisiológica de 20 minutos",
+    "ptD": "A pesquisa de Gottman mostra que tentativas de reparo durante inundação raramente funcionam. Combinar 20 minutos com hora de volta protege ambos e facilita ouvir.",
+    "ptS": "\"Eu me importo com a gente e quero te ouvir de verdade, não reagir na defensiva. Preciso de 20 minutos para esfriar a cabeça e volto às [horário] pronto para conversar.\"",
+    "ptL": [
+      "Faça pausa de 20 minutos sem ensaiar defesas na mente: caminhe, lave o rosto ou respire devagar.",
+      "Comece assumindo o impacto específico sem \"mas\" e validando o sentimento da outra pessoa.",
+      "Proponha uma mudança concreta para a próxima vez e pergunte o que traria segurança."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Énoncez votre part en 1–2 phrases calmes sans ajouter « mais toi aussi… ».",
       "Laissez de l’espace au point de vue de l’autre sans précipiter la solution.",
       "Convenez ensemble d’un petit signal simple si la tension remonte plus tard."
+    ],
+    "esT": "Listo para reparar limpio — Usa Impacto + Responsabilidad + Acción futura",
+    "esD": "Tienes suficiente calma para reparar con madurez. Un mensaje breve sin notas defensivas reconstruye confianza rápido.",
+    "esS": "\"Siento cómo cayó mi reacción antes; entiendo por qué resultó frustrante. La próxima vez que me sature pediré una pausa breve en lugar de contestar brusco. ¿Te viene bien hablarlo?\"",
+    "esL": [
+      "Reconoce lo tuyo en 1–2 frases serenas sin agregar \"pero tú también...\".",
+      "Deja espacio para escuchar su lado sin interrumpir para corregir.",
+      "Cierren acordando una señal sencilla para pausar si sube la tensión otra vez."
+    ],
+    "ptT": "Pronto para reparo limpo — Use Impacto + Responsabilidade + Ação futura",
+    "ptD": "Você já tem calma suficiente para conversar de forma construtiva. Mensagem curta e sem justificativas defensivas recupera confiança rápido.",
+    "ptS": "\"Sinto muito pela forma como minha reação bateu antes — entendo por que foi frustrante. Da próxima vez que eu ficar sobrecarregado, vou pedir pausa em vez de responder ríspido. Tudo bem conversarmos?\"",
+    "ptL": [
+      "Assuma sua parte em 1–2 frases diretas sem acrescentar \"mas você também...\".",
+      "Dê espaço para a perspectiva do outro sem tentar consertar imediatamente.",
+      "Fechem combinando um sinal simples caso a tensão volte a subir."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Ouvrez en exprimant ce que vous appréciez dans votre lien.",
       "Reformulez la préoccupation principale avec vos mots pour vérifier la compréhension.",
       "Validez un petit ajustement pour la prochaine fois et avancez sereinement."
+    ],
+    "esT": "Sereno y receptivo — Lidera con curiosidad y equipo mutuo",
+    "esD": "Tu sistema nervioso está firme y abierto. Es el mejor momento para resolver juntos y salir fortalecidos.",
+    "esS": "\"Valoro mucho nuestra confianza y quiero asegurar que sigamos en el mismo equipo: ¿cómo viviste ese momento desde tu lado?\"",
+    "esL": [
+      "Abre agradeciendo la relación antes de repasar el malentendido.",
+      "Resume con tus palabras su preocupación central para confirmar entendimiento.",
+      "Acuerden un ajuste simple para la próxima vez y avancen tranquilos."
+    ],
+    "ptT": "Calmo e aberto — Conduza com curiosidade e parceria",
+    "ptD": "Seu sistema nervoso está regulado e sem defesas. É o momento ideal para alinhar em equipe e fortalecer a relação.",
+    "ptS": "\"Valorizo muito nossa confiança e quero garantir que estamos do mesmo lado — como você sentiu aquele momento pelo seu ponto de vista?\"",
+    "ptL": [
+      "Comece reconhecendo o valor da relação antes de revisar o atrito.",
+      "Parafraseie o ponto central da outra pessoa para confirmar que entendeu.",
+      "Combinem um ajuste simples para o futuro e sigam leves."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_conflict_repair_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

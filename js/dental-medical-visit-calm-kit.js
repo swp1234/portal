@@ -171,16 +171,86 @@
     "stickyBtn": "不安診断 →"
   },
   "es": {
-    "title": "Kit de Calma y Control para Citas Dentales y Médicas | DopaBrain",
-    "heroTitle": "Kit de Calma y Control para Citas Dentales y Médicas",
-    "heroLead": "Prepara una señal de pausa con tu médico y reduce la ansiedad en sala de espera.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Calma y Control en Citas Dentales y Médicas | DopaBrain",
+    "metaDesc": "¿Postergas limpiezas dentales o controles médicos porque la sala de espera acelera tu corazón? Audita 5 miedos del sillón y lleva un guion sencillo de señal con la mano.",
+    "kicker": "ALIVIO DE ANSIEDAD • VISITAS DENTALES Y MÉDICAS",
+    "heroTitle": "Kit de Calma y Control en Consultas Dentales y Médicas",
+    "heroLead": "¿Evitas controles médicos o dentales por miedo a sentirte atrapado o tenso en la silla? Mapea 5 detonantes localmente y acuerda una señal de pausa con la mano.",
+    "chip1": "5 Detonantes en consulta",
+    "chip2": "Guion señal con mano",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE QUÉ TE GENERA MÁS TENSIÓN ANTES DE ENTRAR (1 = CALMO, 5 = TEMOR)",
+    "step1Title": "¿Qué parte de la cita dental o médica dispara más nervios?",
+    "step1Sub": "Tus datos permanecen 100% en tu navegador local.",
+    "inputLabel": "Opcional: Un pedido breve de comodidad que diré al llegar a consulta (100% local):",
+    "ctaBtn": "Crear mi tarjeta de calma y control en consulta",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CALMA Y CONTROL EN CONSULTA",
+    "noteTitle": "Mi pedido breve de comodidad al entrar",
+    "meterLabel": "Preparación serena para la cita",
+    "scriptTitle": "Guion claro de 2 líneas para acordar señal de pausa",
+    "stepsTitle": "3 formas respaldadas para mantener la calma en la camilla",
+    "stickyTitle": "¿Quieres entender cómo maneja tu sistema nervioso la ansiedad anticipatoria?",
+    "stickySub": "Haz el Test gratuito de Tipo de Ansiedad",
+    "stickyBtn": "Test de ansiedad →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Calma e Controle para Consultas Dentárias e Médicas | DopaBrain",
-    "heroTitle": "Kit de Calma e Controle para Consultas Dentárias e Médicas",
-    "heroLead": "Combine um sinal de pausa com o profissional e acalme o nervosismo antes da consulta.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Calma e Controle em Consultas Dentárias e Médicas | DopaBrain",
+    "metaDesc": "Adiando limpeza dentária ou consulta médica porque a sala de espera acelera o coração? Mapeie 5 gatilhos e leve um combinado simples de sinal com a mão.",
+    "kicker": "ALÍVIO DE ANSIEDADE • CONSULTAS MÉDICAS E ODONTO",
+    "heroTitle": "Kit de Calma e Controle em Consultas Dentárias e Médicas",
+    "heroLead": "Evitando dentista ou check-up por receio de perder o controle na cadeira? Audite 5 gatilhos localmente e combine um sinal de pausa imediata com a mão esquerda.",
+    "chip1": "5 Gatilhos na consulta",
+    "chip2": "Sinal de pausa",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AVALIE O QUE MAIS DÁ NERVOSO NA CONSULTA (1 = CALMO, 5 = MEDO ALTO)",
+    "step1Title": "Que parte da consulta médica ou odontológica dispara mais tensão?",
+    "step1Sub": "Tudo permanece 100% privado no navegador local.",
+    "inputLabel": "Opcional: Um pedido tranquilo que farei ao profissional na entrada (100% local):",
+    "ctaBtn": "Gerar meu cartão de calma e controle",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CALMA NA CONSULTA",
+    "noteTitle": "Meu pedido de conforto combinado",
+    "meterLabel": "Prontidão calma para a consulta",
+    "scriptTitle": "Roteiro de 2 linhas para combinar sinal de pausa",
+    "stepsTitle": "3 recursos práticos para ficar aterrado na cadeira",
+    "stickyTitle": "Quer mapear como seu sistema nervoso lida com ansiedade antecipatória?",
+    "stickySub": "Faça gratuitamente o Teste de Tipo de Ansiedade",
+    "stickyBtn": "Tipo de ansiedade →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Zahnarzt- & Arzttermin ohne Panik: Handzeichen-Kit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "椅子上动弹不得的失控恐慌——害怕嘴巴被占用时无法说话或叫停操作",
     "ja": "治療台の無力感——口を開けて動けず「止めて」と言えなくなることへの恐怖",
     "de": "Kontrollverlust im Stuhl: Angst, während der Behandlung nicht sprechen oder stoppen zu können",
-    "fr": "Perte de contrôle sur le fauteuil : craindre de ne plus pouvoir parler ni stopper"
+    "fr": "Perte de contrôle sur le fauteuil : craindre de ne plus pouvoir parler ni stopper",
+    "es": "Sensación de estar atrapado — Temor a no poder hablar o detener un paso en medio",
+    "pt": "Sensação de preso na cadeira — Medo de não conseguir falar nem pausar o procedimento"
   },
   {
     "id": "sensory_sounds",
@@ -307,7 +379,9 @@
     "zh": "高速涡轮牙钻刺耳声、强刺眼顶灯与消毒水味导致的感官过载紧绷",
     "ja": "機械音・眩しいライト・薬品の匂いによる感覚過負荷で体が強ばる",
     "de": "Bohrer-Geräusche, grelle Lampe & Praxisgeruch lösen sensorische Überlastung aus",
-    "fr": "Surcharge sensorielle due aux bruits d’instruments, lumière vive et odeurs cliniques"
+    "fr": "Surcharge sensorielle due aux bruits d’instruments, lumière vive et odeurs cliniques",
+    "es": "Ruidos agudos y luces intensas — Sobrecarga por olores clínicos, lámpara o vibración",
+    "pt": "Barulho e luz forte — Sobrecarga com cheiro clínico, refletor ou motorzinho"
   },
   {
     "id": "judgment_shame",
@@ -316,7 +390,9 @@
     "zh": "怕被医护训斥羞愧心理——担心医生数落自己这么久才来检查没照顾好身体",
     "ja": "「なぜもっと早く来なかった」と医師に叱られるのではという恥ずかしさ・萎縮",
     "de": "Angst vor Tadel: Sorge, wegen langem Aufschieben gerügt zu werden",
-    "fr": "Peur du reproche : redouter d’être sermonné d’avoir autant attendu avant de consulter"
+    "fr": "Peur du reproche : redouter d’être sermonné d’avoir autant attendu avant de consulter",
+    "es": "Miedo al regaño — Temer que el dentista o médico juzgue haber tardado en ir",
+    "pt": "Receio de bronca — Medo de julgamento por ter demorado tanto tempo para voltar"
   },
   {
     "id": "waiting_room_spike",
@@ -325,7 +401,9 @@
     "zh": "候诊区干坐越想越慌——还没喊到自己名字就已经脑补出最坏疼痛场景",
     "ja": "待合室での予期不安——名前を呼ばれる前から最悪の痛みを想像して動悸がする",
     "de": "Wartezimmer-Herzrasen und Katastrophen-Kopfkino schon vor dem Aufruf",
-    "fr": "Montée d’adrénaline en salle d’attente à imaginer le pire avant d’être appelé"
+    "fr": "Montée d’adrénaline en salle d’attente à imaginer le pire avant d’être appelé",
+    "es": "Espera anticipatoria — Corazón acelerado en la sala antes de que llamen tu nombre",
+    "pt": "Espera na recepção — Coração disparado e piores cenários antes de chamarem seu nome"
   },
   {
     "id": "pain_catastrophize",
@@ -334,7 +412,9 @@
     "zh": "防备突发尖锐疼痛——浑身肌肉死绷并屏住呼吸等待不知何时刺来的一下痛感",
     "ja": "突然の痛みへの警戒——いつ痛むか分からず全身に力を入れて呼吸を止めてしまう",
     "de": "Schmerz-Erwartungsstarre: jeden Muskel anspannen und auf den plötzlichen Stich warten",
-    "fr": "Anticipation douloureuse : crisper tout le corps en bloquant le souffle dans l’attente d’un pic"
+    "fr": "Anticipation douloureuse : crisper tout le corps en bloquant le souffle dans l’attente d’un pic",
+    "es": "Tensión por dolor sorpresa — Contraer todo el cuerpo esperando una molestia repentina",
+    "pt": "Medo de dor surpresa — Travar todos os músculos esperando uma fisgada repentina"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Apporter un écouteur (avec accord) pour un audio familier et des lunettes teintées contre la lampe",
         "Sur le fauteuil, relâcher volontairement orteils et épaules à chaque lente expiration nasale"
       ]
+    },
+    "es": {
+      "T": "Ansiedad clínica alta — Pacta señal con mano izquierda + lleva auriculares y gafas",
+      "D": "Estudios en ansiedad odontológica muestran que el mayor reductor de miedo es el control percibido: acordar \"si levanto la mano izquierda paramos un segundo\" y pedir explicación paso a paso baja mucho la tensión.",
+      "S": "\"Hola, suelo ponerme bastante nervioso en las consultas: ¿le importaría avisarme brevemente antes de cada paso y hacer una pausa para respirar si levanto la mano izquierda?\"",
+      "L": [
+        "Acuerda la señal de pausa con mano izquierda ANTES de reclinar la camilla para sentir freno real.",
+        "Lleva auriculares con música o pódcast suave (pregunta si puedes usar uno) y gafas para la luz fuerte.",
+        "En el sillón, suelta los dedos de los pies y baja los hombros en cada exhalación lenta por la nariz."
+      ]
+    },
+    "pt": {
+      "T": "Ansiedade clínica alta — Combine sinal com mão esquerda + leve fones e óculos escuros",
+      "D": "Estudos em ansiedade odontológica mostram que o maior redutor de medo é controle percebido: combinar \"se eu levantar a mão esquerda, pausamos na hora\" e pedir narração prévia de cada etapa derruba o estresse na cadeira.",
+      "S": "\"Oi, costumo ficar bem nervoso em consultas — tudo bem se você for me avisando antes de cada passo e pausar para eu respirar caso eu levante a mão esquerda?\"",
+      "L": [
+        "Combine o sinal de pausa com a mão esquerda ANTES de reclinar a cadeira para ter freio real.",
+        "Leve fone com áudio calmo (pergunte se pode usar de um lado) e peça óculos escuros contra o refletor.",
+        "Na cadeira, solte os dedos dos pés e abaixe os ombros em cada expiração lenta pelo nariz."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Éviter le café dans les 3h précédant la consultation",
         "Prévoir une petite récompense douce juste après le rendez-vous"
       ]
+    },
+    "es": {
+      "T": "Nervios manejables — Pide narración previa y ancla respiratoria en espera",
+      "D": "Avisar con sencillez al profesional y mantener respiración serena en la sala vuelve fluida la visita.",
+      "S": "\"Tengo señal de pausa, respiro lento y cuidarme hoy ya es un triunfo.\"",
+      "L": [
+        "Reserva primeros turnos de la mañana cuando las consultas van puntuales.",
+        "Evita cafeína extra 3 horas antes de entrar.",
+        "Planea una pequeña recompensa agradable justo después."
+      ]
+    },
+    "pt": {
+      "T": "Nervosismo controlável — Peça aviso prévio de etapas e respire na recepção",
+      "D": "Um aviso rápido ao profissional e âncora respiratória na sala de espera deixam a ida tranquila.",
+      "S": "\"Tenho sinal de pausa, respiro devagar e comparecer já é autocuidado.\"",
+      "L": [
+        "Marque horários no começo da manhã quando há menos atrasos na espera.",
+        "Evite cafeína extra 3 horas antes do atendimento.",
+        "Combine uma pequena recompensa leve logo depois da saída."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Fixer votre prochain contrôle de routine avant de quitter l’accueil",
         "Garder les épaules relâchées pendant l’attente",
         "Vous féliciter de prendre soin de votre santé sans attendre"
+      ]
+    },
+    "es": {
+      "T": "Sereno y preparado — Cuidado preventivo constante",
+      "D": "Tienes estrategias firmes para sostener tus revisiones médicas sin angustia.",
+      "S": "\"Los controles pequeños a tiempo evitan sustos grandes.\"",
+      "L": [
+        "Deja agendado tu próximo control antes de salir de recepción.",
+        "Mantén hombros sueltos mientras esperas turno.",
+        "Celebra cuidar tu salud preventiva."
+      ]
+    },
+    "pt": {
+      "T": "Calmo e preparado — Rotina preventiva em dia",
+      "D": "Você tem ótimos recursos para manter exames e limpezas sem tensão.",
+      "S": "\"Revisões pequenas em dia evitam sustos grandes.\"",
+      "L": [
+        "Já agende o retorno de rotina antes de sair da recepção.",
+        "Mantenha os ombros soltos durante a espera.",
+        "Comemore priorizar sua saúde preventiva."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "鎮静音を再生 →"
   },
   "es": {
-    "title": "Kit de Calma Sensorial para Metro y Transporte Lleno | DopaBrain",
-    "heroTitle": "Kit de Calma Sensorial para Metro y Transporte Lleno",
-    "heroLead": "Reduce el estrés en hora punta con vagones extremos, aire fresco y escudo auditivo.",
-    "back": "← Wellness Lab"
+    "title": "Kit Sensorial de Calma para Metro, Bus y Trayectos Llenos | DopaBrain",
+    "metaDesc": "¿Vagones llenos, chirridos de frenos y paradas en túnel disparan tu pulso antes de trabajar? Audita 5 detonantes del trayecto y arma tu escudo de 3 sentidos.",
+    "kicker": "CALMA SENSORIAL EN TRÁNSITO • METRO Y BUS LLENOS",
+    "heroTitle": "Kit Sensorial para Trayectos en Metro y Bus Llenos",
+    "heroLead": "¿Vagones abarrotados, frenazos agudos y paradas entre estaciones aceleran tu corazón? Audita 5 estresores de viaje localmente y arma tu escudo sensorial.",
+    "chip1": "5 Detonantes de viaje",
+    "chip2": "Escudo en 3 sentidos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU ESTRÉS SENSORIAL AL VIAJAR (1 = CALMO, 5 = SATURADO)",
+    "step1Title": "¿Qué activa más rápido tu sistema nervioso en trayectos con gente?",
+    "step1Sub": "Tus datos permanecen 100% locales en tu navegador.",
+    "inputLabel": "Opcional: Mi audio/lista tranquila y mi vagón o rincón preferido (100% local):",
+    "ctaBtn": "Crear mi kit sensorial de viaje",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE 3 SENTIDOS PARA VIAJAR EN CALMA",
+    "noteTitle": "Mi ancla habitual de trayecto",
+    "meterLabel": "Estabilidad durante el viaje",
+    "scriptTitle": "Guion mental ante paradas inesperadas en túnel (cero pánico)",
+    "stepsTitle": "3 trucos sencillos para bajar el estrés antes de llegar a destino",
+    "stickyTitle": "Enmascara chirridos metálicos y murmullos con ruido marrón o lluvia.",
+    "stickySub": "Abre gratis el reproductor de Ruido Blanco y Lluvia",
+    "stickyBtn": "Reproducir audio →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Calma Sensorial para Metrô e Ônibus Lotados | DopaBrain",
-    "heroTitle": "Kit de Calma Sensorial para Metrô e Ônibus Lotados",
-    "heroLead": "Alivie a sobrecarga no horário de pico com vagões das pontas, água fria e áudio calmo.",
-    "back": "← Wellness Lab"
+    "title": "Kit Sensorial de Calma para Metrô, Ônibus e Trajeto Lotado | DopaBrain",
+    "metaDesc": "Vagões lotados, freio agudo e paradas no túnel disparando o coração antes mesmo do trabalho? Audite 5 gatilhos e monte seu escudo de 3 sentidos.",
+    "kicker": "CALMA SENSORIAL NO TRÂNSITO • METRÔ E ÔNIBUS LOTADOS",
+    "heroTitle": "Kit Sensorial de Calma para Metrô e Ônibus Lotados",
+    "heroLead": "Trem lotado, barulho metálico e parada no túnel acelerando seu pulso cedo? Mapeie 5 gatilhos do trajeto localmente e leve seu escudo de 3 sentidos.",
+    "chip1": "5 Gatilhos do trajeto",
+    "chip2": "Escudo de 3 sentidos",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • CHEQUE SEUS SINAIS DE ESTRESSE NO TRAJETO (1 = CALMO, 5 = SATURADO)",
+    "step1Title": "O que dispara mais rápido seu sistema nervoso em transporte cheio?",
+    "step1Sub": "Tudo fica 100% privado no seu navegador local.",
+    "inputLabel": "Opcional: Meu áudio calmo favorito e posição preferida no vagão (100% local):",
+    "ctaBtn": "Gerar meu kit sensorial de trajeto",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE 3 SENTIDOS NO TRANSPORTE",
+    "noteTitle": "Minha âncora habitual no trajeto",
+    "meterLabel": "Estabilidade no transporte",
+    "scriptTitle": "Comando mental para parada no túnel (sem espiral)",
+    "stepsTitle": "3 truques de trajeto que cortam o desgaste antes das 9h",
+    "stickyTitle": "Abafe guinchos do trilho e conversa alta com chuva ou ruído marrom.",
+    "stickySub": "Abra grátis o player de Ruído Branco e Chuva",
+    "stickyBtn": "Tocar áudio →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Volle U-Bahn & Bus: Sensorik-Ruhekit fürs Pendeln | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "零个人空间压迫——早晚高峰肩挨肩被夹在车门人群中间动弹不得",
     "ja": "パーソナルスペースゼロ — ラッシュ時に肩がぶつかり身動きが取れない圧迫感",
     "de": "Null Freiraum — Schulter an Schulter im Berufsverkehr eingeklemmt",
-    "fr": "Zéro espace vital — Coincé(e) épaule contre épaule aux heures de pointe"
+    "fr": "Zéro espace vital — Coincé(e) épaule contre épaule aux heures de pointe",
+    "es": "Cero espacio personal — Sentirte apretado hombro con hombro en hora punta",
+    "pt": "Zero espaço pessoal — Sentir-se prensado ombro a ombro no horário de pico"
   },
   {
     "id": "unexpected_tunnel_stop",
@@ -307,7 +379,9 @@
     "zh": "站间隧道突然临时停车——列车在漆黑隧道里一顿停心率瞬间飙升",
     "ja": "トンネル内の急停車 — 暗い駅間で電車が止まった瞬間に心臓が跳ねる",
     "de": "Tunnel-Stopp — Herzrasen, sobald der Zug im dunklen Tunnel hält",
-    "fr": "Arrêt en tunnel — Cœur qui s’emballe dès que la rame s’immobilise dans le noir"
+    "fr": "Arrêt en tunnel — Cœur qui s’emballe dès que la rame s’immobilise dans le noir",
+    "es": "Paradas súbitas entre estaciones — Pulso acelerado si el tren se detiene en túnel oscuro",
+    "pt": "Paradas entre estações — Coração disparando quando o trem para no túnel escuro"
   },
   {
     "id": "harsh_noise_heat",
@@ -316,7 +390,9 @@
     "zh": "闷热穿衣与刺耳噪声——厚外套闷出汗、刺眼LED加上刺耳噪声引发头晕",
     "ja": "騒音と熱こもり — レール音・強い照明・冬コートの蒸れでめまいが起きる",
     "de": "Lärm & Hitze — Kreischende Gleise, grelle LEDs & Hitzestau im Mantel",
-    "fr": "Bruit strident & chaleur — Crissement des rails, néons vifs et surchauffe sous le manteau"
+    "fr": "Bruit strident & chaleur — Crissement des rails, néons vifs et surchauffe sous le manteau",
+    "es": "Ruido estridente y calor agobiante — Chirridos, luces fuertes y abrigo generando mareo",
+    "pt": "Barulho agudo e calor — Freios altos, luz forte e casaco fechado dando tontura"
   },
   {
     "id": "doomscrolling_motion",
@@ -325,7 +401,9 @@
     "zh": "晃动车厢里竖着刷焦虑新闻——视觉晕动和情绪刺激双重夹击引发恶心",
     "ja": "揺れ車内でのニュース見 — 激しい文字スクロールで酔いと焦りが倍増する",
     "de": "Scrollen im Stehen — Schaukeln + Stress-News verdoppeln Schwindel",
-    "fr": "Défilement debout — Lire des infos stressantes en tanguant double malaise et vertige"
+    "fr": "Défilement debout — Lire des infos stressantes en tanguant double malaise et vertige",
+    "es": "Leer noticias en pie en movimiento — Mirar feeds estresantes con vaivén del vehículo",
+    "pt": "Ler notícias em pé no balanço — Rolar notícias tensas somando enjoo ao movimento"
   },
   {
     "id": "rushed_departure",
@@ -334,7 +412,9 @@
     "zh": "一路百米冲刺上车——本来就喘着粗气、心率120冲进拥挤车厢",
     "ja": "駆け込み乗車の余韻 — 心拍数が上がったまま息を切らして満員車内に入る",
     "de": "Sprint-Adrenalin — Völlig außer Atem mit hohem Puls in den Zug hetzen",
-    "fr": "Sprint jusqu’au quai — Entrer essoufflé et cœur battant dans la rame déjà pleine"
+    "fr": "Sprint jusqu’au quai — Entrer essoufflé et cœur battant dans la rame déjà pleine",
+    "es": "Adrenalina por correr al andén — Subir ya jadeando y con pulsaciones altas",
+    "pt": "Corrida até a plataforma — Embarcar ofegante com batimento já lá em cima"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Dézippez votre manteau AVANT de monter et gardez une petite bouteille d’eau fraîche ou une menthe.",
         "Remplacez les fils anxiogènes par du bruit brun, de la pluie ou un podcast familier et doux."
       ]
+    },
+    "es": {
+      "T": "Sobrecarga alta — Abre abrigo antes, elige vagón extremo y une audio + agua fría + 4-6",
+      "D": "Calor + pulso alto por correr + picos acústicos imitan pánico físico en transporte lleno. Enfriar cuello/muñecas, elegir primer o último vagón y enmascarar ruido baja rápido la activación.",
+      "S": "\"Pausa normal de señalización: el vagón está ventilado, abren puertas en 2 minutos y alargo mi exhalación (4 entra / 6 sale).\"",
+      "L": [
+        "Sube al primer o último vagón (25–40% menos lleno que los centrales) y apoya la espalda en un panel lateral.",
+        "Abre el abrigo ANTES de entrar al tren cálido y lleva agua fresca o menta para alivio trigeminal inmediato.",
+        "Cambia noticias estresantes por ruido marrón, lluvia o un audiolibro familiar."
+      ]
+    },
+    "pt": {
+      "T": "Sobrecarga alta — Abra o casaco antes, escolha ponta do trem e use áudio + água + 4-6",
+      "D": "Calor excessivo + pulso alto de corrida + ruído agudo imitam crise no transporte cheio. Refrescar o corpo antes, pegar ponta do vagão e usar som contínuo baixa rápido a adrenalina.",
+      "S": "\"Pausa normal de sinalização — o vagão é ventilado, as portas abrem na próxima estação em 2 minutos e estou alongando a saída do ar (4 entra / 6 sai).\"",
+      "L": [
+        "Embarque no primeiro ou último carro (25–40% menos cheio que o meio) e apoie as costas perto da divisória.",
+        "Tire ou abra o casaco ANTES de entrar no vagão quente e leve água fresca ou bala de menta.",
+        "Troque feeds de notícias tensas por ruído marrom, som de chuva ou podcast leve."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Posez le regard au loin ou fermez doucement les yeux.",
         "Faites du trajet votre bulle protégée de musique ou de lecture."
       ]
+    },
+    "es": {
+      "T": "Fricción manejable — Sal 5 minutos antes y refuerza protección sonora",
+      "D": "Llegar caminando con calma al andén reduce drásticamente el pulso base del viaje.",
+      "S": "\"Llegada serena al andén, aire fresco y banda sonora estable.\"",
+      "L": [
+        "Apunta a tomar una unidad antes para evitar correr al cierre.",
+        "Fija la vista en un punto estable o cierra suavemente los ojos.",
+        "Convierte el trayecto en zona protegida de música o pódcast."
+      ]
+    },
+    "pt": {
+      "T": "Atrito controlável — Saia 5 minutos antes e capriche no isolamento de áudio",
+      "D": "Chegar andando sem correr na plataforma derruba muito a frequência cardíaca do trajeto.",
+      "S": "\"Chegada calma na plataforma, ar fresco e trilha sonora constante.\"",
+      "L": [
+        "Mire pegar uma condução antes para evitar corrida até as portas.",
+        "Mantenha o olhar num ponto fixo ou descanse os olhos suavemente.",
+        "Use o trajeto como bolha protegida de música ou audiolivro."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuez vos écoutes calmes ou lectures.",
         "Étirez-vous 2 min en arrivant.",
         "Partagez l’astuce des bouts de rame aux collègues stressés."
+      ]
+    },
+    "es": {
+      "T": "Flujo fluido en tránsito — Colchón mental protegido",
+      "D": "Llegas al trabajo y vuelves a casa con tu sistema nervioso intacto.",
+      "S": "\"El trayecto es mi puente tranquilo entre mundos.\"",
+      "L": [
+        "Conserva tu hábito de audio tranquilo o lectura.",
+        "Estira 2 minutos al bajar del transporte.",
+        "Comparte el truco de vagones extremos con colegas."
+      ]
+    },
+    "pt": {
+      "T": "Fluxo suave no trajeto — Colchão mental protegido",
+      "D": "Você chega ao trabalho e volta para casa com o sistema nervoso inteiro.",
+      "S": "\"O trajeto é minha ponte tranquila entre compromissos.\"",
+      "L": [
+        "Mantenha áudio calmo ou leitura agradável.",
+        "Alongue por 2 minutos ao chegar.",
+        "Compartilhe a dica dos vagões das pontas com colegas."
       ]
     }
   }

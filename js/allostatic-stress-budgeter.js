@@ -163,16 +163,82 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Presupuesto de Carga Alostática y Energía | DopaBrain",
-    "heroTitle": "Presupuesto de Carga Alostática y Energía",
-    "heroLead": "Mapea 5 fugas ocultas de estrés acumulado y equilibra tu presupuesto diario de energía.",
-    "back": "← Wellness Lab"
+    "title": "Presupuesto de Carga Alostática y Energía Diaria | DopaBrain",
+    "metaDesc": "¿Las tareas pequeñas pesan demasiado incluso tras el fin de semana? Mapea 5 cargas alostáticas invisibles y equilibra tu presupuesto diario de energía.",
+    "kicker": "CARGA ALOSTÁTICA • PRESUPUESTO DE ENERGÍA DIARIA",
+    "heroTitle": "Calculadora de Carga Alostática y Energía Diaria",
+    "heroLead": "¿Las tareas pequeñas pesan demasiado incluso tras el fin de semana? Mapea 5 depósitos de estrés acumulados y equilibra tu energía diaria antes de agotarte.",
+    "chip1": "5 Cargas invisibles",
+    "chip2": "Plan de gasto diario",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • VALORA TUS CARGAS OCULTAS DE HOY (1 = LIGERA, 5 = PESADA)",
+    "step1Title": "¿Qué cargas invisibles están drenando tu presupuesto energético hoy?",
+    "step1Sub": "Tus datos quedan 100% en tu navegador local; nada se sube a servidores.",
+    "inputLabel": "Opcional: Una obligación no urgente que aplazaré o simplificaré hoy (100% local):",
+    "ctaBtn": "Calcular mi presupuesto de estrés",
+    "resultBadge": "PASO 2 • TU PLAN DIARIO DE ENERGÍA ALOSTÁTICA",
+    "noteTitle": "Ajuste intencional de energía para hoy",
+    "meterLabel": "Reserva adaptativa restante",
+    "scriptTitle": "Frase de permiso para bajar el ritmo",
+    "stepsTitle": "3 acciones inmediatas para bajar la carga alostática",
+    "stickyTitle": "¿Quieres un perfil completo de tu nivel de estrés en 60 segundos?",
+    "stickySub": "Haz el Test gratuito de Estrés y obtén tu guía",
+    "stickyBtn": "Test de estrés →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Orçamento de Carga Alostática e Energia | DopaBrain",
-    "heroTitle": "Orçamento de Carga Alostática e Energia",
-    "heroLead": "Mapeie 5 drenos ocultos de estresse crônico e equilibre sua energia diária com calma.",
-    "back": "← Wellness Lab"
+    "title": "Orçamento de Carga Alostática e Energia Diária | DopaBrain",
+    "metaDesc": "Pequenas tarefas parecem pesadas mesmo após descansar? Mapeie 5 depósitos invisíveis de estresse e equilibre seu orçamento diário de energia.",
+    "kicker": "CARGA ALOSTÁTICA • ORÇAMENTO DIÁRIO DE ENERGIA",
+    "heroTitle": "Orçamento de Carga Alostática e Energia Diária",
+    "heroLead": "Pequenas tarefas parecem pesadas mesmo após descansar no fim de semana? Mapeie 5 fontes invisíveis de desgaste e proteja sua reserva hoje.",
+    "chip1": "5 Cargas ocultas",
+    "chip2": "Plano diário de energia",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AVALIE SUAS CARGAS OCULTAS HOJE (1 = LEVE, 5 = PESADA)",
+    "step1Title": "Que desgastes invisíveis estão consumindo sua energia hoje?",
+    "step1Sub": "Suas respostas permanecem 100% no seu navegador local.",
+    "inputLabel": "Opcional: Uma obrigação não essencial que vou adiar ou simplificar hoje (100% local):",
+    "ctaBtn": "Calcular meu orçamento de estresse",
+    "resultBadge": "PASSO 2 • SEU PLANO DIÁRIO DE CARGA ALOSTÁTICA",
+    "noteTitle": "Troca intencional de energia de hoje",
+    "meterLabel": "Reserva adaptativa restante",
+    "scriptTitle": "Frase de permissão para ajustar o ritmo",
+    "stepsTitle": "3 medidas imediatas para aliviar a carga alostática",
+    "stickyTitle": "Quer um retrato completo do seu estresse em 60 segundos?",
+    "stickySub": "Faça o Check-up de Estresse gratuito",
+    "stickyBtn": "Check-up →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "sleep_deficit",
@@ -285,7 +352,9 @@
     "zh": "睡眠与节律欠债 — 连续两晚以上处于睡眠不足或断断续续状态",
     "ja": "睡眠・リズム負債 — 2晩以上、短時間睡眠や中途覚醒が続いている",
     "de": "Schlaf- & Rhythmusdefizit — Zwei oder mehr Nächte zu kurz oder zerstückelt geschlafen",
-    "fr": "Dette de sommeil — Plus de deux nuits écourtées ou hachées d’affilée"
+    "fr": "Dette de sommeil — Plus de deux nuits écourtées ou hachées d’affilée",
+    "es": "Deuda de sueño y ritmo — Llevas 2+ noches con sueño corto o interrumpido",
+    "pt": "Dívida de sono — Passando 2+ noites com sono curto ou fragmentado"
   },
   {
     "id": "emotional_masking",
@@ -294,7 +363,9 @@
     "zh": "情绪面具消耗 — 身心已很疲惫却整天保持笑容与礼貌营业",
     "ja": "感情マスク疲労 — 疲れているのに一日中明るく礼儀正しく振る舞っている",
     "de": "Emotionales Maskieren — Den ganzen Tag freundlich und souverän wirken trotz Erschöpfung",
-    "fr": "Masque émotionnel — Rester souriant et disponible toute la journée malgré la fatigue"
+    "fr": "Masque émotionnel — Rester souriant et disponible toute la journée malgré la fatigue",
+    "es": "Enmascaramiento emocional — Sonreír o sostener buen ánimo todo el día estando agotado",
+    "pt": "Máscara emocional — Manter simpatia o dia inteiro estando esgotado por dentro"
   },
   {
     "id": "decision_volume",
@@ -303,7 +374,9 @@
     "zh": "微决策疲劳 — 缺乏固定模板，整天做着几十个琐碎小决定",
     "ja": "微小な決断疲れ — ルール化されず毎日何十もの小さな選択を繰り返す",
     "de": "Mikro-Entscheidungsmüdigkeit — Dutzende kleine Entscheidungen ohne Standardroutine",
-    "fr": "Fatigue décisionnelle — Multiplier les petits choix sans routines prêtes"
+    "fr": "Fatigue décisionnelle — Multiplier les petits choix sans routines prêtes",
+    "es": "Fatiga de microdecisiones — Decidir decenas de detalles cotidianos sin plantillas",
+    "pt": "Fadiga de microdecisões — Tomar dezenas de pequenas decisões sem padrão pronto"
   },
   {
     "id": "unfinished_admin",
@@ -312,7 +385,9 @@
     "zh": "悬而未决的生活杂务 — 账单、表格、待回邮件在脑后持续嗡嗡作响",
     "ja": "未処理の生活事務 — 請求・手続き・返信待ちが頭の片隅にずっと残る",
     "de": "Offene Alltags-Orga — Rechnungen, Formulare oder ausstehende Antworten schwirren im Kopf",
-    "fr": "Admin en arrière-plan — Factures, démarches ou réponses en attente qui pèsent"
+    "fr": "Admin en arrière-plan — Factures, démarches ou réponses en attente qui pèsent",
+    "es": "Gestiones pendientes de fondo — Facturas, formularios o logística mental abierta",
+    "pt": "Pendências em segundo plano — Contas, formulários ou logística rodando na cabeça"
   },
   {
     "id": "sensory_noise",
@@ -321,9 +396,12 @@
     "zh": "持续感官噪音 — 通勤嘈杂、高亮度屏幕且全天缺乏安静空档",
     "ja": "連続的な感覚刺激 — 騒音・強い画面光ばかりで静かな余白がゼロ",
     "de": "Dauerhafter Reizpegel — Pendellärm, helle Bildschirme und keine stillen Pausen",
-    "fr": "Surcharge sensorielle continue — Bruit, écrans vifs et zéro vraie pause calme"
+    "fr": "Surcharge sensorielle continue — Bruit, écrans vifs et zéro vraie pause calme",
+    "es": "Ruido sensorial continuo — Tráfico, pantallas brillantes y cero pausas silenciosas",
+    "pt": "Estímulo sensorial contínuo — Barulho de trajeto, telas fortes e zero pausa em silêncio"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Reserve Running Thin — Switch to Maintenance-Mode Energy Budget Today",
@@ -373,6 +451,22 @@
       "Réduisez votre liste du jour à 1 livrable essentiel et reportez le reste.",
       "Insérez deux pauses calmes de 10 min sans écran avant le dîner.",
       "Simplifiez repas et coucher pour n’avoir plus aucun choix à faire après 20 h."
+    ],
+    "esT": "Reserva baja — Activa presupuesto de mantenimiento hoy",
+    "esD": "Cuando sueño, desgaste emocional y trámites se acumulan, cualquier roce pequeño agota. Reduce exigencias al mínimo hoy y agrega dos pausas silenciosas.",
+    "esS": "\"Mi energía es un presupuesto real, no infinito. Cuidar una lista corta hoy evita un bajón de varios días mañana.\"",
+    "esL": [
+      "Recorta tu lista de hoy a 1 entrega esencial y pospón recados opcionales.",
+      "Incluye dos pausas de 10 minutos sin pantallas antes de cenar.",
+      "Simplifica la cena y la hora de dormir para no tomar decisiones tras las 20:00."
+    ],
+    "ptT": "Reserva no limite — Mude para orçamento de manutenção hoje",
+    "ptD": "Quando sono, emoções e pendências se somam, até atritos pequenos parecem exaustivos. Foque no mínimo essencial hoje com duas pausas de silêncio.",
+    "ptS": "\"Minha energia é um orçamento real, não infinito. Proteger uma lista menor hoje evita uma queda de dias amanhã.\"",
+    "ptL": [
+      "Reduza a lista de hoje a 1 entrega indispensável e adie recados opcionais.",
+      "Insira duas pausas de 10 minutos sem telas antes do jantar.",
+      "Deixe jantar e rotina noturna simples para zero decisões extras após 20h."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Regroupez les messages administratifs sur un créneau unique de 15 min l’après-midi.",
       "Faites 5 min de marche ou d’étirements entre deux blocs.",
       "Fixez une heure de fin claire ce soir pour protéger le sommeil."
+    ],
+    "esT": "Presupuesto ajustado — Recorta un drenaje oculto para seguir estable",
+    "esD": "Tienes energía suficiente para lo importante si evitas malgastarla en multitarea o favores implícitos.",
+    "esS": "\"Puedo avanzar en lo clave hoy sin decir sí a cada pedido extra.\"",
+    "esL": [
+      "Agrupa mensajes y trámites menores en una sola ventana de 15 minutos por la tarde.",
+      "Camina 5 minutos al aire libre o estira entre bloques de trabajo.",
+      "Fija una hora clara de cierre esta noche para proteger el descanso."
+    ],
+    "ptT": "Orçamento equilibrado no limite — Corte um dreno oculto hoje",
+    "ptD": "Você tem fôlego para prioridades desde que evite multitarefa desnecessária e favores automáticos.",
+    "ptS": "\"Posso entregar o que importa hoje sem aceitar cada pedido extra.\"",
+    "ptL": [
+      "Agrupe pequenas mensagens e burocracias em 1 janela de 15 minutos à tarde.",
+      "Faça uma caminhada leve de 5 minutos ou alongue entre blocos.",
+      "Defina horário claro de encerramento hoje para proteger seu sono."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Consacrez vos 60 meilleures minutes à un objectif créatif ou stratégique fort.",
       "Gardez 20 % de tampon libre dans l’agenda au lieu de remplir chaque trou.",
       "Notez l’habitude la plus aidante du jour pour la répéter la semaine prochaine."
+    ],
+    "esT": "Reserva saludable — Invierte el excedente sin sobrecargar tu agenda",
+    "esD": "Tu equilibrio alostático está en buena zona de recuperación. Úsalo con criterio conservando el descanso que lo sostiene.",
+    "esS": "\"Sentirme bien es señal de constancia, no excusa para duplicar mi carga.\"",
+    "esL": [
+      "Dedica tus mejores 60 minutos a una meta creativa o estratégica relevante.",
+      "Mantén un 20% de margen libre en el calendario.",
+      "Anota qué hábito te ayudó más hoy para repetirlo la próxima semana."
+    ],
+    "ptT": "Reserva saudável — Use o fôlego extra sem lotar a agenda",
+    "ptD": "Seu equilíbrio alostático está ótimo. Avance no que importa preservando os hábitos de sono e silêncio.",
+    "ptS": "\"Estar bem é sinal para manter ritmo constante, não dobrar a carga.\"",
+    "ptL": [
+      "Invista seus melhores 60 minutos numa meta criativa ou estratégica.",
+      "Deixe 20% da agenda livre como margem de respiro.",
+      "Anote qual hábito mais ajudou hoje para repetir na próxima semana."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_allostatic_budget_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

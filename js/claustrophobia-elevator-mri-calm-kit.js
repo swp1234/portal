@@ -171,16 +171,86 @@
     "stickyBtn": "不安診断 →"
   },
   "es": {
-    "title": "Kit de Calma para Ascensores, Túneles y Resonancias (MRI) | DopaBrain",
-    "heroTitle": "Kit de Calma para Ascensores, Túneles y Resonancias (MRI)",
-    "heroLead": "Alivia la opresión en espacios cerrados con respiración 4-6 y frase de apoyo técnico.",
-    "back": "← Wellness Lab"
+    "title": "Protocolo de Calma en Ascensor, Túnel y Resonancia (RM) | DopaBrain",
+    "metaDesc": "¿Se cierra el pecho al cerrarse las puertas del ascensor o acercarse una resonancia magnética? Audita 5 bucles de pánico en espacios cerrados y prepara tu ancla sensorial.",
+    "kicker": "CALMA SITUACIONAL • ASCENSOR, TÚNEL Y RESONANCIA MAGNÉTICA",
+    "heroTitle": "Kit de Calma en Ascensor, Túnel y Espacios Cerrados",
+    "heroLead": "¿Se te acelera el pulso al cerrarse un ascensor o antes de una resonancia magnética? Audita 5 bucles de claustrofobia y prepara aire fresco, anclaje visual y un guion sereno.",
+    "chip1": "5 Bucles de encierro",
+    "chip2": "Ancla sensorial y aire",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TUS SEÑALES EN ESPACIOS CERRADOS (1 = ESTABLE, 5 = PÁNICO)",
+    "step1Title": "¿Qué dispara más rápido tu alarma en espacios cerrados?",
+    "step1Sub": "Tus respuestas son 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: Próxima situación cerrada + un apoyo que pediré con calma (100% local):",
+    "ctaBtn": "Crear mi protocolo de calma en espacios cerrados",
+    "resultBadge": "PASO 2 • TU KIT DE CALMA Y CONTROL EN ESPACIOS CERRADOS",
+    "noteTitle": "Mi ancla de comodidad planificada",
+    "meterLabel": "Estabilidad en espacios cerrados",
+    "scriptTitle": "Petición breve al técnico o acompañante (sin vergüenza)",
+    "stepsTitle": "3 anclajes somáticos que desactivan rápido la sensación de encierro",
+    "stickyTitle": "¿Quieres conocer el patrón central de tus detonantes de ansiedad?",
+    "stickySub": "Haz el Test gratuito de Tipo de Ansiedad (2 min)",
+    "stickyBtn": "Test de ansiedad →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Calma para Elevador, Túnel e Ressonância (MRI) | DopaBrain",
-    "heroTitle": "Kit de Calma para Elevador, Túnel e Ressonância (MRI)",
-    "heroLead": "Reduza a sensação de aperto com expiração longa 4-6 e pedido claro de conforto.",
-    "back": "← Wellness Lab"
+    "title": "Protocolo de Calma para Elevador, Túnel e Ressonância | DopaBrain",
+    "metaDesc": "Peito apertando quando a porta do elevador fecha ou antes de uma ressonância? Audite 5 gatilhos de espaços fechados e prepare fluxo de ar, âncora visual e roteiro calmo.",
+    "kicker": "CALMA SITUACIONAL • ELEVADOR, TÚNEL E RESSONÂNCIA",
+    "heroTitle": "Kit de Calma para Elevador, Túnel e Espaços Fechados",
+    "heroLead": "Coração dispara quando a porta do elevador fecha ou antes de entrar na ressonância magnética? Mapeie 5 gatilhos localmente e leve âncoras de ar e respiração.",
+    "chip1": "5 Ciclos de aperto",
+    "chip2": "Âncora sensorial",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS EM LUGARES FECHADOS (1 = FIRME, 5 = PÂNICO)",
+    "step1Title": "O que dispara mais rápido o alarme em espaços fechados?",
+    "step1Sub": "Suas respostas permanecem 100% no seu navegador local.",
+    "inputLabel": "Opcional: Próxima situação fechada + um pedido de conforto que farei (100% local):",
+    "ctaBtn": "Montar meu protocolo de calma em lugares fechados",
+    "resultBadge": "PASSO 2 • SEU KIT DE ESTABILIDADE EM ESPAÇOS FECHADOS",
+    "noteTitle": "Minha âncora combinada de conforto",
+    "meterLabel": "Firmeza em espaços fechados",
+    "scriptTitle": "Pedido de 1 linha para técnico ou acompanhante (zero vergonha)",
+    "stepsTitle": "3 âncoras físicas que desligam rápido a sensação de sufoco",
+    "stickyTitle": "Quer mapear seu padrão principal de gatilhos de ansiedade?",
+    "stickySub": "Faça o Teste gratuito de Tipo de Ansiedade (2 min)",
+    "stickyBtn": "Tipo de ansiedade →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Aufzug, Tunnel & MRT: Ruhig bei Platzangst bleiben | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "门锁合上瞬间飙升——门一“咔哒”关紧就立刻肾上腺素狂飙",
     "ja": "ドア閉鎖スパイク — 扉がカチッと閉まった瞬間にアドレナリンが急上昇する",
     "de": "Tür-Klick-Schock — Adrenalinschub exakt beim Einrasten der Tür",
-    "fr": "Pic à la fermeture — Montée d’adrénaline dès le déclic de porte close"
+    "fr": "Pic à la fermeture — Montée d’adrénaline dès le déclic de porte close",
+    "es": "Pico al cerrarse la puerta — Descarga súbita de adrenalina en el segundo que hace clic",
+    "pt": "Pico ao fechar a porta — Adrenalina súbita no segundo em que a porta trava"
   },
   {
     "id": "air_hunger_myth",
@@ -307,7 +379,9 @@
     "zh": "假性缺氧错觉——胸口浅快喘气让人错觉“里面空气不够呼吸了”",
     "ja": "酸欠の錯覚 — 浅く速い呼吸のせいで「空気が足りない」と感じてしまう",
     "de": "Luftmangel-Mythos — Flaches Brustatmen fühlt sich wie Sauerstoffmangel an",
-    "fr": "Illusion de manque d’air — Respiration haute donnant l’impression d’étouffer"
+    "fr": "Illusion de manque d’air — Respiration haute donnant l’impression d’étouffer",
+    "es": "Mito de \"falta de aire\" — Respiración torácica corta que hace sentir que falta oxígeno",
+    "pt": "Mito de \"falta de ar\" — Respiração curta no peito simulando falta de oxigênio"
   },
   {
     "id": "no_time_marker",
@@ -316,7 +390,9 @@
     "zh": "时间拉长恐慌——觉得短短45秒或10分钟扫描像过了永远一样漫长",
     "ja": "時間感覚の歪み — 45秒の乗車や10分検査が永遠に続くように感じる",
     "de": "Zeitverzerrungs-Angst — 45 Sek. Fahrt oder 10 Min Scan wirken endlos",
-    "fr": "Distorsion du temps — Impression que 45 secondes ou 10 min durent une éternité"
+    "fr": "Distorsion du temps — Impression que 45 secondes ou 10 min durent une éternité",
+    "es": "Distorsión del tiempo — Sentir que 45 segundos o 10 minutos de examen duran una eternidad",
+    "pt": "Distorção de tempo — Sentir que 45 segundos ou 10 min de exame parecem eternos"
   },
   {
     "id": "silent_endurance",
@@ -325,7 +401,9 @@
     "zh": "硬憋不肯说——不好意思提前告诉MRI技师或同伴自己有点紧张",
     "ja": "我慢して言えない — 技師や同行者に不安を事前共有せず黙って耐える",
     "de": "Stilles Durchhalten — MRT-Personal oder Begleitung vorab nichts sagen",
-    "fr": "Endurance silencieuse — Cacher son malaise au lieu d’avertir avant l’examen"
+    "fr": "Endurance silencieuse — Cacher son malaise au lieu d’avertir avant l’examen",
+    "es": "Aguantar en silencio — No avisar al técnico de RM o acompañante antes de entrar",
+    "pt": "Aguentar calado — Não avisar ao técnico ou acompanhante sobre seu desconforto antes"
   },
   {
     "id": "total_avoidance",
@@ -334,7 +412,9 @@
     "zh": "回避雪球越滚越大——为了躲电梯或检查宁愿爬12层楼或推掉体检",
     "ja": "回避の拡大 — エレベーターを避けて12階まで歩いたり検診を先延ばしにする",
     "de": "Wachsende Vermeidung — Lieber 12 Stockwerke laufen oder Vorsorge auslassen",
-    "fr": "Évitement croissant — Grimper 12 étages ou annuler un bilan par crainte"
+    "fr": "Évitement croissant — Grimper 12 étages ou annuler un bilan par crainte",
+    "es": "Evitación creciente — Saltar controles médicos o subir 12 pisos por evitar ascensores",
+    "pt": "Evitação crescente — Adiar exames ou subir 12 lances de escada para evitar elevador"
   }
 ];
 
@@ -399,6 +479,26 @@
         "En IRM, fermez les yeux AVANT que le lit ne rentre, visualisez une vaste plage et gardez la poire en main.",
         "En ascenseur/tunnel, comptez étages ou secondes et ancrez fermement vos pieds au sol."
       ]
+    },
+    "es": {
+      "T": "Alarma intensa — Combina aire fresco, ojos cerrados previos y avisos de tiempo",
+      "D": "La sensación de ahogo viene de exhalar CO₂ demasiado rápido con respiraciones altas, no de falta de oxígeno. Tanto ascensores como equipos de RM tienen ventilación continua; pedir aire fresco, cerrar los ojos antes de entrar y exhalar en 6 tiempos calma el circuito.",
+      "S": "\"Hola, me pongo un poco nervioso en espacios estrechos: ¿podemos encender el ventilador del equipo, darme la perilla de aviso primero y decirme cada 3 minutos cuánto falta?\"",
+      "L": [
+        "Exhala más largo de lo que inhalas (4 s suaves por nariz, 6–7 s de exhalación lenta).",
+        "En resonancias: cierra los ojos ANTES de que entre la camilla, imagina una playa abierta o cumbre soleada y mantén el pulsador en la mano.",
+        "En ascensores o túneles: cuenta pisos o segundos descendentes y presiona firme las plantas contra el suelo."
+      ]
+    },
+    "pt": {
+      "T": "Alarme intenso — Combine ar frio, olhos fechados antes de entrar e contagem de tempo",
+      "D": "A sensação de falta de ar vem da respiração rápida no peito eliminando CO₂, não da falta de oxigênio. Elevadores e máquinas de RM são continuamente ventilados; pedir ventilação, fechar os olhos antes da maca deslizar e expirar longo em 6 tempos desarma o alarme.",
+      "S": "\"Oi, fico um pouco ansioso em espaços apertados — podemos ligar o ventilador interno, me dar a perinha de chamada antes e avisar a cada 3 minutos quanto tempo falta?\"",
+      "L": [
+        "Expire mais longo que inspira (4s suaves pelo nariz, 6–7s soltando devagar) para cortar a falsa falta de ar.",
+        "Em ressonância: feche os olhos ANTES da mesa deslizar, visualize um campo aberto ao sol e segure o botão de chamada para sentir controle.",
+        "Em elevadores e túneis: conte andares ou segundos de cima para baixo e apoie firme os pés no chão."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Faites deux longues expirations de 6 sec avant la fermeture.",
         "Félicitez-vous après chaque trajet ou bilan réussi."
       ]
+    },
+    "es": {
+      "T": "Opresión moderada — Planifica flujo de aire, música y cuenta atrás",
+      "D": "Saber la duración exacta y sostener una exhalación rítmica mantiene los nervios bajo control cómodo.",
+      "S": "\"Espacio ventilado, minutos medidos y exhalaciones largas y constantes.\"",
+      "L": [
+        "Pide auriculares o música durante el estudio.",
+        "Comienza exhalaciones lentas de 6 segundos antes de que cierre la puerta.",
+        "Reconoce cada trayecto o estudio completado con calma."
+      ]
+    },
+    "pt": {
+      "T": "Aperto moderado — Combine ventilação, música e contagem de tempo",
+      "D": "Saber o tempo exato de duração e manter expiração ritmada deixa o trajeto bem gerenciável.",
+      "S": "\"Ambiente ventilado, minutos contados e soltura longa de ar.\"",
+      "L": [
+        "Peça fones ou música durante exames de imagem.",
+        "Inicie expirações de 6 segundos antes mesmo da porta fechar.",
+        "Valorize cada ida tranquila de elevador ou exame concluído."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez les expirations longues dans les ascenseurs bondés.",
         "Poursuivez vos examens médicaux de routine avec sérénité.",
         "Partagez vos astuces calmes à vos proches anxieux."
+      ]
+    },
+    "es": {
+      "T": "Estable y centrado — Buena regulación situacional",
+      "D": "Tu ritmo respiratorio y tu diálogo interno realista hacen manejables los espacios cerrados.",
+      "S": "\"Incómodo es pasajero — no es peligroso.\"",
+      "L": [
+        "Sigue usando exhalaciones largas en ascensores llenos.",
+        "Mantén al día tus chequeos preventivos con tranquilidad.",
+        "Comparte consejos prácticos con amigos que sientan nervios."
+      ]
+    },
+    "pt": {
+      "T": "Estável e seguro — Boa regulação situacional",
+      "D": "Seu ritmo respiratório e leitura realista tornam lugares fechados rotineiros.",
+      "S": "\"Desconforto é passageiro — não é perigo.\"",
+      "L": [
+        "Mantenha expirações longas em elevadores cheios.",
+        "Siga cuidando dos exames preventivos com tranquilidade.",
+        "Compartilhe técnicas de conforto com pessoas próximas."
       ]
     }
   }

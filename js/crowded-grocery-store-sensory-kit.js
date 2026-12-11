@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Kit Sensorial para Supermercados Llenos | DopaBrain",
-    "heroTitle": "Kit Sensorial para Supermercados Llenos",
-    "heroLead": "Reduce mareo por luces, ruido y filas con un plan de compra tranquilo de 15 minutos.",
-    "back": "← Wellness Lab"
+    "title": "Kit Sensorial para Supermercados y Centros Comerciales Llenos | DopaBrain",
+    "metaDesc": "¿Luces fluorescentes, radio alta, 40 opciones por pasillo y colas estrechas te marean en minutos? Prepara un recorrido sensorial corto y sereno en tu navegador.",
+    "kicker": "CALMA HSP Y SENSORIAL • SUPERMERCADO Y CENTRO COMERCIAL",
+    "heroTitle": "Kit Sensorial para Supermercados y Tiendas Concurridas",
+    "heroLead": "¿Fluorescentes intensos, música alta, 40 marcas por estante y filas apretadas te agotan en minutos? Diseña un circuito rápido por zonas con protección sensorial.",
+    "chip1": "5 Detonantes de pasillo",
+    "chip2": "Circuito de 15 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MAPEA TUS DETONANTES EN TIENDAS (1 = BIEN, 5 = ABRUMADOR)",
+    "step1Title": "¿Qué agota más rápido tus sentidos dentro del súper o centro comercial?",
+    "step1Sub": "Tus respuestas son 100% locales en tu navegador.",
+    "inputLabel": "Opcional: Mis 3 básicos imprescindibles hoy para entrar y salir rápido (100% local):",
+    "ctaBtn": "Generar mi plan de compra baja en estímulos",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE COMPRA SENSORIALMENTE SEGURA",
+    "noteTitle": "Mis básicos para salida rápida",
+    "meterLabel": "Protección sensorial de compra",
+    "scriptTitle": "Frase de permiso en pasillos concurridos",
+    "stepsTitle": "3 apoyos simples que reducen el agotamiento al comprar un 70%",
+    "stickyTitle": "¿Te interesa ver cuánto influyen luces fuertes, ruido y multitudes en tu base?",
+    "stickySub": "Haz el Test gratuito de Alta Sensibilidad HSP (2 min)",
+    "stickyBtn": "Test HSP →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit Sensorial para Supermercados Lotados | DopaBrain",
-    "heroTitle": "Kit Sensorial para Supermercados Lotados",
-    "heroLead": "Alivie luz forte, barulho e tensão na fila com um plano rápido e calmo de 15 min.",
-    "back": "← Wellness Lab"
+    "title": "Kit Sensorial para Supermercado e Shopping Lotados | DopaBrain",
+    "metaDesc": "Luz fluorescente, som alto da loja, 40 opções na prateleira e fila apertada dando tontura em minutos? Monte um roteiro sensorial rápido de 15 minutos.",
+    "kicker": "CALMA HSP & SENSORIAL • SUPERMERCADO E SHOPPING",
+    "heroTitle": "Kit Sensorial para Supermercados e Lojas Lotadas",
+    "heroLead": "Luz fria forte, som alto e corredores cheios esgotam sua energia em poucos minutos? Monte localmente uma rota rápida de 15 minutos com proteção sensorial.",
+    "chip1": "5 Gatilhos de corredor",
+    "chip2": "Rota de 15 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MAPEIE SEUS GATILHOS EM LOJAS (1 = TRANQUILO, 5 = EXAUSTIVO)",
+    "step1Title": "O que drena mais rápido seu sistema nervoso em mercados e shoppings?",
+    "step1Sub": "Tudo permanece 100% privado no navegador local.",
+    "inputLabel": "Opcional: Meus 3 itens essenciais desta compra para sair logo (100% local):",
+    "ctaBtn": "Criar meu plano de compra de baixo estímulo",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO SENSORIAL DE COMPRAS",
+    "noteTitle": "Meus essenciais para saída rápida",
+    "meterLabel": "Margem sensorial de compra",
+    "scriptTitle": "Frase de permissão em corredores cheios",
+    "stepsTitle": "3 medidas simples que reduzem o cansaço nas compras em 70%",
+    "stickyTitle": "Quer medir o quanto luz forte, barulho e multidões afetam sua base?",
+    "stickySub": "Faça o Teste gratuito de Sensibilidade HSP (2 min)",
+    "stickyBtn": "Teste HSP →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Voller Supermarkt & Shoppingcenter: Reiz-Schutzkit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "头顶冷白强光刺眼——刺眼的吊灯照得眼睛酸胀、头重脚轻",
     "ja": "天井蛍光灯の眩しさ — 強い白色照明で目が疲れ少しクラクラする",
     "de": "Grelles Deckenlicht — Harte Neonröhren sorgen für Augenstress & Schwindel",
-    "fr": "Éblouissement des néons — Lumières vives au plafond donnant mal aux yeux ou vertige"
+    "fr": "Éblouissement des néons — Lumières vives au plafond donnant mal aux yeux ou vertige",
+    "es": "Deslumbramiento fluorescente — Luces blancas intensas que causan fatiga ocular o mareo leve",
+    "pt": "Clarão de luz fluorescente — Iluminação forte no teto causando peso visual ou tontura"
   },
   {
     "id": "audio_clutter",
@@ -307,7 +379,9 @@
     "zh": "多声道杂音轰炸——广播促销、背景音乐、推车碰撞和扫码“嘀嘀”声混成一团",
     "ja": "音の渋滞 — 店内BGM・呼び込みアナウンス・カート音・レジ音が重なり続ける",
     "de": "Akustik-Chaos — Kaufhaus-Musik, Durchsagen, Wagenklappern & Kassenpiepen",
-    "fr": "Brouhaha sonore — Radio, annonces micro, chariots et bips de caisse superposés"
+    "fr": "Brouhaha sonore — Radio, annonces micro, chariots et bips de caisse superposés",
+    "es": "Saturación acústica — Música de tienda, megafonía, pitidos de caja y carritos chocando",
+    "pt": "Poluição sonora — Rádio da loja, anúncios, bipes do caixa e carrinhos batendo"
   },
   {
     "id": "aisle_choice_fatigue",
@@ -316,7 +390,9 @@
     "zh": "货架选择瘫痪——站在35个同类品牌前面想挑个性价比最优的，脑子直接卡死",
     "ja": "選択肢の壁フリーズ — 35種類の棚の前で「一番良いの」を選ぼうと固まる",
     "de": "Regal-Auswahl-Lähmung — Vor 35 Marken beim Vergleichen einfrieren",
-    "fr": "Paralysie devant le rayon — Geler face à 35 marques pour choisir la « meilleure »"
+    "fr": "Paralysie devant le rayon — Geler face à 35 marques pour choisir la « meilleure »",
+    "es": "Parálisis ante 35 marcas — Quedarte bloqueado tratando de comparar la opción \"óptima\"",
+    "pt": "Paralisia de escolhas — Travar diante de 35 marcas tentando escolher a melhor"
   },
   {
     "id": "checkout_trapped_line",
@@ -325,7 +401,9 @@
     "zh": "结账排队压迫——身后站满催促目光，边紧张装袋边觉得被堵死在通道",
     "ja": "レジ列の閉塞感 — 後ろの列を気にしながら急いで袋詰めするプレッシャー",
     "de": "Kassen-Schlangen-Druck — Gehetzt einpacken mit Leuten direkt im Rücken",
-    "fr": "Pression en caisse — Se sentir coincé(e) à devoir tout ranger vite sous le regard des autres"
+    "fr": "Pression en caisse — Se sentir coincé(e) à devoir tout ranger vite sous le regard des autres",
+    "es": "Presión en la cola de caja — Sentir apuro o encierro al embolsar con gente detrás",
+    "pt": "Pressão na fila do caixa — Sentir pressa ou aperto ao embalar compras com gente atrás"
   },
   {
     "id": "peak_weekend_crowds",
@@ -334,7 +412,9 @@
     "zh": "周末高峰人潮——周六下午推着车在窄通道里频繁急刹避让",
     "ja": "週末の混雑ラッシュ — 土曜午後の狭い通路でカート渋滞をすり抜ける疲れ",
     "de": "Wochenend-Gedränge — Samstag Nachmittag im Einkaufswagen-Stau stecken",
-    "fr": "Foule du week-end — Slalomer entre les caddies dans les allées le samedi après-midi"
+    "fr": "Foule du week-end — Slalomer entre les caddies dans les allées le samedi après-midi",
+    "es": "Multitudes pico del fin de semana — Atasco de carritos el sábado por la tarde",
+    "pt": "Multidão no pico de fim de semana — Engarrafamento de carrinhos no sábado à tarde"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Classez votre petite liste en 3 zones (Frais -> Protéines/Lait -> Caisse) avec vos valeurs sûres.",
         "Si la tension monte en caisse, expirez 6 sec, tenez bien la poignée du caddie et rangez à votre rythme."
       ]
+    },
+    "es": {
+      "T": "Carga sensorial alta — Usa auriculares + lista por zonas + circuito en horario valle",
+      "D": "Los supermercados se diseñan para estimular al máximo. Llevar auriculares suaves, ordenar la lista por zonas y comprar fuera de hora pico (o recoger en puerta) vuelve el recado ágil y calmado.",
+      "S": "\"Tengo permiso para usar auriculares, saltar pasillos extra, elegir mis marcas habituales o pedir entrega en semanas bajas de energía — es autocuidado práctico, no pereza.\"",
+      "L": [
+        "Lleva auriculares con cancelación o sonido suave de lluvia + gafas con tinte suave o gorra contra el brillo.",
+        "Agrupa la lista corta en 3 zonas (Fruta/Verdura -> Proteína/Lácteos -> Caja) comprando tus opciones ya conocidas.",
+        "Si sube la tensión en la cola, exhala lento en 6 tiempos, apoya las manos en el carrito y tómate tu ritmo al guardar."
+      ]
+    },
+    "pt": {
+      "T": "Sobrecarga sensorial alta — Use fones + lista por setor + horário vazio de 15 min",
+      "D": "Supermercados são desenhados para bombardeio de estímulos. Usar fones com áudio calmo, agrupar a lista por setor e ir fora do pico (ou usar retirada/delivery) transforma desgaste em tarefa de 15 minutos.",
+      "S": "\"Tenho direito de usar fones, pular corredores extras, repetir minhas marcas padrão ou pedir entrega em semanas cansativas — isso é cuidado inteligente.\"",
+      "L": [
+        "Use fones antirruído (com chuva ou silêncio) + óculos levemente escuros ou boné contra o reflexo de cima.",
+        "Agrupe a lista curta em 3 setores (Hortifrúti -> Proteína/Laticínios -> Caixa) mantendo escolhas já conhecidas.",
+        "Se apertar na fila do caixa, expire em 6 tempos, apoie firme na alça do carrinho e embale no seu ritmo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Prenez un petit encas avant pour éviter que la faim n’amplifie la surcharge.",
         "Soufflez 2 minutes dehors ou dans la voiture après la sortie."
       ]
+    },
+    "es": {
+      "T": "Desgaste moderado — Ordena tu lista por zonas y usa protección auditiva ligera",
+      "D": "Ir temprano entre semana con una lista fija de 5 básicos elimina casi toda la fatiga de decisión.",
+      "S": "\"Lista corta, oídos cuidados y salida rápida.\"",
+      "L": [
+        "Compra mañanas laborables o última hora cuando los pasillos están despejados.",
+        "Come algo ligero antes para que la baja glucosa no amplifique la saturación.",
+        "Descansa 2 minutos fuera al salir antes de conducir o seguir el día."
+      ]
+    },
+    "pt": {
+      "T": "Dreno moderado — Ordene a lista por zona e use fones leves",
+      "D": "Ir pela manhã em dias úteis com lista curta zera quase toda a fadiga de decisão.",
+      "S": "\"Lista objetiva, ouvidos protegidos, saída rápida.\"",
+      "L": [
+        "Compre em manhãs de semana ou fim de noite mais vazios.",
+        "Faça um lanche leve antes para evitar que queda de glicemia piore o estresse sensorial.",
+        "Respire 2 minutos ao ar livre ao sair antes de engatar outra tarefa."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez une check-list réutilisable de 10 basiques.",
         "Profitez d’une musique calme sur le trajet retour.",
         "Associez la sortie à un petit plaisir agréable."
+      ]
+    },
+    "es": {
+      "T": "Buena tolerancia en tiendas — Compras fluidas y ligeras",
+      "D": "Recorres espacios comerciales ocupados manteniendo intacta tu energía.",
+      "S": "\"Las listas simples vuelven ligeros los recados.\"",
+      "L": [
+        "Usa una plantilla fija de 10 básicos reutilizable.",
+        "Pon música amable en el camino de vuelta.",
+        "Combina los recados con un pequeño detalle agradable."
+      ]
+    },
+    "pt": {
+      "T": "Boa resistência sensorial — Compras leves e rápidas",
+      "D": "Você circula por lojas movimentadas preservando bem sua energia.",
+      "S": "\"Listas simples mantêm as compras leves.\"",
+      "L": [
+        "Mantenha uma lista reutilizável de 10 itens fixos.",
+        "Curta música calma na volta para casa.",
+        "Combine idas ao mercado com algo prazeroso depois."
       ]
     }
   }

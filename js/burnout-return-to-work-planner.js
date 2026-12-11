@@ -163,16 +163,82 @@
     "stickyBtn": "バーンアウト診断 →"
   },
   "es": {
-    "title": "Plan de Regreso Sostenible Post-Burnout | DopaBrain",
-    "heroTitle": "Plan de Regreso Sostenible Post-Burnout",
-    "heroLead": "Audita 5 trampas de recaída y diseña una rampa laboral sostenible de 4 semanas.",
-    "back": "← Wellness Lab"
+    "title": "Plan de Regreso Sostenible al Trabajo tras Burnout | DopaBrain",
+    "metaDesc": "¿Volviendo al trabajo tras agotamiento o baja con miedo a recaer? Audita 5 trampas de sobrecarga localmente y arma una rampa gradual de 4 semanas.",
+    "kicker": "REINCORPORACIÓN SOSTENIBLE • RITMO POS-BURNOUT",
+    "heroTitle": "Planificador de Regreso al Trabajo tras el Burnout",
+    "heroLead": "¿Volviendo al trabajo tras agotamiento o descanso con temor a recaer en el exceso? Evalúa 5 trampas de recaída y diseña una rampa sostenible de 4 semanas.",
+    "chip1": "5 Trampas de recaída",
+    "chip2": "Rampa de 4 semanas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TUS RIESGOS DE RECAÍDA AL REGRESAR (1 = PROTEGIDO, 5 = ALTO)",
+    "step1Title": "¿Qué viejos hábitos de sobrecarga intentan volver a colarse ahora?",
+    "step1Sub": "Tus respuestas permanecen 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: Mi hora límite innegociable de cierre laboral diario (100% local):",
+    "ctaBtn": "Construir mi plan de regreso sostenible",
+    "resultBadge": "PASO 2 • TU RAMPA DE RITMO SOSTENIBLE POS-BURNOUT",
+    "noteTitle": "Mi límite innegociable de reincorporación",
+    "meterLabel": "Índice de protección frente a recaídas",
+    "scriptTitle": "Guion sereno de ritmo para jefes o clientes",
+    "stepsTitle": "3 barreras prácticas para tus primeras 4 semanas de regreso",
+    "stickyTitle": "¿Quieres revisar en qué etapa de burnout estás hoy?",
+    "stickySub": "Haz gratis el Test de Etapa de Burnout",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Plano de Retorno Sustentável Pós-Burnout | DopaBrain",
-    "heroTitle": "Plano de Retorno Sustentável Pós-Burnout",
-    "heroLead": "Identifique 5 armadilhas de recaída e monte uma retomada de trabalho em 4 semanas.",
-    "back": "← Wellness Lab"
+    "title": "Plano de Retorno Sustentável ao Trabalho pós-Burnout | DopaBrain",
+    "metaDesc": "Voltando ao trabalho após esgotamento com medo de recair? Audite 5 armadilhas de sobrecarga localmente e monte uma retomada gradual de 4 semanas.",
+    "kicker": "RETORNO SUSTENTÁVEL • RITMO PÓS-BURNOUT",
+    "heroTitle": "Planejador de Retorno Sustentável pós-Burnout",
+    "heroLead": "Voltando ao trabalho após exaustão ou pausa com receio de recair no excesso? Avalie 5 armadilhas localmente e monte uma rampa segura de 4 semanas.",
+    "chip1": "5 Armadilhas de recaída",
+    "chip2": "Rampa de 4 semanas",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • AVALIE RISCOS DE RECAÍDA NO RETORNO (1 = PROTEGIDO, 5 = ALTO)",
+    "step1Title": "Quais velhos hábitos de excesso tentam voltar nessa retomada?",
+    "step1Sub": "Suas respostas ficam 100% locais no navegador — nada é enviado.",
+    "inputLabel": "Opcional: Meu limite inegociável de encerramento diário nesta retomada (100% local):",
+    "ctaBtn": "Montar meu plano de retorno sustentável",
+    "resultBadge": "PASSO 2 • SUA RAMPA DE RITMO PÓS-BURNOUT",
+    "noteTitle": "Minha barreira inegociável de retorno",
+    "meterLabel": "Índice de proteção contra recaída",
+    "scriptTitle": "Roteiro calmo de ritmo para gestão ou clientes",
+    "stepsTitle": "3 barreiras de proteção nas primeiras 4 semanas",
+    "stickyTitle": "Quer checar seu nível atual de exaustão ocupacional?",
+    "stickySub": "Faça gratuitamente o Teste de Burnout",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "chip3": "100% Lokal & Privat",
@@ -277,6 +343,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "guilt_overcompensate",
@@ -285,7 +352,9 @@
     "zh": "内疚式加倍补偿 — 觉得自己曾休息过而试图用 120% 的强度去“补回”",
     "ja": "罪悪感による過剰挽回 — 休んだ分を取り返そうと120%の力で働いてしまう",
     "de": "Schuld-Überkompensation — 120 % geben wollen, um Auszeit „wettzumachen“",
-    "fr": "Surcompensation par culpabilité — Travailler à 120 % pour « rattraper » l’arrêt"
+    "fr": "Surcompensation par culpabilité — Travailler à 120 % pour « rattraper » l’arrêt",
+    "es": "Sobrecompensación por culpa — Intentar rendir al 120% para \"compensar\" el descanso",
+    "pt": "Supercompensação por culpa — Tentar render 120% para \"compensar\" o tempo parado"
   },
   {
     "id": "instant_yes",
@@ -294,7 +363,9 @@
     "zh": "瞬间答应反射 — 连可用余量都没看清就当场接下新请求",
     "ja": "即答イエス反射 — 余力を確認しないまま新しい依頼をその場で引き受ける",
     "de": "Sofort-Ja-Reflex — Neue Aufgaben direkt zusagen ohne Kapazitätsprüfung",
-    "fr": "Réflexe du oui immédiat — Accepter de nouvelles demandes sans vérifier sa marge"
+    "fr": "Réflexe du oui immédiat — Accepter de nouvelles demandes sans vérifier sa marge",
+    "es": "Reflejo de \"sí\" inmediato — Aceptar tareas nuevas sin revisar tu capacidad real",
+    "pt": "Reflexo do \"sim\" imediato — Aceitar demandas na hora sem checar sua carga real"
   },
   {
     "id": "zero_lunch_break",
@@ -303,7 +374,9 @@
     "zh": "跳过真实午休 — 边看屏幕边吃饭，剥夺日中大脑喘息窗",
     "ja": "昼休憩の省略 — デスクで食べながら働き日中の回復タイムをなくす",
     "de": "Pausen weglassen — Am Schreibtisch essen und Mittags-Reset streichen",
-    "fr": "Sauter les vraies pauses — Déjeuner devant l’écran sans coupure à la mi-journée"
+    "fr": "Sauter les vraies pauses — Déjeuner devant l’écran sans coupure à la mi-journée",
+    "es": "Saltarse pausas reales — Comer frente a la pantalla sin descanso de mediodía",
+    "pt": "Pular pausas reais — Almoçar na mesa sem respiro mental no meio do dia"
   },
   {
     "id": "after_hours_leak",
@@ -312,7 +385,9 @@
     "zh": "夜间工作潜入 — 深夜继续刷邮件或在脑海演练工作",
     "ja": "夜間の仕事侵入 — 夜遅くにメールを見たり仕事のことを考え続ける",
     "de": "Abendliches Ausfransen — Spätabends Mails checken oder Arbeit grübeln",
-    "fr": "Débordement tardif — Consulter ses e-mails ou ruminer le travail tard le soir"
+    "fr": "Débordement tardif — Consulter ses e-mails ou ruminer le travail tard le soir",
+    "es": "Fuga al horario nocturno — Revisar mensajes o repasar trabajo mentalmente de noche",
+    "pt": "Invasão noturna — Checar e-mails ou ensaiar trabalho na cabeça tarde da noite"
   },
   {
     "id": "silent_overload",
@@ -321,9 +396,12 @@
     "zh": "隐瞒早期疲惫 — 等到再次彻底耗尽才开口协商优先级",
     "ja": "初期負担の沈黙 — 再び燃え尽きるまで優先順位の調整を言い出さない",
     "de": "Frühbelastung verschweigen — Warten bis zur nächsten Erschöpfung statt früh zu melden",
-    "fr": "Taire la fatigue précoce — Attendre l’épuisement avant de renégocier les priorités"
+    "fr": "Taire la fatigue précoce — Attendre l’épuisement avant de renégocier les priorités",
+    "es": "Ocultar saturación temprana — Callar el exceso hasta volver a quedarte sin reserva",
+    "pt": "Esconder sobrecarga cedo — Esperar o esgotamento voltar antes de negociar prazos"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Relapse Exposure — Lock Two Hard Guardrails Before Scaling Up",
@@ -373,6 +451,22 @@
       "Prenez 2 heures avant d’accepter toute demande (« Je vérifie ma charge et confirme à 15 h »).",
       "Verrouillez une heure d’arrêt net et 20 min de déjeuner loin de l’écran chaque jour.",
       "Faites un audit de 5 min le vendredi : si la fatigue atteint 4/5, allégez de 15 %."
+    ],
+    "esT": "Alto riesgo de recaída — Bloquea dos límites firmes antes de acelerar",
+    "esD": "La sobrecompensación por culpa es la causa #1 de recaída tras burnout. Rendir constante al 75–80% supera con creces un sprint seguido de otra caída.",
+    "esS": "\"Para mantener buena calidad este mes me enfoco primero en A y B; si sumamos C, ¿qué pasamos a la próxima semana?\"",
+    "esL": [
+      "Espera 2 horas antes de aceptar cualquier pedido nuevo (\"Reviso mi carga y te confirmo a las 15:00\").",
+      "Protege una hora fija de cierre sin notificaciones y 20 minutos de almuerzo lejos de pantallas.",
+      "Haz un chequeo de energía cada viernes de 5 minutos: si llega a 4/5, recorta un 15% la siguiente semana."
+    ],
+    "ptT": "Alto risco de recaída — Trave duas barreiras firmes antes de acelerar",
+    "ptD": "Supercompensar por culpa é a causa nº 1 de recaída pós-burnout. Consistência a 75–80% entrega muito mais que um tiro curto seguido de novo colapso.",
+    "ptS": "\"Para manter a qualidade neste mês, vou focar em A e B primeiro — se incluirmos C, o que fica para a semana que vem?\"",
+    "ptL": [
+      "Adote pausa de 2 horas antes de dizer sim a qualquer demanda nova (\"Vou checar minha agenda e confirmo às 15h\").",
+      "Proteja horário fixo para desligar e 20 minutos diários de almoço longe da tela.",
+      "Faça revisão de 5 min toda sexta: se a fadiga bater 4/5, reduza 15% do escopo seguinte."
     ]
   },
   "mid": {
@@ -423,6 +517,22 @@
       "Gardez 25 % de votre agenda hebdomadaire libre pour les imprévus et la récupération.",
       "Prenez 5 min sans écran après chaque bloc de 90 minutes.",
       "Célébrez la régularité plutôt que les sprints épuisants."
+    ],
+    "esT": "Reincorporación estable — Haz visibles los intercambios de capacidad",
+    "esD": "Tienes buena conciencia de recuperación. Aclarar prioridades cada vez que entran tareas nuevas sostendrá tu ritmo en el segundo mes.",
+    "esS": "\"Tengo margen para dos entregables principales esta semana; puedo programar esto el lunes a primera hora.\"",
+    "esL": [
+      "Deja libre el 25% de tu agenda semanal para imprevistos y respiro.",
+      "Toma 5 minutos sin pantalla tras cada bloque de 90 minutos.",
+      "Valora semanas constantes y estables por encima de maratones heroicas."
+    ],
+    "ptT": "Retomada firme — Deixe trocas de capacidade visíveis desde cedo",
+    "ptD": "Você já tem boa percepção de ritmo. Negociar prioridades na entrada de novas tarefas garante estabilidade no segundo mês.",
+    "ptS": "\"Tenho fôlego para duas entregas principais nesta semana; consigo encaixar essa na segunda cedo.\"",
+    "ptL": [
+      "Mantenha 25% da agenda semanal aberta para imprevistos e descanso.",
+      "Faça pausa de 5 minutos sem tela após cada bloco de 90 minutos.",
+      "Comemore semanas consistentes no lugar de arrancadas exaustivas."
     ]
   },
   "high": {
@@ -473,9 +583,26 @@
       "Laissez les alertes pro désactivées le soir et le week-end.",
       "Chaque lundi, fixez vos 3 priorités avant d’ouvrir votre messagerie.",
       "Protégez une activité ressourçante sans lien avec le travail en milieu de semaine."
+    ],
+    "esT": "Ritmo sostenible sólido — Mantén tus alertas preventivas",
+    "esD": "Tus límites cuidan bien tu energía a largo plazo. Revisa tu carga cada mes para que no crezca en silencio.",
+    "esS": "\"El ritmo sostenible es como entrego mi mejor trabajo todo el año.\"",
+    "esL": [
+      "Mantén notificaciones laborales silenciadas por la noche y fines de semana.",
+      "Revisa tus 3 prioridades cada lunes antes de abrir la bandeja de entrada.",
+      "Protege una actividad placentera no laboral a mitad de semana."
+    ],
+    "ptT": "Ritmo resiliente e sustentável — Mantenha checagens mensais",
+    "ptD": "Seus limites estão protegendo sua energia em longo prazo. Revise a carga todo mês para evitar acúmulo silencioso.",
+    "ptS": "\"Ritmo sustentável é como entrego meu melhor trabalho o ano todo.\"",
+    "ptL": [
+      "Mantenha alertas do trabalho silenciados à noite e nos fins de semana.",
+      "Revise suas 3 prioridades toda segunda antes de abrir a caixa de entrada.",
+      "Proteja uma atividade restauradora fora do trabalho no meio da semana."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_burnout_reentry_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
