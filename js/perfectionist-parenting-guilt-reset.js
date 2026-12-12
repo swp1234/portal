@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Reset de Culpa Parental y Perfeccionismo | DopaBrain",
-    "heroTitle": "Reset de Culpa Parental y Perfeccionismo",
-    "heroLead": "Cambia la culpa materna/paterna por reparación afectiva y estándares realistas.",
-    "back": "← Wellness Lab"
+    "title": "Reset de Culpa y Perfeccionismo en la Crianza (Suficientemente Bueno) | DopaBrain",
+    "metaDesc": "¿Sientes que cualquier enfado o pantalla arruina tu crianza? Audita 5 trampas perfeccionistas en tu navegador y aplica la regla de reparación cálida de Winnicott y Tronick.",
+    "kicker": "CRIANZA CONSCIENTE • CRIANZA SUFICIENTEMENTE BUENA Y REPARACIÓN",
+    "heroTitle": "Reset contra la Culpa y el Perfeccionismo Parental",
+    "heroLead": "¿Te castigas cada noche por haber perdido la paciencia o saltado una rutina ideal? Mide 5 exigencias irreales y cambia culpa estéril por reparación afectiva real.",
+    "chip1": "Regla 30% + Reparar",
+    "chip2": "Cero culpa estéril",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU AUTOEXIGENCIA PARENTAL (1 = SUAVE, 5 = MUY DURA)",
+    "step1Title": "¿Qué pensamiento o ideal imposible está pesando más hoy?",
+    "step1Sub": "Todas tus respuestas quedan 100% privadas en tu dispositivo.",
+    "inputLabel": "Opcional: 1 momento de hoy que quieras reparar con sencillez (100% local):",
+    "ctaBtn": "Generar mi frase de reparación amable",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE REPARACIÓN CÁLIDA Y SUFICIENTEMENTE BUENA",
+    "noteTitle": "Situación elegida para reparar hoy",
+    "meterLabel": "Compasión parental real",
+    "scriptTitle": "Frase de reparación honesta que fortalece el vínculo",
+    "stepsTitle": "3 principios científicos que disuelven el mito de la crianza perfecta",
+    "stickyTitle": "¿La falta de descanso también dispara tu culpa diaria?",
+    "stickySub": "Diseña turnos protegidos de 4 horas de sueño en casa",
+    "stickyBtn": "Turnos de sueño →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Reset de Culpa Parental e Perfeccionismo | DopaBrain",
-    "heroTitle": "Reset de Culpa Parental e Perfeccionismo",
-    "heroLead": "Troque a culpa na criação por reparo acolhedor e o conceito de pais suficientemente bons.",
-    "back": "← Wellness Lab"
+    "title": "Reset de Culpa e Perfeccionismo na Maternidade e Paternidade | DopaBrain",
+    "metaDesc": "Sente culpa toda noite por ter perdido a paciência ou usado tela um pouco a mais? Mapeie 5 armadilhas perfeccionistas no navegador e pratique o reparo afetivo real.",
+    "kicker": "CRIAÇÃO REAL • PARENTALIDADE SUFICIENTEMENTE BOA",
+    "heroTitle": "Reset para Culpa e Perfeccionismo Parental",
+    "heroLead": "Você se cobra perfeição absoluta o dia inteiro e vai dormir com culpa? Audite 5 pressões irreais localmente e troque autopunição por reparo amoroso.",
+    "chip1": "Reparo afetivo",
+    "chip2": "Sem culpa estéril",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA COBRANÇA INTERNA HOJE (1 = LEVE, 5 = PESADA)",
+    "step1Title": "Qual comparação ou cobrança de perfeição mais dói em você hoje?",
+    "step1Sub": "Seus dados ficam 100% locais no navegador — nada é compartilhado.",
+    "inputLabel": "Opcional: 1 momento de hoje que você quer reparar com leveza (100% local):",
+    "ctaBtn": "Gerar meu guia de reparo e compaixão",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO DE PARENTALIDADE SUFICIENTEMENTE BOA",
+    "noteTitle": "Momento escolhido para reparar com afeto",
+    "meterLabel": "Autocompaixão na criação",
+    "scriptTitle": "Fala simples de reparo que ensina vínculo real",
+    "stepsTitle": "3 fatos da psicologia que tiram o peso da criação perfeita",
+    "stickyTitle": "O cansaço extremo sem dormir seguido também alimenta essa culpa?",
+    "stickySub": "Combine turnos protegidos de 4h de sono com leveza",
+    "stickyBtn": "Turnos de sono →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "„Good-Enough“-Elternschaft: Schuldgefühle & Druck abbauen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "失控瞬间循环播放——因疲惫吼了一句后，整晚自责反刍睡不着觉",
     "ja": "怒鳴った後悔ループ — 疲れて声を荒らげた1回を夜中ずっと悔やみ続ける",
     "de": "Ungedulds-Grübeln — Sich die ganze Nacht für einen lauten Moment geißeln",
-    "fr": "Rejeu d’impatience — Se punir toute la nuit pour un seul haussement de ton"
+    "fr": "Rejeu d’impatience — Se punir toute la nuit pour un seul haussement de ton",
+    "es": "Mito de calma infinita — Creer que un buen padre jamás sube la voz ni se frustra",
+    "pt": "Mito da paciência infinita — Achar que bom pai ou mãe nunca perde a paciência"
   },
   {
     "id": "curated_parent_feeds",
@@ -307,7 +379,9 @@
     "zh": "滤镜育儿对比——拿鸡飞狗跳的真实生活对比博主一尘不染的精致带娃图",
     "ja": "SNSキラキラ比較 — 泥臭い現実をSNSの完璧な育児投稿と比べて落ち込む",
     "de": "Hochglanz-Vergleich — Den echten Alltag an makellosen Eltern-Feeds messen",
-    "fr": "Comparaison aux réseaux — Opposer la vraie vie fatigante aux comptes impeccables"
+    "fr": "Comparaison aux réseaux — Opposer la vraie vie fatigante aux comptes impeccables",
+    "es": "Comparación con redes — Medir tu día real frente a rutinas editadas de internet",
+    "pt": "Comparação com redes sociais — Comparar seu dia caótico com vídeos perfeitos"
   },
   {
     "id": "entertainer_pressure",
@@ -316,7 +390,9 @@
     "zh": "全天候陪玩开发压——觉得没把每小时排成早教启发游戏就是自己失职",
     "ja": "常時エンタメ圧 — 毎時間知育遊びをしないと親失格な気がして休めない",
     "de": "Dauer-Animateur-Druck — Schuldgefühl, wenn nicht jede Stunde pädagogisch wertvoll ist",
-    "fr": "Pression d’animation — Culpabiliser dès qu’une heure n’est pas « éducative »"
+    "fr": "Pression d’animation — Culpabiliser dès qu’une heure n’est pas « éducative »",
+    "es": "Rumiación nocturna — Repasar errores del día en la cama cuando por fin duermen",
+    "pt": "Culpa na hora de dormir — Ficar remoendo cada erro do dia quando a casa silencia"
   },
   {
     "id": "work_home_split",
@@ -325,7 +401,9 @@
     "zh": "双线撕裂愧疚——陪娃时心慌工作没干完，工作时又愧疚陪娃时间少",
     "ja": "仕事・家庭の両面罪悪感 — 子と居ると仕事に焦り、仕事中は子に申し訳なくなる",
     "de": "Doppelte Zerrissenheit — Beim Kind im Arbeitsstress, im Job mit schlechtem Gewissen",
-    "fr": "Double tiraillement — En retard au travail avec les enfants, coupable devant l’écran"
+    "fr": "Double tiraillement — En retard au travail avec les enfants, coupable devant l’écran",
+    "es": "Miedo a \"traumatizar\" — Temer que un día caótico borre meses de cariño",
+    "pt": "Medo de marcar para sempre — Achar que um dia difícil apaga meses de cuidado"
   },
   {
     "id": "zero_parent_rest",
@@ -334,7 +412,9 @@
     "zh": "自我牺牲式耗竭——省掉自己的三餐、喝水和15分钟喘息直到彻底耗光耐心",
     "ja": "自己犠牲の枯渇 — 自分の食事・水分・15分休憩すら削りきって余裕が尽きる",
     "de": "Märtyrer-Erschöpfung — Eigene Mahlzeiten, Wasser und 15-Min-Pausen auslassen",
-    "fr": "Épuisement du martyr — Sauter repas, eau et pauses jusqu’à n’avoir plus de patience"
+    "fr": "Épuisement du martyr — Sauter repas, eau et pauses jusqu’à n’avoir plus de patience",
+    "es": "Descuidar tus necesidades básicas — Saltar agua, pausa o comida creyendo que es egoísmo",
+    "pt": "Zerar o autocuidado — Achar egoísmo parar 10 minutos para comer ou respirar"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Désabonnez-vous de 5 comptes parentaux vitrines qui vous font sentir nul(le).",
         "Protégez dès aujourd’hui une pause « masque à oxygène » de 15 minutes pour vous."
       ]
+    },
+    "es": {
+      "T": "Culpa perfeccionista intensa — Recuerda la regla de Tronick y haz 1 reparación breve",
+      "D": "La investigación sobre apego seguro (Edward Tronick y Donald Winnicott) muestra que padres e hijos están desincronizados alrededor del 70% del tiempo: la seguridad nace de reparar después, no de ser robóticamente perfectos.",
+      "S": "\"Antes levanté la voz porque estaba muy cansado/a. Fue mi error perder la calma, no es culpa tuya, y te quiero mucho. ¿Empezamos de nuevo con un abrazo?\"",
+      "L": [
+        "Cambia la perfección por la \"Reparación Cálida\" de 20 segundos: nombra tu error sin culpar al niño.",
+        "Silencia durante 7 días cuentas de crianza idealizada que solo activan comparación.",
+        "Recuerda que verte pedir perdón y regularte enseña a tus hijos resiliencia humana real."
+      ]
+    },
+    "pt": {
+      "T": "Culpa perfeccionista alta — Regra dos 30% de Tronick e reparo curto hoje",
+      "D": "Pesquisas de apego seguro (Donald Winnicott e Edward Tronick) mostram que pais e filhos ficam fora de sintonia cerca de 70% do tempo: o vínculo seguro nasce justamente do reparo depois do erro, não da perfeição.",
+      "S": "\"Mais cedo eu falei alto porque estava muito cansado(a). A responsabilidade de me acalmar é minha, não sua. Posso te dar um abraço e recomeçarmos?\"",
+      "L": [
+        "Pratique o Reparo Afetivo em 20 segundos: assuma sua parte com simplicidade sem culpar a criança.",
+        "Silencie por 7 dias perfis de maternidade/paternidade editada que disparam comparação.",
+        "Lembre-se: ver você pedir desculpa e respirar fundo ensina inteligência emocional real."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Simplifiez repas de semaine et exigences de rangement.",
         "Citez une petite réussite authentique chaque soir avant de dormir."
       ]
+    },
+    "es": {
+      "T": "Autoexigencia moderada — Suelta dos reglas secundarias esta semana",
+      "D": "Sostienes mucho cariño cotidiano, pero aún te cobras estándares altos incluso en días agotadores.",
+      "S": "\"Hoy tocó cena sencilla y está perfecto: prioricé reírnos 10 minutos antes de dormir.\"",
+      "L": [
+        "Elige 1 momento ancla de conexión al día (10 min de cuento o juego) y suelta perfección el resto del día.",
+        "Pide un relevo de 15 minutos antes de llegar al límite de irritabilidad.",
+        "Háblate como le hablarías a tu mejor amiga en una noche difícil."
+      ]
+    },
+    "pt": {
+      "T": "Cobrança moderada — Afrouxe duas metas acessórias nesta semana",
+      "D": "Você oferece cuidado diário sólido, mas ainda cobra demais de si mesmo em dias pesados.",
+      "S": "\"Hoje foi dia de comida simples e tudo bem — garanto 10 minutos inteiros de brincadeira calma antes de dormir.\"",
+      "L": [
+        "Escolha 1 janela âncora por dia (10 min de história ou colo inteiro) e alivie a cobrança no resto.",
+        "Peça 15 minutos de pausa antes de estourar o limite da paciência.",
+        "Trate a si mesmo com a mesma gentileza que ofereceria a um amigo cansado."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Faites confiance à votre intuition réelle plutôt qu’aux injonctions en ligne.",
         "Gardez des bulles de joie personnelles hors du rôle parental.",
         "Savourez les petits moments ordinaires un peu désordonnés."
+      ]
+    },
+    "es": {
+      "T": "Crianza suficientemente buena y sana — Cuida ese equilibrio real",
+      "D": "Sabes combinar presencia amorosa con límites humanos reales y reparación cuando toca.",
+      "S": "\"Un día con presencia real y errores humanos sigue siendo un hogar seguro.\"",
+      "L": [
+        "Conserva espacios propios de descanso sin culpas.",
+        "Celebra pequeños gestos cotidianos antes de dormir en lugar de auditar fallos.",
+        "Mantén expectativas ajustadas a la edad real de tus hijos y tu energía."
+      ]
+    },
+    "pt": {
+      "T": "Parentalidade suficientemente boa em prática — Proteja esse respiro",
+      "D": "Você combina presença afetiva real com humanidade e capacidade de reparo.",
+      "S": "\"Casa real tem tropeços, abraço de reparo e muito afeto — e isso já é ótimo.\"",
+      "L": [
+        "Mantenha janelas regulares de descanso próprio sem peso na consciência.",
+        "Lembre-se de 2 momentos bons do dia antes de dormir.",
+        "Continue ajustando expectativas ao seu nível real de energia."
       ]
     }
   }

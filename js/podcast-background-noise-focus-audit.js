@@ -171,16 +171,86 @@
     "stickyBtn": "雨音/ノイズ再生 →"
   },
   "es": {
-    "title": "Auditoría de Audio de Fondo y Enfoque | DopaBrain",
-    "heroTitle": "Auditoría de Audio de Fondo y Enfoque",
-    "heroLead": "Detecta interferencia verbal al escribir o programar y elige el sonido ideal sin letra.",
-    "back": "← Wellness Lab"
+    "title": "Auditoría de Podcasts, Ruido de Fondo y Foco Profundo | DopaBrain",
+    "metaDesc": "¿Pones podcasts o videos de fondo para trabajar y relees la misma línea cuatro veces? Evalúa el efecto de habla irrelevante en 5 ejes y elige sonido instrumental sin voz.",
+    "kicker": "ATENCIÓN PROFUNDA • EFECTO DEL HABLA IRRELEVANTE",
+    "heroTitle": "Auditoría de Podcasts y Audio de Fondo en el Foco",
+    "heroLead": "¿Sientes que \"necesitas ruido\" para no aburrirte, pero tu mente tropieza al leer o redactar? Audita 5 señales del efecto de habla irrelevante y ajusta tu entorno sonoro.",
+    "chip1": "Efecto Baddeley",
+    "chip2": "Sonido sin voz",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE CÓMO AFECTA EL AUDIO A TU TRABAJO (1 = NADA, 5 = MUCHO)",
+    "step1Title": "¿Qué pasa cuando intentas concentrarte con podcasts o letras de fondo?",
+    "step1Sub": "Todas tus respuestas permanecen 100% locales en tu navegador.",
+    "inputLabel": "Opcional: La tarea que quieres terminar hoy sin voces en los oídos (100% local):",
+    "ctaBtn": "Auditar mi perfil sonoro de foco",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE AUDIO SIN INTERFERENCIA LINGÜÍSTICA",
+    "noteTitle": "Tarea elegida para bloque limpio",
+    "meterLabel": "Pureza de memoria de trabajo",
+    "scriptTitle": "Regla exacta según tipo de tarea (hablado vs. sin voz)",
+    "stepsTitle": "3 cambios sonoros rápidos para duplicar comprensión lectora",
+    "stickyTitle": "¿Quieres probar un audio continuo sin palabras para estudiar ahora?",
+    "stickySub": "Abre nuestro generador gratuito de ruido blanco, rosa y marrón",
+    "stickyBtn": "Ruido blanco →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Auditoria de Áudio de Fundo e Foco | DopaBrain",
-    "heroTitle": "Auditoria de Áudio de Fundo e Foco",
-    "heroLead": "Veja quando podcasts atrapalham leitura/código e combine sons ideais sem voz.",
-    "back": "← Wellness Lab"
+    "title": "Auditoria de Podcasts, Áudio de Fundo e Foco Profundo | DopaBrain",
+    "metaDesc": "Coloca podcast de fundo para trabalhar e acaba relendo a mesma frase 4 vezes? Mapeie 5 sinais do efeito da fala irrelevante e escolha áudio sem voz para leitura e escrita.",
+    "kicker": "FOCO PROFUNDO • EFEITO DA FALA IRRELEVANTE",
+    "heroTitle": "Auditoria de Podcasts e Ruído de Fundo no Foco",
+    "heroLead": "Parece que o podcast ajuda a não entediar, mas a escrita trava toda hora? Avalie 5 sinais no navegador e separe áudio falado de tarefas com texto.",
+    "chip1": "Efeito Baddeley",
+    "chip2": "Áudio sem voz",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA O IMPACTO DO ÁUDIO NO SEU TRABALHO (1 = ZERO, 5 = ALTO)",
+    "step1Title": "O que acontece ao tentar ler ou escrever com alguém falando no fone?",
+    "step1Sub": "Seus dados ficam 100% locais no navegador — nada sai daqui.",
+    "inputLabel": "Opcional: A tarefa verbal de hoje que merece áudio sem voz (100% local):",
+    "ctaBtn": "Auditar meu ambiente sonoro de foco",
+    "resultBadge": "PASSO 2 • SEU MAPA SONORO SEM ROUBO DE ATENÇÃO",
+    "noteTitle": "Tarefa reservada para bloco sem voz",
+    "meterLabel": "Clareza da memória de trabalho",
+    "scriptTitle": "Regra direta de áudio por tipo de tarefa",
+    "stepsTitle": "3 ajustes imediatos no fone para render o dobro em textos",
+    "stickyTitle": "Quer ligar um som contínuo sem voz nem letra agora mesmo?",
+    "stickySub": "Abra nosso gerador gratuito de ruído branco, rosa e chuva",
+    "stickyBtn": "Ruído branco →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Podcasts & Musik beim Arbeiten: Fokus-Störungs-Check | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "读写时听人声播客——一边阅读、写作或敲代码一边耳边有人不停说话",
     "ja": "読み書き中の話し声 — 文章・読書・コード作成中に人の会話音声を流している",
     "de": "Sprache beim Schreiben — Podcasts oder Talk hören beim Lesen, Schreiben, Coden",
-    "fr": "Voix parlée en écrivant — Écouter des podcasts en essayant de lire, écrire ou coder"
+    "fr": "Voix parlée en écrivant — Écouter des podcasts en essayant de lire, écrire ou coder",
+    "es": "Releer la misma frase — Pasar la vista 3 veces por un párrafo escuchando charla",
+    "pt": "Reler a mesma frase — Passar o olho 3 vezes no parágrafo ouvindo conversa"
   },
   {
     "id": "new_lyrics_distraction",
@@ -307,7 +379,9 @@
     "zh": "不熟的新歌词抓耳——放没听过的新歌，注意力总被歌手唱的词勾走",
     "ja": "新しい歌詞の誘惑 — 歌詞のある新曲を流して歌の内容に注意を奪われる",
     "de": "Ungewohnte Songtexte — Neue Lieder mit Gesang ziehen Aufmerksamkeit ab",
-    "fr": "Paroles nouvelles — Passer des titres chantés inconnus qui captent l’attention"
+    "fr": "Paroles nouvelles — Passer des titres chantés inconnus qui captent l’attention",
+    "es": "Miedo al silencio completo — Sentir incomodidad o dispersión en habitaciones quietas",
+    "pt": "Incômodo com silêncio puro — Sentir tédio rápido sem nenhum som ambiente"
   },
   {
     "id": "autoplay_rabbit_hole",
@@ -316,7 +390,9 @@
     "zh": "每半小时找8分钟BGM——不停切视频标签只为挑一个“完美背景音乐”",
     "ja": "神BGM探し沼 — 30分ごとに動画タブを行き来して8分曲探しをしてしまう",
     "de": "Tab-Hopping für Musik — Alle 30 Min acht Minuten den „perfekten Track“ suchen",
-    "fr": "Chasse à la playlist — Perdre 8 min toutes les demi-heures à chercher la vidéo parfaite"
+    "fr": "Chasse à la playlist — Perdre 8 min toutes les demi-heures à chercher la vidéo parfaite",
+    "es": "Mezclar voz con escritura — Usar podcasts o canciones con letra al redactar o programar",
+    "pt": "Misturar voz e escrita — Deixar música cantada ou vídeo falado enquanto redige"
   },
   {
     "id": "ad_volume_jolt",
@@ -325,7 +401,9 @@
     "zh": "插播高分贝广告惊跳——正进入心流突然一声大吼广告直接把专注炸散",
     "ja": "広告音量の急襲 — 集中に乗ってきた瞬間に爆音CMが流れて思考が吹き飛ぶ",
     "de": "Laute Zwischen-Werbung — Plötzliche laute Clips reißen dich aus dem Flow",
-    "fr": "Coupure pub brutale — Une pub sonore soudaine casse net votre état de flux"
+    "fr": "Coupure pub brutale — Une pub sonore soudaine casse net votre état de flux",
+    "es": "Pausas para cambiar pista — Perder 10 minutos buscando el episodio perfecto",
+    "pt": "Trocar de faixa toda hora — Gastar 10 minutos escolhendo o episódio perfeito"
   },
   {
     "id": "silence_restlessness",
@@ -334,7 +412,9 @@
     "zh": "死寂环境下烦躁坐不住——完全无声时反而发慌，需要均匀低声底衬托才稳",
     "ja": "完全無音のソワソワ — シーンとしすぎると逆に落ち着かず一定の環境音が要る",
     "de": "Stille-Unruhe — In völliger Stille rastlos werden ohne sanftes Grundrauschen",
-    "fr": "Agitation dans le silence — Se sentir fébrile sans un léger fond sonore régulier"
+    "fr": "Agitation dans le silence — Se sentir fébrile sans un léger fond sonore régulier",
+    "es": "Fatiga mental vespertina — Llegar a la tarde con ruido mental de doble flujo verbal",
+    "pt": "Cansaço auditivo à tarde — Terminar o dia exausto por processar duas falas juntas"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Réservez podcasts et chansons à paroles aux tâches manuelles ou trajets (vaisselle, rangement, marche).",
         "Mettez en boucle une bande-son familière sans paroles pour stopper la chasse aux playlists."
       ]
+    },
+    "es": {
+      "T": "Choque verbal alto — Separa Podcasts (tareas manuales) de Ruido Marrón / Lluvia (texto)",
+      "D": "El modelo de memoria de trabajo de Alan Baddeley demostró el \"Efecto del Habla Irrelevante\": aunque creas ignorar un podcast, el bucle fonológico procesa palabras automáticamente y compite con tu lectura, código o escritura.",
+      "S": "\"Si la tarea usa letras o decisiones: ruido marrón, lluvia o instrumental sin voz. Guardo podcasts solo para caminar, cocinar u ordenar.\"",
+      "L": [
+        "Cambia durante 3 días tu podcast habitual de trabajo por ruido marrón o lluvia suave al leer y escribir.",
+        "Reserva tus podcasts favoritos como premio exclusivo para tareas físicas (doblar ropa, caminar, limpiar).",
+        "Si necesitas ritmo sin texto, usa música instrumental repetitiva (ambient o videojuegos) a volumen bajo."
+      ]
+    },
+    "pt": {
+      "T": "Conflito verbal forte — Separe Podcasts (mãos) de Ruído Marrom / Chuva (texto)",
+      "D": "O modelo de memória de trabalho de Alan Baddeley descreve o \"Efeito da Fala Irrelevante\": mesmo no fundo, o cérebro decodifica palavras faladas e disputa o mesmo canal usado para ler, programar ou escrever.",
+      "S": "\"Tem texto ou raciocínio complexo? Ruído marrom, chuva ou instrumental sem letra. Podcast vai só para caminhada, louça ou academia.\"",
+      "L": [
+        "Teste por 3 dias trocar podcasts de trabalho por ruído marrom ou chuva contínua ao ler e escrever.",
+        "Use seus podcasts preferidos como recompensa exclusiva de tarefas manuais ou deslocamentos.",
+        "Se gostar de música, prefira trilhas instrumentais estáveis em volume baixo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Coupez la lecture automatique des vidéos.",
         "Utilisez du lo-fi instrumental uniquement à bas volume."
       ]
+    },
+    "es": {
+      "T": "Interferencia parcial — Usa instrumental o sonido continuo en sprints de 25 min",
+      "D": "Notas distracción en tareas exigentes, aunque ya disfrutas silencio en ratos puntuales.",
+      "S": "\"25 minutos con audio sin voz para pensar claro; luego 5 min libres.\"",
+      "L": [
+        "No busques listas nuevas en mitad de un sprint: guarda 1 sola pista continua fija.",
+        "Baja el volumen de música cantada o cámbiala cuando te toque redactar algo delicado.",
+        "Apaga pestañas de video en segundo plano para evitar giros de mirada."
+      ]
+    },
+    "pt": {
+      "T": "Interferência moderada — Áudio neutro fixo em blocos de 25 minutos",
+      "D": "Você já percebe perda de fluência em textos mais densos quando há voz ou letra competindo.",
+      "S": "\"Bloco de 25 min sem nenhuma fala no fone para destravar mais rápido.\"",
+      "L": [
+        "Deixe 1 única trilha neutra favoritada para não perder tempo escolhendo áudio.",
+        "Desative vídeos em segundo plano que roubam atenção visual de canto de olho.",
+        "Se notar releitura repetida, pause o áudio na mesma hora."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez le même repère pluie/ambiance pour ouvrir vos blocs de concentration.",
         "Gardez un volume doux pour éviter la fatigue auditive.",
         "Savourez vos podcasts sans culpabilité lors de vos marches."
+      ]
+    },
+    "es": {
+      "T": "Higiene auditiva limpia — Sigue reservando silencio para trabajo complejo",
+      "D": "Ya diferencias muy bien cuándo usar audio hablado y cuándo proteger tu bucle fonológico.",
+      "S": "\"Voz en movimiento, sonido neutro en pantalla profunda.\"",
+      "L": [
+        "Usa el mismo sonido instrumental como disparador pavloviano de foco.",
+        "Regálate 15 minutos sin auriculares al salir a caminar.",
+        "Protege tus oídos evitando volúmenes altos sostenidos."
+      ]
+    },
+    "pt": {
+      "T": "Boa higiene sonora — Continue protegendo blocos verbais limpos",
+      "D": "Você separa muito bem áudio recreativo de tarefas que exigem memória de trabalho.",
+      "S": "\"Fala na caminhada, som estável sem letra na tela.\"",
+      "L": [
+        "Use a mesma faixa instrumental como gatilho rápido de concentração.",
+        "Tire o fone por 15 minutos durante pausas ao ar livre.",
+        "Cuide da audição mantendo volume moderado."
       ]
     }
   }

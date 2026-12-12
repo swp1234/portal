@@ -171,16 +171,86 @@
     "stickyBtn": "不安診断 →"
   },
   "es": {
-    "title": "Kit de Tensión Aplicada para Miedo a Agujas y Análisis | DopaBrain",
-    "heroTitle": "Kit de Tensión Aplicada para Miedo a Agujas y Análisis",
-    "heroLead": "Evita mareos al sacarte sangre con tensión aplicada, hidratación y petición de camilla.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Calma para Miedo a Agujas, Análisis de Sangre y Mareos | DopaBrain",
+    "metaDesc": "¿Te mareas o temes desmayarte en análisis de sangre y vacunas? Evalúa 5 desencadenantes vasovagales en tu navegador y obtén un protocolo de tensión aplicada y postura horizontal.",
+    "kicker": "CALMA MÉDICA • ANSIEDAD POR AGUJAS Y RESPUESTA VASOVAGAL",
+    "heroTitle": "Kit de Calma ante Agujas y Análisis de Sangre",
+    "heroLead": "¿Sientes mareo o sudor frío antes de una extracción o vacuna? Identifica 5 señales vasovagales de forma local y lleva un guion exacto de Tensión Aplicada y camilla.",
+    "chip1": "5 Señales de mareo",
+    "chip2": "Tensión aplicada",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU RESPUESTA ANTES DEL PINCHAZO (1 = LEVE, 5 = MUY INTENSO)",
+    "step1Title": "¿Qué activa más tu reflejo de mareo o rechazo antes de una extracción?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: Próxima cita o detalle (análisis en ayunas, vacuna, clínica — 100% local):",
+    "ctaBtn": "Generar mi protocolo para extracción serena",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE TENSIÓN APLICADA Y CAMILLA",
+    "noteTitle": "Nota personal para esta cita",
+    "meterLabel": "Estabilidad física frente al pinchazo",
+    "scriptTitle": "Frase exacta para avisar al equipo de enfermería",
+    "stepsTitle": "3 pasos fisiológicos que frenan la bajada de presión",
+    "stickyTitle": "¿Tu cuerpo reacciona igual antes de otras consultas médicas?",
+    "stickySub": "Prepara tu mente en 2 minutos para citas médicas de control",
+    "stickyBtn": "Cita médica →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Tensão Aplicada para Medo de Agulha e Exame de Sangue | DopaBrain",
-    "heroTitle": "Kit de Tensão Aplicada para Medo de Agulha e Exame de Sangue",
-    "heroLead": "Evite tonturas na coleta com técnica de tensão muscular, hidratação e pedido de maca.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Calma para Medo de Agulhas, Exame de Sangue e Tontura | DopaBrain",
+    "metaDesc": "Sente tontura ou medo de desmaiar ao tirar sangue e tomar vacinas? Mapeie 5 gatilhos vasovagais no navegador e gere um roteiro prático de Tensão Aplicada e maca.",
+    "kicker": "CALMA EM EXAMES • MEDO DE AGULHAS E REFLEXO VASOVAGAL",
+    "heroTitle": "Kit de Calma para Agulhas e Coleta de Sangue",
+    "heroLead": "A pressão cai só de ver a agulha ou a sala de coleta? Avalie 5 gatilhos localmente e leve um plano pronto com Tensão Aplicada muscular e aviso à equipe.",
+    "chip1": "5 Sinais de tontura",
+    "chip2": "Tensão aplicada",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA REAÇÃO ANTES DO EXAME (1 = LEVE, 5 = MUITO FORTE)",
+    "step1Title": "O que mais dispara sua tontura ou trava antes de tirar sangue?",
+    "step1Sub": "Seus dados ficam 100% no navegador local — nada sai do aparelho.",
+    "inputLabel": "Opcional: Seu próximo exame ou detalhe (jejum, vacina, laboratório — 100% local):",
+    "ctaBtn": "Gerar meu protocolo de coleta tranquila",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO DE TENSÃO APLICADA E POSTURA",
+    "noteTitle": "Lembrete pessoal para este exame",
+    "meterLabel": "Estabilidade física para a coleta",
+    "scriptTitle": "Frase curta para dizer ao técnico logo ao entrar",
+    "stepsTitle": "3 manobras físicas que seguram a pressão na hora",
+    "stickyTitle": "Outras consultas de saúde também aceleram seu coração?",
+    "stickySub": "Monte um roteiro rápido de calma para check-ups médicos",
+    "stickyBtn": "Check-up médico →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Spritzenangst & Ohnmacht: Applied Tension Kit | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "突发头晕视野变窄——看到针头就觉得血压往下掉、耳鸣眼花",
     "ja": "急なめまい・視界狭窄 — 針を見た途端に血圧が下がる感じや耳鳴りがする",
     "de": "Plötzlicher Schwindel / Tunnelblick — Blutdruckabfall oder Ohrensausen",
-    "fr": "Vertige / voile noir soudain — Sensation de chute de tension ou d’oreilles qui sifflent"
+    "fr": "Vertige / voile noir soudain — Sensation de chute de tension ou d’oreilles qui sifflent",
+    "es": "Historial de síncope vasovagal — Haber sentido visión borrosa, zumbido o desmayo antes",
+    "pt": "Histórico de queda de pressão — Já ter tido vista escura, suor frio ou desmaio antes"
   },
   {
     "id": "fasting_dehydration",
@@ -307,7 +379,9 @@
     "zh": "空腹缺水少喝白水——抽血前干脆连水也不喝，导致血管更干瘪难找",
     "ja": "水分不足・空腹 — 採血前に水まで控えてしまい血管が出にくくなる",
     "de": "Dehydriert / nüchtern — Vor dem Test auch Wasser weggelassen",
-    "fr": "Déshydratation à jeun — Éviter même l’eau avant le test (veines moins visibles)"
+    "fr": "Déshydratation à jeun — Éviter même l’eau avant le test (veines moins visibles)",
+    "es": "Efecto del ayuno — Sentir debilidad o vacío estomacal desde la mañana",
+    "pt": "Peso do jejum — Chegar com fraqueza ou queda de energia por ficar sem comer"
   },
   {
     "id": "watching_needle",
@@ -316,7 +390,9 @@
     "zh": "直盯针管和托盘——忍不住一直看着操作台和抽血管而不是移开视线",
     "ja": "針や試験管を直視 — 視線を外さず処置トレイをじっと見てしまう",
     "de": "Spritze beobachten — Direkt auf Nadel und Röhrchen starren statt wegzuschauen",
-    "fr": "Fixer la seringue — Regarder l’aiguille et les tubes au lieu de détourner les yeux"
+    "fr": "Fixer la seringue — Regarder l’aiguille et les tubes au lieu de détourner les yeux",
+    "es": "Anticipación en sala de espera — Acelerarse al oír turnos o ver frascos",
+    "pt": "Espera na recepção — Coração acelerar ouvindo senhas ou vendo frascos de coleta"
   },
   {
     "id": "silent_embarrassment",
@@ -325,7 +401,9 @@
     "zh": "不好意思说曾晕过——硬撑着坐直不说，而不肯提前申请躺着抽",
     "ja": "失神歴を隠す — 「横になりたい」と言いづらくて黙って椅子に座り続ける",
     "de": "Ohnmachts-Neigung verheimlichen — Still aufrecht sitzen statt ums Liegen zu bitten",
-    "fr": "Taire ses antécédents — Rester assis en silence au lieu de demander à s’allonger"
+    "fr": "Taire ses antécédents — Rester assis en silence au lieu de demander à s’allonger",
+    "es": "Miedo a pedir acostarte — Vergüenza de solicitar camilla reclinada al personal",
+    "pt": "Vergonha de pedir maca — Receio de incomodar pedindo para fazer o exame deitado"
   },
   {
     "id": "standing_too_fast",
@@ -334,7 +412,9 @@
     "zh": "刚贴完棉签就猛起身——拔针10秒不到立刻站起来走人",
     "ja": "処置直後の急起立 — 絆創膏を貼られて10秒でパッと立ち上がってしまう",
     "de": "Zu schnelles Aufstehen — 10 Sek. nach dem Pflaster sofort aufspringen",
-    "fr": "Se lever trop vite — Bondir debout 10 secondes après le pansement"
+    "fr": "Se lever trop vite — Bondir debout 10 secondes après le pansement",
+    "es": "Mirar el brazo o la aguja — Que observar el proceso dispare el reflejo",
+    "pt": "Olhar para o braço — Ver a seringa ou o preparo disparar mal-estar imediato"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Tension Appliquée : contractez doucement jambes, fessiers et main opposée 10–15 sec jusqu’à sentir une chaleur douce au visage, relâchez 20 sec, répétez (bras du prélèvement totalement détendu !).",
         "Restez au calme 3 à 5 minutes après avec un jus ou encas avant de vous lever doucement."
       ]
+    },
+    "es": {
+      "T": "Reflejo vasovagal intenso — Pide camilla de inmediato y aplica Tensión Aplicada",
+      "D": "El desmayo por agujas ocurre por un rebote del nervio vago que baja la presión arterial, no por debilidad emocional. La técnica de Öst (Tensión Aplicada) combinada con postura acostada mantiene el flujo cerebral estable.",
+      "S": "\"Hola, suelo marearme o bajar la presión en extracciones; ¿me permiten acostarme en la camilla y avisarme cuando terminen? No necesito mirar.\"",
+      "L": [
+        "Bebe 400 ml de agua tibia antes de salir (si el examen lo permite) y lleva un snack salado para después.",
+        "Cruza los tobillos y tensa suavemente pantorrillas y muslos durante 10 segundos en ciclos mientras esperas y sin aguantar la respiración.",
+        "Mira hacia el extremo opuesto, aprieta una pelota blanda en la mano libre y quédate acostado 5 minutos más tras terminar."
+      ]
+    },
+    "pt": {
+      "T": "Reflexo vasovagal intenso — Peça maca na entrada e use Tensão Aplicada",
+      "D": "A tontura com agulha é uma queda real da pressão arterial pelo nervo vago, não frescura. A técnica de Tensão Aplicada (Lars-Göran Öst) junto da posição deitada sustenta o sangue no cérebro e evita o desmaio.",
+      "S": "\"Oi, costumo ter queda de pressão em coleta de sangue. Posso fazer deitado na maca e não olhar para a agulha?\"",
+      "L": [
+        "Tome cerca de 400 ml de água antes (se o exame liberar) e leve uma fruta ou bolacha salgada para comer logo depois.",
+        "Faça ciclos de 10 segundos contraindo panturrilhas e coxas e soltando sem prender a respiração.",
+        "Vire o rosto para o lado oposto, aperte uma bolinha macia com a outra mão e fique deitado 5 minutos após o curativo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Fixez une affiche sur le mur opposé et posez une question légère au soignant.",
         "Restez assis(e) 2 minutes ensuite avant de sortir."
       ]
+    },
+    "es": {
+      "T": "Tensión moderada — Anticipa aviso breve, distracción auditiva y pies firmes",
+      "D": "Tu cuerpo responde al estrés anticipatorio, pero con postura cómoda y un foco mental claro evitas que escale.",
+      "S": "\"Prefiero mirar hacia el otro lado mientras conversamos un tema ligero; me avisan cuando ya esté listo.\"",
+      "L": [
+        "Coloca auriculares con un audio conversacional o música rítmica para ocuparte del canal auditivo.",
+        "Apoya ambos pies firmes en el suelo o pide silla reclinada antes de apoyar el brazo.",
+        "Hidrátate bien el día previo para facilitar la punción al primer intento."
+      ]
+    },
+    "pt": {
+      "T": "Tensão moderada — Aviso direto, fone no ouvido e postura apoiada",
+      "D": "Seu corpo reage à antecipação, mas um pedido objetivo e foco externo impedem a escalada do mal-estar.",
+      "S": "\"Vou olhar para o outro lado e manter o braço bem solto; pode só me avisar quando acabar.\"",
+      "L": [
+        "Use fone de ouvido em um só lado com conversa leve ou música para distrair o cérebro.",
+        "Peça cadeira reclinável ou deixe os dois pés firmes no chão sem cruzar alto.",
+        "Hidrate-se bem na véspera para a veia aparecer fácil de primeira."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuez à bien vous hydrater les matins d’analyse.",
         "Gardez épaules et bras détendus.",
         "Offrez-vous un bon petit-déjeuner juste après."
+      ]
+    },
+    "es": {
+      "T": "Buen control ante agujas — Rutina breve y respiración fluida",
+      "D": "Tu respuesta corporal está regulada. Un par de hábitos simples mantienen la experiencia rápida y sin incidentes.",
+      "S": "\"Todo listo por aquí; mantengo los hombros sueltos y respiro lento hasta terminar.\"",
+      "L": [
+        "Lleva manga holgada para evitar presión innecesaria en el brazo.",
+        "Exhala lento justo al momento de sentir el algodón frío.",
+        "Come algo nutritivo al salir para recuperar energía estable."
+      ]
+    },
+    "pt": {
+      "T": "Boa tranquilidade na coleta — Fluxo rápido e confortável",
+      "D": "Sua resposta fisiológica está bem regulada. Pequenos cuidados práticos deixam tudo ainda mais simples.",
+      "S": "\"Tudo certo por aqui: ombros relaxados e respiração longa durante a coleta.\"",
+      "L": [
+        "Vá com blusa de manga larga e fácil de dobrar.",
+        "Solte o ar devagar assim que sentir o algodão com álcool.",
+        "Faça um lanche leve logo ao sair do laboratório."
       ]
     }
   }

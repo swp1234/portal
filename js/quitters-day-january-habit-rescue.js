@@ -155,74 +155,82 @@
     "metaDesc": "1月第2週に止まった2027年の習慣を責めずに見直し、2分最小ステップで再起動します。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Rescate del Quitter's Day para Retomar Hábitos de Enero | DopaBrain",
+    "metaDesc": "¿Se cayó tu propósito de Año Nuevo antes de la segunda semana? Audita 5 errores de escala en tu navegador y aplica recorte al 80% + reinicio de 2 minutos sin culpa.",
+    "kicker": "RESCATE DE HÁBITOS • QUITTER'S DAY Y DÍA NO-CERO",
+    "heroTitle": "Rescate de Hábitos tras el Quitter's Day",
+    "heroLead": "Casi el 80% de metas ambiciosas tropieza hacia el 10 de enero porque nacieron en tamaño gigante. Evalúa 5 fallos de escala y reinicia hoy con versión mínima de 2 minutos.",
+    "chip1": "Recorte al 80%",
+    "chip2": "Día No-Cero 2 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • DETECTA POR QUÉ SE CAYÓ TU META (1 = POCO, 5 = EXACTAMENTE ESO)",
+    "step1Title": "¿Qué rompió la continuidad de tu propósito de inicio de año?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu dispositivo.",
+    "inputLabel": "Opcional: Tu propósito actual para encogerlo hoy a 2 minutos reales (ej. correr 5km -> ponerme tenis — 100% local):",
+    "ctaBtn": "Rescatar mi hábito en versión 2 minutos",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE RESCATE Y DÍA NO-CERO",
+    "noteTitle": "Hábito encogido listo para hoy",
+    "meterLabel": "Supervivencia real del hábito",
+    "scriptTitle": "Regla antiabandono (Nunca falles 2 días seguidos + 2 minutos)",
+    "stepsTitle": "3 pasos que convierten propósitos rotos en constancia real",
+    "stickyTitle": "¿Los hábitos saludables también se te complican al dejar alcohol o pantallas?",
+    "stickySub": "Acompaña tus impulsos con surf del impulso en 2 minutos",
+    "stickyBtn": "Surf del impulso →",
     "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
     "shareBtn": "Compartir herramienta",
     "faqTitle": "Preguntas frecuentes",
     "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Guion copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Kit de Rescate del Día del Abandono (Enero 2027) | DopaBrain",
-    "heroTitle": "Kit de Rescate del Día del Abandono (Enero 2027)",
-    "heroLead": "¿Falló tu hábito en la semana 2? Detecta la fricción sin culpa y reinicia con 2 minutos hoy.",
-    "metaDesc": "¿Falló tu hábito en la semana 2? Detecta la fricción sin culpa y reinicia con 2 minutos hoy."
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Resgate de Hábitos e Metas após o Quitter's Day | DopaBrain",
+    "metaDesc": "Sua meta de janeiro já caiu na segunda semana? Mapeie 5 erros de escala no navegador, reduza 80% da exigência e recomece hoje no modo Dia Não-Zero de 2 minutos.",
+    "kicker": "RESGATE DE METAS • QUITTER'S DAY E DIA NÃO-ZERO",
+    "heroTitle": "Resgate de Metas após o Quitter's Day",
+    "heroLead": "Quase toda resolução cai na segunda semana de janeiro porque começou grande demais. Audite 5 travas localmente e recomece hoje com versão mínima de 2 minutos.",
+    "chip1": "Corte de 80% hoje",
+    "chip2": "Dia Não-Zero 2 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • DESCUBRA ONDE A META QUEBROU (1 = POUCO, 5 = EXATAMENTE ISSO)",
+    "step1Title": "O que interrompeu a sequência da sua meta deste começo de ano?",
+    "step1Sub": "Seus textos ficam 100% locais no navegador — nada é enviado.",
+    "inputLabel": "Opcional: A meta atual para encolher hoje para 2 minutos reais (ex.: ler 30 pág → ler 1 pág — 100% local):",
+    "ctaBtn": "Resgatar meu hábito em 2 minutos",
+    "resultBadge": "PASSO 2 • SEU PLANO DE RESGATE E DIA NÃO-ZERO",
+    "noteTitle": "Meta enxuta pronta para cumprir hoje",
+    "meterLabel": "Chance real de manter o hábito",
+    "scriptTitle": "Regra de retomada (Nunca falhar 2 dias seguidos + 2 min)",
+    "stepsTitle": "3 ajustes simples que salvam qualquer meta abandonada",
+    "stickyTitle": "Metas como reduzir álcool ou doces também pesam à noite?",
+    "stickySub": "Use o guia prático de surf do impulso em 2 minutos",
+    "stickyBtn": "Surf do impulso →",
     "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
     "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
     "privacy": "Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Roteiro copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Kit de Resgate do Dia da Desistência (Janeiro 2027) | DopaBrain",
-    "heroTitle": "Kit de Resgate do Dia da Desistência (Janeiro 2027)",
-    "heroLead": "Seu hábito de 2027 travou na 2ª semana? Elimine a culpa e recomece com 2 minutos hoje.",
-    "metaDesc": "Seu hábito de 2027 travou na 2ª semana? Elimine a culpa e recomece com 2 minutos hoje."
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -435,6 +443,7 @@
     "metaDesc": "2. haftada aksayan 2027 alışkanlığını suçluluk duymadan 2 dakikalık adımla yeniden başlatın."
   }
 };
+
   var AXES = [
   {
     "id": "shame_spiral",
@@ -443,7 +452,9 @@
     "zh": "断签自责螺旋 — 漏做几天后满脑子都是“我果然坚持不了”",
     "ja": "挫折の自己嫌悪 — 数日空いただけで「やっぱり自分は続かない」と責める",
     "de": "Scham-Spirale — Nach ein paar Lücken denken „Ich schaffe es eh nie“",
-    "fr": "Spirale de honte — Après 2 jours manqués, croire que vous êtes incapable de tenir"
+    "fr": "Spirale de honte — Après 2 jours manqués, croire que vous êtes incapable de tenir",
+    "es": "Meta arrancada en tamaño gigante — Pasar de 0 a 1 hora diaria desde el día 1",
+    "pt": "Meta grande demais no dia 1 — Querer ir de zero a 1 hora por dia logo de cara"
   },
   {
     "id": "oversized_scope",
@@ -452,7 +463,9 @@
     "zh": "目标步子太大 — 一开始把每日标准定成了专业运动员级别",
     "ja": "負荷が大きすぎ — 最初から高すぎる毎日ノルマを課してしまった",
     "de": "Zu groß gestartet — Das tägliche Pensum war von Anfang an überdimensioniert",
-    "fr": "Objectif surdimensionné — Barre placée trop haut dès le 1er janvier"
+    "fr": "Objectif surdimensionné — Barre placée trop haut dès le 1er janvier",
+    "es": "Mentalidad de todo o nada — Sentir que fallar 1 día ya arruinó la racha entera",
+    "pt": "Tudo ou nada — Achar que falhar 1 dia estragou o mês inteiro e largar tudo"
   },
   {
     "id": "high_start_friction",
@@ -461,7 +474,9 @@
     "zh": "启动阻力过高 — 每次开始前都要准备、通勤或纠结半小时",
     "ja": "開始のハードル過多 — 始める前の準備や移動が重すぎる",
     "de": "Hohe Startreibung — Zu viele Vorbereitungsschritte vor dem eigentlichen Tun",
-    "fr": "Trop de friction — Trop d’étapes préparatoires avant même de commencer"
+    "fr": "Trop de friction — Trop d’étapes préparatoires avant même de commencer",
+    "es": "Sin pista ni horario fijo — Depender de \"cuando tenga ganas\" al acabar el día",
+    "pt": "Sem gatilho nem hora fixa — Deixar para fazer \"quando sobrar ânimo\""
   },
   {
     "id": "evening_depletion",
@@ -470,7 +485,9 @@
     "zh": "留在精力归零的晚上 — 总把习惯拖到精疲力尽的晚 10 点",
     "ja": "夜遅くの枯渇 — 一番疲れた22時以降に習慣を回してしまっている",
     "de": "Abendliche Erschöpfung — Gewohnheit erst um 22 Uhr bei leerem Akku geplant",
-    "fr": "Épuisement du soir — Habitude repoussée à 22h quand la batterie est vide"
+    "fr": "Épuisement du soir — Habitude repoussée à 22h quand la batterie est vide",
+    "es": "Demasiadas metas juntas — Intentar cambiar dieta, ejercicio, idioma y sueño a la vez",
+    "pt": "Metas demais juntas — Tentar mudar sono, treino, estudo e comida de uma vez"
   },
   {
     "id": "invisible_progress",
@@ -479,9 +496,12 @@
     "zh": "看不到反馈感 — 做了好几天觉得毫无变化，动力迅速降温",
     "ja": "手応えが見えない — 変化がすぐ見えずモチベーションが落ちている",
     "de": "Unsichtbarer Fortschritt — Kein schnelles Feedback, Motivation sinkt",
-    "fr": "Progrès invisible — Impression que rien ne change, motivation en baisse"
+    "fr": "Progrès invisible — Impression que rien ne change, motivation en baisse",
+    "es": "Vergüenza tras la pausa — Evitar retomar porque ya pasaron varios días sin hacerlo",
+    "pt": "Vergonha de recomeçar — Adiar a volta só porque a sequência já quebrou"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "Slump Alert — Shrink Scope by 80% & Log One 2-Minute Win Today",
@@ -531,6 +551,22 @@
       "Réduisez la taille à 10 % (60 secondes) et validez tout de suite.",
       "Déplacez le créneau du soir épuisé vers le matin ou midi.",
       "Supprimez 1 obstacle pratique plutôt que de vous blâmer."
+    ],
+    "esT": "Meta colapsada por tamaño — Reduce un 80% hoy y haz solo 2 minutos (Día No-Cero)",
+    "esD": "El segundo viernes de enero es conocido como \"Quitter's Day\" porque la motivación inicial desaparece ante metas sobredimensionadas. La regla de James Clear de 2 minutos más el \"Día No-Cero\" priorizan repetir el gesto sobre el volumen.",
+    "esS": "\"Mi objetivo hoy no es cumplir la versión épica: es hacer 2 minutos reales (ponerme tenis, 1 página o 2 flexiones) para mantener vivo el hábito sin fallar dos días.\"",
+    "esL": [
+      "Encoge tu meta un 80% durante 14 días hasta que sea ridículamente fácil iniciarla incluso cansado.",
+      "Aplica la Regla de No Fallar Dos Veces: si faltaste ayer, hoy haz aunque sea 2 minutos simbólicos.",
+      "Engancha esos 2 minutos justo después de un hábito diario seguro (p. ej. \"después del café de la mañana\")."
+    ],
+    "ptT": "Meta caiu pelo tamanho — Encolha 80% hoje e cumpra 2 minutos (Dia Não-Zero)",
+    "ptD": "A segunda semana de janeiro ganhou o apelido de Quitter's Day porque o gás inicial não sustenta rotinas gigantes. A regra dos 2 minutos + Dia Não-Zero preserva a identidade do hábito mesmo nos piores dias.",
+    "ptS": "\"Hoje não busco perfeição: faço só a versão de 2 minutos (1 página, vestir o tênis ou 2 min de prática) para não falhar dois dias seguidos.\"",
+    "ptL": [
+      "Corte a meta em 80% pelas próximas 2 semanas até ficar impossível de recusar num dia cansado.",
+      "Regra de Ouro: nunca falhe 2 dias seguidos — voltou hoje por 2 minutos, já ganhou o Dia Não-Zero.",
+      "Ancore esses 2 minutos logo depois de um costume fixo (\"depois do primeiro café, eu faço 2 min\")."
     ]
   },
   "mid": {
@@ -581,6 +617,22 @@
       "Préparez ce dont vous avez besoin en vue dès ce soir.",
       "Cochez vos jours réussis pour voir l’élan grandir.",
       "4 à 5 fois par semaine est déjà une vraie réussite."
+    ],
+    "esT": "Racha intermitente — Baja la fricción y deja una sola meta activa",
+    "esD": "Tienes buen impulso cuando arrancas, pero los días pesados rompen la secuencia si la dosis sigue alta.",
+    "esS": "\"Hoy dejo lista la ropa o el libro visible la noche previa para arrancar en 10 segundos.\"",
+    "esL": [
+      "Pausa las otras 2 metas secundarias hasta consolidar 3 semanas de la principal.",
+      "Prepara el entorno la noche anterior para no decidir en frío.",
+      "Celebra cada Día No-Cero sin esperar rachas perfectas."
+    ],
+    "ptT": "Sequência irregular — Foque em 1 hábito só e prepare o terreno na véspera",
+    "ptD": "Você consegue engrenar bem, mas dias corridos derrubam o ritmo quando o hábito exige preparo.",
+    "ptS": "\"Vou focar só neste 1 hábito por 21 dias e deixar tudo separado na noite anterior.\"",
+    "ptL": [
+      "Congele metas secundárias até firmar 3 semanas desta prioridade única.",
+      "Deixe tênis, livro ou material aberto no caminho para reduzir o atrito inicial.",
+      "Valorize consistência flexível acima de perfeição."
     ]
   },
   "high": {
@@ -631,9 +683,26 @@
       "Gardez ce rythme souple et réaliste.",
       "Célébrez le cap de la mi-janvier déjà franchi.",
       "Attendez 30 jours stables avant d’augmenter quoi que ce soit."
+    ],
+    "esT": "Constancia viva y flexible — Aumenta solo cuando la base sea automática",
+    "esD": "Supiste sobrevivir a la caída estadística de enero ajustando expectativas a la vida real.",
+    "esS": "\"Dos minutos mínimos en días duros, sesión completa en días buenos.\"",
+    "esL": [
+      "Sube intensidad apenas un 10% por semana solo si llevas 14 días fluidos.",
+      "Conserva siempre definida la versión de rescate de 2 minutos.",
+      "Disfruta el proceso más que el contador en el calendario."
+    ],
+    "ptT": "Hábito vivo e realista — Escale aos poucos sem perder leveza",
+    "ptD": "Você venceu a armadilha de janeiro adaptando a rotina ao mundo real.",
+    "ptS": "\"Versão completa nos dias bons, versão de 2 min garantida nos dias cheios.\"",
+    "ptL": [
+      "Aumente a carga em no máximo 10% somente após duas semanas firmes.",
+      "Mantenha sempre anotado qual é seu piso de 2 minutos para imprevistos.",
+      "Curta a soma dos dias reais em vez de cobrar perfeição absoluta."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_quitters_day_2027_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +714,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

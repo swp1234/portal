@@ -171,16 +171,86 @@
     "stickyBtn": "睡眠音を流す →"
   },
   "es": {
-    "title": "Plan de Calma contra el Insomnio antes de Vuelos Madrugadores | DopaBrain",
-    "heroTitle": "Plan de Calma contra el Insomnio antes de Vuelos Madrugadores",
-    "heroLead": "Evita el miedo a quedarte dormido con maleta lista a las 20h y doble alarma verificada.",
-    "back": "← Wellness Lab"
+    "title": "Plan Antiestrés para Vuelo Temprano e Insomnio Previo al Viaje | DopaBrain",
+    "metaDesc": "¿Te desvelas mirando el reloj cada hora antes de un vuelo de madrugada? Audita 5 miedos previos al viaje y arma tu cierre a las 20h con dos alarmas independientes.",
+    "kicker": "SUEÑO DE VIAJE • VUELOS DE MADRUGADA SIN DESVELO",
+    "heroTitle": "Plan para el Insomnio Previo a un Vuelo Temprano",
+    "heroLead": "¿El miedo a dormirte tarde te mantiene despierto toda la noche antes de volar a las 4 AM? Evalúa 5 gatillos localmente y cierra equipaje y alarmas a las 20:00.",
+    "chip1": "Cierre a las 20:00",
+    "chip2": "2 Alarmas reales",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU ALERTA PREVIA AL VIAJE (1 = CALMO, 5 = EN VELA)",
+    "step1Title": "¿Qué pensamiento te quita el sueño la noche anterior a madrugar?",
+    "step1Sub": "Todas tus respuestas quedan 100% locales en tu navegador.",
+    "inputLabel": "Opcional: Hora de tu despertador y salida (ej. vuelo 06:30, salida 04:00 — 100% local):",
+    "ctaBtn": "Generar mi checklist de noche previa",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CIERRE A LAS 20:00 Y REPOSO TRANQUILO",
+    "noteTitle": "Horario clave guardado en pantalla",
+    "meterLabel": "Calma previa al embarque",
+    "scriptTitle": "Afirmación fisiológica para no mirar el reloj de madrugada",
+    "stepsTitle": "3 preparativos simples que apagan el miedo a perder el vuelo",
+    "stickyTitle": "¿Sueles pasar turbulencias o nervios ya dentro del avión?",
+    "stickySub": "Prepara en 2 minutos el protocolo de calma en vuelo",
+    "stickyBtn": "Turbulencia →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Plano de Calma contra Insônia antes de Voos de Madrugada | DopaBrain",
-    "heroTitle": "Plano de Calma contra Insônia antes de Voos de Madrugada",
-    "heroLead": "Acabe com o medo de perder o alarme fechando a mala às 20h com alarme duplo testado.",
-    "back": "← Wellness Lab"
+    "title": "Plano contra Insônia antes de Voo de Madrugada e Viagem | DopaBrain",
+    "metaDesc": "Fica olhando o relógio a noite inteira com medo de perder o voo das 5h? Mapeie 5 gatilhos no navegador e feche malas e dois alarmes às 20h para descansar sem alerta.",
+    "kicker": "SONO DE VIAGEM • VOO CEDO SEM VIRAR A NOITE",
+    "heroTitle": "Plano contra Insônia antes de Voo de Madrugada",
+    "heroLead": "O pavor de não ouvir o despertador deixa você acordado até a hora de sair para o aeroporto? Audite 5 travas localmente e feche tudo às 20h.",
+    "chip1": "Tudo pronto às 20h",
+    "chip2": "2 Alarmes independentes",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU ALERTA PRÉ-VIAGEM (1 = CALMO, 5 = EM CLARO)",
+    "step1Title": "O que impede você de relaxar na noite antes de viajar cedo?",
+    "step1Sub": "Seus horários ficam 100% locais no navegador — nada sai daqui.",
+    "inputLabel": "Opcional: Horário do seu voo ou despertador (ex.: voo 6h30, sair às 4h — 100% local):",
+    "ctaBtn": "Montar meu checklist das 20h para dormir",
+    "resultBadge": "PASSO 2 • SEU PLANO DAS 20H E REPOUSO SEM RELÓGIO",
+    "noteTitle": "Horário de saída salvo localmente",
+    "meterLabel": "Tranquilidade para embarcar",
+    "scriptTitle": "Frase calma se acordar no meio da madrugada antes do alarme",
+    "stepsTitle": "3 passos objetivos que tiram o medo de perder a hora",
+    "stickyTitle": "Turbulência no avião também acelera seu coração durante o voo?",
+    "stickySub": "Veja o protocolo rápido de calma para turbulência em 2 min",
+    "stickyBtn": "Turbulência →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Früher Flug & Reise-Vorabend: Ruhig schlafen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "盯闹钟高警觉——每40分钟惊醒看一眼手机是不是没电或关静音了",
     "ja": "アラーム監視覚醒 — 電池切れや消音を恐れて40分おきにスマホを確認してしまう",
     "de": "Wecker-Wachsamkeit — Alle 40 Min prüfen, ob Handy lädt und laut ist",
-    "fr": "Vigilance alarme — Se réveiller toutes les 40 min vérifier batterie et volume"
+    "fr": "Vigilance alarme — Se réveiller toutes les 40 min vérifier batterie et volume",
+    "es": "Miedo a que falle el despertador — Comprobar 5 veces si suena la alarma y el volumen",
+    "pt": "Medo de o alarme falhar — Checar 5 vezes se o volume está no máximo"
   },
   {
     "id": "midnight_packing",
@@ -307,7 +379,9 @@
     "zh": "晚上11点慌忙收拾——睡前20分钟还在叠衣服、到处翻护照和充电线",
     "ja": "23時の駆け込み荷造り — 寝る20分前まで服を畳んだりパスポートを探している",
     "de": "23-Uhr-Panikpacken — 20 Min vor dem Schlaf noch Pass und Kabel suchen",
-    "fr": "Valise à 23 h — Plier ses affaires et chercher passeport/chargeur avant le lit"
+    "fr": "Valise à 23 h — Plier ses affaires et chercher passeport/chargeur avant le lit",
+    "es": "Maleta hecha tarde — Terminar de empacar pasada la medianoche con adrenalina",
+    "pt": "Mala em cima da hora — Fechar bagagem e documentos depois da meia-noite"
   },
   {
     "id": "forced_8pm_bedtime",
@@ -316,7 +390,9 @@
     "zh": "强行提前3小时上床——晚上8:30生物钟还清醒得像白天，硬躺着干瞪眼",
     "ja": "3時間早い無理寝 — 体内時計が昼間の20時半に布団へ入り目だけ冴えてしまう",
     "de": "3 Std. zu früh ins Bett — Um 20:30 Uhr wach liegen, weil die innere Uhr noch Tag meldet",
-    "fr": "Se coucher 3 h trop tôt — Rester tendu à 20 h 30 alors que le corps est en mode jour"
+    "fr": "Se coucher 3 h trop tôt — Rester tendu à 20 h 30 alors que le corps est en mode jour",
+    "es": "Mirar las horas restantes — Calcular \"¡solo quedan 3h 40m de sueño!\" cada rato",
+    "pt": "Contar as horas no relógio — Calcular \"só faltam 3h10\" toda hora na cama"
   },
   {
     "id": "unverified_transit",
@@ -325,7 +401,9 @@
     "zh": "清晨交通还没订妥——临睡了还在犹豫去机场打车还是赶早班地铁、几号航站楼",
     "ja": "朝の移動手段の未確定 — 寝る直前までタクシーや始発電車・ターミナルが曖昧",
     "de": "Unsichere Anfahrt — Im Bett noch unsicher über Taxi, Bahnzeit oder Terminal",
-    "fr": "Trajet incertain — Hésiter encore au lit sur l’heure de taxi ou le terminal"
+    "fr": "Trajet incertain — Hésiter encore au lit sur l’heure de taxi ou le terminal",
+    "es": "Duda logística de transporte — No tener taxi o ruta cerrada desde la noche anterior",
+    "pt": "Transporte sem definição — Deixar para chamar carro ou rota só na hora"
   },
   {
     "id": "sleep_catastrophizing",
@@ -334,7 +412,9 @@
     "zh": "“睡不够明天全毁了”灾难化——反复告诉自己“只睡4小时明天肯定完蛋”",
     "ja": "旅行台無し破局思考 — 「4時間しか寝られなかったら明日1日終わりだ」と焦る",
     "de": "Schlaf-Katastrophisieren — „Wenn ich nur 4 Std. kriege, ist der ganze Trip ruiniert“",
-    "fr": "Catastrophisme du sommeil — Se dire « avec 4 h seulement, tout mon voyage est fichu »"
+    "fr": "Catastrophisme du sommeil — Se dire « avec 4 h seulement, tout mon voyage est fichu »",
+    "es": "Presión por \"dormir perfecto\" — Estresarte por dormir 8 horas antes del amanecer",
+    "pt": "Pressão para apagar logo — Ficar nervoso tentando forçar 8h de sono"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Réglez DEUX réveils séparés (téléphone branché + montre/réveil 5 min après), testez le son puis retournez l’écran.",
         "Ne vous couchez PAS 3 h trop tôt : visez 30 à 45 min avant votre heure habituelle."
       ]
+    },
+    "es": {
+      "T": "Vigilancia nocturna alta — Todo cerrado a las 20:00, 2 alarmas reales y reposo cuenta",
+      "D": "El cerebro no suelta alerta si quedan cabos sueltos (pasaporte, cargador, ropa) o si depende de un solo despertador. Además, estudios de sueño confirman que el descanso silencioso con ojos cerrados recupera gran parte del sistema incluso en sueño ligero.",
+      "S": "\"Maleta, pasaporte y dos alarmas están listos junto a la puerta. No miro el reloj: con ojos cerrados y cuerpo quieto mi cerebro ya descansa y mañana recupero en el camino.\"",
+      "L": [
+        "Cierra maleta, ropa de salida, pasaporte y carga electrónica antes de las 20:00; después cero logística.",
+        "Configura 2 alarmas independientes (móvil en tono alto + reloj/pulsera aparte) y gira la pantalla boca abajo.",
+        "Recuerda que descansar quieto a oscuras recarga energía aunque duermas a ratos cortos."
+      ]
+    },
+    "pt": {
+      "T": "Alerta noturno alto — Tudo fechado às 20h, 2 alarmes e repouso já conta",
+      "D": "O cérebro mantém vigília se ainda faltam documentos ou carregadores, ou se confia em apenas um alarme. E lembre: mesmo repousando quieto de olhos fechados no escuro, você já recupera boa parte da energia.",
+      "S": "\"Mala, documento e dois alarmes já estão prontos perto da porta. Não olho o relógio: de olhos fechados no escuro meu corpo já está descansando.\"",
+      "L": [
+        "Feche mala, roupa da viagem, documentos e power bank até as 20h — depois disso, zero logística.",
+        "Ative 2 alarmes independentes (celular com som alto + relógio/pulseira) e vire a tela para baixo.",
+        "Não faça contas no relógio se acordar: respire lento e confie nos seus dois despertadores."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Évitez l’alcool le soir (il fragmente fortement le sommeil matinal).",
         "Accordez-vous une micro-sieste de 15 min dans l’avion si besoin."
       ]
+    },
+    "es": {
+      "T": "Inquietud moderada — Adelanta check-in y deja transporte reservado",
+      "D": "Controlas los básicos, pero pequeños pendientes mentales despiertan tu vigilancia a medianoche.",
+      "S": "\"Check-in listo, llaves junto al bolso y ropa preparada; solo toca soltar y esperar el aviso.\"",
+      "L": [
+        "Deja documentos, llaves y calzado alineados junto a la puerta antes de cenar.",
+        "Prepara un desayuno portátil (fruta, frutos secos) para no madrugar cocinando.",
+        "Si despiertas media hora antes, levántate tranquilo sin forzarte en la cama."
+      ]
+    },
+    "pt": {
+      "T": "Apreensão média — Antecipe check-in e deixe o trajeto definido",
+      "D": "Você organiza o principal, mas pendências pequenas mantêm o cérebro checando à noite.",
+      "S": "\"Check-in feito, roupa separada e carro pré-agendado — agora é só repousar tranquilo.\"",
+      "L": [
+        "Deixe documentos, chave e tênis alinhados junto à porta antes do jantar.",
+        "Separe um lanche rápido (banana, castanhas) para não perder sono cozinhando cedo.",
+        "Se acordar 30 min antes do alarme, levante em paz sem brigar com o travesseiro."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez votre check-list réutilisable de 20 h.",
         "Hydratez-vous bien le jour du voyage.",
         "Prenez la lumière du matin à l’arrivée pour vous caler vite."
+      ]
+    },
+    "es": {
+      "T": "Logística limpia antes de volar — Duerme en paz y viaja ligero",
+      "D": "Tienes tu salida ordenada con margen. Mantén luces bajas antes de acostarte.",
+      "S": "\"Todo listo en la entrada y dos alarmas puestas; a descansar tranquilo.\"",
+      "L": [
+        "Cena ligero y evita cafeína después de las 14:00 del día previo.",
+        "Hidrátate con agua antes y durante el vuelo.",
+        "Disfruta el viaje sabiendo que hiciste tu parte anoche."
+      ]
+    },
+    "pt": {
+      "T": "Saída organizada com folga — Descanse em paz antes do embarque",
+      "D": "Sua logística prévia protege bem seu sono. Basta manter ambiente escuro e calmo.",
+      "S": "\"Tudo pronto na entrada e dois alarmes ligados; hora de descansar.\"",
+      "L": [
+        "Faça jantar leve e evite café após as 14h na véspera.",
+        "Beba água regularmente antes e durante o voo.",
+        "Boa viagem com a mente tranquila!"
       ]
     }
   }

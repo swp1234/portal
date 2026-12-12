@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Constructor de Comunicación No Violenta (CNV) | DopaBrain",
-    "heroTitle": "Guiones de Comunicación No Violenta",
-    "ctaBtn": "Crear guion CNV tranquilo",
-    "back": "← Wellness Lab"
+    "title": "Constructor de Guiones CNV (Comunicación No Violenta OFNR) | DopaBrain",
+    "metaDesc": "Convierte conversaciones tensas en guiones serenos de Comunicación No Violenta (Observación, Sentimiento, Necesidad, Petición — OFNR) en tu navegador, 100% privado.",
+    "keywords": "guion cnv, comunicacion no violenta ofnr, resolver conflictos calma, marshall rosenberg, conversacion dificil",
+    "kicker": "MODELO OFNR MARSHALL ROSENBERG • CLARIDAD SIN CULPA",
+    "heroTitle": "Guiones de Comunicación No Violenta (CNV)",
+    "heroLead": "¿Temes que una charla importante en casa o en el trabajo acabe en reproches? Evalúa 5 señales de tensión y arma un guion OFNR de 4 pasos que reduce la actitud defensiva.",
+    "chip1": "Modelo OFNR 4 pasos",
+    "chip2": "Baja defensividad",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE LA TENSIÓN DE ESTA CONVERSACIÓN (1 = BAJA, 5 = ALTA)",
+    "step1Title": "¿Qué vuelve más arriesgada o tensa esta conversación pendiente?",
+    "step1Sub": "Todo permanece estrictamente en tu dispositivo — nada sale del navegador.",
+    "inputLabel": "Opcional: 1 petición concreta y realizable (ej. \"¿Podemos revisar prioridades el jueves a las 11?\"):",
+    "inputPlaceholder": "Ejemplo: ¿Podríamos avisarnos con 24 horas antes de cambiar planes del fin de semana?",
+    "ctaBtn": "Construir guion CNV sereno (OFNR)",
+    "resultBadge": "PASO 2 • TU GUION SERENO EN 4 PASOS (CNV)",
+    "noteTitle": "Mi petición clara y concreta",
+    "meterLabel": "Preparación para desescalar",
+    "scriptTitle": "Guion completo (Observación → Sentimiento → Necesidad → Petición)",
+    "stepsTitle": "3 claves de tono para mantener la escucha abierta",
+    "stickyTitle": "¿Necesitas un límite firme si ignoran tu petición amable?",
+    "stickySub": "Prepara guiones firmes de límites adultos en 60 segundos",
+    "stickyBtn": "Límites firmes →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Construtor de Comunicação Não-Violenta (CNV) | DopaBrain",
-    "heroTitle": "Roteiros de Comunicação Não-Violenta",
-    "ctaBtn": "Criar roteiro CNV calmo",
-    "back": "← Wellness Lab"
+    "title": "Construtor de Roteiros CNV (Comunicação Não-Violenta OFNR) | DopaBrain",
+    "metaDesc": "Transforme conversas difíceis em roteiros calmos de Comunicação Não-Violenta (Observação, Sentimento, Necessidade, Pedido — OFNR) localmente, sem ataques.",
+    "keywords": "roteiro cnv, comunicacao nao violenta ofnr, conversa dificil trabalho casal, marshall rosenberg",
+    "kicker": "MODELO OFNR MARSHALL ROSENBERG • DIÁLOGO SEM ATAQUE",
+    "heroTitle": "Roteiros de Comunicação Não-Violenta (CNV)",
+    "heroLead": "Com medo de a conversa virar briga ou silêncio defensivo? Mapeie 5 sinais de atrito localmente e monte uma fala OFNR em 4 etapas que abre espaço para acordo.",
+    "chip1": "4 Etapas OFNR",
+    "chip2": "Menos defesa",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA O AQUECIMENTO DESTA CONVERSA (1 = BAIXO, 5 = ALTO)",
+    "step1Title": "O que torna essa conversa difícil ou carregada hoje?",
+    "step1Sub": "Seus textos ficam 100% locais no aparelho — nada é enviado.",
+    "inputLabel": "Opcional: 1 pedido claro e específico (ex.: \"Podemos alinhar entregas toda quinta?\"):",
+    "inputPlaceholder": "Exemplo: Podemos combinar um aviso prévio de 24h antes de alterar planos do fim de semana?",
+    "ctaBtn": "Montar roteiro CNV calmo (OFNR)",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO DE CONVERSA CNV (OFNR)",
+    "noteTitle": "Meu pedido objetivo e realizável",
+    "meterLabel": "Prontidão para desarmar o conflito",
+    "scriptTitle": "Fala completa (Observação → Sentimento → Necessidade → Pedido)",
+    "stepsTitle": "3 ajustes de tom para manter o outro lado aberto",
+    "stickyTitle": "Precisa de um limite mais firme se o pedido gentil for ignorado?",
+    "stickySub": "Gere roteiros adultos de limite firme em 60 segundos",
+    "stickyBtn": "Limites firmes →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "Gewaltfreie Kommunikation (GFK) Skript-Builder | DopaBrain",
@@ -147,6 +217,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "defensive",
@@ -155,7 +226,9 @@
     "zh": "高防御风险 — 对方容易立刻关机退缩或反击",
     "ja": "防衛反応リスク高 — 相手がすぐ殻にこもるか反撃しやすい",
     "de": "Hohes Abwehr-Risiko — Gegenüber schaltet rasch ab oder greift an",
-    "fr": "Risque défensif élevé — L’autre se ferme ou contre-attaque vite"
+    "fr": "Risque défensif élevé — L’autre se ferme ou contre-attaque vite",
+    "es": "Riesgo de culpar (\"Tú siempre...\") — Temer sonar acusatorio apenas empiezas",
+    "pt": "Risco de soar acusatório — Medo de começar com \"você sempre\" ou \"você nunca\""
   },
   {
     "id": "resentment",
@@ -164,7 +237,9 @@
     "zh": "积压已久的怨气 — 忍耐太久，随时快要情绪爆发",
     "ja": "蓄積した不満 — 我慢しすぎて爆発寸前に感じている",
     "de": "Aufgestauter Groll — Zu lange geschwiegen und kurz vorm Platzen",
-    "fr": "Ressentiment accumulé — Trop longtemps silencieux, près d’exploser"
+    "fr": "Ressentiment accumulé — Trop longtemps silencieux, près d’exploser",
+    "es": "Carga acumulada — Llevar semanas tragándote algo pequeño hasta que pesa",
+    "pt": "Acúmulo silencioso — Guardar o incômodo por semanas até quase explodir"
   },
   {
     "id": "blame_words",
@@ -173,7 +248,9 @@
     "zh": "“总是/从不”归咎词 — 忍不住想在谈话里翻旧账",
     "ja": "「いつも・絶対」表現 — 過去の失敗まで持ち出したくなる",
     "de": "„Immer / Nie“-Vorwürfe — Versuchung, alte Fehler aufzuwärmen",
-    "fr": "Piège du « toujours/jamais » — Tentation de ressortir de vieux reproches"
+    "fr": "Piège du « toujours/jamais » — Tentation de ressortir de vieux reproches",
+    "es": "Reacción defensiva esperada — Prever que la otra persona se cierre o justifique",
+    "pt": "Medo da reação defensiva — Prever que a pessoa feche a cara ou interrompa"
   },
   {
     "id": "unclear_ask",
@@ -182,7 +259,9 @@
     "zh": "请求模糊不清 — 知道自己委屈，却说不清希望对方具体怎么改",
     "ja": "曖昧な要望 — 苛立ちはあるが具体的な変更依頼が決まっていない",
     "de": "Unklare Bitte — Frust ist da, aber kein konkreter Veränderungswunsch",
-    "fr": "Demande floue — Frustration nette mais changement souhaité imprécis"
+    "fr": "Demande floue — Frustration nette mais changement souhaité imprécis",
+    "es": "Petición aún difusa — Saber qué molesta pero no qué acción concreta pedir",
+    "pt": "Pedido ainda vago — Saber o que incomoda, mas sem definir qual ação prática pedir"
   },
   {
     "id": "high_stakes",
@@ -191,9 +270,12 @@
     "zh": "高关系/职场权重 — 守住信任和解决问题同样重要",
     "ja": "高い関係・業務重要度 — 課題解決と同じくらい信頼維持が大切",
     "de": "Hoher Beziehungs-/Job-Einsatz — Vertrauen zählt genauso wie die Sache",
-    "fr": "Enjeu relationnel/pro fort — Préserver la confiance compte autant que le sujet"
+    "fr": "Enjeu relationnel/pro fort — Préserver la confiance compte autant que le sujet",
+    "es": "Nudo físico al hablar — Que se cierre la garganta o tiemble la voz en directo",
+    "pt": "Nó na garganta — Tensão física ou voz trêmula só de pensar em abordar o tema"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Emotional Charge — Cool Down First, Then Use Ultra-Clean Facts",
@@ -243,6 +325,22 @@
       "Supprimez « toujours », « jamais » et les procès d’intention : décrivez uniquement ce qu’une caméra verrait.",
       "Parlez lentement en limitant l’ouverture à 3 phrases.",
       "Convenez d’avance d’une pause de 15 minutes si le ton monte."
+    ],
+    "esT": "Tensión muy alta — Lee hechos observables como cámara y cierra con petición breve",
+    "esD": "El método de Marshall Rosenberg separa hechos neutros de juicios morales. Cuando describes exactamente qué pasó (\"el martes a las 18h\"), el cerebro del otro no necesita defenderse de una etiqueta.",
+    "esS": "\"Observación: Cuando ocurre [hecho concreto sin adjetivos], Sentimiento: me siento inquieto/sobrecargado, Necesidad: porque valoro mucho la claridad y previsibilidad. Petición: ¿Estarías dispuesto a [mi petición concreta] esta semana?\"",
+    "esL": [
+      "Cambia palabras absolutas (\"siempre / nunca / desconsiderado\") por fechas y hechos grabables en cámara.",
+      "Pide permiso de tiempo antes (\"¿Tienes 10 minutos tranquilos hoy a las 19:00 para alinear un detalle?\").",
+      "Formula una petición positiva y medible (\"que me avises antes del mediodía\"), nunca negativa (\"no te olvides más\")."
+    ],
+    "ptT": "Tensão alta — Descreva fatos como câmera de vídeo e feche com pedido específico",
+    "ptD": "A CNV de Marshall Rosenberg separa fato observável de julgamento moral. Quando você descreve exatamente o que aconteceu sem rótulos (\"na terça às 18h\"), reduz o reflexo de defesa de quem ouve.",
+    "ptS": "\"Observação: Quando acontece [fato concreto], Sentimento: eu me sinto apreensivo/sobrecarregado, Necessidade: porque preciso de clareza e previsibilidade. Pedido: Você topa fazer [meu pedido específico] esta semana?\"",
+    "ptL": [
+      "Troque generalizações (\"você sempre / você nunca\") por data, horário e fato concreto.",
+      "Peça janela antes de começar (\"Tem 10 minutinhos calmos às 19h para alinharmos uma coisa?\").",
+      "Faça pedido positivo e acionável (\"me avisar até meio-dia\"), nunca vago (\"ter mais noção\")."
     ]
   },
   "mid": {
@@ -293,6 +391,22 @@
       "Formulez ce que vous VOULEZ (« un court message avant 17h ») plutôt que ce que vous ne voulez pas.",
       "Après la demande, demandez : « Comment cela résonne pour toi ? »",
       "Traitez un seul sujet par discussion sans empiler d’anciens griefs."
+    ],
+    "esT": "Atrición moderada — Aclara la necesidad compartida antes de pedir cambio",
+    "esD": "Ya hay buena intención de diálogo; definir claramente qué necesitas y dar una salida sencilla acelera el acuerdo.",
+    "esS": "\"Me importa mucho nuestro vínculo/equipo; cuando pasa esto me cuesta organizarme y necesitaría previsibilidad. ¿Te parece probar esto esta semana?\"",
+    "esL": [
+      "Habla siempre en primera persona (\"me siento...\" en vez de \"me haces sentir...\").",
+      "Resume brevemente lo que oigas del otro antes de responder.",
+      "Cierra con un experimento reversible de 7 días para quitar peso."
+    ],
+    "ptT": "Atrito moderado — Mostre sua necessidade antes da mudança prática",
+    "ptD": "Há espaço real de conversa; deixar nítido o que você precisa evita suposições de má-fé.",
+    "ptS": "\"Quero cuidar da nossa parceria; quando isso acontece perco fôlego e precisaria de mais previsibilidade. Faz sentido testarmos isso esta semana?\"",
+    "ptL": [
+      "Fale em primeira pessoa (\"eu me sinto...\") evitando atribuir intenção (\"você faz isso de propósito\").",
+      "Confirme em 1 frase o ponto de vista do outro antes de seguir.",
+      "Proponha um teste simples de 7 dias para aliviar a pressão."
     ]
   },
   "high": {
@@ -343,9 +457,26 @@
       "Commencez par un remerciement sincère pour le temps accordé.",
       "Confirmez la prochaine étape en une phrase claire à la fin.",
       "Respectez avec constance votre propre part de l’accord."
+    ],
+    "esT": "Buena base de diálogo — Conversación directa y amable",
+    "esD": "Tienes buen control emocional para hablar claro. Ve directo a la petición práctica cuidando el tono.",
+    "esS": "\"Cuando pasa [hecho], necesito más claridad para avanzar bien; ¿probamos [petición] desde mañana?\"",
+    "esL": [
+      "Elige un momento sin prisas ni pantallas de por medio.",
+      "Agradece la disposición apenas lleguen a un mínimo acuerdo.",
+      "Revisa brevemente en una semana cómo resultó el ajuste."
+    ],
+    "ptT": "Diálogo maduro — Fala limpa e objetiva",
+    "ptD": "Seu preparo emocional já favorece conversa aberta. Vá direto ao ponto mantendo respeito e escuta.",
+    "ptS": "\"Quando rola [fato], fico mais tranquilo tendo clareza de prazo; podemos testar [pedido] já nesta semana?\"",
+    "ptL": [
+      "Converse num momento sem pressa ou celular na mão.",
+      "Reconheça a boa vontade logo no primeiro passo do acordo.",
+      "Façam um check rápido em 1 semana para ajustar se precisar."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_nvc_builder_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -357,7 +488,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

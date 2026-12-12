@@ -171,16 +171,86 @@
     "stickyBtn": "睡眠サウンド →"
   },
   "es": {
-    "title": "Plan de Sueño y Turnos para Nuevos Padres | DopaBrain",
-    "heroTitle": "Plan de Sueño y Turnos para Nuevos Padres",
-    "heroLead": "Audita 5 fugas de cansancio y protege un bloque continuo de 4 horas de descanso.",
-    "back": "← Wellness Lab"
+    "title": "Plan de Turnos de Sueño y Calma para Madres y Padres Recientes | DopaBrain",
+    "metaDesc": "¿Despertando cada hora sin bloques seguidos de descanso? Evalúa 5 señales de agotamiento parental en tu navegador y diseña turnos protegidos de 4 horas de sueño.",
+    "kicker": "CRIANZA TEMPRANA • DESCANSO POR TURNOS Y CUIDADO MENTAL",
+    "heroTitle": "Plan de Turnos de Sueño para Padres Recientes",
+    "heroLead": "¿La falta de sueño continuo nubla tu ánimo y genera discusiones en casa? Mide 5 señales de desgaste localmente y negocia bloques protegidos de 4 horas sin culpa.",
+    "chip1": "Turno de 4 horas",
+    "chip2": "Moratoria doméstica",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE EL DESGASTE DE ESTA SEMANA (1 = MANEJABLE, 5 = AL LÍMITE)",
+    "step1Title": "¿Qué está drenando más sueño y estabilidad en esta etapa?",
+    "step1Sub": "Todas tus respuestas quedan 100% privadas en tu dispositivo.",
+    "inputLabel": "Opcional: El horario exacto de turno protegido que quieres acordar hoy (100% local):",
+    "ctaBtn": "Diseñar mi plan de turnos de 4 horas",
+    "resultBadge": "PASO 2 • TU ACUERDO DE DESCANSO CONTINUO Y TREGUA EN CASA",
+    "noteTitle": "Bloque protegido elegido hoy",
+    "meterLabel": "Reserva de descanso parental",
+    "scriptTitle": "Frase amable para acordar turnos claros sin culpas",
+    "stepsTitle": "3 reglas de supervivencia que protegen la salud mental posparto",
+    "stickyTitle": "¿Te cuesta repartir la carga invisible del hogar como pareja?",
+    "stickySub": "Ordena las responsabilidades diarias con equidad en 2 minutos",
+    "stickyBtn": "Reparto justo →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Plano de Sono e Turnos para Pais Recentes | DopaBrain",
-    "heroTitle": "Plano de Sono e Turnos para Pais Recentes",
-    "heroLead": "Mapeie 5 drenos de sono picado e proteja 1 bloco contínuo de 4 horas de descanso.",
-    "back": "← Wellness Lab"
+    "title": "Plano de Turnos de Sono e Calma para Pais e Mães Recentes | DopaBrain",
+    "metaDesc": "Acordando de hora em hora sem um único bloco seguido de descanso? Mapeie 5 sinais de exaustão no navegador e negocie um turno protegido de 4 horas de sono.",
+    "kicker": "PUERPÉRIO E BEBÊ • TURNOS DE SONO E EQUILÍBRIO",
+    "heroTitle": "Plano de Turnos de Sono para Pais Recentes",
+    "heroLead": "Sono picado derruba o humor e amplia qualquer atrito em casa. Audite 5 sinais de desgaste localmente e combine blocos reais de 4 horas seguidas.",
+    "chip1": "Bloco de 4 horas",
+    "chip2": "Trégua na casa",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA O DESGASTE DESTA SEMANA (1 = DÁ PARA LEVAR, 5 = NO LIMITE)",
+    "step1Title": "O que mais está minando seu sono e paciência nesses dias?",
+    "step1Sub": "Seus dados ficam 100% locais no navegador — nada é enviado.",
+    "inputLabel": "Opcional: A janela de 4h protegida que você quer combinar hoje (100% local):",
+    "ctaBtn": "Montar meu plano de turnos de sono",
+    "resultBadge": "PASSO 2 • SEU ACORDO DE SONO CONTÍNUO E PAUSA NAS TAREFAS",
+    "noteTitle": "Turno protegido que quero testar hoje",
+    "meterLabel": "Reserva de recuperação",
+    "scriptTitle": "Fala gentil para combinar o turno de descanso em casa",
+    "stepsTitle": "3 regras práticas para proteger a saúde mental nessa fase",
+    "stickyTitle": "Sentindo sobrecarga na divisão invisível das tarefas da casa?",
+    "stickySub": "Revise a divisão justa com seu par em 2 minutos",
+    "stickyBtn": "Divisão justa →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Frisch gebackene Eltern: Schichtplan gegen Schlafmangel | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "从没睡过4小时整觉——每1–2小时醒一次，始终进不去完整深度周期",
     "ja": "4時間連続の空白ゼロ — 1〜2時間おきに起きて深い睡眠サイクルを一度も回せていない",
     "de": "Kein 4-Std-Block am Stück — Alle 1–2 Std. wach ohne durchgängigen Zyklus",
-    "fr": "Zéro bloc continu de 4 h — Réveillé(e) toutes les 1–2 h sans cycle profond complet"
+    "fr": "Zéro bloc continu de 4 h — Réveillé(e) toutes les 1–2 h sans cycle profond complet",
+    "es": "Cero bloques de 4 horas — No juntar siquiera 4 horas seguidas sin despertar",
+    "pt": "Zero blocos de 4 horas — Não conseguir emendar 4h seguidas de sono há dias"
   },
   {
     "id": "chore_during_nap",
@@ -307,7 +379,9 @@
     "zh": "宝宝睡了我洗碗——宝宝每次小睡都去收拾厨房叠衣服而不是跟着闭眼休息",
     "ja": "昼寝中の家事強迫 — 赤ちゃんが寝た瞬間に休まず洗い物や洗濯を始めてしまう",
     "de": "Putzen statt Ausruhen — In jedem Baby-Schläfchen aufräumen statt liegen",
-    "fr": "Corvées au lieu de dormir — Faire vaisselle et lessive à chaque sieste du bébé"
+    "fr": "Corvées au lieu de dormir — Faire vaisselle et lessive à chaque sieste du bébé",
+    "es": "Autoexigencia doméstica — Intentar mantener orden y cocina perfectos igual",
+    "pt": "Cobrança com a casa — Tentar manter louça, roupa e ordem como antes do bebê"
   },
   {
     "id": "middle_night_scroll",
@@ -316,7 +390,9 @@
     "zh": "凌晨3点喂奶滑手机——刺眼蓝光亮屏让肾上腺素狂飙，放下孩子更睡不着",
     "ja": "深夜3時のスマホ見 — 夜の授乳中に明るい画面を見て目が冴えてしまう",
     "de": "3-Uhr-Handyscrollen — Helle Displays bei Nacht-Mahlzeiten vertreiben den Schlaf",
-    "fr": "Écran à 3 h du matin — Lumière bleue pendant le biberon qui bloque le ré-endormissement"
+    "fr": "Écran à 3 h du matin — Lumière bleue pendant le biberon qui bloque le ré-endormissement",
+    "es": "Aislamiento o falta de relevo — Sentir que nadie puede cubrirte ni 2 horas",
+    "pt": "Falta de rede ou revezamento — Sentir que tudo depende exclusivamente de você"
   },
   {
     "id": "both_awake_always",
@@ -325,7 +401,9 @@
     "zh": "两个人每夜一起陪醒——本来一人可以分段扛，却每次夜醒两个大人全起来",
     "ja": "毎回ふたりとも起床 — 交代制にすれば片方眠れるのに夜泣きのたび全員起きてしまう",
     "de": "Immer beide wach — Beide Eltern stehen jedes Mal auf statt Schichten zu teilen",
-    "fr": "Toujours réveillés à deux — Se lever tous les deux à chaque pleur au lieu de relayer"
+    "fr": "Toujours réveillés à deux — Se lever tous les deux à chaque pleur au lieu de relayer",
+    "es": "Hipervigilancia nocturna — Quedarte despierto escuchando ruidos aunque el bebé duerma",
+    "pt": "Alerta noturno constante — Ficar acordado checando cada som mesmo com o bebê dormindo"
   },
   {
     "id": "perfect_home_pressure",
@@ -334,7 +412,9 @@
     "zh": "隐形完美主妇/父压力——生了娃还硬要保持没生前的待客、做饭和整洁标准",
     "ja": "完璧な家維持の重圧 — 育児前と同じ料理・掃除・来客レベルを保とうとしてしまう",
     "de": "Unsichtbarer Perfektionismus — Haushalt & Kochen wie vor dem Baby erzwingen",
-    "fr": "Perfectionnisme invisible — Tenir le même standard ménage/repas qu’avant bébé"
+    "fr": "Perfectionnisme invisible — Tenir le même standard ménage/repas qu’avant bébé",
+    "es": "Irritabilidad o llanto rápido — Notar el umbral emocional muy bajo por fatiga",
+    "pt": "Pavio curto ou choro fácil — Perceber o limite emocional muito baixo pelo cansaço"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Gardez une veilleuse ambrée et zéro écran vif la nuit pour vous rendormir en 5 min.",
         "Décrétez un moratoire sur le pliage de linge et la grande cuisine — mangez simple et nourrissant d’une main."
       ]
+    },
+    "es": {
+      "T": "Deuda crítica de sueño — Hoy toca turno protegido de 4 horas y moratoria total",
+      "D": "La neurociencia del sueño indica que un solo bloque continuo de 4–5 horas preserva mucho más la función ejecutiva y el ánimo que dormir 6 horas picadas cada 60 minutos. Esta semana es modo emergencia amable.",
+      "S": "\"Necesito dormir un bloque seguido de 4 horas con puerta cerrada y tapones de 21:00 a 01:00; luego te relevo yo hasta las 05:00.\"",
+      "L": [
+        "Instala un turno protegido sagrado (ej. 21:00–01:00 y 01:00–05:00): quien descansa no escucha el monitor.",
+        "Declara moratoria de tareas no esenciales 14 días: basta comida simple, ropa limpia mínima e higiene.",
+        "Si el desánimo o angustia persisten más de 2 semanas incluso tras dormir, habla con tu pediatra u obstetra: mereces apoyo clínico temprano."
+      ]
+    },
+    "pt": {
+      "T": "Privação crítica — Turno sagrado de 4h seguidas e trégua nas tarefas hoje",
+      "D": "Um único bloco contínuo de 4 a 5 horas protege muito mais o humor e a clareza mental do que 6 horas quebradas de hora em hora. Nesta semana, a regra única é sobreviver com gentileza.",
+      "S": "\"Preciso muito dormir um bloco fechado de 4h com a porta fechada das 21h à 1h; depois eu assumo tudo até as 5h.\"",
+      "L": [
+        "Combinem um turno blindado (ex.: 21h–1h / 1h–5h): quem está descansando sai do quarto e não ouve a babá eletrônica.",
+        "Apliquem moratória de casa por 14 dias: vale comida pronta, roupa apenas dobrada por cima e zero perfeição.",
+        "Se tristeza profunda ou angústia persistirem por mais de 2 semanas mesmo após dormir, converse com seu médico — apoio precoce faz muita diferença."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Sortez 10 min à la lumière du jour en poussette pour recaler vos horloges.",
         "Acceptez l’aide concrète proposée (plats, courses ou 1 heure de relais)."
       ]
+    },
+    "es": {
+      "T": "Fatiga acumulada — Afina relevos fijos y suelta perfeccionismo diario",
+      "D": "Sostienes la rutina, pero los microdespertares van sumando cansancio invisible si no blindas siestas o turnos.",
+      "S": "\"El sábado tú duermes hasta las 10 y el domingo me quedo yo descansando por la mañana.\"",
+      "L": [
+        "Acepta cualquier ayuda externa concreta (\"¿puedes traer comida o doblar una lavadora?\").",
+        "Deja pantallas fuera de la toma o cambio de pañal nocturno para volver a dormir en 5 min.",
+        "Recibe luz natural de mañana 10 minutos para anclar tu propio reloj biológico."
+      ]
+    },
+    "pt": {
+      "T": "Cansaço acumulado — Firme revezamentos previsíveis e reduza metas da casa",
+      "D": "Vocês estão dando conta, mas noites picadas cobram juros silenciosos sem pausas reais.",
+      "S": "\"Sábado você dorme até mais tarde sem culpa, e no domingo eu pego essa manhã para descansar.\"",
+      "L": [
+        "Aceite ajuda prática específica de quem se oferecer (\"pode trazer almoço ou segurar o bebê 40 min?\").",
+        "Evite rolar o celular nas mamadas ou trocas da madrugada para voltar a dormir rápido.",
+        "Tome 10 minutos de luz natural pela manhã para segurar seu próprio relógio biológico."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuez à préserver chaque semaine une bulle personnelle pour chacun.",
         "Célébrez vos petites victoires plutôt que les modèles parfaits en ligne.",
         "Consultez un professionnel sans tarder si tristesse ou submergement durent plus de 2 semaines."
+      ]
+    },
+    "es": {
+      "T": "Ritmo de crianza sostenible — Protege lo que ya funciona",
+      "D": "Lograron cuidar un equilibrio real entre cuidado del bebé y descanso adulto. Mantengan el hábito vivo.",
+      "S": "\"Nuestro reparto de turnos de esta semana funcionó muy bien; ajustamos la hora solo si cambia la toma.\"",
+      "L": [
+        "Mantén una breve reunión de 5 minutos los domingos para ajustar horarios de la semana.",
+        "Reserva 20 minutos al día sin labores de crianza ni pantallas solo para respirar.",
+        "Recuerda que ninguna racha de mal sueño dura para siempre."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo sustentável em casa — Proteja esse combinado",
+      "D": "Vocês encontraram um bom equilíbrio de turnos. Continuem ajustando conforme as janelas do bebê mudam.",
+      "S": "\"Nosso esquema de revezamento funcionou bem esta semana; vamos só revisar os horários domingo?\"",
+      "L": [
+        "Façam uma conversa rápida de 5 min no domingo para ajustar a semana.",
+        "Protejam ao menos 20 minutos individuais por dia longe de telas e demandas.",
+        "Lembrem-se: fases difíceis de sono passam mais rápido com equipe alinhada."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "愛着チェック →"
   },
   "es": {
-    "title": "Mapa de Equidad de Carga Mental y Tareas en Pareja | DopaBrain",
-    "heroTitle": "Mapa de Equidad de Carga Mental y Tareas en Pareja",
-    "heroLead": "Termina con el resentimiento doméstico mediante acuerdos claros sin culpas.",
-    "back": "← Wellness Lab"
+    "title": "Reset de Reparto Justo de Tareas del Hogar y Carga Mental | DopaBrain",
+    "metaDesc": "¿Sientes que siempre recuerdas qué falta comprar, limpiar o agendar? Audita 5 fugas de carga invisible y adopta propiedad completa CPE (Concebir, Planear, Ejecutar).",
+    "kicker": "CONVIVENCIA JUSTA • PROPIEDAD CPE DE TAREAS",
+    "heroTitle": "Reset de Equidad en Tareas y Carga Mental",
+    "heroLead": "¿\"Solo dime qué hay que hacer\" te agota más que hacerlo tú mismo? Diagnostica 5 desequilibrios ocultos en tu navegador y divide tarjetas de principio a fin (CPE).",
+    "chip1": "Propiedad CPE",
+    "chip2": "Cero carga oculta",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE LA CARGA MENTAL EN CASA (1 = EQUILIBRADO, 5 = MUY DESIGUAL)",
+    "step1Title": "¿Dónde se acumula el trabajo invisible en tu hogar hoy?",
+    "step1Sub": "Todas tus respuestas quedan 100% en tu navegador local.",
+    "inputLabel": "Opcional: 1 tarea recurrente para traspasar completa (ej. compra semanal, ropa, citas — 100% local):",
+    "ctaBtn": "Generar acuerdo justo de tareas CPE",
+    "resultBadge": "PASO 2 • TU ACUERDO DE PROPIEDAD COMPLETA (CPE)",
+    "noteTitle": "Tarjeta elegida para traspaso total",
+    "meterLabel": "Equidad en convivencia",
+    "scriptTitle": "Propuesta serena sin reproches para hablar en pareja",
+    "stepsTitle": "3 pasos del método Fair Play (Concebir → Planear → Ejecutar)",
+    "stickyTitle": "¿La falta de sueño empeora las discusiones sobre casa?",
+    "stickySub": "Organiza turnos reales de descanso continuo en 2 minutos",
+    "stickyBtn": "Turnos de sueño →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Mapa de Justiça da Carga Mental e Tarefas do Casal | DopaBrain",
-    "heroTitle": "Mapa de Justiça da Carga Mental e Tarefas do Casal",
-    "heroLead": "Reduza o desgaste doméstico dividindo domínios completos sem brigas.",
-    "back": "← Wellness Lab"
+    "title": "Reset de Divisão Justa de Tarefas da Casa e Carga Mental | DopaBrain",
+    "metaDesc": "Cansado de pensar sozinho no que falta no mercado, nas contas ou na faxina? Mapeie 5 pontos de carga invisível e adote posse total CPE (Conceber, Planejar, Executar).",
+    "kicker": "VIDA A DOIS • POSSE COMPLETA CPE DE TAREFAS",
+    "heroTitle": "Reset de Divisão Justa e Carga Mental em Casa",
+    "heroLead": "\"É só me pedir que eu faço\" ainda deixa todo o peso de lembrar nos seus ombros. Audite 5 gargalos localmente e passe tarefas de ponta a ponta (CPE).",
+    "chip1": "Posse total CPE",
+    "chip2": "Fim da lista invisível",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA A CARGA INVISÍVEL EM CASA (1 = JUSTO, 5 = MUITO DESIGUAL)",
+    "step1Title": "Onde a carga mental da casa está pesando mais de um lado só?",
+    "step1Sub": "Suas respostas ficam 100% locais no navegador — nada sai daqui.",
+    "inputLabel": "Opcional: 1 tarefa completa para transferir por inteiro (mercado, contas, lixo — 100% local):",
+    "ctaBtn": "Gerar meu acordo justo de divisão CPE",
+    "resultBadge": "PASSO 2 • SEU COMBINADO DE POSSE COMPLETA (CPE)",
+    "noteTitle": "Cartão escolhido para posse total",
+    "meterLabel": "Equilíbrio na convivência",
+    "scriptTitle": "Fala prática sem acusações para alinhar com seu par",
+    "stepsTitle": "3 regras da posse completa (Conceber → Planejar → Executar)",
+    "stickyTitle": "O sono picado com filhos pequenos também pesa nessa divisão?",
+    "stickySub": "Monte turnos protegidos de 4h seguidas de sono em 2 minutos",
+    "stickyBtn": "Turnos de sono →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Mental Load im Paar-Alltag fair neu aufteilen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "被迫当项目经理——什么都得靠你提醒、分配和盯着，而不是各自扛起全责",
     "ja": "家庭の監督負担 — 自発的に任せるのではなく毎回リマインドして指示する疲れ",
     "de": "Projektmanager-Rolle — Immer erinnern und delegieren müssen statt echter Eigenregie",
-    "fr": "Rôle de chef de projet — Devoir rappeler, déléguer et vérifier sans cesse"
+    "fr": "Rôle de chef de projet — Devoir rappeler, déléguer et vérifier sans cesse",
+    "es": "Rol eterno de coordinador — Tener que recordar y pedir cada cosa para que suceda",
+    "pt": "Papel fixo de gerente — Precisar lembrar, pedir e cobrar cada passo da casa"
   },
   {
     "id": "invisible_anticipation",
@@ -307,7 +379,9 @@
     "zh": "隐形预判独占——一个人记住买菜补货、送礼、缴费和各类预约",
     "ja": "見えない先回り — 買い物・ギフト・支払い・各種予約を1人で抱え込む",
     "de": "Unsichtbare Planung — Vorräte, Geschenke, Rechnungen & Termine alleine im Kopf haben",
-    "fr": "Anticipation invisible — Penser seul(e) aux courses, cadeaux, factures et rendez-vous"
+    "fr": "Anticipation invisible — Penser seul(e) aux courses, cadeaux, factures et rendez-vous",
+    "es": "Ejecución parcial — \"Lavar platos\" pero dejar el fregadero y compra pendientes",
+    "pt": "Execução pela metade — Fazer só parte da tarefa e deixar o resto para você notar"
   },
   {
     "id": "uneven_leisure_gap",
@@ -316,7 +390,9 @@
     "zh": "休息时间不对等——一方能整块放松打游戏/躺平，另一方却一直在收拾",
     "ja": "自由時間の格差 — 一方がゆっくり休む横で、もう一方が片付け続けている",
     "de": "Ungleiche Freizeit — Einer ruht ungestört, während die andere Person aufräumt",
-    "fr": "Écart de repos — L’un profite d’un vrai répit pendant que l’autre range encore"
+    "fr": "Écart de repos — L’un profite d’un vrai répit pendant que l’autre range encore",
+    "es": "Cero estándar común — Discutir qué significa \"cocina lista\" o \"orden\"",
+    "pt": "Sem critério combinado — Divergência sobre o que é \"cozinha pronta\" ou \"limpo\""
   },
   {
     "id": "mid_fight_negotiation",
@@ -325,7 +401,9 @@
     "zh": "吵架时才谈分工——非要等到筋疲力尽、端着脏盘子发脾气时才提公平",
     "ja": "喧嘩中の交渉 — 限界が来てイライラした皿洗いの最中にしか不満を出せない",
     "de": "Streit am Spülbecken — Fairness erst ansprechen, wenn man völlig genervt ist",
-    "fr": "Négocier en pleine crise — N’évoquer l’équité qu’à bout de nerfs devant l’évier"
+    "fr": "Négocier en pleine crise — N’évoquer l’équité qu’à bout de nerfs devant l’évier",
+    "es": "Calendario y anticipación invisible — Llevar cumpleaños, médicos y reposiciones",
+    "pt": "Agenda invisível — Lembrar sozinho de vencimentos, consultas, presentes e reposição"
   },
   {
     "id": "micromanage_takeback",
@@ -334,7 +412,9 @@
     "zh": "嫌对方做不好又拿回来——因为对方做法和自己不同，干脆抢回自己全包",
     "ja": "やり方違いで奪い戻す — 相手の方法に我慢できず自分でやり直してしまう",
     "de": "Standard-Reibung — Aufgaben zurücknehmen, weil der Partner es anders macht",
-    "fr": "Reprise par perfectionnisme — Reprendre la tâche parce que l’autre fait différemment"
+    "fr": "Reprise par perfectionnisme — Reprendre la tâche parce que l’autre fait différemment",
+    "es": "Resentimiento silencioso — Acabar haciéndolo tú rápido para evitar otra charla",
+    "pt": "Ressentimento silencioso — Acabar fazendo tudo rápido para evitar pedir de novo"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Attribuez tout le cycle (Anticiper, Planifier, Exécuter) par domaine pour supprimer les rappels.",
         "Fixez un seuil simple « assez bien » et résistez à l’envie de micro-gérer sa façon de faire."
       ]
+    },
+    "es": {
+      "T": "Desequilibrio alto — Pasa tareas con propiedad completa CPE, nunca encargos sueltos",
+      "D": "El enfoque Fair Play de Eve Rodsky muestra que ayudar por encargo solo multiplica la carga mental de quien coordina. Quien asume una tarjeta toma C (ver necesidad), P (comprar/organizar) y E (ejecutar) hasta el estándar mínimo acordado.",
+      "S": "\"Quiero que ambos descansemos igual sin que yo tenga que pedir nada: propongo elegir 3 tareas completas cada uno (pensarlas, reponer y terminarlas) y probar 2 semanas.\"",
+      "L": [
+        "Define en 2 minutos el Estándar Mínimo de Cuidado (ej.: \"basura vaciada = bolsa nueva puesta y reciclaje abajo\").",
+        "Quien asume una tarjeta lleva las 3 fases (Concebir, Planear, Ejecutar) sin que el otro vuelva a recordárselo.",
+        "Tengan una charla semanal neutra de 15 minutos con café, nunca en el instante del enojo con platos sucios."
+      ]
+    },
+    "pt": {
+      "T": "Desequilíbrio alto — Transfira tarefas com posse CPE inteira, não favores pontuais",
+      "D": "O modelo Fair Play (Eve Rodsky) mostra que \"ajudar quando pede\" dobra a carga mental de quem coordena. Ter posse significa assumir C (perceber falta), P (planejar/comprar) e E (executar até o padrão combinado).",
+      "S": "\"Quero que os dois descansem sem eu ficar cobrando: topa escolhermos 3 cartões completos cada um — desde lembrar até finalizar — e testar por 2 semanas?\"",
+      "L": [
+        "Combinem o Padrão Mínimo (ex.: \"lixo resolvido = saco novo no cesto e reciclável no térreo\").",
+        "Quem pegou o cartão assume Conceber + Planejar + Executar sem o outro precisar lembrar uma única vez.",
+        "Revisem em 15 min no domingo com café, nunca na hora da irritação na frente da pia."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Comparez vos heures hebdomadaires de vrai repos sans interruption.",
         "Remerciez chaque semaine pour un domaine pris en charge."
       ]
+    },
+    "es": {
+      "T": "Carga desigual en lo invisible — Visibiliza listas y fija dueños claros",
+      "D": "Ambos colaboran en lo físico, pero el trabajo previo de prever qué falta sigue cayendo de un solo lado.",
+      "S": "\"A partir de hoy tú llevas toda la gestión de [tarea] de inicio a fin, yo ni la miro, y yo asumo entera [otra].\"",
+      "L": [
+        "Lista 10 tareas semanales en tarjetas físicas o pizarra para ver tiempo real invertido.",
+        "Evita rehacer detrás si la forma es distinta pero cumple el estándar acordado.",
+        "Protege el mismo tiempo libre semanal de ocio para ambos."
+      ]
+    },
+    "pt": {
+      "T": "Carga invisível desigual — Tire listas da sua cabeça para donos nítidos",
+      "D": "Vocês já dividem o esforço físico, mas lembrar vencimentos e faltas ainda pesa em um lado.",
+      "S": "\"De hoje em diante você fica 100% dono desse fluxo de ponta a ponta, e eu assumo por inteiro este outro.\"",
+      "L": [
+        "Coloquem 10 rotinas em um quadro ou lista compartilhada para enxergar o peso real.",
+        "Não refaça atrás do outro se atingiu o padrão mínimo, mesmo feito diferente.",
+        "Garantam quantidade equivalente de tempo livre real para os dois."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez un rapide bilan saisonnier de 10 min par trimestre.",
         "Protégez vos moments de joie partagée au-delà de l’intendance.",
         "Exprimez régulièrement votre reconnaissance précise."
+      ]
+    },
+    "es": {
+      "T": "Buen equipo doméstico — Mantén chequeos ligeros cuando cambie la agenda",
+      "D": "Comparten de forma sana tanto la ejecución como la planificación del hogar.",
+      "S": "\"Nuestro reparto de tarjetas va fluido; ¿revisamos si esta semana con más trabajo conviene intercambiar una?\"",
+      "L": [
+        "Reajusta tarjetas automáticamente si alguno entra en pico laboral o viaje.",
+        "Reconoce verbalmente tareas invisibles bien cuidadas.",
+        "Cuida una hora semanal compartida libre de logística doméstica."
+      ]
+    },
+    "pt": {
+      "T": "Boa parceria em casa — Apenas rebalanceiem quando a agenda apertar",
+      "D": "Vocês dividem bem tanto a execução quanto a antecipação da casa.",
+      "S": "\"Nossa divisão está leve; como sua semana vai apertar, quer trocar um cartão comigo até sexta?\"",
+      "L": [
+        "Reequilibrem cartões sempre que mudar trabalho, viagem ou saúde.",
+        "Reconheçam também as tarefas silenciosas bem feitas.",
+        "Protejam um momento a dois por semana sem falar de logística doméstica."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "愛着診断 →"
   },
   "es": {
-    "title": "Planificador de Límites Cariñosos entre Hijos Adultos y Padres | DopaBrain",
-    "heroTitle": "Planificador de Límites Cariñosos entre Hijos Adultos y Padres",
-    "heroLead": "Cuida tu independencia adulta sin culpa con el guion Amor + Límite + Cambio de tema.",
-    "back": "← Wellness Lab"
+    "title": "Plan de Límites Sanos entre Hijos Adultos y Padres | DopaBrain",
+    "metaDesc": "¿Opiniones no pedidas, culpa o llamadas diarias que invaden tu paz? Mide 5 puntos de fricción familiar y arma guiones de Cariño + Límite + Giro y Dieta de Información.",
+    "kicker": "VÍNCULOS ADULTOS • LÍMITES CON MADRE Y PADRE",
+    "heroTitle": "Guía de Límites Sanos con Padres Siendo Adulto",
+    "heroLead": "¿Cada llamada acaba en consejos no pedidos, culpa o reproches sobre cómo vives? Audita 5 dinámicas familiares y crea frases de Cariño + Límite + Giro sin romper el afecto.",
+    "chip1": "Cariño + Límite + Giro",
+    "chip2": "Dieta de info",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • DETECTA DÓNDE FALTA AIRE EN LA RELACIÓN (1 = LEVE, 5 = MUY TENSO)",
+    "step1Title": "¿Qué patrón de contacto con tus padres te agota más hoy?",
+    "step1Sub": "Tus respuestas permanecen 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: 1 tema específico que quieres dejar fuera de opinión (trabajo, pareja, dinero — 100% local):",
+    "ctaBtn": "Crear mis frases de límite con cariño",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CARIÑO + LÍMITE + GIRO",
+    "noteTitle": "Tema protegido en mi dieta de información",
+    "meterLabel": "Autonomía emocional adulta",
+    "scriptTitle": "Frase lista (Cariño + Límite sereno + Giro de tema)",
+    "stepsTitle": "3 estrategias para sostener el límite sin caer en culpa",
+    "stickyTitle": "¿Te cuesta manejar el desgaste general cuando visitas familia?",
+    "stickySub": "Prepara tu plan rápido para reuniones familiares tensas",
+    "stickyBtn": "Límites familiares →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Planejador de Limites Afetuosos entre Filhos Adultos e Pais | DopaBrain",
-    "heroTitle": "Planejador de Limites Afetuosos entre Filhos Adultos e Pais",
-    "heroLead": "Mantenha autonomia sem culpa usando acolhimento, limite curto e mudança de assunto.",
-    "back": "← Wellness Lab"
+    "title": "Plano de Limites Saudáveis com Pais na Vida Adulta | DopaBrain",
+    "metaDesc": "Conselhos não pedidos, culpa ou ligações diárias tirando sua paz? Mapeie 5 pontos de atrito familiar no navegador e monte falas de Afeto + Limite + Desvio.",
+    "kicker": "RELAÇÕES ADULTAS • LIMITES COM PAIS E FAMÍLIA",
+    "heroTitle": "Plano de Limites com Pais na Vida Adulta",
+    "heroLead": "Conversar com mãe ou pai termina em cobrança, culpa ou invasão sobre suas escolhas? Audite 5 dinâmicas localmente e crie respostas com Afeto + Limite + Desvio.",
+    "chip1": "Afeto + Limite + Desvio",
+    "chip2": "Dieta de info",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA ONDE FALTA ESPAÇO NESSA RELAÇÃO (1 = LEVE, 5 = MUITO TENSO)",
+    "step1Title": "Qual comportamento dos seus pais mais desgasta sua paz hoje?",
+    "step1Sub": "Seus dados ficam 100% locais no navegador — nada sai daqui.",
+    "inputLabel": "Opcional: 1 assunto pessoal que você quer proteger de palpites (100% local):",
+    "ctaBtn": "Gerar minhas falas de limite com afeto",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO AFETO + LIMITE + DESVIO DE ASSUNTO",
+    "noteTitle": "Assunto blindado na dieta de informação",
+    "meterLabel": "Autonomia emocional adulta",
+    "scriptTitle": "Fala pronta (Afeto + Limite calmo + Virada de assunto)",
+    "stepsTitle": "3 posturas que seguram o limite sem ceder à culpa",
+    "stickyTitle": "Reuniões de família maiores também pesam no seu equilíbrio?",
+    "stickySub": "Veja roteiros rápidos de proteção para festas e visitas familiares",
+    "stickyBtn": "Visitas familiares →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Eltern & erwachsenes Kind: Liebevolle Grenzen planen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "好心指导如潮——对你的职业、伴侣、饮食或育儿不停挑毛病给建议",
     "ja": "お節介アドバイス嵐 — 仕事・パートナー・食事・育児に次々と口を出される",
     "de": "Ratschlag-Lawinen — Kritik an Job, Partnerwahl, Ernährung oder Erziehung",
-    "fr": "Avalanche de conseils — Critiques sur le travail, le couple, l’alimentation ou les enfants"
+    "fr": "Avalanche de conseils — Critiques sur le travail, le couple, l’alimentation ou les enfants",
+    "es": "Consejos o críticas sin permiso — Opinar sobre tu pareja, sueldo, cuerpo o hijos",
+    "pt": "Palpites não pedidos — Opinar sobre seu trabalho, dinheiro, corpo ou relação"
   },
   {
     "id": "guilt_sigh_compliance",
@@ -307,7 +379,9 @@
     "zh": "听见叹气就妥协——父母一表现失落，你就打乱自己全部生活去顺从",
     "ja": "ため息への屈服 — 親がガッカリした声を出すと自分の予定を全部変えてしまう",
     "de": "Schuld-Seufzer-Gehorsam — Sobald Eltern enttäuscht klingen, alles umwerfen",
-    "fr": "Soumission au soupir — Tout chambouler dès qu’un parent semble déçu"
+    "fr": "Soumission au soupir — Tout chambouler dès qu’un parent semble déçu",
+    "es": "Uso de culpa (\"Con todo lo que hice...\") — Sentir deuda emocional si dices no",
+    "pt": "Pressão por culpa — Ouvir cobranças emocionais sempre que você diz não"
   },
   {
     "id": "information_overshare",
@@ -316,7 +390,9 @@
     "zh": "过早全盘托出——还没想稳的决定也告诉父母，引来一通焦虑干预",
     "ja": "未確定情報の共有 — まだ決まっていない計画を話し、不安な口出しを呼び込む",
     "de": "Zu frühes Teilen — Unfertige Pläne erzählen und ängstliches Mitreden einladen",
-    "fr": "Trop tout dire trop tôt — Parler de projets hésitants et attirer leur anxiété"
+    "fr": "Trop tout dire trop tôt — Parler de projets hésitants et attirer leur anxiété",
+    "es": "Exceso de explicaciones (JADE) — Defenderte 20 minutos buscando aprobación",
+    "pt": "Excesso de justificativas — Passar 20 min tentando convencer ou agradar"
   },
   {
     "id": "explosive_pushback",
@@ -325,7 +401,9 @@
     "zh": "忍无可忍大爆发——平时憋着不吭声，攒几个月突然狠狠怼回去又后悔",
     "ja": "我慢からの爆発 — 何ヶ月も黙って耐えた末にキツく怒鳴って自己嫌悪になる",
     "de": "Stille Wut → Explosion — Monatelang schlucken, bis man hart platzt",
-    "fr": "Rancœur → explosion — Se taire des mois avant d’éclater sèchement"
+    "fr": "Rancœur → explosion — Se taire des mois avant d’éclater sèchement",
+    "es": "Disponibilidad ilimitada — Esperar respuesta inmediata a llamadas a toda hora",
+    "pt": "Disponibilidade 24h — Cobrança para atender ligações e mensagens na hora"
   },
   {
     "id": "emotional_caretaker",
@@ -334,7 +412,9 @@
     "zh": "情绪全职保姆——总觉得有责任替父母排解无聊、孤单或焦虑情绪",
     "ja": "親の気分ケア担当 — 親の退屈や寂しさを自分が解消しなければと思い込む",
     "de": "Stimmungs-Retter — Sich zuständig fühlen, Langweile oder Einsamkeit der Eltern zu lösen",
-    "fr": "Soignant émotionnel — Se sentir responsable de guérir l’ennui ou la solitude parentale"
+    "fr": "Soignant émotionnel — Se sentir responsable de guérir l’ennui ou la solitude parentale",
+    "es": "Contar demasiado por hábito — Compartir temas sensibles y luego arrepentirte",
+    "pt": "Falar demais no automático — Abrir assuntos delicados e sair ferido depois"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Enchaînez Amour + Limite calme en 1 phrase + changement de sujet joyeux.",
         "Acceptez qu’un parent soit un peu déçu un jour sans courir le sauver ni argumenter."
       ]
+    },
+    "es": {
+      "T": "Invasión constante — Aplica Dieta de Información y Cariño + Límite + Giro sin JADE",
+      "D": "Establecer límites siendo adulto no significa dejar de querer; significa dejar de explicar decisiones adultas como si pidieras permiso (evitar JADE: Justify, Argue, Defend, Explain).",
+      "S": "\"Te quiero mucho y sé que lo dices por cuidado. Ese tema ya lo estamos resolviendo nosotros. Por cierto, ¿cómo quedó el jardín / tu receta esta semana?\"",
+      "L": [
+        "Pon \"Dieta de Información\": comparte logros cotidianos o anécdotas neutras, no conflictos de pareja, ahorros o dudas laborales.",
+        "Nunca entres en JADE (justificar o debatir 20 minutos): repite la misma frase tranquila 2 veces y cambia de tema.",
+        "Si insisten pese al límite, cierra con cariño: \"Voy colgando para hacer un recado, hablamos el domingo.\""
+      ]
+    },
+    "pt": {
+      "T": "Invasão frequente — Ative Dieta de Informação e Afeto + Limite + Desvio",
+      "D": "Ter limites na vida adulta não é falta de amor; é sair da dinâmica de pedir permissão ou tentar convencer por 30 minutos (evitar JADE: justificar, discutir, defender, explicar).",
+      "S": "\"Gosto muito de você e sei que pergunta por cuidado, mas esse assunto eu já estou conduzindo por aqui. Aliás, como anda seu projeto da semana?\"",
+      "L": [
+        "Pratique Dieta de Informação: compartilhe notícias leves e rotina neutra; guarde finanças, dúvidas e crise conjugal para seu núcleo de confiança.",
+        "Evite justificar demais: repita a mesma frase serena no máximo 2 vezes e mude o rumo.",
+        "Se houver insistência, encerre com gentileza: \"Preciso resolver uma coisa agora, domingo nos falamos com calma.\""
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Remerciez pour leur sollicitude sans adopter chaque conseil.",
         "Savourez les visites calmes et sereines."
       ]
+    },
+    "es": {
+      "T": "Fricción intermedia — Acorta llamadas y elige temas seguros de charla",
+      "D": "Hay cariño real, pero aún cuesta cerrar rápido cuando la conversación gira hacia críticas o preocupaciones.",
+      "S": "\"Gracias por preocuparte, mamá/papá; yo me ocupo de eso con calma. Cuéntame mejor cómo salió tu cita médica.\"",
+      "L": [
+        "Llama tú en un momento acotado (\"te saludo 10 min antes de salir a caminar\") para marcar duración.",
+        "Ten 2 temas positivos listos en mente para redirigir charlas repetitivas.",
+        "Tolera el silencio breve tras poner un límite sin rellenarlo con excusas."
+      ]
+    },
+    "pt": {
+      "T": "Atrito moderado — Encurte ligações e conduza assuntos seguros",
+      "D": "Há afeto claro, mas ainda falta agilidade para fechar a porta quando surgem cobranças ou opiniões duras.",
+      "S": "\"Obrigado pelo cuidado! Esse ponto já está bem encaminhado comigo. Me conta como foi sua semana aí.\"",
+      "L": [
+        "Ligue em janela curta (\"oi rapidinho de 10 min antes de sair\") para já existir hora natural de encerrar.",
+        "Leve 2 assuntos leves prontos para puxar quando o papo emperrar.",
+        "Aguente 3 segundos de silêncio após um limite sem preencher com desculpas."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuez à nourrir de joyeux moments partagés.",
         "Maintenez des rythmes d’appel et de visite clairs.",
         "Montrez l’exemple de limites respectueuses."
+      ]
+    },
+    "es": {
+      "T": "Vínculo adulto respetuoso — Sostén la claridad con calidez",
+      "D": "Existe buen respeto mutuo entre dos adultos. Sigue cuidando espacios propios sin perder cercanía.",
+      "S": "\"Qué gusto saber de ti; te cuento el resumen de la semana.\"",
+      "L": [
+        "Mantén encuentros breves pero de buena calidad en lugar de visitas eternas por compromiso.",
+        "Refuerza en voz alta cuando respeten un límite (\"agradecí mucho tu apoyo ayer\").",
+        "Protege tus rutinas de descanso antes y después de visitas largas."
+      ]
+    },
+    "pt": {
+      "T": "Convivência adulta madura — Mantenha clareza e afeto",
+      "D": "Existe respeito real pelo seu espaço adulto. Continue cultivando encontros leves e definidos.",
+      "S": "\"Que bom falar com vocês; deixei a tarde livre só para tomarmos um café juntos.\"",
+      "L": [
+        "Prefira encontros mais curtos e gostosos a visitas longas por obrigação.",
+        "Reconheça quando respeitarem sua escolha (\"valeu por confiar no meu passo\").",
+        "Respeite seu descanso antes e depois de encontros em família."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "夜サウンド →"
   },
   "es": {
-    "title": "Estante de Preocupaciones Nocturnas y Cognitive Shuffle | DopaBrain",
-    "heroTitle": "Estante de Preocupaciones Nocturnas y Cognitive Shuffle",
-    "heroLead": "Aparca los pensamientos acelerados para mañana y activa el sueño con imágenes neutras.",
-    "back": "← Wellness Lab"
+    "title": "Estante de Preocupaciones y Barajado Cognitivo al Dormir | DopaBrain",
+    "metaDesc": "¿Tu mente se acelera al apoyar la cabeza en la almohada? Evalúa 5 señales en tu navegador y aplica la Estante de Preocupaciones de las 10 AM y el Barajado Cognitivo.",
+    "kicker": "SUEÑO SERENO • ESTANTE DE PREOCUPACIONES Y BARAJADO COGNITIVO",
+    "heroTitle": "Calma para la Mente Acelerada al Acostarse",
+    "heroLead": "¿La cama se convierte en sala de reuniones mental a medianoche? Diagnostica 5 bucles nocturnos localmente y saca pensamientos con la Estante y el Barajado Cognitivo.",
+    "chip1": "Barajado cognitivo",
+    "chip2": "Estante 10 AM",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU ACELERACIÓN MENTAL NOCTURNA (1 = CALMA, 5 = SIN FRENO)",
+    "step1Title": "¿Qué enciende tu mente justo cuando apagas la luz?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: El pensamiento repetitivo que quieres dejar hoy en la Estante hasta las 10 AM (100% local):",
+    "ctaBtn": "Activar mi Barajado Cognitivo ahora",
+    "resultBadge": "PASO 2 • TU ESTANTE DE PREOCUPACIONES + BARAJADO COGNITIVO",
+    "noteTitle": "Pensamiento guardado para mañana 10:00 AM",
+    "meterLabel": "Facilidad para conciliar el sueño",
+    "scriptTitle": "Guion exacto del Barajado Cognitivo (Luc Beaudoin) en la cama",
+    "stepsTitle": "3 pasos que apagan la rumiación nocturna en 5 minutos",
+    "stickyTitle": "¿Despiertas sobresaltado a mitad de madrugada sin poder volver?",
+    "stickySub": "Aprende el protocolo rápido para despertares nocturnos en 2 min",
+    "stickyBtn": "Insomnio 3 AM →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Prateleira de Preocupações Noturnas e Embaralhamento Cognitivo | DopaBrain",
-    "heroTitle": "Prateleira de Preocupações Noturnas e Embaralhamento Cognitivo",
-    "heroLead": "Estacione pensamentos acelerados para amanhã e acalme a mente antes de dormir.",
-    "back": "← Wellness Lab"
+    "title": "Prateleira de Preocupações e Embaralhamento Cognitivo ao Dormir | DopaBrain",
+    "metaDesc": "Sua cabeça acelera assim que você apaga a luz? Mapeie 5 sinais no navegador e aplique a Prateleira das 10h com o Embaralhamento Cognitivo de Luc Beaudoin.",
+    "kicker": "SONO CALMO • PRATELEIRA E EMBARALHAMENTO COGNITIVO",
+    "heroTitle": "Calma para a Mente Acelerada na Hora de Dormir",
+    "heroLead": "O travesseiro vira sala de reunião à meia-noite? Audite 5 gatilhos de ruminação localmente e desligue o modo analítico com o Embaralhamento Cognitivo.",
+    "chip1": "Embaralhamento cognitivo",
+    "chip2": "Prateleira às 10h",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA ACELERAÇÃO NOTURNA (1 = CALMA, 5 = SEM FREIO)",
+    "step1Title": "O que liga sua mente justo na hora de deitar no escuro?",
+    "step1Sub": "Seus pensamentos ficam 100% locais no aparelho — nada sai daqui.",
+    "inputLabel": "Opcional: 1 preocupação de hoje para deixar na Prateleira até amanhã às 10h (100% local):",
+    "ctaBtn": "Ativar Embaralhamento Cognitivo hoje",
+    "resultBadge": "PASSO 2 • SUA PRATELEIRA DAS 10H + EMBARALHAMENTO COGNITIVO",
+    "noteTitle": "Pendência guardada para amanhã às 10h",
+    "meterLabel": "Desaceleração para dormir",
+    "scriptTitle": "Passo a passo do Embaralhamento Cognitivo (Luc Beaudoin)",
+    "stepsTitle": "3 hábitos rápidos que desligam a ruminação em 5 minutos",
+    "stickyTitle": "Costuma despertar às 3h da manhã sem conseguir voltar a dormir?",
+    "stickySub": "Veja o plano rápido de retorno ao sono em 2 minutos",
+    "stickyBtn": "Despertar 3h →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Gedankenrasen im Bett: Sorgen-Regal & 90-Sek-Cognitive-Shuffle | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "全天首次完全安静的反扑——白天忙到半分钟喘息都没有，全部情绪杂念赶在23:30总爆发",
     "ja": "1日で最初の静寂——昼間休みなく動き続けた反動で未処理の感情が23:30に押し寄せる",
     "de": "Erste Ruhe des Tages erst um 23:30 Uhr — alle tagsüber verdrängten Gedanken stauen sich auf",
-    "fr": "Premier silence de la journée à 23h30 : tout l’arriéré mental et émotionnel déferle d’un coup"
+    "fr": "Premier silence de la journée à 23h30 : tout l’arriéré mental et émotionnel déferle d’un coup",
+    "es": "Modo resolver problemas en la cama — Repasar listas y correos a medianoche",
+    "pt": "Modo resolução de problemas — Ficar repassando e-mails e listas no escuro"
   },
   {
     "id": "cringe_memory_reel",
@@ -307,7 +379,9 @@
     "zh": "深夜尴尬黑历史高清回放——毫无征兆突然重播好几年前说错的一句尴尬话",
     "ja": "深夜の黒歴史リプレイ——何年も前の恥ずかしい発言を突然ハイビジョンで思い出す",
     "de": "Mitternachts-Fauxpas-Kino: peinliche Situationen von vor Jahren in HD durchleben",
-    "fr": "Rediffusion nocturne en HD de vieux souvenirs gênants d’il y a plusieurs années"
+    "fr": "Rediffusion nocturne en HD de vieux souvenirs gênants d’il y a plusieurs années",
+    "es": "Temor a no dormir — Ponerte tenso cada 20 minutos porque aún estás despierto",
+    "pt": "Ansiedade pelo sono — Ficar tenso a cada 20 min percebendo que ainda não dormiu"
   },
   {
     "id": "problem_solving_in_bed",
@@ -316,7 +390,9 @@
     "zh": "半夜一点躺在床上试图解决人生难题——指望疲惫的大脑凌晨解决复杂财务或职场抉择",
     "ja": "深夜1時の問題解決会議——疲弊した頭で複雑な家計や仕事の悩みをベッドで解決しようとする",
     "de": "Um 1 Uhr nachts im Bett komplexe Finanz- oder Jobprobleme lösen wollen",
-    "fr": "Tenter de résoudre des dilemmes financiers ou pro complexes au lit à 1h du matin"
+    "fr": "Tenter de résoudre des dilemmes financiers ou pro complexes au lit à 1h du matin",
+    "es": "Sin descarga previa en papel — Acostarte directo con todo en la cabeza",
+    "pt": "Sem descarga no papel — Deitar direto carregando todas as pendências na mente"
   },
   {
     "id": "phone_distraction_loop",
@@ -325,7 +401,9 @@
     "zh": "拿强光屏幕盖过乱想——受不了杂念于是拿起手机刷视频，蓝光多巴胺反而彻夜赶跑睡意",
     "ja": "明るいスマホへの逃避——雑念を消そうと画面を見てブルーライトと刺激で余計に覚醒する",
     "de": "Flucht ins helle Display, um Gedanken zu übertönen — weckt durch Licht & Reize nur weiter auf",
-    "fr": "Attraper le téléphone pour couvrir ses pensées et réveiller le cerveau avec lumière et dopamine"
+    "fr": "Attraper le téléphone pour couvrir ses pensées et réveiller le cerveau avec lumière et dopamine",
+    "es": "Pantallas hasta cerrar los ojos — Entrar a la cama recién salido del móvil",
+    "pt": "Tela até fechar os olhos — Apagar o celular já dentro das cobertas"
   },
   {
     "id": "frustration_trying_hard",
@@ -334,7 +412,9 @@
     "zh": "生自己闷气强迫脑子一片空白——越命令“不准乱想赶紧睡”，肾上腺素飙升越清醒",
     "ja": "「無にならなきゃ」と力んで焦る——思考に腹を立てるほどアドレナリンが出て目が冴える",
     "de": "Krämpfig versuchen „an nichts zu denken“ — Wut auf die Gedanken pumpt nur Adrenalin",
-    "fr": "S’énerver contre ses pensées en voulant faire le vide à tout prix, ce qui relance l’adrénaline"
+    "fr": "S’énerver contre ses pensées en voulant faire le vide à tout prix, ce qui relance l’adrénaline",
+    "es": "Bucle circular de \"qué pasará\" — Preocupaciones sin acción posible a esa hora",
+    "pt": "Ciclo circular de \"e se...\" — Preocupações sem nenhuma ação possível à meia-noite"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Lancer le Cognitive Shuffle lettre par lettre pour occuper le canal verbal anxieux",
         "Garder lumière éteinte et téléphone hors de portée, avec pluie douce ou bruit brun"
       ]
+    },
+    "es": {
+      "T": "Mente en carrusel intenso — Vacía en la Estante 10 AM y practica Barajado Cognitivo",
+      "D": "Luc Beaudoin diseñó el Barajado Cognitivo (Cognitive Shuffle) al notar que el cerebro concilia el sueño cuando produce imágenes inconexas aleatorias (microsueños), no secuencias lógicas. Esto corta la rumiación analítica sin esfuerzo.",
+      "S": "\"Elige una palabra neutra (ej. CASA): C = Camión verde, Café, Cuchara... luego A = Árbol, Almohada, Avión... imagina cada objeto 4 segundos sin hilo lógico hasta dormirte.\"",
+      "L": [
+        "Dos horas antes de acostarte, anota tus pendientes en un papel (\"Estante de las 10:00 AM\") y déjalo fuera del cuarto.",
+        "Al acostarte, haz el Barajado Cognitivo con palabras neutras (ej. P-E-R-A o M-E-S-A), visualizando imágenes sueltas sin historia.",
+        "Si llevas más de 25 minutos muy despierto, sal a leer algo suave con luz cálida 10 minutos y vuelve solo con sueño."
+      ]
+    },
+    "pt": {
+      "T": "Mente muito acelerada — Use a Prateleira das 10h + Embaralhamento Cognitivo",
+      "D": "Luc Beaudoin criou o Embaralhamento Cognitivo (Cognitive Shuffle) observando que o cérebro entra no sono quando produz imagens soltas sem lógica linear, desligando a área analítica de preocupação.",
+      "S": "\"Escolha uma palavra neutra (ex.: C-A-S-A): C = Caminhão azul, Café, Cadeira... A = Árvore, Avião, Almofada... visualize cada imagem por 4 segundos sem criar história até pegar no sono.\"",
+      "L": [
+        "Mais cedo à noite, escreva suas pendências num papel (\"Prateleira das 10h de amanhã\") e deixe fora da cama.",
+        "No escuro, aplique o Embaralhamento Cognitivo com palavras neutras (ex.: P-E-R-A), vendo imagens desconexas sem enredo.",
+        "Se passar de 25 min muito acordado, levante e leia algo leve com luz baixa por 10 min até voltar o sono."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Vider 3 min ses pensées vers 21h30 avant le brossage de dents",
         "Expirer longuement 4 fois lèvres entrouvertes pour détendre le corps"
       ]
+    },
+    "es": {
+      "T": "Rumiación moderada — Instala descarga de 3 minutos antes de apagar luz",
+      "D": "El cuerpo quiere descansar, pero pequeños temas abiertos del día siguiente aprovechan el silencio para aparecer.",
+      "S": "\"Esto queda anotado para revisarlo mañana a las 10:00 AM; ahora solo toca imaginar objetos sueltos.\"",
+      "L": [
+        "Deja una libreta física en la mesa antes de entrar en la cama para volcar cualquier idea suelta en 60 segundos.",
+        "Apaga pantallas 30 minutos antes y baja luces.",
+        "Exhala más largo de lo que inhalas (4 segundos dentro, 6 fuera) cuatro veces."
+      ]
+    },
+    "pt": {
+      "T": "Ruminação moderada — Faça descarga de 3 minutos antes de apagar a luz",
+      "D": "Seu corpo pede descanso, mas pequenas tarefas de amanhã aproveitam o escuro para cobrar atenção.",
+      "S": "\"Já coloquei na lista das 10h de amanhã; agora minha única tarefa é visualizar imagens soltas.\"",
+      "L": [
+        "Tenha um bloquinho fora da cama para despejar qualquer ideia em 60 segundos antes de deitar.",
+        "Corte telas fortes 30 minutos antes do sono.",
+        "Faça 4 respirações com saída longa (inspira 4s, solta 6s)."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer à protéger votre couvre-feu d’écrans le soir",
         "Garder votre léger rituel de décharge mentale du soir",
         "Profiter d’un sommeil profond et continu"
+      ]
+    },
+    "es": {
+      "T": "Aterrizaje nocturno sereno — Protege tus últimas 30 min sin pantallas",
+      "D": "Tu transición al descanso está muy bien regulada. Guarda el Barajado Cognitivo como recurso para noches puntuales.",
+      "S": "\"Mente descargada en papel, luz baja e imágenes suaves.\"",
+      "L": [
+        "Mantén horario regular para levantarte incluso fines de semana.",
+        "Cuida habitación fresca y oscura.",
+        "Recurriendo al Barajado Cognitivo en viajes o estrés puntual evitas el insomnio."
+      ]
+    },
+    "pt": {
+      "T": "Boa desaceleração noturna — Preserve seus 30 min sem telas",
+      "D": "Sua transição para o sono já flui bem. Guarde o Embaralhamento Cognitivo para noites mais agitadas.",
+      "S": "\"Pendências no papel, luz baixa e imagens leves.\"",
+      "L": [
+        "Mantenha horário parecido de acordar durante a semana.",
+        "Deixe o quarto fresco e escuro.",
+        "Use o Embaralhamento Cognitivo em viagens ou dias tensos para pegar rápido no sono."
       ]
     }
   }

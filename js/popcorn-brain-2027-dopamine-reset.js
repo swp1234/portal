@@ -155,74 +155,82 @@
     "metaDesc": "ショート動画による注意散漫を点検し、7日間のアナログ集中回復プランを作成します。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Reset de 7 Días para Cerebro Palomita (Popcorn Brain) | DopaBrain",
+    "metaDesc": "¿Tu mente brinca cada 8 segundos tras tantos reels y clips breves? Evalúa 5 señales de Popcorn Brain localmente y completa un reset analógico gradual de 7 días.",
+    "kicker": "NEUROCALMA • RECUPERAR ATENCIÓN SOSTENIDA EN 7 DÍAS",
+    "heroTitle": "Reset de 7 Días para Cerebro Palomita",
+    "heroLead": "¿Lecturas largas o charlas pausadas ahora se sienten insoportablemente lentas? Diagnostica 5 síntomas de hiperestimulación rápida y sigue un reset analógico de 7 días.",
+    "chip1": "Plan de 7 días",
+    "chip2": "Calma cognitiva",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU FRAGMENTACIÓN ATENCIONAL (1 = RARA, 5 = CONSTANTE)",
+    "step1Title": "¿Qué señales de \"cerebro acelerado por clips breves\" notas hoy?",
+    "step1Sub": "Todas tus respuestas quedan 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: 1 actividad lenta que deseas volver a disfrutar esta semana (libro, cine largo, paseo — 100% local):",
+    "ctaBtn": "Generar mi reset analógico de 7 días",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE DESACELERACIÓN DE 7 DÍAS",
+    "noteTitle": "Ritual lento que quiero recuperar",
+    "meterLabel": "Resistencia atencional actual",
+    "scriptTitle": "Compromiso diario simple para bajar velocidad sin sufrimiento",
+    "stepsTitle": "3 pasos graduales para reeducar la paciencia mental",
+    "stickyTitle": "¿Necesitas barreras físicas en el móvil para sostener el reset?",
+    "stickySub": "Instala fricción en 3 capas contra el scroll infinito",
+    "stickyBtn": "Fricción móvil →",
     "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
     "shareBtn": "Compartir herramienta",
     "faqTitle": "Preguntas frecuentes",
     "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
+    "copied": "¡Guion copiado!",
     "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Cerebro Palomita y Reset de Dopamina 2027 | DopaBrain",
-    "heroTitle": "Cerebro Palomita y Reset de Dopamina 2027",
-    "heroLead": "Mide la fragmentación por videos cortos y crea un plan analógico de 7 días para recuperar tu foco.",
-    "metaDesc": "Mide la fragmentación por videos cortos y crea un plan analógico de 7 días para recuperar tu foco."
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Reset de 7 Dias para Cérebro Pipoca (Popcorn Brain) | DopaBrain",
+    "metaDesc": "Sua cabeça pula a cada 8 segundos depois de tantos vídeos curtos? Mapeie 5 sinais de Popcorn Brain no navegador e faça um desaceleramento analógico de 7 dias.",
+    "kicker": "RECUPERAÇÃO ATENCIONAL • RESET DE 7 DIAS",
+    "heroTitle": "Reset de 7 Dias contra o Cérebro Pipoca",
+    "heroLead": "Textos longos ou filmes sem corte parecem lentos demais? Audite 5 sinais de fragmentação mental localmente e recupere o prazer pelo ritmo calmo em 7 dias.",
+    "chip1": "Plano de 7 dias",
+    "chip2": "Foco sustentado",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA FRAGMENTAÇÃO ATENCIONAL (1 = LEVE, 5 = INTENSA)",
+    "step1Title": "Quais sinais de mente acelerada por vídeos curtos você sente hoje?",
+    "step1Sub": "Seus dados ficam 100% locais no navegador — nada sai daqui.",
+    "inputLabel": "Opcional: 1 atividade lenta que quer voltar a curtir esta semana (livro, filme inteiro — 100% local):",
+    "ctaBtn": "Montar meu reset analógico de 7 dias",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO GRADUAL DE 7 DIAS",
+    "noteTitle": "Atividade calma para resgatar",
+    "meterLabel": "Fôlego atencional atual",
+    "scriptTitle": "Combinado prático diário para desacelerar sem sofrimento",
+    "stepsTitle": "3 passos graduais que devolvem paciência ao cérebro",
+    "stickyTitle": "Precisa travar o polegar com barreiras físicas no aparelho?",
+    "stickySub": "Monte um escudo de 3 camadas contra rolagem infinita",
+    "stickyBtn": "Atrito no celular →",
     "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
     "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
     "shareBtn": "Compartilhar",
     "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
     "privacy": "Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
+    "copied": "Roteiro copiado!",
     "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Cérebro Pipoca e Reset de Dopamina 2027 | DopaBrain",
-    "heroTitle": "Cérebro Pipoca e Reset de Dopamina 2027",
-    "heroLead": "Meça a dispersão por vídeos curtos e monte um plano analógico de 7 dias de foco profundo.",
-    "metaDesc": "Meça a dispersão por vídeos curtos e monte um plano analógico de 7 dias de foco profundo."
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -435,6 +443,7 @@
     "metaDesc": "Kısa video kaynaklı dikkat dağınıklığını ölçün ve 7 günlük analog odak planı oluşturun."
   }
 };
+
   var AXES = [
   {
     "id": "shortform_reflex",
@@ -443,7 +452,9 @@
     "zh": "10 秒无聊即摸手机 — 等电梯或加载 3 秒就反射性刷短视频",
     "ja": "10秒の退屈でスマホ反射 — エレベーターや待ち時間で即ショート動画を開く",
     "de": "10-Sekunden-Reflex — Schon bei kurzer Wartezeit automatisch Kurzvideos öffnen",
-    "fr": "Réflexe des 10 secondes — Sortir le téléphone dès la moindre attente"
+    "fr": "Réflexe des 10 secondes — Sortir le téléphone dès la moindre attente",
+    "es": "Impaciencia con velocidad normal — Acelerar audios a 2x y saltar intros largas",
+    "pt": "Impaciência com ritmo normal — Ver tudo em 2x e pular cenas tranquilas"
   },
   {
     "id": "dual_screening",
@@ -452,7 +463,9 @@
     "zh": "双屏分心成瘾 — 看剧、吃饭或开会时必须同时刷另一块屏幕",
     "ja": "ながら二重画面 — 動画や食事中も必ず別画面のスマホを触ってしまう",
     "de": "Dual-Screening — Beim Film oder Essen zwingend nebenbei am Handy sein",
-    "fr": "Double écran constant — Impossible de manger ou regarder un film sans scroller"
+    "fr": "Double écran constant — Impossible de manger ou regarder un film sans scroller",
+    "es": "Salto entre pestañas — Abrir 3 apps a la vez mientras cargas una página 3 segundos",
+    "pt": "Troca frenética de abas — Abrir outro app se uma tela demorar 3 segundos"
   },
   {
     "id": "reading_drop",
@@ -461,7 +474,9 @@
     "zh": "长文阅读耐力下降 — 看超过 3 段长文或纸质书就坐立不安",
     "ja": "長文読解の耐性低下 — 3段落以上の文章や本を落ち着いて読めない",
     "de": "Lesedauer geschrumpft — Nach 3 Absätzen oder Buchseiten sofort unruhig",
-    "fr": "Endurance de lecture en baisse — Impatient après 3 paragraphes ou pages"
+    "fr": "Endurance de lecture en baisse — Impatient après 3 paragraphes ou pages",
+    "es": "Microaburrimiento en pausas — Incapacidad de esperar fila o café sin pantalla",
+    "pt": "Tédio imediato em filas — Não conseguir esperar café ou elevador sem tela"
   },
   {
     "id": "phantom_buzz",
@@ -470,7 +485,9 @@
     "zh": "幻听震动与高频切换 — 几分钟内反复在 4 个 App 之间来回点",
     "ja": "アプリ反復巡回 — 数分おきにSNS・チャット・動画を無意識に往復する",
     "de": "App-Pingpong — Alle paar Minuten reflexhaft zwischen 4 Apps wechseln",
-    "fr": "Ping-pong d’apps — Alterner machinalement entre 4 applis toutes les 2 minutes"
+    "fr": "Ping-pong d’apps — Alterner machinalement entre 4 applis toutes les 2 minutes",
+    "es": "Fatiga lectora — Abandonar libros o artículos al llegar al segundo párrafo",
+    "pt": "Fadiga de leitura — Largar textos no segundo parágrafo por inquietação"
   },
   {
     "id": "morning_spike",
@@ -479,9 +496,12 @@
     "zh": "睁眼 60 秒即高多巴胺 — 醒来第一件事就是在被窝刷高刺激信息流",
     "ja": "起床60秒の高刺激 — 目覚めてすぐ布団の中でSNSや動画を浴びている",
     "de": "Morgen-Dopamin-Spitze — Erste Minute nach dem Aufwachen direkt im Feed",
-    "fr": "Pic matinal — Premières 60 secondes au réveil directement dans les flux"
+    "fr": "Pic matinal — Premières 60 secondes au réveil directement dans les flux",
+    "es": "Mente ruidosa al cerrar ojos — Sensación de carrusel mental rápido al dormir",
+    "pt": "Carrossel mental à noite — Pensamentos em cortes rápidos ao fechar os olhos"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "High Popcorn-Brain Load — Install Physical Distance & 7-Day Short-Form Fast",
@@ -531,6 +551,22 @@
       "7 jours de suite, zéro vidéo courte ni réseau social durant les 30 premières minutes.",
       "Offrez-vous 10 minutes de vrai mono-tâche par jour (repas ou livre papier sans téléphone).",
       "Activez niveaux de gris et limites quotidiennes sur les flux rapides."
+    ],
+    "esT": "Popcorn Brain acentuado — Inicia mañana analógica de 30 min + regla de una sola pantalla",
+    "esD": "El término \"Popcorn Brain\" describe la adaptación del circuito atencional a cambios visuales cada pocos segundos. Con 7 días de fricción suave y pausas lentas, el cerebro recupera comodidad en ritmos normales.",
+    "esS": "\"Días 1-3: cero video corto antes de almorzar y 10 min mirando por la ventana o leyendo papel en 1x.\"",
+    "esL": [
+      "Días 1–2: retrasa la primera revisión del móvil 30 minutos tras despertar (agua, luz solar y desayuno sin pantalla).",
+      "Días 3–5: una sola pantalla a la vez (si miras serie o lees, móvil en otro mueble en modo silencio).",
+      "Días 6–7: 15 minutos seguidos de lectura en papel o audio a velocidad 1x para reentrenar paciencia."
+    ],
+    "ptT": "Cérebro pipoca intenso — Manhã analógica de 30 min e regra de uma tela só",
+    "ptD": "O \"Popcorn Brain\" acontece quando o cérebro se acostuma a cortes rápidos a cada 5 segundos. Com 7 dias reduzindo microestímulos, o conforto com leitura e conversas lentas volta naturalmente.",
+    "ptS": "\"Dias 1-3: zero vídeo curto antes do almoço e 10 min de leitura calma ou olhar pela janela em 1x.\"",
+    "ptL": [
+      "Dias 1–2: segure os primeiros 30 minutos da manhã longe de feeds (água, luz natural e café sem tela).",
+      "Dias 3–5: regra de uma tela por vez — vendo filme ou lendo, celular fica em outro cômodo.",
+      "Dias 6–7: faça 15 minutos contínuos de livro em papel ou áudio em velocidade normal 1x."
     ]
   },
   "mid": {
@@ -581,6 +617,22 @@
       "Posez le téléphone hors de portée pendant les repas ou un film.",
       "Accueillez 30 secondes d’attente sans sortir l’écran.",
       "Lisez 5 pages papier le soir pour muscler l’attention longue."
+    ],
+    "esT": "Dispersión moderada — Elimina velocidad 2x y protege esperas sin pantalla",
+    "esD": "Mantienes atención cuando la tarea te interesa, pero los ratos intermedios aún alimentan el ritmo acelerado.",
+    "esS": "\"Hoy vuelvo a escuchar a velocidad 1x y dejo el teléfono en el bolsillo durante filas y cafés.\"",
+    "esL": [
+      "Deja de acelerar podcasts o tutoriales por encima de 1.2x durante una semana.",
+      "Practica 2 minutos diarios mirando un árbol o horizonte sin audio ni estímulo.",
+      "Cambia la última media hora nocturna por audio tranquilo o libro físico."
+    ],
+    "ptT": "Dispersão moderada — Volte para velocidade 1x e abrace microesperas sem celular",
+    "ptD": "Você foca bem no que engaja, mas pequenas pausas do dia ainda aceleram demais sua cabeça.",
+    "ptS": "\"Esta semana ouço áudios em 1x e fico em filas ou esperas sem sacar o celular.\"",
+    "ptL": [
+      "Corte velocidade 2x em vídeos e áudios por 7 dias para desacelerar a fala interna.",
+      "Fique 2 minutos por dia olhando pela janela sem música nem tela.",
+      "Troque os últimos 30 minutos da noite por leitura leve em papel."
     ]
   },
   "high": {
@@ -631,9 +683,26 @@
       "Continuez à protéger vos matins calmes.",
       "Cultivez la lecture longue et les pauses sans écran.",
       "Gardez les notifications non essentielles coupées."
+    ],
+    "esT": "Atención sostenida saludable — Cuida tus anclas analógicas diarias",
+    "esD": "Tu ritmo mental tolera bien pausas, lecturas y tareas largas sin requerir estímulos cada segundo.",
+    "esS": "\"Ritmo 1x, lectura sin prisa y teléfono fuera de la mesa.\"",
+    "esL": [
+      "Mantén al menos un día de fin de semana con bajo uso de clips breves.",
+      "Reserva las mañanas limpias para leer o crear antes de consumir noticias.",
+      "Observa rápido si vuelve el hábito del doble estímulo."
+    ],
+    "ptT": "Boa resistência atencional — Preserve suas rotinas lentas",
+    "ptD": "Seu cérebro sustenta bem pausas, leituras e profundidade sem pedir estímulo contínuo.",
+    "ptS": "\"Ritmo 1x, leitura calma e celular guardado durante conversas.\"",
+    "ptL": [
+      "Mantenha um bloco analógico fixo todo fim de semana.",
+      "Proteja a primeira hora da manhã para criar ou ler antes de ver novidades.",
+      "Note cedo caso volte o hábito de usar duas telas juntas."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_popcorn_brain_2027_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });
@@ -645,7 +714,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

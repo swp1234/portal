@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Guía de Calma para Evaluación de Desempeño | DopaBrain",
-    "heroTitle": "Guía de Calma para Evaluación de Desempeño",
-    "heroLead": "Prepara 3 logros concretos y frases serenas para recibir feedback sin bloquearte.",
-    "back": "← Wellness Lab"
+    "title": "Preparación Serena para Evaluación de Desempeño y 1:1 | DopaBrain",
+    "metaDesc": "¿Nervios antes de tu evaluación anual o reunión 1:1? Evalúa 5 fuentes de ansiedad en tu navegador y arma una hoja rápida de 3 logros reales con impacto medible.",
+    "kicker": "CARRERA SERENA • EVALUACIÓN DE DESEMPEÑO Y 1:1",
+    "heroTitle": "Preparación sin Nervios para Evaluación Laboral",
+    "heroLead": "¿Se acerca tu revisión de desempeño y te quedas en blanco pensando qué hiciste este semestre? Mide 5 nervios localmente y resume 3 victorias concretas con respaldo.",
+    "chip1": "Hoja de 3 logros",
+    "chip2": "Notas en vivo",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TUS NERVIOS ANTES DE LA REVISIÓN (1 = CALMO, 5 = TENSO)",
+    "step1Title": "¿Qué parte de tu evaluación o 1:1 te genera más inseguridad hoy?",
+    "step1Sub": "Tus logros y respuestas permanecen 100% privados en tu navegador.",
+    "inputLabel": "Opcional: 1 logro concreto de este ciclo que no quieres olvidar citar (100% local):",
+    "ctaBtn": "Armar mi guion de evaluación serena",
+    "resultBadge": "PASO 2 • TU HOJA DE 3 LOGROS Y FRASES PARA EL 1:1",
+    "noteTitle": "Logro ancla que quiero destacar",
+    "meterLabel": "Seguridad profesional en la charla",
+    "scriptTitle": "Apertura firme + respuesta serena ante feedback crítico",
+    "stepsTitle": "3 trucos prácticos que bajan la defensividad y muestran criterio",
+    "stickyTitle": "¿Temes que el síndrome del impostor te haga minimizarte?",
+    "stickySub": "Descubre tus puntos fuertes reales y reenfoca tu valía",
+    "stickyBtn": "Impostor →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Preparo Calmo para Avaliação de Desempenho | DopaBrain",
-    "heroTitle": "Preparo Calmo para Avaliação de Desempenho",
-    "heroLead": "Organize 3 entregas reais e respostas tranquilas para receber feedback sem ansiedade.",
-    "back": "← Wellness Lab"
+    "title": "Preparação Calma para Avaliação de Desempenho e 1:1 | DopaBrain",
+    "metaDesc": "Nervoso antes da reunião de feedback ou avaliação anual? Mapeie 5 fontes de tensão no navegador e monte uma folha rápida com 3 conquistas e impacto concreto.",
+    "kicker": "CARREIRA CALMA • AVALIAÇÃO DE DESEMPENHO E 1:1",
+    "heroTitle": "Preparo sem Nervos para Avaliação de Desempenho",
+    "heroLead": "A revisão semestral chegou e você não lembra do que entregou sob pressão? Audite 5 receios localmente e leve uma cola clara com 3 vitórias reais.",
+    "chip1": "3 Conquistas claras",
+    "chip2": "Notas ao vivo",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEUS NERVOS ANTES DA REUNIÃO (1 = TRANQUILO, 5 = TENSO)",
+    "step1Title": "O que mais gera apreensão antes da conversa de avaliação?",
+    "step1Sub": "Suas anotações ficam 100% locais no navegador — nada é enviado.",
+    "inputLabel": "Opcional: 1 entrega concreta do ciclo que merece destaque (100% local):",
+    "ctaBtn": "Gerar meu roteiro de avaliação calma",
+    "resultBadge": "PASSO 2 • SUA FOLHA DE 3 CONQUISTAS E RESPOSTAS DE FEEDBACK",
+    "noteTitle": "Entrega principal para destacar",
+    "meterLabel": "Firmeza na conversa de carreira",
+    "scriptTitle": "Abertura segura + resposta madura a feedback difícil",
+    "stepsTitle": "3 hábitos simples para conduzir bem a reunião sem se diminuir",
+    "stickyTitle": "A sensação de síndrome do impostor costuma apagar seus méritos?",
+    "stickySub": "Mapeie seus padrões e fortaleça a confiança profissional",
+    "stickyBtn": "Impostor →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Mitarbeitergespräch & Beurteilung ohne Stress vorbereiten | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "近因偏见放大镜——满脑子只记得上周一个小瑕疵，彻底忘了前10个月稳定输出",
     "ja": "親近バイアス——直近の小さなミスだけが巨大に見え10ヶ月の堅実な成果を忘れる",
     "de": "Recency-Bias-Falle: nur den kleinen Patzer der Vorwoche sehen, 10 Monate Top-Arbeit vergessen",
-    "fr": "Biais de récence : ne retenir que le petit accroc de la semaine passée et oublier 10 mois solides"
+    "fr": "Biais de récence : ne retenir que le petit accroc de la semaine passée et oublier 10 mois solides",
+    "es": "Olvido por sesgo de actualidad — Recordar solo errores de la última semana",
+    "pt": "Viés de memória recente — Lembrar só dos tropeços das últimas duas semanas"
   },
   {
     "id": "vague_memory_blank",
@@ -307,7 +379,9 @@
     "zh": "一被问高光就空白——当主管问“过去半年最自豪哪件事”，突然脑子卡壳词穷",
     "ja": "実績のド忘れ——「今年一番胸を張れる成果は？」と聞かれて具体例が出ない",
     "de": "Leere bei „Worauf sind Sie stolz?“ — konkrete Zahlen fallen live nicht ein",
-    "fr": "Trou noir devant « De quoi êtes-vous le plus fier ? » — chiffres impossibles à retrouver"
+    "fr": "Trou noir devant « De quoi êtes-vous le plus fier ? » — chiffres impossibles à retrouver",
+    "es": "Miedo a crítica sorpresa — Temer que saquen un punto ciego inesperado",
+    "pt": "Receio de crítica surpresa — Medo de surgir algum ponto que você não esperava"
   },
   {
     "id": "criticism_sting",
@@ -316,7 +390,9 @@
     "zh": "建设性建议刺痛感——把1条具体改进建议自动翻译成“彻底否定我的全部专业能力”",
     "ja": "指摘への過敏反応——改善提案1つを「自分の能力全体の否定」として痛く受け止める",
     "de": "Kritik-Stich: ein einziges Entwicklungsfeld als Totalablehnung der eigenen Kompetenz hören",
-    "fr": "Piqûre de la critique : entendre une piste d’amélioration comme un rejet global"
+    "fr": "Piqûre de la critique : entendre une piste d’amélioration comme un rejet global",
+    "es": "Incomodidad al hablar de logros — Sentir que mostrar hechos suena a presunción",
+    "pt": "Desconforto ao mostrar entregas — Achar que citar fatos parece arrogância"
   },
   {
     "id": "comp_avoidance",
@@ -325,7 +401,9 @@
     "zh": "回避谈晋升或发展标准——怕显得“太功利”而不敢明确问下一级到底看什么能力",
     "ja": "昇進・評価基準への遠慮——「やりづらく思われないか」と次の基準を聞けない",
     "de": "Scheu vor Wachstumsfragen: aus Harmoniebedürfnis nicht nach den Kriterien fürs nächste Level fragen",
-    "fr": "Éviter d’aborder évolution ou critères du palier suivant pour paraître « facile à vivre »"
+    "fr": "Éviter d’aborder évolution ou critères du palier suivant pour paraître « facile à vivre »",
+    "es": "Blanco si preguntan de crecimiento — No saber qué pedir para los próximos 6 meses",
+    "pt": "Branco sobre próximos passos — Não saber o que pedir para os próximos 6 meses"
   },
   {
     "id": "post_meeting_replay",
@@ -334,7 +412,9 @@
     "zh": "会后连续数天反刍复读——散场后反复回放那几句话，迟迟走不出来",
     "ja": "面談後の長時間反芻——終わった後も数日間ひと言ずつ脳内再生して消耗する",
     "de": "Tagelanges Nach-Grübeln über einzelne Sätze statt Fokus auf das nächste Quartal",
-    "fr": "Rumination après coup : rejouer chaque phrase pendant des jours après le bilan"
+    "fr": "Rumination après coup : rejouer chaque phrase pendant des jours après le bilan",
+    "es": "Reacción física en vivo — Ruborizarse o hablar deprisa si hay tensión",
+    "pt": "Reação física na hora — Falar rápido demais ou travar se vier crítica"
   }
 ];
 
@@ -399,6 +479,26 @@
         "En cas de remarque surprise, respirer 3 s, noter et proposer un court résumé d’action demain",
         "Clôturer par une question tournée vers l’avenir sur les priorités du prochain semestre"
       ]
+    },
+    "es": {
+      "T": "Nervios fuertes — Lleva Hoja de 3 Logros impresa y toma notas en directo ante feedback",
+      "D": "Tener hechos escritos a mano (Situación → Acción → Impacto) vence el sesgo de recuerdo reciente, y anotar durante una crítica da 5 segundos de oxígeno para responder con calma profesional en lugar de defenderte en automático.",
+      "S": "\"Este ciclo destaco 3 entregas concretas: [Logro]. Sobre tu feedback en [punto], gracias por señalarlo: déjame anotarlo y confirmar cómo lo ves si ajustamos X el próximo mes.\"",
+      "L": [
+        "Redacta hoy en 5 minutos 3 victorias reales del semestre con números o efecto en el equipo.",
+        "Ten cuaderno abierto delante: si llega una crítica sorpresa, anótala literal antes de contestar.",
+        "Lleva 1 propuesta clara de desarrollo para tu siguiente trimestre (\"me gustaría asumir/aprender X\")."
+      ]
+    },
+    "pt": {
+      "T": "Nervos altos — Leve cola de 3 Conquistas e anote ao vivo durante o feedback",
+      "D": "Levar fatos anotados (Situação → Ação → Impacto) derruba o viés dos últimos dias, e escrever no caderno enquanto ouve um feedback crítico compra 5 segundos preciosos de calma antes de responder.",
+      "S": "\"Neste ciclo destaco 3 entregas objetivas: [Minha conquista]. Sobre esse ponto de melhoria, obrigado por trazer — anotei aqui e queria alinhar se ajustar X atende o esperado.\"",
+      "L": [
+        "Liste hoje em 5 minutos 3 entregas concretas do semestre com efeito prático no time ou cliente.",
+        "Deixe papel e caneta abertos: diante de crítica inesperada, anote antes de falar.",
+        "Leve 1 meta clara de evolução para pedir apoio ou escopo novo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Garder un carnet ouvert devant vous pour rester ancré pendant les retours",
         "Résumer ensuite les objectifs du prochain trimestre en 3 points"
       ]
+    },
+    "es": {
+      "T": "Inquietud manejable — Ordena evidencia objetiva y una petición de foco",
+      "D": "Tu trabajo respalda la conversación; solo falta presentarlo con estructura clara sin restarle valor.",
+      "S": "\"Aquí comparto los 3 focos que más impacto tuvieron y 1 área donde busco mentoría o apoyo.\"",
+      "L": [
+        "Sustituye \"solo ayudé en...\" por verbos precisos (\"coordiné, reduje, resolví, entregué\").",
+        "Pregunta al final: \"¿Qué 1 hábito me acercaría aún más al siguiente nivel?\"",
+        "Haz 3 exhalaciones lentas 2 minutos antes de entrar a la sala o videollamada."
+      ]
+    },
+    "pt": {
+      "T": "Ansiedade controlável — Organize fatos claros sem minimizar seu mérito",
+      "D": "Seu trabalho sustenta bem a conversa; falta apenas colocar impacto em frases limpas.",
+      "S": "\"Separei 3 resultados que fizeram diferença neste ciclo e 1 frente em que quero acelerar nos próximos meses.\"",
+      "L": [
+        "Troque \"eu só ajudei\" por verbos diretos (\"estruturei, destravei, reduzi, entreguei\").",
+        "Pergunte no fechamento: \"Qual 1 ajuste me coloca pronto para o próximo degrau?\"",
+        "Solte os ombros e faça 3 expirações lentas antes de entrar na sala ou call."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Poursuivre votre journal mensuel de réussites en 2 lignes",
         "Célébrer une compétence que vous avez concrètement renforcée",
         "Vous aligner sur un projet motivant pour le prochain semestre"
+      ]
+    },
+    "es": {
+      "T": "Seguridad profesional clara — Dirige la charla hacia crecimiento",
+      "D": "Llegas preparado y sereno. Aprovecha la instancia para negociar retos o responsabilidades.",
+      "S": "\"Con estas 3 entregas cerradas, el próximo ciclo quiero enfocarme en liderar o escalar Y.\"",
+      "L": [
+        "Abre un documento vivo mensual para ir guardando logros apenas sucedan.",
+        "Pide retroalimentación concreta sobre visibilidad interdepartamental.",
+        "Agradece la claridad del espacio y confirma acuerdos por correo breve."
+      ]
+    },
+    "pt": {
+      "T": "Postura segura e madura — Conduza a conversa para evolução",
+      "D": "Você chega bem preparado. Use a avaliação para alinhar projetos de maior alavanca.",
+      "S": "\"Com essas entregas consolidadas, quero direcionar energia para liderar ou escalar Y no próximo ciclo.\"",
+      "L": [
+        "Mantenha um arquivo vivo mensal com pequenas vitórias e elogios recebidos.",
+        "Alinhe prioridades estratégicas com sua liderança para evitar desgaste oculto.",
+        "Registre os combinados em um resumo curto após a reunião."
       ]
     }
   }

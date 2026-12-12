@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Constructor de Fricción contra el Scroll Infinito | DopaBrain",
+    "title": "Constructor de Fricción contra el Scroll Infinito del Móvil | DopaBrain",
+    "metaDesc": "¿Desbloqueas el teléfono en automático y pierdes 45 minutos en feeds? Audita 5 ganchos de hábito y añade fricción en 3 capas con escala de grises y cargador fuera.",
+    "kicker": "ATENCIÓN CONSCIENTE • FRICCIÓN CONTRA EL DOOMSCROLLING",
     "heroTitle": "Constructor de Fricción contra el Scroll Infinito",
-    "heroLead": "Rompe el hábito automático del móvil con escala de grises y frenos de 15 seg.",
-    "back": "← Wellness Lab"
+    "heroLead": "¿La fuerza de voluntad no basta contra algoritmos diseñados para retenerte? Diagnostica 5 trampas en tu navegador e instala 3 capas físicas de fricción en 5 minutos.",
+    "chip1": "3 Capas de fricción",
+    "chip2": "Escala de grises",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • DETECTA TUS GANCHOS DE SCROLL (1 = BAJO, 5 = AUTOMÁTICO)",
+    "step1Title": "¿En qué momentos el teléfono toma tu atención sin permiso?",
+    "step1Sub": "Todas tus respuestas permanecen 100% locales en tu navegador.",
+    "inputLabel": "Opcional: El primer sustituto físico de 2 minutos que pondrás a mano (libro, agua, estiramiento — 100% local):",
+    "ctaBtn": "Crear mi escudo de 3 capas hoy",
+    "resultBadge": "PASO 2 • TU ARQUITECTURA DE FRICCIÓN EN 3 CAPAS",
+    "noteTitle": "Sustituto analógico elegido hoy",
+    "meterLabel": "Protección de atención libre",
+    "scriptTitle": "Regla de corte amable cuando te atrapas en el feed",
+    "stepsTitle": "3 barreras físicas más fuertes que la fuerza de voluntad",
+    "stickyTitle": "¿Notas tu mente saltando cada 5 segundos tras ver videos cortos?",
+    "stickySub": "Prueba el reset de 7 días para recuperar calma mental",
+    "stickyBtn": "Reset 7 días →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Construtor de Fricção contra Rolagem Infinita | DopaBrain",
-    "heroTitle": "Construtor de Fricção contra Rolagem Infinita",
-    "heroLead": "Quebre o piloto automático no celular com tela cinza e barreiras inteligentes.",
-    "back": "← Wellness Lab"
+    "title": "Construtor de Atrito contra Rolagem Infinita no Celular | DopaBrain",
+    "metaDesc": "Abre o feed no piloto automático e perde 45 minutos sem perceber? Mapeie 5 gatilhos no navegador e instale 3 camadas físicas de atrito com tela cinza e carregador longe.",
+    "kicker": "ATENÇÃO LIVRE • ATRITO CONTRA O DOOMSCROLLING",
+    "heroTitle": "Construtor de Atrito contra Rolagem Infinita",
+    "heroLead": "Força de vontade sozinha perde para feeds desenhados para prender atenção. Audite 5 gatilhos localmente e crie 3 barreiras físicas simples em 5 minutos.",
+    "chip1": "3 Camadas físicas",
+    "chip2": "Escala de cinza",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEUS GATILHOS DE TELA (1 = RARO, 5 = AUTOMÁTICO)",
+    "step1Title": "Em quais momentos sua mão pega o celular antes mesmo de pensar?",
+    "step1Sub": "Seus dados ficam 100% locais no navegador — nada sai daqui.",
+    "inputLabel": "Opcional: 1 substituto rápido de 2 min ao alcance (livro, água, alongar — 100% local):",
+    "ctaBtn": "Montar meu escudo de 3 camadas hoje",
+    "resultBadge": "PASSO 2 • SUA BARREIRA EM 3 CAMADAS CONTRA O FEED",
+    "noteTitle": "Substituto escolhido para os 2 minutos",
+    "meterLabel": "Blindagem da atenção",
+    "scriptTitle": "Frase de corte sem culpa quando perceber a rolagem",
+    "stepsTitle": "3 atritos no ambiente mais fortes que força de vontade",
+    "stickyTitle": "Os vídeos curtos deixaram sua mente inquieta o dia todo?",
+    "stickySub": "Experimente o protocolo de 7 dias para recuperar foco fundo",
+    "stickyBtn": "Reset 7 dias →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Smartphone-Scroll-Reibung & Graustufen-Setup-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "首屏图标肌肉记忆——大拇指不经思考顺手点中固定位置的社交娱乐App",
     "ja": "ホーム画面の筋肉記憶——考えないまま決まった場所のSNSアイコンを指が押している",
     "de": "Startbildschirm-Muskelgedächtnis: Social-App rein über die Daumenposition öffnen",
-    "fr": "Mémoire musculaire de l’écran d’accueil : ouvrir les réseaux au même endroit sans réfléchir"
+    "fr": "Mémoire musculaire de l’écran d’accueil : ouvrir les réseaux au même endroit sans réfléchir",
+    "es": "Desbloqueo reflejo — Abrir el teléfono apenas sientes 3 segundos de aburrimiento",
+    "pt": "Desbloqueio no reflexo — Pegar o aparelho em qualquer espera de 3 segundos"
   },
   {
     "id": "badge_color_pull",
@@ -307,7 +379,9 @@
     "zh": "亮红色角标视觉钩子——看到角落鲜红未读圆点不点掉心里就不踏实",
     "ja": "赤い通知バッジの誘惑——真っ赤な丸印が見えると消さずにいられない",
     "de": "Rote Benachrichtigungs-Badges erzwingen sofortiges Wegtippen",
-    "fr": "Pastilles rouges de notification qui exigent d’être effacées sur-le-champ"
+    "fr": "Pastilles rouges de notification qui exigent d’être effacées sur-le-champ",
+    "es": "Móvil en la mesita de noche — Empezar y cerrar el día mirando feeds en la cama",
+    "pt": "Celular ao lado da cama — Acordar e dormir rolando a tela no escuro"
   },
   {
     "id": "bedside_charger",
@@ -316,7 +390,9 @@
     "zh": "枕边一臂充电陷阱——充电线就在床头伸手即得之处，半夜醒了顺手就滑",
     "ja": "枕元充電トラップ——ベッドから手を伸ばせば届く距離にスマホを繋いでいる",
     "de": "Ladekabel am Kopfkissen in Armreichweite des Betts",
-    "fr": "Chargeur au chevet à portée de bras depuis l’oreiller"
+    "fr": "Chargeur au chevet à portée de bras depuis l’oreiller",
+    "es": "Apps sociales en primera pantalla — Tener acceso a un solo toque del pulgar",
+    "pt": "Apps na tela inicial — Redes sociais a um toque imediato do polegar"
   },
   {
     "id": "desk_face_up",
@@ -325,7 +401,9 @@
     "zh": "桌面上手机面朝上亮屏——工作干活时每次来通知屏幕在键盘旁一亮就看偏",
     "ja": "机の上で画面上向き放置——作業中ずっとキーボード横で通知画面が光り続ける",
     "de": "Handy liegt mit Display nach oben neben der Tastatur & blinkt den ganzen Tag",
-    "fr": "Téléphone face visible près du clavier s’allumant à chaque notification"
+    "fr": "Téléphone face visible près du clavier s’allumant à chaque notification",
+    "es": "Notificaciones rojas — Globos y avisos no urgentes secuestrando tu foco",
+    "pt": "Bolhas de notificação — Alertas não urgentes puxando seu olhar o dia todo"
   },
   {
     "id": "logged_in_feeds",
@@ -334,7 +412,9 @@
     "zh": "零阻力自动免密登录——不需要输密码也不用打开浏览器，0.5秒滑进无限推荐流",
     "ja": "ワンタップ自動ログイン——パスワードも検索手間もなく0.5秒で無限フィードへ突入する",
     "de": "Ein-Tipp-Dauerlogin ohne Passwort- oder Browser-Hürde direkt in den Endlos-Feed",
-    "fr": "Accès en un geste déjà connecté sans la moindre étape de recherche ou mot de passe"
+    "fr": "Accès en un geste déjà connecté sans la moindre étape de recherche ou mot de passe",
+    "es": "Hueco sin plan B — No tener nada físico a mano al pausar trabajo o estudio",
+    "pt": "Pausa sem plano B — Não ter nada analógico fácil quando levanta para descansar"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Couper chaque pastille rouge et activer un raccourci rapide vers le mode Niveaux de gris le soir",
         "Déplacer le chargeur de nuit à l’autre bout de la pièce ou dans le couloir dès ce soir"
       ]
+    },
+    "es": {
+      "T": "Hábito automático fuerte — Instala las 3 Capas de Fricción en 5 minutos ahora",
+      "D": "El diseño conductual demuestra que añadir 10 segundos de fricción física reduce drásticamente hábitos impulsivos sin luchar contra la fuerza de voluntad.",
+      "S": "\"Si ya estoy scrolleando, apago pantalla sin reproche, dejo el teléfono en el pasillo y tomo mi sustituto 2 minutos.\"",
+      "L": [
+        "Capa Física: mueve el cargador fuera del dormitorio (pasillo o sala) y usa un despertador simple de mesa.",
+        "Capa Visual: activa atajo de Escala de Grises tras las 21:00 o quita apps sociales de la pantalla 1 a una carpeta lejana.",
+        "Capa Sustituta: deja un libro ligero, libreta o agua exactamente donde antes apoyabas el teléfono."
+      ]
+    },
+    "pt": {
+      "T": "Piloto automático forte — Instale hoje as 3 Camadas de Atrito em 5 minutos",
+      "D": "Economia comportamental mostra que adicionar 10 segundos de atrito físico corta drasticamente hábitos impulsivos sem depender de força de vontade esgotada.",
+      "S": "\"Percebi que caí no feed? Sem bronca: travo a tela, deixo o aparelho no corredor e faço 2 min do meu substituto.\"",
+      "L": [
+        "Camada Física: leve o carregador para fora do quarto (corredor ou sala) e use um despertador simples.",
+        "Camada Visual: ative Escala de Cinza após as 21h e jogue redes sociais para a última tela dentro de uma pasta.",
+        "Camada Substituta: coloque um livro curto, caderno ou garrafa de água exatamente onde o celular ficava."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Placer le téléphone dans un tiroir ou derrière l’écran durant les blocs focus",
         "Activer automatiquement Ne Pas Déranger après 22h"
       ]
+    },
+    "es": {
+      "T": "Fugas puntuales — Protege mañanas y noche blindando notificaciones",
+      "D": "Mantienes control en bloques activos, pero los ratos cansados te arrastran al scroll pasivo.",
+      "S": "\"Dejo los primeros 20 minutos del día sin redes y muevo apps adictivas a la tercera página.\"",
+      "L": [
+        "Apaga insignias rojas en todo excepto llamadas y mensajes directos clave.",
+        "Cierra sesión o desinstala la app más pesada de lunes a jueves; úsala en navegador si hace falta.",
+        "Cuando notes aburrimiento, mira por una ventana 30 segundos antes de desbloquear."
+      ]
+    },
+    "pt": {
+      "T": "Escapes em horários cansados — Blinde manhãs e alertas",
+      "D": "Você segura bem nos períodos produtivos, mas o cansaço de fim de tarde puxa o feed sem querer.",
+      "S": "\"Primeiros 20 minutos do dia sem redes sociais e notificações silenciadas por padrão.\"",
+      "L": [
+        "Desative bolinhas vermelhas de tudo, deixando só ligações e mensagens importantes.",
+        "Use redes mais viciantes só no navegador do computador durante a semana útil.",
+        "Antes de abrir a tela no tédio, olhe pela janela por 30 segundos."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Refuser par défaut les notifications à chaque nouvelle installation d’appli",
         "Limiter l’écran d’accueil aux vrais outils du quotidien",
         "Profiter des heures de présence réelle ainsi gagnées"
+      ]
+    },
+    "es": {
+      "T": "Uso intencional de pantallas — Mantén la fricción ligera activa",
+      "D": "Tu teléfono funciona como herramienta y no como tragamonedas de bolsillo. Conserva tus barreras.",
+      "S": "\"El teléfono espera en otro cuarto mientras descanso o trabajo profundo.\"",
+      "L": [
+        "Haz limpieza rápida de notificaciones una vez al mes.",
+        "Reserva los primeros 15 minutos del día para luz real, agua y silencio.",
+        "Usa el teléfono con propósito definido antes de desbloquear."
+      ]
+    },
+    "pt": {
+      "T": "Relação intencional com o aparelho — Mantenha barreiras leves ligadas",
+      "D": "Seu celular serve às suas metas em vez de roubar seu tempo. Continue protegendo o ambiente.",
+      "S": "\"Celular longe da mesa no foco profundo e longe do travesseiro à noite.\"",
+      "L": [
+        "Revise permissões de notificação uma vez por mês.",
+        "Proteja os primeiros 15 min após acordar para luz e água antes de olhar telas.",
+        "Só desbloqueie já sabendo o que veio resolver."
       ]
     }
   }

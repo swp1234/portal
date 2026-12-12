@@ -171,16 +171,86 @@
     "stickyBtn": "集中タイマー →"
   },
   "es": {
-    "title": "Lab de Triaje para Perfeccionistas e Inbox | DopaBrain",
-    "heroTitle": "Lab de Triaje para Perfeccionistas e Inbox",
-    "heroLead": "Detecta 5 cuellos perfeccionistas y entrega tareas claras sin quedarte bloqueado.",
-    "back": "← Wellness Lab"
+    "title": "Laboratorio de Triaje de Bandeja de Entrada para Perfeccionistas | DopaBrain",
+    "metaDesc": "¿Tardas 40 minutos puliendo un correo de 3 líneas y dejas acumular 50 mensajes? Audita 5 frenos perfeccionistas y aplica triaje de 10 minutos con regla B+ Listo.",
+    "kicker": "PRODUCTIVIDAD SERENA • TRIAJE DE CORREOS SIN PERFECCIONISMO",
+    "heroTitle": "Triaje de Correos para Perfeccionistas",
+    "heroLead": "¿Cada mensaje sin leer te pesa porque quieres responder con el tono perfecto? Mide 5 frenos localmente y despeja tu bandeja en 10 minutos con el estándar B+ Listo.",
+    "chip1": "Regla B+ Listo",
+    "chip2": "3 frases máx.",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU BLOQUEO CON EL CORREO (1 = ÁGIL, 5 = PARALIZADO)",
+    "step1Title": "¿Qué vuelve más pesado responder o vaciar tu bandeja hoy?",
+    "step1Sub": "Tus datos permanecen 100% locales en tu navegador.",
+    "inputLabel": "Opcional: 1 correo atascado que quieras sacar en 3 líneas hoy (sin datos sensibles — 100% local):",
+    "ctaBtn": "Generar mi sprint de triaje B+ Listo",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE 10 MINUTOS (B+ LISTO)",
+    "noteTitle": "Correo elegido para despachar ahora",
+    "meterLabel": "Velocidad de envío sin culpa",
+    "scriptTitle": "Plantilla universal de 3 líneas para responder en 2 minutos",
+    "stepsTitle": "3 reglas antiperfeccionismo que devuelven paz mental",
+    "stickyTitle": "¿El miedo a equivocarte también retrasa otras tareas clave?",
+    "stickySub": "Descubre cómo soltar el perfeccionismo improductivo hoy",
+    "stickyBtn": "Perfeccionismo →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Lab de Triagem Perfeccionista e Inbox | DopaBrain",
-    "heroTitle": "Lab de Triagem Perfeccionista e Inbox",
-    "heroLead": "Mapeie 5 gargalos perfeccionistas e conclua tarefas e e-mails sem travar.",
-    "back": "← Wellness Lab"
+    "title": "Triagem de Caixa de Entrada para Perfeccionistas | DopaBrain",
+    "metaDesc": "Gasta 35 minutos lapidando um e-mail simples e acumula dezenas de mensagens? Mapeie 5 travas perfeccionistas no navegador e faça triagem de 10 min com regra B+ Pronto.",
+    "kicker": "FOCO CALMO • TRIAGEM DE E-MAIL SEM PERFECCIONISMO",
+    "heroTitle": "Triagem de E-mails para Perfeccionistas",
+    "heroLead": "A caixa lota porque você sente que cada resposta precisa soar impecável? Audite 5 travas localmente e limpe pendências em 10 minutos com padrão B+ Pronto.",
+    "chip1": "Padrão B+ Pronto",
+    "chip2": "Até 3 frases",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA TRAVA NA CAIXA DE ENTRADA (1 = RÁPIDO, 5 = PARADO)",
+    "step1Title": "O que torna responder ou esvaziar mensagens tão pesado hoje?",
+    "step1Sub": "Suas respostas ficam 100% locais no aparelho — nada é enviado.",
+    "inputLabel": "Opcional: 1 assunto de e-mail travado para resolver em 3 frases hoje (100% local):",
+    "ctaBtn": "Gerar meu sprint de triagem B+ Pronto",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO DE 10 MINUTOS (B+ PRONTO)",
+    "noteTitle": "Pendência selecionada para enviar hoje",
+    "meterLabel": "Agilidade sem perfeccionismo",
+    "scriptTitle": "Modelo universal de 3 frases para responder em 2 minutos",
+    "stepsTitle": "3 regras antiperfeccionismo que destravam a caixa",
+    "stickyTitle": "O excesso de cobrança trava também outras entregas no trabalho?",
+    "stickySub": "Teste o protocolo de perfeccionismo e destrave projetos hoje",
+    "stickyBtn": "Perfeccionismo →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Perfektionismus-Aufgaben- & Inbox-Triage-Labor | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "短消息反复润色 — 几行字的小邮件或信息发出去前重读改写 4 遍以上",
     "ja": "短文メールの過剰修正 — 短い連絡を送る前に4回以上読み直して書き換える",
     "de": "Nachrichten-Überarbeitung — Kurze Mails oder Chats 4+ Mal umschreiben vorm Senden",
-    "fr": "Réécriture sans fin — Relire et corriger 4 fois+ un message court avant envoi"
+    "fr": "Réécriture sans fin — Relire et corriger 4 fois+ un message court avant envoi",
+    "es": "Reescribir 4 veces — Corregir tono y comas en correos sencillos de rutina",
+    "pt": "Reescrever 4 vezes — Lapidar tom e vírgulas em mensagens simples do dia a dia"
   },
   {
     "id": "shame_backlog",
@@ -307,7 +379,9 @@
     "zh": "迟复愧疚逃避 — 觉得回晚了不好意思道歉，干脆拖着连打开都不敢",
     "ja": "遅れた返信の罪悪感 — 遅くなった謝罪が気まずくてメールを開くことすら避ける",
     "de": "Verzögerungs-Schuld — Alte Nachrichten meiden, weil das Entschuldigen unangenehm wirkt",
-    "fr": "Culpabilité du retard — Éviter d’ouvrir un vieux message par gêne du délai"
+    "fr": "Culpabilité du retard — Éviter d’ouvrir un vieux message par gêne du délai",
+    "es": "Miedo a sonar seco — Agregar disculpas largas si respondes breve",
+    "pt": "Medo de parecer seco — Encher o texto de desculpas quando escreve curto"
   },
   {
     "id": "flat_priority",
@@ -316,7 +390,9 @@
     "zh": "事事追求 A+ — 把普通日常杂务也按核心招牌项目的完美标准死磕",
     "ja": "すべてにA+基準 — 簡単な事務作業にも主力プロジェクト並みの完璧さを求める",
     "de": "Alles als A+ behandeln — Routinekram denselben Anspruch aufdrücken wie Kernprojekten",
-    "fr": "Tout traiter en A+ — Mettre la même exigence sur la routine que sur vos projets phares"
+    "fr": "Tout traiter en A+ — Mettre la même exigence sur la routine que sur vos projets phares",
+    "es": "Bandeja como lista infinita — Abrir mensajes y volver a marcarlos sin leer",
+    "pt": "Caixa como lista infinita — Ler o e-mail e marcar como não lido de novo"
   },
   {
     "id": "endless_research",
@@ -325,7 +401,9 @@
     "zh": "准备环节停不下来 — 总是“再查一篇文章、再整理下工具”迟迟不肯出手",
     "ja": "下準備ループ — 実行する代わりにもう1本記事を読み続けたりツール整理ばかりする",
     "de": "Vorbereitungsschleife — Noch einen Artikel lesen oder Tools ordnen statt abzuschicken",
-    "fr": "Boucle de préparation — Lire un article de plus ou ranger ses outils au lieu d’envoyer"
+    "fr": "Boucle de préparation — Lire un article de plus ou ranger ses outils au lieu d’envoyer",
+    "es": "Culpa por demora — Tardarse aún más por vergüenza de responder tarde",
+    "pt": "Culpa pelo atraso — Adiar ainda mais só pela vergonha de responder depois"
   },
   {
     "id": "fear_tiny_typo",
@@ -334,7 +412,9 @@
     "zh": "微小失误灾难化 — 把一个无关痛痒的小笔误或简洁语气想成声誉灾难",
     "ja": "小さなミスへの過剰反応 — 些細な誤字や簡潔な文面を大きな失態のように恐れる",
     "de": "Mikro-Fehler-Dramatisierung — Tippfehler oder knappen Ton als Rufschaden fürchten",
-    "fr": "Drame de la coquille — Craindre qu’une micro-faute ou un ton bref ruine votre image"
+    "fr": "Drame de la coquille — Craindre qu’une micro-faute ou un ton bref ruine votre image",
+    "es": "Perfección de todo o nada — Esperar una hora libre para \"vaciar todo junto\"",
+    "pt": "Tudo ou nada — Esperar ter uma hora inteira livre só para abrir a caixa"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Posez un minuteur ferme de 10 min sur votre réponse la plus évitée et envoyez à la sonnerie.",
         "Archivez ou reportez tout ce qui n’appelle aucune action sous 72 heures."
       ]
+    },
+    "es": {
+      "T": "Parálisis perfeccionista — Sprint de 10 minutos, 3 frases máx. y B+ Listo",
+      "D": "El 85% de los correos buscan claridad rápida, no prosa literaria. Aplicar un tope de 5 minutos y 3 frases (\"agradecimiento corto + respuesta directa + siguiente paso\") envía mucho más valor que un borrador perfecto sin mandar.",
+      "S": "\"Hola [Nombre], gracias por la espera. [Respuesta directa en 1 frase]. Seguimos con [próximo paso / fecha], ¡un saludo!\"",
+      "L": [
+        "Pon temporizador de 10 minutos: despacha 3 correos fáciles en modo \"B+ Listo\" (claro y cordial, sin pulir 4 veces).",
+        "Aplica tope de 3 frases por correo de rutina y 1 sola relectura rápida antes de pulsar Enviar.",
+        "Archiva sin culpa newsletters viejas de más de 14 días: no eran obligaciones reales."
+      ]
+    },
+    "pt": {
+      "T": "Trava perfeccionista — Sprint de 10 min, máximo 3 frases e B+ Pronto",
+      "D": "Quase todo e-mail busca clareza prática, não perfeição literária. Limitar a resposta a 3 frases objetivas em no máximo 5 minutos (\"abertura leve + resposta + próximo passo\") gera muito mais confiança do que segurar um rascunho por dias.",
+      "S": "\"Oi [Nome], obrigado por aguardar! [Resposta direta em 1 frase]. Seguimos com [próximo passo / data]. Abraço!\"",
+      "L": [
+        "Ligue um timer de 10 min e envie 3 mensagens pendentes em nível B+ Pronto (claro, gentil e enviado).",
+        "Limite rotinas a 3 frases e faça no máximo 1 revisão rápida antes de apertar Enviar.",
+        "Arquive em bloco newsletters com mais de 14 dias sem peso na consciência."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Séparez 1 seul dossier A+ du jour des tâches de maintenance B+.",
         "Liquidez 5 vieux petits points en un sprint de 15 minutes pour alléger votre tête."
       ]
+    },
+    "es": {
+      "T": "Fricción moderada — Separa horarios fijos de triaje y escritura breve",
+      "D": "Contestas lo urgente, pero los correos medianos quedan en borrador por querer redactarlos demasiado completos.",
+      "S": "\"Recibido y anotado; te confirmo el detalle definitivo el jueves antes de las 12h.\"",
+      "L": [
+        "Cuando un correo requiera pensar, responde ya en 2 líneas diciendo cuándo contestarás y archívalo fuera de vista.",
+        "Revisa la bandeja 2 veces al día a horas cerradas en lugar de tener la pestaña abierta.",
+        "Elimina disculpas largas por demora: un simple \"gracias por tu paciencia\" basta."
+      ]
+    },
+    "pt": {
+      "T": "Atrito moderado — Separe janelas de triagem e confirmações rápidas",
+      "D": "Você resolve o urgente, mas mensagens médias travam esperando tempo perfeito para escrever tudo.",
+      "S": "\"Recebido por aqui! Te dou a confirmação final até quinta ao meio-dia.\"",
+      "L": [
+        "Se precisar pesquisar antes, mande resposta de 2 linhas dando prazo e mova para pendências.",
+        "Abra o e-mail em 2 horários fechados por dia em vez de deixar a aba piscando.",
+        "Troque desculpas longas por atraso por um direto \"obrigado pela paciência\"."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuez d’utiliser des modèles courts pour les demandes répétitives.",
         "Triez vos messages en deux créneaux par jour plutôt qu’en continu.",
         "Savourez la bande passante libérée pour vos réflexions créatives."
+      ]
+    },
+    "es": {
+      "T": "Flujo ágil y sano — Cuida no reabrir mensajes ya decididos",
+      "D": "Tienes buen criterio para priorizar mensajes sin quedar atrapado en redacción excesiva.",
+      "S": "\"Claro y directo en 3 líneas, archivo y a otra cosa.\"",
+      "L": [
+        "Mantén plantillas guardadas para 3 respuestas repetitivas.",
+        "Usa la regla de los 2 minutos al inicio del bloque.",
+        "Cierra la pestaña del correo durante trabajo profundo."
+      ]
+    },
+    "pt": {
+      "T": "Caixa sob controle — Preserve blocos de foco longe do e-mail",
+      "D": "Você responde com objetividade sem cair na armadilha de revisar tudo infinitamente.",
+      "S": "\"3 linhas claras, envio feito e caixa limpa.\"",
+      "L": [
+        "Salve 3 respostas-modelo para dúvidas frequentes.",
+        "Use a regra dos 2 minutos no início da triagem.",
+        "Feche o cliente de e-mail fora dos horários combinados."
       ]
     }
   }

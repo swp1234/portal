@@ -171,16 +171,86 @@
     "stickyBtn": "音を遮断 →"
   },
   "es": {
-    "title": "Ancla Circadiana para Turnos Nocturnos | DopaBrain",
-    "heroTitle": "Ancla Circadiana para Turnos Nocturnos",
-    "heroLead": "Bloquea la luz matutina y protege un sueño ancla estable en trabajos por turnos.",
-    "back": "← Wellness Lab"
+    "title": "Planificador de Sueño Ancla y Ritmo Circadiano para Turno Nocturno | DopaBrain",
+    "metaDesc": "¿Trabajas de noche o turnos rotativos y no logras dormir profundo de día? Audita 5 bloqueos circadianos y diseña tu sueño ancla de 4 horas con manejo de luz.",
+    "kicker": "TURNO NOCTURNO • ANCLA CIRCADIANA Y CONTROL DE LUZ",
+    "heroTitle": "Guía de Sueño Ancla para el Turno Nocturno",
+    "heroLead": "¿La luz de las 8 AM corta tu melatonina justo cuando vuelves a dormir? Evalúa 5 fugas circadianas en tu navegador y arma tu bloque fijo de sueño ancla.",
+    "chip1": "Ancla de 4 horas",
+    "chip2": "Gafas de regreso",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU DESFASE EN TURNO NOCTURNO (1 = ESTABLE, 5 = AGOTADO)",
+    "step1Title": "¿Qué está saboteando tu descanso diurno o transición entre turnos?",
+    "step1Sub": "Tus datos permanecen 100% en tu navegador local.",
+    "inputLabel": "Opcional: Tu horario actual de turno nocturno (ej. 22:00 a 06:00 — 100% local):",
+    "ctaBtn": "Crear mi horario de sueño ancla",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE SUEÑO ANCLA Y EXPOSICIÓN A LA LUZ",
+    "noteTitle": "Horario de turno registrado",
+    "meterLabel": "Estabilidad circadiana",
+    "scriptTitle": "Regla de oro para proteger la ventana ancla en casa",
+    "stepsTitle": "3 palancas de luz y cafeína que salvan el turno de noche",
+    "stickyTitle": "¿Te cuesta desconectar el cerebro al salir del trabajo?",
+    "stickySub": "Descubre el ritual de aterrizaje y sueño en 2 minutos",
+    "stickyBtn": "Mente en calma →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Âncora Circadiana para Turno Noturno | DopaBrain",
-    "heroTitle": "Âncora Circadiana para Turno Noturno",
-    "heroLead": "Bloqueie luz matinal e monte um sono âncora consistente para trabalho em turnos.",
-    "back": "← Wellness Lab"
+    "title": "Guia de Sono Âncora e Ritmo Circadiano para Turno Noturno | DopaBrain",
+    "metaDesc": "Trabalha na madrugada ou em escala 12x36 e não consegue dormir fundo de dia? Mapeie 5 quebras circadianas e monte seu bloco fixo de sono âncora de 4 horas.",
+    "kicker": "TURNO DA NOITE • SONO ÂNCORA E CONTROLE DE LUZ",
+    "heroTitle": "Plano de Sono Âncora para o Turno Noturno",
+    "heroLead": "A luz forte da manhã corta sua melatonina bem na hora de voltar para casa? Audite 5 fugas circadianas localmente e proteja seu bloco fixo de sono.",
+    "chip1": "Âncora de 4 horas",
+    "chip2": "Óculos no trajeto",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU DESGASTE NA MADRUGADA (1 = ESTÁVEL, 5 = EXAUSTO)",
+    "step1Title": "O que mais atrapalha seu sono diurno ou a virada de folga?",
+    "step1Sub": "Suas respostas ficam 100% locais no navegador — nada é enviado.",
+    "inputLabel": "Opcional: Seu horário de plantão ou turno (ex.: 22h às 6h — 100% local):",
+    "ctaBtn": "Gerar meu plano de sono âncora",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE SONO ÂNCORA E LUZ ESTRATÉGICA",
+    "noteTitle": "Horário de turno salvo localmente",
+    "meterLabel": "Estabilidade circadiana",
+    "scriptTitle": "Combinado claro para blindar seu quarto durante o dia",
+    "stepsTitle": "3 ajustes de luz e cafeína para atravessar turnos noturnos",
+    "stickyTitle": "A mente continua ligada mesmo quando você deita de manhã?",
+    "stickySub": "Experimente a técnica de embaralhamento cognitivo em 2 min",
+    "stickyBtn": "Dormir melhor →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Nachtschicht & Wechselschicht: Zirkadianer Schlaf-Anker | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "早班下班直面毫无遮挡的刺眼清晨阳光——没戴深色墨镜直接把褪黑素刹停",
     "ja": "朝帰りの無防備な日光——遮光サングラスなしで強い朝日を浴びて帰宅しメラトニンが止まる",
     "de": "Ungefiltertes Morgenlicht auf dem Heimweg ohne dunkle Sonnenbrille stoppt das Melatonin",
-    "fr": "Soleil matinal sans lunettes noires au trajet retour qui stoppe aussitôt la mélatonine"
+    "fr": "Soleil matinal sans lunettes noires au trajet retour qui stoppe aussitôt la mélatonine",
+    "es": "Luz solar al volver — Recibir sol directo en el trayecto de regreso antes de dormir",
+    "pt": "Sol forte na volta — Pegar claridade plena no trajeto antes de conseguir dormir"
   },
   {
     "id": "late_shift_caffeine",
@@ -307,7 +379,9 @@
     "zh": "夜班收尾前5小时仍喝浓茶咖啡——睡前咖啡因还没代谢完导致白天浅睡多梦",
     "ja": "シフト終盤のカフェイン——退勤5時間以内にコーヒーや栄養ドリンクを飲んでしまう",
     "de": "Spätes Koffein in den letzten 5 Schichtstunden sabotiert den anschließenden Tagschlaf",
-    "fr": "Caféine dans les 5 dernières heures du poste qui fragmente le sommeil diurne"
+    "fr": "Caféine dans les 5 dernières heures du poste qui fragmente le sommeil diurne",
+    "es": "Cafeína tardía — Tomar café o energéticos pasada la mitad del turno",
+    "pt": "Cafeína tardia — Tomar café ou energético na segunda metade do plantão"
   },
   {
     "id": "light_noise_bedroom",
@@ -316,7 +390,9 @@
     "zh": "白天卧室透光与门铃手机噪音——遮光窗帘不够黑、快递外卖铃声随时吵醒",
     "ja": "昼間の光と騒音漏れ——遮光不足やチャイム・配達・通知で昼眠がすぐ切れてしまう",
     "de": "Tageslicht durch dünne Vorhänge sowie Türklingeln und Handy-Pings während des Schlafs",
-    "fr": "Lumière du jour, sonnettes ou notifications qui coupent le sommeil en journée"
+    "fr": "Lumière du jour, sonnettes ou notifications qui coupent le sommeil en journée",
+    "es": "Sin sueño ancla fijo — Cambiar por completo de horario en los días libres",
+    "pt": "Sem janela âncora — Virar totalmente os horários nos dias de folga"
   },
   {
     "id": "full_flip_days_off",
@@ -325,7 +401,9 @@
     "zh": "短短两天休假强行翻转12小时变回全白昼作息——相当于每4天来回横跨地球倒时差",
     "ja": "2日休みの極端な昼夜反転——休みのたびに12時間丸ごと昼型へ戻して時差ボケを繰り返す",
     "de": "Radikaler 12-Std.-Wechsel an freien Tagen zwingt den Körper ständig in permanenten Jetlag",
-    "fr": "Bascule totale de 12h les jours de repos qui recrée un décalage horaire permanent"
+    "fr": "Bascule totale de 12h les jours de repos qui recrée un décalage horaire permanent",
+    "es": "Cuarto luminoso o ruidoso — Entrar claridad por persianas o ruido urbano de mañana",
+    "pt": "Quarto claro ou barulhento — Luz pelas frestas e movimento da casa de manhã"
   },
   {
     "id": "heavy_pre_bed_meal",
@@ -334,7 +412,9 @@
     "zh": "白天睡觉前猛吃高油高糖大餐——胃部高速消化产热让核心体温降不下来",
     "ja": "昼就寝直前の重い食事——脂っこい・甘い大食いで消化熱と血糖が上がり寝つきが悪い",
     "de": "Schwere, fettige oder zuckerreiche Mahlzeit direkt vor dem Tagschlaf stört das Einschlafen",
-    "fr": "Repas copieux ou sucré juste avant de dormir le matin qui élève la température interne"
+    "fr": "Repas copieux ou sucré juste avant de dormir le matin qui élève la température interne",
+    "es": "Comida pesada en madrugada — Cenar abundante entre 02:00 y 05:00",
+    "pt": "Refeição pesada de madrugada — Comer pratos pesados entre 2h e 5h da manhã"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Stopper toute caféine au moins 5 à 6 heures avant le coucher diurne prévu",
         "Associer rideaux occultants (ou masque), chambre fraîche à 18–20 °C et bruit brun continu"
       ]
+    },
+    "es": {
+      "T": "Jet-lag nocturno severo — Blindaje con gafas oscuras y Sueño Ancla de 4 horas",
+      "D": "La medicina del sueño usa el \"Sueño Ancla\": mantener exactamente las mismas 4 horas de sueño tanto en días de trabajo como en días libres (p. ej. 08:30–12:30), evitando que el reloj biológico se rompa cada semana.",
+      "S": "\"Entre las 08:30 y las 12:30 estoy en mi ventana ancla de sueño: teléfono en silencio salvo emergencia.\"",
+      "L": [
+        "Usa gafas oscuras envolventes apenas salgas del trabajo hasta entrar en tu habitación oscura.",
+        "Corta cafeína 5 horas antes de irte a dormir (si duermes a las 08:30, último café antes de las 03:30).",
+        "Oscuridad total (cortina blackout o antifaz 3D) y ruido marrón constante para tapar timbres matutinos."
+      ]
+    },
+    "pt": {
+      "T": "Descompasso circadiano severo — Óculos escuros na volta e Sono Âncora de 4h",
+      "D": "A medicina do sono recomenda o \"Sono Âncora\": manter um bloco fixo idêntico de 4 horas dormindo tanto nos dias de turno quanto nas folgas (ex.: 8h30 às 12h30) para o corpo não sofrer jet lag semanal.",
+      "S": "\"Das 8h30 às 12h30 estou no meu sono âncora: celular no silencioso, só atendo emergência.\"",
+      "L": [
+        "Coloque óculos escuros fechados na saída do plantão e só tire dentro do quarto já escuro.",
+        "Corte cafeína pelo menos 5h antes de deitar (se dorme às 8h30, último café antes das 3h30).",
+        "Feche frestas de luz com blecaute ou máscara 3D e ligue ruído marrom para cobrir barulho de rua."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "S’exposer à une lumière vive durant la première moitié du poste de nuit",
         "Prendre le repas principal tôt dans le poste et garder un encas léger et tiède avant de dormir"
       ]
+    },
+    "es": {
+      "T": "Desajuste moderado — Protege el último tramo sin café y ordena comidas",
+      "D": "Logras dormir algunas horas de día, pero las transiciones a tus días libres aún dejan resaca física.",
+      "S": "\"Hoy corto café a las 03:00 y ceno ligero antes de las 02:00 para dormir hondo al llegar.\"",
+      "L": [
+        "Haz tu comida principal antes de medianoche y deja algo suave como yogur o fruta tras las 02:00.",
+        "Si rotas a día libre, duerme una siesta corta (3–4 h) la primera mañana para cenar con normalidad.",
+        "Recibe 15 min de luz solar apenas despiertes en la tarde para estabilizar energía."
+      ]
+    },
+    "pt": {
+      "T": "Desajuste moderado — Antecipe o corte de café e ajuste o horário das refeições",
+      "D": "Você consegue dormir algumas horas de dia, mas a virada para os dias de folga ainda derruba sua energia.",
+      "S": "\"Hoje paro com o café às 3h e faço lanche leve na madrugada para apagar rápido quando chegar.\"",
+      "L": [
+        "Concentre a refeição principal antes da meia-noite e deixe opções leves após as 2h.",
+        "Na transição para folga, durma só 3–4h pela manhã e levante no começo da tarde.",
+        "Pegue 15 min de sol logo ao acordar para avisar ao cérebro que seu dia começou."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Garder la chambre fraîche, noire et téléphone silencieux durant le sommeil de jour",
         "Faire une courte sieste préventive de 20 min avant de lancer un bloc de nuits",
         "Réajuster l’heure limite de caféine à chaque changement de rotation"
+      ]
+    },
+    "es": {
+      "T": "Ritmo nocturno adaptado — Mantén constantes tus anclas de luz",
+      "D": "Tu cuerpo ha encontrado estabilidad en el turno nocturno. Sigue protegiendo tus horarios fijos.",
+      "S": "\"Luz fuerte al iniciar el turno, gafas oscuras al salir y cuarto fresco a 19°C.\"",
+      "L": [
+        "Conserva el mismo bloque de 4 horas ancla incluso en fines de semana.",
+        "Haz una caminata breve al despertar para despejar la inercia de sueño.",
+        "Revisa hierro y vitamina D en tus controles médicos anuales."
+      ]
+    },
+    "pt": {
+      "T": "Boa adaptação ao noturno — Proteja suas âncoras de luz e escuro",
+      "D": "Você já estabeleceu um bom ritmo para trabalhar de noite. Mantenha consistência nos blocos fixos.",
+      "S": "\"Luz forte no começo do turno, óculos escuros na volta e quarto escuro e fresco.\"",
+      "L": [
+        "Mantenha o bloco fixo de 4h sempre que possível na semana.",
+        "Faça uma caminhada leve ao acordar para tirar a inércia do sono.",
+        "Acompanhe vitamina D e ferro em seus check-ups de rotina."
       ]
     }
   }

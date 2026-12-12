@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Planificador de Rincón Tranquilo contra Sobreestimulación | DopaBrain",
-    "heroTitle": "Planificador de Rincón Tranquilo contra Sobreestimulación",
-    "heroLead": "Reduce el ruido y brillo en casa con un refugio sensorial de 5 minutos.",
-    "back": "← Wellness Lab"
+    "title": "Plan de Rincón Sensorial de Calma para Sobreestimulación en Casa | DopaBrain",
+    "metaDesc": "¿Llegar a casa saturado de luces frías, ruido y notificaciones? Audita 5 cargas sensoriales localmente y diseña un rincón de 10 minutos con luz cálida y baja fricción.",
+    "kicker": "REGULACIÓN SENSORIAL • RINCÓN DE DESCOMPRESIÓN EN CASA",
+    "heroTitle": "Plan de Rincón Tranquilo contra Sobreestimulación",
+    "heroLead": "¿Sientes irritabilidad física por luces fuertes, voces y pantallas al final del día? Identifica 5 cargas sensoriales y monta tu rincón de calma en 10 minutos.",
+    "chip1": "Luz 2700K cálida",
+    "chip2": "Pausa de 10 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU SATURACIÓN SENSORIAL DE HOY (1 = CALMO, 5 = SATURADO)",
+    "step1Title": "¿Qué estímulos están rebasando tu sistema nervioso hoy?",
+    "step1Sub": "Todas tus respuestas quedan 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: Tu lugar físico elegido para este rincón (sillón, alfombra, borde de cama — 100% local):",
+    "ctaBtn": "Diseñar mi rincón sensorial de calma",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE RINCÓN SENSORIAL DE 10 MINUTOS",
+    "noteTitle": "Mi punto físico elegido en casa",
+    "meterLabel": "Reserva de calma sensorial",
+    "scriptTitle": "Frase amable para pedir 10 minutos de silencio al llegar",
+    "stepsTitle": "3 cambios inmediatos en tu espacio que bajan revoluciones",
+    "stickyTitle": "¿Tu sensibilidad emocional o sensorial suele ser alta todo el día?",
+    "stickySub": "Explora tu perfil de Persona Altamente Sensible (PAS) en 2 min",
+    "stickyBtn": "Test PAS / HSP →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Planejador de Cantinho Calmo contra Superestimulação | DopaBrain",
-    "heroTitle": "Planejador de Cantinho Calmo contra Superestimulação",
-    "heroLead": "Alivie barulho e excesso de luz em casa com um refúgio sensorial de 5 min.",
-    "back": "← Wellness Lab"
+    "title": "Plano de Cantinho Sensorial contra Hiperestimulação em Casa | DopaBrain",
+    "metaDesc": "Chegando em casa exausto de luz branca, barulho e tela demais? Mapeie 5 sobrecargas sensoriais localmente e monte um cantinho de descompressão de 10 minutos.",
+    "kicker": "REGULAÇÃO SENSORIAL • CANTINHO DE DESCOMPRESSÃO",
+    "heroTitle": "Plano de Cantinho Calmo contra Hiperestimulação",
+    "heroLead": "Luz forte, som alto e mil estímulos dão vontade de sumir? Audite 5 gatilhos sensoriais no navegador e prepare um refúgio rápido de 10 minutos em casa.",
+    "chip1": "Luz 2700K quente",
+    "chip2": "Buffer de 10 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA SATURAÇÃO SENSORIAL HOJE (1 = CALMO, 5 = NO TALO)",
+    "step1Title": "Quais estímulos estão pesando mais no seu sistema nervoso agora?",
+    "step1Sub": "Suas escolhas ficam 100% locais no navegador — nada é enviado.",
+    "inputLabel": "Opcional: O ponto físico da sua casa para virar cantinho calmo (poltrona, tapete — 100% local):",
+    "ctaBtn": "Montar meu cantinho sensorial de calma",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE DESCOMPRESSÃO DE 10 MINUTOS",
+    "noteTitle": "Meu ponto escolhido na casa",
+    "meterLabel": "Folga sensorial atual",
+    "scriptTitle": "Aviso gentil para ter 10 minutos de silêncio ao chegar",
+    "stepsTitle": "3 ajustes simples no ambiente para desacelerar rápido",
+    "stickyTitle": "Você sente estímulos do mundo bem mais forte que a média?",
+    "stickySub": "Descubra seu perfil de Pessoa Altamente Sensible (PAS/HSP)",
+    "stickyBtn": "Teste PAS / HSP →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Zuhause überreizt? Dein 5-Minuten-Ruhe-Eck-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "冷白顶灯强光——晚上还开着大亮晃眼的冷白吸顶灯",
     "ja": "まぶしい白い天井灯 — 夜になっても煌々とした白いLEDをつけたまま",
     "de": "Grelles Deckenlicht — Abends laufen noch harte kaltweiße LEDs",
-    "fr": "Plafonniers crus — Lumières blanches froides encore allumées le soir"
+    "fr": "Plafonniers crus — Lumières blanches froides encore allumées le soir",
+    "es": "Iluminación fría superior — Luces blancas de techo que agotan vista y cabeza",
+    "pt": "Luz branca de teto — Iluminação fria que cansa olhos e sistema nervoso"
   },
   {
     "id": "layered_noise_hum",
@@ -307,7 +379,9 @@
     "zh": "多层声音混响——电视、电器轰鸣、手机提示音加上几个人同时说话",
     "ja": "重なる生活音 — テレビ・家電の音・通知・複数の会話が同時に響く",
     "de": "Mehrschichtiger Lärm — TV, Gerätebrummen, Pings & Gespräche zugleich",
-    "fr": "Bruits empilés — Télé, électroménager, alertes et discussions simultanées"
+    "fr": "Bruits empilés — Télé, électroménager, alertes et discussions simultanées",
+    "es": "Ruido simultáneo — Voces, tele, tráfico o electrodomésticos sonando a la vez",
+    "pt": "Barulho acumulado — TV, notificações, trânsito e vozes ao mesmo tempo"
   },
   {
     "id": "visual_pile_clutter",
@@ -316,7 +390,9 @@
     "zh": "视觉杂物密度高——台面堆满东西，眼睛扫过去就被无数待办琐事勾走注意",
     "ja": "視覚的な散らかり — テーブルや棚の雑多な物が無意識に脳のメモリを食う",
     "de": "Visuelle Unruhe — Vollgestellte Flächen ziehen laufend Mikro-Aufmerksamkeit",
-    "fr": "Encombrement visuel — Plans chargés et piles d’objets qui happent l’attention"
+    "fr": "Encombrement visuel — Plans chargés et piles d’objets qui happent l’attention",
+    "es": "Cero transición al llegar — Pasar directo de trabajo/calle a exigencias domésticas",
+    "pt": "Zero transição ao chegar — Entrar da rua direto para cobranças da casa"
   },
   {
     "id": "uncomfortable_clothes",
@@ -325,7 +401,9 @@
     "zh": "衣物闷热勒感——紧绷裤腰、扎人标签或闷不透气的室温放大烦躁",
     "ja": "服・室温の不快感 — きついウエストやチクチクするタグ、蒸し暑さ",
     "de": "Kleidungs- & Temperaturreiz — Enge Bünde, kratzende Etiketten, stickige Luft",
-    "fr": "Gêne tactile ou chaleur — Ceintures serrées, étiquettes qui grattent ou pièce étouffante"
+    "fr": "Gêne tactile ou chaleur — Ceintures serrées, étiquettes qui grattent ou pièce étouffante",
+    "es": "Texturas o ropa apretada — Etiquetas, cinturones o calzado incómodo aún puesto",
+    "pt": "Roupa ou textura apertada — Cinto, sapato ou tecido desconfortável ainda no corpo"
   },
   {
     "id": "zero_transition_buffer",
@@ -334,7 +412,9 @@
     "zh": "零进门换挡缓冲区——刚下班回家直接一头扎进做饭、杂务和各种提问",
     "ja": "帰宅直後のクールダウン無し — 通勤・仕事から即座に家事や要求の渦に突入する",
     "de": "Kein Ankommens-Puffer — Vom Job direkt in Hausarbeit & Bitten stürzen",
-    "fr": "Zéro sas de transition — Passer sans pause du trajet aux corvées et demandes"
+    "fr": "Zéro sas de transition — Passer sans pause du trajet aux corvées et demandes",
+    "es": "Reflejo de revisar el móvil — Abrir pantalla buscando \"descansar\" y saturarte más",
+    "pt": "Impulso do celular — Tentar relaxar rolando feed e sair ainda mais estimulado"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Gardez bouchons d’oreilles ou casque antibruit à portée fixe dès que le niveau sonore monte.",
         "Aménagez un coin calme sans écran (1 fauteuil doux + eau) pour un sas de 10 min en rentrant."
       ]
+    },
+    "es": {
+      "T": "Sobreestimulación intensa — Apaga luces de techo y toma 10 min en modo cueva suave",
+      "D": "El sistema nervioso saturado no necesita estímulos \"entretenidos\" (ni series ni feeds); necesita resta sensorial: luz cálida indirecta, presión suave y cero preguntas por 10 minutos.",
+      "S": "\"Acabo de llegar con mucho ruido encima: me pongo ropa cómoda 10 minutos a oscuras y salgo con gusto.\"",
+      "L": [
+        "Sustituye la luz de techo por una sola lámpara indirecta cálida (2700K) al entrar en tu rincón.",
+        "Cámbiate de inmediato a ropa suave sin costuras rígidas y ponte tapones o cancelación pasiva 10 minutos.",
+        "Deja el teléfono fuera del rincón cargando en otra habitación para evitar microestímulos."
+      ]
+    },
+    "pt": {
+      "T": "Hiperestimulação forte — Apague a luz de teto e entre no refúgio por 10 min",
+      "D": "Sistema nervoso saturado não descansa com mais estímulo (série ou feed); ele precisa de subtração sensorial: luz baixa amarelada, conforto tátil e zero demandas por 10 minutos.",
+      "S": "\"Cheguei muito saturado da rua; vou ficar 10 minutinhos em silêncio de luz baixa e já volto 100%!\"",
+      "L": [
+        "Troque a luz branca de teto por um abajur quente indireto (2700K) assim que entrar no espaço.",
+        "Vista roupa macia de imediato e use protetor auricular ou fone com cancelamento passivo por 10 min.",
+        "Deixe o celular carregando longe desse cantinho para não cair em feed automático."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Dégagez une petite zone visuelle (bureau ou table) chaque soir.",
         "Enfilez des vêtements doux et confortables dès l’arrivée."
       ]
+    },
+    "es": {
+      "T": "Carga sensorial moderada — Crea una frontera clara de aterrizaje al volver",
+      "D": "Aún conservas margen, pero saltarte la transición de entrada convierte molestias chicas en mal humor.",
+      "S": "\"Voy por un vaso de agua tranquila y en 10 minutos retomamos todo.\"",
+      "L": [
+        "Deja una manta pesada o cojín firme fijo en ese rincón para asociar el sitio con calma.",
+        "Lava cara y muñecas con agua tibia o fresca como señal física de cierre del día externo.",
+        "Baja el brillo de pantallas al mínimo tras las 20:00."
+      ]
+    },
+    "pt": {
+      "T": "Carga sensorial média — Crie um ritual fixo de aterrissagem ao chegar",
+      "D": "Você ainda tem reserva, mas pular os 10 minutos de transição transforma cansaço leve em irritação.",
+      "S": "\"Vou tomar uma água com calma aqui no canto por 10 minutos e depois a gente resolve tudo.\"",
+      "L": [
+        "Deixe uma manta confortável ou almofada firme fixa ali para o corpo reconhecer segurança.",
+        "Lave rosto e punhos para marcar fisicamente o fim do turno externo.",
+        "Ative luz noturna em todas as telas após as 20h."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez une lumière du soir chaude et non éblouissante.",
         "Préservez votre sas de 10 min en rentrant.",
         "Renouvelez au fil des saisons plantes ou senteurs douces."
+      ]
+    },
+    "es": {
+      "T": "Sistema sensorial regulado — Cuida tu rincón preventivo",
+      "D": "Tu carga sensorial está bien dosificada. Mantén ese espacio listo para días más ruidosos.",
+      "S": "\"Mi rincón con luz cálida sigue siendo mi señal rápida de descanso cada tarde.\"",
+      "L": [
+        "Mantén tapones limpios o audio suave de lluvia siempre a mano en la mesa auxiliar.",
+        "Ventila 5 minutos la estancia antes de caer la tarde.",
+        "Usa ese rincón también para lectura tranquila o té sin prisa."
+      ]
+    },
+    "pt": {
+      "T": "Sistema sensorial equilibrado — Preserve esse espaço preventivo",
+      "D": "Seus estímulos diários estão bem dosados. Deixe seu refúgio montado para dias mais cheios.",
+      "S": "\"Abajur quente aceso e silêncio leve continuam sendo meu atalho diário de calma.\"",
+      "L": [
+        "Mantenha protetor auricular ou som de chuva sempre fácil no cantinho.",
+        "Areje o cômodo por 5 minutos ao fim da tarde.",
+        "Aproveite esse espaço também para leitura leve ou chá sem pressa."
       ]
     }
   }

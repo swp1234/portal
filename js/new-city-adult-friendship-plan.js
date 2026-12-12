@@ -161,16 +161,82 @@
     "savedCard": "1080×1920 要約カードを保存しました！"
   },
   "es": {
-    "title": "Planificador de 30 Días para Hacer Amigos en Nueva Ciudad | DopaBrain",
-    "heroTitle": "Planificador de 30 Días para Hacer Amigos en Nueva Ciudad",
-    "heroLead": "Construye amistades adultas reales con un tercer lugar semanal e invitaciones ligeras.",
-    "back": "← Wellness Lab"
+    "title": "Plan de 30 Días para Hacer Amigos Adultos en una Ciudad Nueva | DopaBrain",
+    "metaDesc": "¿Te mudaste a otra ciudad y cuesta pasar de saludos superficiales a amistades reales? Mide 5 bloqueos y arma un ritmo semanal en terceros lugares con calma.",
+    "kicker": "CONEXIÓN SOCIAL • AMISTAD ADULTA EN CIUDAD NUEVA",
+    "heroTitle": "Plan de Amistad Adulta en una Ciudad Nueva",
+    "heroLead": "¿Sientes la brecha de agradar y te cuesta transformar caras conocidas en vínculos reales tras mudarte? Evalúa 5 barreras y diseña tu ritmo semanal de 30 días.",
+    "chip1": "Ritmo de 30 días",
+    "chip2": "Efecto Liking Gap",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • DETECTA QUÉ FRENA TU RED LOCAL (1 = POCO, 5 = MUCHO)",
+    "step1Title": "¿Qué está dificultando construir vínculos nuevos en esta ciudad?",
+    "step1Sub": "Tus respuestas permanecen 100% en tu navegador local.",
+    "inputLabel": "Opcional: 1 tercer lugar o actividad semanal cerca de ti (club de lectura, cerámica, running — 100% local):",
+    "ctaBtn": "Crear mi plan de amistad de 30 días",
+    "resultBadge": "PASO 2 • TU HOJA DE RUTA DE CONEXIÓN EN TERCEROS LUGARES",
+    "noteTitle": "Mi ancla semanal elegida",
+    "meterLabel": "Impulso de arraigo local",
+    "scriptTitle": "Guion ligero para pasar de conocido a café de 25 minutos",
+    "stepsTitle": "3 hábitos basados en ciencia para crear cercanía sin forzar",
+    "stickyTitle": "¿Aún dudas cómo abrir conversación tras semanas de silencio?",
+    "stickySub": "Descubre el umbral real de microconexión y reduce la soledad",
+    "stickyBtn": "Microconexión →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Planejador de 30 Dias para Fazer Amigos em Nova Cidade | DopaBrain",
-    "heroTitle": "Planejador de 30 Dias para Fazer Amigos em Nova Cidade",
-    "heroLead": "Crie conexões reais na vida adulta com um grupo recorrente semanal e convites leves.",
-    "back": "← Wellness Lab"
+    "title": "Plano de 30 Dias para Fazer Amigos Adultos em Cidade Nova | DopaBrain",
+    "metaDesc": "Mudou de cidade e sente dificuldade de transformar conhecidos em amizades reais? Mapeie 5 barreiras no navegador e monte uma rotina semanal em terceiros lugares.",
+    "kicker": "CONEXÃO SOCIAL • AMIZADES ADULTAS EM CIDADE NOVA",
+    "heroTitle": "Plano para Amizades em uma Cidade Nova",
+    "heroLead": "Depois dos 25, fazer amigos sem escola ou faculdade exige repetição gentil. Audite 5 travas localmente e crie seu ritmo de 30 dias em um terceiro lugar.",
+    "chip1": "Ritmo de 30 dias",
+    "chip2": "Efeito Liking Gap",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA O QUE TRAVA SUA REDE LOCAL (1 = POUCO, 5 = MUITO)",
+    "step1Title": "O que mais dificulta criar novos laços nessa mudança de cidade?",
+    "step1Sub": "Suas escolhas ficam 100% locais no navegador — nada é enviado.",
+    "inputLabel": "Opcional: 1 terceiro lugar fixo perto de você (corrida, cerâmica, clube do livro — 100% local):",
+    "ctaBtn": "Montar meu plano de 30 dias",
+    "resultBadge": "PASSO 2 • SEU MAPA SEMANAL DE TERCEIROS LUGARES",
+    "noteTitle": "Meu ponto de encontro escolhido",
+    "meterLabel": "Ritmo de conexão local",
+    "scriptTitle": "Convite leve para transformar conhecido em café de 25 min",
+    "stepsTitle": "3 hábitos simples de proximidade sem forçar intimidade",
+    "stickyTitle": "Quer vencer a trava das primeiras conversas sem exagero?",
+    "stickySub": "Teste nosso gerador de microconexões de 2 minutos",
+    "stickyBtn": "Microconexão →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "Neue Stadt & Erwachsenen-Freundschafts-Planer (30 Tage) | DopaBrain",
@@ -273,6 +339,7 @@
     "back": "← Wellness Lab"
   }
 };
+
   var AXES = [
   {
     "id": "one_off_events",
@@ -281,7 +348,9 @@
     "zh": "只去一次性活动 — 参加随机聚会但之后再也见不到同一批人",
     "ja": "単発イベント中心 — 1回きりの交流会で終わり同じ顔ぶれに再会しない",
     "de": "Nur Einzel-Events — Zufällige Treffen besuchen, bei denen man niemanden wiedersieht",
-    "fr": "Sorties ponctuelles — Aller à des événements isolés sans jamais revoir les mêmes visages"
+    "fr": "Sorties ponctuelles — Aller à des événements isolés sans jamais revoir les mêmes visages",
+    "es": "Sin tercer lugar fijo — Pasar solo entre trabajo y casa sin horarios repetidos",
+    "pt": "Sem terceiro lugar fixo — Rotina presa entre casa e trabalho sem encontros repetidos"
   },
   {
     "id": "waiting_to_be_invited",
@@ -290,7 +359,9 @@
     "zh": "被动等别人邀约 — 期待对方先开口，自己独自在家感到孤单",
     "ja": "誘われ待ち — 相手からの誘いを待ちながら家で寂しさを感じてしまう",
     "de": "Auf Einladungen warten — Hoffen, dass andere starten, während man allein bleibt",
-    "fr": "Attendre d’être invité — Espérer que l’autre fasse le premier pas tout en restant seul"
+    "fr": "Attendre d’être invité — Espérer que l’autre fasse le premier pas tout en restant seul",
+    "es": "Sesgo del Liking Gap — Creer erróneamente que agradaste menos de lo real",
+    "pt": "Viés do Liking Gap — Achar que agradou menos do que realmente agradou na conversa"
   },
   {
     "id": "liking_gap_fear",
@@ -299,7 +370,9 @@
     "zh": "“好感偏差”错觉 — 总低估新朋友在聊天后对自己的喜欢程度",
     "ja": "ライキング・ギャップ — 初対面の人が思っている以上に好感を持ったことを過小評価する",
     "de": "Der „Liking Gap“ — Unterschätzen, wie sympathisch man neuen Bekannten wirklich war",
-    "fr": "Biais du « Liking Gap » — Croire qu’on a moins plu après une discussion que ce qui est réel"
+    "fr": "Biais du « Liking Gap » — Croire qu’on a moins plu après une discussion que ce qui est réel",
+    "es": "Miedo al primer mensaje — Esperar a que los demás propongan el café",
+    "pt": "Trava no primeiro convite — Esperar sempre que a outra pessoa chame primeiro"
   },
   {
     "id": "big_hangout_pressure",
@@ -308,7 +381,9 @@
     "zh": "邀约压力过大 — 以为约人必须吃正式大餐，而不是轻松的 20 分钟咖啡",
     "ja": "大げさな約束の思い込み — 20分のお茶ではなく立派な食事に誘うべきだと構えてしまう",
     "de": "Großer Einladungsdruck — Denken, es brauche ein großes Abendessen statt 20 Min. Kaffee",
-    "fr": "Pression de la grande sortie — Croire qu’il faut un dîner complet plutôt qu’un café de 20 min"
+    "fr": "Pression de la grande sortie — Croire qu’il faut un dîner complet plutôt qu’un café de 20 min",
+    "es": "Cansancio tras la jornada — Llegar sin batería social al final del día",
+    "pt": "Cansaço pós-trabalho — Chegar à noite sem bateria social para sair de casa"
   },
   {
     "id": "quitting_week_2",
@@ -317,9 +392,12 @@
     "zh": "去一两次就放弃 — 没等到第 4 周产生自然熟络感就停止参加",
     "ja": "1〜2回で離脱 — 4週目ごろに生まれる自然な親近感の前に通うのをやめてしまう",
     "de": "Nach Besuch 1 aufgeben — Aufhören, bevor ab Woche 4 Vertrautheit entsteht",
-    "fr": "Arrêter après 1 visite — Abandonner un club avant que la familiarité ne naisse à la semaine 4"
+    "fr": "Arrêter après 1 visite — Abandonner un club avant que la familiarité ne naisse à la semaine 4",
+    "es": "Comparación con viejos amigos — Esperar intimidad de 10 años en semanas",
+    "pt": "Comparar com amigos antigos — Cobrar em semanas uma intimidade de anos"
   }
 ];
+
   var TIERS = {
   "low": {
     "enT": "New-City Isolation — Pick ONE Weekly Recurring Group & Commit to 4 Visits Before Judging",
@@ -369,6 +447,22 @@
       "Choisissez 1 groupe hebdomadaire (sport, lecture, langue, bénévolat) et tenez 4 semaines.",
       "Gardez la première invitation légère et liée à la séance (« un café juste après ? »).",
       "Rappelez-vous le Liking Gap : supposez que l’échange leur a plu et envoyez un petit message."
+    ],
+    "esT": "Aislamiento por mudanza — Instala 1 tercer lugar semanal y regla de 4 repeticiones",
+    "esD": "La sociología muestra que la amistad adulta nace de la proximidad repetida no planificada (~50 horas para amistad casual). No necesitas brillar; solo ir al mismo horario cuatro semanas seguidas.",
+    "esS": "\"Me gustó mucho charlar contigo hoy. Si quieres, la semana próxima podemos tomar un café rápido de 25 minutos antes de la clase.\"",
+    "esL": [
+      "Elige 1 actividad presencial recurrente en mismo día y hora por 4 semanas (sin cambiar de grupo cada vez).",
+      "Llega 7 minutos antes y quédate 5 minutos después: es la ventana exacta de charlas espontáneas.",
+      "Recuerda el Liking Gap: casi todos sobreestiman qué tan incómodos resultaron y subestiman cuánto cayeron bien."
+    ],
+    "ptT": "Isolamento pós-mudança — Escolha 1 terceiro lugar fixo por 4 semanas",
+    "ptD": "Estudos de proximidade mostram que amizades adultas surgem de encontros repetidos sem pressão (~50h até virar amizade leve). Você não precisa brilhar na primeira noite — basta aparecer no mesmo horário.",
+    "ptS": "\"Curti muito nossa conversa hoje! Na semana que vem topa um café rápido de 25 min antes do encontro?\"",
+    "ptL": [
+      "Feche 1 atividade presencial recorrente no mesmo dia e horário por 4 semanas seguidas.",
+      "Chegue 7 minutos antes e fique 5 minutos depois: é nessa janela que surgem as melhores conversas.",
+      "Lembre do Liking Gap: as pessoas gostam mais de você do que sua autocrítica faz parecer."
     ]
   },
   "mid": {
@@ -419,6 +513,22 @@
       "Posez une question sur un détail mentionné la semaine précédente.",
       "Proposez un café ou une marche décontractée à trois.",
       "Continuez à nourrir 1 ou 2 amitiés de longue date en parallèle."
+    ],
+    "esT": "Contacto esporádico — Da el salto a microinvitaciones con inicio y fin",
+    "esD": "Ya coincides con gente agradable, pero falta un puente de baja presión hacia fuera del grupo.",
+    "esS": "\"Voy a probar la cafetería de la esquina el sábado a las 10:30, avísame si te apuntas media horita.\"",
+    "esL": [
+      "Haz invitaciones con horario acotado (\"café de 25 min\"): reduce la fricción en adultos ocupados.",
+      "Guarda en notas 1 detalle de cada conocido (mascota, barrio, libro) para retomarlo naturalmente.",
+      "Alterna días activos con tardes en casa para cuidar tu energía."
+    ],
+    "ptT": "Bons contatos soltos — Crie convites curtos com hora para acabar",
+    "ptD": "Você já encontra gente legal, mas ainda falta uma ponte leve para sair do grupo para o café.",
+    "ptS": "\"Vou testar aquela padaria nova no sábado às 10h30 por uns 30 min — se estiver por perto, aparece lá!\"",
+    "ptL": [
+      "Use convites com duração fechada (\"café de 25 min\") para diminuir a resistência de agendas adultas.",
+      "Anote 1 detalhe simples de quem você conheceu para puxar assunto natural na semana seguinte.",
+      "Respeite seu ritmo introvertido: 1 saída bem escolhida vale mais que 4 eventos cansativos."
     ]
   },
   "high": {
@@ -469,9 +579,26 @@
       "Accueillez chaleureusement les nouveaux venus dans vos groupes.",
       "Gardez de petits rituels simples au calendrier.",
       "Savourez les liens durables que vous avez créés."
+    ],
+    "esT": "Buena base de arraigo — Profundiza 2 vínculos prometedores",
+    "esD": "Ya construiste presencia local constante. Ahora toca pasar de charlas grupales a pequeños planes de 2 o 3 personas.",
+    "esS": "\"Estamos armando una caminata tranquila el domingo por la mañana, ¿te vienes?\"",
+    "esL": [
+      "Invita a 2 personas que se llevarían bien entre sí para quitar presión de mano a mano.",
+      "Acepta invitaciones pequeñas aunque no sean tu plan favorito al inicio.",
+      "Mantén viva la cadencia semanal durante este primer semestre."
+    ],
+    "ptT": "Boa rede inicial — Aprofunde 2 ou 3 conexões mais afinadas",
+    "ptD": "Você já tem presença na cidade. Agora vale transformar conhecidos frequentes em planos pequenos.",
+    "ptS": "\"Vou dar uma volta no parque domingo de manhã com mais uma amiga, bora junto?\"",
+    "ptL": [
+      "Reúna 2 pessoas com gostos parecidos para criar microgrupos sem peso.",
+      "Aceite convites curtos no começo para ganhar familiaridade.",
+      "Mantenha seu terceiro lugar fixo nos primeiros 6 meses."
     ]
   }
 };
+
   var STORAGE_KEY = "dopabrain_adult_friendship_plan_v1";
   var state = { lang: 'en', vals: {}, note: '' };
   AXES.forEach(function (a) { state.vals[a.id] = 3; });

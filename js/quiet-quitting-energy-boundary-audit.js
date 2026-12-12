@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Auditoría de Ritmo Sostenible y Límites Laborales | DopaBrain",
-    "heroTitle": "Auditoría de Ritmo Sostenible y Límites Laborales",
-    "heroLead": "Sustituye la sobrecarga silenciosa por acuerdos claros de prioridades y descanso real.",
-    "back": "← Wellness Lab"
+    "title": "Auditoría de Límites Laborales al 80% Sostenible (Quiet Quitting) | DopaBrain",
+    "metaDesc": "¿Trabajas al 120% gratis y te sientes quemado, o desconectado sin rumbo? Audita 5 señales en tu navegador y pasa de sobrecarga al 80% sostenible con pregunta de prioridades.",
+    "kicker": "SOSTENIBILIDAD LABORAL • CRAFT AL 80% Y LÍMITES CLAROS",
+    "heroTitle": "Auditoría de Energía y Límites al 80% Sostenible",
+    "heroLead": "¿Sientes desgaste por dar horas extra invisibles que nadie pidió, o culpa al bajar el ritmo? Mide 5 señales localmente y negocia prioridades reales con serenidad.",
+    "chip1": "Ritmo 80% sostenible",
+    "chip2": "Trade-off de prioridades",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU ENERGÍA Y LÍMITES LABORALES (1 = SANO, 5 = DESGASTADO)",
+    "step1Title": "¿Dónde estás quemando energía gratis o desconectándote en silencio?",
+    "step1Sub": "Todas tus respuestas quedan 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: 1 tarea no esencial que puedes soltar o renegociar esta semana (100% local):",
+    "ctaBtn": "Calcular mi ritmo sostenible al 80%",
+    "resultBadge": "PASO 2 • TU ACUERDO DE PRIORIDADES Y OFICIO SOSTENIBLE",
+    "noteTitle": "Tarea elegida para renegociar alcance",
+    "meterLabel": "Equilibrio entre entrega y energía",
+    "scriptTitle": "Pregunta serena para negociar carga sin sonar rebelde",
+    "stepsTitle": "3 principios de trabajo sostenible al 80% sin quemarte",
+    "stickyTitle": "¿Notas señales de agotamiento físico y emocional profundo?",
+    "stickySub": "Descubre cómo recuperar descanso real en el trabajo",
+    "stickyBtn": "Agotamiento →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Auditoria de Ritmo Sustentável e Limites no Trabalho | DopaBrain",
-    "heroTitle": "Auditoria de Ritmo Sustentável e Limites no Trabalho",
-    "heroLead": "Troque a sobrecarga invisível por prioridades transparentes e pausas saudáveis.",
-    "back": "← Wellness Lab"
+    "title": "Auditoria de Limites no Trabalho ao Ritmo 80% Sustentável | DopaBrain",
+    "metaDesc": "Entregando 120% sem reconhecimento e perto da exaustão, ou desligado sem clareza? Mapeie 5 sinais no navegador e negocie prioridades com a fala de trade-off.",
+    "kicker": "TRABALHO SUSTENTÁVEL • RITMO 80% E PRIORIDADES REAIS",
+    "heroTitle": "Auditoria de Limites ao Ritmo 80% Sustentável",
+    "heroLead": "Cansado de fazer hora extra invisível ou culpado por querer proteger sua noite? Audite 5 pontos de desgaste localmente e alinhe prioridades reais sem atrito.",
+    "chip1": "Ritmo 80% sustentável",
+    "chip2": "Troca de prioridades",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU DESGASTE E LIMITES ATUAIS (1 = SÁBIO, 5 = ESGOTADO)",
+    "step1Title": "Onde você está gastando energia extra sem retorno ou se desligando?",
+    "step1Sub": "Suas respostas ficam 100% locais no navegador — nada sai daqui.",
+    "inputLabel": "Opcional: 1 demanda extra que dá para renegociar prazo ou escopo esta semana (100% local):",
+    "ctaBtn": "Gerar meu plano de ritmo 80% sustentável",
+    "resultBadge": "PASSO 2 • SEU ACORDO DE PRIORIDADES E OFÍCIO SEM BURNOUT",
+    "noteTitle": "Demanda selecionada para repactuar",
+    "meterLabel": "Sustentabilidade da sua entrega",
+    "scriptTitle": "Pergunta estratégica de troca de prioridade para a liderança",
+    "stepsTitle": "3 ajustes para entregar bem sem sacrificar sua saúde fora do turno",
+    "stickyTitle": "Precisa planejar mais tranquilidade em reuniões 1:1 no trabalho?",
+    "stickySub": "Monte sua folha de conquistas e limites para a próxima revisão",
+    "stickyBtn": "Avaliação 1:1 →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Nachhaltiges Arbeitstempo & Gesunde Job-Grenzen Check | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "下班秒回强迫症——晚上把非紧急工作消息一律当成911急诊秒回",
     "ja": "夜間即レス強迫——夜の緊急でもない連絡に数秒で返信してしまう",
     "de": "Sofort-Antwort-Reflex abends, als wäre jeder späte Chat-Ping ein Notfall",
-    "fr": "Réflexe de réponse immédiate le soir sur des messages pourtant non urgents"
+    "fr": "Réflexe de réponse immédiate le soir sur des messages pourtant non urgents",
+    "es": "Horas invisibles constantes — Responder mensajes fuera de horario \"para ir adelantando\"",
+    "pt": "Horas extras invisíveis — Responder mensagem à noite \"só para adiantar\""
   },
   {
     "id": "unasked_heroics",
@@ -307,7 +379,9 @@
     "zh": "沉默接盘英雄主义——怕起冲突而悄悄把队友摆烂丢下的烂摊子全接过来自己做",
     "ja": "言えない抱え込み——衝突を避けるため同僚が落とした仕事まで黙って引き受ける",
     "de": "Stille Retterrolle: aus Harmoniesucht liegen gelassene Team-Aufgaben heimlich übernehmen",
-    "fr": "Héroïsme silencieux : reprendre en douce les dossiers abandonnés pour éviter les tensions"
+    "fr": "Héroïsme silencieux : reprendre en douce les dossiers abandonnés pour éviter les tensions",
+    "es": "Sí a todo sin preguntar — Aceptar cada tarea nueva encima sin bajar otra",
+    "pt": "Aceitar tudo no automático — Pegar demanda nova sem tirar nada da fila"
   },
   {
     "id": "skipping_lunch_breaks",
@@ -316,7 +390,9 @@
     "zh": "工位吞饭马拉松——连续9小时盯着屏幕连15分钟纯放空午休都没有",
     "ja": "昼休み返上マラソン——15分の脳休息もないまま9時間ぶっ通しで画面を見続ける",
     "de": "Schreibtisch-Lunch-Marathons: 9 Std. am Stück arbeiten ohne 15 Min. mentale Pause",
-    "fr": "Déjeuner au clavier : enchaîner 9 heures d’écran sans même 15 min de pause réelle"
+    "fr": "Déjeuner au clavier : enchaîner 9 heures d’écran sans même 15 min de pause réelle",
+    "es": "Desconexión cínica — Sentir apatía incluso hacia tareas que antes disfrutabas",
+    "pt": "Apatia crescente — Sentir distância fria até de partes do trabalho que gostava"
   },
   {
     "id": "identity_fusion",
@@ -325,7 +401,9 @@
     "zh": "个人价值与KPI捆绑——业务数据稍微波动就觉得自己整个人都很失败无价值",
     "ja": "仕事と自己価値の同一視——業務指標が少し落ちるだけで自分の人間性まで否定された気がする",
     "de": "Job-Identitäts-Verschmelzung: sinkt eine Kennzahl, fühlt man sich als Mensch wertlos",
-    "fr": "Fusion identitaire : se sentir nul personnellement dès qu’un indicateur fléchit"
+    "fr": "Fusion identitaire : se sentir nul personnellement dès qu’un indicateur fléchit",
+    "es": "Cero espacio para excelencia — Correr tanto que no cuidas la parte artesanal que disfrutas",
+    "pt": "Zero espaço para capricho — Correr tanto que perde o prazer do trabalho bem feito"
   },
   {
     "id": "cynical_detachment",
@@ -334,7 +412,9 @@
     "zh": "耗干后的麻木厌倦——明明没休息好却对工作充满怨气、提不起半点专业骄傲感",
     "ja": "枯渇型の冷笑——十分に休めず仕事への無気力と冷めた不満だけが溜まっている",
     "de": "Erschöpfungs-Zynismus: sich leer und gereizt statt ausgeruht und klar fühlen",
-    "fr": "Cynisme d’épuisement : se sentir vidé et amer faute de vraie récupération"
+    "fr": "Cynisme d’épuisement : se sentir vidé et amer faute de vraie récupération",
+    "es": "Culpa al cerrar sesión — Sentir ansiedad si cierras el portátil a tu hora exacta",
+    "pt": "Culpa ao bater o ponto — Apreensão ao fechar o notebook exatamente no horário"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Poser systématiquement la question d’arbitrage dès qu’une urgence arrive au lieu d’encaisser",
         "Prendre chaque jour 20 vraies minutes de pause déjeuner hors écran"
       ]
+    },
+    "es": {
+      "T": "Desgaste o desconexión fuerte — Cambia sobrecarga por oficio al 80% y trade-off explícito",
+      "D": "El agotamiento no se resuelve con indiferencia ni con jornadas de 11 horas: la entrega sostenible al 80% protege calidad real en el horario acordado poniendo límites amables y visibles en cada carga extra.",
+      "S": "\"Con mucho gusto tomo este nuevo encargo de [tarea] esta semana; para cuidarlo bien dentro de la jornada, ¿cuál de estas dos tareas previas dejamos para el martes?\"",
+      "L": [
+        "Usa siempre la pregunta de trade-off cuando caiga urgencia nueva en vez de sumar horas gratis en silencio.",
+        "Cierra sesión a tu hora fija al menos 4 días de 5 y retira notificaciones laborales del teléfono personal.",
+        "Elige 1 proyecto de tu semana donde sí disfrutas el detalle para cuidar tu motivación intrínseca."
+      ]
+    },
+    "pt": {
+      "T": "Desgaste alto — Adote entrega 80% sustentável com troca explícita de prioridade",
+      "D": "Burnout não se resolve nem trabalhando 11h escondido nem virando apático: o ritmo sustentável de 80% garante ótima entrega dentro do expediente ao tornar visível qualquer troca de escopo.",
+      "S": "\"Consigo assumir essa nova demanda esta semana com tranquilidade; para manter a qualidade dentro do turno, qual dessas duas entregas anteriores movemos para terça?\"",
+      "L": [
+        "Sempre que entrar urgência nova, pergunte qual item sai ou desliza em vez de absorver em silêncio à noite.",
+        "Feche o expediente no horário combinado ao menos 4 dias por semana e tire alertas de trabalho do celular pessoal.",
+        "Preserve 1 entrega semanal onde você curte caprichar para não perder conexão com seu ofício."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Déjeuner systématiquement loin du clavier",
         "Cultiver des loisirs et amis plus grands que votre fiche de poste"
       ]
+    },
+    "es": {
+      "T": "Equilibrio frágil — Clarifica prioridades semanales y cuida pausas reales",
+      "D": "Cumples bien tus responsabilidades, pero aceptar favores chicos a última hora te roba tardes.",
+      "S": "\"Mis 3 prioridades cerradas esta semana son A, B y C; si entra algo urgente reorganizamos la C.\"",
+      "L": [
+        "Envía un breve resumen los lunes de tus 3 entregas principales para alinear expectativas sin horas extras.",
+        "Bloquea 45 min reales de almuerzo lejos del escritorio.",
+        "Evita medir tu valía personal únicamente por velocidad instantánea en chat."
+      ]
+    },
+    "pt": {
+      "T": "Equilíbrio frágil — Alinhe 3 prioridades na segunda e proteja seu almoço",
+      "D": "Você entrega bem, mas favores extras aceitos sem filtro vão comendo o fim do dia.",
+      "S": "\"Meus 3 focos da semana são A, B e C — se surgir algo urgente, realinhamos o C.\"",
+      "L": [
+        "Mande segunda cedo suas 3 prioridades visíveis para alinhar expectativas de cara.",
+        "Faça ao menos 45 min de almoço longe de tela e mensagens.",
+        "Não confunda valor profissional com responder chat em 10 segundos."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer d’incarner des délais de réponse sains et réalistes",
         "Faire un point mensuel calme sur votre charge globale",
         "Investir l’énergie préservée dans ce qui vous nourrit hors travail"
+      ]
+    },
+    "es": {
+      "T": "Ritmo profesional sano al 80% — Mantén límites claros y oficio vivo",
+      "D": "Entregas trabajo sólido sin quemarte ni caer en desconexión. Protege esos acuerdos.",
+      "S": "\"Buen foco en el horario acordado y descanso real al cerrar sesión.\"",
+      "L": [
+        "Sigue renegociando alcance antes que horas cuando surjan imprevistos.",
+        "Conserva curiosidad aprendiendo algo elegido por ti 1 hora al mes.",
+        "Disfruta tu vida personal sin culpas fuera de turno."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo profissional saudável — Preserve fronteiras claras e bom ofício",
+      "D": "Você entrega com solidez dentro de limites sustentáveis sem se queimar.",
+      "S": "\"Foco limpo no horário combinado e descanso inteiro fora dele.\"",
+      "L": [
+        "Continue negociando prazo e escopo antes de esticar horas.",
+        "Reserve 1h por mês para aprender algo escolhido por interesse genuíno.",
+        "Curta sua vida pessoal sem culpa ao desligar."
       ]
     }
   }

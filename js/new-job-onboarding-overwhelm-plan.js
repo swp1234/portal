@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Plan de Calma para los Primeros 90 Días en un Nuevo Empleo | DopaBrain",
-    "heroTitle": "Plan de Calma para los Primeros 90 Días en un Nuevo Empleo",
-    "heroLead": "Supera la sobrecarga de incorporación con glosario en 1 página y regla de 15 minutos.",
-    "back": "← Wellness Lab"
+    "title": "Plan Antiestrés para los Primeros 90 Días en un Trabajo Nuevo | DopaBrain",
+    "metaDesc": "¿Abrumado por siglas internas, mil pestañas y miedo a preguntar en tu nuevo empleo? Audita 5 fuentes de saturación y arma tu glosario personal y regla de 15 minutos.",
+    "kicker": "NUEVO EMPLEO • INCORPORACIÓN SIN COLAPSO EN 90 DÍAS",
+    "heroTitle": "Plan de Calma para un Trabajo Nuevo",
+    "heroLead": "¿Sientes sobrecarga cognitiva por jerga interna y expectativas poco claras en tu incorporación? Diagnostica 5 puntos de presión y ordena tus primeros 30-60-90 días.",
+    "chip1": "Glosario de siglas",
+    "chip2": "Regla de 15 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU SOBRECARGA INICIAL (1 = EN CONTROL, 5 = SATURADO)",
+    "step1Title": "¿Qué parte del onboarding te está drenando más energía hoy?",
+    "step1Sub": "Tus respuestas permanecen 100% privadas en tu navegador.",
+    "inputLabel": "Opcional: 1 duda o tarea actual para aclarar en tu próximo 1:1 (100% local):",
+    "ctaBtn": "Crear mi hoja de ruta de onboarding",
+    "resultBadge": "PASO 2 • TU SISTEMA DE CLARIDAD 30-60-90 DÍAS",
+    "noteTitle": "Pregunta preparada para mi próximo 1:1",
+    "meterLabel": "Margen de claridad laboral",
+    "scriptTitle": "Guion profesional para preguntar sin miedo a parecer lento",
+    "stepsTitle": "3 palancas rápidas que frenan el síndrome del impostor inicial",
+    "stickyTitle": "¿Notas que la presión del nuevo puesto se queda tras cerrar sesión?",
+    "stickySub": "Mide tu nivel actual de estrés en 2 minutos gratis",
+    "stickyBtn": "Test de estrés →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Plano de Calma para os Primeiros 90 Dias no Novo Emprego | DopaBrain",
-    "heroTitle": "Plano de Calma para os Primeiros 90 Dias no Novo Emprego",
-    "heroLead": "Vença a sobrecarga do onboarding com glossário próprio e alinhamento claro de 30 dias.",
-    "back": "← Wellness Lab"
+    "title": "Plano Antiestresse para os Primeiros 90 Dias em Emprego Novo | DopaBrain",
+    "metaDesc": "Perdido com siglas internas, acessos e medo de perguntar no trabalho novo? Mapeie 5 fontes de sobrecarga e monte um glossário próprio com a regra dos 15 minutos.",
+    "kicker": "CARREIRA • ONBOARDING SEM SOBRECARGA NOS 90 DIAS",
+    "heroTitle": "Plano contra Sobrecarga em Emprego Novo",
+    "heroLead": "Todo mundo fala por siglas e parece já saber tudo? Audite 5 gargalos do seu onboarding no navegador e organize suas perguntas com segurança.",
+    "chip1": "Glossário pessoal",
+    "chip2": "Regra de 15 min",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SUA CARGA INICIAL (1 = TRANQUILO, 5 = EXAUSTO)",
+    "step1Title": "O que mais consome sua energia nessas primeiras semanas de empresa?",
+    "step1Sub": "Tudo fica 100% local no seu navegador — nada é compartilhado.",
+    "inputLabel": "Opcional: 1 dúvida concreta para alinhar com sua liderança (100% local):",
+    "ctaBtn": "Gerar meu guia prático de onboarding",
+    "resultBadge": "PASSO 2 • SEU SISTEMA DE CLAREZA 30-60-90 DIAS",
+    "noteTitle": "Pauta pronta para meu próximo 1:1",
+    "meterLabel": "Margem de clareza no cargo",
+    "scriptTitle": "Pergunta inteligente que mostra iniciativa (não fraqueza)",
+    "stepsTitle": "3 hábitos rápidos que reduzem a síndrome do impostor",
+    "stickyTitle": "As preocupações do cargo novo continuam à noite em casa?",
+    "stickySub": "Avalie seu nível atual de estresse gratuitamente em 2 min",
+    "stickyBtn": "Teste de estresse →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Die ersten 90 Tage im neuen Job: Onboarding ohne Reizüberflutung | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“落地即巅峰”隐形压力——入职才第2周就要求自己拿出2年老员工的速度",
     "ja": "即戦力プレッシャー——入社2週目なのに在籍2年のベテラン並みの成果を自分に強いる",
     "de": "Sofort-Experte-Druck: sich in Woche 2 am Maßstab von 2-Jahres-Veteranen messen",
-    "fr": "Pression de l’expert immédiat : exiger dès la semaine 2 le niveau d’un ancien de 2 ans"
+    "fr": "Pression de l’expert immédiat : exiger dès la semaine 2 le niveau d’un ancien de 2 ans",
+    "es": "Saturación de siglas y jerga — No entender términos que todos usan como obvios",
+    "pt": "Excesso de siglas internas — Ouvir jargões sem saber o significado real ainda"
   },
   {
     "id": "hiding_questions",
@@ -307,7 +379,9 @@
     "zh": "害怕开口露怯——听到不懂的公司黑话怕显得笨而闷着头硬查两小时",
     "ja": "質問への怖さ——分からない社内略語を聞くと無能に見える気がして黙って調べ続ける",
     "de": "Frage-Hemmung: bei unbekannten Kürzeln schweigen, um nicht langsam zu wirken",
-    "fr": "Peur de poser des questions : rester muet sur les sigles par crainte de paraître lent"
+    "fr": "Peur de poser des questions : rester muet sur les sigles par crainte de paraître lent",
+    "es": "Miedo a preguntar — Dudar horas por no querer molestar al equipo",
+    "pt": "Receio de perguntar — Travar horas com medo de parecer despreparado"
   },
   {
     "id": "zero_glossary_doc",
@@ -316,7 +390,9 @@
     "zh": "纯靠脑子死背——没有建立专属“词汇人物手册”，硬记40个人名工具和流程",
     "ja": "脳内丸暗記——自分専用の用語集メモを作らず40人分の名前や仕組みを頭だけで覚えようとする",
     "de": "Alles im Kopf merken: 40 Namen, Tools & Flows ohne eigenes Glossar-Dokument lernen",
-    "fr": "Tout retenir de tête : mémoriser 40 noms et outils sans glossaire personnel"
+    "fr": "Tout retenir de tête : mémoriser 40 noms et outils sans glossaire personnel",
+    "es": "Expectativas difusas — No saber qué define un \"buen mes 1\" para tu jefe",
+    "pt": "Expectativas vagas — Falta de critério claro do que é sucesso nos primeiros 30 dias"
   },
   {
     "id": "no_30day_bar",
@@ -325,7 +401,9 @@
     "zh": "30天合格线空白——从未直接问清主管“前30天做到哪样才算干得很漂亮”",
     "ja": "30日基準の未確認——上司に「最初の1ヶ月で何ができていれば上出来か」を聞いていない",
     "de": "Unklarer 30-Tage-Maßstab: nicht gefragt, was der Lead im 1. Monat überhaupt als Erfolg sieht",
-    "fr": "Critères des 30 jours flous : deviner ce que le manager attend au lieu de le demander"
+    "fr": "Critères des 30 jours flous : deviner ce que le manager attend au lieu de le demander",
+    "es": "Memoria saturada — Demasiados enlaces, herramientas y contraseñas de golpe",
+    "pt": "Memória sobrecarregada — Mil links, fluxos e ferramentas novas de uma vez"
   },
   {
     "id": "evening_study_burnout",
@@ -334,7 +412,9 @@
     "zh": "熬夜恶补反伤记忆——每晚翻内部文档翻到半夜，缺觉让第二天学习力暴跌",
     "ja": "夜更かし予習——深夜まで資料を読み込んで睡眠を削り翌日の理解力を下げてしまう",
     "de": "Nacht-Pauken: bis Mitternacht Doku lesen und dem Gehirn den Schlaf zum Konsolidieren klauen",
-    "fr": "Rattrapage nocturne : lire la doc jusqu’à minuit en sacrifiant le sommeil qui consolide"
+    "fr": "Rattrapage nocturne : lire la doc jusqu’à minuit en sacrifiant le sommeil qui consolide",
+    "es": "Cansancio de fin de día — Acabar la jornada con la cabeza agotada por aprender tanto",
+    "pt": "Fadiga mental à noite — Exaustão por processar contexto inédito o dia todo"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Appliquer la règle des 15 min : chercher 15 min puis demander proprement avec ce qui a déjà été vérifié",
         "Protéger vos 8h de sommeil le 1er mois : c’est la nuit que l’hippocampe ancre vos nouveaux acquis"
       ]
+    },
+    "es": {
+      "T": "Saturación alta — Activa tu Glosario Vivo y la regla estricta de los 15 minutos",
+      "D": "Nadie espera dominio en las primeras semanas; la sobrecarga viene de retener mil contextos nuevos en memoria de trabajo. Externalizar siglas y agrupar preguntas corta el agotamiento a la mitad.",
+      "S": "\"Tengo 3 preguntas agrupadas de lo que revisé hoy: investigué A y B, ¿me orientas 2 minutos en C para avanzar seguro?\"",
+      "L": [
+        "Abre una nota local llamada \"Glosario + Enlaces\": anota cada sigla que escuches sin juzgarte.",
+        "Aplica la regla de los 15 minutos: intenta resolver solo 15 min; si sigues bloqueado, documenta qué probaste y pregunta.",
+        "Pide explícitamente en el próximo 1:1 cuáles son las 2 prioridades que harían exitoso tu primer mes."
+      ]
+    },
+    "pt": {
+      "T": "Sobrecarga alta — Ative seu Glossário Vivo e a regra dos 15 minutos",
+      "D": "Ninguém domina um ambiente novo nas primeiras semanas; o cansaço vem de segurar tudo na memória de trabalho. Anotar siglas e agrupar dúvidas corta pela metade a sensação de caos.",
+      "S": "\"Agrupei 3 dúvidas rápidas depois de olhar a documentação: já testei A e B, consegue me destravar no ponto C em 2 minutos?\"",
+      "L": [
+        "Crie uma nota única \"Glossário + Links\": registre cada sigla nova que ouvir sem vergonha.",
+        "Regra dos 15 minutos: tente sozinho por 15 min; se travar, anote o que já tentou e peça direção.",
+        "Pergunte no 1:1 quais 2 entregas simples definem um primeiro mês bem-sucedido para a liderança."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Planifier deux cafés de 15 min avec des collègues d’équipes voisines",
         "Couper proprement le mental après 18h pour récupérer"
       ]
+    },
+    "es": {
+      "T": "Curva de aprendizaje normal — Agrupa dudas y protege pausas breves",
+      "D": "Vas asimilando el entorno, aunque el cambio constante de contexto aún cansa al final del día.",
+      "S": "\"Para alinear foco esta semana: ¿prefieres que priorice X antes de entrar en Y?\"",
+      "L": [
+        "Junta preguntas pequeñas en 2 bloques al día en lugar de interrumpir cada hora.",
+        "Resume en 3 líneas tus acuerdos de cada reunión para ganar claridad escrita.",
+        "Camina 5 minutos lejos de pantallas al cerrar la jornada para soltar el rol."
+      ]
+    },
+    "pt": {
+      "T": "Curva normal de adaptação — Agrupe dúvidas e alinhe prioridades",
+      "D": "Você já entendeu boa parte do fluxo, mas a quantidade de contexto novo ainda pesa no fim da tarde.",
+      "S": "\"Para focar no que traz mais resultado esta semana, faz sentido priorizar X antes de Y?\"",
+      "L": [
+        "Reúna dúvidas menores em 2 janelas do dia para manter ritmo de foco.",
+        "Mande um resumo em 3 tópicos após alinhamentos importantes para evitar ruído.",
+        "Desconecte com 10 minutos sem tela ao fim do expediente para descansar a mente."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Enrichir la doc d’arrivée pour le prochain arrivant",
         "Recaler les objectifs à J+60 avec votre manager",
         "Préserver intactes vos heures de sommeil réparateur"
+      ]
+    },
+    "es": {
+      "T": "Incorporación bien encarrilada — Consolida victorias tempranas",
+      "D": "Tu nivel de adaptación está sano. Sigue documentando procesos mientras aún los ves con ojos frescos.",
+      "S": "\"Documenté los pasos de esta tarea tal como los entendí; ¿puedes confirmar si falta algún matiz?\"",
+      "L": [
+        "Mejora un documento de bienvenida mientras recuerdes qué no estaba claro.",
+        "Agenda cafés informales de 15 min con colegas de áreas vecinas.",
+        "Celebra cada fin de viernes 3 aprendizajes que hace 14 días desconocías."
+      ]
+    },
+    "pt": {
+      "T": "Onboarding saudável — Feche ganhos rápidos com leveza",
+      "D": "Sua adaptação está equilibrada. Aproveite seu olhar de recém-chegado para organizar processos.",
+      "S": "\"Mapeei o passo a passo desse fluxo como entendi até aqui; bate com o esperado?\"",
+      "L": [
+        "Atualize um guia interno enquanto lembra exatamente o que deu trabalho achar.",
+        "Faça cafés curtos de 15 min com colegas de times parceiros.",
+        "Toda sexta, anote 3 coisas que hoje faz fácil e há duas semanas não sabia."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "不安診断 →"
   },
   "es": {
-    "title": "Kit de 3 Líneas contra el Miedo a Llamar por Teléfono | DopaBrain",
-    "heroTitle": "Kit de 3 Líneas contra el Miedo a Llamar por Teléfono",
-    "heroLead": "Supera la ansiedad telefónica con guion de 3 líneas, frase de pausa y buzón de voz.",
-    "back": "← Wellness Lab"
+    "title": "Guion para Superar el Miedo a Llamar y Dejar Buzón de Voz | DopaBrain",
+    "metaDesc": "¿Te paralizas pensando qué decir si salta el contestador? Audita 5 bloqueos al teléfono y arma un guion de apertura de 3 líneas + cierre limpio de buzón en 2 minutos.",
+    "kicker": "COMUNICACIÓN PRÁCTICA • LLAMADAS Y BUZÓN DE VOZ",
+    "heroTitle": "Guion contra el Miedo a Llamar y al Buzón de Voz",
+    "heroLead": "¿La sola idea de que salte el buzón de voz te hace colgar antes del pitido? Evalúa 5 frenos localmente y ten delante un guion literal para humano o contestador.",
+    "chip1": "Apertura 3 líneas",
+    "chip2": "Respaldo buzón",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASO 1 • MIDE TU FRICCIÓN TELEFÓNICA (1 = FÁCIL, 5 = LO EVITO)",
+    "step1Title": "¿Qué parte de llamar o dejar mensaje de voz te frena más?",
+    "step1Sub": "Todo permanece 100% en tu navegador local.",
+    "inputLabel": "Opcional: Número, nombre o gestión breve para recordar en pantalla (100% local):",
+    "ctaBtn": "Generar tarjeta para llamada y buzón",
+    "resultBadge": "PASO 2 • TU TARJETA LITERAL PARA LLAMADA Y BUZÓN",
+    "noteTitle": "Gestión exacta frente a ti",
+    "meterLabel": "Soltura para marcar hoy",
+    "scriptTitle": "Guion dual (Si responde alguien / Si salta buzón de voz)",
+    "stepsTitle": "3 pasos físicos para marcar en 3-2-1 sin colgar",
+    "stickyTitle": "¿Sientes la misma traba con otras llamadas largas o difíciles?",
+    "stickySub": "Descubre la apertura en 2 líneas para citas y trámites",
+    "stickyBtn": "Llamada inicial →",
+    "skip": "Ir a la herramienta",
+    "back": "← Los 220 Laboratorios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar guion",
+    "shareBtn": "Compartir herramienta",
+    "faqTitle": "Preguntas frecuentes",
+    "refTitle": "Marcos psicológicos y referencias",
+    "discTitle": "Aviso editorial de autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión, no diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion copiado!",
+    "shared": "¡Enlace copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de 3 Linhas contra Ansiedade de Ligar no Telefone | DopaBrain",
-    "heroTitle": "Kit de 3 Linhas contra Ansiedade de Ligar no Telefone",
-    "heroLead": "Vença o medo de fazer ligações rápidas com roteiro de 3 linhas e recado pronto.",
-    "back": "← Wellness Lab"
+    "title": "Roteiro para Destravar Medo de Ligar e Caixa Postal | DopaBrain",
+    "metaDesc": "Trava e desliga quando cai na caixa postal? Mapeie 5 receios ao telefone no navegador e leve uma cola exata de 3 linhas para atendimento ou recado de voz.",
+    "kicker": "COMUNICAÇÃO LEVE • LIGAÇÕES E CAIXA POSTAL",
+    "heroTitle": "Roteiro para Medo de Ligar e Caixa Postal",
+    "heroLead": "Desliga antes do bip só pelo medo de gaguejar no recado? Audite 5 travas localmente e tenha na tela as 3 linhas exatas para falar com gente ou secretária eletrônica.",
+    "chip1": "Cola de 3 linhas",
+    "chip2": "Plano caixa postal",
+    "chip3": "100% Privado (local)",
+    "step1Badge": "PASSO 1 • MEÇA SEU ATRITO AO TELEFONE (1 = TRANQUILO, 5 = EVITO DIAS)",
+    "step1Title": "O que trava você na hora de ligar ou deixar mensagem gravada?",
+    "step1Sub": "Seus textos ficam 100% locais no aparelho — nada sai daqui.",
+    "inputLabel": "Opcional: Assunto curto da ligação para ler na hora (100% local):",
+    "ctaBtn": "Montar cartão de ligação e caixa postal",
+    "resultBadge": "PASSO 2 • SUA COLA DUPLA (ATENDIMENTO E CAIXA POSTAL)",
+    "noteTitle": "Meta da ligação diante dos olhos",
+    "meterLabel": "Coragem calma para discar",
+    "scriptTitle": "Fala pronta (Se atenderem / Se cair na caixa postal)",
+    "stepsTitle": "3 manobras rápidas para ligar no 3-2-1 sem travar",
+    "stickyTitle": "Ligação difícil de trabalho ou médica também dá frio na barriga?",
+    "stickySub": "Monte aberturas enxutas de 2 linhas em 2 minutos",
+    "stickyBtn": "Abertura rápida →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Todos os 220 Laboratórios",
+    "langLabel": "Idioma:",
+    "resetBtn": "Redefinir",
+    "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar roteiro",
+    "shareBtn": "Compartilhar",
+    "faqTitle": "Perguntas frequentes",
+    "refTitle": "Marcos psicológicos e referências",
+    "discTitle": "Aviso editorial de autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão, não diagnóstico clínico ou tratamento médico.",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro copiado!",
+    "shared": "Link copiado!",
+    "savedCard": "Card PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Telefonangst & Mailbox-Panik: 3-Zeilen-Start-Skript | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "害怕脑子一片空白——担心一接通连自己名字都结巴或忘了为什么打来",
     "ja": "頭が真っ白になる恐怖 — 繋がった瞬間に名前を噛んだり用件を忘れそう",
     "de": "Blackout-Angst — Sorge, beim Namen zu stottern oder den Grund zu vergessen",
-    "fr": "Peur du trou noir — Crainte de bafouiller son nom ou d’oublier la raison de l’appel"
+    "fr": "Peur du trou noir — Crainte de bafouiller son nom ou d’oublier la raison de l’appel",
+    "es": "Pánico al pitido del buzón — Colgar en silencio al oír el contestador automático",
+    "pt": "Travamento no bip — Desligar mudo assim que entra a gravação automática"
   },
   {
     "id": "surprise_question_dread",
@@ -307,7 +379,9 @@
     "zh": "怕对方突然反问——担心被问到账号、单号或日期而手里刚好没准备",
     "ja": "予想外の質問への恐怖 — 番号や日付を急に聞かれて手元になかったらと怖い",
     "de": "Überraschungsfragen — Sorge vor Kundennummern oder Daten, die nicht bereitliegen",
-    "fr": "Peur de la question piège — Crainte qu’on demande un numéro ou une date non préparés"
+    "fr": "Peur de la question piège — Crainte qu’on demande un numéro ou une date non préparés",
+    "es": "Olvidar tu teléfono al final — Apresurarte tanto al dejar recado que dices mal el número",
+    "pt": "Correr no número de retorno — Falar o telefone rápido demais no final do recado"
   },
   {
     "id": "bothering_stranger",
@@ -316,7 +390,9 @@
     "zh": "“怕打扰别人”内疚——哪怕对方本来就是专职接电话，也觉得自己很冒昧",
     "ja": "「迷惑では」罪悪感 — 電話対応が仕事の相手に対しても申し訳なく感じる",
     "de": "„Ich störe“-Schuld — Sich aufdringlich fühlen bei Leuten, deren Job das Antworten ist",
-    "fr": "Culpabilité de déranger — Se sentir indiscret envers quelqu’un payé pour répondre"
+    "fr": "Culpabilité de déranger — Se sentir indiscret envers quelqu’un payé pour répondre",
+    "es": "Miedo a interrumpir — Sentir que llamar molesta más que escribir correo",
+    "pt": "Receio de atrapalhar — Achar que ligar incomoda mesmo quando resolve rápido"
   },
   {
     "id": "voicemail_freeze",
@@ -325,7 +401,9 @@
     "zh": "听见语音信箱“嘀”一声就慌——一听到自动提示音就手忙脚乱直接挂断",
     "ja": "留守電ビープ音フリーズ — 自動音声が出た瞬間に慌てて切ってしまう",
     "de": "Mailbox-Beep-Panik — Bei automatischer Ansage reflexartig auflegen",
-    "fr": "Panique du bip répondeur — Raccrocher maladroitement dès la messagerie vocale"
+    "fr": "Panique du bip répondeur — Raccrocher maladroitement dès la messagerie vocale",
+    "es": "Que alguien cerca escuche — Tensión si hay compañeros o familia en la habitación",
+    "pt": "Medo de ouvirem perto — Vergonha de falar com gente no mesmo cômodo"
   },
   {
     "id": "weeks_of_micro_dread",
@@ -334,7 +412,9 @@
     "zh": "为2分钟电话付三周心理税——每天背着比打电话本身重十倍的内疚感",
     "ja": "2分の電話に3週間の精神コスト — 実際の通話より重い罪悪感を毎日引きずる",
     "de": "3 Wochen Steuer für 2 Min — Täglich schwerere Schuld als der Anruf selbst",
-    "fr": "3 semaines d’impôt mental — Porter chaque jour une culpabilité pire que l’appel"
+    "fr": "3 semaines d’impôt mental — Porter chaque jour une culpabilité pire que l’appel",
+    "es": "Postergar semanas — Dejar que una llamada de 2 minutos pese toda la semana",
+    "pt": "Adiar por semanas — Deixar uma ligação de 2 minutos pesar na cabeça por dias"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Tenez-vous debout en parlant : la posture ouvre le diaphragme et pose la voix.",
         "Comptez « 3-2-1 » et lancez l’appel avant que votre cerveau négocie ; récompensez-vous juste après."
       ]
+    },
+    "es": {
+      "T": "Bloqueo alto con llamadas/buzón — Ponte de pie, lee 3 líneas y da tu número al inicio y final",
+      "D": "El miedo al buzón nace de improvisar contra el reloj. Si ya tienes el recado de 15 segundos escrito y dices tu teléfono pausado dos veces, nunca vuelves a colgar en el pitido.",
+      "S": "Atiende: \"Hola, soy [Nombre]. Llamo por [gestión]; ¿con quién puedo verlo?\" | Buzón: \"Hola, soy [Nombre], mi número es [xxx-xxx-xxx]. Llamo por [gestión]. Repito mi teléfono [xxx-xxx-xxx]. ¡Gracias!\"",
+      "L": [
+        "Levántate al marcar y da un paseo lento en un cuarto tranquilo: estar de pie despeja la voz.",
+        "En buzón de voz, di tu número de contacto al principio y repítelo despacio al final.",
+        "Cuenta 3-2-1 y pulsa Llamar antes de reescribir la nota mentalmente."
+      ]
+    },
+    "pt": {
+      "T": "Trava forte com ligações — Fique de pé, leia 3 linhas e diga seu número 2 vezes",
+      "D": "O pavor da caixa postal vem de tentar improvisar contra o relógio. Com o texto de 15 segundos pronto na tela e o telefone dito devagar no início e no fim, você não congela mais no bip.",
+      "S": "Se atender: \"Oi, sou [Nome], ligo sobre [assunto]; consegue me orientar?\" | Caixa postal: \"Oi, sou [Nome], meu número é [xx-xxxxx-xxxx]. Ligo sobre [assunto]. Repetindo: [xx-xxxxx-xxxx]. Obrigado!\"",
+      "L": [
+        "Levante da cadeira e vá para um canto isolado ao discar — ficar de pé abre o fôlego.",
+        "Na caixa postal, fale seu telefone logo após o nome e repita devagar ao encerrar.",
+        "Conte 3-2-1 e toque em Ligar antes de inventar outra desculpa para amanhã."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Passez les appels courants après le déjeuner quand l’énergie est stable.",
         "Un léger hésitement sonne parfaitement humain."
       ]
+    },
+    "es": {
+      "T": "Fricción moderada — Agrupa 2 llamadas cortas con nota delante",
+      "D": "Con apoyo visual sencillo resuelves sin atasco; la primera llamada rompe la barrera para las siguientes.",
+      "S": "\"Hola, llamo breve sobre [tema]; ¿prefieren verlo ahora o dejo mensaje?\"",
+      "L": [
+        "Usa auriculares para tener las manos libres y anotar nombres o códigos.",
+        "Si cae en buzón, sonríe levemente al leer tu frase final: suaviza el tono al instante.",
+        "Toma un vaso de agua apenas cuelgues para cerrar el microestrés."
+      ]
+    },
+    "pt": {
+      "T": "Atrito médio — Resolva 2 ligações seguidas com cola na tela",
+      "D": "Com o roteiro na frente você flui bem; passar da primeira chamada já limpa o peso da lista.",
+      "S": "\"Oi! É ligação rápida sobre [assunto] — pode falar agora por 2 minutinhos?\"",
+      "L": [
+        "Use fone para deixar mãos livres para anotar protocolo.",
+        "Se cair na caixa postal, dê um sorriso leve lendo o recado — muda a firmeza da voz.",
+        "Comemore o alívio imediato assim que encerrar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Notez les numéros de dossier pendant l’appel.",
         "Regroupez l’administratif sur un créneau hebdomadaire de 15 min.",
         "Savourez le soulagement immédiat des boucles bouclées."
+      ]
+    },
+    "es": {
+      "T": "Buena fluidez telefónica — Cierres claros y eficientes",
+      "D": "Manejas llamadas y contestadores sin bloqueo. Mantén el hábito de repetir números despacio.",
+      "S": "\"Mensaje corto, número pausado dos veces y tema resuelto en 90 segundos.\"",
+      "L": [
+        "Deja siempre tu mejor franja horaria si esperas devolución de llamada.",
+        "Anota fecha y hora de la llamada para seguimiento rápido.",
+        "Celebra resolver en 2 minutos lo que costaría días de espera."
+      ]
+    },
+    "pt": {
+      "T": "Boa desenvoltura — Recados objetivos e retorno fácil",
+      "D": "Você já lida bem com ligações e recados gravados. Mantenha o cuidado de soletrar números devagar.",
+      "S": "\"Recado direto em 15 segundos, número pausado duas vezes e assunto resolvido.\"",
+      "L": [
+        "Informe sempre o melhor horário para receber retorno.",
+        "Anote data e nome de quem atendeu no mesmo bloco.",
+        "Aproveite a velocidade de resolver em 2 minutos."
       ]
     }
   }
