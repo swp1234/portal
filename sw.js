@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v54-wave-p26-hubs-mbti';
+const CACHE_NAME = 'dopabrain-portal-v55-wave-p26-blog-hub-dims';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
