@@ -171,16 +171,86 @@
     "stickyBtn": "環境音を再生 →"
   },
   "es": {
-    "title": "Plan de Luz Matinal y Ánimo en Invierno | DopaBrain",
-    "heroTitle": "Plan de Luz Matinal y Ánimo en Invierno",
-    "heroLead": "Audita 5 brechas de luz solar y diseña una rutina circadiana energizante para días cortos.",
-    "back": "← Wellness Lab"
+    "title": "Plan de Luz Circadiana y Ánimo en Invierno de Poca Luz | DopaBrain",
+    "metaDesc": "¿Sin energía, con antojos y costándote despertar cuando los días son cortos y grises? Audita 5 huecos de luz invernal en local y crea una rutina real matinal.",
+    "kicker": "BAJÓN INVERNAL • RUTINA DE LUZ CIRCADIANA",
+    "heroTitle": "Plan de Luz Circadiana y Ánimo para Invierno Gris",
+    "heroLead": "¿Cuesta activar el cuerpo cuando oscurece temprano y falta sol? Evalúa 5 brechas circadianas de luz en local y arma una rutina matinal realista.",
+    "chip1": "5 Brechas de Sol",
+    "chip2": "Plan Luz Matinal",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA SEÑALES DE POCA LUZ INVERNAL (1 = ESTABLE, 5 = LENTO)",
+    "step1Title": "¿Qué hábitos de días oscuros están apagando tu energía diaria?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Mi ancla concreta de 15 minutos afuera o junto a ventana luminosa (100% local):",
+    "ctaBtn": "Crear Mi Plan de Luz y Ánimo",
+    "resultBadge": "PASO 2 • TU PLAN CIRCADIANO PARA DÍAS DE POCA LUZ",
+    "noteTitle": "Mi Ancla Matinal Diaria de Luz",
+    "meterLabel": "Alineación de Luminosidad Circadiana",
+    "scriptTitle": "Reencuadre Acogedor del Ritmo Invernal",
+    "stepsTitle": "3 Pasos con Evidencia para Días Cortos y Oscuros",
+    "stickyTitle": "¿Quieres audio cálido de chimenea o lluvia suave en mañanas grises?",
+    "stickySub": "Abre gratis el Mezclador de Ruido Blanco y Sonidos",
+    "stickyBtn": "Sonidos Cálidos →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Plano de Luz Matinal e Humor no Inverno | DopaBrain",
-    "heroTitle": "Plano de Luz Matinal e Humor no Inverno",
-    "heroLead": "Mapeie 5 lacunas de luz natural e crie uma rotina matinal para dias curtos e cinzentos.",
-    "back": "← Wellness Lab"
+    "title": "Plano de Luz Circadiana e Humor para Inverno Cinzento | DopaBrain",
+    "metaDesc": "Sentindo moleza, vontade de doces e dificuldade para acordar em dias curtos e nublados? Audite 5 brechas de luz no navegador e monte rotina matinal realista.",
+    "kicker": "QUEDA DE INVERNO • ROTINA DE LUZ CIRCADIANA",
+    "heroTitle": "Plano de Luz Circadiana e Humor em Dias de Pouco Sol",
+    "heroLead": "Cansaço extra e falta de ânimo quando o dia encurta e fica cinzento? Avalie 5 brechas de luz no navegador e crie uma âncora matinal fácil.",
+    "chip1": "5 Brechas de Sol",
+    "chip2": "Plano de Luz Matinal",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SINAIS DE POUCA LUZ (1 = FIRME, 5 = LENTO)",
+    "step1Title": "Quais hábitos de dias escuros estão baixando sua disposição diária?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Minha âncora prática de 15 minutos fora ou perto de janela clara (100% local):",
+    "ctaBtn": "Montar Meu Plano de Luz e Ânimo",
+    "resultBadge": "PASSO 2 • SEU PLANO CIRCADIANO PARA DIAS DE POUCA LUZ",
+    "noteTitle": "Minha Âncora Diária de Luz Matinal",
+    "meterLabel": "Alinhamento de Claridade Circadiana",
+    "scriptTitle": "Reenquadramento Acolhedor do Ritmo Sazonal",
+    "stepsTitle": "3 Passos com Evidência para Dias Curtos e Nublados",
+    "stickyTitle": "Quer som calmo de lareira ou chuva suave para focar melhor?",
+    "stickySub": "Abra grátis o Mixer de Ruído Branco e Sons",
+    "stickyBtn": "Sons Acolhedores →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Winter-Tief & wenig Sonne: Morgenlicht-Plan | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "摸黑起床无亮光——在昏暗室内起床直到中午都没见过像样的强光信号",
     "ja": "真っ暗な目覚め — 昼頃まで強い光を見ないまま薄暗い室内で過ごしてしまう",
     "de": "Dunkles Aufwachen — Im Halbdunkel aufstehen ohne helles Licht bis mittags",
-    "fr": "Réveil dans le noir — Rester en lumière tamisée jusqu’à midi sans vrai signal lumineux"
+    "fr": "Réveil dans le noir — Rester en lumière tamisée jusqu’à midi sans vrai signal lumineux",
+    "es": "Despertar en Penumbra — Salir de la cama a oscuras sin señal luminosa hasta mediodía",
+    "pt": "Acordar no Escuro — Levantar em luz fraca sem sinal luminoso claro até meio-dia"
   },
   {
     "id": "indoor_all_day",
@@ -307,7 +379,9 @@
     "zh": "全天憋在室内零天光——从日出到天黑一直在室内，一整天没迈出户外看天",
     "ja": "終日インドア生活 — 日の出から日没まで室内だけで一度も空の下に出ていない",
     "de": "Ganztags drinnen — Von Sonnenauf- bis Untergang keinen Schritt ins Freie",
-    "fr": "Intérieur toute la journée — Du lever au coucher du soleil sans sortir voir le ciel"
+    "fr": "Intérieur toute la journée — Du lever au coucher du soleil sans sortir voir le ciel",
+    "es": "Cero Cielo Abierto — Trabajar bajo techo del amanecer al ocaso sin salir un minuto",
+    "pt": "Zero Céu Aberto — Ficar dentro de casa ou escritório do nascer ao pôr do sol"
   },
   {
     "id": "hibernation_sleep",
@@ -316,7 +390,9 @@
     "zh": "周末暴睡越睡越晕——周末多睡2–3小时，把周一早晨直接变成昏沉时差",
     "ja": "週末の寝だめ時差ボケ — 土日に2〜3時間遅く起きて月曜のだるさを悪化させる",
     "de": "Wochenend-Verschiebung — Am Wochenende 2–3 Std. länger schlafen mit Montags-Nebel",
-    "fr": "Décalage du week-end — Dormir 2 à 3 h plus tard le week-end et subir le brouillard du lundi"
+    "fr": "Décalage du week-end — Dormir 2 à 3 h plus tard le week-end et subir le brouillard du lundi",
+    "es": "Desfase del Fin de Semana — Dormir 2–3 horas más sábado y domingo agravando la niebla del lunes",
+    "pt": "Atraso no Fim de Semana — Dormir 2–3 horas a mais sábado e domingo piorando a segunda"
   },
   {
     "id": "cozy_isolation",
@@ -325,7 +401,9 @@
     "zh": "冬日猫冬孤立——天一冷天一黑就取消所有外出见面，宅着宅着情绪往下掉",
     "ja": "冬の引きこもり孤立 — 寒くて暗い夜を理由に人との予定を全部断り孤立していく",
     "de": "Winter-Isolation — Abends wegen Kälte und Dunkelheit alle Treffen absagen",
-    "fr": "Repli d’hiver — Annuler toutes les sorties à cause du froid et de la nuit précoce"
+    "fr": "Repli d’hiver — Annuler toutes les sorties à cause du froid et de la nuit précoce",
+    "es": "Hibernación Social — Cancelar salidas porque el frío nocturno complica salir de casa",
+    "pt": "Hibernação Social — Cancelar encontros porque sair no frio à noite dá preguiça"
   },
   {
     "id": "afternoon_slump",
@@ -334,7 +412,9 @@
     "zh": "下午四点天黑断电——刚到傍晚五点天一暗就觉得像深夜该睡觉一样犯困",
     "ja": "16時日没の失速 — 外が暗くなった途端、夕方17時なのに深夜のような眠気が来る",
     "de": "16-Uhr-Einbruch — Sobald es dunkel wird, fühlt sich 17 Uhr wie Schlafenszeit an",
-    "fr": "Coup de barre à 16 h — Dès que le ciel noircit, avoir envie de dormir dès 17 h"
+    "fr": "Coup de barre à 16 h — Dès que le ciel noircit, avoir envie de dormir dès 17 h",
+    "es": "Bajón de Ocaso a las 16:00 — Sentir ganas de acostarte a las 17:00 en cuanto oscurece",
+    "pt": "Queda às 16h ao Escurecer — Sentir vontade de dormir às 17h assim que o céu fecha"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Gardez un éclairage vif jusqu’à 14 h puis passez aux lampes chaudes après le coucher du soleil.",
         "Planifiez un moment social de jour (marche de midi ou café) pour ne pas vous isoler le soir."
       ]
+    },
+    "es": {
+      "T": "Desfase Circadiano Invernal — Busca Luz Matinal en los Primeros 60 Minutos",
+      "D": "Incluso un cielo nublado de invierno entrega 5,000–10,000 lux afuera: más de 10 veces la luz interior (~300 lux). La luz matinal activa el pulso de despertar y programa la melatonina 14–16 horas después.",
+      "S": "\"Mi cuerpo no es perezoso en invierno: simplemente pide brillo matinal y un ritmo más cálido.\"",
+      "L": [
+        "Sal al exterior 15–20 minutos dentro de la primera hora tras despertar (aunque esté nublado) o siéntate junto a ventana clara.",
+        "Usa luz clara de trabajo hasta las 14:00 y cambia a lámparas cálidas tras el atardecer.",
+        "Fija un contacto social diurno cálido (caminata o café) para que las tardes oscuras no aíslen."
+      ]
+    },
+    "pt": {
+      "T": "Desvio Circadiano Forte — Pegue Luz Matinal nos Primeiros 60 Minutos",
+      "D": "Mesmo nublado, o céu externo entrega 5.000–10.000 lux — mais de 10x a luz interna (~300 lux). Luz matinal dispara o pulso de alerta e marca a melatonina 14–16h depois.",
+      "S": "\"Meu corpo não é preguiçoso em dias cinzentos — ele só pede claridade matinal e ritmo mais quente.\"",
+      "L": [
+        "Vá lá fora por 15–20 minutos até uma hora após acordar (mesmo nublado) ou sente perto de janela bem clara.",
+        "Use luz clara até as 14h e troque para abajures mornos após o pôr do sol.",
+        "Marque um contato social diurno leve (almoço ou café) para não se isolar à noite."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Marchez 10 min dehors vers midi solaire.",
         "Créez un rituel cosy du soir (tisane chaude, musique, plaid) vraiment agréable."
       ]
+    },
+    "es": {
+      "T": "Bajón Estacional Leve — Protege Luz Matinal y Movimiento al Mediodía",
+      "D": "Llevas bien los días cortos; sumar luz exterior al mediodía con despertar estable evita el bajón de media tarde.",
+      "S": "\"Diez minutos de cielo invernal al almuerzo iluminan toda mi tarde.\"",
+      "L": [
+        "Mantén el despertar del fin de semana dentro de 60 minutos para evitar jet lag social.",
+        "Da una caminata viva de 10 minutos al aire libre cerca del mediodía.",
+        "Crea un ritual acogedor al final del día (té tibio, manta, audio calmo)."
+      ]
+    },
+    "pt": {
+      "T": "Queda Sazonal Leve — Proteja Luz da Manhã e Movimento ao Meio-Dia",
+      "D": "Você lida bem com dias curtos; juntar luz externa no almoço e horário firme ao acordar evita a queda da tarde.",
+      "S": "\"Dez minutos de céu aberto no almoço clareiam toda a minha tarde.\"",
+      "L": [
+        "Mantenha o despertar do fim de semana em até 60 min do dia útil.",
+        "Faça uma caminhada leve de 10 minutos fora perto do meio-dia.",
+        "Crie um ritual gostoso à noite (chá quente, manta, música calma)."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez votre marche matinale durant les semaines les plus courtes.",
         "Restez relié(e) à vos amis par des balades de jour ou goûters chaleureux.",
         "Consultez un professionnel si une baisse persistante dure des semaines malgré la lumière."
+      ]
+    },
+    "es": {
+      "T": "Resiliencia Estacional Sólida — Luz y Ritmo Equilibrados",
+      "D": "Tus hábitos de luz y movimiento mantienen la energía muy estable. Sigue disfrutando el ritmo más sereno de la estación.",
+      "S": "\"Mañanas luminosas y noches cálidas hacen energética cada estación.\"",
+      "L": [
+        "Mantén activa tu caminata de luz matinal en las semanas más oscuras.",
+        "Conecta con amigos en paseos diurnos o encuentros cálidos bajo techo.",
+        "Consulta a un profesional si el desánimo persiste semanas pese a buena luz."
+      ]
+    },
+    "pt": {
+      "T": "Forte Resiliência Sazonal — Luz e Ritmo Equilibrados",
+      "D": "Seus hábitos de luz e movimento mantêm o ânimo bem estável. Continue curtindo a cadência tranquila.",
+      "S": "\"Manhãs claras e noites acolhedoras trazem energia em qualquer estação.\"",
+      "L": [
+        "Preserve sua caminhada matinal na luz externa nas semanas mais escuras.",
+        "Mantenha encontros diurnos ou em ambientes aconchegantes com amigos.",
+        "Procure um profissional de saúde se o desânimo persistir semanas apesar de boa luz."
       ]
     }
   }

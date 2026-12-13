@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Constructor de Evidencias de Autoestima | DopaBrain",
-    "heroTitle": "Constructor de Autoestima",
-    "ctaBtn": "Crear ancla de valor",
-    "back": "← Wellness Lab"
+    "title": "Constructor de Evidencia de Autoestima e Integración Sombra | DopaBrain",
+    "metaDesc": "Herramienta gratuita en 12 idiomas para construir autoestima incondicional. Detecta 5 trampas de valía condicional en local y crea un ancla honesta de dignidad.",
+    "keywords": "autoestima incondicional, integración sombra, dejar de compararse, dignidad personal, psicologia practica, dopabrain",
+    "kicker": "VALÍA INCONDICIONAL Y ACEPTACIÓN DE LA SOMBRA",
+    "heroTitle": "Constructor de Autoestima e Integración de la Sombra",
+    "heroLead": "¿Tu respeto propio sube solo tras elogios o productividad y se desploma cuando descansas o fallas? Evalúa 5 trampas de valía condicional en local para anclar una dignidad firme.",
+    "chip1": "5 Trampas de Valía",
+    "chip2": "Ancla Firme",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TRAMPAS DE VALÍA CONDICIONAL (1 = ESTABLE, 5 = FRÁGIL)",
+    "step1Title": "¿Qué hábitos están atando tu valía a marcadores externos frágiles?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: 1 cualidad personal serena o etapa difícil que superé (100% local):",
+    "inputPlaceholder": "Ejemplo: Seguí siendo amable y constante incluso durante un año difícil",
+    "ctaBtn": "Crear Mi Tarjeta Ancla de Autoestima",
+    "resultBadge": "PASO 2 • TU ANCLA FIRME DE VALÍA PROPIA",
+    "noteTitle": "Mi Evidencia Personal Inquebrantable",
+    "meterLabel": "Estabilidad Interna de Valía",
+    "scriptTitle": "Declaración Ancla de Respeto Propio",
+    "stepsTitle": "3 Prácticas para una Valía Interna Estable",
+    "stickyTitle": "¿Escuchas una voz interna dura criticando tus errores?",
+    "stickySub": "Traduce ataques del crítico interno en guía serena",
+    "stickyBtn": "Lab Compasión →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Construtor de Evidências de Autoestima | DopaBrain",
-    "heroTitle": "Construtor de Autoestima",
-    "ctaBtn": "Criar âncora de valor",
-    "back": "← Wellness Lab"
+    "title": "Construtor de Evidência de Autoestima e Integração da Sombra | DopaBrain",
+    "metaDesc": "Ferramenta gratuita em 12 idiomas para fortalecer autoestima incondicional. Mapeie 5 armadilhas de valor condicional localmente e firme uma âncora honesta.",
+    "keywords": "autoestima incondicional, integração da sombra, parar de se comparar, valor próprio, psicologia prática, dopabrain",
+    "kicker": "VALOR INCONDICIONAL E ACEITAÇÃO DA SOMBRA",
+    "heroTitle": "Construtor de Autoestima e Integração da Sombra",
+    "heroLead": "Seu respeito próprio sobe só após elogios ou produtividade e despenca quando você descansa ou erra? Avalie 5 armadilhas no navegador para firmar dignidade contínua.",
+    "chip1": "5 Armadilhas de Valor",
+    "chip2": "Âncora Firme",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE ARMADILHAS CONDICIONAIS (1 = ESTÁVEL, 5 = FRÁGIL)",
+    "step1Title": "Quais hábitos prendem seu valor a placares externos frágeis?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: 1 qualidade serena ou fase difícil que superei (100% local):",
+    "inputPlaceholder": "Exemplo: Segui gentil e presente mesmo em um ano bem pesado",
+    "ctaBtn": "Montar Meu Cartão Âncora de Autoestima",
+    "resultBadge": "PASSO 2 • SUA ÂNCORA SÓLIDA DE VALOR PRÓPRIO",
+    "noteTitle": "Minha Evidência Pessoal Inabalável",
+    "meterLabel": "Estabilidade Interna de Valor",
+    "scriptTitle": "Declaração Âncora de Autorrespeito",
+    "stepsTitle": "3 Práticas para Valor Interno Estável",
+    "stickyTitle": "Ouvindo uma voz interna dura criticando seus erros?",
+    "stickySub": "Traduza ataques do crítico interno em orientação calma",
+    "stickyBtn": "Lab Compaixão →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "Selbstwert-Evidenz-Builder | DopaBrain",
@@ -155,7 +225,9 @@
     "zh": "纯产出价值绑定 — 只要一休息或慢下来就觉得自己“没用”或内疚",
     "ja": "生産性限定の価値観 — 休んだり減速するだけで「役立たず」と感じてしまう",
     "de": "Leistungs-Selbstwert — Schuldgefühle oder „nutzlos“, sobald du ruhst",
-    "fr": "Valeur liée à la productivité — Se sentir « inutile » dès que vous ralentissez"
+    "fr": "Valeur liée à la productivité — Se sentir « inutile » dès que vous ralentissez",
+    "es": "Valía Solo por Productividad — Sentirte culpable o \"inútil\" apenas descansas o bajas el ritmo",
+    "pt": "Valor Só por Produtividade — Sentir culpa ou \"inutilidade\" ao descansar ou desacelerar"
   },
   {
     "id": "compare_loop",
@@ -164,7 +236,9 @@
     "zh": "向上社交比较 — 拿自己凌乱的幕后对比别人的精修高光",
     "ja": "上方比較ループ — 自分の舞台裏と他人のハイライトを比べてしまう",
     "de": "Aufwärtsvergleich — Dein ungeschönter Alltag gegen fremde Highlight-Reels",
-    "fr": "Comparaison ascendante — Vos coulisses face aux meilleurs moments des autres"
+    "fr": "Comparaison ascendante — Vos coulisses face aux meilleurs moments des autres",
+    "es": "Comparación Ascendente — Medir tu detrás de cámaras con el escaparate editado ajeno",
+    "pt": "Comparação Ascendente — Medir seus bastidores pelo palco editado dos outros"
   },
   {
     "id": "shadow_hide",
@@ -173,7 +247,9 @@
     "zh": "隐藏不完美 — 担心如果别人看见自己疲惫凌乱的一面就会离开",
     "ja": "不完全さの隠蔽 — 疲れた素の自分を見せたら離れられる気がしてしまう",
     "de": "Makel verstecken — Angst, andere würden gehen, wenn sie deine müde Seite sehen",
-    "fr": "Cacher ses imperfections — Crainte qu’on vous quitte en voyant votre côté fatigué"
+    "fr": "Cacher ses imperfections — Crainte qu’on vous quitte en voyant votre côté fatigué",
+    "es": "Ocultar Imperfecciones — Temer que si ven tu lado cansado o torpe se alejarán",
+    "pt": "Esconder Imperfeições — Temer que se virem seu lado cansado ou falho vão se afastar"
   },
   {
     "id": "approval_need",
@@ -182,7 +258,9 @@
     "zh": "认可风向标 — 心情随某一个人的夸奖或沉默剧烈起落",
     "ja": "承認の風見鶏 — たった一人の称賛や沈黙で気分が大きく上下する",
     "de": "Bestätigungs-Wetterfahne — Stimmung kippt stark durch Lob oder Stille Einzelner",
-    "fr": "Girouette d’approbation — Humeur qui varie fort selon un compliment ou un silence"
+    "fr": "Girouette d’approbation — Humeur qui varie fort selon un compliment ou un silence",
+    "es": "Veleta de Aprobación — Ánimo subiendo y cayendo según el silencio o aplauso de alguien",
+    "pt": "Biruta de Aprovação — Humor subindo e caindo bruscamente com aplauso ou silêncio alheio"
   },
   {
     "id": "harsh_ledger",
@@ -191,7 +269,9 @@
     "zh": "不对称记分板 — 每个小失误记得清清楚楚，却轻易抹掉真实进步",
     "ja": "不公平な採点帳 — ミスは鮮明に覚えているのに確かな成長はすぐ忘れる",
     "de": "Asymmetrische Bilanz — Jeden Fehler scharf behalten, echten Fortschritt abtun",
-    "fr": "Comptabilité asymétrique — Retenir chaque défaut et minimiser vos vrais progrès"
+    "fr": "Comptabilité asymétrique — Retenir chaque défaut et minimiser vos vrais progrès",
+    "es": "Contabilidad Asimétrica — Recordar con nitidez cada fallo y minimizar avances reales",
+    "pt": "Placar Assimétrico — Lembrar nitidamente cada falha e minimizar avanços reais"
   }
 ];
   var TIERS = {
@@ -243,6 +323,22 @@
       "Notez un fait neutre d’intégrité de cette semaine sans lien avec argent, physique ou chiffres.",
       "Coupez 3 comptes sociaux qui déclenchent systématiquement la comparaison.",
       "Nommez une émotion d’ombre (envie, fatigue, agacement) avec curiosité plutôt que honte."
+    ],
+    "esT": "Marcador Condicional Frágil — Separa Quién Eres de Tu Rendimiento Diario",
+    "esD": "Cuando la valía depende de un rendimiento perfecto diario, un mal día normal se siente como crisis de identidad. La estabilidad real nace de la autocompasión y de integrar partes imperfectas sin vergüenza.",
+    "esS": "\"Mis errores son datos para aprender, no una sentencia sobre mi dignidad. Puedo estar en proceso y aun así merecer descanso y respeto.\"",
+    "esL": [
+      "Escribe 1 hecho neutro de integridad de esta semana sin relación con dinero, aspecto o métricas.",
+      "Silencia 3 cuentas de redes que disparen comparación o insuficiencia de forma predecible.",
+      "Observa una emoción \"sombra\" (envidia, cansancio, irritación) y nómbrala con curiosidad en vez de rechazo."
+    ],
+    "ptT": "Placar Condicional Frágil — Separe Quem Você É da Entrega Diária",
+    "ptD": "Quando o valor depende de desempenho impecável todo dia, um dia ruim normal vira crise de identidade. Estabilidade real nasce da autocompaixão e de integrar falhas sem vergonha.",
+    "ptS": "\"Meus erros são dados para aprender, não um veredicto sobre minha dignidade. Posso estar em construção e ainda merecer descanso e respeito.\"",
+    "ptL": [
+      "Anote 1 fato neutro de integridade desta semana sem ligação com dinheiro, aparência ou métricas.",
+      "Silencie 3 perfis de redes que disparam comparação e aperto previsivelmente.",
+      "Observe uma emoção \"sombra\" (inveja, cansaço, irritação) e nomeie com curiosidade em vez de nojo."
     ]
   },
   "mid": {
@@ -293,6 +389,22 @@
       "Tenez chaque semaine 3 lignes privées d’efforts et de bienveillance (pas que des victoires).",
       "Face à un retour, demandez : « Qu’est-ce qui est utile et qu’est-ce qui ne m’appartient pas ? »",
       "Prenez un vrai temps de repos sans avoir à le mériter d’abord."
+    ],
+    "esT": "Base Interna en Crecimiento — Refuerza Tu Evidencia Sobre la Comparación",
+    "esD": "Mantienes respeto propio casi todos los días, aunque críticas o comparaciones aún pueden desestabilizarte temporalmente. Vuelve a valores observables de carácter.",
+    "esS": "\"La fuerza de otra persona no encoge la mía. Puedo valorar su camino sin traicionar mi ritmo.\"",
+    "esL": [
+      "Lleva un registro privado semanal de 3 puntos sobre esfuerzo y amabilidad (no solo logros).",
+      "Al recibir crítica, pregunta: \"¿Qué parte sirve aquí y qué parte no me pertenece?\"",
+      "Toma un bloque de descanso sin culpa y sin haberlo \"ganado\" antes."
+    ],
+    "ptT": "Base Interna Crescendo — Reforce Evidências Acima da Comparação",
+    "ptD": "Seu autorrespeito se sustenta na maior parte dos dias, mas comparação ou críticas ainda balançam temporariamente. Volte aos valores de caráter.",
+    "ptS": "\"A força de outra pessoa não diminui a minha. Posso admirar o caminho dela honrando meu próprio passo.\"",
+    "ptL": [
+      "Mantenha um registro privado semanal de 3 tópicos sobre esforço e gentileza (não só vitórias).",
+      "Ao ouvir feedback, pergunte: \"O que é útil aqui e o que não me pertence?\"",
+      "Faça um bloco de descanso sem culpa e sem precisar \"merecer\" antes."
     ]
   },
   "high": {
@@ -343,6 +455,22 @@
       "Montrez une imperfection sincère autour de vous : cela crée une sécurité immédiate.",
       "Accueillez vos angles morts avec curiosité comme invitations à grandir.",
       "Continuez à nourrir les valeurs calmes qui vous ancrent."
+    ],
+    "esT": "Valía Incondicional Firme — Confianza Íntegra y Aceptación",
+    "esD": "Tu respeto propio está anclado por dentro en vez de alquilado al aplauso externo. Esa firmeza te permite aprender rápido sin caer en vergüenza.",
+    "esS": "\"Puedo reconocer mis fallos abiertamente, reparar si hace falta y celebrar crecer sin tener que demostrar mi valía.\"",
+    "esL": [
+      "Muestra imperfección honesta cerca de personas queridas: crea seguridad psicológica al instante.",
+      "Mira puntos ciegos con curiosidad como invitaciones de mejora, nunca amenazas.",
+      "Sigue cuidando los valores silenciosos que te sostienen."
+    ],
+    "ptT": "Valor Incondicional Firme — Confiança Íntegra e Aceitação",
+    "ptD": "Seu autorrespeito está ancorado por dentro em vez de alugado ao aplauso externo. Essa calma deixa você aprender rápido sem afundar em vergonha.",
+    "ptS": "\"Posso assumir minhas falhas abertamente, reparar quando preciso e celebrar crescer sem provar meu valor.\"",
+    "ptL": [
+      "Demonstre imperfeição honesta perto de pessoas queridas — gera segurança psicológica imediata.",
+      "Trate pontos cegos com curiosidade como convite de crescimento, nunca ameaça.",
+      "Continue nutrindo os valores silenciosos que sustentam você."
     ]
   }
 };
@@ -357,7 +485,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

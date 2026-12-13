@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Plan de Recuperación de Resaca Social | DopaBrain",
-    "heroTitle": "Plan de Recuperación de Resaca Social",
-    "heroLead": "Recarga tu batería tras eventos sociales con soledad tranquila y sin culpa.",
-    "back": "← Wellness Lab"
+    "title": "Plan de Recuperación de Resaca Social para Introvertidos | DopaBrain",
+    "metaDesc": "¿Disfrutaste ver amigos o un evento, pero despertaste agotado e irritable necesitando silencio total? Audita 5 desgastes sociales en local y programa tu recarga sin culpa.",
+    "kicker": "RECUPERACIÓN INTROVERTIDA Y PAS • RESACA SOCIAL",
+    "heroTitle": "Plan de Recuperación de Resaca Social y Batería Social",
+    "heroLead": "¿Lo pasaste bien en la reunión pero hoy sientes niebla mental y necesidad de silencio? Audita 5 fugas de energía social en local y agenda recarga sin culpa.",
+    "chip1": "5 Fugas Sociales",
+    "chip2": "Recarga en Silencio",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA QUÉ VACIÓ TU BATERÍA SOCIAL (1 = LIGERO, 5 = AGOTADO)",
+    "step1Title": "¿Por qué este tramo social te dejó con resaca física hoy?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Mi bloque protegido hoy en silencio y sin charla (100% local):",
+    "ctaBtn": "Crear Mi Plan de Recuperación Social",
+    "resultBadge": "PASO 2 • TU PLAN DE RECARGA EN SOLEDAD SIN CULPA",
+    "noteTitle": "Mi Espacio Protegido Sin Hablar Hoy",
+    "meterLabel": "Batería Social Restante",
+    "scriptTitle": "Mensaje Cálido para Posponer Hoy Sin Culpa",
+    "stepsTitle": "3 Pasos Rápidos para Disipar la Resaca Social",
+    "stickyTitle": "¿Te preguntas si la alta sensibilidad acelera tu desgaste social?",
+    "stickySub": "Haz gratis el Test de Alta Sensibilidad HSP en 2 min",
+    "stickyBtn": "Test HSP →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Plano de Recuperação de Ressaca Social | DopaBrain",
-    "heroTitle": "Plano de Recuperação de Ressaca Social",
-    "heroLead": "Recupere o esgotamento após eventos com descanso silencioso e sem culpa.",
-    "back": "← Wellness Lab"
+    "title": "Plano de Recuperação de Ressaca Social para Introvertidos | DopaBrain",
+    "metaDesc": "Adorou encontrar amigos ou ir ao evento, mas acordou aéreo, irritado e precisando de silêncio total? Audite 5 drenos sociais localmente e recarregue sem culpa.",
+    "kicker": "RECUPERAÇÃO INTROVERTIDA E PAS • RESSACA SOCIAL",
+    "heroTitle": "Plano de Recuperação de Ressaca Social e Bateria Social",
+    "heroLead": "Curtiu o encontro mas hoje acordou esgotado e precisando de paz silenciosa? Mapeie 5 gatilhos de gasto social no navegador e recarregue sem culpa.",
+    "chip1": "5 Drenos Sociais",
+    "chip2": "Recarga em Silêncio",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA O QUE MAIS SUGOU SUA BATERIA SOCIAL (1 = LEVE, 5 = ZERADO)",
+    "step1Title": "Por que essa sequência social deixou ressaca física hoje?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Meu bloco protegido de zero fala e baixo estímulo hoje (100% local):",
+    "ctaBtn": "Montar Meu Plano de Ressaca Social",
+    "resultBadge": "PASSO 2 • SEU PLANO DE RECARGA EM SOLITUDE SEM CULPA",
+    "noteTitle": "Meu Bolso Protegido de Silêncio Hoje",
+    "meterLabel": "Bateria Social Restante",
+    "scriptTitle": "Mensagem Gentil para Remarcar Hoje Sem Culpa",
+    "stepsTitle": "3 Jeitos Rápidos de Curar a Ressaca Social",
+    "stickyTitle": "Quer saber se a alta sensibilidade acelera seu desgaste social?",
+    "stickySub": "Faça grátis o Teste HSP em 2 minutos",
+    "stickyBtn": "Teste HSP →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Social Hangover & ruhige Introvert-Erholung planen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "嘈杂高分贝场地——餐厅、酒吧或大厅迫使你不停费力说话与过滤噪音",
     "ja": "騒がしい会場の音響 — レストランや飲み会で声を張り周囲音を遮断し続けた",
     "de": "Laute Akustik — Restaurants oder Hallen zwangen zu Dauer-Lärmfilterung",
-    "fr": "Lieu bruyant — Restaurant ou salle forçant à hausser la voix et filtrer le brouhaha"
+    "fr": "Lieu bruyant — Restaurant ou salle forçant à hausser la voix et filtrer le brouhaha",
+    "es": "Acústica Ruidosa — Bares o salones obligando a forzar voz y filtrar ruido constante",
+    "pt": "Acústica Barulhenta — Restaurantes ou salões exigindo esforço de voz e filtro constante"
   },
   {
     "id": "small_talk_marathon",
@@ -307,7 +379,9 @@
     "zh": "车轮式表面寒暄——连续跟不太熟的人保持元气满满的客套聊天",
     "ja": "スモールトーク連続 — 多くの知人に明るい愛想と雑談を演じ続けた",
     "de": "Smalltalk-Marathon — Dauer-Lächeln und oberflächliches Plaudern",
-    "fr": "Marathon de small talk — Soutenir des banalités enjouées avec beaucoup de monde"
+    "fr": "Marathon de small talk — Soutenir des banalités enjouées avec beaucoup de monde",
+    "es": "Maratón de Charla Superficial — Sostener conversación cordial animada con mucha gente",
+    "pt": "Maratona de Papo Leve — Manter conversa animada e superficial com muita gente"
   },
   {
     "id": "stacked_events",
@@ -316,7 +390,9 @@
     "zh": "连轴多日聚会——同一个周末连赶两场以上群聚，中间零独处缓冲",
     "ja": "連日の予定詰め込み — 1週末に2件以上の集まりが続きひとり時間ゼロ",
     "de": "Dicht gepackte Tage — Mehrere Treffen am Wochenende ohne Allein-Puffer",
-    "fr": "Sorties enchaînées — Plusieurs rendez-vous le même week-end sans sas solo"
+    "fr": "Sorties enchaînées — Plusieurs rendez-vous le même week-end sans sas solo",
+    "es": "Eventos Seguidos Sin Pausa — Dos o más salidas grupales el mismo fin de semana sin respiro a solas",
+    "pt": "Eventos Colados — Dois ou mais encontros em grupo no mesmo fim de semana sem intervalo solo"
   },
   {
     "id": "hosting_vigilance",
@@ -325,7 +401,9 @@
     "zh": "高警觉照顾全局——全程紧绷留心每个人是否开心、有没有被冷落",
     "ja": "周囲への気配り監視 — 全員が楽しめているか気を張り続けていた",
     "de": "Gastgeber-Wachsamkeit — Ständig achten, dass sich alle wohlfühlen",
-    "fr": "Hypervigilance d’hôte — Surveiller que tout le monde se sente inclus et à l’aise"
+    "fr": "Hypervigilance d’hôte — Surveiller que tout le monde se sente inclus et à l’aise",
+    "es": "Carga de Anfitrión o Vigilancia — Estar pendiente de que todos estén cómodos e integrados",
+    "pt": "Vigilância de Anfitrião — Cuidar para que todo mundo esteja incluído e confortável"
   },
   {
     "id": "post_event_guilt",
@@ -334,7 +412,9 @@
     "zh": "不敢静音的内疚——已经累瘫还逼自己秒回所有消息怕显得冷淡",
     "ja": "静養への罪悪感 — 限界なのに返信を急いで自分を休ませられない",
     "de": "Rückzugs-Schuld — Völlig leer noch sofort alle Nachrichten beantworten",
-    "fr": "Culpabilité du silence — Répondre épuisé à tous les SMS par peur de vexer"
+    "fr": "Culpabilité du silence — Répondre épuisé à tous les SMS par peur de vexer",
+    "es": "Culpa por Necesitar Silencio — Obligarte a responder mensajes al instante estando vacío",
+    "pt": "Culpa por Precisar de Quietude — Forçar resposta imediata no chat mesmo esgotado"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Différez les messages non urgents : les vrais amis comprennent une recharge honnête.",
         "Hydratez-vous, prenez un repas simple et chaud, puis marchez ou étirez-vous seul(e)."
       ]
+    },
+    "es": {
+      "T": "Resaca Social Completa — Pasa Hoy a Recuperación de Bajo Estímulo Sin Culpa",
+      "D": "El investigador Brian Little mostró con su \"nicho restaurador\" que actuar extrovertido horas es gratificante pero consume combustible real del sistema nervioso. Necesitar silencio después no significa desagrado: es recarga biológica.",
+      "S": "\"¡Me encantó verte ayer! Hoy estoy haciendo un día tranquilo de recarga en silencio, así que te respondo bien mañana.\"",
+      "L": [
+        "Date al menos 60–120 minutos de quietud real con bajos estímulos (luz tenue, cuarto calmo, sin podcasts ni feeds).",
+        "Pospón mensajes no urgentes hasta recuperar ancho de banda: tus amistades reales respetan tu ritmo.",
+        "Hidrátate, come algo tibio sencillo y haz un paseo corto a solas para limpiar adrenalina residual."
+      ]
+    },
+    "pt": {
+      "T": "Ressaca Social Cheia — Passe Hoje para Recarga Silenciosa Sem Culpa",
+      "D": "Pesquisas de Brian Little sobre \"nicho restaurador\" mostram que agir de modo extrovertido por horas é gratificante, mas consome combustível real do sistema nervoso. Precisar de silêncio depois é recarga biológica, não antipatia.",
+      "S": "\"Adorei muito encontrar você! Hoje estou tirando um dia quietinho de recarga em casa, então respondo com calma amanhã.\"",
+      "L": [
+        "Reserve pelo menos 60–120 minutos de silêncio com baixo estímulo (luz suave, sem podcasts ou redes).",
+        "Adie mensagens não urgentes até seu fôlego voltar — amigos reais respeitam pausa honesta.",
+        "Beba água, coma algo morno simples e faça uma caminhada leve sozinho para baixar adrenalina."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Passez des discussions de groupe à des loisirs calmes (lecture, musique, cuisine).",
         "Bloquez d’avance un créneau « sas solo » après les gros week-ends."
       ]
+    },
+    "es": {
+      "T": "Batería Baja — Protege Esta Noche como Colchón a Solas",
+      "D": "Tienes energía para lo básico siempre que no agregues otro plan social esta noche.",
+      "S": "\"Un encuentro social alegre rinde mejor emparejado con una noche tranquila a solas.\"",
+      "L": [
+        "Deja la noche de hoy completamente libre de agenda y cómoda.",
+        "Cambia chats grupales por hobbies calmos en solitario (lectura, música, cocina).",
+        "El próximo fin de semana bloquea en tu calendario un espacio a solas justo tras grandes eventos."
+      ]
+    },
+    "pt": {
+      "T": "Bateria Baixa — Proteja Hoje à Noite como Tampão Solo",
+      "D": "Você tem energia para o básico desde que não encaixe outro plano social hoje à noite.",
+      "S": "\"Um passeio social legal combina melhor com uma noite calma sozinho depois.\"",
+      "L": [
+        "Deixe a noite de hoje totalmente livre e confortável.",
+        "Troque chats em grupo por hobbies quietos (leitura, música, cozinha).",
+        "No próximo fim de semana, já agende um bloco solo logo após grandes eventos."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuez à choisir des lieux calmes pour vos retrouvailles.",
         "Préservez vos bulles solo prévues après les semaines denses.",
         "Savourez autant les beaux échanges que le silence paisible."
+      ]
+    },
+    "es": {
+      "T": "Energía Social Bien Dosificada — Conexión y Silencio en Balance",
+      "D": "Dosificaste bien tu energía y notaste señales tempranas de descanso antes de agotarte.",
+      "S": "\"La conexión cálida se disfruta más cuando respeto mi ritmo natural de recarga.\"",
+      "L": [
+        "Sigue prefiriendo sitios tranquilos y pequeños al proponer encuentros.",
+        "Conserva tus bloques programados a solas tras semanas movidas.",
+        "Disfruta tanto la buena compañía como el silencio en paz."
+      ]
+    },
+    "pt": {
+      "T": "Energia Social Bem Dosada — Conexão e Silêncio em Equilíbrio",
+      "D": "Você dosou bem o gasto social e notou os sinais cedo antes de zerar.",
+      "S": "\"Conexão afetuosa funciona melhor quando respeito meu ritmo natural de recarga.\"",
+      "L": [
+        "Continue preferindo locais menores e mais silenciosos ao combinar encontros.",
+        "Preserve seus intervalos solo após semanas agitadas.",
+        "Curta a boa companhia e a quietude em paz."
       ]
     }
   }

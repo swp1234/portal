@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Guía de Calma al Esperar Resultados Médicos | DopaBrain",
-    "heroTitle": "Guía de Calma al Esperar Resultados Médicos",
-    "heroLead": "Frena la búsqueda nocturna y las recargas constantes con 2 ventanas de revisión al día.",
-    "back": "← Wellness Lab"
+    "title": "Acompañante de Calma Esperando Resultados Médicos y Análisis | DopaBrain",
+    "metaDesc": "¿Actualizando el portal médico cada 15 minutos y buscando lo peor en Google mientras esperas análisis? Calma tu sistema nervioso en local con ventanas fijas de consulta.",
+    "kicker": "CALMA EN INCERTIDUMBRE • ESPERA DE RESULTADOS MÉDICOS",
+    "heroTitle": "Guía de Calma Mientras Esperas Resultados Médicos",
+    "heroLead": "¿Recargas el portal de salud cada 15 minutos buscando escenarios graves? Regula el sistema nervioso en local fijando solo dos ventanas de consulta al día.",
+    "chip1": "5 Bucles de Espera",
+    "chip2": "Ventana de Portal",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA BUCLES DE ANSIEDAD EN LA ESPERA (1 = SERENO, 5 = ABSORTO)",
+    "step1Title": "¿Cómo está afectando a tu sistema nervioso esperar resultados hoy?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Una actividad manual y absorbente que haré hoy mientras espero (100% local):",
+    "ctaBtn": "Crear Mi Ancla de Calma en la Espera",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE ARRAIGO ANTE LA INCERTIDUMBRE",
+    "noteTitle": "Mi Actividad Ancla de Hoy",
+    "meterLabel": "Estabilidad Ante Incertidumbre",
+    "scriptTitle": "Declaración Realista y Compasiva para Días de Espera",
+    "stepsTitle": "3 Barandas Suaves Hasta Recibir los Resultados Oficiales",
+    "stickyTitle": "¿Sientes tensión física acumulada durante una semana de espera?",
+    "stickySub": "Haz gratis el Check de Estrés en 2 Min",
+    "stickyBtn": "Test de Estrés →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Guia Calmo para Espera de Exames Médicos | DopaBrain",
-    "heroTitle": "Guia Calmo para Espera de Exames Médicos",
-    "heroLead": "Reduza a ansiedade de espera limitando checagens a 2 janelas e pausando buscas online.",
-    "back": "← Wellness Lab"
+    "title": "Guia de Calma Esperando Resultados de Exames Médicos | DopaBrain",
+    "metaDesc": "Atualizando o portal do laboratório a cada 15 minutos e pesquisando o pior cenário enquanto espera o laudo? Acalme o sistema nervoso no navegador com janelas fixas.",
+    "kicker": "CALMA NA INCERTEZA • ESPERA DE EXAMES E LAUDOS",
+    "heroTitle": "Guia de Calma Enquanto Espera Resultados de Exames",
+    "heroLead": "Recarregando o aplicativo do exame a cada 15 minutos buscando o pior cenário? Regule seu sistema nervoso localmente com janelas fixas e âncora prática.",
+    "chip1": "5 Ciclos da Espera",
+    "chip2": "Janela de Consulta",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE ANSIEDADE NA ESPERA (1 = FIRME, 5 = CONSUMIDO)",
+    "step1Title": "Como esperar resultados está puxando seu sistema nervoso hoje?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Uma atividade manual e envolvente para hoje enquanto espero (100% local):",
+    "ctaBtn": "Montar Minha Âncora de Calma na Espera",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE ATERRAMENTO NA INCERTEZA",
+    "noteTitle": "Minha Atividade Âncora Hoje",
+    "meterLabel": "Estabilidade Diante da Incerteza",
+    "scriptTitle": "Declaração Realista e Gentil para Dias de Espera",
+    "stepsTitle": "3 Guias Suaves Até os Resultados Oficiais Chegarem",
+    "stickyTitle": "Sentindo tensão física acumular durante a semana de espera?",
+    "stickySub": "Faça grátis o Check de Estresse em 2 Min",
+    "stickyBtn": "Teste de Estresse →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Warten auf Labor- & Befundergebnisse: Ruhe-Begleiter | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "强迫刷新就医电子报告——每天刷新电子病历门户或短信通知几十遍",
     "ja": "検査アプリ連打更新——1日に何十回も診察アプリやSMS通知を更新し続けている",
     "de": "Portal-Zwang: Patienten-App oder E-Mails Dutzende Male täglich aktualisieren",
-    "fr": "Actualisation compulsive du dossier patient ou des SMS des dizaines de fois par jour"
+    "fr": "Actualisation compulsive du dossier patient ou des SMS des dizaines de fois par jour",
+    "es": "Recargar el Portal — Revisar el correo o portal del paciente decenas de veces al día",
+    "pt": "Recarregar o Portal — Conferir e-mail ou aplicativo do exame dezenas de vezes ao dia"
   },
   {
     "id": "symptom_search_spiral",
@@ -307,7 +379,9 @@
     "zh": "深夜按原始数值瞎搜最坏病名——拿着未解读化验缩写去搜罕见病越搜越吓人",
     "ja": "最悪の病名検索——専門医の説明前の生数値や難病ワードを深夜に検索してしまう",
     "de": "Horrorsuche im Netz: rohe Labor-Kürzel spätabends nach seltenen Diagnosen googeln",
-    "fr": "Spirale de recherche nocturne : taper des valeurs brutes ou maladies rares sur Google"
+    "fr": "Spirale de recherche nocturne : taper des valeurs brutes ou maladies rares sur Google",
+    "es": "Búsqueda de Peor Escenario — Googlear cifras brutas de laboratorio o diagnósticos raros de noche",
+    "pt": "Busca por Pior Cenário — Jogar siglas brutas ou diagnósticos raros no Google à noite"
   },
   {
     "id": "silence_as_bad_news",
@@ -316,7 +390,9 @@
     "zh": "把“还没来电话”直接脑补成坏消息——其实多半只是排期慢，却总默认出了大事",
     "ja": "沈黙＝悪い知らせと解釈——単に処理待ちなだけなのに連絡が遅いと悪い結果だと決めつける",
     "de": "Schweigen als Gefahr deuten: „Noch kein Anruf“ automatisch als schlechte Nachricht lesen",
-    "fr": "Prendre le silence pour une mauvaise nouvelle au lieu d’un simple délai administratif"
+    "fr": "Prendre le silence pour une mauvaise nouvelle au lieu d’un simple délai administratif",
+    "es": "Leer Silencio Como Malas Noticias — Asumir que \"aún no llaman\" equivale a algo grave",
+    "pt": "Ler Silêncio Como Má Notícia — Presumir que \"não ligaram ainda\" é sinal de perigo"
   },
   {
     "id": "body_hyper_scanning",
@@ -325,7 +401,9 @@
     "zh": "身体极度放大警觉扫描——稍微一点肌肉跳动或心跳变化都被立刻拿来当“确诊证据”",
     "ja": "体の過敏スキャン——普段からあるわずかな違和感や鼓動を異常の証拠として見張ってしまう",
     "de": "Körper-Hyperscanning: jedes harmlose Zwicken oder Herzklopfen als „Beweis“ werten",
-    "fr": "Hyper-surveillance corporelle : interpréter le moindre battement ou tiraillement comme une preuve"
+    "fr": "Hyper-surveillance corporelle : interpréter le moindre battement ou tiraillement comme une preuve",
+    "es": "Hipervigilancia Corporal — Monitorear cada punzada o latido como supuesta prueba",
+    "pt": "Hipervigilância Corporal — Checar cada fisgada ou batimento como \"prova\""
   },
   {
     "id": "holding_life_pause",
@@ -334,7 +412,9 @@
     "zh": "在报告落地前先把生活按暂停键——饭也吃不香、散步也不敢放松，仿佛不能开心",
     "ja": "日常の停止ボタン——結果が出るまで食事や散歩や友人との会話すら楽しんではいけない気がする",
     "de": "Leben auf Pause stellen: bis zum Befund weder Essen noch Freunde genießen können",
-    "fr": "Mettre sa vie sur pause : impossible de savourer repas ou balades avant le verdict"
+    "fr": "Mettre sa vie sur pause : impossible de savourer repas ou balades avant le verdict",
+    "es": "Pausar la Vida Hoy — No poder disfrutar comidas, paseos ni amigos hasta ver el informe",
+    "pt": "Pausar a Vida Hoje — Não conseguir curtir refeição, passeio ou amigos até o laudo sair"
   }
 ];
 
@@ -399,6 +479,26 @@
         "S’interdire de chercher les acronymes médicaux en ligne — noter ses questions sur papier pour le médecin",
         "Prévoir une activité manuelle ou apaisante (cuisine, marche avec un proche, puzzle, douche chaude)"
       ]
+    },
+    "es": {
+      "T": "Ansiedad Alta de Espera — Limita el Portal a 2 Veces al Día y Pausa Búsquedas Médicas",
+      "D": "Estudios sobre espera incerta (Sweeny) muestran que la ansiedad sube porque no hay control en la pausa; acotar revisiones del portal y entrar en actividades con manos ocupadas baja fuerte la angustia.",
+      "S": "\"Revisar el portal 20 veces hoy no acelerará el laboratorio ni cambiará el dato. Miraré una vez a las 11:00 y otra a las 16:00, y dejaré que mi médico interprete los valores reales.\"",
+      "L": [
+        "Fija dos ventanas exactas de 2 min al día (ej. 11:00 y 16:00) en lugar de refrescar sin parar.",
+        "Acuerda no buscar siglas sueltas en Google; anota dudas en papel para tu médico.",
+        "Agenda una actividad manual absorbente (cocinar, caminar con alguien, rompecabezas, ducha tibia)."
+      ]
+    },
+    "pt": {
+      "T": "Ansiedade Alta na Espera — Trave Checagens em 2 Vezes/Dia e Pause Buscas Médicas",
+      "D": "Pesquisas sobre espera incerta (Sweeny) mostram que a angústia dispara pela falta de controle na lacuna; limitar acessos ao portal e entrar em atividades práticas reduz bem o estresse sem mudar o exame.",
+      "S": "\"Checar o portal 20 vezes hoje não apressa o laboratório nem muda o resultado. Vou olhar às 11h e às 16h e deixar o médico interpretar os números reais.\"",
+      "L": [
+        "Defina duas janelas fixas de 2 min por dia (ex.: 11h e 16h) em vez de atualizar sem parar.",
+        "Combine consigo não jogar siglas brutas na busca; anote dúvidas no papel para o médico.",
+        "Agende uma atividade prática envolvente (cozinhar, caminhar com alguém, quebra-cabeça, banho morno)."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Prévenir un proche de confiance que vous attendez un résultat pour partager un moment calme",
         "Modérer la caféine et protéger votre sommeil du soir"
       ]
+    },
+    "es": {
+      "T": "Nervios Moderados — Sostén 2 Ventanas de Revisión y Anota Preguntas en Papel",
+      "D": "Reemplazar búsquedas nocturnas por una lista breve de preguntas cuida el sueño y te deja preparado.",
+      "S": "\"Hoy solo necesito vivir el día de hoy; trataremos los hechos reales cuando lleguen.\"",
+      "L": [
+        "Silencia notificaciones bruscas del portal médico si te sobresaltan.",
+        "Cuéntale a un amigo de confianza que estás en espera para tener compañía cálida.",
+        "Modera la cafeína y protege la calma antes de dormir."
+      ]
+    },
+    "pt": {
+      "T": "Nervosismo Moderado — Mantenha 2 Janelas de Acesso e Lista no Papel",
+      "D": "Trocar pesquisas noturnas por lista curta de perguntas protege seu sono e prepara você.",
+      "S": "\"Hoje só preciso viver o dia de hoje — lidaremos com fatos reais quando chegarem.\"",
+      "L": [
+        "Desligue alertas bruscos do portal médico se assustarem você.",
+        "Conte a um amigo de confiança que está esperando para ter companhia calma.",
+        "Pegue leve na cafeína e proteja o descanso noturno."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver vos repas et marches habituels",
         "Préparer 2 questions précises pour le prochain rendez-vous",
         "Vous accorder un supplément de douceur cette semaine"
+      ]
+    },
+    "es": {
+      "T": "Tolerancia Estable a la Incertidumbre — Mente Anclada en la Espera",
+      "D": "Transitas la incertidumbre con trato amable hacia ti en vez de verificación compulsiva.",
+      "S": "\"Los datos llegan después; la amabilidad y el descanso pertenecen al presente.\"",
+      "L": [
+        "Mantén ritmos normales de comidas y caminatas.",
+        "Prepara 2 preguntas claras para la cita de revisión.",
+        "Date paciencia extra esta semana."
+      ]
+    },
+    "pt": {
+      "T": "Boa Tolerância à Incerteza — Mente Firme na Espera",
+      "D": "Você atravessa a espera com gentileza consigo mesmo em vez de checagem compulsiva.",
+      "S": "\"Fatos vêm depois; gentileza e descanso pertencem ao agora.\"",
+      "L": [
+        "Mantenha horários normais de refeição e caminhada.",
+        "Prepare 2 perguntas objetivas para o retorno.",
+        "Dê a si mesmo paciência extra esta semana."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "脳タイプ診断 →"
   },
   "es": {
-    "title": "Simplificador de Fatiga de Comidas y Rutinas | DopaBrain",
-    "heroTitle": "Simplificador de Fatiga de Comidas y Rutinas",
-    "heroLead": "Elimina el agobio de qué cenar con 5 temas semanales por defecto sin estrés.",
-    "back": "← Wellness Lab"
+    "title": "Simplificador de Fatiga de Decisiones en Comidas y Mandados | DopaBrain",
+    "metaDesc": "¿Agotado a las 18:00 respondiendo \"¿qué cenamos?\" por vez 300 en el año? Audita 5 fugas diarias en local y crea una rotación de 5 bases semanales.",
+    "kicker": "VIDA PRÁCTICA • SIMPLIFICADOR DE FATIGA DE DECISIONES",
+    "heroTitle": "Simplificador de Fatiga en Comidas y Rutinas Diarias",
+    "heroLead": "¿Cansado cada tarde decidiendo desde cero qué cocinar o comprar? Audita 5 fugas cotidianas en local y diseña una rotación de 5 bases sin fricción.",
+    "chip1": "5 Fugas Diarias",
+    "chip2": "Rotación de 5 Bases",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • DETECTA DECISIONES DOMÉSTICAS REPETITIVAS (1 = FÁCIL, 5 = AGOTADOR)",
+    "step1Title": "¿Qué decisiones diarias repetidas desgastan más tu voluntad nocturna?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Mis 3 cenas rápidas de 10 minutos para tener siempre en despensa (100% local):",
+    "ctaBtn": "Crear Mis Valores por Defecto Sin Fricción",
+    "resultBadge": "PASO 2 • TU PLAN SEMANAL CON MENOS FRICCIÓN MENTAL",
+    "noteTitle": "Mis 3 Cenas Rápidas de 10 Minutos",
+    "meterLabel": "RAM Mental Vespertina Ahorrada",
+    "scriptTitle": "Estándar Doméstico Suficientemente Bueno",
+    "stepsTitle": "3 Sistemas Simples que Liberan Tus Noches",
+    "stickyTitle": "¿Curiosidad por cómo maneja tu cerebro la rutina vs. la novedad?",
+    "stickySub": "Haz gratis el Test de Tipo de Cerebro de 60 seg",
+    "stickyBtn": "Tipo de Cerebro →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Simplificador de Fadiga de Refeições | DopaBrain",
-    "heroTitle": "Simplificador de Fadiga de Refeições",
-    "heroLead": "Elimine o cansaço de decidir o jantar todo dia com 5 padrões semanais simples.",
-    "back": "← Wellness Lab"
+    "title": "Simplificador de Fadiga de Decisão em Refeições e Rotina | DopaBrain",
+    "metaDesc": "Exausto às 18h tentando responder \"o que vai ter de jantar?\" pela 300ª vez? Audite 5 ralos repetitivos localmente e monte uma rotação leve de 5 padrões.",
+    "kicker": "ROTINA DIÁRIA • SIMPLIFICADOR DE FADIGA DE DECISÃO",
+    "heroTitle": "Simplificador de Fadiga em Refeições e Tarefas da Semana",
+    "heroLead": "Cansado todo fim de tarde decidindo do zero o que cozinhar ou comprar? Mapeie 5 decisões repetitivas no navegador e adote 5 padrões sem atrito.",
+    "chip1": "5 Ralos Diários",
+    "chip2": "Rotação de 5 Padrões",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • DETECTE DECISÕES REPETITIVAS DA CASA (1 = LEVE, 5 = EXAUSTIVO)",
+    "step1Title": "Quais escolhas cotidianas repetidas mais esgotam sua força à noite?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Meus 3 jantares de emergência de 10 minutos na despensa (100% local):",
+    "ctaBtn": "Montar Meus Padrões Sem Atrito",
+    "resultBadge": "PASSO 2 • SEU PLANO SEMANAL DE BAIXO ATRITO MENTAL",
+    "noteTitle": "Meus 3 Jantares Rápidos Sem Pensar",
+    "meterLabel": "Banda Mental Noturna Poupada",
+    "scriptTitle": "Padrão Doméstico Bom o Bastante",
+    "stepsTitle": "3 Sistemas Simples de Padrão que Libertam Suas Noites",
+    "stickyTitle": "Curioso sobre como seu cérebro lida com rotina vs. novidade?",
+    "stickySub": "Faça grátis o Quiz de Tipo Cerebral de 60 seg",
+    "stickyBtn": "Tipo Cerebral →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Essens- & Alltags-Entscheidungsmüdigkeit einfach lösen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "傍晚6点食谱一片空白——累到又饿又困时才从头苦想今晚到底吃什么",
     "ja": "18時の献立フリーズ——空腹と疲労の中で毎晩ゼロから夕飯のメニューを考え始める",
     "de": "18-Uhr-Kochblockade: hungrig und müde jeden Abend bei Null über das Essen nachgrübeln",
-    "fr": "Trou noir de 18h : devoir inventer le dîner chaque soir à bout de faim et de fatigue"
+    "fr": "Trou noir de 18h : devoir inventer le dîner chaque soir à bout de faim et de fatigue",
+    "es": "Mente en Blanco a las 18:00 — Decidir la cena desde cero cada tarde con hambre y cansancio",
+    "pt": "Branco às 18h no Jantar — Decidir o cardápio do zero toda noite com fome e cansaço"
   },
   {
     "id": "grocery_drift",
@@ -307,7 +379,9 @@
     "zh": "没固定常备采购清单——每周跑好几趟超市或零散翻外卖生鲜App瞎凑单",
     "ja": "行き当たりばったりの買い物——固定リストなしで週に何度もスーパーやアプリを見る",
     "de": "Planloses Einkaufen: mehrfach unter der Woche losgehen ohne feste Basis-Liste",
-    "fr": "Courses au fil de l’eau : multiplier les allers-retours faute de liste de base réutilisable"
+    "fr": "Courses au fil de l’eau : multiplier les allers-retours faute de liste de base réutilisable",
+    "es": "Compras Improvisadas — Ir al súper varias veces por semana sin lista base reutilizable",
+    "pt": "Idas Extras ao Mercado — Várias compras soltas na semana sem lista fixa reutilizável"
   },
   {
     "id": "outfit_morning",
@@ -316,7 +390,9 @@
     "zh": "早起找东西摩擦——出门前还在翻找衣服、钥匙或带走午餐，开局就先耗半管电",
     "ja": "朝の支度ロス——出かける直前に服・鍵・昼食を探して朝から消耗してしまう",
     "de": "Morgen-Reibung: kurz vor dem Losgehen nach Kleidung, Schlüssel oder Lunch suchen",
-    "fr": "Friction matinale : chercher tenue, clés ou repas à la dernière minute avant de partir"
+    "fr": "Friction matinale : chercher tenue, clés ou repas à la dernière minute avant de partir",
+    "es": "Fricción Matinal — Buscar llaves, ropa o almuerzo saliendo con prisa",
+    "pt": "Atrito Matinal — Procurar chaves, roupa ou lanche na correria de sair"
   },
   {
     "id": "chore_negotiation",
@@ -325,7 +401,9 @@
     "zh": "家务全靠记在脑子里——洗衣洗碗换床单没有固定周几分工，全在大脑隐形盘点",
     "ja": "見えない家事負担——洗濯や掃除の固定曜日がなく毎日頭の中で在庫管理している",
     "de": "Unsichtbare Haushaltssteuer: Wäsche & Putzen im Kopf managen statt feste Wochentage",
-    "fr": "Charge mentale ménagère : tout garder en tête faute de jours fixes pour les tâches"
+    "fr": "Charge mentale ménagère : tout garder en tête faute de jours fixes pour les tâches",
+    "es": "Impuesto Mental Invisible — Llevar ropa, platos y cuentas en la cabeza sin días fijos",
+    "pt": "Imposto Mental Invisível — Controlar roupa, louça e contas na cabeça sem dias fixos"
   },
   {
     "id": "variety_guilt",
@@ -334,7 +412,9 @@
     "zh": "每顿饭都要新奇愧疚感——总觉得工作日晚餐不做出餐厅花样就很凑合失败",
     "ja": "毎食「特別」でなければという罪悪感——平日の定番リピートに後ろめたさを感じる",
     "de": "Abwechslungs-Schuld: glauben, jedes Werktagsessen müsse kreativ wie im Restaurant sein",
-    "fr": "Culpabilité de variété : croire que chaque dîner de semaine doit être original"
+    "fr": "Culpabilité de variété : croire que chaque dîner de semaine doit être original",
+    "es": "Culpa de Novedad — Creer que cada comida entre semana debe ser original y elaborada",
+    "pt": "Culpa de Novidade — Achar que toda refeição de terça precisa ser criativa e gourmet"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Enregistrer UNE seule liste de courses de base de 15 essentiels sur mobile",
         "Assigner un jour fixe aux tâches récurrentes (ex. mer lessive, dim reset 15 min) sans re-décider chaque matin"
       ]
+    },
+    "es": {
+      "T": "Desgaste Doméstico Alto — Pasa a una Rotación de 5 Temas Entre Semana",
+      "D": "Estudios sobre carga cognitiva doméstica (Daminger, 2019) muestran que \"decidir qué toca hacer\" cansa más que la tarea misma. Predefinir 5 temas simples entre semana devuelve horas de calma.",
+      "S": "\"Las comidas de lunes a viernes son energía y confort, no un concurso de cocina. Repetir 5 favoritos fáciles es gestión inteligente.\"",
+      "L": [
+        "Asigna 5 temas fáciles por día (ej. lun bowls, mar pasta, mié bandeja al horno, jue sopa/ensalada, vie algo rápido).",
+        "Guarda UNA lista base reutilizable de 15 básicos en el móvil para comprar en 10 minutos.",
+        "Asigna 1 día fijo a cada tarea recurrente (ej. mié lavadora, dom orden 15 min) en lugar de decidir cada día."
+      ]
+    },
+    "pt": {
+      "T": "Dreno Doméstico Alto — Mude para Uma Rotação de 5 Temas Úteis",
+      "D": "Pesquisas sobre carga mental doméstica (Daminger, 2019) mostram que \"decidir o que fazer\" cansa mais que executar. Pré-definir 5 padrões simples devolve horas de calma.",
+      "S": "\"Refeições da semana são combustível e conforto, não competição culinária. Repetir 5 favoritos práticos é gestão inteligente.\"",
+      "L": [
+        "Defina 5 temas fáceis de segunda a sexta (ex.: seg bowls, ter massa, qua assado, qui sopa/salada, sex prático).",
+        "Salve UMA lista fixa de 15 itens essenciais no celular para fazer compras em 10 minutos.",
+        "Associe 1 dia fixo a cada tarefa repetida (ex.: qua lavanderia, dom reset 15 min) em vez de decidir todo dia."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Cuisiner double portion deux soirs par semaine pour automatiser le lendemain",
         "Préparer sac, gourde et tenue en 3 min avant de dormir"
       ]
+    },
+    "es": {
+      "T": "Arrastre Moderado — Ten Siempre 3 Cenas de Emergencia de 10 Minutos",
+      "D": "Casi todo fluye bien, pero las tardes largas disparan gasto por agotamiento. Tener 3 opciones sin pensar en alacena cubre esa brecha.",
+      "S": "\"Cuando mi energía baja del 30%, paso directo a mi cena respaldo de 10 minutos sin culpa.\"",
+      "L": [
+        "Repón cada domingo tus 3 ingredientes de emergencia en despensa o congelador.",
+        "Cocina doble porción dos veces por semana para dejar listo el almuerzo siguiente.",
+        "Deja listos en 3 minutos bolso, agua y ropa la noche anterior."
+      ]
+    },
+    "pt": {
+      "T": "Arrasto Moderado — Mantenha 3 Refeições Reserva de 10 Minutos",
+      "D": "Quase tudo flui bem, mas noites tardias ainda geram cansaço e delivery por impulso. Três opções garantidas fecham essa fresta.",
+      "S": "\"Quando a energia cai abaixo de 30%, vou direto para minha refeição reserva de 10 min sem culpa.\"",
+      "L": [
+        "Reponha todo domingo seus 3 itens rápidos na despensa ou freezer.",
+        "Cozinhe porção dupla duas vezes na semana para garantir o almoço seguinte.",
+        "Separe em 3 minutos bolsa, garrafa e roupa antes de dormir."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Garder votre liste de courses de base prête à l’emploi",
         "Tester de nouvelles recettes le week-end tranquille plutôt qu’un mardi fatigué",
         "Savourer le calme de 18h quand le dîner est déjà décidé"
+      ]
+    },
+    "es": {
+      "T": "Rutinas Limpias — Disfruta el Espacio Mental Protegido",
+      "D": "Tus sistemas diarios eliminan fricción innecesaria con naturalidad. Renueva favoritos una vez por estación.",
+      "S": "\"Sistemas simples para la rutina dejan mi mejor energía para personas y proyectos que amo.\"",
+      "L": [
+        "Mantén sincronizada tu lista base de compras.",
+        "Prueba recetas nuevas solo en fines de semana relajados, nunca un martes agotado.",
+        "Disfruta lo tranquilas que se sienten las 18:00 con bases claras."
+      ]
+    },
+    "pt": {
+      "T": "Padrões Fluidos — Aproveite o Espaço Cognitivo Protegido",
+      "D": "Seus sistemas diários removem atrito desnecessário com leveza. Atualize favoritos uma vez por estação.",
+      "S": "\"Padrões simples na rotina deixam minha melhor energia para pessoas e projetos que amo.\"",
+      "L": [
+        "Mantenha sua lista básica sincronizada para repor rápido.",
+        "Teste receitas novas apenas em fins de semana tranquilos, nunca em terças exaustas.",
+        "Aproveite como as 18h ficam leves quando padrões cuidam do básico."
       ]
     }
   }

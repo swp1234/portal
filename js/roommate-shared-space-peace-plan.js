@@ -171,16 +171,86 @@
     "stickyBtn": "愛着診断 →"
   },
   "es": {
-    "title": "Acuerdo de Paz para Compañeros de Piso (4 Reglas) | DopaBrain",
-    "heroTitle": "Acuerdo de Paz para Compañeros de Piso (4 Reglas)",
-    "heroLead": "Resuelve platos, ruido y visitas sin notas pasivo-agresivas con mensajes claros y amables.",
-    "back": "← Wellness Lab"
+    "title": "Constructor de Acuerdos de Convivencia con Roommates | DopaBrain",
+    "metaDesc": "¿Molesto en silencio por platos sucios, ruido nocturno o visitas sin aviso? Audita 5 fricciones del hogar en local y redacta un mensaje amable sin notas pasivo-agresivas.",
+    "kicker": "CONVIVENCIA • ACUERDOS DE PAZ EN PISO COMPARTIDO",
+    "heroTitle": "Constructor de Acuerdos y Calma con Roommates en Casa",
+    "heroLead": "¿Fregadero lleno, ruido tras medianoche o visitas sorpresa tensan tu piso? Evalúa 5 puntos de fricción en local y arma un mensaje cordial sin reproches.",
+    "chip1": "5 Fricciones de Piso",
+    "chip2": "Texto Sin Indirectas",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA FRICCIONES DE ESPACIO COMPARTIDO (1 = EN PAZ, 5 = TENSO)",
+    "step1Title": "¿Qué norma no dicha del hogar está generando tensión?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: La ÚNICA petición concreta y observable que quiero acordar con tacto (100% local):",
+    "ctaBtn": "Crear Mi Guion Amable de Convivencia",
+    "resultBadge": "PASO 2 • TU ACUERDO DE CONVIVENCIA SIN DRAMA",
+    "noteTitle": "Mi Petición Clara de Casa",
+    "meterLabel": "Índice de Paz en el Hogar",
+    "scriptTitle": "Mensaje Amable de \"Ajuste de Sistema del Piso\"",
+    "stepsTitle": "3 Hábitos Compartidos que Evitan Resentimiento Silencioso",
+    "stickyTitle": "Mira cómo manejas de forma natural cercanía, espacio y roces cotidianos.",
+    "stickySub": "Haz gratis el Check de Estilo de Apego en 2 Min",
+    "stickyBtn": "Test de Apego →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Acordo de Paz para Colegas de Quarto e Casa Compartilhada | DopaBrain",
-    "heroTitle": "Acordo de Paz para Colegas de Quarto e Casa Compartilhada",
-    "heroLead": "Alinhe louça, silêncio e visitas com leveza e zero clima pesado no apartamento.",
-    "back": "← Wellness Lab"
+    "title": "Construtor de Acordos de Paz com Colegas de Quarto | DopaBrain",
+    "metaDesc": "Fervendo em silêncio por louça empilhada, barulho tarde ou visitas sem aviso? Audite 5 atritos de moradia localmente e escreva uma mensagem leve sem alfinetadas.",
+    "kicker": "MORADIA COMPARTILHADA • ACORDO DE PAZ NA CASA",
+    "heroTitle": "Construtor de Acordos de Paz com Colegas de Casa",
+    "heroLead": "Pia cheia, barulho tarde ou visitas surpresa criando clima pesado? Mapeie 5 pontos de atrito no navegador e monte uma mensagem cordial e objetiva.",
+    "chip1": "5 Atritos da Casa",
+    "chip2": "Texto Sem Indireta",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE ATRITOS DO ESPAÇO COMUM (1 = TRANQUILO, 5 = TENSO)",
+    "step1Title": "Qual regra não dita da casa está criando tensão agora?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: O ÚNICO pedido concreto e observável que quero alinhar com calma (100% local):",
+    "ctaBtn": "Montar Meu Roteiro Calmo da Casa",
+    "resultBadge": "PASSO 2 • SEU ACORDO DE CONVIVÊNCIA SEM DRAMA",
+    "noteTitle": "Meu Pedido Claro para a Casa",
+    "meterLabel": "Índice de Paz no Lar",
+    "scriptTitle": "Mensagem Amigável de \"Check dos Combinados da Casa\"",
+    "stepsTitle": "3 Hábitos de Convivência que Evitam Ressentimento Silencioso",
+    "stickyTitle": "Veja como você lida naturalmente com proximidade, espaço e atritos.",
+    "stickySub": "Faça grátis o Check de Estilo de Apego em 2 Min",
+    "stickyBtn": "Teste de Apego →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "WG- & Mitbewohner-Friedensplan ohne Sticheleien | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "默默怒洗碗——嘴上说“没事啊”，边替别人洗满池碗边在心里冒火",
     "ja": "無言の皿洗い怒り — 「大丈夫」と言いつつ他人の皿を怒りながら洗う",
     "de": "Wütendes Abwaschen — „Alles gut“ sagen, während man fremdes Geschirr schrubbt",
-    "fr": "Vaisselle rageuse — Laver les assiettes de l’autre en fulminant sous un « c’est pas grave »"
+    "fr": "Vaisselle rageuse — Laver les assiettes de l’autre en fulminant sous un « c’est pas grave »",
+    "es": "Rabia Silenciosa en el Fregadero — Lavar platos ajenos enfadado diciendo \"no pasa nada\"",
+    "pt": "Raiva Muda na Pia — Lavar louça dos outros com rancor dizendo \"tá tudo bem\""
   },
   {
     "id": "unspoken_quiet_hours",
@@ -307,7 +379,9 @@
     "zh": "静音时段全凭默契——以为大家都默认晚上11点该放轻声音",
     "ja": "曖昧な静寂タイム — 全員が23時以降は静かにする常識を共有していると思い込む",
     "de": "Unklare Ruhezeiten — Annehmen, jeder habe denselben 23-Uhr-Ruhestandard",
-    "fr": "Heures calmes tacites — Supposer que tout le monde partage la limite de 23 h"
+    "fr": "Heures calmes tacites — Supposer que tout le monde partage la limite de 23 h",
+    "es": "Horas de Silencio Vagas — Dar por hecho que todos comparten la norma de las 23:00",
+    "pt": "Horário de Silêncio Vago — Presumir que todos seguem o padrão das 23h"
   },
   {
     "id": "surprise_guests",
@@ -316,7 +390,9 @@
     "zh": "不打招呼带人回——穿着睡衣走出房门突然在厨房撞见陌生人",
     "ja": "抜き打ち来客 — パジャマでキッチンに出たら見知らぬ人が居て固まる",
     "de": "Überraschungsgäste — Im Pyjama morgens plötzlich Fremde in der Küche antreffen",
-    "fr": "Invités surprise — Tomber en pyjama sur des inconnus dans la cuisine"
+    "fr": "Invités surprise — Tomber en pyjama sur des inconnus dans la cuisine",
+    "es": "Visitas Sin Aviso — Salir en pijama y hallar desconocidos en la cocina",
+    "pt": "Visitas Sem Aviso — Sair de pijama e encontrar desconhecidos na cozinha"
   },
   {
     "id": "passive_sticky_notes",
@@ -325,7 +401,9 @@
     "zh": "阴阳怪气便利贴——留下一张冷冰冰的小纸条，而不肯用温和口吻聊2分钟",
     "ja": "トゲのある付箋 — 2分穏やかに話す代わりに嫌味っぽいメモを残す",
     "de": "Spitze Zettelchen — Scharfe Klebezettel schreiben statt kurz warm zu reden",
-    "fr": "Post-it passifs-agressifs — Laisser des mots secs au lieu d’échanger 2 min aimablement"
+    "fr": "Post-it passifs-agressifs — Laisser des mots secs au lieu d’échanger 2 min aimablement",
+    "es": "Notitas Ácidas — Dejar notas cortantes en vez de una charla amable de 2 minutos",
+    "pt": "Bilhetes Ácidos — Deixar recados ríspidos em vez de 2 minutos de conversa leve"
   },
   {
     "id": "shared_supply_drift",
@@ -334,7 +412,9 @@
     "zh": "公用耗材失衡——卫生纸、洗手液和垃圾袋总由同一个人默默全买单",
     "ja": "消耗品の片寄り — トイレットペーパーや洗剤をいつも同じ人が黙って補充",
     "de": "Vorrats-Schieflage — Immer dieselbe Person kauft still Klopapier, Seife & Beutel",
-    "fr": "Dérive des achats communs — Toujours la même personne qui paie papier, savon et sacs"
+    "fr": "Dérive des achats communs — Toujours la même personne qui paie papier, savon et sacs",
+    "es": "Gastos Comunes Desiguales — Una sola persona comprando siempre jabón, papel y bolsas",
+    "pt": "Desvio nos Itens Comuns — Só uma pessoa comprando sempre papel, sabão e saco de lixo"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Verrouillez 4 repères : 1) délai vaisselle · 2) calme semaine · 3) SMS avant invité · 4) appli dépenses partagées.",
         "Abordez les petits accrocs sous 48 h tant que le ton reste léger."
       ]
+    },
+    "es": {
+      "T": "Tensión Alta en Casa — Haz un Ajuste de 10 Minutos Enfocando Conducta + Beneficio Común",
+      "D": "Convivir en paz rara vez exige ser mejores amigos: requiere reglas observables explícitas (ventana de platos, silencio nocturno, aviso de visitas, app de gastos) acordadas con calma de día.",
+      "S": "\"¡Hola [Nombre]! Qué gusto compartir piso — ¿hacemos un chequeo rápido de 5 min este finde (ritmo de cocina, horas de silencio, compras comunes) para que ambos estemos cómodos?\"",
+      "L": [
+        "Evalúa el SISTEMA, nunca a la persona (\"Fijemos regla de 24h en fregadero\" en lugar de \"Eres desordenado\").",
+        "Acuerden 4 básicos concretos: 1) Ventana cocina/platos · 2) Silencio laboral · 3) Aviso de visitas · 4) App gastos comunes.",
+        "Habla molestias pequeñas antes de las 48 horas mientras tu voz sigue ligera y cordial."
+      ]
+    },
+    "pt": {
+      "T": "Tensão Alta em Casa — Faça Um \"Reset de Combinados\" em 10 Min Focando Sistema + Benefício Mútuo",
+      "D": "Morar em paz raramente exige virar melhor amigo: exige combinados claros e observáveis (prazo de pia, silêncio, aviso de visita, app de rateio) alinhados com calma durante o dia.",
+      "S": "\"Oi [Nome]! Muito bom dividir casa contigo — topa um check rápido de 5 min no fim de semana (ritmo da pia, horário de silêncio, compras da casa) pra ficar super confortável pros dois?\"",
+      "L": [
+        "Critique o SISTEMA, nunca a pessoa (\"Vamos combinar regra de 24h na pia\" em vez de \"Você é bagunceiro\").",
+        "Alinhem 4 padrões concretos: 1) Janela da cozinha/louça · 2) Silêncio na semana · 3) Aviso de visita · 4) App de rateio.",
+        "Fale de incômodos pequenos em até 48h enquanto sua voz ainda está leve."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Envoyez un petit message avant l’arrivée d’invités.",
         "Saluez à voix haute les petites attentions de l’autre."
       ]
+    },
+    "es": {
+      "T": "Mayormente Fluido — Aclara Una Zona Gris Con Un Café",
+      "D": "Aclarar un único roce repetido a tiempo mantiene tu casa genuinamente descansada.",
+      "S": "\"Reglas claras hacen compañeros relajados.\"",
+      "L": [
+        "Usen una app sencilla de división para jabón y bolsas comunes.",
+        "Envíen aviso amable antes de traer invitados.",
+        "Reconozcan en voz alta los gestos considerados del otro."
+      ]
+    },
+    "pt": {
+      "T": "Quase Tudo Liso — Esclareça Uma Área Cinzenta Num Café",
+      "D": "Alinhar um único ruído repetido cedo mantém o lar realmente descansado.",
+      "S": "\"Regras claras fazem colegas tranquilos.\"",
+      "L": [
+        "Usem um app simples de divisão para sabão e sacos de lixo.",
+        "Mandem um toque gentil antes de receber visitas.",
+        "Elogiem em voz alta os cuidados um do outro."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Faites un petit point saisonnier par trimestre.",
         "Gardez la gestion des achats communs fluide.",
         "Profitez d’un logement calme et sans drame."
+      ]
+    },
+    "es": {
+      "T": "Hogar Compartido en Paz — Convivencia Respetuosa y Ligera",
+      "D": "Los acuerdos claros y la charla cálida mantienen la casa libre de estrés.",
+      "S": "\"Buenos límites hacen grandes vecinos bajo el mismo techo.\"",
+      "L": [
+        "Hagan un chequeo amistoso una vez por temporada.",
+        "Mantengan sencillos los suministros compartidos.",
+        "Disfruten un espacio tranquilo sin dramas."
+      ]
+    },
+    "pt": {
+      "T": "Casa Compartilhada em Paz — Convivência Leve e Respeitosa",
+      "D": "Padrões claros e conversa gentil mantêm a moradia sem estresse.",
+      "S": "\"Bons limites fazem ótimos vizinhos sob o mesmo teto.\"",
+      "L": [
+        "Façam um alinhamento amigável por trimestre.",
+        "Mantenham os itens compartilhados simples.",
+        "Curtam um espaço calmo e sem drama."
       ]
     }
   }

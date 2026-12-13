@@ -171,16 +171,86 @@
     "stickyBtn": "不安タイプ →"
   },
   "es": {
-    "title": "Kit de Ansiedad Pre-Evento y Cancelación Honesta sin Culpa | DopaBrain",
-    "heroTitle": "Kit de Ansiedad Pre-Evento y Cancelación Honesta sin Culpa",
-    "heroLead": "Distingue cansancio real de nervios previos: visita de 45 min o cancelación cálida con nueva fecha.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Ansiedad Pre-Evento y Cancelación Honesta Sin Culpa | DopaBrain",
+    "metaDesc": "¿Dos horas antes de una cena quieres cancelar todo de golpe? Distingue en local entre agotamiento real y nervios previos, y copia plan breve de 45 min o cancelación cálida.",
+    "kicker": "CALMA SOCIAL • KIT DE CONFIRMACIÓN Y CANCELACIÓN HONESTA",
+    "heroTitle": "Kit de Nervios Pre-Evento y Cancelación Honesta Sin Culpa",
+    "heroLead": "¿Faltan dos horas para salir y te dan ganas de cancelar todo? Separa agotamiento genuino de nervios previos en local y elige llegada breve de 45 min o baja amable.",
+    "chip1": "5 Chequeos de Energía",
+    "chip2": "Visita 45m o Baja Amable",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS SEÑALES PRE-EVENTO (1 = LISTO, 5 = SATURADO)",
+    "step1Title": "¿Qué está impulsando las ganas de cancelar el plan de hoy?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: El evento + mi tope honesto de 45 min O nueva fecha amable (100% local):",
+    "ctaBtn": "Calibrar Mi Respuesta y Copiar Guion",
+    "resultBadge": "PASO 2 • TU RESPUESTA HONESTA Y GUION SIN CULPA",
+    "noteTitle": "Mi Plan Claro para Hoy",
+    "meterLabel": "Margen de Energía Social",
+    "scriptTitle": "Mensaje Cálido y Honesto (Visita Breve o Reprogramación)",
+    "stepsTitle": "3 Reglas que Cuidan Amistades Sin Agotarte",
+    "stickyTitle": "Mira cómo interactúa la ansiedad social anticipatoria con tu sistema nervioso.",
+    "stickySub": "Haz gratis el Test de Tipo de Ansiedad en 2 Min",
+    "stickyBtn": "Test de Ansiedad →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Ansiedade Pré-Evento e Cancelamento Honesto | DopaBrain",
-    "heroTitle": "Kit de Ansiedade Pré-Evento e Cancelamento Honesto",
-    "heroLead": "Separe cansaço real de nervosismo: aparição de 45 min ou desmarque carinhoso com nova data.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Ansiedade Pré-Evento e Cancelamento Honesto Sem Culpa | DopaBrain",
+    "metaDesc": "Duas horas antes da festa ou jantar batendo vontade de cancelar tudo? Separe localmente exaustão real de frio na barriga prévio e copie ida rápida de 45 min ou desmarque gentil.",
+    "kicker": "CALMA SOCIAL • KIT DE RSVP E CANCELAMENTO HONESTO",
+    "heroTitle": "Kit de Nervosismo Pré-Evento e Cancelamento Sem Culpa",
+    "heroLead": "Faltam duas horas para sair e bateu vontade súbita de desmarcar tudo? Diferencie exaustão real de frio na barriga no navegador e escolha entre ir 45 min ou remarcar.",
+    "chip1": "5 Checagens de Energia",
+    "chip2": "Passada 45m ou Remarque",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SINAIS PRÉ-EVENTO (1 = PRONTO, 5 = SATURADO)",
+    "step1Title": "O que está puxando a vontade de cancelar os planos de hoje?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: O evento + meu limite honesto de 45 min OU nova data gentil (100% local):",
+    "ctaBtn": "Calibrar Meu RSVP e Copiar Roteiro",
+    "resultBadge": "PASSO 2 • SEU RSVP HONESTO E FALA SEM CULPA",
+    "noteTitle": "Meu Plano Claro para Hoje",
+    "meterLabel": "Margem de Energia Social",
+    "scriptTitle": "Mensagem Gentil e Honesta (Passada Rápida ou Nova Data)",
+    "stepsTitle": "3 Regras que Mantêm Amizades Fortes Sem Esgotar Você",
+    "stickyTitle": "Veja como a ansiedade social antecipatória atua no sistema nervoso.",
+    "stickySub": "Faça grátis o Teste de Tipo de Ansiedade em 2 Min",
+    "stickyBtn": "Teste de Ansiedade →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Kurzfristiger Verabredungs-Druck & ehrliche Absage | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "真身体耗竭——昨晚睡不足5小时、生病不适或情绪已经彻底透支",
     "ja": "本当の身体的消耗 — 睡眠5時間未満、体調不良、またはメンタルが完全に枯渇",
     "de": "Echte körperliche Erschöpfung — Unter 5 Std. Schlaf, kränklich oder emotional leer",
-    "fr": "Vrai épuisement physique — Moins de 5 h de sommeil, fébrile ou saturé aujourd’hui"
+    "fr": "Vrai épuisement physique — Moins de 5 h de sommeil, fébrile ou saturé aujourd’hui",
+    "es": "Agotamiento Físico Real — Arrastrar <5h de sueño, malestar físico o sobrecarga hoy",
+    "pt": "Esgotamento Físico Real — Rodando com <5h de sono, mal-estar ou sobrecarga hoje"
   },
   {
     "id": "anticipatory_jitters",
@@ -307,7 +379,9 @@
     "zh": "典型两小时前怯场——临出门前很想逃，但以往真到了现场其实都挺开心",
     "ja": "直前2時間の尻込み — 行く前だけ憂鬱だが、行ってみると意外と楽しいタイプ",
     "de": "Klassisches Start-Fieber — Unlust kurz vorher, obwohl es vor Ort meist schön wird",
-    "fr": "Trac classique H-2 — Appréhension avant de partir alors qu’une fois sur place tout va bien"
+    "fr": "Trac classique H-2 — Appréhension avant de partir alors qu’une fois sur place tout va bien",
+    "es": "Nervios Clásicos 2 Horas Antes — Pereza al salir aunque sueles disfrutar al llegar",
+    "pt": "Frio na Barriga Clássico 2h Antes — Aperto antes de sair mesmo curtindo ao chegar lá"
   },
   {
     "id": "all_or_nothing_stay",
@@ -316,7 +390,9 @@
     "zh": "要么不去要么熬通宵——总以为“只要去了就必须撑满4小时到散场”",
     "ja": "全か無かの罠 — 「行くなら深夜まで4時間フル滞在しなきゃ」と思い込む",
     "de": "Alles-oder-nichts-Falle — Denken: „Wenn ich gehe, muss ich 4 Std. bleiben“",
-    "fr": "Piège du tout-ou-rien — Croire que venir oblige à rester 4 h jusqu’à la fin"
+    "fr": "Piège du tout-ou-rien — Croire que venir oblige à rester 4 h jusqu’à la fin",
+    "es": "Trampa de Quedarse Todo-o-Nada — Creer \"si voy, debo quedarme 4 horas hasta medianoche\"",
+    "pt": "Armadilha de Ficar Tudo-ou-Nada — Achar \"se eu for, preciso ficar 4 horas até meia-noite\""
   },
   {
     "id": "elaborate_fake_excuse",
@@ -325,7 +401,9 @@
     "zh": "编假借口内疚——硬编戏剧化谎言，反而不敢发一条简短真诚的实话",
     "ja": "嘘の言い訳への罪悪感 — 短い正直な一言より大げさな作り話を考えて苦しい",
     "de": "Lügen-Schuld — Dramatische Ausreden erfinden statt knapp ehrlich zu bleiben",
-    "fr": "Culpabilité du faux prétexte — Inventer une grosse excuse au lieu d’un mot simple et vrai"
+    "fr": "Culpabilité du faux prétexte — Inventer une grosse excuse au lieu d’un mot simple et vrai",
+    "es": "Culpa de Excusa Inventada — Crear mentiras dramáticas en vez de una nota breve sincera",
+    "pt": "Culpa da Desculpa Inventada — Inventar histórias mirabolantes em vez de nota breve sincera"
   },
   {
     "id": "last_minute_ghosting",
@@ -334,7 +412,9 @@
     "zh": "拖到开场前15分钟才说——因为内疚一直不敢发，反而最耽误组织者",
     "ja": "15分前までの先延ばし — 罪悪感で連絡が遅れ、一番主催者を困らせてしまう",
     "de": "Aufschieben bis 15 Min vorher — Aus Schuld warten, was Gastgeber am meisten trifft",
-    "fr": "Attendre 15 min avant — Retarder le SMS par culpabilité, ce qui pénalise l’hôte"
+    "fr": "Attendre 15 min avant — Retarder le SMS par culpabilité, ce qui pénalise l’hôte",
+    "es": "Avisar 15 Minutos Antes — Demorar el mensaje por culpa, que es lo que más incomoda",
+    "pt": "Deixar para 15 Min Antes — Adiar o aviso por culpa, o que mais frustra quem convidou"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Évitez les romans mensongers : « je suis à plat aujourd’hui » sonne juste et humain.",
         "Proposez toujours une vraie option de rattrapage pour montrer que l’autre compte."
       ]
+    },
+    "es": {
+      "T": "Vacío Real — Cancela Pronto con Calidez y Propón Nueva Fecha Concreta (Cero Mentiras)",
+      "D": "Cuando estás verdaderamente agotado, forzar asistencia genera resentimiento. Los amigos agradecen un aviso temprano honesto: lo que cuida la confianza es calidez y proponer otra fecha concreta.",
+      "S": "\"¡Hola [Nombre]! Hoy estoy completamente sin energía y no sería buena compañía — ¡qué pena perderme esta noche! ¿Te invito un café el próximo jueves o sábado para ponernos al día bien?\"",
+      "L": [
+        "Manda el aviso honesto apenas lo sepas: nunca esperes a 10 minutos antes.",
+        "Salta excusas inventadas complejas: \"hoy vengo con batería en cero\" es adulto y cercano.",
+        "Incluye siempre una invitación concreta siguiente para que la persona se sienta valorada."
+      ]
+    },
+    "pt": {
+      "T": "Sem Bateria Real — Desmarque Cedo com Carinho e Nova Data Concreta (Zero Mentira)",
+      "D": "Quando você está de fato esgotado, empurrar gera ressentimento. Amigos raramente se importam com aviso cedo sincero — o que preserva confiança é afeto e propor novo encontro concreto.",
+      "S": "\"Oi [Nome]! Hoje estou completamente sem energia e não seria boa companhia — sinto muito perder hoje à noite! Posso pagar um café na próxima quinta ou sábado pra gente colocar o papo em dia?\"",
+      "L": [
+        "Mande o texto honesto assim que perceber — nunca deixe para 10 minutos antes.",
+        "Pule desculpas dramáticas inventadas: \"hoje estou no zero de bateria\" é adulto e humano.",
+        "Inclua sempre um convite concreto de retorno para a pessoa sentir apreço real."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Arrivez avec une question simple en tête pour briser la glace.",
         "Faites un point à 30 min : si ça vous porte, restez ; sinon, partez fier à 45 min."
       ]
+    },
+    "es": {
+      "T": "Nervios Anticipatorios — Prueba la Opción Visita de 45 Minutos (¡Con Permiso de Salir Pronto!)",
+      "D": "La activación conductual muestra que los nervios alcanzan pico 90 minutos antes y bajan 15 minutos después de llegar. Darte permiso explícito de quedarte solo 45 minutos quita la sensación de trampa.",
+      "S": "\"¡Qué ilusión verlos hoy! Aviso rápido que madrugo mañana, así que paso la primera horita a saludar y celebrar!\"",
+      "L": [
+        "Avisa de tu salida temprana ANTES de llegar para irte al minuto 45 sin tensión.",
+        "Lleva 1 pregunta amable pensada para saltar silencios iniciales.",
+        "Recalibra al minuto 30: quédate si disfrutas o despídete orgulloso al 45 si toca descansar."
+      ]
+    },
+    "pt": {
+      "T": "Frio na Barriga Antecipatório — Teste a Passada de 45 Minutos (Com Permissão de Sair Cedo!)",
+      "D": "A ativação comportamental mostra que a ansiedade atinge pico 90 min antes e cai 15 min depois de chegar. Dar-se permissão explícita para ficar só 45 minutos tira a sensação de prisão.",
+      "S": "\"Super animado pra ver vocês hoje! Só avisando que acordo cedo amanhã, então passo na primeira horinha pra dar um oi e comemorar!\"",
+      "L": [
+        "Avise da saída antecipada ANTES de chegar para ir embora aos 45 min sem peso.",
+        "Leve 1 pergunta simpática pronta para quebrar o gelo inicial.",
+        "Reavalie aos 30 min: fique se animar ou saia feliz aos 45 se pedir descanso."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Prenez 3 minutes d’air calme dehors si le bruit monte.",
         "Privilégiez 1 à 2 vraies discussions plutôt que tout le salon.",
         "Partez pendant que vous êtes encore bien."
+      ]
+    },
+    "es": {
+      "T": "Margen Social Estable — Disfruta Conectar a Tu Ritmo",
+      "D": "Tu energía y límites están alineados para una reunión relajada.",
+      "S": "\"Presentarme ligero supera forzar perfección.\"",
+      "L": [
+        "Toma un respiro silencioso de 3 min afuera si sube el ruido.",
+        "Enfócate en 1–2 charlas genuinas en vez de recorrer todo el salón.",
+        "Despídete mientras aún te sientas bien."
+      ]
+    },
+    "pt": {
+      "T": "Margem Social Estável — Curta a Conexão no Seu Ritmo",
+      "D": "Sua energia e limites estão alinhados para um encontro leve.",
+      "S": "\"Aparecer leve vence forçar perfeição.\"",
+      "L": [
+        "Faça uma pausa de 3 min lá fora se o barulho subir.",
+        "Foque em 1–2 boas conversas em vez de circular por todo o salão.",
+        "Vá embora enquanto ainda estiver se sentindo bem."
       ]
     }
   }

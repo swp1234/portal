@@ -155,74 +155,82 @@
     "metaDesc": "SNS比較による寂しさを和らげ、負担のない一言連絡と心地よい年越し儀式を作ります。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Plan de Conexión Amable Ante la Soledad de Fin de Año | DopaBrain",
+    "metaDesc": "¿Te sientes aislado mientras las redes presumen fiestas perfectas? Alivia la soledad de diciembre y Año Nuevo con 3 micro-conexiones sin presión y rituales cálidos en local.",
+    "kicker": "CUIDADO AMABLE 2026–2027 • SOLEDAD FESTIVA Y CONEXIÓN SUAVE",
+    "heroTitle": "Plan de Conexión Amable para la Soledad de Fin de Año",
+    "heroLead": "¿Sientes peso o distancia mientras el feed muestra fiestas ajenas? Suaviza la soledad de cierre de año en local con 3 gestos breves sin presión y rituales propios.",
+    "chip1": "5 Bucles de Aislamiento",
+    "chip2": "Mensajes Sin Presión",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA SEÑALES DE DESCONEXIÓN (1 = CÁLIDO, 5 = PESADO)",
+    "step1Title": "¿Qué vuelve más solitario o pesado este cierre de año ahora mismo?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Una persona a quien puedo enviar un mensaje breve y cálido esta semana (100% local):",
+    "ctaBtn": "Crear Mi Plan de Conexión Amable",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CALIDEZ SIN PRESIÓN",
+    "noteTitle": "Mi Gesto de Conexión Amable",
+    "meterLabel": "Índice de Calidez y Arraigo Emocional",
+    "scriptTitle": "Mensaje de 1 Línea Sin Presión para Abrir Calidez",
+    "stepsTitle": "3 Pasos Suaves para Aliviar la Soledad Festiva y de Año Nuevo",
+    "stickyTitle": "Toma el pulso de tu temperatura emocional con suavidad hoy",
+    "stickySub": "Haz gratis el Test de Temperatura Emocional",
+    "stickyBtn": "Chequeo Emocional →",
     "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartir herramienta",
-    "faqTitle": "Preguntas frecuentes",
-    "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
-    "privacy": "Privacidad",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
-    "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Plan de Conexión Suave ante la Soledad de Fin de Año | DopaBrain",
-    "heroTitle": "Plan de Conexión Suave ante la Soledad de Fin de Año",
-    "heroLead": "Alivia el aislamiento decembrino con micro-conexiones sin presión y rituales cálidos.",
-    "metaDesc": "Alivia el aislamiento decembrino con micro-conexiones sin presión y rituales cálidos."
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
-    "skip": "Ir para a ferramenta",
-    "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
-    "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartilhar",
-    "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
-    "privacy": "Privacidade",
-    "terms": "Termos",
-    "copied": "Frase copiada!",
-    "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
     "title": "Plano de Conexão Gentil para Solidão de Fim de Ano | DopaBrain",
-    "heroTitle": "Plano de Conexão Gentil para Solidão de Fim de Ano",
-    "heroLead": "Suavize a solidão das festas com micro-conexões sem pressão e rituais acolhedores locais.",
-    "metaDesc": "Suavize a solidão das festas com micro-conexões sem pressão e rituais acolhedores locais."
+    "metaDesc": "Sentindo isolamento enquanto as redes exibem festas perfeitas? Alivie a solidão de dezembro e Ano Novo com 3 micro-contatos sem pressão e rituais acolhedores.",
+    "kicker": "CUIDADO GENTIL 2026–2027 • SOLIDÃO FESTIVA E CONEXÃO LEVE",
+    "heroTitle": "Plano de Conexão Gentil para a Solidão de Fim de Ano",
+    "heroLead": "Sentindo distância enquanto o feed exibe festas perfeitas? Suavize o peso de fim de ano localmente com 3 gestos leves de contato e rituais acolhedores.",
+    "chip1": "5 Ciclos de Isolamento",
+    "chip2": "Mensagens Sem Pressão",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SINAIS DE DESCONEXÃO (1 = AQUECIDO, 5 = PESADO)",
+    "step1Title": "O que deixa este fim de ano mais solitário ou pesado agora?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Uma pessoa querida para quem posso mandar 1 linha gentil esta semana (100% local):",
+    "ctaBtn": "Montar Meu Plano de Conexão Gentil",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE ACOLHIMENTO SEM PRESSÃO",
+    "noteTitle": "Meu Passo Gentil de Conexão",
+    "meterLabel": "Índice de Acolhimento e Presença",
+    "scriptTitle": "Mensagem de 1 Linha Sem Pressão para Abrir Calor",
+    "stepsTitle": "3 Passos Suaves para Aliviar a Solidão nas Festas e Virada",
+    "stickyTitle": "Cheque sua temperatura emocional com gentileza hoje",
+    "stickySub": "Faça grátis o Teste de Temperatura Emocional",
+    "stickyBtn": "Check Emocional →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -443,7 +451,9 @@
     "zh": "高光动态对比 — 刷着精心修饰的年末聚会和家庭照，觉得唯独自己被落下",
     "ja": "SNSハイライト比較 — 華やかな年末パーティーや家族写真を見て取り残された気分になる",
     "de": "Highlight-Reel-Vergleich — Beim Scrollen kuratierter Festtagsfotos das Gefühl, außen vor zu sein",
-    "fr": "Comparaison aux réseaux — Défiler des photos de fêtes parfaites et se sentir mis à l’écart"
+    "fr": "Comparaison aux réseaux — Défiler des photos de fêtes parfaites et se sentir mis à l’écart",
+    "es": "Comparación con Escaparates — Ver fotos editadas de cenas y sentir que quedaste afuera",
+    "pt": "Comparação com Vitrines — Rolar fotos editadas de festas e sentir exclusão"
   },
   {
     "id": "eve_pressure",
@@ -452,7 +462,9 @@
     "zh": "跨年倒计时压迫 — 觉得安静独处度过 12 月 31 日好像哪里不对劲",
     "ja": "大晦日カウントダウン圧迫 — 静かに一人で過ごす12月31日が寂しく思えてしまう",
     "de": "Silvester-Druck — Das Gefühl, ein ruhiger 31. Dezember allein sei irgendwie „falsch“",
-    "fr": "Pression du 31 décembre — Croire qu’un réveillon calme en solo signifie que quelque chose cloche"
+    "fr": "Pression du 31 décembre — Croire qu’un réveillon calme en solo signifie que quelque chose cloche",
+    "es": "Presión de Nochevieja — Creer que pasar el 31 en calma significa que algo anda mal contigo",
+    "pt": "Pressão da Virada — Achar que passar 31 de dezembro quieto significa que algo está errado"
   },
   {
     "id": "reach_out_hesitation",
@@ -461,7 +473,9 @@
     "zh": "主动联系犹豫 — 预设朋友都很忙，连一句简单问候都不敢发",
     "ja": "連絡のためらい — みんな忙しいはずと決めつけ、軽い挨拶すら送れない",
     "de": "Zögern beim Melden — Annehmen, alle seien zu beschäftigt, und kein einfaches Hallo senden",
-    "fr": "Hésitation à écrire — Présumer que vos amis sont trop occupés pour un simple bonjour"
+    "fr": "Hésitation à écrire — Présumer que vos amis sont trop occupés pour un simple bonjour",
+    "es": "Duda para Escribir — Asumir que todos están ocupados y frenar un simple saludo",
+    "pt": "Receio de Chamar — Supor que todos estão ocupados e segurar um simples oi"
   },
   {
     "id": "missing_third_place",
@@ -470,7 +484,9 @@
     "zh": "日常烟火气断档 — 连续几天窝在家里，连咖啡馆或书店里温和的人气都没接触",
     "ja": "日常の人の気配不足 — 何日も家から出ず、カフェや書店の穏やかな温もりすらない",
     "de": "Fehlender Dritter Ort — Mehrere Wintertage völlig drinnen ohne beiläufige menschliche Nähe",
-    "fr": "Manque de tiers-lieu — Passer plusieurs jours chez soi sans présence humaine apaisante"
+    "fr": "Manque de tiers-lieu — Passer plusieurs jours chez soi sans présence humaine apaisante",
+    "es": "Cero Presencia Compartida — Pasar varios días seguidos bajo techo sin ver rostros amables",
+    "pt": "Zero Presença Compartilhada — Passar dias seguidos em casa sem ver rostos humanos leves"
   },
   {
     "id": "grief_anniversary",
@@ -479,7 +495,9 @@
     "zh": "岁末思念放大 — 换年时刻特别容易勾起对逝去之人或过往章节的怀念",
     "ja": "年末の喪失感・懐かしさ — 年の瀬に大切な人や過ぎた日々の記憶が大きく浮かぶ",
     "de": "Saisonales Vermissen — Das Jahresende verstärkt Erinnerungen an vermisste Menschen oder Kapitel",
-    "fr": "Nostalgie de fin d’année — Le passage d’année ravive le manque de proches ou d’anciens chapitres"
+    "fr": "Nostalgie de fin d’année — Le passage d’année ravive le manque de proches ou d’anciens chapitres",
+    "es": "Nostalgia de Fin de Año — Diciembre amplificando recuerdos de personas o etapas extrañadas",
+    "pt": "Saudade Sazonal — Fim de ano amplificando memórias de pessoas ou fases queridas"
   }
 ];
   var TIERS = {
@@ -531,6 +549,22 @@
       "Coupez les réseaux visuels les 24–25 déc. et 31 déc.–1er janv.",
       "Passez 25 minutes dans une librairie, bibliothèque ou café chaleureux.",
       "Planifiez un vrai rituel réconfort en solo (plat préféré, film, bain chaud) plutôt que de subir."
+    ],
+    "esT": "Soledad Estacional Fuerte — Silencia Feeds Festivos y Ancla 1 Micro-Contacto Cálido",
+    "esD": "La investigación muestra que la soledad festiva crece más al mirar redes pasivamente. Salir 25 minutos a un \"tercer lugar\" acogedor (café, biblioteca) y mandar un mensaje sin presión cambia rápido el ánimo.",
+    "esS": "\"¡Sin nada de prisa en responder! Solo vi algo que me recordó a ti y quería desearte un cierre sereno de 2026.\"",
+    "esL": [
+      "Silencia o cierra sesión de redes visuales el 24–25 y 31–1 de enero.",
+      "Visita un tercer lugar cálido (librería, café, biblioteca) 25 minutos para sentir compañía ambiental suave.",
+      "Prepara un ritual elegido a solas (comida favorita, película clásica, baño tibio) en lugar de esperar pasivamente."
+    ],
+    "ptT": "Solidão Sazonal Alta — Silencie Feeds de Festa e Ancore 1 Micro-Contato",
+    "ptD": "Pesquisas mostram que a solidão nas festas sobe mais com uso passivo de redes. Ir 25 minutos a um \"terceiro lugar\" aconchegante (café, livraria) e mandar 1 mensagem leve muda rápido o estado interno.",
+    "ptS": "\"Não precisa responder na hora — vi algo que lembrou você e passei para desejar um fim tranquilo de 2026!\"",
+    "ptL": [
+      "Silencie ou saia de redes visuais nos dias 24–25 e 31–1 de janeiro.",
+      "Visite um terceiro lugar acolhedor (cafeteria, livraria, biblioteca) por 25 min para ter calor humano leve.",
+      "Monte um ritual intencional solo (prato favorito, filme clássico, banho quente) em vez de esperar passivamente."
     ]
   },
   "mid": {
@@ -581,6 +615,22 @@
       "Envoyez 2 courts messages « je pense à toi » cette semaine.",
       "Prévoyez une petite rencontre sans pression début janvier pour avoir un horizon chaleureux.",
       "Notez une chose bienveillante que vous appréciez chez vous en 2026."
+    ],
+    "esT": "Temporada Sensible — Combina Soledad Acogedora con 2 Saludos Ligeros",
+    "esD": "Un mensaje corto suele sorprenderte: mucha gente siente soledad discreta en diciembre y agradece un saludo sencillo.",
+    "esS": "\"¿Te animas a una caminata breve de 30 min o un café tranquilo a inicios de enero?\"",
+    "esL": [
+      "Manda esta semana 2 mensajes de una línea diciendo que te acordaste de alguien.",
+      "Agenda un encuentro sencillo en enero para tener algo cálido que esperar.",
+      "Anota 1 gesto amable que agradeciste de ti mismo en 2026."
+    ],
+    "ptT": "Temporada Sensível — Misture Solitude Boa com 2 Contatos Leves",
+    "ptD": "Um oi curto costuma surpreender: muita gente sente quietude solitária em dezembro e adora uma lembrança simples.",
+    "ptS": "\"Topa uma caminhada curta de 30 min ou um café leve no começo de janeiro?\"",
+    "ptL": [
+      "Envie 2 mensagens de 1 linha esta semana dizendo que pensou em alguém.",
+      "Combine um encontro simples em janeiro para ter algo gostoso na agenda.",
+      "Escreva 1 atitude gentil que você apreciou em si mesmo em 2026."
     ]
   },
   "high": {
@@ -631,6 +681,22 @@
       "Prenez des nouvelles d’un proche qui passe peut-être des fêtes calmes.",
       "Poursuivez votre rituel hivernal de lecture ou de marche.",
       "Emportez en 2027 l’habitude d’un petit message doux par semaine."
+    ],
+    "esT": "Calidez Arraigada — Cómodo Tanto en Compañía Como Contigo",
+    "esD": "Sostienes calidez genuina sin necesitar multitudes ruidosas para validar las fiestas.",
+    "esS": "\"La calidez honesta y tranquila supera cualquier celebración forzada.\"",
+    "esL": [
+      "Escribe brevemente a alguna amistad que quizá esté pasando fiestas tranquilas.",
+      "Mantén tu hábito invernal de paseo o lectura cálida.",
+      "Lleva a 2027 el hábito de un saludo breve semanal."
+    ],
+    "ptT": "Calor Bem Ancorado — À Vontade na Companhia e na Solitude",
+    "ptD": "Você sustenta afeto firme sem precisar de multidões barulhentas para validar a data.",
+    "ptS": "\"Acolhimento quieto e honesto vale mais que festa forçada.\"",
+    "ptL": [
+      "Mande um oi para alguém que possa estar passando um feriado mais quieto.",
+      "Mantenha seu hábito acolhedor de leitura ou caminhada.",
+      "Leve para 2027 o costume semanal de 1 mensagem gentil."
     ]
   }
 };
@@ -645,7 +711,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

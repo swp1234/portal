@@ -171,16 +171,86 @@
     "stickyBtn": "睡眠サウンド →"
   },
   "es": {
-    "title": "Reinicio del Insomnio de Domingo y Reloj de Sueño | DopaBrain",
-    "heroTitle": "Reinicio del Insomnio de Domingo y Reloj de Sueño",
-    "heroLead": "Supera el desvelo del domingo corrigiendo el jetlag social y soltando la presión del reloj.",
-    "back": "← Wellness Lab"
+    "title": "Reinicio contra Insomnio de Domingo y Desfase de Lunes | DopaBrain",
+    "metaDesc": "¿Despierto a medianoche cada domingo temiendo la alarma de las 7 AM del lunes? Audita 5 culpables del insomnio dominical en local y recupera tu presión de sueño.",
+    "kicker": "RITMO DE SUEÑO • INSOMNIO DE DOMINGO Y JET LAG SOCIAL",
+    "heroTitle": "Reinicio de Insomnio de Domingo y Reloj Pre-Lunes",
+    "heroLead": "¿Miras el reloj el domingo a medianoche calculando cuántas horas faltan para el lunes? Evalúa 5 frenos dominicales en local y calma tu sueño hoy.",
+    "chip1": "5 Trampas de Domingo",
+    "chip2": "Matemática Circadiana",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA BLOQUEOS DEL SUEÑO EN DOMINGO (1 = TRANQUILO, 5 = DESVELADO)",
+    "step1Title": "¿Por qué los domingos por la noche cuesta tanto conciliar el sueño?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Mi plan de la primera hora del lunes escrito en papel para no rumiar (100% local):",
+    "ctaBtn": "Crear Mi Reinicio de Sueño del Domingo",
+    "resultBadge": "PASO 2 • TU PROTOCOLO SERENO DE DOMINGO PARA DORMIR",
+    "noteTitle": "Mi Plan de Lunes Aparcado en Papel",
+    "meterLabel": "Preparación de Sueño Dominical",
+    "scriptTitle": "Frase Anti-Reloj Sobre Presión de Sueño",
+    "stepsTitle": "3 Pasos con Evidencia que Cortan el Insomnio de Domingo",
+    "stickyTitle": "Acaba el parloteo mental pre-lunes con lluvia suave o ruido marrón.",
+    "stickySub": "Abre gratis el Reproductor de Ruido Blanco y Lluvia",
+    "stickyBtn": "Poner Sonido →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Reset da Insônia de Domingo e Relógio do Sono | DopaBrain",
-    "heroTitle": "Reset da Insônia de Domingo e Relógio do Sono",
-    "heroLead": "Quebre o ciclo de virar na cama no domingo ajustando o jetlag social e a ansiedade da segunda.",
-    "back": "← Wellness Lab"
+    "title": "Reset de Insônia de Domingo e Relógio Pré-Segunda | DopaBrain",
+    "metaDesc": "Acordado à meia-noite todo domingo temendo o despertador das 7h na segunda? Audite 5 culpados da insônia de domingo localmente e recupere o sono de hoje.",
+    "kicker": "RITMO DO SONO • INSÔNIA DE DOMINGO E JET LAG SOCIAL",
+    "heroTitle": "Reset de Insônia de Domingo e Relógio Pré-Segunda",
+    "heroLead": "Calculando quantas horas faltam para o despertador toda noite de domingo? Mapeie 5 vilões no navegador e acalme a mente para dormir.",
+    "chip1": "5 Vilões do Domingo",
+    "chip2": "Conta Circadiana",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE BLOQUEIOS DO SONO NO DOMINGO (1 = CALMO, 5 = LIGADO)",
+    "step1Title": "Por que dormir no domingo à noite parece tão difícil?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Meu plano da primeira hora de segunda anotado no papel (100% local):",
+    "ctaBtn": "Montar Meu Reset de Sono de Domingo",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO CALMO DE SONO NO DOMINGO",
+    "noteTitle": "Meu Plano de Segunda Estacionado",
+    "meterLabel": "Prontidão do Sono Dominical",
+    "scriptTitle": "Frase Anti-Relógio Sobre Pressão de Sono",
+    "stepsTitle": "3 Passos Científicos que Curam a Insônia de Domingo",
+    "stickyTitle": "Silencie o falatório pré-segunda com som calmo de chuva ou ruído marrom.",
+    "stickySub": "Abra grátis o Player de Ruído Branco e Chuva",
+    "stickyBtn": "Tocar Áudio →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Sonntags-Schlaflosigkeit & Schlafuhr-Reset vor Montag | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "周日猛睡懒觉晚起3小时——上午十点半才醒，直接把晚上的睡眠压力彻底耗光（社交时差）",
     "ja": "日曜の3時間寝だめ——朝10時半起きになり夜23時の眠気（睡眠圧）がゼロになる",
     "de": "3 Std. Ausschlafen am Sonntag: erst um 10:30 Uhr wach und abends noch keinen Schlafdruck",
-    "fr": "Grasse matinée de 3h dimanche : réveil tardif qui efface la pression de sommeil du soir"
+    "fr": "Grasse matinée de 3h dimanche : réveil tardif qui efface la pression de sommeil du soir",
+    "es": "Dormir 3 Horas Más el Domingo — Despertar a las 10:30 AM borrando el sueño de la noche",
+    "pt": "Dormir 3h a Mais no Domingo — Acordar às 10h30 apagando a pressão do sono noturno"
   },
   {
     "id": "early_bed_forcing",
@@ -307,7 +379,9 @@
     "zh": "生怕周一缺觉提早一个半小时硬躺——越早钻被窝越毫无睡意，越躺越清醒挫折感爆棚",
     "ja": "90分早い無理やり就寝——月曜に備えて早く布団に入り逆に暗い部屋で目が冴えてしまう",
     "de": "90 Min. zu früh ins Bett zwingen („Schlaf vorsparen“), nur um hellwach im Dunkeln zu liegen",
-    "fr": "Se forcer à se coucher 90 min trop tôt et rester éveillé dans le noir sous pression"
+    "fr": "Se forcer à se coucher 90 min trop tôt et rester éveillé dans le noir sous pression",
+    "es": "Forzar Acostarse 90 Min Antes — Echarse a oscuras sin sueño para \"ahorrar\" horas para el lunes",
+    "pt": "Forçar Deitar 90 Min Cedo — Ficar no escuro sem sono tentando \"acumular\" horas"
   },
   {
     "id": "clock_countdown_math",
@@ -316,7 +390,9 @@
     "zh": "每15分钟算一次剩余睡眠时间——反复盯着手机心算“现在马上睡还能睡5小时18分…”",
     "ja": "残り睡眠時間のカウント計算——15分おきに時計を見て「今寝ればあと5時間18分…」と焦る",
     "de": "Alle 15 Min. Stunden zählen: „Wenn ich jetzt sofort einschlafe, bleiben noch 5 Std. 18 Min.…“",
-    "fr": "Calculer toutes les 15 min « si je dors maintenant il me reste 5h18… »"
+    "fr": "Calculer toutes les 15 min « si je dors maintenant il me reste 5h18… »",
+    "es": "Cálculo de Horas Restantes — Contar \"Si me duermo ya serán 5h 18m...\" cada 15 minutos",
+    "pt": "Matemática de Horas Restantes — Calcular \"Se dormir agora serão 5h 18m...\" a cada 15 min"
   },
   {
     "id": "monday_mental_rehearsal",
@@ -325,7 +401,9 @@
     "zh": "在被窝里反复预演周一工作——没把想法写上纸，只能在床上逐一彩排明天邮件和汇报",
     "ja": "布団の中で月曜リハーサル——紙に預けず頭の中で明日のメールや会議をシミュレーションする",
     "de": "Montags-Probe im Bett: Mails und Meetings mental durchkauen statt aufs Papier auszulagern",
-    "fr": "Répétition mentale du lundi au lit : rejouer e-mails et réunions faute de les avoir écrits"
+    "fr": "Répétition mentale du lundi au lit : rejouer e-mails et réunions faute de les avoir écrits",
+    "es": "Ensayo Mental del Lunes — Repasar correos y reuniones en la cama en lugar de en papel",
+    "pt": "Ensaio Mental da Segunda — Repassar e-mails e reuniões na cama em vez do papel"
   },
   {
     "id": "late_sunday_nap_caffeine",
@@ -334,7 +412,9 @@
     "zh": "周日下午太晚补小觉或甜食咖啡——傍晚前的咖啡因与午睡把夜晚褪黑素节律向后硬推",
     "ja": "日曜夕方の昼寝・カフェイン——14時以降の仮眠や糖分が夜のメラトニンを後ろ倒しにする",
     "de": "Später Sonntags-Nap, Zucker oder Koffein verschieben das abendliche Melatonin nach hinten",
-    "fr": "Sieste tardive ou caféine/sucre en fin de dimanche qui repoussent la mélatonine"
+    "fr": "Sieste tardive ou caféine/sucre en fin de dimanche qui repoussent la mélatonine",
+    "es": "Siesta Tardía o Alcohol de Domingo — Frenar la melatonina justo antes de la semana laboral",
+    "pt": "Cochilo Tarde ou Álcool no Domingo — Empurrar a melatonina logo antes da semana útil"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Si éveillé au-delà de 20 min, lire quelques pages papier en lumière douce jusqu’à lourdeur des yeux",
         "Dimanche prochain, se lever à max +60 min de votre horaire de semaine et capter 10 min de lumière du matin"
       ]
+    },
+    "es": {
+      "T": "Insomnio Dominical Fuerte — Oculta el Reloj, Espera Somnolencia Real y Limita el Domingo a +60 Min",
+      "D": "La medicina del sueño describe esto como doble impacto de \"jet lag social\" (levantarte tarde corre tu reloj 2–3 husos) más presión por rendir al dormir. Esconder el reloj y esperar pesadez real de párpados devuelve el sueño rápido.",
+      "S": "\"Descansar tranquilo en lo oscuro también repara el cuerpo: no necesito forzar el sueño y una noche corta jamás arruina el lunes.\"",
+      "L": [
+        "Pon relojes y móvil boca abajo esta noche: cero matemáticas de \"cuántas horas quedan\".",
+        "Si llevas 20 min despierto, lee una página tranquila con luz tenue (barajado cognitivo) hasta sentir sueño.",
+        "El próximo domingo despierta dentro de +60 min de tu hora laboral y sal 10 min al sol matinal."
+      ]
+    },
+    "pt": {
+      "T": "Insônia Forte de Domingo — Esconda o Relógio, Espere Sono Real e Trave Domingo em +60 Min",
+      "D": "A medicina do sono explica isso pelo combo de \"jet lag social\" (acordar tarde atrasa seu relógio em 2–3 fusos) mais cobrança para dormir. Esconder o relógio e esperar pálpebra pesada devolve o sono rápido.",
+      "S": "\"Descansar quieto no escuro já repara meu corpo — não preciso forçar sono e uma noite curta nunca estraga a segunda.\"",
+      "L": [
+        "Deixe relógios e celular virados para baixo hoje: zero conta de horas restantes.",
+        "Se passar de 20 minutos acordado, leia página leve sob luz baixa até os olhos pesarem.",
+        "No próximo domingo: acorde em até 60 min do horário útil e pegue 10 min de sol pela manhã."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Éviter toute sieste après 14h le dimanche",
         "Lancer une pluie douce ou un bruit brun pour apaiser le calme du soir"
       ]
+    },
+    "es": {
+      "T": "Desfase Leve de Domingo — Aparca la Primera Tarea a las 19:00 y Atenúa a las 22:00",
+      "D": "Descargar la logística del lunes antes de cenar mantiene la hora de dormir tranquila.",
+      "S": "\"El lunes ya quedó escrito; esta noche pertenece al descanso.\"",
+      "L": [
+        "Escribe 3 viñetas para el lunes antes de las 19:00.",
+        "Evita siestas después de las 14:00 el domingo.",
+        "Usa lluvia suave o ruido marrón para cubrir pensamientos en el silencio."
+      ]
+    },
+    "pt": {
+      "T": "Desvio Leve de Domingo — Estacione a Primeira Tarefa às 19h e Baixe Luzes às 22h",
+      "D": "Descarregar a logística da segunda antes do jantar mantém a hora de dormir tranquila.",
+      "S": "\"A segunda já está anotada; esta noite pertence ao descanso.\"",
+      "L": [
+        "Escreva 3 tópicos da manhã de segunda até as 19h.",
+        "Evite cochilos após as 14h no domingo.",
+        "Toque som baixo de chuva ou ruído marrom para cobrir pensamentos."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver votre fenêtre de réveil à 60 min max le week-end",
         "Garder vos dimanches soirs doux et sobres en écrans",
         "Profiter d’un réveil frais dès le lundi matin"
+      ]
+    },
+    "es": {
+      "T": "Reloj Dominical Anclado — Transición Suave al Lunes",
+      "D": "Tu despertar constante y cierre sereno del domingo protegen el sueño profundo.",
+      "S": "\"Despertares estables vuelven fácil dormir el domingo.\"",
+      "L": [
+        "Mantén tu margen de 60 minutos al despertar en fin de semana.",
+        "Conserva tardes de domingo acogedoras y con poca pantalla.",
+        "Disfruta despertar fresco el lunes."
+      ]
+    },
+    "pt": {
+      "T": "Relógio de Domingo Ancorado — Transição Suave para Segunda",
+      "D": "Seu horário firme de acordar e fim de tarde calmo protegem o sono profundo.",
+      "S": "\"Despertar estável torna fácil dormir no domingo.\"",
+      "L": [
+        "Mantenha a janela máxima de 60 minutos no fim de semana.",
+        "Conserve noites de domingo acolhedoras e com pouca tela.",
+        "Aproveite acordar disposto na segunda."
       ]
     }
   }

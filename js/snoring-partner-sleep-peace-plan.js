@@ -171,16 +171,86 @@
     "stickyBtn": "ブラウンノイズ試聴 →"
   },
   "es": {
-    "title": "Plan de Paz del Sueño con Pareja que Ronca | DopaBrain",
-    "heroTitle": "Plan de Paz del Sueño con Pareja que Ronca",
-    "heroLead": "Protege el descanso y el cariño con ruido marrón, ventaja de 20 min y diálogo amable.",
-    "back": "← Wellness Lab"
+    "title": "Plan de Paz para Dormir Junto a Una Pareja Que Ronca | DopaBrain",
+    "metaDesc": "¿Despierto a las 2 AM acumulando resentimiento sin querer herir a tu pareja? Crea un plan de enmascaramiento sonoro + charla sin culpas y prueba de sueño en local.",
+    "kicker": "SUEÑO EN PAREJA • PLAN DE PAZ ANTE RONQUIDOS",
+    "heroTitle": "Plan de Paz al Dormir Con Pareja Que Ronca",
+    "heroLead": "¿Te desvelas a las 2 AM entre frustración y miedo a incomodar a tu pareja? Arma en local una estrategia acústica, de turnos al acostarse y diálogo afectuoso.",
+    "chip1": "5 Fricciones Nocturnas",
+    "chip2": "Diálogo Sin Culpa",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA LA FRICCIÓN EN EL DORMITORIO (1 = DESCANSADO, 5 = AGOTADO)",
+    "step1Title": "¿Qué vuelve más difícil compartir habitación en este momento?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Un ajuste práctico para probar juntos durante 7 noches (100% local):",
+    "ctaBtn": "Crear Nuestro Plan de Descanso y Paz",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE SUEÑO EN PAREJA SIN REPROCHES",
+    "noteTitle": "Nuestro Experimento de 7 Noches",
+    "meterLabel": "Armonía de Sueño Compartido",
+    "scriptTitle": "Guion Diurno Sin Culpa para Conversar en Pareja",
+    "stepsTitle": "3 Claves que Salvan el Sueño y el Cariño en Pareja",
+    "stickyTitle": "¿Quieres probar ruido marrón de baja frecuencia ahora contra ronquidos?",
+    "stickySub": "Abre gratis el Reproductor de Ruido Marrón y Rosa",
+    "stickyBtn": "Probar Ruido Marrón →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Plano de Paz no Sono com Parceiro que Ronca | DopaBrain",
-    "heroTitle": "Plano de Paz no Sono com Parceiro que Ronca",
-    "heroLead": "Preserve sono e afeto com ruído marrom, 20 min de vantagem e conversa gentil.",
-    "back": "← Wellness Lab"
+    "title": "Plano de Paz para Dormir com Parceiro Que Ronca | DopaBrain",
+    "metaDesc": "Acordado às 2h da manhã com ressentimento silencioso sem querer magoar quem você ama? Crie localmente um plano de som, diálogo sem culpa e sono tranquilo.",
+    "kicker": "SONO A DOIS • PAZ DIANTE DO RONCO NO QUARTO",
+    "heroTitle": "Plano de Paz ao Dormir Com Parceiro Que Ronca",
+    "heroLead": "Rolando às 2h com exaustão e receio de tocar no assunto? Monte no navegador um plano de mascaramento acústico, dianteira no sono e conversa gentil.",
+    "chip1": "5 Atritos no Quarto",
+    "chip2": "Conversa Sem Culpa",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE ATRITOS DO QUARTO COMPARTILHADO (1 = LEVE, 5 = EXAUSTO)",
+    "step1Title": "O que torna dividir o quarto mais pesado neste momento?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Um ajuste prático para testarmos juntos por 7 noites (100% local):",
+    "ctaBtn": "Montar Nosso Plano Gentil de Sono",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE SONO A DOIS SEM CULPA",
+    "noteTitle": "Nosso Experimento de 7 Noites",
+    "meterLabel": "Harmonia no Sono Compartilhado",
+    "scriptTitle": "Roteiro Diurno Sem Acusações para Conversar",
+    "stepsTitle": "3 Passos Práticos para Salvar o Sono e o Carinho",
+    "stickyTitle": "Quer testar ruído marrom grave agora para suavizar roncos?",
+    "stickySub": "Abra grátis o Player de Ruído Marrom e Rosa",
+    "stickyBtn": "Testar Ruído Marrom →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Schnarchen beim Partner: Schlaf & Nähe retten | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "凌晨两点默默生怨——疲惫绝望地推推伴侣或干瞪天花板到天亮",
     "ja": "深夜2時の静かな怒り — 限界の中、相手を突いたり天井を睨んで朝を迎える",
     "de": "2-Uhr-Groll — Völlig erschöpft anstupsen oder wütend an die Decke starren",
-    "fr": "Rancœur à 2 h du matin — Pousser l’autre du coude ou fixer le plafond épuisé"
+    "fr": "Rancœur à 2 h du matin — Pousser l’autre du coude ou fixer le plafond épuisé",
+    "es": "Resentimiento Silencioso a las 2 AM — Mirar el techo exhausto acumulando fastidio",
+    "pt": "Ressentimento às 2h — Encarar o teto exausto acumulando irritação em silêncio"
   },
   {
     "id": "defensive_talk",
@@ -307,7 +379,9 @@
     "zh": "敏感回避沟通——担心一提打鼾就像在指责对方、伤了伴侣自尊心",
     "ja": "話題のタブー視 — いびきを切り出すと相手を責めて傷つけそうで言えない",
     "de": "Angst vor Verletzung — Sorge, Ansprechen klinge wie ein persönlicher Vorwurf",
-    "fr": "Sujet tabou — Peur qu’évoquer les ronflements ne blesse l’amour-propre de l’autre"
+    "fr": "Sujet tabou — Peur qu’évoquer les ronflements ne blesse l’amour-propre de l’autre",
+    "es": "Evitar el Tema Sensible — Temer que mencionar los ronquidos suene a reclamo personal",
+    "pt": "Evitar Assunto Delicado — Temer que falar do ronco pareça ataque pessoal"
   },
   {
     "id": "silent_room_echo",
@@ -316,7 +390,9 @@
     "zh": "死寂卧室放大反差——房间一点背景白声都没有，每一声鼾都被放大五倍",
     "ja": "無音部屋の反響コントラスト — 低音マスクがなく一音ごとに5倍響いて聞こえる",
     "de": "Totenstille im Zimmer — Ohne Maskierung klingt jedes Schnarchen fünfmal lauter",
-    "fr": "Contraste du silence total — Sans bruit de fond, chaque ronflement résonne 5× plus fort"
+    "fr": "Contraste du silence total — Sans bruit de fond, chaque ronflement résonne 5× plus fort",
+    "es": "Contraste de Cuarto en Silencio Total — Sin enmascaramiento grave cada ronquido resuena 5x más",
+    "pt": "Contraste de Quarto Mudo — Sem som grave de fundo cada ronco ecoa 5x mais alto"
   },
   {
     "id": "same_bedtime_race",
@@ -325,7 +401,9 @@
     "zh": "抢睡赛跑落败——总是等已经仰睡熟的伴侣打起呼噜了才上床，根本睡不着",
     "ja": "先寝レースの敗北 — すでに仰向けで深く寝ていびきをかいた後に入るので寝られない",
     "de": "Schlafrennen verloren — Später ins Bett gehen, wenn der Schnarcher schon tief schläft",
-    "fr": "Course perdue — Se coucher après l’autre alors qu’il dort déjà profondément sur le dos"
+    "fr": "Course perdue — Se coucher après l’autre alors qu’il dort déjà profondément sur le dos",
+    "es": "Perder la Carrera para Dormir — Acostarte después cuando tu pareja ya duerme boca arriba",
+    "pt": "Perder a Corrida do Sono — Deitar depois que o parceiro já está de barriga para cima"
   },
   {
     "id": "sleep_apnea_unchecked",
@@ -334,7 +412,9 @@
     "zh": "呼吸暂停或呛咳未排查——听见明显憋气停顿或大声喘鸣却一直没去医院查过",
     "ja": "無呼吸・喘ぎの未受診 — 呼吸が止まったり苦しそうな音があるのに受診していない",
     "de": "Atempausen ungeprüft — Lautes Schnappen/Aussetzer noch nie ärztlich abgeklärt",
-    "fr": "Pauses respiratoires non vérifiées — Souffle coupé ou sursauts jamais montrés au médecin"
+    "fr": "Pauses respiratoires non vérifiées — Souffle coupé ou sursauts jamais montrés au médecin",
+    "es": "Pausas o Jadeos Sin Revisión — Ronquidos fuertes con pausas respiratorias nunca evaluadas por un médico",
+    "pt": "Engasgos ou Pausas Sem Exame — Ronco alto com pausas na respiração nunca checadas"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Couchez-vous 20 min avant votre partenaire pour entrer en sommeil profond avant qu’il s’allonge ; testez l’oreiller latéral.",
         "Dédramatisez « câlins ensemble puis nuit calme chacun de son côté en semaine », et consultez si vous entendez des pauses respiratoires."
       ]
+    },
+    "es": {
+      "T": "Pérdida Fuerte de Sueño — Habla con Café de Día + Ventaja de 20 Min, Ruido Marrón y Opción Separada",
+      "D": "La medicina del sueño muestra que perder descanso daña mucho más la relación que dormir separados (\"divorcio del sueño\"). Enmarcarlo como \"nosotros contra el ruido\" de día —y evaluar pausas con un médico— cuida salud y afecto.",
+      "S": "\"Me encanta abrazarnos antes de dormir, Y me he despertado agotado con el ruido a las 2 AM. ¿Hacemos un experimento juntos de 7 noches: quizá acostarme 20 min antes, ruido marrón o dormir separados entre semana para estar mejor ambos?\"",
+      "L": [
+        "Combina ruido marrón continuo en graves + tapones cómodos de silicona (suavizan picos mucho mejor que el silencio).",
+        "Acuéstate 20 minutos antes para entrar en sueño profundo ANTES que tu pareja y prueben almohada lateral.",
+        "Normaliza sin culpa \"abrazarnos primero y dormir aparte días laborales\" si hace falta, y sugiere revisión médica si oyes pausas de respiración."
+      ]
+    },
+    "pt": {
+      "T": "Perda Forte de Sono — Converse Num Café de Dia + Dianteira de 20 Min, Ruído Marrom e Quarto Separado",
+      "D": "A medicina do sono mostra que dormir mal fere muito mais a relação que quartos separados. Enquadrar como \"nós contra o barulho\" durante o dia — e checar apneia com médico — protege amor e saúde.",
+      "S": "\"Amo ficar abraçado com você antes de dormir, E tenho acordado exausto com o barulho às 2h. Podemos fazer um teste de 7 noites juntos — deitar 20 min antes, usar ruído marrom ou testar dormir separado em noites de trabalho?\"",
+      "L": [
+        "Combine ruído marrom contínuo em graves + protetor macio de silicone (cobre picos graves bem melhor que silêncio).",
+        "Vá para a cama 20 minutos antes para pegar no sono fundo ANTES do parceiro e testem travesseiro lateral.",
+        "Normalize sem culpa \"carinho antes, dormir separado na semana\" se precisar — e incentive médico se ouvir pausas ao respirar."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Évitez l’alcool tardif (il relâche les voies aériennes et amplifie les ronflements).",
         "Faites un petit point bienveillant au bout de 7 nuits."
       ]
+    },
+    "es": {
+      "T": "Interrupción Ocasional — Suma Ruido Marrón y Ventaja de 20 Minutos",
+      "D": "Dos ajustes amables suelen devolver sueño completo sin cambiar arreglos de habitación.",
+      "S": "\"Abrazo cálido, sueño profundo protegido y cero resentimiento a las 2 AM.\"",
+      "L": [
+        "Pon ruido marrón estable hacia el centro del dormitorio.",
+        "Evitar alcohol tarde por la noche (relaja músculos de garganta y aumenta ronquido).",
+        "Conversen con cariño tras 7 noches sobre qué ayudó más."
+      ]
+    },
+    "pt": {
+      "T": "Interrupção Ocasional — Adicione Ruído Marrom e 20 Minutos de Dianteira",
+      "D": "Dois ajustes leves costumam devolver sono cheio sem mudar a divisão do quarto.",
+      "S": "\"Carinho antes, sono fundo protegido e zero mágoa às 2h da manhã.\"",
+      "L": [
+        "Deixe ruído marrom contínuo tocando perto do meio do quarto.",
+        "Evitem álcool tarde da noite (relaxa músculos da garganta e agrava o ronco).",
+        "Conversem com gentileza após 7 noites para ver o que funcionou melhor."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conservez vos repères calmes du soir.",
         "Gardez ces échanges libres et sans jugement dès qu’un besoin change.",
         "Protégez une chambre fraîche et calme."
+      ]
+    },
+    "es": {
+      "T": "Sueño Compartido en Paz — Descansados y Conectados",
+      "D": "Encontraron un arreglo considerado que respeta el descanso de ambos.",
+      "S": "\"Dos personas bien descansadas construyen un hogar mucho más amable.\"",
+      "L": [
+        "Mantengan consistentes sus rutinas nocturnas.",
+        "Conserven charlas abiertas sin reproches cuando cambie el sueño.",
+        "Cuiden cuarto fresco, cómodo y tranquilo."
+      ]
+    },
+    "pt": {
+      "T": "Sono Compartilhado Tranquilo — Descansados e Conectados",
+      "D": "Vocês acharam um arranjo atencioso que respeita o descanso dos dois.",
+      "S": "\"Dois parceiros bem descansados fazem uma casa muito mais gentil.\"",
+      "L": [
+        "Mantenham sinais de desaceleração consistentes à noite.",
+        "Preservem conversas abertas e sem vergonha quando o sono variar.",
+        "Protejam quarto fresco, silencioso e confortável."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "執筆タイマー →"
   },
   "es": {
-    "title": "Kit contra el Bloqueo de Página en Blanco (5 Min) | DopaBrain",
-    "heroTitle": "Kit contra el Bloqueo de Página en Blanco (5 Min)",
-    "heroLead": "Rompe la parálisis perfeccionista separando borrador rápido y edición en 5 minutos.",
-    "back": "← Wellness Lab"
+    "title": "Kit Anti-Bloqueo de Hoja en Blanco y Borrador Feo en 5 Minutos | DopaBrain",
+    "metaDesc": "¿40 minutos mirando el cursor parpadear y corrigiendo la frase 1? Audita 5 bloqueos perfeccionistas en local y destraba un borrador feo de 5 minutos.",
+    "kicker": "FLUJO CREATIVO • KIT DE HOJA EN BLANCO Y PRIMER BORRADOR",
+    "heroTitle": "Kit Anti-Bloqueo de Hoja en Blanco y Borrador en 5 Min",
+    "heroLead": "¿Llevas 40 minutos borrando la primera oración antes de escribir la segunda? Audita 5 frenos perfeccionistas en local y lanza un borrador libre en 5 minutos.",
+    "chip1": "5 Bloqueos al Redactar",
+    "chip2": "Borrador Feo 5 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS BLOQUEOS DE HOJA EN BLANCO (1 = FLUIDO, 5 = CONGELADO)",
+    "step1Title": "¿Qué te paraliza las manos antes del primer párrafo?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Escribe UNA frase o viñeta suelta sin presión ahora (100% local):",
+    "ctaBtn": "Lanzar Mi Protocolo de Borrador en 5 Min",
+    "resultBadge": "PASO 2 • TU ARRANQUE ANTI-PERFECCIONISMO AL ESCRIBIR",
+    "noteTitle": "Mi Semilla de Arranque Sin Filtro",
+    "meterLabel": "Impulso de Redacción",
+    "scriptTitle": "Permiso de Apagar al Editor (Separar Crear de Corregir)",
+    "stepsTitle": "3 Trucos que Rompen la Parálisis del Cursor en 5 Minutos",
+    "stickyTitle": "¿Listo para escribir 10 minutos seguidos sin pulsar Retroceso?",
+    "stickySub": "Abre gratis el Temporizador Sin Distracciones",
+    "stickyBtn": "Iniciar Timer →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit Anti-Página em Branco & Rascunho de 5 Minutos | DopaBrain",
-    "heroTitle": "Kit Anti-Página em Branco & Rascunho de 5 Minutos",
-    "heroLead": "Destrave o cursor piscando com um primeiro rascunho livre de julgamento em 5 minutos.",
-    "back": "← Wellness Lab"
+    "title": "Kit Anti-Bloqueio de Página em Branco e Rascunho em 5 Min | DopaBrain",
+    "metaDesc": "Encarando o cursor piscando há 40 minutos editando a primeira frase na cabeça? Audite 5 travas perfeccionistas localmente e destrave um rascunho livre em 5 min.",
+    "kicker": "FLUXO CRIATIVO • KIT DE PÁGINA EM BRANCO E RASCUNHO",
+    "heroTitle": "Kit Anti-Bloqueio de Página em Branco e Rascunho Rápido",
+    "heroLead": "Parado há 40 minutos lapidando a Frase 1 antes de existir a Frase 2? Mapeie 5 travas perfeccionistas no navegador e comece em 5 minutos sem filtro.",
+    "chip1": "5 Travas de Escrita",
+    "chip2": "Rascunho Livre 5 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE GATILHOS DA PÁGINA EM BRANCO (1 = FLUINDO, 5 = TRAVADO)",
+    "step1Title": "O que congela suas mãos antes do primeiro parágrafo?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Escreva UMA frase solta ou tópico sem pressão agora (100% local):",
+    "ctaBtn": "Iniciar Meu Protocolo de Rascunho em 5 Min",
+    "resultBadge": "PASSO 2 • SEU ARRANQUE ANTIPERFECCIONISMO NA ESCRITA",
+    "noteTitle": "Minha Semente Inicial Sem Filtro",
+    "meterLabel": "Embalo de Redação",
+    "scriptTitle": "Permissão para Desligar o Editor (Criar vs. Corrigir)",
+    "stepsTitle": "3 Truques que Quebram a Paralisia do Cursor em 5 Minutos",
+    "stickyTitle": "Pronto para digitar 10 minutos sem encostar no Backspace?",
+    "stickySub": "Abra grátis o Timer Sem Distrações",
+    "stickyBtn": "Iniciar Timer →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Schreibblockade & Leere-Seite: 5-Min-Ugly-Draft-Starter | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "挑刺编辑早产介入——第2句话还没影子，就把第1句反复删改打磨十遍",
     "ja": "早すぎる編集者登場——2文目を書く前に1文目を10回も消して書き直してしまう",
     "de": "Vorschneller Lektor: Satz 1 zehnmal löschen & feilen, bevor Satz 2 überhaupt steht",
-    "fr": "Éditeur prématuré : effacer et polir dix fois la phrase 1 avant d’écrire la phrase 2"
+    "fr": "Éditeur prématuré : effacer et polir dix fois la phrase 1 avant d’écrire la phrase 2",
+    "es": "Editor Interno Prematuro — Borrar y pulir diez veces la Frase 1 sin existir la Frase 2",
+    "pt": "Editor Interno Precoce — Apagar e polir a Frase 1 dez vezes antes da Frase 2 nascer"
   },
   {
     "id": "opening_hook_pressure",
@@ -307,7 +379,9 @@
     "zh": "惊艳金句开头强迫症——不想到能直接印刷的完美开头第一句就不肯动指头",
     "ja": "完璧な書き出し強迫——いきなり公開できるレベルの名文が浮かぶまで書き始めない",
     "de": "Brillanter-Einstieg-Zwang: erst tippen wollen, wenn der erste Satz druckreif klingt",
-    "fr": "Pression de l’accroche géniale : refuser de démarrer sans une première ligne publiable"
+    "fr": "Pression de l’accroche géniale : refuser de démarrer sans une première ligne publiable",
+    "es": "Presión de Intro Brillante — Negarte a seguir hasta que el inicio suene publicable",
+    "pt": "Pressão de Abertura Genial — Travar até a primeira linha soar pronta para publicar"
   },
   {
     "id": "research_procrastination",
@@ -316,7 +390,9 @@
     "zh": "借口“再查最后1篇资料”逃避写字——狂开12个参考网页只为躲避打50个字",
     "ja": "調べ物という名の先延ばし——50文字書くのを避けるためだけに参考タブを12枚開く",
     "de": "Endlose „Noch 1 Tab“-Recherche: 12 Quellen lesen, um keine 50 Wörter tippen zu müssen",
-    "fr": "Procrastination par la recherche : lire 12 sources de plus pour éviter de taper 50 mots"
+    "fr": "Procrastination par la recherche : lire 12 sources de plus pour éviter de taper 50 mots",
+    "es": "Bucle de \"Una Pestaña Más\" — Leer 12 fuentes extra para evitar escribir 50 palabras",
+    "pt": "Pesquisa Infinita de \"Só Mais Uma Aba\" — Ler 12 fontes para fugir de digitar 50 palavras"
   },
   {
     "id": "audience_judgment_fear",
@@ -325,7 +401,9 @@
     "zh": "想象严厉审稿人盯屏——像有一万个苛刻老板、导师或网友正实时直播审视你的草稿",
     "ja": "厳しい読者の幻影——細かい上司や教授・ネットの批判者が今リアルタイムで見ている気がする",
     "de": "Imaginärer Kritiker-Blick eines strengen Chefs, Profs oder Kommentators beim Tippen",
-    "fr": "Regard du juge imaginaire (patron, prof ou commentateur) lisant chaque mot en direct"
+    "fr": "Regard du juge imaginaire (patron, prof ou commentateur) lisant chaque mot en direct",
+    "es": "Mirada del Crítico Imaginario — Imaginar un jefe, profesor o lector severo mirando en vivo",
+    "pt": "Olhar do Crítico Imaginário — Imaginar chefe, professor ou leitor severo assistindo ao vivo"
   },
   {
     "id": "blank_white_canvas",
@@ -334,7 +412,9 @@
     "zh": "面对惨白空页无纲可依——连3条最丑的骨架关键词都没列，直面一页空白发怵",
     "ja": "真っ白な紙面の威圧感——雑な構成メモ3行すら置かないまま白紙と睨めっこしている",
     "de": "Schneeweiße Seite ohne 3 grobe Stichworte als Gerüst wirkt schlicht einschüchternd",
-    "fr": "Page blanche intimidante abordée sans même 3 points d’ossature brouillons"
+    "fr": "Page blanche intimidante abordée sans même 3 points d’ossature brouillons",
+    "es": "Terror al Documento Vacío — Mirar una pantalla blanca sin un solo esquema sucio",
+    "pt": "Pavor da Tela Vazia — Encarar documento branco sem nenhum tópico rascunhado"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Écrire 5 min comme en parlant par message à un ami (« En gros ce que je veux dire c’est… ») sans touche Retour",
         "Utiliser « [TK] » pour tout chiffre ou lien manquant afin de ne jamais quitter la page pour fouiller le web"
       ]
+    },
+    "es": {
+      "T": "Bloqueo Fuerte — Usa \"[PD]\" para Huecos, Empieza en Sección 2 y Prohíbe Borrar 5 Min",
+      "D": "Estudios cognitivos de escritura muestran que redactar (divergente) y editar (convergente) compiten por la memoria de trabajo. Intentar ambos a la vez frena todo; un borrador deliberadamente feo pone arcilla en el torno.",
+      "S": "\"Permiso concedido para escribir el peor primer borrador durante 5 minutos. Siempre se edita una página sucia; jamás una en blanco.\"",
+      "L": [
+        "Salta la introducción por completo: escribe \"[INTRO LUEGO]\" y pon 3 viñetas sueltas del punto medio más fácil.",
+        "Redacta como enviando un audio a un amigo inteligente (\"Básicamente lo que quiero decir es...\") 5 min SIN Backspace.",
+        "Escribe \"[DATO]\" en cualquier cifra o cita faltante para no abrir pestañas que roben el hilo."
+      ]
+    },
+    "pt": {
+      "T": "Bloqueio Forte — Use \"[VER]\" nos Furos, Comece na Seção 2 e Proíba Apagar por 5 Min",
+      "D": "Estudos cognitivos de escrita mostram que rascunhar (divergente) e editar (convergente) disputam memória de trabalho. Fazer os dois juntos trava tudo; um rascunho feio põe argila na roda.",
+      "S": "\"Permissão dada para escrever o pior rascunho da vida por 5 minutos. Sempre dá para editar página bagunçada — nunca página em branco.\"",
+      "L": [
+        "Pule a introdução — digite \"[INTRO DEPOIS]\" e jogue 3 tópicos rascunhados do meio mais fácil.",
+        "Escreva como quem manda áudio a um amigo (\"Na real o que quero dizer é...\") 5 min SEM Backspace.",
+        "Digite \"[VER]\" no lugar de qualquer dado ou link faltante para não abrir abas que quebram o fluxo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Garder les onglets de recherche fermés pendant le premier jet de 10 min",
         "Ne relire et polir qu’une fois arrivé tout en bas de la page"
       ]
+    },
+    "es": {
+      "T": "Calentando Motores — Tira 3 Subtítulos Esqueleto Antes de Redactar",
+      "D": "En cuanto hay tres encabezados sucios en pantalla, el hechizo de la página vacía se rompe.",
+      "S": "\"Viñetas primero, borrador feo después, pulido nítido al final.\"",
+      "L": [
+        "Escribe 3 títulos provisionales en 60 segundos.",
+        "Mantén cerradas las pestañas de investigación durante el bloque de 10 minutos.",
+        "Corrige solo tras llegar al final de la página."
+      ]
+    },
+    "pt": {
+      "T": "Aquecendo — Jogue 3 Subtítulos Esqueleto Antes de Escrever Parágrafos",
+      "D": "Assim que três títulos rascunhados aparecem na tela, o feitiço da página vazia quebra na hora.",
+      "S": "\"Tópicos primeiro, rascunho feio depois, acabamento limpo por último.\"",
+      "L": [
+        "Escreva 3 cabeçalhos provisórios em 60 segundos.",
+        "Mantenha abas de pesquisa fechadas durante o bloco de 10 minutos.",
+        "Revise somente após chegar ao pé da página."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer d’utiliser des repères [TK] sans casser votre rythme",
         "Laisser une phrase entamée pour redémarrer sans effort demain",
         "Célébrer vos brouillons aboutis plutôt que de retoucher sans fin"
+      ]
+    },
+    "es": {
+      "T": "Flujo Sólido de Borrador — Buena Separación Creador/Editor",
+      "D": "Pones palabras en página rápido y pules con calma después.",
+      "S": "\"Impulso primero, refinamiento después.\"",
+      "L": [
+        "Sigue usando marcadores \"[DATO]\" mientras fluyes.",
+        "Deja una oración a medias para arrancar fácil mañana.",
+        "Celebra borradores terminados por encima del retoque eterno."
+      ]
+    },
+    "pt": {
+      "T": "Fluxo Sólido de Rascunho — Boa Separação Criador/Editor",
+      "D": "Você coloca ideias na página rápido e lapida com calma depois.",
+      "S": "\"Embalo primeiro, refinamento depois.\"",
+      "L": [
+        "Continue usando marcações \"[VER]\" durante o fluxo.",
+        "Deixe uma frase inacabada para engatar fácil amanhã.",
+        "Celebre textos concluídos acima de retoques sem fim."
       ]
     }
   }

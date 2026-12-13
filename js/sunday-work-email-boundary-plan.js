@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Kit de Límites de Correo Laboral en Fines de Semana | DopaBrain",
-    "heroTitle": "Kit de Límites de Correo Laboral en Fines de Semana",
-    "heroLead": "Frena los vistazos al chat el sábado con modo silencio y envíos programados al lunes.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Límites para Correos y Mensajes de Trabajo en Finde | DopaBrain",
+    "metaDesc": "¿Revisas Slack del trabajo \"solo 30 segundos\" el sábado y arruinas las siguientes 6 horas? Audita 5 fugas en local e instala horario silencioso y envío lunes 9 AM.",
+    "kicker": "RECUPERACIÓN LABORAL • LÍMITE DE CORREO EN FINDE Y TARDES",
+    "heroTitle": "Kit de Límites para Trabajo y Correos Fuera de Horario",
+    "heroLead": "¿Abres el chat laboral un minuto el fin de semana y se arruina todo el descanso? Evalúa 5 fugas en local y activa envío diferido al lunes 9 AM.",
+    "chip1": "5 Fugas Fuera de Hora",
+    "chip2": "Regla Envío Lunes 9 AM",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA INVASIONES FUERA DE HORARIO (1 = DESCONECTADO, 5 = SIEMPRE ACTIVO)",
+    "step1Title": "¿Cómo sigue colándose el trabajo en tus tardes y fines de semana?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Una regla de notificaciones que activaré antes del viernes 18:00 (100% local):",
+    "ctaBtn": "Crear Mi Protocolo de Desconexión de Finde",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE DERECHO A DESCONECTAR",
+    "noteTitle": "Mi Interruptor del Viernes 18:00",
+    "meterLabel": "Recuperación Real Fuera de Horario",
+    "scriptTitle": "Firma o Estado Cortés para Fijar Expectativas",
+    "stepsTitle": "3 Ajustes que Rescatan 48 Horas de Descanso Mental Real",
+    "stickyTitle": "¿La alerta constante en fines de semana drena tu energía semanal?",
+    "stickySub": "Haz gratis el Check de Burnout en 2 Min",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Kit de Limites de E-mail de Trabalho no Fim de Semana | DopaBrain",
-    "heroTitle": "Kit de Limites de E-mail de Trabalho no Fim de Semana",
-    "heroLead": "Pare de checar o Slack no sábado usando silêncio programado e envio agendado para segunda.",
-    "back": "← Wellness Lab"
+    "title": "Kit de Limites para E-mail e Chat de Trabalho no Finde | DopaBrain",
+    "metaDesc": "Espiando o Slack \"só 30 segundos\" no sábado de manhã e estragando as 6 horas seguintes? Audite 5 vazamentos localmente e ative envio agendado para segunda 9h.",
+    "kicker": "RECUPERAÇÃO NO TRABALHO • LIMITE DE E-MAIL FORA DO HORÁRIO",
+    "heroTitle": "Kit de Limites para E-mail e Chat Fora do Expediente",
+    "heroLead": "Uma olhadinha rápida no sábado estraga metade do seu fim de semana? Mapeie 5 brechas no navegador e trave envio agendado para segunda às 9h.",
+    "chip1": "5 Vazamentos de Folga",
+    "chip2": "Regra Segunda 9h",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE INVASÕES FORA DO HORÁRIO (1 = DESLIGADO, 5 = SEMPRE ON)",
+    "step1Title": "Como o trabalho continua entrando nas suas noites e fins de semana?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Uma regra de notificação que ativarei antes de sexta 18h (100% local):",
+    "ctaBtn": "Montar Meu Protocolo de Folga Real",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE DIREITO À DESCONEXÃO",
+    "noteTitle": "Minha Chave de Sexta 18h",
+    "meterLabel": "Recuperação Real Fora do Expediente",
+    "scriptTitle": "Frase Educada de Status para Alinhar Expectativas",
+    "stepsTitle": "3 Chaves que Devolvem 48 Horas de Descanso Mental Real",
+    "stickyTitle": "O alerta constante no fim de semana drena sua energia útil?",
+    "stickySub": "Faça grátis o Check de Burnout em 2 Min",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Wochenend- & Feierabend-Grenze für Job-Mails & Slack | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“我就瞄30秒”魔咒——周六早随手看眼工作群，结果对着周一才能处理的事焦虑一整天",
     "ja": "「30秒だけ確認」の呪い——土曜朝にSlackを開き月曜まで直せない件で半日気をもむ",
     "de": "Der „30-Sekunden-Blick“ am Samstag auf ein Problem, das ohnehin erst Montag lösbar ist",
-    "fr": "Le « coup d’œil de 30 s » samedi sur un sujet impossible à régler avant lundi"
+    "fr": "Le « coup d’œil de 30 s » samedi sur un sujet impossible à régler avant lundi",
+    "es": "El \"Vistazo de 30 Segundos\" — Abrir Slack el sábado y angustiarte por algo irresoluble hasta lunes",
+    "pt": "A \"Espiadinha de 30 Segundos\" — Abrir chat sábado de manhã e travar num problema só da segunda"
   },
   {
     "id": "bedtime_badge_red",
@@ -307,7 +379,9 @@
     "zh": "首屏红色未读角标——每次查天气看短信都顺带被工作未读数刺痛神经",
     "ja": "ホーム画面の赤い未読バッジ——天気や私用連絡を見るたびに業務メール数が視界に入る",
     "de": "Rote Badges am Startbildschirm bei jedem Blick aufs Wetter oder private SMS",
-    "fr": "Pastilles rouges sur l’écran d’accueil vues à chaque regard sur le téléphone"
+    "fr": "Pastilles rouges sur l’écran d’accueil vues à chaque regard sur le téléphone",
+    "es": "Globos Rojos en Pantalla Principal — Ver correos pendientes cada vez que miras el clima",
+    "pt": "Bolinhas Vermelhas na Tela Inicial — Ver contadores de trabalho toda vez que checa o clima"
   },
   {
     "id": "guilty_weekend_reply",
@@ -316,7 +390,9 @@
     "zh": "周末愧疚秒回“驯化”了他人期待——周日下午回复一次，无意中让对方以为你随叫随到",
     "ja": "日曜の即レス習慣——良かれと思って休日に返してしまい「いつでも捕まる人」と認識させる",
     "de": "Wochenend-Erwartungen trainieren: durch Sonntags-Antworten ständige Erreichbarkeit signalisieren",
-    "fr": "Éduquer à l’urgence : répondre le dimanche et laisser croire qu’on est toujours disponible"
+    "fr": "Éduquer à l’urgence : répondre le dimanche et laisser croire qu’on est toujours disponible",
+    "es": "Entrenar Expectativas en Finde — Responder en domingo señalando disponibilidad constante",
+    "pt": "Treinar Expectativa no Finde — Responder no domingo sinalizando plantão permanente"
   },
   {
     "id": "laptop_in_livingroom",
@@ -325,7 +401,9 @@
     "zh": "工作电脑摆在客厅桌面上——周末每次走过都触发半开机警觉神经反应",
     "ja": "リビングに置きっぱなしの仕事PC——休日に目に入るたび交感神経が半分オンのままになる",
     "de": "Offener Dienst-Laptop auf dem Tisch hält das Nervensystem das ganze Wochenende auf Standby",
-    "fr": "PC pro visible sur la table du salon maintenant le système nerveux en semi-veille"
+    "fr": "PC pro visible sur la table du salon maintenant le système nerveux en semi-veille",
+    "es": "Laptop Abierta en la Sala — Recordatorio visual manteniendo el sistema nervioso medio trabajando",
+    "pt": "Notebook Aberto na Sala — Estímulo visual mantendo o sistema nervoso meio ligado"
   },
   {
     "id": "vague_emergency_channel",
@@ -334,7 +412,9 @@
     "zh": "没有独立拆分“真·911急事”通道——分不清普通FYI通知与真正救火，只能全开监控",
     "ja": "緊急連絡ルート未分離——ただの共有と本当の緊急を分けられず全部チェックしてしまう",
     "de": "Kein eigener Notfall-Kanal: alles durchsehen müssen, weil echte Krisen nicht getrennt sind",
-    "fr": "Aucun canal distinct pour les vraies urgences obligeant à tout surveiller"
+    "fr": "Aucun canal distinct pour les vraies urgences obligeant à tout surveiller",
+    "es": "Sin Canal Claro de Urgencia Real — Revisar todo por no separar emergencias reales de mensajes informativos",
+    "pt": "Sem Canal Claro de Emergência Real — Conferir tudo por não separar 190 real de recado comum"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Programmer tout brouillon du week-end en « Envoi différé lundi 9h05 » sans déclencher d’échanges",
         "Fermer et ranger l’ordinateur pro hors de vue dès vendredi 18h"
       ]
+    },
+    "es": {
+      "T": "Desborde Continuo — Programa Horas Silenciosas, Oculta Apps y Usa Envío Lunes 9 AM",
+      "D": "La investigación en recuperación laboral (Sonnentag) demuestra que la desconexión psicológica fuera de horario predice el vigor del lunes; incluso 2 minutos de vistazo el sábado rompen esa desconexión por horas.",
+      "S": "\"Nota: Desconecto tardes y fines de semana para recargar; ante cualquier urgencia real por favor llamar/SMS, y si no responderé con gusto el lunes a las 9:00 AM.\"",
+      "L": [
+        "Activa Horas Silenciosas automáticas (vie 18:00 – lun 9:00) y saca iconos laborales de tu primera pantalla.",
+        "Si redactas una idea en finde, usa \"Programar envío → Lunes 9:05 AM\" para no abrir ping-pong el domingo.",
+        "Cierra y guarda la laptop fuera de vista el viernes a las 18:00 para recuperar tu casa."
+      ]
+    },
+    "pt": {
+      "T": "Transbordamento Contínuo — Programe Modo Silencioso, Oculte Apps e Agende Envio Segunda 9h",
+      "D": "Pesquisas de recuperação laboral (Sonnentag) mostram que desapego psicológico fora do expediente é o #1 preditor de vigor na segunda — até 2 minutos espiando no sábado quebram o desligamento por horas.",
+      "S": "\"Obs.: Desconecto noites e fins de semana para recarregar — em caso realmente urgente ligue/SMS; no mais respondo segunda às 9h!\"",
+      "L": [
+        "Ative Horário Silencioso automático (sex 18h – seg 9h) e tire ícones de trabalho da tela inicial.",
+        "Se rascunhar ideia no fim de semana, clique em \"Agendar envio → Segunda 9h05\" para não iniciar ping-pong.",
+        "Feche e guarde o notebook fora de vista sexta às 18h para o lar voltar a ser seu."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Garder ordinateur et mobile pro hors de la chambre",
         "Définir un seul canal téléphonique pour les vraies urgences"
       ]
+    },
+    "es": {
+      "T": "Casi Desconectado — Cambia Vistazos Rápidos por Envío Lunes 9 AM",
+      "D": "Quitar los puntos rojos de la pantalla de inicio sella la última fuga del fin de semana.",
+      "S": "\"Fines de semana descansados producen lunes más nítidos.\"",
+      "L": [
+        "Desactiva globos rojos de no leídos en el correo laboral.",
+        "Deja teléfono o portátil laboral fuera del dormitorio.",
+        "Define un único canal de llamada real para emergencias verdaderas."
+      ]
+    },
+    "pt": {
+      "T": "Quase Desligado — Troque Espiadinhas por Envio Agendado na Segunda 9h",
+      "D": "Tirar bolinhas vermelhas de não lidos fecha a última fresta do descanso de fim de semana.",
+      "S": "\"Fins de semana descansados geram segundas mais afiadas.\"",
+      "L": [
+        "Desligue selos vermelhos de contagem no e-mail profissional.",
+        "Deixe celular ou notebook da empresa fora do quarto.",
+        "Combine um único canal de ligação para urgências reais."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer l’envoi différé du lundi comme bon exemple collectif",
         "Profiter de matinées de week-end légères en écrans",
         "Conserver votre rituel de coupure du vendredi soir"
+      ]
+    },
+    "es": {
+      "T": "Desconexión Psicológica Limpia — Descanso Real Fuera de Horario",
+      "D": "Tus límites protegen descanso genuino y normas sanas de equipo.",
+      "S": "\"Cuando cierro sesión, descanso de verdad.\"",
+      "L": [
+        "Sigue dando ejemplo programando envíos para el lunes.",
+        "Disfruta mañanas de fin de semana lejos de pantallas.",
+        "Cuida tu ritual de cierre del viernes."
+      ]
+    },
+    "pt": {
+      "T": "Desapego Psicológico Limpo — Descanso Real na Folga",
+      "D": "Seus limites protegem recuperação genuína e normas saudáveis no time.",
+      "S": "\"Quando desligo, estou realmente fora.\"",
+      "L": [
+        "Continue dando exemplo com agendamento de envios para segunda.",
+        "Curta manhãs de sábado e domingo leves e sem telas.",
+        "Proteja seu ritual de fechamento na sexta."
       ]
     }
   }

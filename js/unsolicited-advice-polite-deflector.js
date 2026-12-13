@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Frases Elegantes Contra Consejos No Pedidos | DopaBrain",
-    "heroTitle": "Frases Elegantes Contra Consejos No Pedidos",
-    "heroLead": "Cierra sermones en 10 segundos sin discutir usando respuestas amables de cambio de tema.",
-    "back": "← Wellness Lab"
+    "title": "Frases Corteses para Desviar Consejos No Pedidos y Límites | DopaBrain",
+    "metaDesc": "¿Cansado de parientes, colegas o conocidos dando sermones sobre carrera, crianza o vida sin haberles preguntado? Copia en local respuestas amables que cambian el tema.",
+    "kicker": "LÍMITES SERENOS • DESVÍO CORTÉS DE CONSEJOS NO PEDIDOS",
+    "heroTitle": "Desvío Cortés de Consejos No Pedidos y Límites",
+    "heroLead": "¿Familiares o conocidos te dan lecciones sobre trabajo, pareja o salud sin pedir opinión? Copia en tu navegador giros amables que cierran el sermón en 10 segundos.",
+    "chip1": "5 Trampas de Sermón",
+    "chip2": "Giros Elegantes",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • DETECTA QUÉ TE DESGASTA EN CONSEJOS NO PEDIDOS (1 = FÁCIL, 5 = AGOTADOR)",
+    "step1Title": "¿Qué tipo de \"consejo por tu bien\" te desgasta más?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: El tema recurrente sobre el que suelen darte sermones (100% local):",
+    "ctaBtn": "Crear Mis Frases Elegantes de Desvío",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE GIRO SIN DEBATE",
+    "noteTitle": "Tema Protegido de Mi Vida",
+    "meterLabel": "Paz en la Conversación",
+    "scriptTitle": "Frase Amable Inmunizada + Cambio de Tema (Copiar)",
+    "stepsTitle": "3 Pasos que Cierran Sermones No Pedidos en 10 Segundos",
+    "stickyTitle": "¿Los comentarios invasivos dejan tu sistema nervioso acelerado horas?",
+    "stickySub": "Haz gratis el Check HSP de Sensibilidad en 2 Min",
+    "stickyBtn": "Test HSP →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Frases Educadas Contra Conselhos Não Pedidos | DopaBrain",
-    "heroTitle": "Frases Educadas Contra Conselhos Não Pedidos",
-    "heroLead": "Encerre palestras indesejadas em 10 segundos sem briga com desvios leves de assunto.",
-    "back": "← Wellness Lab"
+    "title": "Desvio Educado de Conselhos Não Pedidos e Limites | DopaBrain",
+    "metaDesc": "Cansado de parentes, colegas ou conhecidos dando palestra sobre carreira, filhos ou vida sem ninguém perguntar? Copie localmente falas gentis que mudam de assunto.",
+    "kicker": "LIMITES CALMOS • DESVIO EDUCADO DE PALPITES",
+    "heroTitle": "Desvio Educado de Conselhos Não Pedidos e Palpites",
+    "heroLead": "Parentes ou conhecidos dão lição de moral sem você pedir opinião? Copie no navegador respostas leves que encerram o sermão em 10 segundos sem briga.",
+    "chip1": "5 Armadilhas de Sermão",
+    "chip2": "Viradas Elegantes",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA O QUE CANSA NOS PALPITES ALHEIOS (1 = LEVE, 5 = ESGOTANTE)",
+    "step1Title": "Que tipo de \"conselho pro seu bem\" desgasta mais você?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: O assunto recorrente em que vivem dando palpite (100% local):",
+    "ctaBtn": "Montar Minhas Falas Elegantes de Desvio",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE DESVIO SEM DEBATE",
+    "noteTitle": "Assunto Protegido da Minha Vida",
+    "meterLabel": "Paz na Conversa",
+    "scriptTitle": "Fala Gentil Blindada + Troca de Assunto (Copiar)",
+    "stepsTitle": "3 Passos que Encerram Palestras Não Pedidas em 10 Segundos",
+    "stickyTitle": "Comentários invasivos deixam seu sistema nervoso ligado horas depois?",
+    "stickySub": "Faça grátis o Check HSP em 2 Min",
+    "stickyBtn": "Teste HSP →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Ungefragte Ratschläge höflich abprallen lassen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "落入 JADE 自证陷阱——花20分钟向对方证明、争辩、防守、解释你的私人决定",
     "ja": "JADEの罠 — 正当化・反論・防衛・説明に20分費やしてしまう",
     "de": "JADE-Falle — 20 Min rechtfertigen, argumentieren, verteidigen & erklären",
-    "fr": "Piège JADE — Passer 20 min à justifier, argumenter, défendre et expliquer vos choix"
+    "fr": "Piège JADE — Passer 20 min à justifier, argumenter, défendre et expliquer vos choix",
+    "es": "Trampa JADE — Justificar, discutir, defender o explicar tus decisiones privadas 20 minutos",
+    "pt": "Armadilha JADE — Justificar, discutir, defender ou explicar escolhas íntimas por 20 minutos"
   },
   {
     "id": "vent_vs_fix",
@@ -307,7 +379,9 @@
     "zh": "吐槽变“听课”——本来只想倒倒苦水，对方立刻摆出10步指导方案",
     "ja": "愚痴が説教へ — ただ聞いてほしかっただけなのに10段階の改善策を押し付けられる",
     "de": "Dampf ablassen wird Vortrag — Aus kleinem Seufzer folgt eine 10-Schritte-Belehrung",
-    "fr": "Défouloir transformé en cours — Confier un petit tracas et recevoir un plan en 10 leçons"
+    "fr": "Défouloir transformé en cours — Confier un petit tracas et recevoir un plan en 10 leçons",
+    "es": "Desahogo Convertido en Sermón — Contar una molestia menor y recibir 10 pasos no pedidos",
+    "pt": "Desabafo Que Vira Palestra — Contar uma frustração leve e receber 10 ordens não pedidas"
   },
   {
     "id": "for_your_own_good",
@@ -316,7 +390,9 @@
     "zh": "“都是为你好”绑架——担心如果不礼貌地假装赞同就会显得不知好歹",
     "ja": "「あなたのため」圧 — 頷くフリをしないと失礼に思われそうで苦しい",
     "de": "„Nur zu deinem Besten“-Schuld — Sorge, unhöflich zu wirken ohne Nicken",
-    "fr": "Chantage du « pour ton bien » — Peur de paraître impoli sans acquiescer"
+    "fr": "Chantage du « pour ton bien » — Peur de paraître impoli sans acquiescer",
+    "es": "Culpa del \"Es Por Tu Bien\" — Sentirte descortés si no finges estar de acuerdo",
+    "pt": "Culpa do \"É Pro Seu Bem\" — Sentir grosseria por não fingir concordância educada"
   },
   {
     "id": "repeated_boundary_test",
@@ -325,7 +401,9 @@
     "zh": "每次见面必旧调重弹——同一个亲戚或熟人月月拿同一件事教育你",
     "ja": "毎回の定例説教 — 同じ親戚や知人が毎月のように同じ話題を持ち出してくる",
     "de": "Monatliche Wiederholung — Dieselbe Person wärmt jeden Monat dasselbe Thema auf",
-    "fr": "Sermon récurrent — Le même proche remet votre choix sur le tapis tous les mois"
+    "fr": "Sermon récurrent — Le même proche remet votre choix sur le tapis tous les mois",
+    "es": "Mismo Sermón en Cada Visita — El mismo familiar o colega insistiendo mes tras mes",
+    "pt": "Mesmo Sermão Toda Visita — O mesmo parente ou colega revisitando sua escolha todo mês"
   },
   {
     "id": "lingering_rumination",
@@ -334,7 +412,9 @@
     "zh": "事后洗澡反复懊恼——聊完好几个小时还在脑子里重演当初应该怎么狠狠怼回去",
     "ja": "ひとり反省・反論リプレイ — 会話が終わった後もシャワー中など何時間も言い返しを反芻する",
     "de": "Dusche-Grübelei — Stundenlang danach scharfe Konter im Kopf durchspielen",
-    "fr": "Rejeu sous la douche — Répéter mentalement de bonnes répliques des heures après"
+    "fr": "Rejeu sous la douche — Répéter mentalement de bonnes répliques des heures après",
+    "es": "Discusión en la Ducha — Ensayar respuestas afiladas horas después de terminar la charla",
+    "pt": "Briga no Chuveiro — Ensaiar respostas afiadas horas depois de o papo acabar"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Enchaînez 5 mots aimables (« Merci pour l’intention, tout va bien ! ») + une vraie question sur EUX.",
         "Avant de vous confier à un ami, précisez : « Tu as 2 min pour m’écouter vider mon sac sans chercher de solution ? »"
       ]
+    },
+    "es": {
+      "T": "Fatiga Alta de Sermones — Suelta Explicaciones (Cero JADE) y Usa \"Gracias, Lo Tenemos Cubierto + Pregunta\"",
+      "D": "Debatir consejos no pedidos solo da más cuerda para seguir opinando. Un reconocimiento cálido de una frase seguido al instante por una pregunta sobre la otra persona termina el sermón con elegancia.",
+      "S": "\"¡Gracias por el cariño de compartir tu vista! Ya estamos contentos con el plan que elegimos. Por cierto, ¿cómo salió tu [viaje/proyecto/finde]?\"",
+      "L": [
+        "Nunca entres a JADE (Justificar, Discutir, Defender, Explicar): tus elecciones no requieren aprobación de comité.",
+        "Combina 5 palabras amables (\"¡Agradezco la idea — todo listo!\") con una pregunta inmediata sobre ELLOS.",
+        "Al desahogarte con amigos, aclara antes: \"¿Tienes 2 minutos solo para escucharme? Hoy no busco soluciones.\""
+      ]
+    },
+    "pt": {
+      "T": "Cansaço Alto de Sermões — Corte Explicações (Zero JADE) e Use \"Obrigado, Já Resolvi + Pergunta\"",
+      "D": "Debater palpite não pedido só dá mais corda para continuar. Um agradecimento gentil de 1 frase seguido na hora por uma pergunta sobre o outro encerra a palestra com classe.",
+      "S": "\"Obrigado pelo carinho de compartilhar sua visão — estamos felizes com o plano que escolhemos. Aliás, como ficou aquela sua [viagem/obra/fim de semana]?\"",
+      "L": [
+        "Nunca entre no JADE (Justificar, Discutir, Defender, Explicar) — sua vida não precisa de aprovação de banca.",
+        "Junte 5 palavras simpáticas (\"Agradeço a ideia — tudo certo!\") a uma pergunta imediata sobre ELES.",
+        "Ao desabafar com amigos, avise antes: \"Tem 2 minutos só pra me ouvir? Hoje não quero soluções.\""
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Bifurquez tout de suite par une vraie question.",
         "Ne partagez vos plans sensibles qu’une fois décidés."
       ]
+    },
+    "es": {
+      "T": "Fricción Moderada — Ten Lista 1 Frase de Giro y Pide Escucha Desde el Inicio",
+      "D": "Una sonrisa ligera y cambio de tema cuidan las reuniones familiares sin ceder tu autonomía.",
+      "S": "\"¡Buen punto — lo tendré en cuenta! Hablando de eso, ¿ya probaste aquel sitio nuevo?\"",
+      "L": [
+        "Usa curiosidad neutra (\"¡Qué ángulo interesante!\") sin prometer seguir el consejo.",
+        "Cambia de asunto con una pregunta genuina.",
+        "Comparte planes delicados solo cuando ya estén decididos."
+      ]
+    },
+    "pt": {
+      "T": "Atrito Moderado — Deixe 1 Virada Gentil Pronta e Peça Escuta Logo no Início",
+      "D": "Um sorriso leve + troca de assunto preserva encontros sem abrir mão da sua autonomia.",
+      "S": "\"Ângulo interessante — vou guardar aqui! Falando nisso, já foi naquele lugar novo?\"",
+      "L": [
+        "Use curiosidade neutra (\"Pensamento interessante!\") sem prometer seguir.",
+        "Troque o assunto com uma pergunta genuína.",
+        "Conte planos sensíveis apenas depois que já estiverem decididos."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez votre pirouette courte en poche pour les fêtes.",
         "Demandez conseil uniquement aux personnes dont vous admirez les résultats.",
         "Lâchez vite prise après l’échange sans ruminer."
+      ]
+    },
+    "es": {
+      "T": "Temple Cortés de Límites — Autonomía Tranquila",
+      "D": "Filtras con soltura aportes útiles de sermones invasivos.",
+      "S": "\"Puedo escuchar una opinión sin adoptarla.\"",
+      "L": [
+        "Ten a mano tu giro de 1 línea para reuniones festivas.",
+        "Pide consejo deliberadamente solo a quien admires en ese ámbito.",
+        "Suelta rápido el repaso mental tras la charla."
+      ]
+    },
+    "pt": {
+      "T": "Firmeza Elegante nos Limites — Autonomia Tranquila",
+      "D": "Você separa facilmente conselho útil de palestra invasiva.",
+      "S": "\"Posso ouvir uma opinião sem precisar adotá-la.\"",
+      "L": [
+        "Guarde sua frase curta de desvio para festas de família.",
+        "Peça conselho de propósito apenas a quem você admira naquela área.",
+        "Solte rápido o replay mental após a conversa."
       ]
     }
   }

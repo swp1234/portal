@@ -155,74 +155,82 @@
     "metaDesc": "日照不足による朝の重だるさと1月の気力低下を、朝の光アンカーで整えます。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Plan de Energía para Mañanas Oscuras de Invierno y Enero | DopaBrain",
+    "metaDesc": "¿Despiertas sin fuerzas en mañanas oscuras o temes el bajón de enero? Audita 5 fugas circadianas invernales en local y crea una rutina de luz y energía matinal.",
+    "kicker": "BIENESTAR INVIERNO 2026–2027 • LUZ CIRCADIANA Y ENERGÍA",
+    "heroTitle": "Plan de Energía para Mañanas Oscuras y Solsticio de Invierno",
+    "heroLead": "¿Cuesta arrancar cuando amanece de noche y baja el ánimo en invierno? Evalúa 5 fugas circadianas en local y diseña un protocolo realista de luz matinal y energía.",
+    "chip1": "5 Fugas Invernales",
+    "chip2": "Ancla de Luz Matinal",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA SEÑALES CIRCADIANAS DE INVIERNO (1 = FIRME, 5 = APAGADO)",
+    "step1Title": "¿Cómo están afectando los días cortos y oscuros a tu sueño y ánimo hoy?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Mi ancla de 10 minutos de luz matinal o movimiento esta semana (100% local):",
+    "ctaBtn": "Crear Mi Plan Circadiano de Invierno",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE LUZ Y ENERGÍA DICIEMBRE–ENERO",
+    "noteTitle": "Mi Ancla Matinal de Luz",
+    "meterLabel": "Alineación Circadiana Invernal",
+    "scriptTitle": "Reencuadre Invernal Amable (Biología, No Pereza)",
+    "stepsTitle": "3 Pasos con Evidencia para Vencer el Letargo de Días Cortos",
+    "stickyTitle": "Acompaña el cierre de tarde invernal con sonidos cálidos y tranquilos",
+    "stickySub": "Abre gratis Ruido Blanco y Ruido Marrón",
+    "stickyBtn": "Ruido Blanco →",
     "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartir herramienta",
-    "faqTitle": "Preguntas frecuentes",
-    "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
-    "privacy": "Privacidad",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
-    "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Plan de Energía Invernal y Blue Monday 2027 | DopaBrain",
-    "heroTitle": "Plan de Energía Invernal y Blue Monday 2027",
-    "heroLead": "Combate las mañanas oscuras de invierno y el bajón de enero con anclajes de luz circadiana.",
-    "metaDesc": "Combate las mañanas oscuras de invierno y el bajón de enero con anclajes de luz circadiana."
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Plano de Energia para Manhãs Escuras de Inverno e Janeiro | DopaBrain",
+    "metaDesc": "Acordando sem energia em manhãs escuras ou sentindo o peso de janeiro? Audite 5 desvios circadianos no navegador e monte uma rotina de luz e disposição.",
+    "kicker": "BEM-ESTAR DE INVERNO 2026–2027 • LUZ CIRCADIANA E ENERGIA",
+    "heroTitle": "Plano de Energia para Manhãs Escuras e Solstício de Inverno",
+    "heroLead": "Pesado para sair da cama em dias escuros ou com queda de humor sazonal? Avalie 5 ralos circadianos no navegador e crie um plano prático de luz matinal.",
+    "chip1": "5 Ralos Sazonais",
+    "chip2": "Âncora de Luz Matinal",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SINAIS DE LUZ E HUMOR (1 = ESTÁVEL, 5 = APAGADO)",
+    "step1Title": "Como os dias curtos e escuros estão pesando no seu sono e ânimo hoje?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Minha âncora de 10 minutos de luz matinal ou caminhada nesta semana (100% local):",
+    "ctaBtn": "Montar Meu Plano Circadiano de Inverno",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE LUZ E ENERGIA DEZEMBRO–JANEIRO",
+    "noteTitle": "Minha Âncora Matinal de Luz",
+    "meterLabel": "Alinhamento Circadiano Sazonal",
+    "scriptTitle": "Reenquadramento Gentil (Biologia, Não Preguiça)",
+    "stepsTitle": "3 Passos com Evidência para Vencer o Peso dos Dias Escuros",
+    "stickyTitle": "Combine o fim de tarde acolhedor com sons ambientes suaves",
+    "stickySub": "Abra grátis Ruído Branco e Marrom",
+    "stickyBtn": "Ruído Branco →",
     "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
-    "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartilhar",
-    "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
-    "privacy": "Privacidade",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
-    "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Plano de Energia de Inverno e Blue Monday 2027 | DopaBrain",
-    "heroTitle": "Plano de Energia de Inverno e Blue Monday 2027",
-    "heroLead": "Supere manhãs escuras e a queda de humor de janeiro com âncoras de luz circadiana locais.",
-    "metaDesc": "Supere manhãs escuras e a queda de humor de janeiro com âncoras de luz circadiana locais."
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -443,7 +451,9 @@
     "zh": "漆黑晨起惰性 — 天没亮大脑仍以为是深夜，反复按掉闹钟",
     "ja": "暗い朝の起床慣性 — 外が暗く脳が夜と錯覚しスヌーズを繰り返す",
     "de": "Dunkelheits-Aufwachträgheit — Mehrfaches Schlummern, weil das Gehirn noch Nacht vermutet",
-    "fr": "Inertie du réveil dans le noir — Répéter le réveil car le cerveau croit qu’il fait encore nuit"
+    "fr": "Inertie du réveil dans le noir — Répéter le réveil car le cerveau croit qu’il fait encore nuit",
+    "es": "Despertar en Oscuridad Total — Posponer la alarma 3+ veces porque el cerebro cree que sigue de noche",
+    "pt": "Acordar no Escuro Total — Apertar soneca 3+ vezes porque o cérebro acha que ainda é noite"
   },
   {
     "id": "indoor_all_day",
@@ -452,7 +462,9 @@
     "zh": "全天缺少自然日光 — 上下班都待在室内，几乎没接触过室外天光",
     "ja": "日中の自然光不足 — 室内にこもり屋外の空の光を浴びないまま日没を迎える",
     "de": "Null Tageslicht im Freien — Den ganzen Tag drinnen ohne echtes Himmelslicht",
-    "fr": "Zéro lumière naturelle — Passer la journée à l’intérieur sans vraie lumière du jour"
+    "fr": "Zéro lumière naturelle — Passer la journée à l’intérieur sans vraie lumière du jour",
+    "es": "Cero Luz Natural Exterior — Ir y volver de estudiar o trabajar sin ver cielo abierto real",
+    "pt": "Zero Luz Natural Externa — Sair e voltar do trabalho sem pegar céu aberto real"
   },
   {
     "id": "4pm_sunset_dip",
@@ -461,7 +473,9 @@
     "zh": "下午四点日落低谷 — 天色一早变暗，情绪和专注力瞬间下坠",
     "ja": "午後4時の日没ダウン — 早く暗くなるにつれ気分と集中力が急降下する",
     "de": "16-Uhr-Dämmerungsknick — Energie und Stimmung sacken bei frühem Sonnenuntergang ab",
-    "fr": "Coup de mou de 16h — Énergie et moral qui chutent dès la tombée précoce de la nuit"
+    "fr": "Coup de mou de 16h — Énergie et moral qui chutent dès la tombée précoce de la nuit",
+    "es": "Bajón de las 16:00 al Anochecer — Caída brusca de energía apenas oscurece temprano",
+    "pt": "Queda das 16h ao Anoitecer — Energia e humor desabando assim que escurece cedo"
   },
   {
     "id": "carb_caffeine_loop",
@@ -470,7 +484,9 @@
     "zh": "晚间咖啡因与高碳水循环 — 下午四点后靠咖啡硬撑冬日昏沉，反而毁掉夜眠",
     "ja": "遅いカフェイン依存 — 午後の眠気をしのぐ4時以降のコーヒーで夜の睡眠が乱れる",
     "de": "Spätes Koffein & Heißhunger — Kaffee nach 16 Uhr gegen Winternebel stört den Nachtschlaf",
-    "fr": "Boucle caféine tardive — Café après 16h contre la brume hivernale qui sabote la nuit"
+    "fr": "Boucle caféine tardive — Café après 16h contre la brume hivernale qui sabote la nuit",
+    "es": "Bucle de Café Tardío y Carbohidratos — Tomar café a las 16:00 para empujar la niebla",
+    "pt": "Ciclo de Café Tarde e Doces — Recorrer a café às 16h para empurrar o nevoeiro"
   },
   {
     "id": "hibernation_isolation",
@@ -479,7 +495,9 @@
     "zh": "冬日蛰伏孤立 — 因为怕冷取消散步和轻松聚会，心情越来越沉",
     "ja": "冬の引きこもり習慣 — 寒さを理由に散歩や軽い予定まで全部やめて気分が沈む",
     "de": "Winter-Rückzug — Spaziergänge und ruhige Treffen wegen Kälte komplett streichen",
-    "fr": "Isolement hivernal — Annuler marches et petites sorties à cause du froid"
+    "fr": "Isolement hivernal — Annuler marches et petites sorties à cause du froid",
+    "es": "Aislamiento por Frío — Cancelar paseos y planes tranquilos por el frío exterior",
+    "pt": "Isolamento pelo Frio — Cancelar caminhadas e planos leves por causa do tempo frio"
   }
 ];
   var TIERS = {
@@ -531,6 +549,22 @@
       "Allumez une lumière vive (ou lampe 10 000 lux) dès le réveil tant qu’il fait nuit.",
       "Sortez 10 minutes à midi même par temps couvert (10× plus lumineux que l’intérieur).",
       "Gardez un écart de réveil inférieur à 45 minutes le week-end."
+    ],
+    "esT": "Desfase Invernal Fuerte — Ancla Luz Intensa Dentro de los 30 Min Tras Despertar",
+    "esD": "Las mañanas oscuras retrasan el apagado de la melatonina causando pesadez y ánimo bajo. Recibir luz brillante en los 30 minutos posteriores al despertar es el reinicio biológico más rápido.",
+    "esS": "\"Mi lentitud en invierno es una respuesta circadiana predecible a la falta de luz, no falta de carácter. Daré luz clara a mis ojos primero.\"",
+    "esL": [
+      "Enciende luz general intensa (o lámpara de 10,000 lux) apenas despiertes mientras siga oscuro afuera.",
+      "Sal 10 minutos al exterior al mediodía incluso con nubes (el cielo exterior es 10 veces más brillante que el interior).",
+      "Mantén tu despertar dentro de 45 minutos el fin de semana para evitar jet lag invernal."
+    ],
+    "ptT": "Desvio Circadiano Forte — Pegue Luz Forte em Até 30 Min Após Acordar",
+    "ptD": "Manhãs escuras atrasam o corte de melatonina gerando moleza e queda de humor. Luz clara interna ou externa em até 30 minutos ao acordar é o reset biológico mais rápido.",
+    "ptS": "\"Minha lentidão no frio é resposta previsível do relógio biológico à pouca luz, não preguiça. Vou dar luz clara aos olhos primeiro.\"",
+    "ptL": [
+      "Acenda luz forte no quarto (ou luminária de 10.000 lux) logo ao acordar enquanto ainda está escuro.",
+      "Saia 10 minutos ao ar livre ao meio-dia mesmo com nuvens (céu externo é 10x mais forte que lâmpada).",
+      "Mantenha o despertar dentro de 45 minutos no fim de semana para evitar jet lag sazonal."
     ]
   },
   "mid": {
@@ -581,6 +615,22 @@
       "Prenez une pause de 10 minutes près d’une fenêtre ou dehors chaque jour.",
       "Arrêtez la caféine 8 à 10 heures avant le coucher.",
       "Créez un rituel cocooning à 17h (tisane, lampe chaude, musique douce)."
+    ],
+    "esT": "Bajón Estacional Leve — Fija Luz de Mediodía y Luz Cálida a las 17:00",
+    "esD": "Una pausa breve bajo el cielo al mediodía más lámparas cálidas al atardecer vuelven acogedoras las tardes de invierno.",
+    "esS": "\"Mañanas luminosas para energía, lámparas cálidas al caer la tarde para calma.\"",
+    "esL": [
+      "Haz una llamada o café cerca de una ventana soleada o caminando afuera.",
+      "Corta la cafeína 8–10 horas antes de dormir para cuidar el sueño profundo.",
+      "Agrega un ritual acogedor a las 17:00 (infusión tibia, lámpara suave, música tranquila)."
+    ],
+    "ptT": "Queda Sazonal Leve — Trave Luz de Meio-Dia e Abajures Quentes às 17h",
+    "ptD": "Pequena pausa ao sol do meio-dia somada a iluminação acolhedora ao entardecer deixa a noite confortável em vez de pesada.",
+    "ptS": "\"Manhãs claras para energia, luzes baixas e mornas ao pôr do sol para calma.\"",
+    "ptL": [
+      "Faça uma ligação ou café perto de janela ensolarada ou lá fora.",
+      "Corte a cafeína 8–10 horas antes de dormir para proteger sono fundo.",
+      "Crie um ritual aconchegante às 17h (chá quente, abajur, som calmo)."
     ]
   },
   "high": {
@@ -631,6 +681,22 @@
       "Poursuivez votre marche de midi tout au long de janvier.",
       "Associez vos matins de week-end à la lumière et au mouvement doux.",
       "Si la baisse d’énergie dure plus de 2 semaines, consultez sereinement un professionnel."
+    ],
+    "esT": "Ritmo Invernal Estable — Buenas Anclas de Luz y Sueño",
+    "esD": "Tus hábitos de luz y movimiento mantienen la energía notablemente estable en meses oscuros.",
+    "esS": "\"El invierno pide luz firme y ritmo amable: estoy honrando ambos.\"",
+    "esL": [
+      "Mantén tu caminata de mediodía activa durante enero.",
+      "Combina mañanas de fin de semana con luz natural y movimiento.",
+      "Si el desánimo persiste 2+ semanas pese a buenos hábitos, consulta a un profesional."
+    ],
+    "ptT": "Ritmo Sazonal Firme — Boas Âncoras de Luz e Sono",
+    "ptD": "Seus hábitos de luz e movimento sustentam energia e bom humor mesmo nos meses escuros.",
+    "ptS": "\"Dias escuros pedem luz consistente e ritmo gentil — estou honrando os dois.\"",
+    "ptL": [
+      "Mantenha sua caminhada de meio-dia ativa durante janeiro.",
+      "Junte manhãs de fim de semana com luz natural e movimento.",
+      "Se o desânimo durar 2+ semanas apesar da luz, converse com um profissional de saúde."
     ]
   }
 };
@@ -645,7 +711,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

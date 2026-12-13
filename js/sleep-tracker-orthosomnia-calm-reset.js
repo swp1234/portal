@@ -171,16 +171,86 @@
     "stickyBtn": "雨音を聴く →"
   },
   "es": {
-    "title": "Reset de Ansiedad por Puntuación de Sueño (Ortosomnia) | DopaBrain",
-    "heroTitle": "Reset de Ansiedad por Puntuación de Sueño (Ortosomnia)",
-    "heroLead": "Rompe la obsesión por los gráficos del reloj inteligente con un reset corporal de 7 días.",
-    "back": "← Wellness Lab"
+    "title": "Reinicio de Ansiedad por Puntuación de Sueño (Ortosomnia) | DopaBrain",
+    "metaDesc": "¿Despiertas bien hasta que el reloj marca \"Sueño: 58\" y te arruina la mañana? Rompe la obsesión por métricas del sueño con un chequeo corporal de 7 días en local.",
+    "kicker": "CALMA AL DORMIR • ANSIEDAD POR PUNTAJE DE SUEÑO (ORTOSOMNIA)",
+    "heroTitle": "Reinicio de Ansiedad por Relojes de Sueño (Ortosomnia)",
+    "heroLead": "¿Te sientes despejado al abrir los ojos hasta ver \"58 puntos\" en tu app de sueño? Evalúa 5 bucles de datos en local y recupera confianza en tu propio cuerpo.",
+    "chip1": "5 Bucles de Métrica",
+    "chip2": "Detox de 7 Días",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA SEÑALES DE ANSIEDAD POR DATOS (1 = RELAJADO, 5 = OBSESIVO)",
+    "step1Title": "¿Cómo está dificultando tu sueño el seguimiento en pantalla?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Un chequeo corporal matinal antes de mirar ninguna app (100% local):",
+    "ctaBtn": "Crear Mi Reinicio de Ortosomnia",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CONFIANZA CORPORAL EN EL SUEÑO",
+    "noteTitle": "Mi Chequeo Corporal Matinal",
+    "meterLabel": "Paz de Sueño Sin Métricas",
+    "scriptTitle": "Verdad Basada en Evidencia Sobre Puntajes de Relojes",
+    "stepsTitle": "3 Pasos para Recuperar Confianza Natural al Dormir",
+    "stickyTitle": "¿Cambiamos la revisión nocturna de datos por lluvia suave hoy?",
+    "stickySub": "Abre gratis el Mezclador de Lluvia y Ruido Marrón",
+    "stickyBtn": "Poner Lluvia →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Reset de Ansiedade por Nota de Sono (Ortossomnia) | DopaBrain",
-    "heroTitle": "Reset de Ansiedade por Nota de Sono (Ortossomnia)",
-    "heroLead": "Quebre o perfeccionismo do relógio inteligente com um detox de 7 dias guiado pelo corpo.",
-    "back": "← Wellness Lab"
+    "title": "Reset de Ansiedade por Nota de Sono no Relógio (Ortossonia) | DopaBrain",
+    "metaDesc": "Acordando bem até o relógio mostrar \"Nota de Sono: 58\" e estragar sua manhã? Quebre o perfeccionismo das métricas com um check corporal de 7 dias no navegador.",
+    "kicker": "CALMA NO SONO • ANSIEDADE POR NOTA DE APLICATIVO (ORTOSONIA)",
+    "heroTitle": "Reset de Ansiedade por Aplicativos e Relógios de Sono",
+    "heroLead": "Acorda bem até olhar a nota vermelha no aplicativo de sono? Avalie 5 ciclos de obsessão métrica localmente e recupere a confiança nos sinais do corpo.",
+    "chip1": "5 Ciclos de Métrica",
+    "chip2": "Detox de 7 Dias",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE ANSIEDADE POR DADOS DO SONO (1 = LEVE, 5 = OBCECADO)",
+    "step1Title": "Como monitorar o sono na tela está atrapalhando seu descanso?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Um check corporal matinal antes de abrir qualquer app (100% local):",
+    "ctaBtn": "Montar Meu Reset de Ortossonia",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CONFIANÇA NO PRÓPRIO CORPO",
+    "noteTitle": "Meu Check Corporal da Manhã",
+    "meterLabel": "Paz no Sono Sem Métricas",
+    "scriptTitle": "Verdade Científica Sobre Notas de Sono em Relógios",
+    "stepsTitle": "3 Passos para Resgatar Confiança Natural no Sono",
+    "stickyTitle": "Trocar checagem de gráficos à noite por chuva calma hoje?",
+    "stickySub": "Abra grátis o Mixer de Chuva e Ruído Marrom",
+    "stickyBtn": "Tocar Chuva →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Schlaftracker-Perfektionismus (Orthosomnie) ruhig lösen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "清晨分数“反安慰剂效应”——刚起床觉得还好，扫见App超低分瞬间觉得四肢乏力",
     "ja": "朝スコアのノシーボ効果——起きた時は平気だったのに低い数値を見た瞬間ぐったり疲れる",
     "de": "Morgen-Score-Nocebo: eigentlich wach fühlen, bis ein niedriger App-Wert sofort Müdigkeit auslöst",
-    "fr": "Effet nocebo du matin : se sentir bien jusqu’à ce qu’un faible score donne aussitôt un coup de barre"
+    "fr": "Effet nocebo du matin : se sentir bien jusqu’à ce qu’un faible score donne aussitôt un coup de barre",
+    "es": "Efecto Nocebo Matinal — Sentirte bien hasta que un puntaje bajo te hace sentir agotado al instante",
+    "pt": "Efeito Nocebo pela Manhã — Estar ótimo até uma nota baixa fazer você se sentir exausto na hora"
   },
   {
     "id": "rem_deep_obsession",
@@ -307,7 +379,9 @@
     "zh": "死盯腕表估算的“深睡分钟与REM占比”——盯着估算曲线焦虑整上午",
     "ja": "REM・深い睡眠グラフへの執着——手首推定値に過ぎない分数の増減に一喜一憂する",
     "de": "Grübeln über geschätzte Tiefschlaf-% oder REM-Minuten am Handgelenk",
-    "fr": "Obsession des courbes estimées de sommeil profond ou paradoxal au poignet"
+    "fr": "Obsession des courbes estimées de sommeil profond ou paradoxal au poignet",
+    "es": "Angustia por Gráficos — Estresarte por estimaciones de muñeca sobre \"% de sueño profundo o REM\"",
+    "pt": "Angústia com Gráficos — Estressar com estimativas de pulso sobre \"% Sono Profundo ou REM\""
   },
   {
     "id": "bedtime_performance",
@@ -316,7 +390,9 @@
     "zh": "为冲击90分躺着较劲——上床后心里暗暗背考分压力，反而越想优化越睡不着",
     "ja": "「90点取るぞ」と力んで緊張——スコアを上げようとするほど交感神経が張って眠れない",
     "de": "Leistungsdruck im Bett für eine 90+ Optimierung macht das Einschlafen erst recht zäh",
-    "fr": "Pression de performance au lit pour « scorer 90 » qui empêche justement de dormir"
+    "fr": "Pression de performance au lit pour « scorer 90 » qui empêche justement de dormir",
+    "es": "Esfuerzo por Sacar 90 — Acostarte tenso intentando \"optimizar\" la nota de mañana",
+    "pt": "Forçar para Tirar 90 — Deitar tenso tentando \"otimizar\" a nota de amanhã"
   },
   {
     "id": "midnight_check_habit",
@@ -325,7 +401,9 @@
     "zh": "凌晨两三点抬腕亮屏看表——想看“到现在为止我已经睡了几小时”反而刺醒大脑",
     "ja": "深夜2時の画面チラ見——あと何時間寝ているか時計を光らせて脳を起こしてしまう",
     "de": "Nachts um 2 Uhr auf die leuchtende Uhr schauen, wie viel Schlaf schon geloggt wurde",
-    "fr": "Allumer la montre à 2h du matin pour vérifier combien d’heures ont déjà été comptées"
+    "fr": "Allumer la montre à 2h du matin pour vérifier combien d’heures ont déjà été comptées",
+    "es": "Miradas Nocturnas al Reloj — Iluminar la muñeca a las 2 AM para ver cuántas horas llevas",
+    "pt": "Olhadas Noturnas no Pulso — Acender o relógio às 2h para contar quantas horas já dormiu"
   },
   {
     "id": "ignoring_actual_energy",
@@ -334,7 +412,9 @@
     "zh": "用不透明算法推翻自己真实清醒体感——宁可相信算法打分也不信喝水见光后的状态",
     "ja": "自分の体感への不信——水と朝の光で冴えた実感覚よりアルゴリズムの点数を信じてしまう",
     "de": "Dem eigenen Körper misstrauen und einem Algorithmus mehr glauben als deiner wachen Energie",
-    "fr": "Se méfier de son propre ressenti et croire un algorithme plutôt que sa clarté réelle"
+    "fr": "Se méfier de son propre ressenti et croire un algorithme plutôt que sa clarté réelle",
+    "es": "Desconfiar del Propio Cuerpo — Creer a un algoritmo opaco por encima de cómo te sientes",
+    "pt": "Desconfiar do Próprio Corpo — Acreditar mais em um algoritmo opaco do que em como você se sente"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Observer votre état réel 30 min après réveil (eau + jour) AVANT tout regard vers une application",
         "Si vous gardez le suivi, ne regarder que la régularité sur 14 jours, jamais les % d’une seule nuit"
       ]
+    },
+    "es": {
+      "T": "Ortosomnia Activa — Prueba 7 Mañanas Sin Puntaje o Deja el Reloj Cargando Fuera",
+      "D": "Investigadores del sueño (Baron et al., 2017) llamaron \"ortosomnia\" a perseguir la nota perfecta en wearables: los sensores de muñeca no miden ondas cerebrales reales (EEG), y estudios nocebo prueban que un puntaje bajo falso empeora el cansancio diurno.",
+      "S": "\"Mi reloj estima el sueño por movimiento de muñeca; mi claridad real tras tomar agua y luz matinal mide mucho mejor mi descanso.\"",
+      "L": [
+        "Haz un experimento de 7 noches: carga el reloj en tu escritorio (o apaga alertas matinales de puntuación).",
+        "Evalúa cómo se siente tu cuerpo 30 min después de despertar (agua + luz natural) ANTES de abrir la app.",
+        "Si sigues midiendo, mira solo constancia semanal de hora de acostarte y nunca porcentajes diarios de REM/Profundo."
+      ]
+    },
+    "pt": {
+      "T": "Ortossonia Ativa — Teste 7 Manhãs Sem Nota ou Carregue o Relógio Fora do Quarto",
+      "D": "Pesquisadores do sono (Baron et al., 2017) chamaram de \"ortossonia\" a busca perfeccionista por notas em relógios: sensores de pulso não medem ondas cerebrais (EEG), e estudos nocebo provam que nota baixa falsa piora o cansaço diurno.",
+      "S": "\"Meu relógio chuta o sono pelo movimento do pulso; minha clareza real após água e luz da manhã mede muito melhor minha recuperação.\"",
+      "L": [
+        "Faça um teste de 7 noites: carregue o relógio na mesa à noite (ou desligue alertas matinais de nota).",
+        "Observe como seu corpo realmente se sente 30 min após acordar (água + luz) ANTES de abrir qualquer app.",
+        "Se continuar medindo, olhe só regularidade de horário em 14 dias — nunca percentuais isolados de REM/Profundo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Mettre la montre en mode Cinéma/Sommeil la nuit pour éviter tout écran lumineux",
         "Privilégier une détente plaisante le soir plutôt qu’une note chiffrée"
       ]
+    },
+    "es": {
+      "T": "Sensibilidad Leve al Puntaje — Silencia Alertas Matinales y Revisa Solo Semanal",
+      "D": "Mirar tendencias semanales quita bajones diarios por nocebo manteniendo orden de horarios.",
+      "S": "\"Mi cuerpo decide cuán descansado está, no una medalla en pantalla.\"",
+      "L": [
+        "Desactiva notificaciones matinales de \"Puntaje de sueño listo\".",
+        "Pon el reloj en Modo Teatro/Sueño para que no brille de noche.",
+        "Enfócate en disfrutar un buen cierre vespertino en lugar de buscar una nota."
+      ]
+    },
+    "pt": {
+      "T": "Sensibilidade Leve à Nota — Silencie Alertas Matinais e Olhe Só por Semana",
+      "D": "Acompanhar tendências semanais corta quedas diárias por efeito nocebo mantendo boa noção de horário.",
+      "S": "\"Meu corpo decide o quanto descansou — não um selo matinal na tela.\"",
+      "L": [
+        "Desative notificações de \"Nota de sono pronta\" pela manhã.",
+        "Coloque o relógio em Modo Teatro/Sono para a tela ficar apagada de madrugada.",
+        "Foque em desacelerar bem antes de deitar em vez de buscar número alto."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer vos matins ancrés dans la lumière et l’hydratation",
         "Prendre de temps en temps un week-end sans capteur",
         "Garder plus confiance dans vos habitudes stables que dans les courbes"
+      ]
+    },
+    "es": {
+      "T": "Confianza Corporal Sana — Cero Presión por Datos",
+      "D": "Tratas los números del reloj como curiosidad ligera y no como examen diario.",
+      "S": "\"El sueño es un ritmo biológico amable, nunca una calificación.\"",
+      "L": [
+        "Sigue anclando las mañanas en luz natural e hidratación.",
+        "Tómate fines de semana sin reloj periódicamente.",
+        "Confía en hábitos estables por encima de gráficos nocturnos."
+      ]
+    },
+    "pt": {
+      "T": "Confiança Saudável no Corpo — Zero Pressão de Dados",
+      "D": "Você trata números do relógio como curiosidade leve e não como prova diária.",
+      "S": "\"O sono é um ritmo biológico gentil, nunca uma avaliação com nota.\"",
+      "L": [
+        "Mantenha manhãs ancoradas em luz natural e hidratação.",
+        "Tire fins de semana sem relógio periodicamente.",
+        "Confie em hábitos constantes acima de gráficos noturnos."
       ]
     }
   }

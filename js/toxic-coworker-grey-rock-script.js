@@ -171,16 +171,86 @@
     "stickyBtn": "愛着診断 →"
   },
   "es": {
-    "title": "Guiones Profesionales Piedra Gris para Compañeros Difíciles | DopaBrain",
-    "heroTitle": "Guiones Profesionales Piedra Gris para Compañeros Difíciles",
-    "heroLead": "Desactiva el drama laboral y comentarios pasivo-agresivos con respuestas corteses y neutras.",
-    "back": "← Wellness Lab"
+    "title": "Guiones Profesionales de Piedra Gris Para Colegas Difíciles | DopaBrain",
+    "metaDesc": "¿Lidiando con puyas pasivo-agresivas, robo de crédito o drama en la oficina? Audita 5 anzuelos en local y copia respuestas aburridas, corteses y a prueba de drama.",
+    "kicker": "LÍMITES LABORALES • GUIONES PROFESIONALES PIEDRA GRIS",
+    "heroTitle": "Guiones Profesionales de Piedra Gris Para Colegas Difíciles",
+    "heroLead": "¿Cansado de comentarios pasivo-agresivos o chismes de oficina que te drenan el foco? Evalúa 5 anzuelos de drama en local y copia líneas corteses e inmunes.",
+    "chip1": "5 Anzuelos de Drama",
+    "chip2": "Guiones Corteses",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA QUÉ CONDUCTAS DE COLEGAS TE ENGANCHAN (1 = INMUNE, 5 = ENGANCHADO)",
+    "step1Title": "¿Cómo te arrastra el drama laboral hacia estrés innecesario?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Un tema o provocación frecuente al que responderé breve y neutro (100% local):",
+    "ctaBtn": "Crear Mis Guiones de Piedra Gris",
+    "resultBadge": "PASO 2 • TU MANUAL SERENO DE PIEDRA GRIS PROFESIONAL",
+    "noteTitle": "Mi Objetivo de Respuesta Neutra",
+    "meterLabel": "Blindaje Emocional Laboral",
+    "scriptTitle": "Frases Corteses, Breves e Imposibles de Provocar",
+    "stepsTitle": "3 Reglas de Piedra Gris que Matan el Drama de Oficina",
+    "stickyTitle": "¿Notas cómo el conflicto relacional activa tu estrés?",
+    "stickySub": "Haz gratis el Check de Estilo de Apego en 2 Min",
+    "stickyBtn": "Test de Apego →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Scripts Profissionais Pedra Cinza para Colegas Difíceis | DopaBrain",
-    "heroTitle": "Scripts Profissionais Pedra Cinza para Colegas Difíceis",
-    "heroLead": "Corte fofocas e provocações no trabalho com respostas educadas, curtas e factuais.",
-    "back": "← Wellness Lab"
+    "title": "Roteiros Profissionais de Pedra Cinza Para Colega Difícil | DopaBrain",
+    "metaDesc": "Lidando com alfinetadas passivo-agressivas, roubo de crédito ou intrigas no trabalho? Audite 5 iscas localmente e copie respostas educadas, entediantes e à prova de drama.",
+    "kicker": "LIMITES NO TRABALHO • ROTEIROS PEDRA CINZA",
+    "heroTitle": "Roteiros Profissionais de Pedra Cinza Para Colega Difícil",
+    "heroLead": "Cansado de indiretas ou fofoca no escritório drenando seu foco? Mapeie 5 iscas emocionais no navegador e use falas neutras e impecáveis.",
+    "chip1": "5 Iscas de Conflito",
+    "chip2": "Falas Imunes a Drama",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA QUAIS PADRÕES DE COLEGAS FISGAM VOCÊ (1 = IMUNE, 5 = FISGADO)",
+    "step1Title": "Como o drama no trabalho puxa você para estresse desnecessário?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Uma isca ou assunto recorrente ao qual responderei breve e neutro (100% local):",
+    "ctaBtn": "Montar Meus Roteiros de Pedra Cinza",
+    "resultBadge": "PASSO 2 • SEU GUIA CALMO DE PEDRA CINZA PROFISSIONAL",
+    "noteTitle": "Meu Alvo de Resposta Neutra",
+    "meterLabel": "Escudo Emocional no Trabalho",
+    "scriptTitle": "Falas Educadas, Curtas e Impossíveis de Provocar",
+    "stepsTitle": "3 Regras de Pedra Cinza que Secam o Drama no Escritório",
+    "stickyTitle": "Percebe como conflito relacional dispara sua resposta de estresse?",
+    "stickySub": "Faça grátis o Check de Estilo de Apego em 2 Min",
+    "stickyBtn": "Teste de Apego →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Schwierige Kollegen & Office-Drama: Grey-Rock-Skripte | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "陷入“JADE过度解释”陷阱——对着无端挑刺反复辩解、争论、自证与长篇说明",
     "ja": "JADE過剰説明——些細な言いがかりに必死に正当化・反論・弁解して消耗してしまう",
     "de": "JADE-Übererklären: sich bei jeder Stichelei endlos rechtfertigen, argumentieren, verteidigen",
-    "fr": "Sur-justification (JADE) : argumenter et se défendre sans fin devant la moindre pique"
+    "fr": "Sur-justification (JADE) : argumenter et se défendre sans fin devant la moindre pique",
+    "es": "Sobreexplicar (JADE) — Justificar, discutir, defender o explicar cada decisión menor",
+    "pt": "Explicar Demais (JADE) — Justificar, discutir, defender ou explicar cada escolha simples"
   },
   {
     "id": "gossip_pull",
@@ -307,7 +379,9 @@
     "zh": "被拉入抱怨站队八卦局——本想礼貌附和几句，结果事后成了背后传话的背锅侠",
     "ja": "愚痴とゴシップの罠——愛想で相槌を打ったら後で社内政治の巻き添えを食う",
     "de": "Läster-Sog: in Beschwerde-Runden rutschen, die einem später auf die Füße fallen",
-    "fr": "Engrenage des potins : entrer dans des discussions négatives qui se retournent ensuite"
+    "fr": "Engrenage des potins : entrer dans des discussions négatives qui se retournent ensuite",
+    "es": "Trampas de Desahogo y Chisme — Entrar a quejas de pasillo que luego se vuelven en contra",
+    "pt": "Armadilha de Desabafo e Fofoca — Entrar em reclamações que depois voltam contra você"
   },
   {
     "id": "passive_aggressive_hook",
@@ -316,7 +390,9 @@
     "zh": "中了阴阳怪气鱼钩——把一句暗讽记挂在心上郁闷整下午、工作全走神",
     "ja": "受動攻撃の釣り針——嫌味な一言を真に受けて午後ずっと引きずってしまう",
     "de": "Passiv-aggressive Köder: spitzen Satz persönlich nehmen und den ganzen Nachmittag grübeln",
-    "fr": "Hameçon passif-agressif : rumines tout l’après-midi une remarque sournoise"
+    "fr": "Hameçon passif-agressif : rumines tout l’après-midi une remarque sournoise",
+    "es": "Anzuelos Pasivo-Agresivos — Tomarte personal una puya sutil y rumiar toda la tarde",
+    "pt": "Iscas Passivo-Agressivas — Levar alfinetadas sutis para o pessoal e ruminar a tarde inteira"
   },
   {
     "id": "verbal_only_promises",
@@ -325,7 +401,9 @@
     "zh": "吃没留文字的口头亏——走廊里口头拍板的事情事后全被对方抵赖歪曲",
     "ja": "口頭合意の落とし穴——廊下や口頭だけで決めたことが後から都合よく歪められる",
     "de": "Undokumentierte Flur-Zusagen, die später verdreht oder bestritten werden",
-    "fr": "Accords oraux de couloir ensuite déformés faute de trace écrite"
+    "fr": "Accords oraux de couloir ensuite déformés faute de trace écrite",
+    "es": "Acuerdos Verbales Sin Registro — Confiar en charlas de pasillo que después tergiversan",
+    "pt": "Combinados Só de Boca — Confiar em papos de corredor que depois mudam de versão"
   },
   {
     "id": "personal_oversharing",
@@ -334,7 +412,9 @@
     "zh": "对不值得信任的人交心——把自己的软肋或生活私事聊给了爱搬弄是非的同事",
     "ja": "個人情報の過剰開示——信頼できない同僚に自分の悩みや弱みまで話してしまう",
     "de": "Zu viel Privates teilen: vertrauliche Details an unzuverlässige Kollegen preisgeben",
-    "fr": "Trop se confier : livrer ses vulnérabilités personnelles à un collègue peu fiable"
+    "fr": "Trop se confier : livrer ses vulnérabilités personnelles à un collègue peu fiable",
+    "es": "Compartir Vulnerabilidad Personal — Dar detalles íntimos a un colega poco confiable",
+    "pt": "Abrir Vulnerabilidade Pessoal — Entregar assuntos íntimos a um colega pouco confiável"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Basculer à l’écrit toute demande orale floue (« Petit mémo écrit pour ne rien oublier ! »)",
         "Garder le small-talk banal (météo, café, agenda) sans jamais livrer de vulnérabilité perso"
       ]
+    },
+    "es": {
+      "T": "Desgaste Alto de Drama — Pasa a BIFF (Breve, Informativo, Amable, Firme) y Actas Escritas",
+      "D": "Quienes generan alto conflicto se alimentan de reacciones emocionales, justificaciones largas y chismes. La Piedra Gris profesional se mantiene impecablemente amable y tan aburrida como un canto rodado, protegiendo tu paz y reputación.",
+      "S": "\"Gracias por avisar: me mantendré en el plan acordado del sprint y subo el documento de avance a Slack a las 15:00. Sigamos enfocados en el entregable #2.\"",
+      "L": [
+        "Suelta JADE (nunca Justifiques, Discutas, Defiendas ni Expliques de más): responde datos laborales en 1–2 frases neutras.",
+        "Pasa pedidos verbales confusos a texto (\"¡Dejo por escrito nuestro acuerdo para que no se pierda ningún detalle!\").",
+        "Mantén la charla informal aburrida (clima, café, agenda): cero información personal vulnerable."
+      ]
+    },
+    "pt": {
+      "T": "Dreno Alto de Intriga — Use BIFF (Breve, Informativo, Cordial, Firme) e Resumos Escritos",
+      "D": "Pessoas de alto conflito se alimentam de reação emocional, justificativas longas e fofoca. A Pedra Cinza profissional segue educadíssima e tão sem graça quanto uma pedra lisa — secando o drama e protegendo sua imagem.",
+      "S": "\"Obrigado por sinalizar — vou seguir o plano combinado da sprint e coloco o status no Slack às 15h. Vamos manter foco na entrega #2.\"",
+      "L": [
+        "Corte JADE (nunca Justifique, Discuta, Defenda ou Explique com emoção) — responda fatos de trabalho em 1–2 frases neutras.",
+        "Leve pedidos verbais confusos para e-mail ou Slack (\"Registrando nosso alinhamento por escrito para nada escapar!\").",
+        "Mantenha papo leve estritamente entediante (clima, café, agenda) — zero exposição pessoal."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Couper les ragots avec tact (« Pas simple — excuse-moi, je file boucler ce dossier ! »)",
         "Garder vos confidences pour vos proches hors travail"
       ]
+    },
+    "es": {
+      "T": "Mayormente Protegido — Ajusta Seguimientos Escritos y Acorta Respuestas",
+      "D": "Tu instinto es bueno; mantener respuestas bajo 2 líneas impide que enganchen drama.",
+      "S": "\"Tono amable, hechos cortos y cero combustible emocional.\"",
+      "L": [
+        "Espera 10 minutos antes de contestar mensajes con tono ácido.",
+        "Redirige chismes suave (\"Suena complejo — ¡justo entro a cerrar este informe!\").",
+        "Guarda el desahogo real solo para amigos de confianza fuera del trabajo."
+      ]
+    },
+    "pt": {
+      "T": "Bem Protegido — Aperte Registros Escritos e Encurte Respostas",
+      "D": "Seus reflexos são bons; manter respostas abaixo de 2 frases evita ser fisgado.",
+      "S": "\"Tom cordial, fatos curtos e zero combustível emocional.\"",
+      "L": [
+        "Espere 10 minutos antes de responder mensagens provocativas.",
+        "Desvie fofoca com leveza (\"Parece complexo — preciso correr para fechar este relatório!\").",
+        "Deixe desabafos só para amigos de confiança fora do trabalho."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer à documenter clairement vos passations clés",
         "Investir votre énergie auprès de collègues fiables et positifs",
         "Laisser la politique de bureau derrière la porte à la fin de la journée"
+      ]
+    },
+    "es": {
+      "T": "Calma Profesional Firme — Límites Laborales Limpios",
+      "D": "Mantienes un trato cortés, factual y libre de enredos.",
+      "S": "\"Mi paz en el trabajo no es negociable.\"",
+      "L": [
+        "Sigue documentando entregas clave con claridad.",
+        "Invierte energía en aliados colaboradores.",
+        "Deja la política de oficina en la puerta a las 18:00."
+      ]
+    },
+    "pt": {
+      "T": "Calma Profissional Inabalável — Limites Limpos no Trabalho",
+      "D": "Você mantém interações cordiais, objetivas e livres de intrigas.",
+      "S": "\"Minha paz no trabalho não entra em negociação.\"",
+      "L": [
+        "Continue registrando entregas-chave com clareza.",
+        "Invista energia em aliados cooperativos.",
+        "Deixe política de escritório na porta às 18h."
       ]
     }
   }
