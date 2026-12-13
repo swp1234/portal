@@ -370,6 +370,17 @@
     tr: '225 Ücretsiz Psikoloji & Wellness Lab · %100 Gizli'
   };
 
+  var CARD_COPY = {
+    en: { reflection: 'DAILY REFLECTION', archetype: 'ARCHETYPE INSIGHT', greeting: 'GREETING SNAPSHOT', role: 'ROLE SNAPSHOT', acoustic: 'ACOUSTIC ROUTINE', detox: 'ATTENTION RESTORATION', warmth: 'Warmth Index', resonance: 'Resonance Tone' },
+    ko: { reflection: '오늘의 성찰', archetype: '유형 인사이트', greeting: '새해 인사말 카드', role: '포지션 스냅샷', acoustic: '사운드 루틴', detox: '집중력 회복', warmth: '마음 온도', resonance: '전달 공명도' },
+    ja: { reflection: '今日の気づき', archetype: 'タイプ分析', greeting: 'グリーティングカード', role: 'ポジション分析', acoustic: 'サウンド習慣', detox: '集中力回復', warmth: '温かみ指数', resonance: '共鳴トーン' },
+    zh: { reflection: '每日感悟', archetype: '人格洞察', greeting: '新年祝福卡', role: '团队定位', acoustic: '声景日常', detox: '注意力恢复', warmth: '心意温度', resonance: '共鸣度' },
+    es: { reflection: 'REFLEXIÓN DIARIA', archetype: 'PERFIL ARQUETIPO', greeting: 'TARJETA DE SALUDO', role: 'ROL DEL EQUIPO', acoustic: 'RUTINA SONORA', detox: 'ATENCIÓN PLENA', warmth: 'Calidez', resonance: 'Tono Armónico' },
+    pt: { reflection: 'REFLEXÃO DIÁRIA', archetype: 'PERFIL ARQUÉTIPO', greeting: 'CARTÃO DE SAUDACÃO', role: 'PAPEL NO GRUPO', acoustic: 'ROTINA SONORA', detox: 'FOCO RESTAURADO', warmth: 'Calor Humano', resonance: 'Ressonância' },
+    de: { reflection: 'TAGESIMPULS', archetype: 'ARCHETYP-EINBLICK', greeting: 'GRUSSKARTE', role: 'TEAMROLLE', acoustic: 'KLANGROUTINE', detox: 'FOKUS-RESET', warmth: 'Herzlichkeit', resonance: 'Klangfarbe' },
+    fr: { reflection: 'PENSÉE DU JOUR', archetype: 'PROFIL ARCHÉTYPE', greeting: 'CARTE DE VŒUX', role: 'RÔLE ÉQUIPE', acoustic: 'ROUTINE SONORE', detox: 'RETOUR AU CALME', warmth: 'Chaleur', resonance: 'Résonance' }
+  };
+
   function getText(id) {
     var el = document.getElementById(id);
     return el ? String(el.textContent || '').trim() : '';
@@ -381,6 +392,8 @@
   }
 
   function extractToolPayload(slug) {
+    var lang = (document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
+    var cc = CARD_COPY[lang] || CARD_COPY.en;
     var h1 = (document.querySelector('h1') || {}).textContent || 'DopaBrain Tool';
     var kicker = (document.querySelector('.kicker') || {}).textContent || 'DOPABRAIN WELLNESS';
     var base = {
@@ -532,7 +545,7 @@
           { label: 'Active Layers', pct: Math.min(100, Math.max(25, activeNames.length * 25)), valueText: layerCount + ' Sound(s)', color: '#a78bfa' },
           { label: 'Sleep Timer', pct: 85, valueText: timerText, color: '#38bdf8' }
         ],
-        takeawayLabel: 'ACOUSTIC ROUTINE',
+        takeawayLabel: cc.acoustic,
         takeaway: 'Consistent pink/brown sound masking helps smooth sudden ambient noise spikes.'
       });
     }
@@ -566,7 +579,7 @@
         headline: kpTitle,
         subtitle: kpSub,
         metrics: kpMetrics,
-        takeawayLabel: 'ROLE SNAPSHOT',
+        takeawayLabel: cc.role,
         takeaway: kpDesc
       });
     }
@@ -587,7 +600,7 @@
           { label: 'Streak / Sessions', pct: 82, valueText: String(dtStreak), color: '#38bdf8' },
           { label: 'Completion Rate', pct: Math.max(15, Math.min(100, parseInt(dtRate, 10) || 100)), valueText: dtRate, color: '#a855f7' }
         ],
-        takeawayLabel: 'ATTENTION RESTORATION',
+        takeawayLabel: cc.detox,
         takeaway: 'Screen-free focus blocks reduce variable-reward arousal and restore directed attention.'
       });
     }
@@ -608,7 +621,7 @@
           { label: 'Daily Color', pct: 80, valueText: fcColor, color: '#ec4899' },
           { label: 'Cookies Opened', pct: Math.min(100, Math.max(25, (parseInt(fcCount, 10) || 1) * 20)), valueText: String(fcCount), color: '#38bdf8' }
         ],
-        takeawayLabel: 'DAILY REFLECTION',
+        takeawayLabel: cc.reflection,
         takeaway: fcText
       });
     }
@@ -628,7 +641,7 @@
           { label: 'Instinct Clarity', pct: 88, valueText: 'High', color: '#10b981' },
           { label: 'Pack Synergy', pct: 84, valueText: 'Balanced', color: '#818cf8' }
         ],
-        takeawayLabel: 'ARCHETYPE INSIGHT',
+        takeawayLabel: cc.archetype,
         takeaway: apDesc
       });
     }
@@ -756,6 +769,24 @@
         subtitle: linAge,
         metrics: linMetrics,
         takeaway: linAge
+      });
+    }
+    if (slug === 'seollal-greetings') {
+      var sgCardEl = document.querySelector('#greeting-cards .greeting-text, #greeting-cards .greeting-card p, #greeting-cards .greeting-card');
+      var sgText = (sgCardEl && sgCardEl.textContent ? sgCardEl.textContent.replace(/\s+/g, ' ').trim() : '') || getText('greeting-cards') || h1.trim();
+      return Object.assign(base, {
+        footerUrl: 'dopabrain.com/seollal-greetings/',
+        emoji: '🧧',
+        accent: '#f59e0b',
+        accent2: '#ef4444',
+        headline: h1.trim() || 'Lunar New Year Greeting',
+        subtitle: cc.greeting,
+        metrics: [
+          { label: cc.warmth, pct: 94, valueText: '94%', color: '#f59e0b' },
+          { label: cc.resonance, pct: 90, valueText: '100%', color: '#ef4444' }
+        ],
+        takeawayLabel: cc.greeting,
+        takeaway: sgText
       });
     }
     return Object.assign(base, {

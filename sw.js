@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v53-wave-p25-twitter-card213';
+const CACHE_NAME = 'dopabrain-portal-v54-wave-p26-hubs-mbti';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
