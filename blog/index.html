@@ -968,8 +968,12 @@
     </style>
 <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/portal/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://dopabrain.com/portal/blog/"}]}
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <div class="header-nav">
         <div class="header-nav-left">
             <a href="https://dopabrain.com/portal/">← DopaBrain 홈</a>
@@ -1077,7 +1081,7 @@
             </aside>
 
             <!-- Main Blog Content Column -->
-            <main class="blog-main-content">
+            <main id="main-content" class="blog-main-content">
                 <div class="results-info">
                     <span class="results-count">총 <strong id="total-count">0</strong>개의 글</span>
                     <select class="sort-select" id="sort-select" aria-label="Sort blogs">
