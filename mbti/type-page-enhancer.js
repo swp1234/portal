@@ -10,6 +10,26 @@
   var currentLang = new URLSearchParams(location.search).get('lang') || 'en';
   var safeLang = /^(ko|en|zh|hi|ru|ja|es|pt|id|tr|de|fr)$/.test(currentLang) ? currentLang : 'en';
 
+  var WELLNESS_MAP = {
+    INTJ: ['/portal/tools/cognitive-load-calculator.html', 'Cognitive Load Lab', 'Measure mental RAM and trim hidden decision fatigue.'],
+    INTP: ['/portal/tools/cognitive-load-calculator.html', 'Cognitive Load Lab', 'Measure mental RAM and trim hidden decision fatigue.'],
+    ENTJ: ['/portal/tools/cognitive-load-calculator.html', 'Cognitive Load Lab', 'Measure mental RAM and trim hidden decision fatigue.'],
+    ENTP: ['/portal/tools/cognitive-load-calculator.html', 'Cognitive Load Lab', 'Measure mental RAM and trim hidden decision fatigue.'],
+    INFJ: ['/portal/tools/emotional-bandwidth-daily-capacity-gauge.html', 'Emotional Bandwidth Lab', 'Gauge daily relational capacity and protect quiet recharge.'],
+    INFP: ['/portal/tools/emotional-bandwidth-daily-capacity-gauge.html', 'Emotional Bandwidth Lab', 'Gauge daily relational capacity and protect quiet recharge.'],
+    ENFJ: ['/portal/tools/emotional-bandwidth-daily-capacity-gauge.html', 'Emotional Bandwidth Lab', 'Gauge daily relational capacity and protect quiet recharge.'],
+    ENFP: ['/portal/tools/emotional-bandwidth-daily-capacity-gauge.html', 'Emotional Bandwidth Lab', 'Gauge daily relational capacity and protect quiet recharge.'],
+    ISTJ: ['/portal/tools/burnout-stress-differential.html', 'Burnout vs Stress Lab', 'Tell acute stress from deeper burnout with a recovery protocol.'],
+    ISFJ: ['/portal/tools/burnout-stress-differential.html', 'Burnout vs Stress Lab', 'Tell acute stress from deeper burnout with a recovery protocol.'],
+    ESTJ: ['/portal/tools/burnout-stress-differential.html', 'Burnout vs Stress Lab', 'Tell acute stress from deeper burnout with a recovery protocol.'],
+    ESFJ: ['/portal/tools/burnout-stress-differential.html', 'Burnout vs Stress Lab', 'Tell acute stress from deeper burnout with a recovery protocol.'],
+    ISTP: ['/portal/tools/dopamine-detox-protocol.html', 'Dopamine Detox Lab', 'Reset fast-reward loops and restore clean focus drive.'],
+    ISFP: ['/portal/tools/dopamine-detox-protocol.html', 'Dopamine Detox Lab', 'Reset fast-reward loops and restore clean focus drive.'],
+    ESTP: ['/portal/tools/dopamine-detox-protocol.html', 'Dopamine Detox Lab', 'Reset fast-reward loops and restore clean focus drive.'],
+    ESFP: ['/portal/tools/dopamine-detox-protocol.html', 'Dopamine Detox Lab', 'Reset fast-reward loops and restore clean focus drive.']
+  };
+  var matchedLab = WELLNESS_MAP[mbtiType] || WELLNESS_MAP.INTJ;
+
   function track(name, params) {
     if (typeof gtag !== 'function') return;
     gtag('event', name, Object.assign({
@@ -25,6 +45,7 @@
   heroStrip.innerHTML = [
     '<a href="/attachment-style/?lang=' + safeLang + '&start=1&source=mbti_hero_strip" data-hero-action="love_match">Attachment style</a>',
     '<a href="/future-self/?lang=' + safeLang + '&start=1&source=mbti_hero_strip" data-hero-action="career_fit">Future path</a>',
+    '<a href="' + matchedLab[0] + '?lang=' + safeLang + '&source=mbti_hero_strip" data-hero-action="wellness_lab">' + matchedLab[1] + '</a>',
     '<a href="/portal/mbti/" data-hero-action="all_types">All 16 types</a>'
   ].join('');
   heroTags.insertAdjacentElement('afterend', heroStrip);
@@ -43,6 +64,10 @@
     '<a class="type-action-link" href="/future-self/?lang=' + safeLang + '&start=1&source=mbti_action_rail" data-type-action="career_fit">',
     '<span class="type-action-label">Explore future path</span>',
     '<span class="type-action-copy">Map your strengths to roles, work style, and better daily energy.</span>',
+    '</a>',
+    '<a class="type-action-link" href="' + matchedLab[0] + '?lang=' + safeLang + '&source=mbti_action_rail" data-type-action="wellness_lab">',
+    '<span class="type-action-label">Try ' + matchedLab[1] + '</span>',
+    '<span class="type-action-copy">' + matchedLab[2] + '</span>',
     '</a>',
     '<a class="type-action-link" href="/portal/mbti/" data-type-action="compatibility_chart">',
     '<span class="type-action-label">Compare all types</span>',

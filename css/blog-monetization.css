@@ -2,6 +2,31 @@
  * Harmonized 2026 Midnight Slate + Indigo/Sky palette.
  * Guaranteed 0px horizontal overflow at 390px and >=44px touch targets.
  */
+.skip-link {
+    position: fixed;
+    left: -9999px;
+    top: 12px;
+    z-index: 10000;
+    padding: 10px 18px;
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    background: #6366f1;
+    color: #ffffff;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+    left: 12px;
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
 .curated-resources-card {
     max-width: 760px;
     width: 100%;
