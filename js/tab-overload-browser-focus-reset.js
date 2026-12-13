@@ -171,16 +171,86 @@
     "stickyBtn": "25分集中へ →"
   },
   "es": {
-    "title": "Reinicio de Sobrecarga de 50 Pestañas del Navegador | DopaBrain",
-    "heroTitle": "Reinicio de Sobrecarga de 50 Pestañas del Navegador",
-    "heroLead": "Archiva todas tus pestañas sin perder nada y recupera el enfoque con máximo 3 pestañas.",
-    "back": "← Wellness Lab"
+    "title": "Reinicio de Sobrecarga de 50 Pestañas y Foco Único | DopaBrain",
+    "metaDesc": "¿47 pestañas abiertas pidiendo atención mientras te bloqueas en una tarea? Audita 5 trampas de acumulación digital en local y ejecuta un reinicio de 3 minutos sin perder nada.",
+    "kicker": "FOCO DIGITAL • REINICIO DE SOBRECARGA DE PESTAÑAS",
+    "heroTitle": "Reinicio de Sobrecarga de 50 Pestañas y Foco Único",
+    "heroLead": "¿Decenas de pestañas diminutas saturando tu mente mientras postergas una sola tarea? Evalúa 5 hábitos de acumulación digital y ordena todo en 3 minutos sin culpa.",
+    "chip1": "5 Trampas de Pestañas",
+    "chip2": "Regla de 3 Pestañas",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TU FRICCIÓN DE NAVEGADOR (1 = LIMPIO, 5 = 50+ PESTAÑAS)",
+    "step1Title": "¿Por qué tantas pestañas abiertas agotan tu mente en silencio?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Las ÚNICAS 1–3 pestañas que necesito los próximos 30 minutos (100% local):",
+    "ctaBtn": "Crear Mi Protocolo de Orden en 3 Min",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE FOCO EN 3 PESTAÑAS SIN CULPA",
+    "noteTitle": "Mis Pestañas Activas de 30 Min",
+    "meterLabel": "Claridad Visual de Pantalla",
+    "scriptTitle": "Permiso Sin Pérdidas (Adiós al \"¿Y si luego lo necesito?\")",
+    "stepsTitle": "3 Pasos para Colapsar 50 Pestañas en Foco Sereno en 180 Segundos",
+    "stickyTitle": "Con la pantalla limpia, asegura un bloque de 25 minutos de foco.",
+    "stickySub": "Abre gratis el Temporizador Pomodoro",
+    "stickyBtn": "Iniciar 25 Min →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
     "title": "Reset de Sobrecarga de 50 Abas e Foco Único | DopaBrain",
+    "metaDesc": "47 ícones minúsculos disputando sua atenção enquanto você trava em uma tarefa? Audite 5 armadilhas de abas no navegador e organize tudo em 3 minutos sem perder links.",
+    "kicker": "FOCO DIGITAL • RESET DE SOBRECARGA DE ABAS",
     "heroTitle": "Reset de Sobrecarga de 50 Abas e Foco Único",
-    "heroLead": "Salve todas as abas em uma pasta sem culpa e volte a focar com apenas 3 abas.",
-    "back": "← Wellness Lab"
+    "heroLead": "Dezenas de abas abertas sugando seu foco enquanto uma única tarefa fica parada? Avalie 5 hábitos digitais no navegador e limpe sua tela em 3 minutos sem culpa.",
+    "chip1": "5 Armadilhas de Abas",
+    "chip2": "Regra de 3 Abas",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SEU ATRITO NO NAVEGADOR (1 = LIMPO, 5 = 50+ ABAS)",
+    "step1Title": "Por que dezenas de abas abertas cansam seu cérebro em silêncio?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: As ÚNICAS 1–3 abas de que preciso nos próximos 30 minutos (100% local):",
+    "ctaBtn": "Gerar Meu Protocolo de 3 Minutos",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE FOCO COM 3 ABAS SEM CULPA",
+    "noteTitle": "Minhas Abas Ativas de 30 Min",
+    "meterLabel": "Clareza Visual da Tela",
+    "scriptTitle": "Permissão Sem Perdas (Fim do \"E se eu precisar?\")",
+    "stepsTitle": "3 Passos para Colapsar 50 Abas em Foco Calmo em 180 Segundos",
+    "stickyTitle": "Com a tela limpa, engate um bloco de 25 minutos agora.",
+    "stickySub": "Abra grátis o Timer Pomodoro de Foco",
+    "stickyBtn": "Iniciar 25 Min →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "50-Tab-Browser-Überflutung & 3-Tab-Fokus-Reset | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "把浏览器栏当混乱待办清单——开着30篇长文幻想着只要留着以后总有一天会看",
     "ja": "タブをToDoリスト代わりにする——30記事を開きっぱなしにしていつか読む気になっている",
     "de": "Tabs als chaotische To-do-Liste: 30 Artikel offenlassen in der Hoffnung auf späteres Lesen",
-    "fr": "Onglets utilisés en to-do list chaotique en espérant lire 30 articles un jour"
+    "fr": "Onglets utilisés en to-do list chaotique en espérant lire 30 articles un jour",
+    "es": "Pestañas como Lista Caótica — Dejar 30 artículos abiertos creyendo que verlos equivale a hacerlos",
+    "pt": "Abas como Lista Caótica — Deixar 30 links abertos achando que vê-los equivale a fazê-los"
   },
   {
     "id": "close_fear_fomo",
@@ -307,7 +379,9 @@
     "zh": "关闭网页恐慌症(FOMO)——明明两周没点开那个页面了，却怕一点叉号就损失宝贝资料",
     "ja": "閉じると損する不安（FOMO）——2週間触れていないタブでも消す瞬間に惜しくなる",
     "de": "Lesezeichen-FOMO: Angst vorm Schließen, selbst bei Tabs die 2 Wochen unberührt blieben",
-    "fr": "Peur de fermer (FOMO) : bloquer devant la croix même sur un onglet oublié depuis 15 jours"
+    "fr": "Peur de fermer (FOMO) : bloquer devant la croix même sur un onglet oublié depuis 15 jours",
+    "es": "Miedo a Cerrar Marcadores — Sentir ansiedad al cerrar una pestaña sin tocar hace 2 semanas",
+    "pt": "FOMO de Favoritos — Ansiedade para fechar uma aba parada há 2 semanas"
   },
   {
     "id": "chat_email_pinned",
@@ -316,7 +390,9 @@
     "zh": "置顶常驻聊天与邮箱标签——每4分钟就被顶端一闪的未读小红点把眼睛拽跑",
     "ja": "チャット・メール常駐タブ——4分おきに上の赤い未読ドットへ視線を奪われる",
     "de": "Dauerhaft angepinnte Chat-/Mail-Tabs ziehen mit roten Badges alle 4 Min. den Blick ab",
-    "fr": "Onglets mail/chat épinglés dont la pastille rouge attire l’œil toutes les 4 minutes"
+    "fr": "Onglets mail/chat épinglés dont la pastille rouge attire l’œil toutes les 4 minutes",
+    "es": "Insignias de Chat y Correo — Ver puntos rojos sin leer que atraen la vista cada 4 minutos",
+    "pt": "Selos de Chat e E-mail — Bolinhas vermelhas atraindo o olhar a cada 4 minutos"
   },
   {
     "id": "rabbit_hole_spawning",
@@ -325,7 +401,9 @@
     "zh": "好奇心无底洞分叉——干着主线活突然点进8个新链接查百科，回过神早忘了原本干嘛",
     "ja": "好奇心の横道ループ——作業中に疑問を調べて8タブ開き本来の目的を見失う",
     "de": "Neugier-Kaninchenbau: mitten in der Aufgabe 8 neue Links öffnen und das Hauptziel vergessen",
-    "fr": "Terrier de lapin curieux : ouvrir 8 liens en cours de tâche et oublier l’objectif initial"
+    "fr": "Terrier de lapin curieux : ouvrir 8 liens en cours de tâche et oublier l’objectif initial",
+    "es": "Madrigueras de Curiosidad — Abrir 8 enlaces a mitad de tarea y olvidar el objetivo inicial",
+    "pt": "Tocas de Curiosidade — Abrir 8 pesquisas no meio da tarefa e esquecer o foco inicial"
   },
   {
     "id": "ram_and_brain_lag",
@@ -334,7 +412,9 @@
     "zh": "视觉噪声与电脑双卡顿——光是看着那一排连字母都看不清的小图标就已经觉得好累",
     "ja": "視覚ノイズ疲労——文字も見えないほど細くなったアイコン列を眺めるだけで脳が重くなる",
     "de": "Visuelle Reiz-Erschöpfung: schon der Anblick unlesbarer Mini-Tab-Icons macht müde",
-    "fr": "Fatigue visuelle : rien que regarder cette rangée d’icônes illisibles donne envie de décrocher"
+    "fr": "Fatigue visuelle : rien que regarder cette rangée d’icônes illisibles donne envie de décrocher",
+    "es": "Fatiga por Ruido Visual — Cansarte solo de mirar decenas de iconos diminutos ilegibles",
+    "pt": "Exaustão de Ruído Visual — Cansaço só de olhar dezenas de favicons espremidos"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Fermer l’ancienne fenêtre de 50 onglets et n’ouvrir qu’une nouvelle fenêtre avec vos 1 à 3 onglets utiles",
         "Déplacer messagerie, mail et réseaux dans une fenêtre réduite à part loin de votre regard"
       ]
+    },
+    "es": {
+      "T": "Sobrecarga Alta — Haz \"Guardar Todas las Pestañas → Ventana Nueva\" Ahora (Cero Pérdidas)",
+      "D": "Estudios de atención visual (McMains y Kastner) muestran que los estímulos en tu campo visual consumen ancho de banda cortical sin parar. Guardar todo en una carpeta con fecha calma el FOMO en 5 segundos para cerrar 45 pestañas sin culpa.",
+      "S": "\"Ctrl+Shift+D (Guardar todas las pestañas en carpeta de hoy) → Abrir 1 ventana limpia → Dejar máximo 3 pestañas.\"",
+      "L": [
+        "Pulsa Ctrl+Shift+D (Cmd+Shift+D en Mac) para guardar todas las pestañas en una carpeta fechada: no pierdes nada.",
+        "Cierra la ventana de 50 pestañas y abre una limpia con SOLO las 1–3 pestañas de tu tarea actual.",
+        "Mueve chat, correo y redes a otra ventana minimizada para quitar los puntos rojos de tu vista."
+      ]
+    },
+    "pt": {
+      "T": "Sobrecarga Alta — Salve \"Todas as Abas → Nova Janela\" Agora (Zero Perda)",
+      "D": "Estudos de atenção visual (McMains & Kastner) mostram que itens competindo na tela drenam o córtex visual continuamente. Salvar tudo em uma pasta com data acalma o medo de perder links em 5 segundos.",
+      "S": "\"Ctrl+Shift+D (Salvar todas as abas na pasta de hoje) → Abrir 1 janela limpa → Manter no máximo 3 abas.\"",
+      "L": [
+        "Aperte Ctrl+Shift+D (Cmd+Shift+D no Mac) para salvar todas as abas em uma pasta datada — nada se perde.",
+        "Feche a janela de 50 abas e abra uma nova com APENAS as 1–3 abas da tarefa atual.",
+        "Jogue Slack, e-mail e redes para outra janela minimizada para tirar selos vermelhos da vista."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Fermer aussitôt chaque onglet de recherche dès la réponse trouvée",
         "Passer en mode plein écran pour rédiger ou coder"
       ]
+    },
+    "es": {
+      "T": "Acumulación Moderada — Separa Creación y Referencia en Dos Ventanas",
+      "D": "Mantener menos de 6 pestañas activas conserva agilidad sin sensación de restricción.",
+      "S": "\"Una ventana para crear, otra apartada para consulta.\"",
+      "L": [
+        "Haz una limpieza de pestañas de 60 segundos al mediodía y a las 17:00.",
+        "Cierra al instante las búsquedas ya resueltas.",
+        "Usa pantalla completa al redactar o programar."
+      ]
+    },
+    "pt": {
+      "T": "Acúmulo Moderado — Separe Trabalho Ativo e Consulta em Duas Janelas",
+      "D": "Ficar abaixo de 6 abas ativas preserva agilidade sem sensação de aperto.",
+      "S": "\"Uma janela para criar, outra recolhida para referência.\"",
+      "L": [
+        "Faça uma varredura de 60 segundos no almoço e às 17h.",
+        "Feche imediatamente buscas já concluídas.",
+        "Use tela cheia ao escrever ou programar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer de boucler chaque journée avec une barre d’onglets nette",
         "Maintenir la séparation entre messagerie et travail profond",
         "Déposer vos lectures coup de cœur dans un seul dossier hebdomadaire"
+      ]
+    },
+    "es": {
+      "T": "Espacio Digital Nítido — Foco Visual Limpio",
+      "D": "Tu navegador sirve a tu tarea en lugar de dispersar tu atención.",
+      "S": "\"Pantalla serena, mente serena.\"",
+      "L": [
+        "Sigue cerrando el día con la barra de pestañas despejada.",
+        "Mantén separadas la comunicación y el trabajo profundo.",
+        "Guarda lecturas interesantes en una sola carpeta semanal."
+      ]
+    },
+    "pt": {
+      "T": "Espaço Digital Limpo — Foco Visual Nítido",
+      "D": "Seu navegador trabalha a favor da tarefa em vez de espalhar sua mente.",
+      "S": "\"Tela calma, mente calma.\"",
+      "L": [
+        "Continue terminando o dia com a barra de abas limpa.",
+        "Siga separando comunicação de trabalho profundo.",
+        "Guarde artigos legais em uma única pasta de leitura semanal."
       ]
     }
   }

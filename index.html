@@ -35,7 +35,7 @@
     <!-- SEO Meta Tags -->
     <script src="/portal/js/ad-loader.js"></script>
     <meta name="description" content="Free personality tests, brain games, quizzes, and 220+ browser-private wellness tools in 12 languages. No download or signup—choose a tool and start instantly.">
-    <meta name="dateModified" content="2026-11-14">
+    <meta name="dateModified" content="2026-12-13">
     <meta name="keywords" content="free online games, personality test, psychology quiz, EQ test, anxiety test, burnout test, stress test, HSP test, brain games, MBTI quiz, free tools, dopabrain">
     <meta name="author" content="DopaBrain">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -120,6 +120,17 @@
             "https://github.com/swp1234/vanilla-calm-pacer",
             "https://github.com/swp1234/svg-impulse-cooldown",
             "https://github.com/swp1234/vanilla-i18n-zero",
+            "https://github.com/swp1234/vanilla-web-audio-noise",
+            "https://github.com/swp1234/vanilla-sw-guard",
+            "https://github.com/swp1234/vanilla-reading-toc",
+            "https://github.com/swp1234/vanilla-local-bookmarks",
+            "https://github.com/swp1234/vanilla-share-copy-toast",
+            "https://github.com/swp1234/vanilla-kbd-search-filter",
+            "https://github.com/swp1234/cf-pages-clean-url-audit",
+            "https://github.com/swp1234/vanilla-hreflang-audit",
+            "https://github.com/swp1234/vanilla-ad-bounce-guard",
+            "https://github.com/swp1234/vanilla-focus-timer",
+            "https://github.com/swp1234/vanilla-color-jnd",
             "https://dev.to/woodori1234max",
             "https://disquiet.io/products/dopabrain"
         ],
@@ -138,7 +149,7 @@
         "@type": "AggregateOffer",
         "priceCurrency": "USD",
         "price": "0",
-        "offerCount": 107,
+        "offerCount": 250,
         "availability": "https://schema.org/InStock"
     }
     </script>
@@ -204,9 +215,9 @@
             margin-top: 12px;
         }
 
-        /* Hide main content until CSS loads */
+        /* Instant first paint for users and crawlers */
         .container {
-            opacity: 0;
+            opacity: 1;
         }
     </style>
 
@@ -232,27 +243,10 @@
     <link rel="preload" href="js/app-data.js?v=20260830a" as="script">
     <link rel="preload" href="js/personalize.js" as="script">
     <link rel="preload" href="js/app.js" as="script">
-    <script>
-    (function () {
-        var lang = new URLSearchParams(window.location.search).get('lang');
-        if (!lang) return;
-        var target = document.querySelector('link[rel="alternate"][hreflang="' + lang + '"]');
-        if (!target) return;
-        var canonical = document.querySelector('link[rel="canonical"]');
-        if (canonical) canonical.href = target.href;
-        var ogUrl = document.querySelector('meta[property="og:url"]');
-        if (ogUrl) ogUrl.content = target.href;
-        var twitterUrl = document.querySelector('meta[name="twitter:url"]');
-        if (twitterUrl) twitterUrl.content = target.href;
-        var languageMeta = document.querySelector('meta[name="language"]');
-        if (languageMeta) languageMeta.content = lang;
-        document.documentElement.lang = lang;
-    })();
-    </script>
 </head>
 <body>
     <a class="skip-link" href="#app-grid">Skip to main content</a>
-    <div class="app-loader" id="app-loader">
+    <div class="app-loader" id="app-loader" aria-hidden="true" style="display:none">
         <div class="loader-content">
             <div class="loader-emoji">🌐</div>
             <div class="loader-spinner"></div>
@@ -311,23 +305,24 @@
                     <div class="story-pills" style="margin-top:14px">
                         <span class="pill" data-i18n="header.eq_cta_title">Start with our most-shared emotion flow</span>
                         <a href="/portal/tools/wellness-lab.html?mood=impulse" class="pill js-prefetch-link" data-cta-surface="hero_impulse_pill" style="text-decoration:none">🔥 Money, Love &amp; Scroll (37)</a>
-                        <a href="/portal/tools/wellness-lab.html" class="pill js-prefetch-link" data-cta-surface="hero_wellness_lab_pill" style="text-decoration:none">🧭 220 Wellness Labs</a>
+                        <a href="/portal/tools/wellness-lab.html?mood=new5" class="pill js-prefetch-link" data-cta-surface="hero_new5_pill" style="text-decoration:none">✨ Dec 2026 New 5</a>
+                        <a href="/portal/tools/wellness-lab.html" class="pill js-prefetch-link" data-cta-surface="hero_wellness_lab_pill" style="text-decoration:none">🧭 225 Wellness Labs</a>
                         <a href="/stress-check/" class="pill js-prefetch-link" data-cta-surface="hero_stress_pill" style="text-decoration:none">Stress Check</a>
                         <a href="/portal/tests/" class="pill js-prefetch-link" data-cta-surface="hero_tests_pill" data-i18n="header.eq_cta_tests" style="text-decoration:none">Browse All Tests</a>
                         <a href="/portal/mbti/" class="pill js-prefetch-link" data-cta-surface="hero_mbti_pill" data-i18n="hubs.mbti" style="text-decoration:none">MBTI Compatibility</a>
                     </div>
                     <div class="hero-winners" aria-label="Recommended starting points">
-                        <a href="/portal/tools/wellness-lab.html?mood=impulse" class="hero-winner-card js-prefetch-link" data-app="wellness-lab" data-cta-surface="hero_impulse_primary" style="--winner-glow:rgba(245,158,11,0.24);--winner-border:#f59e0b">
-                            <span class="hero-winner-badge">🔥 NEW 17</span>
-                            <span class="hero-winner-name">Money, Love &amp; Scroll</span>
-                            <span class="hero-winner-desc">Crypto FOMO, Ghosting &amp; 2 AM Reels breakers</span>
-                            <span class="hero-winner-meta">100% Local</span>
+                        <a href="/portal/tools/wellness-lab.html?mood=new5" class="hero-winner-card js-prefetch-link" data-winner-id="new5" data-cta-surface="hero_new5_primary" style="--winner-glow:rgba(56,189,248,0.28);--winner-border:#38bdf8">
+                            <span class="hero-winner-badge">✨ NEW 5</span>
+                            <span class="hero-winner-name">Dec 2026 New Labs</span>
+                            <span class="hero-winner-desc">AI fatigue, subscription calm &amp; capacity gauge</span>
+                            <span class="hero-winner-meta">5 New Tools</span>
                         </a>
-                        <a href="/portal/tools/wellness-lab.html?mood=year2027" class="hero-winner-card js-prefetch-link" data-app="wellness-lab" data-cta-surface="hero_2027_primary" style="--winner-glow:rgba(56,189,248,0.24);--winner-border:#38bdf8">
-                            <span class="hero-winner-badge">✨ 2027</span>
-                            <span class="hero-winner-name">220 Wellness Labs</span>
-                            <span class="hero-winner-desc">Quiet burnout, 2027 habits &amp; AI career calm</span>
-                            <span class="hero-winner-meta">200 Labs</span>
+                        <a href="/portal/tools/wellness-lab.html" class="hero-winner-card js-prefetch-link" data-winner-id="labs225" data-cta-surface="hero_labs225_primary" style="--winner-glow:rgba(245,158,11,0.24);--winner-border:#f59e0b">
+                            <span class="hero-winner-badge">🧭 225 LABS</span>
+                            <span class="hero-winner-name">225 Wellness Labs</span>
+                            <span class="hero-winner-desc">Money, Love, AI burnout &amp; circadian resets</span>
+                            <span class="hero-winner-meta">12 Langs · Local</span>
                         </a>
                         <a href="/animal-personality/" class="hero-winner-card js-prefetch-link" data-app="animal-personality" data-cta-surface="hero_animal_primary" style="--winner-glow:rgba(34,197,94,0.22);--winner-border:#22c55e">
                             <span class="hero-winner-badge">Hot</span>
@@ -359,6 +354,51 @@
         </header>
 
         <section class="country-content-rail" id="country-content-rail" data-country-surface="portal_home" aria-label="Popular content in your region"></section>
+
+        <section class="whats-new-section" id="whats-new-section" aria-labelledby="whats-new-title">
+            <div class="whats-new-header">
+                <div>
+                    <span class="whats-new-kicker" id="whats-new-kicker">✨ DEC 2026 • NEW INTERACTIVE LABS</span>
+                    <h2 class="whats-new-title" id="whats-new-title">What’s New: 5 Fresh Wellness Labs (225 Total)</h2>
+                </div>
+                <a href="/portal/tools/wellness-lab.html?mood=new5" class="whats-new-all-btn js-prefetch-link" id="whats-new-all-btn" data-cta-surface="portal_whats_new_hub">Open Dec 2026 New 5 →</a>
+            </div>
+            <div class="whats-new-grid" id="whats-new-grid">
+                <a href="/portal/tools/ai-prompt-fatigue-human-thinking-reset.html" class="whats-new-card js-prefetch-link" data-wn-slug="ai-prompt-fatigue-human-thinking-reset" data-cta-surface="portal_whats_new" style="--wn-accent:#8b5cf6">
+                    <span class="whats-new-card-top"><span class="whats-new-card-icon">🤖</span><span class="whats-new-card-badge">NEW · FOCUS</span></span>
+                    <strong class="whats-new-card-title">AI Prompt Fatigue &amp; Human Thinking Reset</strong>
+                    <span class="whats-new-card-desc">Beat delegation burnout &amp; restore active thinking stamina</span>
+                </a>
+                <a href="/portal/tools/subscription-creep-financial-calm-audit.html" class="whats-new-card js-prefetch-link" data-wn-slug="subscription-creep-financial-calm-audit" data-cta-surface="portal_whats_new" style="--wn-accent:#f59e0b">
+                    <span class="whats-new-card-top"><span class="whats-new-card-icon">💳</span><span class="whats-new-card-badge">NEW · CALM MONEY</span></span>
+                    <strong class="whats-new-card-title">Subscription Creep Financial Calm Audit</strong>
+                    <span class="whats-new-card-desc">Spot recurring payment stress &amp; simplify without guilt</span>
+                </a>
+                <a href="/portal/tools/second-screen-multitasking-dopamine-reset.html" class="whats-new-card js-prefetch-link" data-wn-slug="second-screen-multitasking-dopamine-reset" data-cta-surface="portal_whats_new" style="--wn-accent:#06b6d4">
+                    <span class="whats-new-card-top"><span class="whats-new-card-icon">📱</span><span class="whats-new-card-badge">NEW · DOPAMINE</span></span>
+                    <strong class="whats-new-card-title">Second-Screen Multitasking Reset</strong>
+                    <span class="whats-new-card-desc">Reclaim calm single-stream attention away from dual feeds</span>
+                </a>
+                <a href="/portal/tools/chronotype-peak-focus-window-mapper.html" class="whats-new-card js-prefetch-link" data-wn-slug="chronotype-peak-focus-window-mapper" data-cta-surface="portal_whats_new" style="--wn-accent:#22c55e">
+                    <span class="whats-new-card-top"><span class="whats-new-card-icon">☀️</span><span class="whats-new-card-badge">NEW · SLEEP</span></span>
+                    <strong class="whats-new-card-title">Chronotype Peak Focus Window Mapper</strong>
+                    <span class="whats-new-card-desc">Match demanding deep work to your biological prime hours</span>
+                </a>
+                <a href="/portal/tools/emotional-bandwidth-daily-capacity-gauge.html" class="whats-new-card js-prefetch-link" data-wn-slug="emotional-bandwidth-daily-capacity-gauge" data-cta-surface="portal_whats_new" style="--wn-accent:#ec4899">
+                    <span class="whats-new-card-top"><span class="whats-new-card-icon">🔋</span><span class="whats-new-card-badge">NEW · BOUNDARIES</span></span>
+                    <strong class="whats-new-card-title">Emotional Bandwidth Capacity Gauge</strong>
+                    <span class="whats-new-card-desc">Check today’s true energy ceiling before saying yes</span>
+                </a>
+            </div>
+            <div class="whats-new-chips" id="whats-new-chips" aria-label="Quick Wellness Lab Categories">
+                <a href="/portal/tools/wellness-lab.html?mood=new5" class="whats-new-chip js-prefetch-link" data-wn-chip="new5" data-cta-surface="portal_whats_new_chip">✨ Dec 2026 New 5</a>
+                <a href="/portal/tools/wellness-lab.html?mood=impulse" class="whats-new-chip js-prefetch-link" data-wn-chip="impulse" data-cta-surface="portal_whats_new_chip">🔥 Money, Love &amp; Scroll (37)</a>
+                <a href="/portal/tools/wellness-lab.html?mood=focus" class="whats-new-chip js-prefetch-link" data-wn-chip="focus" data-cta-surface="portal_whats_new_chip">🎯 Focus &amp; Deep Work</a>
+                <a href="/portal/tools/wellness-lab.html?mood=sleep" class="whats-new-chip js-prefetch-link" data-wn-chip="sleep" data-cta-surface="portal_whats_new_chip">😴 Sleep &amp; Circadian</a>
+                <a href="/portal/tools/wellness-lab.html?mood=burnout" class="whats-new-chip js-prefetch-link" data-wn-chip="burnout" data-cta-surface="portal_whats_new_chip">🪫 Burnout &amp; Boundaries</a>
+                <a href="/portal/tools/wellness-lab.html" class="whats-new-chip js-prefetch-link" data-wn-chip="all" data-cta-surface="portal_whats_new_chip">🧭 All 225 Wellness Labs →</a>
+            </div>
+        </section>
 
         <!-- Search Bar -->
         <div class="search-area">
@@ -472,7 +512,7 @@
                     <div class="toc-summary-header">
                         <span class="toc-pill-badge" id="app-directory-title">✨ CATALOG &amp; DIRECTORY</span>
                         <h3 class="toc-title">DopaBrain 전체 콘텐츠 목차 &amp; 카탈로그</h3>
-                        <p class="toc-subtitle">100+ 무료 심리테스트 · 두뇌 게임 · 웰빙 도구 및 1,600+ 최신 심리 가이드 전수 수록</p>
+                        <p class="toc-subtitle">225+ 인터랙티브 웰니스 랩 · 무료 심리테스트 · 두뇌 게임 &amp; 핵심 심리 가이드</p>
                     </div>
                     <span class="toc-chevron" aria-hidden="true">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -490,17 +530,17 @@
                             </div>
                         </div>
                         <ul class="toc-list">
-                            <li><a href="/portal/blog/ko/adhd-paralysis-open-tabs-dopamine-burnout.html"><span class="toc-link-title">열린 탭 100개와 ADHD 마비 리셋 루틴</span><span class="toc-badge date">10.10</span></a></li>
-                            <li><a href="/portal/blog/ko/revenge-bedtime-procrastination-dopamine-sleep-reset.html"><span class="toc-link-title">보복성 취침 미루기와 도파민 수면 리셋</span><span class="toc-badge date">10.10</span></a></li>
-                            <li><a href="/portal/blog/ko/brain-rot-short-form-attention-span-test.html"><span class="toc-link-title">브레인 롯 &amp; 팝콘 브레인 숏폼 집중력 테스트</span><span class="toc-badge date">10.09</span></a></li>
-                            <li><a href="/portal/blog/ko/attachment-style-test-quiz.html"><span class="toc-link-title">애착 유형 테스트 &amp; 관계 치유 가이드</span><span class="toc-badge date">03.24</span></a></li>
-                            <li><a href="/portal/blog/ko/gaslighting-signs-relationship.html"><span class="toc-link-title">관계 속 가스라이팅 11가지 신호</span><span class="toc-badge date">03.24</span></a></li>
-                            <li><a href="/portal/blog/ko/inner-child-wounds-types.html"><span class="toc-link-title">내면 아이 상처와 치유 단계</span><span class="toc-badge date">03.24</span></a></li>
-                            <li><a href="/portal/blog/ko/people-pleasing-signs-fawn-response.html"><span class="toc-link-title">피플 플리징과 건강한 경계 설정</span><span class="toc-badge date">03.24</span></a></li>
-                            <li><a href="/portal/blog/ko/dopamine-detox-guide-reset-brain.html"><span class="toc-link-title">도파민 디톡스 뇌 리셋 가이드</span><span class="toc-badge date">03.22</span></a></li>
-                            <li><a href="/portal/blog/ko/hsp-coping-strategies-highly-sensitive.html"><span class="toc-link-title">HSP 고감수성자 일상 대처 전략</span><span class="toc-badge date">03.20</span></a></li>
-                            <li><a href="/portal/blog/ko/burnout-recovery-guide.html"><span class="toc-link-title">번아웃 증후군 회복 전략</span><span class="toc-badge date">03.15</span></a></li>
-                            <li class="toc-item-cta"><a href="/portal/blog/" class="toc-btn-more"><span>블로그 전체 가이드 최신순 보기 (1,600+ 아티클)</span> <span class="toc-arrow">→</span></a></li>
+                            <li><a href="/portal/blog/ko/2026-brain-training-top-10.html"><span class="toc-link-title">2026년 두뇌 훈련 앱 추천 TOP 10</span><span class="toc-badge hot">TOP</span></a></li>
+                            <li><a href="/portal/blog/ko/dopamine-detox-guide-reset-brain.html"><span class="toc-link-title">도파민 디톡스 뇌 리셋 가이드 (2026)</span><span class="toc-badge hot">TOP</span></a></li>
+                            <li><a href="/portal/blog/ko/future-self-prediction-test.html"><span class="toc-link-title">미래의 나 테스트: 지금의 선택 읽기</span><span class="toc-badge date">GUIDE</span></a></li>
+                            <li><a href="/portal/blog/ko/emotional-regulation-techniques.html"><span class="toc-link-title">감정 조절 3단계 행동 카드 가이드</span><span class="toc-badge date">GUIDE</span></a></li>
+                            <li><a href="/portal/blog/ko/nervous-system-regulation-techniques.html"><span class="toc-link-title">신경계 조절 10가지 진정 기법</span><span class="toc-badge date">GUIDE</span></a></li>
+                            <li><a href="/portal/blog/ko/avoidant-attachment-dating-patterns.html"><span class="toc-link-title">회피형 애착의 연애 패턴과 극복법</span><span class="toc-badge date">GUIDE</span></a></li>
+                            <li><a href="/portal/blog/ko/gaslighting-signs-relationship.html"><span class="toc-link-title">관계 속 가스라이팅 11가지 신호</span><span class="toc-badge date">GUIDE</span></a></li>
+                            <li><a href="/portal/blog/ko/blood-type-personality-guide.html"><span class="toc-link-title">혈액형별 성격 A·B·O·AB형 완벽 정리</span><span class="toc-badge date">GUIDE</span></a></li>
+                            <li><a href="/portal/blog/ko/emotional-exhaustion-signs-recovery.html"><span class="toc-link-title">감정 소진 12가지 경고 신호 &amp; 회복법</span><span class="toc-badge date">GUIDE</span></a></li>
+                            <li><a href="/portal/blog/ko/social-anxiety-signs-test.html"><span class="toc-link-title">사회불안 7가지 징후 &amp; 체크리스트</span><span class="toc-badge date">GUIDE</span></a></li>
+                            <li class="toc-item-cta"><a href="/portal/blog/" class="toc-btn-more"><span>심리·뇌과학 가이드 허브 전체 보기</span> <span class="toc-arrow">→</span></a></li>
                         </ul>
                     </div>
 
@@ -578,11 +618,16 @@
                             <span class="toc-cat-icon">🌿</span>
                             <div class="toc-cat-info">
                                 <h4>웰빙 &amp; 디지털 생산성 도구</h4>
-                                <span class="toc-cat-count">67개 도구</span>
+                                <span class="toc-cat-count">225+ 랩 &amp; 도구</span>
                             </div>
                         </div>
                         <ul class="toc-list">
-                            <li><a href="/portal/tools/wellness-lab.html"><span class="toc-link-title">🧠 인터랙티브 멘탈 웰니스 랩 (50개 심리 도구 허브)</span><span class="toc-badge hot">HUB</span></a></li>
+                            <li><a href="/portal/tools/wellness-lab.html"><span class="toc-link-title">🧠 인터랙티브 멘탈 웰니스 랩 (225개 심리 도구 허브)</span><span class="toc-badge hot">HUB</span></a></li>
+                            <li><a href="/portal/tools/ai-prompt-fatigue-human-thinking-reset.html"><span class="toc-link-title">AI 프롬프트 피로 &amp; 사고력 리셋</span><span class="toc-badge new">NEW</span></a></li>
+                            <li><a href="/portal/tools/subscription-creep-financial-calm-audit.html"><span class="toc-link-title">구독 누수 &amp; 재정 평온 점검</span><span class="toc-badge new">NEW</span></a></li>
+                            <li><a href="/portal/tools/second-screen-multitasking-dopamine-reset.html"><span class="toc-link-title">세컨드 스크린 멀티태스킹 도파민 리셋</span><span class="toc-badge new">NEW</span></a></li>
+                            <li><a href="/portal/tools/chronotype-peak-focus-window-mapper.html"><span class="toc-link-title">크로노타입 집중 골든타임 매퍼</span><span class="toc-badge new">NEW</span></a></li>
+                            <li><a href="/portal/tools/emotional-bandwidth-daily-capacity-gauge.html"><span class="toc-link-title">오늘의 감정 여력·대역폭 게이지</span><span class="toc-badge new">NEW</span></a></li>
                             <li><a href="/portal/tools/gaslighting-reality-check.html"><span class="toc-link-title">가스라이팅·조작 현실 점검 &amp; 그레이락</span><span class="toc-badge new">NEW</span></a></li>
                             <li><a href="/portal/tools/codependency-reset-audit.html"><span class="toc-link-title">공동의존·상호독립 리셋 감사</span><span class="toc-badge new">NEW</span></a></li>
                             <li><a href="/portal/tools/perfectionism-loop-decoder.html"><span class="toc-link-title">완벽주의·자기방해 루프 디코더 (80% 룰)</span><span class="toc-badge new">NEW</span></a></li>
@@ -854,11 +899,11 @@
         <!-- Stats Section -->
         <section class="stats-section">
             <div class="stat-item">
-                <span class="stat-number">100+</span>
+                <span class="stat-number">225+</span>
                 <span class="stat-label" data-i18n="stats.tools">도구 수</span>
             </div>
             <div class="stat-item">
-                <span class="stat-number">8</span>
+                <span class="stat-number">12</span>
                 <span class="stat-label" data-i18n="stats.categories">카테고리</span>
             </div>
             <div class="stat-item">
@@ -891,130 +936,1109 @@
         <script>
         (function() {
             var BLOG_DATA = {
-                ko: [
-                    { href: 'blog/ko/former-gifted-kid-burnout-syndrome-recovery.html', cat: 'wellness', tag: '영재번아웃', tagColor: '#ef4444', title: '영재 번아웃 증후군 자가진단 & 회복 5단계', desc: '어릴 때 똑똑했던 당신이 성인이 되어 무기력해진 심리학적 이유와 실천적 치유 가이드.', meta: '12분' },
-                    { href: 'blog/ko/adhd-paralysis-open-tabs-dopamine-burnout.html', cat: 'wellness', tag: 'ADHD', tagColor: '#f59e0b', title: '브라우저 탭 100개와 ADHD 실행마비 탈출법', desc: '도파민 결핍으로 탭을 못 닫고 미루는 뇌 회로 분석과 5분 즉각 탈출 프로토콜.', meta: '11분' },
-                    { href: 'blog/ko/attachment-style-test-quiz.html', cat: 'tests', tag: '애착', tagColor: '#a855f7', title: '애착 유형 테스트 & 관계 치유 가이드', desc: '불안형, 회피형, 공포회피형 등 4가지 애착 패턴과 건강한 관계 형성 가이드.', meta: '11분' },
-                    { href: 'blog/ko/gaslighting-signs-relationship.html', cat: 'love', tag: '관계', tagColor: '#ec4899', title: '관계 속 가스라이팅 11가지 신호 & 대처법', desc: '심리적 지배와 현실 부정 패턴을 파악하고 자존감을 회복하는 실천적 지침.', meta: '10분' },
-                    { href: 'blog/ko/inner-child-wounds-types.html', cat: 'wellness', tag: '치유', tagColor: '#10b981', title: '내면 아이 상처와 치유의 5단계', desc: '어린 시절 감정 결핍과 방임 상처를 보듬고 성숙한 자아를 회복하는 방법.', meta: '12분' },
-                    { href: 'blog/ko/dopamine-detox-guide-reset-brain.html', cat: 'tools', tag: '뇌과학', tagColor: '#00e5ff', title: '도파민 디톡스 뇌 리셋 가이드', desc: '디지털 과부하와 숏폼 중독에서 벗어나 뇌 보상 회로를 리셋하는 7일 프로토콜.', meta: '10분' },
-                    { href: 'blog/ko/hsp-coping-strategies-highly-sensitive.html', cat: 'tests', tag: 'HSP', tagColor: '#7c3aed', title: 'HSP 고감수성자 일상 대처 전략', desc: '감각 과부하와 소진을 예방하는 8가지 환경 세팅 및 에너지 보존 루틴.', meta: '9분' },
-                    { href: 'blog/ko/toxic-trait-test-quiz-guide.html', cat: 'tests', tag: '심리', tagColor: '#f59e0b', title: '독성 특성 자가진단 퀴즈 & 자기 성찰', desc: '나도 모르게 관계를 해치는 방어기제와 미성숙한 패턴을 객관적으로 점검.', meta: '8분' },
-                    { href: 'blog/ko/eq-test-emotional-intelligence-quiz.html', cat: 'tests', tag: 'EQ', tagColor: '#3b82f6', title: '무료 EQ 감성지능 테스트 가이드', desc: '감정 인식과 조절 능력을 점검하고 공감력과 회복탄력성을 높이는 법.', meta: '10분' },
-                    { href: 'blog/ko/burnout-recovery-guide.html', cat: 'wellness', tag: '번아웃', tagColor: '#ef4444', title: '번아웃 증후군 회복 전략', desc: '정서적 탈진과 무기력에서 벗어나 일상을 재건하는 단계별 회복 로드맵.', meta: '11분' },
-                    { href: 'blog/psychology-test-best.html', cat: 'tests', tag: '추천', tagColor: '#8b5cf6', title: '무료 심리테스트 추천 BEST 7', desc: '감정 온도계, MBTI, HSP, 전생 등 7가지 인기 테스트 모음.', meta: '10분' },
-                    { href: 'blog/mbti-compatibility.html', cat: 'tests', tag: 'MBTI', tagColor: '#ec4899', title: 'MBTI 궁합표 16×16 완전판', desc: '유형별 최고·최악 조합, 256가지 궁합 점수 한눈에 확인.', meta: '10분' },
-                    { href: 'blog/hsp-guide.html', cat: 'tests', tag: 'HSP', tagColor: '#7c3aed', title: 'HSP 고감수성자 완벽 가이드', desc: '나도 HSP일까? 자가진단 체크리스트, 메타센싱 트렌드.', meta: '8분' },
-                    { href: 'blog/emotion-management-guide.html', cat: 'wellness', tag: '감정', tagColor: '#10b981', title: '감정 관리 & 자기 이해 완벽 가이드', desc: '4단계 프레임워크, 유형별 전략, 일상 실천 10가지 팁.', meta: '9분' }
+                "ko": [
+                    {
+                        "href": "blog/ko/2026-brain-training-top-10.html",
+                        "cat": "tools",
+                        "tag": "가이드",
+                        "tagColor": "#00e5ff",
+                        "title": "2026년 두뇌 훈련 앱 추천 TOP 10 - 뇌 타입 테스트부터 색상 기억력까지",
+                        "desc": "브라우저에서 실제로 제공되는 두뇌 게임과 테스트 10개의 기능, 이용 방식, 다음 경로를 정리한 가이드입니다. 오락과 연습용이며 개선을 보장하거나 의료 조언을 제공하지 않습니다.",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/future-self-prediction-test.html",
+                        "cat": "tests",
+                        "tag": "테스트",
+                        "tagColor": "#a855f7",
+                        "title": "미래의 나 테스트 | 10년 뒤 예측 대신 지금의 선택 읽기",
+                        "desc": "미래의 나 테스트가 AI 예측이 아닌 이유와 8장면 고정 점수 규칙을 확인하세요. 바로 테스트하고 결과를 7일 행동으로 바꾸는 짧은 가이드입니다.",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/emotional-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "테스트",
+                        "tagColor": "#a855f7",
+                        "title": "감정 조절 방법: 지금–다음–나중 3단계 행동 카드",
+                        "desc": "감정 조절이 어려운 순간을 지금·다음·나중의 작은 행동으로 정리하는 방법. 근거의 한계와 비공개 행동 플래너를 함께 제공합니다.",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/nervous-system-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "테스트",
+                        "tagColor": "#a855f7",
+                        "title": "신경계 조절: 몸의 스트레스 반응을 진정시키는 10가지 기법",
+                        "desc": "미주신경 이론에 기반한 10가지 신경계 조절 기법을 배워보세요. 미주신경 자극, 냉수 노출, 호흡법, 허밍, 그라운딩 등 과학적으로 검증된 운동으로 몸의 스트레스 반응을 진정시킬 수 있습니다.",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/avoidant-attachment-dating-patterns.html",
+                        "cat": "love",
+                        "tag": "관계",
+                        "tagColor": "#ec4899",
+                        "title": "회피형 애착의 연애 패턴: 친밀감을 두려워하는 이유와 극복법",
+                        "desc": "회피형 애착이 연애에서 나타나는 패턴을 완벽 분석. 친밀감을 두려워하는 이유부터 건강한 관계를 위한 극복 전략까지 실전 가이드.",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/dopamine-detox-guide-reset-brain.html",
+                        "cat": "tools",
+                        "tag": "가이드",
+                        "tagColor": "#00e5ff",
+                        "title": "도파민 디톡스 가이드: 뇌의 보상 시스템을 리셋하는 방법 (2026)",
+                        "desc": "2026년 완벽한 도파민 디톡스 가이드. 뇌의 보상 시스템을 리셋하고, 도파민 과부하 신호를 인식하며, 과학적으로 검증된 전략으로 건강한 동기부여 수준을 회복하는 방법을 알아보세요.",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/blood-type-personality-guide.html",
+                        "cat": "tests",
+                        "tag": "테스트",
+                        "tagColor": "#a855f7",
+                        "title": "혈액형별 성격 총정리: A, B, O, AB형 완벽 가이드",
+                        "desc": "혈액형별 성격 총정리: A형, B형, O형, AB형의 특징, 성향, 연애 스타일, 직업 추천을 완벽 가이드. DopaBrain 혈액형 테스트로 당신의 진정한 성격을 알아보세요!",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/odyssey-spider-man-identity-reset-2026.html",
+                        "cat": "wellness",
+                        "tag": "회복",
+                        "tagColor": "#10b981",
+                        "title": "오딧세이와 스파이더맨이 2026년 극장을 장악한 이유: 귀환과 정체성 리셋",
+                        "desc": "크리스토퍼 놀란의 오딧세이와 스파이더맨: 브랜드 뉴 데이가 공유하는 귀환, 기억, 정체성 리셋의 매력을 스포일러 없이 해설합니다.",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/emotional-exhaustion-signs-recovery.html",
+                        "cat": "wellness",
+                        "tag": "회복",
+                        "tagColor": "#10b981",
+                        "title": "감정 소진: 12가지 경고 신호와 회복 방법 (2026)",
+                        "desc": "감정적으로 지쳐 있나요? 감정 소진의 12가지 경고 신호, 발생 원인, 그리고 2026년 에너지를 회복하기 위한 검증된 회복 전략을 알아보세요.",
+                        "meta": "8분"
+                    },
+                    {
+                        "href": "blog/ko/social-anxiety-signs-test.html",
+                        "cat": "tests",
+                        "tag": "테스트",
+                        "tagColor": "#a855f7",
+                        "title": "사회불안이 있는 7가지 징후 (무료 테스트)",
+                        "desc": "사회불안의 7가지 핵심 징후를 발견하고 무료 테스트를 받아보세요. 사회불안이 내향성과 어떻게 다른지, 언제 도움을 구해야 하는지 알아보세요.",
+                        "meta": "8분"
+                    }
                 ],
-                en: [
-                    { href: 'blog/en/former-gifted-kid-burnout-syndrome-recovery.html', cat: 'wellness', tag: 'Burnout', tagColor: '#ef4444', title: 'Former Gifted Kid Burnout Syndrome: 5 Steps to Heal', desc: 'Why being labeled gifted as a child leaves you paralyzed as an adult, and how to reset your nervous system.', meta: '12 min' },
-                    { href: 'blog/en/adhd-paralysis-100-tabs-dopamine-burnout.html', cat: 'wellness', tag: 'ADHD', tagColor: '#f59e0b', title: 'Why You Have 100 Open Tabs: ADHD Paralysis & Dopamine Reset', desc: 'The neuroscience behind tab hoarding, task avoidance, and a 5-minute protocol to unfreeze your brain.', meta: '11 min' },
-                    { href: 'blog/en/hsp-workplace-survival-guide.html', cat: 'wellness', tag: 'HSP', tagColor: '#7c3aed', title: 'HSP Workplace Survival Guide: Stop Sensory Burnout', desc: 'Boundaries, open-office coping strategies, and sensory reset techniques for highly sensitive professionals.', meta: '11 min' },
-                    { href: 'blog/en/stress-management-techniques-guide.html', cat: 'wellness', tag: 'Stress', tagColor: '#f97316', title: 'Stress Management Techniques That Actually Work', desc: 'Quick relief, cortisol-lowering strategies, and the best next test for your stress pattern.', meta: '12 min' },
-                    { href: 'blog/en/blood-type-personality-guide.html', cat: 'tests', tag: 'Personality', tagColor: '#ec4899', title: 'Blood Type Personality Guide: A, B, AB, O Traits', desc: 'A shareable guide to blood type traits, compatibility, and dating conversation starters.', meta: '11 min' },
-                    { href: 'blog/en/digital-detox.html', cat: 'wellness', tag: 'Focus', tagColor: '#10b981', title: 'Digital Detox: Reclaim Your Focus', desc: 'A practical 7-day plan to reset your dopamine and attention span.', meta: '8 min' },
-                    { href: 'blog/en/habit-building.html', cat: 'wellness', tag: 'Habits', tagColor: '#10b981', title: 'How to Build Better Habits: Science-Backed Guide', desc: 'Atomic habits, habit stacking, and the 21-day myth debunked.', meta: '10 min' },
-                    { href: 'blog/en/personality-tests.html', cat: 'tests', tag: 'Tests', tagColor: '#8b5cf6', title: 'Best Free Personality Tests 2026', desc: 'MBTI, HSP, Love Frequency & more. Find your true self.', meta: '8 min' },
-                    { href: 'blog/en/mbti-compatibility-guide.html', cat: 'tests', tag: 'MBTI', tagColor: '#8b5cf6', title: 'MBTI Compatibility: Complete 16×16 Guide', desc: 'Best & worst type matches with detailed analysis for all 256 combinations.', meta: '10 min' },
-                    { href: 'blog/en/hsp-highly-sensitive-person-test.html', cat: 'tests', tag: 'HSP', tagColor: '#8b5cf6', title: 'HSP Test: Are You Highly Sensitive?', desc: 'Self-assessment checklist, coping strategies, and meta-sensing trends.', meta: '9 min' },
-                    { href: 'blog/en/habit-tracker-guide.html', cat: 'tools', tag: 'Habits', tagColor: '#f59e0b', title: 'Habit Tracker: Build Better Routines', desc: 'Visual streaks, progress analytics, and habit formation science.', meta: '8 min' },
-                    { href: 'blog/en/pomodoro-timer-guide.html', cat: 'tools', tag: 'Focus', tagColor: '#f59e0b', title: 'Pomodoro Timer: Master Focus Sessions', desc: '25/5 technique, deep work science, and productivity optimization.', meta: '8 min' },
-                    { href: 'blog/en/mbti-love-compatibility-guide.html', cat: 'love', tag: 'MBTI', tagColor: '#ec4899', title: 'MBTI Love Compatibility: Find Your Ideal Partner', desc: '16 types decoded — who clicks, who clashes, and why.', meta: '10 min' },
-                    { href: 'blog/en/color-personality-test-guide.html', cat: 'tests', tag: 'Color', tagColor: '#8b5cf6', title: 'Color Personality Test: What Colors Reveal', desc: 'Psychology of color preference and hidden personality traits.', meta: '8 min' },
-                    { href: 'blog/en/brain-type-test-2026.html', cat: 'tests', tag: 'Brain', tagColor: '#8b5cf6', title: 'Brain Type Test: Left vs Right Brain', desc: 'Discover your dominant thinking style and cognitive strengths.', meta: '8 min' },
-                    { href: 'blog/en/free-iq-test-guide.html', cat: 'tests', tag: 'IQ', tagColor: '#8b5cf6', title: 'Free IQ Test: Measure Your Intelligence', desc: 'Spatial reasoning, logic puzzles, and comprehensive score analysis.', meta: '9 min' },
-                    { href: 'blog/en/love-frequency-test-guide.html', cat: 'tests', tag: 'Love', tagColor: '#ec4899', title: 'Love Frequency Test: Find Your Match', desc: 'Discover your emotional wavelength and romantic compatibility type.', meta: '8 min' },
-                    { href: 'blog/en/animal-personality-test-guide.html', cat: 'tests', tag: 'Animal', tagColor: '#8b5cf6', title: 'Animal Personality Test: Discover Your Spirit Animal', desc: 'Which animal matches your personality? Take the quiz and find out.', meta: '7 min' },
-                    { href: 'blog/en/password-generator-guide.html', cat: 'tools', tag: 'Security', tagColor: '#f59e0b', title: 'Password Generator: Create Unbreakable Passwords', desc: 'Entropy explained, security best practices, and manager tips.', meta: '7 min' },
-                    { href: 'blog/en/qr-generator-guide.html', cat: 'tools', tag: 'QR', tagColor: '#f59e0b', title: 'QR Code Generator: Complete Guide', desc: 'Create, customize, and use QR codes for business and personal use.', meta: '6 min' },
-                    { href: 'blog/en/todo-list-guide.html', cat: 'tools', tag: 'Productivity', tagColor: '#f59e0b', title: 'Smart To-Do List: Get Things Done', desc: 'Task prioritization, GTD method, and digital workflow tips.', meta: '7 min' },
-                    { href: 'blog/en/sleep-science.html', cat: 'wellness', tag: 'Sleep', tagColor: '#10b981', title: 'Sleep Chronotypes: Lion, Bear, Wolf, or Dolphin?', desc: 'Discover your chronotype and optimize your daily schedule.', meta: '9 min' },
-                    { href: 'blog/en/white-noise-guide.html', cat: 'wellness', tag: 'Sleep', tagColor: '#10b981', title: 'White Noise Guide: Better Sleep & Focus', desc: 'Science of sound masking, noise color types, and best use cases.', meta: '8 min' },
-                    { href: 'blog/en/decision-making.html', cat: 'wellness', tag: 'Mind', tagColor: '#10b981', title: 'The Science of Decision Making', desc: 'Cognitive biases, decision fatigue, and practical frameworks.', meta: '9 min' },
-                    { href: 'blog/en/valentine-guide.html', cat: 'love', tag: 'Love', tagColor: '#ec4899', title: "Valentine's Day Compatibility Guide", desc: 'Zodiac, name & love match analysis for couples.', meta: '8 min' },
-                    { href: 'blog/en/zodiac-compatibility.html', cat: 'love', tag: 'Zodiac', tagColor: '#ec4899', title: 'Zodiac Compatibility 2026: Complete Guide', desc: '12-sign compatibility chart with love & friendship scores.', meta: '9 min' },
-                    { href: 'blog/en/emoji-merge-puzzle-guide.html', cat: 'games', tag: 'Puzzle', tagColor: '#f59e0b', title: 'Emoji Merge: Ultimate Strategy Guide', desc: 'Master combos, chain reactions, and score multipliers in this addictive puzzle game.', meta: '8 min' },
-                    { href: 'blog/en/minesweeper-strategy-guide.html', cat: 'games', tag: 'Strategy', tagColor: '#3b82f6', title: 'Minesweeper Strategy: Win Every Time', desc: 'Pattern recognition, probability tactics, and expert tips.', meta: '9 min' },
-                    { href: 'blog/en/flappy-bird-game-guide.html', cat: 'games', tag: 'Arcade', tagColor: '#3b82f6', title: 'Flappy Bird: Tips to Beat High Scores', desc: 'Timing, rhythm techniques, and avoiding common mistakes.', meta: '7 min' },
-                    { href: 'blog/en/snake-game-guide.html', cat: 'games', tag: 'Classic', tagColor: '#3b82f6', title: 'Snake Game: Classic Strategy Guide', desc: 'Growth patterns, wall strategies, and speed management.', meta: '7 min' },
-                    { href: 'blog/en/idle-clicker-dungeon-guide.html', cat: 'games', tag: 'Idle', tagColor: '#3b82f6', title: 'Idle Clicker Dungeon: Complete Guide', desc: 'Upgrade paths, prestige strategy, and optimal builds.', meta: '8 min' },
-                    { href: 'blog/en/typing-speed-test-guide.html', cat: 'games', tag: 'Skill', tagColor: '#3b82f6', title: 'Typing Speed Test: Boost Your WPM', desc: 'Touch typing techniques, finger placement, and practice drills.', meta: '7 min' },
-                    { href: 'blog/en/free-games.html', cat: 'games', tag: 'Games', tagColor: '#3b82f6', title: 'Top 5 Free Browser Games 2026', desc: 'No download needed. Play arcade, puzzle & idle games.', meta: '7 min' }
+                "en": [
+                    {
+                        "href": "blog/en/future-self-prediction-quiz.html",
+                        "cat": "tests",
+                        "tag": "Tests",
+                        "tagColor": "#a855f7",
+                        "title": "What Will You Be Like in 10 Years? A Future Self Reflection",
+                        "desc": "What will you be like in 10 years? Explore eight future-day choices, see the fixed scoring rule, and turn one current preference into a seven-day",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/future-self-test-guide.html",
+                        "cat": "tests",
+                        "tag": "Tests",
+                        "tagColor": "#a855f7",
+                        "title": "Future Self Prediction Test Free Online - Discover Your Path 2026",
+                        "desc": "Discover your future self with our free prediction test. Personality-based analysis reveals your potential career, lifestyle, and growth path.",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Tests",
+                        "tagColor": "#a855f7",
+                        "title": "HSP Coping Strategies: A Practical Sensory Plan",
+                        "desc": "Practical HSP coping strategies for sensory overload: reduce one input, orient, choose one next action, and build a private five-minute reset pla",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-healing-guide.html",
+                        "cat": "love",
+                        "tag": "Love",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment: What It Means, What It Does Not, and One Practice",
+                        "desc": "Avoidant attachment is better understood as a relationship-response tendency than a diagnosis. Learn what research measures, what not to infer, a",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/nervous-system-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Tests",
+                        "tagColor": "#a855f7",
+                        "title": "Nervous System Regulation: 10 Techniques to Calm Your Body's Stress Response",
+                        "desc": "Learn 10 nervous system regulation techniques based on polyvagal theory. Calm your body",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-dating-patterns.html",
+                        "cat": "love",
+                        "tag": "Love",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment Dating Patterns: Why You Fear Intimacy & How to Heal",
+                        "desc": "Discover why avoidant attachment creates destructive dating patterns. Learn the psychology behind intimacy avoidance, dismissive-avoidant relatio",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/kpop-positions-explained-guide.html",
+                        "cat": "tests",
+                        "tag": "Tests",
+                        "tagColor": "#a855f7",
+                        "title": "K-Pop Positions Explained - All Roles & What They Mean",
+                        "desc": "K-Pop positions explained without treating fan labels as fixed facts. Learn what main, lead, center, visual, leader, and maknae usually mean and ",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/past-life-calculator-birthday.html",
+                        "cat": "tests",
+                        "tag": "Tests",
+                        "tagColor": "#a855f7",
+                        "title": "Past Life Calculator by Birthday: Limits and Story Method",
+                        "desc": "See how birthday digit reduction is used as a fictional story prompt, what it cannot prove, and open a private six-scene past-life story activity",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/mental-age-test-brain-quiz-guide.html",
+                        "cat": "tools",
+                        "tag": "Guide",
+                        "tagColor": "#00e5ff",
+                        "title": "Mental Age Test Guide: What This Brain Quiz Score Means (2026)",
+                        "desc": "Learn what this mental-age-style quiz actually scores, how seven mini-games are averaged, what it cannot measure, and how to compare sessions fai",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/doom-scrolling-mental-health-effects.html",
+                        "cat": "wellness",
+                        "tag": "Wellness",
+                        "tagColor": "#10b981",
+                        "title": "Doomscrolling: What It Is and a 60-Second Stop Plan",
+                        "desc": "Doomscrolling means continuing through distressing news even when you want to stop. Try a 60-second interrupt plan and set a practical boundary.",
+                        "meta": "8 min"
+                    }
                 ],
-                zh: [
-                    { href: 'blog/zh/2048-strategy-guide.html', cat: 'games', tag: '攻略', tagColor: '#f59e0b', title: '2048策略指南：从入门到高分', desc: '最近中文读者停留更久的游戏攻略，直接连接2048可玩页面。', meta: '9分钟' },
-                    { href: 'blog/zh/emotional-regulation-techniques.html', cat: 'wellness', tag: '情绪', tagColor: '#10b981', title: '情绪调节技巧：快速稳定内心', desc: '高停留的情绪管理内容，适合继续进入EQ或HSP测试。', meta: '10分钟' },
-                    { href: 'blog/zh/dopamine-detox-guide-reset-brain.html', cat: 'tools', tag: '多巴胺', tagColor: '#f59e0b', title: '多巴胺重置指南：找回专注力', desc: '专注、奖励系统和数字疲劳读者的下一步入口。', meta: '11分钟' },
-                    { href: 'blog/zh/hsp-test-guide.html', cat: 'tests', tag: 'HSP', tagColor: '#8b5cf6', title: 'HSP高敏感人群测试指南', desc: '把自我理解型搜索流量导向高敏感测试。', meta: '9分钟' },
-                    { href: 'blog/zh/personality-tests.html', cat: 'tests', tag: '测试', tagColor: '#8b5cf6', title: '2026最佳免费性格测试推荐', desc: 'MBTI·HSP·爱情·前世测试合集。', meta: '8分钟' },
-                    { href: 'blog/zh/free-games.html', cat: 'games', tag: '游戏', tagColor: '#3b82f6', title: '免费在线游戏TOP 5', desc: '无需下载，即开即玩的浏览器游戏。', meta: '7分钟' },
-                    { href: 'blog/zh/love-compatibility.html', cat: 'love', tag: '星座', tagColor: '#ec4899', title: '2026星座配对完全指南', desc: '12星座配对·姓名配对·恋爱分析。', meta: '8分钟' }
+                "zh": [
+                    {
+                        "href": "blog/zh/2048-strategy-guide.html",
+                        "cat": "tools",
+                        "tag": "攻略",
+                        "tagColor": "#00e5ff",
+                        "title": "2048游戏攻略：高分技巧与策略完全指南",
+                        "desc": "2048游戏高分攻略完整指南。掌握角落策略、方向锁定、合并技巧等核心策略，从入门到精通轻松突破2048甚至更高分。附常见问题解答。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/hsp-test-guide.html",
+                        "cat": "tests",
+                        "tag": "测试",
+                        "tagColor": "#a855f7",
+                        "title": "HSP高敏感自我观察：研究边界与下一步",
+                        "desc": "了解感觉处理敏感性（HSP/SPS）的研究边界，用四个问题私密观察自己的过载模式。不是医学诊断，也不是经验证的临床量表。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/dopamine-detox-guide-reset-brain.html",
+                        "cat": "tools",
+                        "tag": "攻略",
+                        "tagColor": "#00e5ff",
+                        "title": "多巴胺戒断指南：如何重置大脑的奖赏系统 (2026)",
+                        "desc": "2026年完整多巴胺戒断指南。了解如何重置大脑的奖赏系统，识别多巴胺超载信号，并通过科学验证的策略恢复健康的动力水平。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/avoidant-attachment-dating-guide.html",
+                        "cat": "love",
+                        "tag": "关系",
+                        "tagColor": "#ec4899",
+                        "title": "回避型依恋恋爱指南：为什么害怕亲密以及如何疗愈",
+                        "desc": "深度解析回避型依恋在恋爱中的表现模式：为什么害怕亲密、如何与回避型相处、以及科学实证的疗愈路径。帮助你理解回避型依恋的心理机制，建立健康的亲密关系。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/sensory-overload-hsp-coping.html",
+                        "cat": "tests",
+                        "tag": "测试",
+                        "tagColor": "#a855f7",
+                        "title": "感官超负荷与HSP：理解不堪重负及应对策略（2026）",
+                        "desc": "高度敏感人群（HSP）感官超负荷详解：触发因素、症状，以及12种有科学依据的应对策略，帮助高敏感人群管理压力，在2026年蓬勃发展。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/cognitive-distortions-list.html",
+                        "cat": "wellness",
+                        "tag": "心理",
+                        "tagColor": "#10b981",
+                        "title": "15种常见认知扭曲：识别与思维记录",
+                        "desc": "用简短例子识别15种常见认知扭曲，再用事实、支持证据、反面证据和中性替代想法完成一次私人思维记录。不是诊断或治疗。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/browser-games.html",
+                        "cat": "tools",
+                        "tag": "攻略",
+                        "tagColor": "#00e5ff",
+                        "title": "免费浏览器小游戏：按 3、10、20 分钟选择",
+                        "desc": "想玩几分钟？按 3、10、20 分钟选择 2048、扫雷、堆叠塔、Emoji 合成等免费浏览器小游戏，打开即可开始。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/free-games.html",
+                        "cat": "tools",
+                        "tag": "攻略",
+                        "tagColor": "#00e5ff",
+                        "title": "免费在线游戏：按操作方式选 5 款免下载小游戏",
+                        "desc": "按触屏、键盘或鼠标操作方式选择 5 款可直接在浏览器打开的免费小游戏：2048、扫雷、堆塔、表情合并和放置点击。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/dopabrain-games-2026.html",
+                        "cat": "tools",
+                        "tag": "攻略",
+                        "tagColor": "#00e5ff",
+                        "title": "DopaBrain 浏览器游戏：从方块拼图开始的 4 个入口",
+                        "desc": "从方块拼图开始，按玩法选择 4 款 DopaBrain 浏览器游戏。说明触屏、键盘、本地保存与广告边界，不把游戏包装成脑力提升。",
+                        "meta": "8分钟"
+                    },
+                    {
+                        "href": "blog/zh/habit-tracker-guide.html",
+                        "cat": "wellness",
+                        "tag": "心理",
+                        "tagColor": "#10b981",
+                        "title": "习惯追踪器指南：先做一个7天记录",
+                        "desc": "用一个动作、一个提示和每日一次记录开始7天习惯追踪。了解66天研究的真实含义，并直接打开中文习惯追踪器。",
+                        "meta": "8分钟"
+                    }
                 ],
-                ru: [
-                    { href: 'blog/ru/stress-management.html', cat: 'wellness', tag: 'Здоровье', tagColor: '#10b981', title: 'Управление стрессом: Полное руководство', desc: 'Причины стресса, техники дыхания, медитация, режим дня.', meta: '10 мин' },
-                    { href: 'blog/ru/digital-detox.html', cat: 'wellness', tag: 'Фокус', tagColor: '#f59e0b', title: 'Цифровой детокс: Верните контроль', desc: 'Дофаминовый сброс и 7-дневный план детоксикации.', meta: '8 мин' },
-                    { href: 'blog/ru/habit-psychology.html', cat: 'wellness', tag: 'Развитие', tagColor: '#10b981', title: 'Психология привычек: Измените жизнь', desc: 'Наука формирования привычек и стратегии изменений.', meta: '9 мин' },
-                    { href: 'blog/ru/sleep-science.html', cat: 'wellness', tag: 'Сон', tagColor: '#10b981', title: 'Здоровый сон: Научный подход', desc: 'Фазы сна, хронотипы, гигиена сна, мелатонин.', meta: '9 мин' },
-                    { href: 'blog/ru/personality-tests.html', cat: 'tests', tag: 'Тесты', tagColor: '#8b5cf6', title: 'Лучшие тесты личности 2026', desc: 'MBTI, HSP и другие вирусные тесты.', meta: '8 мин' },
-                    { href: 'blog/ru/free-games.html', cat: 'games', tag: 'Игры', tagColor: '#3b82f6', title: 'Топ-5 браузерных игр 2026', desc: 'Аркады, пазлы, кликеры без скачивания.', meta: '7 мин' },
-                    { href: 'blog/ru/love-compatibility.html', cat: 'love', tag: 'Любовь', tagColor: '#ec4899', title: 'Гороскоп совместимости 2026', desc: 'Совместимость по зодиаку и имени.', meta: '8 мин' }
+                "ru": [
+                    {
+                        "href": "blog/ru/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Тест",
+                        "tagColor": "#a855f7",
+                        "title": "Стратегии преодоления для высокочувствительных людей: 15 важных советов (2026)",
+                        "desc": "Научно обоснованные стратегии преодоления для высокочувствительных людей. 15 практических советов по окружающей среде, социальным взаимодействиям",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/ru/self-compassion-mental-health-guide.html",
+                        "cat": "wellness",
+                        "tag": "Баланс",
+                        "tagColor": "#10b981",
+                        "title": "Сострадание к себе: почему доброта к себе меняет всё",
+                        "desc": "Откройте для себя научно обоснованные преимущества сострадания к себе для психического здоровья. Изучите практические техники развития доброты к ",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/ru/lottery-number-guide.html",
+                        "cat": "wellness",
+                        "tag": "Баланс",
+                        "tagColor": "#10b981",
+                        "title": "Генератор лотерейных номеров 2026: Стратегии и анализ чисел",
+                        "desc": "Используйте генератор лотерейных номеров для анализа горячих и холодных чисел. Стратегии выбора номеров и математика вероятности.",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/en/future-self-prediction-quiz.html",
+                        "cat": "tests",
+                        "tag": "Тест",
+                        "tagColor": "#a855f7",
+                        "title": "What Will You Be Like in 10 Years? A Future Self Reflection",
+                        "desc": "What will you be like in 10 years? Explore eight future-day choices, see the fixed scoring rule, and turn one current preference into a seven-day",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/en/future-self-test-guide.html",
+                        "cat": "tests",
+                        "tag": "Тест",
+                        "tagColor": "#a855f7",
+                        "title": "Future Self Prediction Test Free Online - Discover Your Path 2026",
+                        "desc": "Discover your future self with our free prediction test. Personality-based analysis reveals your potential career, lifestyle, and growth path.",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/en/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Тест",
+                        "tagColor": "#a855f7",
+                        "title": "HSP Coping Strategies: A Practical Sensory Plan",
+                        "desc": "Practical HSP coping strategies for sensory overload: reduce one input, orient, choose one next action, and build a private five-minute reset pla",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-healing-guide.html",
+                        "cat": "love",
+                        "tag": "Отношения",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment: What It Means, What It Does Not, and One Practice",
+                        "desc": "Avoidant attachment is better understood as a relationship-response tendency than a diagnosis. Learn what research measures, what not to infer, a",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/en/nervous-system-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Тест",
+                        "tagColor": "#a855f7",
+                        "title": "Nervous System Regulation: 10 Techniques to Calm Your Body's Stress Response",
+                        "desc": "Learn 10 nervous system regulation techniques based on polyvagal theory. Calm your body",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-dating-patterns.html",
+                        "cat": "love",
+                        "tag": "Отношения",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment Dating Patterns: Why You Fear Intimacy & How to Heal",
+                        "desc": "Discover why avoidant attachment creates destructive dating patterns. Learn the psychology behind intimacy avoidance, dismissive-avoidant relatio",
+                        "meta": "8 мин"
+                    },
+                    {
+                        "href": "blog/en/kpop-positions-explained-guide.html",
+                        "cat": "tests",
+                        "tag": "Тест",
+                        "tagColor": "#a855f7",
+                        "title": "K-Pop Positions Explained - All Roles & What They Mean",
+                        "desc": "K-Pop positions explained without treating fan labels as fixed facts. Learn what main, lead, center, visual, leader, and maknae usually mean and ",
+                        "meta": "8 мин"
+                    }
                 ],
-                hi: [
-                    { href: 'blog/hi/meditation-guide.html', cat: 'wellness', tag: 'ध्यान', tagColor: '#10b981', title: 'ध्यान और मेडिटेशन: शुरुआती गाइड', desc: 'योग, प्राणायाम, माइंडफुलनेस और दैनिक अभ्यास।', meta: '10 मिनट' },
-                    { href: 'blog/hi/stress-management.html', cat: 'wellness', tag: 'स्वास्थ्य', tagColor: '#10b981', title: 'तनाव प्रबंधन: 10 प्रभावी तरीके', desc: 'श्वास तकनीक, आयुर्वेदिक सुझाव, जीवनशैली बदलाव।', meta: '9 मिनट' },
-                    { href: 'blog/hi/healthy-habits.html', cat: 'wellness', tag: 'जीवनशैली', tagColor: '#10b981', title: 'स्वस्थ जीवनशैली: 15 दैनिक आदतें', desc: 'सुबह की दिनचर्या, आहार, व्यायाम और नींद सुधार।', meta: '8 मिनट' },
-                    { href: 'blog/hi/career-mindset.html', cat: 'tools', tag: 'करियर', tagColor: '#f59e0b', title: 'करियर सफलता के लिए मानसिक तैयारी', desc: 'ग्रोथ माइंडसेट, प्रोडक्टिविटी और लक्ष्य निर्धारण।', meta: '9 मिनट' },
-                    { href: 'blog/hi/personality-tests.html', cat: 'tests', tag: 'टेस्ट', tagColor: '#8b5cf6', title: 'सर्वश्रेष्ठ मुफ्त व्यक्तित्व परीक्षण 2026', desc: 'MBTI, HSP और 7 वायरल टेस्ट।', meta: '8 मिनट' },
-                    { href: 'blog/hi/free-games.html', cat: 'games', tag: 'गेम', tagColor: '#3b82f6', title: 'शीर्ष 5 मुफ्त ऑनलाइन गेम 2026', desc: 'बिना डाउनलोड खेलें। आर्केड और पज़ल।', meta: '7 मिनट' },
-                    { href: 'blog/hi/love-compatibility.html', cat: 'love', tag: 'प्रेम', tagColor: '#ec4899', title: 'प्रेम अनुकूलता गाइड 2026', desc: 'राशि और नाम अनुकूलता विश्लेषण।', meta: '8 मिनट' }
+                "hi": [
+                    {
+                        "href": "blog/hi/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "टेस्ट",
+                        "tagColor": "#a855f7",
+                        "title": "HSP मुकाबला रणनीतियाँ: अत्यधिक संवेदनशील लोगों के लिए 15 आवश्यक सुझाव (2026)",
+                        "desc": "अत्यधिक संवेदनशील लोगों के लिए प्रमाण-आधारित HSP मुकाबला रणनीतियाँ। 2026 में संवेदी प्रसंस्करण संवेदनशीलता के साथ फलने-फूलने के लिए पर्यावरण, साम",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/future-self-prediction-quiz.html",
+                        "cat": "tests",
+                        "tag": "टेस्ट",
+                        "tagColor": "#a855f7",
+                        "title": "What Will You Be Like in 10 Years? A Future Self Reflection",
+                        "desc": "What will you be like in 10 years? Explore eight future-day choices, see the fixed scoring rule, and turn one current preference into a seven-day",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/future-self-test-guide.html",
+                        "cat": "tests",
+                        "tag": "टेस्ट",
+                        "tagColor": "#a855f7",
+                        "title": "Future Self Prediction Test Free Online - Discover Your Path 2026",
+                        "desc": "Discover your future self with our free prediction test. Personality-based analysis reveals your potential career, lifestyle, and growth path.",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "टेस्ट",
+                        "tagColor": "#a855f7",
+                        "title": "HSP Coping Strategies: A Practical Sensory Plan",
+                        "desc": "Practical HSP coping strategies for sensory overload: reduce one input, orient, choose one next action, and build a private five-minute reset pla",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-healing-guide.html",
+                        "cat": "love",
+                        "tag": "रिश्ते",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment: What It Means, What It Does Not, and One Practice",
+                        "desc": "Avoidant attachment is better understood as a relationship-response tendency than a diagnosis. Learn what research measures, what not to infer, a",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/nervous-system-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "टेस्ट",
+                        "tagColor": "#a855f7",
+                        "title": "Nervous System Regulation: 10 Techniques to Calm Your Body's Stress Response",
+                        "desc": "Learn 10 nervous system regulation techniques based on polyvagal theory. Calm your body",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-dating-patterns.html",
+                        "cat": "love",
+                        "tag": "रिश्ते",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment Dating Patterns: Why You Fear Intimacy & How to Heal",
+                        "desc": "Discover why avoidant attachment creates destructive dating patterns. Learn the psychology behind intimacy avoidance, dismissive-avoidant relatio",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/kpop-positions-explained-guide.html",
+                        "cat": "tests",
+                        "tag": "टेस्ट",
+                        "tagColor": "#a855f7",
+                        "title": "K-Pop Positions Explained - All Roles & What They Mean",
+                        "desc": "K-Pop positions explained without treating fan labels as fixed facts. Learn what main, lead, center, visual, leader, and maknae usually mean and ",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/past-life-calculator-birthday.html",
+                        "cat": "tests",
+                        "tag": "टेस्ट",
+                        "tagColor": "#a855f7",
+                        "title": "Past Life Calculator by Birthday: Limits and Story Method",
+                        "desc": "See how birthday digit reduction is used as a fictional story prompt, what it cannot prove, and open a private six-scene past-life story activity",
+                        "meta": "8 मिनट"
+                    },
+                    {
+                        "href": "blog/en/mental-age-test-brain-quiz-guide.html",
+                        "cat": "tools",
+                        "tag": "गाइड",
+                        "tagColor": "#00e5ff",
+                        "title": "Mental Age Test Guide: What This Brain Quiz Score Means (2026)",
+                        "desc": "Learn what this mental-age-style quiz actually scores, how seven mini-games are averaged, what it cannot measure, and how to compare sessions fai",
+                        "meta": "8 मिनट"
+                    }
                 ],
-                ja: [
-                    { href: 'blog/ja/mbti-city-seikaku-toshi.html', cat: 'tests', tag: 'MBTI', tagColor: '#1A535C', title: 'MBTI都市診断：性格に合う街は？', desc: '日本の直近セッションで最も深く読まれているMBTI導線。', meta: '8分' },
-                    { href: 'blog/ja/mental-age-test-brain-quiz-guide.html', cat: 'tests', tag: '診断', tagColor: '#6366f1', title: '精神年齢診断ガイド', desc: 'MBTI都市診断の次に試しやすい自己理解テスト。', meta: '9分' },
-                    { href: 'blog/ja/personality-tests.html', cat: 'tests', tag: '心理', tagColor: '#8b5cf6', title: '2026年おすすめ無料性格診断テスト', desc: 'MBTI、HSP、恋愛相性など人気テストまとめ。', meta: '8分' },
-                    { href: 'blog/ja/free-games.html', cat: 'games', tag: 'ゲーム', tagColor: '#3b82f6', title: '無料ブラウザゲームTOP 5', desc: 'ダウンロード不要。アーケード、パズル、放置ゲーム。', meta: '7分' },
-                    { href: 'blog/ja/blood-type-personality.html', cat: 'tests', tag: '血液型', tagColor: '#ec4899', title: '血液型性格診断：科学と文化', desc: 'A型・B型・O型・AB型の性格特徴と相性。', meta: '9分' },
-                    { href: 'blog/ja/emoji-merge-game-guide.html', cat: 'games', tag: 'パズル', tagColor: '#f59e0b', title: '絵文字マージ：究極攻略ガイド', desc: 'コンボ、連鎖反応、スコア倍率をマスターしよう。', meta: '8分' },
-                    { href: 'blog/ja/minesweeper-strategy-guide.html', cat: 'games', tag: '戦略', tagColor: '#3b82f6', title: 'マインスイーパー攻略：必勝テクニック', desc: 'パターン認識、確率戦術、上級者向けテクニック。', meta: '9分' },
-                    { href: 'blog/ja/habit-tracker-guide.html', cat: 'tools', tag: '習慣', tagColor: '#f59e0b', title: '無料習慣トラッカー完全ガイド', desc: 'ストリーク追跡、進捗分析、習慣形成の科学。', meta: '8分' },
-                    { href: 'blog/ja/white-noise-guide.html', cat: 'wellness', tag: '睡眠', tagColor: '#10b981', title: 'ホワイトノイズガイド：睡眠＆集中', desc: '音響マスキングの科学、ノイズの種類と最適な使い方。', meta: '8分' }
+                "ja": [
+                    {
+                        "href": "blog/ja/nervous-system-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "診断",
+                        "tagColor": "#a855f7",
+                        "title": "神経系の調整：身体のストレス反応を鎮める10のテクニック",
+                        "desc": "ポリヴェーガル理論に基づいた10の神経系調整テクニックを学びます。迷走神経トーニング、冷水暴露、呼吸法、ハミング、グラウンディングなど、科学的根拠のある方法で身体のストレス反応を鎮めましょう。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/hsp-empath-difference-test.html",
+                        "cat": "tests",
+                        "tag": "診断",
+                        "tagColor": "#a855f7",
+                        "title": "HSP vs エンパス：違いとあなたはどちら？",
+                        "desc": "HSP vs エンパス：違いは何？無料のHSPとエンパステストで、あなたが非常に敏感な人、エンパス、または両方であるかを発見してください。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/dopamine-detox-guide-reset-brain.html",
+                        "cat": "tools",
+                        "tag": "ガイド",
+                        "tagColor": "#00e5ff",
+                        "title": "ドーパミンデトックスガイド：脳の報酬系をリセットする方法（2026年版）",
+                        "desc": "2026年最新のドーパミンデトックス完全ガイド。脳の報酬系をリセットする方法、ドーパミン過多のサインの見分け方、科学的根拠に基づいた健康的なモチベーション回復戦略を解説します。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/brain-type-test.html",
+                        "cat": "tools",
+                        "tag": "ガイド",
+                        "tagColor": "#00e5ff",
+                        "title": "思考スタイルテスト：10の選択と採点ルール",
+                        "desc": "10の二択を8つの思考スタイルに集計するルールを公開。脳スキャン、知能測定、左右脳優位、診断、適職判定ではありません。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/reaction-time-test-guide.html",
+                        "cat": "tests",
+                        "tag": "診断",
+                        "tagColor": "#a855f7",
+                        "title": "反応速度テスト：端末差を踏まえた測り方",
+                        "desc": "ブラウザ反応速度テストの測定方法、端末遅延、繰り返し比較の注意点を簡潔に解説。5回の非公開測定へ直接進めます。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/minesweeper-strategy-guide.html",
+                        "cat": "tools",
+                        "tag": "ガイド",
+                        "tagColor": "#00e5ff",
+                        "title": "マインスイーパー攻略：数字から安全マスを読む基本ルール",
+                        "desc": "マインスイーパーの数字から安全マスと地雷候補を読む2つの基本ルールを、初心者向けの例題と無料ゲームで練習できます。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/rejection-sensitivity-dysphoria.html",
+                        "cat": "wellness",
+                        "tag": "ケア",
+                        "tagColor": "#10b981",
+                        "title": "拒絶過敏性不快気分（RSD）：兆候、ADHDとの関連、対処戦略",
+                        "desc": "拒絶過敏性不快気分（RSD）を解説：兆候、ADHDとの関連、神経科学、拒絶への強い恐怖を管理するための8つのエビデンスに基づく対処戦略。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/people-pleasing-signs-fawn-response.html",
+                        "cat": "wellness",
+                        "tag": "ケア",
+                        "tagColor": "#10b981",
+                        "title": "ピープルプリージング：フォーントラウマ反応の9つのサイン",
+                        "desc": "フォーントラウマ反応の9つのサインを発見しましょう。ピープルプリージングとは何か、それが幼少期のトラウマとどう関連しているか、そしてフォーン反応を癒すためのエビデンスに基づく戦略を学びます。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/maladaptive-daydreaming-signs-test.html",
+                        "cat": "tests",
+                        "tag": "診断",
+                        "tagColor": "#a855f7",
+                        "title": "適応障害的空想 (MD): 症状、原因、解決策 2026",
+                        "desc": "適応障害的空想 (Maladaptive Daydreaming): 日常生活を妨げる過度な没入型空想の12の兆候、原因、依存のサイクル、そしてコントロールを取り戻すための8つの戦略。",
+                        "meta": "8分"
+                    },
+                    {
+                        "href": "blog/ja/eq-test-emotional-intelligence-quiz.html",
+                        "cat": "tests",
+                        "tag": "診断",
+                        "tagColor": "#a855f7",
+                        "title": "無料EQテスト：あなたの感情知能スコアを発見",
+                        "desc": "無料EQテストであなたの感情知能レベルを発見しましょう。10のインタラクティブなシナリオが自己認識、共感力、社会的スキル、感情調整の4つの次元を測定し、ビギナーからセージまで5段階で結果をお伝えします。",
+                        "meta": "8分"
+                    }
                 ],
-                es: [
-                    { href: 'blog/es/former-gifted-kid-burnout-syndrome-recovery.html', cat: 'wellness', tag: 'Burnout', tagColor: '#ef4444', title: 'Síndrome del Ex-Niño Prodigio: Recuperación en 5 Pasos', desc: 'Por qué los adultos inteligentes sufren parálisis por perfeccionismo y cómo reiniciar la dopamina.', meta: '12 min' },
-                    { href: 'blog/es/animal-personality.html', cat: 'tests', tag: 'Animal', tagColor: '#22c55e', title: 'Test de Personalidad Animal', desc: 'Mexico esta reteniendo mejor en la ruta Animal Personality; entra directo al test.', meta: '7 min' },
-                    { href: 'blog/es/personality-tests.html', cat: 'tests', tag: 'Tests', tagColor: '#8b5cf6', title: 'Los mejores tests de personalidad gratis 2026', desc: 'MBTI, HSP, amor y más tests virales.', meta: '8 min' },
-                    { href: 'blog/es/free-games.html', cat: 'games', tag: 'Juegos', tagColor: '#3b82f6', title: 'Top 5 juegos gratis en navegador 2026', desc: 'Sin descarga. Arcade, puzle y juegos idle.', meta: '7 min' },
-                    { href: 'blog/es/love-compatibility.html', cat: 'love', tag: 'Amor', tagColor: '#ec4899', title: 'Guía de compatibilidad amorosa 2026', desc: 'Compatibilidad por zodiaco y nombre.', meta: '8 min' }
+                "es": [
+                    {
+                        "href": "blog/es/dopamine-detox-guide-reset-brain.html",
+                        "cat": "tools",
+                        "tag": "Guía",
+                        "tagColor": "#00e5ff",
+                        "title": "Detox de dopamina: qué significa y un plan de 10 minutos",
+                        "desc": "Un detox de dopamina no elimina ni reinicia la dopamina. Aprende qué puede aportar una pausa digital y prueba un plan práctico de 10 minutos.",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/emotional-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "7 Técnicas de Regulación Emocional Respaldadas por la Ciencia",
+                        "desc": "Descubre 7 técnicas de regulación emocional respaldadas por la neurociencia. Aprende a controlar tus emociones con estrategias efectivas: reevalu",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/test-velocidad-escritura-guia.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "Test de velocidad de escritura: mide WPM y precisión",
+                        "desc": "Mide tu velocidad de escritura en español con WPM y precisión. Elige una prueba de 30, 60 o 90 segundos y compara tus propias sesiones.",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/cognitive-distortions-list.html",
+                        "cat": "wellness",
+                        "tag": "Calma",
+                        "tagColor": "#10b981",
+                        "title": "15 distorsiones cognitivas: cómo reconocerlas sin autodiagnóstico",
+                        "desc": "Una lista clara de 15 patrones de pensamiento, sus límites y un ejercicio privado de tres pasos inspirado en un registro de pensamientos de TCC.",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/emotion-iceberg-emociones-ocultas.html",
+                        "cat": "wellness",
+                        "tag": "Calma",
+                        "tagColor": "#10b981",
+                        "title": "El Iceberg Emocional: Lo Que Revelan Tus Sentimientos Ocultos",
+                        "desc": "Descubre la Teoria del Iceberg Emocional: por que ocultamos el 90% de nuestros verdaderos sentimientos. Haz el test gratuito del Iceberg Emociona",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/rumination-repetitive-thinking-stop.html",
+                        "cat": "wellness",
+                        "tag": "Calma",
+                        "tagColor": "#10b981",
+                        "title": "Rumiación: Por Qué No Puedes Dejar de Pensar en Exceso & Cómo Romper el Ciclo (2026)",
+                        "desc": "La rumiación te atrapa en bucles repetitivos de pensamiento. Aprende por qué tu cerebro rumia y 10 estrategias basadas en evidencia para romper e",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/narcissistic-abuse-signs-recovery.html",
+                        "cat": "wellness",
+                        "tag": "Calma",
+                        "tagColor": "#10b981",
+                        "title": "Abuso Narcisista: 15 Señales, Efectos y Guía de Recuperación",
+                        "desc": "Reconoce 15 señales de abuso narcisista, comprende sus efectos psicológicos y descubre estrategias de recuperación basadas en evidencia para sana",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/relationship-red-flags-quiz.html",
+                        "cat": "love",
+                        "tag": "Vínculo",
+                        "tagColor": "#ec4899",
+                        "title": "Banderas Rojas en Relaciones: ¿Tienes una? Test Gratuito",
+                        "desc": "¿Cuáles son las mayores banderas rojas en las relaciones? Aprende a detectar señales de advertencia comunes en citas y relaciones, además de hace",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/stress-management-techniques-guide.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "10 Técnicas de Manejo del Estrés que Realmente Funcionan (Guía Científica 2026)",
+                        "desc": "Descubre 10 técnicas de manejo del estrés con respaldo científico que realmente funcionan. Aprende métodos de alivio rápido del estrés y estrateg",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/es/shadow-work-journal-prompts.html",
+                        "cat": "wellness",
+                        "tag": "Calma",
+                        "tagColor": "#10b981",
+                        "title": "50 Preguntas de Diario de Trabajo de Sombra para un Profundo Autodescubrimiento",
+                        "desc": "50 poderosas preguntas de diario de trabajo de sombra organizadas por tema — heridas de infancia, relaciones, ira, vergüenza y deseos ocultos. Co",
+                        "meta": "8 min"
+                    }
                 ],
-                pt: [
-                    { href: 'blog/pt/former-gifted-kid-burnout-syndrome-recovery.html', cat: 'wellness', tag: 'Burnout', tagColor: '#ef4444', title: 'Síndrome do Ex-Aluno Prodígio: 5 Passos de Recuperação', desc: 'Por que adultos inteligentes travam diante de tarefas simples e o reset prático de dopamina.', meta: '12 min' },
-                    { href: 'blog/pt/personality-tests.html', cat: 'tests', tag: 'Testes', tagColor: '#8b5cf6', title: 'Melhores testes de personalidade grátis 2026', desc: 'MBTI, HSP, amor e mais testes virais.', meta: '8 min' },
-                    { href: 'blog/pt/free-games.html', cat: 'games', tag: 'Jogos', tagColor: '#3b82f6', title: 'Top 5 jogos grátis no navegador 2026', desc: 'Sem download. Arcade, puzzle e jogos idle.', meta: '7 min' },
-                    { href: 'blog/pt/self-care-guide.html', cat: 'wellness', tag: 'Bem-estar', tagColor: '#10b981', title: 'Guia de autocuidado: cuide de você', desc: 'Rotina, saúde mental e hábitos positivos.', meta: '9 min' }
+                "pt": [
+                    {
+                        "href": "blog/pt/emotional-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Teste",
+                        "tagColor": "#a855f7",
+                        "title": "7 Técnicas de Regulação Emocional Comprovadas pela Ciência",
+                        "desc": "Descubra 7 técnicas de regulação emocional validadas pela neurociência e psicologia. Aprenda estratégias práticas de controle emocional incluindo",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/pt/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Teste",
+                        "tagColor": "#a855f7",
+                        "title": "Estrategias para PAS: 15 Dicas Essenciais para Pessoas Altamente Sensiveis (2026)",
+                        "desc": "Estrategias de enfrentamento para PAS baseadas em evidencias. 15 dicas praticas em ambiente, social, emocional e vida diaria para prosperar com s",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/pt/toxic-relationship-patterns-signs.html",
+                        "cat": "love",
+                        "tag": "Relação",
+                        "tagColor": "#ec4899",
+                        "title": "Relacionamento Tóxico: 6 Sinais, Teste e Como Sair com Segurança",
+                        "desc": "Veja 6 sinais de relacionamento tóxico, exemplos de gaslighting e manipulação emocional, um teste rápido de apoio e passos seguros para recuperar",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/pt/shadow-work-journal-prompts.html",
+                        "cat": "wellness",
+                        "tag": "Saúde",
+                        "tagColor": "#10b981",
+                        "title": "50 Prompts de Diário para Trabalho com a Sombra para Autodescoberta Profunda",
+                        "desc": "50 poderosos prompts de diário para trabalho com a sombra organizados por tema — feridas da infância, relacionamentos, raiva, vergonha e desejos ",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/future-self-prediction-quiz.html",
+                        "cat": "tests",
+                        "tag": "Teste",
+                        "tagColor": "#a855f7",
+                        "title": "What Will You Be Like in 10 Years? A Future Self Reflection",
+                        "desc": "What will you be like in 10 years? Explore eight future-day choices, see the fixed scoring rule, and turn one current preference into a seven-day",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/future-self-test-guide.html",
+                        "cat": "tests",
+                        "tag": "Teste",
+                        "tagColor": "#a855f7",
+                        "title": "Future Self Prediction Test Free Online - Discover Your Path 2026",
+                        "desc": "Discover your future self with our free prediction test. Personality-based analysis reveals your potential career, lifestyle, and growth path.",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Teste",
+                        "tagColor": "#a855f7",
+                        "title": "HSP Coping Strategies: A Practical Sensory Plan",
+                        "desc": "Practical HSP coping strategies for sensory overload: reduce one input, orient, choose one next action, and build a private five-minute reset pla",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-healing-guide.html",
+                        "cat": "love",
+                        "tag": "Relação",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment: What It Means, What It Does Not, and One Practice",
+                        "desc": "Avoidant attachment is better understood as a relationship-response tendency than a diagnosis. Learn what research measures, what not to infer, a",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/nervous-system-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Teste",
+                        "tagColor": "#a855f7",
+                        "title": "Nervous System Regulation: 10 Techniques to Calm Your Body's Stress Response",
+                        "desc": "Learn 10 nervous system regulation techniques based on polyvagal theory. Calm your body",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-dating-patterns.html",
+                        "cat": "love",
+                        "tag": "Relação",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment Dating Patterns: Why You Fear Intimacy & How to Heal",
+                        "desc": "Discover why avoidant attachment creates destructive dating patterns. Learn the psychology behind intimacy avoidance, dismissive-avoidant relatio",
+                        "meta": "8 min"
+                    }
                 ],
-                id: [
-                    { href: 'blog/id/emotional-regulation-techniques.html', cat: 'wellness', tag: 'Emosi', tagColor: '#10b981', title: 'Teknik Regulasi Emosi', desc: 'Konten Indonesia dengan sinyal baca kuat; lanjutkan ke Tes EQ atau HSP.', meta: '10 mnt' },
-                    { href: 'blog/id/eq-test-emotional-intelligence-quiz.html', cat: 'tests', tag: 'EQ', tagColor: '#00bcd4', title: 'Tes EQ: Kecerdasan Emosional', desc: 'Jalur cepat dari topik emosi menuju hasil tes.', meta: '8 mnt' },
-                    { href: 'blog/id/personality-tests.html', cat: 'tests', tag: 'Tes', tagColor: '#8b5cf6', title: 'Tes kepribadian gratis terbaik 2026', desc: 'MBTI, HSP, cinta dan tes viral lainnya.', meta: '8 mnt' },
-                    { href: 'blog/id/free-games.html', cat: 'games', tag: 'Game', tagColor: '#3b82f6', title: 'Top 5 game gratis di browser 2026', desc: 'Tanpa unduh. Arcade, puzzle, dan idle game.', meta: '7 mnt' },
-                    { href: 'blog/id/zodiac-ramalan.html', cat: 'love', tag: 'Zodiak', tagColor: '#ec4899', title: 'Ramalan zodiak dan kecocokan 2026', desc: 'Kecocokan berdasarkan zodiak dan nama.', meta: '8 mnt' }
+                "id": [
+                    {
+                        "href": "blog/id/emotional-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Tes",
+                        "tagColor": "#a855f7",
+                        "title": "Teknik Regulasi Emosi: 3 Langkah Sekarang–Berikutnya–Nanti",
+                        "desc": "Teknik regulasi emosi dalam tiga langkah: sadari keadaan sekarang, pilih satu tindakan kecil, lalu tentukan waktu untuk meninjaunya kembali. Dise",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/id/stress-response-guide.html",
+                        "cat": "wellness",
+                        "tag": "Fokus",
+                        "tagColor": "#10b981",
+                        "title": "Apa Tipe Respons Stres Anda? Melawan, Melarikan Diri, Membeku, atau Menyenangkan",
+                        "desc": "Temukan pola respons stres Anda dengan tes gratis ini. Pelajari apakah Anda Melawan, Melarikan Diri, Membeku, atau Menyenangkan di bawah tekanan ",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/id/lottery-number-guide.html",
+                        "cat": "wellness",
+                        "tag": "Fokus",
+                        "tagColor": "#10b981",
+                        "title": "Generator Angka Acak 6/45: Cara Kerja dan Peluang",
+                        "desc": "Cara kerja generator angka acak 6/45, peluang 1 dari 8.145.060, dan batas pentingnya. Bukan prediksi togel atau jaminan menang.",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/id/anxious-attachment-style-relationships.html",
+                        "cat": "love",
+                        "tag": "Relasi",
+                        "tagColor": "#ec4899",
+                        "title": "Gaya Kelekatan Cemas dalam Hubungan: Tanda, Penyebab & Cara Menyembuhkan",
+                        "desc": "Temukan tanda-tanda gaya kelekatan cemas, penyebab, dan strategi penyembuhan berbasis bukti. Pelajari bagaimana kelekatan preokupasi memengaruhi ",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/id/trauma-response-test-guide.html",
+                        "cat": "tests",
+                        "tag": "Tes",
+                        "tagColor": "#a855f7",
+                        "title": "Tes Respons Trauma: Temukan Tipe Anda — Fight, Flight, Freeze, atau Fawn",
+                        "desc": "Temukan tipe respons trauma Anda dengan tes gratis ini. Apakah Anda Fight, Flight, Freeze, atau Fawn? Pelajari model 4F Pete Walker dan cara untu",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/en/future-self-prediction-quiz.html",
+                        "cat": "tests",
+                        "tag": "Tes",
+                        "tagColor": "#a855f7",
+                        "title": "What Will You Be Like in 10 Years? A Future Self Reflection",
+                        "desc": "What will you be like in 10 years? Explore eight future-day choices, see the fixed scoring rule, and turn one current preference into a seven-day",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/en/future-self-test-guide.html",
+                        "cat": "tests",
+                        "tag": "Tes",
+                        "tagColor": "#a855f7",
+                        "title": "Future Self Prediction Test Free Online - Discover Your Path 2026",
+                        "desc": "Discover your future self with our free prediction test. Personality-based analysis reveals your potential career, lifestyle, and growth path.",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/en/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Tes",
+                        "tagColor": "#a855f7",
+                        "title": "HSP Coping Strategies: A Practical Sensory Plan",
+                        "desc": "Practical HSP coping strategies for sensory overload: reduce one input, orient, choose one next action, and build a private five-minute reset pla",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-healing-guide.html",
+                        "cat": "love",
+                        "tag": "Relasi",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment: What It Means, What It Does Not, and One Practice",
+                        "desc": "Avoidant attachment is better understood as a relationship-response tendency than a diagnosis. Learn what research measures, what not to infer, a",
+                        "meta": "8 mnt"
+                    },
+                    {
+                        "href": "blog/en/nervous-system-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Tes",
+                        "tagColor": "#a855f7",
+                        "title": "Nervous System Regulation: 10 Techniques to Calm Your Body's Stress Response",
+                        "desc": "Learn 10 nervous system regulation techniques based on polyvagal theory. Calm your body",
+                        "meta": "8 mnt"
+                    }
                 ],
-                tr: [
-                    { href: 'blog/tr/personality-tests.html', cat: 'tests', tag: 'Testler', tagColor: '#8b5cf6', title: '2026 en iyi ücretsiz kişilik testleri', desc: 'MBTI, HSP, aşk ve diğer viral testler.', meta: '8 dk' },
-                    { href: 'blog/tr/free-games.html', cat: 'games', tag: 'Oyunlar', tagColor: '#3b82f6', title: '2026 en iyi 5 ücretsiz tarayıcı oyunu', desc: 'İndirme gerektirmez. Arcade, bulmaca ve idle.', meta: '7 dk' },
-                    { href: 'blog/tr/kisisel-gelisim.html', cat: 'wellness', tag: 'Gelişim', tagColor: '#10b981', title: 'Kişisel gelişim rehberi', desc: 'Alışkanlıklar, motivasyon ve hedef belirleme.', meta: '9 dk' }
+                "tr": [
+                    {
+                        "href": "blog/tr/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "HSP Başa Çıkma Stratejileri: Yüksek Duyarlı Kişiler İçin 15 Temel İpucu (2026)",
+                        "desc": "Yüksek duyarlı kişiler için kanıta dayalı HSP başa çıkma stratejileri. 2026",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/tr/anxiety-types-explained.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "6 Anksiyete Türü: Hangisine Sahipsiniz? (Ücretsiz Test)",
+                        "desc": "6 anksiyete türünü semptomlar, tetikleyiciler ve başa çıkma stratejileriyle keşfedin. Spesifik anksiyete paternini belirlemek ve kişiselleştirilm",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/en/future-self-prediction-quiz.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "What Will You Be Like in 10 Years? A Future Self Reflection",
+                        "desc": "What will you be like in 10 years? Explore eight future-day choices, see the fixed scoring rule, and turn one current preference into a seven-day",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/en/future-self-test-guide.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "Future Self Prediction Test Free Online - Discover Your Path 2026",
+                        "desc": "Discover your future self with our free prediction test. Personality-based analysis reveals your potential career, lifestyle, and growth path.",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/en/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "HSP Coping Strategies: A Practical Sensory Plan",
+                        "desc": "Practical HSP coping strategies for sensory overload: reduce one input, orient, choose one next action, and build a private five-minute reset pla",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-healing-guide.html",
+                        "cat": "love",
+                        "tag": "İlişki",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment: What It Means, What It Does Not, and One Practice",
+                        "desc": "Avoidant attachment is better understood as a relationship-response tendency than a diagnosis. Learn what research measures, what not to infer, a",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/en/nervous-system-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "Nervous System Regulation: 10 Techniques to Calm Your Body's Stress Response",
+                        "desc": "Learn 10 nervous system regulation techniques based on polyvagal theory. Calm your body",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/en/avoidant-attachment-dating-patterns.html",
+                        "cat": "love",
+                        "tag": "İlişki",
+                        "tagColor": "#ec4899",
+                        "title": "Avoidant Attachment Dating Patterns: Why You Fear Intimacy & How to Heal",
+                        "desc": "Discover why avoidant attachment creates destructive dating patterns. Learn the psychology behind intimacy avoidance, dismissive-avoidant relatio",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/en/kpop-positions-explained-guide.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "K-Pop Positions Explained - All Roles & What They Mean",
+                        "desc": "K-Pop positions explained without treating fan labels as fixed facts. Learn what main, lead, center, visual, leader, and maknae usually mean and ",
+                        "meta": "8 dk"
+                    },
+                    {
+                        "href": "blog/en/past-life-calculator-birthday.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "Past Life Calculator by Birthday: Limits and Story Method",
+                        "desc": "See how birthday digit reduction is used as a fictional story prompt, what it cannot prove, and open a private six-scene past-life story activity",
+                        "meta": "8 dk"
+                    }
                 ],
-                de: [
-                    { href: 'blog/de/personality-tests.html', cat: 'tests', tag: 'Tests', tagColor: '#8b5cf6', title: 'Beste kostenlose Persönlichkeitstests 2026', desc: 'Aktuell der starkste deutsche Einstieg; weiter zu Gehirn-Typ, HSP und EQ.', meta: '8 Min' },
-                    { href: 'blog/de/free-games.html', cat: 'games', tag: 'Spiele', tagColor: '#3b82f6', title: 'Top 5 kostenlose Browserspiele 2026', desc: 'Kein Download nötig. Arcade, Puzzle und Idle.', meta: '7 Min' },
-                    { href: 'blog/de/produktivitaet.html', cat: 'tools', tag: 'Produktivität', tagColor: '#f59e0b', title: 'Produktivität steigern: Wissenschaftliche Methoden', desc: 'Pomodoro, Deep Work und Dopamin-Management.', meta: '9 Min' }
+                "de": [
+                    {
+                        "href": "blog/de/emotional-regulation-techniques.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "Techniken zur Emotionsregulation: Jetzt–Danach–Später",
+                        "desc": "Techniken zur Emotionsregulation in drei Schritten: die aktuelle Lage wahrnehmen, eine kleine Handlung wählen und einen späteren Prüfpunkt festle",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/hsp-coping-strategies-highly-sensitive.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "HSP-Bewältigungsstrategien: 15 Wesentliche Tipps für Hochsensible Personen (2026)",
+                        "desc": "Evidenzbasierte HSP-Bewältigungsstrategien für hochsensible Personen. 15 praktische Tipps in den Bereichen Umgebung, Soziales, Emotional und Allt",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/stress-response-guide.html",
+                        "cat": "wellness",
+                        "tag": "Fokus",
+                        "tagColor": "#10b981",
+                        "title": "Was ist Ihr Stressreaktionstyp? Kampf, Flucht, Erstarren oder Fawn",
+                        "desc": "Entdecken Sie Ihr Stressreaktionsmuster mit diesem kostenlosen Test. Erfahren Sie, ob Sie unter Druck kämpfen, fliehen, einfrieren oder beschwich",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/emotional-flashbacks-cptsd.html",
+                        "cat": "wellness",
+                        "tag": "Fokus",
+                        "tagColor": "#10b981",
+                        "title": "Emotionale Flashbacks & C-PTBS: Was sie sind, warum sie passieren & wie man sie bewältigt",
+                        "desc": "Emotionale Flashbacks sind Kernsymptome von C-PTBS. Erfahren Sie, was sie sind, wie sie sich von regulärer PTBS unterscheiden, Auslöser, Anzeiche",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/emotional-numbness-causes-healing.html",
+                        "cat": "wellness",
+                        "tag": "Fokus",
+                        "tagColor": "#10b981",
+                        "title": "Emotionale Taubheit: Warum Sie nichts fühlen & wie Sie heilen",
+                        "desc": "Ursachen emotionaler Taubheit sind Trauma, Depression und Burnout. Erfahren Sie, warum Sie nichts fühlen, wie emotionale Abstumpfung Ihr Leben be",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/gaslighting-signs-recovery-guide.html",
+                        "cat": "love",
+                        "tag": "Beziehung",
+                        "tagColor": "#ec4899",
+                        "title": "Gaslighting: 15 Warnzeichen und Wege zurück zur eigenen Realität (2026)",
+                        "desc": "15 klare Gaslighting-Zeichen, warum es deine Realität verzerrt, und 7 evidenzbasierte Strategien, um Geist und Selbstvertrauen zurückzugewinnen.",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/abandonment-issues-attachment-healing.html",
+                        "cat": "love",
+                        "tag": "Beziehung",
+                        "tagColor": "#ec4899",
+                        "title": "Verlassenheitsprobleme: Anzeichen, Ursachen & Wie man heilt",
+                        "desc": "Entdecken Sie Anzeichen von Verlassenheitsproblemen, Grundursachen und evidenzbasierte Heilungsstrategien. Lernen Sie, wie Verlassenheit in der K",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/anxious-attachment-style-relationships.html",
+                        "cat": "love",
+                        "tag": "Beziehung",
+                        "tagColor": "#ec4899",
+                        "title": "Ängstlicher Bindungsstil in Beziehungen: Anzeichen, Ursachen & Heilung",
+                        "desc": "Entdecken Sie Anzeichen, Ursachen und evidenzbasierte Heilungsstrategien für ängstlichen Bindungsstil. Erfahren Sie, wie präokkupierte Bindung Be",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/emotional-burnout-vs-depression.html",
+                        "cat": "wellness",
+                        "tag": "Fokus",
+                        "tagColor": "#10b981",
+                        "title": "Emotionales Burnout vs. Depression: Leitfaden zur Unterscheidung (2026)",
+                        "desc": "Emotionales Burnout vs. Depression: Sie haben ähnliche Symptome, aber die Behandlungen sind sehr unterschiedlich. Lernen Sie 10 fundamentale Unte",
+                        "meta": "8 Min."
+                    },
+                    {
+                        "href": "blog/de/emotional-exhaustion-signs-recovery.html",
+                        "cat": "wellness",
+                        "tag": "Fokus",
+                        "tagColor": "#10b981",
+                        "title": "Emotionale Erschöpfung: 12 Warnzeichen und Erholung (2026)",
+                        "desc": "Emotional exhaustion? 12 Warnzeichen, Ursachen und bewährte Erholungsstrategien, um deine Energie 2026 wieder aufzubauen.",
+                        "meta": "8 Min."
+                    }
                 ],
-                fr: [
-                    { href: 'blog/fr/test-type-cerveau.html', cat: 'tests', tag: 'Cerveau', tagColor: '#6366f1', title: 'Test de Type de Cerveau', desc: 'La meilleure page recente pour les visiteurs francais, avec lien direct vers le test.', meta: '8 min' },
-                    { href: 'blog/fr/personality-tests.html', cat: 'tests', tag: 'Tests', tagColor: '#8b5cf6', title: 'Meilleurs tests de personnalité gratuits 2026', desc: 'MBTI, HSP, amour et autres tests viraux.', meta: '8 min' },
-                    { href: 'blog/fr/free-games.html', cat: 'games', tag: 'Jeux', tagColor: '#3b82f6', title: 'Top 5 jeux gratuits en navigateur 2026', desc: 'Sans téléchargement. Arcade, puzzle et idle.', meta: '7 min' },
-                    { href: 'blog/fr/bien-etre.html', cat: 'wellness', tag: 'Bien-être', tagColor: '#10b981', title: 'Guide du bien-être : prendre soin de soi', desc: 'Routine, santé mentale et habitudes positives.', meta: '9 min' }
+                "fr": [
+                    {
+                        "href": "blog/fr/jeux-entrainement-cerveau-2026.html",
+                        "cat": "wellness",
+                        "tag": "Bien-être",
+                        "tagColor": "#10b981",
+                        "title": "Les 10 meilleurs jeux d'entraînement cérébral gratuits en 2026",
+                        "desc": "Les 10 meilleurs jeux d",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/attachment-style-test-quiz.html",
+                        "cat": "love",
+                        "tag": "Relation",
+                        "tagColor": "#ec4899",
+                        "title": "Quel est votre style d’attachement ? Repères et réflexion privée",
+                        "desc": "Quel est votre style d’attachement ? Comprenez les dimensions d’anxiété et d’évitement, les limites des quatre étiquettes et essayez une réflexio",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/guide-quiz-developpeur.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "Quiz développeur : 10 questions de programmation",
+                        "desc": "Préparez un quiz développeur court avec 10 questions reproductibles sur JavaScript, Python, SQL, HTML, CSS, algorithmes, Git et HTTP.",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/minesweeper-strategy.html",
+                        "cat": "tools",
+                        "tag": "Guide",
+                        "tagColor": "#00e5ff",
+                        "title": "Stratégie Démineur : 2 règles pour trouver une case sûre",
+                        "desc": "Stratégie Démineur pour débuter : deux règles de comptage pour repérer une case sûre ou une mine, un mini-exercice et un jeu gratuit en français.",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/test-type-cerveau.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "Test de style cognitif : 10 choix, règle visible",
+                        "desc": "Explorez vos préférences avec 10 choix et une règle visible. Un quiz de réflexion, sans diagnostic ni mythe cerveau gauche/droit.",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/cognitive-distortions-list.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "15 distorsions cognitives : les reconnaître sans s'auto-diagnostiquer",
+                        "desc": "Une liste concise de 15 schémas de pensée, leurs limites et un exercice privé en trois étapes inspiré d",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/people-pleasing-fawn-response-guide.html",
+                        "cat": "wellness",
+                        "tag": "Bien-être",
+                        "tagColor": "#10b981",
+                        "title": "People pleasing et réponse fawn : pourquoi vous ne parvenez pas à dire non (guide 2026)",
+                        "desc": "Comprenez pourquoi vous n",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/emotional-intelligence-relationships.html",
+                        "cat": "love",
+                        "tag": "Relation",
+                        "tagColor": "#ec4899",
+                        "title": "Intelligence Émotionnelle dans les Relations : 8 Compétences qui Transforment l'Amour",
+                        "desc": "Découvrez 8 compétences d",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/perfectionism-anxiety-quiz.html",
+                        "cat": "tests",
+                        "tag": "Test",
+                        "tagColor": "#a855f7",
+                        "title": "Votre perfectionnisme est-il de l'anxiété ? Faites le test",
+                        "desc": "Votre perfectionnisme est-il en réalité de l",
+                        "meta": "8 min"
+                    },
+                    {
+                        "href": "blog/fr/bitcoin-crypto-fomo-revenge-trading-psychology-guide.html",
+                        "cat": "wellness",
+                        "tag": "Bien-être",
+                        "tagColor": "#10b981",
+                        "title": "Psychologie du FOMO Bitcoin/Bourse : Stopper le Panic-Buying et le Revenge Trading",
+                        "desc": "Tenté de poursuivre une bougie verte ou de doubler la mise après une perte ? Appliquez la théorie des perspectives et la pause de 15 minutes.",
+                        "meta": "8 min"
+                    }
                 ]
             };
 
@@ -1272,11 +2296,240 @@
                 detected_market: countryRailResult ? countryRailResult.market : ''
             });
 
-            window.updatePortalWinnerCards = function() {
-                if (typeof APP_DATA === 'undefined' || typeof getAppName !== 'function') return;
+
+            var PORTAL_WN_DATA = {
+                en: {
+                    kicker: '✨ DEC 2026 • NEW INTERACTIVE LABS',
+                    title: 'What’s New: 5 Fresh Wellness Labs (225 Total)',
+                    allBtn: 'Open Dec 2026 New 5 →',
+                    cards: [
+                        ['NEW · FOCUS', 'AI Prompt Fatigue & Human Thinking Reset', 'Beat delegation burnout & restore active thinking stamina'],
+                        ['NEW · MONEY CALM', 'Subscription Creep Financial Calm Audit', 'Spot silent monthly drains & simplify without guilt'],
+                        ['NEW · DOPAMINE', 'Second-Screen Multitasking Reset', 'Reclaim calm single-stream focus away from dual feeds'],
+                        ['NEW · SLEEP', 'Chronotype Peak Focus Window Mapper', 'Match demanding deep work to your biological prime hours'],
+                        ['NEW · BOUNDARIES', 'Emotional Bandwidth Capacity Gauge', 'Check today’s true energy ceiling before saying yes']
+                    ],
+                    chips: ['✨ Dec 2026 New 5', '🔥 Money, Love & Scroll (37)', '🎯 Focus & Deep Work', '😴 Sleep & Circadian', '🪫 Burnout & Boundaries', '🧭 All 225 Wellness Labs →'],
+                    winNew5: ['✨ NEW 5', 'Dec 2026 Fresh Labs', 'AI fatigue, subscription calm & capacity gauge', '5 New Tools'],
+                    win225: ['🧭 225 LABS', '225 Wellness Labs', 'Money, Love, AI burnout & circadian resets', '12 Langs · Local']
+                },
+                ko: {
+                    kicker: '✨ 2026년 12월 • 신규 인터랙티브 랩',
+                    title: '방금 추가된 신규 웰니스 랩 5종 (총 225종)',
+                    allBtn: '12월 신규 5종 한눈에 보기 →',
+                    cards: [
+                        ['신규 · 집중', 'AI 프롬프트 피로 & 사고력 리셋', '반복 지시 피로를 멈추고 고유한 사고 지구력 회복'],
+                        ['신규 · 재정평온', '구독 누수 & 재정 평온 점검기', '매달 새는 구독 스트레스를 죄책감 없이 정리'],
+                        ['신규 · 도파민', '세컨드 스크린 멀티태스킹 리셋', '듀얼 화면 습관을 끊고 단일 집중 흐름 회복'],
+                        ['신규 · 수면', '크로노타입 집중 골든타임 매퍼', '내 생체 리듬의 최고 몰입 시간대에 핵심 업무 배치'],
+                        ['신규 · 경계', '오늘의 감정 여력·대역폭 게이지', '새 약속을 받기 전 오늘 마음 여유 상한선 점검']
+                    ],
+                    chips: ['✨ 12월 신규 5종', '🔥 돈·연애·스크롤 (37)', '🎯 집중 & 딥워크', '😴 수면 & 생체리듬', '🪫 번아웃 & 경계', '🧭 전체 225개 웰니스 랩 →'],
+                    winNew5: ['✨ 신규 5종', '12월 신규 웰니스 랩', 'AI 피로·구독 정리·감정 여력 진단', '신규 5도구'],
+                    win225: ['🧭 225 랩', '225 멘탈 웰니스 랩', '돈·연애·AI 번아웃·생체리듬 로컬 툴', '12언어 · 비공개']
+                },
+                zh: {
+                    kicker: '✨ 2026年12月 • 全新交互实验室',
+                    title: '最新上线：5 款心理调节实验室（累计 225 款）',
+                    allBtn: '查看 12 月新作 5 选 →',
+                    cards: [
+                        ['新品 · 专注', 'AI 提示词疲劳与思考力重启', '缓解外包疲惫，重拾主动深度思考耐力'],
+                        ['新品 · 理财平静', '订阅泛滥与平静财务盘点', '看清月度隐形扣费压力，零负罪精简'],
+                        ['新品 · 多巴胺', '双屏分心与多任务注意力重置', '告别边刷边看，找回平静的单线程专注'],
+                        ['新品 · 睡眠节律', '时型与巅峰专注黄金窗口映射', '把深度工作精准排在生理黄金精力时段'],
+                        ['新品 · 心理边界', '每日情绪带宽与承载余量表', '答应新请求前，先看清今天真实的情绪上限']
+                    ],
+                    chips: ['✨ 12月新作 5 选', '🔥 金钱·恋爱·刷屏 (37)', '🎯 专注与深度工作', '😴 睡眠与昼夜节律', '🪫 倦怠与边界', '🧭 全部 225 款实验室 →'],
+                    winNew5: ['✨ 新增 5 款', '12 月新品实验室', 'AI 疲劳、订阅焦虑与情绪余量', '5 款新品'],
+                    win225: ['🧭 225 款', '225 心理健康实验室', '金钱、恋爱、AI 倦怠与生物钟本地工具', '12 语 · 本地隐私']
+                },
+                ja: {
+                    kicker: '✨ 2026年12月 • 新作対話ラボ',
+                    title: '新着ラボ：12月追加の最新5ツール（全225種）',
+                    allBtn: '12月新作5選を見る →',
+                    cards: [
+                        ['新着 · 集中', 'AIプロンプト疲労＆思考力リセット', 'AI指示疲れを整えて自分の集中持久力を回復'],
+                        ['新着 · 家計安心', 'サブスク肥大＆家計Calm監査', '毎月の固定費ストレスを罪悪感ゼロで見直し'],
+                        ['新着 · 脳ケア', 'セカンドスクリーンながら見リセット', '画面の往復を減らし穏やかな一点集中を取り戻す'],
+                        ['新着 · 睡眠', 'クロノタイプ最高集中タイム特定', '体内時計のピーク時間帯に深い作業を配置'],
+                        ['新着 · 境界線', '今日の感情余白・キャパゲージ', '新しい予定を引き受ける前に今日の心の残量を確認']
+                    ],
+                    chips: ['✨ 12月新作5選', '🔥 お金・恋愛・スマホ (37)', '🎯 集中・ディープワーク', '😴 睡眠・体内時計', '🪫 バーンアウト・境界', '🧭 全225ラボを見る →'],
+                    winNew5: ['✨ 新作 5種', '12月新作ラボ', 'AI疲労・サブスク整理・感情キャパ診断', '新着5本'],
+                    win225: ['🧭 225 ラボ', '225 メンタルラボ', 'お金・恋愛・AI疲れをブラウザ完結で整える', '12言語・ローカル']
+                },
+                es: {
+                    kicker: '✨ DIC 2026 • NUEVOS LABS INTERACTIVOS',
+                    title: 'Novedades: 5 Labs Nuevos de Bienestar (225 en total)',
+                    allBtn: 'Ver los 5 Nuevos de Dic 2026 →',
+                    cards: [
+                        ['NUEVO · FOCO', 'Reset de Fatiga por Prompts de IA', 'Frena el desgaste de delegar y recupera criterio propio'],
+                        ['NUEVO · CALMA', 'Auditoría de Suscripciones y Calma', 'Detecta gastos mensuales silenciosos y recorta sin culpa'],
+                        ['NUEVO · DOPAMINA', 'Reset de Doble Pantalla y Multitarea', 'Recupera atención serena de un solo hilo sin dispersión'],
+                        ['NUEVO · SUEÑO', 'Mapa de Ventana de Foco y Cronotipo', 'Alinea tu trabajo exigente con tus horas pico biológicas'],
+                        ['NUEVO · LÍMITES', 'Medidor de Capacidad Emocional Diaria', 'Comprueba tu margen real hoy antes de decir que sí']
+                    ],
+                    chips: ['✨ 5 Nuevos Dic 2026', '🔥 Dinero, Amor y Scroll (37)', '🎯 Foco Profundo', '😴 Sueño y Ritmo', '🪫 Burnout y Límites', '🧭 Todos los 225 Labs →'],
+                    winNew5: ['✨ 5 NUEVOS', 'Nuevos Labs Dic 2026', 'Fatiga por IA, suscripciones y capacidad diaria', '5 Nuevos'],
+                    win225: ['🧭 225 LABS', '225 Labs de Bienestar', 'Dinero, amor, burnout por IA y ritmo circadiano', '12 Idiomas · Local']
+                },
+                pt: {
+                    kicker: '✨ DEZ 2026 • NOVOS LABS INTERATIVOS',
+                    title: 'Novidades: 5 Novos Labs de Bem-Estar (225 no total)',
+                    allBtn: 'Abrir os 5 Novos de Dez 2026 →',
+                    cards: [
+                        ['NOVO · FOCO', 'Reset de Fadiga por Prompts de IA', 'Pare a exaustão de delegar e recupere clareza própria'],
+                        ['NOVO · FINANÇAS', 'Auditoria Calma de Assinaturas', 'Ache cobranças silenciosas do mês e enxugue sem culpa'],
+                        ['NOVO · DOPAMINA', 'Reset de Segunda Tela e Multitarefa', 'Retome atenção calma em fio único longe de feeds duplos'],
+                        ['NOVO · SONO', 'Mapa da Janela de Foco do Cronotipo', 'Encaixe trabalho fundo nos seus horários de pico biológico'],
+                        ['NOVO · LIMITES', 'Medidor Diário de Banda Emocional', 'Cheque seu teto real de energia antes de dizer sim']
+                    ],
+                    chips: ['✨ 5 Novos Dez 2026', '🔥 Dinheiro, Amor e Scroll (37)', '🎯 Foco Profundo', '😴 Sono e Ciclo', '🪫 Burnout e Limites', '🧭 Todos os 225 Labs →'],
+                    winNew5: ['✨ 5 NOVOS', 'Novos Labs Dez 2026', 'Fadiga de IA, assinaturas e banda emocional', '5 Novos'],
+                    win225: ['🧭 225 LABS', '225 Labs de Bem-Estar', 'Dinheiro, amor, burnout de IA e ciclo circadiano', '12 Idiomas · Local']
+                },
+                de: {
+                    kicker: '✨ DEZ 2026 • NEUE INTERAKTIVE LABS',
+                    title: 'Neuheiten: 5 Frische Wellness-Labs (225 gesamt)',
+                    allBtn: 'Dez 2026 Neuheiten öffnen →',
+                    cards: [
+                        ['NEU · FOKUS', 'KI-Prompt-Ermüdung & Denk-Reset', 'Delegations-Stress stoppen & eigenes Denken stärken'],
+                        ['NEU · FINANZEN', 'Ruhiger Abo-Check ohne Schuldgefühle', 'Stille Monatskosten aufspüren & gelassen kürzen'],
+                        ['NEU · DOPAMIN', 'Zweitbildschirm-Multitasking-Reset', 'Ruhige Einkanal-Aufmerksamkeit zurückgewinnen'],
+                        ['NEU · SCHLAF', 'Chronotyp-Fokusfenster-Planer', 'Tiefe Arbeit an deine biologischen Spitzenzeiten legen'],
+                        ['NEU · GRENZEN', 'Tägliches Emotions-Kapazitäts-Meter', 'Wahre Tagesreserve prüfen vor dem nächsten Ja']
+                    ],
+                    chips: ['✨ Dez 2026 Neu 5', '🔥 Geld, Liebe & Scroll (37)', '🎯 Fokus & Deep Work', '😴 Schlaf & Biorhythmus', '🪫 Burnout & Grenzen', '🧭 Alle 225 Labs →'],
+                    winNew5: ['✨ NEU 5', 'Dez 2026 Neue Labs', 'KI-Müdigkeit, Abo-Check & Emotions-Kapazität', '5 Neue'],
+                    win225: ['🧭 225 LABS', '225 Wellness-Labs', 'Geld, Liebe, KI-Burnout & Schlafrhythmus lokal', '12 Sprachen · Privat']
+                },
+                fr: {
+                    kicker: '✨ DÉC 2026 • NOUVEAUX LABOS INTERACTIFS',
+                    title: 'Nouveautés : 5 Nouveaux Labos Bien-Être (225 au total)',
+                    allBtn: 'Voir les 5 Nouveautés Déc 2026 →',
+                    cards: [
+                        ['NOUVEAU · FOCUS', 'Reset Fatigue des Prompts IA', 'Stopper l’épuisement de délégation & retrouver sa clarté'],
+                        ['NOUVEAU · ARGENT', 'Audit Calme des Abonnements', 'Repérer les fuites mensuelles & alléger sans culpabilité'],
+                        ['NOUVEAU · DOPAMINE', 'Reset Double Écran & Multitâche', 'Retrouver une attention calme sur un seul flux'],
+                        ['NOUVEAU · SOMMEIL', 'Carte des Créneaux de Pic Circadien', 'Aligner votre travail exigeant sur votre horloge interne'],
+                        ['NOUVEAU · LIMITES', 'Jauge de Bande Passante Émotionnelle', 'Vérifier votre marge réelle avant d’accepter plus']
+                    ],
+                    chips: ['✨ 5 Nouveaux Déc 2026', '🔥 Argent, Amour & Scroll (37)', '🎯 Focus Profond', '😴 Sommeil & Rythme', '🪫 Burn-out & Limites', '🧭 Tous les 225 Labos →'],
+                    winNew5: ['✨ 5 NOUVEAUX', 'Nouveautés Déc 2026', 'Fatigue IA, abonnements & capacité émotionnelle', '5 Nouveaux'],
+                    win225: ['🧭 225 LABOS', '225 Labos Bien-Être', 'Argent, amour, fatigue IA & horloge interne en local', '12 Langues · Local']
+                },
+                ru: {
+                    kicker: '✨ ДЕК 2026 • НОВЫЕ ИНТЕРАКТИВНЫЕ ПРАКТИКИ',
+                    title: 'Новинки: 5 новых практик благополучия (всего 225)',
+                    allBtn: 'Открыть 5 новинок дек. 2026 →',
+                    cards: [
+                        ['НОВОЕ · ФОКУС', 'Сброс усталости от ИИ-промптов', 'Остановите выгорание от делегирования и верните ясность ума'],
+                        ['НОВОЕ · ФИНАНСЫ', 'Спокойный аудит подписок', 'Найдите тихие списания и сократите траты без чувства вины'],
+                        ['НОВОЕ · ДОФАМИН', 'Сброс многозадачности с двумя экранами', 'Верните спокойную концентрацию на одной задаче'],
+                        ['НОВОЕ · СОН', 'Карта пиков фокуса по хронотипу', 'Согласуйте сложные дела с биологическим пиком энергии'],
+                        ['НОВОЕ · ГРАНИЦЫ', 'Шкала эмоциональной ёмкости дня', 'Проверьте реальный запас сил до новых обещаний']
+                    ],
+                    chips: ['✨ 5 новинок дек. 2026', '🔥 Деньги, любовь и скролл (37)', '🎯 Глубокий фокус', '😴 Сон и ритм', '🪫 Выгорание и границы', '🧭 Все 225 практик →'],
+                    winNew5: ['✨ НОВЫЕ 5', 'Новинки дек. 2026', 'ИИ-усталость, подписки и запас сил', '5 новых'],
+                    win225: ['🧭 225 ПРАКТИК', '225 практик баланса', 'Финансы, отношения и циркадный сброс локально', '12 языков · Приватно']
+                },
+                hi: {
+                    kicker: '✨ दिसंबर 2026 • नए इंटरैक्टिव लैब्स',
+                    title: 'नया क्या है: 5 ताज़ा वेलनेस लैब्स (कुल 225)',
+                    allBtn: 'दिसंबर 2026 नए 5 लैब्स खोलें →',
+                    cards: [
+                        ['नया · फ़ोकस', 'AI प्रॉम्प्ट थकान व सोच रीसेट', 'लगातार AI निर्भरता के बाद मौलिक सोच वापस पाएँ'],
+                        ['नया · शांत धन', 'सब्सक्रिप्शन खर्च शांति ऑडिट', 'चुपचाप कटने वाले मासिक खर्च बिना गिल्ट हटाएँ'],
+                        ['नया · डोपामाइन', 'सेकंड-स्क्रीन मल्टीटास्किंग रीसेट', 'दो स्क्रीन की आदत छोड़ शांत एकल ध्यान पाएँ'],
+                        ['नया · नींद', 'क्रोनोटाइप पीक फ़ोकस विंडो मैपर', 'गहरे काम को अपने जैविक ऊर्जा शिखर से जोड़ें'],
+                        ['नया · सीमाएँ', 'दैनिक भावनात्मक क्षमता गेज', 'हाँ कहने से पहले आज की असली मानसिक क्षमता देखें']
+                    ],
+                    chips: ['✨ नए 5 (दिसंबर)', '🔥 पैसा, प्यार व स्क्रॉल (37)', '🎯 गहरा फ़ोकस', '😴 नींद व बॉडी क्लॉक', '🪫 बर्नआउट व सीमाएँ', '🧭 सभी 225 लैब्स →'],
+                    winNew5: ['✨ नए 5', 'दिसंबर 2026 नए लैब्स', 'AI थकान, सब्सक्रिप्शन व भावनात्मक क्षमता', '5 नए टूल्स'],
+                    win225: ['🧭 225 लैब्स', '225 वेलनेस लैब्स', 'पैसा, रिश्ते, AI बर्नआउट और नींद रीसेट लोकल', '12 भाषाएँ · प्राइवेट']
+                },
+                id: {
+                    kicker: '✨ DES 2026 • LAB INTERAKTIF BARU',
+                    title: 'Terbaru: 5 Lab Kesehatan Mental Baru (Total 225)',
+                    allBtn: 'Buka 5 Lab Baru Des 2026 →',
+                    cards: [
+                        ['BARU · FOKUS', 'Reset Lelah Prompt AI & Berpikir', 'Hentikan kelelahan delegasi & pulihkan nalar jernih'],
+                        ['BARU · KEUANGAN', 'Audit Tenang Langganan Bulanan', 'Temukan bocor tagihan diam-diam & rapikan tanpa rasa bersalah'],
+                        ['BARU · DOPAMIN', 'Reset Multitasking Dua Layar', 'Pulihkan fokus satu alur yang tenang tanpa terpecah'],
+                        ['BARU · TIDUR', 'Peta Jam Puncak Fokus Kronotipe', 'Sesuaikan kerja berat dengan jam puncak biologis Anda'],
+                        ['BARU · BATASAN', 'Alat Ukur Kapasitas Emosi Harian', 'Cek batas energi nyata hari ini sebelum mengiyakan tugas baru']
+                    ],
+                    chips: ['✨ 5 Baru Des 2026', '🔥 Uang, Cinta & Scroll (37)', '🎯 Fokus Mendalam', '😴 Tidur & Ritme', '🪫 Burnout & Batasan', '🧭 Semua 225 Lab →'],
+                    winNew5: ['✨ 5 BARU', 'Lab Baru Des 2026', 'Lelah AI, langganan & kapasitas harian', '5 Alat Baru'],
+                    win225: ['🧭 225 LAB', '225 Lab Kesehatan', 'Uang, cinta, AI burnout & ritme tidur lokal', '12 Bahasa · Lokal']
+                },
+                tr: {
+                    kicker: '✨ ARALIK 2026 • YENİ ETKİLEŞİMLİ LABLAR',
+                    title: 'Yenilikler: 5 Yeni Zihinsel Sağlık Labı (Toplam 225)',
+                    allBtn: 'Aralık 2026 Yeni 5 Labı Aç →',
+                    cards: [
+                        ['YENİ · ODAK', 'AI İstem Yorgunluğu ve Düşünce Sıfırlama', 'Devretme tükenmişliğini durdurup özgün odağı geri alın'],
+                        ['YENİ · FİNANS', 'Sakin Abonelik Maliyet Denetimi', 'Sessiz aylık giderleri bulun ve suçluluk duymadan sadeleştirin'],
+                        ['YENİ · DOPAMİN', 'İkinci Ekran Çoklu Görev Sıfırlama', 'Çift akış yerine sakin tek-odak dikkatini geri kazanın'],
+                        ['YENİ · UYKU', 'Kronotip Zirve Odak Penceresi Haritası', 'Zorlu işleri biyolojik en verimli saatlerinize yerleştirin'],
+                        ['YENİ · SINIRLAR', 'Günlük Duygusal Kapasite Göstergesi', 'Yeni söz vermeden önce bugünkü gerçek enerji sınırınızı ölçün']
+                    ],
+                    chips: ['✨ Aralık Yeni 5', '🔥 Para, Aşk & Kaydırma (37)', '🎯 Derin Odak', '😴 Uyku & Ritim', '🪫 Tükenmişlik & Sınırlar', '🧭 Tüm 225 Lab →'],
+                    winNew5: ['✨ YENİ 5', 'Aralık 2026 Yeni Lablar', 'AI yorgunluğu, abonelik & kapasite ölçer', '5 Yeni Araç'],
+                    win225: ['🧭 225 LAB', '225 Sağlık Labı', 'Para, aşk, AI tükenmişliği & uyku ritmi yerelde', '12 Dil · Yerel']
+                }
+            };
+
+            window.renderPortalWhatsNew = function() {
                 var lang = (typeof i18n !== 'undefined' && typeof i18n.getCurrentLanguage === 'function')
                     ? i18n.getCurrentLanguage()
                     : 'ko';
+                var pack = PORTAL_WN_DATA[lang] || PORTAL_WN_DATA.en;
+                var kicker = document.getElementById('whats-new-kicker');
+                var title = document.getElementById('whats-new-title');
+                var allBtn = document.getElementById('whats-new-all-btn');
+                if (kicker) kicker.textContent = pack.kicker;
+                if (title) title.textContent = pack.title;
+                if (allBtn) allBtn.textContent = pack.allBtn;
+
+                var cards = document.querySelectorAll('#whats-new-grid .whats-new-card');
+                cards.forEach(function(card, idx) {
+                    var row = pack.cards[idx];
+                    if (!row) return;
+                    var badgeEl = card.querySelector('.whats-new-card-badge');
+                    var titleEl = card.querySelector('.whats-new-card-title');
+                    var descEl = card.querySelector('.whats-new-card-desc');
+                    if (badgeEl) badgeEl.textContent = row[0];
+                    if (titleEl) titleEl.textContent = row[1];
+                    if (descEl) descEl.textContent = row[2];
+                });
+
+                var chips = document.querySelectorAll('#whats-new-chips .whats-new-chip');
+                chips.forEach(function(chip, idx) {
+                    if (pack.chips[idx]) chip.textContent = pack.chips[idx];
+                });
+            };
+
+            window.updatePortalWinnerCards = function() {
+                var lang = (typeof i18n !== 'undefined' && typeof i18n.getCurrentLanguage === 'function')
+                    ? i18n.getCurrentLanguage()
+                    : 'ko';
+                var pack = PORTAL_WN_DATA[lang] || PORTAL_WN_DATA.en;
+                var new5Card = document.querySelector('.hero-winner-card[data-winner-id="new5"]');
+                var labsCard = document.querySelector('.hero-winner-card[data-winner-id="labs225"]');
+                [[new5Card, pack.winNew5], [labsCard, pack.win225]].forEach(function(pair) {
+                    var el = pair[0], vals = pair[1];
+                    if (!el || !vals) return;
+                    var b = el.querySelector('.hero-winner-badge');
+                    var n = el.querySelector('.hero-winner-name');
+                    var d = el.querySelector('.hero-winner-desc');
+                    var m = el.querySelector('.hero-winner-meta');
+                    if (b) b.textContent = vals[0];
+                    if (n) n.textContent = vals[1];
+                    if (d) d.textContent = vals[2];
+                    if (m) m.textContent = vals[3];
+                });
+                if (typeof APP_DATA === 'undefined' || typeof getAppName !== 'function') return;
                 document.querySelectorAll('.hero-winner-card[data-app]').forEach(function(card) {
                     var appId = card.dataset.app || '';
                     var app = APP_DATA.find(function(item) { return item.id === appId; });
@@ -1291,6 +2544,7 @@
             };
 
             window.updatePortalWinnerCards();
+            window.renderPortalWhatsNew();
 
             document.addEventListener('click', function(e) {
                 var surfaceCta = e.target.closest('[data-cta-surface]');

@@ -171,16 +171,86 @@
     "stickyBtn": "デトックス →"
   },
   "es": {
-    "title": "Reset de Envidia en Redes y FOMO | DopaBrain",
-    "heroTitle": "Reset de Envidia en Redes y FOMO",
-    "heroLead": "Rompe la comparación con vidas editadas y recupera calma real con JOMO.",
-    "back": "← Wellness Lab"
+    "title": "Reinicio de Envidia en Redes y FOMO con Calma | DopaBrain",
+    "metaDesc": "¿Te sientes atrás en vida, carrera o viajes tras 10 minutos en redes? Audita 5 disparadores algorítmicos en local y convierte el FOMO pasivo en foco sereno.",
+    "kicker": "ENVIDIA EN REDES • ANCLA CONTRA EL FOMO",
+    "heroTitle": "Reinicio de Envidia en Redes y FOMO con Calma",
+    "heroLead": "¿Diez minutos de scroll te dejan con sensación de atraso o FOMO? Evalúa 5 trampas del feed en local y cambia comparación ansiosa por calma en tu vida real.",
+    "chip1": "5 Trampas de Feed",
+    "chip2": "De FOMO a JOMO",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE QUÉ PATRONES DEL FEED ACTIVAN FOMO (1 = RARO, 5 = FUERTE)",
+    "step1Title": "¿Qué te deja sintiéndote sutilmente peor justo después de scrollear?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: 1 cosa real que aprecio hoy en mi vida y jamás se haría viral (100% local):",
+    "ctaBtn": "Reiniciar Mi FOMO e Higiene de Feed",
+    "resultBadge": "PASO 2 • TU ANCLA DE REALIDAD SERENA Y REINICIO DE FEED",
+    "noteTitle": "Mi Ancla Real Fuera de Cámara",
+    "meterLabel": "Independencia Emocional del Feed",
+    "scriptTitle": "Recordatorio de Escaparate Editado",
+    "stepsTitle": "3 Pasos Inmediatos para Pasar del FOMO a Calma Activa",
+    "stickyTitle": "¿Quieres una pausa limpia de 20 minutos lejos de feeds editados?",
+    "stickySub": "Inicia gratis el Temporizador Detox Digital",
+    "stickyBtn": "Timer Detox →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Reset de Inveja nas Redes e FOMO | DopaBrain",
-    "heroTitle": "Reset de Inveja nas Redes e FOMO",
-    "heroLead": "Saia da comparação com destaques editados e recupere paz no mundo real.",
-    "back": "← Wellness Lab"
+    "title": "Reset de Inveja no Feed e FOMO com Calma | DopaBrain",
+    "metaDesc": "Sentindo atraso na vida, carreira ou viagens após 10 minutos de rolagem? Audite 5 gatilhos algorítmicos localmente e troque FOMO passivo por clareza.",
+    "kicker": "INVEJA NO FEED • ANCORAGEM CONTRA FOMO",
+    "heroTitle": "Reset de Inveja no Feed e FOMO com Calma",
+    "heroLead": "Dez minutos de feed deixaram sensação sutil de atraso ou FOMO? Mapeie 5 gatilhos de comparação no navegador e resgate paz com sua vida real.",
+    "chip1": "5 Gatilhos do Feed",
+    "chip2": "Do FOMO ao JOMO",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA O QUE DISPARA INVEJA OU FOMO NO FEED (1 = RARO, 5 = FORTE)",
+    "step1Title": "O que deixa você sutilmente pior logo após rolar o feed?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: 1 coisa real que valorizo hoje e nunca viraria post viral (100% local):",
+    "ctaBtn": "Reiniciar Meu FOMO e Higiene de Feed",
+    "resultBadge": "PASSO 2 • SUA ÂNCORA DE REALIDADE CALMA E RESET DE FEED",
+    "noteTitle": "Minha Âncora Real Fora das Câmeras",
+    "meterLabel": "Independência Emocional do Feed",
+    "scriptTitle": "Lembrete do Compilado Editado",
+    "stepsTitle": "3 Passos Imediatos para Virar FOMO em Foco Calmo",
+    "stickyTitle": "Quer uma pausa limpa de 20 minutos longe de feeds editados?",
+    "stickySub": "Inicie grátis o Timer Detox Digital",
+    "stickyBtn": "Timer Detox →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Social-Media-Neid & FOMO: Erdungs-Reset | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "纯被动“潜水”狂刷——不和真朋友聊天互动，光默默看别人精修近况消耗情绪",
     "ja": "受動的な見張りスクロール——実際の会話なしに他人の華やかな近況だけ無言で眺め続ける",
     "de": "Passives Lurken ohne echte 1:1-Interaktion — nur fremde Highlights konsumieren",
-    "fr": "Consommation passive silencieuse sans vrai échange humain avec qui que ce soit"
+    "fr": "Consommation passive silencieuse sans vrai échange humain avec qui que ce soit",
+    "es": "Espiral de Observación Pasiva — Consumir vidas editadas en silencio sin charla real",
+    "pt": "Espiral de Rolagem Passiva — Consumir vidas editadas em silêncio sem conversa real"
   },
   {
     "id": "milestone_envy",
@@ -307,7 +379,9 @@
     "zh": "人生大事件对比打击——看到升职买房旅行照，自己本来平静的这周瞬间显得寒酸渺小",
     "ja": "節目ハイライトの衝撃——昇進・マイホーム・旅行写真を見て自分の普通の週が急に小さく見える",
     "de": "Meilenstein-Schock: Beförderungen, Häuser oder Urlaube lassen die eigene Woche mickrig wirken",
-    "fr": "Choc des grands caps : promotions, achats ou voyages qui rapetissent votre semaine ordinaire"
+    "fr": "Choc des grands caps : promotions, achats ou voyages qui rapetissent votre semaine ordinaire",
+    "es": "Choque de Hitos — Ascensos, casas o viajes ajenos haciendo sentir pequeña tu semana real",
+    "pt": "Choque de Marcos — Promoções, casas ou viagens alheias diminuindo sua semana comum"
   },
   {
     "id": "fomo_events",
@@ -316,7 +390,9 @@
     "zh": "明明累得要命需要独处休息，看到聚会合影还是瞬间感到被世界抛下的FOMO恐慌",
     "ja": "本当は休みたかったのに集まりの写真を見た瞬間に取り残され不安(FOMO)が湧く",
     "de": "Soziale FOMO: Gruppenfotos erzeugen Ausgeschlossenheitsgefühl, obwohl du eigentlich Ruhe brauchtest",
-    "fr": "FOMO social : voir une photo de groupe et regretter alors qu’on avait justement besoin de repos"
+    "fr": "FOMO social : voir une photo de groupe et regretter alors qu’on avait justement besoin de repos",
+    "es": "Tirón del FOMO Social — Ver salidas en grupo online y sentirte excluido incluso necesitando descanso",
+    "pt": "Puxão do FOMO Social — Ver encontros online e sentir exclusão mesmo precisando descansar"
   },
   {
     "id": "envy_follow_trap",
@@ -325,7 +401,9 @@
     "zh": "口嫌体正直继续关注“刺痛源”——明知看某些账号次次自卑，却还一直留在列表里",
     "ja": "劣等感アカウントをフォロー継続——見るたびに辛くなると分かっているのに消せない",
     "de": "Weiterhin Accounts folgen, die zuverlässig ein Gefühl von Ungenügen auslösen",
-    "fr": "Continuer de suivre par habitude des comptes qui laissent systématiquement un goût amer"
+    "fr": "Continuer de suivre par habitude des comptes qui laissent systématiquement un goût amer",
+    "es": "Seguir por Inercia Negativa — Mantener cuentas que siempre te dejan con sensación de carencia",
+    "pt": "Seguir por Hábito Nocivo — Manter páginas que deixam sensação certa de insuficiência"
   },
   {
     "id": "late_night_scroll",
@@ -334,7 +412,9 @@
     "zh": "深夜极度疲惫或孤单时刷动态——挑心里防线最脆弱的时刻直接把脑子泡进比较池",
     "ja": "疲れた夜の防御力ゼロ閲覧——孤独でくたくたな深夜に無防備でSNSを開いてしまう",
     "de": "Müdes Nacht-Scrollen in einsamen Momenten, wenn die emotionale Widerstandskraft am niedrigsten ist",
-    "fr": "Scroll nocturne à bout de forces ou isolé au moment où la résilience est au plus bas"
+    "fr": "Scroll nocturne à bout de forces ou isolé au moment où la résilience est au plus bas",
+    "es": "Scroll con Cerebro Cansado — Abrir apps sociales al sentir soledad o agotamiento nocturno",
+    "pt": "Rolagem com Cérebro Cansado — Abrir apps sociais na solidão ou exaustão noturna"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Fermer l’appli et envoyer UN vrai message ou vocal à un ami apprécié",
         "Traduire l’envie : « Est-ce une valeur réelle à bâtir doucement, ou du bruit statutaire ? »"
       ]
+    },
+    "es": {
+      "T": "Pico Fuerte de Envidia en Feed — Silencia 5 Cuentas y Pasa a Conexión Directa",
+      "D": "Estudios experimentales (Verduyn et al., 2015) probaron que el scroll pasivo aumenta la envidia y baja el ánimo, mientras escribir directamente a un amigo real mejora el bienestar. Comparas tu rutina real con 3 segundos elegidos de 500 desconocidos.",
+      "S": "\"Estoy viendo un montaje compuesto de cientos de personas distintas: ningún ser humano vive todos esos momentos a la vez.\"",
+      "L": [
+        "Silencia discretamente hoy las 5 cuentas que más te activan comparación.",
+        "Cierra el feed y manda UN mensaje real o nota de voz a alguien que aprecias.",
+        "Usa la envidia como pista: pregúntate \"¿Esto señala un valor genuino o solo ruido de estatus?\""
+      ]
+    },
+    "pt": {
+      "T": "Pico Forte de Inveja no Feed — Silencie 5 Contas e Vá para Conexão Direta",
+      "D": "Estudos experimentais (Verduyn et al., 2015) mostraram que rolagem passiva eleva inveja e derruba o humor, enquanto conversar com um amigo real eleva bem-estar. Você compara seu dia inteiro aos melhores 3 segundos de 500 estranhos.",
+      "S": "\"Estou vendo um compilado montado de centenas de pessoas diferentes — nenhum humano vive todos esses auges ao mesmo tempo.\"",
+      "L": [
+        "Silencie hoje (sem drama) os 5 perfis que mais disparam comparação.",
+        "Feche o feed e mande UMA mensagem real ou áudio a um amigo querido.",
+        "Transforme inveja em pista: pergunte \"Isso revela um valor meu ou só barulho de status?\""
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Éloigner les réseaux de la table de nuit après 22h",
         "Remplacer une pause scroll par 5 min de marche, un thé ou un loisir calme"
       ]
+    },
+    "es": {
+      "T": "Bajón Puntual de FOMO — Cura tu Feed hacia Oficio y Alegría, No Estatus",
+      "D": "Detectas la trampa pronto, pero el scroll nocturno con cansancio aún se cuela. Orientar el feed a hobbies y humor lo vuelve sano.",
+      "S": "\"Elegir descanso tranquilo esta noche es JOMO: alegría de perderme ruido que ni quería.\"",
+      "L": [
+        "Pon un temporizador diario de 15 minutos en apps visuales pasivas.",
+        "Deja las redes fuera de la mesita de noche después de las 22:00.",
+        "Cambia una pausa de scroll por caminar breve, té o hobby analógico."
+      ]
+    },
+    "pt": {
+      "T": "Queda Ocasional de FOMO — Direcione o Feed para Ofício e Alegria",
+      "D": "Você percebe rápido, mas a rolagem cansada à noite ainda escapa. Ajustar o feed para hobbies e humor recupera leveza.",
+      "S": "\"Escolher descanso calmo hoje à noite é JOMO — a alegria de ficar fora de barulho que não quero.\"",
+      "L": [
+        "Coloque limite diário de 15 minutos em feeds passivos de imagem/vídeo.",
+        "Tire apps sociais do criado-mudo após as 22h.",
+        "Troque uma pausa de rolagem por caminhada curta, chá ou hobby offline."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Ne garder que les comptes qui nourrissent curiosité sincère ou bienveillance",
         "Continuer à cultiver vos liens directs hors ligne",
         "Savourer la sérénité d’avancer à votre propre rythme"
+      ]
+    },
+    "es": {
+      "T": "Perspectiva Sólida — JOMO Sano y Anclas en la Vida Real",
+      "D": "Tu valor personal está arraigado en tu vida concreta, no en métricas algorítmicas.",
+      "S": "\"Mi vida real no necesita audiencia para sentirse valiosa.\"",
+      "L": [
+        "Sigue solo cuentas que despierten curiosidad genuina o amabilidad.",
+        "Sigue nutriendo amistades 1 a 1 fuera de pantalla.",
+        "Disfruta la paz de avanzar a tu propio paso."
+      ]
+    },
+    "pt": {
+      "T": "Perspectiva Bem Ancorada — JOMO Saudável e Vínculos Reais",
+      "D": "Seu valor próprio está firme na vida real, não em feeds algorítmicos.",
+      "S": "\"Minha vida real não precisa de plateia para ter sentido.\"",
+      "L": [
+        "Siga só contas que despertem curiosidade genuína ou gentileza.",
+        "Continue nutrindo amizades 1 a 1 fora das telas.",
+        "Curta a paz de andar no seu próprio passo."
       ]
     }
   }

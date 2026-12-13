@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Ritual de Cierre de 5 Min para Teletrabajo | DopaBrain",
-    "heroTitle": "Ritual de Cierre de 5 Min para Teletrabajo",
-    "heroLead": "Desconecta del trabajo remoto a las 6 PM con una secuencia física clara.",
-    "back": "← Wellness Lab"
+    "title": "Creador de Ritual de Cierre en Teletrabajo (5 Minutos) | DopaBrain",
+    "metaDesc": "¿Trabajas desde casa y sientes que la jornada no termina a las 6 PM? Audita 5 fugas del trabajo remoto en local e instala un interruptor de cierre en 5 minutos.",
+    "kicker": "LÍMITE DE TELETRABAJO • RITUAL DE CIERRE DE 5 MINUTOS",
+    "heroTitle": "Creador de Ritual de Cierre en Teletrabajo (5 Minutos)",
+    "heroLead": "¿Trabajas desde tu sala o habitación y sientes que la oficina nunca cierra? Evalúa 5 fugas de límites en local e instala un apagado físico en 5 minutos.",
+    "chip1": "5 Fugas en Teletrabajo",
+    "chip2": "Apagado en 5 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA DÓNDE EL TRABAJO INVADE TU CASA (1 = CLARO, 5 = SIEMPRE ACTIVO)",
+    "step1Title": "¿Qué mantiene tu cerebro en \"modo trabajo\" tras cerrar sesión en casa?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Mi secuencia física de 3 pasos en 5 minutos (ej. cerrar laptop → cambiar camiseta → caminar 10 min, 100% local):",
+    "ctaBtn": "Crear Mi Ritual de Cierre de 5 Min",
+    "resultBadge": "PASO 2 • TU PLAN DE DESCONEXIÓN PSICOLÓGICA EN TELETRABAJO",
+    "noteTitle": "Mi Interruptor Físico Diario de 5 Minutos",
+    "meterLabel": "Fuerza de Desconexión Nocturna",
+    "scriptTitle": "Señal de Cierre para el Efecto Zeigarnik",
+    "stepsTitle": "3 Pasos con Evidencia para Separar el Escritorio del Hogar",
+    "stickyTitle": "¿El horario difuso en casa está alimentando burnout silencioso?",
+    "stickySub": "Haz el Test de Burnout gratuito de 90 segundos",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Ritual de Desligamento de 5 Min no Home Office | DopaBrain",
-    "heroTitle": "Ritual de Desligamento de 5 Min no Home Office",
-    "heroLead": "Separe trabalho e casa com um ritual físico de 5 minutos ao fim do expediente.",
-    "back": "← Wellness Lab"
+    "title": "Criador de Ritual de Encerramento no Home Office (5 Minutos) | DopaBrain",
+    "metaDesc": "Trabalhando de casa e sentindo que o expediente nunca acaba às 18h? Audite 5 vazamentos do home office localmente e instale um desligamento físico em 5 minutos.",
+    "kicker": "LIMITE NO HOME OFFICE • RITUAL DE FECHAMENTO DE 5 MINUTOS",
+    "heroTitle": "Criador de Ritual de Encerramento no Home Office (5 Minutos)",
+    "heroLead": "Trabalha da sala ou do quarto e sente que o dia nunca fecha? Mapeie 5 vazamentos do remoto no navegador e crie um botão de desligamento físico em 5 minutos.",
+    "chip1": "5 Vazamentos no Remoto",
+    "chip2": "Desligamento 5 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VEJA ONDE O TRABALHO INVADE A CASA (1 = LIMPO, 5 = SEMPRE LIGADO)",
+    "step1Title": "O que mantém seu cérebro em \"modo trabalho\" após encerrar em casa?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Minha sequência física de 3 passos em 5 minutos (ex.: fechar notebook → trocar camisa → caminhar 10 min, 100% local):",
+    "ctaBtn": "Criar Meu Ritual de Encerramento de 5 Min",
+    "resultBadge": "PASSO 2 • SEU PLANO DE DESCONEXÃO PSICOLÓGICA NO HOME OFFICE",
+    "noteTitle": "Meu Desligamento Físico Diário de 5 Minutos",
+    "meterLabel": "Força de Desconexão Noturna",
+    "scriptTitle": "Sinal de Fechamento do Efeito Zeigarnik",
+    "stepsTitle": "3 Passos Científicos para Separar a Mesa da Casa",
+    "stickyTitle": "Horário borrado em casa está gerando burnout silencioso?",
+    "stickySub": "Faça o Teste de Burnout gratuito de 90 segundos",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Homeoffice 5-Minuten-Feierabend-Ritual Generator | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "工作电脑仍在客厅/卧室视线里——晚上躺沙发或床上都能瞄见发光的工作屏幕",
     "ja": "視界に仕事PC——ソファやベッドからでもデスクの業務用モニターが見えている",
     "de": "Sichtbarer Arbeits-Laptop: vom Sofa oder Bett aus ständig auf den Monitor schauen",
-    "fr": "Ordinateur pro toujours en vue depuis le canapé ou le lit toute la soirée"
+    "fr": "Ordinateur pro toujours en vue depuis le canapé ou le lit toute la soirée",
+    "es": "Laptop Abierta a la Vista — Ver la pantalla encendida desde el sofá o la cama toda la noche",
+    "pt": "Notebook Aberto à Vista — Ver o monitor brilhando do sofá ou da cama a noite toda"
   },
   {
     "id": "zeigarnik_loops",
@@ -307,7 +379,9 @@
     "zh": "没写收尾直接合盖——没写明日第一件具体待办，于是工作悬念在吃晚饭时反复蹦出来",
     "ja": "やり残しメモなし——明日の最初の一手を書かずに閉じたため夕食中も頭に残る",
     "de": "Offene Zeigarnik-Schleifen: abrupt stoppen ohne morgigen ersten Schritt aufzuschreiben",
-    "fr": "Boucles ouvertes (Zeigarnik) : arrêter sans noter le premier pas du lendemain"
+    "fr": "Boucles ouvertes (Zeigarnik) : arrêter sans noter le premier pas du lendemain",
+    "es": "Pendientes Sin Anotar — Cerrar de golpe sin apuntar el primer paso de mañana y rumiar en la cena",
+    "pt": "Pendências Sem Anotar — Parar de repente sem registrar o primeiro passo de amanhã"
   },
   {
     "id": "phone_work_chat",
@@ -316,7 +390,9 @@
     "zh": "私人手机装工作群/邮箱——在厨房做饭或坐沙发时习惯性扫一眼Slack/工作消息",
     "ja": "私用スマホの仕事チャット——キッチンやソファでついSlackやメールを開いてしまう",
     "de": "Job-Chat auf dem Privathandy: auf dem Sofa oder in der Küche kurz in Slack/Mail schauen",
-    "fr": "Messagerie pro sur le téléphone perso consultée machinalement sur le canapé"
+    "fr": "Messagerie pro sur le téléphone perso consultée machinalement sur le canapé",
+    "es": "Chat Laboral en Teléfono Personal — Mirar Slack, Teams o correo desde la cocina o el sillón",
+    "pt": "Chat de Trabalho no Celular Pessoal — Espiar Slack, Teams ou e-mail da cozinha ou sofá"
   },
   {
     "id": "same_outfit_room",
@@ -325,7 +401,9 @@
     "zh": "全无感官环境切换——晚上6点后还穿着同样衣服、开着同样惨白顶灯、坐在同个椅子里",
     "ja": "感覚の切り替えゼロ——18時を過ぎても同じ服・同じ照明・同じ椅子に居続けている",
     "de": "Null Sinneswechsel: nach 18 Uhr dieselben Klamotten, dasselbe kalte Licht, derselbe Stuhl",
-    "fr": "Zéro transition sensorielle : mêmes vêtements, même éclairage et même chaise après 18h"
+    "fr": "Zéro transition sensorielle : mêmes vêtements, même éclairage et même chaise après 18h",
+    "es": "Cero Transición Sensorial — Quedarte en la misma silla, luz y ropa después de las 18:00",
+    "pt": "Zero Transição Sensorial — Continuar na mesma cadeira, luz e roupa após 18h"
   },
   {
     "id": "no_fake_commute",
@@ -334,7 +412,9 @@
     "zh": "缺失下班过渡缓冲——刚结束最后一个语音会，零喘息直接端碗做家务",
     "ja": "通勤代わりの余白ゼロ——最終会議から1秒も間を置かずそのまま夕飯・家事に突入",
     "de": "Kein Übergangs-Puffer: direkt vom letzten Call ins Abendessen ohne kurze Dekompression",
-    "fr": "Aucun sas de transition : passer directement du dernier appel au dîner sans souffler"
+    "fr": "Aucun sas de transition : passer directement du dernier appel au dîner sans souffler",
+    "es": "Sin Colchón Entre Llamadas y Cena — Saltar de la última videollamada a la mesa sin pausa",
+    "pt": "Sem Pausa Até o Jantar — Pular da última chamada direto para o jantar sem respiro"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Fermer et ranger physiquement l’ordinateur pro hors de vue + passer à une lumière chaude",
         "Faire un « faux trajet retour » de 10 min (tour du pâté de maisons, changer de tenue ou chanson favorite)"
       ]
+    },
+    "es": {
+      "T": "Casa Siempre en Modo Oficina — Instala Hoy un Ritual de Cierre y un \"Trayecto Falso\"",
+      "D": "La psicóloga organizacional Sabine Sonnentag demostró que la \"desconexión psicológica\" tras trabajar es el mayor predictor de recuperación al día siguiente. Sin trayecto de vuelta, tu cerebro necesita 5 minutos deliberados para cerrar bucles abiertos (efecto Zeigarnik).",
+      "S": "\"Las 2 prioridades de mañana ya están anotadas a salvo. La oficina cierra hasta las 9 AM: mi casa es para descansar.\"",
+      "L": [
+        "Dedica 2 minutos a escribir los pasos #1 y #2 de mañana para soltar tareas pendientes (cierre Zeigarnik).",
+        "Cierra y guarda la laptop fuera de vista y cambia la luz del cuarto de fría intensa a cálida.",
+        "Haz un \"trayecto falso\" de 10 minutos (da la vuelta a la manzana, cámbiate de ropa o pon tu canción favorita)."
+      ]
+    },
+    "pt": {
+      "T": "Casa Sempre em Modo Trabalho — Instale Hoje um Ritual de Fechamento e \"Trajeto Falso\"",
+      "D": "A pesquisadora Sabine Sonnentag provou que o \"desapego psicológico\" após o expediente é o maior preditor de energia no dia seguinte. Sem deslocamento físico, o cérebro precisa de 5 minutos intencionais para fechar abas mentais (efeito Zeigarnik).",
+      "S": "\"As 2 prioridades de amanhã estão anotadas com segurança. O escritório fechou até as 9h — minha casa agora pertence ao descanso.\"",
+      "L": [
+        "Gaste 2 minutos escrevendo os passos #1 e #2 de amanhã para o cérebro soltar pendências.",
+        "Feche e guarde o notebook fora de vista e mude a luz do cômodo de fria para morna.",
+        "Faça um \"trajeto falso\" de 10 minutos (volta no quarteirão, trocar de camiseta ou ouvir uma música)."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Changer un repère sensoriel au moment de couper (lampe chaude, musique, sweat confortable)",
         "Éviter le réflexe « je regarde juste un mail » après le dîner"
       ]
+    },
+    "es": {
+      "T": "Desconexión Parcial — Pausa Notificaciones Nocturnas y Cambia la Luz",
+      "D": "Tu límite funciona casi todas las tardes, pero mensajes sueltos te devuelven al trabajo. Programar silencio nocturno sella esa fuga.",
+      "S": "\"Las notificaciones laborales duermen de 18:30 a 8:30 para que mis noches recuperen energía real.\"",
+      "L": [
+        "Activa horario silencioso automático cada noche en apps de chat y correo.",
+        "Cambia una señal sensorial al terminar (lámpara cálida, música o sudadera cómoda).",
+        "Evita \"solo revisar un correo rápido\" después de cenar."
+      ]
+    },
+    "pt": {
+      "T": "Desconexão Parcial — Silencie Alertas Noturnos e Mude a Iluminação",
+      "D": "Seu limite funciona na maioria das noites, mas avisos avulsos puxam sua mente de volta. Agendar pausa de notificações fecha essa fresta.",
+      "S": "\"Notificações de trabalho dormem das 18h30 às 8h30 para que minhas noites realmente recuperem energia.\"",
+      "L": [
+        "Ative horário silencioso automático todo fim de tarde nos apps do trabalho.",
+        "Mude um estímulo sensorial ao encerrar (abajur, vela ou moletom confortável).",
+        "Evite \"só dar uma olhadinha no e-mail\" depois do jantar."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver le mémo de 2 min pour demain avant de fermer",
         "Garder vos pièces de repos sans appareils pro le week-end",
         "Savourer la légèreté d’esprit que procurent de vraies soirées hors ligne"
+      ]
+    },
+    "es": {
+      "T": "Límite Limpio en Teletrabajo — Sólida Recuperación Nocturna",
+      "D": "Creaste señales físicas y mentales claras que protegen tu hogar como refugio. Honra tu ritual incluso en semanas intensas.",
+      "S": "\"Un buen cierre hoy es el secreto de un enfoque nítido mañana.\"",
+      "L": [
+        "Mantén tu hábito de 2 minutos anotando mañana antes de desconectar.",
+        "Protege habitaciones de fin de semana libres de pantallas de trabajo.",
+        "Nota lo fresco que llega el lunes cuando las noches descansan de verdad."
+      ]
+    },
+    "pt": {
+      "T": "Limite Limpo no Home Office — Boa Restauração Noturna",
+      "D": "Você construiu sinais físicos e mentais claros que protegem seu lar. Honre o ritual mesmo em semanas intensas.",
+      "S": "\"Um encerramento limpo hoje garante foco afiado amanhã.\"",
+      "L": [
+        "Mantenha o hábito de 2 minutos anotando a lista de amanhã ao encerrar.",
+        "Preserva ambientes livres de aparelhos de trabalho no fim de semana.",
+        "Perceba como segunda-feira fica mais leve quando a noite realmente desliga."
       ]
     }
   }

@@ -224,7 +224,12 @@
     {"slug":"youtube-shorts-autoplay-binge-eject","cat":"focus","emoji":"▶️","tag":"Autoplay Eject","en":["YouTube Shorts & Autoplay 3-Hour Binge Ejector","Came to look up one 2-minute tutorial and woke up 90 minutes deep in Shorts and autoplay? Break passive video trance and regain intentional momentum in 90 seconds locally."]},
     {"slug":"news-doom-war-economy-cortisol-detox","cat":"focus","emoji":"📰","tag":"Doom News","en":["Breaking Crisis-News & Doom-Headline Cortisol Detox","Refreshing breaking crisis headlines, recession warnings, and outrage threads 20 times a day? Separate staying informed from chronic helplessness cortisol locally."]},
     {"slug":"ai-job-replacement-midnight-panic-reset","cat":"burnout","emoji":"🤖","tag":"AI Job Calm","en":["AI Job-Replacement Midnight Panic Grounding Reset","Staring at viral AI demo threads at 1 AM worrying your skills are obsolete overnight? Separate sensational tech hype from durable human leverage and calm action locally."]},
-    {"slug":"perfectionist-all-or-nothing-diet-habit-reset","cat":"sleep","emoji":"🔄","tag":"Habit Rescue","en":["\"What-the-Hell Effect\" All-or-Nothing Habit Slip Rescue","Had one off-plan snack, missed one workout, or broke a streak and now tempted to throw away the whole week? Stop perfectionist collapse and bounce back in 60 seconds locally."]}
+    {"slug":"perfectionist-all-or-nothing-diet-habit-reset","cat":"sleep","emoji":"🔄","tag":"Habit Rescue","en":["\"What-the-Hell Effect\" All-or-Nothing Habit Slip Rescue","Had one off-plan snack, missed one workout, or broke a streak and now tempted to throw away the whole week? Stop perfectionist collapse and bounce back in 60 seconds locally."]},
+    {"slug":"ai-prompt-fatigue-human-thinking-reset","cat":"focus","emoji":"🧠","tag":"AI & Thinking","en":["AI Dependency & Cognitive Offloading Reset","Audit prompt fatigue and rebuild independent human thinking with a 24h analog draft sprint locally."]},
+    {"slug":"subscription-creep-financial-calm-audit","cat":"burnout","emoji":"💳","tag":"Money Calm","en":["Silent Subscription Creep & Financial Drag Audit","Audit recurring autopay leaks and cut invisible mental-money drag with a 15-minute cancel sprint locally."]},
+    {"slug":"second-screen-multitasking-dopamine-reset","cat":"focus","emoji":"📺","tag":"Single Screen","en":["Second-Screen Habit & Split-Attention Breaker","Break phone-while-watching-TV dual screening and restore real evening rest with a single-screen reset."]},
+    {"slug":"chronotype-peak-focus-window-mapper","cat":"sleep","emoji":"☀️","tag":"Peak Focus","en":["Daily Cognitive Peak & Ultradian Focus Mapper","Spot circadian energy leaks and map your cleanest 90-minute deep-work peak window locally."]},
+    {"slug":"emotional-bandwidth-daily-capacity-gauge","cat":"burnout","emoji":"🪫","tag":"Capacity Gauge","en":["Emotional Bandwidth & Daily Capacity Gauge","Check mental, sensory & social battery reserves in 30s and copy a warm low-bandwidth boundary script."]}
   ];
   var LOCALE_CACHE = {};
   function loadLocaleCopy(lang) {
@@ -238,16 +243,16 @@
 
   var UI = {
     en: {
-      title: 'Interactive Mental Wellness Lab — 220 Free CBT, Somatic & Self-Regulation Tools | DopaBrain',
-      metaDesc: 'Explore 220 free, 100% private interactive psychology tools for anxiety, overthinking, burnout, gaslighting clarity, codependency, perfectionism, ADHD focus, boundaries, and sleep reset in 12 languages.',
-      skip: 'Skip to Mental Wellness Lab', back: '← All 262 Tools', langLabel: 'Language:',
-      pill: '🧠 220 FREE INTERACTIVE LABS · 100% PRIVATE',
+      title: 'Interactive Mental Wellness Lab — 225 Free CBT, Somatic & Self-Regulation Tools | DopaBrain',
+      metaDesc: 'Explore 225 free, 100% private interactive psychology tools for anxiety, overthinking, burnout, gaslighting clarity, codependency, perfectionism, ADHD focus, boundaries, and sleep reset in 12 languages.',
+      skip: 'Skip to Mental Wellness Lab', back: '← All 267 Tools', langLabel: 'Language:',
+      pill: '🧠 225 FREE INTERACTIVE LABS · 100% PRIVATE',
       heroTitle: 'Interactive Mental Wellness Lab',
       heroSub: 'Evidence-informed CBT reframing, somatic unwinding, burnout audits, boundary scripts, ADHD focus tools, and sleep reset planners—100% private in your browser, with downloadable 1080×1920 summary cards.',
       triageTitle: 'Not sure which tool fits right now?',
-      triageDesc: 'Rate your energy, physical tension, and mental fog in 60 seconds and get an instant personalized prescription from all 220 labs.',
+      triageDesc: 'Rate your energy, physical tension, and mental fog in 60 seconds and get an instant personalized prescription from all 225 labs.',
       triageCta: 'Start 60-Second Check-In →',
-      catAll: '✨ All (220)', catAnxiety: '🌊 Anxiety & Overthinking', catBurnout: '🔋 Burnout & Energy',
+      catAll: '✨ All (225)', catAnxiety: '🌊 Anxiety & Overthinking', catBurnout: '🔋 Burnout & Energy',
       catRel: '🛡️ Boundaries & Self', catFocus: '🎯 ADHD & Focus', catSleep: '🌙 Sleep & Confidence',
       showing: 'Showing {n} interactive mental wellness tools', openTool: 'Open Free Tool →',
       trust1T: '🔒 100% Browser-Local', trust1D: 'Your reflections, scores, and check-ins stay strictly on your device—zero account required.',
@@ -263,25 +268,25 @@
       faq2A: 'Yes. Every tool in the DopaBrain Mental Wellness Lab runs 100% locally inside your browser. Zero personal reflections, ratings, or story cards are ever transmitted to external servers.',
       faq3Q: 'Are these interactive tools a replacement for clinical therapy?',
       faq3A: 'No. These tools translate well-known CBT, somatic grounding, and self-regulation frameworks into free self-guided exercises for daily reflection, not medical diagnosis or crisis care.',
-      faq4Q: 'Do all 220 tools support my language and mobile devices?',
+      faq4Q: 'Do all 225 tools support my language and mobile devices?',
       faq4A: 'Yes. The hub and flagship tools support 12 languages, preserve your ?lang= setting across every link, work on 390px mobile screens with zero horizontal scrolling, and let you export crisp 1080×1920 PNG summary cards.',
       moreTitle: 'Explore More DopaBrain Hubs',
       hubTestsT: '🧪 Interactive Psychology Tests', hubTestsD: 'Burnout, HSP, EQ, Attachment, Stress & Trauma assessments',
-      hubBlogT: '📖 Evidence-Informed Guides', hubBlogD: '1,220+ practical articles across 12 languages',
+      hubBlogT: '📖 Evidence-Informed Guides', hubBlogD: '1,225+ practical articles across 12 languages',
       hubMbtiT: '🧬 16 MBTI Profiles', hubMbtiD: 'Type-matched coping strategies & energy habits',
       stickyCta: '🧠 Need a 60s prescription? Open Daily Mind Check-In →'
     },
     ko: {
-      title: '인터랙티브 멘탈 웰니스 랩 — 무료 CBT·신체이완·자기조절 도구 220선 | DopaBrain',
-      metaDesc: '불안, 생각 과부하, 번아웃, 가스라이팅 점검, 공동의존, 완벽주의, ADHD 집중, 경계선 대화, 수면 리셋까지 브라우저에서 100% 비공개로 사용하는 220가지 무료 심리 도구를 만나보세요.',
-      skip: '멘탈 웰니스 랩 바로가기', back: '← 전체 262개 도구', langLabel: '언어:',
-      pill: '🧠 무료 인터랙티브 심리 랩 220선 · 100% 비공개',
+      title: '인터랙티브 멘탈 웰니스 랩 — 무료 CBT·신체이완·자기조절 도구 225선 | DopaBrain',
+      metaDesc: '불안, 생각 과부하, 번아웃, 가스라이팅 점검, 공동의존, 완벽주의, ADHD 집중, 경계선 대화, 수면 리셋까지 브라우저에서 100% 비공개로 사용하는 225가지 무료 심리 도구를 만나보세요.',
+      skip: '멘탈 웰니스 랩 바로가기', back: '← 전체 267개 도구', langLabel: '언어:',
+      pill: '🧠 무료 인터랙티브 심리 랩 225선 · 100% 비공개',
       heroTitle: '인터랙티브 멘탈 웰니스 랩',
       heroSub: 'CBT 인지 재구성, 신체 긴장 이완, 번아웃 감별, 경계선 스크립트, ADHD 집중 도구, 수면 리셋까지—회원가입 없이 브라우저에서 100% 비공개로 바로 실행하고 1080×1920 요약 카드를 저장하세요.',
       triageTitle: '지금 어떤 도구부터 시작할지 모르겠다면?',
-      triageDesc: '60초 동안 에너지·신체 긴장·브레인포그를 체크하면 220개 랩 중 지금 딱 맞는 도구를 바로 처방해 드립니다.',
+      triageDesc: '60초 동안 에너지·신체 긴장·브레인포그를 체크하면 225개 랩 중 지금 딱 맞는 도구를 바로 처방해 드립니다.',
       triageCta: '60초 마음 체크인 시작 →',
-      catAll: '✨ 전체 (220)', catAnxiety: '🌊 불안 · 생각 과부하', catBurnout: '🔋 번아웃 · 에너지',
+      catAll: '✨ 전체 (225)', catAnxiety: '🌊 불안 · 생각 과부하', catBurnout: '🔋 번아웃 · 에너지',
       catRel: '🛡️ 경계선 · 인간관계', catFocus: '🎯 ADHD · 집중력', catSleep: '🌙 수면 · 자신감',
       showing: '총 {n}개의 인터랙티브 멘탈 웰니스 도구 표시 중', openTool: '무료 도구 열기 →',
       trust1T: '🔒 100% 로컬 비공개', trust1D: '작성한 고민과 점수는 내 기기 안에서만 처리되며 서버로 전송되지 않습니다.',
@@ -291,7 +296,7 @@
       booksDesc: 'CBT, 신경계 회복, 경계선 설정, 습관 설계의 대표 참고 도서입니다.',
       booksDisclosure: '이 링크는 Amazon 제휴 링크를 포함하며, 구매 시 추가 비용 없이 DopaBrain 운영에 도움이 됩니다.',
       faqTitle: '자주 묻는 질문',
-      faq1Q: '220개 도구 중 무엇부터 해보는 게 좋을까요?',
+      faq1Q: '225개 도구 중 무엇부터 해보는 게 좋을까요?',
       faq1A: '고민된다면 60초 데일리 마음 체크인부터 시작하세요. 에너지·긴장·집중 상태를 1분 만에 평가하면 지금 상태에 가장 잘 맞는 도구를 자동으로 연결해 드립니다.',
       faq2Q: '내가 입력한 내용이나 점수가 저장되나요?',
       faq2A: '모든 도구는 브라우저 로컬에서만 작동합니다. 개인 응답, 메모, 요약 카드는 외부 서버로 일절 전송되지 않습니다.',
@@ -301,116 +306,116 @@
       faq4A: '네. 모든 도구는 390px 모바일 화면에서 가로 스크롤 없이 작동하며, 12개 언어와 1080×1920 요약 카드 저장을 지원합니다.',
       moreTitle: 'DopaBrain 다른 허브 둘러보기',
       hubTestsT: '🧪 인터랙티브 심리 테스트', hubTestsD: '번아웃·HSP·EQ·애착·스트레스 정밀 테스트',
-      hubBlogT: '📖 심리 회복 가이드 블로그', hubBlogD: '12개 언어 1,220편 이상의 실전 회복 아티클',
+      hubBlogT: '📖 심리 회복 가이드 블로그', hubBlogD: '12개 언어 1,225편 이상의 실전 회복 아티클',
       hubMbtiT: '🧬 16가지 MBTI 프로필', hubMbtiD: '유형별 스트레스 대처와 에너지 충전 전략',
       stickyCta: '🧠 지금 60초 맞춤 처방 받기 →'
     },
     ja: {
-      title: 'インタラクティブ・メンタルウェルネスラボ — 無料CBT・身体緩和ツール220選 | DopaBrain',
-      metaDesc: '不安・考えすぎ・燃え尽き・境界線・ADHD集中・睡眠リセットをブラウザ完結・完全プライベートで整える220の無料心理ツール。',
-      back: '← 全262ツール', langLabel: '言語:', pill: '🧠 無料インタラクティブツール220選 · 完全プライベート',
+      title: 'インタラクティブ・メンタルウェルネスラボ — 無料CBT・身体緩和ツール225選 | DopaBrain',
+      metaDesc: '不安・考えすぎ・燃え尽き・境界線・ADHD集中・睡眠リセットをブラウザ完結・完全プライベートで整える225の無料心理ツール。',
+      back: '← 全267ツール', langLabel: '言語:', pill: '🧠 無料インタラクティブツール225選 · 完全プライベート',
       heroTitle: 'インタラクティブ・メンタルウェルネスラボ',
       heroSub: 'CBTリフレーミング、身体緊張の緩和、バーンアウト診断、境界線スクリプト、集中・睡眠リセットまで登録不要で今すぐ使えます。',
-      triageTitle: 'どのツールから始めるか迷ったら？', triageDesc: '60秒のチェックインで220ツールの中から今の状態に最適なツールを自動提案します。',
+      triageTitle: 'どのツールから始めるか迷ったら？', triageDesc: '60秒のチェックインで225ツールの中から今の状態に最適なツールを自動提案します。',
       triageCta: '60秒チェックインを開始 →',
-      catAll: '✨ すべて (220)', catAnxiety: '🌊 不安・考えすぎ', catBurnout: '🔋 疲労・エネルギー',
+      catAll: '✨ すべて (225)', catAnxiety: '🌊 不安・考えすぎ', catBurnout: '🔋 疲労・エネルギー',
       catRel: '🛡️ 境界線・対人関係', catFocus: '🎯 ADHD・集中', catSleep: '🌙 睡眠・自信',
       showing: '{n}個のインタラクティブ・ウェルネスツールを表示中', openTool: '無料ツールを開く →',
       booksTitle: '📚 関連する信頼の心理学書籍', stickyCta: '🧠 60秒マインドチェックインを開く →'
     },
     zh: {
-      title: '互动心理健康实验室 — 220款免费CBT、躯体放松与自我调节工具 | DopaBrain',
-      metaDesc: '220款100%浏览器本地隐私的免费心理工具，覆盖焦虑反刍、职业倦怠、社交电量、健康边界、ADHD专注力与睡眠节律重置。',
-      back: '← 全部262款工具', langLabel: '语言:', pill: '🧠 220款免费互动工具 · 100%本地隐私',
+      title: '互动心理健康实验室 — 225款免费CBT、躯体放松与自我调节工具 | DopaBrain',
+      metaDesc: '225款100%浏览器本地隐私的免费心理工具，覆盖焦虑反刍、职业倦怠、社交电量、健康边界、ADHD专注力与睡眠节律重置。',
+      back: '← 全部267款工具', langLabel: '语言:', pill: '🧠 225款免费互动工具 · 100%本地隐私',
       heroTitle: '互动心理健康实验室',
       heroSub: '涵盖CBT认知重构、躯体放松、倦怠自查、边界话术、ADHD专注与睡眠重置——无需注册，数据不离设备，支持导出1080×1920总结卡。',
-      triageTitle: '不确定先用哪一款工具？', triageDesc: '花60秒评估精力、紧张感与脑雾，即刻获得220款工具中的专属匹配推荐。',
+      triageTitle: '不确定先用哪一款工具？', triageDesc: '花60秒评估精力、紧张感与脑雾，即刻获得225款工具中的专属匹配推荐。',
       triageCta: '开始60秒情绪自检 →',
-      catAll: '✨ 全部 (220)', catAnxiety: '🌊 焦虑与过度思考', catBurnout: '🔋 倦怠与能量',
+      catAll: '✨ 全部 (225)', catAnxiety: '🌊 焦虑与过度思考', catBurnout: '🔋 倦怠与能量',
       catRel: '🛡️ 边界与人际', catFocus: '🎯 ADHD与专注', catSleep: '🌙 睡眠与自信',
       showing: '正在显示 {n} 款互动心理健康工具', openTool: '打开免费工具 →',
       booksTitle: '📚 实验室背后的循证心理学书籍', stickyCta: '🧠 开启60秒每日情绪自检 →'
     },
     es: {
-      back: '← Todas las 262 herramientas', title: 'Laboratorio Interactivo de Bienestar Mental — 220 Herramientas Gratuitas CBT y Somáticas | DopaBrain',
-      pill: '🧠 220 HERRAMIENTAS INTERACTIVAS · 100% PRIVADO',
+      back: '← Todas las 267 herramientas', title: 'Laboratorio Interactivo de Bienestar Mental — 225 Herramientas Gratuitas CBT y Somáticas | DopaBrain',
+      pill: '🧠 225 HERRAMIENTAS INTERACTIVAS · 100% PRIVADO',
       heroTitle: 'Laboratorio Interactivo de Bienestar Mental',
       heroSub: 'Herramientas gratuitas de TCC, calma somática, límites sanos, enfoque TDAH y sueño—100% privadas en tu navegador con tarjetas 1080×1920.',
-      triageDesc: 'Evalúa tu energía, tensión y claridad en 60 segundos para recibir una recomendación exacta entre las 220 herramientas.',
+      triageDesc: 'Evalúa tu energía, tensión y claridad en 60 segundos para recibir una recomendación exacta entre las 225 herramientas.',
       booksTitle: '📚 Libros Basados en Evidencia Detrás de Estas Herramientas',
       triageTitle: '¿No sabes por cuál empezar?', triageCta: 'Iniciar check-in de 60s →',
-      catAll: '✨ Todas (220)', catAnxiety: '🌊 Ansiedad y Pensamientos', catBurnout: '🔋 Agotamiento y Energía',
+      catAll: '✨ Todas (225)', catAnxiety: '🌊 Ansiedad y Pensamientos', catBurnout: '🔋 Agotamiento y Energía',
       catRel: '🛡️ Límites y Relaciones', catFocus: '🎯 TDAH y Enfoque', catSleep: '🌙 Sueño y Confianza',
       showing: 'Mostrando {n} herramientas interactivas de bienestar', openTool: 'Abrir herramienta →',
       stickyCta: '🧠 ¿Receta en 60s? Abrir Check-In Diario →'
     },
     pt: {
-      back: '← Todas as 262 ferramentas', title: 'Laboratório Interativo de Bem-Estar Mental — 220 Ferramentas Gratuitas TCC e Somáticas | DopaBrain',
-      pill: '🧠 220 FERRAMENTAS INTERATIVAS · 100% PRIVADO',
+      back: '← Todas as 267 ferramentas', title: 'Laboratório Interativo de Bem-Estar Mental — 225 Ferramentas Gratuitas TCC e Somáticas | DopaBrain',
+      pill: '🧠 225 FERRAMENTAS INTERATIVAS · 100% PRIVADO',
       heroTitle: 'Laboratório Interativo de Bem-Estar Mental',
       heroSub: 'Ferramentas gratuitas de TCC, alívio somático, limites, foco TDAH e sono—100% privadas no navegador com cartões 1080×1920.',
-      triageDesc: 'Avalie energia, tensão e clareza em 60 segundos para receber uma recomendação personalizada entre as 220 ferramentas.',
+      triageDesc: 'Avalie energia, tensão e clareza em 60 segundos para receber uma recomendação personalizada entre as 225 ferramentas.',
       booksTitle: '📚 Livros Baseados em Evidências Por Trás Destas Ferramentas',
       triageTitle: 'Não sabe por onde começar?', triageCta: 'Iniciar check-in de 60s →',
-      catAll: '✨ Todas (220)', catAnxiety: '🌊 Ansiedade e Mente Cheia', catBurnout: '🔋 Burnout e Energia',
+      catAll: '✨ Todas (225)', catAnxiety: '🌊 Ansiedade e Mente Cheia', catBurnout: '🔋 Burnout e Energia',
       catRel: '🛡️ Limites e Relações', catFocus: '🎯 TDAH e Foco', catSleep: '🌙 Sono e Confiança',
       showing: 'Mostrando {n} ferramentas interativas de bem-estar', openTool: 'Abrir ferramenta →',
       stickyCta: '🧠 Check-in de 60s para recomendação →'
     },
     de: {
-      back: '← Alle 262 Tools', title: 'Interaktives Mental-Wellness-Labor — 220 Kostenlose CBT- & Somatik-Tools | DopaBrain',
-      pill: '🧠 220 KOSTENLOSE INTERAKTIVE LABS · 100% PRIVAT',
+      back: '← Alle 267 Tools', title: 'Interaktives Mental-Wellness-Labor — 225 Kostenlose CBT- & Somatik-Tools | DopaBrain',
+      pill: '🧠 225 KOSTENLOSE INTERAKTIVE LABS · 100% PRIVAT',
       heroTitle: 'Interaktives Mental-Wellness-Labor',
       heroSub: 'Evidenzbasierte CBT-Übungen, somatisches Grounding, Burnout-Checks, Grenz-Skripte & Schlaf-Planer—100% lokal im Browser mit 1080×1920 Karten.',
-      triageDesc: 'Bewerte Energie, Anspannung und Brain Fog in 60 Sekunden für deine perfekte Auswahl aus allen 220 Labs.',
+      triageDesc: 'Bewerte Energie, Anspannung und Brain Fog in 60 Sekunden für deine perfekte Auswahl aus allen 225 Labs.',
       booksTitle: '📚 Evidenzbasierte Bücher hinter diesen Labs',
       triageTitle: 'Unsicher, welches Tool jetzt passt?', triageCta: '60-Sekunden-Check-in starten →',
-      catAll: '✨ Alle (220)', catAnxiety: '🌊 Angst & Grübeln', catBurnout: '🔋 Burnout & Energie',
+      catAll: '✨ Alle (225)', catAnxiety: '🌊 Angst & Grübeln', catBurnout: '🔋 Burnout & Energie',
       catRel: '🛡️ Grenzen & Beziehungen', catFocus: '🎯 ADHS & Fokus', catSleep: '🌙 Schlaf & Selbstvertrauen',
       showing: '{n} interaktive Mental-Wellness-Tools angezeigt', openTool: 'Tool öffnen →',
       stickyCta: '🧠 60-Sekunden-Check-in öffnen →'
     },
     fr: {
-      back: '← Tous les 262 outils', title: 'Laboratoire Interactif de Bien-Être Mental — 220 Outils Gratuits TCC & Somatiques | DopaBrain',
-      pill: '🧠 220 OUTILS INTERACTIFS GRATUITS · 100% PRIVÉ',
+      back: '← Tous les 267 outils', title: 'Laboratoire Interactif de Bien-Être Mental — 225 Outils Gratuits TCC & Somatiques | DopaBrain',
+      pill: '🧠 225 OUTILS INTERACTIFS GRATUITS · 100% PRIVÉ',
       heroTitle: 'Laboratoire Interactif de Bien-Être Mental',
       heroSub: 'Outils gratuits de TCC, apaisement somatique, limites saines, focus TDAH et sommeil—100% privés dans votre navigateur avec cartes 1080×1920.',
-      triageDesc: 'Évaluez votre énergie, tension et clarté en 60 secondes pour obtenir votre sélection idéale parmi nos 220 outils.',
+      triageDesc: 'Évaluez votre énergie, tension et clarté en 60 secondes pour obtenir votre sélection idéale parmi nos 225 outils.',
       booksTitle: '📚 Livres Fondés sur les Preuves Derrière Ces Outils',
       triageTitle: 'Vous ne savez pas par où commencer ?', triageCta: 'Lancer le bilan de 60s →',
-      catAll: '✨ Tous (220)', catAnxiety: '🌊 Anxiété & Rumination', catBurnout: '🔋 Burn-out & Énergie',
+      catAll: '✨ Tous (225)', catAnxiety: '🌊 Anxiété & Rumination', catBurnout: '🔋 Burn-out & Énergie',
       catRel: '🛡️ Limites & Relations', catFocus: '🎯 TDAH & Focus', catSleep: '🌙 Sommeil & Confiance',
       showing: 'Affichage de {n} outils interactifs de bien-être', openTool: 'Ouvrir l’outil →',
       stickyCta: '🧠 Bilan rapide en 60s →'
     },
     id: {
-      back: '← Semua 262 Alat', heroTitle: 'Lab Kesehatan Mental Interaktif',
+      back: '← Semua 267 Alat', heroTitle: 'Lab Kesehatan Mental Interaktif',
       triageTitle: 'Bingung mulai dari alat yang mana?', triageCta: 'Mulai Check-In 60 Detik →',
-      catAll: '✨ Semua (220)', catAnxiety: '🌊 Cemas & Overthinking', catBurnout: '🔋 Burnout & Energi',
+      catAll: '✨ Semua (225)', catAnxiety: '🌊 Cemas & Overthinking', catBurnout: '🔋 Burnout & Energi',
       catRel: '🛡️ Batasan & Relasi', catFocus: '🎯 ADHD & Fokus', catSleep: '🌙 Tidur & Percaya Diri',
       showing: 'Menampilkan {n} alat kesehatan mental interaktif', openTool: 'Buka Alat Gratis →',
       stickyCta: '🧠 Buka Check-In 60 Detik →'
     },
     tr: {
-      back: '← Tüm 262 Araç', heroTitle: 'Etkileşimli Zihinsel Sağlık Laboratuvarı',
+      back: '← Tüm 267 Araç', heroTitle: 'Etkileşimli Zihinsel Sağlık Laboratuvarı',
       triageTitle: 'Hangisinden başlayacağınızdan emin değil misiniz?', triageCta: '60 Saniyelik Kontrolü Başlat →',
-      catAll: '✨ Tümü (220)', catAnxiety: '🌊 Kaygı ve Aşırı Düşünme', catBurnout: '🔋 Tükenmişlik ve Enerji',
+      catAll: '✨ Tümü (225)', catAnxiety: '🌊 Kaygı ve Aşırı Düşünme', catBurnout: '🔋 Tükenmişlik ve Enerji',
       catRel: '🛡️ Sınırlar ve İlişkiler', catFocus: '🎯 DEHB ve Odak', catSleep: '🌙 Uyku ve Özgüven',
       showing: '{n} etkileşimli zihinsel sağlık aracı gösteriliyor', openTool: 'Aracı Aç →',
       stickyCta: '🧠 60 Saniyelik Kontrolü Aç →'
     },
     hi: {
-      back: '← सभी 262 टूल', heroTitle: 'इंटरैक्टिव मेंटल वेलनेस लैब',
+      back: '← सभी 267 टूल', heroTitle: 'इंटरैक्टिव मेंटल वेलनेस लैब',
       triageTitle: 'समझ नहीं आ रहा कहाँ से शुरू करें?', triageCta: '60-सेकंड चेक-इन शुरू करें →',
-      catAll: '✨ सभी (220)', catAnxiety: '🌊 चिंता व ओवरथिंकिंग', catBurnout: '🔋 बर्नआउट व ऊर्जा',
+      catAll: '✨ सभी (225)', catAnxiety: '🌊 चिंता व ओवरथिंकिंग', catBurnout: '🔋 बर्नआउट व ऊर्जा',
       catRel: '🛡️ सीमाएँ व रिश्ते', catFocus: '🎯 ADHD व फोकस', catSleep: '🌙 नींद व आत्मविश्वास',
       showing: '{n} इंटरैक्टिव मेंटल वेलनेस टूल दिखाए जा रहे हैं', openTool: 'टूल खोलें →',
       stickyCta: '🧠 60-सेकंड माइंड चेक-इन खोलें →'
     },
     ru: {
-      back: '← Все 262 инструмента', heroTitle: 'Интерактивная лаборатория ментального здоровья',
+      back: '← Все 267 инструмента', heroTitle: 'Интерактивная лаборатория ментального здоровья',
       triageTitle: 'Не знаете, с какого инструмента начать?', triageCta: 'Начать 60-секундный чек-ин →',
-      catAll: '✨ Все (220)', catAnxiety: '🌊 Тревога и накручивание', catBurnout: '🔋 Выгорание и энергия',
+      catAll: '✨ Все (225)', catAnxiety: '🌊 Тревога и накручивание', catBurnout: '🔋 Выгорание и энергия',
       catRel: '🛡️ Границы и отношения', catFocus: '🎯 СДВГ и фокус', catSleep: '🌙 Сон и уверенность',
       showing: 'Показано {n} интерактивных инструментов', openTool: 'Открыть инструмент →',
       stickyCta: '🧠 Открыть 60-секундный чек-ин →'
@@ -424,6 +429,8 @@
   var RECENT_KEY = 'db_wl_recent';
 
   var MOOD_PRESETS = [
+    { id: 'new5', slugs: ["ai-prompt-fatigue-human-thinking-reset","subscription-creep-financial-calm-audit","second-screen-multitasking-dopamine-reset","chronotype-peak-focus-window-mapper","emotional-bandwidth-daily-capacity-gauge"],
+      labels: { en: '✨ New Dec 2026 (5)', ko: '✨ 최신 신규 (5)', zh: '✨ 最新上线 (5)', ja: '✨ 新着ツール (5)', es: '✨ Nuevos (5)', pt: '✨ Novos (5)', de: '✨ Neu (5)', fr: '✨ Nouveaux (5)', id: '✨ Baru (5)', tr: '✨ Yeni (5)', hi: '✨ नए (5)', ru: '✨ Новые (5)' } },
     { id: 'impulse', slugs: ["crypto-fomo-revenge-trading-breaker","portfolio-red-day-chart-compulsion-reset","situationship-mixed-signals-reality-check","ex-partner-1am-texting-orbiting-shield","retroactive-jealousy-partner-phone-calm","shortform-2am-scroll-trance-breaker","social-flex-ragebait-envy-detox","altcoin-leverage-liquidation-panic-reset","late-night-impulse-shopping-cart-cooler","payday-lifestyle-creep-money-envy-check","ghosting-unread-message-spiral-breaker","dating-app-burnout-swipe-fatigue-reset","love-bombing-red-flag-reality-scanner","toxic-workplace-boss-text-boundary-shield","bedtime-revenge-procrastination-phone-drop","comment-section-argument-rage-exit","sunday-night-dread-monday-cortisol-reset","meme-coin-rugpull-sunk-cost-exit","stock-earnings-gamble-fomo-pause","crypto-whale-alert-doomcheck-stopper","breadcrumbing-mixed-signals-truth-check","stalking-ex-social-media-detox-lock","jealousy-partner-phone-check-pause","reels-tiktok-comparison-body-money-reset","late-night-food-delivery-dopamine-pause","gacha-lootbox-one-more-pull-stopper","burnout-rage-quit-email-cooldown","crypto-airdrop-scam-fomo-pause","credit-card-bnpl-installment-trap-check","housing-rent-salary-comparison-spiral","texting-anxiety-typing-dots-spiral-calm","toxic-ex-hoovering-comeback-reality-check","one-sided-friendship-energy-drain-audit","youtube-shorts-autoplay-binge-eject","news-doom-war-economy-cortisol-detox","ai-job-replacement-midnight-panic-reset","perfectionist-all-or-nothing-diet-habit-reset"],
       labels: { en: '🔥 Money, Love & Scroll', ko: '🔥 투자·연애·숏폼 심리', zh: '🔥 投资·恋爱·短视频', ja: '🔥 投資・恋愛・ショート動画', es: '🔥 Dinero, Amor y Scroll', pt: '🔥 Dinheiro, Amor e Scroll', de: '🔥 Geld, Liebe & Scroll', fr: '🔥 Argent, Amour & Scroll', id: '🔥 Uang, Cinta & Scroll', tr: '🔥 Para, Aşk ve Kaydırma', hi: '🔥 पैसा, प्यार और स्क्रॉल', ru: '🔥 Деньги, любовь и лента' } },
     { id: 'year2027', slugs: ["year-end-quiet-burnout-decompression","new-year-2027-anti-resolution-builder","quitters-day-january-habit-rescue","popcorn-brain-2027-dopamine-reset","agentic-ai-2027-career-calm-audit","holiday-spending-financial-calm-reset","december-social-fatigue-rsvp-filter","winter-solstice-circadian-energy-plan","dry-january-urge-surf-companion","future-self-2027-quarterly-compass","year-end-loneliness-gentle-connection-plan","january-back-to-work-sunday-reset","sleep-schedule-reset-2027-new-year"],
@@ -443,18 +450,18 @@
   ];
 
   var EXTRA_UI = {
-    en: { moodLabel: 'Quick Pick:', recentTitle: 'Continue Where You Left Off', emptyMsg: 'No labs matched that filter.', resetFilter: 'Show All 220 Labs' },
-    ko: { moodLabel: '지금 기분:', recentTitle: '최근 열어본 웰니스 랩', emptyMsg: '조건에 맞는 도구가 없습니다.', resetFilter: '220개 도구 모두 보기' },
-    zh: { moodLabel: '快速直达：', recentTitle: '继续上次使用的工具', emptyMsg: '未找到匹配的工具。', resetFilter: '查看全部 220 个工具' },
-    ja: { moodLabel: '今の気分：', recentTitle: '最近開いたラボを続ける', emptyMsg: '該当するツールが見つかりません。', resetFilter: '220ツールをすべて表示' },
-    es: { moodLabel: 'Acceso rápido:', recentTitle: 'Continuar donde lo dejaste', emptyMsg: 'No se encontraron herramientas.', resetFilter: 'Ver los 220 laboratorios' },
-    pt: { moodLabel: 'Acesso rápido:', recentTitle: 'Continuar de onde parou', emptyMsg: 'Nenhuma ferramenta encontrada.', resetFilter: 'Ver todos os 220 laboratórios' },
-    de: { moodLabel: 'Schnellwahl:', recentTitle: 'Zuletzt geöffnete Labs', emptyMsg: 'Keine passenden Tools gefunden.', resetFilter: 'Alle 220 Labs anzeigen' },
-    fr: { moodLabel: 'Accès rapide :', recentTitle: 'Reprendre vos derniers labos', emptyMsg: 'Aucun outil trouvé.', resetFilter: 'Afficher les 220 labos' },
-    id: { moodLabel: 'Pilih cepat:', recentTitle: 'Lanjutkan Lab Terakhir', emptyMsg: 'Tidak ada alat yang cocok.', resetFilter: 'Tampilkan Semua 220 Lab' },
-    tr: { moodLabel: 'Hızlı seçim:', recentTitle: 'Son Açtığınız Lablar', emptyMsg: 'Eşleşen araç bulunamadı.', resetFilter: 'Tüm 220 Labı Göster' },
-    hi: { moodLabel: 'त्वरित चुनें:', recentTitle: 'हाल ही में खोले गए लैब', emptyMsg: 'कोई मेल खाने वाला टूल नहीं मिला।', resetFilter: 'सभी 220 लैब दिखाएँ' },
-    ru: { moodLabel: 'Быстрый выбор:', recentTitle: 'Недавно открытые практики', emptyMsg: 'Ничего не найдено.', resetFilter: 'Показать все 220 практик' }
+    en: { moodLabel: 'Quick Pick:', recentTitle: 'Continue Where You Left Off', emptyMsg: 'No labs matched that filter.', resetFilter: 'Show All 225 Labs' },
+    ko: { moodLabel: '지금 기분:', recentTitle: '최근 열어본 웰니스 랩', emptyMsg: '조건에 맞는 도구가 없습니다.', resetFilter: '225개 도구 모두 보기' },
+    zh: { moodLabel: '快速直达：', recentTitle: '继续上次使用的工具', emptyMsg: '未找到匹配的工具。', resetFilter: '查看全部 225 个工具' },
+    ja: { moodLabel: '今の気分：', recentTitle: '最近開いたラボを続ける', emptyMsg: '該当するツールが見つかりません。', resetFilter: '225ツールをすべて表示' },
+    es: { moodLabel: 'Acceso rápido:', recentTitle: 'Continuar donde lo dejaste', emptyMsg: 'No se encontraron herramientas.', resetFilter: 'Ver los 225 laboratorios' },
+    pt: { moodLabel: 'Acesso rápido:', recentTitle: 'Continuar de onde parou', emptyMsg: 'Nenhuma ferramenta encontrada.', resetFilter: 'Ver todos os 225 laboratórios' },
+    de: { moodLabel: 'Schnellwahl:', recentTitle: 'Zuletzt geöffnete Labs', emptyMsg: 'Keine passenden Tools gefunden.', resetFilter: 'Alle 225 Labs anzeigen' },
+    fr: { moodLabel: 'Accès rapide :', recentTitle: 'Reprendre vos derniers labos', emptyMsg: 'Aucun outil trouvé.', resetFilter: 'Afficher les 225 labos' },
+    id: { moodLabel: 'Pilih cepat:', recentTitle: 'Lanjutkan Lab Terakhir', emptyMsg: 'Tidak ada alat yang cocok.', resetFilter: 'Tampilkan Semua 225 Lab' },
+    tr: { moodLabel: 'Hızlı seçim:', recentTitle: 'Son Açtığınız Lablar', emptyMsg: 'Eşleşen araç bulunamadı.', resetFilter: 'Tüm 225 Labı Göster' },
+    hi: { moodLabel: 'त्वरित चुनें:', recentTitle: 'हाल ही में खोले गए लैब', emptyMsg: 'कोई मेल खाने वाला टूल नहीं मिला।', resetFilter: 'सभी 225 लैब दिखाएँ' },
+    ru: { moodLabel: 'Быстрый выбор:', recentTitle: 'Недавно открытые практики', emptyMsg: 'Ничего не найдено.', resetFilter: 'Показать все 225 практик' }
   };
 
   function extraT(k) { return (EXTRA_UI[currentLang] && EXTRA_UI[currentLang][k]) || EXTRA_UI.en[k] || ''; }
@@ -626,7 +633,7 @@
       box.appendChild(btn);
     });
   }
-  var SEARCH_PH = { en: 'Search 220 tools by feeling or topic (panic, sleep, burnout, boundaries)...', ko: '지금 느끼는 감정·고민으로 220개 도구 검색 (불안, 수면, 번아웃, 경계선)...', ja: '220ツールを気分や悩みで検索（不安・睡眠・燃え尽き・境界線）...', zh: '按情绪或主题搜索 220 款免费工具（焦虑、睡眠、倦怠、边界）...', es: 'Buscar entre 220 herramientas (ansiedad, sueño, burnout, límites)...', pt: 'Buscar entre 220 ferramentas (ansiedade, sono, burnout, limites)...', de: '220 Tools nach Gefühl oder Thema durchsuchen (Angst, Schlaf, Burnout)...', fr: 'Rechercher parmi 220 outils (anxiété, sommeil, burn-out, limites)...', id: 'Cari 220 alat sesuai perasaan (cemas, tidur, burnout, batasan)...', tr: '220 araç içinde ara (kaygı, uyku, tükenmişlik, sınırlar)...', hi: '220 टूल खोजें (चिंता, नींद, बर्नआउट, सीमाएँ)...', ru: 'Поиск среди 220 инструментов (тревога, сон, выгорание, границы)...' };
+  var SEARCH_PH = { en: 'Search 225 tools by feeling or topic (panic, sleep, burnout, boundaries)...', ko: '지금 느끼는 감정·고민으로 225개 도구 검색 (불안, 수면, 번아웃, 경계선)...', ja: '225ツールを気分や悩みで検索（不安・睡眠・燃え尽き・境界線）...', zh: '按情绪或主题搜索 225 款免费工具（焦虑、睡眠、倦怠、边界）...', es: 'Buscar entre 225 herramientas (ansiedad, sueño, burnout, límites)...', pt: 'Buscar entre 225 ferramentas (ansiedade, sono, burnout, limites)...', de: '225 Tools nach Gefühl oder Thema durchsuchen (Angst, Schlaf, Burnout)...', fr: 'Rechercher parmi 225 outils (anxiété, sommeil, burn-out, limites)...', id: 'Cari 225 alat sesuai perasaan (cemas, tidur, burnout, batasan)...', tr: '225 araç içinde ara (kaygı, uyku, tükenmişlik, sınırlar)...', hi: '225 टूल खोजें (चिंता, नींद, बर्नआउट, सीमाएँ)...', ru: 'Поиск среди 225 инструментов (тревога, сон, выгорание, границы)...' };
   var SHARE_BTN_COPY = { en: { btn: '🔗 Share Collection', copied: '✓ Link Copied' }, ko: { btn: '🔗 모음 링크 공유', copied: '✓ 복사 완료' }, zh: { btn: '🔗 分享合集链接', copied: '✓ 已复制' }, ja: { btn: '🔗 まとめを共有', copied: '✓ コピー済み' }, es: { btn: '🔗 Compartir colección', copied: '✓ Enlace copiado' }, pt: { btn: '🔗 Compartilhar coleção', copied: '✓ Copiado' }, de: { btn: '🔗 Sammlung teilen', copied: '✓ Link kopiert' }, fr: { btn: '🔗 Partager la sélection', copied: '✓ Lien copié' }, ru: { btn: '🔗 Поделиться подборкой', copied: '✓ Скопировано' }, hi: { btn: '🔗 कलेक्शन साझा करें', copied: '✓ कॉपी हुआ' }, id: { btn: '🔗 Bagikan Koleksi', copied: '✓ Disalin' }, tr: { btn: '🔗 Seçkiyi Paylaş', copied: '✓ Kopyalandı' } };
   var SAVED_KEY = 'db_wl_saved_v1';
   var SAVED_COPY = { en: '★ Saved', ko: '★ 저장됨', zh: '★ 已收藏', ja: '★ 保存済み', es: '★ Guardados', pt: '★ Salvos', de: '★ Gespeichert', fr: '★ Favoris', ru: '★ Сохранённые', hi: '★ सहेजे गए', id: '★ Tersimpan', tr: '★ Kayıtlı' };

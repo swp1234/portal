@@ -171,16 +171,86 @@
     "stickyBtn": "HSP診断 →"
   },
   "es": {
-    "title": "Guion para Decir No a la Familia sin Culpa | DopaBrain",
-    "heroTitle": "Guion para Decir No a la Familia sin Culpa",
-    "heroLead": "Rechaza peticiones agotadoras con cariño, claridad y sin sobreexplicarte.",
-    "back": "← Wellness Lab"
+    "title": "Creador de Guion para Decir No a la Familia Sin Culpa | DopaBrain",
+    "metaDesc": "¿Dices \"sí\" a dinero, favores o planes familiares mientras te agotas porque decir \"no\" te llena de culpa? Construye en local un guion cálido, firme y sin excusas.",
+    "kicker": "LÍMITES FAMILIARES • DECIR NO SIN CULPA",
+    "heroTitle": "Creador de Guion para Decir No a la Familia Sin Culpa",
+    "heroLead": "¿Aceptas favores, préstamos o visitas por miedo al reproche aunque estés agotado? Arma en tu navegador un guion afectuoso y firme sin pedir perdón de más.",
+    "chip1": "5 Trampas de Culpa",
+    "chip2": "Guion Cálido y Firme",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS DISPARADORES DE CULPA FAMILIAR (1 = CLARO, 5 = CULPA INTENSA)",
+    "step1Title": "¿Qué vuelve más difícil sostener un límite con tu familia?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Un pedido que quiero rechazar con cariño ofreciendo una alternativa menor (100% local):",
+    "ctaBtn": "Crear Mi Guion Familiar Sin Culpa",
+    "resultBadge": "PASO 2 • TU GUION FAMILIAR CÁLIDO Y FIRME",
+    "noteTitle": "Mi Límite Claro y Alternativa Posible",
+    "meterLabel": "Firmeza en Límites",
+    "scriptTitle": "Guion Cálido de Disco Rayado",
+    "stepsTitle": "3 Principios que Separan el Amor del Sacrificio Sin Fondo",
+    "stickyTitle": "¿Absorbes muy hondo los estados de ánimo familiares como PAS?",
+    "stickySub": "Haz gratis el Test de Alta Sensibilidad (HSP)",
+    "stickyBtn": "Test HSP →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Roteiro para Dizer Não à Família sem Culpa | DopaBrain",
-    "heroTitle": "Roteiro para Dizer Não à Família sem Culpa",
-    "heroLead": "Estabeleça limites familiares com afeto, firmeza e sem justificativas longas.",
-    "back": "← Wellness Lab"
+    "title": "Criador de Roteiro para Dizer Não à Família Sem Culpa | DopaBrain",
+    "metaDesc": "Dizendo \"sim\" para dinheiro, favores ou encontros familiares por culpa enquanto se esgota? Monte localmente um roteiro afetuoso, firme e sem desculpas demais.",
+    "kicker": "LIMITES NA FAMÍLIA • DIZER NÃO SEM CULPA",
+    "heroTitle": "Criador de Roteiro para Dizer Não à Família Sem Culpa",
+    "heroLead": "Aceita favores, gastos ou visitas no limite do cansaço porque negar dispara culpa enorme? Crie no navegador um roteiro gentil e firme sem precisar se justificar demais.",
+    "chip1": "5 Armadilhas de Culpa",
+    "chip2": "Fala Gentil e Firme",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SEUS GATILHOS DE CULPA FAMILIAR (1 = FIRME, 5 = MUITA CULPA)",
+    "step1Title": "O que torna sustentar um limite com a família mais difícil?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Um pedido que quero recusar com carinho oferecendo alternativa menor (100% local):",
+    "ctaBtn": "Criar Meu Roteiro Familiar Sem Culpa",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO DE LIMITE FAMILIAR GENTIL E FIRME",
+    "noteTitle": "Meu Limite Claro e Alternativa Possível",
+    "meterLabel": "Firmeza nos Limites",
+    "scriptTitle": "Roteiro Gentil de Disco Arranhado",
+    "stepsTitle": "3 Princípios que Separam Amor de Autossacrifício Infinito",
+    "stickyTitle": "Você absorve muito fundo os humores da família como Pessoa Altamente Sensível?",
+    "stickySub": "Faça grátis o Teste de Alta Sensibilidade (HSP)",
+    "stickyBtn": "Teste HSP →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Familie ohne Schuldgefühle „Nein“ sagen: Warm-Klare Skripte | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "把“心里愧疚”直接画等号为“我做错了”——以为觉得不好受就代表设边界太自私",
     "ja": "罪悪感＝悪の思い込み——「後ろめたい気がするから自分の線引きはわがままだ」と錯覚する",
     "de": "Schuld = Unrecht setzen: glauben, wenn man sich schuldig fühlt, sei die Grenze egoistisch",
-    "fr": "Confondre culpabilité et faute : croire que si je culpabilise, ma limite est égoïste"
+    "fr": "Confondre culpabilité et faute : croire que si je culpabilise, ma limite est égoïste",
+    "es": "Igualar Culpa con Maldad — Creer que \"si siento culpa, entonces mi límite es egoísta\"",
+    "pt": "Confundir Culpa com Erro — Achar que \"se sinto culpa, meu limite deve ser egoísta\""
   },
   {
     "id": "silent_sigh_fold",
@@ -307,7 +379,9 @@
     "zh": "对方一叹气或语气变冷立刻心软撤回——还没坚持住半分钟就赶紧又答应了",
     "ja": "ため息や冷たい声ですぐ折れる——相手の残念そうな反応を見た瞬間「やっぱりいいよ」と撤回する",
     "de": "Beim ersten enttäuschten Seufzer oder kühlen Ton sofort wieder einknicken",
-    "fr": "Céder dès un soupir déçu ou un ton froid en retirant aussitôt mon « non »"
+    "fr": "Céder dès un soupir déçu ou un ton froid en retirant aussitôt mon « non »",
+    "es": "Ceder Ante la Decepción — Retirar mi \"no\" apenas escucho un suspiro o tono frío",
+    "pt": "Ceder Diante da Decepção — Voltar atrás no \"não\" ao ouvir um suspiro ou tom frio"
   },
   {
     "id": "over_explaining",
@@ -316,7 +390,9 @@
     "zh": "掏心掏肺列出5大长篇理由辩解——给出一长串借口结果正好被对方逐条挑刺攻破",
     "ja": "5つの言い訳を並べ立てる——長い理由を説明するほど一つずつ反論・説得の隙を与えてしまう",
     "de": "5 Ausreden auftischen, die das Gegenüber genüsslich einzeln auseinandernimmt",
-    "fr": "Donner 5 justifications détaillées que l’autre démonte une par une pour négocier"
+    "fr": "Donner 5 justifications détaillées que l’autre démonte une par une pour négocier",
+    "es": "Dar Demasiadas Excusas — Inventar 5 razones que luego discuten una por una",
+    "pt": "Dar Desculpas Demais — Inventar 5 justificativas que são rebatidas uma a uma"
   },
   {
     "id": "default_fixer",
@@ -325,7 +401,9 @@
     "zh": "早已焊死“全家族默认救火队长”角色——其他谁都不管的烂摊子最后总默认由我扛",
     "ja": "「家族の専属トラブル処理役」に固定——他の誰も動かない危機をいつも自分だけが引き受ける",
     "de": "Feste „Familien-Feuerwehr“-Rolle: automatisch einspringen, wo sonst niemand anpackt",
-    "fr": "Rôle d’« éteigneur de feux familial » : intervenir par défaut dès que personne d’autre ne bouge"
+    "fr": "Rôle d’« éteigneur de feux familial » : intervenir par défaut dès que personne d’autre ne bouge",
+    "es": "Rescatador Designado — Resolver siempre crisis familiares que nadie más intenta ordenar",
+    "pt": "Socorrista Oficial — Assumir crises familiares que mais ninguém tenta resolver"
   },
   {
     "id": "quiet_resentment",
@@ -334,7 +412,9 @@
     "zh": "脸上笑嘻嘻点头心里暗暗生闷怨——勉强答应后越想越憋屈，反而把感情推远",
     "ja": "笑顔のイエスと内心の恨み——無理に引き受けて心の中で不満と距離を溜め込んでしまう",
     "de": "Innerer Groll beim Ja-Sagen: außen lächeln, innen verbittert auf Distanz gehen",
-    "fr": "Acquiescer avec ressentiment : dire oui par politesse tout en s’éloignant intérieurement"
+    "fr": "Acquiescer avec ressentiment : dire oui par politesse tout en s’éloignant intérieurement",
+    "es": "Decir Sí con Resentimiento — Aceptar por fuera mientras acumulas distancia y amargura dentro",
+    "pt": "Dizer Sim com Ressentimento — Concordar por fora acumulando mágoa e distância por dentro"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Limiter votre raison à 1 phrase calme (« Cela dépasse nos moyens/temps actuels ») et la répéter doucement si on insiste",
         "Observer combien votre vraie tendresse revient dès que vous cessez les « oui » amers"
       ]
+    },
+    "es": {
+      "T": "Culpa Familiar Alta — Usa la Fórmula \"Afecto + Límite Claro + Cero Excusas\"",
+      "D": "La terapia familiar sistémica recuerda que la culpa al poner un límite nuevo es solo una vieja alarma de hábito, no prueba de crueldad. Los límites honestos protegen el cariño real a largo plazo.",
+      "S": "\"Te quiero y valoro mucho nuestra relación, Y esta vez no puedo encargarme de [pedido]. Lo que SÍ puedo hacer con gusto es [opción menor]. Gracias por entender.\"",
+      "L": [
+        "Recuérdate: la breve decepción de otra persona está permitida —no necesitas rescatarla de sentirla.",
+        "Resume tu motivo en 1 frase serena (\"No encaja con nuestra capacidad/presupuesto ahora\") y repite suave si insisten.",
+        "Observa cuánto más afectuoso te sientes con tu familia cuando dejas de decir síes resentidos."
+      ]
+    },
+    "pt": {
+      "T": "Culpa Familiar Alta — Use a Fórmula \"Afeto + Limite Claro + Zero Desculpas\"",
+      "D": "A terapia sistêmica familiar mostra que culpa ao impor um novo limite é só um velho alarme de hábito — não prova de crueldade. Limites honestos protegem o carinho verdadeiro a longo prazo.",
+      "S": "\"Amo você e quero manter nossa relação próxima, E desta vez não consigo assumir [pedido]. O que POSSO fazer com prazer é [opção menor]. Obrigado por entender.\"",
+      "L": [
+        "Lembre-se: a frustração passageira do outro é permitida — você não precisa resgatá-lo dela.",
+        "Resuma seu motivo em 1 frase calma (\"Não cabe no nosso fôlego/orçamento agora\") e repita leve se insistirem.",
+        "Note como você trata a família com muito mais afeto quando para de dizer sins ressentidos."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Ne proposer que des alternatives que vous avez réellement envie de tenir",
         "Prendre 15 min de calme après tout appel familial exigeant"
       ]
+    },
+    "es": {
+      "T": "Músculo de Límite en Marcha — Repite con Calidez Sin Dar Mil Excusas",
+      "D": "Reconoces bien tus límites; acortar explicaciones evita abrir debates innecesarios.",
+      "S": "\"Tono amable, frase corta, límite estable.\"",
+      "L": [
+        "Avisa tus márgenes con tiempo antes de semanas festivas o reuniones grandes.",
+        "Ofrece solo alternativas que realmente estés dispuesto a cumplir.",
+        "Descomprime 15 minutos tras llamadas familiares exigentes."
+      ]
+    },
+    "pt": {
+      "T": "Músculo de Limite Crescendo — Pratique Repetição Gentil Sem Excesso de Explicação",
+      "D": "Você já reconhece bem seus limites; encurtar justificativas evita debates intermináveis.",
+      "S": "\"Tom gentil, frase curta, limite firme.\"",
+      "L": [
+        "Avise sua disponibilidade cedo antes de feriados ou datas em família.",
+        "Ofereça apenas alternativas que você realmente queira cumprir.",
+        "Descomprima 15 minutos após ligações familiares pesadas."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer d’exprimer attentes et dispo tôt avec douceur",
         "Célébrer le respect mutuel installé dans votre famille",
         "Protéger vos routines essentielles de récupération"
+      ]
+    },
+    "es": {
+      "T": "Límites Afectuosos Sanos — Claros, Cálidos y Sin Resentimiento",
+      "D": "Equilibras cuidado familiar genuino con respeto honesto hacia tus fuerzas.",
+      "S": "\"Mis noes honestos hacen que mis síes sean genuinamente alegres.\"",
+      "L": [
+        "Sigue comunicando expectativas pronto y con amabilidad.",
+        "Celebra el respeto mutuo sano en tu familia.",
+        "Protege tus rutinas esenciales de descanso."
+      ]
+    },
+    "pt": {
+      "T": "Limites Afetuosos Saudáveis — Claros, Gentis e Sem Mágoa",
+      "D": "Você equilibra cuidado real com a família e respeito honesto pelos seus limites.",
+      "S": "\"Meus nãos honestos tornam meus sins verdadeiramente alegres.\"",
+      "L": [
+        "Continue alinhando expectativas cedo e com carinho.",
+        "Celebre o respeito mútuo saudável na sua família.",
+        "Proteja suas rotinas essenciais de recarga."
       ]
     }
   }

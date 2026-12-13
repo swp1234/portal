@@ -171,16 +171,86 @@
     "stickyBtn": "未来の自分 →"
   },
   "es": {
-    "title": "Mapa de Propósito para Transiciones y Retiro | DopaBrain",
-    "heroTitle": "Mapa de Propósito para Transiciones y Retiro",
-    "heroLead": "Reconstruye rutina, comunidad y curiosidad en nuevas etapas de vida.",
-    "back": "← Wellness Lab"
+    "title": "Mapa de Propósito y Ritmo en Jubilación y Grandes Cambios | DopaBrain",
+    "metaDesc": "¿Saliendo de una carrera larga o entrando en una etapa nueva y te sientes sin ancla? Audita 5 pilares de identidad en local y diseña un ritmo semanal vivo.",
+    "kicker": "GRAN TRANSICIÓN VITAL • MAPA DE PROPÓSITO Y RITMO",
+    "heroTitle": "Mapa de Propósito en Jubilación y Cambios Vitales",
+    "heroLead": "¿Cambiando de etapa tras años de rutina fija y sintiendo un vacío inesperado? Evalúa 5 pilares de estructura e identidad en tu navegador y diseña una semana con sentido.",
+    "chip1": "5 Pilares de Sentido",
+    "chip2": "Mapa Semanal",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS PILARES DE TRANSICIÓN (1 = FIRME, 5 = FALTA AHORA)",
+    "step1Title": "¿Qué anclas de tu estructura semanal se sienten más difusas hoy?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: 1 curiosidad, oficio o grupo semanal que quiero probar este mes (100% local):",
+    "ctaBtn": "Crear Mi Mapa de Ritmo y Propósito",
+    "resultBadge": "PASO 2 • TU PLAN SEMANAL DE PROPÓSITO PARA LA NUEVA ETAPA",
+    "noteTitle": "Mi Primer Experimento Mensual de Curiosidad",
+    "meterLabel": "Estructura y Vitalidad en la Transición",
+    "scriptTitle": "Afirmación de Identidad en Expansión",
+    "stepsTitle": "3 Pasos Comprobados para una Transición Vital Plena",
+    "stickyTitle": "¿Quieres mapear tus valores a 10 años y tu arquetipo futuro?",
+    "stickySub": "Haz gratis el Test de tu Yo Futuro",
+    "stickyBtn": "Yo Futuro →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Mapa de Propósito para Aposentadoria e Transições | DopaBrain",
-    "heroTitle": "Mapa de Propósito para Aposentadoria e Transições",
-    "heroLead": "Redesenhe rotina, comunidade e curiosidade em novos capítulos da vida.",
-    "back": "← Wellness Lab"
+    "title": "Mapa de Propósito e Ritmo na Aposentadoria e Mudanças | DopaBrain",
+    "metaDesc": "Saindo de uma carreira longa ou entrando em uma nova fase sem chão? Audite 5 pilares de estrutura e identidade no navegador e desenhe um ritmo semanal vivo.",
+    "kicker": "GRANDE TRANSIÇÃO DE VIDA • MAPA DE PROPÓSITO E RITMO",
+    "heroTitle": "Mapa de Propósito na Aposentadoria e Mudanças de Vida",
+    "heroLead": "Encerrando um ciclo longo e sentindo os dias sem âncora inesperadamente? Avalie 5 pilares de estrutura e identidade localmente e crie um ritmo semanal vibrante.",
+    "chip1": "5 Pilares de Sentido",
+    "chip2": "Mapa Semanal",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • REVISE SEUS PILARES DE TRANSIÇÃO (1 = FIRME, 5 = EM FALTA)",
+    "step1Title": "Quais âncoras da sua rotina semanal parecem mais soltas agora?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: 1 curiosidade, ofício ou grupo semanal que quero testar este mês (100% local):",
+    "ctaBtn": "Montar Meu Mapa de Ritmo e Propósito",
+    "resultBadge": "PASSO 2 • SEU PLANO SEMANAL PARA O PRÓXIMO CAPÍTULO",
+    "noteTitle": "Meu Primeiro Experimento Mensal de Curiosidade",
+    "meterLabel": "Estrutura e Vitalidade na Transição",
+    "scriptTitle": "Afirmação de Identidade em Expansão",
+    "stepsTitle": "3 Passos Comprovados para uma Transição de Vida Plena",
+    "stickyTitle": "Quer mapear valores de 10 anos e seu arquétipo do futuro?",
+    "stickySub": "Faça grátis o Teste do Eu do Futuro",
+    "stickyBtn": "Eu do Futuro →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Ruhestand & Lebensübergang: Sinn- & Wochenrhythmus | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "日子糊成一团没锚点——周一到周日全都长得一样，缺少固定起床与出门节奏",
     "ja": "曜日感のない日々 — 月曜から日曜まで全部同じに見え、決まったリズムがない",
     "de": "Unstrukturierte Tage — Alle Wochentage verschwimmen ohne fixe Ankerzeiten",
-    "fr": "Semaines sans structure — Tous les jours se confondent sans repères horaires"
+    "fr": "Semaines sans structure — Tous les jours se confondent sans repères horaires",
+    "es": "Días Sin Estructura — Jornadas que se mezclan entre sí sin horarios ancla ni ritmo semanal",
+    "pt": "Dias Sem Estrutura — Semanas se misturando sem horários âncora nem cadência fixa"
   },
   {
     "id": "role_identity_gap",
@@ -307,7 +379,9 @@
     "zh": "头衔角色脱掉后的空落——离开原来岗位或身份后，一时不知怎么介绍自己",
     "ja": "肩書き喪失の戸惑い — 元の仕事や役割抜きで自分をどう紹介すればいいか迷う",
     "de": "Rollen-Lücke — Unsicher sein, wie man sich ohne alten Berufstitel vorstellt",
-    "fr": "Vide de statut — Ne plus trop savoir comment se présenter sans l’ancien rôle"
+    "fr": "Vide de statut — Ne plus trop savoir comment se présenter sans l’ancien rôle",
+    "es": "Vacío de Título o Rol — Dudar cómo presentarte sin tu antiguo cargo o papel principal",
+    "pt": "Vazio de Título ou Papel — Dúvida sobre como se apresentar sem o antigo cargo"
   },
   {
     "id": "built_in_community",
@@ -316,7 +390,9 @@
     "zh": "自带社交圈突然散场——想念以前每天顺便和同事、同学或熟人的自然闲聊",
     "ja": "自然な居場所の消失 — 同僚や仲間と毎日何気なく交わしていた雑談が恋しい",
     "de": "Verlorene Alltags-Runde — Das beiläufige Plaudern mit Kollegen oder Mitschülern fehlt",
-    "fr": "Communauté intégrée perdue — Manquer des échanges simples du quotidien au travail"
+    "fr": "Communauté intégrée perdue — Manquer des échanges simples du quotidien au travail",
+    "es": "Pérdida de Comunidad Cotidiana — Echar de menos charlas espontáneas con colegas o entorno",
+    "pt": "Perda de Comunidade Diária — Falta das conversas casuais com colegas e equipe"
   },
   {
     "id": "curiosity_rust",
@@ -325,7 +401,9 @@
     "zh": "好奇心生锈多年——忙于责任太久，早就生疏了纯粹出于喜欢去探索新爱好的习惯",
     "ja": "好奇心のサビつき — 義務に追われすぎて「ただ楽しむための趣味」を忘れている",
     "de": "Eingerostete Neugier — Zu lange nur Pflichten erfüllt statt zweckfreie Freude zu üben",
-    "fr": "Curiosité rouillée — Trop d’années de devoir ont fait oublier le plaisir gratuit d’explorer"
+    "fr": "Curiosité rouillée — Trop d’années de devoir ont fait oublier le plaisir gratuit d’explorer",
+    "es": "Curiosidad en Pausa — Años de deber dejando poca práctica en hobbies solo por placer",
+    "pt": "Curiosidade em Pausa — Anos de obrigações deixando pouca prática em hobbies só por prazer"
   },
   {
     "id": "contribution_spark",
@@ -334,7 +412,9 @@
     "zh": "渴望轻盈的贡献感——想找个不累却有意义的方式分享经验或帮助别人",
     "ja": "貢献したい渇望 — 負担にならず意味を感じられる形で経験や知恵を誰かに役立てたい",
     "de": "Wunsch beizutragen — Auf leichte, sinnvolle Art Erfahrung teilen oder helfen wollen",
-    "fr": "Envie d’être utile — Chercher une façon légère et sensée de partager ou aider"
+    "fr": "Envie d’être utile — Chercher une façon légère et sensée de partager ou aider",
+    "es": "Hambre de Contribución — Desear una forma ligera de compartir experiencia o ayudar a otros",
+    "pt": "Vontade de Contribuir — Desejo de um jeito leve de compartilhar vivência ou ajudar outros"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Voyez les 90 prochains jours comme des essais sans enjeu : gardez ce qui nourrit, laissez le reste.",
         "Rejoignez un atelier, club ou groupe bénévole où retrouver les mêmes visages chaque semaine."
       ]
+    },
+    "es": {
+      "T": "Lienzo en Blanco — Instala 3 Anclas Semanales Ligeras (Cuerpo, Gente, Curiosidad)",
+      "D": "Estudios de transición (Bridges, 2004; Harvard Study of Adult Development) muestran que la \"zona neutral\" entre etapas se siente extraña para casi todos. Fijar 3 citas semanales suaves —movimiento, un grupo y una curiosidad— devuelve vitalidad rápido.",
+      "S": "\"No necesito un gran plan maestro de 10 años hoy: estoy haciendo pequeños experimentos curiosos de 30 días.\"",
+      "L": [
+        "Fija 3 citas semanales recurrentes: 1 ritual físico, 1 grupo social o café, 1 hora de aprendizaje lúdico.",
+        "Trata los próximos 90 días como \"prototipos\" sin presión: quédate con lo que te da energía y suelta lo que no.",
+        "Acércate a 1 club local, voluntariado o taller donde las caras se vuelvan conocidas semana a semana."
+      ]
+    },
+    "pt": {
+      "T": "Tela em Branco — Instale 3 Âncoras Semanais Leves (Corpo, Pessoas, Curiosidade)",
+      "D": "Estudos de transição (Bridges, 2004; Harvard Study of Adult Development) mostram que a \"zona neutra\" entre capítulos parece estranha para quase todos. Fixar 3 compromissos leves semanais devolve vitalidade rápido.",
+      "S": "\"Não preciso de um plano grandioso de 10 anos hoje — estou rodando pequenos experimentos curiosos de 30 dias.\"",
+      "L": [
+        "Fixe 3 pontos semanais no calendário: 1 ritual físico, 1 café ou grupo social, 1 hora de curiosidade/ofício.",
+        "Encare os próximos 90 dias como \"prototipagem\" sem pressão: fique com o que dá energia e solte o resto.",
+        "Procure 1 clube local, voluntariado ou turma onde os rostos fiquem familiares toda semana."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Protégez des matins tranquilles à côté de vos rendez-vous sociaux.",
         "Observez quelles activités vous laissent vraiment rechargé(e)."
       ]
+    },
+    "es": {
+      "T": "Ritmo Emergente — Suma una Contribución Generosa o Proyecto Creativo",
+      "D": "Tu cadencia semanal toma buena forma. Agregar un espacio donde tu curiosidad o experiencia ayuden a alguien convierte la comodidad en plenitud.",
+      "S": "\"Mi curiosidad y sabiduría vivida tienen muchas formas nuevas de importar.\"",
+      "L": [
+        "Elige un mini-proyecto de 4 semanas (huerto, notas de memoria, oficio, mentoría o rutas a pie).",
+        "Protege mañanas tranquilas junto a tus días sociales estructurados.",
+        "Observa qué actividades semanales te dejan genuinamente energizado."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo Surgindo — Adicione uma Contribuição Generosa ou Projeto Criativo",
+      "D": "Sua cadência semanal está tomando forma. Somar um canal em que sua vivência ajuda alguém transforma conforto em realização.",
+      "S": "\"Minha curiosidade e experiência vivida têm muitos jeitos novos de importar.\"",
+      "L": [
+        "Escolha um miniprojeto de 4 semanas (horta, memórias, artesanato, mentoria ou caminhadas).",
+        "Proteja manhãs tranquilas ao lado dos seus dias sociais.",
+        "Repare quais atividades deixam você genuinamente energizado."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Renouvelez une petite curiosité de saison tous les quelques mois.",
         "Partagez votre élan aux amis qui abordent leur propre transition.",
         "Savourez la liberté de consacrer votre temps à l’essentiel."
+      ]
+    },
+    "es": {
+      "T": "Nueva Etapa Vibrante — Autonomía, Conexión y Sentido",
+      "D": "Has convertido el cambio en renovación auténtica. Sigue cultivando curiosidad y amistades que dan calidez a cada temporada.",
+      "S": "\"Cada etapa nueva es una invitación a seguir curioso, conectado y vivo.\"",
+      "L": [
+        "Renueva una curiosidad estacional cada pocos meses.",
+        "Comparte tu ritmo y ánimo con amigos que empiezan sus propias transiciones.",
+        "Disfruta la libertad de dedicar tiempo a lo que realmente importa."
+      ]
+    },
+    "pt": {
+      "T": "Próximo Capítulo Vibrante — Autonomia, Conexão e Sentido",
+      "D": "Você transformou mudança em renovação real. Continue nutrindo curiosidade e amizades em cada fase.",
+      "S": "\"Cada novo capítulo é um convite para seguir curioso, conectado e vivo.\"",
+      "L": [
+        "Renove uma curiosidade sazonal a cada poucos meses.",
+        "Compartilhe seu ritmo com amigos que também mudam de fase.",
+        "Aproveite a liberdade de investir tempo no que mais importa."
       ]
     }
   }

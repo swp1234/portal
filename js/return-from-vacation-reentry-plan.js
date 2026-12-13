@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Planificador Suave de Regreso al Trabajo tras Vacaciones | DopaBrain",
-    "heroTitle": "Planificador Suave de Regreso al Trabajo tras Vacaciones",
-    "heroLead": "Protege tu descanso con un bloque de 2 horas el primer día y lectura desde lo más reciente.",
-    "back": "← Wellness Lab"
+    "title": "Plan de Regreso al Trabajo Post-Vacaciones Sin Agobio | DopaBrain",
+    "metaDesc": "¿Pierdes una semana de descanso en los primeros 90 minutos frente al escritorio? Crea en local un aterrizaje suave el Día 1 con 2 horas protegidas y cero reuniones.",
+    "kicker": "RECUPERACIÓN LABORAL • REGRESO POST-VACACIONES",
+    "heroTitle": "Plan de Regreso al Trabajo Post-Vacaciones Sin Estrés",
+    "heroLead": "¿Sientes que el descanso de las vacaciones se evapora apenas abres la bandeja de entrada? Organiza en local un aterrizaje suave el Día 1 sin avalanchas.",
+    "chip1": "5 Trampas de Regreso",
+    "chip2": "Rampa Día 1 de 2h",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TU ESTRÉS DE REINGRESO (1 = FLUIDO, 5 = CHOQUE)",
+    "step1Title": "¿Qué borra más rápido tu calma de vacaciones el primer día?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Solo 2 prioridades que completaré el Día 1 de vuelta —y nada más (100% local):",
+    "ctaBtn": "Crear Mi Rampa Suave de Día 1",
+    "resultBadge": "PASO 2 • TU PROTOCOLO SERENO DE REINGRESO LABORAL",
+    "noteTitle": "Mi Meta Máxima de 2 Prioridades Día 1",
+    "meterLabel": "Suavidad del Reingreso",
+    "scriptTitle": "Mensaje Extendido de Estado / Regreso Escalonado",
+    "stepsTitle": "3 Pasos que Conservan tu Energía Vacacional Toda la Semana",
+    "stickyTitle": "¿Sigues agotado incluso recién regresando de vacaciones?",
+    "stickySub": "Haz gratis el Test de Burnout de 2 min",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Planejador de Retorno Suave Pós-Férias e Feriados | DopaBrain",
-    "heroTitle": "Planejador de Retorno Suave Pós-Férias e Feriados",
-    "heroLead": "Evite o choque da volta ao trabalho com 2 horas protegidas no primeiro dia.",
-    "back": "← Wellness Lab"
+    "title": "Plano de Volta ao Trabalho Pós-Férias Sem Sobrecarga | DopaBrain",
+    "metaDesc": "Perdendo uma semana inteira de descanso nos primeiros 90 minutos de escritório? Monte localmente uma aterrissagem suave no Dia 1 com 2h protegidas e zero reuniões.",
+    "kicker": "RECUPERAÇÃO NO TRABALHO • VOLTA PÓS-FÉRIAS",
+    "heroTitle": "Plano de Volta ao Trabalho Pós-Férias Sem Estresse",
+    "heroLead": "A paz das férias some assim que você abre a caixa de entrada? Organize no navegador um retorno gradual no Dia 1 com triagem calma e horário normal.",
+    "chip1": "5 Armadilhas na Volta",
+    "chip2": "Rampa de 2h no Dia 1",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEU CHOQUE DE RETORNO (1 = SUAVE, 5 = PESADO)",
+    "step1Title": "O que apaga mais depressa a calma das férias no Dia 1 de volta?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Apenas 2 prioridades que fecharei no Dia 1 de volta — e nada além (100% local):",
+    "ctaBtn": "Montar Minha Rampa Suave de Dia 1",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO CALMO DE RETORNO PÓS-FÉRIAS",
+    "noteTitle": "Minha Linha de Chegada Top-2 do Dia 1",
+    "meterLabel": "Suavidade do Retorno",
+    "scriptTitle": "Status Estendido de Ausência / Retorno Gradual",
+    "stepsTitle": "3 Passos que Preservam a Energia das Férias a Semana Toda",
+    "stickyTitle": "Continua exausto mesmo logo após voltar de férias ou folga?",
+    "stickySub": "Faça grátis o Check de Burnout de 2 min",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Urlaubsrückkehr ohne Schock: Sanfter Tag-1-Puffer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "零居家过渡日——周日晚深更半夜才落地到家，周一早9点直接硬着头皮连轴干",
     "ja": "自宅バッファ日ゼロ — 日曜深夜に帰国・帰宅して月曜朝9時から即フル稼働する",
     "de": "Null Puffer-Tag daheim — Sonntag spät landen und Montag 9 Uhr durchstarten",
-    "fr": "Zéro jour tampon à la maison — Rentrer dimanche tard pour enchaîner lundi 9 h"
+    "fr": "Zéro jour tampon à la maison — Rentrer dimanche tard pour enchaîner lundi 9 h",
+    "es": "Cero Día Colchón en Casa — Aterrizar el domingo tarde y entrar directo a lunes 9 AM",
+    "pt": "Zero Dia Tampão em Casa — Chegar domingo à noite e mergulhar direto na segunda às 9h"
   },
   {
     "id": "day1_meeting_wall",
@@ -307,7 +379,9 @@
     "zh": "第一天排满会议墙——连一条最新情况都还没看清，日历已被6个会塞爆",
     "ja": "初日会議の壁 — 状況を1つも把握する前に6件の会議でカレンダーが埋まる",
     "de": "Tag-1-Meeting-Wand — 6 Calls im Kalender, bevor eine einzige Notiz gelesen ist",
-    "fr": "Mur de réunions Jour 1 — Enchaîner 6 appels avant même de lire un point d’équipe"
+    "fr": "Mur de réunions Jour 1 — Enchaîner 6 appels avant même de lire un point d’équipe",
+    "es": "Muro de Reuniones el Día 1 — Dejar 6 llamadas seguidas antes de leer una sola novedad",
+    "pt": "Parede de Reuniões no Dia 1 — Lotar a agenda com 6 chamadas antes de ler novidades"
   },
   {
     "id": "inbox_chronological",
@@ -316,7 +390,9 @@
     "zh": "从最老邮件傻读起——挨个回复5天前其实早就解决掉的旧帖子浪费生命",
     "ja": "古いメール順読みの罠 — 5日前にすでに解決済みのスレッドを律儀に上から処理する",
     "de": "Älteste Mails zuerst — Auf längst gelöste 5-Tage-alte Threads antworten",
-    "fr": "Lire par les plus vieux mails — Répondre à des fils vieux de 5 jours déjà réglés"
+    "fr": "Lire par les plus vieux mails — Répondre à des fils vieux de 5 jours déjà réglés",
+    "es": "Leer Desde el Correo Más Antiguo — Responder hilos resueltos de hace 5 días antes de ver lo actual",
+    "pt": "Ler dos E-mails Mais Antigos — Responder tópicos resolvidos de 5 dias atrás antes do atual"
   },
   {
     "id": "catchup_sprint",
@@ -325,7 +401,9 @@
     "zh": "愧疚式报复性加班——第一天干满11小时想把休假天数“补回来”",
     "ja": "休んだ罪悪感の長時間労働 — 有給を取った分を取り戻そうと初日に11時間働く",
     "de": "Schuld-Überstunden — Tag 1 elf Stunden arbeiten, um verdiente Pause „abzutragen“",
-    "fr": "Surcharge de culpabilité — Travailler 11 h le Jour 1 pour « rattraper » ses congés"
+    "fr": "Surcharge de culpabilité — Travailler 11 h le Jour 1 pour « rattraper » ses congés",
+    "es": "Maratón Culposo de Puesta al Día — Trabajar 11 horas el Día 1 para \"compensar\" el descanso",
+    "pt": "Sprint Culpado de Compensação — Trabalhar 11h no Dia 1 para \"pagar\" pela folga merecida"
   },
   {
     "id": "zero_next_joy",
@@ -334,7 +412,9 @@
     "zh": "节后情绪断崖——回来后未来一周日历上空无一件让人盼望的小开心事",
     "ja": "連休明けの楽しみゼロ — 今週の予定が仕事だけで楽しみが1つも入っていない",
     "de": "Nach-Urlaubs-Loch — Zurück ohne ein einziges kleines Highlight diese Woche",
-    "fr": "Falaise post-vacances — Revenir sans le moindre petit plaisir prévu cette semaine"
+    "fr": "Falaise post-vacances — Revenir sans le moindre petit plaisir prévu cette semaine",
+    "es": "Precipicio Post-Viaje — Volver sin nada agradable planeado para la semana siguiente",
+    "pt": "Penhasco Pós-Viagem — Voltar sem nada gostoso marcado para a semana seguinte"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Triez mails et messages du PLUS RÉCENT au plus ancien pour sauter 60 % des sujets déjà réglés sans vous.",
         "Planifiez un petit plaisir dès le soir du Jour 1 (bon dîner, balade ou série favorite) pour adoucir la reprise."
       ]
+    },
+    "es": {
+      "T": "Choque Alto de Regreso — Bloquea 2 Horas Privadas, Ordena Más Reciente Primero y Sal a Tu Hora",
+      "D": "Estudios de retorno vacacional (de Bloom et al.) muestran que la relajación se disuelve en días cuando se salta directo a maratones caóticos. Proteger 2 horas iniciales y leer de lo más nuevo a lo antiguo preserva tu descanso.",
+      "S": "\"De vuelta hoy y poniéndome al día tras el descanso: reservo esta mañana para triaje y respondo por la tarde.\"",
+      "L": [
+        "Bloquea las primeras 2 horas del Día 1 en calendario como \"Triaje de Reingreso\", sin llamadas.",
+        "Ordena correo y chat del MÁS RECIENTE al más antiguo para saltar el 60% de temas ya resueltos.",
+        "Agenda un pequeño gusto la primera tarde (buena cena, paseo o serie) para evitar sensación de abismo."
+      ]
+    },
+    "pt": {
+      "T": "Choque Alto na Volta — Bloqueie 2h Privadas, Leia Mais Recente Primeiro e Pare no Horário",
+      "D": "Pesquisas sobre volta das férias (de Bloom et al.) mostram que o relaxamento some em dias ao mergulhar em maratonas caóticas. Proteger 2 horas iniciais e ler do mais novo ao antigo preserva a energia.",
+      "S": "\"De volta hoje e organizando mensagens da folga — reservei esta manhã para triagem e respondo à tarde!\"",
+      "L": [
+        "Bloqueie as 2 primeiras horas do Dia 1 na agenda como \"Triagem de Retorno\", zero reuniões.",
+        "Ordene e-mail e chat do MAIS NOVO ao mais antigo para pular 60% do que já se resolveu sozinho.",
+        "Marque um pequeno ritual bom na primeira noite (jantar legal, caminhada ou série) para não parecer um abismo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Ne bouclez que vos 2 priorités du Jour 1.",
         "Quittez à l’heure et dormez pleinement."
       ]
+    },
+    "es": {
+      "T": "Aterrizaje Manejable — Lee de Más Nuevo a Antiguo y Cuida Un Día 1 Normal",
+      "D": "Moderas bien el regreso; saltar hilos viejos ya cerrados ahorra una hora al instante.",
+      "S": "\"Entrada gradual: el descanso vacacional está hecho para durar más allá del martes.\"",
+      "L": [
+        "Mantén activo el aviso de ausencia media jornada extra si la cultura lo permite.",
+        "Completa solo tus 2 prioridades clave el Día 1.",
+        "Sal puntual y duerme completo esa noche."
+      ]
+    },
+    "pt": {
+      "T": "Pouso Administrável — Ordene Mais Recentes Primeiro e Faça Dia 1 Normal",
+      "D": "Você dosa bem o retorno; pular conversas antigas resolvidas economiza uma hora fácil.",
+      "S": "\"Engrene devagar — a recuperação das férias foi feita para durar além de terça-feira.\"",
+      "L": [
+        "Deixe a resposta automática ativa meio período extra se a cultura permitir.",
+        "Conclua apenas suas 2 prioridades centrais no Dia 1.",
+        "Saia no horário e garanta uma noite cheia de sono."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez un petit plaisir prévu dans la semaine de retour.",
         "Partagez un bon souvenir de voyage avec un collègue.",
         "Protégez des horaires normaux toute la semaine."
+      ]
+    },
+    "es": {
+      "T": "Experto en Reingreso Sereno — Energía Sostenida Post-Descanso",
+      "D": "Tus límites protegen la recuperación antes, durante y después de ausentarte.",
+      "S": "\"El descanso nutre la claridad: regreso renovado, no en deuda.\"",
+      "L": [
+        "Sigue planeando un pequeño gusto en la semana de vuelta.",
+        "Comparte un buen recuerdo del viaje con un colega.",
+        "Protege jornadas normales toda la semana."
+      ]
+    },
+    "pt": {
+      "T": "Mestre em Retorno Suave — Energia Sustentada Pós-Folga",
+      "D": "Seus limites protegem o descanso antes, durante e depois dos dias livres.",
+      "S": "\"Descanso gera clareza — volto descansado, não em dívida.\"",
+      "L": [
+        "Continue planejando uma pequena alegria na semana de retorno.",
+        "Compartilhe uma boa lembrança da viagem com colegas.",
+        "Mantenha carga horária normal a semana inteira."
       ]
     }
   }

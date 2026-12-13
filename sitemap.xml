@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Curated portal hubs and tools; editorial winners have their own queue. -->
-    <url><loc>https://dopabrain.com/portal/</loc><lastmod>2026-11-14</lastmod></url>
+    <url><loc>https://dopabrain.com/portal/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dopabrain.com/portal/tests/</loc>
     <lastmod>2026-10-24</lastmod></url>
   <url><loc>https://dopabrain.com/portal/games/</loc>
     <lastmod>2026-10-24</lastmod></url>
-  <url><loc>https://dopabrain.com/portal/tools/</loc><lastmod>2026-10-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dopabrain.com/portal/tools/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://dopabrain.com/portal/mbti/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://dopabrain.com/portal/mbti/enfj.html</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://dopabrain.com/portal/mbti/enfp.html</loc><lastmod>2026-10-31</lastmod></url>
@@ -52,7 +52,7 @@
   <url><loc>https://dopabrain.com/portal/tools/social-battery-recharge-planner.html</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://dopabrain.com/portal/tools/somatic-tension-body-map.html</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://dopabrain.com/portal/tools/emotional-energy-audit.html</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://dopabrain.com/portal/tools/wellness-lab.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://dopabrain.com/portal/tools/wellness-lab.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://dopabrain.com/portal/tools/gaslighting-reality-check.html</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://dopabrain.com/portal/tools/codependency-reset-audit.html</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://dopabrain.com/portal/tools/perfectionism-loop-decoder.html</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
@@ -252,6 +252,11 @@
   <url><loc>https://dopabrain.com/portal/tools/news-doom-war-economy-cortisol-detox.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://dopabrain.com/portal/tools/ai-job-replacement-midnight-panic-reset.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://dopabrain.com/portal/tools/perfectionist-all-or-nothing-diet-habit-reset.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dopabrain.com/portal/tools/ai-prompt-fatigue-human-thinking-reset.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dopabrain.com/portal/tools/subscription-creep-financial-calm-audit.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dopabrain.com/portal/tools/second-screen-multitasking-dopamine-reset.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dopabrain.com/portal/tools/chronotype-peak-focus-window-mapper.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dopabrain.com/portal/tools/emotional-bandwidth-daily-capacity-gauge.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://dopabrain.com/portal/tools/past-life-story-studio.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://dopabrain.com/portal/blog/zh/2048-strategy-guide.html</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://dopabrain.com/portal/blog/ko/2026-brain-training-top-10.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

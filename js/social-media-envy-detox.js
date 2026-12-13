@@ -171,16 +171,86 @@
     "stickyBtn": "ストレス診断 →"
   },
   "es": {
-    "title": "Reset de Comparación Social y Envidia en Redes | DopaBrain",
-    "heroTitle": "Reset de Comparación Social y Envidia en Redes",
-    "heroLead": "Sal de la trampa de vidas editadas y vuelve a tu propio ritmo.",
-    "back": "← Wellness Lab"
+    "title": "Reinicio de Comparación Social y Envidia en Redes | DopaBrain",
+    "metaDesc": "¿Cierras Instagram o LinkedIn sintiendo que vas atrasado en tu propia vida? Audita 5 trampas de comparación ascendente en local y convierte la envidia en un paso propio.",
+    "kicker": "CLARIDAD EMOCIONAL • REINICIO DE COMPARACIÓN SOCIAL",
+    "heroTitle": "Reinicio de Comparación Social y Envidia en Redes",
+    "heroLead": "¿Sales de redes profesionales o sociales sintiendo que todos avanzan menos tú? Audita 5 disparadores en tu navegador y vuelve con claridad a tu propio carril.",
+    "chip1": "5 Trampas de Comparación",
+    "chip2": "Envidia a Claridad",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS DISPARADORES DE COMPARACIÓN (1 = SERENO, 5 = DRENADO)",
+    "step1Title": "¿Qué escaparates digitales editados te roban la paz más rápido?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Un logro real o bien sencillo en mi vida actual (100% local):",
+    "ctaBtn": "Reiniciar Mi Lente de Comparación",
+    "resultBadge": "PASO 2 • TU ANCLA DE PROPIO CARRIL Y DETOX DE COMPARACIÓN",
+    "noteTitle": "Mi Ancla Real en Tierra Firme",
+    "meterLabel": "Anclaje Interno Propio",
+    "scriptTitle": "Recordatorio Sobre los Escaparates Editados",
+    "stepsTitle": "3 Formas Rápidas de Salir de Espirales de Comparación",
+    "stickyTitle": "¿Notas esa tensión de comparación en el pecho o los hombros?",
+    "stickySub": "Revisa tu carga global de estrés en 2 min",
+    "stickyBtn": "Test de Estrés →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Reset de Comparação Social e Inveja de Redes | DopaBrain",
-    "heroTitle": "Reset de Comparação Social e Inveja de Redes",
-    "heroLead": "Saia da armadilha dos destaques editados e volte ao seu próprio ritmo.",
-    "back": "← Wellness Lab"
+    "title": "Reset de Comparação Social e Inveja nas Redes | DopaBrain",
+    "metaDesc": "Fechando Instagram ou LinkedIn com a sensação de estar atrasado na vida? Audite 5 armadilhas de comparação no navegador e transforme o incômodo em um passo seu.",
+    "kicker": "CLAREZA EMOCIONAL • RESET DE COMPARAÇÃO SOCIAL",
+    "heroTitle": "Reset de Comparação Social e Inveja nas Redes",
+    "heroLead": "Sai dos feeds sentindo que todo mundo avança menos você? Avalie 5 gatilhos de comparação no navegador e retorne com calma para a sua própria trilha.",
+    "chip1": "5 Armadilhas de Feed",
+    "chip2": "Inveja em Clareza",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE GATILHOS DE COMPARAÇÃO (1 = FIRME, 5 = DRENADO)",
+    "step1Title": "Quais vitrines editadas roubam sua paz mais depressa?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Uma conquista real ou bênção discreta na minha vida hoje (100% local):",
+    "ctaBtn": "Reiniciar Minha Lente de Comparação",
+    "resultBadge": "PASSO 2 • SUA ÂNCORA DE TRILHA PRÓPRIA E DETOX",
+    "noteTitle": "Minha Âncora Real Fora das Telas",
+    "meterLabel": "Ancoragem Interna Própria",
+    "scriptTitle": "Lembrete Sobre Bastidores vs. Palco Editado",
+    "stepsTitle": "3 Jeitos Rápidos de Sair da Espiral de Comparação",
+    "stickyTitle": "Sentindo o aperto da comparação no peito ou nos ombros?",
+    "stickySub": "Cheque sua carga geral de estresse em 2 min",
+    "stickyBtn": "Teste de Estresse →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Social-Media-Vergleich & Status-Neid Perspektiven-Reset | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "高光成片对比我的一地鸡毛——拿自己没剪辑的平凡周二去比50个人的年度最高光时刻",
     "ja": "切り抜き対生日常——自分の何気ない火曜日の裏側を50人の年間ベスト瞬間と比べてしまう",
     "de": "Highlight gegen rohen Alltag: meinen ungeschminkten Dienstag mit 50 Jahres-Tops vergleichen",
-    "fr": "Vitrine contre coulisses : comparer mon mardi banal aux meilleurs moments annuels de 50 personnes"
+    "fr": "Vitrine contre coulisses : comparer mon mardi banal aux meilleurs moments annuels de 50 personnes",
+    "es": "Escaparate vs. Martes Crudo — Comparar tu día normal con los mejores hitos de 50 personas",
+    "pt": "Vitrine vs. Terça Comum — Comparar sua rotina crua ao melhor momento anual de 50 pessoas"
   },
   {
     "id": "linkedin_career_dread",
@@ -307,7 +379,9 @@
     "zh": "职场晋升时间线恐慌——刷到满屏升职加薪喜报，立刻焦虑自己在无形表上落后了",
     "ja": "キャリア競争焦燥——昇進や転職報告を見て決まってもいない競争表に焦る",
     "de": "Karriere-Panik: Beförderungen scrollen & meinen, einem imaginären Zeitplan hinterherzulaufen",
-    "fr": "Panique de carrière : voir des promotions et se croire en retard sur un calendrier imaginaire"
+    "fr": "Panique de carrière : voir des promotions et se croire en retard sur un calendrier imaginaire",
+    "es": "Pánico de Escalera Profesional — Ver ascensos en el feed y sentirte tarde en un reloj imaginario",
+    "pt": "Pânico de Carreira — Rolar promoções alheias e sentir atraso em um relógio imaginário"
   },
   {
     "id": "lifestyle_spending_pull",
@@ -316,7 +390,9 @@
     "zh": "精修生活方式传染病——刷出10分钟前根本没想买的东西，突然觉得自己寒酸短缺",
     "ja": "ライフスタイル消費伝染——10分前まで欲しくもなかったモノや旅を突然欠乏感として感じる",
     "de": "Kuratierter Konsum-Sog: Dinge begehren, die mir vor 10 Minuten noch völlig egal waren",
-    "fr": "Contagion de style de vie : désirer soudain des achats indifférents 10 minutes plus tôt"
+    "fr": "Contagion de style de vie : désirer soudain des achats indifférents 10 minutes plus tôt",
+    "es": "Deseo Inducido por Estilo de Vida — Querer compras que ni te importaban 10 minutos antes",
+    "pt": "Desejo Induzido — Querer compras com as quais você nem se importava há 10 minutos"
   },
   {
     "id": "muted_accounts_missing",
@@ -325,7 +401,9 @@
     "zh": "信息流没净化过滤——明明每次点开某个账号都心里发堵却还一直保留关注",
     "ja": "フィード未整理——見るたびに落ち込むアカウントのミュートをせずフォローし続けている",
     "de": "Ungefilterter Feed: weiterhin Accounts abonnieren, die verlässlich Mangelgefühl auslösen",
-    "fr": "Fil non trié : continuer à suivre des comptes qui vous laissent chaque fois diminué"
+    "fr": "Fil non trié : continuer à suivre des comptes qui vous laissent chaque fois diminué",
+    "es": "Feed Sin Filtrar — Seguir cuentas que te dejan sistemáticamente sintiendo insuficiencia",
+    "pt": "Feed Sem Filtro — Seguir perfis que deixam você sistematicamente menor após ver"
   },
   {
     "id": "forgetting_hidden_tradeoffs",
@@ -334,7 +412,9 @@
     "zh": "选择性忽略隐形代价——只羡慕光鲜那一格切面，彻底看不见背后沉重代价与牺牲",
     "ja": "見えない代償の忘却——華やかな一側面だけ羨み、その裏にある苦労やトレードオフを見落とす",
     "de": "Unsichtbare Preise vergessen: nur das sichtbare Ergebnis beneiden ohne die Kosten dahinter",
-    "fr": "Oublier le coût caché : envier une vitrine visible sans voir les sacrifices derrière"
+    "fr": "Oublier le coût caché : envier une vitrine visible sans voir les sacrifices derrière",
+    "es": "Costos Invisibles — Envidiar una foto brillante sin ver el precio oculto detrás",
+    "pt": "Custos Invisíveis — Invejar uma fatia bonita sem enxergar o preço pago nos bastidores"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Demander : « Quelle vraie valeur cette envie révèle-t-elle (liberté, création, repos) ? » et poser 1 micro-geste",
         "Quitter le défilement passif pour créer quelque chose ou écrire à 1 ami réel"
       ]
+    },
+    "es": {
+      "T": "Desgaste Alto por Comparación — Silencia 5 Cuentas y Extrae 1 Deseo Honesto",
+      "D": "La teoría de comparación social (Festinger; Verduyn et al.) demuestra que navegar pasivamente dispara insuficiencia porque el algoritmo comprime 500 triunfos en 60 segundos. Silenciar disparadores y convertir envidia en pista propia devuelve agencia rápido.",
+      "S": "\"Estoy comparando mi detrás de cámaras sin cortes con un resumen editado ajeno. Silencio el ruido y doy mi propio paso.\"",
+      "L": [
+        "Silencia en secreto (sin dramas de dejar de seguir) 5 cuentas que te dejan sintiéndote menor.",
+        "Pregúntate: \"¿Qué valor mío señala esta envidia —libertad, oficio, descanso?\" y haz 1 micro-acción real.",
+        "Cambia consumo pasivo por crear algo tuyo o escribir hoy a 1 amistad cercana."
+      ]
+    },
+    "pt": {
+      "T": "Dreno Alto de Comparação — Silencie 5 Perfis e Extraia 1 Desejo Honesto",
+      "D": "Estudos de comparação social (Festinger; Verduyn et al.) mostram que rolar feeds passivamente eleva inadequação porque o algoritmo junta 500 auges em 60 segundos. Silenciar gatilhos devolve controle rápido.",
+      "S": "\"Estou comparando meus bastidores sem corte a um compilado editado alheio. Silencio o ruído e sigo meu próximo passo.\"",
+      "L": [
+        "Silencie em sigilo (sem drama de unfollow) 5 contas que deixam seu humor menor após o uso.",
+        "Pergunte: \"Que valor meu esse incômodo aponta — liberdade, criação, descanso?\" e dê 1 micro-passo.",
+        "Troque rolagem passiva por criar algo seu ou mandar mensagem a 1 amigo real hoje."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Suivre des comptes de nature, savoir-faire ou pédagogie plutôt que de vitrine",
         "Ne vous comparer qu’à vous-même d’il y a 6 mois"
       ]
+    },
+    "es": {
+      "T": "Tirón Moderado — Depura tu Feed y Cuida la Energía Post-Trabajo",
+      "D": "Notas la comparación bastante rápido; evitar abrir feeds cuando estás cansado previene dudas innecesarias.",
+      "S": "\"Corro mi propia carrera en mi propia temporada.\"",
+      "L": [
+        "Evita redes de estatus justo antes de dormir o con agotamiento.",
+        "Sigue cuentas de oficios, naturaleza o aprendizaje que inspiren sin carencia.",
+        "Compárate solo contigo mismo hace 6 meses."
+      ]
+    },
+    "pt": {
+      "T": "Puxão Moderado — Cure seu Feed e Proteja a Energia Pós-Trabalho",
+      "D": "Você percebe a comparação rápido; evitar feeds cansado previne dúvidas gratuitas.",
+      "S": "\"Corro a minha prova na minha própria estação.\"",
+      "L": [
+        "Evite feeds de status perto da hora de dormir ou exausto.",
+        "Siga perfis de ofício, natureza e estudo que inspirem em vez de gerar falta.",
+        "Compare-se apenas a quem você era há 6 meses."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Continuer de vous réjouir pour les autres tout en respectant votre cadence",
         "Préserver vos limites numériques saines",
         "Investir votre temps dans des joies réelles qui n’ont besoin d’aucun post"
+      ]
+    },
+    "es": {
+      "T": "Brújula Interna Firme — Sereno y Autodirigido",
+      "D": "Tu valía se apoya en tus valores y vínculos reales más que en feeds editados.",
+      "S": "\"Los logros ajenos no encogen mi propio camino.\"",
+      "L": [
+        "Sigue celebrando genuinamente a otros mientras honras tu ritmo.",
+        "Mantén límites digitales limpios.",
+        "Invierte tiempo en alegrías reales que no necesitan publicarse."
+      ]
+    },
+    "pt": {
+      "T": "Bússola Interna Firme — Calmo e Autoguiado",
+      "D": "Seu valor próprio segue ancorado em valores e vínculos reais, não em algoritmos.",
+      "S": "\"Vitórias dos outros não encolhem o meu caminho.\"",
+      "L": [
+        "Continue celebrando outros de verdade enquanto honra seu ritmo.",
+        "Mantenha fronteiras digitais limpas.",
+        "Invista em alegrias reais que dispensam postagem."
       ]
     }
   }

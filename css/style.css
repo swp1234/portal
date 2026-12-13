@@ -3827,3 +3827,162 @@ input[type="submit"],
     }
 }
 
+/* === Wave P11: What's New & 225 Wellness Labs Showcase === */
+.whats-new-section {
+    margin: 24px 0 32px;
+    padding: 24px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, rgba(20, 28, 52, 0.92), rgba(11, 16, 33, 0.96));
+    border: 1px solid rgba(56, 189, 248, 0.24);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.whats-new-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+.whats-new-kicker {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #38bdf8;
+    margin-bottom: 4px;
+}
+.whats-new-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    color: #f8fafc;
+}
+.whats-new-all-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.42);
+    color: #7dd3fc;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+.whats-new-all-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(56, 189, 248, 0.24);
+}
+.whats-new-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+}
+.whats-new-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 112px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    text-decoration: none;
+    color: #f8fafc;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+.whats-new-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--wn-accent, #38bdf8);
+    background: rgba(255, 255, 255, 0.08);
+}
+.whats-new-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.whats-new-card-icon {
+    font-size: 20px;
+}
+.whats-new-card-badge {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 999px;
+    color: var(--wn-accent, #38bdf8);
+    background: rgba(56, 189, 248, 0.14);
+}
+.whats-new-card-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+.whats-new-card-desc {
+    font-size: 12.5px;
+    color: #94a3b8;
+    line-height: 1.45;
+}
+.whats-new-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+.whats-new-chip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #e2e8f0;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+.whats-new-chip:hover {
+    border-color: #38bdf8;
+    background: rgba(56, 189, 248, 0.14);
+}
+[data-theme="light"] .whats-new-section {
+    background: linear-gradient(145deg, #ffffff, #f1f5f9);
+    border-color: #cbd5e1;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+[data-theme="light"] .whats-new-kicker { color: #0284c7; }
+[data-theme="light"] .whats-new-title { color: #0f172a; }
+[data-theme="light"] .whats-new-all-btn {
+    background: #e0f2fe;
+    border-color: #7dd3fc;
+    color: #0369a1;
+}
+[data-theme="light"] .whats-new-card {
+    background: #ffffff;
+    border-color: #e2e8f0;
+    color: #0f172a;
+}
+[data-theme="light"] .whats-new-card-desc { color: #475569; }
+[data-theme="light"] .whats-new-chip {
+    background: #ffffff;
+    border-color: #cbd5e1;
+    color: #1e293b;
+}
+@media (max-width: 640px) {
+    .whats-new-section { padding: 18px 14px; margin: 18px 0 24px; }
+    .whats-new-title { font-size: 18px; }
+    .whats-new-grid { grid-template-columns: 1fr; }
+    .whats-new-all-btn { width: 100%; }
+}
+
+

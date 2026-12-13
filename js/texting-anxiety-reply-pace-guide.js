@@ -171,16 +171,86 @@
     "stickyBtn": "愛着診断 →"
   },
   "es": {
-    "title": "Guía de Calma ante Ansiedad por Mensajes y Visto | DopaBrain",
-    "heroTitle": "Guía de Calma ante Ansiedad por Mensajes y Visto",
-    "heroLead": "Detén la sobreinterpretación del doble check y recupera un ritmo sereno al responder.",
-    "back": "← Wellness Lab"
+    "title": "Guía de Calma para Ansiedad al Responder Mensajes y Doble Check | DopaBrain",
+    "metaDesc": "¿Relees un mensaje de 4 palabras o miras \"última vez\" 12 veces con nudo en el estómago? Audita 5 bucles de apego digital en local y elige un ritmo de respuesta sereno.",
+    "kicker": "VÍNCULOS DIGITALES • CALMA CON MENSAJES Y DOBLE CHECK",
+    "heroTitle": "Guía de Calma para Ansiedad al Responder Mensajes",
+    "heroLead": "¿Analizas un \"Ok.\" seco o revisas si alguien estuvo en línea con el estómago tenso? Audita 5 bucles digitales en local y recupera un ritmo seguro sin ansiedad.",
+    "chip1": "5 Bucles de Chat",
+    "chip2": "Ritmo Seguro",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS DISPARADORES AL ESPERAR RESPUESTA (1 = RELAJADO, 5 = ESPIRAL)",
+    "step1Title": "¿Qué señal del chat te empuja más rápido a sobrepensar?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Una actividad offline de 15 minutos a la que cambiaré en lugar de mirar el chat (100% local):",
+    "ctaBtn": "Crear Mi Protocolo de Calma en Mensajes",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CALMA Y APEGO DIGITAL",
+    "noteTitle": "Mi Redirección Offline de 15 Min",
+    "meterLabel": "Estabilidad en Vínculo Digital",
+    "scriptTitle": "Mensaje Seguro de Seguimiento Sin Presión",
+    "stepsTitle": "3 Pruebas de Realidad que Cortan la Rumia del \"Visto\"",
+    "stickyTitle": "¿Quieres ver cómo tu estilo de apego influye en tu reacción al chat?",
+    "stickySub": "Haz gratis el Test de Estilo de Apego",
+    "stickyBtn": "Test de Apego →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Guia de Calma para Ansiedade com Mensagens e Visualizado | DopaBrain",
-    "heroTitle": "Guia de Calma para Ansiedade com Mensagens e Visualizado",
-    "heroLead": "Pare de superinterpretar demoras no chat e retome um ritmo seguro e leve.",
-    "back": "← Wellness Lab"
+    "title": "Guia de Calma para Ansiedade no WhatsApp e Visto por Último | DopaBrain",
+    "metaDesc": "Relendo uma mensagem de 4 palavras ou checando \"online\" 12 vezes com aperto no estômago? Audite 5 ciclos de apego digital localmente e escolha um ritmo calmo.",
+    "kicker": "LAÇOS DIGITAIS • CALMA COM MENSAGENS E RESPOSTAS",
+    "heroTitle": "Guia de Calma para Ansiedade em Mensagens e Chat",
+    "heroLead": "Lendo um \"Ok.\" seco como briga ou checando confirmação de leitura sem parar? Mapeie 5 ciclos de ansiedade no chat e recupere um ritmo seguro.",
+    "chip1": "5 Ciclos de Chat",
+    "chip2": "Ritmo Seguro",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE GATILHOS AO ESPERAR RESPOSTA (1 = LEVE, 5 = ESPIRAL)",
+    "step1Title": "Qual sinal no aplicativo puxa você mais rápido para pensar demais?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Uma atividade offline de 15 minutos que farei em vez de checar o chat (100% local):",
+    "ctaBtn": "Criar Meu Protocolo de Calma nas Mensagens",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CALMA E APEGO DIGITAL",
+    "noteTitle": "Meu Desvio Offline de 15 Minutos",
+    "meterLabel": "Estabilidade no Vínculo Digital",
+    "scriptTitle": "Mensagem Segura e Sem Pressão",
+    "stepsTitle": "3 Choques de Realidade que Quebram a Ruminação do \"Visualizado\"",
+    "stickyTitle": "Quer ver como seu estilo de apego molda sua reação às mensagens?",
+    "stickySub": "Faça grátis o Teste de Estilo de Apego",
+    "stickyBtn": "Teste de Apego →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Texting-Angst, Lesebestätigung & ruhiges Antwort-Tempo | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "标点符号读心术——把“好的。”或简短回信脑补成对方突然生气冷战",
     "ja": "句読点・短文の深読み — 「了解。」の短さや句点を見て怒っていると解釈する",
     "de": "Satzzeichen-Gedankenlesen — „Okay.“ als plötzliche Wut deuten",
-    "fr": "Lecture de ponctuation — Prendre un « Ok. » ou un message court pour de la colère"
+    "fr": "Lecture de ponctuation — Prendre un « Ok. » ou un message court pour de la colère",
+    "es": "Lectura Mental de Puntuación — Interpretar un \"Ok.\" o frase corta como enojo repentino",
+    "pt": "Leitura Mental da Pontuação — Ler \"Tudo bem.\" como raiva ou frieza súbita"
   },
   {
     "id": "compulsive_refresh",
@@ -307,7 +379,9 @@
     "zh": "强迫性反复刷状态——每隔几分钟点开聊天窗口盯“在线/已读”提示",
     "ja": "ステータス強迫チェック — 既読やオンライン表示を何度も開き直して確認する",
     "de": "Zwanghaftes Status-Checken — Ständig Online-/Gelesen-Häkchen prüfen",
-    "fr": "Vérification compulsive — Rouvrir l’appli sans cesse pour guetter « vu » ou en ligne"
+    "fr": "Vérification compulsive — Rouvrir l’appli sans cesse pour guetter « vu » ou en ligne",
+    "es": "Revisión Compulsiva de Estado — Abrir el chat una y otra vez viendo si está en línea o leyó",
+    "pt": "Checagem Compulsiva de Status — Abrir o app sem parar para ver online ou dois riscos azuis"
   },
   {
     "id": "double_text_panic",
@@ -316,7 +390,9 @@
     "zh": "慌张连发追问——为了压下自己的焦虑冲动，忍不住连发第二三条消息",
     "ja": "焦りの追いLINE衝動 — 自分の不安を鎮めるためだけに連投してしまう",
     "de": "Doppel-Text-Panik — Aus reiner eigener Unruhe sofort nachlegen",
-    "fr": "Panique du double SMS — Relancer juste pour calmer sa propre montée d’anxiété"
+    "fr": "Panique du double SMS — Relancer juste pour calmer sa propre montée d’anxiété",
+    "es": "Impulso Urgente de Doble Mensaje — Escribir otro texto solo para calmar tu propio pico de ansiedad",
+    "pt": "Impulso de Mensagem Dupla — Mandar outro texto só para baixar a própria ansiedade"
   },
   {
     "id": "tone_rehearsal",
@@ -325,7 +401,9 @@
     "zh": "一条短信改7遍——害怕用词不对，为一句家常话斟酌20分钟不敢点发送",
     "ja": "1行に7回推敲 — 嫌われないよう日常の1文を20分かけて書き直す",
     "de": "7 Entwürfe für 1 Zeile — 20 Min aus Angst an einer kurzen Nachricht feilen",
-    "fr": "7 brouillons pour 1 ligne — Réécrire 20 min un petit mot banal par peur de déplaire"
+    "fr": "7 brouillons pour 1 ligne — Réécrire 20 min un petit mot banal par peur de déplaire",
+    "es": "Editar 7 Borradores — Corregir 20 minutos una frase casual por miedo a sonar mal",
+    "pt": "Rascunhar 7 Versões — Editar por 20 minutos uma frase simples com medo de soar mal"
   },
   {
     "id": "mood_hostage",
@@ -334,7 +412,9 @@
     "zh": "情绪被回复挟持——只因一条消息还没回，整个晚上的心情与专注全被毁掉",
     "ja": "気分の人質状態 — 返信が来ないだけで夜全体の気分と集中が崩れる",
     "de": "Stimmung in Geiselhaft — Eine späte Antwort verdirbt den ganzen Abend",
-    "fr": "Humeur prise en otage — Laisser une réponse tardive gâcher toute sa soirée"
+    "fr": "Humeur prise en otage — Laisser une réponse tardive gâcher toute sa soirée",
+    "es": "Ánimo Secuestrado — Dejar que una respuesta demorada arruine toda tu tarde",
+    "pt": "Humor Refém da Tela — Deixar uma resposta demorada estragar toda a sua noite"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Désactivez les accusés de lecture / « vu en ligne » s’ils nourrissent la vérification.",
         "Laissez le téléphone dans une autre pièce 20 minutes et passez tout de suite à votre action hors ligne."
       ]
+    },
+    "es": {
+      "T": "Espiral Alta en Mensajes — Nombra 3 Explicaciones Comunes y Deja el Móvil Boca Abajo 20 Min",
+      "D": "La psicología relacional muestra que el texto elimina el 90% del tono cálido y gestos, llevando al cerebro ansioso a llenar silencios con rechazo cuando 9 de cada 10 demoras son reuniones, manejo, batería muerta o cansancio.",
+      "S": "\"¡Sin nada de prisa! Solo confirmaba planes del viernes cuando tengas un momento libre.\"",
+      "L": [
+        "Nombra 3 motivos banales de una respuesta lenta (reunión, conduciendo, cansancio mental — nada que ver contigo).",
+        "Desactiva confirmaciones de lectura o \"última vez\" si disparan revisión compulsiva.",
+        "Deja el teléfono en otra habitación 20 minutos y pasa de inmediato a tu actividad offline."
+      ]
+    },
+    "pt": {
+      "T": "Espiral Alta no Chat — Liste 3 Explicações Comuns e Deixe o Celular Longe 20 Min",
+      "D": "A psicologia relacional mostra que o texto corta 90% do tom vocal e expressão facial, levando o cérebro ansioso a preencher silêncios com rejeição quando 9 em 10 demoras são reunião, trânsito, bateria ou cansaço.",
+      "S": "\"Sem pressa nenhuma — só passando para alinhar os planos de sexta quando você tiver um tempinho!\"",
+      "L": [
+        "Nomeie 3 motivos banais para a demora (reunião corrida, dirigindo, cansaço mental — nada contra você).",
+        "Desative confirmação de leitura ou \"visto por último\" se dispararem checagem compulsiva.",
+        "Deixe o celular em outro cômodo por 20 minutos e entre na atividade offline imediatamente."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Supposez une intention neutre ou bienveillante sauf preuve contraire.",
         "Ancrez vos soirées dans des activités personnelles que vous aimez."
       ]
+    },
+    "es": {
+      "T": "Sobrelectura Ocasional — Pausa 5 Min y Elige Voz para Temas Delicados",
+      "D": "El chat sirve para logística y falla en matices; pasar temas sensibles a llamada o audio elimina el 80% de malentendidos.",
+      "S": "\"El texto es para logística; los matices pertenecen a la voz o al encuentro presencial.\"",
+      "L": [
+        "Envía mensajes cálidos y naturales sin reescribir 10 veces.",
+        "Asume intención neutra o amable salvo que alguien exprese un problema claro.",
+        "Mantén tus tardes ancladas en hobbies que disfrutas."
+      ]
+    },
+    "pt": {
+      "T": "Leitura Exagerada Ocasional — Pause 5 Min e Use Voz em Assuntos Sensíveis",
+      "D": "Texto funciona para logística e falha em nuances; levar conversas delicadas para ligação ou áudio corta 80% dos ruídos.",
+      "S": "\"Texto serve para logística; tom e cuidado pertencem à voz ou ao encontro ao vivo.\"",
+      "L": [
+        "Mande respostas calorosas e naturais sem 10 reescritas.",
+        "Presuma intenção neutra ou gentil até que alguém diga o contrário claramente.",
+        "Mantenha suas noites ancoradas em hobbies de que você gosta."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Gardez ce rythme asynchrone paisible.",
         "Glissez un court vocal quand vous voulez transmettre de la chaleur.",
         "Montrez l’exemple d’échanges sans pression."
+      ]
+    },
+    "es": {
+      "T": "Ritmo Digital Seguro — Sereno, Cálido y Sin Prisa",
+      "D": "Tratas los mensajes como comodidad asíncrona y no como barómetro en vivo de tu valía.",
+      "S": "\"El vínculo real sigue estable incluso en horas de silencio.\"",
+      "L": [
+        "Sigue disfrutando un ritmo asíncrono tranquilo.",
+        "Usa audios breves cuando importe transmitir calidez.",
+        "Da ejemplo de cero presión al chatear con amistades y pareja."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo Digital Seguro — Firme, Caloroso e Sem Pressa",
+      "D": "Você trata mensagens como conveniência assíncrona, não como termômetro em tempo real do seu valor.",
+      "S": "\"Conexão real segue firme mesmo em horas silenciosas.\"",
+      "L": [
+        "Continue curtindo ritmo assíncrono tranquilo.",
+        "Use áudios curtos quando o calor humano importar.",
+        "Modele mensagens sem pressão com amigos e par."
       ]
     }
   }

@@ -172,15 +172,85 @@
   },
   "es": {
     "title": "Personalizador de Bloques de Estudio y Recuerdo Activo | DopaBrain",
+    "metaDesc": "¿La alarma rígida de 25/5 te corta justo al entrar en flujo o se siente eterna cuando estás cansado? Ajusta 5 patrones de estudio en local y crea tu cadencia ideal de foco.",
+    "kicker": "CIENCIA DEL APRENDIZAJE • BLOQUES DE ESTUDIO ADAPTADOS",
     "heroTitle": "Personalizador de Bloques de Estudio y Recuerdo Activo",
-    "heroLead": "Ajusta sesiones 15/3, 25/5 o 50/10 con pausas sin móvil y repaso activo.",
-    "back": "← Wellness Lab"
+    "heroLead": "¿El clásico 25/5 te interrumpe en pleno flujo o te pesa demasiado cuando hay fatiga? Evalúa 5 patrones de estudio en local y ajusta tu cadencia real de retención.",
+    "chip1": "5 Ritmos de Estudio",
+    "chip2": "Cadencia con Recuerdo",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TU FRICCIÓN AL ESTUDIAR (1 = FLUIDO, 5 = BLOQUEADO)",
+    "step1Title": "¿Qué rompe más tu eficiencia durante una sesión de estudio?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: El tema exacto que recordaré de memoria al cerrar el Bloque 1 (100% local):",
+    "ctaBtn": "Crear Mi Cadencia de Estudio y Recuerdo",
+    "resultBadge": "PASO 2 • TU CADENCIA PERSONALIZADA DE ESTUDIO Y RECUERDO ACTIVO",
+    "noteTitle": "Objetivo de Recuerdo Activo del Bloque 1",
+    "meterLabel": "Ajuste de Retención y Flujo",
+    "scriptTitle": "Cierre de 3 Minutos de Recuerdo al Final del Bloque",
+    "stepsTitle": "3 Reglas de Ciencia Cognitiva que Duplican tu Retención",
+    "stickyTitle": "Inicia ahora mismo tu bloque personalizado de estudio",
+    "stickySub": "Abre gratis el Temporizador Pomodoro",
+    "stickyBtn": "Empezar Estudio →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
     "title": "Personalizador de Blocos de Estudo e Recordação Ativa | DopaBrain",
+    "metaDesc": "O alarme rígido 25/5 corta seu fluxo na melhor hora ou pesa demais no cansaço? Audite 5 padrões de estudo no navegador e ajuste sua cadência ideal de foco.",
+    "kicker": "CIÊNCIA DA APRENDIZAGEM • BLOCOS DE ESTUDO ADAPTADOS",
     "heroTitle": "Personalizador de Blocos de Estudo e Recordação Ativa",
-    "heroLead": "Adapte blocos 15/3, 25/5 ou 50/10 com revisão ativa sem distrações.",
-    "back": "← Wellness Lab"
+    "heroLead": "O Pomodoro fixo de 25/5 atrapalha seu ritmo profundo ou parece longo demais nos dias cansados? Avalie 5 gargalos no navegador e ache sua cadência ideal.",
+    "chip1": "5 Ritmos de Estudo",
+    "chip2": "Cadência de Recordação",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SEU ATRITO NO ESTUDO (1 = FLUIDO, 5 = TRAVADO)",
+    "step1Title": "O que mais derruba seu rendimento durante as sessões de estudo?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: O tópico exato que vou recordar de cabeça no fim do Bloco 1 (100% local):",
+    "ctaBtn": "Montar Minha Cadência de Estudo e Revisão",
+    "resultBadge": "PASSO 2 • SUA CADÊNCIA SOB MEDIDA DE ESTUDO E RECORDAÇÃO",
+    "noteTitle": "Alvo de Recordação Ativa do Bloco 1",
+    "meterLabel": "Ajuste de Retenção e Fluxo",
+    "scriptTitle": "Fechamento de 3 Minutos de Recordação Pós-Bloco",
+    "stepsTitle": "3 Regras da Ciência Cognitiva que Dobram a Retenção em Provas",
+    "stickyTitle": "Comece agora mesmo seu bloco personalizado de estudos",
+    "stickySub": "Abra grátis o Timer Pomodoro de Foco",
+    "stickyBtn": "Iniciar Estudo →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Gehirnfreundlicher Lernblock- & Active-Recall-Konfigurator | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "纯被动划线通读循环——只拿眼睛来回扫笔记，却从不合书拿白纸自测到底记得多少",
     "ja": "受動的な線引き・再読ループ——ノートを目で追うだけで本を閉じた白紙テストをしない",
     "de": "Passives Markieren & Wiederlesen ohne freien Selbsttest auf leerem Papier",
-    "fr": "Relecture et surlignage passifs sans jamais tester le rappel sur feuille blanche"
+    "fr": "Relecture et surlignage passifs sans jamais tester le rappel sur feuille blanche",
+    "es": "Bucle de Subrayar Pasivo — Releer apuntes sin probar el recuerdo en papel en blanco",
+    "pt": "Ciclo de Grifar Passivamente — Reler resumos sem testar a memória em folha limpa"
   },
   {
     "id": "rigid_bell_mismatch",
@@ -307,7 +379,9 @@
     "zh": "机械钟点时长水土不服——状态好时25分钟刚热身就被铃吵醒，疲惫时又嫌25分钟太熬人",
     "ja": "タイマー秒数との不適合——乗ってきた25分でベルが鳴り、疲れた日は25分すら長すぎる",
     "de": "Starres 25-Min-Klingeln reißt aus dem Flow — oder fühlt sich erschöpft viel zu lang an",
-    "fr": "Sonnerie rigide inadaptée : 25 min coupe votre élan ou paraît trop long les jours à plat"
+    "fr": "Sonnerie rigide inadaptée : 25 min coupe votre élan ou paraît trop long les jours à plat",
+    "es": "Desajuste de Duración — 25 min corta el flujo profundo o se hace eterno en días cansados",
+    "pt": "Duração Desajustada — 25 min corta o fluxo ou parece impossível em dias exaustos"
   },
   {
     "id": "phone_break_hijack",
@@ -316,7 +390,9 @@
     "zh": "5分钟课间休息刷成35分钟黑洞——中场一摸手机信息流，彻底毁掉下一轮学习衔接",
     "ja": "5分休憩の35分膨張——休憩中にスマホを触って戻れなくなり勉強の流れが完全に壊れる",
     "de": "Aus 5 Min. Pause werden 35 Min. Social-Feed-Absturz zwischen den Lernrunden",
-    "fr": "La pause de 5 min dérive en 35 min à cause du téléphone pris en main"
+    "fr": "La pause de 5 min dérive en 35 min à cause du téléphone pris en main",
+    "es": "Pausa de 5 Min Convertida en 35 — Abrir redes sociales en medio del descanso",
+    "pt": "Pausa de 5 Min Vira 35 — Pegar o celular para ver redes sociais no intervalo"
   },
   {
     "id": "marathon_cram_fade",
@@ -325,7 +401,9 @@
     "zh": "无休止3小时马拉松填鸭——一直硬撑不休息学到理解力和记忆力双双归零",
     "ja": "無休憩3時間ぶっ通し——限界を超えて詰め込み続け、後半は何も頭に残らない",
     "de": "3-Std.-Pauken am Stück bis Aufmerksamkeit & Behalten komplett absinken",
-    "fr": "Bachotage marathon de 3 heures d’affilée jusqu’à saturation totale de compréhension"
+    "fr": "Bachotage marathon de 3 heures d’affilée jusqu’à saturation totale de compréhension",
+    "es": "Maratón de 3 Horas Seguidas — Estudiar sin pausar hasta que la comprensión cae a cero",
+    "pt": "Maratona de 3 Horas Direto — Estudar sem pausa até a compreensão zerar"
   },
   {
     "id": "zero_spaced_review",
@@ -334,7 +412,9 @@
     "zh": "缺少隔天24小时快速回捞——学完直接拼命赶下一章，第二天连5分钟回忆巩固都不做",
     "ja": "翌日の5分復習ゼロ——進めることばかり急ぎ24時間後の短い思い出し点検を省いてしまう",
     "de": "Kein 24-Stunden-Kurzcheck: weiterhetzen ohne 5 Min. Abruf am nächsten Tag",
-    "fr": "Zéro révision à 24h : foncer vers la suite sans consacrer 5 min de rappel le lendemain"
+    "fr": "Zéro révision à 24h : foncer vers la suite sans consacrer 5 min de rappel le lendemain",
+    "es": "Sin Repaso al Día Siguiente — Pasar de tema sin chequeo rápido a las 24 horas",
+    "pt": "Zero Checagem no Dia Seguinte — Avançar de assunto sem revisão rápida em 24h"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Consacrer les 2–3 dernières minutes support fermé à écrire 3 idées clés de mémoire",
         "Prendre des pauses sans téléphone (eau, étirements, regard au loin) pour laisser l’hippocampe consolider"
       ]
+    },
+    "es": {
+      "T": "Fricción Alta al Estudiar — Micro-Inicios 15/3 + 2 Min Obligatorios con Libro Cerrado",
+      "D": "La psicología cognitiva (Roediger y Karpicke, 2006) muestra que recuperar de memoria supera a la relectura pasiva en más del 50%. Empezar con bloques suaves de 15 min y descansos de 3 min sin móvil reconstruye rápido el ritmo.",
+      "S": "\"15 minutos de entrada enfocada, 2 minutos de recuerdo en hoja en blanco y 3 minutos de pausa de pie sin celular.\"",
+      "L": [
+        "Arranca el Bloque 1 en 15–20 minutos para bajar la fricción; alarga a 40/10 solo si el flujo pide seguir.",
+        "Dedica los últimos 2–3 minutos de cada bloque a escribir 3 ideas clave de memoria con el libro cerrado.",
+        "Toma pausas sin pantallas (agua, estiramiento, mirar por la ventana) para consolidar memoria en el hipocampo."
+      ]
+    },
+    "pt": {
+      "T": "Atrito Alto — Use Micro-Inícios 15/3 + 2 Min Obrigatórios de Livro Fechado",
+      "D": "A psicologia cognitiva (Roediger & Karpicke, 2006) mostra que puxar conteúdo da memória supera releitura passiva em 50%+. Blocos leves de 15 min com pausas de 3 min sem celular reconstroem o fôlego rápido.",
+      "S": "\"15 minutos de estudo focado, 2 minutos anotando do zero em folha limpa e 3 minutos em pé sem celular.\"",
+      "L": [
+        "Comece o Bloco 1 com apenas 15–20 minutos para vencer a inércia; estique para 40/10 só se fluir bem.",
+        "Use os últimos 2–3 minutos de cada bloco para escrever 3 pontos-chave de memória com o livro fechado.",
+        "Faça intervalos sem tela (água, alongamento, janela) para o hipocampo consolidar o aprendizado."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Laisser le smartphone dans une autre pièce même pendant la pause",
         "Démarrer la séance du lendemain à froid en répondant aux 3 questions de la veille"
       ]
+    },
+    "es": {
+      "T": "Estudiante Equilibrado — Pasa a Bloques 40/10 con Recuerdo Espaciado",
+      "D": "Tienes buena base; cambiar repaso pasivo por autoevaluación a libro cerrado y bloques de 40/10 eleva fuerte la retención.",
+      "S": "\"40 minutos de estudio profundo, 5 de autotest sin mirar y 10 de descanso real offline.\"",
+      "L": [
+        "Termina cada bloque de 40 min redactando 3 preguntas clave para responder mañana.",
+        "Deja el smartphone en otro cuarto durante las pausas.",
+        "Empieza mañana respondiendo en frío las 3 preguntas de ayer."
+      ]
+    },
+    "pt": {
+      "T": "Estudante Equilibrado — Suba para Blocos 40/10 com Revisão Espaçada",
+      "D": "Você tem boa base; trocar revisão passiva por autoteste de livro fechado e blocos 40/10 eleva muito a fixação.",
+      "S": "\"40 minutos de estudo fundo, 5 minutos de autoteste fechado e 10 minutos offline reais.\"",
+      "L": [
+        "Feche cada bloco de 40 min escrevendo 3 perguntas rápidas para responder na manhã seguinte.",
+        "Deixe o smartphone em outro cômodo durante as pausas.",
+        "Comece a sessão de amanhã respondendo de cabeça às 3 perguntas de ontem."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Mélanger 2 notions proches dans une même série pratique de 50 minutes",
         "Expliquer à voix haute une notion ardue en 60 s sans notes (test de Feynman)",
         "Protéger votre sommeil : la consolidation nocturne scelle vos heures d’étude"
+      ]
+    },
+    "es": {
+      "T": "Cadencia de Alto Nivel — Combina Bloques 50/10 con Práctica Intercalada",
+      "D": "Tus hábitos de foco y recuperación ya siguen la evidencia científica. Mezclar tipos de problemas fortalece la transferencia en exámenes.",
+      "S": "\"Me evalúo pronto, descanso limpio y mezclo tipos de ejercicio.\"",
+      "L": [
+        "Intercala 2 temas relacionados dentro de una misma sesión práctica de 50 minutos.",
+        "Explica un concepto difícil en voz alta en 60 segundos (prueba Feynman).",
+        "Protege el sueño nocturno: ahí se consolida lo estudiado."
+      ]
+    },
+    "pt": {
+      "T": "Cadência de Elite — Combine Blocos 50/10 com Prática Intercalada",
+      "D": "Seus hábitos de foco e evocação já seguem o estado da arte. Alternar tipos de questão reforça a transferência na prova.",
+      "S": "\"Testo-me cedo, descanso limpo e misturo tipos de problema.\"",
+      "L": [
+        "Intercale 2 tópicos próximos dentro do mesmo bloco prático de 50 minutos.",
+        "Explique um conceito difícil em voz alta em 60 segundos (técnica Feynman).",
+        "Proteja o sono — a consolidação noturna trava o estudo na memória."
       ]
     }
   }

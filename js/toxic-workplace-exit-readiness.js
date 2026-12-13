@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Chequeo de Trabajo Tóxico y Plan de Salida | DopaBrain",
-    "heroTitle": "Chequeo de Trabajo Tóxico y Plan de Salida",
-    "heroLead": "Evalúa 5 señales objetivas de cultura tóxica y prepara una salida segura en 90 días.",
-    "back": "← Wellness Lab"
+    "title": "Evaluación de Trabajo Tóxico y Plan de Salida Serena | DopaBrain",
+    "metaDesc": "¿No sabes si tu empleo pasa por una mala racha o es un entorno dañino? Audita 5 señales objetivas en local y traza un plan de salida tranquilo y seguro.",
+    "kicker": "REALIDAD LABORAL • PLANIFICADOR DE SALIDA SERENA",
+    "heroTitle": "Evaluación de Trabajo Tóxico y Plan de Salida Serena",
+    "heroLead": "¿Dudas si tu trabajo atraviesa un trimestre intenso o es un ambiente crónicamente tóxico? Evalúa 5 señales objetivas en tu navegador y diseña una transición financiera segura.",
+    "chip1": "5 Señales de Alerta",
+    "chip2": "Hoja de Ruta Segura",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • AUDITA CONDICIONES OBJETIVAS (1 = SANO, 5 = ALERTA CRÓNICA)",
+    "step1Title": "¿Qué patrones sistémicos del trabajo están desgastando tu salud?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Un paso concreto de preparación de salida que puedo hacer en privado esta semana (100% local):",
+    "ctaBtn": "Evaluar Cultura y Plan de Salida",
+    "resultBadge": "PASO 2 • TU PLAN DE PROTECCIÓN LABORAL Y SALIDA SERENA",
+    "noteTitle": "Mi Paso Privado de Esta Semana",
+    "meterLabel": "Seguridad Psicológica Laboral",
+    "scriptTitle": "Límite de Desapego Emocional Sereno",
+    "stepsTitle": "3 Acciones Prácticas para Proteger tu Salud y Margen de Maniobra",
+    "stickyTitle": "Mira cuánto está afectando este trabajo a tu nivel de desgaste",
+    "stickySub": "Haz el Test de Burnout gratuito de 90 segundos",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Check de Trabalho Tóxico e Plano de Saída | DopaBrain",
-    "heroTitle": "Check de Trabalho Tóxico e Plano de Saída",
-    "heroLead": "Mapeie 5 sinais de cultura tóxica e planeje uma saída calma e financeiramente segura.",
-    "back": "← Wellness Lab"
+    "title": "Check de Trabalho Tóxico e Plano de Saída Calma | DopaBrain",
+    "metaDesc": "Em dúvida se o trabalho atravessa uma fase corrida ou um ambiente nocivo? Audite 5 sinais objetivos localmente e trace um roteiro de saída seguro.",
+    "kicker": "REALIDADE NO TRABALHO • ROTEIRO DE SAÍDA CALMA",
+    "heroTitle": "Check de Trabalho Tóxico e Plano de Saída Calma",
+    "heroLead": "Não sabe se o emprego vive apenas um trimestre difícil ou um ambiente cronicamente tóxico? Avalie 5 sinais objetivos no navegador e monte um plano de saída seguro.",
+    "chip1": "5 Sinais de Alerta",
+    "chip2": "Roteiro Seguro",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • AUDITE CONDIÇÕES OBJETIVAS (1 = SAUDÁVEL, 5 = ALERTA CRÔNICO)",
+    "step1Title": "Quais padrões sistêmicos do trabalho estão corroendo sua saúde?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Um passo prático de preparação para saída que posso fazer em sigilo esta semana (100% local):",
+    "ctaBtn": "Avaliar Cultura e Plano de Saída",
+    "resultBadge": "PASSO 2 • SEU PLANO DE PROTEÇÃO E SAÍDA SERENA",
+    "noteTitle": "Meu Passo Sigiloso Desta Semana",
+    "meterLabel": "Segurança Psicológica no Trabalho",
+    "scriptTitle": "Limite Calmo de Desapego Emocional",
+    "stepsTitle": "3 Passos Práticos para Proteger Saúde e Poder de Escolha",
+    "stickyTitle": "Veja o quanto esse trabalho está pesando no seu nível de burnout",
+    "stickySub": "Faça o Teste de Burnout gratuito em 90 segundos",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Toxisches Arbeitsumfeld Realitätscheck & Ausstiegsplan | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "标准乱变且公开甩锅——目标说变就变，出了问题不帮复盘先当众指责",
     "ja": "ゴールポスト移動＆責任転嫁——基準がコロコロ変わり失敗すると人前で責められる",
     "de": "Wandernde Zielpfosten & öffentliche Schuldzuweisung statt fairem Coaching",
-    "fr": "Règles mouvantes & blâme public au lieu d’un accompagnement clair"
+    "fr": "Règles mouvantes & blâme public au lieu d’un accompagnement clair",
+    "es": "Metas Cambiantes y Culpa — Las expectativas cambian sin aviso con reproches públicos en vez de guía",
+    "pt": "Regras que Mudam e Culpa — Expectativas mudam sem aviso com cobrança pública em vez de orientação"
   },
   {
     "id": "chronic_boundary_breach",
@@ -307,7 +379,9 @@
     "zh": "全天候边界践踏——完全不是紧急事故，却习惯把深夜和周末秒回当成理所当然",
     "ja": "常時接続の強要——緊急でもないのに夜間や週末の即レスが当たり前になっている",
     "de": "Dauerhafte Grenzverletzung durch abendliche/Wochenend-Dringlichkeit ohne echten Notfall",
-    "fr": "Violation chronique des horaires : urgences factices le soir ou le week-end"
+    "fr": "Violation chronique des horaires : urgences factices le soir ou le week-end",
+    "es": "Invasión Constante de Horarios — Urgencias nocturnas o de fin de semana que no son reales",
+    "pt": "Invasão Contínua de Horário — Urgências de madrugada ou fim de semana sem emergência real"
   },
   {
     "id": "psych_unsafe",
@@ -316,7 +390,9 @@
     "zh": "失去发声安全感——一坦诚提出合理项目风险，迎来的就是防御反击或穿小鞋",
     "ja": "発言の安全性ゼロ——現実的なリスクを伝えると防衛的な反発や報復的態度が返る",
     "de": "Keine psychologische Sicherheit: das Benennen realer Risiken löst Gegenwind aus",
-    "fr": "Insécurité psychologique : signaler un risque réel attire méfiance ou représailles"
+    "fr": "Insécurité psychologique : signaler un risque réel attire méfiance ou représailles",
+    "es": "Miedo a Hablar Claro — Señalar riesgos reales genera actitud defensiva o represalias",
+    "pt": "Medo de Falar Riscos — Apontar problemas reais gera postura defensiva ou retaliação"
   },
   {
     "id": "body_sunday_dread",
@@ -325,7 +401,9 @@
     "zh": "身体拉响长期警报——每逢周日下午就固定胃绞痛、头痛或喘不过气的心悸感",
     "ja": "身体のSOS信号——毎週日曜の夕方になると決まって胃痛や頭痛・息苦しさが起きる",
     "de": "Körperliche Warnsignale: jeden Sonntagnachmittag Magendruck, Kopfschmerz oder Grauen",
-    "fr": "Signaux somatiques : nœuds à l’estomac ou maux de tête récurrents dès le dimanche"
+    "fr": "Signaux somatiques : nœuds à l’estomac ou maux de tête récurrents dès le dimanche",
+    "es": "Señales Físicas en el Cuerpo — Nudo en el estómago, dolores de cabeza o angustia cada domingo",
+    "pt": "Sinais Físicos no Corpo — Aperto no estômago, dor de cabeça ou angústia todo domingo"
   },
   {
     "id": "zero_repair",
@@ -334,7 +412,9 @@
     "zh": "口头画饼屡次食言——关于减负、加人手或调薪的承诺一次次悄悄蒸发不见",
     "ja": "空約束の常態化——人員補充や業務調整、処遇改善の約束が毎回うやむやに消える",
     "de": "Gebrochene Zusagen zu Entlastung, Bezahlung oder Team-Hilfe versanden immer wieder",
-    "fr": "Promesses non tenues : les engagements d’effectif ou de salaire disparaissent sans suite"
+    "fr": "Promesses non tenues : les engagements d’effectif ou de salaire disparaissent sans suite",
+    "es": "Promesas Rotas — Acuerdos repetidos sobre carga, sueldo o apoyo que desaparecen sin más",
+    "pt": "Promessas Quebradas — Combinados repetidos sobre carga, salário ou apoio que somem em silêncio"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Cesser de compenser émotionnellement : livrer ce qui est écrit puis déconnecter",
         "Vérifier votre trésorerie et lancer 2 échanges réseau détendus par mois"
       ]
+    },
+    "es": {
+      "T": "Cultura Crónicamente Dañina — Pasa a Autoprotección Discreta y Plan de Salida de 90 Días",
+      "D": "La investigación de Amy Edmondson demuestra que una seguridad psicológica crónicamente baja no se arregla esforzándote más a nivel individual. Deja de intentar \"ganar justicia\" y enfócate en documentar logros y abrir opciones externas.",
+      "S": "\"Mi empleo es un contrato, no mi identidad. Mientras construyo mi próximo paso en silencio, entregaré un trabajo sólido sin regalar mi sistema nervioso.\"",
+      "L": [
+        "Lleva un registro privado personal con 5 logros medibles y métricas (nunca en equipos de la empresa).",
+        "Retira el sobreesfuerzo emocional no pagado: cumple lo acordado por escrito y desconéctate a tu hora.",
+        "Revisa tu colchón de ahorro e inicia 2 conversaciones tranquilas al mes con contactos o reclutadores."
+      ]
+    },
+    "pt": {
+      "T": "Cultura Cronicamente Nociva — Passe para Autoproteção Discreta e Saída em 90 Dias",
+      "D": "Pesquisas de Amy Edmondson mostram que segurança psicológica cronicamente baixa não se resolve com esforço individual extra. Pare de tentar \"conquistar justiça\", documente entregas e construa opções externas.",
+      "S": "\"Meu emprego é um contrato, não minha identidade. Enquanto preparo meu próximo capítulo em silêncio, entrego um trabalho estável sem doar meu sistema nervoso.\"",
+      "L": [
+        "Mantenha um registro pessoal privado com 5 entregas mensuráveis e métricas (nunca em dispositivos da empresa).",
+        "Corte o excesso emocional não pago: cumpra o combinado por escrito e desconecte no horário.",
+        "Revise sua reserva financeira e faça 2 conversas leves por mês com colegas de área ou recrutadores."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Poser un bilan objectif à J+60 sur ces 5 signaux d’alerte",
         "Mettre à jour votre CV et vos réussites deux fois par an par principe"
       ]
+    },
+    "es": {
+      "T": "Cultura Tensa — Haz una Prueba de Límites de 60 Días Antes de Decidir",
+      "D": "Parte de la fricción puede venir de desorden en la gestión más que de mala fe. Probar prioridades claras por escrito durante 60 días revela rápido si hay mejora real o toca salir.",
+      "S": "\"Para entregar bien [Proyecto A] el viernes, ¿cuál de estos otros dos temas movemos a la próxima semana?\"",
+      "L": [
+        "Deja por escrito con amabilidad los intercambios de carga para que las prioridades sean visibles.",
+        "Fija un recordatorio en 60 días para volver a evaluar estas 5 señales con objetividad.",
+        "Mantén tu currículum y portafolio actualizados dos veces al año sin importar tu empleo actual."
+      ]
+    },
+    "pt": {
+      "T": "Cultura Sob Tensão — Faça um Teste de Limites de 60 Dias Antes de Decidir",
+      "D": "Parte do atrito pode vir de gestão desorganizada e não de má-fé. Testar prioridades escritas por 60 dias mostra rápido se há melhora ou se vale sair.",
+      "S": "\"Para entregar bem o [Projeto A] até sexta, qual destes outros dois itens movemos para a próxima semana?\"",
+      "L": [
+        "Registre trocas de prioridade por escrito com educação para deixar o escopo visível.",
+        "Marque no calendário um checkpoint em 60 dias para reavaliar estes 5 sinais.",
+        "Mantenha currículo e portfólio atualizados duas vezes por ano independentemente do emprego."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Communiquer tôt votre charge en période intense",
         "Valoriser vos coéquipiers fiables et protéger votre récupération",
         "Investir l’énergie préservée dans la progression de votre métier"
+      ]
+    },
+    "es": {
+      "T": "Entorno Sano en lo Esencial — Enfócate en Ritmo Normal y Crecimiento",
+      "D": "Tu lugar de trabajo muestra respeto y seguridad psicológica sólidos. Maneja picos puntuales hablando a tiempo y cuidando tu descanso.",
+      "S": "\"Un sprint intenso en un equipo respetuoso es manejable cuando comunico pronto y descanso después.\"",
+      "L": [
+        "Comunica tu capacidad con anticipación en semanas fuertes.",
+        "Valora a los colegas solidarios y sostén buenos hábitos de recuperación.",
+        "Invierte la energía emocional ahorrada en tu crecimiento profesional."
+      ]
+    },
+    "pt": {
+      "T": "Ambiente Essencialmente Saudável — Foque em Ritmo Normal e Evolução",
+      "D": "Seu trabalho demonstra respeito e segurança psicológica sólidos. Lide com picos temporários comunicando cedo e mantendo descanso regular.",
+      "S": "\"Uma semana corrida em time respeitoso é administrável quando comunico cedo e descanso depois.\"",
+      "L": [
+        "Sinalize sua capacidade cedo em semanas de pico.",
+        "Valorize colegas parceiros e preserve seus hábitos de recuperação.",
+        "Invista a energia emocional poupada no seu desenvolvimento técnico."
       ]
     }
   }

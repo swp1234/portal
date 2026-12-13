@@ -155,74 +155,82 @@
     "metaDesc": "年末年始の夜更かしでズレた体内時計を、無理な早寝なしで毎日30分ずつ戻します。"
   },
   "es": {
-    "back": "← Los 200 Laboratorios",
+    "title": "Reinicio de Reloj de Sueño Año Nuevo 2027 en 5 Días | DopaBrain",
+    "metaDesc": "¿Te acostaste pasadas las 2 AM todas las fiestas y ahora miras el techo antes de volver al trabajo? Recalca tu reloj de sueño en 3–5 días sin forzar el sueño.",
+    "kicker": "SUEÑO AÑO NUEVO 2027 • REINICIO POST-FIESTAS",
+    "heroTitle": "Reinicio de Reloj de Sueño Año Nuevo 2027 (5 Días)",
+    "heroLead": "¿Trasnochaste todas las fiestas hasta las 2 AM? Ajusta tu reloj biológico con suavidad en pasos de 30 minutos durante 3–5 días sin pelearte con la almohada.",
+    "chip1": "5 Factores de Desfase",
+    "chip2": "Pasos de 30 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE TU DESFASE DE SUEÑO POST-FIESTAS (1 = ALINEADO, 5 = DESFASADO)",
+    "step1Title": "¿Cuánto se recorrió tu horario de sueño y despertar en las fiestas?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Mi hora fija de despertar para enero 2027 (100% local):",
+    "ctaBtn": "Crear Mi Reinicio de Sueño en 5 Días",
+    "resultBadge": "PASO 2 • TU PROTOCOLO CIRCADIANO SUAVE 2027",
+    "noteTitle": "Mi Hora Ancla de Despertar en Enero",
+    "meterLabel": "Índice de Alineación del Sueño",
+    "scriptTitle": "Regla Anti-Insomnio (Anclar Despertar, Nunca Forzar Sueño)",
+    "stepsTitle": "3 Acciones Científicas para Adelantar tu Sueño sin Esfuerzo",
+    "stickyTitle": "¿Quieres bajar revoluciones esta noche con sonidos suaves para dormir?",
+    "stickySub": "Abre gratis Ruido Blanco y Lluvia",
+    "stickyBtn": "Ruido Blanco →",
     "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASO 1 • EVALÚA TUS SEÑALES ACTUALES (1 = CALMA, 5 = INTENSO)",
-    "step1Sub": "Tus respuestas permanecen 100 % privadas en tu navegador local; ningún dato sale de tu dispositivo.",
-    "inputLabel": "Opcional: Mi regla personal de calma para hoy (100 % local):",
-    "ctaBtn": "Ver mi plan de calma local",
-    "resultBadge": "PASO 2 • TU PROTOCOLO CONDUCTUAL DE CALMA",
-    "noteTitle": "Mi ancla personal",
-    "meterLabel": "Índice de claridad y calma",
-    "scriptTitle": "Frase de calma lista para copiar",
-    "stepsTitle": "3 pasos prácticos para recuperar el equilibrio",
     "resetBtn": "Reiniciar",
-    "storyBtn": "Guardar tarjeta 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartir herramienta",
-    "faqTitle": "Preguntas frecuentes",
-    "refTitle": "Marcos psicológicos y referencias",
-    "discTitle": "Nota editorial:",
-    "discText": "Herramienta educativa de autorreflexión psicológica; no es asesoramiento financiero ni diagnóstico médico.",
-    "privacy": "Privacidad",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
     "terms": "Términos",
-    "copied": "¡Frase copiada!",
-    "shared": "¡Enlace copiado!",
-    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
-    "stickyTitle": "¿Quieres hacer tu chequeo gratuito de 2 minutos?",
-    "stickySub": "Sin registro · 100 % local",
-    "stickyBtn": "Abrir gratis →",
-    "title": "Reset de Horario de Sueño 2027 en 5 Días | DopaBrain",
-    "heroTitle": "Reset de Horario de Sueño 2027 en 5 Días",
-    "heroLead": "¿Trasnochaste todas las fiestas? Reajusta tu reloj biológico en pasos suaves de 30 minutos.",
-    "metaDesc": "¿Trasnochaste todas las fiestas? Reajusta tu reloj biológico en pasos suaves de 30 minutos."
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "back": "← Todos os 200 Laboratórios",
+    "title": "Reset do Relógio do Sono Ano Novo 2027 em 5 Dias | DopaBrain",
+    "metaDesc": "Dormiu depois das 2h todas as festas e agora encara o teto antes da volta ao trabalho? Puxe seu ciclo circadiano de volta em 3–5 dias sem forçar sono.",
+    "kicker": "SONO ANO NOVO 2027 • RESET PÓS-FERIADOS",
+    "heroTitle": "Reset do Relógio do Sono Ano Novo 2027 (5 Dias)",
+    "heroLead": "Ficou acordado até as 2h nos feriados e perdeu o ritmo? Recoloque seu relógio biológico nos trilhos em degraus de 30 minutos em 3–5 dias, sem insônia forçada.",
+    "chip1": "5 Desreguladores",
+    "chip2": "Degraus de 30 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • CHECK DE DESVIO DO SONO (1 = ALINHADO, 5 = MUITO ATRASADO)",
+    "step1Title": "Quanto seu horário de dormir e acordar escorregou nos feriados?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Meu horário fixo alvo para acordar em janeiro 2027 (100% local):",
+    "ctaBtn": "Montar Meu Reset de 5 Dias do Sono",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO CIRCADIANO SUAVE 2027",
+    "noteTitle": "Minha Hora Âncora de Acordar em Janeiro",
+    "meterLabel": "Índice de Alinhamento do Sono",
+    "scriptTitle": "Regra Anti-Insônia (Ancorar Despertar, Nunca Forçar Sono)",
+    "stepsTitle": "3 Passos Científicos para Puxar o Sono Mais Cedo com Suavidade",
+    "stickyTitle": "Quer desacelerar mais rápido hoje à noite com sons calmos?",
+    "stickySub": "Abra grátis Ruído Branco e Chuva",
+    "stickyBtn": "Ruído Branco →",
     "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
     "langLabel": "Idioma:",
-    "chip3": "100 % Privado Local",
-    "step1Badge": "PASSO 1 • AVALIE SEUS SINAIS ATUAIS (1 = CALMO, 5 = INTENSO)",
-    "step1Sub": "Suas respostas ficam 100 % privadas no navegador local; nenhum dado pessoal é enviado.",
-    "inputLabel": "Opcional: Minha regra pessoal de calma para hoje (100 % local):",
-    "ctaBtn": "Gerar meu plano de calma",
-    "resultBadge": "PASSO 2 • SEU PROTOCOLO COMPORTAMENTAL",
-    "noteTitle": "Minha âncora pessoal",
-    "meterLabel": "Índice de clareza e calma",
-    "scriptTitle": "Frase pronta para copiar",
-    "stepsTitle": "3 passos práticos para retomar o equilíbrio",
-    "resetBtn": "Redefinir",
-    "storyBtn": "Salvar card 1080×1920 (PNG)",
-    "copyBtn": "Copiar frase",
-    "shareBtn": "Compartilhar",
-    "faqTitle": "Perguntas frequentes",
-    "refTitle": "Referências psicológicas",
-    "discTitle": "Aviso editorial:",
-    "discText": "Ferramenta educativa de autorreflexão comportamental; não é aconselhamento financeiro nem diagnóstico médico.",
-    "privacy": "Privacidade",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
     "terms": "Termos",
-    "copied": "Frase copiada!",
-    "shared": "Link copiado!",
-    "savedCard": "Card PNG 1080×1920 salvo!",
-    "stickyTitle": "Quer fazer seu check-up gratuito de 2 minutos?",
-    "stickySub": "Sem cadastro · 100 % local",
-    "stickyBtn": "Abrir grátis →",
-    "title": "Reset do Relógio do Sono 2027 em 5 Dias | DopaBrain",
-    "heroTitle": "Reset do Relógio do Sono 2027 em 5 Dias",
-    "heroLead": "Dormiu tarde nas festas? Puxe seu ciclo circadiano de volta suavemente em passos de 30 minutos.",
-    "metaDesc": "Dormiu tarde nas festas? Puxe seu ciclo circadiano de volta suavemente em passos de 30 minutos."
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!"
   },
   "de": {
     "back": "← Alle 200 Wellness-Labs",
@@ -443,7 +451,9 @@
     "zh": "起床时间后移 2 小时以上 — 假期每天睡到上午 10 点后，夜眠彻底推迟",
     "ja": "起床時刻が2時間以上後ろ倒し — 休日に朝10時過ぎまで寝て夜の眠気が消える",
     "de": "2+ Stunden Aufwach-Drift — An Feiertagen bis nach 10 Uhr ausschlafen",
-    "fr": "Décalage du réveil de 2h+ — Se lever après 10h durant les congés et repousser la nuit"
+    "fr": "Décalage du réveil de 2h+ — Se lever après 10h durant les congés et repousser la nuit",
+    "es": "Despertar 2+ Horas Tarde — Levantarte después de las 10 AM en días festivos",
+    "pt": "Despertar 2h+ Mais Tarde — Acordar depois das 10h nas manhãs de feriado"
   },
   {
     "id": "forced_early_bed",
@@ -452,7 +462,9 @@
     "zh": "硬逼早睡陷阱 — 晚上 10 点毫无睡意却硬躺床上越瞪眼越焦躁",
     "ja": "無理な早寝トラップ — 眠くないのに22時に布団に入り天井を見て焦る",
     "de": "Erzwungene Früh-Schlafenszeit — Um 22 Uhr hellwach im Bett liegen und frustriert werden",
-    "fr": "Piège du coucher forcé — Rester éveillé au lit à 22h et s’agacer de ne pas dormir"
+    "fr": "Piège du coucher forcé — Rester éveillé au lit à 22h et s’agacer de ne pas dormir",
+    "es": "Trampa de Acostarse Temprano a la Fuerza — Mirar el techo despierto a las 10 PM con frustración",
+    "pt": "Armadilha de Deitar Cedo à Força — Ficar acordado às 22h no teto ficando frustrado"
   },
   {
     "id": "late_holiday_meals",
@@ -461,7 +473,9 @@
     "zh": "深夜聚餐与饮酒 — 睡前 2 小时内进食油腻晚餐或饮酒打碎深睡",
     "ja": "遅い夜食・飲酒 — 就寝2時間以内の重い食事やお酒で深い睡眠が分断される",
     "de": "Spätes Essen & Drinks — Schwere Mahlzeiten oder Alkohol binnen 2 Std. vor dem Schlafen",
-    "fr": "Repas tardifs et alcool — Dîners lourds ou verres moins de 2h avant le coucher"
+    "fr": "Repas tardifs et alcool — Dîners lourds ou verres moins de 2h avant le coucher",
+    "es": "Cenas Pesadas o Alcohol Tarde — Comer fuerte o beber en las 2 horas previas a dormir",
+    "pt": "Jantar Pesado ou Álcool Tarde — Refeição grande ou bebida a menos de 2h de dormir"
   },
   {
     "id": "bedroom_scrolling",
@@ -470,7 +484,9 @@
     "zh": "午夜报复性刷屏 — 舍不得假期结束，凌晨 1 点后仍盯着亮屏刷信息流",
     "ja": "深夜のリベンジ夜更かし — 休日の自由を惜しんで午前1時過ぎまで画面を見続ける",
     "de": "Mitternachts-Revenge-Scrolling — Helle Feeds nach 1 Uhr, um das Urlaubsgefühl zu strecken",
-    "fr": "Scroll de revanche nocturne — Rester sur un écran lumineux après 1h pour prolonger les vacances"
+    "fr": "Scroll de revanche nocturne — Rester sur un écran lumineux après 1h pour prolonger les vacances",
+    "es": "Scroll Nocturno de Venganza — Usar pantallas brillantes pasada la 1 AM para estirar el descanso",
+    "pt": "Scroll Noturno de Revanche — Usar telas brilhantes após 1h para esticar o feriado"
   },
   {
     "id": "long_afternoon_nap",
@@ -479,7 +495,9 @@
     "zh": "午后超长补觉 — 下午晚些时候午睡 1 小时以上，把夜间睡眠压力清零",
     "ja": "長い午後の昼寝 — 夕方近い60分以上の昼寝で夜の睡眠圧が消える",
     "de": "Langer Nachmittagsschlaf — 60+ Minuten spätes Nickerchen löscht den Schlafdruck am Abend",
-    "fr": "Longue sieste tardive — Sieste de 60+ minutes l’après-midi qui efface le besoin de dormir le soir"
+    "fr": "Longue sieste tardive — Sieste de 60+ minutes l’après-midi qui efface le besoin de dormir le soir",
+    "es": "Siestas Largas de Tarde — Dormir 60+ minutos tarde y borrar el impulso de sueño nocturno",
+    "pt": "Soneca Longa à Tarde — Dormir 60+ minutos tarde e apagar a pressão do sono noturno"
   }
 ];
   var TIERS = {
@@ -531,6 +549,22 @@
       "Avancez votre réveil de 30 minutes chaque matin jusqu’à votre heure cible.",
       "Prenez 10 minutes de lumière vive + un léger petit-déjeuner dans les 30 minutes.",
       "Évitez toute sieste après 14h (ou 20 min max) pour reconstruire la pression de sommeil."
+    ],
+    "esT": "Desfase Fuerte — Ancla Primero el Despertar y Adelanta 30 Minutos al Día",
+    "esD": "Intentar pasar de las 2 AM a las 10 PM en una sola noche dispara alerta condicionada. Fijar el despertar matinal + luz brillante adelanta el sueño de forma automática en 3–5 días.",
+    "esS": "\"No puedo forzar el sueño a las 10 PM; anclaré primero mi alarma matinal + luz de mañana y me acostaré solo cuando pesen los párpados.\"",
+    "esL": [
+      "Adelanta la alarma 30 minutos cada mañana hasta alcanzar tu meta de enero.",
+      "Recibe 10 minutos de luz intensa + desayuno ligero dentro de los 30 min tras despertar.",
+      "Evita siestas después de las 14:00 (o limítalas a 20 min) para acumular presión de sueño nocturno."
+    ],
+    "ptT": "Grande Desvio — Ancore Primeiro o Acordar e Antecipe 30 Minutos por Dia",
+    "ptD": "Pular das 2h para as 22h em uma noite dispara estado de alerta condicionado. Fixar horário de acordar + luz forte pela manhã traz o sono mais cedo naturalmente em 3–5 dias.",
+    "ptS": "\"Não posso forçar sono às 22h; vou ancorar meu despertar + luz da manhã primeiro e só deitar quando as pálpebras pesarem de verdade.\"",
+    "ptL": [
+      "Adiante o alarme 30 minutos por manhã até chegar ao alvo de janeiro.",
+      "Pegue 10 minutos de luz forte + café leve em até 30 min após acordar.",
+      "Evite sonecas após 14h (ou limite a 20 min) para acumular pressão de sono à noite."
     ]
   },
   "mid": {
@@ -581,6 +615,22 @@
       "Éteignez les plafonniers vifs 45 minutes avant l’heure cible de sommeil.",
       "Chargez votre téléphone à l’autre bout de la pièce dès ce soir.",
       "Maintenez une heure de réveil constante 5 jours de suite."
+    ],
+    "esT": "Desfase Moderado — Luz Tenue 45 Min Antes y Despertar Fijo",
+    "esD": "Estás a solo 1–2 horas de tu meta; bajar luces del techo y aparcar pantallas 45 min antes recupera el ritmo en 3 noches.",
+    "esS": "\"Las luces tenues a las 10 PM avisan a mi cerebro que terminó la maratón festiva y empieza el descanso profundo.\"",
+    "esL": [
+      "Apaga luces fuertes del techo 45 minutos antes de tu hora objetivo.",
+      "Carga el teléfono lejos de la cama desde esta noche.",
+      "Mantén la misma hora de despertar 5 días seguidos."
+    ],
+    "ptT": "Desvio Moderado — Reduza Luzes 45 Min Antes e Trave o Despertar",
+    "ptD": "Você está a apenas 1–2 horas do ideal; diminuir luzes do teto e pausar telas 45 min antes restaura o ritmo em 3 noites.",
+    "ptS": "\"Luz baixa às 22h avisa ao cérebro que a maratona de festas acabou e o sono fundo pode começar.\"",
+    "ptL": [
+      "Desligue luzes fortes do teto 45 minutos antes da meta de sono.",
+      "Carregue o celular longe da cama já hoje à noite.",
+      "Mantenha o horário de acordar estável por 5 dias seguidos."
     ]
   },
   "high": {
@@ -631,6 +681,22 @@
       "Préservez votre heure limite de caféine l’après-midi.",
       "Gardez vos réveils de week-end à moins de 60 minutes de la semaine.",
       "Savourez un audio calme ou de la lecture lors des 15 dernières minutes."
+    ],
+    "esT": "Ancla de Sueño 2027 Estable — Ritmo Reparador Intacto",
+    "esD": "Tu base de sueño es sólida: el hábito de mayor impacto para ánimo, enfoque y energía todo el año.",
+    "esS": "\"Proteger mi hora ancla de sueño hace dos veces más fáciles los demás hábitos de 2027.\"",
+    "esL": [
+      "Cuida tu hora límite de cafeína por la tarde.",
+      "Mantén el despertar del fin de semana dentro de 60 minutos respecto a lunes–viernes.",
+      "Disfruta lectura o audio calmo los últimos 15 minutos del día."
+    ],
+    "ptT": "Âncora de Sono 2027 Estável — Ritmo Reparador Intacto",
+    "ptD": "Sua base de sono é forte — o hábito de maior impacto para humor, foco e energia o ano todo.",
+    "ptS": "\"Proteger meu horário de sono torna cada outro hábito de 2027 duas vezes mais fácil.\"",
+    "ptL": [
+      "Respeite sua hora limite de cafeína à tarde.",
+      "Mantenha o despertar do fim de semana dentro de 60 min do horário útil.",
+      "Curta áudio calmo ou leitura nos últimos 15 minutos antes de dormir."
     ]
   }
 };
@@ -645,7 +711,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

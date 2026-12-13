@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Planificador de Calma y Autonomía ante Micromanagement | DopaBrain",
-    "heroTitle": "Planificador de Calma y Autonomía ante Micromanagement",
-    "heroLead": "Reduce interrupciones constantes con reportes breves proactivos de 3 líneas 100 % local.",
-    "back": "← Wellness Lab"
+    "title": "Planificador de Calma Ante Jefe Controlador y Buffer Proactivo | DopaBrain",
+    "metaDesc": "¿Los constantes mensajes de \"¿alguna novedad?\" y la microgestión arruinan tu concentración? Audita 5 fugas de autonomía en local y crea un parte proactivo de 3 líneas.",
+    "kicker": "CALMA LABORAL • BUFFER DE AUTONOMÍA ANTE MICROGESTIÓN",
+    "heroTitle": "Planificador de Calma Ante Microgestión y Estado Proactivo",
+    "heroLead": "¿Las interrupciones constantes de control cortan tu trabajo profundo? Evalúa 5 fugas de autonomía en local y arma un reporte preventivo de 3 líneas que gana espacio.",
+    "chip1": "5 Disparadores de Control",
+    "chip2": "Reporte Preventivo 3 Líneas",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS FRICCIONES DE MICROGESTIÓN (1 = SERENO, 5 = ASFIXIANTE)",
+    "step1Title": "¿Qué drena más tu autonomía laboral en este momento?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Un proyecto donde quiero ganar autonomía clara esta semana (100% local):",
+    "ctaBtn": "Crear Mi Buffer de Autonomía y Reporte",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE CALMA Y AUTONOMÍA LABORAL",
+    "noteTitle": "Entregable de Foco Protegido",
+    "meterLabel": "Calma de Autonomía Laboral",
+    "scriptTitle": "Reporte Preventivo de 3 Líneas (Corta Mensajes de Control)",
+    "stepsTitle": "3 Pasos que Transforman Supervisión Constante en Confianza",
+    "stickyTitle": "¿La baja autonomía laboral está acelerando tu desgaste en silencio?",
+    "stickySub": "Haz gratis el Check de Burnout en 2 Min",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Planejador de Autonomia contra Microgerenciamento | DopaBrain",
-    "heroTitle": "Planejador de Autonomia contra Microgerenciamento",
-    "heroLead": "Diminua cobranças constantes usando atualizações proativas de 3 linhas no navegador.",
-    "back": "← Wellness Lab"
+    "title": "Planejador de Calma Contra Microgerenciamento e Status Proativo | DopaBrain",
+    "metaDesc": "Cobranças constantes de \"alguma novidade?\" no chat destruindo seu foco? Audite 5 vazamentos de autonomia localmente e crie um resumo preventivo de 3 linhas.",
+    "kicker": "CALMA NO TRABALHO • BUFFER DE AUTONOMIA",
+    "heroTitle": "Planejador de Calma Contra Microgerenciamento e Status",
+    "heroLead": "Checagens toda hora e cobrança em cima do ombro minam sua concentração? Mapeie 5 vazamentos de autonomia e gere um status preventivo de 3 linhas.",
+    "chip1": "5 Gatilhos de Controle",
+    "chip2": "Status Preventivo 3 Linhas",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE ATRITOS DE MICROGERENCIAMENTO (1 = CALMO, 5 = SUFOCANTE)",
+    "step1Title": "O que mais drena sua autonomia no trabalho neste momento?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Um projeto em que quero autonomia clara nesta semana (100% local):",
+    "ctaBtn": "Criar Meu Buffer de Autonomia e Status",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE CALMA E AUTONOMIA PROFISSIONAL",
+    "noteTitle": "Entregável de Foco Protegido",
+    "meterLabel": "Calma de Autonomia no Trabalho",
+    "scriptTitle": "Status Preventivo de 3 Linhas (Vence a Ansiedade de Cobrança)",
+    "stepsTitle": "3 Passos que Trocam Vigilância Constante por Confiança",
+    "stickyTitle": "A baixa autonomia no trabalho está acelerando seu burnout em silêncio?",
+    "stickySub": "Faça grátis o Check de Burnout em 2 Min",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Mikromanagement-Stress abfedern: Proaktiver 3-Zeilen-Status | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "随机突袭式问进度——正沉浸在深度思考里，每隔一小时就被消息打断问进展",
     "ja": "予告なしの随時確認——深い集中に入っている最中に毎時間「どうなってる？」と割って入られる",
     "de": "Unplanbare „Schon fertig?“-Pings mitten im Deep Work jede Stunde",
-    "fr": "Pings imprévus « Des nouvelles ? » toutes les heures en plein travail profond"
+    "fr": "Pings imprévus « Des nouvelles ? » toutes les heures en plein travail profond",
+    "es": "Mensajes Impredecibles \"¿Cómo va?\" — Interrumpido en pleno foco cada hora",
+    "pt": "Pings Imprevisíveis de \"E aí?\" — Interrompido no meio do foco profundo toda hora"
   },
   {
     "id": "style_over_outcome",
@@ -307,7 +379,9 @@
     "zh": "纠结细枝末节的格式与措辞——反复在字体用词上打转，真正业务推进反而被淹没",
     "ja": "本質より細かい体裁指摘——フォントや言い回しの微修正ばかりに時間を奪われる",
     "de": "Stil- statt Ergebnis-Fokus: kleinteilige Format-Korrekturen überschatten echte Fortschritte",
-    "fr": "Pinaillage sur la forme (polices, tournures) qui éclipse les vrais résultats"
+    "fr": "Pinaillage sur la forme (polices, tournures) qui éclipse les vrais résultats",
+    "es": "Obsesión por Formato — Pequeños cambios de fuente o redacción tapando avances reales",
+    "pt": "Cisma com Detalhe de Formato — Ajustes menores de fonte ofuscando entregas reais"
   },
   {
     "id": "unclear_done_bar",
@@ -316,7 +390,9 @@
     "zh": "验收标准像移动的靶子——初期没说清要什么，做完后反复推倒返工",
     "ja": "ゴールの後出し変更——完了基準が曖昧なまま走り何度も手直しループになる",
     "de": "Unklare Abnahme-Kriterien: ständiges Nacharbeiten wegen schwammiger Ziele",
-    "fr": "Critères de validation flous qui provoquent des allers-retours sans fin"
+    "fr": "Critères de validation flous qui provoquent des allers-retours sans fin",
+    "es": "Metas Móviles — Expectativas ambiguas que causan retrabajo sin fin",
+    "pt": "Metas que Andam — Expectativas vagas gerando retrabalho infinito"
   },
   {
     "id": "silent_resentment",
@@ -325,7 +401,9 @@
     "zh": "烦躁后故意少汇报引发恶性循环——觉得烦于是减少同步，结果上司更没安全感盯得更紧",
     "ja": "反発の沈黙ループ——煩わしくて共有を減らすと相手の不安が増してさらに監視が厳しくなる",
     "de": "Trotziger Rückzug: aus Genervtheit weniger melden — was prompt noch mehr Kontrolle auslöst",
-    "fr": "Retrait défensif : moins informer par agacement, ce qui déclenche encore plus de contrôle"
+    "fr": "Retrait défensif : moins informer par agacement, ce qui déclenche encore plus de contrôle",
+    "es": "Retirada Defensiva — Compartir menos avances por fastidio y provocar aún más vigilancia",
+    "pt": "Recuo Defensivo — Mandar menos notícias por irritação, o que atrai ainda mais controle"
   },
   {
     "id": "after_hours_carry",
@@ -334,7 +412,9 @@
     "zh": "下班仍在脑内模拟吵架——关掉电脑了还在反复预演怎么回怼才解气",
     "ja": "退勤後の脳内リプレイ——仕事を終えても「言い返したかったセリフ」を何時間も再生する",
     "de": "Abendliches Grübeln: nach Feierabend noch gereizte Konter im Kopf proben",
-    "fr": "Ruminations du soir : rejouer les échanges frustrants longtemps après la déconnexion"
+    "fr": "Ruminations du soir : rejouer les échanges frustrants longtemps après la déconnexion",
+    "es": "Repaso Nocturno — Ensayar respuestas frustradas mucho después de cerrar sesión",
+    "pt": "Ruminação Noturna — Ensaiar respostas irritadas muito depois de fechar o expediente"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Demander dès le départ : « À quoi ressemble une v1 réussie du premier coup selon toi ? »",
         "Laisser une trace écrite des accords et couper émotionnellement après 18h"
       ]
+    },
+    "es": {
+      "T": "Fricción Alta de Autonomía — Adelántate al Mensaje con 3 Viñetas Programadas y Criterio Escrito",
+      "D": "La psicología organizacional muestra que mucha microgestión nace de la ansiedad de visibilidad del propio jefe. Enviar un breve resumen de 3 puntos antes de que pregunte corta interrupciones rápido y documenta el alcance.",
+      "S": "\"Breve avance de [Proyecto]: 1) Completado X hoy · 2) Próximo hito Y el jue 14:00 · 3) Sin bloqueos — te envío el siguiente corte el jueves a las 14:00 salvo que necesites algo antes.\"",
+      "L": [
+        "Envía una actualización de 3 viñetas 30 minutos ANTES de la hora en que suele preguntar.",
+        "Pregunta una sola vez al inicio: \"¿Qué tendría la versión v1 excelente para clavarla a la primera?\"",
+        "Deja acuerdos de alcance por escrito en chat o correo y desconecta emocionalmente tras las 18:00."
+      ]
+    },
+    "pt": {
+      "T": "Atrito Alto de Autonomia — Antecipe a Cobrança com 3 Tópicos Agendados e Critério Escrito",
+      "D": "A psicologia organizacional mostra que muito microgerenciamento nasce da própria ansiedade de visibilidade da liderança. Enviar 3 tópicos previsíveis antes da pergunta corta interrupções rápido e registra o escopo.",
+      "S": "\"Status rápido do [Projeto]: 1) Concluído X hoje · 2) Próximo marco Y até qui 14h · 3) Sem bloqueios — mando nova atualização quinta às 14h, salvo se precisar antes!\"",
+      "L": [
+        "Envie um resumo de 3 tópicos 30 minutos ANTES do horário em que a chefia costuma cobrar.",
+        "Pergunte uma vez no início: \"Como seria uma v1 nota 10 para eu acertar já na primeira?\"",
+        "Mantenha combinados de escopo por escrito no chat ou e-mail e desconecte após 18h."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Valider les critères de réussite avant de démarrer une tâche",
         "Protéger des blocs de 90 min visibles dans votre agenda partagé"
       ]
+    },
+    "es": {
+      "T": "Fricción Manejable — Fija Frecuencia Predecible de Avances y Bloques de Foco",
+      "D": "Un ritmo fijo diario o bisemanal de seguimiento protege tu concentración profunda limpiamente.",
+      "S": "\"La visibilidad predecible compra bloques ininterrumpidos de trabajo profundo.\"",
+      "L": [
+        "Agrupa reportes de estado a las 11:30 o a las 16:30.",
+        "Confirma criterios de éxito antes de arrancar tareas nuevas.",
+        "Bloquea sesiones de foco de 90 min en tu calendario compartido."
+      ]
+    },
+    "pt": {
+      "T": "Atrito Administrável — Trave Cadência Previsível de Status e Blocos de Foco",
+      "D": "Um ritmo fixo diário ou duas vezes por semana protege seu trabalho fundo com leveza.",
+      "S": "\"Visibilidade previsível compra blocos ininterruptos de foco profundo.\"",
+      "L": [
+        "Agrupe atualizações às 11h30 ou às 16h30.",
+        "Confirme critérios de sucesso antes de iniciar novas tarefas.",
+        "Proteja blocos de 90 min de foco na agenda compartilhada."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Maintenir vos points d’étape concis sur les jalons clés",
         "Consigner brièvement les décisions importantes",
         "Préserver votre coupure nette en fin de journée"
+      ]
+    },
+    "es": {
+      "T": "Autonomía Sana — Confianza Clara y Comunicación Limpia",
+      "D": "Tienes alineamiento sólido sin supervisión asfixiante encima.",
+      "S": "\"Expectativas claras mantienen la colaboración ligera y con alta confianza.\"",
+      "L": [
+        "Mantén reportes nítidos por hitos.",
+        "Sigue documentando decisiones clave brevemente.",
+        "Cuida tu límite de cierre al fin de la jornada."
+      ]
+    },
+    "pt": {
+      "T": "Autonomia Saudável — Confiança Clara e Comunicação Limpa",
+      "D": "Você tem alinhamento sólido sem supervisão sufocante por cima.",
+      "S": "\"Expectativas claras mantêm a parceria leve e confiante.\"",
+      "L": [
+        "Mantenha atualizações enxutas por marcos.",
+        "Continue registrando decisões-chave de forma breve.",
+        "Proteja seu limite de encerramento do dia."
       ]
     }
   }

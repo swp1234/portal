@@ -171,16 +171,86 @@
     "stickyBtn": "読書サウンド →"
   },
   "es": {
-    "title": "Reconstructor de Resistencia de Lectura Profunda | DopaBrain",
-    "heroTitle": "Reconstructor de Resistencia de Lectura Profunda",
-    "heroLead": "Recupera el placer y foco lector de 5 a 25 minutos con una escalera de 4 semanas.",
-    "back": "← Wellness Lab"
+    "title": "Reconstructor de Lectura Profunda y Atención Sostenida | DopaBrain",
+    "metaDesc": "¿Antes devorabas libros y hoy miras el celular tras dos párrafos? Audita 5 hábitos de lectura rápida en local y sigue una escalera suave de 5 a 25 minutos en 4 semanas.",
+    "kicker": "LECTURA PROFUNDA • RECUPERADOR DE ATENCIÓN",
+    "heroTitle": "Reconstructor de Lectura Profunda y Atención Sostenida",
+    "heroLead": "¿Antes disfrutabas leer seguido y ahora agarras el teléfono tras dos párrafos? Audita 5 trampas de lectura superficial y sube de 5 a 25 minutos seguidos en 4 semanas.",
+    "chip1": "5 Trampas de Escaneo",
+    "chip2": "Escalera 5→25 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TU FRICCIÓN AL LEER (1 = FLUIDO, 5 = INQUIETO)",
+    "step1Title": "¿Qué te saca de la página más rápido cuando lees?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: El libro disfrutable que leeré solo 10 minutos tranquilos esta noche (100% local):",
+    "ctaBtn": "Crear Mi Escalera de Lectura de 4 Semanas",
+    "resultBadge": "PASO 2 • TU ESCALERA DE LECTURA PROFUNDA DE 5 A 25 MIN",
+    "noteTitle": "Mi Libro Disfrutable de 10 Minutos Hoy",
+    "meterLabel": "Resistencia Actual de Lectura",
+    "scriptTitle": "Regla de Lectura Sin Culpa",
+    "stepsTitle": "3 Pasos Suaves que Devuelven el Placer de Leer Profundo",
+    "stickyTitle": "¿Quieres sonido suave de lluvia o biblioteca mientras lees?",
+    "stickySub": "Abre gratis el Mezclador de Ruido Blanco",
+    "stickyBtn": "Sonidos de Lectura →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Reconstrutor de Foco em Leitura Profunda | DopaBrain",
-    "heroTitle": "Reconstrutor de Foco em Leitura Profunda",
-    "heroLead": "Recupere o fôlego de leitura de 5 a 25 minutos sem culpa em 4 semanas.",
-    "back": "← Wellness Lab"
+    "title": "Reconstrutor de Fôlego de Leitura Profunda e Atenção | DopaBrain",
+    "metaDesc": "Costumava devorar livros e hoje pega o celular após dois parágrafos? Audite 5 hábitos de leitura rasa localmente e siga uma escada leve de 5 a 25 minutos em 4 semanas.",
+    "kicker": "LEITURA PROFUNDA • RECUPERADOR DE ATENÇÃO",
+    "heroTitle": "Reconstrutor de Leitura Profunda e Atenção Contínua",
+    "heroLead": "Antes lia capítulos inteiros e agora corre para o celular após dois parágrafos? Mapeie 5 armadilhas de leitura rápida e suba de 5 a 25 minutos sem interrupção.",
+    "chip1": "5 Armadilhas de Escaneio",
+    "chip2": "Escada 5→25 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SEU ATRITO DE LEITURA (1 = FLUIDO, 5 = INQUIETO)",
+    "step1Title": "O que tira você da página mais rápido durante a leitura?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: O livro gostoso que vou ler por apenas 10 minutos hoje à noite (100% local):",
+    "ctaBtn": "Montar Minha Escada de Leitura de 4 Semanas",
+    "resultBadge": "PASSO 2 • SUA ESCADA DE LEITURA PROFUNDA DE 5 A 25 MIN",
+    "noteTitle": "Meu Livro Prazeroso de 10 Minutos Hoje",
+    "meterLabel": "Resistência Atual de Leitura",
+    "scriptTitle": "Regra de Leitura Sem Culpa",
+    "stepsTitle": "3 Passos Suaves para Resgatar o Prazer da Leitura Profunda",
+    "stickyTitle": "Quer som calmo de chuva ou biblioteca enquanto reconstrói o foco?",
+    "stickySub": "Abra grátis o Mixer de Ruído Branco",
+    "stickyBtn": "Sons para Ler →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Lesekonzentration & Lesedauer wieder aufbauen (5→25 Min) | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "“F型扫读”反射——眼睛习惯性一行行跳过正文，专盯着加粗词汇急匆匆找结论",
     "ja": "斜め読み反射——文章を味わわず太字や結論のキーワードだけを急いで拾い読みしてしまう",
     "de": "F-Muster-Überfliegen: Augen jagen gehetzt nach fetten Stichwörtern statt Sätzen",
-    "fr": "Balayage rapide en F : les yeux sautent d’un mot gras à l’autre sans lire vraiment"
+    "fr": "Balayage rapide en F : les yeux sautent d’un mot gras à l’autre sans lire vraiment",
+    "es": "Lectura en F — Ojos saltando por la página buscando solo palabras en negrita",
+    "pt": "Leitura em Padrão F — Olhos pulando pela página caçando só palavras em negrito"
   },
   {
     "id": "two_page_phone_itch",
@@ -307,7 +379,9 @@
     "zh": "“翻两页就摸手机”皮肤饥渴——安静阅读刚满3分钟手指就下意识想去看信息",
     "ja": "3分スマホの虫——本を2ページめくる頃には無意識にスマホの通知が気になり出す",
     "de": "2-Seiten-Handyjucken: nach nur 3–5 Min. ruhigem Lesen greift die Hand nach Nachrichten",
-    "fr": "Démangeaison au bout de 2 pages : vérifier les messages dès 3 à 5 min de calme"
+    "fr": "Démangeaison au bout de 2 pages : vérifier les messages dès 3 à 5 min de calme",
+    "es": "Comezón de Teléfono a las Dos Páginas — Revisar mensajes tras apenas 3–5 minutos leyendo",
+    "pt": "Coceira de Celular em Duas Páginas — Checar mensagens após 3–5 minutos de silêncio"
   },
   {
     "id": "homework_book_choice",
@@ -316,7 +390,9 @@
     "zh": "像交作业一样专挑大部头教材硬啃——下班已经很累还逼自己读晦涩枯燥的厚书",
     "ja": "宿題のような選書——疲れた夜に難解なビジネス書や専門書ばかり無理に開いてしまう",
     "de": "Pflichtlektüre-Wahl: sich abends müde an zähe Sach- oder Fachbücher zwingen",
-    "fr": "Choix « devoir scolaire » : se forcer le soir sur un essai aride au lieu de lire par plaisir"
+    "fr": "Choix « devoir scolaire » : se forcer le soir sur un essai aride au lieu de lire par plaisir",
+    "es": "Elección por Obligación — Forzar manuales densos cuando llegas cansado",
+    "pt": "Livro por Obrigação — Forçar manuais pesados quando já está exausto"
   },
   {
     "id": "reading_only_exhausted",
@@ -325,7 +401,9 @@
     "zh": "挑眼皮快打架的深夜23:45才拿书——每次才翻到第2页直接歪头困睡",
     "ja": "限界の深夜読書——まぶたが落ちる23:45にしか本を開かず毎回2ページで寝落ちする",
     "de": "Nur um 23:45 Uhr lesen, wenn den Augen ohnehin schon fast der Bildschirm zufällt",
-    "fr": "N’ouvrir un livre qu’à 23h45 quand les paupières ferment dès la page 2"
+    "fr": "N’ouvrir un livre qu’à 23h45 quand les paupières ferment dès la page 2",
+    "es": "Leer Solo a Medianoche — Abrir libros recién a las 23:45 con ojos cerrándose",
+    "pt": "Leitura Só de Madrugada — Abrir o livro às 23h45 com os olhos fechando"
   },
   {
     "id": "reread_blank_loop",
@@ -334,7 +412,9 @@
     "zh": "眼神滑行脑子走神循环——眼睛一路看到底行，却突然惊觉刚那页讲了啥全不知道",
     "ja": "目だけ滑りループ——文字は追っているのに別の考え事をしていて同じ段落を何度も読み直す",
     "de": "Leeres Wiederlesen: Augen wandern über Zeilen, während Gedanken ganz woanders sind",
-    "fr": "Relire dans le vide : les yeux parcourent la page pendant que l’esprit est ailleurs"
+    "fr": "Relire dans le vide : les yeux parcourent la page pendant que l’esprit est ailleurs",
+    "es": "Relectura en Blanco — Seguir líneas con la vista mientras la mente divaga lejos",
+    "pt": "Releitura no Vazio — Olhos passando pelas linhas enquanto a mente viaja longe"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Laisser le téléphone dans une autre pièce et ne viser que 7–10 minutes avec un marque-page papier",
         "Ajouter juste +5 minutes par semaine jusqu’à retrouver aisément 25 min d’immersion"
       ]
+    },
+    "es": {
+      "T": "Sobrecarga de Escaneo — Empieza con 7 Minutos en Papel y Teléfono en Otro Cuarto",
+      "D": "La neurocientífica Maryanne Wolf (2018) señala que años de lectura rápida en pantallas atrofian temporalmente el \"circuito de lectura profunda\", pero la neuroplasticidad lo recupera en 2–4 semanas leyendo textos breves y placenteros en papel.",
+      "S": "\"Siete minutos seguidos de un libro que realmente disfruto superan una hora forzada por obligación.\"",
+      "L": [
+        "Semana 1: Elige una novela atrapante o ensayos breves (suelta libros aburridos \"de deber\" sin culpa).",
+        "Deja el celular en otra habitación y lee 7–10 minutos modestos con marcapáginas físico.",
+        "Suma solo +5 minutos por semana hasta que 25 minutos inmersos vuelvan a sentirse naturales."
+      ]
+    },
+    "pt": {
+      "T": "Excesso de Escaneio — Comece com 7 Minutos em Papel e Celular em Outro Cômodo",
+      "D": "A neurocientista Maryanne Wolf (2018) aponta que anos de leitura apressada em telas atrofiam o \"circuito de leitura profunda\", mas a neuroplasticidade o reativa em 2–4 semanas com leitura curta e prazerosa no papel.",
+      "S": "\"Sete minutos inteiros de um livro de que gosto valem mais que uma hora forçada por obrigação.\"",
+      "L": [
+        "Semana 1: Escolha um romance envolvente ou contos curtos (abandone livros chatos \"por dever\" sem culpa).",
+        "Deixe o celular em outro quarto e leia 7–10 minutos modestos com marcador físico.",
+        "Some só +5 minutos por semana até 25 minutos imersos fluírem de novo."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Suivre doucement la ligne avec un crayon ou le doigt si l’œil veut accélérer",
         "Viser le plaisir de chapitres terminés plutôt qu’un quota strict de pages"
       ]
+    },
+    "es": {
+      "T": "Recuperando Impulso — Fija un Bloque de 15 Minutos Sin Pantallas",
+      "D": "Tu atención responde rápido al quitar interrupciones del móvil. Unir 15 minutos de lectura con el café o la tarde fija el hábito.",
+      "S": "\"15 minutos tranquilos con un libro antes de encender pantallas nocturnas.\"",
+      "L": [
+        "Deja el libro abierto a la vista en la mesa donde suele quedar tu celular.",
+        "Guía suavemente con lápiz o dedo si la vista empieza a saltar renglones.",
+        "Mide capítulos disfrutados en lugar de cuotas rígidas de páginas."
+      ]
+    },
+    "pt": {
+      "T": "Retomando o Embalo — Trave 15 Minutos Sem Telas na Rotina",
+      "D": "Sua atenção responde rápido ao tirar interrupções do telefone. Juntar 15 minutos de leitura ao café da manhã ou fim de tarde consolida o hábito.",
+      "S": "\"15 minutos tranquilos com um livro antes de ligar telas à noite.\"",
+      "L": [
+        "Deixe o livro aberto à vista na mesa onde o celular costuma ficar.",
+        "Acompanhe com lápis ou dedo se os olhos começarem a pular linhas.",
+        "Acompanhe capítulos curtidos em vez de metas rígidas de páginas."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Noter 2 lignes de réflexion en marge à la fin de chaque chapitre",
         "Alterner essais exigeants et fiction ressourçante",
         "Protéger votre coin lecture calme favori"
+      ]
+    },
+    "es": {
+      "T": "Circuito de Lectura Firme — Disfruta Inmersión Larga",
+      "D": "Tu resistencia sostenida al leer es un superpoder cognitivo poco común en la era algorítmica.",
+      "S": "\"Leer profundo mantiene mi pensamiento original, sereno y afilado.\"",
+      "L": [
+        "Anota 2 líneas de reflexión al margen al cerrar un capítulo para reforzar memoria.",
+        "Alterna no ficción exigente con ficción restauradora.",
+        "Protege tu rincón tranquilo favorito para leer."
+      ]
+    },
+    "pt": {
+      "T": "Circuito de Leitura Firme — Aproveite Imersões Longas",
+      "D": "Sua resistência contínua de leitura é um superpoder cognitivo raro na era dos feeds.",
+      "S": "\"Leitura profunda mantém meu pensamento original, calmo e afiado.\"",
+      "L": [
+        "Anote 2 linhas na margem ao fechar um capítulo para fixar memória.",
+        "Alterne não ficção exigente com ficção restauradora.",
+        "Proteja seu cantinho silencioso de leitura."
       ]
     }
   }

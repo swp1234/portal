@@ -171,16 +171,86 @@
     "stickyBtn": "20分タイマー →"
   },
   "es": {
-    "title": "Sprint de 20 Min para Trámites y Pendientes | DopaBrain",
-    "heroTitle": "Sprint de 20 Min para Trámites y Pendientes",
-    "heroLead": "Despeja facturas, formularios y recados acumulados en una ráfaga ligera de 20 min.",
-    "back": "← Wellness Lab"
+    "title": "Planificador de Sprint de 20 Minutos para Trámites y Correos | DopaBrain",
+    "metaDesc": "¿Cartas sin abrir, reembolsos médicos y formularios pendientes rondando tu cabeza? Evalúa 5 bloqueos de gestión personal en local y resuelve 3 en un sprint de 20 minutos.",
+    "kicker": "GESTIÓN PERSONAL • SPRINT SEMANAL DE 20 MINUTOS",
+    "heroTitle": "Planificador de Sprint de 20 Min para Trámites Personales",
+    "heroLead": "¿Recibos, suscripciones olvidadas y trámites pequeños ocupan RAM mental toda la semana? Evalúa 5 cuellos de botella en local y liquida los 3 principales en 20 minutos.",
+    "chip1": "5 Cuellos de Gestión",
+    "chip2": "Bloque de 20 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • DETECTA TU CARGA DE TRÁMITES (1 = AL DÍA, 5 = ACUMULADO)",
+    "step1Title": "¿Qué pequeñas tareas de la vida diaria consumen tu mente sin parar?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Las 3 micro-gestiones exactas que liquidaré en un temporizador de 20 min (100% local):",
+    "ctaBtn": "Lanzar Mi Sprint de 20 Minutos",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE LIMPIEZA ADMINISTRATIVA EN 20 MIN",
+    "noteTitle": "Mis 3 Objetivos del Sprint (20 Minutos en Total)",
+    "meterLabel": "Claridad de RAM Mental",
+    "scriptTitle": "Regla de los 2 Minutos para Arrancar",
+    "stepsTitle": "3 Hábitos para que los Trámites Nunca Vuelvan a Acumularse",
+    "stickyTitle": "¿Listo para despachar tus 3 gestiones ahora mismo en 20 minutos?",
+    "stickySub": "Abre gratis el Temporizador Pomodoro",
+    "stickyBtn": "Timer 20m →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Sprint de 20 Min para Burocracias da Semana | DopaBrain",
-    "heroTitle": "Sprint de 20 Min para Burocracias da Semana",
-    "heroLead": "Liquide contas, formulários e pendências chatas em apenas 20 minutos sem travar.",
-    "back": "← Wellness Lab"
+    "title": "Planejador de Sprint de 20 Minutos para Burocracias | DopaBrain",
+    "metaDesc": "Boletos, reembolsos, cancelamentos e pequenos formulários pesando na cabeça há semanas? Avalie 5 gargalos no navegador e liquide 3 itens em um sprint de 20 minutos.",
+    "kicker": "VIDA PRÁTICA • SPRINT SEMANAL DE 20 MINUTOS",
+    "heroTitle": "Planejador de Sprint de 20 Min para Pendências e Contas",
+    "heroLead": "Contas, assinaturas esquecidas e formulários ocupando memória mental toda semana? Mapeie 5 gargalos localmente e resolva seus 3 principais em um bloco de 20 minutos.",
+    "chip1": "5 Gargalos Comuns",
+    "chip2": "Fôlego de 20 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • DETECTE SEU ACÚMULO DE BUROCRACIAS (1 = EM DIA, 5 = EMPILHADO)",
+    "step1Title": "Quais micro-tarefas da vida adulta mais roubam sua paz mental?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Os 3 itens exatos que vou matar em um timer de 20 minutos (100% local):",
+    "ctaBtn": "Iniciar Meu Sprint de 20 Minutos",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE LIMPEZA EM 20 MINUTOS",
+    "noteTitle": "Meus 3 Alvos do Sprint (20 Minutos no Total)",
+    "meterLabel": "Clareza de Memória Mental",
+    "scriptTitle": "Regra dos 2 Minutos para Destravar",
+    "stepsTitle": "3 Hábitos para Burocracias Nunca Mais se Acumularem",
+    "stickyTitle": "Pronto para liquidar seus 3 itens agora em 20 minutos?",
+    "stickySub": "Abra grátis o Timer Pomodoro",
+    "stickyBtn": "Timer 20m →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Alltags-Orga & Papierkram: 20-Minuten-Sprint-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "未拆封信件、发票和售后单据在玄关或邮箱躺了好几周没看",
     "ja": "未開封の封書・領収書・通知PDFが何週間も手つかずのまま積まれている",
     "de": "Ungeöffnete Post, Rechnungen oder Belege liegen seit Wochen unberührt herum",
-    "fr": "Courriers, factures et reçus non ouverts accumulés depuis des semaines"
+    "fr": "Courriers, factures et reçus non ouverts accumulés depuis des semaines",
+    "es": "Correo y Recibos Sin Abrir — Sobres físicos o PDFs intactos desde hace semanas",
+    "pt": "Correspondência e Notas Paradas — Envelopes ou PDFs intocados há semanas"
   },
   {
     "id": "phone_call_dread",
@@ -307,7 +379,9 @@
     "zh": "一想到要打客服热线听等待音乐或约诊所电话就一拖再拖",
     "ja": "保留音を聞くカスタマー電話や予約の1本が億劫で何日も先送りしている",
     "de": "Warteschleifen-Grauen: vor einem 5-Min.-Serviceanruf oder Termin wochenlang drücken",
-    "fr": "Peur du téléphone administratif : repousser un simple appel client ou rendez-vous de 5 min"
+    "fr": "Peur du téléphone administratif : repousser un simple appel client ou rendez-vous de 5 min",
+    "es": "Pereza de Música de Espera — Postergar una llamada rápida de atención al cliente o cita médica",
+    "pt": "Pavor de Musiquinha de Espera — Adiar 1 ligação rápida de atendimento ou agendamento"
   },
   {
     "id": "subscription_leaks",
@@ -316,7 +390,9 @@
     "zh": "僵尸订阅还在默默自动扣款——几个早就想退的App会员一拖忘了半年",
     "ja": "ゾンビサブスク放置——解約するつもりだった不要アプリが毎月自動引き落としされている",
     "de": "Abo-Leichen: vergessene Probeabos oder Apps laufen mangels 2-Min-Kündigung weiter",
-    "fr": "Abonnements fantômes : payer encore des services qu’on voulait résilier il y a 6 mois"
+    "fr": "Abonnements fantômes : payer encore des services qu’on voulait résilier il y a 6 mois",
+    "es": "Suscripciones Zombi — Pagar apps o pruebas olvidadas que querías cancelar hace meses",
+    "pt": "Assinaturas Zumbis — Pagar apps ou testes esquecidos que já queria cancelar"
   },
   {
     "id": "password_form_friction",
@@ -325,7 +401,9 @@
     "zh": "被“找回密码”和传身份证扫描件这类繁琐小步骤劝退，直接关掉网页",
     "ja": "パスワード再設定や書類添付の手間を見た瞬間「また今度」と画面を閉じてしまう",
     "de": "Login- & Formular-Hürde: wegen Passwort-Reset einfach den Tab wieder schließen",
-    "fr": "Friction de mot de passe ou formulaire qui fait refermer l’onglet pour plus tard"
+    "fr": "Friction de mot de passe ou formulaire qui fait refermer l’onglet pour plus tard",
+    "es": "Fricción de Contraseñas — Aplazar formularios breves por fastidio a recuperar una clave",
+    "pt": "Atrito de Senhas e Portais — Travar em formulários curtos só por preguiça de trocar senha"
   },
   {
     "id": "scattered_notes",
@@ -334,7 +412,9 @@
     "zh": "没有统一收件箱和每周固定处理时段，只在洗澡时突然想起来干着急",
     "ja": "処理枠と受信箱がなくシャワー中に突然思い出して焦るだけで終わる",
     "de": "Kein fester Sammelort & kein Wochenfenster — Aufgaben fallen nur zufällig unter der Dusche ein",
-    "fr": "Aucune boîte unique ni créneau fixe : y penser sous la douche sans rien traiter"
+    "fr": "Aucune boîte unique ni créneau fixe : y penser sous la douche sans rien traiter",
+    "es": "Sin Bandeja Única — Recordar recados en la ducha sin un horario semanal fijo",
+    "pt": "Sem Caixa Única — Lembrar de tarefas aleatórias no banho sem janela semanal fixa"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Mettre une boisson chaude ou playlist agréable et lancer un chrono strict de 20 min",
         "Glisser tout le reste non urgent dans une note « Dimanche prochain 20 min » puis fermer"
       ]
+    },
+    "es": {
+      "T": "Acumulación Alta — Haz Solo 3 Ítems en un Sprint de 20 Min y Para",
+      "D": "Intentar resolver dos meses atrasados en un sábado entero garantiza posponerlo. Limitar el bloque a 20 minutos con tu música favorita convierte gestiones pesadas en victoria rápida.",
+      "S": "\"Hoy NO voy a arreglar toda mi vida: voy a usar 20 minutos fáciles para tachar 3 fastidios y disfrutar el alivio.\"",
+      "L": [
+        "Empieza por la tarea más fácil de 2 minutos (abrir 3 sobres o cancelar 1 prueba) para ganar impulso.",
+        "Pon música animada o una bebida tibia con temporizador estricto de 20 minutos.",
+        "Anota el resto no urgente en una lista única de \"Próximo Domingo 20 Min\" y cierra la carpeta."
+      ]
+    },
+    "pt": {
+      "T": "Acúmulo Alto — Faça Só os 3 Principais Itens em 20 Min e Pare",
+      "D": "Tentar zerar dois meses acumulados em um sábado inteiro garante procrastinação. Travar o sprint em 20 minutos com música animada transforma chatices em vitória rápida.",
+      "S": "\"Hoje NÃO vou resolver a vida inteira — vou gastar 20 minutos leves riscando 3 pendências e curtir o alívio.\"",
+      "L": [
+        "Comece pela tarefa mais fácil de 2 minutos (abrir 3 boletos ou cancelar 1 teste) para gerar embalo.",
+        "Coloque uma playlist boa ou bebida quente com timer rígido de 20 minutos.",
+        "Jogue o restante não urgente em uma lista única \"Próximo Domingo 20 Min\" e feche a pasta."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Automatiser prélèvements et alertes sur les factures récurrentes",
         "Associer ce créneau hebdo de 20 min à un café tranquille du dimanche"
       ]
+    },
+    "es": {
+      "T": "Desorden Leve — Fija un Bloque Semanal de 20 Minutos de \"Admin\"",
+      "D": "Resuelves bien lo urgente; darle un hogar fijo semanal al papeleo evita interrupciones entre semana.",
+      "S": "\"El papeleo rutinario pertenece a mi ventana de 20 minutos del domingo, no a mi foco laboral.\"",
+      "L": [
+        "Usa una sola nota \"Bandeja Admin\" en el celular para anotar cualquier recado al instante.",
+        "Activa débito automático y alertas para recibos recurrentes.",
+        "Asocia el sprint semanal con un café tranquilo."
+      ]
+    },
+    "pt": {
+      "T": "Acúmulo Leve — Trave 20 Minutos Fixos por Semana para Burocracia",
+      "D": "Você resolve bem o urgente; dar um horário semanal fixo à papelada evita interrupções na semana.",
+      "S": "\"Papelada de rotina pertence à janela de 20 minutos de domingo, não ao meu foco útil.\"",
+      "L": [
+        "Mantenha uma nota única \"Caixa Admin\" no celular para anotar pendências na hora.",
+        "Use débito automático e alertas para contas recorrentes.",
+        "Combine seu sprint semanal com um café gostoso."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Conserver votre boîte de capture numérique unique bien nette",
         "Revoir abonnements et renouvellements annuels une fois par trimestre",
         "Profiter de l’espace mental libéré pour vos vrais projets et votre repos"
+      ]
+    },
+    "es": {
+      "T": "Sistema Administrativo Limpio — Poco Ruido Mental",
+      "D": "Tu gestión personal corre sobre rieles suaves. Mantén barridos semanales de 10 minutos para que nunca se acumule nada.",
+      "S": "\"Pequeños barridos semanales mantienen la mente ligera.\"",
+      "L": [
+        "Mantén ordenada tu bandeja digital única.",
+        "Revisa renovaciones anuales cada trimestre.",
+        "Disfruta la RAM mental libre para descansar y crear."
+      ]
+    },
+    "pt": {
+      "T": "Sistemas Práticos em Dia — Baixo Ruído Mental",
+      "D": "Sua administração pessoal roda leve. Mantenha varreduras semanais de 10 minutos para nada empilhar.",
+      "S": "\"Pequenas limpezas semanais mantêm a cabeça leve.\"",
+      "L": [
+        "Conserve sua caixa de entrada única organizada.",
+        "Revise assinaturas anuais uma vez por trimestre.",
+        "Aproveite a clareza mental livre para descanso e criação."
       ]
     }
   }

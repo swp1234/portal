@@ -172,15 +172,85 @@
   },
   "es": {
     "title": "Preparador de Calma y Guion para Negociación Salarial | DopaBrain",
+    "metaDesc": "¿Te late fuerte el corazón al pensar en pedir un sueldo justo? Evalúa en local 5 trampas de ansiedad al negociar y arma un guion sereno de 3 líneas con datos reales.",
+    "kicker": "CALMA PROFESIONAL • PREPARACIÓN PARA NEGOCIACIÓN SALARIAL",
     "heroTitle": "Preparador de Calma y Guion para Negociación Salarial",
-    "heroLead": "Reduce nervios al pedir aumento y redacta un guion de 3 líneas con logros reales.",
-    "back": "← Wellness Lab"
+    "heroLead": "¿Te late fuerte el corazón al pensar en pedir un sueldo justo? Evalúa en local 5 trampas de ansiedad al negociar y redacta un guion sereno de 3 líneas respaldado por logros reales.",
+    "chip1": "5 Trampas de Nervios",
+    "chip2": "Guion de 3 Líneas",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TUS NERVIOS AL NEGOCIAR (1 = SERENO, 5 = MUCHA TENSIÓN)",
+    "step1Title": "¿Qué hace que pedir una compensación justa se sienta más difícil?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Un impacto o métrica concreta que entregué este año (100% local):",
+    "ctaBtn": "Crear Mi Guion Sereno de Negociación",
+    "resultBadge": "PASO 2 • TU PLAN DE NEGOCIACIÓN BASADO EN EVIDENCIA",
+    "noteTitle": "Mi Métrica Ancla de Contribución",
+    "meterLabel": "Temple para Negociar",
+    "scriptTitle": "Guion Sereno de 3 Líneas sobre Valor y Rango Salarial",
+    "stepsTitle": "3 Claves para Mantener la Voz Firme al Hablar de Sueldo",
+    "stickyTitle": "¿La sobrecarga o el pago insuficiente están alimentando un desgaste silencioso?",
+    "stickySub": "Haz ahora el Test de Burnout gratuito de 2 min",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
     "title": "Preparador de Calma e Roteiro para Negociação Salarial | DopaBrain",
+    "metaDesc": "O coração dispara só de pensar em pedir remuneração justa? Avalie localmente 5 armadilhas de ansiedade ao negociar e monte um roteiro calmo de 3 linhas com resultados reais.",
+    "kicker": "CALMA NA CARREIRA • PREPARAÇÃO PARA NEGOCIAÇÃO SALARIAL",
     "heroTitle": "Preparador de Calma e Roteiro para Negociação Salarial",
-    "heroLead": "Diminua a ansiedade na conversa de salário com um roteiro objetivo de 3 linhas.",
-    "back": "← Wellness Lab"
+    "heroLead": "O coração dispara só de pensar em pedir pagamento justo? Mapeie 5 gatilhos de nervosismo no navegador e crie um roteiro objetivo de 3 linhas com impacto mensurável.",
+    "chip1": "5 Armadilhas de Tensão",
+    "chip2": "Roteiro de 3 Linhas",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE SEU NERVOSISMO AO NEGOCIAR (1 = CALMO, 5 = MUITA TENSÃO)",
+    "step1Title": "O que torna pedir uma remuneração justa mais difícil?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Um resultado ou métrica concreta que entreguei neste ano (100% local):",
+    "ctaBtn": "Criar Meu Roteiro Calmo de Negociação",
+    "resultBadge": "PASSO 2 • SEU PLANO DE NEGOCIAÇÃO BASEADO EM EVIDÊNCIAS",
+    "noteTitle": "Minha Métrica Âncora de Contribuição",
+    "meterLabel": "Equilíbrio na Negociação",
+    "scriptTitle": "Roteiro Calmo de 3 Linhas sobre Valor e Faixa Salarial",
+    "stepsTitle": "3 Ações para Manter a Voz Firme na Conversa de Salário",
+    "stickyTitle": "Remuneração baixa ou carga pesada estão gerando burnout silencioso?",
+    "stickySub": "Faça o Teste de Burnout gratuito em 2 min",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Gehaltsverhandlung ohne Lampenfieber: Wert-Skript-Prep | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "过度愧疚道歉反射——只是引用市场平均价位却觉得自己像在“贪心讨要”",
     "ja": "過剰な謝罪反射——市場相場を挙げるだけなのに自分が強欲な気がして恐縮してしまう",
     "de": "Entschuldigungs-Reflex: sich allein für das Nennen von Marktpreisen gierig fühlen",
-    "fr": "Réflexe d’excuse : se sentir cupide rien qu’en citant les grilles du marché"
+    "fr": "Réflexe d’excuse : se sentir cupide rien qu’en citant les grilles du marché",
+    "es": "Reflejo de Disculparte en Exceso — Sentirte codicioso solo por citar tarifas de mercado",
+    "pt": "Reflexo de Pedir Desculpas — Sentir-se ganancioso apenas por citar valores de mercado"
   },
   {
     "id": "silence_panic",
@@ -307,7 +379,9 @@
     "zh": "填补沉默恐慌——说完期待数额后对方刚停顿3秒，就慌忙自己主动降价让步",
     "ja": "沈黙へのパニック——相手が返事をする前に気まずさに耐えきれず自分から条件を下げてしまう",
     "de": "Stille nicht aushalten: selbst den Wunsch senken, bevor die Führungskraft überhaupt antwortet",
-    "fr": "Panique du silence : baisser son propre montant avant même la réponse du manager"
+    "fr": "Panique du silence : baisser son propre montant avant même la réponse du manager",
+    "es": "Llenar el Silencio Incómodo — Bajar tu propia cifra antes de que tu jefe responda",
+    "pt": "Preencher o Silêncio — Baixar a própria pedida antes mesmo da liderança responder"
   },
   {
     "id": "vague_impact_memory",
@@ -316,7 +390,9 @@
     "zh": "上场失忆忘记战绩——一坐进会议室，全年立下的硬核数据和成果全想不起来",
     "ja": "本番での実績忘却——いざ面談室に座ると自分が上げた成果の数字が頭から飛ぶ",
     "de": "Blackout bei Erfolgen: im Gespräch selbst keine konkreten Ergebnisse parat haben",
-    "fr": "Trou de mémoire : oublier ses réalisations concrètes une fois assis en entretien"
+    "fr": "Trou de mémoire : oublier ses réalisations concrètes une fois assis en entretien",
+    "es": "Quedarte en Blanco con tus Logros — Olvidar resultados concretos al iniciar la reunión",
+    "pt": "Dar Branco nas Conquistas — Esquecer resultados concretos quando a reunião começa"
   },
   {
     "id": "rejection_catastrophe",
@@ -325,7 +401,9 @@
     "zh": "将“暂缓调薪”灾难化——把对方说“这一轮预算紧张”解读成“老板不喜欢我”",
     "ja": "断りの破局解釈——「今回は難しい」を「自分の人間性や価値の否定」と受け止めてしまう",
     "de": "Absagen katastrophisieren: ein „Jetzt nicht“ so deuten, als lehne man mich als Mensch ab",
-    "fr": "Catastropher le refus : prendre un « pas ce cycle » pour une remise en cause personnelle"
+    "fr": "Catastropher le refus : prendre un « pas ce cycle » pour une remise en cause personnelle",
+    "es": "Miedo Todo-o-Nada — Asumir que un \"ahora no\" significa que no te valoran",
+    "pt": "Medo Tudo-ou-Nada — Achar que um \"agora não dá\" significa rejeição pessoal"
   },
   {
     "id": "zero_market_range",
@@ -334,7 +412,9 @@
     "zh": "毫无市场区间锚点——没有提前查清同行合理区间就蒙头硬着头皮进场谈",
     "ja": "市場レンジ未設定——客観的な相場レンジを持たずに感覚だけで交渉に入ってしまう",
     "de": "Fehlender Markt-Anker: ohne recherchierte Zielspanne ins Gespräch gehen",
-    "fr": "Fourchette floue : entrer en discussion sans repère salarial objectif du marché"
+    "fr": "Fourchette floue : entrer en discussion sans repère salarial objectif du marché",
+    "es": "Rango Sin Ancla — Entrar a la sala sin una banda salarial de mercado clara",
+    "pt": "Faixa Sem Âncora — Entrar na sala sem uma banda salarial de mercado definida"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Répéter votre chiffre à voix haute 3 fois puis tenir 5 secondes de silence après l’avoir dit",
         "Si la réponse est « pas ce cycle », demander calmement : « Quels jalons précis sur 6 mois débloqueront cette tranche ? »"
       ]
+    },
+    "es": {
+      "T": "Nervios Altos al Negociar — Lleva 1 Ficha Escrita de Logros y Sostén 5 Segundos de Silencio",
+      "D": "La psicología de la negociación (Fisher y Ury; Bowles et al.) muestra que plantear la compensación como una conversación conjunta de resolución de problemas —con 3 resultados por escrito— saca al sistema nervioso del modo súplica y lo pasa a colaboración.",
+      "S": "\"Durante el último año entregué [resultado clave] y amplié mi alcance a [área]. Según referencias de mercado para este impacto, me gustaría conversar sobre llevar mi compensación hacia [rango]. ¿Cómo podemos avanzar hacia esa meta?\"",
+      "L": [
+        "Escribe 3 logros medibles y tu rango objetivo en una nota ordenada para que la memoria nunca falle.",
+        "Practica decir tu cifra en voz alta 3 veces despacio y luego haz una pausa en silencio de 5 segundos.",
+        "Si la respuesta es \"no en este ciclo\", pregunta con calma: \"¿Qué hitos exactos en 6 meses desbloquean esa banda?\""
+      ]
+    },
+    "pt": {
+      "T": "Nervosismo Alto — Leve 1 Cartão de Resultados e Sustente 5 Segundos de Silêncio",
+      "D": "Pesquisas de negociação (Fisher & Ury; Bowles et al.) mostram que enquadrar salário como resolução conjunta de problemas — apoiada por 3 entregas escritas — tira o corpo do modo súplica e o leva para colaboração.",
+      "S": "\"No último ano entreguei [resultado principal] e ampliei minha atuação para [área]. Com base em referências de mercado para esse impacto, gostaria de conversar sobre ajustar minha remuneração para [faixa]. Como podemos construir esse caminho?\"",
+      "L": [
+        "Anote 3 vitórias mensuráveis e sua faixa-alvo em uma ficha limpa para evitar branco na hora.",
+        "Pratique dizer o valor em voz alta 3 vezes devagar e depois faça 5 segundos de silêncio firme.",
+        "Se a resposta for \"neste ciclo não\", pergunte com calma: \"Quais marcos exatos em 6 meses destravam essa faixa?\""
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Ancrez légèrement au-dessus de votre point médian confortable avec calme",
         "Confirmer par écrit les jalons convenus après l’entretien"
       ]
+    },
+    "es": {
+      "T": "Base Sólida — Ajusta tu Rango de Mercado y un Plan B de Revisión a 6 Meses",
+      "D": "Tienes valor claro para mostrar; fijar tu frase de apertura y beneficios secundarios mantiene la charla fluida.",
+      "S": "\"Empieza por el impacto, ancla con datos de mercado y mantén un tono cálido y colaborativo.\"",
+      "L": [
+        "Envía una breve agenda de 3 puntos con logros 24 horas antes de la reunión.",
+        "Ancla ligeramente por encima de tu punto medio cómodo con postura serena.",
+        "Haz seguimiento por escrito resumiendo los próximos pasos acordados."
+      ]
+    },
+    "pt": {
+      "T": "Base Firme — Afine sua Faixa de Mercado e um Marco Alternativo de 6 Meses",
+      "D": "Você já tem valor claro para mostrar; travar a frase inicial e alternativas de pacote deixa a conversa tranquila.",
+      "S": "\"Abrir com impacto, ancorar com dados de mercado e manter tom cordial e colaborativo.\"",
+      "L": [
+        "Envie uma pauta breve de 3 tópicos com entregas 24h antes da conversa.",
+        "Ancore levemente acima do seu ponto médio confortável com postura serena.",
+        "Formalize por escrito o resumo dos próximos passos combinados."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Présenter votre feuille de route de l’an prochain en regard de votre demande",
         "Rester curieux des priorités d’équipe et du calendrier budgétaire",
         "Féliciter votre clarté à défendre la valeur de votre métier"
+      ]
+    },
+    "es": {
+      "T": "Negociador Sereno — Listo para una Conversación Ejecutiva de Alta Confianza",
+      "D": "Tu calma y tu preparación con evidencia son firmes. Entra tranquilo y trata la reunión como un alineamiento profesional habitual.",
+      "S": "\"Una compensación justa alinea el valor a largo plazo para ambas partes.\"",
+      "L": [
+        "Presenta tu hoja de ruta del próximo año junto con tu solicitud.",
+        "Mantente curioso sobre las prioridades del equipo y los tiempos presupuestarios.",
+        "Reconoce tu claridad al defender el valor real de tu trabajo."
+      ]
+    },
+    "pt": {
+      "T": "Negociador Sereno — Pronto para uma Conversa Executiva de Alta Confiança",
+      "D": "Sua calma e preparação com evidências são sólidas. Entre tranquilo e trate o papo como um alinhamento de rotina.",
+      "S": "\"Remuneração justa alinha valor sustentável para os dois lados.\"",
+      "L": [
+        "Apresente seu plano de entregas do próximo ano junto com a pedida.",
+        "Mostre curiosidade sobre prioridades do time e calendário orçamentário.",
+        "Reconheça sua firmeza ao defender com clareza o valor do seu trabalho."
       ]
     }
   }

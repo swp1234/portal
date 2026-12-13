@@ -43,7 +43,7 @@
             items: [
                 { key: 'mx-animal', type: 'app', appId: 'animal-personality', href: '/animal-personality/?lang=es', icon: '🦁', badge: 'MX #1', title: 'Test de Personalidad Animal', desc: 'La ruta con mejor retencion reciente en Mexico.', accent: '#22c55e' },
                 { key: 'mx-stress', type: 'app', appId: 'stress-check', href: '/stress-check/?lang=es', icon: '⚡', badge: 'Stress', title: 'Test de Nivel de Estres', desc: 'Evalua tu patron de estres actual en 3 minutos.', accent: '#ef4444' },
-                { key: 'mx-attachment', type: 'app', appId: 'attachment-style', href: '/attachment-style/?lang=es', icon: '💔', badge: 'Deep', title: 'Estilo de Apego', desc: 'Convierte curiosidad de personalidad en una lectura relacional.', accent: '#ec4899' },
+                { key: 'mx-labs', type: 'hub', appId: 'wellness-lab', href: '/portal/tools/wellness-lab.html?lang=es', icon: '🧭', badge: '225 Labs', title: '225 Labs de Bienestar Mental', desc: 'Herramientas 100% locales contra ansiedad, burnout y foco.', accent: '#00bcd4' },
                 { key: 'mx-hsp', type: 'app', appId: 'hsp-test', href: '/hsp-test/?lang=es', icon: '🌿', badge: 'HSP', title: 'Test de Alta Sensibilidad', desc: 'Descubre tu sensibilidad sensorial y emocional.', accent: '#7c3aed' }
             ]
         },
@@ -67,8 +67,8 @@
             items: [
                 { key: 'ja-stress', type: 'app', appId: 'stress-check', href: '/stress-check/?lang=ja', icon: '⚡', badge: 'JP #1', title: 'ストレスチェック', desc: '現在のストレスパターンと回復のヒントを確認。', accent: '#ef4444' },
                 { key: 'ja-hsp', type: 'app', appId: 'hsp-test', href: '/hsp-test/?lang=ja', icon: '🌿', badge: 'HSP', title: 'HSP 繊細さん診断', desc: '感覚の敏感さと休息の取り方をセルフチェック。', accent: '#7c3aed' },
-                { key: 'ja-future', type: 'app', appId: 'future-self', href: '/future-self/?lang=ja', icon: '🔮', badge: 'Test', title: '未来の自分診断', desc: '価値観とこれからの方向性を整理する診断。', accent: '#6366f1' },
-                { key: 'ja-attachment', type: 'app', appId: 'attachment-style', href: '/attachment-style/?lang=ja', icon: '💞', badge: 'Deep', title: '愛着スタイル診断', desc: '人間関係や恋愛の距離感を振り返るテスト。', accent: '#ec4899' }
+                { key: 'ja-labs', type: 'hub', appId: 'wellness-lab', href: '/portal/tools/wellness-lab.html?lang=ja', icon: '🧭', badge: '225ラボ', title: '225 メンタルウェルネス・ラボ', desc: 'AI疲労・睡眠・不安を整えるブラウザ完結ツール集。', accent: '#00bcd4' },
+                { key: 'ja-future', type: 'app', appId: 'future-self', href: '/future-self/?lang=ja', icon: '🔮', badge: 'Test', title: '未来の自分診断', desc: '価値観とこれからの方向性を整理する診断。', accent: '#6366f1' }
             ]
         },
         fr: {
@@ -79,8 +79,8 @@
             items: [
                 { key: 'fr-stress', type: 'app', appId: 'stress-check', href: '/stress-check/?lang=fr', icon: '⚡', badge: 'FR #1', title: 'Test de Niveau de Stress', desc: 'Evaluez votre niveau de stress en 3 minutes.', accent: '#ef4444' },
                 { key: 'fr-hsp', type: 'app', appId: 'hsp-test', href: '/hsp-test/?lang=fr', icon: '🌿', badge: 'HSP', title: 'Test d Hypersensibilite', desc: 'Explorez votre sensibilite sensorielle et emotionnelle.', accent: '#7c3aed' },
-                { key: 'fr-future', type: 'app', appId: 'future-self', href: '/future-self/?lang=fr', icon: '🔮', badge: 'Futur', title: 'Test du Futur Soi', desc: 'Une suite claire sur vos priorites et votre trajectoire.', accent: '#00bcd4' },
-                { key: 'fr-animal', type: 'app', appId: 'animal-personality', href: '/animal-personality/?lang=fr', icon: '🦁', badge: 'Partage', title: 'Personalite Animale', desc: 'Un test visuel pour prolonger la session.', accent: '#22c55e' }
+                { key: 'fr-labs', type: 'hub', appId: 'wellness-lab', href: '/portal/tools/wellness-lab.html?lang=fr', icon: '🧭', badge: '225 Labos', title: '225 Labos Bien-Etre Mental', desc: 'Outils 100% locaux contre burnout, fatigue IA et surcharge.', accent: '#00bcd4' },
+                { key: 'fr-future', type: 'app', appId: 'future-self', href: '/future-self/?lang=fr', icon: '🔮', badge: 'Futur', title: 'Test du Futur Soi', desc: 'Une suite claire sur vos priorites et votre trajectoire.', accent: '#6366f1' }
             ]
         },
         id: {
@@ -101,10 +101,10 @@
             desc: 'German organic sessions are strongest on personality-test discovery, stress check, and HSP follow-ups.',
             preferences: ['Personality discovery', 'HSP sensitivity', 'Emotional regulation', 'Stress response'],
             items: [
-                { key: 'de-tests-guide', type: 'blog', href: '/portal/blog/de/personality-tests.html', icon: '🧪', badge: 'DE #1', title: 'Beste Persönlichkeitstests', desc: 'Der beste Einstieg fur deutsche Suchbesuche.', accent: '#8b5cf6' },
+                { key: 'de-labs', type: 'hub', appId: 'wellness-lab', href: '/portal/tools/wellness-lab.html?lang=de', icon: '🧭', badge: '225 Labs', title: '225 Mental-Wellness-Labs', desc: 'Fokus, Schlaf & KI-Ermudung lokal im Browser prufen.', accent: '#00bcd4' },
                 { key: 'de-stress', type: 'app', appId: 'stress-check', href: '/stress-check/?lang=de', icon: '⚡', badge: 'Test', title: 'Stresslevel-Test', desc: 'Vom Ratgeber direkt in den praktischen Selbsttest.', accent: '#ef4444' },
                 { key: 'de-hsp', type: 'app', appId: 'hsp-test', href: '/hsp-test/?lang=de', icon: '🧠', badge: 'HSP', title: 'HSP-Test', desc: 'Ein ruhiger Folgepfad fur Selbstverstandnis.', accent: '#7c3aed' },
-                { key: 'de-future', type: 'app', appId: 'future-self', href: '/future-self/?lang=de', icon: '🔮', badge: 'Fokus', title: 'Zukunfts-Ich-Test', desc: 'Kurz, klar und gut als zweiter Klick.', accent: '#00bcd4' }
+                { key: 'de-future', type: 'app', appId: 'future-self', href: '/future-self/?lang=de', icon: '🔮', badge: 'Fokus', title: 'Zukunfts-Ich-Test', desc: 'Kurz, klar und gut als zweiter Klick.', accent: '#6366f1' }
             ]
         },
         en: {
@@ -115,8 +115,8 @@
             items: [
                 { key: 'en-stress', type: 'app', appId: 'stress-check', href: '/stress-check/?lang=en', icon: 'SC', badge: 'Fast', title: 'Stress Level Check', desc: 'A 15-question stress reflection with an instant 7-day reset plan.', accent: '#22c55e' },
                 { key: 'en-hsp', type: 'app', appId: 'hsp-test', href: '/hsp-test/?lang=en', icon: 'HSP', badge: 'HSP', title: 'HSP Test', desc: 'The strongest recent result-test path for deeper mobile sessions.', accent: '#7c3aed' },
-                { key: 'en-future', type: 'app', appId: 'future-self', href: '/future-self/?lang=en', icon: 'FS', badge: 'Path', title: 'Future Self Archetype', desc: 'Explore long-term priorities and energy themes in 8 questions.', accent: '#00bcd4' },
-                { key: 'en-attachment', type: 'app', appId: 'attachment-style', href: '/attachment-style/?lang=en', icon: 'AS', badge: 'Deep', title: 'Attachment Style', desc: 'A relationship reflection flow with high completion rate.', accent: '#ec4899' }
+                { key: 'en-labs', type: 'hub', appId: 'wellness-lab', href: '/portal/tools/wellness-lab.html?lang=en', icon: '225', badge: '225 Labs', title: '225 Wellness Labs', desc: 'AI fatigue, subscription calm, focus & sleep resets in your browser.', accent: '#00bcd4' },
+                { key: 'en-future', type: 'app', appId: 'future-self', href: '/future-self/?lang=en', icon: 'FS', badge: 'Path', title: 'Future Self Archetype', desc: 'Explore long-term priorities and energy themes in 8 questions.', accent: '#6366f1' }
             ]
         },
         sg: {
@@ -139,8 +139,8 @@
             items: [
                 { key: 'ko-stress', type: 'app', appId: 'stress-check', href: '/stress-check/?lang=ko', icon: '⚡', badge: '인기', title: '스트레스 자가진단', desc: '15문항으로 현재 스트레스 패턴과 7일 리셋 플랜을 확인합니다.', accent: '#22c55e' },
                 { key: 'ko-hsp', type: 'app', appId: 'hsp-test', href: '/hsp-test/?lang=ko', icon: '🌿', badge: 'HSP', title: 'HSP 예민성 테스트', desc: '감각 과부하와 회복 루틴을 점검하는 자기이해 테스트입니다.', accent: '#7c3aed' },
-                { key: 'ko-mbti', type: 'hub', href: '/portal/mbti/?lang=ko', icon: '💞', badge: 'MBTI', title: 'MBTI 궁합 허브', desc: '256가지 궁합표와 후속 테스트로 이어집니다.', accent: '#ff2d78' },
-                { key: 'ko-attachment', type: 'app', appId: 'attachment-style', href: '/attachment-style/?lang=ko', icon: '💬', badge: '관계', title: '애착유형 테스트', desc: '관계 속 소통 방식과 거리감을 빠르게 확인합니다.', accent: '#ec4899' }
+                { key: 'ko-labs', type: 'hub', appId: 'wellness-lab', href: '/portal/tools/wellness-lab.html?lang=ko', icon: '🧭', badge: '225 랩', title: '225 멘탈 웰니스 랩', desc: '12월 신규 AI 피로·구독 정리·감정 여력 진단 모음.', accent: '#00bcd4' },
+                { key: 'ko-mbti', type: 'hub', href: '/portal/mbti/?lang=ko', icon: '💞', badge: 'MBTI', title: 'MBTI 궁합 허브', desc: '256가지 궁합표와 후속 테스트로 이어집니다.', accent: '#ff2d78' }
             ]
         },
         my: {
@@ -163,7 +163,7 @@
             items: [
                 { key: 'pt-stress', type: 'app', appId: 'stress-check', href: '/stress-check/?lang=pt', icon: '⚡', badge: 'BR #1', title: 'Teste de Nivel de Estresse', desc: 'Avalie seu padrao de estresse atual com um plano pratico.', accent: '#22c55e' },
                 { key: 'pt-hsp', type: 'app', appId: 'hsp-test', href: '/hsp-test/?lang=pt', icon: '🌿', badge: 'HSP', title: 'Teste de Alta Sensibilidade', desc: 'Descubra como voce processa estimulos e recupera energia.', accent: '#7c3aed' },
-                { key: 'pt-animal', type: 'app', appId: 'animal-personality', href: '/animal-personality/?lang=pt', icon: 'AN', badge: 'Animal', title: 'Teste de Personalidade Animal', desc: 'A shareable identity path after the self-check.', accent: '#22c55e' },
+                { key: 'pt-labs', type: 'hub', appId: 'wellness-lab', href: '/portal/tools/wellness-lab.html?lang=pt', icon: '🧭', badge: '225 Labs', title: '225 Labs de Bem-Estar Mental', desc: 'Fadiga de IA, foco e equilibrio emocional 100% no navegador.', accent: '#00bcd4' },
                 { key: 'pt-attachment', type: 'app', appId: 'attachment-style', href: '/attachment-style/?lang=pt', icon: '💞', badge: 'Relacao', title: 'Teste de Estilo de Apego', desc: 'Entenda seus padroes de conexao nos relacionamentos.', accent: '#ec4899' }
             ]
         },

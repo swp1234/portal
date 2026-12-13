@@ -11438,5 +11438,265 @@
       "Спасение привычек от эффекта «сгорел сарай — гори и хата»",
       "Остановите перфекционистский срыв после одной ошибки за 60 секунд локально."
     ]
+  },
+  "ai-prompt-fatigue-human-thinking-reset": {
+    "cat": "focus",
+    "emoji": "🧠",
+    "en": [
+      "AI Dependency & Cognitive Offloading Reset",
+      "Audit prompt fatigue and rebuild independent human thinking with a 24h analog draft sprint locally."
+    ],
+    "ko": [
+      "AI 의존도·프롬프트 피로 & 인간 사고력 리셋",
+      "AI 과의존으로 흐려진 독자적 사고력을 점검하고 24시간 무프롬프트 초안 루틴을 설계합니다."
+    ],
+    "zh": [
+      "AI 依赖与提示词疲劳 · 独立思考重置",
+      "自查对 AI 的过度认知外包，本地生成 24 小时无提示词独立思考恢复方案。"
+    ],
+    "ja": [
+      "AI依存・プロンプト疲れ＆思考力リセット",
+      "AIへの思考丸投げ度を点検し、24時間の自力思考リセット習慣を設計します。"
+    ],
+    "es": [
+      "Reset de Dependencia de IA y Fatiga de Prompts",
+      "Evalúa la descarga cognitiva excesiva y recupera tu criterio propio con un sprint analógico de 24h."
+    ],
+    "pt": [
+      "Reset de Dependência de IA e Fadiga de Prompts",
+      "Avalie o excesso de terceirização cognitiva e recupere seu pensamento autoral em 24h."
+    ],
+    "de": [
+      "KI-Abhängigkeit & Prompt-Müdigkeit Reset",
+      "Prüfe kognitives Offloading an KI-Tools und stärke mit einem 24h-Analog-Sprint dein eigenes Denken."
+    ],
+    "fr": [
+      "Reset Dépendance IA & Fatigue de Prompts",
+      "Mesurez la délégation cognitive excessive et réactivez votre pensée autonome en 24h."
+    ],
+    "id": [
+      "Reset Ketergantungan AI & Kelelahan Prompt",
+      "Audit ketergantungan AI berlebih dan pulihkan pemikiran mandiri dengan sprint analog 24 jam."
+    ],
+    "tr": [
+      "YZ Bağımlılığı ve Prompt Yorgunluğu Sıfırlama",
+      "Aşırı bilişsel devri ölçün ve 24 saatlik analog taslak sprintiyle özgün düşünceyi güçlendirin."
+    ],
+    "hi": [
+      "AI निर्भरता और प्रॉम्प्ट थकान रीसेट",
+      "AI पर अत्यधिक निर्भरता जांचें और 24-घंटे के स्वतंत्र विचार स्प्रिंट से स्पष्टता वापस पाएं।"
+    ],
+    "ru": [
+      "Сброс ИИ-зависимости и усталости от промптов",
+      "Проверьте избыточное делегирование мышления ИИ и верните ясность ума за 24 часа."
+    ]
+  },
+  "subscription-creep-financial-calm-audit": {
+    "cat": "burnout",
+    "emoji": "💳",
+    "en": [
+      "Silent Subscription Creep & Financial Drag Audit",
+      "Audit recurring autopay leaks and cut invisible mental-money drag with a 15-minute cancel sprint locally."
+    ],
+    "ko": [
+      "숨은 구독료 누수·자동결제 피로 15분 정리 감사",
+      "안 쓰면서 매달 빠져나가는 구독료와 죄책감을 점검하고 15분 해지 스프린트를 실행합니다."
+    ],
+    "zh": [
+      "隐形订阅账单泄漏与财务减负审计",
+      "盘点不知不觉扣费的自动续费项目，15 分钟果断断舍离释放心理负担。"
+    ],
+    "ja": [
+      "隠れサブスク課金・自動引き落とし15分整理診断",
+      "使っていない月額課金による出費と罪悪感を点検し、15分でスッキリ解約します。"
+    ],
+    "es": [
+      "Auditoría de Suscripciones Silenciosas y Calma Financiera",
+      "Detecta cobros recurrentes olvidados y reduce la carga mental con un sprint de cancelación de 15 min."
+    ],
+    "pt": [
+      "Auditoria de Assinaturas Ocultas e Calma Financeira",
+      "Mapeie cobranças recorrentes esquecidas e corte o peso mental com um sprint de 15 min."
+    ],
+    "de": [
+      "Abo-Schleicheffekt & Finanzruhe-Audit",
+      "Entdecke unsichtbare Dauerabos und baue mentalen Gelddruck in einem 15-Minuten-Sprint ab."
+    ],
+    "fr": [
+      "Audit des Abonnements Fantômes & Sérénité Financière",
+      "Repérez les prélèvements oubliés et allégez votre charge mentale en 15 minutes."
+    ],
+    "id": [
+      "Audit Kebocoran Langganan & Ketenangan Finansial",
+      "Lacak tagihan langganan otomatis yang jarang dipakai dan hentikan dalam sprint 15 menit."
+    ],
+    "tr": [
+      "Gizli Abonelik Sızıntısı ve Finansal Huzur Denetimi",
+      "Fark edilmeyen otomatik ödemeleri saptayın ve 15 dakikalık iptal sprintiyle rahatlayın."
+    ],
+    "hi": [
+      "छिपे सब्सक्रिप्शन लीक और वित्तीय शांति ऑडिट",
+      "अनचाहे ऑटोपे सब्सक्रिप्शन की पहचान करें और 15-मिनट कैंसल स्प्रिंट से बोझ हल्का करें।"
+    ],
+    "ru": [
+      "Аудит скрытых подписок и финансового спокойствия",
+      "Найдите забытые автосписания и снимите фоновый стресс за 15 минут."
+    ]
+  },
+  "second-screen-multitasking-dopamine-reset": {
+    "cat": "focus",
+    "emoji": "📺",
+    "en": [
+      "Second-Screen Habit & Split-Attention Breaker",
+      "Break phone-while-watching-TV dual screening and restore real evening rest with a single-screen reset."
+    ],
+    "ko": [
+      "투스크린 습관·동시 시청 분열 주의력 리셋",
+      "TV·식사 중 손에서 스마트폰을 놓지 못하는 이중 화면 습관을 끊고 진짜 저녁 휴식을 되찾습니다."
+    ],
+    "zh": [
+      "双屏分心习惯与注意力分裂重置",
+      "改掉边看剧吃饭边刷手机的双屏消耗，重建单屏幕沉浸休息。"
+    ],
+    "ja": [
+      "ながら二重画面・注意分散リセット",
+      "テレビや食事中にスマホを手放せない二重画面習慣を断ち切り、深い休息を取り戻します。"
+    ],
+    "es": [
+      "Rompehábitos de Doble Pantalla y Atención Dividida",
+      "Corta el reflejo de usar el móvil mientras ves series o comes y recupera el descanso real."
+    ],
+    "pt": [
+      "Quebra-Hábito de Segunda Tela e Atenção Dividida",
+      "Pare de rolar o celular enquanto assiste TV ou come e devolva descanso real à sua noite."
+    ],
+    "de": [
+      "Second-Screen-Gewohnheit & Fokus-Reset",
+      "Stoppe das Nebenbei-Scrollen beim Film oder Essen und erlebe echte Erholung auf einem Bildschirm."
+    ],
+    "fr": [
+      "Coupe-Circuit Double Écran & Attention Divisée",
+      "Stoppez le réflexe téléphone devant la télé ou à table et retrouvez un vrai repos mental."
+    ],
+    "id": [
+      "Pemutus Kebiasaan Dua Layar & Fokus Terbelah",
+      "Hentikan kebiasaan scroll HP sambil nonton TV atau makan dan pulihkan istirahat malam."
+    ],
+    "tr": [
+      "İkinci Ekran Alışkanlığı ve Bölünmüş Dikkat Sıfırlama",
+      "Dizi izlerken veya yemek yerken telefona bakma refleksini kırıp gerçek dinlenmeye dönün."
+    ],
+    "hi": [
+      "सेकंड-स्क्रीन आदत और विभाजित ध्यान रीसेट",
+      "टीवी या भोजन के साथ फोन स्क्रॉल करने की आदत तोड़ें और वास्तविक मानसिक आराम पाएं।"
+    ],
+    "ru": [
+      "Отказ от второго экрана и расфокусировки",
+      "Отучитесь листать телефон за фильмом или едой и верните мозгу настоящий отдых."
+    ]
+  },
+  "chronotype-peak-focus-window-mapper": {
+    "cat": "sleep",
+    "emoji": "☀️",
+    "en": [
+      "Daily Cognitive Peak & Ultradian Focus Mapper",
+      "Spot circadian energy leaks and map your cleanest 90-minute deep-work peak window locally."
+    ],
+    "ko": [
+      "하루 두뇌 골든타임·울트라디안 집중 창 매퍼",
+      "생체 리듬과 집중력 누수를 점검해 하루 중 가장 맑은 90분 딥워크 골든타임을 배치합니다."
+    ],
+    "zh": [
+      "每日认知高峰与 90 分钟超日节律专注映射",
+      "诊断昼夜精力错位，在本地锁定效率最高的 90 分钟黄金专注窗口。"
+    ],
+    "ja": [
+      "認知ピーク＆90分ウルトラディアン集中マッパー",
+      "生体リズムのズレを点検し、1日で最も冴える90分集中ブロックを最適配置します。"
+    ],
+    "es": [
+      "Mapa de Pico Cognitivo y Ventana Ultradiana de 90 Min",
+      "Detecta desajustes horarios y protege tu bloque diario de máxima claridad mental en 90 minutos."
+    ],
+    "pt": [
+      "Mapa de Pico Cognitivo e Janela Ultradiana de 90 Min",
+      "Alinhe tarefas pesadas ao seu auge biológico e proteja seu bloco diário de foco de 90 min."
+    ],
+    "de": [
+      "Kognitives Tageshoch & Ultradianer 90-Min-Fokus-Planer",
+      "Erkenne Biorhythmus-Lecks und lege tiefe Denkarbeit genau in dein stärkstes 90-Minuten-Fenster."
+    ],
+    "fr": [
+      "Cartographie du Pic Cognitif & Fenêtre Ultradienne 90 Min",
+      "Alignez votre travail profond sur votre meilleur créneau biologique de 90 minutes."
+    ],
+    "id": [
+      "Pemeta Puncak Kognitif & Fokus Ultradian 90 Menit",
+      "Selaraskan pekerjaan berat dengan puncak energi harian dan lindungi blok fokus 90 menit Anda."
+    ],
+    "tr": [
+      "Günlük Bilişsel Zirve ve 90 Dakikalık Odak Haritası",
+      "Biyolojik enerji zirvenizi bulun ve en verimli 90 dakikalık derin odak bloğunuzu koruyun."
+    ],
+    "hi": [
+      "दैनिक संज्ञानात्मक पीक और अल्ट्राडियन फोकस मैपर",
+      "अपनी जैविक ऊर्जा लय पहचानें और दिन के सबसे स्पष्ट 90-मिनट डीप-वर्क विंडो को लॉक करें।"
+    ],
+    "ru": [
+      "Карта когнитивного пика и 90-минутных циклов фокуса",
+      "Синхронизируйте сложные задачи с вашим лучшим 90-минутным окном ясности ума."
+    ]
+  },
+  "emotional-bandwidth-daily-capacity-gauge": {
+    "cat": "burnout",
+    "emoji": "🪫",
+    "en": [
+      "Emotional Bandwidth & Daily Capacity Gauge",
+      "Check mental, sensory & social battery reserves in 30s and copy a warm low-bandwidth boundary script."
+    ],
+    "ko": [
+      "오늘의 정서 대역폭·일일 에너지 잔량 게이지",
+      "정신·감각·대인·결정·신체 배터리 잔량을 점검하고 따뜻한 저전력 경계선 멘트를 생성합니다."
+    ],
+    "zh": [
+      "今日情绪带宽与能量容量仪表盘",
+      "30 秒盘点心理、感官与社交电量余量，一键生成温柔的低电量边界话术。"
+    ],
+    "ja": [
+      "今日の感情帯域・エネルギー残量ゲージ",
+      "思考・感覚・対人・判断・体のバッテリー残量を測り、角の立たない低電力メッセージを作ります。"
+    ],
+    "es": [
+      "Medidor de Ancho de Banda Emocional y Capacidad Diaria",
+      "Evalúa tu batería mental, sensorial y social en 30s y copia un guion amable de baja energía."
+    ],
+    "pt": [
+      "Medidor de Banda Emocional e Capacidade Diária",
+      "Cheque sua bateria mental, sensorial e social em 30s e copie um limite gentil de baixa energia."
+    ],
+    "de": [
+      "Emotionale Bandbreite & Tageskapazitäts-Pegel",
+      "Miss mentale, sensorische und soziale Reserven in 30s und kopiere ein warmes Low-Battery-Skript."
+    ],
+    "fr": [
+      "Jauge de Bande Passante Émotionnelle & Capacité du Jour",
+      "Évaluez vos réserves mentales, sensorielles et sociales en 30s avec un message de limite doux."
+    ],
+    "id": [
+      "Pengukur Kapasitas Emosional & Energi Harian",
+      "Cek sisa baterai mental, sensorik, dan sosial dalam 30 detik plus skrip batasan hangat."
+    ],
+    "tr": [
+      "Duygusal Bant Genişliği ve Günlük Kapasite Ölçer",
+      "Zihinsel, duyusal ve sosyal pilinizi 30 saniyede ölçün; nazik düşük-enerji sınırı mesajı alın."
+    ],
+    "hi": [
+      "भावनात्मक बैंडविड्थ और दैनिक क्षमता गेज",
+      "30 सेकंड में मानसिक, संवेदी और सामाजिक बैटरी जांचें और विनम्र लो-एनर्जी सीमा संदेश पाएं।"
+    ],
+    "ru": [
+      "Индикатор эмоциональной ёмкости и запаса сил",
+      "Оцените ментальную, сенсорную и социальную батарею за 30с и получите мягкий скрипт границ."
+    ]
   }
 }

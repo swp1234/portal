@@ -99,16 +99,86 @@
     "back": "← Wellness Lab"
   },
   "es": {
-    "title": "Triaje de Estrés Laboral (Reinicio 10m) | DopaBrain",
-    "heroTitle": "Triaje de Estrés Laboral",
-    "ctaBtn": "Crear plan de 10 minutos",
-    "back": "← Wellness Lab"
+    "title": "Triaje de Estrés Laboral y Pausa de Descompresión de 10 Minutos | DopaBrain",
+    "metaDesc": "¿Llevas la tensión laboral a la noche? Mide 5 ejes de presión laboral en local, distingue estrés agudo de burnout y crea una descompresión de 10 minutos.",
+    "keywords": "triaje estrés laboral, alivio estrés trabajo, descompresión laboral 10 minutos, límites oficina, dopabrain",
+    "kicker": "PRESIÓN LABORAL • REINICIO DE 10 MINUTOS",
+    "heroTitle": "Triaje de Estrés Laboral y Planificador de Descompresión",
+    "heroLead": "¿Sigues tenso tras cerrar la jornada o rodeado de mensajes \"urgentes\"? Evalúa 5 señales de fricción en privado para recortar presión y activar un reinicio de 10 minutos.",
+    "chip1": "5 Ejes de Presión",
+    "chip2": "Protocolo de 10 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • EVALÚA LA CARGA DE HOY (1 = LIGERA, 5 = SOBRECARGA)",
+    "step1Title": "¿Qué factores laborales están consumiendo más tu capacidad hoy?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: 1 tarea no urgente que puedo posponer o aclarar hoy (100% local):",
+    "inputPlaceholder": "Ej.: Mover la revisión opcional al jueves para cerrar el entregable principal con calma",
+    "ctaBtn": "Hacer Triaje y Crear Reinicio de 10 Min",
+    "resultBadge": "PASO 2 • TU PLAN DE TRIAJE DE ESTRÉS LABORAL",
+    "noteTitle": "Decisión de Alcance Protegido Hoy",
+    "meterLabel": "Capacidad Laboral Sostenible",
+    "scriptTitle": "Frase Serena para Aclarar Prioridades",
+    "stepsTitle": "3 Pasos para Descomprimir tus Próximos 10 Minutos",
+    "stickyTitle": "¿No sabes si es estrés puntual o burnout más profundo?",
+    "stickySub": "Haz la Matriz Burnout vs. Estrés en 2 minutos",
+    "stickyBtn": "Matriz Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!"
   },
   "pt": {
-    "title": "Triagem de Estresse no Trabalho (10m) | DopaBrain",
-    "heroTitle": "Triagem de Estresse Laboral",
-    "ctaBtn": "Criar reset de 10 minutos",
-    "back": "← Wellness Lab"
+    "title": "Triagem de Estresse no Trabalho e Pausa de 10 Minutos | DopaBrain",
+    "metaDesc": "Levando tensão do trabalho para a noite? Meça 5 eixos de pressão no navegador, separe sobrecarga aguda de burnout e monte uma pausa de 10 minutos.",
+    "keywords": "triagem estresse trabalho, alívio pressão laboral, descompressão 10 minutos, limites trabalho, dopabrain",
+    "kicker": "PRESSÃO DIÁRIA • RESET DE 10 MINUTOS",
+    "heroTitle": "Triagem de Estresse no Trabalho e Plano de Descompressão",
+    "heroLead": "Levando tensão do expediente para a noite ou cercado por alertas \"urgentes\"? Avalie 5 sinais de atrito em sigilo para cortar pressões extras e ativar um reset de 10 minutos.",
+    "chip1": "5 Eixos de Pressão",
+    "chip2": "Protocolo 10 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • AVALIE A CARGA DE HOJE (1 = LEVE, 5 = SOBRECARGA)",
+    "step1Title": "Quais estressores do trabalho mais consomem sua energia hoje?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: 1 tarefa não urgente que posso adiar ou alinhar hoje (100% local):",
+    "inputPlaceholder": "Ex.: Passar o ajuste opcional para quinta e fechar o principal com calma",
+    "ctaBtn": "Fazer Triagem e Criar Pausa de 10 Min",
+    "resultBadge": "PASSO 2 • SEU PLANO DE TRIAGEM DE ESTRESSE LABORAL",
+    "noteTitle": "Decisão de Escopo Protegido Hoje",
+    "meterLabel": "Capacidade Sustentável de Trabalho",
+    "scriptTitle": "Fala Calma para Alinhar Prioridades",
+    "stepsTitle": "3 Passos para Descomprimir Seus Próximos 10 Minutos",
+    "stickyTitle": "Em dúvida se é estresse passageiro ou burnout mais fundo?",
+    "stickySub": "Faça a Matriz Burnout vs. Estresse em 2 minutos",
+    "stickyBtn": "Matriz Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!"
   },
   "de": {
     "title": "Arbeitsstress-Triage & 10-Min-Reset | DopaBrain",
@@ -155,7 +225,9 @@
     "zh": "持续上下文切换 — 聊天、邮件和“顺便问一下”不断打碎深度专注",
     "ja": "絶え間ない割り込み — チャット・メール・「ちょっと相談」が集中を分断",
     "de": "Dauer-Kontextwechsel — Slack, E-Mails & „kurze“ Pings zerreißen den Fokus",
-    "fr": "Changements de contexte incessants — Slack, e-mails et pings qui brisent le focus"
+    "fr": "Changements de contexte incessants — Slack, e-mails et pings qui brisent le focus",
+    "es": "Cambios Constantes de Contexto — Mensajes y pedidos \"rápidos\" que cortan el foco profundo",
+    "pt": "Troca Constante de Contexto — Mensagens, e-mails e \"rapidinhos\" quebrando o foco fundo"
   },
   {
     "id": "scope_fog",
@@ -164,7 +236,9 @@
     "zh": "优先级迷雾 — 件事都标着最高优先级，却没人说清该延后哪件",
     "ja": "優先順位の霧 — 全部が最優先とされトレードオフが不明確",
     "de": "Unklare Prioritäten — Alles gilt als dringend ohne klare Abwägung",
-    "fr": "Priorités floues — Tout est marqué urgent sans arbitrage clair"
+    "fr": "Priorités floues — Tout est marqué urgent sans arbitrage clair",
+    "es": "Prioridades Confusas — Todo marcado como urgente sin criterios claros de renuncia",
+    "pt": "Prioridades Confusas — Tudo marcado como alta prioridade sem troca clara"
   },
   {
     "id": "boundary_bleed",
@@ -173,7 +247,9 @@
     "zh": "下班后渗漏 — 深夜还在刷工作消息或在脑中反复回放会议",
     "ja": "業務時間外への流出 — 夜遅くまで連絡確認や会議の反省を繰り返す",
     "de": "Feierabend-Überlauf — Spät noch Nachrichten prüfen oder Gespräche wälzen",
-    "fr": "Débordement hors horaires — Vérifier les messages tard ou rejouer les réunions"
+    "fr": "Débordement hors horaires — Vérifier les messages tard ou rejouer les réunions",
+    "es": "Desborde Fuera de Horario — Revisar mensajes tarde o repasar reuniones en la noche",
+    "pt": "Transbordamento Pós-Horário — Checar mensagens à noite ou repassar reuniões na cabeça"
   },
   {
     "id": "control_gap",
@@ -182,7 +258,9 @@
     "zh": "高责任低掌控 — 死线极紧却缺少匹配的权限或资源支持",
     "ja": "高責任・低裁量 — 厳しい締切に対して権限やサポートが不足",
     "de": "Hohe Verantwortung, wenig Kontrolle — Enge Fristen ohne passenden Spielraum",
-    "fr": "Forte responsabilité, faible marge — Délais serrés sans soutien adapté"
+    "fr": "Forte responsabilité, faible marge — Délais serrés sans soutien adapté",
+    "es": "Mucha Responsabilidad, Poco Control — Plazos ajustados sin autoridad ni apoyo acorde",
+    "pt": "Alta Responsabilidade, Baixo Controle — Prazos curtos sem autonomia ou apoio compatível"
   },
   {
     "id": "recovery_debt",
@@ -191,7 +269,9 @@
     "zh": "跳过微休息 — 连午饭都在工位硬扛，双肩僵硬、呼吸浅短",
     "ja": "小休憩スキップ — 昼休みも働き続け肩が固まり呼吸が浅い",
     "de": "Ausgelassene Mikropausen — Ohne Pause durcharbeiten mit steifen Schultern",
-    "fr": "Micro-pauses sautées — Travailler d’une traite épaules tendues et souffle court"
+    "fr": "Micro-pauses sautées — Travailler d’une traite épaules tendues et souffle court",
+    "es": "Sin Micropausas — Trabajar de corrido sin almorzar bien, con hombros tensos y poca respiración",
+    "pt": "Pausas Puladas — Trabalhar direto sem almoço tranquilo, ombros tensos e respiração curta"
   }
 ];
   var TIERS = {
@@ -243,6 +323,22 @@
       "Coupez les notifications non critiques 60 min et bouclez UN seul jalon visible.",
       "En fin de journée, notez vos 2 priorités de demain, fermez l’ordi et marchez 10 min.",
       "Relâchez les épaules 60s avec de longues expirations avant la soirée."
+    ],
+    "esT": "Sobrecarga Zona Roja — Recorta Alcance Hoy y Cierra el Ciclo de Estrés",
+    "esD": "Acelerar más en sobrecarga roja baja la calidad y acelera el agotamiento. Negocia un trueque claro de prioridades hoy y realiza un cierre físico de 10 minutos.",
+    "esS": "\"Para entregar [Proyecto A] con calidad el viernes, necesito mover [Tarea B] al inicio de la próxima semana. ¿Qué prioridad lideramos primero?\"",
+    "esL": [
+      "Silencia avisos no críticos 60 minutos y termina SOLO 1 hito visible.",
+      "Al cerrar, anota los 2 pendientes clave de mañana, cierra la laptop y camina 10 minutos afuera.",
+      "Haz 60 segundos de soltar hombros y exhalaciones largas antes de pasar al modo hogar."
+    ],
+    "ptT": "Sobrecarga Zona Vermelha — Corte Escopo Hoje e Feche o Ciclo de Estresse",
+    "ptD": "Correr ainda mais em zona vermelha derruba a qualidade e acelera o burnout. Negocie hoje uma troca clara de prioridades e faça um ritual físico de fechamento de 10 minutos.",
+    "ptS": "\"Para entregar o [Projeto A] com qualidade até sexta, precisarei mover a [Tarefa B] para o início da próxima semana — qual prioridade segue na frente?\"",
+    "ptL": [
+      "Silencie avisos não críticos por 60 minutos e finalize APENAS 1 marco visível.",
+      "Ao encerrar, anote os 2 focos de amanhã no papel, feche o notebook e caminhe 10 minutos fora.",
+      "Faça 60 segundos soltando os ombros e exalando longo antes de entrar no modo casa."
     ]
   },
   "mid": {
@@ -293,6 +389,22 @@
       "Prenez une vraie pause de 10 minutes sans écran loin du bureau l’après-midi.",
       "Regroupez les petites tâches admin en un sprint de 25 min en fin de journée.",
       "Fixez votre heure exacte de fin aujourd’hui et tenez-la."
+    ],
+    "esT": "Fricción Zona Amarilla — Agrupa Mensajes y Protege un Bloque de 90 Min",
+    "esD": "Tu carga es manejable en cuanto detienes la fragmentación. Revisar mensajes en 2–3 ventanas al día reduce la fatiga mental a la mitad.",
+    "esS": "\"Estoy en bloque de concentración hasta las 14:30 cerrando el borrador; respondo mensajes justo al terminar.\"",
+    "esL": [
+      "Toma una pausa real de 10 minutos lejos de pantallas a mitad de la tarde.",
+      "Agrupa tareas administrativas menores en un sprint de 25 minutos al final del día.",
+      "Define tu hora exacta de salida hoy y respétala."
+    ],
+    "ptT": "Atrito Zona Amarela — Agrupe Mensagens e Proteja 1 Bloco de 90 Min",
+    "ptD": "Sua carga é administrável assim que para a fragmentação. Conferir mensagens em 2–3 janelas corta o cansaço mental pela metade.",
+    "ptS": "\"Estou em bloco de foco até 14h30 fechando o rascunho — respondo as mensagens logo em seguida.\"",
+    "ptL": [
+      "Faça uma pausa real de 10 minutos longe da tela e da mesa à tarde.",
+      "Junte pequenas tarefas administrativas em um sprint de 25 minutos no fim do dia.",
+      "Defina sua hora exata de parar hoje e honre esse limite."
     ]
   },
   "high": {
@@ -343,6 +455,22 @@
       "Protégez chaque matin un bloc de travail profond avant vos e-mails.",
       "Maintenez votre sas physique de 5 minutes en fin de journée.",
       "Faites un point hebdomadaire avant que le périmètre ne dérive."
+    ],
+    "esT": "Ritmo Sostenible Zona Verde — Fija tus Buenos Hábitos Actuales",
+    "esD": "Tus límites y ritmo sostienen una ejecución clara sin desborde de burnout. Mantén micropausas y tu señal de cierre.",
+    "esS": "\"Tengo margen para apoyar esto con claridad: confirmemos el entregable exacto y las fechas antes de empezar.\"",
+    "esL": [
+      "Sigue protegiendo un bloque matinal de foco profundo antes del correo.",
+      "Mantén una transición física de 5 minutos entre trabajo y vida personal.",
+      "Revisa tu carga semanalmente antes de que pequeños extras se acumulen."
+    ],
+    "ptT": "Ritmo Sustentável Zona Verde — Trave Seus Bons Hábitos Atuais",
+    "ptD": "Seus limites e cadência sustentam execução limpa sem transbordamento. Mantenha micropausas e sinal claro de fim de expediente.",
+    "ptS": "\"Tenho espaço para apoiar isso bem — vamos alinhar entregável exato e prazo logo no início.\"",
+    "ptL": [
+      "Continue protegendo um bloco matinal de trabalho profundo antes dos e-mails.",
+      "Mantenha uma transição física de 5 minutos entre trabalho e descanso.",
+      "Revise a carga semanalmente antes que pequenos acréscimos se somem."
     ]
   }
 };
@@ -357,7 +485,7 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
 
-  function locKey() { return ['ko', 'zh', 'ja', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
+  function locKey() { return ['ko', 'zh', 'ja', 'es', 'pt', 'de', 'fr'].indexOf(state.lang) !== -1 ? state.lang : 'en'; }
   function t(key) {
     return (UI[state.lang] && UI[state.lang][key]) || UI.en[key] || '';
   }

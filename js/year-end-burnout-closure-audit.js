@@ -171,16 +171,86 @@
     "stickyBtn": "燃え尽き診断 →"
   },
   "es": {
-    "title": "Auditoría de Agotamiento de Fin de Año | DopaBrain",
-    "heroTitle": "Auditoría de Agotamiento de Fin de Año",
-    "heroLead": "Cierra el año sin culpa eligiendo 3 entregas clave y posponiendo el resto a enero.",
-    "back": "← Wellness Lab"
+    "title": "Auditoría de Burnout de Fin de Año y Cierre de Ciclos | DopaBrain",
+    "metaDesc": "¿Llevas 11 meses de metas pendientes y cansancio a diciembre? Audita 5 fugas de agotamiento de fin de año en local y arma un plan de cierre en 3 puntos sin culpa.",
+    "kicker": "RECUPERACIÓN ESTACIONAL • AUDITORÍA DE FIN DE AÑO",
+    "heroTitle": "Auditoría de Burnout de Fin de Año y Cierre de Ciclos",
+    "heroLead": "¿Arrastras 11 meses de metas inconclusas y fatiga navideña hacia diciembre? Evalúa 5 fugas de desgaste estacional en local y cierra el año sin culpa con solo 3 prioridades.",
+    "chip1": "5 Fugas de Desgaste",
+    "chip2": "Cierre en 3 Hitos",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TU FATIGA DE FIN DE AÑO (1 = LIGERO, 5 = AGOTADO)",
+    "step1Title": "¿Qué está drenando más tu energía al cerrar el año?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Una meta inconclusa de 2026 que pospongo o suelto sin culpa (100% local):",
+    "ctaBtn": "Crear Mi Plan de Cierre Sin Culpa",
+    "resultBadge": "PASO 2 • TU HOJA DE RUTA SERENA DE CIERRE DE AÑO",
+    "noteTitle": "Ciclo Pospuesto o Liberado Conscientemente",
+    "meterLabel": "Margen de Recuperación Anual",
+    "scriptTitle": "Frase Cortés de Límite de Alcance en Diciembre",
+    "stepsTitle": "3 Pasos para Terminar el Año Descansado en Vez de Arrastrándote",
+    "stickyTitle": "¿Quieres revisar en 2 minutos tu nivel actual de burnout?",
+    "stickySub": "Haz el Test de Riesgo de Burnout gratis",
+    "stickyBtn": "Test de Burnout →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Auditoria de Esgotamento de Fim de Ano | DopaBrain",
-    "heroTitle": "Auditoria de Esgotamento de Fim de Ano",
-    "heroLead": "Feche o ano com leveza definindo 3 prioridades e adiando o resto sem culpa.",
-    "back": "← Wellness Lab"
+    "title": "Auditoria de Burnout de Fim de Ano e Fechamento de Ciclos | DopaBrain",
+    "metaDesc": "Arrastando 11 meses de metas pendentes e cansaço para dezembro? Audite 5 ralos de exaustão de fim de ano localmente e crie um fechamento leve em 3 itens.",
+    "kicker": "RECUPERAÇÃO SAZONAL • AUDITORIA DE FIM DE ANO",
+    "heroTitle": "Auditoria de Burnout de Fim de Ano e Fechamento de Ciclos",
+    "heroLead": "Carregando 11 meses de pendências e cansaço para dezembro? Avalie 5 ralos de energia sazonais no navegador e faça um fechamento de ano sem culpa em 3 prioridades.",
+    "chip1": "5 Ralos de Energia",
+    "chip2": "Fechamento em 3 Itens",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SUA FADIGA DE FIM DE ANO (1 = LEVE, 5 = ESGOTADO)",
+    "step1Title": "O que mais está drenando sua energia neste fechamento de ano?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Uma meta aberta de 2026 que adio para janeiro ou solto sem culpa (100% local):",
+    "ctaBtn": "Gerar Meu Plano de Fechamento Sem Culpa",
+    "resultBadge": "PASSO 2 • SEU ROTEIRO CALMO DE FECHAMENTO DE ANO",
+    "noteTitle": "Ciclo Adiado ou Liberado Conscientemente",
+    "meterLabel": "Margem de Recuperação Anual",
+    "scriptTitle": "Frase Educada de Limite de Escopo em Dezembro",
+    "stepsTitle": "3 Passos para Terminar o Ano Descansado em Vez de Exausto",
+    "stickyTitle": "Quer medir em 2 minutos a profundidade atual do seu burnout?",
+    "stickySub": "Faça o Teste de Risco de Burnout gratuito",
+    "stickyBtn": "Teste de Burnout →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Jahresend-Burnout & offene Punkte schuldfrei schließen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "自造12月31日死限——把原本可缓的普通项目当成不过年底就天塌的生死线",
     "ja": "架空の12/31締切 — 任意の案件を年内に終えないと大惨事になるかのように焦る",
     "de": "Künstliche 31.12.-Fristen — Optionale Projekte zu Lebens-Deadlines aufblasen",
-    "fr": "Fausses urgences du 31 déc. — Traiter des projets optionnels comme vitaux avant minuit"
+    "fr": "Fausses urgences du 31 déc. — Traiter des projets optionnels comme vitaux avant minuit",
+    "es": "Urgencia Artificial del 31 de Diciembre — Tratar proyectos opcionales como entregas de vida o muerte",
+    "pt": "Urgência Artificial de 31 de Dezembro — Tratar projetos opcionais como prazo de vida ou morte"
   },
   {
     "id": "social_event_pileup",
@@ -307,7 +379,9 @@
     "zh": "年末聚会日程扎堆——聚餐、置办与收尾工作叠满整周，零空白喘息晚间",
     "ja": "忘年会・用事の山積み — 会食や買い物・締切が連日重なり空白の夜がゼロ",
     "de": "Feiertags-Stau — Essen, Besorgungen & Deadlines ohne leere Abende stapeln",
-    "fr": "Empilement de sorties — Dîners, courses et bilans sans aucune soirée vide"
+    "fr": "Empilement de sorties — Dîners, courses et bilans sans aucune soirée vide",
+    "es": "Sobrecarga de Eventos — Apilar cenas, compras y cierres sin una sola noche libre",
+    "pt": "Sobrecarga de Confraternizações — Empilhar jantares, recados e prazos sem nenhuma noite livre"
   },
   {
     "id": "unclaimed_wins",
@@ -316,7 +390,9 @@
     "zh": "零庆祝自我抹除——死盯没完成的几件遗憾，却把今年10个真实收获全抹掉",
     "ja": "達成の無視 — できた10の成果を忘れ、未達成の数個だけを見て落ち込む",
     "de": "Null Würdigung — Nur verpasste Ziele sehen und 10 echte Erfolge streichen",
-    "fr": "Zéro célébration — Ne voir que les objectifs manqués en effaçant 10 vraies réussites"
+    "fr": "Zéro célébration — Ne voir que les objectifs manqués en effaçant 10 vraies réussites",
+    "es": "Cero Celebración — Mirar solo lo faltante borrando 10 logros reales del año",
+    "pt": "Zero Celebração — Olhar só o que faltou e apagar 10 vitórias reais do ano"
   },
   {
     "id": "short_daylight_dip",
@@ -325,7 +401,9 @@
     "zh": "黑夜漫长精力下滑——在全年日照最短的深冬，却要求自己像7月盛夏那样高效运转",
     "ja": "冬の日照低下 — 一年で最も暗い時期に真夏と同じ生産性を自分に要求してしまう",
     "de": "Winter-Tageslichttief — In dunkelsten Wochen Juli-Energie von sich verlangen",
-    "fr": "Creux hivernal — Exiger un rendement de plein mois de juillet au cœur de l’hiver"
+    "fr": "Creux hivernal — Exiger un rendement de plein mois de juillet au cœur de l’hiver",
+    "es": "Bajón de Luz Invernal — Exigirte energía de verano en las semanas con menos luz del año",
+    "pt": "Queda de Luz no Fim do Ano — Cobrar pique máximo quando cansaço e dias curtos pesam"
   },
   {
     "id": "open_inbox_carryover",
@@ -334,7 +412,9 @@
     "zh": "假期前没收干净消息——留着一堆半生不熟的待复事项拖着放假心里一直悬着",
     "ja": "休暇前の中途半端残し — 未決スレッドを抱えたまま休みに入りずっと気が休まらない",
     "de": "Offene Threads über die Pause — Halberledigtes mit in den Urlaub schleppen",
-    "fr": "Fils laissés ouverts — Partir en pause avec des demandes à moitié bouclées en suspens"
+    "fr": "Fils laissés ouverts — Partir en pause avec des demandes à moitié bouclées en suspens",
+    "es": "Pendientes Abiertos sin Límite — Dejar hilos a medias flotando durante el descanso",
+    "pt": "Fios Soltos nas Férias — Deixar demandas mal fechadas penduradas durante a folga"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Notez 5 vraies réussites de cette année avant d’écrire la moindre résolution.",
         "Bloquez 2 soirées entièrement libres cette semaine sans courses ni dîner."
       ]
+    },
+    "es": {
+      "T": "Desgaste Máximo de Diciembre — Reduce a 3 Cierres Esenciales y Protege 2 Noches Libres",
+      "D": "La investigación del efecto Zeigarnik muestra que las metas abiertas consumen RAM mental hasta recibir una decisión explícita: terminado, movido a enero o soltado. Cerrar ciclos intencionalmente supera a la multitarea frenética.",
+      "S": "\"Para entregar calidad en nuestras prioridades clave antes del receso, pasemos [tema] a la primera semana de enero: ¿el 8 de enero funciona?\"",
+      "L": [
+        "Elige solo 3 cierres imprescindibles de fin de año y reprograma explícitamente todo lo demás a enero.",
+        "Escribe 5 victorias reales de este año antes de redactar un solo propósito del próximo.",
+        "Agenda 2 noches completamente en blanco esta semana sin recados ni eventos."
+      ]
+    },
+    "pt": {
+      "T": "Exaustão de Pico em Dezembro — Corte para 3 Entregas Essenciais e 2 Noites Livres",
+      "D": "Pesquisas sobre o efeito Zeigarnik mostram que metas em aberto drenam RAM mental até ganharem uma decisão explícita: concluído, adiado para janeiro ou descartado. Fechar ciclos com intenção vence a correria.",
+      "S": "\"Para entregar nossas prioridades com qualidade antes do recesso, vamos mover o [item] para a primeira semana de janeiro — dia 8 funciona?\"",
+      "L": [
+        "Escolha apenas 3 entregas realmente essenciais e reprograme todo o resto de forma explícita para janeiro.",
+        "Anote 5 vitórias reais deste ano antes de escrever qualquer meta do próximo.",
+        "Bloqueie 2 noites totalmente livres esta semana, sem compras nem compromissos."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Déclinez avec douceur une sortie facultative peu nourrissante.",
         "Prenez 15 min de lumière du jour chaque matin."
       ]
+    },
+    "es": {
+      "T": "Ritmo Manejable — Asegura tu Límite de Descanso y Rescata 5 Logros",
+      "D": "Tu carga está al alcance; recortar compromisos opcionales protege tu energía intacta.",
+      "S": "\"Cierra 3 cosas bien, difiere el resto limpio y entra descansado al año nuevo.\"",
+      "L": [
+        "Configura temprano un mensaje claro de ausencia o horario de silencio.",
+        "Declina con afecto 1 reunión social que te aporte poca alegría.",
+        "Toma 15 minutos diarios de luz natural matinal para estabilizar el ánimo invernal."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo Administrável — Trave Seu Limite de Folga e Salve 5 Vitórias do Ano",
+      "D": "Sua carga é viável; podar compromissos opcionais mantém sua energia inteira.",
+      "S": "\"Feche 3 itens bem, adie o restante com clareza e entre descansado no ano novo.\"",
+      "L": [
+        "Programe cedo uma resposta clara de ausência ou horário silencioso.",
+        "Recuse com carinho 1 evento opcional que suga mais do que alegra.",
+        "Pegue 15 minutos de luz natural pela manhã para sustentar o humor."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Savourez des moments sans hâte avec les gens qui vous rechargent.",
         "Gardez la première semaine de janvier volontairement légère.",
         "Félicitez-vous d’avoir tenu bon toute l’année."
+      ]
+    },
+    "es": {
+      "T": "Ritmo Sereno de Fin de Año — Cerrando con Claridad y Descanso",
+      "D": "Estás cerrando el año con intención sin dejar que la urgencia artificial secuestre tu paz.",
+      "S": "\"Descansar es parte del oficio, no un premio tras quedar exhausto.\"",
+      "L": [
+        "Disfruta tiempo sin prisa con personas que de verdad te recargan.",
+        "Mantén ligera intencionadamente la primera semana de enero.",
+        "Celebra tu constancia a lo largo de todo el año."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo Sólido de Fim de Ano — Fechando com Clareza e Descanso",
+      "D": "Você fecha o ano com intenção, sem deixar urgência artificial roubar sua paz.",
+      "S": "\"Descanso faz parte do trabalho, não é prêmio só depois do esgotamento.\"",
+      "L": [
+        "Saboreie tempo sem pressa com quem realmente recarrega você.",
+        "Mantenha a primeira semana de janeiro propositalmente leve.",
+        "Celebre sua constância ao longo de todo o ano."
       ]
     }
   }

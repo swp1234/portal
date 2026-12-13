@@ -40,7 +40,7 @@
 
     function updateLocalizedLinks() {
         const lang = getActiveLinkLang();
-        document.querySelectorAll('.brand-story a[data-cta-surface], .hero-winner-card, .hub-card, #featured-grid .featured-card, #app-grid .app-card, #personalized-section .p-card').forEach(link => {
+        document.querySelectorAll('.brand-story a[data-cta-surface], .hero-winner-card, #whats-new-section a, .hub-card, #featured-grid .featured-card, #app-grid .app-card, #personalized-section .p-card').forEach(link => {
             localizeLinkElement(link, lang);
         });
     }
@@ -89,6 +89,7 @@
                         filterApps();
                         if (typeof renderBlog === 'function') renderBlog();
                         if (typeof window.updatePortalWinnerCards === 'function') window.updatePortalWinnerCards();
+                if (typeof window.renderPortalWhatsNew === 'function') window.renderPortalWhatsNew();
                         if (window.CountryContent && typeof window.CountryContent.renderRail === 'function') {
                             window.CountryContent.renderRail('#country-content-rail', { surface: 'portal_home' });
                         }
@@ -157,7 +158,7 @@
     let currentPage = 1;
     let filteredAppsCache = [];
     let totalFilteredApps = 0;
-    const FEATURED_IDS = ['stress-check', 'animal-personality', 'hsp-test', 'future-self'];
+    const FEATURED_IDS = ['stress-check', 'hsp-test', 'future-self', 'animal-personality', 'color-blindness', 'detox-timer'];
 
     // Initialize
     function init() {

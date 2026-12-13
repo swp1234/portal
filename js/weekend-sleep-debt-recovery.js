@@ -171,16 +171,86 @@
     "stickyBtn": "日曜安眠 →"
   },
   "es": {
-    "title": "Planificador contra el Jet Lag Social de Fin de Semana | DopaBrain",
-    "heroTitle": "Planificador contra el Jet Lag Social de Fin de Semana",
-    "heroLead": "Elimina el agotamiento del lunes manteniendo tu despertar dentro de +60–90 min.",
-    "back": "← Wellness Lab"
+    "title": "Planificador contra Jet Lag Social y Recuperación de Sueño | DopaBrain",
+    "metaDesc": "¿Duermes hasta mediodía el sábado y domingo pero llegas destrozado el lunes? Audita 5 hábitos de jet lag social en local y recupera sueño sin arruinar tu lunes.",
+    "kicker": "SALUD CIRCADIANA • JET LAG SOCIAL Y SUEÑO DE FIN DE SEMANA",
+    "heroTitle": "Planificador de Jet Lag Social y Sueño de Fin de Semana",
+    "heroLead": "¿Compensas la falta de sueño durmiendo hasta las 12 PM el domingo y el lunes no rindes? Evalúa 5 trampas circadianas en local y protege tu energía semanal.",
+    "chip1": "5 Trampas de Jet Lag",
+    "chip2": "Regla +90 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • REVISA TU DESFASE DE FIN DE SEMANA (1 = ESTABLE, 5 = +3H DESFASE)",
+    "step1Title": "¿Cuánto se aleja tu horario del fin de semana respecto al lunes?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Mi hora habitual entre semana y tope de +60–90 min en fin de semana (100% local):",
+    "ctaBtn": "Crear Mi Plan Contra Jet Lag Social",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE SUEÑO A PRUEBA DE LUNES",
+    "noteTitle": "Mi Ancla de Despertar en Fin de Semana",
+    "meterLabel": "Consistencia Circadiana",
+    "scriptTitle": "Regla Inteligente de Deuda de Sueño (Dormir Antes + Siesta Breve)",
+    "stepsTitle": "3 Reglas de Cronobiología para Borrar el Pesado Lunes",
+    "stickyTitle": "¿Necesitas ayuda para bajar luces 30 min antes el domingo?",
+    "stickySub": "Abre gratis Ruido Blanco y Lluvia para Dormir",
+    "stickyBtn": "Sueño Domingo →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Planejador contra Jet Lag Social de Fim de Semana | DopaBrain",
-    "heroTitle": "Planejador contra Jet Lag Social de Fim de Semana",
-    "heroLead": "Acabe com a ressaca de segunda ajustando o despertar em até +60–90 min.",
-    "back": "← Wellness Lab"
+    "title": "Planejador contra Jet Lag Social e Dívida de Sono | DopaBrain",
+    "metaDesc": "Dormindo até meio-dia no sábado e domingo e acordando destruído na segunda-feira? Audite 5 hábitos de jet lag social no navegador e proteja sua energia da semana.",
+    "kicker": "SAÚDE CIRCADIANA • JET LAG SOCIAL NO FIM DE SEMANA",
+    "heroTitle": "Planejador de Jet Lag Social e Sono de Fim de Semana",
+    "heroLead": "Compensa o cansaço dormindo até tarde no fim de semana e sofre toda segunda de manhã? Avalie 5 desvios circadianos localmente e ajuste sua recuperação.",
+    "chip1": "5 Armadilhas Circadianas",
+    "chip2": "Regra +90 Min",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • VERIFIQUE SEU DESVIO NO FIM DE SEMANA (1 = FIRME, 5 = +3H)",
+    "step1Title": "Quanto seu relógio de sábado e domingo descola da segunda-feira?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Meu horário útil de acordar e teto de +60–90 min no fim de semana (100% local):",
+    "ctaBtn": "Montar Meu Plano Anti-Jet Lag Social",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO À PROVA DE SEGUNDA-FEIRA",
+    "noteTitle": "Minha Âncora de Despertar no Fim de Semana",
+    "meterLabel": "Consistência Circadiana",
+    "scriptTitle": "Regra Inteligente de Dívida de Sono (Dormir Cedo + Soneca Curta)",
+    "stepsTitle": "3 Regras de Cronobiologia para Apagar a Ressaca da Segunda",
+    "stickyTitle": "Quer ajuda para desacelerar 30 min antes no domingo à noite?",
+    "stickySub": "Abra grátis Ruído Branco e Chuva",
+    "stickyBtn": "Sono de Domingo →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Social Jetlag & Schlafschuld am Wochenende sanft abbauen | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "周末赖床多睡3小时+——平时7点起、周六日十点半十一点起，相当于每周飞3个时区倒时差",
     "ja": "週末3時間以上の朝寝坊——平日7時起きなのに土日は10〜11時起きで時差3時間ぶんズレる",
     "de": "3 Std.+ Ausschlafen am Wochenende: 10–11 Uhr statt 7 Uhr (biologisch 3 Zeitzonen)",
-    "fr": "Grasse matinée de +3h : se lever à 10h–11h contre 7h en semaine (3 fuseaux horaires)"
+    "fr": "Grasse matinée de +3h : se lever à 10h–11h contre 7h en semaine (3 fuseaux horaires)",
+    "es": "Dormir 3 Horas Más en Fin de Semana — Despertar a las 10–11 AM tras levantarte a las 7 AM entre semana",
+    "pt": "Dormir 3 Horas a Mais — Acordar às 10–11h após acordar às 7h nos dias úteis"
   },
   {
     "id": "sunday_night_insomnia",
@@ -307,7 +379,9 @@
     "zh": "周日晚凌晨一点还瞪眼——因为周日早晨起太晚，晚上根本攒不够困意把周一拖垮",
     "ja": "日曜深夜1時まで眠れない——日曜の遅起きで夜の眠気が貯まらず月曜に寝不足が持ち越す",
     "de": "Sonntag um 1 Uhr nachts hellwach, weil spätes Aufstehen am Sonntag den Schlafdruck löscht",
-    "fr": "Insomnie le dimanche soir : impossible de dormir avant 1h à cause du réveil trop tardif"
+    "fr": "Insomnie le dimanche soir : impossible de dormir avant 1h à cause du réveil trop tardif",
+    "es": "Insomnio de Domingo por la Noche — Quedar despejado hasta la 1 AM por haber despertado tarde",
+    "pt": "Insônia de Domingo à Noite — Ficar ligado até 1h de segunda por ter acordado tarde"
   },
   {
     "id": "weekday_five_hour_burn",
@@ -316,7 +390,9 @@
     "zh": "工作日“睡眠饥荒”——周一到周五只睡5.5–6小时，指望周六一口气全补回来",
     "ja": "平日の睡眠飢餓——月〜金は5.5時間睡眠で耐え、土曜に一括返済しようとする",
     "de": "Werktags-Schlafhunger (5,5–6 Std. Mo–Fr) in der Hoffnung, Samstag alles aufzuholen",
-    "fr": "Privation en semaine (5h30–6h lun–ven) en comptant sur le samedi pour tout compenser"
+    "fr": "Privation en semaine (5h30–6h lun–ven) en comptant sur le samedi pour tout compenser",
+    "es": "Hambre de Sueño Lunes a Viernes — Dormir 5.5–6 h esperando que el sábado lo arregle todo",
+    "pt": "Fome de Sono Segunda a Sexta — Rodar com 5,5–6h achando que sábado resolve tudo"
   },
   {
     "id": "late_friday_binge",
@@ -325,7 +401,9 @@
     "zh": "周五周六熬夜到凌晨两点滑手机——入睡点比工作日硬生生推迟3小时以上",
     "ja": "週末深夜2時の夜更かし画面——金・土の夜に平日より3時間以上遅くまで起き続ける",
     "de": "Freitags & samstags bis 2 Uhr am Bildschirm (3 Std. später als werktags im Bett)",
-    "fr": "Veillée écrans jusqu’à 2h vendredi et samedi (+3h par rapport au coucher de semaine)"
+    "fr": "Veillée écrans jusqu’à 2h vendredi et samedi (+3h par rapport au coucher de semaine)",
+    "es": "Pantallas hasta las 2 AM Viernes y Sábado — Recorrer 3 horas la hora de acostarte",
+    "pt": "Telas até 2h Sexta e Sábado — Empurrar a hora de dormir em 3 horas no fim de semana"
   },
   {
     "id": "two_hour_sunday_nap",
@@ -334,7 +412,9 @@
     "zh": "周日下午四点睡2小时长午觉——直接把周日晚的天然睡意一扫而空",
     "ja": "日曜夕方の2時間昼寝——16時頃から2時間寝てしまい日曜夜の睡眠圧を使い果たす",
     "de": "Langer 2-Std.-Nap am Sonntagnachmittag um 16 Uhr löscht den abendlichen Schlafdruck",
-    "fr": "Sieste de 2h dimanche vers 16h qui annule la pression de sommeil du dimanche soir"
+    "fr": "Sieste de 2h dimanche vers 16h qui annule la pression de sommeil du dimanche soir",
+    "es": "Siesta Larga de Domingo — Dormir 2 horas a las 16:00 y borrar el sueño nocturno",
+    "pt": "Soneca Longa no Domingo — Dormir 2 horas às 16h e apagar o sono da noite"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Rembourser par une micro-sieste de 20–25 min avant 14h plutôt qu’en dormant jusqu’à midi",
         "Sortir à la lumière du matin dimanche et tamiser les lumières 60 min avant le coucher"
       ]
+    },
+    "es": {
+      "T": "Jet Lag Social Fuerte — Despierta dentro de +60–90 Min y Paga Deuda Antes",
+      "D": "El cronobiólogo Till Roenneberg acuñó \"jet lag social\" porque mover tu punto medio de sueño 3 horas cada fin de semana equivale biológicamente a volar 3 husos horarios cada viernes y regresar cada lunes.",
+      "S": "\"Despertar dentro de 90 minutos de mi alarma semanal, tomar 15 min de luz matinal y pagar sueño extra acostándome antes o con siesta de 25 min temprana.\"",
+      "L": [
+        "Limita el despertar de sábado y domingo a +60 o +90 minutos máximo sobre tu alarma semanal.",
+        "Repaga fatiga con una siesta breve de 20–25 min antes de las 14:00 en vez de dormir hasta mediodía.",
+        "Sal a la luz matinal el domingo y atenúa luces 60 min antes de dormir el domingo por la noche."
+      ]
+    },
+    "pt": {
+      "T": "Jet Lag Social Alto — Trave o Despertar em +60–90 Min e Pague Antes",
+      "D": "O cronobiologista Till Roenneberg criou o termo \"jet lag social\" porque deslocar o meio do sono em 3 horas todo fim de semana equivale biologicamente a cruzar 3 fusos na sexta e voltar na segunda.",
+      "S": "\"Acordar em até 90 min do alarme útil, pegar 15 min de luz matinal e pagar sono extra deitando mais cedo ou com soneca de 25 min cedo.\"",
+      "L": [
+        "Limite o despertar de sábado e domingo a no máximo +60 a +90 minutos do alarme semanal.",
+        "Pague o cansaço com soneca curta de 20–25 min antes das 14h em vez de dormir até meio-dia.",
+        "Pegue sol matinal no domingo e reduza luzes 60 min antes de deitar no domingo à noite."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Prendre 15 min de lumière naturelle dehors avant midi dimanche",
         "Éviter toute sieste après 14h30 le dimanche"
       ]
+    },
+    "es": {
+      "T": "Desfase Moderado — Ancla Luz de Domingo Mañana y Límite de Siesta 25 Min",
+      "D": "Un poco de flexibilidad el sábado funciona bien si el domingo por la mañana vuelve cerca de tu hora habitual.",
+      "S": "\"La luz de domingo por la mañana garantiza un lunes ligero.\"",
+      "L": [
+        "Despierta el domingo dentro de 60 minutos de tu horario laboral.",
+        "Toma 15 minutos de luz natural exterior antes del mediodía el domingo.",
+        "Evita siestas después de las 14:30 el domingo."
+      ]
+    },
+    "pt": {
+      "T": "Desvio Moderado — Ancore Luz de Domingo Cedo e Soneca Máxima de 25 Min",
+      "D": "Folga leve no sábado funciona bem quando o domingo de manhã volta perto do ritmo da semana.",
+      "S": "\"Luz da manhã de domingo garante uma segunda-feira leve.\"",
+      "L": [
+        "Acorde no domingo dentro de 60 minutos do horário útil.",
+        "Pegue 15 minutos de luz natural externa antes do meio-dia no domingo.",
+        "Evite cochilos após 14h30 no domingo."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Préserver 7h30+ de sommeil en semaine pour garder une dette proche de zéro",
         "Profiter de la lumière naturelle matinale toute la semaine",
         "Utiliser de courtes siestes de 20 min dès qu’un coup de recharge est utile"
+      ]
+    },
+    "es": {
+      "T": "Ritmo Circadiano Sólido — Energía Estable Toda la Semana",
+      "D": "Despertar a una hora consistente es uno de los mayores predictores de ánimo estable, salud metabólica y sueño fácil.",
+      "S": "\"Ritmo estable, lunes sin esfuerzo.\"",
+      "L": [
+        "Sigue cuidando 7.5+ horas entre semana para no acumular deuda.",
+        "Disfruta luz natural de mañana todos los días.",
+        "Usa siestas cortas de 20 min cuando necesites recuperación extra."
+      ]
+    },
+    "pt": {
+      "T": "Ritmo Circadiano Firme — Energia Estável da Semana ao Fim de Semana",
+      "D": "Horário constante de despertar é um dos maiores preditores de bom humor, metabolismo e sono fácil.",
+      "S": "\"Ritmo estável, segundas-feiras leves.\"",
+      "L": [
+        "Preserve 7,5h+ nos dias úteis para quase zerar dívida de sono.",
+        "Curta luz natural pela manhã a semana toda.",
+        "Use cochilos breves de 20 minutos quando precisar de fôlego extra."
       ]
     }
   }

@@ -171,16 +171,86 @@
     "stickyBtn": "ホテル安眠 →"
   },
   "es": {
-    "title": "Planificador de Jet Lag y Cambio Horario | DopaBrain",
-    "heroTitle": "Planificador de Jet Lag y Cambio Horario",
-    "heroLead": "Ajusta luz solar, comidas y límite de siesta el día 1 para reducir el jet lag.",
-    "back": "← Wellness Lab"
+    "title": "Planificador Circadiano de Jet Lag y Cambio de Huso Horario | DopaBrain",
+    "metaDesc": "¿Temes pasar 3 días aturdido y despertar a las 4 AM tras un vuelo internacional? Evalúa 5 multiplicadores de jet lag en local y organiza luz solar y comidas del Día 1.",
+    "kicker": "VIAJES DE HUSO HORARIO • LUZ Y MELATONINA",
+    "heroTitle": "Planificador Circadiano de Jet Lag y Cambio Horario",
+    "heroLead": "¿Quieres evitar 3 días de niebla mental y despertarte a las 4 AM en el hotel? Audita 5 multiplicadores de jet lag en tu navegador y ajusta luz y comidas desde el aterrizaje.",
+    "chip1": "5 Factores de Jet Lag",
+    "chip2": "Plan de Luz Solar",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASO 1 • MIDE LA INTENSIDAD DEL JET LAG (1 = SUAVE, 5 = INTENSO)",
+    "step1Title": "¿Qué factores del viaje exigirán más a tu reloj biológico?",
+    "step1Sub": "Todas tus respuestas permanecen 100% privadas en tu navegador local; ningún dato personal sale del dispositivo.",
+    "inputLabel": "Opcional: Hora local de desayuno y sol al aire libre en destino el Día 1 (100% local):",
+    "ctaBtn": "Crear Mi Plan Contra el Jet Lag",
+    "resultBadge": "PASO 2 • TU PROTOCOLO DE ADAPTACIÓN DE HUSO HORARIO",
+    "noteTitle": "Ancla de Luz y Comida Local Día 1",
+    "meterLabel": "Preparación de Adaptación Circadiana",
+    "scriptTitle": "Regla de Ritmo de Energía al Aterrizar",
+    "stepsTitle": "3 Pasos Comprobados para Reducir el Jet Lag a la Mitad",
+    "stickyTitle": "¿Duermes esta noche en una habitación de hotel ruidosa?",
+    "stickySub": "Abre gratis el Mezclador de Ruido Blanco para viajes",
+    "stickyBtn": "Sueño en Hotel →",
+    "skip": "Ir a la herramienta",
+    "back": "← Laboratorio de Bienestar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Guardar Tarjeta Resumen 1080×1920 (PNG)",
+    "copyBtn": "Copiar Guion",
+    "shareBtn": "Compartir Herramienta",
+    "faqTitle": "Preguntas Frecuentes",
+    "refTitle": "Marcos Psicológicos y Referencias",
+    "discTitle": "Aviso Editorial de Autorreflexión:",
+    "discText": "Este espacio interactivo es una herramienta educativa de autorreflexión y no sustituye diagnóstico clínico ni tratamiento médico.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos",
+    "copied": "¡Guion del plan copiado!",
+    "shared": "¡Enlace de la herramienta copiado!",
+    "savedCard": "¡Tarjeta PNG 1080×1920 guardada!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "pt": {
-    "title": "Planejador de Jet Lag e Fuso Horário | DopaBrain",
-    "heroTitle": "Planejador de Jet Lag e Fuso Horário",
-    "heroLead": "Alinhe luz natural, refeições e cochilos curtos para vencer o jet lag mais rápido.",
-    "back": "← Wellness Lab"
+    "title": "Planejador Circadiano de Jet Lag e Mudança de Fuso Horário | DopaBrain",
+    "metaDesc": "Receio de passar 3 dias grogue e acordar às 4h no hotel após voo internacional? Avalie 5 multiplicadores de jet lag localmente e organize luz solar e refeições do Dia 1.",
+    "kicker": "VIAGENS DE FUSO HORÁRIO • LUZ E MELATONINA",
+    "heroTitle": "Planejador Circadiano de Jet Lag e Mudança de Fuso",
+    "heroLead": "Quer evitar 3 dias de névoa mental e acordar às 4h da manhã após pousar? Audite 5 multiplicadores de jet lag no navegador e alinhe luz natural e refeições locais.",
+    "chip1": "5 Fatores de Jet Lag",
+    "chip2": "Plano de Luz Solar",
+    "chip3": "100% Privado (Local)",
+    "step1Badge": "PASSO 1 • MEÇA A INTENSIDADE DO JET LAG (1 = LEVE, 5 = INTENSO)",
+    "step1Title": "Quais fatores da viagem vão exigir mais do seu relógio biológico?",
+    "step1Sub": "Todas as suas respostas ficam 100% privadas no navegador local; nenhum dado pessoal sai do dispositivo.",
+    "inputLabel": "Opcional: Horário local do café e sol ao ar livre no destino no Dia 1 (100% local):",
+    "ctaBtn": "Montar Meu Plano Anti-Jet Lag",
+    "resultBadge": "PASSO 2 • SEU PROTOCOLO DE ADAPTAÇÃO DE FUSO",
+    "noteTitle": "Âncora de Luz e Refeição Local Dia 1",
+    "meterLabel": "Prontidão Circadiana de Adaptação",
+    "scriptTitle": "Regra de Ritmo de Energia na Chegada",
+    "stepsTitle": "3 Passos Comprovados para Cortar o Jet Lag pela Metade",
+    "stickyTitle": "Vai dormir hoje em um quarto de hotel barulhento ou estranho?",
+    "stickySub": "Abra grátis o Mixer de Ruído Branco para viagens",
+    "stickyBtn": "Sono em Hotel →",
+    "skip": "Ir para a ferramenta",
+    "back": "← Laboratório de Bem-Estar Mental",
+    "langLabel": "Idioma:",
+    "resetBtn": "Reiniciar",
+    "storyBtn": "Salvar Cartão Resumo 1080×1920 (PNG)",
+    "copyBtn": "Copiar Roteiro",
+    "shareBtn": "Compartilhar Ferramenta",
+    "faqTitle": "Perguntas Frequentes",
+    "refTitle": "Modelos Psicológicos e Referências",
+    "discTitle": "Nota Editorial de Autorreflexão:",
+    "discText": "Este espaço interativo é uma ferramenta educativa de autorreflexão e não substitui diagnóstico clínico ou tratamento médico.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos",
+    "copied": "Roteiro do plano copiado!",
+    "shared": "Link da ferramenta copiado!",
+    "savedCard": "Cartão PNG 1080×1920 salvo!",
+    "cardIdxLabel": "Índice",
+    "cardModeLabel": "Modo"
   },
   "de": {
     "title": "Jetlag & Zeitzonenwechsel: Licht- & Schlaf-Planer | DopaBrain",
@@ -298,7 +368,9 @@
     "zh": "向东跨越5+个时区飞行——往东飞必须硬提前睡觉，通常比往西飞更折磨人",
     "ja": "東向き5時間以上の移動——就寝を早める必要がある東向きフライトは西向きより順応が難しい",
     "de": "Ostflug mit 5+ Std. Zeitunterschied zwingt zu früherem Schlaf (härter als Westflug)",
-    "fr": "Vol vers l’est (+5h) qui oblige à s’endormir plus tôt, plus exigeant que vers l’ouest"
+    "fr": "Vol vers l’est (+5h) qui oblige à s’endormir plus tôt, plus exigeant que vers l’ouest",
+    "es": "Salto de 5+ Horas al Este — Volar hacia el este obliga a dormir antes (cuesta más que al oeste)",
+    "pt": "Salto de 5+ Horas para o Leste — Voar para leste exige dormir antes (mais duro que ir a oeste)"
   },
   {
     "id": "redeye_deficit",
@@ -307,7 +379,9 @@
     "zh": "红眼航班缺觉硬扛——在直立窄座椅只打盹不到3小时，直接迎着目的地早高峰落地",
     "ja": "深夜便の睡眠不足——機内の座席で3時間未満しか眠れず現地の朝へ到着する",
     "de": "Nachtflug-Schlafmangel: mit <3 Std. Sitz-Schlaf direkt in den lokalen Morgen landen",
-    "fr": "Vol de nuit avec moins de 3h de sommeil avant d’atterrir au petit matin local"
+    "fr": "Vol de nuit avec moins de 3h de sommeil avant d’atterrir au petit matin local",
+    "es": "Vuelo Nocturno Sin Dormir — Llegar con menos de 3 horas de descanso sentado",
+    "pt": "Voo Noturno Sem Dormir — Pousar com menos de 3 horas de sono na cabine"
   },
   {
     "id": "in_flight_alcohol",
@@ -316,7 +390,9 @@
     "zh": "高空机舱干燥脱水与酒精/乱喝咖啡——干空气加酒水打碎本来就珍贵的片刻微睡眠",
     "ja": "機内の乾燥とアルコール・無計画なカフェイン——貴重な浅い眠りをさらに分断する",
     "de": "Trockene Kabinenluft, Alkohol oder falsch getimtes Koffein an Bord",
-    "fr": "Déshydratation en cabine, alcool ou caféine décalée durant le vol"
+    "fr": "Déshydratation en cabine, alcool ou caféine décalée durant le vol",
+    "es": "Deshidratación y Alcohol en Cabina — Aire seco, copas o cafeína a destiempo en vuelo",
+    "pt": "Desidratação e Álcool a Bordo — Ar seco, bebidas ou cafeína fora de hora no voo"
   },
   {
     "id": "hotel_nap_trap",
@@ -325,7 +401,9 @@
     "zh": "落地当地时间下午4点扑进酒店床狂睡3小时——半夜2点直接在异国清醒到底",
     "ja": "到着初日の16時にホテルで3時間爆睡——現地の真夜中2時に完全に目が冴えてしまう",
     "de": "Um 16 Uhr Ortszeit im Hotel für 3 Std. wegknicken und um 2 Uhr nachts hellwach sein",
-    "fr": "S’effondrer pour une sieste de 3h à 16h à l’hôtel et rester éveillé toute la nuit locale"
+    "fr": "S’effondrer pour une sieste de 3h à 16h à l’hôtel et rester éveillé toute la nuit locale",
+    "es": "Siesta Larga de Desplome — Dormir 3 horas en el hotel a las 16:00 hora local",
+    "pt": "Soneca Longa ao Chegar — Desabar 3 horas no hotel às 16h no horário local"
   },
   {
     "id": "indoor_arrival",
@@ -334,7 +412,9 @@
     "zh": "抵达首日闷在昏暗会议室或酒店里零户外阳光——错失最重要生物钟重校准信号",
     "ja": "到着初日に日光を浴びず暗いホテルや会議室に籠もりきりになる",
     "de": "Am Tag 1 im halbdunklen Hotel oder Tagungsraum bleiben statt echtes Tageslicht zu tanken",
-    "fr": "Rester enfermé sous lumière artificielle le Jour 1 sans capter la lumière extérieure"
+    "fr": "Rester enfermé sous lumière artificielle le Jour 1 sans capter la lumière extérieure",
+    "es": "Cero Luz Exterior — Quedarse dentro de salas oscuras o el hotel todo el Día 1",
+    "pt": "Zero Luz Natural — Ficar dentro de hotéis ou salas escuras o Dia 1 inteiro"
   }
 ];
 
@@ -399,6 +479,26 @@
         "Prendre 20–30 min de soleil dehors le Jour 1 (lumière du matin vers l’est ; fin d’après-midi vers l’ouest)",
         "Si épuisé à l’arrivée, faire UNE seule sieste de 20–25 min avant 14h puis tenir jusqu’à 21h30 heure locale"
       ]
+    },
+    "es": {
+      "T": "Cambio Fuerte de Huso — Luz Solar Exterior + Tope Estricto de Siesta de 25 Min",
+      "D": "El reloj circadiano avanza ~1 hora diaria por sí solo, pero la luz solar estratégica y horarios locales de comida duplican la adaptación. Evitar una siesta larga al llegar es la clave #1 para dormir la Noche 1.",
+      "S": "\"Desde hoy vivo en hora local: sol exterior por la mañana, caminata suave y ninguna siesta mayor a 25 minutos.\"",
+      "L": [
+        "Cambia reloj y celular a la hora de destino apenas subas al avión.",
+        "Toma 20–30 minutos de luz solar directa el Día 1 (luz matinal si volaste al este; luz de tarde si volaste al oeste).",
+        "Si llegas agotado, haz UNA siesta breve de 20–25 min antes de las 14:00 —nunca de 2+ horas— y aguanta hasta las 21:30 locales."
+      ]
+    },
+    "pt": {
+      "T": "Mudança Pesada de Fuso — Luz Solar Externa + Teto Rígido de Soneca de 25 Min",
+      "D": "Relógios biológicos mudam ~1h/dia sozinhos, mas luz solar estratégica e horários locais de refeição dobram a velocidade. Evitar soneca de 3 horas na chegada é o segredo #1 da Noite 1.",
+      "S": "\"Hoje vivo no horário local já no pouso: sol fora de casa pela manhã, movimento leve e zero soneca acima de 25 minutos.\"",
+      "L": [
+        "Mude relógio e celular para o horário do destino no instante em que embarcar.",
+        "Pegue 20–30 minutos de luz solar externa no Dia 1 (luz da manhã ao voar a leste; fim da tarde ao voar a oeste).",
+        "Se exausto, tire UMA soneca rápida de 20–25 min antes das 14h — nunca 2h+ — e segure até 21h30 locais."
+      ]
     }
   },
   "mid": {
@@ -461,6 +561,26 @@
         "Prendre un petit-déjeuner léger (protéines + fruit) à l’heure locale du matin",
         "Fermer les rideaux la nuit à l’hôtel puis ouvrir grand dès le réveil local"
       ]
+    },
+    "es": {
+      "T": "Cambio Moderado — Alinea Comidas Locales e Hidrátate Temprano",
+      "D": "Tu viaje cruza una brecha manejable. Sincronizar desayuno/cena al horario local y salir al aire libre ajusta los relojes periféricos en 48 horas.",
+      "S": "\"La luz solar y las comidas en horario local sincronizan mi cuerpo con suavidad.\"",
+      "L": [
+        "Bebe agua constante en el vuelo y evita el alcohol a bordo.",
+        "Desayuna a la hora local de la mañana aunque sea algo ligero (proteína + fruta).",
+        "Cierra persianas de noche y ábrelas de par en par apenas despiertes."
+      ]
+    },
+    "pt": {
+      "T": "Mudança Moderada — Alinhe Refeições Locais e Hidrate-se Cedo",
+      "D": "Sua viagem cruza uma diferença administrável. Sincronizar café/jantar e sair à luz externa ajusta os relógios periféricos em 48 horas.",
+      "S": "\"Luz local e refeições na hora certa puxam meu corpo para o fuso sem trancos.\"",
+      "L": [
+        "Beba água regularmente no voo e pule álcool a bordo.",
+        "Tome café da manhã no horário local mesmo que seja leve (proteína + fruta).",
+        "Feche cortinas à noite e abra tudo assim que acordar no horário local."
+      ]
     }
   },
   "high": {
@@ -522,6 +642,26 @@
         "Marcher 15 min dehors après le check-in pour chasser la raideur du vol",
         "Garder la caféine avant 14h heure locale",
         "Prévoir bouchons d’oreilles ou pluie douce pour les bruits d’hôtel"
+      ]
+    },
+    "es": {
+      "T": "Salto Ligero de Huso — Cuida Hidratación y Sueño en el Hotel",
+      "D": "Un cambio pequeño apenas altera tu reloj maestro. Mantén tu cierre habitual y disfruta el viaje con energía.",
+      "S": "\"Buena hidratación, caminata al sol al llegar y a disfrutar la nueva ciudad.\"",
+      "L": [
+        "Camina 15 minutos al aire libre tras el check-in para sacudir el vuelo.",
+        "Deja la cafeína antes de las 14:00 hora local.",
+        "Lleva tapones o sonido suave de lluvia para cuartos de hotel desconocidos."
+      ]
+    },
+    "pt": {
+      "T": "Salto Leve de Fuso — Proteja Hidratação e Sono no Hotel",
+      "D": "Pequena mudança mal perturba seu relógio central. Mantenha seu ritual noturno e aproveite com energia.",
+      "S": "\"Hidratar bem, caminhar ao sol após o check-in e curtir a cidade.\"",
+      "L": [
+        "Caminhe 15 minutos ao ar livre após deixar as malas para soltar o corpo.",
+        "Pare a cafeína antes das 14h no horário local.",
+        "Leve tampões ou som calmo de chuva para quartos de hotel barulhentos."
       ]
     }
   }
