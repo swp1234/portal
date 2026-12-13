@@ -325,6 +325,21 @@
     tr: '1080×1920 Hikaye Kartı Kaydet (PNG)'
   };
 
+  var SAVED_LABELS = {
+    en: '✓ Story Card Saved!',
+    ko: '✓ 스토리 카드 저장 완료!',
+    zh: '✓ 分享卡片已保存！',
+    ja: '✓ ストーリーカード保存完了!',
+    es: '✓ ¡Tarjeta guardada!',
+    pt: '✓ Cartão salvo!',
+    de: '✓ Story-Karte gespeichert!',
+    fr: '✓ Carte enregistrée !',
+    ru: '✓ Карточка сохранена!',
+    hi: '✓ स्टोरी कार्ड सेव हो गया!',
+    id: '✓ Kartu tersimpan!',
+    tr: '✓ Hikaye Kartı Kaydedildi!'
+  };
+
   var TAKEAWAY_LABELS = {
     en: 'KEY TAKEAWAY',
     ko: '핵심 요약',
@@ -603,6 +618,7 @@
       var apDesc = getText('resultCharacteristics') || apSub;
       var apEmoji = getText('resultAnimalIcon') || '🦊';
       return Object.assign(base, {
+        footerUrl: 'dopabrain.com/animal-personality/',
         emoji: apEmoji,
         accent: '#10b981',
         accent2: '#6366f1',
@@ -616,6 +632,132 @@
         takeaway: apDesc
       });
     }
+    if (slug === 'love-language') {
+      var llTitle = getText('resultTitle') || h1 || 'Love Language Profile';
+      var llPrimary = getText('resultPrimaryLabel') || 'Primary Love Language';
+      var llDesc = getText('resultDesc') || 'Emotional connection & affection preference snapshot.';
+      var llAdvice = getText('resultAdvice') || llDesc;
+      var llEmoji = getText('resultIcon') || '💝';
+      return Object.assign(base, {
+        badge: llPrimary.toUpperCase(),
+        footerUrl: 'dopabrain.com/love-language/',
+        emoji: llEmoji,
+        accent: '#ec4899',
+        accent2: '#8b5cf6',
+        headline: llTitle,
+        subtitle: llDesc,
+        metrics: [
+          { label: 'Affection Clarity', pct: 90, valueText: 'Primary', color: '#ec4899' },
+          { label: 'Connection Sync', pct: 85, valueText: 'Active', color: '#a855f7' }
+        ],
+        takeaway: llAdvice
+      });
+    }
+    if (slug === 'toxic-trait') {
+      var ttTitle = getText('resultTitle') || h1 || 'Shadow Trait Profile';
+      var ttIntro = getText('verdictIntro') || 'Behavioral blind-spot & boundary snapshot.';
+      var ttDesc = getText('resultDesc') || ttIntro;
+      var ttEmoji = getText('resultEmoji') || '⚖️';
+      return Object.assign(base, {
+        footerUrl: 'dopabrain.com/toxic-trait/',
+        emoji: ttEmoji,
+        accent: '#a855f7',
+        accent2: '#f43f5e',
+        headline: ttTitle,
+        subtitle: ttIntro,
+        metrics: [
+          { label: 'Pattern Awareness', pct: 88, valueText: 'Mapped', color: '#a855f7' },
+          { label: 'Boundary Shift', pct: 84, valueText: 'Ready', color: '#f43f5e' }
+        ],
+        takeaway: ttDesc
+      });
+    }
+    if (slug === 'love-frequency') {
+      var lfTitle = getText('result-title') || getText('result-name') || h1 || 'Love Resonance';
+      var lfFreq = getText('freq-value') || '528 Hz';
+      var lfDesc = getText('result-desc') || getText('result-subtitle') || 'Harmonic emotional compatibility frequency.';
+      var lfTip = getText('result-tip') || lfDesc;
+      var lfEmoji = getText('result-emoji') || '💓';
+      return Object.assign(base, {
+        footerUrl: 'dopabrain.com/love-frequency/',
+        emoji: lfEmoji,
+        accent: '#ec4899',
+        accent2: '#06b6d4',
+        headline: lfTitle,
+        subtitle: lfFreq + ' · ' + (getText('result-subtitle') || lfDesc),
+        metrics: [
+          { label: 'Resonance Hz', pct: 92, valueText: lfFreq, color: '#ec4899' },
+          { label: 'Acoustic Calm', pct: 86, valueText: 'Active', color: '#06b6d4' }
+        ],
+        takeaway: lfTip
+      });
+    }
+    if (slug === 'name-match') {
+      var nmNames = getText('result-names') || h1 || 'Name Chemistry';
+      var nmScore = getText('score-number') || '85%';
+      var nmLabel = getText('score-label') || 'Compatibility Resonance';
+      var nmDesc = getText('score-desc') || 'Symbolic harmonic compatibility snapshot.';
+      return Object.assign(base, {
+        footerUrl: 'dopabrain.com/name-match/',
+        emoji: '💘',
+        accent: '#f43f5e',
+        accent2: '#f59e0b',
+        headline: nmNames,
+        subtitle: nmLabel,
+        metrics: [
+          { label: 'Harmony Index', pct: Math.max(15, parsePct(nmScore) || 85), valueText: /%/.test(nmScore) ? nmScore : (nmScore + '%'), color: '#f43f5e' },
+          { label: 'Signal Match', pct: 84, valueText: nmLabel.slice(0, 18), color: '#f59e0b' }
+        ],
+        takeaway: nmDesc
+      });
+    }
+    if (slug === 'would-you-rather') {
+      var wyrDesc = getText('summary-desc') || 'Personal dilemma & value-tradeoff snapshot.';
+      var wyrStats = getText('summary-stats') || 'Decision style mapped locally.';
+      return Object.assign(base, {
+        footerUrl: 'dopabrain.com/would-you-rather/',
+        emoji: '🤔',
+        accent: '#6366f1',
+        accent2: '#ec4899',
+        headline: h1.trim() || 'Would You Rather',
+        subtitle: wyrDesc,
+        metrics: [
+          { label: 'Choice Profile', pct: 90, valueText: 'Complete', color: '#6366f1' },
+          { label: 'Decision Lens', pct: 85, valueText: 'Mapped', color: '#ec4899' }
+        ],
+        takeaway: wyrStats
+      });
+    }
+    if (slug === 'life-in-numbers') {
+      var linAge = getText('age-summary') || 'Perspective timeline across days, breaths & seasons.';
+      var statEls = document.querySelectorAll('.stat-card, .number-card, .stat-item');
+      var linMetrics = [];
+      for (var lnIdx = 0; lnIdx < statEls.length && linMetrics.length < 3; lnIdx++) {
+        var cardText = (statEls[lnIdx].textContent || '').replace(/\s+/g, ' ').trim();
+        if (cardText) {
+          linMetrics.push({
+            label: cardText.slice(0, 26),
+            pct: 88 - linMetrics.length * 8,
+            valueText: 'Logged',
+            color: ['#0ea5e9', '#10b981', '#8b5cf6'][linMetrics.length]
+          });
+        }
+      }
+      if (!linMetrics.length) {
+        linMetrics.push({ label: 'Life Milestones', pct: 90, valueText: 'Active', color: '#0ea5e9' });
+        linMetrics.push({ label: 'Present Awareness', pct: 85, valueText: 'Mindful', color: '#10b981' });
+      }
+      return Object.assign(base, {
+        footerUrl: 'dopabrain.com/life-in-numbers/',
+        emoji: '⏳',
+        accent: '#0ea5e9',
+        accent2: '#10b981',
+        headline: h1.trim() || 'Life in Numbers',
+        subtitle: linAge,
+        metrics: linMetrics,
+        takeaway: linAge
+      });
+    }
     return Object.assign(base, {
       emoji: '✨',
       headline: getText('verdictTitle') || h1,
@@ -624,13 +766,32 @@
   }
 
   function autoBind() {
+    function getLang() {
+      return (document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
+    }
+
+    ['btn-story-card', 'story-card-btn'].forEach(function (altId) {
+      var altBtn = document.getElementById(altId);
+      if (!altBtn || altBtn.dataset.storyLabelBound === '1') return;
+      altBtn.dataset.storyLabelBound = '1';
+      var syncAlt = function () {
+        var l = getLang();
+        altBtn.textContent = BTN_LABELS[l] || BTN_LABELS.en;
+      };
+      syncAlt();
+      if (typeof MutationObserver === 'function') {
+        new MutationObserver(syncAlt).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      }
+    });
+
     var btn = document.getElementById('storyCardBtn');
     if (!btn || btn.dataset.storyBound === '1') return;
     btn.dataset.storyBound = '1';
     var slug = btn.getAttribute('data-story-tool') || 'dopabrain-tool';
+    var resetTimer = null;
 
     function syncLabel() {
-      var lang = (document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
+      var lang = getLang();
       btn.textContent = BTN_LABELS[lang] || BTN_LABELS.en;
     }
     syncLabel();
@@ -641,7 +802,12 @@
     }
 
     btn.addEventListener('click', function () {
-      downloadStoryCard(extractToolPayload(slug));
+      if (downloadStoryCard(extractToolPayload(slug))) {
+        var lang = getLang();
+        btn.textContent = SAVED_LABELS[lang] || SAVED_LABELS.en;
+        if (resetTimer) clearTimeout(resetTimer);
+        resetTimer = setTimeout(syncLabel, 2200);
+      }
     });
   }
 
