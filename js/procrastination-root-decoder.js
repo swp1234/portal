@@ -207,14 +207,216 @@
       bridgeDopaTitle: 'Protocole Reset Dopamine', bridgeDopaDesc: 'Passez du scroll rapide à une concentration durable.',
       stickyTitle: 'Prêt pour un bloc de flow de 25 minutes ?', stickySub: 'Lancez notre minuteur Pomodoro sans distraction', stickyBtn: 'Minuteur Pomodoro →',
       privacy: 'Confidentialité', terms: 'Conditions'
+    },
+    es: {
+      "title": "Decodificador de Procrastinación y Sprint 5 Min | DopaBrain",
+      "metaDesc": "Decodificador gratuito en 12 idiomas de causas emocionales de procrastinación y temporizador de micro-sprint de 5 minutos.",
+      "skip": "Ir al decodificador",
+      "back": "← Catálogo de herramientas",
+      "langLabel": "Idioma:",
+      "kicker": "INICIADOR DE TAREAS POR REGULACIÓN EMOCIONAL",
+      "heroTitle": "Decodificador de Procrastinación y Sprint 5 Min",
+      "heroLead": "La procrastinación casi nunca es pereza: es fricción emocional. Identifica el bloqueo detrás de tu tarea y rompe la inercia con un micro-sprint de 5 minutos sin presión.",
+      "chip1": "4 Raíces Emocionales",
+      "chip2": "Temporizador Micro-Sprint 5 Min",
+      "chip3": "100% Privado (Local)",
+      "step1Badge": "PASO 1 • NOMBRA LA TAREA EVITADA",
+      "step1Title": "¿Qué tarea se siente extrañamente pesada de empezar?",
+      "step1Sub": "Elige un preset rápido o escribe tu tarea privada (jamás sale de tu navegador).",
+      "taskLabel": "Tarea que estás postergando (opcional):",
+      "placeholder": "Ejemplo: Responder un correo difícil / empezar la primera diapositiva",
+      "step2Badge": "PASO 2 • IDENTIFICA EL BLOQUEO EMOCIONAL",
+      "step2Title": "¿Qué fricción sientes más real ahora mismo?",
+      "step2Sub": "Emparejar la táctica correcta con la raíz emocional elimina la resistencia de inmediato.",
+      "decodeBtn": "Crear Micro-Plan 5 Min",
+      "resetBtn": "Reiniciar",
+      "resultBadge": "PASO 3 • PROTOCOLO DE ARRANQUE SIN FRICCIÓN",
+      "targetTaskTitle": "Micro-Objetivo Activo",
+      "timerBadge": "MICRO-SPRINT REGLA DE LOS 5 MINUTOS",
+      "sprintReady": "Tienes permiso total para parar tras 5 minutos. Solo abre el archivo y haz el gesto mínimo.",
+      "sprintStart": "Iniciar Sprint 5 Min",
+      "sprintPause": "Pausar Sprint",
+      "sprintReset": "Reiniciar Reloj",
+      "sprintRunning": "¡Sprint activo! Olvida la perfección: enfócate solo en avanzar mínimo hasta que suene.",
+      "sprintDone": "¡Barrera de 5 minutos rota! Puedes parar sin culpa o seguir el impulso con un bloque Pomodoro.",
+      "stepsTitle": "3 Pasos Micro para Desbloquear",
+      "storyBtn": "Guardar Tarjeta 1080×1920 (PNG)",
+      "copyBtn": "Copiar Micro-Plan",
+      "shareBtn": "Compartir Herramienta",
+      "copied": "¡Micro-plan copiado al portapapeles!",
+      "cardSaved": "¡Tarjeta 1080×1920 descargada!",
+      "defaultTask": "Escribir un primer borrador imperfecto durante 5 minutos",
+      "presets": [
+        "Responder un correo o mensaje pendiente",
+        "Empezar un informe o presentación",
+        "Ordenar facturas o trámites pendientes",
+        "Estudiar un capítulo denso o corregir un error"
+      ],
+      "roots": {
+        "perfectionism": [
+          "🎯 Perfeccionismo y Miedo al Juicio",
+          "Esperas a hacerlo impecable, haciendo que empezar se sienta arriesgado.",
+          "Bloqueo Perfeccionista → Borrador Feo Intencional",
+          "Baja el listón a una Versión 0.1 deliberadamente mala para silenciar al crítico interno.",
+          [
+            "Escribe 3 puntos desordenados sin corregir ni editar durante 5 minutos.",
+            "Recuérdate: un borrador torpe vence a una obra maestra invisible.",
+            "Fija un tope de 5 minutos para que tu cerebro deje de verlo como un examen final."
+          ]
+        ],
+        "overwhelm": [
+          "🌊 Saturación por Magnitud",
+          "La tarea se ve enorme e interminable y dispara parálisis de amenaza.",
+          "Parálisis por Magnitud → Aislamiento del 1%",
+          "Reduce todo el proyecto a una sola micro-porción visible de 3 minutos.",
+          [
+            "Oculta el resto de pasos excepto abrir el documento y redactar la línea #1.",
+            "Cierra pestañas sin relación para liberar memoria de trabajo.",
+            "Trata estos 5 minutos solo como preparación, no como entrega final."
+          ]
+        ],
+        "vague": [
+          "🌫️ Primer Paso Físico Poco Claro",
+          "Conoces la meta general, pero tu cerebro no visualiza el primer clic concreto.",
+          "Niebla de Ambigüedad → Primer Verbo Físico",
+          "Sustituye etiquetas abstractas (“Trabajar en proyecto”) por una acción física exacta.",
+          [
+            "Define el verbo exacto: “Abrir archivo X y anotar 3 subtítulos”.",
+            "Dedica 2 minutos a responder solo UNA pregunta pendiente.",
+            "Deja una nota breve en el minuto 5 para retomar luego sin esfuerzo."
+          ]
+        ],
+        "low_energy": [
+          "🔋 Baja Energía / Déficit de Dopamina",
+          "La tarea se siente plana frente a la estimulación rápida del móvil.",
+          "Fricción Dopaminérgica → Arranque de Bajo Estímulo",
+          "Une un ancla física simple con impulso libre de culpa.",
+          [
+            "Deja el teléfono en otra habitación solo durante 5 minutos.",
+            "Pon ruido marrón o sonido ambiental estable para suavizar el arranque.",
+            "Empieza por la subtarea mecánica más fácil (formato, índice o nombres) para activar inercia."
+          ]
+        ]
+      },
+      "bridgePomoTitle": "Temporizador Pomodoro",
+      "bridgePomoDesc": "Mantén el impulso con un bloque limpio de 25 minutos de enfoque profundo.",
+      "bridgeCogTitle": "Calculadora de Carga Cognitiva",
+      "bridgeCogDesc": "Comprueba si los bucles abiertos y la saturación mental generan el bloqueo.",
+      "bridgeDopaTitle": "Protocolo Reset de Dopamina",
+      "bridgeDopaDesc": "Cambia de estímulos rápidos de pantalla al enfoque sostenible en tareas reales.",
+      "stickyTitle": "¿Listo para un bloque de flujo de 25 min?",
+      "stickySub": "Abre nuestro temporizador Pomodoro libre de distracciones",
+      "stickyBtn": "Reloj Pomodoro →",
+      "privacy": "Privacidad",
+      "terms": "Términos"
+    },
+    pt: {
+      "title": "Decodificador de Procrastinação e Sprint 5 Min | DopaBrain",
+      "metaDesc": "Decodificador gratuito em 12 idiomas das causas emocionais da procrastinação e cronômetro de micro-sprint de 5 minutos.",
+      "skip": "Ir para o decodificador",
+      "back": "← Catálogo de Ferramentas",
+      "langLabel": "Idioma:",
+      "kicker": "INICIADOR DE TAREFAS POR REGULAÇÃO EMOCIONAL",
+      "heroTitle": "Decodificador de Procrastinação e Sprint 5 Min",
+      "heroLead": "Procrastinação raramente é preguiça: é atrito emocional. Descubra o bloqueio por trás da tarefa evitada e quebre a inércia com um micro-sprint leve de 5 minutos.",
+      "chip1": "4 Raízes Emocionais",
+      "chip2": "Cronômetro Micro-Sprint 5 Min",
+      "chip3": "100% Privado (Local)",
+      "step1Badge": "PASSO 1 • NOMEIE A TAREFA EVITADA",
+      "step1Title": "Qual tarefa parece estranhamente pesada para começar?",
+      "step1Sub": "Escolha um exemplo rápido ou digite sua tarefa privada (nunca sai do navegador).",
+      "taskLabel": "Tarefa que você está adiando (opcional):",
+      "placeholder": "Exemplo: Responder um e-mail difícil / abrir o primeiro slide",
+      "step2Badge": "PASSO 2 • IDENTIFIQUE O BLOQUEIO EMOCIONAL",
+      "step2Title": "Qual atrito parece mais verdadeiro agora?",
+      "step2Sub": "Combinar a tática certa com a raiz emocional reduz a resistência na hora.",
+      "decodeBtn": "Criar Micro-Plano 5 Min",
+      "resetBtn": "Redefinir",
+      "resultBadge": "PASSO 3 • PROTOCOLO DE PARTIDA SEM ATRITO",
+      "targetTaskTitle": "Micro-Alvo Ativo",
+      "timerBadge": "MICRO-SPRINT REGRA DOS 5 MINUTOS",
+      "sprintReady": "Você tem permissão total para parar após 5 minutos. Só abra o arquivo e faça a menor ação inicial.",
+      "sprintStart": "Iniciar Sprint 5 Min",
+      "sprintPause": "Pausar Sprint",
+      "sprintReset": "Zerar Cronômetro",
+      "sprintRunning": "Sprint ativo! Esqueça a qualidade: foque só em um avanço mínimo até o alerta tocar.",
+      "sprintDone": "Barreira dos 5 minutos quebrada! Pare sem culpa ou aproveite o embalo em um bloco Pomodoro.",
+      "stepsTitle": "3 Micro-Passos de Desbloqueio",
+      "storyBtn": "Salvar Cartão 1080×1920 (PNG)",
+      "copyBtn": "Copiar Micro-Plano",
+      "shareBtn": "Compartilhar Ferramenta",
+      "copied": "Micro-plano copiado para a área de transferência!",
+      "cardSaved": "Cartão 1080×1920 baixado!",
+      "defaultTask": "Escrever um primeiro rascunho imperfeito por 5 minutos",
+      "presets": [
+        "Responder um e-mail ou mensagem atrasada",
+        "Começar um relatório ou apresentação",
+        "Organizar finanças ou burocracias",
+        "Estudar um capítulo denso ou corrigir um erro"
+      ],
+      "roots": {
+        "perfectionism": [
+          "🎯 Perfeccionismo e Medo de Julgamento",
+          "Você espera fazer impecavelmente, tornando o início ameaçador.",
+          "Paralisia Perfeccionista → Rascunho Imperfeito Proposital",
+          "Baixe a régua para uma Versão 0.1 propositalmente ruim e desligue o crítico interno.",
+          [
+            "Escreva 3 tópicos rascunhados sem corrigir ou editar pelos próximos 5 minutos.",
+            "Lembre-se: um rascunho real vence uma obra-prima invisível.",
+            "Defina o limite de 5 minutos para seu cérebro parar de tratar isso como prova final."
+          ]
+        ],
+        "overwhelm": [
+          "🌊 Sobrecarga pelo Tamanho da Tarefa",
+          "A tarefa parece grande e interminável, ativando bloqueio por ameaça.",
+          "Paralisia por Escopo → Isolamento de 1%",
+          "Encolha o projeto inteiro para uma única fatia visível de 3 minutos.",
+          [
+            "Esconda todas as etapas exceto abrir o documento e escrever a linha #1.",
+            "Feche abas sem relação para aliviar a memória de trabalho.",
+            "Trate este sprint de 5 minutos apenas como preparação, não conclusão."
+          ]
+        ],
+        "vague": [
+          "🌫️ Próximo Passo Físico Pouco Claro",
+          "Você sabe o objetivo final, mas o cérebro não visualiza o primeiro clique exato.",
+          "Névoa de Ambiguidade → Primeiro Verbo Concreto",
+          "Troque rótulos vagos (“Trabalhar no projeto”) por um verbo físico direto.",
+          [
+            "Defina o verbo exato: “Abrir arquivo X e listar 3 subtítulos”.",
+            "Separe 2 minutos para responder apenas UMA pergunta pendente.",
+            "Deixe uma anotação rápida no minuto 5 para retomar depois sem atrito."
+          ]
+        ],
+        "low_energy": [
+          "🔋 Baixa Energia / Déficit de Dopamina",
+          "A tarefa parece sem graça perto do estímulo rápido das redes.",
+          "Atrito Dopaminérgico → Ignição de Baixo Estímulo",
+          "Combine uma âncora física simples com embalo sem culpa.",
+          [
+            "Deixe o celular em outro cômodo por apenas 5 minutos.",
+            "Toque som ambiente ou ruído marrom estável para ajudar na transição.",
+            "Comece pela subtarefa mecânica mais simples (formatação, índice ou nomes) para criar ritmo."
+          ]
+        ]
+      },
+      "bridgePomoTitle": "Timer Pomodoro de Foco",
+      "bridgePomoDesc": "Mantenha o ritmo com um bloco limpo de 25 minutos de foco profundo.",
+      "bridgeCogTitle": "Calculadora de Carga Cognitiva",
+      "bridgeCogDesc": "Verifique se tarefas abertas e saturação mental estão causando paralisia.",
+      "bridgeDopaTitle": "Protocolo Reset de Dopamina",
+      "bridgeDopaDesc": "Troque estímulos rápidos de tela por concentração sustentável.",
+      "stickyTitle": "Pronto para um bloco de fluxo de 25 min?",
+      "stickySub": "Abra nosso timer Pomodoro livre de distrações",
+      "stickyBtn": "Timer Pomodoro →",
+      "privacy": "Privacidade",
+      "terms": "Termos"
     }
   };
 
   ['es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) {
     if (!T[loc]) T[loc] = Object.assign({}, T.en);
   });
-  T.es.heroTitle = 'Decodificador de Procrastinación y Sprint 5 Min'; T.es.decodeBtn = 'Crear Micro-Plan 5 Min'; T.es.back = '← Catálogo de herramientas';
-  T.pt.heroTitle = 'Decodificador de Procrastinação e Sprint 5 Min'; T.pt.decodeBtn = 'Criar Micro-Plano 5 Min'; T.pt.back = '← Catálogo de Ferramentas';
   T.ru.heroTitle = 'Декодер прокрастинации и спринт 5 минут'; T.ru.decodeBtn = 'Создать микро-план'; T.ru.back = '← Каталог инструментов';
   T.hi.heroTitle = 'टालमटोल कारण डिकोडर व 5-मिनट स्प्रिंट'; T.hi.decodeBtn = '5-मिनट योजना बनाएं'; T.hi.back = '← टूल कैटलॉग';
   T.id.heroTitle = 'Dekoder Penundaan & Sprint 5 Menit'; T.id.decodeBtn = 'Buat Rencana 5 Menit'; T.id.back = '← Katalog Alat';

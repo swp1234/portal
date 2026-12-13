@@ -231,12 +231,174 @@
       bridgeProcTitle: 'Sprint 5 Min Anti-Procrastination', bridgeProcDesc: 'Brisez la paralysie perfectionniste par un brouillon brut de 5 min.',
       stickyTitle: 'Découvrez vos vraies forces pro', stickySub: 'Faites le test Style de Travail en 25 scénarios', stickyBtn: 'Test Travail →',
       privacy: 'Confidentialité', terms: 'Conditions'
+    },
+    es: {
+      "title": "Auditoría del Síndrome del Impostor y Bóveda de Logros | DopaBrain",
+      "metaDesc": "Auditoría gratuita en 12 idiomas del síndrome del impostor basada en los 5 arquetipos de competencia con Bóveda de Pruebas local y privada.",
+      "skip": "Ir a la auditoría",
+      "back": "← Catálogo de herramientas",
+      "langLabel": "Idioma:",
+      "kicker": "AUDITORÍA DE COMPETENCIA Y AUTOESTIMA",
+      "heroTitle": "Auditoría del Síndrome del Impostor y Bóveda de Logros",
+      "heroLead": "Personas capaces suelen atribuir su éxito a la suerte. Identifica cuál de las 5 reglas internas alimenta tu duda y guarda evidencia real en tu Bóveda local.",
+      "chip1": "5 Arquetipos de Impostor",
+      "chip2": "Bóveda Privada de Logros",
+      "chip3": "100% Privado (Local)",
+      "step1Badge": "PASO 1 • CHEQUEO DE LOS 5 ARQUETIPOS",
+      "step1Title": "¿Con qué frecuencia aparecen estos pensamientos?",
+      "step1Sub": "Evalúa cada frase con honestidad de Rara vez a Constantemente. Todo el cálculo queda en tu navegador.",
+      "calcBtn": "Identificar Mi Arquetipo",
+      "resetBtn": "Reiniciar",
+      "resultBadge": "PASO 2 • TU REGLA INTERNA DOMINANTE",
+      "meterIntensity": "Carga de Fricción Impostora",
+      "meterProof": "Pruebas Reales Guardadas",
+      "reframeTitle": "Reencuadre Realista de Competencia",
+      "vaultTitle": "Bóveda Privada de Evidencias (Solo Local)",
+      "vaultSub": "Registra 1–3 hechos concretos (un problema difícil que resolviste, una habilidad nueva o reconocimiento real) para contrarrestar la duda:",
+      "addProofBtn": "Guardar Prueba",
+      "placeholder": "Ejemplo: Entregué a tiempo la presentación clave bajo presión",
+      "storyBtn": "Guardar Tarjeta 1080×1920 (PNG)",
+      "copyBtn": "Copiar Resumen",
+      "shareBtn": "Compartir Herramienta",
+      "copied": "¡Resumen copiado al portapapeles!",
+      "cardSaved": "¡Tarjeta 1080×1920 descargada!",
+      "opts": [
+        "Rara vez (0)",
+        "A veces (1)",
+        "A menudo (2)",
+        "Constantemente (3)"
+      ],
+      "qs": [
+        "1. Regla Perfeccionista: Incluso un resultado del 98% se siente como fracaso si detecto un fallo mínimo.",
+        "2. Regla del Experto: Dudo en opinar o postularme si no domino el 100% de cada detalle previo.",
+        "3. Regla del Genio Natural: Si algo me exige esfuerzo o práctica sostenida, asumo que me falta talento.",
+        "4. Regla del Solista: Pedir ayuda se siente como admitir que soy un fraude incapaz de cumplir solo.",
+        "5. Regla del Superhéroe: Me sobreexijo para rendir al máximo en cada rol a la vez para justificar mi lugar."
+      ],
+      "archetypes": {
+        "perfectionist": [
+          "🎯 El Perfeccionista",
+          "Equiparas ser competente con no cometer ni un error, viviendo fallos menores como un descubrimiento fatal.",
+          "“La excelencia nace de iterar con calma; un detalle imperfecto jamás anula mi capacidad.”"
+        ],
+        "expert": [
+          "📚 El Experto Eterno",
+          "Mides tu valía por saberlo todo de antemano y postergas actuar acumulando cursos o datos sin fin.",
+          "“Los profesionales sólidos aprenden sobre la marcha; saber investigar ya es maestría.”"
+        ],
+        "genius": [
+          "⚡ El Genio Natural",
+          "Esperas dominar cualquier reto al primer intento e interpretas la curva normal de aprendizaje como falta de aptitud.",
+          "“El esfuerzo fortalece rutas neuronales; la fricción demuestra crecimiento, no impostura.”"
+        ],
+        "soloist": [
+          "🧭 El Solista",
+          "Crees que el mérito solo cuenta si lo haces sin apoyo y ves pedir orientación como debilidad.",
+          "“Aprovechar el feedback y el equipo es señal de criterio maduro, no de incapacidad.”"
+        ],
+        "superperson": [
+          "🔥 El Superhéroe",
+          "Compensas la duda oculta trabajando de más, atando tu valor personal al rendimiento sin pausa.",
+          "“El impacto sostenible viene de límites sanos, nunca de agotarse para demostrar que perteneces.”"
+        ]
+      },
+      "bridgeWorkTitle": "Test de Estilo Laboral",
+      "bridgeWorkDesc": "Descubre tu rol natural en equipo entre 5 arquetipos laborales.",
+      "bridgeCbtTitle": "Reencuadre de Distorsiones TCC",
+      "bridgeCbtDesc": "Detecta bucles de “descalificar lo positivo” y pensamiento todo-o-nada.",
+      "bridgeProcTitle": "Sprint 5 Min Anti-Procrastinación",
+      "bridgeProcDesc": "Rompe la parálisis perfeccionista con un borrador imperfecto de 5 minutos.",
+      "stickyTitle": "Descubre tus fortalezas laborales reales",
+      "stickySub": "Haz el Test de Estilo de Trabajo en 25 escenarios",
+      "stickyBtn": "Test Laboral →",
+      "privacy": "Privacidad",
+      "terms": "Términos"
+    },
+    pt: {
+      "title": "Auditoria da Síndrome do Impostor e Cofre de Provas | DopaBrain",
+      "metaDesc": "Auditoria gratuita em 12 idiomas da síndrome do impostor com os 5 arquétipos de competência e Cofre de Provas privado local.",
+      "skip": "Ir para a auditoria",
+      "back": "← Catálogo de Ferramentas",
+      "langLabel": "Idioma:",
+      "kicker": "AUDITORIA DE COMPETÊNCIA E AUTOESTIMA",
+      "heroTitle": "Auditoria da Síndrome do Impostor e Cofre de Provas",
+      "heroLead": "Pessoas competentes costumam atribuir méritos reais à sorte. Descubra qual das 5 regras internas alimenta sua dúvida e registre fatos reais no Cofre local.",
+      "chip1": "5 Arquétipos do Impostor",
+      "chip2": "Cofre Privado de Provas",
+      "chip3": "100% Privado (Local)",
+      "step1Badge": "PASSO 1 • CHECK DE 5 ARQUÉTIPOS",
+      "step1Title": "Com que frequência estes pensamentos aparecem?",
+      "step1Sub": "Avalie cada afirmação com sinceridade de Raramente a Constantemente. Tudo roda apenas no seu navegador.",
+      "calcBtn": "Identificar Meu Arquétipo",
+      "resetBtn": "Redefinir",
+      "resultBadge": "PASSO 2 • SUA REGRA DOMINANTE",
+      "meterIntensity": "Carga de Atrito Impostor",
+      "meterProof": "Provas Reais Registradas",
+      "reframeTitle": "Reenquadramento Realista de Competência",
+      "vaultTitle": "Cofre Privado de Evidências (Apenas Local)",
+      "vaultSub": "Registre 1–3 fatos concretos (um problema difícil resolvido, nova habilidade ou elogio genuíno) contra a autossabotagem:",
+      "addProofBtn": "Adicionar Prova",
+      "placeholder": "Exemplo: Entreguei a apresentação crítica no prazo sob pressão",
+      "storyBtn": "Salvar Cartão 1080×1920 (PNG)",
+      "copyBtn": "Copiar Resumo",
+      "shareBtn": "Compartilhar Ferramenta",
+      "copied": "Resumo copiado para a área de transferência!",
+      "cardSaved": "Cartão 1080×1920 baixado!",
+      "opts": [
+        "Raramente (0)",
+        "Às vezes (1)",
+        "Frequentemente (2)",
+        "Constantemente (3)"
+      ],
+      "qs": [
+        "1. Regra Perfeccionista: Mesmo um resultado de 98% parece fracasso se eu noto um erro mínimo.",
+        "2. Regra do Especialista: Evito falar ou me candidatar se não dominar 100% de cada detalhe antes.",
+        "3. Regra do Gênio Natural: Se algo exige esforço ou prática contínua, acho que não tenho talento.",
+        "4. Regra do Solista: Pedir ajuda parece confessar que sou uma fraude incapaz de dar conta.",
+        "5. Regra do Super-Herói: Me cobro superar todos os papéis ao mesmo tempo para provar meu valor."
+      ],
+      "archetypes": {
+        "perfectionist": [
+          "🎯 O Perfeccionista",
+          "Você iguala competência a erro zero, vivendo falhas pequenas como risco de exposição.",
+          "“Excelência se constrói em versões — um detalhe falho jamais apaga minha capacidade.”"
+        ],
+        "expert": [
+          "📚 O Especialista Eterno",
+          "Você mede seu valor sabendo tudo antes de agir e adia entregas acumulando certificações.",
+          "“Profissionais sólidos aprendem em movimento; saber onde buscar respostas já é domínio.”"
+        ],
+        "genius": [
+          "⚡ O Gênio Natural",
+          "Você espera domínio imediato na primeira tentativa e confunde aprendizado normal com incapacidade.",
+          "“Esforço fortalece conexões neurais; dificuldade prova crescimento, não fraude.”"
+        ],
+        "soloist": [
+          "🧭 O Solista",
+          "Você acredita que só vale se fizer sozinho, tratando colaboração como sinal de fraqueza.",
+          "“Usar feedback e apoio de equipe é sinal de maturidade técnica, não incompetência.”"
+        ],
+        "superperson": [
+          "🔥 O Super-Herói",
+          "Você compensa dúvidas internas trabalhando sem parar, ligando sua autoestima só à entrega contínua.",
+          "“Impacto sustentável vem de limites saudáveis, não de esgotamento para provar meu lugar.”"
+        ]
+      },
+      "bridgeWorkTitle": "Teste de Estilo de Trabalho",
+      "bridgeWorkDesc": "Descubra seu papel autêntico em equipe entre 5 arquétipos profissionais.",
+      "bridgeCbtTitle": "Reenquadramento de Distorções TCC",
+      "bridgeCbtDesc": "Capture padrões de “desqualificar o positivo” e pensamento tudo-ou-nada.",
+      "bridgeProcTitle": "Sprint 5 Min Anti-Procrastinação",
+      "bridgeProcDesc": "Quebre a paralisia perfeccionista com um rascunho livre de 5 minutos.",
+      "stickyTitle": "Descubra suas forças reais no trabalho",
+      "stickySub": "Faça o Teste de Estilo de Trabalho em 25 cenários",
+      "stickyBtn": "Teste de Trabalho →",
+      "privacy": "Privacidade",
+      "terms": "Termos"
     }
   };
 
   ['zh', 'ja', 'es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) { if (!T[loc]) T[loc] = Object.assign({}, T.en); });
-  T.es.heroTitle = 'Auditoría del Síndrome del Impostor y Bóveda de Logros'; T.es.calcBtn = 'Identificar Mi Arquetipo'; T.es.back = '← Catálogo de herramientas';
-  T.pt.heroTitle = 'Auditoria da Síndrome do Impostor e Cofre de Provas'; T.pt.calcBtn = 'Identificar Meu Arquétipo'; T.pt.back = '← Catálogo de Ferramentas';
   T.ru.heroTitle = 'Аудит синдрома самозванца и хранилище фактов'; T.ru.calcBtn = 'Определить мой архетип'; T.ru.back = '← Каталог инструментов';
   T.hi.heroTitle = 'इम्पोस्टर सिंड्रोम ऑडिट और प्रमाण वॉल्ट'; T.hi.calcBtn = 'मेरा पैटर्न पहचानें'; T.hi.back = '← टूल कैटलॉग';
   T.id.heroTitle = 'Audit Sindrom Penipu & Brankas Bukti Diri'; T.id.calcBtn = 'Identifikasi Pola Saya'; T.id.back = '← Katalog Alat';

@@ -189,14 +189,144 @@
       bridgeGroundTitle: 'Ancrage 5-4-3-2-1', bridgeGroundDesc: 'Ralentissez les pensées du coucher par le soupir physiologique.',
       stickyTitle: 'S’endormir plus sereinement ce soir', stickySub: 'Ouvrez notre lecteur gratuit de bruit brun et pluie', stickyBtn: 'Bruit Blanc →',
       privacy: 'Confidentialité', terms: 'Conditions'
+    },
+    es: {
+      "title": "Calculadora de Ciclos de Sueño y Ritmo Circadiano | DopaBrain",
+      "metaDesc": "Calculadora gratuita en 12 idiomas de ciclos de sueño de 90 minutos y reset circadiano. Calcula hora ideal de dormir, corte de cafeína y pantallas en tu navegador.",
+      "skip": "Ir a la calculadora de sueño",
+      "back": "← Catálogo de herramientas",
+      "langLabel": "Idioma:",
+      "kicker": "PLANIFICADOR ULTRADIANO DE SUEÑO Y RITMO",
+      "heroTitle": "Calculadora de Ciclos de Sueño y Ritmo Circadiano",
+      "heroLead": "Despierta con más claridad entre ciclos de sueño de 90 minutos. Calcula tus ventanas óptimas para dormir, corte de cafeína, ocaso digital y hábitos locales.",
+      "chip1": "Ciclos de 90 Minutos",
+      "chip2": "Corte Cafeína y Pantallas",
+      "chip3": "100% Privado (Local)",
+      "step1Badge": "PASO 1 • HORA DE DESPERTAR Y LATENCIA",
+      "step1Title": "¿A qué hora quieres despertar?",
+      "step1Sub": "Ajusta tu hora objetivo de despertar y el tiempo medio que tardas en dormir.",
+      "wakeLabel": "Hora Objetivo de Despertar:",
+      "latencyLabel": "Tiempo en Quedarte Dormido:",
+      "step2Badge": "PASO 2 • CHEQUEO DE FRICCIÓN NOCTURNA",
+      "step2Sub": "Marca los hábitos que actualmente alteran tu descanso nocturno:",
+      "calcBtn": "Calcular Plan Circadiano",
+      "resetBtn": "Reiniciar",
+      "resultBadge": "TU PLAN PERSONALIZADO DE RITMO CIRCADIANO",
+      "meterAlign": "Alineación Circadiana",
+      "meterCutoff": "Corte Cafeína / Pantallas",
+      "protocolTitle": "Protocolo Nocturno de Arquitectura del Sueño",
+      "storyBtn": "Guardar Tarjeta 1080×1920 (PNG)",
+      "copyBtn": "Copiar Horario de Sueño",
+      "shareBtn": "Compartir Herramienta",
+      "copied": "¡Horario de sueño copiado al portapapeles!",
+      "cardSaved": "¡Tarjeta 1080×1920 descargada!",
+      "c6": "6 Ciclos (9h Recuperación Profunda)",
+      "c5": "5 Ciclos (7.5h Óptimo ★)",
+      "c4": "4 Ciclos (6h Mínimo)",
+      "verdictGood": "Base Circadiana Sólida",
+      "verdictMid": "Desfase Nocturno Moderado",
+      "verdictHigh": "Alta Fricción Circadiana",
+      "habits": {
+        "caffeine": [
+          "☕ Cafeína después de las 14:00",
+          "Café, té o bebidas energéticas tardías ocupando receptores de adenosina."
+        ],
+        "screens": [
+          "📱 Pantallas brillantes en la cama",
+          "Luz azul y scroll algorítmico retrasando la melatonina nocturna."
+        ],
+        "late_meal": [
+          "🍽️ Cena pesada en las últimas 3h",
+          "Temperatura corporal elevada frenando el inicio del sueño profundo."
+        ],
+        "irregular_wake": [
+          "⏰ Despertar irregular el fin de semana",
+          "Jet-lag social desplazando tu ancla circadiana más de 90 minutos."
+        ]
+      },
+      "bridgeNoiseTitle": "Reproductor de Ruido Blanco",
+      "bridgeNoiseDesc": "Enmascara ruidos nocturnos con lluvia, ruido marrón y paisajes tranquilos.",
+      "bridgeStressTitle": "Test de Estrés",
+      "bridgeStressDesc": "Comprueba si la alerta nocturna viene de una carga diaria de estrés elevada.",
+      "bridgeGroundTitle": "Anclaje 5-4-3-2-1",
+      "bridgeGroundDesc": "Desacelera pensamientos antes de dormir con respiración de suspiro fisiológico.",
+      "stickyTitle": "Relájate más rápido esta noche",
+      "stickySub": "Abre gratis nuestro reproductor de ruido marrón y lluvia",
+      "stickyBtn": "Ruido Blanco →",
+      "privacy": "Privacidad",
+      "terms": "Términos"
+    },
+    pt: {
+      "title": "Calculadora de Ciclos de Sono e Ritmo Circadiano | DopaBrain",
+      "metaDesc": "Calculadora gratuita em 12 idiomas de ciclos de sono de 90 minutos e reset circadiano. Calcule janelas ideais para dormir, corte de cafeína e telas no navegador.",
+      "skip": "Ir para a calculadora do sono",
+      "back": "← Catálogo de Ferramentas",
+      "langLabel": "Idioma:",
+      "kicker": "PLANEJADOR ULTRADIANO DE SONO E RITMO",
+      "heroTitle": "Calculadora de Ciclos de Sono e Ritmo Circadiano",
+      "heroLead": "Acorde mais disposto entre ciclos de sono de 90 minutos. Calcule suas janelas ideais para dormir, horário limite de cafeína, telas e rotina circadiana local.",
+      "chip1": "Ciclos de 90 Minutos",
+      "chip2": "Corte Cafeína e Telas",
+      "chip3": "100% Privado (Local)",
+      "step1Badge": "PASSO 1 • HORÁRIO DE ACORDAR E LATÊNCIA",
+      "step1Title": "A que horas você quer acordar?",
+      "step1Sub": "Defina seu horário alvo para acordar e quantos minutos costuma levar para adormecer.",
+      "wakeLabel": "Horário Alvo para Acordar:",
+      "latencyLabel": "Tempo para Adormecer:",
+      "step2Badge": "PASSO 2 • CHECAGEM DE ATRITO NOTURNO",
+      "step2Sub": "Marque os hábitos que hoje atrapalham seu relaxamento antes de dormir:",
+      "calcBtn": "Calcular Plano Circadiano",
+      "resetBtn": "Redefinir",
+      "resultBadge": "SEU PLANO PERSONALIZADO DE SONO E RITMO",
+      "meterAlign": "Alinhamento Circadiano",
+      "meterCutoff": "Corte Cafeína / Telas",
+      "protocolTitle": "Protocolo Noturno de Arquitetura do Sono",
+      "storyBtn": "Salvar Cartão 1080×1920 (PNG)",
+      "copyBtn": "Copiar Rotina do Sono",
+      "shareBtn": "Compartilhar Ferramenta",
+      "copied": "Rotina do sono copiada para a área de transferência!",
+      "cardSaved": "Cartão 1080×1920 baixado!",
+      "c6": "6 Ciclos (9h Recuperação Profunda)",
+      "c5": "5 Ciclos (7.5h Ideal ★)",
+      "c4": "4 Ciclos (6h Mínimo)",
+      "verdictGood": "Base Circadiana Sólida",
+      "verdictMid": "Desvio Noturno Moderado",
+      "verdictHigh": "Alto Atrito no Ciclo do Sono",
+      "habits": {
+        "caffeine": [
+          "☕ Cafeína após as 14h",
+          "Café, chá ou energéticos tardios bloqueando receptores de adenosina."
+        ],
+        "screens": [
+          "📱 Telas brilhantes na cama",
+          "Luz azul e rolagem algorítmica atrasando a liberação de melatonina."
+        ],
+        "late_meal": [
+          "🍽️ Refeição pesada até 3h antes",
+          "Temperatura corporal elevada retardando o início do sono profundo."
+        ],
+        "irregular_wake": [
+          "⏰ Acordar irregular no fim de semana",
+          "Jet lag social deslocando sua âncora circadiana em 90+ minutos."
+        ]
+      },
+      "bridgeNoiseTitle": "Player de Ruído Branco",
+      "bridgeNoiseDesc": "Mascare barulhos noturnos com chuva, ruído marrom e sons suaves.",
+      "bridgeStressTitle": "Teste de Estresse",
+      "bridgeStressDesc": "Veja se o estado de alerta noturno vem do acúmulo diário de estresse.",
+      "bridgeGroundTitle": "Aterramento 5-4-3-2-1",
+      "bridgeGroundDesc": "Desacelere pensamentos na hora de dormir com suspiro fisiológico.",
+      "stickyTitle": "Desacelere mais rápido hoje à noite",
+      "stickySub": "Abra nosso player gratuito de ruído marrom e chuva",
+      "stickyBtn": "Ruído Branco →",
+      "privacy": "Privacidade",
+      "terms": "Termos"
     }
   };
 
   ['es', 'pt', 'de', 'fr', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) {
     if (!T[loc]) T[loc] = Object.assign({}, T.en);
   });
-  T.es.heroTitle = 'Calculadora de Ciclos de Sueño y Ritmo Circadiano'; T.es.calcBtn = 'Calcular Plan Circadiano'; T.es.back = '← Catálogo de herramientas';
-  T.pt.heroTitle = 'Calculadora de Ciclos de Sono e Ritmo Circadiano'; T.pt.calcBtn = 'Calcular Plano Circadiano'; T.pt.back = '← Catálogo de Ferramentas';
   T.ru.heroTitle = 'Калькулятор циклов сна и циркадного ритма'; T.ru.calcBtn = 'Рассчитать график сна'; T.ru.back = '← Каталог инструментов';
   T.hi.heroTitle = 'नींद चक्र और सर्कैडियन रीसेट कैलकुलेटर'; T.hi.calcBtn = 'नींद योजना बनाएं'; T.hi.back = '← टूल कैटलॉग';
   T.id.heroTitle = 'Kalkulator Siklus Tidur & Reset Sirkadian'; T.id.calcBtn = 'Hitung Jadwal Tidur'; T.id.back = '← Katalog Alat';

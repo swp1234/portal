@@ -213,7 +213,7 @@
       name: {
         en: 'Flat Denial of Documented Facts', ko: '명백한 사실·약속의 전면 부인',
         zh: '全盘否认有据可查的事实', ja: '記録や証拠のある事実の全面否定',
-        de: 'Pauschales Leugnen belegter Fakten', fr: 'Déni catégorique de faits avérés'
+        de: 'Pauschales Leugnen belegter Fakten', fr: 'Déni catégorique de faits avérés', es: 'Negación tajante de hechos documentados', pt: 'Negação direta de fatos documentados'
       },
       sub: {
         en: '"I never said that" even when texts or witnesses confirm it',
@@ -221,7 +221,9 @@
         zh: '明明有聊天记录或旁证，对方仍一口咬定“我从没说过”',
         ja: 'メッセージ履歴や目撃者がいても「そんなことは言っていない」と断言する',
         de: '„Das habe ich nie gesagt“, selbst wenn Chats oder Zeugen es belegen',
-        fr: '« Je n’ai jamais dit ça », même face à des messages ou témoins'
+        fr: '« Je n’ai jamais dit ça », même face à des messages ou témoins',
+        es: '“Nunca dije eso” aunque haya mensajes o testigos que lo prueban',
+        pt: '“Eu nunca disse isso” mesmo com mensagens ou testemunhas confirmando'
       }
     },
     {
@@ -229,7 +231,7 @@
       name: {
         en: 'DARVO Blame Reversal', ko: 'DARVO 책임 전가·피해자 코스프레',
         zh: 'DARVO 责任倒打一耙', ja: 'DARVO（責任転嫁と被害者ポジション取り）',
-        de: 'DARVO-Täter-Opfer-Umkehr', fr: 'Inversion des rôles (DARVO)'
+        de: 'DARVO-Täter-Opfer-Umkehr', fr: 'Inversion des rôles (DARVO)', es: 'Inversión de roles y culpa (DARVO)', pt: 'Inversão de papéis e culpa (DARVO)'
       },
       sub: {
         en: 'Raising a concern ends with you comforting or apologizing to them',
@@ -237,7 +239,9 @@
         zh: '你本想沟通问题，最后却变成你在安慰对方并向对方道歉',
         ja: '懸念を伝えたはずが、最後は自分が相手を慰めたり謝ったりして終わる',
         de: 'Du sprichst ein Problem an und tröstest oder entschuldigst dich am Ende selbst',
-        fr: 'Vous exprimez un malaise et finissez par les réconforter ou vous excuser'
+        fr: 'Vous exprimez un malaise et finissez par les réconforter ou vous excuser',
+        es: 'Planteas un malestar y acabas consolando o pidiendo perdón a esa persona',
+        pt: 'Você traz um incômodo e acaba consolando ou pedindo desculpas para a pessoa'
       }
     },
     {
@@ -245,7 +249,7 @@
       name: {
         en: '"Too Sensitive / Crazy" Dismissal', ko: '"네가 너무 예민해" 감정 축소',
         zh: '贴上“太敏感/胡思乱想”标签', ja: '「気にしすぎ・大げさ」という感情の矮小化',
-        de: 'Abwertung als „zu empfindlich / verrückt“', fr: 'Disqualification « trop sensible / fou »'
+        de: 'Abwertung als „zu empfindlich / verrückt“', fr: 'Disqualification « trop sensible / fou »', es: 'Descalificación: “Exagerado / Loco”', pt: 'Desqualificação: “Sensível demais / Louco”'
       },
       sub: {
         en: 'Valid hurt is reframed as overreacting, drama, or a joke',
@@ -253,7 +257,9 @@
         zh: '合理的委屈被轻描淡写成小题大做、开玩笑或玻璃心',
         ja: '正当な傷つきを「冗談」「被害妄想」「大げさ」と言い換えて封じる',
         de: 'Berechtigter Schmerz wird als Überreaktion, Drama oder Scherz abgetan',
-        fr: 'Une blessure légitime est réduite à de l’exagération ou à une blague'
+        fr: 'Une blessure légitime est réduite à de l’exagération ou à une blague',
+        es: 'Un daño legítimo se tilda de exageración, drama o “solo una broma”',
+        pt: 'Uma mágoa legítima é reduzida a drama, exagero ou “só brincadeira”'
       }
     },
     {
@@ -261,7 +267,7 @@
       name: {
         en: 'Constantly Shifting Goalposts', ko: '끝없이 바뀌는 기준과 요구',
         zh: '不断移动的标准与要求', ja: '際限なくすり替わる基準と要求',
-        de: 'Ständig verschobene Maßstäbe', fr: 'Règles et exigences sans cesse déplacées'
+        de: 'Ständig verschobene Maßstäbe', fr: 'Règles et exigences sans cesse déplacées', es: 'Cambio constante de metas y reglas', pt: 'Mudança contínua de exigências e regras'
       },
       sub: {
         en: 'Whenever you meet one expectation, a brand-new flaw replaces it',
@@ -269,7 +275,9 @@
         zh: '每当你满足了一个期待，对方立刻换个新挑剔让你永远“不够好”',
         ja: '要求を満たした途端に別の欠点を持ち出し、常に不足感を与える',
         de: 'Kaum erfüllst du eine Erwartung, wird sofort ein neuer Makel gefunden',
-        fr: 'À peine répondez-vous à une attente qu’un nouveau reproche surgit'
+        fr: 'À peine répondez-vous à une attente qu’un nouveau reproche surgit',
+        es: 'Cuando cumples una expectativa, aparece un defecto nuevo al instante',
+        pt: 'Quando você cumpre uma exigência, surge outra falha nova imediatamente'
       }
     },
     {
@@ -277,7 +285,7 @@
       name: {
         en: 'Hot-Cold Idealize & Devalue Cycle', ko: '극단적 찬사와 냉담함의 반복',
         zh: '忽冷忽热的捧杀与贬低循环', ja: '極端な賞賛と冷淡な突き放しの反復',
-        de: 'Wechsel zwischen Idealisierung & Entwertung', fr: 'Cycle chaud-froid idéalisation / dévalorisation'
+        de: 'Wechsel zwischen Idealisierung & Entwertung', fr: 'Cycle chaud-froid idéalisation / dévalorisation', es: 'Ciclo frío-calor de idealización y devaluación', pt: 'Ciclo quente-frio de idealização e desvalorização'
       },
       sub: {
         en: 'Intense warmth alternates sharply with cold withdrawal or contempt',
@@ -285,7 +293,9 @@
         zh: '过度热情示好与突如其来的冷漠、轻蔑周期性交替出现',
         ja: '過剰な優しさの直後に突然の冷淡さや見下しが周期的に繰り返される',
         de: 'Intensive Wärme wechselt abrupt mit kaltem Rückzug oder Verachtung',
-        fr: 'Une chaleur intense alterne brutalement avec un retrait froid ou du mépris'
+        fr: 'Une chaleur intense alterne brutalement avec un retrait froid ou du mépris',
+        es: 'Calidez intensa alternada bruscamente con frialdad o desprecio',
+        pt: 'Carinho intenso alterna bruscamente com frieza ou desprezo'
       }
     },
     {
@@ -293,7 +303,7 @@
       name: {
         en: 'Subtle Isolation from Support', ko: '주변 지지망과의 은근한 단절',
         zh: '隐蔽地切断你的外部支持网', ja: '周囲の相談相手からの巧妙な孤立化',
-        de: 'Schleichende Isolation vom Umfeld', fr: 'Isolement subtil de vos soutiens'
+        de: 'Schleichende Isolation vom Umfeld', fr: 'Isolement subtil de vos soutiens', es: 'Aislamiento sutil de tus redes de apoyo', pt: 'Isolamento sutil de sua rede de apoio'
       },
       sub: {
         en: 'Friends or family are framed as "bad influences" or untrustworthy',
@@ -301,7 +311,9 @@
         zh: '把你的亲友描绘成“不怀好意”或“不可信”，让你只听Ta的说法',
         ja: '家族や友人を「悪影響」「信用できない人」と評して相談しづらくさせる',
         de: 'Freunde oder Familie werden als schlechter Einfluss oder unehrlich dargestellt',
-        fr: 'Amis ou famille sont présentés comme malveillants ou peu fiables'
+        fr: 'Amis ou famille sont présentés comme malveillants ou peu fiables',
+        es: 'Amistades o familiares se pintan como “malas influencias” o poco fiables',
+        pt: 'Amigos ou familiares são rotulados como “má influência” ou não confiáveis'
       }
     },
     {
@@ -309,7 +321,7 @@
       name: {
         en: 'Punitive Silent Treatment', ko: '처벌성 침묵·잠수',
         zh: '惩罚性冷暴力与拒绝沟通', ja: '罰としての無視・サイレントトリートメント',
-        de: 'Strafendes Schweigen (Silent Treatment)', fr: 'Silence punitif et mur de glace'
+        de: 'Strafendes Schweigen (Silent Treatment)', fr: 'Silence punitif et mur de glace', es: 'Ley del hielo punitiva', pt: 'Tratamento de silêncio punitivo'
       },
       sub: {
         en: 'Cold stonewalling used to force compliance rather than calm cooling-off',
@@ -317,7 +329,9 @@
         zh: '不是为了冷静情绪，而是用冷漠封锁逼迫你低头顺从',
         ja: 'クールダウンではなく、相手を屈服・謝罪させるための意図的な無視',
         de: 'Eisiges Mauern als Druckmittel zur Unterwerfung statt ruhiger Pause',
-        fr: 'Un blocage glacial utilisé pour obtenir la soumission plutôt que le calme'
+        fr: 'Un blocage glacial utilisé pour obtenir la soumission plutôt que le calme',
+        es: 'Muro de silencio frío para forzar obediencia en vez de pedir calma',
+        pt: 'Muro de silêncio frio usado para forçar submissão em vez de pausa saudável'
       }
     },
     {
@@ -325,7 +339,7 @@
       name: {
         en: 'Rewriting History / Motive Projection', ko: '과거 재해석 및 의도 왜곡',
         zh: '篡改过往事实与恶意动机投射', ja: '過去の書き換え・悪意ある動機の決めつけ',
-        de: 'Umdeutung der Vergangenheit & Unterstellungen', fr: 'Réécriture du passé et projection d’intentions'
+        de: 'Umdeutung der Vergangenheit & Unterstellungen', fr: 'Réécriture du passé et projection d’intentions', es: 'Reescritura de hechos y proyección de motivos', pt: 'Reescrita dos fatos e projeção de intenções'
       },
       sub: {
         en: 'Your neutral tone or actions are repeatedly assigned malicious motives',
@@ -333,7 +347,9 @@
         zh: '反复把你中性的语气或正常举动曲解为别有用心，迫使你不停自证',
         ja: '普通の口調や行動にまで悪意を決めつけ、常に弁解させる状態を作る',
         de: 'Deinem neutralen Ton oder Handeln werden ständig böse Absichten unterstellt',
-        fr: 'Votre ton neutre ou vos gestes reçoivent sans cesse des intentions malveillantes'
+        fr: 'Votre ton neutre ou vos gestes reçoivent sans cesse des intentions malveillantes',
+        es: 'A tu tono neutro o actos cotidianos se les asignan malas intenciones',
+        pt: 'Seu tom neutro ou ações comuns recebem constantemente intenções maldosas'
       }
     }
   ];
@@ -346,7 +362,9 @@
         zh: '高强度现实扭曲模式 — 优先拉远距离并留存记录',
         ja: '高い現実歪曲パターン — 距離確保と事実記録を優先',
         de: 'Starkes Verzerrungsmuster — Erdung & Abstand schützen',
-        fr: 'Forte distorsion du réel — Protégez votre ancrage'
+        fr: 'Forte distorsion du réel — Protégez votre ancrage',
+        es: 'Alto Patrón de Distorsión — Protege Tu Anclaje en la Realidad',
+        pt: 'Forte Padrão de Distorção — Proteja Seu Aterramento na Realidade'
       },
       desc: {
         en: 'Multiple overlapping distortion signals are present. Stop trying to win the argument (avoid JADE: Justify, Argue, Defend, Explain) and anchor yourself with brief factual limits and trusted outside perspective.',
@@ -354,7 +372,9 @@
         zh: '多重现实扭曲信号叠加，正在消耗你的自我信任。请停止试图用道理说服对方（避免陷入JADE：辩解、争论、防御、过度解释），转而依靠简短边界与可靠的外部视角。',
         ja: '複数の操作シグナルが重なり、自己信頼が揺さぶられています。相手を説得・弁解するループ（JADE）を止め、短い境界線と信頼できる第三者の視点を確保してください。',
         de: 'Mehrere überlappende Muster schwächen dein Selbstvertrauen. Höre auf, das Gespräch „gewinnen“ zu wollen (kein JADE: Rechtfertigen, Streiten, Verteidigen, Erklären) und stütze dich auf klare Grenzen sowie Außenperspektive.',
-        fr: 'Plusieurs signaux se superposent et fragilisent votre confiance. Cessez d’essayer de convaincre (évitez le piège JADE : Justifier, Argumenter, Défendre, Expliquer) et appuyez-vous sur des faits courts et des appuis extérieurs.'
+        fr: 'Plusieurs signaux se superposent et fragilisent votre confiance. Cessez d’essayer de convaincre (évitez le piège JADE : Justifier, Argumenter, Défendre, Expliquer) et appuyez-vous sur des faits courts et des appuis extérieurs.',
+        es: 'Coinciden varias señales superpuestas que desgastan tu criterio. Deja de intentar ganar el debate (evita JADE: Justificar, Argumentar, Defender, Explicar) y apóyate en hechos breves y red externa.',
+        pt: 'Múltiplos sinais se sobrepõem enfraquecendo sua confiança. Pare de tentar vencer a discussão (evite JADE: Justificar, Argumentar, Defender, Explicar) e ancore-se em fatos curtos e apoio externo.'
       },
       script: {
         en: '"I remember what happened clearly, and I am not going to debate my reality. I am stepping away from this conversation now."',
@@ -362,7 +382,9 @@
         zh: '“我清楚记得发生过什么，我不会就自己的现实感受再做争辩。我先退出这次对话。”',
         ja: '「私自身の記憶と経験ははっきりしています。この件でこれ以上言い争うつもりはありません。いったんこの場から離れます。」',
         de: '„Ich erinnere mich klar daran, was passiert ist, und diskutiere meine Wahrnehmung nicht weiter. Ich beende dieses Gespräch jetzt.“',
-        fr: '« Je me souviens clairement de ce qui s’est passé et je ne débattrai pas de ma réalité. Je mets fin à cet échange maintenant. »'
+        fr: '« Je me souviens clairement de ce qui s’est passé et je ne débattrai pas de ma réalité. Je mets fin à cet échange maintenant. »',
+        es: '«Recuerdo con claridad lo ocurrido y no voy a debatir mi realidad. Me retiro de esta conversación ahora.»',
+        pt: '“Lembro claramente do que aconteceu e não vou debater a minha realidade. Estou encerrando esta conversa agora.”'
       },
       steps: {
         en: [
@@ -394,7 +416,9 @@
           'Tenez un journal privé bref et daté des faits concrets — ne vous fiez pas uniquement à votre mémoire après un conflit.',
           'Utilisez des réponses Grey-Rock : courtes, neutres, sans justification et sans mordre aux provocations.',
           'Validez votre perception auprès d’un proche de confiance ou d’un professionnel extérieur à la relation.'
-        ]
+        ],
+        es: ['Lleva un registro breve, privado y fechado con hechos concretos tras discusiones tensas.', 'Usa respuestas Grey-Rock: frases cortas, neutras y sin justificarte ni morder anzuelos.', 'Contrasta hechos con una amistad de confianza o un profesional fuera de la dinámica.'],
+        pt: ['Mantenha um registro breve, privado e datado de fatos concretos — não confie só na memória após brigas.', 'Use respostas Grey-Rock: curtas, neutras, sem justificativas e sem cair em provocações.', 'Confirme sua percepção com um amigo de confiança ou profissional fora da relação.']
       }
     },
     moderate: {
@@ -404,7 +428,9 @@
         zh: '检测到明显扭曲或防御模式 — 明确记录并守住边界',
         ja: '注意すべき歪曲・防衛パターン — 書面化と境界線の維持を',
         de: 'Deutliche Verzerrungssignale — Klären & Grenzen halten',
-        fr: 'Signaux notables de distorsion — Clarifiez et tenez vos limites'
+        fr: 'Signaux notables de distorsion — Clarifiez et tenez vos limites',
+        es: 'Señales Notables de Distorsión — Aclara y Sostén Límites',
+        pt: 'Sinais Notáveis de Distorção — Esclareça e Sustente Limites'
       },
       desc: {
         en: 'Recurring deflection or invalidation patterns are draining clarity. Put key agreements in writing and state clear boundaries before circular arguments escalate.',
@@ -412,7 +438,9 @@
         zh: '频繁的话题转移与否定正在消耗你的清醒感。把重要约定落实成文字，并在鬼打墙争论升级前及时叫停。',
         ja: '単なる誤解を超え、論点ずらしや責任転嫁が繰り返されています。重要な約束は文字で残し、議論が堂々巡りになる前に一拍置いてください。',
         de: 'Wiederkehrendes Ablenken oder Entwerten kostet dich Klarheit. Halte wichtige Absprachen schriftlich fest und setze klare Grenzen, bevor Endlosdebatten eskalieren.',
-        fr: 'Les déviations et invalidations répétées épuisent votre lucidité. Mettez les accords clés par écrit et posez des limites avant que les disputes circulaires n’escaladent.'
+        fr: 'Les déviations et invalidations répétées épuisent votre lucidité. Mettez les accords clés par écrit et posez des limites avant que les disputes circulaires n’escaladent.',
+        es: 'Los desvíos repetidos e invalidaciones consumen tu claridad. Confirma acuerdos clave por escrito y marca límites antes de entrar en debates circulares.',
+        pt: 'Desvios e invalidações repetidas consomem sua clareza. Confirme combinados por escrito e firme limites antes que discussões circulares escalem.'
       },
       script: {
         en: '"We are getting pulled away from the original issue. I am comfortable sticking to the facts we agreed on, and we can pause if things get heated."',
@@ -420,7 +448,9 @@
         zh: '“话题正在偏离原本的问题。我希望只核对我们约定的事实，如果情绪太激动可以先暂停。”',
         ja: '「話が本来のテーマから逸れています。合意していた事実だけを落ち着いて確認したいです。熱くなるなら一度区切りましょう。」',
         de: '„Wir entfernen uns vom eigentlichen Thema. Ich möchte bei den vereinbarten Fakten bleiben — wenn es hitzig wird, machen wir eine Pause.“',
-        fr: '« Nous nous éloignons du sujet initial. Je souhaite m’en tenir aux faits convenus, et nous pouvons faire une pause si le ton monte. »'
+        fr: '« Nous nous éloignons du sujet initial. Je souhaite m’en tenir aux faits convenus, et nous pouvons faire une pause si le ton monte. »',
+        es: '«Nos estamos desviando del punto inicial. Prefiero atenerme a los hechos acordados y pausar si sube el tono.»',
+        pt: '“Estamos fugindo do assunto inicial. Prefiro me ater aos fatos combinados e pausar se o tom subir.”'
       },
       steps: {
         en: [
@@ -452,7 +482,9 @@
           'Confirmez les accords importants brièvement par écrit pour réduire le flou ultérieur.',
           'Recadrez calmement les changements de sujet : « Restons d’abord sur le point d’aujourd’hui. »',
           'Observez si la responsabilité s’améliore lorsque vous maintenez des limites calmes et constantes.'
-        ]
+        ],
+        es: ['Confirma planes o expectativas importantes por escrito para reducir versiones cambiantes.', 'Redirige con calma los cambios de tema: «Quedémonos primero en el tema de hoy.»', 'Observa si mejora la responsabilidad cuando sostienes un límite sereno y constante.'],
+        pt: ['Confirme planos ou combinados importantes brevemente por escrito para evitar distorções.', 'Redirecione desvios com calma: “Vamos ficar primeiro no assunto de hoje.”', 'Observe se a responsabilidade melhora quando você mantém um limite firme e tranquilo.']
       }
     },
     low: {
@@ -462,7 +494,9 @@
         zh: '现实扭曲信号密度较低 — 保持清晰稳健的沟通',
         ja: '歪曲シグナル密度は低め — 健全な対話基準を保つ',
         de: 'Geringe Verzerrungsdichte — Geerdet bleiben',
-        fr: 'Faible densité de distorsion — Restez ancré'
+        fr: 'Faible densité de distorsion — Restez ancré',
+        es: 'Baja Densidad de Distorsión — Mantén Tu Criterio Firme',
+        pt: 'Baixa Densidade de Distorção — Mantenha-se Aterrado'
       },
       desc: {
         en: 'Few classic manipulation patterns are flagged right now, though your discomfort still deserves respect. Watch how the other person responds to calm, direct requests over time.',
@@ -470,7 +504,9 @@
         zh: '当前勾选的典型操控信号较少，但你的不适感依然值得被尊重。请观察对方在长期互动中如何回应你坦诚直接的请求。',
         ja: '典型的な操作パターンは少ない段階ですが、感じた違和感自体は大切にしてください。率直で落ち着いた要望への相手の反応を見守りましょう。',
         de: 'Aktuell zeigen sich wenige klassische Manipulationsmuster — dein Unbehagen verdient dennoch Respekt. Beobachte, wie ruhige, direkte Bitten aufgenommen werden.',
-        fr: 'Peu de schémas classiques apparaissent ici, mais votre malaise mérite d’être écouté. Observez comment l’autre réagit à vos demandes directes dans la durée.'
+        fr: 'Peu de schémas classiques apparaissent ici, mais votre malaise mérite d’être écouté. Observez comment l’autre réagit à vos demandes directes dans la durée.',
+        es: 'Pocas señales clásicas se activan ahora, pero tu incomodidad igual merece respeto. Observa cómo responde la otra persona ante pedidos directos y tranquilos.',
+        pt: 'Poucos sinais clássicos aparecem agora, mas seu incômodo ainda merece respeito. Observe como a outra pessoa reage a pedidos diretos e calmos.'
       },
       script: {
         en: '"Here is how I experienced that moment. Going forward, I would like us to agree clearly on how we handle this."',
@@ -478,7 +514,9 @@
         zh: '“这是我当时的真实感受。为了避免以后误会，我希望我们能把处理方式约定清楚。”',
         ja: '「私はその場面をこう感じました。今後すれ違いが起きないよう、扱い方をはっきり決めておきたいです。」',
         de: '„So habe ich diesen Moment erlebt. Für die Zukunft möchte ich, dass wir uns klar darauf einigen, wie wir damit umgehen.“',
-        fr: '« Voici comment j’ai vécu ce moment. Pour la suite, j’aimerais que nous convenions clairement de la façon de gérer cela. »'
+        fr: '« Voici comment j’ai vécu ce moment. Pour la suite, j’aimerais que nous convenions clairement de la façon de gérer cela. »',
+        es: '«Así viví yo ese momento. En adelante, me gustaría acordar con claridad cómo lo manejamos.»',
+        pt: '“Foi assim que vivi aquele momento. Daqui para frente, quero combinar claramente como lidar com isso.”'
       },
       steps: {
         en: [
@@ -510,7 +548,9 @@
           'Formulez votre observation et votre demande directement, sans vous excuser d’avoir des besoins.',
           'Observez la cohérence dans le temps : une relation saine respecte des limites claires sans représailles.',
           'Revenez à ce journal si une confusion similaire se répète sur plusieurs semaines.'
-        ]
+        ],
+        es: ['Expresa lo observado y tu pedido de forma directa sin disculparte por tener necesidades.', 'Observa coherencia: los vínculos sanos respetan límites claros sin castigos.', 'Vuelve a este registro si se repite la misma confusión durante varias semanas.'],
+        pt: ['Expresse o que observou e seu pedido diretamente sem pedir desculpas por ter limites.', 'Observe consistência: vínculos saudáveis respeitam limites claros sem retaliações.', 'Volte a este registro se uma confusão semelhante se repetir por várias semanas.']
       }
     }
   };

@@ -221,7 +221,9 @@
       zh: '与咖啡师或收银员简短眼神交流并说声“谢谢”',
       ja: 'カフェやレジで軽く目を合わせて「ありがとう」と伝える',
       de: 'Kurzer Blickkontakt & „Danke“ an der Kasse oder beim Barista',
-      fr: 'Bref contact visuel & « merci » avec un barista ou caissier'
+      fr: 'Bref contact visuel & « merci » avec un barista ou caissier',
+      es: 'Breve contacto visual y “gracias” con un barista o cajero',
+      pt: 'Breve contato visual e “obrigado” com um barista ou caixa'
     },
     {
       id: 'message',
@@ -230,7 +232,9 @@
       zh: '主动先给朋友发一条轻松问候的小消息',
       ja: '友人や知人に自分から軽い近況メッセージを1通送る',
       de: 'Einer Freundin oder einem Freund zuerst eine lockere Nachricht schicken',
-      fr: 'Envoyer un petit message léger en premier à un(e) ami(e)'
+      fr: 'Envoyer un petit message léger en premier à un(e) ami(e)',
+      es: 'Enviar primero un mensaje breve de saludo a una amistad',
+      pt: 'Enviar primeiro uma mensagem leve de oi para um amigo'
     },
     {
       id: 'smalltalk',
@@ -239,7 +243,9 @@
       zh: '与同事或邻居进行 2 分钟轻松日常寒暄',
       ja: '同僚や近所の人と 2 分ほど気楽な雑談をする',
       de: '2 Minuten lockerer Smalltalk mit Kollegin oder Nachbar',
-      fr: '2 minutes de discussion légère avec un collègue ou voisin'
+      fr: '2 minutes de discussion légère avec un collègue ou voisin',
+      es: 'Charla breve de 2 minutos con un compañero o vecino',
+      pt: '2 minutos de conversa leve com um colega ou vizinho'
     },
     {
       id: 'meeting',
@@ -248,7 +254,9 @@
       zh: '在小组会议或课堂上提一个简短的问题',
       ja: '会議や授業の場で短い質問を 1 つだけしてみる',
       de: 'In einer Runde oder Besprechung eine kurze Frage stellen',
-      fr: 'Poser une brève question en réunion de groupe ou en cours'
+      fr: 'Poser une brève question en réunion de groupe ou en cours',
+      es: 'Hacer una pregunta breve en una reunión o clase',
+      pt: 'Fazer uma pergunta rápida em uma reunião ou aula'
     },
     {
       id: 'phone',
@@ -257,7 +265,9 @@
       zh: '直接拨打一通非事先彩排的电话（预约或咨询）',
       ja: '予約や問い合わせのために直接 1 本電話をかける',
       de: 'Einen ungeplanten Anruf tätigen (Termin oder kurze Rückfrage)',
-      fr: 'Passer un appel téléphonique imprévu (rendez-vous ou question)'
+      fr: 'Passer un appel téléphonique imprévu (rendez-vous ou question)',
+      es: 'Hacer una llamada telefónica imprevista (cita o consulta)',
+      pt: 'Fazer uma ligação telefônica não ensaiada (agendamento ou dúvida)'
     },
     {
       id: 'event',
@@ -266,7 +276,9 @@
       zh: '参加社交聚会 45 分钟，并与 1 位新朋友聊一聊',
       ja: '集まりに 45 分だけ参加し、初対面の人 1 人と話してみる',
       de: '45 Minuten zu einer Veranstaltung gehen & mit 1 neuen Person sprechen',
-      fr: 'Rester 45 min à un événement social & parler à 1 nouvelle personne'
+      fr: 'Rester 45 min à un événement social & parler à 1 nouvelle personne',
+      es: 'Asistir 45 min a una reunión social y hablar con 1 persona nueva',
+      pt: 'Ficar 45 min em um encontro social e conversar com 1 pessoa nova'
     }
   ];
 

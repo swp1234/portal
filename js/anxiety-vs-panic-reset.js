@@ -198,33 +198,33 @@
   var MARKERS = [
     {
       id: 'sudden', type: 'panic', emoji: '⚡',
-      name: { en: 'Sudden 0-to-100 Spike in Minutes', ko: '몇 분 만에 0→100으로 급격히 치솟음', zh: '几分钟内从0骤然飙升到100', ja: '数分で0→100へ急激に跳ね上がる', de: 'Plötzlicher 0-auf-100-Anstieg in Minuten', fr: 'Montée soudaine de 0 à 100 en quelques minutes' },
-      sub: { en: 'Hit abruptly, even without an obvious immediate trigger', ko: '뚜렷한 계기 없이도 갑자기 강한 파도가 덮침', zh: '即使没有明显诱因也突然袭来', ja: '明確なきっかけがなくても急に強い波が来る', de: 'Tritt abrupt auf, auch ohne klaren direkten Auslöser', fr: 'Survient brutalement, même sans déclencheur évident' }
+      name: { en: 'Sudden 0-to-100 Spike in Minutes', ko: '몇 분 만에 0→100으로 급격히 치솟음', zh: '几分钟内从0骤然飙升到100', ja: '数分で0→100へ急激に跳ね上がる', de: 'Plötzlicher 0-auf-100-Anstieg in Minuten', fr: 'Montée soudaine de 0 à 100 en quelques minutes', es: 'Subida súbita de 0 a 100 en minutos', pt: 'Disparo súbito de 0 a 100 em minutos' },
+      sub: { en: 'Hit abruptly, even without an obvious immediate trigger', ko: '뚜렷한 계기 없이도 갑자기 강한 파도가 덮침', zh: '即使没有明显诱因也突然袭来', ja: '明確なきっかけがなくても急に強い波が来る', de: 'Tritt abrupt auf, auch ohne klaren direkten Auslöser', fr: 'Survient brutalement, même sans déclencheur évident', es: 'Aparece de golpe, incluso sin detonante obvio', pt: 'Acontece de repente, mesmo sem gatilho imediato claro' }
     },
     {
       id: 'somatic_peak', type: 'panic', emoji: '💓',
-      name: { en: 'Intense Physical Rush (Pulse / Dizzy / Tingling)', ko: '강렬한 신체 증상 (심박 급증·어지럼·손발 저림)', zh: '强烈躯体冲击（心跳狂飙/头晕/手脚发麻）', ja: '強烈な身体反応（動悸・めまい・しびれ）', de: 'Heftige Körperwelle (Puls / Schwindel / Kribbeln)', fr: 'Vague physique intense (pouls / vertige / fourmillements)' },
-      sub: { en: 'Body feels flooded with adrenaline or unreal/detached', ko: '몸에 아드레날린이 쏟아지거나 붕 뜬 비현실감', zh: '身体像被肾上腺素淹没，或有漂浮抽离感', ja: 'アドレナリンが溢れる感覚や現実感の薄さ', de: 'Körper wirkt adrenalingeflutet oder unwirklich', fr: 'Corps submergé d’adrénaline ou impression d’irréalité' }
+      name: { en: 'Intense Physical Rush (Pulse / Dizzy / Tingling)', ko: '강렬한 신체 증상 (심박 급증·어지럼·손발 저림)', zh: '强烈躯体冲击（心跳狂飙/头晕/手脚发麻）', ja: '強烈な身体反応（動悸・めまい・しびれ）', de: 'Heftige Körperwelle (Puls / Schwindel / Kribbeln)', fr: 'Vague physique intense (pouls / vertige / fourmillements)', es: 'Oleada física intensa (pulso / mareo / hormigueo)', pt: 'Onda física intensa (pulso / tontura / formigamento)' },
+      sub: { en: 'Body feels flooded with adrenaline or unreal/detached', ko: '몸에 아드레날린이 쏟아지거나 붕 뜬 비현실감', zh: '身体像被肾上腺素淹没，或有漂浮抽离感', ja: 'アドレナリンが溢れる感覚や現実感の薄さ', de: 'Körper wirkt adrenalingeflutet oder unwirklich', fr: 'Corps submergé d’adrénaline ou impression d’irréalité', es: 'Sensación de descarga súbita de adrenalina o irrealidad', pt: 'Corpo inundado de adrenalina ou sensação de irrealidade' }
     },
     {
       id: 'dread_now', type: 'panic', emoji: '🚨',
-      name: { en: 'Urgent Fear of Losing Control Right Now', ko: '지금 당장 통제를 잃을 것 같은 급박한 공포', zh: '此刻害怕立刻失控或必须逃离', ja: '今すぐ制御を失いそうな切迫した恐怖', de: 'Akute Angst, jetzt die Kontrolle zu verlieren', fr: 'Peur urgente de perdre le contrôle maintenant' },
-      sub: { en: 'Feeling like you must escape the room immediately', ko: '당장 이 자리를 벗어나야 할 것 같은 강렬한 압박감', zh: '迫切觉得必须立刻离开这个房间', ja: '今すぐこの場から逃げ出さなければならない圧迫感', de: 'Gefühl, den Raum sofort verlassen zu müssen', fr: 'Besoin urgent de quitter la pièce sur-le-champ' }
+      name: { en: 'Urgent Fear of Losing Control Right Now', ko: '지금 당장 통제를 잃을 것 같은 급박한 공포', zh: '此刻害怕立刻失控或必须逃离', ja: '今すぐ制御を失いそうな切迫した恐怖', de: 'Akute Angst, jetzt die Kontrolle zu verlieren', fr: 'Peur urgente de perdre le contrôle maintenant', es: 'Miedo urgente a perder el control ahora', pt: 'Medo urgente de perder o controle agora' },
+      sub: { en: 'Feeling like you must escape the room immediately', ko: '당장 이 자리를 벗어나야 할 것 같은 강렬한 압박감', zh: '迫切觉得必须立刻离开这个房间', ja: '今すぐこの場から逃げ出さなければならない圧迫感', de: 'Gefühl, den Raum sofort verlassen zu müssen', fr: 'Besoin urgent de quitter la pièce sur-le-champ', es: 'Sensación de tener que salir de la habitación ya', pt: 'Vontade urgente de sair do lugar imediatamente' }
     },
     {
       id: 'gradual', type: 'anxiety', emoji: '📈',
-      name: { en: 'Gradual Build-Up Over Hours or Days', ko: '몇 시간·며칠에 걸쳐 서서히 쌓인 긴장', zh: '数小时或几天内慢慢积聚的紧绷', ja: '数時間〜数日にわたり徐々に積もった緊張', de: 'Schleichender Aufbau über Stunden oder Tage', fr: 'Montée progressive sur plusieurs heures ou jours' },
-      sub: { en: 'Linked to a looming deadline, conflict, or "what-if" loop', ko: '마감·갈등·미래 걱정과 맞물려 천천히 고조됨', zh: '与临近截止期、冲突或“万一”联想有关', ja: '締切・対立・先の不安と連動してゆっくり高まる', de: 'Verknüpft mit Deadline, Konflikt oder Was-wäre-wenn-Grübeln', fr: 'Liée à une échéance, un conflit ou une boucle de « et si »' }
+      name: { en: 'Gradual Build-Up Over Hours or Days', ko: '몇 시간·며칠에 걸쳐 서서히 쌓인 긴장', zh: '数小时或几天内慢慢积聚的紧绷', ja: '数時間〜数日にわたり徐々に積もった緊張', de: 'Schleichender Aufbau über Stunden oder Tage', fr: 'Montée progressive sur plusieurs heures ou jours', es: 'Aumento gradual durante horas o días', pt: 'Escalada gradual ao longo de horas ou dias' },
+      sub: { en: 'Linked to a looming deadline, conflict, or "what-if" loop', ko: '마감·갈등·미래 걱정과 맞물려 천천히 고조됨', zh: '与临近截止期、冲突或“万一”联想有关', ja: '締切・対立・先の不安と連動してゆっくり高まる', de: 'Verknüpft mit Deadline, Konflikt oder Was-wäre-wenn-Grübeln', fr: 'Liée à une échéance, un conflit ou une boucle de « et si »', es: 'Ligado a un plazo próximo, conflicto o bucle de “¿y si…?”', pt: 'Ligado a um prazo próximo, conflito ou loop de “e se…?”' }
     },
     {
       id: 'worry_loop', type: 'anxiety', emoji: '💭',
-      name: { en: 'Repetitive Mental Rehearsal & Restlessness', ko: '끝없는 최악의 시나리오 머릿속 반복', zh: '反复脑内预演最坏情况与坐立不安', ja: '最悪のシナリオの反復と落ち着かなさ', de: 'Wiederholtes Gedankenkreisen & innere Unruhe', fr: 'Ruminations mentales répétitives et agitation' },
-      sub: { en: 'Mind keeps scanning problems, hard to concentrate or relax', ko: '해결되지 않는 "만약에" 생각이 계속 맴돔', zh: '大脑不停扫描问题，难以专注或放松', ja: '解決しない「もしも」思考が巡り続けて集中できない', de: 'Kopf scannt ständig Probleme, Entspannung fällt schwer', fr: 'L’esprit scanne sans cesse des problèmes, difficile de relâcher' }
+      name: { en: 'Repetitive Mental Rehearsal & Restlessness', ko: '끝없는 최악의 시나리오 머릿속 반복', zh: '反复脑内预演最坏情况与坐立不安', ja: '最悪のシナリオの反復と落ち着かなさ', de: 'Wiederholtes Gedankenkreisen & innere Unruhe', fr: 'Ruminations mentales répétitives et agitation', es: 'Ensayo mental repetitivo e inquietud', pt: 'Ruminação mental repetitiva e inquietação' },
+      sub: { en: 'Mind keeps scanning problems, hard to concentrate or relax', ko: '해결되지 않는 "만약에" 생각이 계속 맴돔', zh: '大脑不停扫描问题，难以专注或放松', ja: '解決しない「もしも」思考が巡り続けて集中できない', de: 'Kopf scannt ständig Probleme, Entspannung fällt schwer', fr: 'L’esprit scanne sans cesse des problèmes, difficile de relâcher', es: 'La mente revisa problemas sin parar; cuesta relajarse', pt: 'A mente repassa problemas sem pausa; difícil relaxar' }
     },
     {
       id: 'muscle_knot', type: 'anxiety', emoji: '🪢',
-      name: { en: 'Sustained Neck/Stomach Knot & Fatigue', ko: '지속적인 어깨·위장 뭉침과 피로감', zh: '持续肩颈胃部发紧与疲惫感', ja: '続く首肩・胃のこわばりと疲労感', de: 'Anhaltende Nacken-/Magen-Anspannung & Müdigkeit', fr: 'Nœud persistant nuque/estomac et fatigue' },
-      sub: { en: 'Ongoing physical tension rather than an abrupt 10-min peak', ko: '급성 정점보다 오래 지속되는 근육 긴장과 소진', zh: '更像持续的肌肉紧绷与耗竭，而非10分钟骤峰', ja: '急激な10分ピークより長く続く筋緊張と消耗', de: 'Dauerhafte Muskelspannung statt plötzlichem 10-Min-Gipfel', fr: 'Tension physique continue plutôt qu’un pic soudain de 10 min' }
+      name: { en: 'Sustained Neck/Stomach Knot & Fatigue', ko: '지속적인 어깨·위장 뭉침과 피로감', zh: '持续肩颈胃部发紧与疲惫感', ja: '続く首肩・胃のこわばりと疲労感', de: 'Anhaltende Nacken-/Magen-Anspannung & Müdigkeit', fr: 'Nœud persistant nuque/estomac et fatigue', es: 'Nudo sostenido en cuello/estómago y fatiga', pt: 'Nó persistente na nuca/estômago e fadiga' },
+      sub: { en: 'Ongoing physical tension rather than an abrupt 10-min peak', ko: '급성 정점보다 오래 지속되는 근육 긴장과 소진', zh: '更像持续的肌肉紧绷与耗竭，而非10分钟骤峰', ja: '急激な10分ピークより長く続く筋緊張と消耗', de: 'Dauerhafte Muskelspannung statt plötzlichem 10-Min-Gipfel', fr: 'Tension physique continue plutôt qu’un pic soudain de 10 min', es: 'Tensión física continua más que un pico brusco de 10 min', pt: 'Tensão física contínua em vez de pico abrupto de 10 min' }
     }
   ];
 
@@ -236,7 +236,9 @@
         zh: '急性惊恐肾上腺素波峰 — 顺应波浪而非硬抗',
         ja: '急性パニック・アドレナリンの波 — 戦わずに乗り切る',
         de: 'Akute Panik-Adrenalinwelle — Mitreiten statt ankämpfen',
-        fr: 'Pic d’Adrénaline de Panique — Traverser sans lutter'
+        fr: 'Pic d’Adrénaline de Panique — Traverser sans lutter',
+        es: 'Pico Agudo de Pánico y Adrenalina — Acompáñalo, No Luches',
+        pt: 'Pico Agudo de Adrenalina do Pânico — Atravesse, Não Lute'
       },
       desc: {
         en: 'Your body fired a false-alarm adrenaline rush. It feels terrifying, yet panic peaks quickly and cannot stay at maximum intensity.',
@@ -244,7 +246,9 @@
         zh: '身体误拉响了肾上腺素警报。体感虽吓人，但惊恐会在短时间内达峰并按生理规律自然回落。',
         ja: '身体が誤作動のアドレナリン警報を出した状態です。怖く感じますが、パニックの波は頂点を越えれば生理的に必ず引いていきます。',
         de: 'Dein Körper hat einen Fehlalarm mit Adrenalin ausgelöst. Das wirkt beängstigend, doch die Welle erreicht schnell ihren Scheitelpunkt und sinkt danach ab.',
-        fr: 'Votre corps a déclenché une fausse alarme d’adrénaline. C’est impressionnant, mais un pic de panique plafonne vite et redescend physiologiquement.'
+        fr: 'Votre corps a déclenché une fausse alarme d’adrénaline. C’est impressionnant, mais un pic de panique plafonne vite et redescend physiologiquement.',
+        es: 'Tu cuerpo disparó una falsa alarma de adrenalina. Se siente aterrador, pero el pico alcanza su tope rápido y fisiológicamente baja solo.',
+        pt: 'Seu corpo disparou um alarme falso de adrenalina. Assusta muito, mas o pico sobe rápido e fisiologicamente não se sustenta no máximo.'
       },
       steps: {
         en: [
@@ -276,7 +280,9 @@
           'Cessez de lutter — dites-vous : « C’est une vague temporaire d’adrénaline, inconfortable mais sans danger. »',
           'Posez les deux pieds à plat au sol, baissez les épaules et expirez plus longtemps que vous n’inspirez avec le chrono 90s.',
           'Ancrez votre regard sur 3 objets solides de la pièce jusqu’à ce que le pouls redescende.'
-        ]
+        ],
+        es: ['Deja de pelear con los síntomas: «Es una descarga temporal de adrenalina, incómoda pero no peligrosa.»', 'Apoya ambos pies planos en el suelo, suelta hombros y exhala más largo de lo que inhalas con el reloj 90s.', 'Fija la mirada en 3 objetos firmes de la habitación hasta que el pulso comience a ceder.'],
+        pt: ['Pare de lutar contra as sensações: “É uma onda passageira de adrenalina, desconfortável mas inofensiva.”', 'Apoie os dois pés firmes no chão, solte os ombros e expire mais longo do que inspira no timer 90s.', 'Ancore o olhar em 3 objetos sólidos na sala até perceber a pulsação diminuir.']
       },
       cue: {
         en: '"Panic sensations feel intense, not lethal. I do not need to escape—I just need to let this 90-second wave pass through."',
@@ -284,7 +290,9 @@
         zh: '“惊恐的体感很强烈，但不致命。我不需要逃跑——只需让这90秒的浪潮穿身而过。”',
         ja: '「パニックの感覚は強くても危険ではない。逃げ出さなくていい—この90秒の波が通り過ぎるのを待つだけでいい。」',
         de: '„Panik fühlt sich heftig an, ist aber nicht gefährlich. Ich muss nicht fliehen — ich lasse diese 90-Sekunden-Welle einfach vorbeiziehen.“',
-        fr: '« Les sensations de panique sont intenses, pas dangereuses. Je n’ai pas à fuir : je laisse juste passer cette vague de 90 secondes. »'
+        fr: '« Les sensations de panique sont intenses, pas dangereuses. Je n’ai pas à fuir : je laisse juste passer cette vague de 90 secondes. »',
+        es: '«El pánico se siente intenso, pero no es letal. No necesito huir: solo dejo pasar esta ola de 90 segundos.»',
+        pt: '“Sensações de pânico são fortes, não letais. Não preciso fugir — só deixar esta onda de 90 segundos passar.”'
       }
     },
     anticipatory_anxiety: {
@@ -294,7 +302,9 @@
         zh: '渐进累积的预期性焦虑 — 外部化思绪并松绑身体',
         ja: '徐々に積もった予期不安 — 思考を外に出して緩める',
         de: 'Schleichende Erwartungsangst — Gedanken auslagern & lösen',
-        fr: 'Anxiété Anticipatoire Progressive — Extérioriser et relâcher'
+        fr: 'Anxiété Anticipatoire Progressive — Extérioriser et relâcher',
+        es: 'Ansiedad Anticipatoria Gradual — Externaliza y Suelta',
+        pt: 'Ansiedade Antecipatória Gradual — Tire da Mente e Solte'
       },
       desc: {
         en: 'Sustained worry loops are keeping your nervous system simmering. Offloading mental loops onto paper and releasing physical bracing works best.',
@@ -302,7 +312,9 @@
         zh: '持续的担忧循环让你的神经系统一直低火微沸。把脑内循环倒在纸上并松开肌肉紧绷最有效。',
         ja: '続く心配ループが交感神経をじわじわ刺激し続けています。頭の中の思考を外に出し、身体のこわばりをほどくのが最も効果的です。',
         de: 'Dauernde Sorgenschleifen halten dein Nervensystem auf kleiner Flamme unter Strom. Gedanken aufs Papier bringen und Körperspannung lösen hilft am besten.',
-        fr: 'Des boucles d’inquiétude maintiennent votre système nerveux sous tension continue. Déposer vos pensées par écrit et relâcher la crispation physique aide le mieux.'
+        fr: 'Des boucles d’inquiétude maintiennent votre système nerveux sous tension continue. Déposer vos pensées par écrit et relâcher la crispation physique aide le mieux.',
+        es: 'Bucles continuos de preocupación mantienen tu sistema alerta. Sacar las ideas al papel y soltar tensión muscular funciona mejor aquí.',
+        pt: 'Loops contínuos de preocupação mantêm seu sistema em alerta baixo constante. Tirar da cabeça no papel e soltar músculos funciona melhor aqui.'
       },
       steps: {
         en: [
@@ -334,7 +346,9 @@
           'Notez l’inquiétude la plus forte et vérifiez si une petite action de 5 minutes est possible aujourd’hui.',
           'Relâchez la posture : desserrez la mâchoire, baissez les épaules et faites 4 soupirs lents.',
           'Quittez les répétitions mentales pour un tout petit pas concret ou une vraie pause.'
-        ]
+        ],
+        es: ['Escribe la preocupación más ruidosa y evalúa si existe una micro-acción de 5 min hoy.', 'Suelta tensión física: abre la mandíbula, baja hombros y haz 4 suspiros lentos.', 'Cambia el ensayo mental infinito por un paso práctico mínimo o una pausa real.'],
+        pt: ['Anote a preocupação mais barulhenta e veja se cabe alguma ação de 5 min hoje.', 'Solte o corpo: destrave o maxilar, baixe os ombros e faça 4 suspiros cíclicos lentos.', 'Troque ensaios mentais sem fim por um pequeno passo prático ou pausa real.']
       },
       cue: {
         en: '"I do not have to solve next week’s uncertainty tonight. One calm breath and one small step are enough right now."',
@@ -342,7 +356,9 @@
         zh: '“我不必在今晚解决下周所有的不确定。一次平稳呼吸加一小步就已经够了。”',
         ja: '「来週の不確実性まで今夜すべて解決しなくていい。今は深呼吸1回と小さな一歩だけで十分だ。」',
         de: '„Ich muss die Unsicherheit der nächsten Woche nicht heute Nacht lösen. Ein ruhiger Atemzug und ein kleiner Schritt genügen jetzt.“',
-        fr: '« Je n’ai pas à résoudre l’incertitude de la semaine prochaine ce soir. Une respiration calme et un petit pas suffisent maintenant. »'
+        fr: '« Je n’ai pas à résoudre l’incertitude de la semaine prochaine ce soir. Une respiration calme et un petit pas suffisent maintenant. »',
+        es: '«No tengo que resolver la incertidumbre de toda la semana esta noche. Una respiración tranquila y un paso pequeño bastan.»',
+        pt: '“Não preciso resolver toda a incerteza da semana hoje à noite. Uma respiração calma e um passo pequeno bastam agora.”'
       }
     },
     mixed_overload: {
@@ -352,7 +368,9 @@
         zh: '混合焦虑与躯体过载 — 先安抚身体，再理顺思绪',
         ja: '混合型オーバーロード — まず身体を90秒落ち着かせる',
         de: 'Gemischte Angst & Überlastung — Erst Körper, dann Gedanken',
-        fr: 'Surcharge Mixte Anxiété & Corps — Le corps d’abord, les pensées ensuite'
+        fr: 'Surcharge Mixte Anxiété & Corps — Le corps d’abord, les pensées ensuite',
+        es: 'Sobrecarga Mixta Ansiedad y Cuerpo — Primero el Cuerpo',
+        pt: 'Sobrecarga Mista Ansiedade e Corpo — Corpo Primeiro'
       },
       desc: {
         en: 'Ongoing worry has tipped into physical hyperarousal. Calm your body first for 90 seconds before trying to reason with any worries.',
@@ -360,7 +378,9 @@
         zh: '持续担忧已经把身体推向过载亢奋。先用90秒让身体退烧，再去处理念头。',
         ja: '積み重なった心配が身体的な過覚醒へ溢れた状態です。思考を整理する前に、まず90秒かけて身体の緊張を下げましょう。',
         de: 'Anhaltende Sorgen sind in körperliche Übererregung gekippt. Beruhige zuerst 90 Sekunden deinen Körper, bevor du über Probleme nachdenkst.',
-        fr: 'L’inquiétude continue a basculé en hyperactivation physique. Apaisez d’abord votre corps 90 secondes avant d’essayer de raisonner vos pensées.'
+        fr: 'L’inquiétude continue a basculé en hyperactivation physique. Apaisez d’abord votre corps 90 secondes avant d’essayer de raisonner vos pensées.',
+        es: 'La preocupación sostenida derivó en hiperactivación física. Calma primero el cuerpo 90 segundos antes de analizar pensamientos.',
+        pt: 'Preocupação contínua virou hiperativação física. Acalme o corpo primeiro por 90 segundos antes de tentar argumentar com pensamentos.'
       },
       steps: {
         en: [
@@ -392,7 +412,9 @@
           'Lancez le chrono de 90s ci-dessus avec de longues expirations avant d’analyser toute pensée.',
           'Buvez lentement une gorgée d’eau fraîche et pressez fermement vos paumes l’une contre l’autre pendant 10 secondes.',
           'Une fois l’intensité physique réduite d’un tiers, triez les inquiétudes avec le coupe-circuit mental.'
-        ]
+        ],
+        es: ['Usa el reloj de ola de 90s arriba con exhalaciones largas por la boca antes de razonar nada.', 'Bebe agua fresca despacio y presiona ambas palmas entre sí 10 segundos para anclarte.', 'Al bajar un 30% la tensión física, usa el Cortacircuitos Mental para ordenar preocupaciones.'],
+        pt: ['Rode o timer de onda de 90s acima com expirações lentas pela boca antes de analisar pensamentos.', 'Beba água fresca devagar e pressione as palmas das mãos uma contra a outra por 10 segundos.', 'Quando o corpo aliviar em 30%, use o Cortador Mental para organizar preocupações restantes.']
       },
       cue: {
         en: '"Body first, thoughts second. Once my nervous system softens over the next 90 seconds, clarity returns naturally."',
@@ -400,7 +422,9 @@
         zh: '“先安身体，后理思绪。接下来90秒当神经系统缓和下来，清晰感会自然回来。”',
         ja: '「思考より先にまず身体から。これから90秒で神経が緩めば、頭のスッキリ感は自然に戻ってくる。」',
         de: '„Erst der Körper, dann die Gedanken. Wenn sich mein Nervensystem in den nächsten 90 Sekunden beruhigt, kehrt Klarheit von selbst zurück.“',
-        fr: '« Le corps d’abord, les pensées ensuite. Dès que mon système nerveux s’apaise dans les 90 prochaines secondes, la clarté revient naturellement. »'
+        fr: '« Le corps d’abord, les pensées ensuite. Dès que mon système nerveux s’apaise dans les 90 prochaines secondes, la clarté revient naturellement. »',
+        es: '«Primero el cuerpo, después las ideas. Cuando mi sistema nervioso baja en 90 segundos, vuelve la claridad mental.»',
+        pt: '“Corpo primeiro, pensamentos depois. Quando meu sistema nervoso suaviza nos próximos 90s, a clareza volta naturalmente.”'
       }
     }
   };

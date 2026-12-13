@@ -203,7 +203,9 @@
       zh: { name: '未收尾的半成品任务', sub: '做一半的事在后台静默占用大脑工作内存' },
       ja: { name: '未完了のやりかけタスク', sub: '終わっていない細かな案件が頭のメモリを占有し続ける' },
       de: { name: 'Offene Aufgabenschleifen', sub: 'Halbfertige Dinge belasten still den mentalen Arbeitsspeicher' },
-      fr: { name: 'Boucles ouvertes inachevées', sub: 'Tâches à moitié finies consommant la mémoire mentale en fond' }
+      fr: { name: 'Boucles ouvertes inachevées', sub: 'Tâches à moitié finies consommant la mémoire mentale en fond' },
+      es: { name: 'Frentes abiertos sin cerrar', sub: 'Tareas a medias consumiendo memoria mental en segundo plano' },
+      pt: { name: 'Pendências abertas inacabadas', sub: 'Tarefas pela metade consumindo memória mental em segundo plano' }
     },
     {
       id: 'obligations', emoji: '🤝',
@@ -212,7 +214,9 @@
       zh: { name: '出于内疚答应的承诺', sub: '为了避免尴尬或冲突而接下的低价值人情或会议' },
       ja: { name: '罪悪感で引き受けた予定', sub: '断りづらくて抱え込んだ低優先度の頼まれ事・会議' },
       de: { name: 'Aus Schuldgefühl angenommene Pflichten', sub: 'Wenig hilfreiche Gefallen oder Meetings zur Konfliktvermeidung' },
-      fr: { name: '« Oui » acceptés par culpabilité', sub: 'Faveurs ou réunions subies pour éviter la friction' }
+      fr: { name: '« Oui » acceptés par culpabilité', sub: 'Faveurs ou réunions subies pour éviter la friction' },
+      es: { name: 'Compromisos aceptados por culpa', sub: 'Favores o reuniones aceptados solo para evitar incomodidad' },
+      pt: { name: 'Compromissos aceitos por culpa', sub: 'Favores ou reuniões aceitos apenas para evitar atrito' }
     },
     {
       id: 'notifications', emoji: '📱',
@@ -221,7 +225,9 @@
       zh: { name: '全天候通知与信息流刷新', sub: '被聊天消息、邮件和短视频切碎的注意力' },
       ja: { name: '常時オンの通知・タイムライン巡回', sub: 'チャット・メール・ショート動画で細かく分断される集中力' },
       de: { name: 'Dauer-Benachrichtigungen & Feeds', sub: 'Zerstückelte Aufmerksamkeit durch Chat, Mail & Kurzvideos' },
-      fr: { name: 'Notifications & fils en continu', sub: 'Attention fragmentée entre messageries, mails et vidéos courtes' }
+      fr: { name: 'Notifications & fils en continu', sub: 'Attention fragmentée entre messageries, mails et vidéos courtes' },
+      es: { name: 'Notificaciones y feeds constantes', sub: 'Atención fragmentada entre chats, correos y videos cortos' },
+      pt: { name: 'Notificações e feeds sem pausa', sub: 'Atenção fragmentada entre mensagens, e-mails e vídeos curtos' }
     },
     {
       id: 'conflict', emoji: '⚡',
@@ -230,7 +236,9 @@
       zh: { name: '未说出口的委屈与内耗', sub: '不设立清晰边界，却在脑内反复彩排对话' },
       ja: { name: '言えずに溜め込むモヤモヤ・対人摩擦', sub: '線を引けないまま頭の中で何度も会話を反芻' },
       de: { name: 'Unausgesprochener Groll / Reibung', sub: 'Gespräche im Kopf durchspielen, statt eine klare Grenze zu ziehen' },
-      fr: { name: 'Rancœur tue / friction relationnelle', sub: 'Rejouer des dialogues en tête sans poser de limite nette' }
+      fr: { name: 'Rancœur tue / friction relationnelle', sub: 'Rejouer des dialogues en tête sans poser de limite nette' },
+      es: { name: 'Resentimiento no expresado', sub: 'Ensayar discusiones mentalmente sin marcar un límite claro' },
+      pt: { name: 'Ressentimento não falado', sub: 'Ficar ensaiando conversas na mente sem impor um limite claro' }
     },
     {
       id: 'perfection', emoji: '🔍',
@@ -239,7 +247,9 @@
       zh: { name: '对低回报事务过度打磨', sub: '把 80% 精力耗费在只值 20% 价值的细节上' },
       ja: { name: '重要度の低い作業への完璧主義', sub: '本質ではない細部の調整に80%のエネルギーを消費' },
       de: { name: 'Überperfektion bei Nebensachen', sub: '80 % Kraft in 20-%-Wirkung-Feinschliff stecken' },
-      fr: { name: 'Sur-peaufinage de tâches mineures', sub: 'Dépenser 80 % d’énergie pour 20 % d’impact réel' }
+      fr: { name: 'Sur-peaufinage de tâches mineures', sub: 'Dépenser 80 % d’énergie pour 20 % d’impact réel' },
+      es: { name: 'Sobre-pulir tareas de bajo impacto', sub: 'Gastar 80% de energía en retoques de 20% de valor' },
+      pt: { name: 'Polir demais tarefas de baixo impacto', sub: 'Gastar 80% da energia em ajustes de apenas 20% de retorno' }
     },
     {
       id: 'sleep_debt', emoji: '🌙',
@@ -248,7 +258,9 @@
       zh: { name: '熬夜报复性刷手机', sub: '预支明天的精力基准线换取深夜屏幕放空时间' },
       ja: { name: '深夜のリベンジ夜更かしスクロール', sub: '明日の体力と引き換えに夜のスマホ時間を延ばしてしまう' },
       de: { name: 'Spätes Rache-Prokrastinations-Scrollen', sub: 'Die Energie von morgen für späte Bildschirmzeit eintauschen' },
-      fr: { name: 'Défilement nocturne compensatoire', sub: 'Troquer l’énergie de demain contre du temps d’écran tardif' }
+      fr: { name: 'Défilement nocturne compensatoire', sub: 'Troquer l’énergie de demain contre du temps d’écran tardif' },
+      es: { name: 'Scroll nocturno por venganza', sub: 'Canjear la energía de mañana por pantallas de madrugada' },
+      pt: { name: 'Rolagem noturna compensatória', sub: 'Trocar a energia de amanhã por tempo de tela tarde da noite' }
     }
   ];
 
@@ -260,7 +272,9 @@
       zh: { name: '规律的 7–8 小时睡眠窗口', sub: '床头远离手机、守住稳定入睡作息' },
       ja: { name: '安定した 7〜8時間の睡眠習慣', sub: 'ベッドにスマホを持ち込まず守れた眠りのリズム' },
       de: { name: 'Konstantes 7–8h Schlaffenster', sub: 'Geschützte Schlafenszeit ohne Handy im Bett' },
-      fr: { name: 'Fenêtre régulière de 7–8h de sommeil', sub: 'Coucher protégé sans défilement sur téléphone au lit' }
+      fr: { name: 'Fenêtre régulière de 7–8h de sommeil', sub: 'Coucher protégé sans défilement sur téléphone au lit' },
+      es: { name: 'Ventana constante de 7–8h de sueño', sub: 'Descanso protegido sin revisar el teléfono en la cama' },
+      pt: { name: 'Janela regular de 7–8h de sono', sub: 'Horário de dormir protegido sem celular na cama' }
     },
     {
       id: 'movement', emoji: '🚶',
@@ -269,7 +283,9 @@
       zh: { name: '每日阳光步行 / 轻运动', sub: '户外活动 20 分钟以上以重置皮质醇与压力激素' },
       ja: { name: '日光浴ウォーキング・軽い運動', sub: 'ストレスホルモンを整える20分以上の屋外活動' },
       de: { name: 'Täglicher Sonnenlicht-Spaziergang', sub: '20+ Minuten draußen zum Abbau von Stresshormonen' },
-      fr: { name: 'Marche au soleil / mouvement quotidien', sub: '20+ minutes dehors pour réguler les hormones du stress' }
+      fr: { name: 'Marche au soleil / mouvement quotidien', sub: '20+ minutes dehors pour réguler les hormones du stress' },
+      es: { name: 'Caminata al sol / movimiento diario', sub: '20+ minutos al aire libre regulando hormonas del estrés' },
+      pt: { name: 'Caminhada ao sol / movimento diário', sub: '20+ minutos ao ar livre regulando hormônios do estresse' }
     },
     {
       id: 'solitude', emoji: '🧘',
@@ -278,7 +294,9 @@
       zh: { name: '断网静养 / 无打扰深度专注', sub: '零通知的整块时间用于休息或专注重要创作' },
       ja: { name: '通知オフの静養・深い集中時間', sub: '通知を切ってしっかり休むか大事な作業に没頭した時間' },
       de: { name: 'Offline-Stille / Tiefenfokus', sub: 'Benachrichtigungsfreier Block für echte Erholung oder Fokusarbeit' },
-      fr: { name: 'Calme déconnecté / focus profond', sub: 'Bloc sans notification pour vrai repos ou travail choisi' }
+      fr: { name: 'Calme déconnecté / focus profond', sub: 'Bloc sans notification pour vrai repos ou travail choisi' },
+      es: { name: 'Calma desconectada / enfoque profundo', sub: 'Bloque sin notificaciones para descanso o tarea clave' },
+      pt: { name: 'Silêncio offline / foco profundo', sub: 'Bloco sem notificações para descanso real ou trabalho essencial' }
     },
     {
       id: 'connection', emoji: '💛',
@@ -287,7 +305,9 @@
       zh: { name: '不必伪装的安全社交连接', sub: '和能让你回血而非掏空你的人待在一起' },
       ja: { name: '気を使わずにいられる安全なつながり', sub: '消耗させるのではなく心を満たしてくれる人との時間' },
       de: { name: 'Sichere Verbindung ohne Masking', sub: 'Zeit mit Menschen, die Energie zurückgeben statt rauben' },
-      fr: { name: 'Lien sûr sans masque social', sub: 'Temps passé avec des personnes qui rechargent plutôt qu’elles ne vident' }
+      fr: { name: 'Lien sûr sans masque social', sub: 'Temps passé avec des personnes qui rechargent plutôt qu’elles ne vident' },
+      es: { name: 'Conexión segura sin máscara social', sub: 'Tiempo con personas que recargan en lugar de agotar' },
+      pt: { name: 'Conexão segura sem máscara social', sub: 'Tempo com pessoas que recarregam em vez de drenar' }
     }
   ];
 
@@ -346,6 +366,24 @@
           'Gel des notifications 48h : Coupez toutes les alertes non urgentes pour stopper l’usure invisible.',
           'Annulez 1 engagement accessoire : Récupérez une heure lourde cette semaine grâce à une limite claire et polie.'
         ]
+      },
+      es: {
+        title: 'Déficit de energía — Cierra fugas antes de sumar metas',
+        desc: 'Tu energía se escapa más rápido de lo que se repone. No agregues otro sistema de productividad esta semana: recorta primero 1 o 2 fugas grandes.',
+        steps: [
+          'Barrido de frentes abiertos (15 min): Elige 3 pendientes molestos y hazlos en 2 minutos, agenda fecha o elimínalos.',
+          'Pausa de notificaciones de 48h: Silencia avisos no urgentes para cortar el desgaste por cambio constante de contexto.',
+          'Cancela 1 compromiso no esencial: Recupera una hora agotadora esta semana con un límite breve y amable.'
+        ]
+      },
+      pt: {
+        title: 'Déficit de energia — Feche vazamentos antes de criar metas',
+        desc: 'Sua energia vaza mais rápido do que recarrega. Não adicione nenhum método novo esta semana — corte 1 ou 2 vazamentos pesados primeiro.',
+        steps: [
+          'Varredura de pendências (15 min): Pegue 3 itens travados e finalize em 2 minutos, agende uma data ou descarte.',
+          'Pausa de notificações por 48h: Silencie alertas não urgentes para reduzir na hora o cansaço de troca de contexto.',
+          'Cancele 1 compromisso não essencial: Recupere uma hora desgastante esta semana com um limite curto e tranquilo.'
+        ]
       }
     },
     strained: {
@@ -402,6 +440,24 @@
           'Règle des 80 % suffisants : Cessez de peaufiner les tâches mineures pour garder votre énergie intacte.',
           'Verrouillez 1 recharge à l’agenda : Traitez marche, calme ou coucher comme un rendez-vous non négociable.'
         ]
+      },
+      es: {
+        title: 'Balance tensionado — Protege tu 20% más valioso',
+        desc: 'Tus fuentes de descanso amortiguan el estrés, pero las fugas repetidas limitan tu claridad. Ajusta tus límites alrededor del 20% prioritario.',
+        steps: [
+          'Blinda los primeros 90 minutos: Protege tu mejor bloque de la mañana para la tarea de mayor impacto antes de abrir chats.',
+          'Regla del 80% suficientemente bueno: Deja de pulir en exceso tareas secundarias para guardar energía.',
+          'Agenda una fuente de recarga fija: Trata tu caminata, pausa tranquila o dormir como una cita inamovible.'
+        ]
+      },
+      pt: {
+        title: 'Equilíbrio no limite — Proteja seus 20% essenciais',
+        desc: 'Suas fontes de recarga amortecem o estresse, mas vazamentos repetidos limitam sua clareza. Feche limites ao redor do 20% mais importante.',
+        steps: [
+          'Proteja os primeiros 90 minutos: Reserve seu bloco mais nítido da manhã para o trabalho principal antes de abrir mensagens.',
+          'Aplique a regra dos 80% bom o bastante: Pare de polir tarefas secundárias para poupar energia.',
+          'Trave uma recarga no calendário: Trate sua caminhada, pausa silenciosa ou horário de dormir como compromisso fixo.'
+        ]
       }
     },
     balanced: {
@@ -457,6 +513,24 @@
           'Gardez un mini-audit de 5 min le dimanche : Repérez tôt les obligations discrètes avant qu’elles s’accumulent.',
           'Protégez vos ancres de repos : Ne sacrifiez jamais sommeil ni marches calmes lors des semaines chargées.',
           'Investissez le surplus avec choix : Orientez la marge libre vers des projets joyeux plutôt que du remplissage.'
+        ]
+      },
+      es: {
+        title: 'Excedente de energía sostenible — Protege tu ritmo',
+        desc: 'Tu recuperación supera tus fugas: una base poco común y sostenible para creatividad profunda y serenidad.',
+        steps: [
+          'Mantén un chequeo dominical de 5 min: Detecta compromisos ocultos antes de que se acumulen.',
+          'Cuida tus pilares de recarga: Nunca sacrifiques sueño ni caminatas tranquilas en semanas intensas.',
+          'Invierte tu margen con intención: Destina energía libre a proyectos creativos o vínculos valiosos.'
+        ]
+      },
+      pt: {
+        title: 'Excedente sustentável de energia — Proteja seu ritmo',
+        desc: 'Sua recarga supera seus vazamentos — uma base rara e sustentável para profundidade criativa e liderança calma.',
+        steps: [
+          'Mantenha uma auditoria de 5 min no domingo: Pegue obrigações disfarçadas antes que virem exaustão.',
+          'Guarde suas âncoras de recarga: Nunca troque sono ou caminhadas calmas durante semanas intensas.',
+          'Direcione a sobra com intenção: Invista capacidade extra em projetos de alegria ou vínculos reais.'
         ]
       }
     }

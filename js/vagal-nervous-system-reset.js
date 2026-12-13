@@ -204,7 +204,9 @@
         zh: '亢奋紧绷 · 心跳加速 · 坐立难安（交感神经激活）',
         ja: '過覚醒・ソワソワ・焦燥感（交感神経優位）',
         de: 'Überdreht, rastlos oder unter Strom (Sympathikus)',
-        fr: 'Suractivé, agité ou à cran (Sympathique)'
+        fr: 'Suractivé, agité ou à cran (Sympathique)',
+        es: 'Acelerado, inquieto o al límite (Simpático)',
+        pt: 'Acelerado, agitado ou no limite (Simpático)'
       },
       sub: {
         en: 'Tight chest, fast thoughts, irritability, or sudden dread',
@@ -212,7 +214,9 @@
         zh: '胸口发紧、思绪飞快、易怒烦躁或突然涌起紧张感',
         ja: '胸の締めつけ、思考の暴走、イライラ、急な不安感',
         de: 'Enge in der Brust, Gedankenrasen, Gereiztheit oder Unruhe',
-        fr: 'Poitrine serrée, pensées rapides, irritabilité ou alarme soudaine'
+        fr: 'Poitrine serrée, pensées rapides, irritabilité ou alarme soudaine',
+        es: 'Pecho apretado, pensamientos rápidos, irritabilidad o alarma súbita',
+        pt: 'Peito apertado, mente rápida, irritabilidade ou alarme repentino'
       },
       title: {
         en: 'Engage the Vagal Brake — Lengthen Your Exhale',
@@ -220,7 +224,9 @@
         zh: '启动迷走神经刹车 — 有意识延长呼气',
         ja: '迷走神経ブレーキを作動 — 吐く息を長く伸ばす',
         de: 'Vagus-Bremse aktivieren — Ausatmung verlängern',
-        fr: 'Activer le frein vagal — Allonger l’expiration'
+        fr: 'Activer le frein vagal — Allonger l’expiration',
+        es: 'Activar el Freno Vagal — Alarga tu Exhalación',
+        pt: 'Ativar o Freio Vagal — Alongue sua Expiração'
       },
       desc: {
         en: 'Your sympathetic accelerator is stuck down. Extended exhales and cool facial temperature signal the vagus nerve to slow heart rate within 60 seconds.',
@@ -228,7 +234,9 @@
         zh: '你的交感神经油门正被踩住。比吸气更长的呼气以及面颊/手腕的微凉触感，能在60秒内向迷走神经发送减速信号。',
         ja: '交感神経のアクセルが踏み込まれた状態です。吸う息より長い呼気と冷たい水刺激は、60秒以内に心拍を落ち着かせる最も速い生理的ブレーキになります。',
         de: 'Dein sympathisches Gaspedal klemmt gerade. Längeres Ausatmen und kühle Temperatur an Gesicht oder Handgelenken signalisieren dem Vagusnerv innerhalb von 60 Sekunden Entwarnung.',
-        fr: 'Votre accélérateur sympathique est bloqué. Des expirations prolongées et une sensation fraîche sur le visage ou les poignets envoient un signal vagal d’apaisement en 60 secondes.'
+        fr: 'Votre accélérateur sympathique est bloqué. Des expirations prolongées et une sensation fraîche sur le visage ou les poignets envoient un signal vagal d’apaisement en 60 secondes.',
+        es: 'Tu acelerador simpático está bloqueado. Exhalaciones largas y frescor en el rostro señalan al nervio vago bajar el pulso en 60 segundos.',
+        pt: 'Seu acelerador simpático está travado. Expirações longas e frescor no rosto sinalizam ao nervo vago reduzir os batimentos em 60 segundos.'
       },
       steps: {
         en: [
@@ -260,7 +268,9 @@
           'Effectuez 4 cycles avec le guide ci-dessus (double inspiration nasale suivie d’une longue expiration buccale).',
           'Rafraîchissez vos joues ou poignets 20 secondes à l’eau fraîche ou tenez un verre froid (réflexe d’immersion).',
           'Desserrez la mâchoire et abaissez vos épaules loin des oreilles à la prochaine expiration.'
-        ]
+        ],
+        es: ['Haz 4 ciclos del guía de Suspiro Fisiológico arriba (doble inhalación nasal y exhalación lenta por la boca).', 'Refresca mejillas o muñecas con agua fría 20 segundos (reflejo de inmersión).', 'Baja los hombros lejos de las orejas y suelta la mandíbula al exhalar.'],
+        pt: ['Faça 4 ciclos do guia de Suspiro Fisiológico acima (inspiração dupla pelo nariz e expiração longa pela boca).', 'Molhe o rosto ou os pulsos com água fria por 20 segundos (reflexo de mergulho).', 'Solte os ombros longe das orelhas e relaxe o maxilar na próxima expiração.']
       },
       cue: {
         en: '"My nervous system is firing a false alarm, not a real emergency. Every long exhale tells my heart it is safe to slow down."',
@@ -268,7 +278,9 @@
         zh: '“我的神经系统只是误触发了警报，并非真正的危机。每一次长呼气都在告诉心跳可以安全地慢下来。”',
         ja: '「いま鳴っているのは本当の危機ではなく誤作動のアラーム。長く吐く息ごとに、心臓へ『もう安全だ』と伝わっていく。」',
         de: '„Mein Nervensystem meldet nur einen Fehlalarm, keinen echten Notfall. Jedes lange Ausatmen signalisiert meinem Herzen Sicherheit.“',
-        fr: '« Mon système nerveux déclenche une fausse alarme, pas un danger réel. Chaque longue expiration indique à mon cœur qu’il peut ralentir. »'
+        fr: '« Mon système nerveux déclenche une fausse alarme, pas un danger réel. Chaque longue expiration indique à mon cœur qu’il peut ralentir. »',
+        es: '«Mi sistema nervioso disparó una falsa alarma, no un peligro real. Cada exhalación larga le avisa a mi corazón que puede ir lento.»',
+        pt: '“Meu sistema nervoso disparou um alarme falso, não um perigo real. Cada expiração longa avisa meu coração que está seguro desacelerar.”'
       }
     },
     {
@@ -279,7 +291,9 @@
         zh: '低落沉重 · 发木卡住 · 动力冻结（背侧迷走模式）',
         ja: '低覚醒・重だるさ・無気力フリーズ（背側迷走神経）',
         de: 'Abgeschaltet, schwer oder taub (Dorsaler Freeze)',
-        fr: 'Éteint, lourd ou figé (Figement dorsal)'
+        fr: 'Éteint, lourd ou figé (Figement dorsal)',
+        es: 'Apagado, pesado o bloqueado (Inmovilidad Dorsal)',
+        pt: 'Desligado, pesado ou travado (Congelamento Dorsal)'
       },
       sub: {
         en: 'Brain fog, flat mood, staring at screens, feeling disconnected',
@@ -287,7 +301,9 @@
         zh: '脑雾发空、情绪平淡麻木、盯着屏幕发呆、觉得与现实疏离',
         ja: 'ブレインフォグ、感情の平坦化、画面を見つめたまま動けない',
         de: 'Brain Fog, flache Stimmung, Starren auf Bildschirme, Entfremdung',
-        fr: 'Brouillard mental, humeur plate, regard figé sur l’écran, déconnexion'
+        fr: 'Brouillard mental, humeur plate, regard figé sur l’écran, déconnexion',
+        es: 'Niebla mental, ánimo plano, mirada fija en pantalla, desconexión',
+        pt: 'Névoa mental, humor apático, olhar fixo na tela, desconexión'
       },
       title: {
         en: 'Gentle Mobilization — Warm Up Without Pressure',
@@ -295,7 +311,9 @@
         zh: '温和唤醒流动 — 不施压地恢复身体感官',
         ja: 'やさしい再起動 — プレッシャーなしで感覚を温める',
         de: 'Sanfte Mobilisierung — Aufwärmen ohne Druck',
-        fr: 'Mobilisation douce — Réveiller sans forcer'
+        fr: 'Mobilisation douce — Réveiller sans forcer',
+        es: 'Movilización Suave — Despertar Sin Presión',
+        pt: 'Mobilização Gentil — Despertar Sem Pressão'
       },
       desc: {
         en: 'When overloaded for too long, the nervous system flips into energy-saving freeze. Skip intense workouts—use gentle orienting, warmth, and vocal vibration.',
@@ -303,7 +321,9 @@
         zh: '长期超负荷会让神经系统切换为节能冻结模式。不要强迫自己剧烈运动——用柔和环顾、温热触感与喉咙轻哼慢慢解冻。',
         ja: '過負荷が長く続くと、神経系は省エネのためのフリーズ状態に入ります。根性論ではなく、穏やかな視線移動・温かさ・ハミングでゆっくり温めましょう。',
         de: 'Nach zu langer Überlastung schaltet das Nervensystem in den Energiespar-Freeze. Verzichte auf harten Druck — nutze sanfte Orientierung, Wärme und Summen.',
-        fr: 'Après une surcharge prolongée, le système nerveux passe en mode figement économe. Évitez de vous brusquer : privilégiez l’orientation visuelle douce, la chaleur et le fredonnement.'
+        fr: 'Après une surcharge prolongée, le système nerveux passe en mode figement économe. Évitez de vous brusquer : privilégiez l’orientation visuelle douce, la chaleur et le fredonnement.',
+        es: 'Tras sobrecarga larga, el sistema nervioso ahorra energía apagándose. Evita exigirte mucho: usa orientación visual, calor y vibración vocal.',
+        pt: 'Após sobrecarga longa, o sistema entra em economia de energia. Evite se forçar: use orientação visual suave, calor e vibração vocal.'
       },
       steps: {
         en: [
@@ -335,7 +355,9 @@
           'Tournez lentement la tête de gauche à droite en nommant 3 couleurs ou textures neutres autour de vous.',
           'Fredonnez un son grave et stable (« vooo ») sur 3 expirations pour stimuler le nerf vague ventral.',
           'Levez-vous, secouez doucement les poignets pendant 15 secondes et buvez un demi-verre d’eau tiède.'
-        ]
+        ],
+        es: ['Gira despacio la cabeza a izquierda y derecha nombrando 3 colores o texturas neutras en la sala.', 'Tararea un sonido grave estable («vooo») en 3 exhalaciones para estimular el nervio vago ventral.', 'Ponte de pie, sacude las muñecas 15 segundos y bebe medio vaso de agua tibia.'],
+        pt: ['Vire devagar a cabeça para os lados nomeando 3 cores ou texturas neutras no ambiente.', 'Emita um som grave contínuo (“vooo”) por 3 expirações para ativar o nervo vago ventral.', 'Levante-se, sacuda os pulsos por 15 segundos e beba meio copo de água morna.']
       },
       cue: {
         en: '"Freeze is my body trying to protect me from burnout. One tiny gentle movement is enough to begin thawing."',
@@ -343,7 +365,9 @@
         zh: '“冻结不是懒惰，而是身体在保护我免于彻底耗竭。一个微小而温柔的动作就足以开启解冻。”',
         ja: '「動かなくなるのは怠けではなく、疲れ切った身体の防御モード。ほんの小さな優しい動きひとつで流れは戻り始める。」',
         de: '„Freeze ist kein Versagen, sondern der Schutzmodus meines Körpers. Eine winzige, sanfte Bewegung reicht zum Auftauen.“',
-        fr: '« Le figement est une protection contre l’épuisement, pas de la paresse. Un tout petit mouvement doux suffit pour amorcer le dégel. »'
+        fr: '« Le figement est une protection contre l’épuisement, pas de la paresse. Un tout petit mouvement doux suffit pour amorcer le dégel. »',
+        es: '«El bloqueo es mi cuerpo protegiéndome del agotamiento. Un movimiento diminuto y suave basta para empezar a descongelarme.»',
+        pt: '“O travamento é meu corpo me protegendo da exaustão. Um pequeno movimento gentil já basta para começar a destravar.”'
       }
     },
     {
@@ -354,7 +378,9 @@
         zh: '感官过载 · 声音与屏幕疲劳（高敏感超负荷）',
         ja: '感覚過負荷・音や画面の疲労（HSP負荷）',
         de: 'Reizüberflutet & sensorisch überladen (HSP-Last)',
-        fr: 'Surstimulé & submergé sensoriellement (Charge HSP)'
+        fr: 'Surstimulé & submergé sensoriellement (Charge HSP)',
+        es: 'Sobreestimulado y Saturado (Carga HSP)',
+        pt: 'Hiperestimulado e Saturado (Carga HSP)'
       },
       sub: {
         en: 'Too many tabs, noise, bright screens, snapping at tiny interruptions',
@@ -362,7 +388,9 @@
         zh: '标签页太多、环境嘈杂、屏幕刺眼，连微小的打断都让人烦躁',
         ja: 'タブの開きすぎ、騒音、眩しい光、些細な割り込みに限界を感じる',
         de: 'Zu viele Tabs, Lärm, grelles Licht, Gereiztheit bei Kleinigkeiten',
-        fr: 'Trop d’onglets, bruit, écrans vifs, irritabilité à la moindre interruption'
+        fr: 'Trop d’onglets, bruit, écrans vifs, irritabilité à la moindre interruption',
+        es: 'Demasiadas pestañas, ruido, luces intensas, fastidio ante cada interrupción',
+        pt: 'Abas demais, barulho, luz forte, irritação a cada pequena interrupção'
       },
       title: {
         en: 'Reduce Input First — Give Your Cortex Quiet',
@@ -370,7 +398,9 @@
         zh: '先做感官减法 — 给大脑皮层片刻安静',
         ja: 'まずは入力を減らす — 脳に静けさを渡す',
         de: 'Reize zuerst dimmen — Ruhe für den Kortex',
-        fr: 'Réduire les stimulations — Offrir du calme au cortex'
+        fr: 'Réduire les stimulations — Offrir du calme au cortex',
+        es: 'Reduce Estímulos Primero — Regala Calma a tu Corteza',
+        pt: 'Reduza Estímulos Primeiro — Dê Silêncio ao Córtex'
       },
       desc: {
         en: 'Your sensory filter is saturated. Removing 2 minutes of visual and auditory noise restores executive calm far faster than pushing through.',
@@ -378,7 +408,9 @@
         zh: '你的感官过滤器已经饱和。比起硬撑，把光线和声音降低短短2分钟能更快恢复前额叶的平静与清晰感。',
         ja: '感覚フィルターが満杯の状態です。気合で耐えるより、光と音をわずか2分だけ減らす方が前頭前野の落ち着きが速く戻ります。',
         de: 'Dein Reizfilter ist voll. Visuellen und akustischen Lärm für 2 Minuten zu reduzieren stellt Ruhe viel schneller wieder her als Durchbeißen.',
-        fr: 'Votre filtre sensoriel est saturé. Couper 2 minutes de bruit visuel et sonore restaure le calme bien plus vite que de forcer.'
+        fr: 'Votre filtre sensoriel est saturé. Couper 2 minutes de bruit visuel et sonore restaure le calme bien plus vite que de forcer.',
+        es: 'Tu filtro sensorial está saturado. Cortar 2 minutos de ruido visual y sonoro restaura tu calma mucho antes que forzar.',
+        pt: 'Seu filtro sensorial saturou. Cortar 2 minutos de ruído visual e sonoro restaura a calma muito mais rápido do que insistir na força.'
       },
       steps: {
         en: [
@@ -410,7 +442,9 @@
           'Baissez la luminosité, coupez les notifications 15 minutes et éloignez-vous des lumières vives.',
           'Relâchez le regard vers une vision panoramique large (percevez les murs latéraux sans bouger les yeux).',
           'Posez vos mains chaudement sur votre ventre ou vos cuisses et suivez le guide de 60 secondes ci-dessus.'
-        ]
+        ],
+        es: ['Baja el brillo de pantalla, silencia avisos 15 minutos y aléjate de luces fuertes del techo.', 'Suaviza la mirada en visión panorámica amplia (nota las paredes laterales sin mover los ojos).', 'Completa 60 segundos de suspiros lentos arriba con las manos apoyadas sobre abdomen o muslos.'],
+        pt: ['Abaixe o brilho da tela, silencie notificações por 15 min e saia debaixo de luz forte.', 'Amplie o olhar para visão panorâmica lateral (perceba as paredes sem mexer os olhos).', 'Complete 60 segundos de suspiros lentos acima com as mãos apoiadas sobre barriga ou coxas.']
       },
       cue: {
         en: '"Nothing is wrong with me—my sensory bandwidth is simply full. Stepping back for 2 minutes protects the rest of my day."',
@@ -418,7 +452,9 @@
         zh: '“我并没有哪里不对——只是感官带宽已满。后退安静2分钟，就能保护好今天剩下的时间。”',
         ja: '「私に問題があるのではなく、今日は感覚の許容量がいっぱいなだけ。今の2分の静けさが残りの一日を守ってくれる。」',
         de: '„Mit mir stimmt alles — meine sensorische Bandbreite ist einfach voll. 2 Minuten Rückzug schützen den Rest meines Tages.“',
-        fr: '« Je n’ai aucun défaut : ma bande passante sensorielle est simplement saturée. 2 minutes de retrait protègent le reste de ma journée. »'
+        fr: '« Je n’ai aucun défaut : ma bande passante sensorielle est simplement saturée. 2 minutes de retrait protègent le reste de ma journée. »',
+        es: '«No hay nada malo en mí: mi ancho de banda sensorial está lleno. Parar 2 minutos protege el resto de mi día.»',
+        pt: '“Não há nada errado comigo — minha banda sensorial apenas encheu. Recuar 2 minutos protege o resto do meu dia.”'
       }
     }
   ];
@@ -430,7 +466,9 @@
       zh: '第1段：用鼻子轻柔吸气（4秒）',
       ja: '1段階：鼻からゆっくり吸う（4秒）',
       de: 'Phase 1: Sanft durch die Nase einatmen (4s)',
-      fr: 'Phase 1 : Inspirer doucement par le nez (4s)'
+      fr: 'Phase 1 : Inspirer doucement par le nez (4s)',
+      es: 'Inhala suave por la nariz (4s)',
+      pt: 'Inspire suave pelo nariz (4s)'
     },
     in2: {
       en: 'Quick second top-up inhale (1s)',
@@ -438,7 +476,9 @@
       zh: '第2段：再用鼻轻短补吸一口（1秒）',
       ja: '2段階：鼻から短くもう一口吸う（1秒）',
       de: 'Phase 2: Kurzes zweites Nachatmen (1s)',
-      fr: 'Phase 2 : Petite seconde inspiration (1s)'
+      fr: 'Phase 2 : Petite seconde inspiration (1s)',
+      es: 'Segunda inhalación breve de refuerzo (1s)',
+      pt: 'Segunda inspiração rápida extra (1s)'
     },
     out: {
       en: 'Long, slow exhale through mouth (6s)',
@@ -446,7 +486,9 @@
       zh: '第3段：用嘴缓缓长呼气（6秒）',
       ja: '3段階：口から長くゆっくり吐く（6秒）',
       de: 'Phase 3: Lang und ruhig durch den Mund ausatmen (6s)',
-      fr: 'Phase 3 : Longue expiration lente par la bouche (6s)'
+      fr: 'Phase 3 : Longue expiration lente par la bouche (6s)',
+      es: 'Exhala lento y largo por la boca (6s)',
+      pt: 'Expire longo e devagar pela boca (6s)'
     }
   };
 

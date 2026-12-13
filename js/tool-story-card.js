@@ -341,18 +341,18 @@
   };
 
   var FOOTER_TAGLINES = {
-    en: '50 Free Interactive Wellness Labs · 100% Private',
-    ko: '50개 무료 심리 웰니스 랩 · 100% 로컬 비공개',
-    zh: '50个免费心理互动实验室 · 100% 本地隐私',
-    ja: '50種類の無料メンタルウェルネスラボ・完全プライベート',
-    es: '50 Laboratorios Gratuitos de Bienestar · 100% Privado',
-    pt: '50 Laboratórios Gratuitos de Bem-Estar · 100% Privado',
-    de: '50 kostenlose Mental-Wellness-Labs · 100% Privat',
-    fr: '50 Labos Bien-Être Gratuits · 100% Privé',
-    ru: '50 бесплатных практик самопомощи · 100% приватно',
-    hi: '50 मुफ़्त मेंटल वेलनेस लैब · 100% निजी',
-    id: '50 Lab Kesehatan Mental Gratis · 100% Privat',
-    tr: '50 Ücretsiz Psikoloji & Wellness Lab · %100 Gizli'
+    en: '225 Free Interactive Wellness Labs · 100% Private',
+    ko: '225개 무료 심리 웰니스 랩 · 100% 로컬 비공개',
+    zh: '225个免费心理互动实验室 · 100% 本地隐私',
+    ja: '225種類の無料メンタルウェルネスラボ・完全プライベート',
+    es: '225 Laboratorios Gratuitos de Bienestar · 100% Privado',
+    pt: '225 Laboratórios Gratuitos de Bem-Estar · 100% Privado',
+    de: '225 kostenlose Mental-Wellness-Labs · 100% Privat',
+    fr: '225 Labos Bien-Être Gratuits · 100% Privé',
+    ru: '225 бесплатных практик самопомощи · 100% приватно',
+    hi: '225 मुफ़्त मेंटल वेलनेस लैब · 100% निजी',
+    id: '225 Lab Kesehatan Mental Gratis · 100% Privat',
+    tr: '225 Ücretsiz Psikoloji & Wellness Lab · %100 Gizli'
   };
 
   function getText(id) {

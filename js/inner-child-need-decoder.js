@@ -245,6 +245,38 @@
         desc: 'Quand l’environnement précoce semblait imprévisible, le système nerveux restait en alerte 24h/24. Aujourd’hui, votre adulte sain peut offrir cadre et sécurité fiable.',
         script: '« Nous sommes en sécurité dans cette pièce maintenant. Je suis adulte avec des choix, et je n’ai plus à scruter l’humeur des autres pour survivre. »',
         steps: ['Créez aujourd’hui un petit repère prévisible (tisane chaude, coin rangé, musique douce).', 'Rappelez-vous 2 libertés d’adulte dont votre jeune moi ne disposait pas.', 'Éloignez-vous poliment des échanges chaotiques au lieu de figer sur place.']
+      },
+      es: {
+        name: 'Caminar sobre cáscaras / Hipervigilancia',
+        sub: 'Estar en guardia ante un enfado repentino, cambios o errores',
+        title: 'Necesidad clave: Seguridad predecible y estabilidad',
+        desc: 'Cuando tu entorno temprano fue impredecible, tu sistema nervioso aprendió a vigilar las 24 horas. Hoy, tu yo adulto puede darte estructura y calma.',
+        script: '«Ahora mismo estamos seguros en este lugar. Soy un adulto con opciones y no necesito vigilar el humor de todos para sobrevivir.»',
+        steps: ['Crea hoy un pequeño ancla predecible (té caliente, rincón ordenado, música suave).', 'Recuérdate 2 libertades reales que hoy tienes como adulto.', 'Aléjate con calma de conversaciones caóticas en vez de quedarte congelado.']
+      },
+      pt: {
+        name: 'Pisar em ovos / Hipervigilância',
+        sub: 'Ficar em alerta constante para raiva repentina, mudanças ou erros',
+        title: 'Necessidade central: Segurança previsível e constância',
+        desc: 'Quando o ambiente inicial era imprevisível, seu sistema nervoso aprendeu a ficar em guarda 24h. Hoje seu eu adulto pode oferecer estrutura e calma.',
+        script: '“Estamos seguros neste ambiente agora. Sou um adulto com escolhas e não preciso monitorar o humor de todos para sobreviver.”',
+        steps: ['Crie hoje uma pequena âncora previsível (chá quente, canto tranquilo, playlist calma).', 'Lembre-se de 2 liberdades adultas que você tem hoje.', 'Afaste-se com educação de conversas caóticas em vez de congelar.']
+      },
+      es: {
+        name: 'Caminar sobre cáscaras / Hipervigilancia',
+        sub: 'Estar en guardia ante un enfado repentino, cambios o errores',
+        title: 'Necesidad clave: Seguridad predecible y estabilidad',
+        desc: 'Cuando tu entorno temprano fue impredecible, tu sistema nervioso aprendió a vigilar las 24 horas. Hoy, tu yo adulto puede darte estructura y calma.',
+        script: '«Ahora mismo estamos seguros en este lugar. Soy un adulto con opciones y no necesito vigilar el humor de todos para sobrevivir.»',
+        steps: ['Crea hoy un pequeño ancla predecible (té caliente, rincón ordenado, música suave).', 'Recuérdate 2 libertades reales que hoy tienes como adulto.', 'Aléjate con calma de conversaciones caóticas en vez de quedarte congelado.']
+      },
+      pt: {
+        name: 'Pisar em ovos / Hipervigilância',
+        sub: 'Ficar em alerta constante para raiva repentina, mudanças ou erros',
+        title: 'Necessidade central: Segurança previsível e constância',
+        desc: 'Quando o ambiente inicial era imprevisível, seu sistema nervoso aprendeu a ficar em guarda 24h. Hoje seu eu adulto pode oferecer estrutura e calma.',
+        script: '“Estamos seguros neste ambiente agora. Sou um adulto com escolhas e não preciso monitorar o humor de todos para sobreviver.”',
+        steps: ['Crie hoje uma pequena âncora previsível (chá quente, canto tranquilo, playlist calma).', 'Lembre-se de 2 liberdades adultas que você tem hoje.', 'Afaste-se com educação de conversas caóticas em vez de congelar.']
       }
     },
     {
@@ -296,6 +328,38 @@
         desc: 'Grandir près de figures distraites ou fermées apprend à taire sa voix. La réparation commence quand vous cessez de minimiser vos propres émotions.',
         script: '« Mes émotions ont du sens, même si quelqu’un d’autre est trop occupé pour les voir. Aujourd’hui, je m’écoute vraiment. »',
         steps: ['Nommez votre émotion à voix haute sans ajouter « je ne devrais pas ressentir ça ».', 'Exprimez aujourd’hui une petite préférence sincère (repas, rythme, horaire).', 'Accordez votre énergie aux personnes qui posent des questions et écoutent en retour.']
+      },
+      es: {
+        name: 'Sentirse invisible o no escuchado',
+        sub: 'Tragarse lo que sientes pensando “total, a nadie le importa”',
+        title: 'Necesidad clave: Ser visto, escuchado y validado',
+        desc: 'Crecer junto a cuidadores distraídos o invalidantes enseña a esconder tu voz. La sanación empieza cuando dejas de invalidar tus propios sentimientos.',
+        script: '«Mis emociones tienen sentido, incluso si otros están demasiado ocupados para notarlas. Hoy me escucho a mí mismo con atención.»',
+        steps: ['Nombra en voz alta tu emoción exacta sin añadir “pero no debería sentirme así”.', 'Expresa hoy una preferencia honesta pequeña (comida, ritmo u horario).', 'Invierte energía en personas que preguntan y te escuchan de verdad.']
+      },
+      pt: {
+        name: 'Sentir-se invisível ou não ouvido',
+        sub: 'Engolir emoções pensando “ninguém se importa mesmo”',
+        title: 'Necessidade central: Ser visto, ouvido e validado',
+        desc: 'Crescer perto de cuidadores distraídos ensina a esconder sua voz. A cura começa quando você para de invalidar seus próprios sentimentos primeiro.',
+        script: '“Minhas emoções fazem sentido, mesmo quando outros estão ocupados demais para notar. Hoje eu me escuto com atenção.”',
+        steps: ['Nomeie em voz alta sua emoção exata sem acrescentar “mas eu não deveria sentir isso”.', 'Compartilhe hoje uma preferência sincera pequena (comida, ritmo ou horário).', 'Invista energia em pessoas que fazem perguntas e escutam de volta.']
+      },
+      es: {
+        name: 'Sentirse invisible o no escuchado',
+        sub: 'Tragarse lo que sientes pensando “total, a nadie le importa”',
+        title: 'Necesidad clave: Ser visto, escuchado y validado',
+        desc: 'Crecer junto a cuidadores distraídos o invalidantes enseña a esconder tu voz. La sanación empieza cuando dejas de invalidar tus propios sentimientos.',
+        script: '«Mis emociones tienen sentido, incluso si otros están demasiado ocupados para notarlas. Hoy me escucho a mí mismo con atención.»',
+        steps: ['Nombra en voz alta tu emoción exacta sin añadir “pero no debería sentirme así”.', 'Expresa hoy una preferencia honesta pequeña (comida, ritmo u horario).', 'Invierte energía en personas que preguntan y te escuchan de verdad.']
+      },
+      pt: {
+        name: 'Sentir-se invisível ou não ouvido',
+        sub: 'Engolir emoções pensando “ninguém se importa mesmo”',
+        title: 'Necessidade central: Ser visto, ouvido e validado',
+        desc: 'Crescer perto de cuidadores distraídos ensina a esconder sua voz. A cura começa quando você para de invalidar seus próprios sentimentos primeiro.',
+        script: '“Minhas emoções fazem sentido, mesmo quando outros estão ocupados demais para notar. Hoje eu me escuto com atenção.”',
+        steps: ['Nomeie em voz alta sua emoção exata sem acrescentar “mas eu não deveria sentir isso”.', 'Compartilhe hoje uma preferência sincera pequena (comida, ritmo ou horário).', 'Invista energia em pessoas que fazem perguntas e escutam de volta.']
       }
     },
     {
@@ -347,6 +411,38 @@
         desc: 'Lorsque les éloges ne venaient qu’après la performance, le repos semble suspect. Vous êtes un être humain, pas une machine à produire.',
         script: '« Je n’ai pas à mériter mon droit de respirer, de me reposer ou de savourer 20 minutes de joie gratuite aujourd’hui. »',
         steps: ['Bloquez 15 minutes sans culpabilité dédiées au pur plaisir, sans aucun objectif.', 'Repérez l’envie de « rentabiliser » ce moment et laissez-la passer doucement.', 'Traitez sommeil et repas comme des soins de base, jamais comme des récompenses.']
+      },
+      es: {
+        name: 'Culpa cada vez que descansas o disfrutas',
+        sub: 'Sentirte valioso solo cuando eres productivo o útil',
+        title: 'Necesidad clave: Valor incondicional y juego libre',
+        desc: 'Si el elogio solo llegaba tras rendir al máximo, descansar se siente peligroso. Eres un ser humano, no una máquina de productividad.',
+        script: '«No tengo que ganarme el derecho a respirar, descansar ni disfrutar hoy 20 minutos de alegría sin motivo.»',
+        steps: ['Reserva 15 minutos sin culpa para algo puramente divertido y sin métricas.', 'Nota el impulso de “volverlo productivo” y déjalo pasar sin obedecerlo.', 'Trata dormir y comer como cuidado básico, jamás como premios por merecer.']
+      },
+      pt: {
+        name: 'Culpa sempre que descansa ou se diverte',
+        sub: 'Sentir valor apenas quando é produtivo, útil ou eficiente',
+        title: 'Necessidade central: Valor incondicional e leveza',
+        desc: 'Quando elogios só vinham após alto desempenho, descansar parece arriscado. Você é um ser humano, não uma máquina de produtividade.',
+        script: '“Não preciso merecer o direito de respirar, descansar ou aproveitar hoje 20 minutos de alegria sem objetivo.”',
+        steps: ['Separe 15 minutos sem culpa para algo puramente agradável e sem métricas.', 'Perceba o impulso de “tornar útil” e deixe-o passar sem obedecer.', 'Trate sono e refeições como cuidado básico, nunca como recompensa.']
+      },
+      es: {
+        name: 'Culpa cada vez que descansas o disfrutas',
+        sub: 'Sentirte valioso solo cuando eres productivo o útil',
+        title: 'Necesidad clave: Valor incondicional y juego libre',
+        desc: 'Si el elogio solo llegaba tras rendir al máximo, descansar se siente peligroso. Eres un ser humano, no una máquina de productividad.',
+        script: '«No tengo que ganarme el derecho a respirar, descansar ni disfrutar hoy 20 minutos de alegría sin motivo.»',
+        steps: ['Reserva 15 minutos sin culpa para algo puramente divertido y sin métricas.', 'Nota el impulso de “volverlo productivo” y déjalo pasar sin obedecerlo.', 'Trata dormir y comer como cuidado básico, jamás como premios por merecer.']
+      },
+      pt: {
+        name: 'Culpa sempre que descansa ou se diverte',
+        sub: 'Sentir valor apenas quando é produtivo, útil ou eficiente',
+        title: 'Necessidade central: Valor incondicional e leveza',
+        desc: 'Quando elogios só vinham após alto desempenho, descansar parece arriscado. Você é um ser humano, não uma máquina de produtividade.',
+        script: '“Não preciso merecer o direito de respirar, descansar ou aproveitar hoje 20 minutos de alegria sem objetivo.”',
+        steps: ['Separe 15 minutos sem culpa para algo puramente agradável e sem métricas.', 'Perceba o impulso de “tornar útil” e deixe-o passar sem obedecer.', 'Trate sono e refeições como cuidado básico, nunca como recompensa.']
       }
     },
     {
@@ -398,6 +494,38 @@
         desc: 'Le lien authentique ne peut pas grandir derrière un masque. Se diminuer laisse souvent seul(e) même dans une pièce remplie.',
         script: '« Les bonnes personnes ne partiront pas si je suis sincère. Je n’ai pas à me rétrécir pour garder l’affection. »',
         steps: ['Évitez aujourd’hui une excuse réflexe alors que vous n’avez rien fait de mal.', 'Rappelez-vous 1 personne ou communauté avec qui vous vous sentiez libre d’être vous-même.', 'Rappelez-vous : un désaccord sain n’équivaut pas à un abandon.']
+      },
+      es: {
+        name: 'Miedo a ser “demasiado” o quedar atrás',
+        sub: 'Achicarte o dar de más para mantener cerca a la gente',
+        title: 'Necesidad clave: Pertenencia incondicional',
+        desc: 'La conexión auténtica no crece bajo una máscara. Hacerte pequeño solo te deja sintiéndote solo incluso en habitaciones llenas.',
+        script: '«Las personas correctas no se irán cuando sea honesto. No tengo que encogerme para conservar el cariño.»',
+        steps: ['Evita hoy una disculpa automática cuando no hiciste nada malo.', 'Recuerda 1 persona o comunidad donde te sentiste relajado siendo tú.', 'Recuerda: un desacuerdo sano no significa abandono.']
+      },
+      pt: {
+        name: 'Medo de ser “demais” ou ser deixado para trás',
+        sub: 'Se diminuir ou se doar em excesso para manter pessoas por perto',
+        title: 'Necessidade central: Pertencimento incondicional',
+        desc: 'Conexão autêntica não cresce atrás de máscaras. Encolher-se apenas deixa você solitário mesmo em salas cheias.',
+        script: '“As pessoas certas não vão embora quando eu for sincero. Não preciso me diminuir para manter afeto.”',
+        steps: ['Evite hoje um pedido de desculpas automático quando não errou em nada.', 'Lembre-se de 1 pessoa ou grupo onde pôde ser você mesmo com leveza.', 'Lembre-se: discordância saudável não significa abandono.']
+      },
+      es: {
+        name: 'Miedo a ser “demasiado” o quedar atrás',
+        sub: 'Achicarte o dar de más para mantener cerca a la gente',
+        title: 'Necesidad clave: Pertenencia incondicional',
+        desc: 'La conexión auténtica no crece bajo una máscara. Hacerte pequeño solo te deja sintiéndote solo incluso en habitaciones llenas.',
+        script: '«Las personas correctas no se irán cuando sea honesto. No tengo que encogerme para conservar el cariño.»',
+        steps: ['Evita hoy una disculpa automática cuando no hiciste nada malo.', 'Recuerda 1 persona o comunidad donde te sentiste relajado siendo tú.', 'Recuerda: un desacuerdo sano no significa abandono.']
+      },
+      pt: {
+        name: 'Medo de ser “demais” ou ser deixado para trás',
+        sub: 'Se diminuir ou se doar em excesso para manter pessoas por perto',
+        title: 'Necessidade central: Pertencimento incondicional',
+        desc: 'Conexão autêntica não cresce atrás de máscaras. Encolher-se apenas deixa você solitário mesmo em salas cheias.',
+        script: '“As pessoas certas não vão embora quando eu for sincero. Não preciso me diminuir para manter afeto.”',
+        steps: ['Evite hoje um pedido de desculpas automático quando não errou em nada.', 'Lembre-se de 1 pessoa ou grupo onde pôde ser você mesmo com leveza.', 'Lembre-se: discordância saudável não significa abandono.']
       }
     },
     {
@@ -449,6 +577,38 @@
         desc: 'Des cadres très contrôlants rendent la confiance en soi risquée. L’autonomie renaît avec de petits choix personnels honorés sans demander cinq avis.',
         script: '« J’ai le droit de choisir ce qui convient à ma vie — même si quelqu’un d’autre choisirait différemment. »',
         steps: ['Prenez aujourd’hui 1 petite décision sans demander l’approbation de personne.', 'Rappelez-vous qu’une petite erreur est un ajustement réversible, pas une catastrophe.', 'Observez ce que VOUS voulez vraiment avant de vérifier les attentes d’autrui.']
+      },
+      es: {
+        name: 'Dudar de cada decisión propia',
+        sub: 'Buscar permiso constante o temer decepcionar a una autoridad',
+        title: 'Necesidad clave: Confiar en tu propia autonomía',
+        desc: 'Entornos muy controladores hacen que confiar en tu criterio parezca arriesgado. La autonomía crece al tomar decisiones pequeñas sin consultar a cinco personas.',
+        script: '«Tengo derecho a elegir lo que encaja con mi vida, aunque otra persona elegiría distinto.»',
+        steps: ['Toma 1 pequeña decisión hoy sin pedir validación a nadie.', 'Recuerda: un pequeño error es información reversible, no una catástrofe.', 'Observa primero qué quieres TÚ antes de revisar lo que esperan los demás.']
+      },
+      pt: {
+        name: 'Duvidar de cada escolha própria',
+        sub: 'Buscar permissão constante ou temer decepcionar autoridades',
+        title: 'Necessidade central: Confiar na própria autonomia',
+        desc: 'Ambientes muito controladores fazem confiar em si parecer arriscado. A autonomia nasce de pequenas escolhas honradas sem consultar cinco opiniões.',
+        script: '“Posso escolher o que combina com a minha vida, mesmo que outra pessoa escolhesse diferente.”',
+        steps: ['Tome 1 pequena decisão hoje sem pedir validação a ninguém.', 'Lembre-se: um erro pequeno é retorno reversível, não catástrofe.', 'Perceba primeiro o que VOCÊ quer antes de medir expectativas alheias.']
+      },
+      es: {
+        name: 'Dudar de cada decisión propia',
+        sub: 'Buscar permiso constante o temer decepcionar a una autoridad',
+        title: 'Necesidad clave: Confiar en tu propia autonomía',
+        desc: 'Entornos muy controladores hacen que confiar en tu criterio parezca arriesgado. La autonomía crece al tomar decisiones pequeñas sin consultar a cinco personas.',
+        script: '«Tengo derecho a elegir lo que encaja con mi vida, aunque otra persona elegiría distinto.»',
+        steps: ['Toma 1 pequeña decisión hoy sin pedir validación a nadie.', 'Recuerda: un pequeño error es información reversible, no una catástrofe.', 'Observa primero qué quieres TÚ antes de revisar lo que esperan los demás.']
+      },
+      pt: {
+        name: 'Duvidar de cada escolha própria',
+        sub: 'Buscar permissão constante ou temer decepcionar autoridades',
+        title: 'Necessidade central: Confiar na própria autonomia',
+        desc: 'Ambientes muito controladores fazem confiar em si parecer arriscado. A autonomia nasce de pequenas escolhas honradas sem consultar cinco opiniões.',
+        script: '“Posso escolher o que combina com a minha vida, mesmo que outra pessoa escolhesse diferente.”',
+        steps: ['Tome 1 pequena decisão hoje sem pedir validação a ninguém.', 'Lembre-se: um erro pequeno é retorno reversível, não catástrofe.', 'Perceba primeiro o que VOCÊ quer antes de medir expectativas alheias.']
       }
     }
   ];

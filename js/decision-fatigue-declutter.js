@@ -204,39 +204,39 @@
   var DRAINS = [
     {
       id: 'meals', emoji: '🥗',
-      name: { en: 'Daily Meals & Grocery Loops', ko: '매일 반복되는 식사·메뉴 고민', zh: '每天吃饭与买菜的纠结循环', ja: '毎日の食事・メニュー決めの迷い', de: 'Tägliche Mahlzeiten & Einkaufs-Loops', fr: 'Choix quotidiens des repas et courses' },
-      sub: { en: '"What should I eat?" draining willpower 3 times a day', ko: '하루 세 번 "오늘 뭐 먹지?"로 의지력 소모', zh: '一天三次靠“今天吃啥”消耗意志力', ja: '1日3回「何を食べよう？」で意志力を消費', de: '„Was soll ich essen?“ raubt dreimal täglich Willenskraft', fr: '« Qu’est-ce que je mange ? » puise dans la volonté 3 fois par jour' },
-      rule: { en: 'Rotate 3 fixed weekday breakfasts/lunches so weekday food needs zero debate.', ko: '평일 아침·점심 기본 메뉴 3가지를 고정 로테이션해 메뉴 고민을 없애세요.', zh: '固定轮换3套工作日早午餐方案，让工作日吃饭零纠结。', ja: '平日の朝・昼は定番メニュー3つをローテーションして迷いをゼロにします。', de: 'Rotiere 3 feste Werktags-Mahlzeiten, damit Essen unter der Woche keine Debatte braucht.', fr: 'Faites tourner 3 petits-déjeuners et déjeuners fixes en semaine pour supprimer tout débat.' }
+      name: { en: 'Daily Meals & Grocery Loops', ko: '매일 반복되는 식사·메뉴 고민', zh: '每天吃饭与买菜的纠结循环', ja: '毎日の食事・メニュー決めの迷い', de: 'Tägliche Mahlzeiten & Einkaufs-Loops', fr: 'Choix quotidiens des repas et courses', es: 'Comidas diarias y compras recurrentes', pt: 'Refeições diárias e compras recorrentes' },
+      sub: { en: '"What should I eat?" draining willpower 3 times a day', ko: '하루 세 번 "오늘 뭐 먹지?"로 의지력 소모', zh: '一天三次靠“今天吃啥”消耗意志力', ja: '1日3回「何を食べよう？」で意志力を消費', de: '„Was soll ich essen?“ raubt dreimal täglich Willenskraft', fr: '« Qu’est-ce que je mange ? » puise dans la volonté 3 fois par jour', es: 'Preguntarte “¿qué como hoy?” agota fuerza de voluntad 3 veces al día', pt: 'Perguntar “o que vou comer?” drena sua força de vontade 3 vezes por dia' },
+      rule: { en: 'Rotate 3 fixed weekday breakfasts/lunches so weekday food needs zero debate.', ko: '평일 아침·점심 기본 메뉴 3가지를 고정 로테이션해 메뉴 고민을 없애세요.', zh: '固定轮换3套工作日早午餐方案，让工作日吃饭零纠结。', ja: '平日の朝・昼は定番メニュー3つをローテーションして迷いをゼロにします。', de: 'Rotiere 3 feste Werktags-Mahlzeiten, damit Essen unter der Woche keine Debatte braucht.', fr: 'Faites tourner 3 petits-déjeuners et déjeuners fixes en semaine pour supprimer tout débat.', es: 'Rota 3 desayunos y almuerzos fijos entre semana para evitar debate diario.', pt: 'Alterne 3 cafés da manhã e almoços fixos nos dias úteis para zerar o debate diário.' }
     },
     {
       id: 'inbox', emoji: '📩',
-      name: { en: 'Constant Message & Email Triage', ko: '수시 메신저·이메일 답장 판단', zh: '随时查收消息与邮件的回复判断', ja: 'ひっきりなしのメッセージ・メール対応判断', de: 'Ständige Nachrichten- & E-Mail-Triage', fr: 'Tri constant des messages et e-mails' },
-      sub: { en: 'Deciding "reply now or later?" 40+ times daily', ko: '"지금 답할까 나중에 답할까?" 하루 수십 번 판단', zh: '每天40多次反复决定“现在回还是等会儿回”', ja: '「今返すか後で返すか」を毎日40回以上判断', de: '40× täglich entscheiden: „Jetzt antworten oder später?“', fr: 'Décider « répondre maintenant ou plus tard ? » plus de 40 fois par jour' },
-      rule: { en: 'Batch non-urgent replies into 2 fixed windows (11:30 AM & 4:30 PM).', ko: '긴급하지 않은 답장은 오전 11:30·오후 4:30 두 타임으로 묶어 처리하세요.', zh: '把非紧急回复集中到两个固定时段（11:30 与 16:30）统一处理。', ja: '急ぎでない返信は11:30と16:30の2回にまとめて処理します。', de: 'Bündle nicht dringende Antworten auf zwei feste Zeitfenster (11:30 & 16:30 Uhr).', fr: 'Regroupez les réponses non urgentes sur 2 créneaux fixes (11h30 et 16h30).' }
+      name: { en: 'Constant Message & Email Triage', ko: '수시 메신저·이메일 답장 판단', zh: '随时查收消息与邮件的回复判断', ja: 'ひっきりなしのメッセージ・メール対応判断', de: 'Ständige Nachrichten- & E-Mail-Triage', fr: 'Tri constant des messages et e-mails', es: 'Triaje constante de mensajes y correos', pt: 'Triagem constante de mensagens e e-mails' },
+      sub: { en: 'Deciding "reply now or later?" 40+ times daily', ko: '"지금 답할까 나중에 답할까?" 하루 수십 번 판단', zh: '每天40多次反复决定“现在回还是等会儿回”', ja: '「今返すか後で返すか」を毎日40回以上判断', de: '40× täglich entscheiden: „Jetzt antworten oder später?“', fr: 'Décider « répondre maintenant ou plus tard ? » plus de 40 fois par jour', es: 'Decidir “¿respondo ya o luego?” más de 40 veces al día', pt: 'Decidir “respondo agora ou depois?” mais de 40 vezes por dia' },
+      rule: { en: 'Batch non-urgent replies into 2 fixed windows (11:30 AM & 4:30 PM).', ko: '긴급하지 않은 답장은 오전 11:30·오후 4:30 두 타임으로 묶어 처리하세요.', zh: '把非紧急回复集中到两个固定时段（11:30 与 16:30）统一处理。', ja: '急ぎでない返信は11:30と16:30の2回にまとめて処理します。', de: 'Bündle nicht dringende Antworten auf zwei feste Zeitfenster (11:30 & 16:30 Uhr).', fr: 'Regroupez les réponses non urgentes sur 2 créneaux fixes (11h30 et 16h30).', es: 'Agrupa respuestas no urgentes en 2 ventanas fijas (11:30 y 16:30).', pt: 'Agrupe respostas não urgentes em 2 janelas fixas (11h30 e 16h30).' }
     },
     {
       id: 'morning', emoji: '☀️',
-      name: { en: 'Unstructured Morning Start', ko: '아침 첫 업무 우선순위 방황', zh: '早晨开工缺乏明确第一件事', ja: '朝の最初のタスク迷子', de: 'Unstrukturierter Morgenstart', fr: 'Début de journée sans priorité définie' },
-      sub: { en: 'Opening laptop and wondering which of 12 tasks comes first', ko: '책상에 앉아 10가지 일 중 무엇부터 할지 매번 고민', zh: '打开电脑对着12件待办发呆不知道先做哪一件', ja: 'PCを開いて12個のタスクのどれから始めるか毎回迷う', de: 'Laptop aufklappen und grübeln, welche der 12 Aufgaben zuerst dran ist', fr: 'Ouvrir l’ordinateur et hésiter entre 12 tâches possibles' },
-      rule: { en: 'Write tomorrow’s #1 30-minute starter task on a sticky note before closing work.', ko: '전날 저녁, 내일 아침 가장 먼저 끝낼 30분 핵심 1가지를 미리 고정해 두세요.', zh: '前一天下班前就在便签上写好明天开局的头号30分钟任务。', ja: '前日の終業前に、翌朝最初に取り組む30分タスク1つを付箋に固定します。', de: 'Schreibe vor Feierabend die eine 30-Minuten-Startaufgabe für morgen auf einen Zettel.', fr: 'Notez avant de quitter votre bureau la tâche n°1 de 30 minutes pour démarrer demain.' }
+      name: { en: 'Unstructured Morning Start', ko: '아침 첫 업무 우선순위 방황', zh: '早晨开工缺乏明确第一件事', ja: '朝の最初のタスク迷子', de: 'Unstrukturierter Morgenstart', fr: 'Début de journée sans priorité définie', es: 'Mañanas sin prioridad definida', pt: 'Manhãs sem prioridade definida' },
+      sub: { en: 'Opening laptop and wondering which of 12 tasks comes first', ko: '책상에 앉아 10가지 일 중 무엇부터 할지 매번 고민', zh: '打开电脑对着12件待办发呆不知道先做哪一件', ja: 'PCを開いて12個のタスクのどれから始めるか毎回迷う', de: 'Laptop aufklappen und grübeln, welche der 12 Aufgaben zuerst dran ist', fr: 'Ouvrir l’ordinateur et hésiter entre 12 tâches possibles', es: 'Abrir el portátil dudando cuál de 12 tareas va primero', pt: 'Abrir o notebook e hesitar entre 12 tarefas possíveis' },
+      rule: { en: 'Write tomorrow’s #1 30-minute starter task on a sticky note before closing work.', ko: '전날 저녁, 내일 아침 가장 먼저 끝낼 30분 핵심 1가지를 미리 고정해 두세요.', zh: '前一天下班前就在便签上写好明天开局的头号30分钟任务。', ja: '前日の終業前に、翌朝最初に取り組む30分タスク1つを付箋に固定します。', de: 'Schreibe vor Feierabend die eine 30-Minuten-Startaufgabe für morgen auf einen Zettel.', fr: 'Notez avant de quitter votre bureau la tâche n°1 de 30 minutes pour démarrer demain.', es: 'Anota en un post-it la tarea n.º 1 de 30 min para mañana antes de cerrar.', pt: 'Anote em um lembrete a tarefa n.º 1 de 30 min de amanhã antes de encerrar hoje.' }
     },
     {
       id: 'shopping', emoji: '🛒',
-      name: { en: 'Micro-Shopping & Comparison Tabs', ko: '사소한 쇼핑·리뷰 비교 탭 과다', zh: '小额购物与开一堆比价标签页', ja: '細かい買い物・レビュー比較タブ過多', de: 'Mikro-Shopping & Vergleichs-Tabs', fr: 'Achats mineurs et dizaines d’onglets comparatifs' },
-      sub: { en: 'Spending 40 minutes researching a $15 item across 9 tabs', ko: '만원짜리 물건 하나에 리뷰 20분씩 비교하는 에너지 누수', zh: '为了百元小物件开9个标签页对比研究40分钟', ja: '数千円の日用品1つに9タブ開いて40分比較してしまう', de: '40 Minuten Recherche über 9 Tabs für einen 15-Euro-Artikel', fr: 'Passer 40 minutes sur 9 onglets pour un article à 15 €' },
-      rule: { en: 'Apply the 2-Minute Reversible Rule: under $25 and reversible? Pick the first 4.5+ option.', ko: '3만원 이하·수정 가능한 소비는 2분 안에 첫 번째 무난한 옵션으로 즉시 결정하세요.', zh: '采用“2分钟可逆法则”：小额且可退换的商品，2分钟内直接选第一个高分项。', ja: '「2分・可逆ルール」：少額でやり直しが効く買い物は2分以内に最初の高評価で即決します。', de: 'Nutze die 2-Minuten-Regel: unter 25 € und umkehrbar? Erste 4,5+-Option wählen.', fr: 'Appliquez la règle des 2 minutes : sous 25 € et réversible, prenez la première option bien notée.' }
+      name: { en: 'Micro-Shopping & Comparison Tabs', ko: '사소한 쇼핑·리뷰 비교 탭 과다', zh: '小额购物与开一堆比价标签页', ja: '細かい買い物・レビュー比較タブ過多', de: 'Mikro-Shopping & Vergleichs-Tabs', fr: 'Achats mineurs et dizaines d’onglets comparatifs', es: 'Micro-compras y pestañas comparativas', pt: 'Micro-compras e abas comparativas' },
+      sub: { en: 'Spending 40 minutes researching a $15 item across 9 tabs', ko: '만원짜리 물건 하나에 리뷰 20분씩 비교하는 에너지 누수', zh: '为了百元小物件开9个标签页对比研究40分钟', ja: '数千円の日用品1つに9タブ開いて40分比較してしまう', de: '40 Minuten Recherche über 9 Tabs für einen 15-Euro-Artikel', fr: 'Passer 40 minutes sur 9 onglets pour un article à 15 €', es: 'Pasar 40 minutos comparando un artículo de $15 en 9 pestañas', pt: 'Gastar 40 minutos em 9 abas pesquisando um item de R$75 / $15' },
+      rule: { en: 'Apply the 2-Minute Reversible Rule: under $25 and reversible? Pick the first 4.5+ option.', ko: '3만원 이하·수정 가능한 소비는 2분 안에 첫 번째 무난한 옵션으로 즉시 결정하세요.', zh: '采用“2分钟可逆法则”：小额且可退换的商品，2分钟内直接选第一个高分项。', ja: '「2分・可逆ルール」：少額でやり直しが効く買い物は2分以内に最初の高評価で即決します。', de: 'Nutze die 2-Minuten-Regel: unter 25 € und umkehrbar? Erste 4,5+-Option wählen.', fr: 'Appliquez la règle des 2 minutes : sous 25 € et réversible, prenez la première option bien notée.', es: 'Regla reversible de 2 min: menos de $25 y reversible -> elige la primera opción 4.5+.', pt: 'Regra reversível de 2 min: abaixo de $25 e reversível -> pegue a primeira opção 4.5+.' }
     },
     {
       id: 'schedule', emoji: '📅',
-      name: { en: 'Ad-Hoc Meeting & Favor Requests', ko: '수시 일정·부탁 수락 여부 고민', zh: '临时会议与琐碎请求要不要接', ja: '突発の会議・お願いを受けるかの迷い', de: 'Spontane Meeting- & Gefallens-Anfragen', fr: 'Réunions imprévues et demandes ponctuelles' },
-      sub: { en: 'Negotiating every invite and calendar slot from scratch', ko: '들어오는 약속과 회의마다 매번 거절할지 수락할지 고민', zh: '每次收到邀请都要从头纠结和协调日程', ja: '予定や依頼が入るたびに受けるべきか毎回ゼロから悩む', de: 'Jede Einladung und jeden Terminslot neu verhandeln', fr: 'Renégocier chaque invitation et créneau depuis zéro' },
-      rule: { en: 'Use one calendar policy: "No meetings before 11 AM" + default 25-minute slots.', ko: '"오전 11시 전 회의 금지" 등 고정 캘린더 원칙 1개로 매번의 고민을 대체하세요.', zh: '用一条统一日程原则替代临时纠结，例如“上午11点前不排会”+ 默认25分钟。', ja: '「午前11時前は会議なし・基本25分枠」など固定ルール1つで毎回悩むのを防ぎます。', de: 'Nutze eine feste Kalenderregel: „Keine Meetings vor 11 Uhr“ + Standard-Slots von 25 Min.', fr: 'Fixez une règle d’agenda unique : « Pas de réunion avant 11 h » + créneaux de 25 min par défaut.' }
+      name: { en: 'Ad-Hoc Meeting & Favor Requests', ko: '수시 일정·부탁 수락 여부 고민', zh: '临时会议与琐碎请求要不要接', ja: '突発の会議・お願いを受けるかの迷い', de: 'Spontane Meeting- & Gefallens-Anfragen', fr: 'Réunions imprévues et demandes ponctuelles', es: 'Reuniones imprevistas y favores sueltos', pt: 'Reuniões de última hora e favores pontuais' },
+      sub: { en: 'Negotiating every invite and calendar slot from scratch', ko: '들어오는 약속과 회의마다 매번 거절할지 수락할지 고민', zh: '每次收到邀请都要从头纠结和协调日程', ja: '予定や依頼が入るたびに受けるべきか毎回ゼロから悩む', de: 'Jede Einladung und jeden Terminslot neu verhandeln', fr: 'Renégocier chaque invitation et créneau depuis zéro', es: 'Renegociar cada invitación y horario desde cero', pt: 'Renegociar cada convite e horário de agenda do zero' },
+      rule: { en: 'Use one calendar policy: "No meetings before 11 AM" + default 25-minute slots.', ko: '"오전 11시 전 회의 금지" 등 고정 캘린더 원칙 1개로 매번의 고민을 대체하세요.', zh: '用一条统一日程原则替代临时纠结，例如“上午11点前不排会”+ 默认25分钟。', ja: '「午前11時前は会議なし・基本25分枠」など固定ルール1つで毎回悩むのを防ぎます。', de: 'Nutze eine feste Kalenderregel: „Keine Meetings vor 11 Uhr“ + Standard-Slots von 25 Min.', fr: 'Fixez une règle d’agenda unique : « Pas de réunion avant 11 h » + créneaux de 25 min par défaut.', es: 'Fija una política de calendario: “Sin reuniones antes de las 11:00” + bloques de 25 min.', pt: 'Defina uma política de agenda: “Sem reuniões antes das 11h” + blocos padrão de 25 min.' }
     },
     {
       id: 'evening', emoji: '🌙',
-      name: { en: 'Evening Entertainment & Wind-Down', ko: '퇴근 후 뭘 볼지·언제 잘지 고민', zh: '晚上看什么、几点睡的选择内耗', ja: '夜の動画選び・寝る時間の先延ばし迷い', de: 'Abendprogramm & Einschlaf-Entscheidung', fr: 'Divertissement du soir et heure du coucher' },
-      sub: { en: 'Scrolling menus for 25 minutes instead of actually resting', ko: '넷플릭스·유튜브 고르느라 정작 쉬지 못하고 취침 지연', zh: '在首页刷25分钟挑片，结果根本没休息到还熬了夜', ja: '観るものを25分探し続けて結局休めず就寝が遅れる', de: '25 Minuten Menüs durchscrollen statt wirklich auszuruhen', fr: 'Parcourir les menus pendant 25 minutes au lieu de vraiment se reposer' },
-      rule: { en: 'Set a 10 PM Auto-Wind-Down default: same lamp, same book/audio, zero browsing.', ko: '밤 10시 이후엔 새 콘텐츠 탐색 금지, 정해진 책·오디오 1가지로 바로 전환하세요.', zh: '设定晚上10点自动收尾默认：同样的小灯、固定的书或音频，不再新搜内容。', ja: '22時以降は新規コンテンツ探しを禁止し、決まった本か音声1つに即切り替えます。', de: 'Setze einen 22-Uhr-Standard: gleiches Licht, gleiches Buch/Audio, null Stöbern.', fr: 'Fixez un rituel automatique à 22 h : même lampe, même livre ou audio, zéro recherche.' }
+      name: { en: 'Evening Entertainment & Wind-Down', ko: '퇴근 후 뭘 볼지·언제 잘지 고민', zh: '晚上看什么、几点睡的选择内耗', ja: '夜の動画選び・寝る時間の先延ばし迷い', de: 'Abendprogramm & Einschlaf-Entscheidung', fr: 'Divertissement du soir et heure du coucher', es: 'Ocio nocturno y hora de apagar pantallas', pt: 'Lazer noturno e ritual de desligar' },
+      sub: { en: 'Scrolling menus for 25 minutes instead of actually resting', ko: '넷플릭스·유튜브 고르느라 정작 쉬지 못하고 취침 지연', zh: '在首页刷25分钟挑片，结果根本没休息到还熬了夜', ja: '観るものを25分探し続けて結局休めず就寝が遅れる', de: '25 Minuten Menüs durchscrollen statt wirklich auszuruhen', fr: 'Parcourir les menus pendant 25 minutes au lieu de vraiment se reposer', es: 'Navegar catálogos 25 minutos en vez de descansar de verdad', pt: 'Ficar 25 minutos rolando menus em vez de realmente descansar' },
+      rule: { en: 'Set a 10 PM Auto-Wind-Down default: same lamp, same book/audio, zero browsing.', ko: '밤 10시 이후엔 새 콘텐츠 탐색 금지, 정해진 책·오디오 1가지로 바로 전환하세요.', zh: '设定晚上10点自动收尾默认：同样的小灯、固定的书或音频，不再新搜内容。', ja: '22時以降は新規コンテンツ探しを禁止し、決まった本か音声1つに即切り替えます。', de: 'Setze einen 22-Uhr-Standard: gleiches Licht, gleiches Buch/Audio, null Stöbern.', fr: 'Fixez un rituel automatique à 22 h : même lampe, même livre ou audio, zéro recherche.', es: 'Activa ritual automático a las 22:00: misma lámpara, mismo libro/audio, cero búsqueda.', pt: 'Fixe um ritual automático às 22h: mesma luz baixa, mesmo livro/áudio, zero buscas.' }
     }
   ];
 
@@ -244,29 +244,31 @@
     highTitle: {
       en: 'High Choice-Overload Drain — Automate 3 Defaults First', ko: '높은 미세 결정 과부하 — 당장 3가지 기본값 고정이 필요합니다',
       zh: '高强度微决策过载 — 优先固化3条默认规则', ja: '高い微細決断オーバーロード — まず3つをデフォルト化',
-      de: 'Hohe Entscheidungsüberlastung — Zuerst 3 Standards setzen', fr: 'Surcharge de micro-décisions — Automatisez 3 défauts d’abord'
+      de: 'Hohe Entscheidungsüberlastung — Zuerst 3 Standards setzen', fr: 'Surcharge de micro-décisions — Automatisez 3 défauts d’abord', es: 'Sobrecarga Alta de Decisiones — Automatiza 3 Reglas Primero', pt: 'Sobrecarga Alta de Decisões — Automatize 3 Padrões Primeiro'
     },
     midTitle: {
       en: 'Moderate Decision Load — Protect Your Afternoon Fuel', ko: '중간 수준의 결정 피로 — 핵심 루틴 자동화로 오후 집중력 회복',
       zh: '中等决策负荷 — 自动保护你下午的专注燃料', ja: '中程度の決断疲れ — 午後の集中燃料を守る',
-      de: 'Mittlere Entscheidungslast — Nachmittags-Energie schützen', fr: 'Charge décisionnelle modérée — Préservez l’énergie de l’après-midi'
+      de: 'Mittlere Entscheidungslast — Nachmittags-Energie schützen', fr: 'Charge décisionnelle modérée — Préservez l’énergie de l’après-midi', es: 'Carga Moderada — Protege Tu Energía de la Tarde', pt: 'Carga Moderada — Proteja Sua Energia da Tarde'
     },
     lowTitle: {
       en: 'Lean Decision Load — Lock In 1 Preventive Default', ko: '깔끔한 선택 구조 — 1가지 예방 규칙으로 여유 유지',
       zh: '轻盈决策负荷 — 锁定1条预防性默认规则', ja: 'すっきりした選択構造 — 予防ルール1つで余裕をキープ',
-      de: 'Schlanke Entscheidungslast — 1 Vorbeuge-Regel sichern', fr: 'Charge décisionnelle légère — Verrouillez 1 règle préventive'
+      de: 'Schlanke Entscheidungslast — 1 Vorbeuge-Regel sichern', fr: 'Charge décisionnelle légère — Verrouillez 1 règle préventive', es: 'Carga Ligera — Asegura 1 Regla Preventiva', pt: 'Carga Enxuta — Trave 1 Regra Preventiva'
     },
-    descPre: { en: 'Replacing ', ko: '선택한 ', zh: '只要将所选的 ', ja: '選んだ ', de: 'Wenn du ', fr: 'Remplacer ' },
+    descPre: { en: 'Replacing ', ko: '선택한 ', zh: '只要将所选的 ', ja: '選んだ ', de: 'Wenn du ', fr: 'Remplacer ', es: 'Reemplazar ', pt: 'Substituir ' },
     descPost: {
       en: ' repetitive daily decision loops with upstream Default Rules protects hours of executive clarity every week.',
       ko: '가지 영역의 반복 판단만 기본값으로 고정해도 매주 수십 번의 전전두엽 에너지 소모를 즉시 절약할 수 있습니다.',
       zh: ' 类日常重复决策替换为上游默认规则，每周都能省下大量宝贵的前额叶清醒精力。',
       ja: ' 個の反復判断をデフォルトルールに置き換えるだけで、毎週多くの前頭葉エネルギーと集中時間を守れます。',
       de: ' wiederkehrende Alltagswahlen durch Standardregeln ersetzt, schützt du jede Woche Stunden an geistiger Klarheit.',
-      fr: ' boucles de décisions répétitives par des règles en amont protège chaque semaine des heures de clarté mentale.'
+      fr: ' boucles de décisions répétitives par des règles en amont protège chaque semaine des heures de clarté mentale.',
+      es: ' bucles diarios repetitivos por Reglas por Defecto protege horas de claridad mental cada semana.',
+      pt: ' ciclos diários repetitivos por Regras Padrão protege horas de clareza mental toda semana.'
     },
-    cardHeadPre: { en: 'Automating ', ko: '자동화 중인 일상 선택 ', zh: '正在自动化的日常消耗：', ja: '自動化する毎日の選択：', de: 'Automatisiere ', fr: 'Automatiser ' },
-    cardHeadPost: { en: ' Daily Choice Drains', ko: '가지 결정 누수', zh: ' 项', ja: ' 個', de: ' Entscheidungs-Lecks', fr: ' fuites décisionnelles' }
+    cardHeadPre: { en: 'Automating ', ko: '자동화 중인 일상 선택 ', zh: '正在自动化的日常消耗：', ja: '自動化する毎日の選択：', de: 'Automatisiere ', fr: 'Automatiser ', es: 'Automatizar ', pt: 'Automatizar ' },
+    cardHeadPost: { en: ' Daily Choice Drains', ko: '가지 결정 누수', zh: ' 项', ja: ' 個', de: ' Entscheidungs-Lecks', fr: ' fuites décisionnelles', es: ' fugas diarias', pt: ' escolhas diárias' }
   };
 
   var STORAGE_KEY = 'dopabrain_decision_fatigue_v1';

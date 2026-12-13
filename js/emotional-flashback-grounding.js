@@ -203,7 +203,9 @@
       zh: '温柔命名：“我正在经历情绪闪回——这份强烈的冲击只是过去记忆的回声，不是当下的紧急危机。”',
       ja: 'そっと名づける：「今は感情のフラッシュバックが起きているだけ。この強い感覚は過去の記憶の残響であって、今の危機ではない。」',
       de: 'Sanft benennen: „Ich habe gerade einen emotionalen Flashback — diese Wucht ist ein Echo alter Erinnerungen, kein heutiger Notfall.“',
-      fr: 'Nommer doucement : « Je traverse un flashback émotionnel — cette intensité est l’écho d’un vieux souvenir, pas une urgence actuelle. »'
+      fr: 'Nommer doucement : « Je traverse un flashback émotionnel — cette intensité est l’écho d’un vieux souvenir, pas une urgence actuelle. »',
+      es: 'Nombrarlo con suavidad: “Estoy teniendo un flashback emocional: esta intensidad es el eco de un viejo recuerdo, no una emergencia actual.”',
+      pt: 'Nomear com suavidade: “Estou tendo um flashback emocional — esta intensidade é eco de uma memória antiga, não uma emergência atual.”'
     },
     {
       id: 'year',
@@ -212,7 +214,9 @@
       zh: '定位当下时间：轻声说出今天的年份、你成年后的年龄，以及房间里看得见的2件物品。',
       ja: '現在時刻へ戻る：今年の西暦、大人になった自分の年齢、そして今この部屋に見える物2つを心の中で確認する。',
       de: 'In der Gegenwart orientieren: Nenne das heutige Jahr, dein Erwachsenenalter und 2 reale Gegenstände im Raum.',
-      fr: 'S’orienter au présent : dites l’année actuelle, votre âge d’adulte et nommez 2 objets visibles dans la pièce.'
+      fr: 'S’orienter au présent : dites l’année actuelle, votre âge d’adulte et nommez 2 objets visibles dans la pièce.',
+      es: 'Orientarte al presente: di el año actual, tu edad adulta y 2 objetos físicos que ves en esta habitación.',
+      pt: 'Orientar-se ao presente: diga o ano atual, sua idade adulta e 2 objetos reais que você vê neste cômodo.'
     },
     {
       id: 'body',
@@ -221,7 +225,9 @@
       zh: '回到身体里：松开紧咬的下颌，双脚稳稳踩实地面，缓缓呼气6秒。',
       ja: '身体に戻る：奥歯の力を抜き、両足を床にしっかりつけて6秒間ゆっくり息を吐く。',
       de: 'Den Körper wieder spüren: Kiefer lockern, beide Füße fest auf den Boden stellen und 6 Sekunden ruhig ausatmen.',
-      fr: 'Réhabiter votre corps : desserrez la mâchoire, ancrez vos deux pieds au sol et expirez lentement pendant 6 secondes.'
+      fr: 'Réhabiter votre corps : desserrez la mâchoire, ancrez vos deux pieds au sol et expirez lentement pendant 6 secondes.',
+      es: 'Volver a tu cuerpo: suelta la mandíbula, apoya ambos pies firmes en el suelo y exhala lento durante 6 segundos.',
+      pt: 'Voltar ao corpo: solte o maxilar, firme os dois pés no chão e expire devagar por 6 segundos.'
     },
     {
       id: 'critic',
@@ -230,7 +236,9 @@
       zh: '暂停内在批评：此刻拒绝严厉自责——你不必在这一刻解决整个人生的问题。',
       ja: '内なる批判を一時停止：今すぐ自分を責めたり、人生のすべてを一気に解決しようとしない。',
       de: 'Inneren Kritiker pausieren: Verweigere harte Selbstvorwürfe — du musst jetzt nicht dein ganzes Leben lösen.',
-      fr: 'Mettre le Critique en pause : refusez l’auto-accusation maintenant — vous n’avez pas à régler toute votre vie à cet instant.'
+      fr: 'Mettre le Critique en pause : refusez l’auto-accusation maintenant — vous n’avez pas à régler toute votre vie à cet instant.',
+      es: 'Pausar al crítico interno: rechaza culparte ahora; no tienes que resolver toda tu vida en este preciso instante.',
+      pt: 'Pausar o crítico interno: recuse a autoculpa agora — você não precisa resolver sua vida inteira neste instante.'
     },
     {
       id: 'choices',
@@ -239,7 +247,9 @@
       zh: '想起成年的选择权：今天的你拥有选择、边界和同盟，这是年少的你当时所没有的资源。',
       ja: '大人の選択肢を思い出す：今の私には、子どもの頃にはなかった境界線や移動の自由、助けを求める力がある。',
       de: 'Erwachsene Optionen erinnern: Heute hast du Möglichkeiten, Grenzen und Verbündete, die dir früher fehlten.',
-      fr: 'Rappeler vos choix d’adulte : aujourd’hui vous avez des options, des limites et des alliés que votre jeune moi n’avait pas.'
+      fr: 'Rappeler vos choix d’adulte : aujourd’hui vous avez des options, des limites et des alliés que votre jeune moi n’avait pas.',
+      es: 'Recordar opciones de adulto: hoy tienes alternativas, límites y aliados que tu yo más joven no tenía.',
+      pt: 'Lembrar escolhas adultas: hoje você tem opções, limites e aliados que seu eu mais jovem não tinha.'
     },
     {
       id: 'gentle',
@@ -248,7 +258,9 @@
       zh: '缩小照顾范围：只选一个微小安抚——温水、柔和灯光、毛毯或暂时远离屏幕。',
       ja: '次の1時間だけ小さく保つ：温かい飲み物、控えめな照明、毛布、画面を閉じる中から小さな安心を1つ選ぶ。',
       de: 'Die nächste Stunde verkleinern: Wähle einen kleinen Trost — warmes Wasser, gedimmtes Licht, eine Decke oder Bildschirmpause.',
-      fr: 'Réduire la prochaine heure : choisissez un petit réconfort — eau tiède, lumière douce, couverture ou pause d’écran.'
+      fr: 'Réduire la prochaine heure : choisissez un petit réconfort — eau tiède, lumière douce, couverture ou pause d’écran.',
+      es: 'Cuidar solo la próxima hora: elige un alivio pequeño — agua tibia, luz suave, una manta o alejarte de pantallas.',
+      pt: 'Reduzir a próxima hora: escolha um pequeno conforto — água morna, luz baixa, um cobertor ou pausa de telas.'
     }
   ];
 
@@ -256,12 +268,16 @@
     titlePre: {
       en: 'Present-Time Anchor Active (', ko: '현재 시점 앵커 완료 (',
       zh: '当下安全锚点已激活（', ja: '現在地アンカー完了（',
-      de: 'Gegenwarts-Anker aktiv (', fr: 'Ancrage au présent actif ('
+      de: 'Gegenwarts-Anker aktiv (', fr: 'Ancrage au présent actif (',
+      es: 'Anclaje al presente activo (',
+      pt: 'Âncora no presente ativa ('
     },
     titlePost: {
       en: ' / 6 Steps) — You Are Safe Here', ko: ' / 6단계) — 지금 여기는 안전합니다',
       zh: ' / 6步）— 此刻这里是安全的', ja: ' / 6ステップ）— 今ここは安全です',
-      de: ' / 6 Schritte) — Du bist hier sicher', fr: ' / 6 étapes) — Vous êtes en sécurité ici'
+      de: ' / 6 Schritte) — Du bist hier sicher', fr: ' / 6 étapes) — Vous êtes en sécurité ici',
+      es: ' / 6 pasos) — Estás a salvo aquí',
+      pt: ' / 6 passos) — Você está seguro aqui'
     },
     desc: {
       en: 'This wave will pass—flashbacks are temporary autonomic echoes. Hold off on major texts or big decisions for the next hour and let your body settle.',
@@ -269,7 +285,9 @@
       zh: '情绪浪潮总会退去——闪回只是暂时的自主神经回声。接下来一小时暂缓回复重要消息或做重大决定，让身体慢慢平复。',
       ja: '感情の波は必ず過ぎていきます。今すぐ重い連絡や大きな決断を下さず、これから1時間は身体を穏やかに落ち着かせることだけに集中しましょう。',
       de: 'Diese Welle zieht vorbei — Flashbacks sind vorübergehende autonome Echos. Verschiebe wichtige Nachrichten oder große Entscheidungen um eine Stunde.',
-      fr: 'Cette vague va passer — les flashbacks sont des échos autonomes temporaires. Reportez les messages sensibles ou grandes décisions d’une heure et laissez votre corps se poser.'
+      fr: 'Cette vague va passer — les flashbacks sont des échos autonomes temporaires. Reportez les messages sensibles ou grandes décisions d’une heure et laissez votre corps se poser.',
+      es: 'Esta ola pasará: los flashbacks son ecos autonómicos temporales. Pospón mensajes sensibles o grandes decisiones una hora y deja que tu cuerpo se calme.',
+      pt: 'Esta onda vai passar — flashbacks são ecos autonômicos temporários. Adie mensagens sensíveis ou decisões grandes por uma hora e deixe seu corpo se acalmar.'
     },
     quote: {
       en: '"I am in my adult body in the present day. This feeling is passing through, and I am allowed to move gently for the next hour."',
@@ -277,7 +295,9 @@
       zh: '“我身处当下的成年身体之中。这份感受正在缓缓经过，接下来一小时我允许自己温柔慢行。”',
       ja: '「私は過去の無力な子どもではなく、今ここで安全に呼吸している大人だ。この波が通り過ぎるのを待っていい。」',
       de: '„Ich bin heute in meinem erwachsenen Körper. Dieses Gefühl zieht vorüber, und ich darf die nächste Stunde sanft angehen.“',
-      fr: '« Je suis dans mon corps d’adulte aujourd’hui. Cette sensation ne fait que passer, et j’ai le droit d’avancer tout doucement pendant l’heure qui vient. »'
+      fr: '« Je suis dans mon corps d’adulte aujourd’hui. Cette sensation ne fait que passer, et j’ai le droit d’avancer tout doucement pendant l’heure qui vient. »',
+      es: '«Estoy en mi cuerpo adulto en el presente. Esta sensación solo está pasando y tengo derecho a ir con calma esta próxima hora.»',
+      pt: '“Estou no meu corpo adulto no dia de hoje. Esta sensação está passando e tenho permissão para seguir com calma na próxima hora.”'
     }
   };
 

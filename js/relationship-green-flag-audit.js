@@ -197,7 +197,9 @@
       zh: '对“拒绝”产生摩擦 — 当你设下小边界时，对方反驳、闹情绪或让你内疚',
       ja: '「ノー」への抵抗 — 小さな境界線を引くと拗ねたり罪悪感を抱かせようとする',
       de: 'Reibung beim „Nein“ — Gegendruck, Schmollen oder Schuldgefühle bei kleinen Grenzen',
-      fr: 'Friction autour du « non » — Bouderie, insistance ou culpabilisation face à une petite limite'
+      fr: 'Friction autour du « non » — Bouderie, insistance ou culpabilisation face à une petite limite',
+      es: 'Fricción ante el “no” — Insistencia, enfado o culpa cuando pones un límite pequeño',
+      pt: 'Atrito com o “não” — Amuo, insistência ou culpa quando você impõe um pequeno limite'
     },
     {
       id: 'repair_gap',
@@ -206,7 +208,9 @@
       zh: '冲突缺少修复 — 争执常以冷暴力、推卸责任或强行翻篇收场，缺乏真诚修补',
       ja: '衝突の未修復 — 言い合いのあと黙り込み・責任転嫁・うやむやで終わり歩み寄りがない',
       de: 'Ungelöste Konflikte — Streit endet mit Mauern, Schuldumkehr oder unter den Teppich kehren',
-      fr: 'Conflits non réparés — Mur de silence, renvoi de faute ou tabou au lieu d’une vraie réparation'
+      fr: 'Conflits non réparés — Mur de silence, renvoi de faute ou tabou au lieu d’une vraie réparation',
+      es: 'Conflictos sin reparar — Ley de hielo, culparte o barrer bajo la alfombra sin disculpa real',
+      pt: 'Conflitos sem reparo — Silêncio punitivo, transferência de culpa ou fingir que nada ocorreu'
     },
     {
       id: 'consistency',
@@ -215,7 +219,9 @@
       zh: '忽冷忽热不一致 — 温暖承诺之后接连出现难以预测的退缩或矛盾信号',
       ja: '言動の不安定さ — 優しい言葉のあとに予測不能な引きこもりや矛盾した態度が続く',
       de: 'Heiß-Kalt-Widersprüchlichkeit — Warme Versprechen gefolgt von plötzlichem Rückzug',
-      fr: 'Inconstance chaud-froid — Promesses chaleureuses suivies de retraits imprévisibles'
+      fr: 'Inconstance chaud-froid — Promesses chaleureuses suivies de retraits imprévisibles',
+      es: 'Inconstancia frío-calor — Promesas cálidas seguidas de retirada impredecible o señales mixtas',
+      pt: 'Inconstância quente-e-frio — Promessas calorosas seguidas de afastamento imprevisível'
     },
     {
       id: 'accountability',
@@ -224,7 +230,9 @@
       zh: '防御替代好奇 — 温和反馈也很快被当成指责，或反客为主扮演受害者',
       ja: '好奇心より防衛反応 — 穏やかな相談でも攻撃と受け取り、逆に被害者立場へすり替える',
       de: 'Abwehr statt Neugier — Sanftes Feedback wird als Angriff oder Opferumkehr gedreht',
-      fr: 'Défensive plutôt que curiosité — Tout retour doux vire à l’attaque ou au renversement en victime'
+      fr: 'Défensive plutôt que curiosité — Tout retour doux vire à l’attaque ou au renversement en victime',
+      es: 'Actitud defensiva — Cualquier sugerencia amable se vuelve ataque o papel de víctima',
+      pt: 'Defensividade em vez de escuta — Qualquer feedback gentil vira ataque ou inversão de vítima'
     },
     {
       id: 'mutual_space',
@@ -233,7 +241,9 @@
       zh: '丧失个人空间 — 独处休息、见朋友或拥有不同意见时总会感到隐约不安',
       ja: '個の空間の喪失 — ひとりで休むこと、友人と会うこと、異なる意見を持つことに気を遣う',
       de: 'Verlust von Eigenständigkeit — Unruhe beim Alleinsein, Treffen mit Freunden oder eigener Meinung',
-      fr: 'Perte d’espace personnel — Malaise à voir ses amis, se reposer seul(e) ou penser différemment'
+      fr: 'Perte d’espace personnel — Malaise à voir ses amis, se reposer seul(e) ou penser différemment',
+      es: 'Pérdida de espacio propio — Incomodidad al ver amistades, descansar a solas u opinar distinto',
+      pt: 'Perda de espaço pessoal — Desconforto ao ver amigos, descansar só ou ter opinião própria'
     }
   ];
 
@@ -298,6 +308,26 @@
           'Notez les faits objectifs (dit vs fait) pour ne pas laisser des élans ponctuels brouiller votre lucidité.',
           'Appuyez-vous sur des amis de confiance ou un soutien extérieur plutôt que de rester isolé(e).'
         ]
+      },
+      es: {
+        T: 'Seguridad relacional baja — Confía en patrones observables, no en promesas',
+        D: 'Faltan varios pilares clave de madurez emocional ahora mismo. Amar el potencial de alguien no compensa actitudes defensivas crónicas ni límites vulnerados.',
+        S: '«Prefiero ser honesto contigo: la coherencia entre palabras y hechos y la reparación respetuosa tras un desacuerdo son innegociables para mí.»',
+        L: [
+          'Prueba UNA vez esta semana un límite claro y tranquilo sin suavizarlo y observa la reacción.',
+          'Anota hechos concretos (qué se dijo vs. qué se hizo) para que el afecto intermitente no nuble la realidad.',
+          'Apóyate en amistades de confianza o ayuda externa en lugar de aislarte.'
+        ]
+      },
+      pt: {
+        T: 'Segurança relacional baixa — Confie nos fatos repetidos, não no potencial',
+        D: 'Vários pilares centrais de maturidade emocional faltam agora. Esperar que alguém mude não compensa defensividade crônica nem limites desrespeitados.',
+        S: '“Prefiro ser sincero com você: coerência entre fala e prática e reparo respeitoso após desacordos são inegociáveis para eu continuar investindo aqui.”',
+        L: [
+          'Teste UMA fronteira clara e calma esta semana sem suavizar e observe a reação.',
+          'Anote fatos reais (o que foi dito vs. feito) para que calor pontual não mascare a realidade.',
+          'Fortaleça laços com amigos de confiança ou apoio externo em vez de se isolar.'
+        ]
       }
     },
     mid: {
@@ -360,6 +390,26 @@
           'Observez les actes sur les 30 prochains jours : la constance vaut bien plus que de grands discours.',
           'Continuez de nourrir vos propres loisirs, amitiés et votre équilibre nerveux.'
         ]
+      },
+      es: {
+        T: 'Señales mixtas — Aclara expectativas y observa la constancia real',
+        D: 'Hay fortalezas reales junto con varios puntos de fricción repetidos. La madurez emocional se nota en si ambos pueden hablar con calma y ajustar hábitos de forma estable.',
+        S: '«Valoro mucho lo que compartimos y noto que solemos atascarnos en [tema]. ¿Podemos acordar un hábito más claro para la próxima vez?»',
+        L: [
+          'Elige el eje con mayor puntuación de fricción y háblalo en un momento tranquilo, no en medio de una discusión.',
+          'Observa acciones concretas durante 30 días: el cambio constante vale más que disculpas dramáticas.',
+          'Sigue cuidando tus propios pasatiempos, amistades y calma nerviosa.'
+        ]
+      },
+      pt: {
+        T: 'Sinais mistos — Esclareça expectativas e observe a consistência',
+        D: 'Existem pontos fortes reais junto a atritos recorrentes. A maturidade aparece na capacidade de conversar com calma e ajustar comportamentos com constância.',
+        S: '“Valorizo muito o que temos e notei que sempre travamos em [tema]. Podemos combinar um hábito mais claro para lidar com isso da próxima vez?”',
+        L: [
+          'Escolha o eixo com maior atrito e aborde em um momento calmo, nunca no meio de uma briga.',
+          'Observe atitudes concretas nos próximos 30 dias — constância vale mais que grandes desculpas.',
+          'Continue cultivando seus hobbies, amizades e estabilidade emocional.'
+        ]
       }
     },
     high: {
@@ -421,6 +471,26 @@
           'Nommez et remerciez à voix haute les comportements précis de respect et de fiabilité.',
           'Poursuivez des points réguliers tout simples avant que de petits malentendus ne s’installent.',
           'Rappelez-vous que la stabilité sereine est le signe d’une vraie sécurité affective, pas d’un ennui.'
+        ]
+      },
+      es: {
+        T: 'Base sólida de Green Flags — Cultiva confianza y gratitud mutua',
+        D: 'Esta dinámica muestra madurez emocional genuina: espacio para decir «no» con honestidad, constancia y reparación tras los roces. Un vínculo sano suele sentirse estable y sereno.',
+        S: '«Valoro muchísimo lo tranquilos que podemos conversar todo respetando el espacio de ambos; contigo me siento realmente en paz y a salvo.»',
+        L: [
+          'Nombra y agradece en voz alta conductas concretas positivas para reforzarlas.',
+          'Mantén pequeños chequeos preventivos antes de que crezcan malentendidos.',
+          'Recuerda que la calma predecible es señal de seguridad, no de aburrimiento.'
+        ]
+      },
+      pt: {
+        T: 'Base forte de Green Flags — Aprofunde confiança e gratidão mútua',
+        D: 'Essa dinâmica mostra maturidade emocional real: liberdade para dizer “não” com sinceridade, constância e reparo após atritos. Amor saudável costuma ser estável e sereno.',
+        S: '“Admiro muito a calma com que conseguimos conversar sobre tudo respeitando o espaço de cada um — sinto segurança verdadeira com você.”',
+        L: [
+          'Reconheça e elogie comportamentos positivos específicos para que continuem fortes.',
+          'Mantenha conversas curtas preventivas antes que ruídos pequenos cresçam.',
+          'Lembre-se de que constância tranquila é sinal de segurança, não de tédio.'
         ]
       }
     }

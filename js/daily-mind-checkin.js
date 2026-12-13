@@ -18,7 +18,9 @@
         zh: ['过度思考中断器', '用担忧树分流烦恼，并启动 90 秒认知洗牌。'],
         ja: ['考えすぎループ遮断器', '心配ツリーと90秒認知シャッフルで反芻を止めます。'],
         de: ['Grübel-Stopper (Overthinking)', 'Sortiere Sorgen im Sorgenbaum + 90s Cognitive Shuffle.'],
-        fr: ['Stoppeur de Rumination', 'Triez vos soucis et lancez un Cognitive Shuffle de 90s.']
+        fr: ['Stoppeur de Rumination', 'Triez vos soucis et lancez un Cognitive Shuffle de 90s.'],
+        es: ['Cortacircuitos de Rumiación', 'Ordena preocupaciones con el Árbol TCC + Barajado 90s.'],
+        pt: ['Cortador de Ruminação', 'Organize preocupações na Árvore TCC + Embaralhamento 90s.']
       },
       {
         url: '/portal/tools/vagal-nervous-system-reset.html', icon: '🌊',
@@ -27,7 +29,9 @@
         zh: ['迷走神经 60 秒重置', '匹配当前神经状态，在 60 秒内温和放缓心率。'],
         ja: ['迷走神経 60秒ため息リセット', '今の自律神経に合わせて60秒で心拍を落ち着かせます。'],
         de: ['Vagusnerv 60s Seufzer-Reset', 'Passe deine Übung an & senke den Puls in 60 Sekunden.'],
-        fr: ['Reset Vagal Soupir 60s', 'Adaptez votre état nerveux et ralentissez le pouls en 60s.']
+        fr: ['Reset Vagal Soupir 60s', 'Adaptez votre état nerveux et ralentissez le pouls en 60s.'],
+        es: ['Reinicio Vagal Suspiro 60s', 'Adapta tu estado nervioso y calma el pulso en 60 segundos.'],
+        pt: ['Reset Vagal Suspiro 60s', 'Ajuste seu estado nervoso e desacelere o pulso em 60s.']
       },
       {
         url: '/portal/tools/cognitive-distortion-reframer.html', icon: '💡',
@@ -36,7 +40,9 @@
         zh: ['CBT 认知扭曲重构器', '捕捉自动化思维陷阱并生成苏格拉底式转念。'],
         ja: ['CBT 認知の歪みリフレーマー', '自動思考の罠を捉えて客観的な視点を組み立てます。'],
         de: ['KVT Gedanken-Reframer', 'Fange automatische Denkschleifen mit sokratischen Fragen ab.'],
-        fr: ['Recadrage Distorsions TCC', 'Repérez vos boucles automatiques et reformulez avec clarté.']
+        fr: ['Recadrage Distorsions TCC', 'Repérez vos boucles automatiques et reformulez avec clarté.'],
+        es: ['Reencuadre Distorsiones TCC', 'Detecta bucles automáticos y reformula con preguntas socráticas.'],
+        pt: ['Reenquadramento TCC', 'Capture loops automáticos e reconstrua com perguntas socráticas.']
       }
     ],
     burnout: [
@@ -47,7 +53,9 @@
         zh: ['情绪能量泄漏审计', '找出 6 项隐形损耗源并锁定 1 个停做边界。'],
         ja: ['感情エネルギー漏れ監査', '6つの見えない消耗源を特定し「やめることリスト」を決めます。'],
         de: ['Emotionale Energie-Bilanz', 'Erkenne 6 stille Energielecks & wähle 1 Stop-Doing-Grenze.'],
-        fr: ['Audit Fuites d’Énergie', 'Repérez 6 fuites invisibles et fixez 1 limite « à arrêter ».']
+        fr: ['Audit Fuites d’Énergie', 'Repérez 6 fuites invisibles et fixez 1 limite « à arrêter ».'],
+        es: ['Auditoría de Fugas de Energía', 'Detecta 6 fugas invisibles y elige 1 límite de parada.'],
+        pt: ['Auditoria de Energia 80/20', 'Veja 6 vazamentos invisíveis e escolha 1 limite de pausa.']
       },
       {
         url: '/portal/tools/decision-fatigue-declutter.html', icon: '🧹',
@@ -56,7 +64,9 @@
         zh: ['决策疲劳减负过滤器', '用 3 条自动化默认规则替代每天的微小选择消耗。'],
         ja: ['決断疲れフィルター', '繰り返しの迷いを3つの自動デフォルトルールに置き換えます。'],
         de: ['Entscheidungsmüdigkeits-Filter', 'Ersetze tägliche Kleinstentscheidungen durch 3 feste Regeln.'],
-        fr: ['Filtre Fatigue Décisionnelle', 'Remplacez l’usure des choix par 3 règles par défaut.']
+        fr: ['Filtre Fatigue Décisionnelle', 'Remplacez l’usure des choix par 3 règles par défaut.'],
+        es: ['Filtro Fatiga de Decisión', 'Sustituye el desgaste diario por 3 reglas por defecto.'],
+        pt: ['Filtro Fadiga de Decisão', 'Troque decisões repetidas por 3 regras padrão automáticas.']
       },
       {
         url: '/portal/tools/burnout-stress-differential.html', icon: '🔥',
@@ -65,7 +75,9 @@
         zh: ['倦怠与急性压力对照矩阵', '分清短期高压紧张与长期深层耗竭。'],
         ja: ['バーンアウト vs ストレス判定', '一時的な緊張と慢性的な消耗を切り分けます。'],
         de: ['Burnout vs. Stress Matrix', 'Unterscheide akute Anspannung von chronischer Erschöpfung.'],
-        fr: ['Matrice Burnout vs Stress', 'Distinguez la tension aiguë de l’épuisement chronique.']
+        fr: ['Matrice Burnout vs Stress', 'Distinguez la tension aiguë de l’épuisement chronique.'],
+        es: ['Matriz Burnout vs Estrés', 'Separa la tensión aguda del agotamiento crónico real.'],
+        pt: ['Matriz Burnout vs Estresse', 'Diferencie tensão pontual de esgotamento crônico real.']
       }
     ],
     social_hurt: [
@@ -76,7 +88,9 @@
         zh: ['社交自信渐进阶梯', '按 SUDS 0–100 自动排出从最轻松开始的暴露步梯。'],
         ja: ['社交不安ステップ階段', '6つの対人場面（SUDS 0–100）を無理のない順に自動整列します。'],
         de: ['Soziale Selbstvertrauens-Leiter', 'Sortiere 6 soziale Szenarien (SUDS 0–100) in sanfte Schritte.'],
-        fr: ['Échelle de Confiance Sociale', 'Triez 6 situations (SUDS 0–100) en paliers progressifs doux.']
+        fr: ['Échelle de Confiance Sociale', 'Triez 6 situations (SUDS 0–100) en paliers progressifs doux.'],
+        es: ['Escalera Confianza Social', 'Ordena 6 escenas sociales (SUDS 0–100) en pasos suaves.'],
+        pt: ['Escada de Confiança Social', 'Ordene 6 situações sociais (SUDS 0–100) em passos leves.']
       },
       {
         url: '/portal/tools/social-battery-recharge-planner.html', icon: '🔋',
@@ -85,7 +99,9 @@
         zh: ['社交电量充电计算器', '测算剩余社交电量，并获取礼貌温和的提前退场话术。'],
         ja: ['ソーシャルバッテリー計算機', '残りの対人エネルギーと回復時間・丁寧な早退フレーズを確認。'],
         de: ['Social-Battery-Rechner', 'Berechne deine verbleibende Energie & erhalte höfliche Abschiedssätze.'],
-        fr: ['Calculateur Batterie Sociale', 'Mesurez votre réserve sociale et obtenez une phrase de sortie polie.']
+        fr: ['Calculateur Batterie Sociale', 'Mesurez votre réserve sociale et obtenez une phrase de sortie polie.'],
+        es: ['Calculadora Batería Social', 'Mide tu energía social y obtén frases amables para retirarte.'],
+        pt: ['Bateria Social e Saída', 'Calcule sua bateria social e tenha frases gentis de saída.']
       },
       {
         url: '/portal/tools/emotional-flashback-grounding.html', icon: '🧭',
@@ -94,7 +110,9 @@
         zh: ['情绪闪回 6 步着陆', '当旧伤痛骤然翻涌时，温柔回到此时此地的安全感。'],
         ja: ['6ステップ感情フラッシュバック対策', '過去の痛みがあふれたとき、穏やかに今ここの安全へ戻ります。'],
         de: ['6-Schritte-Flashback-Grounding', 'Kehre sanft in die sichere Gegenwart zurück, wenn alter Schmerz hochkommt.'],
-        fr: ['Ancrage Flashback en 6 Étapes', 'Revenez doucement au présent sûr quand une ancienne blessure surgit.']
+        fr: ['Ancrage Flashback en 6 Étapes', 'Revenez doucement au présent sûr quand une ancienne blessure surgit.'],
+        es: ['Anclaje Flashback 6 Pasos', 'Regresa con suavidad al presente seguro ante viejas heridas.'],
+        pt: ['Aterramento Flashback 6 Passos', 'Volte com calma ao presente seguro quando feridas antigas surgem.']
       }
     ],
     task_freeze: [
@@ -105,7 +123,9 @@
         zh: ['完美主义 80% 破局器', '用 80% 交付契约和 5 分钟粗糙草稿计时器打破反复打磨。'],
         ja: ['完璧主義 80%ルール解読', '80%完了契約と5分ラフ下書きタイマーで手止まりを打破します。'],
         de: ['Perfektionismus 80%-Decoder', 'Beende endloses Feilen mit 80%-Vertrag & 5-Minuten-Timer.'],
-        fr: ['Décodeur Perfectionnisme 80%', 'Coupez le peaufinage infini avec un contrat 80% et chrono 5 min.']
+        fr: ['Décodeur Perfectionnisme 80%', 'Coupez le peaufinage infini avec un contrat 80% et chrono 5 min.'],
+        es: ['Decodificador Perfeccionismo 80%', 'Rompe el pulido eterno con contrato 80% y reloj de 5m.'],
+        pt: ['Decodificador Perfeccionismo 80%', 'Quebre ajustes infinitos com contrato 80% e timer de 5m.']
       },
       {
         url: '/portal/tools/adhd-focus-friction-audit.html', icon: '⚡',
@@ -114,7 +134,9 @@
         zh: ['ADHD 专注摩擦自检', '定位启动瘫痪卡点，开启 10 分钟安静陪伴微冲刺。'],
         ja: ['ADHD 集中フリクション診断', '着手麻痺のボトルネックを特定し、10分伴走スプリントを開始。'],
         de: ['ADHS Fokus-Reibungs-Check', 'Erkenne Startblockaden & starte den 10-Min Body-Doubling-Sprint.'],
-        fr: ['Audit Friction Focus TDAH', 'Ciblez la paralysie d’amorçage et lancez un sprint de 10 minutes.']
+        fr: ['Audit Friction Focus TDAH', 'Ciblez la paralysie d’amorçage et lancez un sprint de 10 minutes.'],
+        es: ['Auditoría Fricción Foco TDAH', 'Detecta parálisis inicial y lanza sprint de 10 min en compañía.'],
+        pt: ['Auditoria Fricção Foco TDAH', 'Identifique paralisia inicial e inicie sprint guiado de 10 min.']
       },
       {
         url: '/portal/tools/procrastination-root-decoder.html', icon: '🚀',
@@ -123,7 +145,9 @@
         zh: ['拖延根源解码与 5 分钟冲刺', '看清情绪卡点并立即启动 5 分钟起步倒计时。'],
         ja: ['先延ばし解読＆5分スプリント', '感情の引っかかりを解き、5分着手タイマーを回します。'],
         de: ['Prokrastinations-5-Min-Sprint', 'Entschlüssle emotionale Blockaden & starte den 5-Min-Timer.'],
-        fr: ['Sprint 5 Min Procrastination', 'Décodez le blocage émotionnel et démarrez le chrono 5 minutes.']
+        fr: ['Sprint 5 Min Procrastination', 'Décodez le blocage émotionnel et démarrez le chrono 5 minutes.'],
+        es: ['Sprint 5 Min Procrastinación', 'Descifra el bloqueo emocional y empieza un reloj de 5 min.'],
+        pt: ['Sprint 5 Min Procrastinação', 'Decodifique o bloqueio emocional e inicie um timer de 5 min.']
       }
     ],
     sleepless: [
@@ -134,7 +158,9 @@
         zh: ['无止境刷屏断路器', '计算每年可夺回的清醒天数，并叠加 4 道睡前物理锁。'],
         ja: ['ドゥームスクロール遮断器', '年間で取り戻せる日数を計算し、就寝前の4つの摩擦ロックを設定。'],
         de: ['Doomscrolling-Schutzschalter', 'Berechne gewonnene Tage & aktiviere 4 Schlafenszeit-Reibungssperren.'],
-        fr: ['Coupe-Circuit Doomscrolling', 'Calculez les jours récupérés et posez 4 freins avant le coucher.']
+        fr: ['Coupe-Circuit Doomscrolling', 'Calculez les jours récupérés et posez 4 freins avant le coucher.'],
+        es: ['Cortacircuitos Doomscrolling', 'Calcula días recuperados y fija 4 frenos antes de dormir.'],
+        pt: ['Cortador de Doomscrolling', 'Calcule dias livres recuperados e crie 4 travas noturnas.']
       },
       {
         url: '/portal/tools/sleep-chronotype-reset.html', icon: '🌙',
@@ -143,7 +169,9 @@
         zh: ['睡眠周期与昼夜节律重置', '测算 90 分钟黄金入睡点与咖啡因截止时间。'],
         ja: ['睡眠サイクル＆体内時計リセット', '90分周期の最適な就寝時刻とカフェイン締切を計算します。'],
         de: ['Schlafzyklus- & Chronotyp-Reset', 'Berechne 90-Minuten-Schlafzeiten & Koffein-Stoppzeit.'],
-        fr: ['Reset Cycles & Chronotype', 'Calculez vos fenêtres de 90 min et l’heure limite de caféine.']
+        fr: ['Reset Cycles & Chronotype', 'Calculez vos fenêtres de 90 min et l’heure limite de caféine.'],
+        es: ['Ciclos de Sueño y Cronotipo', 'Calcula ventanas de 90 min y hora límite de cafeína.'],
+        pt: ['Ciclos de Sono e Cronotipo', 'Calcule janelas de 90 min e limite horário de cafeína.']
       },
       {
         url: '/portal/tools/somatic-tension-body-map.html', icon: '🧘',
@@ -152,7 +180,9 @@
         zh: ['睡前 60 秒身体 PMR 放松', '在入睡前先融化下颌与双肩紧绷。'],
         ja: ['就寝前60秒 PMR 筋弛緩', '寝る前に顎や肩のこわばりをストンと緩めます。'],
         de: ['60s PMR-Körperentspannung', 'Löse vor dem Schlafen gezielt Kiefer- & Schulterspannung.'],
-        fr: ['Détente Corporelle PMR 60s', 'Relâchez mâchoire et épaules juste avant de dormir.']
+        fr: ['Détente Corporelle PMR 60s', 'Relâchez mâchoire et épaules juste avant de dormir.'],
+        es: ['Relajación Muscular PMR 60s', 'Suelta tensión física de mandíbula y hombros antes de dormir.'],
+        pt: ['Relaxamento PMR 60s Noite', 'Solte tensão de maxilar e ombros antes de dormir.']
       }
     ],
     relationship: [
@@ -163,7 +193,9 @@
         zh: ['煤气灯效应现实核查', '在本地排查 8 种扭曲模式并生成冷静灰岩回应话术。'],
         ja: ['ガスライティング現実確認ログ', '8つの現実歪曲パターンを確認し穏やかなグレーロック返答を作成。'],
         de: ['Gaslighting-Realitätscheck', 'Erkenne 8 Verzerrungsmuster lokal & generiere Grey-Rock-Sätze.'],
-        fr: ['Bilan Réalité Gaslighting', 'Repérez 8 schémas de distorsion en local avec réponses Grey-Rock.']
+        fr: ['Bilan Réalité Gaslighting', 'Repérez 8 schémas de distorsion en local avec réponses Grey-Rock.'],
+        es: ['Test Realidad Gaslighting', 'Identifica 8 señales de distorsión en local + respuestas Grey-Rock.'],
+        pt: ['Check Realidade Gaslighting', 'Note 8 padrões de distorção localmente + respostas Grey-Rock.']
       },
       {
         url: '/portal/tools/codependency-reset-audit.html', icon: '🧩',
@@ -172,7 +204,9 @@
         zh: ['共依存习惯重置审计', '评估 6 项过度拯救倾向并练习充满善意的抽离边界。'],
         ja: ['共依存リセットセルフ監査', '6つの抱え込み習慣を点検し健やかな距離感フレーズを取得。'],
         de: ['Co-Abhängigkeits-Reset-Check', 'Bewerte 6 Retter-Gewohnheiten & übe liebevolle Abgrenzung.'],
-        fr: ['Audit Reset Codépendance', 'Évaluez 6 réflexes de sauveur et posez des limites bienveillantes.']
+        fr: ['Audit Reset Codépendance', 'Évaluez 6 réflexes de sauveur et posez des limites bienveillantes.'],
+        es: ['Auditoría Reset Codependencia', 'Evalúa 6 hábitos de rescate y practica límites sanos.'],
+        pt: ['Auditoria Reset Codependência', 'Avalie 6 hábitos de resgate e treine limites saudáveis.']
       },
       {
         url: '/portal/tools/inner-child-need-decoder.html', icon: '💛',
@@ -181,7 +215,9 @@
         zh: ['内在小孩核心需求解码', '识别未被满足的情感需求并生成自我再养育安抚锚点。'],
         ja: ['インナーチャイルドニーズ解読', '満たされなかった核の欲求を見つけセルフ再養育アンカーを作成。'],
         de: ['Innere-Kind-Bedürfnis-Decoder', 'Entdecke ungestillte emotionale Bedürfnisse & erstelle einen Anker.'],
-        fr: ['Décodeur Besoins Enfant Intérieur', 'Révélez vos besoins affectifs et créez une ancre de reparentage.']
+        fr: ['Décodeur Besoins Enfant Intérieur', 'Révélez vos besoins affectifs et créez une ancre de reparentage.'],
+        es: ['Decodificador Niño Interior', 'Descubre necesidades afectivas y crea un ancla de calma.'],
+        pt: ['Decodificador Criança Interior', 'Revele necessidades afetivas e crie uma âncora de cuidado.']
       }
     ]
   };
@@ -372,12 +408,116 @@
       discTitle: 'Avertissement éditorial d’autoréflexion :',
       discText: 'Ce bilan quotidien est un outil pédagogique d’autorégulation et d’orientation, non un soin médical ou psychiatrique.',
       privacy: 'Confidentialité', terms: 'Conditions'
+    },
+    es: {
+      title: 'Check-In Mental Diario de 60 Segundos y Rutas | DopaBrain',
+      metaDesc: 'Check-in mental diario gratuito en 12 idiomas en 60 segundos con racha local de 7 días y 3 herramientas personalizadas de bienestar.',
+      skip: 'Ir al check-in diario',
+      back: '← Catálogo de herramientas',
+      langLabel: 'Idioma:',
+      kicker: 'PULSO MENTAL DIARIO DE 60 SEGUNDOS',
+      heroTitle: 'Check-In Mental Diario de 60 Segundos',
+      heroLead: 'Evalúa tu energía, tensión física y claridad mental en 60 segundos. Lleva tu racha local privada y recibe las 3 herramientas exactas de DopaBrain que necesitas hoy.',
+      chip1: 'Pulso Diario en 3 Ejes',
+      chip2: 'Racha Local 7 Días',
+      chip3: '100% Privado (Local)',
+      step1Badge: 'PASO 1 • PULSO DIARIO EN 3 EJES',
+      step1Title: '¿Cómo se siente tu sistema nervioso ahora mismo?',
+      step1Sub: 'Desliza cada barra con honestidad de 1 (bajo) a 10 (alto). Todo queda estrictamente en tu dispositivo.',
+      energyLabel: '⚡ Energía Física y Mental',
+      tensionLabel: '🔥 Estrés y Tensión Somática',
+      fogLabel: '🌫️ Niebla Mental y Frentes Abiertos',
+      step2Badge: 'PASO 2 • FRICCIÓN PRINCIPAL HOY',
+      logBtn: 'Guardar Check-In y Ver Herramientas',
+      resetBtn: 'Reiniciar',
+      resultBadge: 'TU KIT PERSONALIZADO DE HOY',
+      meterReadiness: 'Índice de Preparación',
+      meterRecovery: 'Prioridad de Recuperación',
+      rxTitle: 'Tu Receta DopaBrain de 3 Pasos',
+      storyBtn: 'Guardar Tarjeta 1080×1920 (PNG)',
+      copyBtn: 'Copiar Check-In',
+      shareBtn: 'Compartir Herramienta',
+      copied: '¡Check-in diario copiado!',
+      cardSaved: '¡Tarjeta 1080×1920 descargada!',
+      streakSuffix: ' Días de Racha Local',
+      streakSub: 'Guardado en privado en este navegador (últimos 7 registros)',
+      vHigh: 'Alta Disponibilidad y Claridad Mental',
+      vMid: 'Carga Moderada — Reinicio Específico Recomendado',
+      vLow: 'Modo Prioridad Recuperación — Aligera la Carga Hoy',
+      metricsTpl: 'Energía {e}/10 • Tensión {t}/10 • Niebla Mental {f}/10',
+      frictions: {
+        overthinking: ['💭 Mente Acelerada / Rumiación', 'Bucles de preocupación o repeticiones mentales.'],
+        burnout: ['🔥 Agotamiento / Sobrecarga Sensorial', 'Sentirse drenado o sobreestimulado.'],
+        social_hurt: ['🫧 Crítica / Autoduda', 'Afectado por un comentario o sensación de fraude.'],
+        task_freeze: ['🚀 Procrastinación / Parálisis', 'Bloqueado al intentar empezar una tarea clave.'],
+        sleepless: ['🌙 Déficit de Sueño / Scroll Nocturno', 'Cuerpo cansado y mente hiperactiva de noche.'],
+        relationship: ['🤝 Tensión Relacional', 'Activado por silencios, conflictos o límites.']
+      },
+      stickyTitle: '¿Necesitas un desglose más profundo del estrés?',
+      stickySub: 'Haz el Test de Estrés PSS-10 de 5 áreas en 2 minutos',
+      stickyBtn: 'Test de Estrés →',
+      refTitle: 'Referencias Científicas y Clínicas',
+      discTitle: 'Aviso Editorial de Autorreflexión:',
+      discText: 'Este check-in diario es una guía educativa de autorregulación, no atención médica ni psiquiátrica.',
+      privacy: 'Privacidad',
+      terms: 'Términos'
+    },
+    pt: {
+      title: 'Check-In Mental Diário de 60 Segundos e Rotas | DopaBrain',
+      metaDesc: 'Check-in mental diário gratuito em 12 idiomas de 60 segundos com sequência local de 7 dias e 3 ferramentas personalizadas de bem-estar.',
+      skip: 'Ir para o check-in diário',
+      back: '← Catálogo de Ferramentas',
+      langLabel: 'Idioma:',
+      kicker: 'PULSO MENTAL DIÁRIO DE 60 SEGUNDOS',
+      heroTitle: 'Check-In Mental Diário de 60 Segundos',
+      heroLead: 'Avalie sua energia, tensão corporal e clareza mental em 60 segundos. Acompanhe sua sequência privada local e receba as 3 ferramentas exatas da DopaBrain para hoje.',
+      chip1: 'Pulso Diário em 3 Eixos',
+      chip2: 'Sequência Local 7 Dias',
+      chip3: '100% Privado (Local)',
+      step1Badge: 'PASSO 1 • CHECK DO PULSO EM 3 EIXOS',
+      step1Title: 'Como está seu sistema nervoso agora?',
+      step1Sub: 'Ajuste cada barra com sinceridade de 1 (baixo) a 10 (alto). Tudo fica salvo apenas no seu aparelho.',
+      energyLabel: '⚡ Energia Física e Mental',
+      tensionLabel: '🔥 Estresse e Tensão Somática',
+      fogLabel: '🌫️ Névoa Mental e Pendências',
+      step2Badge: 'PASSO 2 • PRINCIPAL ATRITO HOJE',
+      logBtn: 'Salvar Check-In e Ver Ferramentas',
+      resetBtn: 'Redefinir',
+      resultBadge: 'SEU KIT PERSONALIZADO DE HOJE',
+      meterReadiness: 'Índice de Prontidão',
+      meterRecovery: 'Prioridade de Recuperação',
+      rxTitle: 'Sua Prescrição DopaBrain em 3 Passos',
+      storyBtn: 'Salvar Cartão 1080×1920 (PNG)',
+      copyBtn: 'Copiar Check-In',
+      shareBtn: 'Compartilhar Ferramenta',
+      copied: 'Check-in diário copiado!',
+      cardSaved: 'Cartão 1080×1920 baixado!',
+      streakSuffix: ' Dias de Check-In Local',
+      streakSub: 'Salvo com privacidade neste navegador (últimos 7 registros)',
+      vHigh: 'Alta Prontidão e Clareza Mental',
+      vMid: 'Carga Moderada — Reset Direcionado Recomendado',
+      vLow: 'Modo Prioridade Recuperação — Alivie a Carga Hoje',
+      metricsTpl: 'Energia {e}/10 • Tensão {t}/10 • Névoa Mental {f}/10',
+      frictions: {
+        overthinking: ['💭 Mente Acelerada / Ruminação', 'Preocupações em loop ou repetições mentais.'],
+        burnout: ['🔥 Exaustão / Sobrecarga Sensorial', 'Sentindo-se esgotado ou hiperestimulado.'],
+        social_hurt: ['🫧 Crítica / Autodúvida', 'Abalado por feedbacks ou sensação de fraude.'],
+        task_freeze: ['🚀 Procrastinação / Travamento', 'Preso na hora de iniciar uma tarefa importante.'],
+        sleepless: ['🌙 Dívida de Sono / Telas à Noite', 'Corpo cansado e mente ligada antes de dormir.'],
+        relationship: ['🤝 Tensão em Relacionamentos', 'Ativado por silêncio, conflito ou limites.']
+      },
+      stickyTitle: 'Precisa analisar seu estresse mais a fundo?',
+      stickySub: 'Faça o Teste de Estresse PSS-10 em 5 categorias em 2 min',
+      stickyBtn: 'Teste de Estresse →',
+      refTitle: 'Referências Científicas e Clínicas',
+      discTitle: 'Aviso Editorial de Autorreflexão:',
+      discText: 'Este check-in diário é um guia educativo de autorregulação, não atendimento médico ou psiquiátrico.',
+      privacy: 'Privacidade',
+      terms: 'Termos'
     }
   };
 
-  ['es', 'pt', 'ru', 'hi', 'id', 'tr'].forEach(function (loc) { T[loc] = Object.assign({}, T.en); });
-  T.es.heroTitle = 'Check-In Mental Diario de 60 Segundos'; T.es.logBtn = 'Guardar Check-In y Ver Herramientas'; T.es.back = '← Catálogo de herramientas';
-  T.pt.heroTitle = 'Check-In Mental Diário de 60 Segundos'; T.pt.logBtn = 'Salvar Check-In e Ver Ferramentas'; T.pt.back = '← Catálogo de Ferramentas';
+  ['ru', 'hi', 'id', 'tr'].forEach(function (loc) { if (!T[loc]) T[loc] = Object.assign({}, T.en); });
   T.ru.heroTitle = 'Ежедневный 60-секундный чек-ин состояния'; T.ru.logBtn = 'Сохранить чек-ин и подобрать инструменты'; T.ru.back = '← Каталог инструментов';
   T.hi.heroTitle = 'दैनिक 60-सेकंड माइंड चेक-इन व टूल राउटर'; T.hi.logBtn = 'आज का चेक-इन सेव करें'; T.hi.back = '← टूल कैटलॉग';
   T.id.heroTitle = 'Check-In Pikiran Harian 60 Detik'; T.id.logBtn = 'Simpan Check-In & Lihat Alat'; T.id.back = '← Katalog Alat';
@@ -528,18 +668,18 @@
     labCard.className = 'bridge-card';
     labCard.setAttribute('href', '/portal/tools/wellness-lab.html?lang=' + currentLang + '&source=daily_mind_checkin');
     var LAB_COPY = {
-      en: ['🧠 Browse All 50 Mental Wellness Labs →', 'Filter all 50 private CBT, somatic, boundary & focus tools by mood.'],
-      ko: ['🧠 전체 50개 멘탈 웰니스 랩 둘러보기 →', '불안·번아웃·경계·집중·수면 맞춤 도구 50종을 한눈에 필터링하세요.'],
-      ja: ['🧠 全50種類のメンタルウェルネスラボを見る →', '不安・疲労・境界線・集中・睡眠の50ツールを気分別に絞り込めます。'],
-      zh: ['🧠 浏览全部 40 款互动心理健康工具 →', '按焦虑、倦怠、边界、专注与睡眠筛选 40 款本地隐私工具。'],
-      es: ['🧠 Explorar las 50 Herramientas de Bienestar →', 'Filtra 50 herramientas privadas de TCC, calma, límites y enfoque.'],
-      pt: ['🧠 Explorar todas as 50 Ferramentas de Bem-Estar →', 'Filtre 50 ferramentas privadas de TCC, calma, limites e foco.'],
-      de: ['🧠 Alle 50 Mental-Wellness-Labs entdecken →', 'Filtere 50 private CBT-, Somatik-, Grenz- & Fokus-Tools nach Stimmung.'],
-      fr: ['🧠 Explorer les 50 Outils Bien-Être Mental →', 'Filtrez 50 outils privés TCC, somatiques, limites et focus selon votre état.'],
-      id: ['🧠 Jelajahi Semua 50 Lab Kesehatan Mental →', 'Filter 50 alat privat CBT, somatik, batasan & fokus sesuai kondisimu.'],
-      tr: ['🧠 Tüm 50 Zihinsel Sağlık Aracını Keşfet →', '50 gizli BDT, bedensel, sınır ve odak aracını ruh haline göre filtrele.'],
-      hi: ['🧠 सभी 50 मेंटल वेलनेस लैब देखें →', 'अपनी स्थिति के अनुसार 50 निजी CBT, सोमैटिक व फोकस टूल चुनें।'],
-      ru: ['🧠 Открыть все 50 инструментов лаборатории →', 'Отфильтруйте 50 приватных инструментов КПТ, телесной разгрузки и фокуса.']
+      en: ['🧠 Browse All 225 Mental Wellness Labs →', 'Filter all 225 private CBT, somatic, boundary & focus tools by mood.'],
+      ko: ['🧠 전체 225개 멘탈 웰니스 랩 둘러보기 →', '불안·번아웃·경계·집중·수면 맞춤 도구 225종을 한눈에 필터링하세요.'],
+      ja: ['🧠 全225種類のメンタルウェルネスラボを見る →', '不安・疲労・境界線・集中・睡眠の225ツールを気分別に絞り込めます。'],
+      zh: ['🧠 浏览全部 225 款互动心理健康工具 →', '按焦虑、倦怠、边界、专注与睡眠筛选 40 款本地隐私工具。'],
+      es: ['🧠 Explorar las 225 Herramientas de Bienestar →', 'Filtra 225 herramientas privadas de TCC, calma, límites y enfoque.'],
+      pt: ['🧠 Explorar todas as 225 Ferramentas de Bem-Estar →', 'Filtre 225 ferramentas privadas de TCC, calma, limites e foco.'],
+      de: ['🧠 Alle 225 Mental-Wellness-Labs entdecken →', 'Filtere 225 private CBT-, Somatik-, Grenz- & Fokus-Tools nach Stimmung.'],
+      fr: ['🧠 Explorer les 225 Outils Bien-Être Mental →', 'Filtrez 225 outils privés TCC, somatiques, limites et focus selon votre état.'],
+      id: ['🧠 Jelajahi Semua 225 Lab Kesehatan Mental →', 'Filter 225 alat privat CBT, somatik, batasan & fokus sesuai kondisimu.'],
+      tr: ['🧠 Tüm 225 Zihinsel Sağlık Aracını Keşfet →', '225 gizli BDT, bedensel, sınır ve odak aracını ruh haline göre filtrele.'],
+      hi: ['🧠 सभी 225 मेंटल वेलनेस लैब देखें →', 'अपनी स्थिति के अनुसार 225 निजी CBT, सोमैटिक व फोकस टूल चुनें।'],
+      ru: ['🧠 Открыть все 225 инструментов лаборатории →', 'Отфильтруйте 225 приватных инструментов КПТ, телесной разгрузки и фокуса.']
     };
     var lc = LAB_COPY[currentLang] || LAB_COPY.en;
     var labSt = document.createElement('strong');
