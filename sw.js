@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v60-wave-g4-seasonal-wrapped';
+const CACHE_NAME = 'dopabrain-portal-v61-wave-g7-wheel-spotlight';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

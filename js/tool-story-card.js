@@ -771,16 +771,16 @@
         takeaway: linAge
       });
     }
-    if (slug === '2026-emotional-wrapped' || slug === '2027-word-of-the-year-finder' || slug === 'holiday-gathering-stress-shield') {
+    if (slug === '2026-emotional-wrapped' || slug === '2027-word-of-the-year-finder' || slug === 'holiday-gathering-stress-shield' || slug === '2027-life-balance-wheel') {
       var wHeadline = getText('verdictTitle') || h1.trim();
       var wSub = getText('verdictDesc') || '';
       var wPct = getText('pctOut') || '72%';
       var wPctNum = parseInt(wPct, 10);
       if (isNaN(wPctNum)) wPctNum = 72;
       var wScript = getText('scriptOut') || wSub;
-      var wAccent = slug === '2026-emotional-wrapped' ? '#ec4899' : (slug === '2027-word-of-the-year-finder' ? '#6366f1' : '#14b8a6');
-      var wAccent2 = slug === '2026-emotional-wrapped' ? '#8b5cf6' : (slug === '2027-word-of-the-year-finder' ? '#2dd4bf' : '#f59e0b');
-      var wEmoji = slug === '2026-emotional-wrapped' ? '🪩' : (slug === '2027-word-of-the-year-finder' ? '✨' : '🛡️');
+      var wAccent = slug === '2026-emotional-wrapped' ? '#ec4899' : (slug === '2027-word-of-the-year-finder' ? '#6366f1' : (slug === '2027-life-balance-wheel' ? '#38bdf8' : '#14b8a6'));
+      var wAccent2 = slug === '2026-emotional-wrapped' ? '#8b5cf6' : (slug === '2027-word-of-the-year-finder' ? '#2dd4bf' : (slug === '2027-life-balance-wheel' ? '#a855f7' : '#f59e0b'));
+      var wEmoji = slug === '2026-emotional-wrapped' ? '🪩' : (slug === '2027-word-of-the-year-finder' ? '✨' : (slug === '2027-life-balance-wheel' ? '🎡' : '🛡️'));
       return Object.assign(base, {
         footerUrl: 'dopabrain.com/portal/tools/' + slug + '.html',
         emoji: wEmoji,
