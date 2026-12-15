@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v58-wave-g1b-g2-winners-viral';
+const CACHE_NAME = 'dopabrain-portal-v59-wave-g3-viral-hash';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

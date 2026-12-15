@@ -53,7 +53,7 @@
     }
 
     function challengeUrl(loc) {
-        return window.location.origin + window.location.pathname + '?lang=' + loc + '&ref=friend&utm_source=friend_challenge&utm_medium=social';
+        return window.location.origin + window.location.pathname + '?lang=' + loc + '&utm_source=friend_challenge&utm_medium=social#friend';
     }
 
     function copyText(text, done) {
@@ -88,7 +88,8 @@
 
     function mountInboundBanner() {
         var params = new URLSearchParams(window.location.search || '');
-        if (params.get('ref') !== 'friend' || document.getElementById('dbVcInbound')) return;
+        var isFriend = window.location.hash === '#friend' || params.get('ref') === 'friend' || params.get('utm_source') === 'friend_challenge';
+        if (!isFriend || document.getElementById('dbVcInbound')) return;
         injectStyles();
         var t = COPY[getLang()];
         var banner = document.createElement('aside');
