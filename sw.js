@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v66-wave-g12d-nervous-reset';
+const CACHE_NAME = 'dopabrain-portal-v67-wave-g12e-money-maker';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

@@ -771,7 +771,7 @@
         takeaway: linAge
       });
     }
-    if (slug === '2026-emotional-wrapped' || slug === '2027-word-of-the-year-finder' || slug === 'holiday-gathering-stress-shield' || slug === '2027-life-balance-wheel' || slug === '2027-habit-streak-calculator' || slug === 'social-media-screen-time-cost-calculator' || slug === 'sleep-debt-recovery-calculator' || slug === 'deep-work-focus-capacity-calculator' || slug === 'workplace-burnout-recovery-timeline' || slug === 'dopamine-menu-builder' || slug === 'imposter-comparison-detox-calculator' || slug === 'nervous-system-reset-timer-planner' || slug === 'night-overthinking-brain-dump-calculator') {
+    if (slug === '2026-emotional-wrapped' || slug === '2027-word-of-the-year-finder' || slug === 'holiday-gathering-stress-shield' || slug === '2027-life-balance-wheel' || slug === '2027-habit-streak-calculator' || slug === 'social-media-screen-time-cost-calculator' || slug === 'sleep-debt-recovery-calculator' || slug === 'deep-work-focus-capacity-calculator' || slug === 'workplace-burnout-recovery-timeline' || slug === 'dopamine-menu-builder' || slug === 'imposter-comparison-detox-calculator' || slug === 'nervous-system-reset-timer-planner' || slug === 'night-overthinking-brain-dump-calculator' || slug === 'impulse-purchase-hours-worked-calculator' || slug === 'meeting-fatigue-calendar-audit') {
       var wHeadline = getText('verdictTitle') || h1.trim();
       var wSub = getText('verdictDesc') || '';
       var wPct = getText('pctOut') || '72%';
