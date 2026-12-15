@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v65-wave-g12c-ga4-winners-bridges';
+const CACHE_NAME = 'dopabrain-portal-v66-wave-g12d-nervous-reset';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
