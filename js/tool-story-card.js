@@ -771,6 +771,30 @@
         takeaway: linAge
       });
     }
+    if (slug === '2026-emotional-wrapped' || slug === '2027-word-of-the-year-finder' || slug === 'holiday-gathering-stress-shield') {
+      var wHeadline = getText('verdictTitle') || h1.trim();
+      var wSub = getText('verdictDesc') || '';
+      var wPct = getText('pctOut') || '72%';
+      var wPctNum = parseInt(wPct, 10);
+      if (isNaN(wPctNum)) wPctNum = 72;
+      var wScript = getText('scriptOut') || wSub;
+      var wAccent = slug === '2026-emotional-wrapped' ? '#ec4899' : (slug === '2027-word-of-the-year-finder' ? '#6366f1' : '#14b8a6');
+      var wAccent2 = slug === '2026-emotional-wrapped' ? '#8b5cf6' : (slug === '2027-word-of-the-year-finder' ? '#2dd4bf' : '#f59e0b');
+      var wEmoji = slug === '2026-emotional-wrapped' ? '🪩' : (slug === '2027-word-of-the-year-finder' ? '✨' : '🛡️');
+      return Object.assign(base, {
+        footerUrl: 'dopabrain.com/portal/tools/' + slug + '.html',
+        emoji: wEmoji,
+        accent: wAccent,
+        accent2: wAccent2,
+        headline: wHeadline,
+        subtitle: wSub,
+        metrics: [
+          { label: cc.resonance, pct: Math.min(100, Math.max(20, wPctNum)), valueText: wPct, color: wAccent }
+        ],
+        takeawayLabel: cc.greeting,
+        takeaway: wScript
+      });
+    }
     if (slug === 'seollal-greetings') {
       var sgCardEl = document.querySelector('#greeting-cards .greeting-text, #greeting-cards .greeting-card p, #greeting-cards .greeting-card');
       var sgText = (sgCardEl && sgCardEl.textContent ? sgCardEl.textContent.replace(/\s+/g, ' ').trim() : '') || getText('greeting-cards') || h1.trim();
