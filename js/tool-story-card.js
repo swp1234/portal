@@ -771,16 +771,16 @@
         takeaway: linAge
       });
     }
-    if (slug === '2026-emotional-wrapped' || slug === '2027-word-of-the-year-finder' || slug === 'holiday-gathering-stress-shield' || slug === '2027-life-balance-wheel' || slug === '2027-habit-streak-calculator' || slug === 'social-media-screen-time-cost-calculator' || slug === 'sleep-debt-recovery-calculator' || slug === 'deep-work-focus-capacity-calculator' || slug === 'workplace-burnout-recovery-timeline') {
+    if (slug === '2026-emotional-wrapped' || slug === '2027-word-of-the-year-finder' || slug === 'holiday-gathering-stress-shield' || slug === '2027-life-balance-wheel' || slug === '2027-habit-streak-calculator' || slug === 'social-media-screen-time-cost-calculator' || slug === 'sleep-debt-recovery-calculator' || slug === 'deep-work-focus-capacity-calculator' || slug === 'workplace-burnout-recovery-timeline' || slug === 'dopamine-menu-builder' || slug === 'imposter-comparison-detox-calculator') {
       var wHeadline = getText('verdictTitle') || h1.trim();
       var wSub = getText('verdictDesc') || '';
       var wPct = getText('pctOut') || '72%';
       var wPctNum = parseInt(wPct, 10);
       if (isNaN(wPctNum)) wPctNum = 72;
       var wScript = getText('scriptOut') || wSub;
-      var wAccent = slug === '2026-emotional-wrapped' ? '#ec4899' : (slug === '2027-word-of-the-year-finder' || slug === 'sleep-debt-recovery-calculator' ? '#6366f1' : (slug === '2027-life-balance-wheel' ? '#38bdf8' : (slug === '2027-habit-streak-calculator' || slug === 'workplace-burnout-recovery-timeline' ? '#10b981' : (slug === 'social-media-screen-time-cost-calculator' ? '#f59e0b' : '#14b8a6'))));
-      var wAccent2 = slug === '2026-emotional-wrapped' ? '#8b5cf6' : (slug === '2027-word-of-the-year-finder' ? '#2dd4bf' : (slug === '2027-life-balance-wheel' ? '#a855f7' : (slug === 'sleep-debt-recovery-calculator' ? '#22d3ee' : (slug === 'deep-work-focus-capacity-calculator' ? '#6366f1' : (slug === 'social-media-screen-time-cost-calculator' ? '#ef4444' : '#f59e0b')))));
-      var wEmoji = slug === '2026-emotional-wrapped' ? '🪩' : (slug === '2027-word-of-the-year-finder' ? '✨' : (slug === '2027-life-balance-wheel' ? '🎡' : (slug === '2027-habit-streak-calculator' ? '🌱' : (slug === 'social-media-screen-time-cost-calculator' ? '⏳' : (slug === 'sleep-debt-recovery-calculator' ? '🌙' : (slug === 'deep-work-focus-capacity-calculator' ? '🎯' : (slug === 'workplace-burnout-recovery-timeline' ? '🌿' : '🛡️')))))));
+      var wAccent = slug === '2026-emotional-wrapped' ? '#ec4899' : (slug === '2027-word-of-the-year-finder' || slug === 'sleep-debt-recovery-calculator' ? '#6366f1' : (slug === '2027-life-balance-wheel' || slug === 'imposter-comparison-detox-calculator' ? '#38bdf8' : (slug === '2027-habit-streak-calculator' || slug === 'workplace-burnout-recovery-timeline' ? '#10b981' : (slug === 'social-media-screen-time-cost-calculator' || slug === 'dopamine-menu-builder' ? '#f59e0b' : '#14b8a6'))));
+      var wAccent2 = slug === '2026-emotional-wrapped' || slug === 'dopamine-menu-builder' ? '#8b5cf6' : (slug === '2027-word-of-the-year-finder' ? '#2dd4bf' : (slug === '2027-life-balance-wheel' ? '#a855f7' : (slug === 'sleep-debt-recovery-calculator' || slug === 'imposter-comparison-detox-calculator' ? '#22d3ee' : (slug === 'deep-work-focus-capacity-calculator' ? '#6366f1' : (slug === 'social-media-screen-time-cost-calculator' ? '#ef4444' : '#f59e0b')))));
+      var wEmoji = slug === '2026-emotional-wrapped' ? '🪩' : (slug === '2027-word-of-the-year-finder' ? '✨' : (slug === '2027-life-balance-wheel' ? '🎡' : (slug === '2027-habit-streak-calculator' ? '🌱' : (slug === 'social-media-screen-time-cost-calculator' ? '⏳' : (slug === 'sleep-debt-recovery-calculator' ? '🌙' : (slug === 'deep-work-focus-capacity-calculator' ? '🎯' : (slug === 'workplace-burnout-recovery-timeline' ? '🌿' : (slug === 'dopamine-menu-builder' ? '⚡' : (slug === 'imposter-comparison-detox-calculator' ? '🪞' : '🛡️')))))))));
       return Object.assign(base, {
         footerUrl: 'dopabrain.com/portal/tools/' + slug + '.html',
         emoji: wEmoji,

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v63-wave-g11-g12-recovery-funnels';
+const CACHE_NAME = 'dopabrain-portal-v64-wave-g12b-dopamine-imposter';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
