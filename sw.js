@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v68-wave-g12f-ga4-top100';
+const CACHE_NAME = 'dopabrain-portal-v69-wave-g12g-calc-spotlight';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
