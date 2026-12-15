@@ -516,6 +516,69 @@
         sleep: ['chronotype-peak-focus-window-mapper']
     };
 
+    var FEATURED_2027_CALCULATORS = {
+        focus: {
+            slug: 'dopamine-menu-builder',
+            emoji: '⚡',
+            en: ['Personal Dopamine Menu Builder', 'Build a custom Starters, Mains & Desserts menu to stop boredom doomscrolling.'],
+            ko: ['도파민 메뉴판 빌더', '심심할 때 릴스·쇼츠 대신 꺼내 쓰는 나만의 뇌 회복 메뉴판을 만드세요.'],
+            zh: ['个人多巴胺菜单生成器', '制作开胃小菜、主菜与甜点清单，戒掉无聊时的无限刷屏。'],
+            ja: ['パーソナル・ドーパミンメニュー作成', '退屈なスクロールを置き換える回復メニュー表をブラウザで作成。'],
+            de: ['Persönliches Dopamin-Menü', 'Erstelle dein Anti-Doomscrolling-Menü für Low-Energy-Momente.'],
+            fr: ['Menu Dopamine Personnel', 'Créez votre carte Entrées & Plats pour remplacer le scroll automatique.'],
+            es: ['Creador de Menú de Dopamina', 'Crea tu menú personal para reemplazar el scroll infinito cuando estés agotado.'],
+            pt: ['Criador de Menu de Dopamina', 'Monte seu cardápio pessoal para substituir o scroll infinito no tédio.']
+        },
+        burnout: {
+            slug: 'workplace-burnout-recovery-timeline',
+            emoji: '🌿',
+            en: ['Workplace Burnout 14-Day Roadmap', 'Check 5 strain signals locally and copy a calm workload prioritization script.'],
+            ko: ['직장 번아웃 14일 회복 로드맵', '업무 과부하 5대 신호를 점검하고 비방어적 업무 조율 스크립트를 복사하세요.'],
+            zh: ['职场倦怠 14 天恢复路线图', '本地评估 5 项耗竭信号并复制温和的工作量沟通话术。'],
+            ja: ['職場バーンアウト 14日間回復ロードマップ', '5つの消耗サインを確認し落ち着いた業務優先順位スクリプトを取得。'],
+            de: ['Burnout 14-Tage-Erholungsplan', 'Prüfe 5 Belastungssignale lokal und kopiere ruhige Priorisierungsskripte.'],
+            fr: ['Feuille de Route Burn-out 14 Jours', 'Évaluez 5 signaux de fatigue et copiez un script calme de priorisation.'],
+            es: ['Plan de Recuperación Burnout 14 Días', 'Evalúa 5 señales de agotamiento laboral y copia un guion de límites sano.'],
+            pt: ['Plano de Recuperação Burnout 14 Dias', 'Avalie 5 sinais de exaustão no trabalho e copie um roteiro de limites calmo.']
+        },
+        sleep: {
+            slug: 'sleep-debt-recovery-calculator',
+            emoji: '🌙',
+            en: ['Sleep Debt & 4-Night Recovery Calculator', 'Calculate weekly sleep deficit and get a smooth 4-night circadian reset plan.'],
+            ko: ['수면 부채 & 4일 생체리듬 회복 계산기', '주간 수면 부채를 계산하고 월요병 없는 4일 점진적 회복 일정을 확인하세요.'],
+            zh: ['睡眠债务与 4 晚节律恢复计算器', '计算每周睡眠缺口并生成温和的 4 晚昼夜节律偿还方案。'],
+            ja: ['睡眠負債＆4日間リカバリー計算機', '週間の睡眠負債と社会的時差ボケを計算し4夜の回復計画を作成。'],
+            de: ['Schlafschuld & 4-Nächte-Erholungsrechner', 'Berechne dein Wochen-Schlafdefizit für einen sanften 4-Nächte-Reset.'],
+            fr: ['Calculateur de Dette de Sommeil (4 Nuits)', 'Mesurez votre dette hebdomadaire et planifiez une récupération en 4 nuits.'],
+            es: ['Calculadora de Deuda de Sueño', 'Calcula tu déficit semanal y obtén un plan circadiano suave de 4 noches.'],
+            pt: ['Calculadora de Dívida de Sono', 'Calcule seu déficit semanal e monte um plano circadiano de 4 noites.']
+        },
+        anxiety: {
+            slug: '2026-emotional-wrapped',
+            emoji: '🪩',
+            en: ['2026 Emotional Wrapped & Resilience Card', 'Review 5 emotional resilience shifts locally and save a 1080×1920 Wrapped PNG.'],
+            ko: ['2026 감정 연말결산 (Emotional Wrapped)', '올해의 회복력과 경계 성장을 점검하고 공유용 1080×1920 PNG 카드를 저장하세요.'],
+            zh: ['2026 情绪年度总结卡片', '回顾今年的心理韧性与边界成长，生成 1080×1920 分享卡片。'],
+            ja: ['2026 感情の年末まとめカード', '今年のレジリエンスと境界線の成長を振り返り画像カードを保存。'],
+            de: ['2026 Emotional Wrapped Karte', 'Reflektiere 5 Resilienz-Fortschritte und speichere deine Jahresrückblick-Karte.'],
+            fr: ['Rétrospective Émotionnelle 2026', 'Faites le bilan de votre résilience 2026 et téléchargez votre carte PNG.'],
+            es: ['Resumen Emocional 2026', 'Repasa tu resiliencia y límites del año en 60s y guarda tu tarjeta PNG.'],
+            pt: ['Retrospectiva Emocional 2026', 'Revise sua resiliência e limites do ano e baixe seu cartão PNG.']
+        },
+        relationships: {
+            slug: 'imposter-comparison-detox-calculator',
+            emoji: '🪞',
+            en: ['Comparison & Imposter Reality Detox', 'Measure feed-envy distortion and lock in one grounded competence fact locally.'],
+            ko: ['SNS 비교 피로 & 가면증후군 현실 디톡스', '비교 왜곡 지수를 점검하고 나만의 객관적 성취 닻을 세워보세요.'],
+            zh: ['社交比较与冒充者综合征排毒器', '量化动态信息流带来的自我怀疑并建立客观能力锚点。'],
+            ja: ['SNS比較疲れ＆インポスター現実デトックス', '比較の歪みスコアを測定し客観的な自己効力アンカーを作成。'],
+            de: ['Imposter- & Vergleichs-Realitäts-Detox', 'Miss Vergleichsverzerrung lokal und verankere deine reale Kompetenz.'],
+            fr: ['Détox Comparaison Sociale & Imposteur', 'Mesurez la distorsion des réseaux et ancrez un fait réel de compétence.'],
+            es: ['Detox de Comparación Social e Impostor', 'Mide la distorsión de las redes y ancla un logro real en local.'],
+            pt: ['Detox de Comparação Social e Impostor', 'Meça a distorção das redes sociais e ancore um fato real de competência.']
+        }
+    };
+
     function renderNextLabChain(data, slug, loc) {
         var resultCard = document.getElementById('resultCard');
         if (!resultCard || !data || !data[slug]) return;
@@ -592,6 +655,34 @@
                 });
             })(toSlug);
             grid.appendChild(a);
+        }
+
+        var featCalc = FEATURED_2027_CALCULATORS[curCat];
+        if (featCalc && featCalc.slug !== slug) {
+            var fcPair = Array.isArray(featCalc[loc]) ? featCalc[loc] : featCalc.en;
+            var fa = document.createElement('a');
+            fa.className = 'db-next-card';
+            fa.href = loc === 'en' ? ('/portal/tools/' + featCalc.slug + '.html') : ('/portal/tools/' + featCalc.slug + '.html?lang=' + loc);
+            fa.setAttribute('data-chain-slug', featCalc.slug);
+            var fst = document.createElement('strong');
+            fst.textContent = featCalc.emoji + ' ' + fcPair[0];
+            var fsp = document.createElement('span');
+            fsp.textContent = fcPair[1];
+            var fcta = document.createElement('div');
+            fcta.className = 'db-next-cta';
+            fcta.textContent = hdr.open;
+            fa.appendChild(fst);
+            fa.appendChild(fsp);
+            fa.appendChild(fcta);
+            fa.addEventListener('click', function() {
+                sendEvent('wellness_tool_chain_click', {
+                    event_category: 'engagement',
+                    from_slug: slug,
+                    to_slug: featCalc.slug,
+                    category: curCat
+                });
+            });
+            grid.appendChild(fa);
         }
 
         wrap.appendChild(kEl);
