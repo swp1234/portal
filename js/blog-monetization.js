@@ -340,6 +340,80 @@
         }
     }
 
+    var BRIDGE_TRIAGE_I18N = {
+        en: { prompt: 'How intense does this feel right now?', mild: 'Mild', mod: 'Moderate', high: 'High', rMild: 'Start with a quick 60-second baseline check below.', rMod: 'Recommended: launch the tailored 2-minute lab below now.', rHigh: 'High load detected — open the immediate calm protocol below.' },
+        ko: { prompt: '지금 이 고민이 어느 정도로 느껴지나요?', mild: '가벼움', mod: '보통', high: '높음', rMild: '가벼운 1분 자가점검으로 현재 패턴을 가볍게 확인해 보세요.', rMod: '추천: 아래 2분 맞춤 도구로 지금 바로 정리해 보세요.', rHigh: '부담이 높은 상태입니다 — 아래 즉각 안정 프로토콜을 바로 실행하세요.' },
+        zh: { prompt: '你此刻感受到的困扰程度如何？', mild: '轻度', mod: '中度', high: '偏高', rMild: '建议用下方 60 秒自测快速确认当前基线。', rMod: '推荐：立即使用下方 2 分钟互动实验室梳理思路。', rHigh: '负荷较高 — 请立即打开下方即时减压工具进行调节。' },
+        ja: { prompt: '今の負担や気になり具合はどのくらいですか？', mild: '軽め', mod: '中程度', high: '高め', rMild: 'まずは下の60秒チェックで今の状態を軽く確認しましょう。', rMod: 'おすすめ：下の2分インタラクティブツールで整理しましょう。', rHigh: '負荷が高い状態です。下の即時リセット手順をすぐお試しください。' },
+        es: { prompt: '¿Qué tan intenso sientes esto hoy?', mild: 'Leve', mod: 'Moderado', high: 'Alto', rMild: 'Empieza con un chequeo rápido de 60 segundos abajo.', rMod: 'Recomendado: abre el laboratorio interactivo de 2 minutos abajo.', rHigh: 'Carga alta: usa el protocolo rápido de calma abajo ahora mismo.' },
+        pt: { prompt: 'Qual é a intensidade disso agora?', mild: 'Leve', mod: 'Moderada', high: 'Alta', rMild: 'Comece com uma checagem rápida de 60 segundos abaixo.', rMod: 'Recomendado: abra o laboratório interativo de 2 minutos abaixo.', rHigh: 'Carga alta: inicie o protocolo imediato de calma abaixo.' },
+        de: { prompt: 'Wie stark belastet Sie das gerade?', mild: 'Leicht', mod: 'Mittel', high: 'Hoch', rMild: 'Starten Sie mit dem 60-Sekunden-Check direkt darunter.', rMod: 'Empfohlen: Öffnen Sie jetzt das 2-Minuten-Lab darunter.', rHigh: 'Hohe Belastung: Starten Sie sofort die Akut-Übung darunter.' },
+        fr: { prompt: 'Quelle est l’intensité ressentie aujourd’hui ?', mild: 'Légère', mod: 'Modérée', high: 'Élevée', rMild: 'Commencez par un bilan rapide de 60 secondes ci-dessous.', rMod: 'Recommandé : lancez le labo interactif de 2 minutes ci-dessous.', rHigh: 'Charge élevée : ouvrez le protocole apaisant immédiat ci-dessous.' },
+        id: { prompt: 'Seberapa kuat hal ini terasa saat ini?', mild: 'Ringan', mod: 'Sedang', high: 'Tinggi', rMild: 'Mulai dengan cek ringan 60 detik di bawah ini.', rMod: 'Disarankan: buka lab interaktif 2 menit di bawah sekarang.', rHigh: 'Beban tinggi: buka protokol tenang cepat di bawah sekarang.' },
+        tr: { prompt: 'Şu an bunu ne kadar yoğun hissediyorsunuz?', mild: 'Hafif', mod: 'Orta', high: 'Yüksek', rMild: 'Aşağıdaki 60 saniyelik hızlı kontrolle başlayın.', rMod: 'Önerilen: Aşağıdaki 2 dakikalık etkileşimli aracı açın.', rHigh: 'Yüksek yük: Hemen aşağıdaki sakinleşme protokolünü başlatın.' },
+        hi: { prompt: 'अभी यह दबाव कितना महसूस हो रहा है?', mild: 'हल्का', mod: 'मध्यम', high: 'तेज़', rMild: 'नीचे 60-सेकंड के त्वरित जांच से शुरुआत करें।', rMod: 'अनुशंसित: नीचे 2-मिनट का इंटरैक्टिव लैब खोलें।', rHigh: 'उच्च भार: नीचे दिया गया त्वरित शांत प्रोटोकॉल तुरंत खोलें।' },
+        ru: { prompt: 'Насколько сильно это ощущается сейчас?', mild: 'Слабо', mod: 'Умеренно', high: 'Сильно', rMild: 'Начните с быстрой 60-секундной проверки ниже.', rMod: 'Рекомендуем открыть 2-минутный интерактивный разбор ниже.', rHigh: 'Высокая нагрузка — откройте быстрый протокол ниже прямо сейчас.' }
+    };
+
+    function mountBridgeTriage(bridge, cta, kind) {
+        if (!bridge || !cta || bridge.querySelector('.bm-bridge-triage')) return;
+        var loc = getLocale();
+        var pack = BRIDGE_TRIAGE_I18N[loc] || BRIDGE_TRIAGE_I18N.en;
+        var box = document.createElement('div');
+        box.className = 'bm-bridge-triage';
+        box.setAttribute('data-bm-triage', '1');
+        var pEl = document.createElement('p');
+        pEl.className = 'bm-triage-prompt';
+        pEl.textContent = pack.prompt;
+        var pills = document.createElement('div');
+        pills.className = 'bm-triage-pills';
+        var reply = document.createElement('p');
+        reply.className = 'bm-triage-reply';
+        reply.hidden = true;
+
+        var opts = [
+            ['mild', pack.mild, pack.rMild],
+            ['moderate', pack.mod, pack.rMod],
+            ['high', pack.high, pack.rHigh]
+        ];
+        var buttons = [];
+        opts.forEach(function(item) {
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'bm-triage-pill';
+            btn.setAttribute('aria-pressed', 'false');
+            btn.textContent = item[1];
+            btn.addEventListener('click', function() {
+                buttons.forEach(function(b) { b.setAttribute('aria-pressed', 'false'); });
+                btn.setAttribute('aria-pressed', 'true');
+                reply.textContent = item[2];
+                reply.hidden = false;
+                try {
+                    var u = new URL(cta.getAttribute('href'), window.location.origin);
+                    u.searchParams.set('intensity', item[0]);
+                    cta.setAttribute('href', u.pathname + u.search + u.hash);
+                } catch (e) {}
+                cta.classList.add('is-boosted');
+                sendEvent('blog_bridge_triage_select', {
+                    event_category: 'engagement',
+                    intensity: item[0],
+                    tool_slug: kind
+                });
+            });
+            buttons.push(btn);
+            pills.appendChild(btn);
+        });
+
+        box.appendChild(pEl);
+        box.appendChild(pills);
+        box.appendChild(reply);
+        if (cta.parentNode === bridge) {
+            bridge.insertBefore(box, cta);
+        } else {
+            bridge.appendChild(box);
+        }
+    }
+
     function initToolBridge() {
         var bridge = document.querySelector('.bm-tool-bridge[data-bm-tool-bridge="1"]');
         if (!bridge) return;
@@ -347,6 +421,7 @@
         var cta = bridge.querySelector('a.bm-tool-bridge-cta');
 
         syncBridgeLocale(bridge, cta);
+        mountBridgeTriage(bridge, cta, kind);
         if (typeof window.MutationObserver === 'function') {
             var bridgeLangObs = new window.MutationObserver(function() {
                 langMutated = true;
@@ -837,6 +912,36 @@
             });
         });
         actions.appendChild(xLink);
+
+        var waLink = document.createElement('a');
+        waLink.className = 'bm-share-btn is-whatsapp';
+        waLink.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent((document.title || 'DopaBrain') + ' ' + shareUrl);
+        waLink.target = '_blank';
+        waLink.rel = 'noopener noreferrer';
+        waLink.textContent = 'WhatsApp';
+        waLink.addEventListener('click', function() {
+            sendEvent('blog_share_click', {
+                event_category: 'engagement',
+                share_method: 'whatsapp',
+                surface: 'blog_share_bar'
+            });
+        });
+        actions.appendChild(waLink);
+
+        var thLink = document.createElement('a');
+        thLink.className = 'bm-share-btn is-threads';
+        thLink.href = 'https://www.threads.net/intent/post?text=' + encodeURIComponent((document.title || 'DopaBrain') + ' ' + shareUrl);
+        thLink.target = '_blank';
+        thLink.rel = 'noopener noreferrer';
+        thLink.textContent = 'Threads';
+        thLink.addEventListener('click', function() {
+            sendEvent('blog_share_click', {
+                event_category: 'engagement',
+                share_method: 'threads',
+                surface: 'blog_share_bar'
+            });
+        });
+        actions.appendChild(thLink);
 
         bar.appendChild(copyDiv);
         bar.appendChild(actions);
