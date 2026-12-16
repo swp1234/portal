@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v70-wave-g12h-caffeine-energy';
+const CACHE_NAME = 'dopabrain-portal-v71-wave-g12i-tools-showcase';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
