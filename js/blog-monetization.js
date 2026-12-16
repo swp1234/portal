@@ -471,6 +471,382 @@
     var leadsCache = null;
     var leadsPromise = null;
 
+    var BRIDGE_APP_CARDS = {
+        '/portal/tools/wellness-lab.html': {
+            en: ['Browse All 225 Wellness Labs', 'Explore interactive self-checks, nervous system resets, and relationship clarity tools.'],
+            ko: ['225개 웰니스 랩 전체 보기', '자율신경 리셋, 관계 심리, 스트레스 셀프 체크 도구를 한눈에 탐색하세요.'],
+            ja: ['全225ウェルネスラボを見る', '自律神経リセットやストレスチェックなど無料セルフケアツールを一覧表示。'],
+            zh: ['浏览全部 225 个心理健康实验室', '探索互动自测、神经系统调节与人际边界清晰度工具。'],
+            es: ['Explorar los 225 Laboratorios', 'Descubre autoevaluaciones interactivas y herramientas de calma mental.'],
+            pt: ['Explorar os 225 Laboratórios', 'Descubra autoavaliações interativas e ferramentas para calma e clareza.'],
+            de: ['Alle 225 Wellness-Labs entdecken', 'Interaktive Selbsttests, Nervensystem-Resets und Klarheits-Tools im Überblick.'],
+            fr: ['Explorer les 225 Labos Bien-Être', 'Découvrez tous nos bilans interactifs et outils de régulation émotionnelle.']
+        },
+        '/stress-check/': {
+            en: ['Full Stress Level Check', 'Measure physical, emotional & cognitive stress load with a personalized 7-day reset plan.'],
+            ko: ['종합 스트레스 지수 테스트', '신체·정서·인지 스트레스 부하를 점검하고 7일 회복 플랜을 받아보세요.'],
+            ja: ['総合ストレスレベル診断', '身体・感情・認知のストレス負荷を測定し7日間リセットプランを作成。'],
+            zh: ['综合压力水平测试', '评估身体、情绪与认知压力负荷并获取专属 7 天恢复方案。'],
+            es: ['Test Completo de Estrés', 'Mide tu carga física, emocional y mental con un plan de recuperación de 7 días.'],
+            pt: ['Teste Completo de Estresse', 'Meça sua carga física, emocional e mental com um plano de recuperação de 7 dias.'],
+            de: ['Vollständiger Stress-Check', 'Miss deine körperliche, emotionale & mentale Belastung inkl. 7-Tage-Plan.'],
+            fr: ['Bilan Complet du Stress', 'Mesurez votre charge physique, émotionnelle et mentale avec un plan sur 7 jours.']
+        },
+        '/stress-check/script.html': {
+            en: ['Panic-to-Calm Audio & Phrase Kit', 'Immediate de-escalation phrases and grounding steps for acute overwhelm moments.'],
+            ko: ['긴급 진정 멘트 & 그라운딩 키트', '압도감이 밀려올 때 바로 꺼내 쓰는 안정 문장과 호흡 가이드.'],
+            ja: ['緊急クールダウンフレーズ集', 'パニックや強い不安を感じた瞬間にすぐ使える落ち着きの言葉と実践手順。'],
+            zh: ['焦虑瞬间安抚话术与着陆工具', '在情绪过载的瞬间立即使用的平稳语句与着陆步骤。'],
+            es: ['Kit de Calma Inmediata', 'Frases y pasos de anclaje para recuperar la serenidad en picos de ansiedad.'],
+            pt: ['Kit de Acalmia Imediata', 'Frases e passos de ancoragem para momentos de sobrecarga emocional.'],
+            de: ['Sofort-Beruhigungs-Skript-Kit', 'Beruhigende Sätze und Grounding-Schritte für akute Überforderungsmomente.'],
+            fr: ['Kit d’Apaisement Immédiat', 'Phrases d’ancrage et étapes rapides pour calmer une montée de surcharge.']
+        },
+        '/future-self/': {
+            en: ['Future Self Compatibility Check', 'Align today’s energy habits with the person you are becoming over the next 90 days.'],
+            ko: ['미래의 나 궁합 테스트', '오늘의 에너지 습관이 90일 뒤의 나와 얼마나 맞닿아 있는지 확인하세요.'],
+            ja: ['未来の自分・相性診断', '今の習慣や選択が90日後の理想の自分とどうつながるか診断します。'],
+            zh: ['未来自我契合度测试', '看看你当下的精力与习惯如何塑造 90 天后的理想自己。'],
+            es: ['Test de Tu Yo Futuro', 'Conecta tus hábitos actuales con la versión de ti que quieres en 90 días.'],
+            pt: ['Teste do Seu Eu Futuro', 'Alinhe seus hábitos atuais com quem você quer se tornar em 90 dias.'],
+            de: ['Zukunfts-Ich-Kompatibilitätstest', 'Prüfe, wie deine heutigen Gewohnheiten dein Ich in 90 Tagen formen.'],
+            fr: ['Test Compatibilité Moi Futur', 'Alignez vos habitudes actuelles avec la personne que vous deviendrez d’ici 90 jours.']
+        },
+        '/detox-timer/': {
+            en: ['Dopamine Detox & Focus Timer', 'Lock in distraction-free reset blocks and break compulsive feed-checking loops.'],
+            ko: ['도파민 디톡스 & 집중 타이머', '방해 없는 몰입 블록을 설정하고 무의식적인 스크롤 루프를 끊어내세요.'],
+            ja: ['ドーパミンデトックス・タイマー', 'SNSや刺激から離れる集中ブロックを設定し、思考のノイズをリセット。'],
+            zh: ['多巴胺戒断与专注计时器', '开启无干扰专注时段，温和打破反复刷屏循环。'],
+            es: ['Temporizador Detox de Dopamina', 'Bloques de descanso sin pantallas para romper el ciclo de scroll impulsivo.'],
+            pt: ['Timer Detox de Dopamina', 'Blocos de foco sem distrações para interromper o scroll compulsivo.'],
+            de: ['Dopamin-Detox & Fokus-Timer', 'Starte ablenkungsfreie Fokus-Blöcke und unterbrich endloses Scrollen.'],
+            fr: ['Minuteur Détox Dopamine', 'Lancez des blocs sans distraction pour briser le réflexe du scroll infini.']
+        },
+        '/hsp-test/': {
+            en: ['HSP Sensitivity Profile Test', 'Understand sensory processing depth, emotional empathy, and stimulation limits.'],
+            ko: ['HSP 민감도 성향 테스트', '감각 처리 깊이와 정서적 공감 강도, 자극 수용 한계를 파악해보세요.'],
+            ja: ['HSP 繊細さん気質診断', '刺激への敏感さや共感力・感覚処理の特徴を客観的にチェック。'],
+            zh: ['HSP 高敏感人格测试', '了解你的感官处理深度、情绪共情力与刺激耐受边界。'],
+            es: ['Test de Alta Sensibilidad (HSP)', 'Evalúa tu procesamiento sensorial, empatía y límite ante la sobreestimulación.'],
+            pt: ['Teste de Alta Sensibilidade (HSP)', 'Avalie seu processamento sensorial, empatia e limite de estímulos.'],
+            de: ['HSP-Hochsensibilitäts-Test', 'Verstehe deine Reizverarbeitung, Empathie und persönlichen Belastungsgrenzen.'],
+            fr: ['Test d’Hypersensibilité (HSP)', 'Évaluez votre sensibilité sensorielle, votre empathie et vos seuils de stimulation.']
+        },
+        '/hsp-test/reset.html': {
+            en: ['60-Second Sensory Reset Room', 'Lower nervous-system arousal right now with guided visual & breath pacing.'],
+            ko: ['60초 감각 리셋 룸', '시각·호흡 페이싱으로 과열된 신경계 각성을 즉시 낮춰보세요.'],
+            ja: ['60秒 感覚クールダウンルーム', '視界と呼吸のガイドで高ぶった神経系を60秒で落ち着かせます。'],
+            zh: ['60 秒感官降噪舒缓室', '通过呼吸与视觉节奏引导，快速降低过度兴奋的神经紧张。'],
+            es: ['Sala de Reset Sensorial (60s)', 'Reduce la activación nerviosa al instante con respiración guiada y calma visual.'],
+            pt: ['Sala de Reset Sensorial (60s)', 'Reduza a sobrecarga nervosa agora mesmo com respiração guiada.'],
+            de: ['60-Sekunden-Reiz-Reset', 'Senke Überreizung sofort mit geführtem Atem- und Ruhepuls.'],
+            fr: ['Espace Reset Sensoriel (60s)', 'Apaisez votre système nerveux en 60 secondes grâce au rythme respiratoire guidé.']
+        },
+        '/attachment-style/': {
+            en: ['Attachment Style Diagnostic', 'Reveal your relationship closeness, trust, and conflict communication patterns.'],
+            ko: ['애착 유형 정밀 진단', '관계에서의 친밀감, 신뢰 방식, 갈등 대처 패턴을 확인하세요.'],
+            ja: ['愛着スタイル診断（アタッチメント）', '恋愛や人間関係での親密さ・信頼・対立時の反応パターンを分析。'],
+            zh: ['依恋类型测试', '深入了解你在亲密关系中的安全感、信任方式与冲突反应模式。'],
+            es: ['Test de Estilo de Apego', 'Descubre cómo manejas la cercanía, la confianza y los conflictos afectivos.'],
+            pt: ['Teste de Estilo de Apego', 'Descubra seus padrões de proximidade, confiança e diálogo nos relacionamentos.'],
+            de: ['Bindungsstil-Analyse', 'Erkenne deine Muster bei Nähe, Vertrauen und Beziehungskonflikten.'],
+            fr: ['Diagnostic de Style d’Attachement', 'Identifiez vos schémas de proximité, de confiance et de gestion des conflits.']
+        },
+        '/white-noise/': {
+            en: ['Ambient Sound & Sleep Mixer', 'Layer rain, brown noise, and calm frequencies in your browser for focus or rest.'],
+            ko: ['백색소음 & 수면 사운드 믹서', '빗소리·브라운 노이즈·차분한 주파수를 조합해 집중과 휴식을 도웁니다.'],
+            ja: ['環境音＆睡眠サウンドミキサー', '雨音やブラウンノイズを重ねて集中・入眠しやすい音空間を作成。'],
+            zh: ['白噪音与助眠混音器', '在浏览器中自由叠加雨声、棕噪音与舒缓频率，助于专注或入眠。'],
+            es: ['Mezclador de Ruido Blanco y Sueño', 'Combina lluvia, ruido marrón y frecuencias suaves para dormir o enfocarte.'],
+            pt: ['Mixer de Ruído Branco e Sono', 'Misture chuva, ruído marrom e sons calmos para focar ou dormir melhor.'],
+            de: ['White-Noise & Schlaf-Mixer', 'Kombiniere Regen, Brown Noise und ruhige Klänge direkt im Browser.'],
+            fr: ['Mixeur Bruits Blancs & Sommeil', 'Combinez pluie, bruit brun et fréquences douces pour vous concentrer ou dormir.']
+        },
+        '/shopping-calc/': {
+            en: ['Unit Price & Impulse Value Calculator', 'Compare real cost-per-use and unit pricing before checking out.'],
+            ko: ['단위 가격 & 현명한 소비 계산기', '결제 전 단위 가격과 사용 대비 실제 비용을 빠르게 비교해보세요.'],
+            ja: ['単価＆実質コスパ計算ツール', '購入前に1回あたりの実質コストや容量単価をかんたん比較。'],
+            zh: ['单价与消费性价比计算器', '下单前快速对比单位价格与真实使用成本，避免冲动消费。'],
+            es: ['Calculadora de Costo Real y Ofertas', 'Compara precio unitario y costo por uso real antes de comprar.'],
+            pt: ['Calculadora de Preço Unitário', 'Compare preço por unidade e custo real por uso antes de finalizar a compra.'],
+            de: ['Grundpreis- & Impulskauf-Rechner', 'Vergleiche echten Stückpreis und Kosten pro Nutzung vor dem Bezahlen.'],
+            fr: ['Calculateur Prix Unitaire & Coût Réel', 'Comparez le prix au kilo ou par usage avant de valider votre panier.']
+        },
+        '/tax-refund-preview/': {
+            en: ['Quick Take-Home & Refund Estimator', 'Estimate net paycheck and annual tax balance locally in seconds.'],
+            ko: ['실수령액 & 환급 미리보기 계산기', '세후 예상 수령액과 연간 정산 흐름을 로컬에서 간편하게 시뮬레이션하세요.'],
+            ja: ['手取り＆還付バランス試算ツール', '手取り額と年間の控除イメージをブラウザ上で手軽にシミュレーション。'],
+            zh: ['税后净收入与退税估算器', '几秒钟内本地估算净收入与年度税务平衡情况。'],
+            es: ['Simulador de Sueldo Neto y Devolución', 'Estima tu ingreso neto y balance fiscal de forma rápida y privada.'],
+            pt: ['Simulador de Salário Líquido e Imposto', 'Estime valores líquidos e balanço anual de forma privada no navegador.'],
+            de: ['Netto- & Erstattungs-Vorschau', 'Schätze Nettoeinkommen und Steuerbalance schnell und lokal im Browser.'],
+            fr: ['Simulateur Net & Remboursement', 'Estimez rapidement votre revenu net et votre solde fiscal en local.']
+        },
+        '/pomodoro-timer/': {
+            en: ['Deep Focus Sprint Timer', 'Structure 25-minute calm work sprints with built-in recovery breaks.'],
+            ko: ['딥 포커스 스프린트 타이머', '25분 집중과 짧은 회복 휴식 사이클을 부드럽게 이어가세요.'],
+            ja: ['ディープフォーカス・タイマー', '25分の穏やかな集中と小休止のリズムを整えるシンプルタイマー。'],
+            zh: ['深度专注番茄钟', '安排 25 分钟专注时段与规律微休息，稳定推进重要任务。'],
+            es: ['Temporizador Pomodoro de Enfoque', 'Estructura bloques de 25 minutos con pausas de recuperación mental.'],
+            pt: ['Timer Pomodoro de Foco Profundo', 'Organize blocos de 25 minutos com pausas curtas de recuperação.'],
+            de: ['Deep-Focus Sprint-Timer', 'Strukturiere ruhige 25-Minuten-Fokusblöcke mit klaren Erholungspausen.'],
+            fr: ['Minuteur Focus & Récupération', 'Enchaînez des sessions calmes de 25 minutes avec de vraies pauses.']
+        },
+        '/portal/tests/': {
+            en: ['Explore Featured Personality Tests', 'Browse curated self-discovery diagnostics by emotion, archetype, and focus.'],
+            ko: ['인기 심리·성향 테스트 모아보기', '감정, 애착, 성향별 큐레이션된 자기이해 테스트를 확인하세요.'],
+            ja: ['人気心理・性格診断一覧', '感情・愛着・ストレスなどの人気セルフ診断をまとめてチェック。'],
+            zh: ['探索精选性格与心理测试', '按情绪、依恋与专注力分类浏览精选自我探索测评。'],
+            es: ['Explorar Tests de Personalidad', 'Descubre evaluaciones curadas por emoción, vínculos y bienestar.'],
+            pt: ['Explorar Testes de Personalidade', 'Navegue pelos testes em destaque sobre emoções, vínculos e foco.'],
+            de: ['Beliebte Persönlichkeitstests entdecken', 'Ausgewählte Selbsttests zu Emotionen, Bindung und Mental-Balance.'],
+            fr: ['Découvrir les Tests Phares', 'Parcourez nos bilans de personnalité sur les émotions et le bien-être.']
+        },
+        '/portal/blog/': {
+            en: ['Evidence-Informed Wellness Guides', 'Read step-by-step playbooks on burnout, attachment, ADHD focus, and sleep.'],
+            ko: ['웰니스 & 심리 가이드 아카이브', '번아웃·애착·ADHD 집중력·수면 루틴 심층 가이드를 읽어보세요.'],
+            ja: ['メンタル＆セルフケア解説記事', 'バーンアウト、愛着、集中力、睡眠ケアの実践ガイドを多数掲載。'],
+            zh: ['心理与自我照护深度指南', '阅读关于倦怠恢复、依恋沟通、专注力与睡眠习惯的实用文章。'],
+            es: ['Guías Prácticas de Bienestar', 'Artículos paso a paso sobre agotamiento, apego, enfoque y descanso.'],
+            pt: ['Guias Práticos de Bem-Estar', 'Leia roteiros sobre burnout, apego, foco e recuperação do sono.'],
+            de: ['Praxisnahe Mental-Wellness-Guides', 'Vertiefende Artikel zu Burnout-Erholung, Bindung, Fokus und Schlaf.'],
+            fr: ['Guides Pratiques Bien-Être', 'Lisez nos dossiers sur le burnout, l’attachement, l’attention et le sommeil.']
+        },
+        '/portal/mbti/': {
+            en: ['16-Type Personality Archetype Atlas', 'See strengths, stress signals, and relationship dynamics across all 16 types.'],
+            ko: ['16가지 성격 아키타입 도감', '각 유형별 강점과 스트레스 신호, 관계에서의 호흡을 비교해보세요.'],
+            ja: ['16タイプ性格アーキタイプ図鑑', '各タイプの強み、ストレスサイン、対人傾向をわかりやすく解説。'],
+            zh: ['16 型人格深度图鉴', '查看 16 种人格原型在高压下的信号、优势与相处模式。'],
+            es: ['Atlas de los 16 Arquetipos', 'Consulta fortalezas, señales de estrés y dinámicas de cada perfil.'],
+            pt: ['Atlas dos 16 Arquétipos', 'Veja pontos fortes, sinais de estresse e dinâmicas de cada perfil.'],
+            de: ['Atlas der 16 Persönlichkeitstypen', 'Stärken, Stresssignale und Beziehungsdynamiken aller 16 Profile.'],
+            fr: ['Atlas des 16 Archétypes', 'Explorez les forces, signaux de stress et dynamiques relationnelles.']
+        },
+        '/portal/tools/sleep-debt-recovery-calculator.html': {
+            en: ['Sleep Debt & 4-Night Recovery Calculator', 'Calculate weekly sleep debt and get a gentle 4-night circadian catch-up schedule.'],
+            ko: ['수면 부채 & 4일 회복 계산기', '누적 수면 부채를 계산하고 무리 없는 4박 회복 스케줄을 만드세요.'],
+            ja: ['睡眠負債＆4日間リカバリー計算機', '週間の睡眠負債を計算し、体に負担の少ない4夜の回復計画を作成。'],
+            zh: ['睡眠负债与 4 晚恢复计算器', '测算每周睡眠负债，获取温和可执行的 4 晚节律修复计划。'],
+            es: ['Calculadora de Deuda de Sueño', 'Calcula tu déficit semanal y obtén un plan suave de recuperación en 4 noches.'],
+            pt: ['Calculadora de Dívida de Sono', 'Calcule seu déficit semanal e monte um plano leve de recuperação em 4 noites.'],
+            de: ['Schlafschuld & 4-Nächte-Erholungsrechner', 'Berechne dein Wochen-Schlafdefizit für einen sanften 4-Nächte-Reset.'],
+            fr: ['Calculateur de Dette de Sommeil (4 Nuits)', 'Mesurez votre dette hebdomadaire et planifiez une récupération sur 4 nuits.']
+        },
+        '/portal/tools/2027-word-of-the-year-finder.html': {
+            en: ['2027 Word of the Year Finder', 'Distill your next year intention into one guiding word and save a custom PNG card.'],
+            ko: ['2027 올해의 단어 찾기', '새해 방향성을 한 단어로 정리하고 나만의 요약 카드를 저장하세요.'],
+            ja: ['2027年・今年の漢字／テーマ診断', '次の1年の軸となるキーワードを見つけてPNGカードとして保存。'],
+            zh: ['2027 年度关键词生成器', '将新一年的核心方向凝练为一个年度关键词并保存分享卡片。'],
+            es: ['Buscador Palabra del Año 2027', 'Condensa tu intención del próximo año en una palabra guía y guarda tu tarjeta.'],
+            pt: ['Palavra-Guia para 2027', 'Transforme sua intenção do ano em uma palavra central e salve seu cartão.'],
+            de: ['2027 Wort-des-Jahres-Finder', 'Finde dein persönliches Leitwort für das neue Jahr als speicherbare Karte.'],
+            fr: ['Mot-Clé de l’Année 2027', 'Identifiez votre mot-guide pour l’année à venir et enregistrez votre carte.']
+        },
+        '/portal/tools/2026-emotional-wrapped.html': {
+            en: ['2026 Emotional Wrapped & Resilience Card', 'Review 5 emotional resilience shifts locally and save a 1080×1920 Wrapped PNG.'],
+            ko: ['2026 감정 연말결산 (Emotional Wrapped)', '올해의 회복력과 경계 성장을 점검하고 1080×1920 요약 카드를 저장하세요.'],
+            ja: ['2026 感情の年末まとめカード', '今年のレジリエンスと境界線の成長を振り返り、画像カードを保存。'],
+            zh: ['2026 情绪年度总结卡片', '回顾今年的心理韧性与边界成长，生成 1080×1920 总结卡片。'],
+            es: ['Resumen Emocional 2026', 'Repasa tu resiliencia y límites del año en 60s y guarda tu tarjeta PNG.'],
+            pt: ['Retrospectiva Emocional 2026', 'Revise sua resiliência e limites do ano e baixe seu cartão PNG.'],
+            de: ['2026 Emotional Wrapped Karte', 'Reflektiere 5 Resilienz-Fortschritte und speichere deine Jahresrückblick-Karte.'],
+            fr: ['Rétrospective Émotionnelle 2026', 'Faites le bilan de votre résilience 2026 et téléchargez votre carte PNG.']
+        },
+        '/portal/tools/workplace-burnout-recovery-timeline.html': {
+            en: ['Workplace Burnout Recovery Timeline', 'Estimate realistic energy recovery phases and next-week boundary adjustments.'],
+            ko: ['직장 번아웃 회복 타임라인 계산기', '현재 소진 단계에 맞는 현실적 회복 기간과 다음 주 경계 조정을 확인하세요.'],
+            ja: ['職場バーンアウト回復タイムライン', '疲労段階に応じた現実的な回復ペースと来週の仕事調整案を算出。'],
+            zh: ['职场倦怠恢复时间线测算器', '评估当前耗竭程度对应的恢复阶段与下周工作边界调整。'],
+            es: ['Línea de Recuperación de Burnout', 'Estima fases realistas de recuperación laboral y ajustes de límites semanales.'],
+            pt: ['Linha de Recuperação de Burnout', 'Estime fases realistas de recuperação e ajustes de limites no trabalho.'],
+            de: ['Job-Burnout Erholungs-Zeitplan', 'Plane realistische Erholungsphasen und konkrete Grenzen für nächste Woche.'],
+            fr: ['Calendrier de Sortie du Burnout', 'Estimez vos phases réalistes de récupération et vos limites professionnelles.']
+        },
+        '/portal/tools/nervous-system-reset-timer-planner.html': {
+            en: ['90s Physiological Sigh Reset Timer', 'Follow a live double-inhale breathing ring and get an immediate down-regulation plan.'],
+            ko: ['90초 생리적 한숨 & 자율신경 리셋 타이머', '실시간 호흡 링을 따라 90초 만에 교감신경 긴장을 낮춰보세요.'],
+            ja: ['90秒 自律神経リセット・呼吸タイマー', '画面の呼吸ガイドに合わせて二重吸気を行い、高ぶりを穏やかに鎮めます。'],
+            zh: ['90 秒生理叹息与神经复位计时器', '跟随可视化呼吸节奏在 90 秒内温和平复紧张感。'],
+            es: ['Temporizador Reset Nervioso (90s)', 'Sigue el anillo de suspiro fisiológico en vivo y calma tu sistema en 90 segundos.'],
+            pt: ['Timer Reset Nervoso (90s)', 'Siga o anel respiratório guiado e reduza a tensão em 90 segundos.'],
+            de: ['90s Nervensystem-Atem-Timer', 'Folge dem visuellen Atemring mit Doppel-Einatmung für schnelle Beruhigung.'],
+            fr: ['Minuteur Reset Nerveux (90s)', 'Suivez l’anneau respiratoire en direct pour apaiser votre système en 90s.']
+        },
+        '/portal/tools/brain-game-workout.html': {
+            en: ['2-Minute Brain Game Workout', 'Switch gears with quick pattern, reaction, and attention warm-ups.'],
+            ko: ['2분 두뇌 전환 미니 트레이닝', '가벼운 패턴·집중 워밍업으로 정체된 작업 기어를 전환하세요.'],
+            ja: ['2分間 脳切り替えミニトレーニング', '短いパターン認識・集中ウォームアップで思考の停滞をリフレッシュ。'],
+            zh: ['2 分钟大脑切换热身训练', '用轻量的视觉与专注热身快速摆脱卡顿、切换状态。'],
+            es: ['Entrenamiento Cerebral de 2 Min', 'Activa atención y agilidad mental con micro-desafíos rápidos.'],
+            pt: ['Treino Mental Rápido (2 Min)', 'Ative foco e agilidade cognitiva com micro-desafios leves.'],
+            de: ['2-Minuten Gehirn-Warm-Up', 'Wechsle den mentalen Gang mit kurzen Fokus- und Muster-Übungen.'],
+            fr: ['Échauffement Cérébral (2 Min)', 'Relancez votre concentration avec des exercices rapides de logique et de focus.']
+        },
+        '/portal/tools/social-media-screen-time-cost-calculator.html': {
+            en: ['Social Media Screen-Time Cost Calculator', 'Convert daily scrolling minutes into reclaimed hours, books, and deep-rest days.'],
+            ko: ['SNS 스크린타임 기회비용 계산기', '매일의 스크롤 시간이 1년간 얼마나 많은 휴식·성취 시간인지 계산해보세요.'],
+            ja: ['SNSスクリーンタイム機会損失計算機', '毎日のスクロール時間を年間で取り戻せる自由時間・休息日数に換算。'],
+            zh: ['社交媒体屏幕时间成本计算器', '把每天的刷屏分钟数换算成一年可找回的深度休息与阅读小时。'],
+            es: ['Calculadora de Costo de Pantallas', 'Convierte tus minutos de scroll diario en horas de vida recuperadas al año.'],
+            pt: ['Calculadora de Tempo de Tela', 'Converta minutos diários de feed em horas livres recuperadas no ano.'],
+            de: ['Social-Media Zeitkosten-Rechner', 'Rechne tägliches Scrollen in gewonnene Lebens- und Erholungsstunden um.'],
+            fr: ['Calculateur Coût du Temps d’Écran', 'Convertissez vos minutes de scroll quotidien en heures de vie récupérées.']
+        },
+        '/portal/tools/dopamine-menu-builder.html': {
+            en: ['Dopamine Menu Builder', 'Design a personalized menu of healthy 5-, 15-, and 45-minute reward swaps.'],
+            ko: ['도파민 메뉴판 빌더', '무의식적 폰 대신 고를 건강한 5분·15분·45분 보상 루틴을 만드세요.'],
+            ja: ['ドーパミンメニュー作成ツール', 'ついスマホを見る代わりに選べる5分・15分・45分の健全なご褒美リスト。'],
+            zh: ['多巴胺菜单定制器', '为你定制健康的 5 分钟、15 分钟和 45 分钟替代奖励清单。'],
+            es: ['Creador de Menú de Dopamina', 'Diseña tu menú personal de recompensas sanas de 5, 15 y 45 minutos.'],
+            pt: ['Criador de Menu de Dopamina', 'Monte um cardápio pessoal de recompensas saudáveis de 5, 15 e 45 minutos.'],
+            de: ['Dopamin-Menü-Baukasten', 'Erstelle dein gesundes Belohnungs-Menü für 5-, 15- und 45-Minuten-Pausen.'],
+            fr: ['Créateur de Menu Dopamine', 'Composez votre carte personnelle d’activités ressourçantes de 5 à 45 min.']
+        },
+        '/portal/tools/deep-work-focus-capacity-calculator.html': {
+            en: ['Deep Work Focus Capacity Calculator', 'Estimate daily high-cognitive bandwidth based on sleep, meetings, and interruptions.'],
+            ko: ['딥워크 집중 용량 계산기', '수면·회의·방해 요인을 반영해 오늘 가능한 순수 몰입 시간을 계산하세요.'],
+            ja: ['ディープワーク集中余力計算機', '睡眠や会議・割り込み回数を踏まえた今日の実質集中キャパシティを算出。'],
+            zh: ['深度工作专注容量计算器', '结合睡眠、会议与打断频率，科学估算今日可持续深度专注时长。'],
+            es: ['Calculadora de Capacidad Deep Work', 'Estima tus horas reales de enfoque profundo según sueño y reuniones.'],
+            pt: ['Calculadora de Foco Profundo', 'Estime sua capacidade diária real de foco conforme sono e reuniões.'],
+            de: ['Deep-Work Fokus-Kapazitätsrechner', 'Berechne dein echtes Konzentrationsbudget aus Schlaf und Meeting-Last.'],
+            fr: ['Calculateur Capacité Deep Work', 'Estimez vos heures réelles de concentration selon sommeil et réunions.']
+        },
+        '/portal/tools/holiday-gathering-stress-shield.html': {
+            en: ['Social & Family Gathering Stress Shield', 'Prepare polite exit lines, topic pivots, and recovery buffers before events.'],
+            ko: ['모임·명절 스트레스 방패 플래너', '자리가 버거울 때 쓸 정중한 화제 전환·자리 비우기 대사를 미리 준비하세요.'],
+            ja: ['集まり・対人ストレス防衛プランナー', '気疲れする会食や集まりの前に、穏やかな話題転換と退席フレーズを準備。'],
+            zh: ['聚会与社交压力防护计划', '在重要聚会前备好礼貌转话题话术与独处恢复缓冲方案。'],
+            es: ['Escudo para Reuniones Sociales', 'Prepara respuestas serenas, cambios de tema y pausas antes de eventos intensos.'],
+            pt: ['Escudo para Encontros Sociais', 'Prepare saídas gentis, trocas de assunto e pausas de respiro antes de eventos.'],
+            de: ['Stress-Schutz für Feiern & Treffen', 'Bereite höfliche Themenwechsel und Rückzugspausen vor vollen Terminen vor.'],
+            fr: ['Bouclier Stress Réunions Sociales', 'Préparez transitions polies et pauses de calme avant les moments chargés.']
+        },
+        '/portal/tools/imposter-comparison-detox-calculator.html': {
+            en: ['Comparison & Imposter Reality Detox', 'Measure feed-envy distortion and lock in one grounded competence fact locally.'],
+            ko: ['SNS 비교 피로 & 가면증후군 현실 디톡스', '비교 왜곡 지수를 점검하고 나만의 객관적 성취 닻을 세워보세요.'],
+            ja: ['SNS比較疲れ＆インポスター現実デトックス', '比較の歪みスコアを測定し、客観的な自己効力アンカーを作成。'],
+            zh: ['社交比较与冒充者综合征排毒器', '量化动态信息流带来的自我怀疑，建立客观能力锚点。'],
+            es: ['Detox de Comparación e Impostor', 'Mide la distorsión de las redes y ancla un logro real en local.'],
+            pt: ['Detox de Comparação e Impostor', 'Meça a distorção das redes e ancore um fato real de competência.'],
+            de: ['Imposter- & Vergleichs-Detox', 'Miss Vergleichsverzerrung lokal und verankere deine reale Kompetenz.'],
+            fr: ['Détox Comparaison & Imposteur', 'Mesurez la distorsion des réseaux et ancrez un fait réel de compétence.']
+        },
+        '/portal/tools/night-overthinking-brain-dump-calculator.html': {
+            en: ['2 AM Worry-Parking Brain Dump', 'Unload racing nighttime loops into safe tomorrow action buckets locally.'],
+            ko: ['새벽 2시 생각 비우기 브레인 덤프', '잠들기 전 꼬리를 무는 걱정을 내일 바구니에 안전하게 옮겨두세요.'],
+            ja: ['深夜の思考整理・ブレインダンプ', '眠れない夜の堂々巡りを、明日の安全ボックスへ一時預けします。'],
+            zh: ['深夜思绪停放与大脑清空器', '把凌晨反复打转的念头安全归类到明日清单，安心入睡。'],
+            es: ['Vaciado Mental Nocturno (2 AM)', 'Estaciona pensamientos repetitivos nocturnos en cajones seguros para mañana.'],
+            pt: ['Esvaziamento Mental Noturno', 'Guarde preocupações noturnas em caixas seguras para amanhã e descanse.'],
+            de: ['2-Uhr-Grübel-Gedanken-Parkplatz', 'Parke kreisende Nachtgedanken lokal in sichere Aufgabenkörbe für morgen.'],
+            fr: ['Vide-Tête Nocturne (2h du Matin)', 'Déposez vos ruminations nocturnes dans des paniers sûrs pour demain.']
+        },
+        '/portal/tools/2027-habit-streak-calculator.html': {
+            en: ['2027 Minimum Viable Habit Calculator', 'Find the smallest friction-proof daily floor so streaks survive low-energy days.'],
+            ko: ['2027 실패 없는 최소 습관 계산기', '에너지가 바닥난 날에도 끊기지 않는 최소 실행 기준선을 찾아보세요.'],
+            ja: ['2027 継続できる最小習慣ライン計算機', '疲れた日でも途切れない「最低ラインの毎日習慣」を無理なく設計。'],
+            zh: ['2027 最小可持续习惯计算器', '找出低精力日子也能轻松守住的最小行动底线，告别半途而废。'],
+            es: ['Calculadora de Hábito Mínimo 2027', 'Define tu piso diario sin fricción para mantener constancia incluso en días bajos.'],
+            pt: ['Calculadora de Hábito Mínimo 2027', 'Defina o menor passo diário possível para manter a constância em dias difíceis.'],
+            de: ['2027 Minimal-Gewohnheits-Rechner', 'Finde deine kleinste tägliche Untergrenze für Konstanz an schwachen Tagen.'],
+            fr: ['Calculateur Habitude Minimale 2027', 'Fixez le plus petit seuil quotidien tenable même les jours de fatigue.']
+        }
+    };
+
+    function localizeToolBridgeCards(data, loc) {
+        var cards = document.querySelectorAll('a.bridge-card[href]');
+        if (!cards || !cards.length) return;
+        for (var i = 0; i < cards.length; i++) {
+            var a = cards[i];
+            var rawHref = a.getAttribute('href') || '';
+            if (!rawHref || rawHref.charAt(0) === '#') continue;
+            var u;
+            try {
+                u = new URL(rawHref, window.location.origin);
+            } catch (err) {
+                continue;
+            }
+            if (u.origin !== window.location.origin) continue;
+            if (loc && loc !== 'en') {
+                u.searchParams.set('lang', loc);
+            } else {
+                u.searchParams.delete('lang');
+            }
+            a.setAttribute('href', u.pathname + u.search + u.hash);
+
+            if (!a.getAttribute('data-bm-bridge-bound')) {
+                a.setAttribute('data-bm-bridge-bound', '1');
+                (function(targetPath) {
+                    a.addEventListener('click', function() {
+                        sendEvent('tool_bridge_card_click', {
+                            event_category: 'engagement',
+                            from_slug: getToolSlug() || '',
+                            to_path: targetPath,
+                            lang: getLocale()
+                        });
+                    });
+                })(u.pathname);
+            }
+
+            var titleEl = a.querySelector('strong, h5');
+            var descEl = null;
+            var descCandidates = a.querySelectorAll('span, p');
+            for (var c = 0; c < descCandidates.length; c++) {
+                var cand = descCandidates[c];
+                if (cand.classList && (cand.classList.contains('bridge-emoji') || cand.classList.contains('bc-emoji'))) continue;
+                descEl = cand;
+                break;
+            }
+            if (!titleEl) continue;
+
+            var curTitle = (titleEl.textContent || '').trim();
+            var curDesc = descEl ? (descEl.textContent || '').trim() : '';
+            if (!titleEl.hasAttribute('data-bm-orig-title')) {
+                titleEl.setAttribute('data-bm-orig-title', curTitle);
+            }
+            if (descEl && !descEl.hasAttribute('data-bm-orig-desc')) {
+                descEl.setAttribute('data-bm-orig-desc', curDesc);
+            }
+
+            if (!loc || loc === 'en') {
+                if (titleEl.getAttribute('data-bm-set-loc')) {
+                    titleEl.textContent = titleEl.getAttribute('data-bm-orig-title') || curTitle;
+                    titleEl.removeAttribute('data-bm-set-loc');
+                    if (descEl && descEl.hasAttribute('data-bm-orig-desc')) {
+                        descEl.textContent = descEl.getAttribute('data-bm-orig-desc');
+                    }
+                }
+                continue;
+            }
+
+            var bareTitle = curTitle.replace(/^[^\w\sA-Za-z]+\s*/, '').trim();
+            var isUntranslatedEn = /^[A-Za-z0-9\s&().,:'’–—|/+-]+$/.test(bareTitle) && !FOREIGN_LATIN_RE.test(bareTitle);
+            if (!titleEl.getAttribute('data-bm-set-loc') && !isUntranslatedEn) {
+                continue;
+            }
+
+            var pair = null;
+            var tMatch = /^\/portal\/tools\/([a-z0-9-]+)\.html$/i.exec(u.pathname);
+            if (tMatch && data && data[tMatch[1]] && Array.isArray(data[tMatch[1]][loc])) {
+                pair = data[tMatch[1]][loc];
+            } else if (BRIDGE_APP_CARDS[u.pathname]) {
+                var appPack = BRIDGE_APP_CARDS[u.pathname];
+                pair = Array.isArray(appPack[loc]) ? appPack[loc] : null;
+            }
+            if (!pair || !pair[0]) continue;
+
+            var origTitle = titleEl.getAttribute('data-bm-orig-title') || curTitle;
+            var emPrefix = origTitle.match(/^([^\x00-\x7F]+\s+)/);
+            var nextTitle = (emPrefix && !/^[^\x00-\x7F]/.test(pair[0])) ? (emPrefix[1] + pair[0]) : pair[0];
+            titleEl.textContent = nextTitle;
+            titleEl.setAttribute('data-bm-set-loc', loc);
+            if (descEl && pair[1]) {
+                descEl.textContent = pair[1];
+            }
+        }
+    }
+
     function getToolSlug() {
         var m = /^\/portal\/tools\/([a-z0-9-]+)\.html$/i.exec(window.location.pathname || '');
         if (!m || m[1] === 'index' || m[1] === 'wellness-lab') return '';
@@ -692,9 +1068,11 @@
 
     function applyToolLeads(slug, loc) {
         if (!slug) return;
+        localizeToolBridgeCards(leadsCache, loc);
         function apply(data) {
-            if (!data || !data[slug]) return;
             if (getLocale() !== loc) return;
+            localizeToolBridgeCards(data, loc);
+            if (!data || !data[slug]) return;
             var raw = data[slug][loc];
             var titleText = Array.isArray(raw) ? raw[0] : '';
             var leadText = Array.isArray(raw) ? raw[1] : (typeof raw === 'string' ? raw : '');

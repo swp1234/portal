@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v72-wave-g14-ja-ux';
+const CACHE_NAME = 'dopabrain-portal-v73-wave-g15-bridge-i18n';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

@@ -20,10 +20,25 @@
         ru: { inTitle: 'Друг приглашает сравнить результаты теста', inSub: 'Займёт 60 секунд · 100% приватно в браузере', outKicker: 'ЧЕЛЛЕНДЖ ДЛЯ ДРУЗЕЙ', outTitle: 'Отправьте другу, чтобы сравнить результаты', copy: 'Копировать ссылку', copied: 'Скопировано!', share: 'Поделиться', wa: 'WhatsApp', x: 'X' }
     };
 
+    var langMutated = false;
+
+    function getQueryLang() {
+        try {
+            var q = new URLSearchParams(window.location.search || '').get('lang');
+            var qc = (q || '').trim().slice(0, 2).toLowerCase();
+            return COPY[qc] ? qc : '';
+        } catch (e) {
+            return '';
+        }
+    }
+
     function getLang() {
-        var h = (document.documentElement && document.documentElement.getAttribute('lang')) || 'en';
-        var code = h.slice(0, 2).toLowerCase();
-        return COPY[code] ? code : 'en';
+        var ql = getQueryLang();
+        var h = (document.documentElement && document.documentElement.getAttribute('lang')) || '';
+        var hl = h.trim().slice(0, 2).toLowerCase();
+        if (!langMutated && ql) return ql;
+        if (COPY[hl]) return hl;
+        return ql || 'en';
     }
 
     function sendEvent(name, params) {
@@ -128,7 +143,7 @@
 
     function mountOutboundDock() {
         if (document.getElementById('dbVcDock')) return;
-        var target = document.querySelector('#result-screen, #resultScreen, #resultSection, #result-section, #result-card, #resultCard, .result-actions, .share-section');
+        var target = document.querySelector('#result-screen, #resultScreen, #resultSection, #result-section, #result-card, #resultCard, #result, .result-actions, .share-section');
         if (!target) return;
         injectStyles();
         var loc = getLang();
@@ -153,6 +168,7 @@
         var cpBtn = document.createElement('button');
         cpBtn.type = 'button';
         cpBtn.className = 'db-vc-btn is-primary';
+        cpBtn.setAttribute('data-vc-role', 'copy');
         cpBtn.textContent = t.copy;
         cpBtn.addEventListener('click', function() {
             var curLoc = getLang();
@@ -169,6 +185,7 @@
             var nat = document.createElement('button');
             nat.type = 'button';
             nat.className = 'db-vc-btn';
+            nat.setAttribute('data-vc-role', 'share');
             nat.textContent = t.share;
             nat.addEventListener('click', function() {
                 try { navigator.share({ title: document.title || 'DopaBrain', url: challengeUrl(getLang()) }).catch(function() {}); } catch (e) {}
@@ -179,6 +196,7 @@
 
         var wa = document.createElement('a');
         wa.className = 'db-vc-btn is-wa';
+        wa.setAttribute('data-vc-role', 'wa');
         wa.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent((document.title || 'DopaBrain') + ' ' + url);
         wa.target = '_blank';
         wa.rel = 'noopener noreferrer';
@@ -190,6 +208,7 @@
 
         var x = document.createElement('a');
         x.className = 'db-vc-btn';
+        x.setAttribute('data-vc-role', 'x');
         x.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(document.title || 'DopaBrain') + '&url=' + encodeURIComponent(url);
         x.target = '_blank';
         x.rel = 'noopener noreferrer';
@@ -205,9 +224,52 @@
         target.appendChild(dock);
     }
 
+    function refreshCopy() {
+        var loc = getLang();
+        var t = COPY[loc];
+        var url = challengeUrl(loc);
+        var inbound = document.getElementById('dbVcInbound');
+        if (inbound) {
+            inbound.setAttribute('aria-label', t.inTitle);
+            var st = inbound.querySelector('strong');
+            var sp = inbound.querySelector('span');
+            if (st) st.textContent = t.inTitle;
+            if (sp) sp.textContent = t.inSub;
+        }
+        var dock = document.getElementById('dbVcDock');
+        if (dock) {
+            dock.setAttribute('aria-label', t.outTitle);
+            var k = dock.querySelector('.db-vc-kicker');
+            var h = dock.querySelector('.db-vc-title');
+            if (k) k.textContent = t.outKicker;
+            if (h) h.textContent = t.outTitle;
+            var cp = dock.querySelector('[data-vc-role="copy"]');
+            if (cp) cp.textContent = t.copy;
+            var sh = dock.querySelector('[data-vc-role="share"]');
+            if (sh) sh.textContent = t.share;
+            var wa = dock.querySelector('[data-vc-role="wa"]');
+            if (wa) {
+                wa.textContent = t.wa;
+                wa.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent((document.title || 'DopaBrain') + ' ' + url);
+            }
+            var x = dock.querySelector('[data-vc-role="x"]');
+            if (x) {
+                x.textContent = t.x;
+                x.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(document.title || 'DopaBrain') + '&url=' + encodeURIComponent(url);
+            }
+        }
+    }
+
     function boot() {
         mountInboundBanner();
         mountOutboundDock();
+        if (typeof MutationObserver === 'function' && document.documentElement) {
+            var langObs = new MutationObserver(function() {
+                langMutated = true;
+                refreshCopy();
+            });
+            langObs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+        }
         if (typeof MutationObserver === 'function' && document.body && !document.getElementById('dbVcDock')) {
             var obs = new MutationObserver(function() {
                 if (document.getElementById('dbVcDock')) {
