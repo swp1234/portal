@@ -391,6 +391,54 @@
         return html;
     }
 
+    const APP_ART_MAP = {
+        'stress-check': '/portal/img/art/stress-check.jpg',
+        'stress-response': '/portal/img/art/stress-check.jpg',
+        'stress-type': '/portal/img/art/stress-check.jpg',
+        'burnout-test': '/portal/img/art/stress-check.jpg',
+        'anxiety-type': '/portal/img/art/stress-check.jpg',
+        'hsp-test': '/portal/img/art/hsp-test.jpg',
+        'sensory': '/portal/img/art/hsp-test.jpg',
+        'white-noise': '/portal/img/art/focus-sleep.jpg',
+        'detox-timer': '/portal/img/art/focus-sleep.jpg',
+        'sleep': '/portal/img/art/focus-sleep.jpg',
+        'dream-fortune': '/portal/img/art/focus-sleep.jpg',
+        'puzzle-2048': '/portal/img/art/coach-2048.jpg',
+        'block-puzzle': '/portal/img/art/coach-2048.jpg',
+        'brick-breaker': '/portal/img/art/coach-2048.jpg',
+        'emoji-merge': '/portal/img/art/coach-2048.jpg',
+        'brain-type': '/portal/img/art/brain-type.jpg',
+        'dopamine-type': '/portal/img/art/brain-type.jpg',
+        'ai-personality': '/portal/img/art/brain-type.jpg',
+        'iq-test': '/portal/img/art/iq-logic.jpg',
+        'dev-quiz': '/portal/img/art/iq-logic.jpg',
+        'animal-personality': '/portal/img/art/personality-test.jpg',
+        'attachment-style': '/portal/img/art/personality-test.jpg',
+        'love-language': '/portal/img/art/personality-test.jpg',
+        'color-personality': '/portal/img/art/personality-test.jpg',
+        'blood-type': '/portal/img/art/personality-test.jpg',
+        'future-self': '/portal/img/art/brand-hero.jpg',
+        'aura-reading': '/portal/img/art/personality-test.jpg',
+        'aura-score': '/portal/img/art/personality-test.jpg',
+        'daily-tarot': '/portal/img/art/focus-sleep.jpg'
+    };
+
+    function getAppArt(app) {
+        if (APP_ART_MAP[app.id]) return APP_ART_MAP[app.id];
+        switch (app.category) {
+            case 'game': return '/portal/img/art/coach-2048.jpg';
+            case 'brain': return '/portal/img/art/brain-type.jpg';
+            case 'test':
+            case 'quiz': return '/portal/img/art/personality-test.jpg';
+            case 'fortune': return '/portal/img/art/focus-sleep.jpg';
+            case 'tool': return '/portal/img/art/money-life.jpg';
+            case 'dev': return '/portal/img/art/iq-logic.jpg';
+            case 'wellness':
+            case 'life': return '/portal/img/art/wellness-labs.jpg';
+            default: return '/portal/img/art/brand-hero.jpg';
+        }
+    }
+
     // Create featured card HTML (larger, more prominent)
     function createFeaturedCard(app, index) {
         const lang = i18n.getCurrentLanguage();
@@ -409,11 +457,14 @@
             badgeHtml = `<span class="featured-badge">${i18n.t('badge.popular') || '⭐ Popular'}</span>`;
         }
 
+        const artUrl = getAppArt(app);
         return `
             <a href="${localizeHref(app.url, lang)}" class="featured-card fade-in" data-id="${app.id}"
                style="--card-color: ${app.color}"
                aria-label="${name} - ${desc}">
-                <div class="featured-icon">${app.icon}</div>
+                <div class="featured-art-wrap">
+                    <img src="${artUrl}" alt="" loading="lazy" decoding="async" width="480" height="270">
+                </div>
                 <div class="featured-card-info">
                     ${badgeHtml}
                     <h3 class="featured-card-title">${name}</h3>
@@ -475,19 +526,18 @@
             'white-noise': '3.6K', 'dev-quiz': '4.2K', 'dday-counter': '1.5K'
         };
         const users = userCounts[app.id] || '1K+';
+        const artUrl = getAppArt(app);
 
         return `
             <a href="${localizeHref(app.url, lang)}" class="app-card fade-in" data-id="${app.id}" data-category="${app.category}"
                style="--card-color: ${app.color}"
                aria-label="${name} - ${desc}">
                 <div class="card-glow"></div>
+                <div class="card-art-wrap">
+                    <img src="${artUrl}" alt="" loading="lazy" decoding="async" width="480" height="270">
+                    <div class="card-badges">${badges.join('')}</div>
+                </div>
                 <div class="card-content">
-                    <div class="card-header">
-                        <div class="card-icon" style="background: linear-gradient(135deg, ${app.color}33, ${app.color}11);">
-                            <span>${app.icon}</span>
-                        </div>
-                        <div class="card-badges">${badges.join('')}</div>
-                    </div>
                     <div class="card-info">
                         <h3 class="card-title">${name}</h3>
                         <p class="card-desc">${desc}</p>

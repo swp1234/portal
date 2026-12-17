@@ -543,8 +543,8 @@ body.has-bm-sticky {
     margin: 24px auto;
     padding: 20px;
     border-radius: 16px;
-    background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(59, 130, 246, 0.12));
-    border: 1px solid rgba(52, 211, 153, 0.34);
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(99, 102, 241, 0.14));
+    border: 1px solid rgba(99, 102, 241, 0.36);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -553,6 +553,7 @@ body.has-bm-sticky {
     box-sizing: border-box;
     overflow: hidden;
     contain: layout style;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
 }
 .bm-tool-bridge-copy {
     flex: 1 1 260px;
@@ -576,8 +577,8 @@ body.has-bm-sticky {
 }
 .bm-tool-bridge-copy p {
     margin: 0;
-    font-size: 13.5px;
-    line-height: 1.5;
+    font-size: 14.5px;
+    line-height: 1.55;
     color: #cbd5e1;
 }
 .bm-tool-bridge-cta {
