@@ -702,14 +702,14 @@ body.has-bm-sticky {
 
 /* Global Blog & Hub UX/UI Polish (Harmonized Midnight Slate, Contrast, Korean Word-Break, Reduced Motion) */
 :root {
-    --db-bg: #090d16;
-    --db-surface: #111827;
-    --db-elevated: #1a2336;
-    --db-border: #273147;
-    --db-ink: #f1f5f9;
-    --db-ink-muted: #94a3b8;
-    --db-accent: #6366f1;
-    --db-sky: #38bdf8;
+    --db-bg: #FBFAF5;
+    --db-surface: #FFFFFF;
+    --db-elevated: #F5F2EB;
+    --db-border: #E4E1D8;
+    --db-ink: #242039;
+    --db-ink-muted: #5C586A;
+    --db-accent: #6242AD;
+    --db-sky: #6242AD;
 }
 body {
     background-color: var(--bg-dark, var(--bg, #090d16));

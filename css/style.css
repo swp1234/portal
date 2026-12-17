@@ -6,19 +6,56 @@
 
 /* === CSS Variables === */
 :root {
+    --primary: #6242AD;
+    --primary-light: #7B5CC4;
+    --primary-dark: #503496;
+    --accent: #6242AD;
+    --accent-pink: #D63B7A;
+    --neon-purple: #6242AD;
+    --neon-blue: #6242AD;
+    --neon-pink: #D63B7A;
+    --neon-amber: #B45309;
+    --neon-lime: #1E6B52;
+    --neon-cyan: #6242AD;
+
+    /* Option D ("마음 산책") Warm Cream Default */
+    --bg: #FBFAF5;
+    --bg-secondary: #F3F0E8;
+    --surface: rgba(255, 255, 255, 0.96);
+    --surface-card: #FFFFFF;
+    --surface-elevated: #F5F2EB;
+    --surface-glass: rgba(255, 255, 255, 0.92);
+    --surface-glass-hover: #FFFFFF;
+    --border-glass: #E4E1D8;
+    --border-card: #E4E1D8;
+    --border-glass-hover: #C8C3D4;
+
+    --text: #242039;
+    --text-secondary: #5C586A;
+    --text-dim: #625F70;
+
+    --radius: 20px;
+    --radius-sm: 12px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+
+    --shadow: 0 8px 24px rgba(36, 32, 57, 0.06);
+    --shadow-card: 0 8px 24px rgba(36, 32, 57, 0.06);
+    --shadow-lg: 0 14px 36px rgba(36, 32, 57, 0.09);
+    --shadow-glow: 0 8px 22px rgba(98, 66, 173, 0.16);
+    --shadow-glow-purple: 0 8px 22px rgba(98, 66, 173, 0.22);
+
+    --transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: opacity 0.15s ease, transform 0.15s ease;
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* === Dark Mode (Optional Toggle) === */
+[data-theme="dark"] {
     --primary: #6366f1;
     --primary-light: #818cf8;
     --primary-dark: #4f46e5;
     --accent: #38bdf8;
-    --accent-pink: #f472b6;
-    --neon-purple: #8b5cf6;
-    --neon-blue: #38bdf8;
-    --neon-pink: #f472b6;
-    --neon-amber: #fbbf24;
-    --neon-lime: #2dd4bf;
-    --neon-cyan: #38bdf8;
-
-    /* Dark Mode (Default) — Harmonized Midnight Slate + Indigo/Sky */
     --bg: #090d16;
     --bg-secondary: #0f172a;
     --surface: rgba(17, 24, 39, 0.94);
@@ -34,43 +71,33 @@
     --text-secondary: #cbd5e1;
     --text-dim: #94a3b8;
 
-    --radius: 16px;
-    --radius-sm: 10px;
-    --radius-md: 14px;
-    --radius-lg: 24px;
-
     --shadow: 0 8px 32px rgba(0, 0, 0, 0.36);
     --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.36);
     --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.45);
     --shadow-glow: 0 0 28px rgba(56, 189, 248, 0.16);
-    --shadow-glow-purple: 0 8px 24px rgba(99, 102, 241, 0.3);
-
-    --transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-fast: opacity 0.15s ease, transform 0.15s ease;
-    --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* === Light Mode === */
+/* === Light Mode Explicit === */
 [data-theme="light"] {
-    --bg: #f8fafc;
-    --bg-secondary: #f1f5f9;
-    --surface: rgba(255, 255, 255, 0.95);
-    --surface-card: #ffffff;
-    --surface-elevated: #f1f5f9;
-    --surface-glass: rgba(15, 23, 42, 0.03);
-    --surface-glass-hover: rgba(15, 23, 42, 0.06);
-    --border-glass: rgba(15, 23, 42, 0.08);
-    --border-card: #e2e8f0;
-    --border-glass-hover: rgba(15, 23, 42, 0.16);
+    --bg: #FBFAF5;
+    --bg-secondary: #F3F0E8;
+    --surface: rgba(255, 255, 255, 0.96);
+    --surface-card: #FFFFFF;
+    --surface-elevated: #F5F2EB;
+    --surface-glass: rgba(255, 255, 255, 0.92);
+    --surface-glass-hover: #FFFFFF;
+    --border-glass: #E4E1D8;
+    --border-card: #E4E1D8;
+    --border-glass-hover: #C8C3D4;
 
-    --text: #0f172a;
-    --text-secondary: #334155;
-    --text-dim: #475569;
+    --text: #242039;
+    --text-secondary: #5C586A;
+    --text-dim: #625F70;
 
-    --shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
-    --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.07);
-    --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.1);
-    --shadow-glow: 0 0 24px rgba(99, 102, 241, 0.18);
+    --shadow: 0 8px 24px rgba(36, 32, 57, 0.06);
+    --shadow-card: 0 8px 24px rgba(36, 32, 57, 0.06);
+    --shadow-lg: 0 14px 36px rgba(36, 32, 57, 0.09);
+    --shadow-glow: 0 8px 22px rgba(98, 66, 173, 0.16);
 }
 
 /* === Reset & Base === */

@@ -1,0 +1,810 @@
+/* DopaBrain Site-Wide Option D ("마음 산책") Design System
+ * Palette: Warm Cream #FBFAF5 | Crisp Surface #FFFFFF | Deep Ink #242039 | Muted #5C586A | Accent #6242AD
+ * Pastel Accents: Lavender #E8E2F7 | Mint #D6EEE2 | Peach #FFE1D3 | Divider #E4E1D8
+ */
+
+html[data-dopabrain-theme="d"] {
+    --bg: #FBFAF5;
+    --bg-dark: #FBFAF5;
+    --bg-primary: #FBFAF5;
+    --bg-secondary: #F3F0E8;
+    --bg2: #F3F0E8;
+    --bg-light: #F3F0E8;
+    --background-start: #FBFAF5;
+    --background-end: #F4F1EA;
+
+    --surface: #FFFFFF;
+    --surface-card: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --card-bg: #FFFFFF;
+    --surface-elevated: #F5F2EB;
+    --bg-elevated: #F5F2EB;
+    --surface-light: #F5F2EB;
+    --surface2: #F4F1EA;
+    --surface3: #EBE7DE;
+    --surface-glass: rgba(255, 255, 255, 0.94);
+    --surface-glass-hover: #FFFFFF;
+
+    --border: #E4E1D8;
+    --border-card: #E4E1D8;
+    --border-color: #E4E1D8;
+    --border-glass: #E4E1D8;
+    --border-glass-hover: #C8C3D4;
+    --border2: #D8D4C9;
+    --line: #E4E1D8;
+    --line-soft: #E8E5DC;
+
+    --text: #242039;
+    --text-primary: #242039;
+    --text-sec: #5C586A;
+    --text-secondary: #5C586A;
+    --text-muted: #5C586A;
+    --muted: #5C586A;
+    --text-dim: #625F70;
+
+    --primary: #6242AD;
+    --primary-light: #7B5CC4;
+    --primary-dark: #503496;
+    --primary-deep: #503496;
+    --primary-rgb: 98, 66, 173;
+    --accent: #6242AD;
+    --accent-2: #1E6B52;
+    --brand-indigo: #6242AD;
+    --neon-purple: #6242AD;
+    --neon-cyan: #6242AD;
+    --neon-blue: #6242AD;
+    --secondary: #6242AD;
+    --handle: #1E6B52;
+    --handle-rgb: 30, 107, 82;
+    --limit: #B45309;
+    --limit-rgb: 180, 83, 9;
+
+    --shadow: 0 8px 24px rgba(36, 32, 57, 0.06);
+    --shadow-card: 0 8px 24px rgba(36, 32, 57, 0.06);
+    --shadow-lg: 0 14px 36px rgba(36, 32, 57, 0.09);
+    --shadow-glow: 0 8px 22px rgba(98, 66, 173, 0.16);
+    --shadow-glow-purple: 0 8px 22px rgba(98, 66, 173, 0.22);
+    --glow: rgba(98, 66, 173, 0.18);
+    --glow2: rgba(98, 66, 173, 0.3);
+
+    background-color: #FBFAF5 !important;
+    color-scheme: light;
+}
+
+html[data-dopabrain-theme="d"] body {
+    font-family: 'Noto Sans KR', 'Outfit', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    background: #FBFAF5 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .app-loader,
+html[data-dopabrain-theme="d"] #app-loader {
+    background: #FBFAF5 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .loader-text {
+    color: #5C586A !important;
+}
+
+html[data-dopabrain-theme="d"] .loader-spinner {
+    border-color: #E4E1D8 !important;
+    border-top-color: #6242AD !important;
+}
+
+/* Remove dark aurora/nebula fixed overlays */
+html[data-dopabrain-theme="d"] body::before,
+html[data-dopabrain-theme="d"] body::after,
+html[data-dopabrain-theme="d"] .bg-aurora,
+html[data-dopabrain-theme="d"] .bg-dots,
+html[data-dopabrain-theme="d"] .bg-orbs,
+html[data-dopabrain-theme="d"] .bg-orb {
+    background: none !important;
+    background-image: none !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+html[data-dopabrain-theme="d"]:lang(ko) h1,
+html[data-dopabrain-theme="d"]:lang(ko) h2,
+html[data-dopabrain-theme="d"]:lang(ko) h3,
+html[data-dopabrain-theme="d"]:lang(ko) p,
+html[data-dopabrain-theme="d"]:lang(ko) span,
+html[data-dopabrain-theme="d"]:lang(ko) strong {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+/* Crisp Dark Ink Headings (neutralize light-gradient text-fill-color from dark themes) */
+html[data-dopabrain-theme="d"] h1,
+html[data-dopabrain-theme="d"] h2,
+html[data-dopabrain-theme="d"] h3,
+html[data-dopabrain-theme="d"] h4,
+html[data-dopabrain-theme="d"] .intro-title,
+html[data-dopabrain-theme="d"] .app-title,
+html[data-dopabrain-theme="d"] .result-header,
+html[data-dopabrain-theme="d"] .hero-title,
+html[data-dopabrain-theme="d"] .breakdown-title,
+html[data-dopabrain-theme="d"] .section-title {
+    color: #242039 !important;
+    background: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] p,
+html[data-dopabrain-theme="d"] li,
+html[data-dopabrain-theme="d"] .subtitle,
+html[data-dopabrain-theme="d"] .hero-subtitle,
+html[data-dopabrain-theme="d"] .app-subtitle,
+html[data-dopabrain-theme="d"] .intro-subtitle,
+html[data-dopabrain-theme="d"] .intro-desc,
+html[data-dopabrain-theme="d"] .hero-desc,
+html[data-dopabrain-theme="d"] .lead,
+html[data-dopabrain-theme="d"] .result-boundary,
+html[data-dopabrain-theme="d"] .scenario-prompt,
+html[data-dopabrain-theme="d"] .meta {
+    color: #5C586A;
+}
+
+/* Keep solid dark surfaces readable where kept (result hero banner, story cards, primary pills) */
+html[data-dopabrain-theme="d"] .result-hero {
+    background: linear-gradient(135deg, #6242AD, #7B5CC4) !important;
+    border-radius: 24px !important;
+    box-shadow: 0 12px 28px rgba(98, 66, 173, 0.22) !important;
+}
+
+html[data-dopabrain-theme="d"] .result-hero h1,
+html[data-dopabrain-theme="d"] .result-hero h2,
+html[data-dopabrain-theme="d"] .result-hero .result-title,
+html[data-dopabrain-theme="d"] .result-hero .result-primary-label,
+html[data-dopabrain-theme="d"] .result-hero .result-secondary,
+html[data-dopabrain-theme="d"] .result-hero p,
+html[data-dopabrain-theme="d"] .result-hero strong {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Warm Cream & Crisp White Cards */
+html[data-dopabrain-theme="d"] .question-card,
+html[data-dopabrain-theme="d"] .stimulus-card,
+html[data-dopabrain-theme="d"] .scenario-card,
+html[data-dopabrain-theme="d"] .motivation-card,
+html[data-dopabrain-theme="d"] .result-card,
+html[data-dopabrain-theme="d"] .result-desc,
+html[data-dopabrain-theme="d"] .detail-section,
+html[data-dopabrain-theme="d"] .about-test,
+html[data-dopabrain-theme="d"] .about-test-section,
+html[data-dopabrain-theme="d"] .about-section details,
+html[data-dopabrain-theme="d"] .rec-card,
+html[data-dopabrain-theme="d"] .related-card,
+html[data-dopabrain-theme="d"] .intro-card,
+html[data-dopabrain-theme="d"] .how-section,
+html[data-dopabrain-theme="d"] .compat-item,
+html[data-dopabrain-theme="d"] .stats-preview,
+html[data-dopabrain-theme="d"] .stat-item,
+html[data-dopabrain-theme="d"] .session-result,
+html[data-dopabrain-theme="d"] .time-selector,
+html[data-dopabrain-theme="d"] .weekly-heatmap,
+html[data-dopabrain-theme="d"] .panel,
+html[data-dopabrain-theme="d"] .notice,
+html[data-dopabrain-theme="d"] .info-card,
+html[data-dopabrain-theme="d"] .toc,
+html[data-dopabrain-theme="d"] .step-box,
+html[data-dopabrain-theme="d"] .trait-item,
+html[data-dopabrain-theme="d"] .faq-item,
+html[data-dopabrain-theme="d"] .about-faq-item,
+html[data-dopabrain-theme="d"] .intro-cta-panel,
+html[data-dopabrain-theme="d"] .result-breakdown,
+html[data-dopabrain-theme="d"] .next-step-card,
+html[data-dopabrain-theme="d"] .curated-resources-card,
+html[data-dopabrain-theme="d"] .curated-item,
+html[data-dopabrain-theme="d"] .indexing-quick-rail .quick-card,
+html[data-dopabrain-theme="d"] .timer-recommendation,
+html[data-dopabrain-theme="d"] .card {
+    background: #FFFFFF !important;
+    border-color: #E4E1D8 !important;
+    color: #242039 !important;
+    box-shadow: 0 8px 24px rgba(36, 32, 57, 0.05) !important;
+}
+
+html[data-dopabrain-theme="d"] .question-card,
+html[data-dopabrain-theme="d"] .stimulus-card,
+html[data-dopabrain-theme="d"] .scenario-card,
+html[data-dopabrain-theme="d"] .panel,
+html[data-dopabrain-theme="d"] .intro-cta-panel,
+html[data-dopabrain-theme="d"] .curated-resources-card {
+    border-radius: 24px !important;
+}
+
+/* Pastel Accent Badges & Chips */
+html[data-dopabrain-theme="d"] .hero-badge,
+html[data-dopabrain-theme="d"] .hero-chips span,
+html[data-dopabrain-theme="d"] .q-category,
+html[data-dopabrain-theme="d"] .category-badge,
+html[data-dopabrain-theme="d"] .cat-progress,
+html[data-dopabrain-theme="d"] .social-proof-badge,
+html[data-dopabrain-theme="d"] .intro-meta span,
+html[data-dopabrain-theme="d"] .category-preview span,
+html[data-dopabrain-theme="d"] .curated-badge,
+html[data-dopabrain-theme="d"] .curated-ext-pill {
+    background: #E8E2F7 !important;
+    border-color: #D7CEEE !important;
+    color: #4D328E !important;
+}
+
+html[data-dopabrain-theme="d"] .scenario-badge,
+html[data-dopabrain-theme="d"] .next-step-label {
+    color: #6242AD !important;
+}
+
+/* Primary Pill CTAs (#6242AD + #FFFFFF) */
+html[data-dopabrain-theme="d"] .btn-start,
+html[data-dopabrain-theme="d"] .start-btn,
+html[data-dopabrain-theme="d"] .primary-btn,
+html[data-dopabrain-theme="d"] .btn-primary,
+html[data-dopabrain-theme="d"] .retry-btn,
+html[data-dopabrain-theme="d"] .btn-retake,
+html[data-dopabrain-theme="d"] .cta-btn,
+html[data-dopabrain-theme="d"] .hsp-intro-sticky-start,
+html[data-dopabrain-theme="d"] .next-step-cta,
+html[data-dopabrain-theme="d"] .primary.analyze,
+html[data-dopabrain-theme="d"] .btn-story-card,
+html[data-dopabrain-theme="d"] .share-download,
+html[data-dopabrain-theme="d"] .revenue-sticky-cta {
+    background: #6242AD !important;
+    border: none !important;
+    border-radius: 28px !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    box-shadow: 0 8px 20px rgba(98, 66, 173, 0.22) !important;
+}
+
+html[data-dopabrain-theme="d"] .btn-start:hover,
+html[data-dopabrain-theme="d"] .start-btn:hover,
+html[data-dopabrain-theme="d"] .primary-btn:hover,
+html[data-dopabrain-theme="d"] .btn-primary:hover,
+html[data-dopabrain-theme="d"] .retry-btn:hover,
+html[data-dopabrain-theme="d"] .btn-retake:hover,
+html[data-dopabrain-theme="d"] .cta-btn:hover,
+html[data-dopabrain-theme="d"] .next-step-cta:hover,
+html[data-dopabrain-theme="d"] .btn-story-card:hover {
+    background: #503496 !important;
+    box-shadow: 0 12px 26px rgba(98, 66, 173, 0.3) !important;
+}
+
+html[data-dopabrain-theme="d"] .cta-btn *,
+html[data-dopabrain-theme="d"] .primary-btn *,
+html[data-dopabrain-theme="d"] .btn-start *,
+html[data-dopabrain-theme="d"] .revenue-sticky-cta *,
+html[data-dopabrain-theme="d"] .next-step-cta *,
+html[data-dopabrain-theme="d"] .btn-story-card * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Interactive Option / Time / Rank / Secondary Controls */
+html[data-dopabrain-theme="d"] .option-btn,
+html[data-dopabrain-theme="d"] .time-btn,
+html[data-dopabrain-theme="d"] .rank-item,
+html[data-dopabrain-theme="d"] .share-btn,
+html[data-dopabrain-theme="d"] .share-copy,
+html[data-dopabrain-theme="d"] .secondary-btn,
+html[data-dopabrain-theme="d"] .btn-secondary,
+html[data-dopabrain-theme="d"] .ghost,
+html[data-dopabrain-theme="d"] .related-links a {
+    background: #FFFFFF !important;
+    border: 1.5px solid #DFDCD3 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .option-btn:hover,
+html[data-dopabrain-theme="d"] .option-btn.selected,
+html[data-dopabrain-theme="d"] .time-btn:hover,
+html[data-dopabrain-theme="d"] .time-btn.selected,
+html[data-dopabrain-theme="d"] .rank-item:hover,
+html[data-dopabrain-theme="d"] .share-btn:hover,
+html[data-dopabrain-theme="d"] .secondary-btn:hover,
+html[data-dopabrain-theme="d"] .btn-secondary:hover,
+html[data-dopabrain-theme="d"] .ghost:hover,
+html[data-dopabrain-theme="d"] .related-links a:hover {
+    background: #EFEAF9 !important;
+    border-color: #6242AD !important;
+    color: #242039 !important;
+}
+
+/* HSP Mint & Peach Choice Buttons */
+html[data-dopabrain-theme="d"] .choice-handle {
+    background: #D6EEE2 !important;
+    border-color: #9DD6BA !important;
+    color: #16533F !important;
+}
+html[data-dopabrain-theme="d"] .choice-handle:hover {
+    background: #C2E5D4 !important;
+    border-color: #1E6B52 !important;
+}
+html[data-dopabrain-theme="d"] .choice-limit {
+    background: #FFE1D3 !important;
+    border-color: #F4BCA2 !important;
+    color: #8A2D0C !important;
+}
+html[data-dopabrain-theme="d"] .choice-limit:hover {
+    background: #FFD1BC !important;
+    border-color: #C2410C !important;
+}
+
+/* Floating Language & Theme Switchers */
+html[data-dopabrain-theme="d"] .lang-btn,
+html[data-dopabrain-theme="d"] .theme-toggle {
+    background: #FFFFFF !important;
+    border: 1px solid #DBDAD2 !important;
+    color: #242039 !important;
+    box-shadow: 0 4px 12px rgba(36, 32, 57, 0.08) !important;
+}
+
+html[data-dopabrain-theme="d"] .lang-btn:hover,
+html[data-dopabrain-theme="d"] .theme-toggle:hover {
+    border-color: #6242AD !important;
+    background: #F4F1FC !important;
+}
+
+html[data-dopabrain-theme="d"] .lang-menu,
+html[data-dopabrain-theme="d"] .lang-dropdown {
+    background: #FFFFFF !important;
+    border: 1px solid #DBDAD2 !important;
+    box-shadow: 0 16px 36px rgba(36, 32, 57, 0.14) !important;
+}
+
+html[data-dopabrain-theme="d"] .lang-option {
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .lang-option:hover {
+    background: #F3F0FA !important;
+}
+
+html[data-dopabrain-theme="d"] .lang-option.active {
+    background: #E8E2F7 !important;
+    color: #6242AD !important;
+    font-weight: 700;
+}
+
+/* Progress, Gauges, Inputs & Links */
+html[data-dopabrain-theme="d"] .progress-bar,
+html[data-dopabrain-theme="d"] .progress-bar-bg,
+html[data-dopabrain-theme="d"] .score-bar-bg,
+html[data-dopabrain-theme="d"] .radar-bar-bg {
+    background: #E8E5DC !important;
+}
+
+html[data-dopabrain-theme="d"] .progress-fill,
+html[data-dopabrain-theme="d"] .progress-bar > .progress-bar,
+html[data-dopabrain-theme="d"] .score-bar-fill {
+    background: linear-gradient(90deg, #6242AD, #8A6BE0) !important;
+}
+
+html[data-dopabrain-theme="d"] .gauge-inner,
+html[data-dopabrain-theme="d"] .meter-inner {
+    background: #FBFAF5 !important;
+}
+
+html[data-dopabrain-theme="d"] input,
+html[data-dopabrain-theme="d"] select,
+html[data-dopabrain-theme="d"] textarea {
+    background: #FFFFFF !important;
+    border: 1.5px solid #D8D4C9 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] input::placeholder,
+html[data-dopabrain-theme="d"] textarea::placeholder {
+    color: #7A758A !important;
+}
+
+html[data-dopabrain-theme="d"] .breadcrumb a,
+html[data-dopabrain-theme="d"] a.inline-link,
+html[data-dopabrain-theme="d"] .toc a,
+html[data-dopabrain-theme="d"] .back-link,
+html[data-dopabrain-theme="d"] footer a {
+    color: #6242AD !important;
+}
+
+html[data-dopabrain-theme="d"] .cta-box {
+    background: #EFEAF9 !important;
+    border: 1.5px solid #D7CEEE !important;
+    border-radius: 24px !important;
+}
+
+html[data-dopabrain-theme="d"] .warning-box {
+    background: #FFF1EE !important;
+    border-color: #F4C3B8 !important;
+}
+
+html[data-dopabrain-theme="d"] .warning-box h4 {
+    color: #B42318 !important;
+}
+
+html[data-dopabrain-theme="d"] .skip-link,
+html[data-dopabrain-theme="d"] .skip {
+    background: #6242AD !important;
+    color: #FFFFFF !important;
+}
+
+html[data-dopabrain-theme="d"] footer {
+    border-top-color: #E4E1D8 !important;
+    color: #5C586A !important;
+}
+
+html[data-dopabrain-theme="d"] a:focus-visible,
+html[data-dopabrain-theme="d"] button:focus-visible {
+    outline: 2px solid #6242AD;
+    outline-offset: 2px;
+}
+
+/* Blog & Tool Monetization Components + Wellness Lab & Portal Components */
+html[data-dopabrain-theme="d"] {
+    --db-bg: #FBFAF5;
+    --db-surface: #FFFFFF;
+    --db-elevated: #F5F2EB;
+    --db-border: #E4E1D8;
+    --db-ink: #242039;
+    --db-ink-muted: #5C586A;
+    --db-accent: #6242AD;
+    --db-sky: #6242AD;
+}
+
+html[data-dopabrain-theme="d"] .hero {
+    background: #FBFAF5 !important;
+    border-bottom-color: #E4E1D8 !important;
+}
+
+html[data-dopabrain-theme="d"] header nav a,
+html[data-dopabrain-theme="d"] nav a {
+    background: #FFFFFF !important;
+    border-color: #E4E1D8 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] header nav a:hover,
+html[data-dopabrain-theme="d"] nav a:hover {
+    background: #EFEAF9 !important;
+    border-color: #6242AD !important;
+    color: #6242AD !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-key-takeaways,
+html[data-dopabrain-theme="d"] .bm-share-bar,
+html[data-dopabrain-theme="d"] .bm-next-guides,
+html[data-dopabrain-theme="d"] .bm-toc,
+html[data-dopabrain-theme="d"] .bm-tool-bridge,
+html[data-dopabrain-theme="d"] .bm-mid-jump {
+    background: #FFFFFF !important;
+    border-color: #E4E1D8 !important;
+    color: #242039 !important;
+    box-shadow: 0 8px 24px rgba(36, 32, 57, 0.05) !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-key-takeaways {
+    border-left: 4px solid #6242AD !important;
+    background: #F7F4FD !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-kt-title,
+html[data-dopabrain-theme="d"] .bm-share-kicker,
+html[data-dopabrain-theme="d"] .bm-ng-kicker,
+html[data-dopabrain-theme="d"] .bm-toc-state,
+html[data-dopabrain-theme="d"] .bm-ng-card-cta,
+html[data-dopabrain-theme="d"] .bm-triage-reply {
+    color: #6242AD !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-share-title,
+html[data-dopabrain-theme="d"] .bm-ng-title,
+html[data-dopabrain-theme="d"] .bm-ng-card-title,
+html[data-dopabrain-theme="d"] .bm-triage-prompt,
+html[data-dopabrain-theme="d"] .curated-title,
+html[data-dopabrain-theme="d"] .curated-info strong {
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-key-takeaways li,
+html[data-dopabrain-theme="d"] .curated-info span {
+    color: #5C586A !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-toc-toggle {
+    background: #F5F2EB !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-toc-link {
+    color: #5C586A !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-toc-link:hover,
+html[data-dopabrain-theme="d"] .bm-toc-link:focus-visible {
+    background: #EFEAF9 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-ng-card,
+html[data-dopabrain-theme="d"] a.blog-card {
+    background: #FBFAF5 !important;
+    border-color: #E4E1D8 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-ng-card:hover,
+html[data-dopabrain-theme="d"] a.blog-card:hover {
+    background: #EFEAF9 !important;
+    border-color: #6242AD !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-share-btn,
+html[data-dopabrain-theme="d"] .bm-triage-pill,
+html[data-dopabrain-theme="d"] .bm-hub-pill {
+    background: #FFFFFF !important;
+    border-color: #D7CEEE !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-share-btn:hover,
+html[data-dopabrain-theme="d"] .bm-triage-pill:hover,
+html[data-dopabrain-theme="d"] .bm-triage-pill[aria-pressed="true"],
+html[data-dopabrain-theme="d"] .bm-hub-pill:hover {
+    background: #E8E2F7 !important;
+    border-color: #6242AD !important;
+    color: #4D328E !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-bridge-triage {
+    background: #F5F2EB !important;
+    border-color: #E4E1D8 !important;
+}
+
+html[data-dopabrain-theme="d"] .bm-read-progress,
+html[data-dopabrain-theme="d"] #bmReadProgress {
+    background: linear-gradient(90deg, #6242AD, #8A6BE0) !important;
+}
+
+/* Portal Hero & Hub Cards */
+html[data-dopabrain-theme="d"] .brand-story,
+html[data-dopabrain-theme="d"] .hero-winner-card,
+html[data-dopabrain-theme="d"] .app-card,
+html[data-dopabrain-theme="d"] .category-btn,
+html[data-dopabrain-theme="d"] .cat-btn,
+html[data-dopabrain-theme="d"] .sort-btn,
+html[data-dopabrain-theme="d"] .pill {
+    background: #FFFFFF !important;
+    border-color: #E4E1D8 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .hero-winner-name,
+html[data-dopabrain-theme="d"] .app-card-title {
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .hero-winner-desc,
+html[data-dopabrain-theme="d"] .hero-winner-meta,
+html[data-dopabrain-theme="d"] .app-card-desc,
+html[data-dopabrain-theme="d"] .tagline,
+html[data-dopabrain-theme="d"] .header-desc,
+html[data-dopabrain-theme="d"] .story-text {
+    color: #5C586A !important;
+}
+
+html[data-dopabrain-theme="d"] .hero-winner-badge {
+    background: #E8E2F7 !important;
+    color: #4D328E !important;
+}
+
+html[data-dopabrain-theme="d"] .cat-btn.active,
+html[data-dopabrain-theme="d"] .sort-btn.active {
+    background: #6242AD !important;
+    border-color: #6242AD !important;
+    color: #FFFFFF !important;
+}
+
+/* dopabrain-ui/SKILL.md: Tabular numerals for timers & counters */
+html[data-dopabrain-theme="d"] .timer-text,
+html[data-dopabrain-theme="d"] #timer-minutes,
+html[data-dopabrain-theme="d"] #timer-seconds,
+html[data-dopabrain-theme="d"] .stat-value,
+html[data-dopabrain-theme="d"] .meter-level,
+html[data-dopabrain-theme="d"] .gauge-percent {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Dual-cue selection (color + thick border/inset ring) */
+html[data-dopabrain-theme="d"] .option-btn.selected,
+html[data-dopabrain-theme="d"] .time-btn.selected,
+html[data-dopabrain-theme="d"] .rank-item.selected {
+    box-shadow: inset 0 0 0 1.5px #6242AD !important;
+}
+
+/* Preserve game/test/chart semantic colors without brand override */
+html[data-dopabrain-theme="d"] .preview-tile,
+html[data-dopabrain-theme="d"] .color-tile,
+html[data-dopabrain-theme="d"] canvas,
+html[data-dopabrain-theme="d"] .radar-svg {
+    filter: none !important;
+}
+
+/* Legal, Editorial & 404 Pages Prose Readability */
+html[data-dopabrain-theme="d"] .legal-doc,
+html[data-dopabrain-theme="d"] .policy-container,
+html[data-dopabrain-theme="d"] .error-container,
+html[data-dopabrain-theme="d"] .article-content {
+    background: #FBFAF5 !important;
+    color: #242039 !important;
+    line-height: 1.75;
+}
+html[data-dopabrain-theme="d"] .chip {
+    background: #FFFFFF !important;
+    border-color: #D7CEEE !important;
+    color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] .chip:hover {
+    background: #EFEAF9 !important;
+    border-color: #6242AD !important;
+    color: #4D328E !important;
+}
+
+/* Legal pages, blood-type boundary & 404 container */
+html[data-dopabrain-theme="d"] .stat-card,
+html[data-dopabrain-theme="d"] .boundary,
+html[data-dopabrain-theme="d"] .type-card,
+html[data-dopabrain-theme="d"] .card-box,
+html[data-dopabrain-theme="d"] .not-found-box {
+    background: #FFFFFF !important;
+    border-color: #E4E1D8 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .stat-number {
+    color: #6242AD !important;
+}
+
+html[data-dopabrain-theme="d"] .stat-label {
+    color: #5C586A !important;
+}
+
+html[data-dopabrain-theme="d"] .site-header {
+    background: #FBFAF5 !important;
+    border-bottom-color: #E4E1D8 !important;
+}
+
+html[data-dopabrain-theme="d"] .site-header .brand,
+html[data-dopabrain-theme="d"] .eyebrow,
+html[data-dopabrain-theme="d"] .about-section summary {
+    color: #6242AD !important;
+}
+
+html[data-dopabrain-theme="d"] .related-card span {
+    color: #242039 !important;
+}
+
+/* Flagship Result & Timer Contrast Polish */
+html[data-dopabrain-theme="d"] #btn-action-plan,
+html[data-dopabrain-theme="d"] .btn-action-plan {
+    background: #FFFFFF !important;
+    border: 1.5px solid #6242AD !important;
+    color: #6242AD !important;
+    border-radius: 28px !important;
+}
+
+html[data-dopabrain-theme="d"] .pause-btn,
+html[data-dopabrain-theme="d"] .timer-action-btn,
+html[data-dopabrain-theme="d"] #pause-btn {
+    background: #F4F0FA !important;
+    border: 1.5px solid #6242AD !important;
+    color: #242039 !important;
+    border-radius: 28px !important;
+}
+
+html[data-dopabrain-theme="d"] .rec-link,
+html[data-dopabrain-theme="d"] .timer-recommendation .rec-link,
+html[data-dopabrain-theme="d"] .timer-recommendation a,
+html[data-dopabrain-theme="d"] .recommendation-link {
+    background: #FFFFFF !important;
+    border: 1.5px solid #E4E1D8 !important;
+    color: #242039 !important;
+    font-weight: 600;
+}
+
+/* 2048 & 2048 Coach Light Cards */
+html[data-dopabrain-theme="d"] .diagnostics div,
+html[data-dopabrain-theme="d"] .recommendation,
+html[data-dopabrain-theme="d"] .move-row,
+html[data-dopabrain-theme="d"] .why,
+html[data-dopabrain-theme="d"] .factor-grid article,
+html[data-dopabrain-theme="d"] .next-links a,
+html[data-dopabrain-theme="d"] .faq-item {
+    background: #FFFFFF !important;
+    border-color: #E4E1D8 !important;
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .recommendation > span,
+html[data-dopabrain-theme="d"] .diagnostics strong,
+html[data-dopabrain-theme="d"] .move-row strong,
+html[data-dopabrain-theme="d"] .move-row b,
+html[data-dopabrain-theme="d"] .factor-grid article h3,
+html[data-dopabrain-theme="d"] .faq-item summary {
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .move-row small,
+html[data-dopabrain-theme="d"] .diagnostics span,
+html[data-dopabrain-theme="d"] .factor-grid article p {
+    color: #5C586A !important;
+}
+
+html[data-dopabrain-theme="d"] .move-row.recommended,
+html[data-dopabrain-theme="d"] .move-row.selected {
+    background: #EFEAF9 !important;
+    border-color: #6242AD !important;
+}
+
+html[data-dopabrain-theme="d"] .factor-grid article > span {
+    background: #6242AD !important;
+    color: #FFFFFF !important;
+}
+
+html[data-dopabrain-theme="d"] .related-tests h3,
+html[data-dopabrain-theme="d"] .cross-promo-title,
+html[data-dopabrain-theme="d"] .score-box,
+html[data-dopabrain-theme="d"] .score-container {
+    color: #242039 !important;
+}
+
+/* Editorial About & Related Cards Contrast */
+html[data-dopabrain-theme="d"] .about-section .about-content p,
+html[data-dopabrain-theme="d"] .about-section .about-content li,
+html[data-dopabrain-theme="d"] .about-section .about-note,
+html[data-dopabrain-theme="d"] .about-section .faq-item p {
+    color: #4A4658 !important;
+}
+
+html[data-dopabrain-theme="d"] .about-section .about-content h2,
+html[data-dopabrain-theme="d"] .about-section .about-content h3,
+html[data-dopabrain-theme="d"] .about-section .faq-item strong {
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .related-tests h3,
+html[data-dopabrain-theme="d"] .related-card,
+html[data-dopabrain-theme="d"] .related-name,
+html[data-dopabrain-theme="d"] .related-games a {
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .related-card {
+    background: #FFFFFF !important;
+    border-color: #E4E1D8 !important;
+}
+
+/* Cross-Promo Widget (all 47+ apps & 2048) */
+html[data-dopabrain-theme="d"] .cp-section {
+    border-top-color: #E4E1D8 !important;
+}
+
+html[data-dopabrain-theme="d"] .cp-title {
+    color: #5C586A !important;
+    font-weight: 700 !important;
+}
+
+html[data-dopabrain-theme="d"] .cp-card {
+    background: #FFFFFF !important;
+    border: 1px solid #E4E1D8 !important;
+}
+
+html[data-dopabrain-theme="d"] .cp-name {
+    color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .cp-desc {
+    color: #5C586A !important;
+}

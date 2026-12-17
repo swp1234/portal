@@ -2,21 +2,21 @@
  * 0px mobile overflow (390x844), >=44px touch targets, WCAG AA contrast.
  */
 :root {
-  --bg-dark: #090d16;
-  --bg-card: #111827;
-  --bg-elevated: #1a2336;
-  --line: #253047;
-  --line-soft: rgba(148, 163, 184, 0.16);
-  --text: #f1f5f9;
-  --muted: #cbd5e1;
-  --accent: #6366f1;
-  --accent-2: #2dd4bf;
-  --accent-glow: rgba(99, 102, 241, 0.22);
-  --warn: #fbbf24;
-  --danger: #fb7185;
-  --radius-lg: 20px;
-  --radius-md: 14px;
-  --radius-sm: 10px;
+  --bg-dark: #FBFAF5;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #F5F2EB;
+  --line: #E4E1D8;
+  --line-soft: #EBE7DE;
+  --text: #242039;
+  --muted: #5C586A;
+  --accent: #6242AD;
+  --accent-2: #1E6B52;
+  --accent-glow: rgba(98, 66, 173, 0.18);
+  --warn: #B45309;
+  --danger: #B42318;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
 }
 
 *, *::before, *::after {

@@ -32,6 +32,66 @@
     if (window.__dopabrainAdsenseLoaderStarted) return;
     window.__dopabrainAdsenseLoaderStarted = true;
 
+    (function initOptionDTheme() {
+        try {
+            var pathname = (window.location && window.location.pathname) || '';
+            if (pathname === '/' || pathname === '/index.html') return;
+
+            var pref = '';
+            try { pref = localStorage.getItem('dopabrain-theme-d-pref') || ''; } catch (e) {}
+            var useD = pref !== 'dark';
+            var rootEl = document.documentElement;
+
+            if (useD && rootEl) {
+                rootEl.setAttribute('data-dopabrain-theme', 'd');
+                rootEl.setAttribute('data-theme', 'light');
+            }
+
+            if (document.head && !document.getElementById('dopabrain-theme-d-css')) {
+                var link = document.createElement('link');
+                link.id = 'dopabrain-theme-d-css';
+                link.rel = 'stylesheet';
+                link.href = '/portal/css/theme-d.css?v=20261218';
+                document.head.appendChild(link);
+            }
+
+            if (document.head && !document.querySelector('link[href*="Noto+Sans+KR"]')) {
+                var fontLink = document.createElement('link');
+                fontLink.rel = 'stylesheet';
+                fontLink.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap';
+                document.head.appendChild(fontLink);
+            }
+
+            document.addEventListener('DOMContentLoaded', function() {
+                try {
+                    var currentPref = localStorage.getItem('dopabrain-theme-d-pref') || '';
+                    if (currentPref !== 'dark') {
+                        document.documentElement.setAttribute('data-dopabrain-theme', 'd');
+                        document.documentElement.setAttribute('data-theme', 'light');
+                    }
+                } catch (e) {}
+            });
+
+            document.addEventListener('click', function(e) {
+                var toggle = e.target && e.target.closest ? e.target.closest('#theme-toggle, .theme-toggle') : null;
+                if (!toggle) return;
+                window.setTimeout(function() {
+                    try {
+                        var activeTheme = document.documentElement.getAttribute('data-theme');
+                        var isDark = activeTheme === 'dark';
+                        if (isDark) {
+                            localStorage.setItem('dopabrain-theme-d-pref', 'dark');
+                            document.documentElement.removeAttribute('data-dopabrain-theme');
+                        } else {
+                            localStorage.setItem('dopabrain-theme-d-pref', 'd');
+                            document.documentElement.setAttribute('data-dopabrain-theme', 'd');
+                        }
+                    } catch (err) {}
+                }, 0);
+            }, true);
+        } catch (e) {}
+    })();
+
     function normalizeMarket(value) {
         value = String(value || '').toLowerCase().replace(/[^a-z]/g, '');
         if (value === 'sg' || value === 'singapore') return 'sg';

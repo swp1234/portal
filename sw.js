@@ -1,8 +1,10 @@
-const CACHE_NAME = 'dopabrain-portal-v73-wave-g15-bridge-i18n';
+const CACHE_NAME = 'dopabrain-portal-v74-option-d-sitewide';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
     './css/style.css',
+    './css/theme-d.css',
+    './img/d/logo.svg',
     './js/i18n.js',
     './js/nav-optimizations.js',
     './js/app.js',

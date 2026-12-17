@@ -118,7 +118,7 @@
         const html = document.documentElement;
 
         // Load theme preference from localStorage
-        const savedTheme = localStorage.getItem('app-theme') || 'dark';
+        const savedTheme = localStorage.getItem('app-theme') || 'light';
         html.setAttribute('data-theme', savedTheme);
         updateThemeButton(savedTheme);
 
