@@ -40,9 +40,11 @@
 
     function updateLocalizedLinks() {
         const lang = getActiveLinkLang();
-        document.querySelectorAll('.brand-story a[data-cta-surface], .hero-winner-card, #whats-new-section a, .hub-card, #featured-grid .featured-card, #app-grid .app-card, #personalized-section .p-card').forEach(link => {
+        document.querySelectorAll('.portal-start-card, .portal-site-nav a, .brand-story a[data-cta-surface], .hero-winner-card, #whats-new-section a, .hub-card, #featured-grid .featured-card, #app-grid .app-card, #personalized-section .p-card').forEach(link => {
             localizeLinkElement(link, lang);
         });
+        const langCode = document.querySelector('#lang-toggle .lang-code');
+        if (langCode) langCode.textContent = lang.toUpperCase();
     }
 
     // Initialize i18n with error handling, then start app
@@ -439,117 +441,87 @@
         }
     }
 
-    // Create featured card HTML (larger, more prominent)
+    function getCategoryPastel(category) {
+        switch (category) {
+            case 'test':
+            case 'quiz': return 'var(--d-lavender, #E8E2F7)';
+            case 'wellness':
+            case 'life': return 'var(--d-mint, #D6EEE2)';
+            case 'fortune': return 'var(--d-peach, #FFE1D3)';
+            case 'game': return 'var(--d-butter, #FFF2CC)';
+            case 'brain':
+            case 'tool':
+            case 'dev': return 'var(--d-sky, #E3EFFC)';
+            default: return 'var(--d-lavender, #E8E2F7)';
+        }
+    }
+
+    function getCategoryLabel(category) {
+        if (typeof i18n !== 'undefined' && i18n && typeof i18n.t === 'function') {
+            const key = 'filter.' + (category === 'quiz' ? 'test' : category);
+            const val = i18n.t(key);
+            if (val && val !== key) return val;
+        }
+        return category || 'tool';
+    }
+
+    // Create featured card HTML (Option D clean light card)
     function createFeaturedCard(app, index) {
         const lang = i18n.getCurrentLanguage();
         const name = typeof getAppName === 'function' ? getAppName(app, lang) : app.name;
         const desc = typeof getAppDesc === 'function' ? getAppDesc(app, lang) : app.shortDesc;
+        const badgeText = app.isNew
+            ? 'NEW'
+            : (app.popularity >= 8 ? (i18n.t('badge.hot') || 'Popular') : getCategoryLabel(app.category));
+        const pastel = getCategoryPastel(app.category);
 
-        // User count (for social proof)
-        const userCounts = { 'stress-check': '50K+', 'hsp-test': '38K+', 'animal-personality': '32K+', 'brain-type': '28K+' };
-        const users = userCounts[app.id] || '10K+';
-
-        // Featured badge with popularity
-        let badgeHtml = '';
-        if (app.popularity >= 8) {
-            badgeHtml = `<span class="featured-badge">${i18n.t('badge.hot') || '🔥 Hot'}</span>`;
-        } else if (app.isPopular) {
-            badgeHtml = `<span class="featured-badge">${i18n.t('badge.popular') || '⭐ Popular'}</span>`;
-        }
-
-        const artUrl = getAppArt(app);
         return `
             <a href="${localizeHref(app.url, lang)}" class="featured-card fade-in" data-id="${app.id}"
-               style="--card-color: ${app.color}"
+               style="--card-pastel: ${pastel}"
                aria-label="${name} - ${desc}">
-                <div class="featured-art-wrap">
-                    <img src="${artUrl}" alt="" loading="lazy" decoding="async" width="480" height="270">
+                <div class="d-card-top">
+                    <span class="d-card-icon" aria-hidden="true">${app.icon || '✨'}</span>
+                    <span class="d-card-badge ${app.isNew ? 'is-new' : ''}">${badgeText}</span>
                 </div>
-                <div class="featured-card-info">
-                    ${badgeHtml}
+                <div class="d-card-body">
                     <h3 class="featured-card-title">${name}</h3>
                     <p class="featured-card-desc">${desc}</p>
-                    <div class="featured-card-meta">
-                        <span class="featured-users">👥 ${users}</span>
-                        <span class="featured-arrow">→</span>
-                    </div>
+                </div>
+                <div class="d-card-foot">
+                    <span>${getCategoryLabel(app.category)}</span>
+                    <span class="d-card-arrow" aria-hidden="true">↗</span>
                 </div>
             </a>
         `;
     }
 
-    // Create single app card HTML
+    // Create single app card HTML (Option D clean light card)
     function createAppCard(app, index) {
         const lang = i18n.getCurrentLanguage();
         const name = typeof getAppName === 'function' ? getAppName(app, lang) : app.name;
         const desc = typeof getAppDesc === 'function' ? getAppDesc(app, lang) : app.shortDesc;
-        const badges = [];
-
-        // Add game badge if it's a game
-        if (app.category === 'game') badges.push('<span class="badge badge-game">🎮</span>');
-
-        // Add NEW badge for new apps
-        if (app.isNew) badges.push('<span class="badge badge-new">✨ NEW</span>');
-
-        if (currentSort === 'popularity' && typeof index === 'number') {
-
-
-            const rank = index + 1;
-
-
-            const rankIcon = rank === 1 ? '🥇 #1' : rank === 2 ? '🥈 #2' : rank === 3 ? '🥉 #3' : `#${rank}`;
-
-
-            badges.unshift(`<span class="badge badge-rank" style="background:rgba(255,215,0,0.18);color:#ffd700;font-weight:700">${rankIcon}</span>`);
-
-
-        } else if (currentSort === 'latest' && app.isNew) {
-
-
-            badges.unshift('<span class="badge badge-new" style="background:rgba(0,229,255,0.18);color:#00e5ff;font-weight:700">✨ NEW</span>');
-
-
-        } else if (app.popularity >= 8) {
-            badges.push(`<span class="badge badge-hot">🔥 ${i18n.t('badge.trending') || 'Hot'}</span>`);
-        } else if (app.isPopular) {
-            badges.push(`<span class="badge badge-popular">${i18n.t('badge.popular') || 'Popular'}</span>`);
-        }
-
-        // User count (fake, for social proof)
-        const userCounts = {
-            'quiz-app': '8.2K', 'hsp-test': '12K', 'dream-fortune': '9.5K',
-            'valentine': '7.8K', 'lottery': '6.3K', 'mbti-tips': '5.2K',
-            'shopping-calc': '4.1K', 'stack-tower': '11K', 'sky-runner': '10K',
-            'zigzag-runner': '9.2K', 'emoji-merge': '8.8K', 'kpop-position': '14K',
-            'love-frequency': '6.7K', 'past-life': '8.1K', 'tax-refund-preview': '3.2K',
-            'unit-converter': '2.1K', 'detox-timer': '1.8K', 'affirmation': '2.5K',
-            'white-noise': '3.6K', 'dev-quiz': '4.2K', 'dday-counter': '1.5K'
-        };
-        const users = userCounts[app.id] || '1K+';
-        const artUrl = getAppArt(app);
+        const pastel = getCategoryPastel(app.category);
+        const catLabel = getCategoryLabel(app.category);
+        const badgeHtml = app.isNew
+            ? '<span class="d-card-badge is-new">NEW</span>'
+            : `<span class="d-card-badge">${catLabel}</span>`;
 
         return `
             <a href="${localizeHref(app.url, lang)}" class="app-card fade-in" data-id="${app.id}" data-category="${app.category}"
-               style="--card-color: ${app.color}"
+               style="--card-pastel: ${pastel}"
                aria-label="${name} - ${desc}">
-                <div class="card-glow"></div>
-                <div class="card-art-wrap">
-                    <img src="${artUrl}" alt="" loading="lazy" decoding="async" width="480" height="270">
-                    <div class="card-badges">${badges.join('')}</div>
+                <div class="d-card-top">
+                    <span class="d-card-icon" aria-hidden="true">${app.icon || '✨'}</span>
+                    ${badgeHtml}
                 </div>
-                <div class="card-content">
-                    <div class="card-info">
-                        <h3 class="card-title">${name}</h3>
-                        <p class="card-desc">${desc}</p>
-                        <div style="font-size: 11px; color: var(--text-dim); margin-top: auto; padding-top: 8px;">👥 ${users}</div>
-                    </div>
-                    <div class="card-arrow">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M5 12h14M12 5l7 7-7 7"/>
-                        </svg>
-                    </div>
+                <div class="d-card-body">
+                    <h3 class="card-title">${name}</h3>
+                    <p class="card-desc">${desc}</p>
                 </div>
-                <div class="card-color-bar" style="background: linear-gradient(90deg, ${app.color}, ${app.color}88);"></div>
+                <div class="d-card-foot">
+                    <span>${catLabel}</span>
+                    <span class="d-card-arrow" aria-hidden="true">↗</span>
+                </div>
             </a>
         `;
     }

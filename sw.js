@@ -1,8 +1,9 @@
-const CACHE_NAME = 'dopabrain-portal-v74-option-d-sitewide';
+const CACHE_NAME = 'dopabrain-portal-v75-portal-d';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
     './css/style.css',
+    './css/portal-d.css',
     './css/theme-d.css',
     './img/d/logo.svg',
     './js/i18n.js',

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="light" data-dopabrain-theme="d">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Resource hints for external domains -->
     <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -223,6 +223,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-d.css?v=20261218">
 
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
@@ -260,105 +261,179 @@
 
     <div class="container">
 
-        <!-- Theme Toggle -->
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode" title="Theme toggle">🌙</button>
-
-        <!-- Language Selector -->
-        <div class="language-selector">
-            <button id="lang-toggle" class="lang-btn" aria-label="Language">🌐</button>
-            <div id="lang-menu" class="lang-menu hidden">
-                <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
-                <button class="lang-option" data-lang="en">🇺🇸 English</button>
-                <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
-                <button class="lang-option" data-lang="es">🇪🇸 Español</button>
-                <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
-                <button class="lang-option" data-lang="zh">🇨🇳 简体中文</button>
-                <button class="lang-option" data-lang="id">🇮🇩 Bahasa Indonesia</button>
-                <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
-                <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
-                <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
-                <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
-                <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
-            </div>
-        </div>
-
-        <!-- Header - Enhanced with Story & Brand -->
-        <header class="portal-header">
-            <div class="hero-container">
-                <div class="logo-area">
-                    <div class="logo-icon logo-emblem" aria-label="DopaBrain logo"><img src="/portal/img/d/logo.svg" alt="DopaBrain" width="68" height="68" decoding="async" style="padding:8px;background:#FBFAF5;object-fit:contain"></div>
-                    <div class="logo-text">
-                        <h1>DopaBrain</h1>
-                        <p class="tagline"><span class="typewriter-effect" data-i18n="header.tagline">Games &amp; Tests &amp; Tools</span></p>
+        <!-- Top Navigation (Matches Main Home Option D) -->
+        <header class="portal-site-header">
+            <a href="/" class="portal-brand" aria-label="DopaBrain Home">
+                <img src="/portal/img/d/logo.svg" alt="" class="portal-brand-logo" width="34" height="34" decoding="async">
+                <span class="portal-brand-name">DopaBrain</span>
+            </a>
+            <nav class="portal-site-nav" aria-label="Primary">
+                <a href="/portal/" class="portal-nav-link is-active" data-i18n="filter.all">전체 도구</a>
+                <a href="/portal/tests/" class="portal-nav-link" data-i18n="footer.tests">테스트</a>
+                <a href="/puzzle-2048/coach.html" class="portal-nav-link" data-i18n="footer.games">두뇌 게임</a>
+                <a href="/portal/tools/wellness-lab.html" class="portal-nav-link">웰니스 랩</a>
+                <a href="/portal/blog/ko/" class="portal-nav-link" data-i18n="footer.blog">가이드</a>
+            </nav>
+            <div class="portal-header-actions">
+                <div class="language-selector">
+                    <button id="lang-toggle" class="lang-btn" type="button" aria-label="Language">
+                        <span aria-hidden="true">🌐</span>
+                        <span class="lang-code">KO</span>
+                    </button>
+                    <div id="lang-menu" class="lang-menu hidden">
+                        <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
+                        <button class="lang-option" data-lang="en">🇺🇸 English</button>
+                        <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
+                        <button class="lang-option" data-lang="es">🇪🇸 Español</button>
+                        <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
+                        <button class="lang-option" data-lang="zh">🇨🇳 简体中文</button>
+                        <button class="lang-option" data-lang="id">🇮🇩 Bahasa Indonesia</button>
+                        <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
+                        <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
+                        <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
+                        <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
+                        <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
                     </div>
                 </div>
-                <p class="header-desc" data-i18n="header.desc">중독성 게임, 심리테스트, 퀴즈 등 도파민 자극 콘텐츠</p>
-
-                <!-- Brand Story Section -->
-                <div class="brand-story">
-                    <p class="story-text" data-i18n="header.brand_story">We believe entertainment should be meaningful, shareable, and instant. No downloads. No waiting. Just pure dopamine.</p>
-                    <div class="story-pills">
-                        <span class="pill" data-i18n="header.pill_instant">⚡ Instant Play</span>
-                        <span class="pill" data-i18n="header.pill_accurate">✨ Instant summaries</span>
-                        <span class="pill" data-i18n="header.pill_devices">📱 All Devices</span>
-                    </div>
-                    <div class="story-pills" style="margin-top:14px">
-                        <span class="pill" data-i18n="header.eq_cta_title">Start with our most-shared emotion flow</span>
-                        <a href="/portal/tools/wellness-lab.html?mood=impulse" class="pill js-prefetch-link" data-cta-surface="hero_impulse_pill" style="text-decoration:none">🔥 Money, Love &amp; Scroll (37)</a>
-                        <a href="/portal/tools/wellness-lab.html?mood=new5" class="pill js-prefetch-link" data-cta-surface="hero_new5_pill" style="text-decoration:none">✨ Dec 2026 New 5</a>
-                        <a href="/portal/tools/wellness-lab.html" class="pill js-prefetch-link" data-cta-surface="hero_wellness_lab_pill" style="text-decoration:none">🧭 225 Wellness Labs</a>
-                        <a href="/stress-check/" class="pill js-prefetch-link" data-cta-surface="hero_stress_pill" style="text-decoration:none">Stress Check</a>
-                        <a href="/portal/tests/" class="pill js-prefetch-link" data-cta-surface="hero_tests_pill" data-i18n="header.eq_cta_tests" style="text-decoration:none">Browse All Tests</a>
-                        <a href="/portal/mbti/" class="pill js-prefetch-link" data-cta-surface="hero_mbti_pill" data-i18n="hubs.mbti" style="text-decoration:none">MBTI Compatibility</a>
-                    </div>
-                    <div class="hero-winners" aria-label="Recommended starting points">
-                        <a href="/portal/tools/wellness-lab.html?mood=new5" class="hero-winner-card js-prefetch-link" data-winner-id="new5" data-cta-surface="hero_new5_primary" style="--winner-glow:rgba(56,189,248,0.28);--winner-border:#38bdf8">
-                            <span class="hero-winner-art"><img src="/portal/img/art/brand-hero.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
-                            <span class="hero-winner-badge">✨ NEW 5</span>
-                            <span class="hero-winner-name">Dec 2026 New Labs</span>
-                            <span class="hero-winner-desc">AI fatigue, subscription calm &amp; capacity gauge</span>
-                            <span class="hero-winner-meta">5 New Tools</span>
-                        </a>
-                        <a href="/portal/tools/wellness-lab.html" class="hero-winner-card js-prefetch-link" data-winner-id="labs225" data-cta-surface="hero_labs225_primary" style="--winner-glow:rgba(245,158,11,0.24);--winner-border:#f59e0b">
-                            <span class="hero-winner-art"><img src="/portal/img/art/wellness-labs.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
-                            <span class="hero-winner-badge">🧭 225 LABS</span>
-                            <span class="hero-winner-name">225 Wellness Labs</span>
-                            <span class="hero-winner-desc">Money, Love, AI burnout &amp; circadian resets</span>
-                            <span class="hero-winner-meta">12 Langs · Local</span>
-                        </a>
-                        <a href="/animal-personality/" class="hero-winner-card js-prefetch-link" data-app="animal-personality" data-cta-surface="hero_animal_primary" style="--winner-glow:rgba(34,197,94,0.22);--winner-border:#22c55e">
-                            <span class="hero-winner-art"><img src="/portal/img/art/personality-test.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
-                            <span class="hero-winner-badge">Hot</span>
-                            <span class="hero-winner-name">Animal Personality</span>
-                            <span class="hero-winner-desc">Shareable personality match</span>
-                            <span class="hero-winner-meta">Test</span>
-                        </a>
-                        <a href="/hsp-test/" class="hero-winner-card js-prefetch-link" data-app="hsp-test" data-cta-surface="hero_hsp_primary" style="--winner-glow:rgba(124,58,237,0.24);--winner-border:#7c3aed">
-                            <span class="hero-winner-art"><img src="/portal/img/art/hsp-test.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
-                            <span class="hero-winner-badge">HSP</span>
-                            <span class="hero-winner-name">HSP Test</span>
-                            <span class="hero-winner-desc">High-sensitivity self-check</span>
-                            <span class="hero-winner-meta">Test</span>
-                        </a>
-                        <a href="/future-self/" class="hero-winner-card js-prefetch-link" data-app="future-self" data-cta-surface="hero_future_primary" style="--winner-glow:rgba(99,102,241,0.24);--winner-border:#6366f1">
-                            <span class="hero-winner-art"><img src="/portal/img/art/brain-type.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
-                            <span class="hero-winner-badge">Path</span>
-                            <span class="hero-winner-name">Future Self</span>
-                            <span class="hero-winner-desc">Explore future priorities</span>
-                            <span class="hero-winner-meta">Test</span>
-                        </a>
-                        <a href="/stress-check/" class="hero-winner-card js-prefetch-link" data-app="stress-check" data-cta-surface="hero_stress_primary" style="--winner-glow:rgba(239,68,68,0.24);--winner-border:#ef4444">
-                            <span class="hero-winner-art"><img src="/portal/img/art/stress-check.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
-                            <span class="hero-winner-badge">Stress</span>
-                            <span class="hero-winner-name">Stress Check</span>
-                            <span class="hero-winner-desc">5-axis stress &amp; burnout self-check</span>
-                            <span class="hero-winner-meta">Test</span>
-                        </a>
-                    </div>
-                </div>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark/light mode" title="Theme toggle">🌙</button>
             </div>
         </header>
 
+        <!-- Airy Option D Portal Hero -->
+        <section class="portal-hero" aria-labelledby="portal-hero-title">
+            <div class="portal-hero-copy">
+                <h1 class="portal-hero-title" id="portal-hero-title">오늘 마음에 맞는<br>도구를 찾아볼까요?</h1>
+                <p class="portal-hero-subtitle">가입 없이 브라우저에서 바로 시작하는 심리테스트, 두뇌 게임, 225+ 웰니스 랩</p>
+                <div class="search-area">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <input type="text" id="search-input" data-i18n-placeholder="search.placeholder" placeholder="테스트, 게임, 웰니스 도구 검색..." autocomplete="off" aria-label="Search tools">
+                        <button id="search-clear" class="search-clear hidden" aria-label="Clear search">✕</button>
+                    </div>
+                </div>
+                <p class="portal-hero-meta">225+ 웰니스 랩 · 12개 언어 지원 · 100% 무료 · 모든 기록은 내 기기에만 저장</p>
+            </div>
+            <div class="portal-hero-visual" aria-hidden="true">
+                <img src="/portal/img/d/hero.svg" alt="" width="440" height="297" decoding="async">
+            </div>
+        </section>
+
+        <!-- 3 Pastel Starting Cards (Matches Main Home) -->
+        <section class="portal-start-section" aria-labelledby="portal-start-heading">
+            <div class="portal-section-head">
+                <h2 class="portal-section-title" id="portal-start-heading">어디서부터 시작할까요?</h2>
+                <a href="/portal/tools/wellness-lab.html" class="portal-section-more js-prefetch-link" data-cta-surface="hero_wellness_lab_pill">225개 웰니스 랩 전체 ↗</a>
+            </div>
+            <div class="portal-start-grid">
+                <a href="/stress-check/" class="portal-start-card js-prefetch-link" data-app="stress-check" data-cta-surface="hero_stress_primary" style="--card-bg:var(--d-lavender)">
+                    <span class="portal-start-art"><img src="/portal/img/d/hsp.svg" alt="" width="116" height="106" decoding="async"></span>
+                    <span class="portal-start-footer">
+                        <span class="portal-start-text">
+                            <strong class="portal-start-name">스트레스 레벨 체크</strong>
+                            <span class="portal-start-desc">15문항 · 약 3분, 지금 나를 지치게 하는 순간</span>
+                        </span>
+                        <span class="portal-start-arrow" aria-hidden="true">↗</span>
+                    </span>
+                </a>
+                <a href="/portal/tools/wellness-lab.html" class="portal-start-card js-prefetch-link" data-winner-id="labs225" data-cta-surface="hero_labs225_primary" style="--card-bg:var(--d-mint)">
+                    <span class="portal-start-art"><img src="/portal/img/d/timer.svg" alt="" width="116" height="106" decoding="async"></span>
+                    <span class="portal-start-footer">
+                        <span class="portal-start-text">
+                            <strong class="portal-start-name">225 멘탈 웰니스 랩</strong>
+                            <span class="portal-start-desc">수면·번아웃·집중·소비 루틴 로컬 도구 모음</span>
+                        </span>
+                        <span class="portal-start-arrow" aria-hidden="true">↗</span>
+                    </span>
+                </a>
+                <a href="/hsp-test/" class="portal-start-card js-prefetch-link" data-app="hsp-test" data-cta-surface="hero_hsp_primary" style="--card-bg:var(--d-peach)">
+                    <span class="portal-start-art"><img src="/portal/img/d/love.svg" alt="" width="116" height="106" decoding="async"></span>
+                    <span class="portal-start-footer">
+                        <span class="portal-start-text">
+                            <strong class="portal-start-name">HSP 감각 민감도 체크</strong>
+                            <span class="portal-start-desc">소리와 빛, 일상의 자극에 대한 나의 반응</span>
+                        </span>
+                        <span class="portal-start-arrow" aria-hidden="true">↗</span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Primary Discovery Catalog (Filter -> Count -> Results -> Load More) -->
+        <section class="portal-discovery-section" aria-labelledby="portal-catalog-heading">
+            <div class="portal-discovery-head">
+                <h2 class="portal-section-title" id="portal-catalog-heading" data-i18n="filter.all">전체 도구 둘러보기</h2>
+                <div class="sort-filter-wrapper" aria-label="Sort options">
+                    <button class="sort-btn active" data-sort="popularity">
+                        <span class="sort-icon">📊</span>
+                        <span class="sort-label" data-i18n="sort.popular">Popular</span>
+                    </button>
+                    <button class="sort-btn" data-sort="latest">
+                        <span class="sort-icon">🕐</span>
+                        <span class="sort-label" data-i18n="sort.latest">Latest</span>
+                    </button>
+                    <button class="sort-btn" data-sort="name">
+                        <span class="sort-icon">🔤</span>
+                        <span class="sort-label" data-i18n="sort.name">Name</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="category-filter-wrapper" aria-label="Category filter">
+                <button class="category-scroll-btn category-scroll-left hidden" id="scroll-left" aria-label="Scroll categories left">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <nav class="category-filter" id="category-filter">
+                    <button class="cat-btn active" data-category="all"><span class="cat-label" data-i18n="filter.all">All</span></button>
+                    <button class="cat-btn" data-category="test"><span class="cat-label" data-i18n="filter.test">Personality</span></button>
+                    <button class="cat-btn" data-category="wellness"><span class="cat-label" data-i18n="filter.wellness">Wellness</span></button>
+                    <button class="cat-btn" data-category="brain"><span class="cat-label" data-i18n="filter.brain">Brain Training</span></button>
+                    <button class="cat-btn" data-category="game"><span class="cat-label" data-i18n="filter.game">Games</span></button>
+                    <button class="cat-btn" data-category="tool"><span class="cat-label" data-i18n="filter.tool">Calculators</span></button>
+                    <button class="cat-btn" data-category="fortune"><span class="cat-label" data-i18n="filter.fortune">Fortune</span></button>
+                    <button class="cat-btn" data-category="dev"><span class="cat-label" data-i18n="filter.dev">Developer</span></button>
+                </nav>
+                <button class="category-scroll-btn category-scroll-right hidden" id="scroll-right" aria-label="Scroll categories right">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+            </div>
+
+            <!-- Personalized Section (dynamic - shown for returning users) -->
+            <section class="personalized-section hidden" id="personalized-section">
+                <div class="personalized-greeting" id="personalized-greeting"></div>
+                <div class="personalized-block" id="recent-block">
+                    <h3 class="personalized-label" id="recent-label"></h3>
+                    <div class="personalized-scroll" id="recent-apps"></div>
+                </div>
+                <div class="personalized-block" id="recommend-block">
+                    <h3 class="personalized-label" id="recommend-label"></h3>
+                    <div class="personalized-scroll" id="recommend-apps"></div>
+                </div>
+            </section>
+
+            <!-- Featured Apps Section -->
+            <section class="featured-section hidden" id="featured-section">
+                <div class="featured-header">
+                    <h2 class="featured-title" data-i18n="featured.title">인기 추천</h2>
+                    <p class="featured-subtitle" data-i18n="featured.subtitle">지금 가장 많이 찾는 도구</p>
+                </div>
+                <div class="featured-grid" id="featured-grid"></div>
+            </section>
+
+            <!-- App Cards Grid -->
+            <main id="app-grid"></main>
+
+            <!-- Empty State -->
+            <div class="empty-state hidden" id="empty-state">
+                <div class="empty-icon" aria-label="Magnifying glass icon">🔍</div>
+                <p data-i18n="search.empty">검색 결과가 없습니다</p>
+                <button class="reset-btn" id="reset-search" data-i18n="search.reset">전체 보기</button>
+            </div>
+        </section>
+
+        <!-- Curated Secondary Sections (Below Main Catalog) -->
         <section class="country-content-rail" id="country-content-rail" data-country-surface="portal_home" aria-label="Popular content in your region"></section>
 
         <section class="whats-new-section seasonal-spotlight" id="seasonal-spotlight-section" aria-labelledby="seasonal-spotlight-title">
@@ -495,114 +570,9 @@
             </div>
         </section>
 
-        <!-- Search Bar -->
-        <div class="search-area">
-            <div class="search-box">
-                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <path d="m21 21-4.35-4.35"></path>
-                </svg>
-                <input type="text" id="search-input" data-i18n-placeholder="search.placeholder" placeholder="도구 검색..." autocomplete="off" aria-label="Search tools">
-                <button id="search-clear" class="search-clear hidden" aria-label="Clear search">✕</button>
-            </div>
-        </div>
-
-        <!-- Sort Filter -->
-        <div class="sort-filter-wrapper" aria-label="Sort options">
-            <button class="sort-btn active" data-sort="popularity">
-                <span class="sort-icon">📊</span>
-                <span class="sort-label" data-i18n="sort.popular">Popular</span>
-            </button>
-            <button class="sort-btn" data-sort="latest">
-                <span class="sort-icon">🕐</span>
-                <span class="sort-label" data-i18n="sort.latest">Latest</span>
-            </button>
-            <button class="sort-btn" data-sort="name">
-                <span class="sort-icon">🔤</span>
-                <span class="sort-label" data-i18n="sort.name">Name</span>
-            </button>
-        </div>
-
-        <!-- Category Filter (Horizontal Scrollable) -->
-        <div class="category-filter-wrapper" aria-label="Category filter">
-            <button class="category-scroll-btn category-scroll-left hidden" id="scroll-left" aria-label="Scroll categories left">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="15 18 9 12 15 6"></polyline>
-                </svg>
-            </button>
-            <nav class="category-filter" id="category-filter">
-                <button class="cat-btn active" data-category="all">
-                    <span class="cat-icon">🏠</span>
-                    <span class="cat-label" data-i18n="filter.all">All</span>
-                </button>
-                <button class="cat-btn" data-category="game">
-                    <span class="cat-icon">🎮</span>
-                    <span class="cat-label" data-i18n="filter.game">Games</span>
-                </button>
-                <button class="cat-btn" data-category="brain">
-                    <span class="cat-icon">🧠</span>
-                    <span class="cat-label" data-i18n="filter.brain">Brain Training</span>
-                </button>
-                <button class="cat-btn" data-category="test">
-                    <span class="cat-icon">🔮</span>
-                    <span class="cat-label" data-i18n="filter.test">Personality</span>
-                </button>
-                <button class="cat-btn" data-category="fortune">
-                    <span class="cat-icon">✨</span>
-                    <span class="cat-label" data-i18n="filter.fortune">Fortune</span>
-                </button>
-                <button class="cat-btn" data-category="tool">
-                    <span class="cat-icon">🧮</span>
-                    <span class="cat-label" data-i18n="filter.tool">Calculators</span>
-                </button>
-                <button class="cat-btn" data-category="wellness">
-                    <span class="cat-icon">🧘</span>
-                    <span class="cat-label" data-i18n="filter.wellness">Wellness</span>
-                </button>
-                <button class="cat-btn" data-category="dev">
-                    <span class="cat-icon">💻</span>
-                    <span class="cat-label" data-i18n="filter.dev">Developer</span>
-                </button>
-            </nav>
-            <button class="category-scroll-btn category-scroll-right hidden" id="scroll-right" aria-label="Scroll categories right">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="9 18 15 12 9 6"></polyline>
-                </svg>
-            </button>
-        </div>
-
-        <!-- Personalized Section (dynamic - shown for returning users) -->
-        <section class="personalized-section hidden" id="personalized-section">
-            <div class="personalized-greeting" id="personalized-greeting"></div>
-            <div class="personalized-block" id="recent-block">
-                <h3 class="personalized-label" id="recent-label"></h3>
-                <div class="personalized-scroll" id="recent-apps"></div>
-            </div>
-            <div class="personalized-block" id="recommend-block">
-                <h3 class="personalized-label" id="recommend-label"></h3>
-                <div class="personalized-scroll" id="recommend-apps"></div>
-            </div>
-        </section>
-
-        <!-- Featured Apps Section -->
-        <section class="featured-section hidden" id="featured-section">
-            <div class="featured-header">
-                <h2 class="featured-title" data-i18n="featured.title"><span aria-label="Star icon">⭐</span> 인기 추천</h2>
-                <p class="featured-subtitle" data-i18n="featured.subtitle">지금 가장 핫한 앱</p>
-            </div>
-            <div class="featured-grid" id="featured-grid">
-                <!-- Featured cards will be rendered by JavaScript -->
-            </div>
-        </section>
-
-        <!-- App Cards Grid with Category Sections -->
-        <main id="app-grid">
-            <!-- Category sections will be rendered by JavaScript -->
-        </main>
-
-        <!-- Static App Directory for users and crawlers -->
+        <!-- Static App Directory for users and crawlers (Collapsed by default for clean visual rhythm) -->
         <section class="app-directory-seo" id="portal-toc-directory" aria-labelledby="app-directory-title">
-            <details open>
+            <details>
                 <summary>
                     <div class="toc-summary-header">
                         <span class="toc-pill-badge" id="app-directory-title">✨ CATALOG &amp; DIRECTORY</span>
@@ -1000,13 +970,6 @@
                 </div>
             </details>
         </section>
-
-        <!-- Empty State -->
-        <div class="empty-state hidden" id="empty-state">
-            <div class="empty-icon" aria-label="Magnifying glass icon">🔍</div>
-            <p data-i18n="search.empty">검색 결과가 없습니다</p>
-            <button class="reset-btn" id="reset-search" data-i18n="search.reset">전체 보기</button>
-        </div>
 
         <!-- Stats Section -->
         <section class="stats-section">
@@ -2357,7 +2320,7 @@
     <script src="js/i18n.js?v=20260830a" defer></script>
     <script src="js/app-data.js?v=20260830a" defer></script>
     <script src="js/personalize.js" defer></script>
-    <script src="js/app.js?v=20260707-langlinks" defer></script>
+    <script src="js/app.js?v=20261218-d" defer></script>
 
     <!-- Show main content once CSS is loaded (prevent FOUC) -->
     <script>
