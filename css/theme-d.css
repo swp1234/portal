@@ -459,15 +459,15 @@ html[data-dopabrain-theme="d"] .hero {
     border-bottom-color: #E4E1D8 !important;
 }
 
-html[data-dopabrain-theme="d"] header nav a,
-html[data-dopabrain-theme="d"] nav a {
+html[data-dopabrain-theme="d"] header nav a:not(.bm-d-brand):not(.bm-d-nav-link):not(.wl-brand-link):not(.portal-nav-link),
+html[data-dopabrain-theme="d"] nav:not(.breadcrumb):not(.bm-d-nav) a:not(.wl-brand-link):not(.portal-nav-link) {
     background: #FFFFFF !important;
     border-color: #E4E1D8 !important;
     color: #242039 !important;
 }
 
-html[data-dopabrain-theme="d"] header nav a:hover,
-html[data-dopabrain-theme="d"] nav a:hover {
+html[data-dopabrain-theme="d"] header nav a:not(.bm-d-brand):not(.bm-d-nav-link):not(.wl-brand-link):not(.portal-nav-link):hover,
+html[data-dopabrain-theme="d"] nav:not(.breadcrumb):not(.bm-d-nav) a:not(.wl-brand-link):not(.portal-nav-link):hover {
     background: #EFEAF9 !important;
     border-color: #6242AD !important;
     color: #6242AD !important;
@@ -807,4 +807,30 @@ html[data-dopabrain-theme="d"] .cp-name {
 
 html[data-dopabrain-theme="d"] .cp-desc {
     color: #5C586A !important;
+}
+
+/* Viral Challenge Dock (Option D Lavender Card across Labs & Apps) */
+html[data-dopabrain-theme="d"] .db-vc-dock {
+    background: #F5F2FC !important;
+    border: 1px solid #DFD6F4 !important;
+    border-radius: 22px !important;
+    color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] .db-vc-kicker {
+    color: #6242AD !important;
+}
+html[data-dopabrain-theme="d"] .db-vc-title,
+html[data-dopabrain-theme="d"] .db-vc-dock strong {
+    color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] .db-vc-btn {
+    background: #FFFFFF !important;
+    border: 1.5px solid #D8D4C9 !important;
+    color: #242039 !important;
+    border-radius: 999px !important;
+}
+html[data-dopabrain-theme="d"] .db-vc-btn.is-primary {
+    background: #6242AD !important;
+    border-color: #6242AD !important;
+    color: #FFFFFF !important;
 }

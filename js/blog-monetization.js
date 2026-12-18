@@ -1665,7 +1665,161 @@
         headings[0].parentNode.insertBefore(nav, headings[0]);
     }
 
+    var BLOG_NAV_I18N = {
+        ko: { guides: '가이드', tools: '전체 도구 ↗', homeAria: 'DopaBrain 홈' },
+        en: { guides: 'Guides', tools: 'All tools ↗', homeAria: 'DopaBrain Home' },
+        zh: { guides: '指南', tools: '全部工具 ↗', homeAria: 'DopaBrain 首页' },
+        ja: { guides: 'ガイド', tools: 'すべてのツール ↗', homeAria: 'DopaBrain ホーム' },
+        es: { guides: 'Guías', tools: 'Herramientas ↗', homeAria: 'Inicio DopaBrain' },
+        pt: { guides: 'Guias', tools: 'Ferramentas ↗', homeAria: 'Início DopaBrain' },
+        de: { guides: 'Ratgeber', tools: 'Alle Tools ↗', homeAria: 'DopaBrain Startseite' },
+        fr: { guides: 'Guides', tools: 'Tous les outils ↗', homeAria: 'Accueil DopaBrain' },
+        id: { guides: 'Panduan', tools: 'Semua alat ↗', homeAria: 'Beranda DopaBrain' },
+        tr: { guides: 'Rehberler', tools: 'Tüm araçlar ↗', homeAria: 'DopaBrain Ana Sayfa' },
+        hi: { guides: 'गाइड', tools: 'सभी टूल ↗', homeAria: 'DopaBrain होम' },
+        ru: { guides: 'Гайды', tools: 'Все инструменты ↗', homeAria: 'Главная DopaBrain' }
+    };
+
+    function ensureOptionDFonts() {
+        try {
+            if (document.querySelector('link[href*="Noto+Sans+KR"]')) return;
+            var link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap';
+            document.head.appendChild(link);
+        } catch (e) {}
+    }
+
+    function initBlogOptionDShell() {
+        var path = window.location.pathname || '';
+        if (path.indexOf('/portal/blog/') !== 0) return;
+
+        var isArticle = /^\/portal\/blog\/(?:[a-z]{2}\/)?[^\/]+\.html$/i.test(path) && !/\/index\.html$/i.test(path);
+        document.documentElement.classList.add('bm-blog-d');
+        document.documentElement.classList.add(isArticle ? 'bm-blog-article' : 'bm-blog-hub');
+        if (!document.documentElement.getAttribute('data-dopabrain-theme')) {
+            document.documentElement.setAttribute('data-dopabrain-theme', 'd');
+        }
+        ensureOptionDFonts();
+
+        if (!isArticle) return;
+
+        var loc = getLocale();
+        var navCopy = BLOG_NAV_I18N[loc] || BLOG_NAV_I18N.en;
+
+        if (!document.querySelector('.bm-d-header')) {
+            var header = document.createElement('header');
+            header.className = 'bm-d-header';
+            header.setAttribute('role', 'banner');
+            var inner = document.createElement('div');
+            inner.className = 'bm-d-header-inner';
+
+            var brand = document.createElement('a');
+            brand.className = 'bm-d-brand';
+            brand.href = '/?lang=' + encodeURIComponent(loc);
+            brand.setAttribute('aria-label', navCopy.homeAria);
+            var img = document.createElement('img');
+            img.src = '/portal/img/d/logo.svg';
+            img.alt = '';
+            img.width = 30;
+            img.height = 30;
+            img.decoding = 'async';
+            var brandText = document.createElement('span');
+            brandText.textContent = 'DopaBrain';
+            brand.appendChild(img);
+            brand.appendChild(brandText);
+
+            var nav = document.createElement('nav');
+            nav.className = 'bm-d-nav';
+            nav.setAttribute('aria-label', 'DopaBrain navigation');
+
+            var guidesLink = document.createElement('a');
+            guidesLink.className = 'bm-d-nav-link';
+            guidesLink.href = '/portal/blog/' + encodeURIComponent(loc) + '/';
+            guidesLink.textContent = navCopy.guides;
+
+            var toolsLink = document.createElement('a');
+            toolsLink.className = 'bm-d-nav-cta';
+            toolsLink.href = '/portal/?lang=' + encodeURIComponent(loc);
+            toolsLink.textContent = navCopy.tools;
+
+            nav.appendChild(guidesLink);
+            nav.appendChild(toolsLink);
+            inner.appendChild(brand);
+            inner.appendChild(nav);
+            header.appendChild(inner);
+
+            var skip = document.body.querySelector('.skip-link');
+            if (skip && skip.parentNode === document.body) {
+                skip.parentNode.insertBefore(header, skip.nextSibling);
+            } else {
+                document.body.insertBefore(header, document.body.firstChild);
+            }
+        }
+
+        var article = document.querySelector('article#main-content, article, #main-content');
+        if (article) {
+            var anchor = article.querySelector('.meta') || article.querySelector('h1');
+            var kt = document.querySelector('.bm-key-takeaways');
+            var rail = document.querySelector('.indexing-quick-rail');
+            if (anchor && anchor.parentNode) {
+                var cursor = anchor;
+                if (kt && !article.contains(kt)) {
+                    anchor.parentNode.insertBefore(kt, cursor.nextSibling);
+                    cursor = kt;
+                }
+                if (rail && !article.contains(rail)) {
+                    anchor.parentNode.insertBefore(rail, cursor.nextSibling);
+                }
+            }
+        }
+    }
+
+    function initToolBrandHeader() {
+        var path = window.location.pathname || '';
+        if (path.indexOf('/portal/tools/') !== 0) return;
+        if (!document.documentElement.getAttribute('data-dopabrain-theme')) {
+            document.documentElement.setAttribute('data-dopabrain-theme', 'd');
+        }
+        ensureOptionDFonts();
+
+        var topNav = document.querySelector('header.hero .top-nav');
+        if (!topNav || topNav.querySelector('.wl-brand-link')) return;
+
+        var loc = getLocale();
+        var navCopy = BLOG_NAV_I18N[loc] || BLOG_NAV_I18N.en;
+        var backLink = topNav.querySelector('#backLink');
+        if (!backLink) return;
+
+        var leftGroup = document.createElement('div');
+        leftGroup.className = 'wl-nav-left';
+
+        var brand = document.createElement('a');
+        brand.className = 'wl-brand-link';
+        brand.href = '/?lang=' + encodeURIComponent(loc);
+        brand.setAttribute('aria-label', navCopy.homeAria);
+
+        var img = document.createElement('img');
+        img.src = '/portal/img/d/logo.svg';
+        img.alt = '';
+        img.width = 28;
+        img.height = 28;
+        img.decoding = 'async';
+
+        var label = document.createElement('span');
+        label.textContent = 'DopaBrain';
+
+        brand.appendChild(img);
+        brand.appendChild(label);
+
+        topNav.insertBefore(leftGroup, backLink);
+        leftGroup.appendChild(brand);
+        leftGroup.appendChild(backLink);
+    }
+
     function boot() {
+        initBlogOptionDShell();
+        initToolBrandHeader();
         initReadingProgressAndToc();
         initCuratedCard();
         initStickyCta();
