@@ -4,13 +4,20 @@
 (function() {
     'use strict';
 
-    var VERSION = '2026-12-10-universal-bot-and-direct-bounce-guard';
+    var VERSION = '2026-12-20-interaction-gated-direct-desktop-shield';
     var SCAN_GUARD_DELAY_MS = 8000;
     var DIRECT_BLOG_DELAY_MS = 3000;
     var DIRECT_TOOLS_DELAY_MS = 3000;
     var DIRECT_DESKTOP_DELAY_MS = 6000;
     var DIRECT_MOBILE_DELAY_MS = 2500;
-    var SPAM_REFERRER_HOSTS = ['aocr.org', 'gipkd.com', 'serpcraft.online', 'scriblihelp.com'];
+    var SPAM_REFERRER_HOSTS = [
+        'aocr.org',
+        'gipkd.com',
+        'serpcraft.online',
+        'scriblihelp.com',
+        'whatif-youknew.com',
+        'uplinke-seo-experts.za.com'
+    ];
     var CLIENT_ID = 'ca-pub-3600813755953882';
     var ADSENSE_SRC = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + CLIENT_ID;
     var startedAt = Date.now();
@@ -249,57 +256,79 @@
         return;
     }
 
+    function hasRealTouchHardware() {
+        try {
+            return (navigator && typeof navigator.maxTouchPoints === 'number' && navigator.maxTouchPoints > 0) ||
+                (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function bindDirectInteractionGate(prefix, allowMouseMove) {
+        ['scroll', 'click', 'keydown', 'touchstart', 'pointerdown'].forEach(function(evtName) {
+            document.addEventListener(evtName, function() {
+                requestAdsense(prefix + '_interaction_' + evtName);
+            }, { once: true, passive: true });
+        });
+
+        if (allowMouseMove) {
+            var firstMoveAt = 0;
+            function onMouseMove() {
+                var now = Date.now();
+                if (!firstMoveAt) {
+                    firstMoveAt = now;
+                    return;
+                }
+                if (now - firstMoveAt >= 150) {
+                    document.removeEventListener('mousemove', onMouseMove);
+                    requestAdsense(prefix + '_interaction_mousemove');
+                }
+            }
+            document.addEventListener('mousemove', onMouseMove, { passive: true });
+        }
+    }
+
     if (isScanRisk()) {
         window.__dopabrainAdsenseLoadState.delayed = true;
         window.__dopabrainAdsenseLoadState.delayReason = 'sg_desktop_direct_blog';
-
-        document.addEventListener('click', function() {
-            requestAdsense('engagement_click');
-        }, { once: true, passive: true });
-        document.addEventListener('keydown', function() {
-            requestAdsense('engagement_key');
-        }, { once: true, passive: true });
-        document.addEventListener('touchstart', function() {
-            requestAdsense('engagement_touch');
-        }, { once: true, passive: true });
-
-        window.setTimeout(function() {
-            requestWhenVisible('delayed_visible_8000');
-        }, SCAN_GUARD_DELAY_MS);
+        bindDirectInteractionGate('sg_scan', false);
         return;
     }
 
     if (isDirectBlogBounceRisk()) {
-        var blogDelayMs = getDeviceType() === 'desktop' ? DIRECT_DESKTOP_DELAY_MS : DIRECT_BLOG_DELAY_MS;
+        var isBlogDesktop = getDeviceType() === 'desktop';
+        var blogDelayMs = isBlogDesktop ? DIRECT_DESKTOP_DELAY_MS : DIRECT_BLOG_DELAY_MS;
         window.__dopabrainAdsenseLoadState.delayed = true;
-        window.__dopabrainAdsenseLoadState.delayReason = 'direct_blog_bounce_guard';
+        window.__dopabrainAdsenseLoadState.delayReason = isBlogDesktop
+            ? 'direct_blog_desktop_interaction_gate'
+            : 'direct_blog_bounce_guard';
 
-        ['scroll', 'click', 'keydown', 'touchstart', 'pointerdown'].forEach(function(evtName) {
-            document.addEventListener(evtName, function() {
-                requestAdsense('direct_blog_interaction_' + evtName);
-            }, { once: true, passive: true });
-        });
+        bindDirectInteractionGate('direct_blog', isBlogDesktop);
 
-        window.setTimeout(function() {
-            requestWhenVisible('direct_blog_visible_' + blogDelayMs);
-        }, blogDelayMs);
+        if (!isBlogDesktop && hasRealTouchHardware()) {
+            window.setTimeout(function() {
+                requestWhenVisible('direct_blog_visible_' + blogDelayMs);
+            }, blogDelayMs);
+        }
         return;
     }
 
     if (isDirectToolsBounceRisk()) {
-        var toolsDelayMs = getDeviceType() === 'desktop' ? DIRECT_DESKTOP_DELAY_MS : DIRECT_TOOLS_DELAY_MS;
+        var isToolsDesktop = getDeviceType() === 'desktop';
+        var toolsDelayMs = isToolsDesktop ? DIRECT_DESKTOP_DELAY_MS : DIRECT_TOOLS_DELAY_MS;
         window.__dopabrainAdsenseLoadState.delayed = true;
-        window.__dopabrainAdsenseLoadState.delayReason = 'direct_tools_bounce_guard';
+        window.__dopabrainAdsenseLoadState.delayReason = isToolsDesktop
+            ? 'direct_tools_desktop_interaction_gate'
+            : 'direct_tools_bounce_guard';
 
-        ['scroll', 'click', 'keydown', 'touchstart', 'pointerdown'].forEach(function(evtName) {
-            document.addEventListener(evtName, function() {
-                requestAdsense('direct_tools_interaction_' + evtName);
-            }, { once: true, passive: true });
-        });
+        bindDirectInteractionGate('direct_tools', isToolsDesktop);
 
-        window.setTimeout(function() {
-            requestWhenVisible('direct_tools_visible_' + toolsDelayMs);
-        }, toolsDelayMs);
+        if (!isToolsDesktop && hasRealTouchHardware()) {
+            window.setTimeout(function() {
+                requestWhenVisible('direct_tools_visible_' + toolsDelayMs);
+            }, toolsDelayMs);
+        }
         return;
     }
 
@@ -308,17 +337,17 @@
         var appDelayMs = isDesktopDirect ? DIRECT_DESKTOP_DELAY_MS : DIRECT_MOBILE_DELAY_MS;
         var prefix = isDesktopDirect ? 'direct_desktop' : 'direct_mobile';
         window.__dopabrainAdsenseLoadState.delayed = true;
-        window.__dopabrainAdsenseLoadState.delayReason = prefix + '_bounce_guard';
+        window.__dopabrainAdsenseLoadState.delayReason = isDesktopDirect
+            ? 'direct_desktop_interaction_gate'
+            : 'direct_mobile_bounce_guard';
 
-        ['scroll', 'click', 'keydown', 'touchstart', 'pointerdown'].forEach(function(evtName) {
-            document.addEventListener(evtName, function() {
-                requestAdsense(prefix + '_interaction_' + evtName);
-            }, { once: true, passive: true });
-        });
+        bindDirectInteractionGate(prefix, isDesktopDirect);
 
-        window.setTimeout(function() {
-            requestWhenVisible(prefix + '_visible_' + appDelayMs);
-        }, appDelayMs);
+        if (!isDesktopDirect && hasRealTouchHardware()) {
+            window.setTimeout(function() {
+                requestWhenVisible(prefix + '_visible_' + appDelayMs);
+            }, appDelayMs);
+        }
         return;
     }
 
