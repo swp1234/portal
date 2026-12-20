@@ -252,6 +252,11 @@ html[data-dopabrain-theme="d"] .next-step-cta,
 html[data-dopabrain-theme="d"] .primary.analyze,
 html[data-dopabrain-theme="d"] .btn-story-card,
 html[data-dopabrain-theme="d"] .share-download,
+html[data-dopabrain-theme="d"] .btn-calculate,
+html[data-dopabrain-theme="d"] .cta-button,
+html[data-dopabrain-theme="d"] .bm-qc-cta,
+html[data-dopabrain-theme="d"] .bm-tool-bridge-cta,
+html[data-dopabrain-theme="d"] .bm-mid-jump-cta,
 html[data-dopabrain-theme="d"] .revenue-sticky-cta {
     background: #6242AD !important;
     border: none !important;
@@ -268,6 +273,11 @@ html[data-dopabrain-theme="d"] .btn-primary:hover,
 html[data-dopabrain-theme="d"] .retry-btn:hover,
 html[data-dopabrain-theme="d"] .btn-retake:hover,
 html[data-dopabrain-theme="d"] .cta-btn:hover,
+html[data-dopabrain-theme="d"] .cta-button:hover,
+html[data-dopabrain-theme="d"] .btn-calculate:hover,
+html[data-dopabrain-theme="d"] .bm-qc-cta:hover,
+html[data-dopabrain-theme="d"] .bm-tool-bridge-cta:hover,
+html[data-dopabrain-theme="d"] .bm-mid-jump-cta:hover,
 html[data-dopabrain-theme="d"] .next-step-cta:hover,
 html[data-dopabrain-theme="d"] .btn-story-card:hover {
     background: #503496 !important;
@@ -275,17 +285,50 @@ html[data-dopabrain-theme="d"] .btn-story-card:hover {
 }
 
 html[data-dopabrain-theme="d"] .cta-btn *,
+html[data-dopabrain-theme="d"] .cta-button *,
+html[data-dopabrain-theme="d"] .btn-calculate *,
+html[data-dopabrain-theme="d"] .bm-qc-cta *,
+html[data-dopabrain-theme="d"] .bm-tool-bridge-cta *,
+html[data-dopabrain-theme="d"] .bm-mid-jump-cta *,
 html[data-dopabrain-theme="d"] .primary-btn *,
 html[data-dopabrain-theme="d"] .btn-start *,
-html[data-dopabrain-theme="d"] .revenue-sticky-cta *,
+html[data-dopabrain-theme="d"] .revenue-sticky-cta *:not(.sticky-cta-action),
 html[data-dopabrain-theme="d"] .next-step-cta *,
 html[data-dopabrain-theme="d"] .btn-story-card * {
     color: #FFFFFF !important;
     -webkit-text-fill-color: #FFFFFF !important;
 }
 
+html[data-dopabrain-theme="d"] .revenue-sticky-cta .sticky-cta-action {
+    background: #FFFFFF !important;
+    color: #4D328E !important;
+    -webkit-text-fill-color: #4D328E !important;
+    font-weight: 800 !important;
+}
+
+html[data-dopabrain-theme="d"] .revenue-sticky-cta-wrap .revenue-sticky-cta {
+    background: #F5F2FC !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+    box-shadow: none !important;
+}
+html[data-dopabrain-theme="d"] .revenue-sticky-cta-wrap .revenue-sticky-cta *:not(.sticky-cta-action) {
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] .revenue-sticky-cta-wrap .revenue-sticky-copy span {
+    color: #5C586A !important;
+    -webkit-text-fill-color: #5C586A !important;
+}
+html[data-dopabrain-theme="d"] .revenue-sticky-cta-wrap .sticky-cta-action {
+    background: #6242AD !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
 /* Interactive Option / Time / Rank / Secondary Controls */
 html[data-dopabrain-theme="d"] .option-btn,
+html[data-dopabrain-theme="d"] button.option,
 html[data-dopabrain-theme="d"] .time-btn,
 html[data-dopabrain-theme="d"] .rank-item,
 html[data-dopabrain-theme="d"] .share-btn,
@@ -293,14 +336,37 @@ html[data-dopabrain-theme="d"] .share-copy,
 html[data-dopabrain-theme="d"] .secondary-btn,
 html[data-dopabrain-theme="d"] .btn-secondary,
 html[data-dopabrain-theme="d"] .ghost,
+html[data-dopabrain-theme="d"] a.related-link,
+html[data-dopabrain-theme="d"] .palworld-guide-link a,
 html[data-dopabrain-theme="d"] .related-links a {
     background: #FFFFFF !important;
     border: 1.5px solid #DFDCD3 !important;
     color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] button.option *,
+html[data-dopabrain-theme="d"] .palworld-guide-link a *,
+html[data-dopabrain-theme="d"] a.related-link * {
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+
+html[data-dopabrain-theme="d"] .palworld-guide-link a small {
+    color: #5C586A !important;
+    -webkit-text-fill-color: #5C586A !important;
+}
+
+html[data-dopabrain-theme="d"] .sources a {
+    color: #4D328E !important;
+    -webkit-text-fill-color: #4D328E !important;
 }
 
 html[data-dopabrain-theme="d"] .option-btn:hover,
 html[data-dopabrain-theme="d"] .option-btn.selected,
+html[data-dopabrain-theme="d"] button.option:hover,
+html[data-dopabrain-theme="d"] button.option.active,
+html[data-dopabrain-theme="d"] button.option[aria-pressed="true"],
 html[data-dopabrain-theme="d"] .time-btn:hover,
 html[data-dopabrain-theme="d"] .time-btn.selected,
 html[data-dopabrain-theme="d"] .rank-item:hover,
@@ -308,10 +374,12 @@ html[data-dopabrain-theme="d"] .share-btn:hover,
 html[data-dopabrain-theme="d"] .secondary-btn:hover,
 html[data-dopabrain-theme="d"] .btn-secondary:hover,
 html[data-dopabrain-theme="d"] .ghost:hover,
+html[data-dopabrain-theme="d"] a.related-link:hover,
 html[data-dopabrain-theme="d"] .related-links a:hover {
     background: #EFEAF9 !important;
     border-color: #6242AD !important;
     color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
 }
 
 /* HSP Mint & Peach Choice Buttons */
@@ -833,4 +901,40 @@ html[data-dopabrain-theme="d"] .db-vc-btn.is-primary {
     background: #6242AD !important;
     border-color: #6242AD !important;
     color: #FFFFFF !important;
+}
+
+/* White Noise, IQ Test & Shared Auxiliary Controls Contrast Guard */
+html[data-dopabrain-theme="d"] button.icon-button,
+html[data-dopabrain-theme="d"] #share-float button {
+    background: #FFFFFF !important;
+    border: 1.5px solid #DFDCD3 !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+    box-shadow: 0 6px 16px rgba(36, 32, 57, 0.08) !important;
+}
+html[data-dopabrain-theme="d"] .play-btn,
+html[data-dopabrain-theme="d"] .premium-btn,
+html[data-dopabrain-theme="d"] .timer-btn.active,
+html[data-dopabrain-theme="d"] button[id*="story"],
+html[data-dopabrain-theme="d"] button[id*="share"],
+html[data-dopabrain-theme="d"] button[id*="Share"],
+html[data-dopabrain-theme="d"] #share-btn {
+    background: #6242AD !important;
+    border-color: #6242AD !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+html[data-dopabrain-theme="d"] .play-btn *,
+html[data-dopabrain-theme="d"] .premium-btn *,
+html[data-dopabrain-theme="d"] .timer-btn.active * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+html[data-dopabrain-theme="d"] a.promo-link {
+    background: #EFEAF9 !important;
+    border: 1px solid #DFD6F4 !important;
+    color: #4D328E !important;
+    -webkit-text-fill-color: #4D328E !important;
+    padding: 8px 14px !important;
+    border-radius: 999px !important;
 }

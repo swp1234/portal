@@ -1437,3 +1437,39 @@ body {
         gap: 8px !important;
     }
 }
+
+/* Featured Guide TOC Links (Option D High-Contrast Light) */
+.toc-list a {
+    background: #FFFFFF !important;
+    border: 1px solid #E8E5DC !important;
+    border-radius: 14px !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+.toc-list a:hover {
+    background: #EFEAF9 !important;
+    border-color: #6242AD !important;
+    color: #4D328E !important;
+    -webkit-text-fill-color: #4D328E !important;
+}
+.toc-list .toc-link-title {
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+    font-weight: 600 !important;
+}
+.toc-list .toc-badge {
+    background: #EFEAF9 !important;
+    color: #4D328E !important;
+    -webkit-text-fill-color: #4D328E !important;
+}
+.toc-list .toc-badge.hot {
+    background: #6242AD !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+.blog-filter.active {
+    background: #6242AD !important;
+    border-color: #6242AD !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}

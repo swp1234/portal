@@ -1867,3 +1867,118 @@ html.bm-blog-hub .lang-link:hover {
         padding: 18px 16px !important;
     }
 }
+
+/* Option D Native Light Polish for Inline Tool Bridges & Interactive Blog Screeners (FR/JP/KO/EN/DE top organic) */
+html.bm-blog-article .db-inline-tool-bridge {
+    max-width: 820px !important;
+    margin: 26px auto !important;
+    padding: 22px 20px !important;
+    border-radius: 22px !important;
+    background: linear-gradient(135deg, #F5F2FC 0%, #EEF6F2 100%) !important;
+    border: 1px solid #DFD6F4 !important;
+    box-shadow: 0 8px 24px rgba(36, 32, 57, 0.05) !important;
+    color: #242039 !important;
+}
+html.bm-blog-article .db-inline-tool-bridge > p {
+    color: #6242AD !important;
+    font-weight: 800 !important;
+}
+html.bm-blog-article .db-inline-tool-bridge > h3 {
+    color: #242039 !important;
+    font-weight: 800 !important;
+}
+html.bm-blog-article .db-inline-tool-bridge a {
+    background: #FFFFFF !important;
+    border: 1px solid #DCD7E8 !important;
+    border-radius: 16px !important;
+    color: #242039 !important;
+    min-height: 48px !important;
+    box-shadow: 0 4px 12px rgba(36, 32, 57, 0.04) !important;
+    transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease !important;
+}
+html.bm-blog-article .db-inline-tool-bridge a:hover,
+html.bm-blog-article .db-inline-tool-bridge a:focus-visible {
+    border-color: #6242AD !important;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(98, 66, 173, 0.12) !important;
+    outline: 2px solid #6242AD !important;
+    outline-offset: 2px;
+}
+html.bm-blog-article .db-inline-tool-bridge a strong {
+    color: #4D328E !important;
+}
+html.bm-blog-article .db-inline-tool-bridge a span {
+    color: #5C586A !important;
+}
+
+html.bm-blog-article .interactive-screener-section {
+    max-width: 820px !important;
+    margin: 26px auto !important;
+    padding: 22px 20px !important;
+    border-radius: 22px !important;
+    background: #F5F2FC !important;
+    border: 1px solid #DFD6F4 !important;
+    box-shadow: 0 8px 24px rgba(36, 32, 57, 0.05) !important;
+    color: #242039 !important;
+}
+html.bm-blog-article .interactive-screener-section h3 {
+    color: #242039 !important;
+    font-weight: 800 !important;
+}
+html.bm-blog-article .interactive-screener-section p {
+    color: #5C586A !important;
+}
+html.bm-blog-article .interactive-screener-section .screener-btn {
+    background: #FFFFFF !important;
+    border: 1.5px solid #DCD7E8 !important;
+    border-radius: 14px !important;
+    color: #242039 !important;
+    min-height: 48px !important;
+    box-shadow: 0 3px 10px rgba(36, 32, 57, 0.04) !important;
+}
+html.bm-blog-article .interactive-screener-section .screener-btn:hover,
+html.bm-blog-article .interactive-screener-section .screener-btn:focus-visible,
+html.bm-blog-article .interactive-screener-section .screener-btn.active {
+    background: #EFEAF9 !important;
+    border-color: #6242AD !important;
+    color: #4D328E !important;
+    outline: 2px solid #6242AD !important;
+    outline-offset: 2px;
+}
+html.bm-blog-article .interactive-screener-section #screener-result {
+    background: #FFFFFF !important;
+    border: 1px solid #DFD6F4 !important;
+    border-left: 4px solid #6242AD !important;
+    border-radius: 14px !important;
+}
+html.bm-blog-article .interactive-screener-section #screener-feedback {
+    color: #242039 !important;
+}
+html.bm-blog-article .interactive-screener-section #screener-action {
+    background: #6242AD !important;
+    color: #FFFFFF !important;
+    border-radius: 999px !important;
+    min-height: 46px !important;
+    padding: 10px 20px !important;
+}
+html.bm-blog-article .interactive-screener-section #screener-action:hover {
+    background: #503496 !important;
+}
+
+/* Guarantee AAA white text on purple primary blog CTAs even when theme-d.css link rules apply */
+html.bm-blog-article a.bm-qc-cta,
+html.bm-blog-article a.bm-tool-bridge-cta,
+html.bm-blog-article a.bm-mid-jump-cta,
+html.bm-blog-article a.cta-button {
+    background: #6242AD !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+html.bm-blog-article a.bm-qc-cta:hover,
+html.bm-blog-article a.bm-tool-bridge-cta:hover,
+html.bm-blog-article a.bm-mid-jump-cta:hover,
+html.bm-blog-article a.cta-button:hover {
+    background: #503496 !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}

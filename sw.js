@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v77-rpm-bot-shield';
+const CACHE_NAME = 'dopabrain-portal-v78-blog-cro-d';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

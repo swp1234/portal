@@ -58,7 +58,7 @@
                 var link = document.createElement('link');
                 link.id = 'dopabrain-theme-d-css';
                 link.rel = 'stylesheet';
-                link.href = '/portal/css/theme-d.css?v=20261218';
+                link.href = '/portal/css/theme-d.css?v=20261221';
                 document.head.appendChild(link);
             }
 
