@@ -938,3 +938,159 @@ html[data-dopabrain-theme="d"] a.promo-link {
     padding: 8px 14px !important;
     border-radius: 999px !important;
 }
+
+/* Sitewide Option D Contrast Rescue across 49 Active Apps, 16 MBTI, 37 Impulse Labs & Hubs */
+html[data-dopabrain-theme="d"] .generate-btn,
+html[data-dopabrain-theme="d"] .copy-btn:not(.color-action-btn),
+html[data-dopabrain-theme="d"] .add-btn,
+html[data-dopabrain-theme="d"] .btn-story,
+html[data-dopabrain-theme="d"] #save-card-btn,
+html[data-dopabrain-theme="d"] #saveCardBtn,
+html[data-dopabrain-theme="d"] .primary-button,
+html[data-dopabrain-theme="d"] .filter-btn.active,
+html[data-dopabrain-theme="d"] .tab-btn.active,
+html[data-dopabrain-theme="d"] .unit-btn.active,
+html[data-dopabrain-theme="d"] .db-cool-pill.is-active,
+html[data-dopabrain-theme="d"] .db-cool-btn {
+    background: #6242AD !important;
+    border-color: #6242AD !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+html[data-dopabrain-theme="d"] .generate-btn *,
+html[data-dopabrain-theme="d"] .primary-button *,
+html[data-dopabrain-theme="d"] .tab-btn.active *,
+html[data-dopabrain-theme="d"] .filter-btn.active *,
+html[data-dopabrain-theme="d"] .db-cool-btn * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+html[data-dopabrain-theme="d"] .tab-btn:not(.active),
+html[data-dopabrain-theme="d"] .unit-btn:not(.active),
+html[data-dopabrain-theme="d"] .filter-btn:not(.active),
+html[data-dopabrain-theme="d"] .db-cool-pill:not(.is-active),
+html[data-dopabrain-theme="d"] button.choice,
+html[data-dopabrain-theme="d"] button.goal,
+html[data-dopabrain-theme="d"] button.clear,
+html[data-dopabrain-theme="d"] button.btn-icon,
+html[data-dopabrain-theme="d"] #lang-toggle,
+html[data-dopabrain-theme="d"] .status-tabs button,
+html[data-dopabrain-theme="d"] .filter-row button:not(.active) {
+    background: #FFFFFF !important;
+    border: 1.5px solid #DFDCD3 !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] button.choice.active,
+html[data-dopabrain-theme="d"] button.goal.active {
+    background: #EFEAF9 !important;
+    border-color: #6242AD !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] button.choice *,
+html[data-dopabrain-theme="d"] button.goal *,
+html[data-dopabrain-theme="d"] .tab-btn:not(.active) *,
+html[data-dopabrain-theme="d"] .status-tabs button * {
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+
+/* Color-palette action icons over arbitrary bright swatches need dark scrim */
+html[data-dopabrain-theme="d"] .color-action-btn {
+    background: rgba(15, 23, 42, 0.78) !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* 16 MBTI Affiliate Book Cards, Compat Links & Portal Hub Links */
+html[data-dopabrain-theme="d"] a.mbti-curated-item,
+html[data-dopabrain-theme="d"] a.js-prefetch-link,
+html[data-dopabrain-theme="d"] a.back-link {
+    background: #FFFFFF !important;
+    border: 1px solid #DFDCD3 !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] a.mbti-curated-item * {
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] a.compat-link {
+    color: #4D328E !important;
+    -webkit-text-fill-color: #4D328E !important;
+}
+
+/* Prevent dark-bg inline links or white-on-cream secondary links inside standalone apps */
+html[data-dopabrain-theme="d"] .guides a,
+html[data-dopabrain-theme="d"] .guide-links a,
+html[data-dopabrain-theme="d"] .related-tests a,
+html[data-dopabrain-theme="d"] .related-grid a,
+html[data-dopabrain-theme="d"] .recommended-grid a,
+html[data-dopabrain-theme="d"] .cross-promo-links a,
+html[data-dopabrain-theme="d"] .references a,
+html[data-dopabrain-theme="d"] .study-links a,
+html[data-dopabrain-theme="d"] .pair-links a {
+    background: #FFFFFF !important;
+    border-color: #DFDCD3 !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] .guides a *,
+html[data-dopabrain-theme="d"] .related-tests a *,
+html[data-dopabrain-theme="d"] .related-grid a * {
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+
+/* Final Sweep: 2027 Spotlight Pills, 16 MBTI Tool Chips, Palworld Suite, Unit Presets & Source Links */
+html[data-dopabrain-theme="d"] a.mbti-tool-chip,
+html[data-dopabrain-theme="d"] a[href*="portal_tests_2027"],
+html[data-dopabrain-theme="d"] a[href*="portal_games_2027"],
+html[data-dopabrain-theme="d"] a[style*="color:#38bdf8"],
+html[data-dopabrain-theme="d"] a[style*="color: #38bdf8"],
+html[data-dopabrain-theme="d"] a[style*="color:#fce7f3"],
+html[data-dopabrain-theme="d"] a[style*="color:#e0f2fe"],
+html[data-dopabrain-theme="d"] a[style*="color:#e0e7ff"],
+html[data-dopabrain-theme="d"] a[style*="color:#fef3c7"],
+html[data-dopabrain-theme="d"] .palworld-suite a,
+html[data-dopabrain-theme="d"] .palworld-rail-card,
+html[data-dopabrain-theme="d"] button.topic-filter,
+html[data-dopabrain-theme="d"] button.preset-chip,
+html[data-dopabrain-theme="d"] .status-filter button,
+html[data-dopabrain-theme="d"] .notebook-status button,
+html[data-dopabrain-theme="d"] .filters button:not(.active),
+html[data-dopabrain-theme="d"] .filters-local button:not(.active),
+html[data-dopabrain-theme="d"] button.add-favorite-btn,
+html[data-dopabrain-theme="d"] a[style*="var(--cyan"],
+html[data-dopabrain-theme="d"] button[data-status] {
+    background: #FFFFFF !important;
+    border: 1.5px solid #DFD6F4 !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] .palworld-suite a *,
+html[data-dopabrain-theme="d"] .palworld-rail-card * {
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] .palworld-suite a small,
+html[data-dopabrain-theme="d"] .palworld-rail-card small {
+    color: #5C586A !important;
+    -webkit-text-fill-color: #5C586A !important;
+}
+html[data-dopabrain-theme="d"] button.format-btn.active,
+html[data-dopabrain-theme="d"] button.topic-filter.active,
+html[data-dopabrain-theme="d"] button[data-status].active {
+    background: #6242AD !important;
+    border-color: #6242AD !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+html[data-dopabrain-theme="d"] .source-links a,
+html[data-dopabrain-theme="d"] a[data-i18n="boundary.source"] {
+    color: #4D328E !important;
+    -webkit-text-fill-color: #4D328E !important;
+}
