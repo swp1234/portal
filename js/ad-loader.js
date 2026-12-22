@@ -79,6 +79,43 @@
                 } catch (e) {}
             });
 
+            (function initLangLinkPreservation() {
+                var VALID_LANGS = /^(ko|en|ja|zh|es|pt|de|fr|ru|hi|id|tr)$/;
+                function getActiveLang() {
+                    try {
+                        var q = (new URLSearchParams(window.location.search || '').get('lang') || '').toLowerCase().slice(0, 2);
+                        if (VALID_LANGS.test(q)) return q;
+                    } catch (e) {}
+                    return '';
+                }
+                function rewriteAnchor(a, lang) {
+                    if (!a || !lang) return;
+                    var raw = a.getAttribute('href');
+                    if (!raw || raw.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(raw)) return;
+                    try {
+                        var u = new URL(raw, window.location.href);
+                        if (u.origin !== window.location.origin) return;
+                        if (u.searchParams.has('lang')) return;
+                        if (/^\/portal\/blog\/(ko|en|ja|zh|es|pt|de|fr|ru|hi|id|tr)\//i.test(u.pathname)) return;
+                        if (/\.(png|jpg|jpeg|webp|svg|pdf|xml|json|css|js|ico|zip)$/i.test(u.pathname)) return;
+                        u.searchParams.set('lang', lang);
+                        a.setAttribute('href', u.pathname + u.search + u.hash);
+                    } catch (e) {}
+                }
+                function sweepLinks() {
+                    var lang = getActiveLang();
+                    if (!lang) return;
+                    var links = document.querySelectorAll('a[href]');
+                    for (var i = 0; i < links.length; i++) rewriteAnchor(links[i], lang);
+                }
+                document.addEventListener('DOMContentLoaded', sweepLinks);
+                window.setTimeout(sweepLinks, 300);
+                document.addEventListener('click', function(e) {
+                    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+                    if (a) rewriteAnchor(a, getActiveLang());
+                }, true);
+            })();
+
             document.addEventListener('click', function(e) {
                 var toggle = e.target && e.target.closest ? e.target.closest('#theme-toggle, .theme-toggle') : null;
                 if (!toggle) return;
