@@ -1,0 +1,25 @@
+{
+  "slug": "dunesday",
+  "format": "type",
+  "date": "2026-12-24",
+  "audience": "general",
+  "colors": { "bg": "#F9E7C6", "ink": "#1F1736", "accent": "#3A2F86", "accent2": "#D8662A" },
+  "results": ["duneFirst", "doomFirst", "twoNights", "duneOnly", "doomOnly", "catchUp"],
+  "score": [
+    [{ "duneFirst": 2, "doomFirst": 2 }, { "duneOnly": 2, "doomOnly": 2 }, { "twoNights": 3 }],
+    [{ "doomFirst": 2, "doomOnly": 1 }, { "duneFirst": 2, "duneOnly": 1 }, { "twoNights": 1, "catchUp": 1 }],
+    [{ "duneFirst": 1, "duneOnly": 2 }, { "doomFirst": 1, "doomOnly": 2 }, { "twoNights": 2, "catchUp": 1 }],
+    [{ "duneFirst": 1, "doomFirst": 1 }, { "twoNights": 1, "duneOnly": 1, "doomOnly": 1 }, { "catchUp": 4 }],
+    [{ "duneFirst": 1, "duneOnly": 2 }, { "doomFirst": 1, "doomOnly": 2 }, { "catchUp": 2, "twoNights": 1 }],
+    [{ "doomFirst": 2, "duneOnly": 1 }, { "duneFirst": 2, "doomOnly": 1 }, { "twoNights": 2 }],
+    [{ "duneOnly": 1, "duneFirst": 1 }, { "doomOnly": 1, "doomFirst": 1 }, { "catchUp": 2, "twoNights": 1 }]
+  ],
+  "next": ["/animal-personality/", "/color-personality/"],
+  "sources": [
+    ["BBFC: Avengers: Doomsday", "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1"],
+    ["BBFC: Dune: Part Three", "https://www.bbfc.co.uk/release/dune-part-three-q29sbgvjdglvbjpwwc0xmteyntq4"],
+    ["Attractions Magazine: Dunesday", "https://attractionsmagazine.com/dunesday-where-to-watch-avengers-dune-marathon/"],
+    ["Collider: IMAX", "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/"],
+    ["Wikipedia: Avengers: Doomsday", "https://en.wikipedia.org/wiki/Avengers:_Doomsday"]
+  ]
+}

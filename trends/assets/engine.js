@@ -1,0 +1,169 @@
+/* Runs every trend test. The page carries its topic config in #tq-config and English text in the HTML;
+   other languages come from locales/<lang>.json. Answers and results are never sent or put in a link. */
+(function () {
+  'use strict';
+  var LANGS = ['ko', 'en', 'zh', 'hi', 'ru', 'ja', 'es', 'pt', 'id', 'tr', 'de', 'fr'];
+  var $ = function (id) { return document.getElementById(id); };
+  var cfg = JSON.parse($('tq-config').textContent);
+  var V = '?v=' + cfg.version;
+  var text = null, answers = [], shown = '', completed = false, resultKey = '';
+
+  function get(path) {
+    return path.split('.').reduce(function (o, k) { return o == null ? o : o[k]; }, text);
+  }
+  function put(el, path) { var v = get(path); if (v != null) el.textContent = v; }
+  function track(name) {
+    if (typeof gtag === 'function') gtag('event', name, { app_name: 'trend_' + cfg.slug, trend_format: cfg.format });
+  }
+  function pickLang() {
+    var q = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2).toLowerCase();
+    if (LANGS.indexOf(q) >= 0) return q;
+    try { var s = localStorage.getItem('appLanguage'); if (LANGS.indexOf(s) >= 0) return s; } catch (e) {}
+    var n = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return LANGS.indexOf(n) >= 0 ? n : 'en';
+  }
+  function json(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(url); return r.json(); }); }
+
+  function apply(lang) {
+    return Promise.all([json('/portal/trends/assets/ui.json' + V), json('locales/' + lang + '.json' + V)]).then(function (got) {
+      text = got[1];
+      text.ui = got[0][lang];
+      text.next = {};
+      cfg.next.forEach(function (n) { text.next[n.id] = n.names[lang]; });
+      document.documentElement.lang = lang;
+      document.title = text.meta.title;
+      document.querySelector('meta[name="description"]').content = text.meta.description;
+      Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) { put(el, el.getAttribute('data-i18n')); });
+      Array.prototype.forEach.call(document.querySelectorAll('.tq-next'), function (a) { a.href = a.getAttribute('data-path') + '?lang=' + lang; });
+      $('tq-lang').value = lang;
+      if (shown === 'question') question();
+      if (shown === 'result') result();
+    });
+  }
+
+  function show(name) {
+    ['intro', 'question', 'result'].forEach(function (s) { $('tq-' + s).hidden = s !== name; });
+    var changed = shown !== name;
+    shown = name;
+    if (changed && name !== 'intro') window.scrollTo(0, 0);
+  }
+
+  function question() {
+    var i = answers.length, q = text.q[i], box = $('tq-options');
+    show('question');
+    $('tq-q').textContent = q[0];
+    $('tq-count').textContent = (i + 1) + ' / ' + cfg.score.length;
+    $('tq-note').hidden = true;
+    $('tq-continue').hidden = true;
+    $('tq-back').hidden = false;
+    $('tq-punch').innerHTML = cfg.score.map(function (_, n) { return '<li' + (n < i ? ' class="on"' : '') + '></li>'; }).join('');
+    box.innerHTML = '';
+    cfg.score[i].forEach(function (_, n) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'tq-btn'; b.textContent = q[n + 1];
+      b.addEventListener('click', function () { choose(i, n, b); });
+      box.appendChild(b);
+    });
+    $('tq-q').focus({ preventScroll: true });
+  }
+
+  function choose(i, n, button) {
+    if (answers.length !== i) return;
+    answers.push(n);
+    if (cfg.format !== 'quiz') return next();
+    // Knowledge quiz: show the right answer and why before moving on. Text index 4 holds the reason.
+    var right = cfg.score[i].indexOf(1), all = $('tq-options').children;
+    Array.prototype.forEach.call(all, function (b) { b.disabled = true; });
+    all[right].classList.add('is-right');
+    if (n !== right) button.classList.add('is-wrong');
+    $('tq-note').textContent = (n === right ? text.ui.right : text.ui.wrong) + ' ' + text.q[i][cfg.score[i].length + 1];
+    $('tq-note').hidden = false;
+    $('tq-back').hidden = true;
+    $('tq-continue').hidden = false;
+    $('tq-continue').focus();
+  }
+  function next() { if (answers.length < cfg.score.length) question(); else result(); }
+
+  function decide() {
+    if (cfg.format === 'quiz') {
+      var hits = answers.filter(function (n, i) { return cfg.score[i][n] === 1; }).length;
+      return cfg.bands.filter(function (b) { return hits >= b.min; })[0].id;
+    }
+    var sum = {};
+    cfg.results.forEach(function (r) { sum[r] = 0; });
+    answers.forEach(function (n, i) { var w = cfg.score[i][n]; for (var k in w) sum[k] += w[k]; });
+    // Ties go to the result listed first in topic.json.
+    return cfg.results.reduce(function (best, r) { return sum[r] > sum[best] ? r : best; }, cfg.results[0]);
+  }
+
+  function result() {
+    resultKey = decide();
+    var r = text.r[resultKey];
+    show('result');
+    $('tq-r-title').textContent = r[0];
+    $('tq-r-desc').textContent = r[1];
+    $('tq-r-steps').innerHTML = '';
+    r.slice(2).forEach(function (s) { var li = document.createElement('li'); li.textContent = s; $('tq-r-steps').appendChild(li); });
+    $('tq-shared').textContent = '';
+    $('tq-r-title').focus({ preventScroll: true });
+    if (!completed) { completed = true; track('test_complete'); }
+  }
+
+  function link() { return location.origin + '/portal/trends/' + cfg.slug + '/?lang=' + document.documentElement.lang; }
+  function share() {
+    var data = { title: text.meta.title, text: text.r[resultKey][0] + ' | ' + text.intro.h1, url: link() };
+    track('share_click');
+    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+    navigator.clipboard.writeText(data.text + ' ' + data.url).then(
+      function () { $('tq-shared').textContent = text.ui.copied; },
+      function () { $('tq-shared').textContent = data.url; });
+  }
+
+  function card() {
+    var c = document.createElement('canvas'), x = c.getContext('2d'), img = new Image();
+    var css = getComputedStyle(document.documentElement);
+    c.width = 1080; c.height = 1350;
+    img.onload = function () {
+      x.fillStyle = css.getPropertyValue('--t-bg').trim(); x.fillRect(0, 0, 1080, 1350);
+      x.drawImage(img, 60, 60, 960, 540);
+      x.fillStyle = css.getPropertyValue('--t-ink').trim();
+      var y = lines(x, text.r[resultKey][0], 60, 710, 960, 72, 800);
+      lines(x, text.r[resultKey][1], 60, y + 24, 960, 44, 500);
+      x.font = '700 32px sans-serif'; x.fillText('dopabrain.com/portal/trends/' + cfg.slug, 60, 1290);
+      c.toBlob(function (blob) {
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob); a.download = cfg.slug + '.png'; a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+      }, 'image/png');
+    };
+    img.src = 'hero.svg' + V;
+    track('card_save');
+  }
+  function lines(x, s, left, top, width, size, weight) {
+    var gap = /[\u3040-\u30ff\u4e00-\u9fff]/.test(s) ? '' : ' ', line = '';
+    x.font = weight + ' ' + size + 'px ' + getComputedStyle(document.body).fontFamily;
+    s.split(gap).forEach(function (w) {
+      var t = line ? line + gap + w : w;
+      if (x.measureText(t).width > width && line) { x.fillText(line, left, top); top += size * 1.35; line = w; } else line = t;
+    });
+    x.fillText(line, left, top);
+    return top + size * 1.35;
+  }
+
+  $('tq-start').addEventListener('click', function () { answers = []; completed = false; track('test_start'); question(); });
+  $('tq-retry').addEventListener('click', function () { answers = []; completed = false; track('test_start'); question(); });
+  $('tq-back').addEventListener('click', function () { if (answers.length) { answers.pop(); question(); } else show('intro'); });
+  $('tq-continue').addEventListener('click', next);
+  $('tq-share').addEventListener('click', share);
+  $('tq-save').addEventListener('click', card);
+  $('tq-lang').addEventListener('change', function () {
+    var lang = this.value, u = new URL(location.href);
+    try { localStorage.setItem('appLanguage', lang); } catch (e) {}
+    u.searchParams.set('lang', lang); history.replaceState(null, '', u);
+    apply(lang);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.tq-next'), function (a) { a.addEventListener('click', function () { track('next_click'); }); });
+  apply(pickLang()).then(function () { $('tq-start').disabled = false; }, function () {
+    return apply('en').then(function () { $('tq-start').disabled = false; });
+  });
+}());
