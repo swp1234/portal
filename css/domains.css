@@ -243,3 +243,15 @@ html[data-domain][data-dopabrain-theme="d"] input[type="range"]::-moz-range-thum
 /* The display fonts carry Hangul and Latin only: other scripts fall back to a system font, which needs real weight. */
 html[data-domain]:is([lang^="zh"], [lang^="ja"], [lang^="hi"], [lang^="ru"]) { --x-head-weight: 800; }
 html[data-domain] .lang-option { min-height: 44px; }
+/* Quiz apps that colour bubbles, share buttons and result banners through their own variables. */
+html[data-domain][data-dopabrain-theme="d"] { --chat-mine: var(--t-accent); --chat-mine-text: var(--t-on-accent); }
+html[data-domain][data-dopabrain-theme="d"] .chat-bubble.mine { background: var(--t-accent) !important; color: var(--t-on-accent) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.btn-share, .btn-next, .btn-twitter, .btn-copy, .btn-save) { background-image: none !important; background-color: var(--t-accent) !important; color: var(--t-on-accent) !important; border-radius: var(--t-radius-btn) !important; }
+html[data-domain][data-dopabrain-theme="d"] .result-hero { background: var(--t-accent) !important; }
+html[data-domain][data-dopabrain-theme="d"] .result-hero :is(h2, p, div:not(.result-emoji), span) { color: var(--t-on-accent) !important; -webkit-text-fill-color: var(--t-on-accent) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.age-number, .soul-age-number, .timeline-name, .result-tier-name, .defense-title, .defense-title span) { color: var(--t-ink) !important; background: none !important; -webkit-text-fill-color: var(--t-ink) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.about-review-meta, .about-review-meta span) { color: var(--t-body) !important; }
+html[data-domain="fortune"] .dx-intro.hero h1 { max-width: none; margin-inline: auto; }
+html[data-domain="fortune"] .dx-intro.hero p { margin-inline: auto; }
+html[data-domain="persona"] .card .dx-stage { margin: 0 auto 18px; transform: none; }
+html[data-domain="persona"] #intro-screen .dx-stage { margin-top: 40px; }
