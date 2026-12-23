@@ -2,7 +2,6 @@
   "slug": "dunesday",
   "format": "type",
   "date": "2026-12-24",
-  "audience": "general",
   "colors": { "bg": "#F9E7C6", "ink": "#1F1736", "accent": "#3A2F86", "accent2": "#D8662A" },
   "results": ["duneFirst", "doomFirst", "twoNights", "duneOnly", "doomOnly", "catchUp"],
   "score": [
