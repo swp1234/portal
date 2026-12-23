@@ -1,0 +1,245 @@
+/* Subject themes. <html data-domain="persona|love|brain|fortune|rest"> picks one; the stress and senses
+   apps have no attribute and keep the base palette of theme-d.css.
+   A theme = role tokens (--t-*, consumed by theme-d.css) + shape tokens (--x-*) + its own character medium
+   in /portal/img/domains/<domain>/. Apps in one subject share all of that and differ by character and by
+   --x-app-hue, set with data-tone="a|b|c". Do not restyle single components per app here. */
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap');
+
+/* ---------- personality: ink comic, flat poster colour, hard edges ---------- */
+html[data-domain="persona"] {
+    --t-bg: #FFD21F; --t-surface: #FFFFFF; --t-raised: #FFF3B8; --t-track: #FFFFFF;
+    --t-tint: #FFF3B8; --t-badge: #FFFFFF; --t-badge-line: #111111;
+    --t-line: #111111; --t-line-strong: #111111;
+    --t-ink: #111111; --t-body: #2B2B2B; --t-muted: #3A3524;
+    --t-accent: #111111; --t-accent-hover: #1F3FBF; --t-accent-2: #1F3FBF; --t-on-accent: #FFFFFF;
+    --t-accent-ink: #1F3FBF; --t-accent-ink-strong: #111111; --t-ok: #0B6B39; --t-bad: #A81E00;
+    --t-accent-rgb: 17, 17, 17; --t-shadow-rgb: 17, 17, 17;
+    --t-page: radial-gradient(rgba(17,17,17,.13) 1.6px, transparent 1.8px) 0 0 / 12px 12px, #FFD21F;
+    --t-radius-card: 0px; --t-radius-btn: 0px;
+    --x-head: 'Black Han Sans', 'Arial Black', Impact, 'Noto Sans KR', sans-serif; --x-head-weight: 400; --x-head-align: left;
+    --x-card-border: 3px solid #111111; --x-card-shadow: 6px 6px 0 #111111;
+    --x-btn-border: 3px solid #111111; --x-btn-shadow: 5px 5px 0 #FF4A1C; --x-chip-radius: 0px;
+}
+html[data-domain="persona"][data-tone="b"] { --t-bg: #FF9EC4; --t-raised: #FFE3EE; --t-tint: #FFE3EE; --t-muted: #3A2430; --t-page: radial-gradient(rgba(17,17,17,.13) 1.6px, transparent 1.8px) 0 0 / 12px 12px, #FF9EC4; --x-btn-shadow: 5px 5px 0 #1F5BFF; }
+html[data-domain="persona"][data-tone="c"] { --t-bg: #8FD3FF; --t-raised: #DDF1FF; --t-tint: #DDF1FF; --t-muted: #1F3340; --t-page: radial-gradient(rgba(17,17,17,.13) 1.6px, transparent 1.8px) 0 0 / 12px 12px, #8FD3FF; --x-btn-shadow: 5px 5px 0 #FFD21F; }
+html[data-domain="persona"][data-theme="dark"] {
+    --t-bg: #16161A; --t-surface: #25252B; --t-raised: #303038; --t-track: #3A3A44; --t-tint: #3A3A22; --t-badge: #25252B; --t-badge-line: #FFD21F;
+    --t-line: #F4F4F0; --t-line-strong: #F4F4F0; --t-ink: #FFFFFF; --t-body: #E4E4DE; --t-muted: #C9C9C0;
+    --t-accent: #FFD21F; --t-accent-hover: #FFE36E; --t-accent-2: #FF7A55; --t-on-accent: #111111;
+    --t-accent-ink: #FFD21F; --t-accent-ink-strong: #FFE36E; --t-ok: #6FE0A0; --t-bad: #FF9A85;
+    --t-page: radial-gradient(rgba(255,255,255,.07) 1.6px, transparent 1.8px) 0 0 / 12px 12px, #16161A;
+    --x-card-border: 3px solid #F4F4F0; --x-card-shadow: 6px 6px 0 #000000; --x-btn-border: 3px solid #F4F4F0;
+}
+
+/* ---------- relationships: airmail stationery, cut-paper birds ---------- */
+html[data-domain="love"] {
+    --t-bg: #FBE3E7; --t-surface: #FFFFFF; --t-raised: #FDF1F3; --t-track: #F2C4CB;
+    --t-tint: #E3EDFA; --t-badge: #FFFFFF; --t-badge-line: #E7A9B4;
+    --t-line: #EDBDC6; --t-line-strong: #D9909E;
+    --t-ink: #3B0F1F; --t-body: #54283A; --t-muted: #6B3B4C;
+    --t-accent: #C2183F; --t-accent-hover: #8E0F2C; --t-accent-2: #2C5FA8; --t-on-accent: #FFFFFF;
+    --t-accent-ink: #A81236; --t-accent-ink-strong: #1D437C; --t-ok: #1D437C; --t-bad: #A81236;
+    --t-accent-rgb: 194, 24, 63; --t-shadow-rgb: 59, 15, 31;
+    --x-stripe: repeating-linear-gradient(-55deg, #C2183F 0 16px, transparent 16px 28px, #2C5FA8 28px 44px, transparent 44px 56px);
+    --t-page: var(--x-stripe) 0 0 / 100% 10px no-repeat, #FBE3E7;
+    --t-radius-card: 3px; --t-radius-btn: 4px;
+    --x-head: 'Gowun Batang', Georgia, 'Noto Serif', serif; --x-head-weight: 700; --x-head-align: left;
+    --x-card-border: 1px solid #EDBDC6; --x-card-shadow: 0 2px 0 #EDBDC6;
+    --x-btn-border: 0; --x-btn-shadow: inset 0 0 0 2px #C2183F, inset 0 0 0 3px rgba(255,255,255,.75); --x-chip-radius: 2px;
+}
+html[data-domain="love"][data-tone="b"] { --t-bg: #DFEAF6; --t-raised: #F0F5FB; --t-tint: #FDE6EA; --t-track: #B9CFE8; --t-line: #B9CFE8; --t-line-strong: #7FA3CC; --t-badge-line: #9DBBDD; --t-page: var(--x-stripe) 0 0 / 100% 10px no-repeat, #DFEAF6; --x-card-border: 1px solid #B9CFE8; --x-card-shadow: 0 2px 0 #B9CFE8; }
+html[data-domain="love"][data-tone="c"] { --t-bg: #F3E7D3; --t-raised: #FBF5EA; --t-tint: #FDE6EA; --t-track: #DFCBA8; --t-line: #DFCBA8; --t-line-strong: #B99C6B; --t-badge-line: #CDB389; --t-page: var(--x-stripe) 0 0 / 100% 10px no-repeat, #F3E7D3; --x-card-border: 1px solid #DFCBA8; --x-card-shadow: 0 2px 0 #DFCBA8; }
+html[data-domain="love"][data-theme="dark"] {
+    --t-bg: #2A0D18; --t-surface: #3B1625; --t-raised: #481D2F; --t-track: #5C2A3E; --t-tint: #23385A; --t-badge: #481D2F; --t-badge-line: #8A4A60;
+    --t-line: #6A3348; --t-line-strong: #A05F76; --t-ink: #FFF1F3; --t-body: #F3D9DF; --t-muted: #DDB6C0;
+    --t-accent: #FF8FA6; --t-accent-hover: #FFB1C1; --t-accent-2: #8FB4E3; --t-on-accent: #2A0D18;
+    --t-accent-ink: #FFA9BA; --t-accent-ink-strong: #A9C8F0; --t-ok: #A9C8F0; --t-bad: #FFA9BA;
+    --t-page: var(--x-stripe) 0 0 / 100% 10px no-repeat, #2A0D18;
+    --x-card-border: 1px solid #6A3348; --x-card-shadow: 0 2px 0 #6A3348; --x-btn-shadow: none;
+}
+
+/* ---------- brain: toy blocks on graph paper ---------- */
+html[data-domain="brain"] {
+    --t-bg: #E3ECF1; --t-surface: #FFFFFF; --t-raised: #EEF4F7; --t-track: #C6D5DE;
+    --t-tint: #DCE9FF; --t-badge: #FFE9A3; --t-badge-line: #F5B700;
+    --t-line: #C6D5DE; --t-line-strong: #93A9B6;
+    --t-ink: #14222B; --t-body: #2E3F4A; --t-muted: #455964;
+    --t-accent: #0B57D0; --t-accent-hover: #083E96; --t-accent-2: #2F7DF0; --t-on-accent: #FFFFFF;
+    --t-accent-ink: #0B4DB8; --t-accent-ink-strong: #14222B; --t-ok: #12703E; --t-bad: #A92C18;
+    --t-accent-rgb: 11, 87, 208; --t-shadow-rgb: 20, 34, 43;
+    --x-grid: rgba(11, 87, 208, .09);
+    --t-page: linear-gradient(var(--x-grid) 1px, transparent 1px) 0 0 / 24px 24px, linear-gradient(90deg, var(--x-grid) 1px, transparent 1px) 0 0 / 24px 24px, var(--t-bg);
+    --t-radius-card: 12px; --t-radius-btn: 12px;
+    --x-head: 'Jua', 'Arial Rounded MT Bold', 'Noto Sans KR', sans-serif; --x-head-weight: 400; --x-head-align: left;
+    --x-card-border: 2px solid #C6D5DE; --x-card-shadow: 0 6px 0 #C6D5DE;
+    --x-btn-border: 0; --x-btn-shadow: 0 6px 0 #083E96; --x-chip-radius: 6px;
+}
+/* games: the board comes first, so they sit on a dark table with a red key */
+html[data-domain="brain"][data-tone="game"] {
+    --t-accent: #C93A22; --t-accent-hover: #A92C18; --t-accent-2: #E2442B; --t-accent-ink: #A92C18; --t-accent-rgb: 201, 58, 34;
+    --t-bg: #F7E3B0; --t-raised: #FFF6DD; --t-track: #E8CB85; --t-tint: #FFE3DC; --t-badge: #FFFFFF; --t-badge-line: #E2442B; --t-line: #E8CB85; --t-line-strong: #B5913F; --t-muted: #55492A;
+    --x-grid: rgba(150, 100, 0, .10); --x-card-border: 2px solid #E8CB85; --x-card-shadow: 0 6px 0 #E8CB85; --x-btn-shadow: 0 6px 0 #7E1E0F;
+}
+html[data-domain="brain"][data-theme="dark"] {
+    --t-bg: #14222B; --t-surface: #1F323E; --t-raised: #294150; --t-track: #35505F; --t-tint: #1E3F73; --t-badge: #4A3B08; --t-badge-line: #F5B700;
+    --t-line: #35505F; --t-line-strong: #6C8898; --t-ink: #F4F9FB; --t-body: #D7E3EA; --t-muted: #B4C6D0;
+    --t-accent: #8CBBFF; --t-accent-hover: #B4D3FF; --t-accent-2: #5AA0FF; --t-on-accent: #0B1A24;
+    --t-accent-ink: #9CC5FF; --t-accent-ink-strong: #FFE07A; --t-ok: #7ED9A4; --t-bad: #FFA08D;
+    --x-grid: rgba(255,255,255,.05); --x-card-border: 2px solid #35505F; --x-card-shadow: 0 6px 0 #0C171E; --x-btn-shadow: 0 6px 0 #3A6DB8;
+}
+
+/* ---------- culture and fortune: two-ink linocut at night ---------- */
+html[data-domain="fortune"] {
+    --t-bg: #F2E8D0; --t-surface: #FBF6E9; --t-raised: #EADDBE; --t-track: #D9C79C;
+    --t-tint: #E3E6CF; --t-badge: #12291F; --t-badge-line: #12291F;
+    --t-line: #BFA76C; --t-line-strong: #8A7335;
+    --t-ink: #12291F; --t-body: #2C4337; --t-muted: #45594D;
+    --t-accent: #1D4A37; --t-accent-hover: #12291F; --t-accent-2: #8A6414; --t-on-accent: #F9F1DC;
+    --t-accent-ink: #1D4A37; --t-accent-ink-strong: #6E4F0E; --t-ok: #1D4A37; --t-bad: #8F3218;
+    --t-accent-rgb: 29, 74, 55; --t-shadow-rgb: 18, 41, 31;
+    --t-radius-card: 2px; --t-radius-btn: 2px;
+    --x-head: 'Nanum Myeongjo', Georgia, 'Noto Serif', serif; --x-head-weight: 800; --x-head-align: center;
+    --x-rule: #8A7335; --x-stage: #12291F;
+    --x-card-border: 3px double var(--x-rule); --x-card-shadow: none;
+    --x-btn-border: 1px solid var(--x-rule); --x-btn-shadow: inset 0 0 0 3px var(--t-accent), inset 0 0 0 4px var(--x-rule); --x-chip-radius: 0px;
+}
+html[data-domain="fortune"][data-theme="dark"] {
+    --t-bg: #12291F; --t-surface: #1A3629; --t-raised: #224334; --t-track: #35594A; --t-tint: #3A4A24; --t-badge: #0C1D16; --t-badge-line: #D9A941;
+    --t-line: #7D6A35; --t-line-strong: #B08F45; --t-ink: #F7EFDC; --t-body: #E4DCC4; --t-muted: #C7C3AA;
+    --t-accent: #D9A941; --t-accent-hover: #EAC36C; --t-accent-2: #B9563A; --t-on-accent: #12291F;
+    --t-accent-ink: #E6BC60; --t-accent-ink-strong: #F0CE85; --t-ok: #A9D6B4; --t-bad: #F0A68F;
+    --t-accent-rgb: 217, 169, 65; --t-shadow-rgb: 0, 0, 0; --x-rule: #D9A941;
+}
+html[data-domain="fortune"][data-tone="b"][data-theme="dark"] { --t-bg: #2B1420; --t-surface: #3A1E2C; --t-raised: #482838; --t-track: #5E3A4B; --t-tint: #55401F; --t-badge: #1E0D16; --t-muted: #D6BFC4; --x-stage: #2B1420; }
+html[data-domain="fortune"][data-tone="c"][data-theme="dark"] { --t-bg: #12243A; --t-surface: #1B314B; --t-raised: #243E5C; --t-track: #37536F; --t-tint: #45431F; --t-badge: #0C1929; --t-muted: #BCC8D3; --x-stage: #12243A; }
+
+/* ---------- focus and rest: dusk water, borderless, quiet ---------- */
+html[data-domain="rest"] {
+    --t-bg: #DDE8EE; --t-surface: #EEF4F7; --t-raised: #E3ECF1; --t-track: #BFD0DB;
+    --t-tint: #FBE3CE; --t-badge: #CBDCE6; --t-badge-line: transparent;
+    --t-line: transparent; --t-line-strong: #A9BFCD;
+    --t-ink: #14233A; --t-body: #2B4059; --t-muted: #41566E;
+    --t-accent: #27506F; --t-accent-hover: #14233A; --t-accent-2: #A45F6B; --t-on-accent: #FFFFFF;
+    --t-accent-ink: #27506F; --t-accent-ink-strong: #14233A; --t-ok: #1F5A56; --t-bad: #8F3A48;
+    --t-accent-rgb: 39, 80, 111; --t-shadow-rgb: 20, 35, 58;
+    --t-page: linear-gradient(#C9DAE4, #EDE3DC 70%) fixed;
+    --t-radius-card: 32px; --t-radius-btn: 999px;
+    --t-font-body: 'Gowun Dodum', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+    --x-head: 'Gowun Dodum', 'Noto Sans KR', system-ui, sans-serif; --x-head-weight: 400; --x-head-align: center;
+    --x-card-border: 0; --x-card-shadow: none; --x-btn-border: 0; --x-btn-shadow: none; --x-chip-radius: 999px;
+}
+html[data-domain="rest"][data-theme="dark"] {
+    --t-bg: #14233A; --t-surface: #1E334C; --t-raised: #29415C; --t-track: #3A556F; --t-tint: #4A4450; --t-badge: #29415C; --t-line-strong: #4D6A85;
+    --t-ink: #EEF4F8; --t-body: #D3DFE8; --t-muted: #B2C3D1;
+    --t-accent: #F2B78A; --t-accent-hover: #F8D0B0; --t-accent-2: #8FB3C9; --t-on-accent: #14233A;
+    --t-accent-ink: #F6C6A0; --t-accent-ink-strong: #FBE3CE; --t-ok: #9FD6CC; --t-bad: #F3A9B3;
+    --t-accent-rgb: 242, 183, 138; --t-shadow-rgb: 0, 0, 0;
+    --t-page: linear-gradient(#0F1B2E, #1D3550 60%, #34506A) fixed;
+}
+
+/* ---------- shape layer: the same hooks, driven only by the tokens above ---------- */
+html[data-domain][data-dopabrain-theme="d"] :is(h1, .intro-title, .app-title, .start-title, .result-title, .result-type, .detox-title) {
+    font-family: var(--x-head) !important;
+    font-weight: var(--x-head-weight) !important;
+    letter-spacing: 0 !important;
+}
+html[data-domain][data-dopabrain-theme="d"] :is(.question-card, .stimulus-card, .scenario-card, .motivation-card, .result-card, .detail-section, .intro-card, .how-section, .time-selector, .panel, .card, .info-card, .input-section, .graph-section, .next-step-card, .start-container, .stats-preview, .about-guide, .about-test, .trait-card, .biome-card) {
+    border: var(--x-card-border) !important;
+    border-radius: var(--t-radius-card) !important;
+    box-shadow: var(--x-card-shadow) !important;
+}
+html[data-domain][data-dopabrain-theme="d"] :is(.btn-start, .start-btn, .primary-btn, .btn-primary, .retry-btn, .btn-retake, .cta-btn, .btn-calculate, .cta-button, .primary-button, .next-step-cta) {
+    border: var(--x-btn-border) !important;
+    border-radius: var(--t-radius-btn) !important;
+    box-shadow: var(--x-btn-shadow) !important;
+    background-image: none !important;
+    animation: none !important;
+}
+html[data-domain][data-dopabrain-theme="d"] :is(.option-btn, button.option, .time-btn, .rank-item, .tab-btn, .scenario-choice, .choice-btn, .option) { border-radius: min(var(--t-radius-btn), 20px) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.hero-badge, .hero-chips span, .intro-meta span, .badge, .chip, .info-chips span, .method-badge, .type-chip, .start-meta span, .love-kicker-pill, .social-proof-badge) {
+    background: var(--t-badge) !important;
+    border: 1px solid var(--t-badge-line) !important;
+    border-radius: var(--x-chip-radius) !important;
+    color: var(--t-accent-ink-strong) !important;
+    -webkit-text-fill-color: var(--t-accent-ink-strong) !important;
+}
+html[data-domain="fortune"][data-theme="light"][data-dopabrain-theme="d"] :is(.hero-badge, .intro-meta span, .badge, .chip, .social-proof-badge) { color: #F2E8D0 !important; -webkit-text-fill-color: #F2E8D0 !important; }
+
+/* Introduction block. Add class "dx-intro" to the start screen's text container. */
+html[data-domain] .dx-intro { text-align: var(--x-head-align) !important; }
+html[data-domain] .dx-intro :is(h1, p) { text-align: inherit !important; }
+html[data-domain="persona"] .dx-intro h1 { font-size: clamp(2.5rem, 11.5vw, 4.4rem) !important; line-height: 1.02 !important; }
+html[data-domain="love"] .dx-intro h1 { font-size: clamp(1.8rem, 7.4vw, 2.8rem) !important; line-height: 1.25 !important; }
+html[data-domain="brain"] .dx-intro h1 { font-size: clamp(2rem, 8.6vw, 3.2rem) !important; line-height: 1.15 !important; }
+html[data-domain="fortune"] .dx-intro h1 { font-size: clamp(1.7rem, 7vw, 2.6rem) !important; line-height: 1.35 !important; }
+html[data-domain="rest"] .dx-intro h1 { font-size: clamp(1.7rem, 7vw, 2.6rem) !important; line-height: 1.35 !important; }
+html[data-domain]:not([lang="ko"]):not([lang="en"]) .dx-intro h1 { overflow-wrap: anywhere; hyphens: auto; }
+
+/* Character. <div class="dx-stage"><img class="dx-char" ...></div> replaces the old emoji. */
+.dx-stage { display: block; line-height: 0; }
+.dx-char { display: block; width: 100%; height: auto; margin: 0 auto; }
+html[data-domain="persona"] .dx-stage { width: min(100%, 340px); margin: 0 0 0 auto; transform: rotate(2deg); }
+html[data-domain="love"] .dx-stage {
+    width: min(74%, 270px); margin: 10px 4px 16px auto; padding: 14px; transform: rotate(3deg);
+    background: radial-gradient(circle at 6px 6px, transparent 4px, #FFFFFF 4.6px) -6px -6px / 12px 12px;
+    filter: drop-shadow(0 2px 3px rgba(59, 15, 31, .25));
+}
+html[data-domain="love"] .dx-char { background: #F9D3DA; }
+html[data-domain="love"][data-tone="b"] .dx-char { background: #C9DDF3; }
+html[data-domain="love"][data-tone="c"] .dx-char { background: #EAD7B3; }
+html[data-domain="brain"] .dx-stage { width: min(68%, 260px); margin: 0 auto -6px 0; }
+html[data-domain="fortune"] .dx-stage {
+    width: min(78%, 280px); margin: 8px auto 20px; padding: 26px 14px 0; overflow: hidden;
+    background: var(--x-stage); border: 1px solid #D9A941; outline: 1px solid var(--x-rule); outline-offset: 5px;
+    border-radius: 999px 999px 0 0;
+}
+html[data-domain="rest"] .dx-stage { width: min(100%, 420px); margin: 0 auto 8px; -webkit-mask: radial-gradient(closest-side, #000 78%, transparent); mask: radial-gradient(closest-side, #000 78%, transparent); }
+@media (min-width: 900px) { html[data-domain="persona"] .dx-stage { width: 420px; } }
+
+/* The four hand-built apps name the same roles --d-*; point those at the theme too. */
+html[data-domain][data-dopabrain-theme="d"] {
+    --d-bg: var(--t-bg); --d-surface: var(--t-surface); --d-surface-soft: var(--t-raised);
+    --d-ink: var(--t-ink); --d-ink-muted: var(--t-muted);
+    --d-accent: var(--t-accent); --d-accent-hover: var(--t-accent-hover); --d-accent-soft: var(--t-tint);
+    --d-divider: var(--t-line-strong); --d-border: var(--t-line);
+    --d-lavender: var(--t-raised); --d-mint: transparent; --d-mint-ink: var(--t-ink); --d-peach: transparent;
+    --bg: var(--t-bg); --surface: var(--t-surface); --text: var(--t-ink); --text-muted: var(--t-muted);
+    --primary: var(--t-accent); --primary-light: var(--t-accent-2); --primary-dark: var(--t-accent-hover);
+    --primary-glow: transparent; --text-dim: var(--t-muted);
+}
+html[data-domain] .dx-stage + :is(h1, h2, .badge, .hero-badge) { margin-top: 14px !important; }
+html[data-domain="persona"] .dx-intro { align-items: flex-start !important; }
+html[data-domain="persona"] .dx-intro > .dx-stage { align-self: flex-end; width: min(74%, 380px); }
+html[data-domain="persona"] .dx-intro > :is(.type-preview, .intro-meta) { justify-content: flex-start !important; flex-wrap: wrap; }
+html[data-domain="persona"] .dx-intro > :is(.btn-start, .start-btn, .btn-primary) { width: 100%; max-width: 460px; min-height: 60px; font-size: 1.2rem !important; }
+html[data-domain="brain"] .dx-intro > :is(.start-meta, .type-preview, .intro-meta) { justify-content: flex-start !important; }
+html[data-domain="love"] .dx-intro > :is(.info-chips, .intro-meta) { justify-content: flex-start !important; }
+/* A stage inside an app's own coloured art panel: the panel steps aside. */
+html[data-domain] :is(.love-peach-stage, .detox-mint-stage):has(.dx-stage) { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+/* Chat scenes, rings and secondary panels that apps colour through their own variables. */
+html[data-domain][data-dopabrain-theme="d"] {
+    --bg-card: var(--t-surface); --bg-card-hover: var(--t-raised); --bg-option: var(--t-surface); --bg-option-hover: var(--t-tint);
+    --phone-bg: var(--t-raised); --phone-header-bg: var(--t-surface); --bubble-incoming: var(--t-surface);
+    --reply-bg: var(--t-surface); --reply-hover: var(--t-tint); --meter-bg: var(--t-track);
+    --glass-bg: var(--t-surface); --glass-border: var(--t-line); --border-active: var(--t-accent);
+}
+html[data-domain][data-dopabrain-theme="d"] .bubble-outgoing { background: var(--t-accent) !important; color: var(--t-on-accent) !important; }
+html[data-domain][data-dopabrain-theme="d"] .bubble-outgoing * { color: var(--t-on-accent) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.app-header, .phone-header) { background: transparent !important; }
+html[data-domain][data-dopabrain-theme="d"] .curated-icon { color: var(--t-ink); }
+html[data-domain][data-dopabrain-theme="d"] .curated-info :is(span, small) { color: var(--t-body) !important; }
+html[data-domain="rest"] .progress-ring-bg { stroke: var(--t-track) !important; }
+html[data-domain="rest"] .progress-ring stop { stop-color: var(--t-accent) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.curated-resource-cta, .db-vc-btn.is-primary, .rank-item:nth-child(-n+2) .rank-badge, .bm-triage-pill[aria-pressed="true"]) {
+    background: var(--t-accent) !important; color: var(--t-on-accent) !important; -webkit-text-fill-color: var(--t-on-accent) !important;
+}
+html[data-domain][data-dopabrain-theme="d"] :is(.card-value, .card-status, .curated-disclosure, .curated-item-desc, .curated-item-title) { color: var(--t-ink) !important; -webkit-text-fill-color: var(--t-ink) !important; }
+html[data-domain][data-dopabrain-theme="d"] .bio-lab-links span, html[data-domain][data-dopabrain-theme="d"] a > span[data-i18n^="guide.lab"] { color: var(--t-body) !important; }
+html[data-domain][data-dopabrain-theme="d"] input[type="range"] { accent-color: var(--t-accent); background: transparent !important; border: 0 !important; }
+html[data-domain][data-dopabrain-theme="d"] input[type="range"]::-webkit-slider-runnable-track { background: var(--t-track); border-radius: 99px; }
+html[data-domain][data-dopabrain-theme="d"] input[type="range"]::-webkit-slider-thumb { background: var(--t-accent) !important; box-shadow: none !important; }
+html[data-domain][data-dopabrain-theme="d"] input[type="range"]::-moz-range-thumb { background: var(--t-accent) !important; }
+
+/* The display fonts carry Hangul and Latin only: other scripts fall back to a system font, which needs real weight. */
+html[data-domain]:is([lang^="zh"], [lang^="ja"], [lang^="hi"], [lang^="ru"]) { --x-head-weight: 800; }
+html[data-domain] .lang-option { min-height: 44px; }

@@ -46,20 +46,32 @@
 
             var pref = '';
             try { pref = localStorage.getItem('dopabrain-theme-d-pref') || ''; } catch (e) {}
-            var useD = pref !== 'dark';
             var rootEl = document.documentElement;
-
-            if (useD && rootEl) {
-                rootEl.setAttribute('data-dopabrain-theme', 'd');
-                rootEl.setAttribute('data-theme', 'light');
+            // <html data-domain="..."> picks a subject theme from css/domains.css. Those themes style both
+            // modes themselves, so the shared layer stays on in dark mode instead of being removed.
+            var domain = rootEl.getAttribute('data-domain') || '';
+            var darkFirst = domain === 'fortune' || domain === 'rest';
+            var mode = pref === 'dark' || (darkFirst && pref !== 'd') ? 'dark' : 'light';
+            function applyMode() {
+                rootEl.setAttribute('data-theme', mode);
+                if (domain || mode === 'light') rootEl.setAttribute('data-dopabrain-theme', 'd');
+                else rootEl.removeAttribute('data-dopabrain-theme');
             }
+            if (domain || mode === 'light') applyMode();
 
             if (document.head && !document.getElementById('dopabrain-theme-d-css')) {
                 var link = document.createElement('link');
                 link.id = 'dopabrain-theme-d-css';
                 link.rel = 'stylesheet';
-                link.href = '/portal/css/theme-d.css?v=20261223b';
+                link.href = '/portal/css/theme-d.css?v=20261223c';
                 document.head.appendChild(link);
+            }
+            if (domain && document.head && !document.getElementById('dopabrain-domains-css')) {
+                var domainLink = document.createElement('link');
+                domainLink.id = 'dopabrain-domains-css';
+                domainLink.rel = 'stylesheet';
+                domainLink.href = '/portal/css/domains.css?v=20261223c';
+                document.head.appendChild(domainLink);
             }
 
             if (document.head && !document.querySelector('link[href*="Noto+Sans+KR"]')) {
@@ -70,13 +82,7 @@
             }
 
             document.addEventListener('DOMContentLoaded', function() {
-                try {
-                    var currentPref = localStorage.getItem('dopabrain-theme-d-pref') || '';
-                    if (currentPref !== 'dark') {
-                        document.documentElement.setAttribute('data-dopabrain-theme', 'd');
-                        document.documentElement.setAttribute('data-theme', 'light');
-                    }
-                } catch (e) {}
+                if (domain || mode === 'light') applyMode();
             });
 
             (function initLangLinkPreservation() {
@@ -116,37 +122,28 @@
                 }, true);
             })();
 
-            // Many apps default to their own dark theme during init. Option D is a light palette,
-            // so only a tap on the theme button may switch to dark; the two are never mixed.
+            // Many apps apply their own saved theme during init. Only a tap on the theme button may
+            // change the mode, so an app's dark theme is never mixed with the light palette.
+            function themeNow() { return rootEl.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
             var themeTapAt = 0;
-            function themeNow() { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
-            function keepLight() {
+            function keepMode() {
                 if (Date.now() - themeTapAt < 1000) return;
-                if (document.documentElement.getAttribute('data-dopabrain-theme') !== 'd') return;
-                if (themeNow() === 'dark') document.documentElement.setAttribute('data-theme', 'light');
+                if (!domain && mode === 'dark') return;
+                if (themeNow() !== mode) rootEl.setAttribute('data-theme', mode);
             }
             if (typeof MutationObserver === 'function') {
-                new MutationObserver(keepLight).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+                new MutationObserver(keepMode).observe(rootEl, { attributes: true, attributeFilter: ['data-theme'] });
             }
 
             document.addEventListener('click', function(e) {
                 var toggle = e.target && e.target.closest ? e.target.closest('#theme-toggle, .theme-toggle, #themeToggle, #btn-theme, #theme-btn, #themeBtn') : null;
                 if (!toggle) return;
-                var before = themeNow();
                 themeTapAt = Date.now();
+                mode = mode === 'dark' ? 'light' : 'dark';
                 window.setTimeout(function() {
-                    try {
-                        // The app may still think it is dark, so its first tap can be a no-op.
-                        var next = before === 'dark' ? 'light' : 'dark';
-                        if (themeNow() !== next) document.documentElement.setAttribute('data-theme', next);
-                        if (next === 'dark') {
-                            localStorage.setItem('dopabrain-theme-d-pref', 'dark');
-                            document.documentElement.removeAttribute('data-dopabrain-theme');
-                        } else {
-                            localStorage.setItem('dopabrain-theme-d-pref', 'd');
-                            document.documentElement.setAttribute('data-dopabrain-theme', 'd');
-                        }
-                    } catch (err) {}
+                    // The app may still think it is in the other mode, so its first tap can be a no-op.
+                    applyMode();
+                    try { localStorage.setItem('dopabrain-theme-d-pref', mode === 'dark' ? 'dark' : 'd'); } catch (err) {}
                 }, 0);
             }, true);
         } catch (e) {}
