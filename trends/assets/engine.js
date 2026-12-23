@@ -7,6 +7,8 @@
   var cfg = JSON.parse($('tq-config').textContent);
   var V = '?v=' + cfg.version;
   var text = null, answers = [], shown = '', completed = false, resultKey = '';
+  var ids = cfg.results || cfg.bands.map(function (b) { return b.id; });
+  var friend = ids.indexOf(window.tqFriend) >= 0 ? window.tqFriend : '';
 
   function get(path) {
     return path.split('.').reduce(function (o, k) { return o == null ? o : o[k]; }, text);
@@ -36,6 +38,7 @@
       Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) { put(el, el.getAttribute('data-i18n')); });
       Array.prototype.forEach.call(document.querySelectorAll('.tq-next'), function (a) { a.href = a.getAttribute('data-path') + '?lang=' + lang; });
       $('tq-lang').value = lang;
+      invite();
       if (shown === 'question') question();
       if (shown === 'result') result();
     });
@@ -104,40 +107,73 @@
     $('tq-r-desc').textContent = r[1];
     $('tq-r-steps').innerHTML = '';
     r.slice(2).forEach(function (s) { var li = document.createElement('li'); li.textContent = s; $('tq-r-steps').appendChild(li); });
+    $('tq-r-art').src = art(resultKey);
+    compare();
     $('tq-shared').textContent = '';
     $('tq-r-title').focus({ preventScroll: true });
-    if (!completed) { completed = true; track('test_complete'); }
+    if (!completed) { completed = true; track('test_complete'); if (friend) track('friend_compare'); }
   }
 
-  function link() { return location.origin + '/portal/trends/' + cfg.slug + '/?lang=' + document.documentElement.lang; }
+  // The result travels after '#', which browsers never send to a server; the page removes it before analytics starts.
+  function link() {
+    return location.origin + '/portal/trends/' + cfg.slug + '/' + document.documentElement.lang + '/#f=' + resultKey;
+  }
   function share() {
-    var data = { title: text.meta.title, text: text.r[resultKey][0] + ' | ' + text.intro.h1, url: link() };
+    var line = text.ui.sharetext.replace('{r}', text.r[resultKey][0]), url = link();
     track('share_click');
-    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
-    navigator.clipboard.writeText(data.text + ' ' + data.url).then(
+    if (navigator.share) { navigator.share({ title: text.meta.title, text: line, url: url }).catch(function () {}); return; }
+    navigator.clipboard.writeText(line + ' ' + url).then(
       function () { $('tq-shared').textContent = text.ui.copied; },
-      function () { $('tq-shared').textContent = data.url; });
+      function () { $('tq-shared').textContent = url; });
   }
 
+  function invite() {
+    if (!friend) return;
+    $('tq-invite-title').textContent = text.r[friend][0];
+    $('tq-invite').hidden = false;
+  }
+  function compare() {
+    $('tq-match').hidden = !friend;
+    if (!friend) return;
+    $('tq-match-you').src = art(resultKey);
+    $('tq-match-friend').src = art(friend);
+    $('tq-match-you-title').textContent = text.r[resultKey][0];
+    $('tq-match-friend-title').textContent = text.r[friend][0];
+    $('tq-match-text').textContent = friend === resultKey ? text.ui.same : text.ui.different;
+  }
+  function art(key) { return 'results/' + key + '.svg' + V; }
+
+  // Picture to keep or post: result art, name, one line, and a question for whoever sees it.
   function card() {
     var c = document.createElement('canvas'), x = c.getContext('2d'), img = new Image();
-    var css = getComputedStyle(document.documentElement);
+    var css = getComputedStyle(document.documentElement), color = function (n) { return css.getPropertyValue(n).trim(); };
     c.width = 1080; c.height = 1350;
     img.onload = function () {
-      x.fillStyle = css.getPropertyValue('--t-bg').trim(); x.fillRect(0, 0, 1080, 1350);
-      x.drawImage(img, 60, 60, 960, 540);
-      x.fillStyle = css.getPropertyValue('--t-ink').trim();
-      var y = lines(x, text.r[resultKey][0], 60, 710, 960, 72, 800);
-      lines(x, text.r[resultKey][1], 60, y + 24, 960, 44, 500);
-      x.font = '700 32px sans-serif'; x.fillText('dopabrain.com/portal/trends/' + cfg.slug, 60, 1290);
-      c.toBlob(function (blob) {
-        var a = document.createElement('a');
-        a.href = URL.createObjectURL(blob); a.download = cfg.slug + '.png'; a.click();
-        setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
-      }, 'image/png');
+      x.fillStyle = color('--t-bg'); x.fillRect(0, 0, 1080, 1350);
+      x.drawImage(img, 0, 0, 1080, 608);
+      x.fillStyle = color('--t-ink');
+      var y = lines(x, text.r[resultKey][0], 64, 716, 952, 80, 800);
+      lines(x, text.r[resultKey][1], 64, y + 6, 952, 40, 500);
+      x.fillStyle = color('--t-accent'); x.fillRect(0, 1190, 1080, 160);
+      x.fillStyle = '#fff';
+      lines(x, text.ui.cardAsk, 64, 1260, 952, 46, 800);
+      x.font = '600 30px ' + getComputedStyle(document.body).fontFamily;
+      x.fillText('dopabrain.com/portal/trends/' + cfg.slug, 64, 1312);
+      c.toBlob(save, 'image/png');
     };
-    img.src = 'hero.svg' + V;
+    img.src = art(resultKey);
     track('card_save');
+  }
+  function save(blob) {
+    var file = typeof File === 'function' ? new File([blob], cfg.slug + '.png', { type: 'image/png' }) : null;
+    // Phones, and browsers inside apps, often cannot download a picture; their share sheet can keep it.
+    if (file && matchMedia('(pointer: coarse)').matches && navigator.canShare && navigator.canShare({ files: [file] })) {
+      navigator.share({ files: [file] }).catch(function () {});
+      return;
+    }
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = cfg.slug + '.png'; a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
   }
   function lines(x, s, left, top, width, size, weight) {
     var gap = /[\u3040-\u30ff\u4e00-\u9fff]/.test(s) ? '' : ' ', line = '';
@@ -163,6 +199,7 @@
     apply(lang);
   });
   Array.prototype.forEach.call(document.querySelectorAll('.tq-next'), function (a) { a.addEventListener('click', function () { track('next_click'); }); });
+  if (friend) track('friend_open');
   apply(pickLang()).then(function () { $('tq-start').disabled = false; }, function () {
     return apply('en').then(function () { $('tq-start').disabled = false; });
   });
