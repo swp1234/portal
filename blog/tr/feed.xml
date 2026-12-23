@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>DopaBrain Rehberler</title>
+  <link>https://dopabrain.com/portal/blog/tr/</link>
+  <description>Yalnızca okurların gerçekten aradığı yazılar.</description>
+  <language>tr</language>
+  <atom:link href="https://dopabrain.com/portal/blog/tr/feed.xml" rel="self" type="application/rss+xml" />
+  <item><title>15 Bilişsel Çarpıtma: Eksiksiz Liste ve Onlara Nasıl Meydan Okunur (BDT Rehberi)</title><link>https://dopabrain.com/portal/blog/tr/cognitive-distortions-list.html</link><guid isPermaLink="true">https://dopabrain.com/portal/blog/tr/cognitive-distortions-list.html</guid><pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate><description>Örnekler ve BDT teknikleriyle 15 bilişsel çarpıtmanın eksiksiz rehberi. Düşünme hatalarını tanımayı ve çarpık düşünce kalıplarına kanıtlanmış stratejilerle meydan okumayı öğrenin.</description></item>
+</channel>
+</rss>

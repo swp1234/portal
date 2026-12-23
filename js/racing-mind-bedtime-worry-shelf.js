@@ -29,7 +29,7 @@
     "stickySub": "Open Free White Noise & Rain Player",
     "stickyBtn": "Play Night Sound →",
     "skip": "Skip to Tool",
-    "back": "← Mental Wellness Lab",
+    "back": "← All tools",
     "langLabel": "Language:",
     "resetBtn": "Reset",
     "storyBtn": "Save 1080×1920 Summary Card (PNG)",
@@ -70,7 +70,7 @@
     "stickySub": "무료 백색소음·빗소리 플레이어 열기",
     "stickyBtn": "수면 사운드 켜기 →",
     "skip": "도구 본문으로 이동",
-    "back": "← 멘탈 웰니스 랩",
+    "back": "← 전체 도구",
     "langLabel": "언어:",
     "resetBtn": "초기화",
     "storyBtn": "1080×1920 요약 카드 저장 (PNG)",
@@ -92,7 +92,7 @@
     "title": "睡前脑内狂飙思绪寄存架 & 90秒认知洗牌助眠 | DopaBrain",
     "heroTitle": "睡前脑内狂飙思绪寄存架 & 90秒认知洗牌助眠",
     "heroLead": "一关灯大脑反而越转越欢？用心理学“认知洗牌(Cognitive Shuffle)”打断深夜解题警觉态——本地存好最吵的那1个念头到明早10点再看，今晚安心睡觉。",
-    "back": "← 心理健康实验室",
+    "back": "← 全部工具",
     "chip3": "100% 本地隐私",
     "skip": "跳至工具正文",
     "langLabel": "语言：",
@@ -133,7 +133,7 @@
     "title": "就寝前の暴走思考「心配棚」＆90秒認知シャッフル睡眠法 | DopaBrain",
     "heroTitle": "寝る前の暴走思考「心配棚」＆90秒認知シャッフル",
     "heroLead": "電気を消した途端に頭が冴えわたる夜に。心理学者リュック・ボードゥアンの「認知シャッフル睡眠法」で論理的思考をそっと止め、今夜は安心して眠れる状態へ導きます。",
-    "back": "← メンタルウェルネス・ラボ",
+    "back": "← すべてのツール",
     "chip3": "100% ローカル非公開",
     "skip": "ツール本文へ",
     "langLabel": "言語:",
@@ -193,7 +193,7 @@
     "stickySub": "Aprende el protocolo rápido para despertares nocturnos en 2 min",
     "stickyBtn": "Insomnio 3 AM →",
     "skip": "Ir a la herramienta",
-    "back": "← Los 220 Laboratorios",
+    "back": "← Todas las herramientas",
     "langLabel": "Idioma:",
     "resetBtn": "Reiniciar",
     "storyBtn": "Guardar tarjeta resumen 1080×1920 (PNG)",
@@ -234,7 +234,7 @@
     "stickySub": "Veja o plano rápido de retorno ao sono em 2 minutos",
     "stickyBtn": "Despertar 3h →",
     "skip": "Ir para a ferramenta",
-    "back": "← Todos os 220 Laboratórios",
+    "back": "← Todas as ferramentas",
     "langLabel": "Idioma:",
     "resetBtn": "Redefinir",
     "storyBtn": "Salvar card resumo 1080×1920 (PNG)",
@@ -256,7 +256,7 @@
     "title": "Gedankenrasen im Bett: Sorgen-Regal & 90-Sek-Cognitive-Shuffle | DopaBrain",
     "heroTitle": "Gedankenrasen im Bett: Sorgen-Regal & 90-Sek-Shuffle",
     "heroLead": "Kaum ist das Licht aus, dreht dein Kopf voll auf? Parke laute Gedanken sicher bis morgen 10 Uhr und signalisiere mit dem 90-Sekunden-Cognitive-Shuffle: Schlafzeit.",
-    "back": "← Mental-Wellness-Labor",
+    "back": "← Alle Tools",
     "chip3": "100 % Privat (Lokal)",
     "skip": "Zum Tool springen",
     "langLabel": "Sprache:",
@@ -297,7 +297,7 @@
     "title": "Pensées qui Tournent au Coucher : Étagère à Soucis & Shuffle 90s | DopaBrain",
     "heroTitle": "Étagère à Soucis du Soir & Cognitive Shuffle 90s",
     "heroLead": "Votre esprit s’allume sitôt la lumière éteinte ? Mettez le souci du moment de côté jusqu’à 10h demain et utilisez le Cognitive Shuffle pour signaler au cerveau qu’il peut dormir.",
-    "back": "← Labo Bien-Être Mental",
+    "back": "← Tous les outils",
     "chip3": "100 % Privé (Local)",
     "skip": "Aller à l’outil",
     "langLabel": "Langue :",
@@ -338,25 +338,25 @@
     "title": "Полка тревог перед сном и 90-секундный когнитивный шаффл | DopaBrain",
     "heroTitle": "Полка тревог перед сном и 90-секундный когнитивный шаффл",
     "heroLead": "Отложите ночные мысли до завтра на 10 утра и мягко переключите мозг в сон.",
-    "back": "← Wellness Lab"
+    "back": "← All tools"
   },
   "hi": {
     "title": "सोने से पहले चिंता शेल्फ़ और 90-सेकंड कॉग्निटिव शफ़ल | DopaBrain",
     "heroTitle": "सोने से पहले चिंता शेल्फ़ और 90-सेकंड कॉग्निटिव शफ़ल",
     "heroLead": "तेज़ रात के विचारों को कल सुबह 10 बजे पर पार्क करें और शांत नींद पाएं।",
-    "back": "← Wellness Lab"
+    "back": "← All tools"
   },
   "id": {
     "title": "Rak Pikiran Sebelum Tidur & Cognitive Shuffle 90 Detik | DopaBrain",
     "heroTitle": "Rak Pikiran Sebelum Tidur & Cognitive Shuffle 90 Detik",
     "heroLead": "Parkir pikiran ramai ke besok pagi dan aktifkan kantuk alami dengan teknik visual acak.",
-    "back": "← Wellness Lab"
+    "back": "← All tools"
   },
   "tr": {
     "title": "Uyku Öncesi Düşünce Rafı ve 90 Saniye Bilişsel Karıştırma | DopaBrain",
     "heroTitle": "Uyku Öncesi Düşünce Rafı ve 90 Saniye Bilişsel Karıştırma",
     "heroLead": "Yastıkta hızlanan düşünceleri yarına park edip bilişsel karıştırma ile uykuya geçin.",
-    "back": "← Wellness Lab"
+    "back": "← All tools"
   }
 };
 
@@ -805,7 +805,7 @@
       else el.textContent = val;
     });
     var back = document.getElementById('backLink');
-    if (back) back.href = state.lang === 'en' ? '/portal/tools/wellness-lab.html' : '/portal/tools/wellness-lab.html?lang=' + state.lang;
+    if (back) back.href = state.lang === 'en' ? '/portal/tools/' : '/portal/tools/?lang=' + state.lang;
     buildAxes();
     if (!document.getElementById('resultCard').hidden) renderResult(false);
   }

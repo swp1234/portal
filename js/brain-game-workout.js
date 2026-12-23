@@ -3,14 +3,13 @@
   var STORAGE_KEY='brain_game_workout_v1';
   var LANGS=['en','ko','zh','hi','ru','ja','es','pt','id','tr','de','fr'];
   var GAMES={
-    'color-memory':{name:'Color Memory',icon:'🎨',url:'/color-memory/',tags:['memory','speed'],energy:['gentle','steady']},
-    'memory-card':{name:'Memory Cards',icon:'🃏',url:'/memory-card/',tags:['memory'],energy:['gentle','steady']},
     'minesweeper':{name:'Minesweeper',icon:'💣',url:'/minesweeper/',tags:['logic'],energy:['steady','challenge']},
     'puzzle-2048':{name:'Puzzle 2048',icon:'🔢',url:'/puzzle-2048/',tags:['logic'],energy:['gentle','steady','challenge']},
-    'number-puzzle':{name:'Number Puzzle',icon:'🧩',url:'/number-puzzle/',tags:['logic'],energy:['gentle','steady']},
+    'dev-quiz':{name:'Dev Quiz',icon:'💻',url:'/dev-quiz/',tags:['logic','memory'],energy:['gentle','steady']},
+    'word-guess':{name:'Word Guess',icon:'🔤',url:'/word-guess/',tags:['memory','logic'],energy:['gentle','steady']},
+    'snake-game':{name:'Snake Game',icon:'🐍',url:'/snake-game/',tags:['speed'],energy:['gentle','steady']},
     'reaction-test':{name:'Reaction Test',icon:'⚡',url:'/reaction-test/',tags:['speed'],energy:['steady','challenge']},
-    'typing-speed':{name:'Typing Speed',icon:'⌨️',url:'/typing-speed/',tags:['speed'],energy:['steady','challenge']},
-    'block-puzzle':{name:'Block Puzzle',icon:'🟪',url:'/block-puzzle/',tags:['logic'],energy:['gentle','steady','challenge']}
+    'typing-speed':{name:'Typing Speed',icon:'⌨️',url:'/typing-speed/',tags:['speed'],energy:['steady','challenge']}
   };
   var I18N={
     en:{pageTitle:'Daily Brain Game Circuit: Build a 5–15 Minute Playlist',skip:'Skip to circuit builder',gamesBack:'← Games',language:'Language',eyebrow:'DAILY PLAYLIST · PRIVATE STREAK',title:'Daily Brain Game Circuit',lead:'Turn a few free browser games into one short session. Choose a focus, time and energy level; finish each stage and return tomorrow for a rotated circuit.',chip5:'5–15 minutes',chipNoLogin:'No login',chipLocal:'Local streak',chipFree:'Free games',scopeTitle:'Play practice, not a health claim',scopeBody:'This circuit organizes recreational games. It is not a validated cognitive intervention and does not measure or promise changes in memory, attention or intelligence.',dayStreak:'Day streak',sessionsDone:'Sessions finished',todayProgress:"Today's stages",minutesPlanned:'Minutes planned',buildKicker:"BUILD TODAY'S CIRCUIT",buildTitle:'What kind of play fits now?',reset:'Reset',focusLegend:'Choose a focus',memory:'Memory',memoryDesc:'Sequences and pairs',logic:'Logic',logicDesc:'Planning and patterns',speed:'Speed',speedDesc:'Reaction and typing',variety:'Variety',varietyDesc:'A balanced mix',timeLegend:'Available time',energyLegend:'Current energy',gentle:'Gentle',steady:'Steady',challenge:'Challenge',buildButton:"Build today's playlist",streak:'streak',completeTitle:'Circuit complete',completeBody:'Your completion is saved on this device. Come back tomorrow for a rotated playlist.',copyPlan:'Copy completion',ad:'Advertisement',methodKicker:'ONE SESSION, THREE ROLES',methodTitle:'A circuit with a beginning and an end',warmTitle:'Warm up',warmBody:'A short, low-friction game gets the session moving.',focusTitle:'Focus block',focusBody:'One or two games match the focus and time you selected.',finishTitle:'Finish clearly',finishBody:'Mark the final stage, save the day locally and stop without an endless feed.',privacy:'Only settings, stage IDs and completion dates are stored locally. No game score or personal answer is collected by this planner.',allGames:'All games',allGamesDesc:'Browse the complete game library',coach:'2048 Board Analyzer',coachDesc:'Compare every legal next move',timer:'Pomodoro Timer',timerDesc:'Use a longer structured focus block',allTools:'← All tools',footer:'Your circuit and streak stay in this browser.',planTitle:"Today's {focus} circuit",planSubtitle:'{minutes} minutes · {energy} pace · same choices stay stable today',progress:'{done} of {total} stages complete',roleWarm:'WARM-UP',roleFocus:'FOCUS',roleFinish:'FINISH',play:'Play game',markDone:'Mark done',reopen:'Reopen',minutes:'{minutes} min',built:'Your daily circuit is ready.',resetDone:'Planner reset.',copied:'Completion copied.',copyFallback:'Copy failed. Select and copy the text manually.',completionText:'Daily Brain Game Circuit complete: {done}/{total} stages, {minutes} minutes. Streak: {streak} days.',focus_memory:'memory',focus_logic:'logic',focus_speed:'speed',focus_variety:'variety',energy_gentle:'gentle',energy_steady:'steady',energy_challenge:'challenge'},
@@ -48,8 +47,8 @@
   function poolFor(focus,energy){return Object.keys(GAMES).filter(function(id){var game=GAMES[id],focusOk=focus==='variety'||game.tags.indexOf(focus)>-1,energyOk=game.energy.indexOf(energy)>-1;return focusOk&&energyOk})}
   function createPlan(){
     var date=today(),minutesByTime={'5':[2,3],'10':[2,5,3],'15':[2,5,5,3]},durations=minutesByTime[selected.time],used=[];
-    var warmPool=['color-memory','memory-card','number-puzzle','reaction-test'];
-    var finishPool=['reaction-test','block-puzzle','color-memory'];
+    var warmPool=['word-guess','puzzle-2048','reaction-test'];
+    var finishPool=['reaction-test','snake-game','word-guess'];
     var focusPool=poolFor(selected.focus,selected.energy);
     if(focusPool.length<durations.length)focusPool=focusPool.concat(poolFor(selected.focus==='variety'?'logic':'variety',selected.energy));
     var stages=[],seed=date+'|'+selected.focus+'|'+selected.time+'|'+selected.energy+'|';

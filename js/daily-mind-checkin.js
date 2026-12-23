@@ -11,214 +11,34 @@
 
   var ROUTES = {
     overthinking: [
-      {
-        url: '/portal/tools/overthinking-rumination-breaker.html', icon: '🌀',
-        en: ['Overthinking Circuit Breaker', 'Sort worries with the Worry Tree + 90s Cognitive Shuffle.'],
-        ko: ['과잉사고·반추 차단기', 'CBT 걱정 나무와 90초 인지 셔플로 사고 루프를 멈추세요.'],
-        zh: ['过度思考中断器', '用担忧树分流烦恼，并启动 90 秒认知洗牌。'],
-        ja: ['考えすぎループ遮断器', '心配ツリーと90秒認知シャッフルで反芻を止めます。'],
-        de: ['Grübel-Stopper (Overthinking)', 'Sortiere Sorgen im Sorgenbaum + 90s Cognitive Shuffle.'],
-        fr: ['Stoppeur de Rumination', 'Triez vos soucis et lancez un Cognitive Shuffle de 90s.'],
-        es: ['Cortacircuitos de Rumiación', 'Ordena preocupaciones con el Árbol TCC + Barajado 90s.'],
-        pt: ['Cortador de Ruminação', 'Organize preocupações na Árvore TCC + Embaralhamento 90s.']
-      },
-      {
-        url: '/portal/tools/vagal-nervous-system-reset.html', icon: '🌊',
-        en: ['Vagal 60s Sigh Reset', 'Match your nervous state & slow heart rate in 60 seconds.'],
-        ko: ['미주신경 60초 한숨 리셋', '자율신경 상태에 맞는 3분 리셋과 60초 생리적 한숨을 시작하세요.'],
-        zh: ['迷走神经 60 秒重置', '匹配当前神经状态，在 60 秒内温和放缓心率。'],
-        ja: ['迷走神経 60秒ため息リセット', '今の自律神経に合わせて60秒で心拍を落ち着かせます。'],
-        de: ['Vagusnerv 60s Seufzer-Reset', 'Passe deine Übung an & senke den Puls in 60 Sekunden.'],
-        fr: ['Reset Vagal Soupir 60s', 'Adaptez votre état nerveux et ralentissez le pouls en 60s.'],
-        es: ['Reinicio Vagal Suspiro 60s', 'Adapta tu estado nervioso y calma el pulso en 60 segundos.'],
-        pt: ['Reset Vagal Suspiro 60s', 'Ajuste seu estado nervoso e desacelere o pulso em 60s.']
-      },
-      {
-        url: '/portal/tools/cognitive-distortion-reframer.html', icon: '💡',
-        en: ['CBT Distortion Reframer', 'Catch automatic loops & build Socratic reframes.'],
-        ko: ['CBT 인지 왜곡 리프레이머', '자동적 사고 함정을 60초 만에 재구성하세요.'],
-        zh: ['CBT 认知扭曲重构器', '捕捉自动化思维陷阱并生成苏格拉底式转念。'],
-        ja: ['CBT 認知の歪みリフレーマー', '自動思考の罠を捉えて客観的な視点を組み立てます。'],
-        de: ['KVT Gedanken-Reframer', 'Fange automatische Denkschleifen mit sokratischen Fragen ab.'],
-        fr: ['Recadrage Distorsions TCC', 'Repérez vos boucles automatiques et reformulez avec clarté.'],
-        es: ['Reencuadre Distorsiones TCC', 'Detecta bucles automáticos y reformula con preguntas socráticas.'],
-        pt: ['Reenquadramento TCC', 'Capture loops automáticos e reconstrua com perguntas socráticas.']
-      }
+      { url: '/portal/tools/racing-mind-bedtime-worry-shelf.html', icon: '🌙', en: ["Bedtime Racing-Mind Worry Shelf & Sleep Shuffle","Park loud bedtime thoughts onto tomorrow’s 10 AM shelf and trigger sleep with the Cognitive Shuffle"], ko: ["취침 잡생각 선반 & 90초 인지 셔플","베개 위 꼬리무는 걱정을 내일 10시 선반에 주차하고 90초 인지 셔플로 수면 스위치를 켜세요"], zh: ["睡前思绪寄存架与90秒认知洗牌助眠器","把深夜胡思乱想暂存到明天上午10点，用认知洗牌法快速安静入睡"], hi: ["सोने से पहले चिंता शेल्फ़ और 90-सेकंड कॉग्निटिव शफ़ल","तेज़ रात के विचारों को कल सुबह 10 बजे पर पार्क करें और शांत नींद पाएं।"], ru: ["Полка тревог перед сном и 90-секундный когнитивный шаффл","Отложите ночные мысли до завтра на 10 утра и мягко переключите мозг в сон"], ja: ["就寝前の思考棚＆90秒認知シャッフル安眠ツール","枕元のぐるぐる思考を明日10時の棚に預け、認知シャッフルで穏やかに入眠します"], es: ["Estante de Preocupaciones Nocturnas y Cognitive Shuffle","Aparca los pensamientos acelerados para mañana y activa el sueño con imágenes neutras"], pt: ["Prateleira de Preocupações Noturnas e Embaralhamento Cognitivo","Estacione pensamentos acelerados para amanhã e acalme a mente antes de dormir"], id: ["Rak Pikiran Sebelum Tidur & Cognitive Shuffle 90 Detik","Parkir pikiran ramai ke besok pagi dan aktifkan kantuk alami dengan teknik visual acak"], tr: ["Uyku Öncesi Düşünce Rafı ve 90 Saniye Bilişsel Karıştırma","Yastıkta hızlanan düşünceleri yarına park edip bilişsel karıştırma ile uykuya geçin"], de: ["Gedanken-Ablage vorm Schlafen & Cognitive Shuffle","Parke nächtliches Grübeln für morgen 10 Uhr und aktiviere ruhiges Einschlafen"], fr: ["Étagère à Soucis du Soir & Cognitive Shuffle Sommeil","Déposez vos pensées nocturnes pour demain 10h et apaisez votre mental en 90 secondes"] },
+      { url: '/portal/tools/grounding-exercise.html', icon: '🌿', en: ["5-4-3-2-1 Sensory Grounding Pacer","Guided sensory anchoring and physiological sigh breathing to calm acute spikes fast"], ko: ["5-4-3-2-1 감각 그라운딩 페이서","불안이 급상승할 때 오감 앵커링과 호흡 페이서로 지금 여기로 안전하게 돌아옵니다"], zh: ["5-4-3-2-1 感官着陆呼吸引导","通过五感锚定与节奏呼吸，快速平复突发的焦虑与心慌"], hi: ["5-4-3-2-1 सेंसरी ग्राउंडिंग व ब्रीदिंग","अचानक बढ़ती चिंता को शांत करने के लिए गाइडेड 5-इंद्रिय ग्राउंडिंग और श्वास पेसर।"], ru: ["Сенсорное заземление 5-4-3-2-1","Пошаговая опора на пять чувств и дыхательный пейсер для быстрого снятия острой тревоги"], ja: ["5-4-3-2-1 感覚グラウンディング","五感アンカリングと呼吸ペーサーで急な不安を素早く落ち着かせます"], es: ["Anclaje Sensorial 5-4-3-2-1 y Respiración","Anclaje guiado de los 5 sentidos y suspiro fisiológico para calmar picos agudos rápidamente"], pt: ["Aterramento Sensorial 5-4-3-2-1","Ancoragem guiada dos 5 sentidos e respiração cadenciada para acalmar picos de ansiedade rápido"], id: ["Grounding Sensorik 5-4-3-2-1","Panduan jangkar panca indera dan napas tenang untuk meredakan lonjakan cemas dengan cepat"], tr: ["5-4-3-2-1 Duyusal Topraklama ve Nefes","Ani kaygı yükselmelerini hızla yatıştırmak için rehberli beş duyu odaklanması ve nefes temposu"], de: ["5-4-3-2-1 Sensorisches Grounding","Geführte Sinnes-Verankerung und physiologisches Seufzen zur schnellen Beruhigung akuter Spitzen"], fr: ["Ancrage Sensoriel 5-4-3-2-1 & Respiration","Ancrage guidé des 5 sens et soupir physiologique pour calmer vite les pics d’anxiété"] },
+      { url: '/portal/tools/emotion-regulation-planner.html', icon: '🧭', en: ["Emotion Regulation Action Planner","Build a private now–next–later action card"], ko: ["감정 조절 행동 플래너","감정과 상황을 지금·다음·나중 행동 카드로 정리"], zh: ["情绪调节行动规划器","创建私密的现在–下一步–稍后行动卡"], hi: ["भावना नियंत्रण कार्य योजनाकार","निजी अभी–अगला–बाद में कार्य कार्ड"], ru: ["Планировщик регуляции эмоций","Личная карточка «сейчас–затем–позже»"], ja: ["感情調整アクションプランナー","非公開の「今・次・後で」行動カード"], es: ["Planificador de regulación emocional","Tarjeta privada ahora–después–más tarde"], pt: ["Planejador de regulação emocional","Cartão privado agora–depois–mais tarde"], id: ["Perencana Regulasi Emosi","Kartu pribadi sekarang–berikutnya–nanti"], tr: ["Duygu Düzenleme Planlayıcısı","Özel şimdi–sonra–daha sonra kartı"], de: ["Planer zur Emotionsregulation","Private Jetzt–Danach–Später-Karte"], fr: ["Planificateur de régulation émotionnelle","Carte privée maintenant–ensuite–plus tard"] }
     ],
     burnout: [
-      {
-        url: '/portal/tools/emotional-energy-audit.html', icon: '⚖️',
-        en: ['Emotional Energy Leak Audit', 'Spot 6 invisible burnout leaks & pick 1 Stop-Doing boundary.'],
-        ko: ['감정 에너지 누수 감사', '6가지 보이지 않는 누수를 찾고 1가지 중단 목록을 정하세요.'],
-        zh: ['情绪能量泄漏审计', '找出 6 项隐形损耗源并锁定 1 个停做边界。'],
-        ja: ['感情エネルギー漏れ監査', '6つの見えない消耗源を特定し「やめることリスト」を決めます。'],
-        de: ['Emotionale Energie-Bilanz', 'Erkenne 6 stille Energielecks & wähle 1 Stop-Doing-Grenze.'],
-        fr: ['Audit Fuites d’Énergie', 'Repérez 6 fuites invisibles et fixez 1 limite « à arrêter ».'],
-        es: ['Auditoría de Fugas de Energía', 'Detecta 6 fugas invisibles y elige 1 límite de parada.'],
-        pt: ['Auditoria de Energia 80/20', 'Veja 6 vazamentos invisíveis e escolha 1 limite de pausa.']
-      },
-      {
-        url: '/portal/tools/decision-fatigue-declutter.html', icon: '🧹',
-        en: ['Decision Fatigue Filter', 'Replace daily choice drains with 3 automated Default Rules.'],
-        ko: ['결정 피로·정신 정리 필터', '반복 미세 결정을 3가지 기본값 규칙으로 자동화하세요.'],
-        zh: ['决策疲劳减负过滤器', '用 3 条自动化默认规则替代每天的微小选择消耗。'],
-        ja: ['決断疲れフィルター', '繰り返しの迷いを3つの自動デフォルトルールに置き換えます。'],
-        de: ['Entscheidungsmüdigkeits-Filter', 'Ersetze tägliche Kleinstentscheidungen durch 3 feste Regeln.'],
-        fr: ['Filtre Fatigue Décisionnelle', 'Remplacez l’usure des choix par 3 règles par défaut.'],
-        es: ['Filtro Fatiga de Decisión', 'Sustituye el desgaste diario por 3 reglas por defecto.'],
-        pt: ['Filtro Fadiga de Decisão', 'Troque decisões repetidas por 3 regras padrão automáticas.']
-      },
-      {
-        url: '/portal/tools/burnout-stress-differential.html', icon: '🔥',
-        en: ['Burnout vs Stress Matrix', 'Separate acute tension from chronic exhaustion.'],
-        ko: ['번아웃 vs 스트레스 매트릭스', '일시적 스트레스와 만성 탈진을 구분하세요.'],
-        zh: ['倦怠与急性压力对照矩阵', '分清短期高压紧张与长期深层耗竭。'],
-        ja: ['バーンアウト vs ストレス判定', '一時的な緊張と慢性的な消耗を切り分けます。'],
-        de: ['Burnout vs. Stress Matrix', 'Unterscheide akute Anspannung von chronischer Erschöpfung.'],
-        fr: ['Matrice Burnout vs Stress', 'Distinguez la tension aiguë de l’épuisement chronique.'],
-        es: ['Matriz Burnout vs Estrés', 'Separa la tensión aguda del agotamiento crónico real.'],
-        pt: ['Matriz Burnout vs Estresse', 'Diferencie tensão pontual de esgotamento crônico real.']
-      }
+      { url: '/portal/tools/burnout-stress-differential.html', icon: '🔥', en: ["Burnout vs. Stress Differential Audit","Distinguish acute overload from chronic burnout exhaustion and unlock a recovery roadmap"], ko: ["번아웃 vs 스트레스 감별 진단","일시적 스트레스와 만성 번아웃을 정밀 구분하고 맞춤 회복 로드맵을 받으세요"], zh: ["职业倦怠与压力鉴别自查","区分短期高压与慢性倦怠枯竭，获取分阶段恢复指南"], hi: ["बर्नआउट बनाम स्ट्रेस अंतर ऑडिट","अल्पकालिक तनाव और दीर्घकालिक बर्नआउट में अंतर जानें व रिकवरी रोडमैप पाएं।"], ru: ["Дифференциальный аудит: выгорание vs стресс","Отделите острый стресс от хронического выгорания и получите пошаговый план восстановления"], ja: ["バーンアウト vs ストレス鑑別","一時的ストレスと慢性的な燃え尽きを見極め、回復ロードマップを作成します"], es: ["Diagnóstico Diferencial: Burnout vs. Estrés","Distingue sobrecarga aguda de agotamiento crónico por burnout y desbloquea tu ruta de recuperación"], pt: ["Burnout vs. Estresse: Matriz Diferencial","Diferencie sobrecarga temporária de burnout crônico e receba um roteiro claro de recuperação"], id: ["Audit Diferensial Burnout vs. Stres","Bedakan beban kerja akut dari kelelahan burnout kronis beserta peta jalan pemulihan"], tr: ["Tükenmişlik ve Stres Ayrım Denetimi","Geçici stres ile kronik tükenmişliği ayırt edin ve aşamalı toparlanma haritası alın"], de: ["Burnout vs. Stress Differenzial-Audit","Unterscheide akute Überlastung von chronischer Burnout-Erschöpfung mit Erholungs-Fahrplan"], fr: ["Différentiel Burn-out vs Stress","Distinguez surcharge passagère et épuisement chronique pour débloquer votre feuille de route"] },
+      { url: '/portal/tools/cognitive-load-calculator.html', icon: '🧠', en: ["Cognitive Load & Bandwidth Calculator","Quantify open mental loops, context switches & decision fatigue to trim overload today"], ko: ["인지 부하·정신 대역폭 계산기","열려 있는 일·문맥 전환·결정 피로를 수치화해 오늘 당장 덜어낼 항목을 고릅니다"], zh: ["认知负荷与脑力带宽计算器","量化未闭环事项与决策疲劳，立刻给超载的大脑减负"], hi: ["कॉग्निटिव लोड व मेंटल बैंडविड्थ कैलकुलेटर","अधूरे कामों और मानसिक बोझ को मापें व आज ही दिमाग हल्का करें।"], ru: ["Калькулятор когнитивной нагрузки","Оцените количество открытых задач и переключений, чтобы разгрузить голову уже сегодня"], ja: ["認知負荷・脳メモリ計算機","未処理タスクや判断疲れを可視化し、今日手放すべき負荷を特定します"], es: ["Calculadora de Carga Cognitiva","Cuantifica pendientes abiertos, cambios de contexto y fatiga mental para descargar tu mente hoy"], pt: ["Calculadora de Carga Cognitiva","Quantifique pendências abertas e trocas de contexto para aliviar a sobrecarga mental hoje"], id: ["Kalkulator Beban Kognitif & Fokus","Ukur tanggungan terbuka dan kelelahan keputusan agar pikiran langsung terasa lebih ringan"], tr: ["Bilişsel Yük ve Zihin Bant Genişliği Ölçer","Açık zihinsel döngüleri ve karar yorgunluğunu ölçerek bugün yükünüzü hemen hafifletin"], de: ["Cognitive-Load- & Bandbreiten-Rechner","Messe offene mentale Schleifen und Kontextwechsel, um deinen Kopf heute sofort zu entlasten"], fr: ["Calculateur de Charge Cognitive","Quantifiez vos boucles ouvertes et changements de contexte pour alléger votre charge mentale"] },
+      { url: '/stress-check/', icon: '🌿', en: ["Stress Level Check","Measure your stress level"], ko: ["스트레스 레벨 체크","당신의 스트레스 측정하기"], zh: ["压力水平检查","测量您的压力水平"], hi: ["स्ट्रेस स्तर जांच","अपने तनाव को मापें"], ru: ["Проверка уровня стресса","Измерьте уровень стресса"], ja: ["ストレスレベルチェック","あなたの ストレスレベルを測定"], es: ["Comprobador de Nivel de Estrés","Mide tu nivel de estrés"], pt: ["Verificador de Nível de Estresse","Meça seu nível de estresse"], id: ["Pemeriksa Tingkat Stres","Ukur tingkat stres Anda"], tr: ["Stres Seviyesi Kontrolü","Stres seviyenizi ölçün"], de: ["Stressabbau-Check","Messen Sie Ihren Stresslevel"], fr: ["Vérificateur de Niveau de Stress","Mesurez votre niveau de stress"] }
     ],
     social_hurt: [
-      {
-        url: '/portal/tools/social-anxiety-exposure-ladder.html', icon: '🪜',
-        en: ['Social Confidence Ladder', 'Auto-sort 6 social scenarios (SUDS 0-100) into gentle steps.'],
-        ko: ['사회불안 CBT 노출 사다리', '가장 부담 적은 1단계부터 자신감 사다리를 자동 정렬하세요.'],
-        zh: ['社交自信渐进阶梯', '按 SUDS 0–100 自动排出从最轻松开始的暴露步梯。'],
-        ja: ['社交不安ステップ階段', '6つの対人場面（SUDS 0–100）を無理のない順に自動整列します。'],
-        de: ['Soziale Selbstvertrauens-Leiter', 'Sortiere 6 soziale Szenarien (SUDS 0–100) in sanfte Schritte.'],
-        fr: ['Échelle de Confiance Sociale', 'Triez 6 situations (SUDS 0–100) en paliers progressifs doux.'],
-        es: ['Escalera Confianza Social', 'Ordena 6 escenas sociales (SUDS 0–100) en pasos suaves.'],
-        pt: ['Escada de Confiança Social', 'Ordene 6 situações sociais (SUDS 0–100) em passos leves.']
-      },
-      {
-        url: '/portal/tools/social-battery-recharge-planner.html', icon: '🔋',
-        en: ['Social Battery Calculator', 'Measure remaining social energy & get a polite exit script.'],
-        ko: ['사회적 배터리 충전 계산기', '남은 사회적 에너지와 혼자만의 회복 시간·귀가 멘트를 확인하세요.'],
-        zh: ['社交电量充电计算器', '测算剩余社交电量，并获取礼貌温和的提前退场话术。'],
-        ja: ['ソーシャルバッテリー計算機', '残りの対人エネルギーと回復時間・丁寧な早退フレーズを確認。'],
-        de: ['Social-Battery-Rechner', 'Berechne deine verbleibende Energie & erhalte höfliche Abschiedssätze.'],
-        fr: ['Calculateur Batterie Sociale', 'Mesurez votre réserve sociale et obtenez une phrase de sortie polie.'],
-        es: ['Calculadora Batería Social', 'Mide tu energía social y obtén frases amables para retirarte.'],
-        pt: ['Bateria Social e Saída', 'Calcule sua bateria social e tenha frases gentis de saída.']
-      },
-      {
-        url: '/portal/tools/emotional-flashback-grounding.html', icon: '🧭',
-        en: ['6-Step Flashback Grounding', 'Return gently to present-time safety when old hurt surges.'],
-        ko: ['감정 플래시백 6단계 그라운딩', '오래된 압도감이 밀려올 때 현재 시점의 안전함으로 돌아오세요.'],
-        zh: ['情绪闪回 6 步着陆', '当旧伤痛骤然翻涌时，温柔回到此时此地的安全感。'],
-        ja: ['6ステップ感情フラッシュバック対策', '過去の痛みがあふれたとき、穏やかに今ここの安全へ戻ります。'],
-        de: ['6-Schritte-Flashback-Grounding', 'Kehre sanft in die sichere Gegenwart zurück, wenn alter Schmerz hochkommt.'],
-        fr: ['Ancrage Flashback en 6 Étapes', 'Revenez doucement au présent sûr quand une ancienne blessure surgit.'],
-        es: ['Anclaje Flashback 6 Pasos', 'Regresa con suavidad al presente seguro ante viejas heridas.'],
-        pt: ['Aterramento Flashback 6 Passos', 'Volte com calma ao presente seguro quando feridas antigas surgem.']
-      }
+      { url: '/hsp-test/', icon: '🪶', en: ["HSP Sensitivity Test","Are you highly sensitive?"], ko: ["HSP 민감성 테스트","나는 고감수성자일까?"], zh: ["HSP 敏感度测试","你是高敏感人群吗？"], hi: ["HSP संवेदनशीलता परीक्षण","क्या आप अति संवेदनशील हैं?"], ru: ["Тест HSP","Вы высокочувствительный человек?"], ja: ["HSP 感受性テスト","あなたは繊細さん？"], es: ["Test de Sensibilidad HSP","¿Eres altamente sensible?"], pt: ["Teste de Sensibilidade HSP","Você é altamente sensível?"], id: ["Tes Sensitivitas HSP","Apakah kamu sangat sensitif?"], tr: ["HSP Hassasiyet Testi","Yüksek hassasiyetli misin?"], de: ["HSP-Sensibilitätstest","Bist du hochsensibel?"], fr: ["Test de Sensibilité HSP","Êtes-vous hypersensible ?"] },
+      { url: '/portal/tools/boundary-script-builder.html', icon: '💬', en: ["Healthy Boundary Script Builder","Generate calm, guilt-free boundary scripts across work, family, friends & dating scenarios"], ko: ["건강한 경계선 스크립트 빌더","직장·가족·친구·연인 상황에서 죄책감 없이 정중하게 거절하는 대화문을 생성합니다"], zh: ["健康边界话术生成器","针对职场、家庭、亲密关系生成温和坚定的无愧疚拒绝模板"], hi: ["हेल्दी बाउंड्री स्क्रिप्ट बिल्डर","काम, परिवार, दोस्तों और रिश्तों के लिए शांत व अपराधबोध-मुक्त सीमा वाक्य बनाएं।"], ru: ["Конструктор фраз личных границ","Создавайте спокойные и вежливые отказы без чувства вины для работы, семьи и отношений"], ja: ["バウンダリー会話スクリプト","職場・家族・友人に罪悪感なく穏やかに線を引くフレーズを作成します"], es: ["Constructor de Guiones de Límites Sanos","Genera frases claras y sin culpa para poner límites en trabajo, familia, amistades y pareja"], pt: ["Construtor de Roteiros de Limites","Gere falas calmas e sem culpa para definir limites no trabalho, família, amigos e namoro"], id: ["Pembuat Skrip Batasan Sehat","Buat kalimat penolakan tenang tanpa rasa bersalah untuk kantor, keluarga, teman & pasangan"], tr: ["Sağlıklı Sınır Cümlesi Oluşturucu","İş, aile, arkadaş ve ilişkiler için suçluluk duymadan nazik sınır cümleleri üretin"], de: ["Gesunde-Grenzen-Skript-Builder","Erstelle ruhige, schuldfreie Abgrenzungs-Sätze für Job, Familie, Freunde und Partnerschaft"], fr: ["Générateur de Scripts de Limites Saines","Créez des phrases calmes et sans culpabilité pour poser vos limites au travail ou en famille"] },
+      { url: '/portal/tools/emotion-regulation-planner.html', icon: '🧭', en: ["Emotion Regulation Action Planner","Build a private now–next–later action card"], ko: ["감정 조절 행동 플래너","감정과 상황을 지금·다음·나중 행동 카드로 정리"], zh: ["情绪调节行动规划器","创建私密的现在–下一步–稍后行动卡"], hi: ["भावना नियंत्रण कार्य योजनाकार","निजी अभी–अगला–बाद में कार्य कार्ड"], ru: ["Планировщик регуляции эмоций","Личная карточка «сейчас–затем–позже»"], ja: ["感情調整アクションプランナー","非公開の「今・次・後で」行動カード"], es: ["Planificador de regulación emocional","Tarjeta privada ahora–después–más tarde"], pt: ["Planejador de regulação emocional","Cartão privado agora–depois–mais tarde"], id: ["Perencana Regulasi Emosi","Kartu pribadi sekarang–berikutnya–nanti"], tr: ["Duygu Düzenleme Planlayıcısı","Özel şimdi–sonra–daha sonra kartı"], de: ["Planer zur Emotionsregulation","Private Jetzt–Danach–Später-Karte"], fr: ["Planificateur de régulation émotionnelle","Carte privée maintenant–ensuite–plus tard"] }
     ],
     task_freeze: [
-      {
-        url: '/portal/tools/perfectionism-loop-decoder.html', icon: '✨',
-        en: ['Perfectionism 80% Decoder', 'Break endless polishing with an 80% Ship Contract & 5m timer.'],
-        ko: ['완벽주의·자기방해 디코더', '80% 완료 계약과 5분 못생긴 초안 타이머로 실행력을 깨우세요.'],
-        zh: ['完美主义 80% 破局器', '用 80% 交付契约和 5 分钟粗糙草稿计时器打破反复打磨。'],
-        ja: ['完璧主義 80%ルール解読', '80%完了契約と5分ラフ下書きタイマーで手止まりを打破します。'],
-        de: ['Perfektionismus 80%-Decoder', 'Beende endloses Feilen mit 80%-Vertrag & 5-Minuten-Timer.'],
-        fr: ['Décodeur Perfectionnisme 80%', 'Coupez le peaufinage infini avec un contrat 80% et chrono 5 min.'],
-        es: ['Decodificador Perfeccionismo 80%', 'Rompe el pulido eterno con contrato 80% y reloj de 5m.'],
-        pt: ['Decodificador Perfeccionismo 80%', 'Quebre ajustes infinitos com contrato 80% e timer de 5m.']
-      },
-      {
-        url: '/portal/tools/adhd-focus-friction-audit.html', icon: '⚡',
-        en: ['ADHD Focus Friction Audit', 'Pinpoint task paralysis & start a 10-min body-doubling sprint.'],
-        ko: ['ADHD·실행기능 마찰 점검', '과제 시작 마비 병목을 찾고 10분 바디더블링 시동을 거세요.'],
-        zh: ['ADHD 专注摩擦自检', '定位启动瘫痪卡点，开启 10 分钟安静陪伴微冲刺。'],
-        ja: ['ADHD 集中フリクション診断', '着手麻痺のボトルネックを特定し、10分伴走スプリントを開始。'],
-        de: ['ADHS Fokus-Reibungs-Check', 'Erkenne Startblockaden & starte den 10-Min Body-Doubling-Sprint.'],
-        fr: ['Audit Friction Focus TDAH', 'Ciblez la paralysie d’amorçage et lancez un sprint de 10 minutes.'],
-        es: ['Auditoría Fricción Foco TDAH', 'Detecta parálisis inicial y lanza sprint de 10 min en compañía.'],
-        pt: ['Auditoria Fricção Foco TDAH', 'Identifique paralisia inicial e inicie sprint guiado de 10 min.']
-      },
-      {
-        url: '/portal/tools/procrastination-root-decoder.html', icon: '🚀',
-        en: ['Procrastination 5-Min Sprint', 'Decode the emotional block & start a 5-min timer.'],
-        ko: ['미루기 디코더 & 5분 스프린트', '감정 마찰 원인을 풀고 5분 착수 타이머 시작.'],
-        zh: ['拖延根源解码与 5 分钟冲刺', '看清情绪卡点并立即启动 5 分钟起步倒计时。'],
-        ja: ['先延ばし解読＆5分スプリント', '感情の引っかかりを解き、5分着手タイマーを回します。'],
-        de: ['Prokrastinations-5-Min-Sprint', 'Entschlüssle emotionale Blockaden & starte den 5-Min-Timer.'],
-        fr: ['Sprint 5 Min Procrastination', 'Décodez le blocage émotionnel et démarrez le chrono 5 minutes.'],
-        es: ['Sprint 5 Min Procrastinación', 'Descifra el bloqueo emocional y empieza un reloj de 5 min.'],
-        pt: ['Sprint 5 Min Procrastinação', 'Decodifique o bloqueio emocional e inicie um timer de 5 min.']
-      }
+      { url: '/pomodoro-timer/', icon: '🍅', en: ["Pomodoro Timer","Productivity boost timer"], ko: ["포모도로 타이머","생산성 향상 타이머"], zh: ["番茄工作法计时器","提高生产力的计时器"], hi: ["पोमोडोरो टाइमर","उत्पादकता बढ़ाने वाला टाइमर"], ru: ["Помидорный Таймер","Таймер повышения производительности"], ja: ["ポモドーロタイマー","生産性向上タイマー"], es: ["Temporizador Pomodoro","Temporizador de productividad"], pt: ["Cronômetro Pomodoro","Cronômetro de produtividade"], id: ["Timer Pomodoro","Timer peningkat produktivitas"], tr: ["Pomodoro Zamanlayıcı","Üretkenlik artırıcı zamanlayıcı"], de: ["Pomodoro-Timer","Produktivitäts-Boost-Timer"], fr: ["Minuteur Pomodoro","Minuteur de productivité"] },
+      { url: '/portal/tools/dopamine-detox-protocol.html', icon: '📵', en: ["Dopamine Detox Protocol Planner","Design a realistic low-stimulation reset window to recover focus from endless scrolling"], ko: ["도파민 디톡스 프로토콜 플래너","쇼츠·무한 스크롤 피로에서 벗어나 집중력을 되찾는 현실적인 저자극 리셋 계획표"], zh: ["多巴胺戒断与专注重置计划","定制温和可执行的高刺激减量方案，摆脱刷屏疲劳恢复专注力"], hi: ["डोपामाइन डिटॉक्स प्रोटोकॉल प्लानर","लगातार स्क्रॉलिंग से फोकस वापस पाने के लिए व्यावहारिक लो-स्टिमुलेशन रीसेट प्लान बनाएं।"], ru: ["Планировщик дофаминового детокса","Составьте реалистичное окно снижения стимуляции, чтобы вернуть фокус после лент"], ja: ["ドーパミンデトックス設計","スマホ過刺激から集中力を取り戻す現実的なリセット計画を作ります"], es: ["Protocolo de Reset de Dopamina","Diseña una ventana realista de baja estimulación para recuperar foco tras el scroll sin fin"], pt: ["Protocolo de Detox de Dopamina","Monte uma janela realista de baixa estimulação para recuperar foco após excesso de telas"], id: ["Perencana Protokol Detoks Dopamin","Rancang jeda stimulasi rendah yang realistis untuk memulihkan fokus dari scroll tanpa henti"], tr: ["Dopamin Detoksu Protokol Planlayıcı","Sonsuz kaydırmadan sonra odağı geri kazanmak için gerçekçi bir düşük uyaran sıfırlaması kurun"], de: ["Dopamin-Detox-Protokoll-Planer","Plane ein realistisches Reiz-Fasten-Fenster, um Fokus nach Dauer-Scrollen zurückzugewinnen"], fr: ["Planificateur Détox Dopamine","Créez une fenêtre réaliste à faible stimulation pour retrouver votre focus loin des écrans"] },
+      { url: '/portal/tools/decision-matrix.html', icon: '⚖️', en: ["Weighted Decision Matrix Builder","Compare complex choices by weighted priorities to end analysis paralysis cleanly"], ko: ["가중치 의사결정 매트릭스","복잡한 선택지를 핵심 기준별 가중치로 비교해 결정 마비를 깔끔하게 끝냅니다"], zh: ["加权决策矩阵生成器","按核心权重对比备选项，快速走出反复纠结与选择困难"], hi: ["वेटेड डिसीज़न मैट्रिक्स बिल्डर","अपनी प्राथमिकताओं के अनुसार विकल्पों की तुलना करें और उलझन खत्म करें।"], ru: ["Взвешенная матрица решений","Сравните сложные варианты по весу приоритетов, чтобы выйти из паралича выбора"], ja: ["重み付け意思決定マトリクス","複数の選択肢を優先度スコアで比較し、迷いをスッキリ整理します"], es: ["Matriz de Decisión Ponderada","Compara opciones complejas por prioridades ponderadas y termina con la parálisis de análisis"], pt: ["Matriz de Decisão Ponderada","Compare escolhas complexas por critérios ponderados para sair da paralisia de análise"], id: ["Matriks Keputusan Berbobot","Bandingkan pilihan rumit berdasarkan bobot prioritas untuk mengakhiri kebingungan secara tegas"], tr: ["Ağırlıklı Karar Matrisi Oluşturucu","Karmaşık seçenekleri öncelik ağırlıklarına göre kıyaslayıp analiz felcini net biçimde bitirin"], de: ["Gewichtete Entscheidungsmatrix","Vergleiche komplexe Optionen nach Prioritäten und beende endloses Grübeln klar"], fr: ["Matrice de Décision Pondérée","Comparez des choix complexes selon vos priorités pondérées pour sortir de l’indécision"] }
     ],
     sleepless: [
-      {
-        url: '/portal/tools/doomscrolling-circuit-breaker.html', icon: '📵',
-        en: ['Doomscrolling Circuit Breaker', 'Calculate waking days reclaimed & stack 4 bedtime friction locks.'],
-        ko: ['둠스크롤링·야간 폰 차단기', '연간 회수 일수를 계산하고 4가지 물리 마찰 잠금을 설정하세요.'],
-        zh: ['无止境刷屏断路器', '计算每年可夺回的清醒天数，并叠加 4 道睡前物理锁。'],
-        ja: ['ドゥームスクロール遮断器', '年間で取り戻せる日数を計算し、就寝前の4つの摩擦ロックを設定。'],
-        de: ['Doomscrolling-Schutzschalter', 'Berechne gewonnene Tage & aktiviere 4 Schlafenszeit-Reibungssperren.'],
-        fr: ['Coupe-Circuit Doomscrolling', 'Calculez les jours récupérés et posez 4 freins avant le coucher.'],
-        es: ['Cortacircuitos Doomscrolling', 'Calcula días recuperados y fija 4 frenos antes de dormir.'],
-        pt: ['Cortador de Doomscrolling', 'Calcule dias livres recuperados e crie 4 travas noturnas.']
-      },
-      {
-        url: '/portal/tools/sleep-chronotype-reset.html', icon: '🌙',
-        en: ['Sleep Cycle & Circadian Reset', 'Calculate 90-min bedtimes & caffeine cutoff.'],
-        ko: ['수면 사이클 리셋 계산기', '90분 최적 취침 시각과 카페인 마감을 계산하세요.'],
-        zh: ['睡眠周期与昼夜节律重置', '测算 90 分钟黄金入睡点与咖啡因截止时间。'],
-        ja: ['睡眠サイクル＆体内時計リセット', '90分周期の最適な就寝時刻とカフェイン締切を計算します。'],
-        de: ['Schlafzyklus- & Chronotyp-Reset', 'Berechne 90-Minuten-Schlafzeiten & Koffein-Stoppzeit.'],
-        fr: ['Reset Cycles & Chronotype', 'Calculez vos fenêtres de 90 min et l’heure limite de caféine.'],
-        es: ['Ciclos de Sueño y Cronotipo', 'Calcula ventanas de 90 min y hora límite de cafeína.'],
-        pt: ['Ciclos de Sono e Cronotipo', 'Calcule janelas de 90 min e limite horário de cafeína.']
-      },
-      {
-        url: '/portal/tools/somatic-tension-body-map.html', icon: '🧘',
-        en: ['60s Bedtime PMR Release', 'Drop physical jaw & shoulder tension before sleep.'],
-        ko: ['취침 전 60초 PMR 근육이완', '몸에 남은 긴장을 풀고 편안한 수면 준비를 돕습니다.'],
-        zh: ['睡前 60 秒身体 PMR 放松', '在入睡前先融化下颌与双肩紧绷。'],
-        ja: ['就寝前60秒 PMR 筋弛緩', '寝る前に顎や肩のこわばりをストンと緩めます。'],
-        de: ['60s PMR-Körperentspannung', 'Löse vor dem Schlafen gezielt Kiefer- & Schulterspannung.'],
-        fr: ['Détente Corporelle PMR 60s', 'Relâchez mâchoire et épaules juste avant de dormir.'],
-        es: ['Relajación Muscular PMR 60s', 'Suelta tensión física de mandíbula y hombros antes de dormir.'],
-        pt: ['Relaxamento PMR 60s Noite', 'Solte tensão de maxilar e ombros antes de dormir.']
-      }
+      { url: '/portal/tools/racing-mind-bedtime-worry-shelf.html', icon: '🌙', en: ["Bedtime Racing-Mind Worry Shelf & Sleep Shuffle","Park loud bedtime thoughts onto tomorrow’s 10 AM shelf and trigger sleep with the Cognitive Shuffle"], ko: ["취침 잡생각 선반 & 90초 인지 셔플","베개 위 꼬리무는 걱정을 내일 10시 선반에 주차하고 90초 인지 셔플로 수면 스위치를 켜세요"], zh: ["睡前思绪寄存架与90秒认知洗牌助眠器","把深夜胡思乱想暂存到明天上午10点，用认知洗牌法快速安静入睡"], hi: ["सोने से पहले चिंता शेल्फ़ और 90-सेकंड कॉग्निटिव शफ़ल","तेज़ रात के विचारों को कल सुबह 10 बजे पर पार्क करें और शांत नींद पाएं।"], ru: ["Полка тревог перед сном и 90-секундный когнитивный шаффл","Отложите ночные мысли до завтра на 10 утра и мягко переключите мозг в сон"], ja: ["就寝前の思考棚＆90秒認知シャッフル安眠ツール","枕元のぐるぐる思考を明日10時の棚に預け、認知シャッフルで穏やかに入眠します"], es: ["Estante de Preocupaciones Nocturnas y Cognitive Shuffle","Aparca los pensamientos acelerados para mañana y activa el sueño con imágenes neutras"], pt: ["Prateleira de Preocupações Noturnas e Embaralhamento Cognitivo","Estacione pensamentos acelerados para amanhã e acalme a mente antes de dormir"], id: ["Rak Pikiran Sebelum Tidur & Cognitive Shuffle 90 Detik","Parkir pikiran ramai ke besok pagi dan aktifkan kantuk alami dengan teknik visual acak"], tr: ["Uyku Öncesi Düşünce Rafı ve 90 Saniye Bilişsel Karıştırma","Yastıkta hızlanan düşünceleri yarına park edip bilişsel karıştırma ile uykuya geçin"], de: ["Gedanken-Ablage vorm Schlafen & Cognitive Shuffle","Parke nächtliches Grübeln für morgen 10 Uhr und aktiviere ruhiges Einschlafen"], fr: ["Étagère à Soucis du Soir & Cognitive Shuffle Sommeil","Déposez vos pensées nocturnes pour demain 10h et apaisez votre mental en 90 secondes"] },
+      { url: '/white-noise/', icon: '🎧', en: ["White Noise Player","Focus & sleep sounds"], ko: ["백색소음 플레이어","집중/수면용 배경음"], zh: ["白噪音播放器","专注/睡眠背景音"], hi: ["व्हाइट नॉइज़ प्लेयर","फोकस और नींद की आवाज़ें"], ru: ["Белый шум","Звуки для сна и фокуса"], ja: ["ホワイトノイズプレーヤー","集中 & 睡眠用サウンド"], es: ["Reproductor Ruido Blanco","Sonidos para concentración y sueño"], pt: ["Player de Ruído Branco","Sons para foco e sono"], id: ["Pemutar White Noise","Suara fokus & tidur"], tr: ["Beyaz Gürültü Oynatıcı","Odaklanma ve uyku sesleri"], de: ["Weißes-Rauschen-Player","Fokus- & Schlafgeräusche"], fr: ["Lecteur Bruit Blanc","Sons pour la concentration et le sommeil"] },
+      { url: '/portal/tools/grounding-exercise.html', icon: '🌿', en: ["5-4-3-2-1 Sensory Grounding Pacer","Guided sensory anchoring and physiological sigh breathing to calm acute spikes fast"], ko: ["5-4-3-2-1 감각 그라운딩 페이서","불안이 급상승할 때 오감 앵커링과 호흡 페이서로 지금 여기로 안전하게 돌아옵니다"], zh: ["5-4-3-2-1 感官着陆呼吸引导","通过五感锚定与节奏呼吸，快速平复突发的焦虑与心慌"], hi: ["5-4-3-2-1 सेंसरी ग्राउंडिंग व ब्रीदिंग","अचानक बढ़ती चिंता को शांत करने के लिए गाइडेड 5-इंद्रिय ग्राउंडिंग और श्वास पेसर।"], ru: ["Сенсорное заземление 5-4-3-2-1","Пошаговая опора на пять чувств и дыхательный пейсер для быстрого снятия острой тревоги"], ja: ["5-4-3-2-1 感覚グラウンディング","五感アンカリングと呼吸ペーサーで急な不安を素早く落ち着かせます"], es: ["Anclaje Sensorial 5-4-3-2-1 y Respiración","Anclaje guiado de los 5 sentidos y suspiro fisiológico para calmar picos agudos rápidamente"], pt: ["Aterramento Sensorial 5-4-3-2-1","Ancoragem guiada dos 5 sentidos e respiração cadenciada para acalmar picos de ansiedade rápido"], id: ["Grounding Sensorik 5-4-3-2-1","Panduan jangkar panca indera dan napas tenang untuk meredakan lonjakan cemas dengan cepat"], tr: ["5-4-3-2-1 Duyusal Topraklama ve Nefes","Ani kaygı yükselmelerini hızla yatıştırmak için rehberli beş duyu odaklanması ve nefes temposu"], de: ["5-4-3-2-1 Sensorisches Grounding","Geführte Sinnes-Verankerung und physiologisches Seufzen zur schnellen Beruhigung akuter Spitzen"], fr: ["Ancrage Sensoriel 5-4-3-2-1 & Respiration","Ancrage guidé des 5 sens et soupir physiologique pour calmer vite les pics d’anxiété"] }
     ],
     relationship: [
-      {
-        url: '/portal/tools/gaslighting-reality-check.html', icon: '🔎',
-        en: ['Gaslighting Reality-Check', 'Spot 8 distortion patterns locally & generate Grey-Rock scripts.'],
-        ko: ['가스라이팅 현실 점검 로그', '8가지 현실 왜곡 패턴을 점검하고 차분한 그레이락 문장을 만드세요.'],
-        zh: ['煤气灯效应现实核查', '在本地排查 8 种扭曲模式并生成冷静灰岩回应话术。'],
-        ja: ['ガスライティング現実確認ログ', '8つの現実歪曲パターンを確認し穏やかなグレーロック返答を作成。'],
-        de: ['Gaslighting-Realitätscheck', 'Erkenne 8 Verzerrungsmuster lokal & generiere Grey-Rock-Sätze.'],
-        fr: ['Bilan Réalité Gaslighting', 'Repérez 8 schémas de distorsion en local avec réponses Grey-Rock.'],
-        es: ['Test Realidad Gaslighting', 'Identifica 8 señales de distorsión en local + respuestas Grey-Rock.'],
-        pt: ['Check Realidade Gaslighting', 'Note 8 padrões de distorção localmente + respostas Grey-Rock.']
-      },
-      {
-        url: '/portal/tools/codependency-reset-audit.html', icon: '🧩',
-        en: ['Codependency Reset Audit', 'Rate 6 rescuing habits & practice Detach-With-Love boundaries.'],
-        ko: ['공동의존·상호독립 리셋 감사', '과잉배려 습관을 점검하고 건강한 거리 두기 문장을 받으세요.'],
-        zh: ['共依存习惯重置审计', '评估 6 项过度拯救倾向并练习充满善意的抽离边界。'],
-        ja: ['共依存リセットセルフ監査', '6つの抱え込み習慣を点検し健やかな距離感フレーズを取得。'],
-        de: ['Co-Abhängigkeits-Reset-Check', 'Bewerte 6 Retter-Gewohnheiten & übe liebevolle Abgrenzung.'],
-        fr: ['Audit Reset Codépendance', 'Évaluez 6 réflexes de sauveur et posez des limites bienveillantes.'],
-        es: ['Auditoría Reset Codependencia', 'Evalúa 6 hábitos de rescate y practica límites sanos.'],
-        pt: ['Auditoria Reset Codependência', 'Avalie 6 hábitos de resgate e treine limites saudáveis.']
-      },
-      {
-        url: '/portal/tools/inner-child-need-decoder.html', icon: '💛',
-        en: ['Inner Child Need Decoder', 'Uncover unmet emotional needs & build a reparenting anchor.'],
-        ko: ['내면아이 핵심 욕구 디코더', '숨은 핵심 감정 욕구를 해독하고 따뜻한 리페어런팅 문장을 만드세요.'],
-        zh: ['内在小孩核心需求解码', '识别未被满足的情感需求并生成自我再养育安抚锚点。'],
-        ja: ['インナーチャイルドニーズ解読', '満たされなかった核の欲求を見つけセルフ再養育アンカーを作成。'],
-        de: ['Innere-Kind-Bedürfnis-Decoder', 'Entdecke ungestillte emotionale Bedürfnisse & erstelle einen Anker.'],
-        fr: ['Décodeur Besoins Enfant Intérieur', 'Révélez vos besoins affectifs et créez une ancre de reparentage.'],
-        es: ['Decodificador Niño Interior', 'Descubre necesidades afectivas y crea un ancla de calma.'],
-        pt: ['Decodificador Criança Interior', 'Revele necessidades afetivas e crie uma âncora de cuidado.']
-      }
+      { url: '/attachment-style/', icon: '💞', en: ["Attachment Style","Attachment style test"], ko: ["애착 유형","애착 유형 테스트"], zh: ["依恋类型","依恋类型测试"], hi: ["अटैचमेंट स्टाइल","अटैचमेंट स्टाइल टेस्ट"], ru: ["Стиль Привязанности","Тест стиля привязанности"], ja: ["愛着スタイル","愛着スタイル診断"], es: ["Estilo de Apego","Test de estilo de apego"], pt: ["Estilo de Apego","Teste de estilo de apego"], id: ["Gaya Kelekatan","Tes gaya kelekatan"], tr: ["Bağlanma Stili","Bağlanma stili testi"], de: ["Bindungsstil","Bindungsstil-Test"], fr: ["Style d'Attachement","Test de style d'attachement"] },
+      { url: '/love-language/', icon: '💌', en: ["Love Language Test","What's your love style?"], ko: ["사랑의 언어 테스트","나의 사랑 스타일은?"], zh: ["爱情语言测试","你的爱情风格是什么？"], hi: ["लव लैंग्वेज टेस्ट","आपकी प्रेम शैली क्या है?"], ru: ["Тест Языка Любви","Какой у вас стиль любви?"], ja: ["愛の言語診断","あなたの愛のスタイルは？"], es: ["Test de Lenguaje del Amor","¿Cuál es tu estilo de amor?"], pt: ["Teste de Linguagem do Amor","Qual é seu estilo de amor?"], id: ["Tes Bahasa Cinta","Apa gaya cintamu?"], tr: ["Aşk Dili Testi","Aşk stilin ne?"], de: ["Liebessprache-Test","Was ist dein Liebesstil?"], fr: ["Test de Langage Amoureux","Quel est votre style d'amour?"] },
+      { url: '/portal/tools/boundary-script-builder.html', icon: '💬', en: ["Healthy Boundary Script Builder","Generate calm, guilt-free boundary scripts across work, family, friends & dating scenarios"], ko: ["건강한 경계선 스크립트 빌더","직장·가족·친구·연인 상황에서 죄책감 없이 정중하게 거절하는 대화문을 생성합니다"], zh: ["健康边界话术生成器","针对职场、家庭、亲密关系生成温和坚定的无愧疚拒绝模板"], hi: ["हेल्दी बाउंड्री स्क्रिप्ट बिल्डर","काम, परिवार, दोस्तों और रिश्तों के लिए शांत व अपराधबोध-मुक्त सीमा वाक्य बनाएं।"], ru: ["Конструктор фраз личных границ","Создавайте спокойные и вежливые отказы без чувства вины для работы, семьи и отношений"], ja: ["バウンダリー会話スクリプト","職場・家族・友人に罪悪感なく穏やかに線を引くフレーズを作成します"], es: ["Constructor de Guiones de Límites Sanos","Genera frases claras y sin culpa para poner límites en trabajo, familia, amistades y pareja"], pt: ["Construtor de Roteiros de Limites","Gere falas calmas e sem culpa para definir limites no trabalho, família, amigos e namoro"], id: ["Pembuat Skrip Batasan Sehat","Buat kalimat penolakan tenang tanpa rasa bersalah untuk kantor, keluarga, teman & pasangan"], tr: ["Sağlıklı Sınır Cümlesi Oluşturucu","İş, aile, arkadaş ve ilişkiler için suçluluk duymadan nazik sınır cümleleri üretin"], de: ["Gesunde-Grenzen-Skript-Builder","Erstelle ruhige, schuldfreie Abgrenzungs-Sätze für Job, Familie, Freunde und Partnerschaft"], fr: ["Générateur de Scripts de Limites Saines","Créez des phrases calmes et sans culpabilité pour poser vos limites au travail ou en famille"] }
     ]
   };
 
@@ -664,31 +484,6 @@
       a.appendChild(sp);
       rxGrid.appendChild(a);
     });
-    var labCard = document.createElement('a');
-    labCard.className = 'bridge-card';
-    labCard.setAttribute('href', '/portal/tools/wellness-lab.html?lang=' + currentLang + '&source=daily_mind_checkin');
-    var LAB_COPY = {
-      en: ['🧠 Browse All 225 Mental Wellness Labs →', 'Filter all 225 private CBT, somatic, boundary & focus tools by mood.'],
-      ko: ['🧠 전체 225개 멘탈 웰니스 랩 둘러보기 →', '불안·번아웃·경계·집중·수면 맞춤 도구 225종을 한눈에 필터링하세요.'],
-      ja: ['🧠 全225種類のメンタルウェルネスラボを見る →', '不安・疲労・境界線・集中・睡眠の225ツールを気分別に絞り込めます。'],
-      zh: ['🧠 浏览全部 225 款互动心理健康工具 →', '按焦虑、倦怠、边界、专注与睡眠筛选 40 款本地隐私工具。'],
-      es: ['🧠 Explorar las 225 Herramientas de Bienestar →', 'Filtra 225 herramientas privadas de TCC, calma, límites y enfoque.'],
-      pt: ['🧠 Explorar todas as 225 Ferramentas de Bem-Estar →', 'Filtre 225 ferramentas privadas de TCC, calma, limites e foco.'],
-      de: ['🧠 Alle 225 Mental-Wellness-Labs entdecken →', 'Filtere 225 private CBT-, Somatik-, Grenz- & Fokus-Tools nach Stimmung.'],
-      fr: ['🧠 Explorer les 225 Outils Bien-Être Mental →', 'Filtrez 225 outils privés TCC, somatiques, limites et focus selon votre état.'],
-      id: ['🧠 Jelajahi Semua 225 Lab Kesehatan Mental →', 'Filter 225 alat privat CBT, somatik, batasan & fokus sesuai kondisimu.'],
-      tr: ['🧠 Tüm 225 Zihinsel Sağlık Aracını Keşfet →', '225 gizli BDT, bedensel, sınır ve odak aracını ruh haline göre filtrele.'],
-      hi: ['🧠 सभी 225 मेंटल वेलनेस लैब देखें →', 'अपनी स्थिति के अनुसार 225 निजी CBT, सोमैटिक व फोकस टूल चुनें।'],
-      ru: ['🧠 Открыть все 225 инструментов лаборатории →', 'Отфильтруйте 225 приватных инструментов КПТ, телесной разгрузки и фокуса.']
-    };
-    var lc = LAB_COPY[currentLang] || LAB_COPY.en;
-    var labSt = document.createElement('strong');
-    labSt.textContent = lc[0];
-    var labSp = document.createElement('span');
-    labSp.textContent = lc[1];
-    labCard.appendChild(labSt);
-    labCard.appendChild(labSp);
-    rxGrid.appendChild(labCard);
 
     var card = document.getElementById('resultCard');
     card.hidden = false;

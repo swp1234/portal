@@ -735,8 +735,6 @@
     document.getElementById('langSelect').value = currentLang;
     document.getElementById('backLink')?.setAttribute('href', '/portal/tools/?lang=' + currentLang);
     document.getElementById('bridgeStressScript')?.setAttribute('href', '/stress-check/script.html?lang=' + currentLang + '&source=boundary_builder_bridge');
-    document.getElementById('bridgeRsd')?.setAttribute('href', '/portal/tools/rsd-coping-audit.html?lang=' + currentLang + '&source=boundary_builder_bridge');
-    document.getElementById('bridgeAttach')?.setAttribute('href', '/portal/tools/attachment-trigger-decoder.html?lang=' + currentLang + '&source=boundary_builder_bridge');
     document.querySelector('.revenue-sticky-cta')?.setAttribute('href', '/stress-check/script.html?lang=' + currentLang + '&source=boundary_builder_sticky');
     renderGrids();
     if (!document.getElementById('resultCard').hidden) buildScript(false);

@@ -277,7 +277,7 @@
 
     ctx.fillStyle = '#94a3b8';
     ctx.font = '500 24px ' + fontStack;
-    ctx.fillText(String(opts.footerUrl || 'dopabrain.com/portal/tools/wellness-lab.html'), width / 2, footerY + 86);
+    ctx.fillText(String(opts.footerUrl || 'dopabrain.com/portal/tools/'), width / 2, footerY + 86);
 
     return canvas;
   }
@@ -356,18 +356,18 @@
   };
 
   var FOOTER_TAGLINES = {
-    en: '225 Free Interactive Wellness Labs · 100% Private',
-    ko: '225개 무료 심리 웰니스 랩 · 100% 로컬 비공개',
-    zh: '225个免费心理互动实验室 · 100% 本地隐私',
-    ja: '225種類の無料メンタルウェルネスラボ・完全プライベート',
-    es: '225 Laboratorios Gratuitos de Bienestar · 100% Privado',
-    pt: '225 Laboratórios Gratuitos de Bem-Estar · 100% Privado',
-    de: '225 kostenlose Mental-Wellness-Labs · 100% Privat',
-    fr: '225 Labos Bien-Être Gratuits · 100% Privé',
-    ru: '225 бесплатных практик самопомощи · 100% приватно',
-    hi: '225 मुफ़्त मेंटल वेलनेस लैब · 100% निजी',
-    id: '225 Lab Kesehatan Mental Gratis · 100% Privat',
-    tr: '225 Ücretsiz Psikoloji & Wellness Lab · %100 Gizli'
+    en: "Free tools in your browser · Nothing is uploaded",
+    ko: "브라우저에서 바로 쓰는 무료 도구 · 기록은 전송되지 않음",
+    zh: "浏览器内免费工具 · 内容不上传",
+    ja: "ブラウザで使える無料ツール・記録は送信されません",
+    es: "Herramientas gratis en tu navegador · Nada se envía",
+    pt: "Ferramentas grátis no navegador · Nada é enviado",
+    de: "Kostenlose Tools im Browser · Nichts wird übertragen",
+    fr: "Outils gratuits dans le navigateur · Rien n’est envoyé",
+    ru: "Бесплатные инструменты в браузере · Ничего не отправляется",
+    hi: "ब्राउज़र में मुफ़्त टूल · कुछ भी भेजा नहीं जाता",
+    id: "Alat gratis di browser · Tidak ada yang dikirim",
+    tr: "Tarayıcıda ücretsiz araçlar · Hiçbir şey gönderilmez"
   };
 
   var CARD_COPY = {
