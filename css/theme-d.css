@@ -1094,3 +1094,74 @@ html[data-dopabrain-theme="d"] a[data-i18n="boundary.source"] {
     color: #4D328E !important;
     -webkit-text-fill-color: #4D328E !important;
 }
+
+/* 2026-12-23: text that app stylesheets paint for a dark page, repainted for the light palette */
+html[data-dopabrain-theme="d"] :is(.faq-item, .about-faq-item, .about-section, .faq-accordion, .about-test, details) :is(p, span, strong, summary, li, div, h3, h4)[style*="color:#cbd5e1"],
+html[data-dopabrain-theme="d"] :is(.faq-item, .about-faq-item, .about-section, .faq-accordion, .about-test, details) :is(p, span, strong, summary, li, div, h3, h4)[style*="color: #cbd5e1"],
+html[data-dopabrain-theme="d"] :is(.faq-item, .about-faq-item, .about-section, .faq-accordion, .about-test, details) :is(p, span, strong, summary, li, div, h3, h4)[style*="color:#94a3b8"],
+html[data-dopabrain-theme="d"] :is(.faq-item, .about-faq-item, .about-section, .faq-accordion, .about-test, details) :is(p, span, strong, summary, li, div, h3, h4)[style*="color: #94a3b8"],
+html[data-dopabrain-theme="d"] :is(.faq-item, .about-faq-item) p,
+html[data-dopabrain-theme="d"] .about-faq-a,
+html[data-dopabrain-theme="d"] .carousel-item,
+html[data-dopabrain-theme="d"] .scenario-step,
+html[data-dopabrain-theme="d"] .curated-book-author,
+html[data-dopabrain-theme="d"] .result-hero ~ * .result-desc,
+html[data-dopabrain-theme="d"] p.result-desc {
+    color: #4A465A !important;
+    -webkit-text-fill-color: #4A465A !important;
+}
+html[data-dopabrain-theme="d"] :is(.faq-accordion, .about-test, details) > summary,
+html[data-dopabrain-theme="d"] :is(.faq-accordion, .about-test, details) p strong,
+html[data-dopabrain-theme="d"] :is(.faq-accordion, .about-test, details) li strong {
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] :is(.phone-online, .bmi-value, .curated-item-cta, .strength-text.good, .stamp.clean, .reaction-feedback, .scale-label-light) {
+    color: #1E6B52 !important;
+    -webkit-text-fill-color: #1E6B52 !important;
+}
+html[data-dopabrain-theme="d"] :is(.lucky-card-value, .card-category, .intro-badge, .input-step-badge, .curated-book-badge, .cat-bar-count) {
+    color: #503496 !important;
+    -webkit-text-fill-color: #503496 !important;
+}
+html[data-dopabrain-theme="d"] .label-tag.required { color: #A32638 !important; -webkit-text-fill-color: #A32638 !important; }
+html[data-dopabrain-theme="d"] .scenario-choice.selected {
+    background: #E8E2F7 !important;
+    border-color: #6242AD !important;
+    color: #242039 !important;
+    -webkit-text-fill-color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] .tip-btn { background: #FFFFFF !important; border-color: #DFD6F4 !important; color: #242039 !important; }
+html[data-dopabrain-theme="d"] .tip-btn.active { background: #6242AD !important; border-color: #6242AD !important; color: #FFFFFF !important; }
+html[data-dopabrain-theme="d"] :is(.generator.qualified-generator, .qualified-generator ~ .results, .qualified-generator ~ .saved, .qualified-generator ~ .explain, .panel ~ .related, .about-section.collapsible-section) {
+    background: #FFFFFF !important;
+    border-color: #E4E1D8 !important;
+}
+html[data-dopabrain-theme="d"] .qualified-generator :is(.control, .toggle, select, input[type="number"], input[type="text"]) {
+    background: #F5F2EB !important;
+    border-color: #D8D4C9 !important;
+    color: #242039 !important;
+}
+html[data-dopabrain-theme="d"] :is(.boundary, .evidence-card) {
+    background: #F5F2EB !important;
+    border-color: #E4E1D8 !important;
+}
+html[data-dopabrain-theme="d"] :is(.boundary, .evidence-card) :is(strong, h2, h3) { color: #242039 !important; -webkit-text-fill-color: #242039 !important; }
+html[data-dopabrain-theme="d"] :is(.boundary, .evidence-card) :is(p, span) { color: #4A465A !important; -webkit-text-fill-color: #4A465A !important; }
+html[data-dopabrain-theme="d"] :is(.curated-book-note, .scenario-text),
+html[data-dopabrain-theme="d"] :is(details, .related-tests, .related-section, #next-actions, main, body > div, body > section) > :is(p, span)[style*="color:#aaa"],
+html[data-dopabrain-theme="d"] :is(p, span)[style*="color:#a0a0b8"],
+html[data-dopabrain-theme="d"] :is(p, span)[style*="color: #a0a0b8"] {
+    color: #4A465A !important;
+    -webkit-text-fill-color: #4A465A !important;
+}
+html[data-dopabrain-theme="d"] :is(.status-text, .label-tag.auto, .qualified-generator .step-label, .qualified-generator ~ section .step-label) {
+    color: #1E6B52 !important;
+    -webkit-text-fill-color: #1E6B52 !important;
+}
+html[data-dopabrain-theme="d"] .intro-badge[style*="gradient"] { background: #E8E2F7 !important; }
+html[data-dopabrain-theme="d"] .btn-premium { background: #6242AD !important; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+html[data-dopabrain-theme="d"] .result-section > p.result-desc { background: transparent !important; box-shadow: none !important; border: 0 !important; }
+html[data-dopabrain-theme="d"] .scenario-choice { color: #242039 !important; -webkit-text-fill-color: #242039 !important; }
+html[data-dopabrain-theme="d"] :is(.range-value, .equal-badge) { color: #1E6B52 !important; -webkit-text-fill-color: #1E6B52 !important; }
+html[data-dopabrain-theme="d"] #tip-info strong { color: #503496 !important; -webkit-text-fill-color: #503496 !important; }

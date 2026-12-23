@@ -58,7 +58,7 @@
                 var link = document.createElement('link');
                 link.id = 'dopabrain-theme-d-css';
                 link.rel = 'stylesheet';
-                link.href = '/portal/css/theme-d.css?v=20261222';
+                link.href = '/portal/css/theme-d.css?v=20261223';
                 document.head.appendChild(link);
             }
 
@@ -116,14 +116,30 @@
                 }, true);
             })();
 
+            // Many apps default to their own dark theme during init. Option D is a light palette,
+            // so only a tap on the theme button may switch to dark; the two are never mixed.
+            var themeTapAt = 0;
+            function themeNow() { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
+            function keepLight() {
+                if (Date.now() - themeTapAt < 1000) return;
+                if (document.documentElement.getAttribute('data-dopabrain-theme') !== 'd') return;
+                if (themeNow() === 'dark') document.documentElement.setAttribute('data-theme', 'light');
+            }
+            if (typeof MutationObserver === 'function') {
+                new MutationObserver(keepLight).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+            }
+
             document.addEventListener('click', function(e) {
-                var toggle = e.target && e.target.closest ? e.target.closest('#theme-toggle, .theme-toggle') : null;
+                var toggle = e.target && e.target.closest ? e.target.closest('#theme-toggle, .theme-toggle, #themeToggle, #btn-theme, #theme-btn, #themeBtn') : null;
                 if (!toggle) return;
+                var before = themeNow();
+                themeTapAt = Date.now();
                 window.setTimeout(function() {
                     try {
-                        var activeTheme = document.documentElement.getAttribute('data-theme');
-                        var isDark = activeTheme === 'dark';
-                        if (isDark) {
+                        // The app may still think it is dark, so its first tap can be a no-op.
+                        var next = before === 'dark' ? 'light' : 'dark';
+                        if (themeNow() !== next) document.documentElement.setAttribute('data-theme', next);
+                        if (next === 'dark') {
                             localStorage.setItem('dopabrain-theme-d-pref', 'dark');
                             document.documentElement.removeAttribute('data-dopabrain-theme');
                         } else {

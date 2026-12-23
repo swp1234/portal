@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v88-start-links';
+const CACHE_NAME = 'dopabrain-portal-v89-light-theme';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
