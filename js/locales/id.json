@@ -356,5 +356,32 @@
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
     "modal_match_suffix": " Match"
+  },
+  "portalHome": {
+    "title1": "Temukan alat",
+    "title2": "yang cocok dengan suasana hatimu",
+    "subtitle": "Tes kepribadian, game otak, dan 225+ lab wellness langsung di browser, tanpa daftar",
+    "meta": "225+ lab · 12 bahasa · 100% gratis · catatan tersimpan di perangkatmu",
+    "startHeading": "Mulai dari mana?",
+    "labsAll": "Lihat semua 225 lab ↗",
+    "stressName": "Cek Tingkat Stres",
+    "stressDesc": "15 pertanyaan · sekitar 3 menit tentang hal yang menguras energimu",
+    "labsName": "225 Lab Wellness",
+    "labsDesc": "Alat untuk tidur, burnout, fokus, dan kebiasaan belanja",
+    "hspName": "Cek Sensorik HSP",
+    "hspDesc": "Reaksimu terhadap suara, cahaya, dan rangsangan harian",
+    "dirTitle": "Direktori lengkap DopaBrain",
+    "dirSubtitle": "225+ lab interaktif · tes gratis · game otak & panduan",
+    "catBlog": "Panduan & artikel",
+    "catBlogMeta": "Panduan pikiran dan otak",
+    "blogAll": "Lihat semua panduan",
+    "catTests": "Tes pikiran, kepribadian & emosi",
+    "catTestsMeta": "24 tes",
+    "catGames": "Latihan otak & game santai",
+    "catGamesMeta": "18 game",
+    "catTools": "Alat kesejahteraan & produktivitas",
+    "catToolsMeta": "225+ lab & alat",
+    "catHubs": "Utilitas game & hub MBTI",
+    "catHubsMeta": "Hub khusus"
   }
 }

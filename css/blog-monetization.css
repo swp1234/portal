@@ -1982,3 +1982,82 @@ html.bm-blog-article a.cta-button:hover {
     color: #FFFFFF !important;
     -webkit-text-fill-color: #FFFFFF !important;
 }
+
+/* Light replacement for leftover dark-theme cards (class added by repairBlogContrast) */
+html.bm-blog-article .bm-light-surface {
+    background: #FFFFFF !important;
+    border-color: #E2DDF0 !important;
+}
+html.bm-blog-article .bm-light-surface .bm-light-surface {
+    background: #F7F4FD !important;
+}
+html.bm-blog-article .bm-light-surface[aria-pressed="true"],
+html.bm-blog-article .bm-light-surface[aria-selected="true"],
+html.bm-blog-article .bm-light-surface:is(.active, .selected, .is-active, .is-selected, .checked),
+html.bm-blog-article label.bm-light-surface:has(input:checked) {
+    background: #EAE3FA !important;
+    border-color: #6242AD !important;
+}
+
+/* The shell header spans the viewport and ignores per-page header/nav/body rules */
+html.bm-blog-article .bm-d-header {
+    width: 100vw !important;
+    max-width: none !important;
+    margin: 0 calc(50% - 50vw) !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-bottom: 1px solid #E8E5DC !important;
+    border-radius: 0 !important;
+    background: #FBFAF5 !important;
+    text-align: left;
+}
+html.bm-blog-article .bm-d-nav {
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    border: 0 !important;
+}
+html.bm-blog-article body {
+    padding-top: 0 !important;
+}
+
+/* One header is enough: the shell already links home and to all tools */
+html.bm-blog-article body > .header-nav,
+html.bm-blog-article body > header.site-header {
+    display: none !important;
+}
+
+@media (max-width: 640px) {
+    html.bm-blog-article .hero-section {
+        padding: 28px 16px 20px !important;
+    }
+}
+
+/* 99 articles use the older class name for the sticky action pill */
+.revenue-sticky-cta-wrap .sticky-cta-btn {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: #6242AD;
+    color: #FFFFFF;
+    font-size: 12.5px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+.revenue-sticky-cta-wrap .sticky-cta-text > span {
+    display: none;
+}
+
+/* Japanese and Chinese have no spaces, so keep-all pushes headings off a phone screen */
+html.bm-blog-article:is([lang^="ja"], [lang^="zh"]) :is(h1, h2, h3, h4, p, li, td, th, a, strong, span, button, label) {
+    word-break: normal !important;
+}
+html.bm-blog-article body {
+    overflow-wrap: anywhere;
+}

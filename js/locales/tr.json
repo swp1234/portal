@@ -356,5 +356,32 @@
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
     "modal_match_suffix": " Match"
+  },
+  "portalHome": {
+    "title1": "Bugünkü ruh haline",
+    "title2": "uygun aracı bul",
+    "subtitle": "Kayıt olmadan tarayıcıda başlayan kişilik testleri, beyin oyunları ve 225+ wellness aracı",
+    "meta": "225+ araç · 12 dil · %100 ücretsiz · kayıtlar yalnızca cihazında",
+    "startHeading": "Nereden başlayalım?",
+    "labsAll": "225 aracın tümü ↗",
+    "stressName": "Stres Seviyesi Kontrolü",
+    "stressDesc": "15 soru · yaklaşık 3 dk, seni ne yoruyor?",
+    "labsName": "225 Wellness Aracı",
+    "labsDesc": "Uyku, tükenmişlik, odak ve harcama alışkanlıkları için",
+    "hspName": "HSP Duyusal Kontrol",
+    "hspDesc": "Ses, ışık ve günlük uyaranlara tepkin",
+    "dirTitle": "DopaBrain tam dizini",
+    "dirSubtitle": "225+ etkileşimli araç · ücretsiz testler · beyin oyunları ve rehberler",
+    "catBlog": "Rehberler ve yazılar",
+    "catBlogMeta": "Zihin ve beyin rehberleri",
+    "blogAll": "Tüm rehberleri gör",
+    "catTests": "Zihin, kişilik ve duygu testleri",
+    "catTestsMeta": "24 test",
+    "catGames": "Beyin egzersizi ve gündelik oyunlar",
+    "catGamesMeta": "18 oyun",
+    "catTools": "İyi oluş ve üretkenlik araçları",
+    "catToolsMeta": "225+ araç",
+    "catHubs": "Oyun yardımcıları ve MBTI",
+    "catHubsMeta": "Özel bölümler"
   }
 }

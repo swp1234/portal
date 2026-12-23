@@ -195,7 +195,7 @@
             label: 'Turkey',
             title: 'Türkiye için popüler',
             desc: 'Türkiye için kısa, sosyal ve kendini tanıma odaklı testler öne çıkarılıyor.',
-            preferences: ['İlişki farkındalığı', 'Stres / 회복', 'HSP duyarlılık', 'Kısa viral testler'],
+            preferences: ['İlişki farkındalığı', 'Stres / toparlanma', 'HSP duyarlılık', 'Kısa viral testler'],
             items: [
                 { key: 'tr-attachment', type: 'app', appId: 'attachment-style', href: '/attachment-style/?lang=tr&source=red_flag_retirement', icon: '💬', badge: 'İlişki', title: 'Bağlanma Stili', desc: 'On ilişki senaryosu üzerinden açık yöntemli bir düşünme aracı.', accent: '#ec4899' },
                 { key: 'tr-stress', type: 'app', appId: 'stress-check', href: '/stress-check/?lang=tr', icon: '⚡', badge: 'Stres', title: 'Stres Seviyesi Testi', desc: 'Kısa ve güvenli bir stres öz değerlendirme aracı.', accent: '#22c55e' },

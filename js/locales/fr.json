@@ -356,5 +356,32 @@
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
     "modal_match_suffix": " Match"
+  },
+  "portalHome": {
+    "title1": "Trouvez l'outil",
+    "title2": "qui vous convient aujourd'hui",
+    "subtitle": "Tests de personnalité, jeux cérébraux et plus de 225 labos bien-être dans votre navigateur, sans inscription",
+    "meta": "Plus de 225 labos · 12 langues · 100 % gratuit · données conservées sur votre appareil",
+    "startHeading": "Par où commencer ?",
+    "labsAll": "Voir les 225 labos ↗",
+    "stressName": "Bilan du stress",
+    "stressDesc": "15 questions · environ 3 min sur ce qui vous épuise",
+    "labsName": "225 labos bien-être",
+    "labsDesc": "Outils pour le sommeil, le burn-out, la concentration et les dépenses",
+    "hspName": "Bilan sensoriel HSP",
+    "hspDesc": "Vos réactions au son, à la lumière et aux stimuli du quotidien",
+    "dirTitle": "Répertoire complet DopaBrain",
+    "dirSubtitle": "Plus de 225 labos interactifs · tests gratuits · jeux et guides",
+    "catBlog": "Guides et articles",
+    "catBlogMeta": "Guides sur l’esprit et le cerveau",
+    "blogAll": "Voir tous les guides",
+    "catTests": "Tests psycho, personnalité et émotions",
+    "catTestsMeta": "24 tests",
+    "catGames": "Entraînement cérébral et jeux détente",
+    "catGamesMeta": "18 jeux",
+    "catTools": "Bien-être et productivité",
+    "catToolsMeta": "Plus de 225 labos et outils",
+    "catHubs": "Utilitaires de jeux et MBTI",
+    "catHubsMeta": "Rubriques spéciales"
   }
 }

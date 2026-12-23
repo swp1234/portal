@@ -356,5 +356,32 @@
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
     "modal_match_suffix": " Match"
+  },
+  "portalHome": {
+    "title1": "Encontre uma ferramenta",
+    "title2": "para o seu humor de hoje",
+    "subtitle": "Testes de personalidade, jogos mentais e mais de 225 labs de bem-estar no navegador, sem cadastro",
+    "meta": "Mais de 225 labs · 12 idiomas · 100% grátis · os registros ficam no seu aparelho",
+    "startHeading": "Por onde começar?",
+    "labsAll": "Ver os 225 labs ↗",
+    "stressName": "Checagem de estresse",
+    "stressDesc": "15 perguntas · cerca de 3 min sobre o que te esgota",
+    "labsName": "225 labs de bem-estar",
+    "labsDesc": "Ferramentas de sono, esgotamento, foco e gastos",
+    "hspName": "Checagem sensorial HSP",
+    "hspDesc": "Como você reage a som, luz e estímulos do dia a dia",
+    "dirTitle": "Diretório completo do DopaBrain",
+    "dirSubtitle": "Mais de 225 labs interativos · testes grátis · jogos e guias",
+    "catBlog": "Guias e artigos",
+    "catBlogMeta": "Guias sobre mente e cérebro",
+    "blogAll": "Ver todos os guias",
+    "catTests": "Testes de mente, personalidade e emoções",
+    "catTestsMeta": "24 testes",
+    "catGames": "Treino mental e jogos casuais",
+    "catGamesMeta": "18 jogos",
+    "catTools": "Bem-estar e produtividade",
+    "catToolsMeta": "Mais de 225 labs e ferramentas",
+    "catHubs": "Utilitários de jogos e MBTI",
+    "catHubsMeta": "Seções especiais"
   }
 }

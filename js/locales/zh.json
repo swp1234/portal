@@ -356,5 +356,32 @@
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
     "modal_match_suffix": " Match"
+  },
+  "portalHome": {
+    "title1": "找到适合",
+    "title2": "今天心情的工具",
+    "subtitle": "无需注册，直接在浏览器中开始心理测试、脑力游戏和225+心理实验室",
+    "meta": "225+心理实验室 · 12种语言 · 完全免费 · 记录仅保存在你的设备",
+    "startHeading": "从哪里开始？",
+    "labsAll": "全部225个实验室 ↗",
+    "stressName": "压力水平测试",
+    "stressDesc": "15题 · 约3分钟，看看什么在消耗你",
+    "labsName": "225个心理实验室",
+    "labsDesc": "睡眠、倦怠、专注与消费习惯工具",
+    "hspName": "HSP感官敏感度测试",
+    "hspDesc": "你对声音、光线和日常刺激的反应",
+    "dirTitle": "DopaBrain 全部内容目录",
+    "dirSubtitle": "225+互动心理实验室 · 免费测试 · 脑力游戏与指南",
+    "catBlog": "指南与文章",
+    "catBlogMeta": "心理与大脑指南",
+    "blogAll": "查看全部指南",
+    "catTests": "心理、性格与情绪测试",
+    "catTestsMeta": "24个测试",
+    "catGames": "脑力训练与休闲游戏",
+    "catGamesMeta": "18个游戏",
+    "catTools": "身心健康与效率工具",
+    "catToolsMeta": "225+实验室和工具",
+    "catHubs": "游戏工具与MBTI专区",
+    "catHubsMeta": "专题合集"
   }
 }

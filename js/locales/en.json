@@ -410,5 +410,32 @@
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
     "modal_match_suffix": " Match"
+  },
+  "portalHome": {
+    "title1": "Find a tool",
+    "title2": "that fits your mood today",
+    "subtitle": "Personality tests, brain games and 225+ wellness labs that start right in your browser, no signup",
+    "meta": "225+ wellness labs · 12 languages · 100% free · records stay on your device",
+    "startHeading": "Where would you like to start?",
+    "labsAll": "See all 225 labs ↗",
+    "stressName": "Stress Level Check",
+    "stressDesc": "15 questions · about 3 min on what drains you",
+    "labsName": "225 Wellness Labs",
+    "labsDesc": "Tools for sleep, burnout, focus and spending habits",
+    "hspName": "HSP Sensory Check",
+    "hspDesc": "How you react to sound, light and daily stimuli",
+    "dirTitle": "Full DopaBrain directory",
+    "dirSubtitle": "225+ interactive wellness labs · free tests · brain games & guides",
+    "catBlog": "Guides & articles",
+    "catBlogMeta": "Mind and brain guides",
+    "blogAll": "See all guides",
+    "catTests": "Mind, personality & emotion tests",
+    "catTestsMeta": "24 tests",
+    "catGames": "Brain training & casual games",
+    "catGamesMeta": "18 games",
+    "catTools": "Wellbeing & productivity tools",
+    "catToolsMeta": "225+ labs & tools",
+    "catHubs": "Game utilities & MBTI hub",
+    "catHubsMeta": "Special hubs"
   }
 }

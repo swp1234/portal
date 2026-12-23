@@ -1775,6 +1775,118 @@
         }
     }
 
+    // Articles were written for a dark theme. The Option D shell forces dark ink, so any leftover dark card
+    // hides its own text. Measure real contrast and repair only what fails, instead of listing every class.
+    function repairBlogContrast() {
+        var MIN_RATIO = 4.5;
+        var INK = '#3E3A4E';
+        var ACCENT = '#5B3AA6';
+
+        function parseColor(value) {
+            var n = (value.match(/[\d.]+/g) || [0, 0, 0, 0]).map(Number);
+            return [n[0], n[1], n[2], n[3] === undefined ? 1 : n[3]];
+        }
+        function luminance(rgb) {
+            var c = [0, 1, 2].map(function(i) {
+                var v = rgb[i] / 255;
+                return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+            });
+            return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+        }
+        function blend(top, base) {
+            return [0, 1, 2].map(function(i) { return top[i] * top[3] + base[i] * (1 - top[3]); });
+        }
+        function ratio(a, b) {
+            return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+        }
+        function ownBackground(el, cache) {
+            if (cache.has(el)) return cache.get(el);
+            var style = getComputedStyle(el);
+            var color = parseColor(style.backgroundColor);
+            if (style.backgroundImage.indexOf('gradient') !== -1) {
+                var stops = (style.backgroundImage.match(/rgba?\([^)]+\)/g) || []).map(parseColor);
+                if (stops.length) {
+                    var avg = [0, 1, 2, 3].map(function(i) {
+                        return stops.reduce(function(sum, stop) { return sum + stop[i]; }, 0) / stops.length;
+                    });
+                    color = blend(avg, color).concat(Math.max(avg[3], color[3]));
+                }
+            }
+            cache.set(el, color);
+            return color;
+        }
+
+        function pass() {
+            var cache = new Map();
+            var surfaces = [];
+            var texts = [];
+            var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+            var seen = new Set();
+            var node;
+            while ((node = walker.nextNode())) {
+                var el = node.parentElement;
+                if (!el || seen.has(el) || node.data.trim().length < 2) continue;
+                seen.add(el);
+                if (el.closest('script,style,noscript,.skip-link,.bm-d-header,ins,iframe') || !el.getClientRects().length) continue;
+                var style = getComputedStyle(el);
+                var fill = parseColor(style.webkitTextFillColor || style.color);
+                if (fill[3] < 0.1) continue;
+
+                var layers = [];
+                var owner = null;
+                for (var cur = el; cur; cur = cur.parentElement) {
+                    var bg = ownBackground(cur, cache);
+                    if (bg[3] < 0.02) continue;
+                    layers.push(bg);
+                    if (!owner && bg[3] > 0.1) owner = cur;
+                    if (bg[3] >= 0.99) break;
+                }
+                var back = [255, 255, 255];
+                for (var i = layers.length - 1; i >= 0; i--) back = blend(layers[i], back);
+                var backLum = luminance(back);
+                var textLum = luminance(blend(fill, back));
+                if (ratio(backLum, textLum) >= MIN_RATIO) continue;
+
+                var saturated = Math.max.apply(null, back) - Math.min.apply(null, back) > 70;
+                var action = el.closest('a,button');
+                var filledAction = action && owner && action.contains(owner) && (saturated || backLum < 0.2);
+                if (filledAction) {
+                    texts.push([el, backLum < 0.18 ? '#FFFFFF' : '#1B1728']);
+                } else if (backLum < 0.4 && owner && owner !== document.body) {
+                    surfaces.push(owner);
+                } else {
+                    texts.push([el, style.fontWeight >= 700 && parseFloat(style.fontSize) < 15 ? ACCENT : INK]);
+                }
+            }
+            surfaces.forEach(function(el) { el.classList.add('bm-light-surface'); });
+            texts.forEach(function(item) {
+                item[0].style.setProperty('color', item[1], 'important');
+                item[0].style.setProperty('-webkit-text-fill-color', item[1], 'important');
+            });
+            return surfaces.length;
+        }
+
+        // Nested dark cards surface one layer at a time.
+        for (var round = 0; round < 4; round++) {
+            if (!pass()) break;
+        }
+    }
+
+    function initBlogContrast() {
+        if (!document.documentElement.classList.contains('bm-blog-article')) return;
+        var timer = null;
+        function schedule() {
+            clearTimeout(timer);
+            timer = setTimeout(repairBlogContrast, 120);
+        }
+        repairBlogContrast();
+        window.addEventListener('load', schedule, { once: true });
+        // Widgets add results and links after a tap or once their script loads.
+        document.addEventListener('click', schedule);
+        document.addEventListener('change', schedule);
+        new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true });
+    }
+
     function initToolBrandHeader() {
         var path = window.location.pathname || '';
         if (path.indexOf('/portal/tools/') !== 0) return;
@@ -1830,6 +1942,7 @@
         initNextGuides();
         initToolChromeI18n();
         initToolCalmPacer();
+        initBlogContrast();
     }
 
     if (document.readyState === 'loading') {

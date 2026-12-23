@@ -356,5 +356,32 @@
     "next_blog_detox": "디지털 디톡스 가이드",
     "next_blog_stress": "스트레스 관리 가이드",
     "modal_match_suffix": " 궁합"
+  },
+  "portalHome": {
+    "title1": "오늘 마음에 맞는",
+    "title2": "도구를 찾아볼까요?",
+    "subtitle": "가입 없이 브라우저에서 바로 시작하는 심리테스트, 두뇌 게임, 225+ 웰니스 랩",
+    "meta": "225+ 웰니스 랩 · 12개 언어 지원 · 100% 무료 · 모든 기록은 내 기기에만 저장",
+    "startHeading": "어디서부터 시작할까요?",
+    "labsAll": "225개 웰니스 랩 전체 ↗",
+    "stressName": "스트레스 레벨 체크",
+    "stressDesc": "15문항 · 약 3분, 지금 나를 지치게 하는 순간",
+    "labsName": "225 멘탈 웰니스 랩",
+    "labsDesc": "수면·번아웃·집중·소비 루틴 로컬 도구 모음",
+    "hspName": "HSP 감각 민감도 체크",
+    "hspDesc": "소리와 빛, 일상의 자극에 대한 나의 반응",
+    "dirTitle": "DopaBrain 전체 콘텐츠 목차 & 카탈로그",
+    "dirSubtitle": "225+ 인터랙티브 웰니스 랩 · 무료 심리테스트 · 두뇌 게임 & 핵심 심리 가이드",
+    "catBlog": "최신 발행 블로그 & 심리 가이드",
+    "catBlogMeta": "최신순 실시간 연동",
+    "blogAll": "심리·뇌과학 가이드 허브 전체 보기",
+    "catTests": "심리 · 성격 · 감정 테스트",
+    "catTestsMeta": "24개 테스트",
+    "catGames": "두뇌 훈련 & 캐주얼 게임",
+    "catGamesMeta": "18개 게임",
+    "catTools": "웰빙 & 디지털 생산성 도구",
+    "catToolsMeta": "225+ 랩 & 도구",
+    "catHubs": "전문 게임 유틸리티 & MBTI 허브",
+    "catHubsMeta": "특화 허브"
   }
 }

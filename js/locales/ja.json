@@ -356,5 +356,32 @@
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
     "modal_match_suffix": " Match"
+  },
+  "portalHome": {
+    "title1": "今日の気分に合う",
+    "title2": "ツールを見つけよう",
+    "subtitle": "登録不要、ブラウザですぐ始められる心理テスト、脳トレゲーム、225以上のウェルネスラボ",
+    "meta": "225以上のラボ · 12言語対応 · 完全無料 · 記録は端末内だけに保存",
+    "startHeading": "どこから始めますか？",
+    "labsAll": "225のラボをすべて見る ↗",
+    "stressName": "ストレスレベルチェック",
+    "stressDesc": "15問・約3分、いま自分を疲れさせているもの",
+    "labsName": "225のウェルネスラボ",
+    "labsDesc": "睡眠・燃え尽き・集中・お金の習慣ツール",
+    "hspName": "HSP感覚チェック",
+    "hspDesc": "音や光、日常の刺激への自分の反応",
+    "dirTitle": "DopaBrain 全コンテンツ一覧",
+    "dirSubtitle": "225以上のウェルネスラボ · 無料テスト · 脳トレゲームとガイド",
+    "catBlog": "ガイドと記事",
+    "catBlogMeta": "心と脳のガイド",
+    "blogAll": "すべてのガイドを見る",
+    "catTests": "心理・性格・感情テスト",
+    "catTestsMeta": "24のテスト",
+    "catGames": "脳トレ＆カジュアルゲーム",
+    "catGamesMeta": "18のゲーム",
+    "catTools": "ウェルビーイング＆生産性ツール",
+    "catToolsMeta": "225以上のラボとツール",
+    "catHubs": "ゲーム支援ツールとMBTI",
+    "catHubsMeta": "特集ページ"
   }
 }
