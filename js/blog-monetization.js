@@ -1676,14 +1676,11 @@
     // Static labels left in English on translated articles. Only these known English strings are replaced, so page copy stays.
     var STATIC_LABEL_I18N = {
         ".skip-link": {"ko": "본문으로 바로가기", "zh": "跳到正文", "hi": "मुख्य सामग्री पर जाएँ", "ru": "Перейти к содержанию", "ja": "本文へ移動", "es": "Ir al contenido principal", "pt": "Ir para o conteúdo principal", "id": "Langsung ke konten utama", "tr": "Ana içeriğe geç", "de": "Zum Hauptinhalt springen", "fr": "Aller au contenu principal"},
-        ".curated-badge": {"ko": "추천 도서", "zh": "推荐阅读", "hi": "सुझाई गई किताबें", "ru": "Рекомендуем прочитать", "ja": "おすすめの本", "es": "Lecturas recomendadas", "pt": "Leituras recomendadas", "id": "Rekomendasi buku", "tr": "Önerilen kitaplar", "de": "Lesetipps", "fr": "Lectures conseillées"},
         ".curated-title": {"ko": "함께 읽을 책 (영문)", "zh": "延伸阅读书籍（英文）", "hi": "आगे पढ़ने के लिए किताबें (अंग्रेज़ी)", "ru": "Книги по теме (на английском)", "ja": "あわせて読みたい本（英語）", "es": "Libros sobre el tema (en inglés)", "pt": "Livros sobre o tema (em inglês)", "id": "Buku terkait (bahasa Inggris)", "tr": "Konuyla ilgili kitaplar (İngilizce)", "de": "Bücher zum Thema (auf Englisch)", "fr": "Livres sur le sujet (en anglais)"},
-        ".curated-disclosure": {"ko": "편집자 안내: 이 주제와 관련해 고른 책입니다. Amazon 링크는 제휴 링크(dopabrain-20)이며, 구매하시면 추가 비용 없이 DopaBrain이 수수료를 받을 수 있습니다.", "zh": "编辑说明：以上为与本主题相关的精选书籍。Amazon 链接为联盟链接（dopabrain-20），您通过链接购买时，DopaBrain 可能获得佣金，您无需额外付费。", "hi": "संपादकीय नोट: ये किताबें इस विषय के अनुसार चुनी गई हैं। Amazon लिंक एफ़िलिएट लिंक (dopabrain-20) हैं। इनसे खरीदने पर DopaBrain को कमीशन मिल सकता है, आपको कोई अतिरिक्त शुल्क नहीं देना होता।", "ru": "От редакции: книги подобраны по теме статьи. Ссылки на Amazon партнёрские (dopabrain-20): при покупке DopaBrain может получить комиссию, для вас цена не меняется.", "ja": "編集部より：このテーマに関連する本を選びました。Amazonのリンクはアフィリエイトリンク（dopabrain-20）です。購入されるとDopaBrainが手数料を受け取ることがありますが、追加費用はかかりません。", "es": "Nota editorial: libros elegidos por su relación con este tema. Los enlaces de Amazon son de afiliado (dopabrain-20): si compras, DopaBrain puede recibir una comisión sin coste adicional para ti.", "pt": "Nota editorial: livros escolhidos pela relação com este tema. Os links da Amazon são de afiliado (dopabrain-20): se você comprar, o DopaBrain pode receber uma comissão, sem custo adicional para você.", "id": "Catatan redaksi: buku dipilih karena berkaitan dengan topik ini. Tautan Amazon adalah tautan afiliasi (dopabrain-20). Jika Anda membeli, DopaBrain dapat menerima komisi tanpa biaya tambahan bagi Anda.", "tr": "Editör notu: Kitaplar bu konuyla ilgili olduğu için seçildi. Amazon bağlantıları satış ortaklığı bağlantısıdır (dopabrain-20). Satın alırsanız DopaBrain komisyon alabilir, size ek maliyeti olmaz.", "de": "Hinweis der Redaktion: Die Bücher wurden passend zum Thema ausgewählt. Die Amazon-Links sind Affiliate-Links (dopabrain-20). Bei einem Kauf kann DopaBrain eine Provision erhalten, für dich entstehen keine Mehrkosten.", "fr": "Note de la rédaction : ces livres ont été choisis pour leur lien avec le sujet. Les liens Amazon sont des liens affiliés (dopabrain-20) : en cas d’achat, DopaBrain peut percevoir une commission, sans frais supplémentaires pour vous."},
-        ".curated-ext-pill": {"ko": "Amazon에서 보기 ↗", "zh": "在 Amazon 查看 ↗", "hi": "Amazon पर देखें ↗", "ru": "Смотреть на Amazon ↗", "ja": "Amazonで見る ↗", "es": "Ver en Amazon ↗", "pt": "Ver na Amazon ↗", "id": "Lihat di Amazon ↗", "tr": "Amazon’da gör ↗", "de": "Bei Amazon ansehen ↗", "fr": "Voir sur Amazon ↗"},
         "#indexing-followup-title": {"ko": "DopaBrain에서 이어 보기", "zh": "继续探索 DopaBrain", "hi": "DopaBrain पर आगे देखें", "ru": "Продолжите на DopaBrain", "ja": "DopaBrainで続ける", "es": "Sigue en DopaBrain", "pt": "Continue no DopaBrain", "id": "Lanjutkan di DopaBrain", "tr": "DopaBrain’de devam edin", "de": "Weiter bei DopaBrain", "fr": "Continuez sur DopaBrain"},
         "#indexing-quick-rail-title": {"ko": "바로 해 볼 도구", "zh": "快速入口", "hi": "तुरंत आज़माएँ", "ru": "Попробуйте сейчас", "ja": "すぐ試せるツール", "es": "Prueba ahora", "pt": "Experimente agora", "id": "Coba sekarang", "tr": "Hemen deneyin", "de": "Direkt ausprobieren", "fr": "À essayer maintenant"}
     };
-    var STATIC_LABEL_EN = /^(?:Skip to|RECOMMENDED|Curated |Editorial note:|View on Amazon|Continue with DopaBrain|Quick next paths)/;
+    var STATIC_LABEL_EN = /^(?:Skip to|Curated |Continue with DopaBrain|Quick next paths)/;
     function localizeStaticLabels() {
         if (!/^\/portal\/blog\//i.test(window.location.pathname || '')) return;
         var loc = getLocale();
@@ -1700,6 +1697,31 @@
                 }
             });
         });
+    }
+
+    // Book notes are one small file per language, loaded only when an English note is on the page.
+    function localizeBookNotes() {
+        if (!/^\/portal\/blog\//i.test(window.location.pathname || '') || typeof fetch !== 'function') return;
+        var loc = getLocale();
+        if (loc === 'en') return;
+        var notes = [];
+        document.querySelectorAll('.curated-item .curated-info').forEach(function(info) {
+            var name = info.querySelector('strong');
+            var note = info.querySelector('span');
+            if (!name || !note || note.children.length) return;
+            var parts = (note.textContent || '').trim().split(' \u2022 ');
+            if (parts.length !== 2 || /[^\x20-\x7e\u2013\u2014\u2019]/.test(parts[1])) return;
+            notes.push({ el: note, author: parts[0], title: name.textContent.trim().replace(/'/g, '\u2019') });
+        });
+        if (!notes.length) return;
+        fetch('/portal/js/book-notes/' + loc + '.json').then(function(response) {
+            return response.ok ? response.json() : null;
+        }).then(function(copy) {
+            if (!copy) return;
+            notes.forEach(function(item) {
+                if (copy[item.title]) item.el.textContent = item.author + ' \u2022 ' + copy[item.title];
+            });
+        }).catch(function() {});
     }
 
     // End of the opening paragraphs. The tool rail and contents list go here, so the answer comes first on phones.
@@ -2001,7 +2023,7 @@
         initToolBrandHeader();
         initReadingProgressAndToc();
         initCuratedCard();
-        localizeStaticLabels();
+        localizeBookNotes();
         initStickyCta();
         initQuickCheck();
         initToolBridge();
