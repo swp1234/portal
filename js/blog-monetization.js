@@ -1608,7 +1608,7 @@
         var headings = [];
         for (var i = 0; i < rawH2.length; i++) {
             var h = rawH2[i];
-            if (h.closest && h.closest('.curated-resources-card, #bmToolBridge, #bmQuickCheck, #bmShareBar, #bmNextGuides, [data-bm-next-guides="1"]')) continue;
+            if (h.closest && h.closest('.curated-resources-card, .indexing-quick-rail, #bmToolBridge, #bmQuickCheck, #bmShareBar, #bmNextGuides, [data-bm-next-guides="1"]')) continue;
             if ((h.textContent || '').trim()) headings.push(h);
         }
         if (headings.length < 3) return;
@@ -1624,17 +1624,19 @@
         var toggle = document.createElement('button');
         toggle.type = 'button';
         toggle.className = 'bm-toc-toggle';
-        toggle.setAttribute('aria-expanded', 'true');
+        var startOpen = window.innerWidth >= 768;
+        toggle.setAttribute('aria-expanded', startOpen ? 'true' : 'false');
         var tTitle = document.createElement('span');
         tTitle.textContent = pack.title;
         var tState = document.createElement('span');
         tState.className = 'bm-toc-state';
-        tState.textContent = pack.close;
+        tState.textContent = startOpen ? pack.close : pack.open;
         toggle.appendChild(tTitle);
         toggle.appendChild(tState);
 
         var list = document.createElement('ol');
         list.className = 'bm-toc-list';
+        list.hidden = !startOpen;
 
         for (var j = 0; j < headings.length; j++) {
             (function(hEl, idx) {
@@ -1666,7 +1668,28 @@
 
         nav.appendChild(toggle);
         nav.appendChild(list);
-        headings[0].parentNode.insertBefore(nav, headings[0]);
+        var introEnd = findIntroEnd(scope);
+        if (introEnd) introEnd.parentNode.insertBefore(nav, introEnd.nextSibling);
+        else headings[0].parentNode.insertBefore(nav, headings[0]);
+    }
+
+    // End of the opening paragraphs. The tool rail and contents list go here, so the answer comes first on phones.
+    function findIntroEnd(article) {
+        var h1 = article.querySelector('h1') || document.querySelector('h1');
+        var skip = 'aside, nav, footer, form, label, button, a, .meta, .indexing-quick-rail, .indexing-followup-section, .curated-resources-card, .category-header, '
+            + '[class*="triage"], [class*="cta"], [class*="bridge"], [class*="quick"], [class*="promo"], [class*="faq"], [class*="related"], [class*="sticky"]';
+        var paragraphs = article.querySelectorAll('p');
+        for (var i = 0; i < paragraphs.length; i++) {
+            var p = paragraphs[i];
+            var boxed = p.closest(skip);
+            if ((p.textContent || '').trim().length < 40 || (boxed && boxed !== article && article.contains(boxed))) continue;
+            if (h1 && !(h1.compareDocumentPosition(p) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
+            var end = p;
+            while (end.parentNode !== article && !end.parentNode.querySelector('h1, h2')) end = end.parentNode;
+            while (end.nextElementSibling && end.nextElementSibling.tagName === 'P') end = end.nextElementSibling;
+            return end;
+        }
+        return null;
     }
 
     var BLOG_NAV_I18N = {
@@ -1762,8 +1785,10 @@
         }
 
         var article = document.querySelector('article#main-content, article, #main-content');
+        var title = document.querySelector('h1');
+        if ((!article || article.tagName === 'H1') && title) article = title.closest('main, .container') || title.parentNode;
         if (article) {
-            var anchor = article.querySelector('.meta') || article.querySelector('h1');
+            var anchor = article.querySelector('.meta') || article.querySelector('h1') || (title && (title.closest('header') || title));
             var kt = document.querySelector('.bm-key-takeaways');
             var rail = document.querySelector('.indexing-quick-rail');
             if (anchor && anchor.parentNode) {
@@ -1772,7 +1797,12 @@
                     anchor.parentNode.insertBefore(kt, cursor.nextSibling);
                     cursor = kt;
                 }
-                if (rail && !article.contains(rail)) {
+                var introEnd = rail && findIntroEnd(article);
+                if (introEnd) {
+                    if (!article.contains(rail) || (rail.compareDocumentPosition(introEnd) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+                        introEnd.parentNode.insertBefore(rail, introEnd.nextSibling);
+                    }
+                } else if (rail && !article.contains(rail)) {
                     anchor.parentNode.insertBefore(rail, cursor.nextSibling);
                 }
             }
