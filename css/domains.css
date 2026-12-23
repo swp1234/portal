@@ -255,3 +255,17 @@ html[data-domain="fortune"] .dx-intro.hero h1 { max-width: none; margin-inline: 
 html[data-domain="fortune"] .dx-intro.hero p { margin-inline: auto; }
 html[data-domain="persona"] .card .dx-stage { margin: 0 auto 18px; transform: none; }
 html[data-domain="persona"] #intro-screen .dx-stage { margin-top: 40px; }
+/* Small apps that name the same roles panel, line, muted and accent. */
+html[data-domain][data-dopabrain-theme="d"] {
+    --panel: var(--t-surface); --panel2: var(--t-raised); --panel-2: var(--t-raised); --line: var(--t-line-strong);
+    --muted: var(--t-muted); --ink: var(--t-ink); --accent: var(--t-accent-ink); --accent2: var(--t-accent); --accent-2: var(--t-accent-ink-strong);
+    --glass: var(--t-surface); --bg-card: var(--t-surface); --bg-card-solid: var(--t-surface); --text-primary: var(--t-ink); --text-secondary: var(--t-body);
+}
+html[data-domain][data-dopabrain-theme="d"] .dx-intro h1 { max-width: none; margin-inline: 0; }
+html[data-domain][data-dopabrain-theme="d"] .primary { background: var(--t-accent) !important; color: var(--t-on-accent) !important; border: var(--x-btn-border) !important; border-radius: var(--t-radius-btn) !important; box-shadow: var(--x-btn-shadow) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.boundary, .notice, .trust, .steps p, .scorecard div, .action, .secondary, .result-panel) { background: var(--t-raised) !important; color: var(--t-ink) !important; -webkit-text-fill-color: var(--t-ink) !important; border-color: var(--t-line-strong) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.bar, .progress-track) { background: var(--t-track) !important; }
+html[data-domain][data-dopabrain-theme="d"] :is(.bar span:empty, .progress span:empty, .progress i:empty, .progress-track div:empty) { background: var(--t-accent) !important; }
+html[data-domain="fortune"] .dx-intro .lead { margin-inline: auto; }
+/* Games keep the board first: the character is a small badge in the header. */
+html[data-domain="brain"] .dx-mini { width: 60px; flex: 0 0 60px; margin: 0 8px 0 0; }
