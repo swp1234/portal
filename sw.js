@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v82-blog-contrast';
+const CACHE_NAME = 'dopabrain-portal-v83-bridge-language';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

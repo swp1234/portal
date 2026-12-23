@@ -426,6 +426,10 @@
             var bridgeLangObs = new window.MutationObserver(function() {
                 langMutated = true;
                 syncBridgeLocale(bridge, cta);
+                // Apps load as Korean HTML and switch language later, so redraw the prompt in the new language.
+                var staleTriage = bridge.querySelector('.bm-bridge-triage');
+                if (staleTriage) staleTriage.remove();
+                mountBridgeTriage(bridge, cta, kind);
             });
             bridgeLangObs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
         }
