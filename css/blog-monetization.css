@@ -1987,6 +1987,7 @@ html.bm-blog-article a.cta-button:hover {
 html.bm-blog-article .bm-light-surface {
     background: #FFFFFF !important;
     border-color: #E2DDF0 !important;
+    transition: none !important;
 }
 html.bm-blog-article .bm-light-surface .bm-light-surface {
     background: #F7F4FD !important;

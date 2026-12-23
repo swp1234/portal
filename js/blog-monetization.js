@@ -1884,7 +1884,10 @@
             timer = setTimeout(repairBlogContrast, 120);
         }
         repairBlogContrast();
-        window.addEventListener('load', schedule, { once: true });
+        window.addEventListener('load', function() {
+            schedule();
+            setTimeout(repairBlogContrast, 700); // colors measured during a CSS transition settle by now
+        }, { once: true });
         // Widgets add results and links after a tap or once their script loads.
         document.addEventListener('click', schedule);
         document.addEventListener('change', schedule);
