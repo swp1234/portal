@@ -3,7 +3,7 @@
    A theme = role tokens (--t-*, consumed by theme-d.css) + shape tokens (--x-*) + its own character medium
    in /portal/img/domains/<domain>/. Apps in one subject share all of that and differ by character and by
    --x-app-hue, set with data-tone="a|b|c". Do not restyle single components per app here. */
-@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap');
+/* Display fonts load from a non-blocking link in each page head. */
 
 /* ---------- personality: ink comic, flat poster colour, hard edges ---------- */
 html[data-domain="persona"] {

@@ -117,7 +117,7 @@
         picks.forEach(function (row, i) {
             var a = document.createElement('a');
             a.className = 'cp-card';
-            a.href = row[0] + (lang === 'ko' ? '' : '?lang=' + lang);
+            a.href = row[0] + (lang === 'ko' && row[0].indexOf('/portal/') !== 0 ? '' : '?lang=' + lang);
             a.setAttribute('data-destination-id', row[0].slice(1, -1));
             a.setAttribute('data-position', String(i + 1));
             var copy = document.createElement('span');
