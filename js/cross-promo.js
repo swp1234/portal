@@ -477,6 +477,24 @@
         return 'global';
     }
 
+    // Section titles in the article language. English is the key and the fallback.
+    var BRIDGE_TITLE_I18N = {
+        "Fast result tests": {"ko": "바로 결과 보는 테스트", "zh": "快速出结果的测试", "hi": "तुरंत परिणाम वाले टेस्ट", "ru": "Тесты с быстрым результатом", "ja": "すぐ結果がわかるテスト", "es": "Tests con resultado rápido", "pt": "Testes com resultado rápido", "id": "Tes dengan hasil cepat", "tr": "Hızlı sonuç veren testler", "de": "Tests mit schnellem Ergebnis", "fr": "Tests à résultat rapide"},
+        "Continue with a quick test": {"ko": "짧은 테스트 이어서 하기", "zh": "继续做个小测试", "hi": "एक छोटा टेस्ट भी करें", "ru": "Продолжите коротким тестом", "ja": "短いテストを続ける", "es": "Sigue con un test rápido", "pt": "Continue com um teste rápido", "id": "Lanjutkan dengan tes singkat", "tr": "Kısa bir testle devam edin", "de": "Weiter mit einem kurzen Test", "fr": "Continuez avec un test rapide"},
+        "Start a quick result test": {"ko": "짧은 테스트 이어서 하기", "zh": "继续做个小测试", "hi": "एक छोटा टेस्ट भी करें", "ru": "Продолжите коротким тестом", "ja": "短いテストを続ける", "es": "Sigue con un test rápido", "pt": "Continue com um teste rápido", "id": "Lanjutkan dengan tes singkat", "tr": "Kısa bir testle devam edin", "de": "Weiter mit einem kurzen Test", "fr": "Continuez avec un test rapide"},
+        "Continue with a result test": {"ko": "짧은 테스트 이어서 하기", "zh": "继续做个小测试", "hi": "एक छोटा टेस्ट भी करें", "ru": "Продолжите коротким тестом", "ja": "短いテストを続ける", "es": "Sigue con un test rápido", "pt": "Continue com um teste rápido", "id": "Lanjutkan dengan tes singkat", "tr": "Kısa bir testle devam edin", "de": "Weiter mit einem kurzen Test", "fr": "Continuez avec un test rapide"},
+        "Try a matching self-check": {"ko": "이 글과 어울리는 자가 점검", "zh": "试试相关自测", "hi": "इससे जुड़ी स्व-जाँच करें", "ru": "Пройдите подходящую самопроверку", "ja": "関連するセルフチェック", "es": "Prueba un autotest relacionado", "pt": "Faça um autoteste relacionado", "id": "Coba cek mandiri yang sesuai", "tr": "İlgili öz değerlendirmeyi deneyin", "de": "Passender Selbstcheck", "fr": "Essayez un auto-bilan adapté"},
+        "Explore your inner self": {"ko": "내 마음 들여다보기", "zh": "探索内心的自己", "hi": "अपने मन को जानें", "ru": "Загляните в себя", "ja": "自分の内面を知る", "es": "Explora tu interior", "pt": "Explore seu interior", "id": "Kenali diri Anda lebih dalam", "tr": "İç dünyanızı keşfedin", "de": "Entdecke dein Inneres", "fr": "Explorez votre monde intérieur"},
+        "Turn this into a quick tool": {"ko": "바로 써 보는 도구", "zh": "马上用起来的小工具", "hi": "इसे तुरंत आज़माएँ", "ru": "Примените это на практике", "ja": "すぐ試せるツール", "es": "Ponlo en práctica", "pt": "Coloque em prática", "id": "Langsung praktikkan", "tr": "Hemen uygulayın", "de": "Direkt ausprobieren", "fr": "Passez à la pratique"},
+        "Play the related game now": {"ko": "관련 게임 바로 하기", "zh": "马上玩相关游戏", "hi": "इससे जुड़ा गेम खेलें", "ru": "Сыграйте в похожую игру", "ja": "関連ゲームで遊ぶ", "es": "Juega ahora", "pt": "Jogue agora", "id": "Mainkan gim terkait", "tr": "İlgili oyunu oynayın", "de": "Passendes Spiel spielen", "fr": "Jouez au jeu associé"},
+        "Try the related viral test": {"ko": "관련 인기 테스트 해 보기", "zh": "试试相关热门测试", "hi": "इससे जुड़ा लोकप्रिय टेस्ट करें", "ru": "Пройдите популярный тест по теме", "ja": "関連する人気テスト", "es": "Prueba el test popular relacionado", "pt": "Faça o teste popular relacionado", "id": "Coba tes populer terkait", "tr": "İlgili popüler testi deneyin", "de": "Beliebter Test zum Thema", "fr": "Essayez le test populaire associé"},
+        "Fast result paths": {"ko": "바로 결과 보는 테스트", "zh": "快速出结果的测试", "hi": "तुरंत परिणाम वाले टेस्ट", "ru": "Тесты с быстрым результатом", "ja": "すぐ結果がわかるテスト", "es": "Tests con resultado rápido", "pt": "Testes com resultado rápido", "id": "Tes dengan hasil cepat", "tr": "Hızlı sonuç veren testler", "de": "Tests mit schnellem Ergebnis", "fr": "Tests à résultat rapide"}
+    };
+    function localizeBridgeTitle(title, locale) {
+        var row = BRIDGE_TITLE_I18N[title];
+        return (row && row[locale]) || title;
+    }
+
     function getBlogBridgeStrategy() {
         var locale = getBlogLocale();
         var market = detectMarket();
@@ -1149,7 +1167,7 @@
         document.head.appendChild(style);
 
         function buildBridgeHtml(extraClass, surfaceName, itemList, titleOverride, topicKeyOverride, strategyIdsOverride) {
-            var title = titleOverride || bridge.title;
+            var title = localizeBridgeTitle(titleOverride || bridge.title, bridge.locale);
             var cards = itemList || picks;
             var topicKey = topicKeyOverride || bridge.topicKey;
             var strategyIds = strategyIdsOverride || bridge.ids;
