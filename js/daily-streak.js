@@ -63,7 +63,7 @@ const DailyStreak = (() => {
 
     const div = document.createElement('div');
     div.id = 'ds-widget';
-    div.style.cssText = 'position:fixed;top:8px;left:8px;z-index:9990;background:rgba(0,0,0,0.75);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:8px 12px;font-family:system-ui,sans-serif;color:#fff;font-size:12px;pointer-events:none;display:flex;gap:10px;align-items:center;transition:opacity 0.3s;';
+    div.style.cssText = 'position:absolute;top:8px;left:8px;z-index:9990;background:rgba(0,0,0,0.75);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:8px 12px;font-family:system-ui,sans-serif;color:#fff;font-size:12px;pointer-events:none;display:flex;gap:10px;align-items:center;transition:opacity 0.3s;';
 
     const streakSpan = document.createElement('span');
     streakSpan.id = 'ds-streak';
