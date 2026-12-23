@@ -95,7 +95,7 @@
     }
     function applyLanguage() {
         var quizLang = ['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr'].indexOf(lang) !== -1 ? lang : 'en';
-        document.documentElement.lang = lang; document.title = t('pageTitle'); document.querySelectorAll('[data-i18n]').forEach(function (element) { element.textContent = t(element.dataset.i18n); }); document.getElementById('language').value = lang; document.querySelector('link[rel="canonical"]').href = 'https://dopabrain.com/portal/tools/kpop-role-roster.html' + (lang === 'en' ? '' : '?lang=' + lang); document.getElementById('related-position-test').href = '/kpop-position/?lang=' + quizLang + '&start=1&surface=kpop_roster_related'; renderMembers(); if (state.generated) { result = null; renderResult(); }
+        document.documentElement.lang = lang; document.title = t('pageTitle'); document.querySelectorAll('[data-i18n]').forEach(function (element) { element.textContent = t(element.dataset.i18n); }); document.getElementById('language').value = lang; document.getElementById('related-position-test').href = '/kpop-position/?lang=' + quizLang + '&start=1&surface=kpop_roster_related'; renderMembers(); if (state.generated) { result = null; renderResult(); }
     }
     function applyPreset(name) {
         var preset = name === 'seven' ? { size: 7, concept: 'performance', leadership: 'dual' } : name === 'four' ? { size: 4, concept: 'vocal', leadership: 'single' } : { size: 5, concept: 'balanced', leadership: 'single' };

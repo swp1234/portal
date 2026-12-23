@@ -222,9 +222,9 @@
       var value = copy[el.dataset.i18nPlaceholder]; if (value) el.placeholder = value;
     });
     elements.language.value = locale;
-    var canonicalUrl = 'https://dopabrain.com/portal/tools/palworld-breeding-notebook.html' + (locale === 'en' ? '' : '?lang=' + locale);
-    document.querySelector('link[rel="canonical"]').href = canonicalUrl;
-    document.querySelector('meta[property="og:url"]').content = canonicalUrl;
+    var shareUrl = 'https://dopabrain.com/portal/tools/palworld-breeding-notebook.html' + (locale === 'en' ? '' : '?lang=' + locale);
+
+    document.querySelector('meta[property="og:url"]').content = shareUrl;
     document.querySelector('meta[property="og:title"]').content = copy.title;
     document.querySelectorAll('[data-preserve-lang]').forEach(function (link) {
       var url = new URL(link.href, location.href); url.searchParams.set('lang', locale); link.href = url.pathname + url.search;

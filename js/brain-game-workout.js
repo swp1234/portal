@@ -60,8 +60,8 @@
     document.documentElement.lang=lang;document.title=t('pageTitle');
     document.querySelectorAll('[data-i18n]').forEach(function(el){var key=el.getAttribute('data-i18n');if(strings()[key])el.textContent=t(key)});
     var select=document.getElementById('language');if(select)select.value=lang;
-    var canonical=document.querySelector('link[rel=canonical]');if(canonical)canonical.href='https://dopabrain.com/portal/tools/brain-game-workout.html'+(lang==='en'?'':'?lang='+lang);
-    var og=document.querySelector('meta[property="og:url"]');if(og)og.content=canonical.href;
+    var shareUrl='https://dopabrain.com/portal/tools/brain-game-workout.html'+(lang==='en'?'':'?lang='+lang);
+    var og=document.querySelector('meta[property="og:url"]');if(og)og.content=shareUrl;
     document.querySelectorAll('a[data-related],footer a,nav a').forEach(function(a){var url=new URL(a.getAttribute('href'),location.origin);if(url.origin===location.origin){url.searchParams.set('lang',lang);a.href=url.pathname+(url.search?url.search:'')}});
     render();
   }

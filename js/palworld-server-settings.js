@@ -198,7 +198,7 @@
     $('language').value = lang;
     const url = new URL(location.pathname, location.origin);
     if (lang !== 'en' || new URLSearchParams(location.search).has('lang')) url.searchParams.set('lang',lang);
-    document.querySelector('link[rel=canonical]').href = url.href;
+
     document.querySelector('meta[property="og:url"]').content = url.href;
     document.title = `${t('title')} (1.0.3)`;
   }
