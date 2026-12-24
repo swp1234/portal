@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dopabrain-portal-v102-portfolio';
+const CACHE_NAME = 'dopabrain-portal-v103-portfolio';
 const ASSETS_TO_CACHE = [
     './css/hub.css',
     './js/hub.js',

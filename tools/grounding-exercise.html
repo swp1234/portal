@@ -39,7 +39,7 @@
   </script>
 
   <!-- Google AdSense (Auto Ads Only) -->
-  <script src="/portal/js/ad-loader.js"></script>
+  <script id="lang-wait">(function(){try{var l=new URLSearchParams(location.search).get('lang')||navigator.language||'en';if(/^en/i.test(l))return;var h=document.documentElement,s=document.createElement('style'),done=function(){s.remove()};s.textContent='body{visibility:hidden}';h.firstElementChild.appendChild(s);document.addEventListener('DOMContentLoaded',done,{once:true});setTimeout(done,3000)}catch(e){}})();</script><link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c"><script src="/portal/js/ad-loader.js"></script>
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "5-4-3-2-1 Sensory Grounding Tool", "url": "https://dopabrain.com/portal/tools/grounding-exercise.html", "description": "Interactive somatic grounding application guiding users through 5 sensory checkpoints and physiological sigh breathing during panic or anxiety spikes.", "applicationCategory": "HealthApplication", "operatingSystem": "All", "dateModified": "2026-11-15", "inLanguage": ["en", "ko", "ja", "zh", "es", "de", "fr", "pt", "ru", "hi", "id", "tr"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": "https://dopabrain.com/portal/img/og/stress-check.png"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the 5-4-3-2-1 technique help with anxiety?", "acceptedAnswer": {"@type": "Answer", "text": "Naming things you can see, touch, hear, smell and taste moves your attention from worrying thoughts to what is around you. Many people find it calming, but it does not work for everyone and does not treat panic disorder."}}, {"@type": "Question", "name": "What is the physiological cyclic sigh and why is it included?", "acceptedAnswer": {"@type": "Answer", "text": "It is two breaths in through the nose followed by one long breath out. In a 2023 study, people who did it for five minutes a day for a month reported better mood than people who practised mindfulness meditation. Stop if you feel dizzy."}}, {"@type": "Question", "name": "Can this grounding technique assist during dissociation or trauma triggers?", "acceptedAnswer": {"@type": "Answer", "text": "Grounding is commonly taught in therapy for these moments, so it may help you notice where you are now. If they happen often or frighten you, please work with a trauma-trained professional."}}, {"@type": "Question", "name": "Is my audio or usage data recorded during the exercise?", "acceptedAnswer": {"@type": "Answer", "text": "No microphone or camera is used, and what you tick stays in this browser. The site counts visits and button clicks with Google Analytics."}}]}, {"@type": "HowTo", "name": "How to Perform the 5-4-3-2-1 Grounding Technique for Panic & Anxiety", "description": "An evidence-based somatic coping protocol to de-escalate acute sympathetic arousal and re-anchor in the present moment.", "step": [{"@type": "HowToStep", "name": "Step 5: Acknowledge 5 Things You See", "text": "Notice subtle visual details around you, such as shapes, light, or colors."}, {"@type": "HowToStep", "name": "Step 4: Acknowledge 4 Things You Touch", "text": "Feel your physical contact points with the ground, clothing, or furniture."}, {"@type": "HowToStep", "name": "Step 3: Acknowledge 3 Things You Hear", "text": "Listen for background ambient sounds and room acoustics."}, {"@type": "HowToStep", "name": "Step 2: Acknowledge 2 Things You Smell", "text": "Inhale gently and notice the scent of the room or fresh air."}, {"@type": "HowToStep", "name": "Step 1: Acknowledge 1 Thing You Taste & Sigh", "text": "Relax your jaw, swallow, and perform a calming physiological cyclic sigh."}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DopaBrain", "item": "https://dopabrain.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://dopabrain.com/portal/tools/"}, {"@type": "ListItem", "position": 3, "name": "5-4-3-2-1 Grounding Tool", "item": "https://dopabrain.com/portal/tools/grounding-exercise.html"}]}]}</script>
@@ -304,7 +304,7 @@
   <script src="/portal/js/grounding-exercise.js"></script>
     <script src="../js/cross-promo.js" defer></script>
 
-    <a class="revenue-sticky-cta" href="/stress-check/?source=grounding_sticky" data-content-surface="sticky_revenue_cta" data-target-slug="stress-check" aria-label="Open free Stress Check assessment">
+    <a class="revenue-sticky-cta" href="/stress-check/?source=grounding_sticky" data-content-surface="sticky_revenue_cta" data-target-slug="stress-check">
         <div>
             <strong>Measure your current nervous system load</strong>
             <span>Private 3-minute stress test & personalized decompression plan</span>
@@ -345,7 +345,7 @@
   <script src="/portal/js/tool-story-card.js" defer></script>
   <script src="/portal/js/blog-monetization.js" defer></script>
   <script src="/portal/js/viral-challenge-bar.js" defer></script>
-  <script src="/portal/js/tool-bar-i18n.js?v=1" defer></script>
+  <script src="/portal/js/tool-bar-i18n.js?v=2" defer></script>
   <script src="/portal/js/tool-text-i18n.js?v=1" defer></script>
 </body>
 </html>

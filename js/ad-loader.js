@@ -70,7 +70,7 @@
                 var domainLink = document.createElement('link');
                 domainLink.id = 'dopabrain-domains-css';
                 domainLink.rel = 'stylesheet';
-                domainLink.href = '/portal/css/domains.css?v=20261223c';
+                domainLink.href = '/portal/css/domains.css?v=20261224';
                 document.head.appendChild(domainLink);
             }
 

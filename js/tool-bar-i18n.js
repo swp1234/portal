@@ -18,7 +18,7 @@
     title.textContent = text[0];
     sub.textContent = text[1];
     action.textContent = text[2];
-    bar.setAttribute('aria-label', text[3]);
+    bar.removeAttribute('aria-label'); // the visible text is the name
   }
   apply();
   new MutationObserver(apply).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });

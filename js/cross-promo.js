@@ -185,7 +185,7 @@
                 + '.cp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}'
                 + '.cp-card{display:flex;align-items:center;min-height:64px;padding:12px 16px;border:1px solid rgba(128,128,128,.35);border-radius:16px;text-decoration:none;color:inherit}'
                 + '.cp-card:hover{border-color:currentColor}.cp-card:focus-visible{outline:3px solid currentColor;outline-offset:2px}'
-                + '.cp-name{display:block;font-size:15px;font-weight:700;line-height:1.35}.cp-desc{display:block;margin-top:2px;font-size:13px;line-height:1.45;opacity:.8}';
+                + '.cp-name{display:block;font-size:15px;font-weight:700;line-height:1.35}.cp-desc{display:block;margin-top:2px;font-size:13px;line-height:1.45}';
             document.head.appendChild(style);
         }
         update();
