@@ -44,7 +44,7 @@
     var low = top === 1 ? 9 : top - 1;
     var high = top === 9 ? 1 : top + 1;
     var d = s[low - 1] - s[high - 1];
-    return { s: s, top: top, second: rest[0], ties: rest.filter(function (n) { return s[n - 1] === s[rest[0] - 1]; }), open: !main && c.length > 1, wing: d > 0 ? low : d < 0 ? high : 0 };
+    return { s: s, top: top, second: rest[0], ties: rest.filter(function (n) { return s[n - 1] === s[rest[0] - 1]; }), open: !main && c.length > 1, picked: !!main && c.length > 1, wing: d > 0 ? low : d < 0 ? high : 0 };
   }
 
   function ask() {
@@ -106,6 +106,7 @@
     $('ea-seen').hidden = !hi.length && !lo.length;
     $('ea-wing').textContent = r.wing ? put(T.wingT, { n: r.wing, name: T.t[r.wing - 1].n }) + ' (' + r.top + 'w' + r.wing + ')' : T.wingT.split(/[:：]/)[0];
     $('ea-wing-t').textContent = r.wing ? cap(T.t[r.wing - 1].w) : T.wingNone;
+    $('ea-picked').hidden = !r.picked;
     var vs = $('ea-vs');
     vs.textContent = '';
     [r.top].concat(r.ties).forEach(function (n) {
