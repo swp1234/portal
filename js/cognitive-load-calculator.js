@@ -41,7 +41,7 @@
       q5Opt2: "Noticeable alerts & pings",
       q5Opt3: "Auditory & visual irritation",
       q5Opt4: "Complete sensory flooding",
-      q6Title: "Task Initiation Resistance (ADHD Friction)",
+      q6Title: "Task Initiation Resistance",
       q6Opt1: "Start immediately on demand",
       q6Opt2: "Needs brief ramp-up warm up",
       q6Opt3: "Severe staring & dread",
@@ -130,7 +130,7 @@
       q5Opt2: "알림과 소음이 다소 거슬림",
       q5Opt3: "시각적/청각적 피로와 짜증",
       q5Opt4: "감각 과부하로 압도된 상태",
-      q6Title: "작업 착수 저항 (ADHD 마찰)",
+      q6Title: "작업 착수 저항",
       q6Opt1: "필요할 때 즉각 시작 가능",
       q6Opt2: "약간의 워밍업 시간이 필요",
       q6Opt3: "시작하기 전 극심한 두려움과 멍함",
@@ -219,7 +219,7 @@
       q5Opt2: "通知音や光が気になる",
       q5Opt3: "視覚・聴覚的な刺激にイライラする",
       q5Opt4: "感覚過負荷で圧倒されている",
-      q6Title: "着手抵抗（ADHDフリクション）",
+      q6Title: "着手抵抗",
       q6Opt1: "指示通りすぐに行動可能",
       q6Opt2: "少し助走期間が必要",
       q6Opt3: "強い躊躇と恐怖で固まる",
@@ -305,7 +305,7 @@
       q5Opt2: "提示音偶有打扰",
       q5Opt3: "视听刺激引发烦躁",
       q5Opt4: "感官完全过载被淹没",
-      q6Title: "行动启动阻力 (ADHD执行摩擦)",
+      q6Title: "行动启动阻力",
       q6Opt1: "指令一下立即开始",
       q6Opt2: "需要短暂停顿热身",
       q6Opt3: "严重拖延，凝视屏幕发呆",
@@ -391,7 +391,7 @@
       q5Opt2: "Alertas y sonidos notables",
       q5Opt3: "Irritación visual y auditiva",
       q5Opt4: "Sobrecarga sensorial total",
-      q6Title: "Resistencia al Inicio de Tareas (ADHD)",
+      q6Title: "Resistencia al Inicio de Tareas",
       q6Opt1: "Empieza de inmediato bajo demanda",
       q6Opt2: "Requiere breve calentamiento",
       q6Opt3: "Mirada fija y bloqueo inicial",
@@ -563,7 +563,7 @@
       q5Opt2: "Alertes et bips perceptibles",
       q5Opt3: "Agacement auditif et visuel",
       q5Opt4: "Submersion sensorielle totale",
-      q6Title: "Résistance au Démarrage (Friction TDAH)",
+      q6Title: "Résistance au Démarrage",
       q6Opt1: "Démarrage immédiat",
       q6Opt2: "Besoin d'un bref échauffement",
       q6Opt3: "Blocage et appréhension",
@@ -649,7 +649,7 @@
       q5Opt2: "Alertas e toques perceptíveis",
       q5Opt3: "Irritação visual e sonora",
       q5Opt4: "Sobrecarga sensorial completa",
-      q6Title: "Resistência ao Início (Atrito TDAH)",
+      q6Title: "Resistência ao Início",
       q6Opt1: "Começa imediatamente",
       q6Opt2: "Precisa de breve aquecimento",
       q6Opt3: "Olhar vago e apreensão",
@@ -735,7 +735,7 @@
       q5Opt2: "Оповещения немного отвлекают",
       q5Opt3: "Зрительное и звуковое раздражение",
       q5Opt4: "Полный сенсорный перегруз",
-      q6Title: "Сопротивление Старта (Трение СДВГ)",
+      q6Title: "Сопротивление Старта",
       q6Opt1: "Начинаю работу моментально",
       q6Opt2: "Требуется короткий разгон",
       q6Opt3: "Ступор и взгляд в одну точку",
@@ -821,7 +821,7 @@
       q5Opt2: "अलर्ट और आवाज़ें परेशान करती हैं",
       q5Opt3: "दृश्य और ध्वनि से चिड़चिड़ापन",
       q5Opt4: "पूरी तरह से अभिभूत स्थिति",
-      q6Title: "कार्य शुरू करने में प्रतिरोध (ADHD घर्षण)",
+      q6Title: "कार्य शुरू करने में प्रतिरोध",
       q6Opt1: "तुरंत शुरू कर सकते हैं",
       q6Opt2: "थोड़ा वार्म-अप चाहिए",
       q6Opt3: "शुरू करने से पहले भारी झिझक",
@@ -907,7 +907,7 @@
       q5Opt2: "Pemberitahuan cukup mengganggu",
       q5Opt3: "Iritasi visual & suara",
       q5Opt4: "Banjir sensorik total",
-      q6Title: "Resistensi Memulai Tugas (ADHD)",
+      q6Title: "Resistensi Memulai Tugas",
       q6Opt1: "Mulai seketika saat dibutuhkan",
       q6Opt2: "Butuh sedikit pemanasan",
       q6Opt3: "Menatap kosong & enggan mulai",
@@ -993,7 +993,7 @@
       q5Opt2: "Bildirimler hafif rahatsız eder",
       q5Opt3: "Görsel ve işitsel tahriş",
       q5Opt4: "Tam duyusal aşırı yüklenme",
-      q6Title: "Göreve Başlama Direnci (DEHB Sürtünmesi)",
+      q6Title: "Göreve Başlama Direnci",
       q6Opt1: "Hemen başlayabilir",
       q6Opt2: "Kısa bir ısınma gerekir",
       q6Opt3: "Uzun süre bakakalma ve çekince",
@@ -1056,6 +1056,21 @@
     zh: {"discText":"这是用来回顾自己状态的工具，不是诊断。问题是我们自己写的，没有经过临床验证。如果疲惫或情绪低落影响日常生活，请咨询专业人士。"}
   };
   Object.keys(MORE).forEach(function (code) { Object.assign(I18N[code], MORE[code]); });
+  var PLAIN = {
+    en: {"metaDesc":"Six questions about open tasks, focus, decisions and noise. See how much is on your mind right now and what to put down first.","kicker":"HOW MUCH IS ON YOUR MIND","heroLead":"Answer six questions to see how much you are carrying in your head right now, then pick one thing to put down.","chip3":"6 questions","m3Title":"Suggested break","protocolTitle":"What to try now:","bridgeGroundingDesc":"Name what you see, hear and touch to turn attention to where you are.","bridgeStressDesc":"Check your stress level and see ideas for the next few days.","vCrashTitle":"Too much at once","vCrashDesc":"Your answers show a lot of open tasks, noise and unfinished thoughts. Starting anything may feel hard right now, so begin by putting things down.","vCrashProtocols":["Bookmark your open tabs and close them all.","Breathe in through the nose and out slowly for 3 minutes. Stop if you feel dizzy.","Rest for 20 minutes without a screen or audio."],"vHighTitle":"A lot on your mind","vHighDesc":"You can still get things done, but switching between tasks is probably slowing you down.","vHighProtocols":["Write only the next small step on paper.","Turn off notifications for the next 90 minutes.","Drink some water and go outside for 5 minutes."],"vModTitle":"Some load","vModDesc":"You are managing, though small switches and interruptions may add up during the day.","vModProtocols":["Work on one thing for 25 minutes, then move around for 5.","Answer messages and small choices together in one 20-minute block."],"vClearTitle":"Clear for now","vClearDesc":"Few things are competing for your attention. This is a good time for work that needs thought.","vClearProtocols":["Do the hardest important task first.","Keep notifications off while it lasts."]},
+    ko: {"metaDesc":"열어 둔 일, 집중, 결정, 소음에 대한 질문 6개로 지금 머릿속이 얼마나 복잡한지 살펴보고 먼저 내려놓을 일을 골라 보세요.","kicker":"지금 머릿속이 얼마나 복잡한가요","heroLead":"질문 6개에 답하고 지금 머릿속에 얼마나 많은 일을 담고 있는지 살펴보세요. 그다음 먼저 내려놓을 일 하나를 고르세요.","chip3":"질문 6개","m3Title":"권하는 휴식 시간","protocolTitle":"지금 해 볼 일:","bridgeGroundingDesc":"보이고 들리고 만져지는 것을 짚으며 지금 있는 곳으로 주의를 돌려 보세요.","bridgeStressDesc":"스트레스 정도를 확인하고 며칠 동안 해 볼 일을 살펴보세요.","vCrashTitle":"한꺼번에 너무 많아요","vCrashDesc":"열어 둔 일, 소음, 끝나지 않은 생각이 많다는 답입니다. 지금은 무엇이든 시작하기 어려울 수 있으니 내려놓는 일부터 해 보세요.","vCrashProtocols":["열린 탭을 북마크하고 모두 닫으세요.","3분 동안 코로 들이쉬고 천천히 내쉬세요. 어지러우면 멈추세요.","화면과 소리 없이 20분 쉬세요."],"vHighTitle":"머릿속에 담은 일이 많아요","vHighDesc":"일을 해낼 수는 있지만, 이 일 저 일을 오가느라 느려졌을 수 있습니다.","vHighProtocols":["바로 다음에 할 작은 일 하나만 종이에 적으세요.","90분 동안 알림을 끄세요.","물을 마시고 5분 동안 밖에 나가 보세요."],"vModTitle":"조금 복잡해요","vModDesc":"감당하고 있지만, 작은 전환과 방해가 하루 동안 쌓일 수 있습니다.","vModProtocols":["25분 동안 한 가지만 하고 5분 동안 몸을 움직이세요.","메시지 답장과 작은 결정은 20분 안에 몰아서 하세요."],"vClearTitle":"지금은 여유가 있어요","vClearDesc":"주의를 빼앗는 일이 적습니다. 생각이 필요한 일을 하기 좋은 때입니다.","vClearProtocols":["중요하면서 가장 어려운 일을 먼저 하세요.","집중하는 동안 알림을 꺼 두세요."]},
+    zh: {"metaDesc":"用6个关于未完成任务、专注、决定和噪音的问题，看看现在脑子里装了多少事，再决定先放下哪一件。","kicker":"现在脑子里装了多少事","heroLead":"回答6个问题，看看你现在脑子里装了多少事，然后选一件先放下。","chip3":"6个问题","m3Title":"建议休息","protocolTitle":"现在可以试试：","bridgeGroundingDesc":"说出看到、听到和摸到的东西，把注意力带回身边。","bridgeStressDesc":"看看你的压力程度，以及接下来几天可以做的事。","vCrashTitle":"一下子太多了","vCrashDesc":"你的回答显示有很多未完成的任务、噪音和念头。现在做什么都可能很难开始，先从放下一些事做起。","vCrashProtocols":["把打开的标签页加入书签，然后全部关掉。","用鼻子吸气、慢慢呼气，持续3分钟。头晕就停下。","不看屏幕、不听声音，休息20分钟。"],"vHighTitle":"脑子里装的事很多","vHighDesc":"事情还能完成，但在任务之间切换可能让你变慢了。","vHighProtocols":["在纸上只写下一个小步骤。","接下来90分钟关掉通知。","喝点水，到外面待5分钟。"],"vModTitle":"有一些负担","vModDesc":"你还应付得来，不过零碎的切换和打扰一天下来可能会累积。","vModProtocols":["专心做一件事25分钟，再活动5分钟。","把回消息和小决定集中在20分钟里处理。"],"vClearTitle":"现在比较轻松","vClearDesc":"争抢注意力的事不多，适合做需要思考的工作。","vClearProtocols":["先做最难的重要任务。","趁现在继续关掉通知。"]},
+    ja: {"metaDesc":"開いたままの仕事、集中、決めごと、音についての6つの質問で、今どれだけ頭に抱えているかを確かめ、先に下ろすものを選びます。","kicker":"今、頭にどれだけ抱えていますか","heroLead":"6つの質問に答えて、今どれだけ頭に抱えているかを見てみましょう。そのあと、先に下ろすものを1つ選びます。","chip3":"6つの質問","m3Title":"おすすめの休憩","protocolTitle":"今できること：","bridgeGroundingDesc":"見えるもの、聞こえるもの、触れるものに注意を向けます。","bridgeStressDesc":"ストレスの程度を確認し、数日間でできることを見てみましょう。","vCrashTitle":"一度に多すぎます","vCrashDesc":"開いたままの仕事、音、終わらない考えが多いという答えです。今は何を始めるのも難しいかもしれません。まず下ろすことから始めましょう。","vCrashProtocols":["開いているタブをブックマークして全部閉じます。","鼻から吸ってゆっくり吐く呼吸を3分続けます。めまいがしたらやめてください。","画面も音もなしで20分休みます。"],"vHighTitle":"抱えていることが多めです","vHighDesc":"仕事は進められますが、切り替えのせいで遅くなっているかもしれません。","vHighProtocols":["次の小さな一歩だけを紙に書きます。","これから90分、通知を切ります。","水を飲み、5分外に出ます。"],"vModTitle":"少し抱えています","vModDesc":"対応できていますが、小さな切り替えや中断が1日の中で積み重なるかもしれません。","vModProtocols":["25分は1つのことに集中し、5分体を動かします。","返信や小さな決めごとは20分にまとめます。"],"vClearTitle":"今は余裕があります","vClearDesc":"注意を奪うものが少なく、考える作業に向いた時間です。","vClearProtocols":["大事で一番難しい仕事から始めます。","この間は通知を切っておきます。"]},
+    es: {"metaDesc":"Seis preguntas sobre tareas abiertas, concentración, decisiones y ruido. Mira cuánto tienes en la cabeza ahora y qué soltar primero.","kicker":"CUÁNTO TIENES EN LA CABEZA","heroLead":"Responde seis preguntas para ver cuánto llevas en la cabeza ahora y elige una cosa que soltar.","chip3":"6 preguntas","m3Title":"Descanso sugerido","protocolTitle":"Qué probar ahora:","bridgeGroundingDesc":"Nombra lo que ves, oyes y tocas para volver la atención a donde estás.","bridgeStressDesc":"Mira tu nivel de estrés y algunas ideas para los próximos días.","vCrashTitle":"Demasiado a la vez","vCrashDesc":"Tus respuestas muestran muchas tareas abiertas, ruido y pensamientos sin cerrar. Puede costar empezar cualquier cosa, así que primero suelta algo.","vCrashProtocols":["Guarda tus pestañas en marcadores y ciérralas todas.","Inspira por la nariz y suelta el aire despacio durante 3 minutos. Para si te mareas.","Descansa 20 minutos sin pantalla ni audio."],"vHighTitle":"Mucho en la cabeza","vHighDesc":"Todavía puedes sacar las cosas adelante, pero cambiar de tarea seguramente te frena.","vHighProtocols":["Escribe en papel solo el siguiente paso pequeño.","Apaga los avisos durante 90 minutos.","Bebe agua y sal 5 minutos."],"vModTitle":"Algo de carga","vModDesc":"Lo llevas bien, aunque los pequeños cambios e interrupciones pueden sumarse durante el día.","vModProtocols":["Haz una sola cosa 25 minutos y muévete 5.","Junta mensajes y decisiones pequeñas en un bloque de 20 minutos."],"vClearTitle":"Despejado por ahora","vClearDesc":"Pocas cosas compiten por tu atención. Buen momento para un trabajo que exige pensar.","vClearProtocols":["Haz primero la tarea importante más difícil.","Mantén los avisos apagados mientras dure."]},
+    pt: {"metaDesc":"Seis perguntas sobre tarefas abertas, foco, decisões e barulho. Veja quanto está na sua cabeça agora e o que largar primeiro.","kicker":"QUANTO ESTÁ NA SUA CABEÇA","heroLead":"Responda a seis perguntas para ver quanto você carrega na cabeça agora e escolha uma coisa para largar.","chip3":"6 perguntas","m3Title":"Pausa sugerida","protocolTitle":"O que tentar agora:","bridgeGroundingDesc":"Diga o que vê, ouve e toca para trazer a atenção para onde você está.","bridgeStressDesc":"Veja seu nível de estresse e ideias para os próximos dias.","vCrashTitle":"Coisas demais ao mesmo tempo","vCrashDesc":"Suas respostas mostram muitas tarefas abertas, barulho e pensamentos soltos. Pode ser difícil começar qualquer coisa, então primeiro largue algo.","vCrashProtocols":["Salve as abas nos favoritos e feche todas.","Inspire pelo nariz e solte o ar devagar por 3 minutos. Pare se sentir tontura.","Descanse 20 minutos sem tela nem áudio."],"vHighTitle":"Muita coisa na cabeça","vHighDesc":"Você ainda dá conta, mas trocar de tarefa provavelmente está te atrasando.","vHighProtocols":["Escreva no papel só o próximo passo pequeno.","Desligue os alertas por 90 minutos.","Beba água e saia por 5 minutos."],"vModTitle":"Alguma carga","vModDesc":"Você está dando conta, mas pequenas trocas e interrupções podem se acumular no dia.","vModProtocols":["Faça uma só coisa por 25 minutos e se mexa por 5.","Junte mensagens e pequenas decisões em um bloco de 20 minutos."],"vClearTitle":"Tranquilo por enquanto","vClearDesc":"Poucas coisas disputam sua atenção. Bom momento para um trabalho que exige pensar.","vClearProtocols":["Faça primeiro a tarefa importante mais difícil.","Mantenha os alertas desligados enquanto durar."]},
+    de: {"metaDesc":"Sechs Fragen zu offenen Aufgaben, Konzentration, Entscheidungen und Lärm. Sieh, wie viel du gerade im Kopf hast und was du zuerst ablegen kannst.","kicker":"WIE VIEL HAST DU IM KOPF","heroLead":"Beantworte sechs Fragen und sieh, wie viel du gerade im Kopf hast. Wähle dann eine Sache, die du ablegst.","chip3":"6 Fragen","m3Title":"Vorgeschlagene Pause","protocolTitle":"Was du jetzt tun kannst:","bridgeGroundingDesc":"Benenne, was du siehst, hörst und berührst, um im Moment anzukommen.","bridgeStressDesc":"Prüfe deinen Stress und sieh dir Ideen für die nächsten Tage an.","vCrashTitle":"Zu viel auf einmal","vCrashDesc":"Deine Antworten zeigen viele offene Aufgaben, Lärm und unfertige Gedanken. Gerade kann jeder Anfang schwerfallen, also leg zuerst etwas ab.","vCrashProtocols":["Speichere deine Tabs als Lesezeichen und schließ alle.","Atme 3 Minuten durch die Nase ein und langsam aus. Hör auf, wenn dir schwindlig wird.","Ruh dich 20 Minuten ohne Bildschirm und Ton aus."],"vHighTitle":"Viel im Kopf","vHighDesc":"Du schaffst noch etwas, aber das Wechseln zwischen Aufgaben bremst dich vermutlich.","vHighProtocols":["Schreib nur den nächsten kleinen Schritt auf Papier.","Schalte Benachrichtigungen 90 Minuten aus.","Trink Wasser und geh 5 Minuten nach draußen."],"vModTitle":"Etwas Last","vModDesc":"Du kommst zurecht, aber kleine Wechsel und Unterbrechungen können sich summieren.","vModProtocols":["Arbeite 25 Minuten an einer Sache und beweg dich 5 Minuten.","Erledige Nachrichten und kleine Entscheidungen zusammen in 20 Minuten."],"vClearTitle":"Gerade klar","vClearDesc":"Wenig konkurriert um deine Aufmerksamkeit. Eine gute Zeit für Aufgaben, die Denken brauchen.","vClearProtocols":["Mach die schwierigste wichtige Aufgabe zuerst.","Lass Benachrichtigungen so lange aus."]},
+    fr: {"metaDesc":"Six questions sur les tâches ouvertes, l’attention, les décisions et le bruit. Voyez ce que vous avez en tête et ce que vous pouvez poser en premier.","kicker":"CE QUE VOUS AVEZ EN TÊTE","heroLead":"Répondez à six questions pour voir tout ce que vous avez en tête, puis choisissez une chose à poser.","chip3":"6 questions","m3Title":"Pause conseillée","protocolTitle":"À essayer maintenant :","bridgeGroundingDesc":"Nommez ce que vous voyez, entendez et touchez pour revenir à l’endroit où vous êtes.","bridgeStressDesc":"Regardez votre niveau de stress et des idées pour les prochains jours.","vCrashTitle":"Trop de choses à la fois","vCrashDesc":"Vos réponses montrent beaucoup de tâches ouvertes, de bruit et de pensées inachevées. Commencer peut être difficile : posez d’abord quelque chose.","vCrashProtocols":["Mettez vos onglets en favoris et fermez-les tous.","Inspirez par le nez et expirez lentement pendant 3 minutes. Arrêtez si la tête vous tourne.","Reposez-vous 20 minutes sans écran ni son."],"vHighTitle":"Beaucoup de choses en tête","vHighDesc":"Vous avancez encore, mais passer d’une tâche à l’autre vous ralentit sans doute.","vHighProtocols":["Notez sur papier seulement la prochaine petite étape.","Coupez les notifications pendant 90 minutes.","Buvez de l’eau et sortez 5 minutes."],"vModTitle":"Un peu de charge","vModDesc":"Vous gérez, mais les petits changements et interruptions peuvent s’accumuler dans la journée.","vModProtocols":["Faites une seule chose pendant 25 minutes, puis bougez 5 minutes.","Regroupez messages et petites décisions en 20 minutes."],"vClearTitle":"Dégagé pour l’instant","vClearDesc":"Peu de choses se disputent votre attention. C’est le bon moment pour un travail qui demande de réfléchir.","vClearProtocols":["Commencez par la tâche importante la plus difficile.","Laissez les notifications coupées pendant ce temps."]},
+    ru: {"metaDesc":"Шесть вопросов об открытых делах, внимании, решениях и шуме. Посмотрите, сколько всего у вас в голове и что отложить первым.","kicker":"СКОЛЬКО ВСЕГО У ВАС В ГОЛОВЕ","heroLead":"Ответьте на шесть вопросов, посмотрите, сколько всего вы держите в голове, и выберите одно дело, которое отложите.","chip3":"6 вопросов","m3Title":"Сколько отдохнуть","protocolTitle":"Что попробовать сейчас:","bridgeGroundingDesc":"Назовите то, что видите, слышите и трогаете, чтобы вернуться в настоящее.","bridgeStressDesc":"Узнайте свой уровень стресса и посмотрите идеи на ближайшие дни.","vCrashTitle":"Слишком много сразу","vCrashDesc":"По ответам у вас много открытых дел, шума и незаконченных мыслей. Начать что угодно может быть трудно, поэтому сначала что-нибудь отложите.","vCrashProtocols":["Сохраните вкладки в закладки и закройте все.","3 минуты вдыхайте носом и медленно выдыхайте. Остановитесь, если кружится голова.","Отдохните 20 минут без экрана и звука."],"vHighTitle":"Много всего в голове","vHighDesc":"Дела ещё идут, но переключения, скорее всего, вас замедляют.","vHighProtocols":["Запишите на бумаге только следующий маленький шаг.","Отключите уведомления на 90 минут.","Выпейте воды и выйдите на улицу на 5 минут."],"vModTitle":"Небольшая нагрузка","vModDesc":"Вы справляетесь, но мелкие переключения и помехи за день могут накопиться.","vModProtocols":["25 минут занимайтесь одним делом, потом 5 минут подвигайтесь.","Соберите ответы и мелкие решения в один блок на 20 минут."],"vClearTitle":"Сейчас легко","vClearDesc":"Мало что отвлекает. Хорошее время для работы, где нужно думать.","vClearProtocols":["Начните с самого трудного важного дела.","Пока так, держите уведомления выключенными."]},
+    hi: {"metaDesc":"खुले काम, ध्यान, फ़ैसलों और शोर पर छह सवाल। देखें कि अभी दिमाग़ में कितना कुछ है और पहले क्या छोड़ें।","kicker":"दिमाग़ में कितना कुछ है","heroLead":"छह सवालों के जवाब दें, देखें कि अभी दिमाग़ में कितना कुछ है, फिर एक चीज़ चुनें जिसे छोड़ सकें।","chip3":"6 सवाल","m3Title":"सुझाया गया आराम","protocolTitle":"अभी क्या करें:","bridgeGroundingDesc":"जो दिखे, सुनाई दे और छू सकें, उसका नाम लें और ध्यान यहीं लाएँ।","bridgeStressDesc":"अपना तनाव स्तर देखें और अगले कुछ दिनों के लिए सुझाव पाएँ।","vCrashTitle":"एक साथ बहुत ज़्यादा","vCrashDesc":"आपके जवाबों में बहुत से खुले काम, शोर और अधूरे विचार दिखते हैं। अभी कुछ भी शुरू करना मुश्किल लग सकता है, इसलिए पहले कुछ छोड़ें।","vCrashProtocols":["खुले टैब बुकमार्क करें और सब बंद कर दें।","3 मिनट नाक से साँस लें और धीरे छोड़ें। चक्कर आए तो रुक जाएँ।","बिना स्क्रीन और आवाज़ के 20 मिनट आराम करें।"],"vHighTitle":"दिमाग़ में काफ़ी कुछ है","vHighDesc":"काम अब भी हो रहा है, पर बार-बार काम बदलने से शायद आप धीमे पड़ रहे हैं।","vHighProtocols":["काग़ज़ पर सिर्फ़ अगला छोटा कदम लिखें।","90 मिनट के लिए नोटिफ़िकेशन बंद करें।","पानी पिएँ और 5 मिनट बाहर जाएँ।"],"vModTitle":"थोड़ा भार","vModDesc":"आप संभाल रहे हैं, पर छोटे बदलाव और रुकावटें दिन भर में जुड़ सकती हैं।","vModProtocols":["25 मिनट एक ही काम करें, फिर 5 मिनट चलें-फिरें।","संदेश और छोटे फ़ैसले 20 मिनट में एक साथ निपटाएँ।"],"vClearTitle":"अभी दिमाग़ हल्का है","vClearDesc":"ध्यान खींचने वाली चीज़ें कम हैं। सोचने वाला काम करने का अच्छा समय है।","vClearProtocols":["सबसे मुश्किल ज़रूरी काम पहले करें।","तब तक नोटिफ़िकेशन बंद रखें।"]},
+    id: {"metaDesc":"Enam pertanyaan tentang tugas terbuka, fokus, keputusan, dan kebisingan. Lihat seberapa penuh pikiran Anda dan apa yang bisa dilepas dulu.","kicker":"SEBERAPA PENUH PIKIRAN ANDA","heroLead":"Jawab enam pertanyaan untuk melihat seberapa penuh pikiran Anda sekarang, lalu pilih satu hal untuk dilepas.","chip3":"6 pertanyaan","m3Title":"Saran istirahat","protocolTitle":"Yang bisa dicoba sekarang:","bridgeGroundingDesc":"Sebutkan yang Anda lihat, dengar, dan sentuh untuk kembali ke saat ini.","bridgeStressDesc":"Lihat tingkat stres Anda dan ide untuk beberapa hari ke depan.","vCrashTitle":"Terlalu banyak sekaligus","vCrashDesc":"Jawaban Anda menunjukkan banyak tugas terbuka, kebisingan, dan pikiran yang belum selesai. Memulai apa pun mungkin sulit, jadi lepaskan sesuatu dulu.","vCrashProtocols":["Simpan tab ke penanda lalu tutup semuanya.","Tarik napas lewat hidung dan hembuskan pelan selama 3 menit. Berhenti jika pusing.","Istirahat 20 menit tanpa layar dan suara."],"vHighTitle":"Banyak yang dipikirkan","vHighDesc":"Anda masih bisa menyelesaikan tugas, tetapi berpindah-pindah mungkin memperlambat Anda.","vHighProtocols":["Tulis hanya langkah kecil berikutnya di kertas.","Matikan notifikasi selama 90 menit.","Minum air dan keluar selama 5 menit."],"vModTitle":"Sedikit beban","vModDesc":"Anda bisa menanganinya, tetapi perpindahan kecil dan gangguan bisa menumpuk sepanjang hari.","vModProtocols":["Kerjakan satu hal selama 25 menit, lalu bergerak 5 menit.","Balas pesan dan putuskan hal kecil sekaligus dalam 20 menit."],"vClearTitle":"Sedang ringan","vClearDesc":"Tidak banyak yang merebut perhatian Anda. Ini waktu yang baik untuk pekerjaan yang butuh berpikir.","vClearProtocols":["Kerjakan dulu tugas penting yang paling sulit.","Biarkan notifikasi mati selama itu."]},
+    tr: {"metaDesc":"Açık işler, odak, kararlar ve gürültü hakkında altı soru. Şu an aklınızda ne kadar şey olduğunu ve önce neyi bırakabileceğinizi görün.","kicker":"AKLINIZDA NE KADAR ŞEY VAR","heroLead":"Altı soruyu yanıtlayın, şu an aklınızda ne kadar şey tuttuğunuzu görün ve bırakacağınız bir şey seçin.","chip3":"6 soru","m3Title":"Önerilen mola","protocolTitle":"Şimdi ne deneyebilirsiniz:","bridgeGroundingDesc":"Gördüğünüz, duyduğunuz ve dokunduğunuz şeyleri sayarak şu ana dönün.","bridgeStressDesc":"Stres düzeyinize ve önümüzdeki günler için önerilere bakın.","vCrashTitle":"Aynı anda çok fazla","vCrashDesc":"Yanıtlarınız çok sayıda açık iş, gürültü ve yarım kalmış düşünce gösteriyor. Şu an bir şeye başlamak zor gelebilir, önce bir şeyleri bırakın.","vCrashProtocols":["Sekmeleri yer imlerine ekleyip hepsini kapatın.","3 dakika burundan nefes alıp yavaşça verin. Başınız dönerse durun.","20 dakika ekransız ve sessiz dinlenin."],"vHighTitle":"Aklınızda çok şey var","vHighDesc":"İşleri hâlâ yapabiliyorsunuz ama işler arasında gidip gelmek muhtemelen sizi yavaşlatıyor.","vHighProtocols":["Kâğıda yalnızca sıradaki küçük adımı yazın.","Bildirimleri 90 dakika kapatın.","Su için ve 5 dakika dışarı çıkın."],"vModTitle":"Biraz yük","vModDesc":"İdare ediyorsunuz ama küçük geçişler ve kesintiler gün içinde birikebilir.","vModProtocols":["25 dakika tek bir iş yapın, sonra 5 dakika hareket edin.","Mesajları ve küçük kararları 20 dakikada toplu halledin."],"vClearTitle":"Şimdilik rahat","vClearDesc":"Dikkatinizi çeken az şey var. Düşünmek gereken işler için iyi bir zaman.","vClearProtocols":["Önce en zor önemli işi yapın.","Bu sırada bildirimleri kapalı tutun."]}
+  };
+  Object.keys(PLAIN).forEach(function (code) { Object.assign(I18N[code], PLAIN[code]); });
 
   const userAnswers = {};
   let currentLang = 'en';
@@ -1189,7 +1204,7 @@
 
     document.getElementById('mRamVal').textContent = `${ramPct}%`;
     document.getElementById('mBatVal').textContent = `${batPct}%`;
-    document.getElementById('mLatencyVal').textContent = `${resetMins} mins`;
+    document.getElementById('mLatencyVal').textContent = new Intl.NumberFormat(currentLang, { style: 'unit', unit: 'minute', unitDisplay: 'short' }).format(resetMins);
 
     // Populate protocols
     const protocolList = document.getElementById('protocolList');
@@ -1258,11 +1273,12 @@
         const bat = document.getElementById('mBatVal').textContent;
         const summary = `DopaBrain Cognitive Load Report:\nStatus: ${title}\nMental RAM: ${ram}\nCognitive Battery: ${bat}\nMeasure yours: https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=${currentLang}`;
 
-        navigator.clipboard.writeText(summary).then(() => {
+        SaveShare.copy(summary).then((ok) => {
+          if (!ok) return;
           const orig = copyBtn.textContent;
           copyBtn.textContent = t('copied');
           setTimeout(() => { copyBtn.textContent = orig; }, 2500);
-        }).catch(() => {});
+        });
       });
     }
 
@@ -1275,7 +1291,7 @@
             title: document.title,
             text: `My Cognitive Load Profile: ${title}`,
             url: window.location.href
-          }).catch(() => {});
+          }).catch((e) => { if (copyBtn && (!e || e.name !== 'AbortError')) copyBtn.click(); });
         } else {
           if (copyBtn) copyBtn.click();
         }

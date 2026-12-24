@@ -55,14 +55,14 @@
       discTitle: "Editorial Boundary & Scientific Disclaimer:",
       discText: "This assessment is an educational self-reflection matrix comparing acute sympathetic nervous system tension (PSS-10 framework) with chronic occupational exhaustion (MBI framework). It does not provide medical diagnosis, treatment, or clinical assessment. If distress interferes with daily life, consult a healthcare provider.",
       vCrisisTitle: "Crisis Overload (Double Burden)",
-      vCrisisDesc: "Your nervous system is experiencing acute physiological tension on top of deep systemic emotional exhaustion. Urgent decompression is essential.",
+      vCrisisDesc: "Your answers show both strong tension and deep exhaustion. Put down what you can today, and talk to a doctor or counselor if this has lasted weeks or daily life is hard.",
       vCrisisProtocols: [
         "Enforce strict non-negotiable downtime; immediately halt non-essential commitments.",
-        "Practice 5 minutes of cyclic physiological sighing (two quick inhales, long exhale) to downregulate emergency arousal.",
+        "Breathe in through the nose and out slowly for 5 minutes. Stop if you feel dizzy.",
         "Consider discussing workload restructuring with trusted mentors or licensed healthcare professionals."
       ],
       vStressTitle: "Acute Stress Dominant",
-      vStressDesc: "High sympathetic arousal, racing urgency, and physical tension—but your core motivation and emotional capacity remain largely intact.",
+      vStressDesc: "Tension and urgency are high, but you still care about what you do and have some energy left.",
       vStressProtocols: [
         "Your fatigue is situational: implement structured task triage using the Eisenhower matrix.",
         "Incorporate 10-minute somatic decompression breaks between high-intensity cognitive blocks.",
@@ -137,14 +137,14 @@
       discTitle: "편집 기준 및 과학적 고지:",
       discText: "본 도구는 교감신경계 급성 긴장(PSS-10 프레임워크)과 만성 직무 탈진(MBI 프레임워크)을 비교하는 교육용 자기성찰 매트릭스입니다. 의학적 진단이나 치료를 대신하지 않으며, 일상에 심각한 지장이 있다면 전문 의료진과 상담하세요.",
       vCrisisTitle: "복합 위기 과부하 (이중 부담)",
-      vCrisisDesc: "극심한 신경계 긴장감과 심각한 정서적 고갈이 동시에 겹친 상태입니다. 즉각적인 업무 덜어내기와 휴식이 절실합니다.",
+      vCrisisDesc: "긴장과 탈진이 모두 높다는 답입니다. 오늘 덜어낼 수 있는 일부터 내려놓고, 몇 주째 이어지거나 일상이 힘들면 의사나 상담사와 이야기하세요.",
       vCrisisProtocols: [
         "비필수적인 약속과 업무를 즉시 보류하고 절대적인 휴식 시간을 확보하세요.",
-        "생리학적 한숨(두 번 깊게 들이쉬고 길게 내쉬기)을 하루 5분간 실천해 급성 과각성을 가라앉히세요.",
+        "5분 동안 코로 들이쉬고 천천히 내쉬세요. 어지러우면 멈추세요.",
         "신뢰할 수 있는 멘토나 정신건강 전문의와의 상담을 적극 권장합니다."
       ],
       vStressTitle: "급성 스트레스 우세",
-      vStressDesc: "긴장도와 과각성은 높지만, 아직 일에 대한 의욕과 정서적 기반은 살아있습니다. 상황적 대처가 핵심입니다.",
+      vStressDesc: "긴장은 높지만 일에 대한 의욕은 아직 남아 있습니다. 지금 부담을 주는 일부터 정리해 보세요.",
       vStressProtocols: [
         "아이젠하워 매트릭스로 업무의 우선순위를 재정비하고 불필요한 과몰입을 차단하세요.",
         "집중 근무 사이에 10분간의 신체 이완 스트레칭을 의무화하세요.",
@@ -219,7 +219,7 @@
       discTitle: "科学的根拠と注意事項:",
       discText: "本ツールは急性の交感神経緊張と慢性的消耗を比較するセルフリフレクションツールです。医療診断を代替するものではありません。",
       vCrisisTitle: "複合危機オーバーロード",
-      vCrisisDesc: "急性緊張と慢性枯渇が同時に重なっています。至急、休息と業務の棚卸しが必要です。",
+      vCrisisDesc: "緊張も消耗も強いという答えです。今日下ろせるものから下ろし、何週間も続くときや日常生活がつらいときは、医師やカウンセラーに相談してください。",
       vCrisisProtocols: ["不要不急のタスクを直ちに停止し、休息時間を確保してください。", "生理的ため息を1日5分間実践し、過覚醒を落ち着かせましょう。", "医療専門家や信頼できる相談相手への相談をおすすめします。"],
       vStressTitle: "急性ストレス優勢",
       vStressDesc: "緊張は高いものの、活力は残っています。優先順位の整理と身体的リラクゼーションが有効です。",
@@ -285,7 +285,7 @@
       discTitle: "专业声明与边界说明:",
       discText: "本工具仅用于对比交感神经急性紧张与慢性职业耗竭的科普自我探索，不构成任何临床医学诊断。",
       vCrisisTitle: "复合危机超载 (双重重负)",
-      vCrisisDesc: "急性神经系统紧张与深度慢性情感耗竭同时叠加，亟需暂停非核心事务，进行深层身心休整。",
+      vCrisisDesc: "你的回答显示紧张和疲惫都很高。今天先放下能放下的事；如果已经持续几周，或日常生活很吃力，请找医生或心理咨询师谈谈。",
       vCrisisProtocols: ["立即暂停非核心事务，坚决确保充分休息。", "练习双吸长呼法（生理性叹息）5分钟，平复应激反应。", "积极考虑向心理健康专业人士或值得信赖的导师倾诉。"],
       vStressTitle: "急性压力主导",
       vStressDesc: "虽然处于高度紧张状态，但内在活力与意愿依然存在。核心在于优先级管理与躯体放松。",
@@ -351,7 +351,7 @@
       discTitle: "Aviso Científico y Editorial:",
       discText: "Esta herramienta educativa compara tensión nerviosa aguda con agotamiento crónico ocupacional. No constituye un diagnóstico médico.",
       vCrisisTitle: "Sobrecarga de Crisis (Doble Carga)",
-      vCrisisDesc: "Tensión simpática extrema combinada con agotamiento emocional profundo. Se requiere descompresión urgente.",
+      vCrisisDesc: "Tus respuestas muestran mucha tensión y mucho agotamiento. Suelta hoy lo que puedas y habla con un médico o psicólogo si dura semanas o te cuesta el día a día.",
       vCrisisProtocols: ["Pausa tareas secundarias y asegura descanso absoluto.", "Practica suspiro fisiológico durante 5 minutos para calmar el sistema.", "Consulta con un profesional de la salud o terapeuta de confianza."],
       vStressTitle: "Estrés Agudo Dominante",
       vStressDesc: "Tensión física y urgencia altas, pero tu motivación y capacidad base siguen intactas.",
@@ -417,7 +417,7 @@
       discTitle: "Wissenschaftlicher Hinweis:",
       discText: "Dieses Tool dient der pädagogischen Selbstreflexion und ersetzt keine ärztliche Diagnose.",
       vCrisisTitle: "Krisen-Überlastung (Doppelbelastung)",
-      vCrisisDesc: "Akute Anspannung trifft auf chronische Erschöpfung. Sofortige Entlastung ist erforderlich.",
+      vCrisisDesc: "Deine Antworten zeigen starke Anspannung und tiefe Erschöpfung. Leg heute ab, was geht, und sprich mit einer Ärztin, einem Arzt oder einer Beratung, wenn es seit Wochen so ist oder der Alltag schwerfällt.",
       vCrisisProtocols: ["Nicht-essenzielle Aufgaben sofort stoppen.", "Täglich 5 Minuten physiologisches Seufzen anwenden.", "Professionelle therapeutische Unterstützung in Betracht ziehen."],
       vStressTitle: "Akuter Stress dominant",
       vStressDesc: "Hohe Anspannung, aber Motivation und Ressourcen sind erhalten.",
@@ -483,7 +483,7 @@
       discTitle: "Avertissement Scientifique :",
       discText: "Cet outil éducatif ne remplace aucun avis médical ou diagnostic clinique.",
       vCrisisTitle: "Surcharge de Crise (Double Poids)",
-      vCrisisDesc: "Tension nerveuse aiguë et épuisement émotionnel profond se cumulent. Repos immédiat impératif.",
+      vCrisisDesc: "Vos réponses montrent une forte tension et un grand épuisement. Posez aujourd’hui ce que vous pouvez et parlez à un médecin ou à un psychologue si cela dure depuis des semaines ou si le quotidien devient difficile.",
       vCrisisProtocols: ["Stoppez immédiatement les obligations secondaires.", "Pratiquez le soupir physiologique 5 min par jour pour apaiser l'organisme.", "Consultez un professionnel de santé qualifié."],
       vStressTitle: "Stress Aigu Dominant",
       vStressDesc: "Tension élevée mais motivation intacte. Priorisez l'organisation et la relaxation corporelle.",
@@ -549,7 +549,7 @@
       discTitle: "Aviso Legal & Científico:",
       discText: "Ferramenta reflexiva educacional. Não substitui consulta médica ou diagnóstico formal.",
       vCrisisTitle: "Sobrecarga de Crise",
-      vCrisisDesc: "Tensão aguda e esgotamento profundo sobrepostos. Desaceleração urgente necessária.",
+      vCrisisDesc: "Suas respostas mostram muita tensão e muito esgotamento. Largue hoje o que puder e fale com um médico ou psicólogo se isso já dura semanas ou se o dia a dia está difícil.",
       vCrisisProtocols: ["Pause tarefas secundárias imediatamente.", "Faça o suspiro fisiológico por 5 min ao dia.", "Busque acompanhamento com um profissional de saúde mental."],
       vStressTitle: "Estresse Agudo Predominante",
       vStressDesc: "Tensão alta, mas motivação preservada. Foque em organização e relaxamento corporal.",
@@ -615,7 +615,7 @@
       discTitle: "Научное Предупреждение:",
       discText: "Инструмент предназначен для самопознания и не заменяет медицинскую консультацию.",
       vCrisisTitle: "Кризисная Перегрузка",
-      vCrisisDesc: "Наложение острого мышечно-нервного стресса на глубокое эмоциональное выгорание. Нужен срочный отдых.",
+      vCrisisDesc: "По ответам у вас и сильное напряжение, и глубокая усталость. Отложите сегодня всё, что можно, и поговорите с врачом или психологом, если это длится неделями или мешает жить.",
       vCrisisProtocols: ["Немедленно отложите некритичные дела.", "Выполняйте технику физиологического вздоха 5 минут в день.", "Обратитесь за поддержкой к специалисту."],
       vStressTitle: "Доминирует Острый Стресс",
       vStressDesc: "Высокая тревожность, но жизненные ресурсы и мотивация в порядке.",
@@ -681,7 +681,7 @@
       discTitle: "वैज्ञानिक सूचना:",
       discText: "यह एक शैक्षणिक उपकरण है और किसी चिकित्सकीय निदान का विकल्प नहीं है।",
       vCrisisTitle: "संकट अधिभार (दोहरा बोझ)",
-      vCrisisDesc: "तीव्र तनाव और गहरी भावनात्मक थकावट एक साथ। तत्काल आराम और ठहराव आवश्यक है।",
+      vCrisisDesc: "आपके जवाबों में तनाव और थकान दोनों ज़्यादा दिखते हैं। आज जो छोड़ सकें, छोड़ दें। अगर यह हफ़्तों से है या रोज़ के काम मुश्किल हैं, तो डॉक्टर या काउंसलर से बात करें।",
       vCrisisProtocols: ["गैर-जरूरी कामों को तुरंत रोकें।", "दिन में 5 मिनट फिजियोलॉजिकल सांस लेने का अभ्यास करें।", "किसी विशेषज्ञ से परामर्श लेने पर विचार करें।"],
       vStressTitle: "तीव्र तनाव प्रमुख",
       vStressDesc: "तनाव अधिक है, लेकिन आपकी मूल ऊर्जा और काम करने की इच्छा अभी भी मौजूद है।",
@@ -747,7 +747,7 @@
       discTitle: "Batasan Ilmiah:",
       discText: "Alat ini ditujukan untuk refleksi diri edukatif dan bukan pengganti diagnosis medis.",
       vCrisisTitle: "Beban Krisis Berlebih",
-      vCrisisDesc: "Ketegangan saraf akut dan keletihan emosional mendalam terjadi bersamaan. Wajib istirahat darurat.",
+      vCrisisDesc: "Jawaban Anda menunjukkan ketegangan dan kelelahan yang sama-sama tinggi. Lepaskan yang bisa dilepas hari ini, dan bicaralah dengan dokter atau konselor jika sudah berminggu-minggu atau keseharian terasa berat.",
       vCrisisProtocols: ["Hentikan segera tugas-tugas non-esensial.", "Lakukan desahan fisiologis 5 menit sehari.", "Pertimbangkan berkonsultasi dengan profesional kesehatan mental."],
       vStressTitle: "Stres Akut Mendominasi",
       vStressDesc: "Ketegangan tinggi tetapi motivasi dan cadangan energi masih bertahan.",
@@ -813,7 +813,7 @@
       discTitle: "Bilimsel Bilgilendirme:",
       discText: "Bu araç eğitsel amaçlı bir öz değerlendirmedir; tıbbi tanı veya tedavi yerine geçmez.",
       vCrisisTitle: "Kriz Aşırı Yüklenmesi",
-      vCrisisDesc: "Akut sinir sistemi gerilimi ile kronik duygusal tükenmişlik üst üste binmiş durumda. Acil dinlenme şart.",
+      vCrisisDesc: "Yanıtlarınız hem yüksek gerginlik hem de derin yorgunluk gösteriyor. Bugün bırakabildiğinizi bırakın; haftalardır sürüyorsa ya da günlük yaşam zorlaşıyorsa bir doktor veya danışmanla konuşun.",
       vCrisisProtocols: ["Zorunlu olmayan tüm görevleri hemen durdurun.", "Günde 5 dakika fizyolojik iç çekme nefes egzersizi yapın.", "Bir sağlık uzmanından destek almayı değerlendirin."],
       vStressTitle: "Akut Stres Hakim",
       vStressDesc: "Gerilim yüksek ancak motivasyon ve temel enerji rezervleriniz hala sağlam.",
@@ -1031,21 +1031,7 @@
       `🔗 https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=${currentLang}`
     ].join('\n');
 
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(() => {
-        showToast(t('copied'));
-      });
-    } else {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      document.body.removeChild(ta);
-      showToast(t('copied'));
-    }
+    SaveShare.copy(text).then((ok) => { if (ok) showToast(t('copied')); });
   }
 
   function shareVerdict() {
@@ -1065,7 +1051,7 @@
         title: t('heroTitle'),
         text: text,
         url: `https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=${currentLang}`
-      }).catch(() => {});
+      }).catch((e) => { if (!e || e.name !== 'AbortError') copyReport(); });
     } else {
       copyReport();
     }
