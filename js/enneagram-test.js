@@ -153,9 +153,7 @@
     var text = put(T.shareText, { type: nameOf(now.top) });
     var url = location.origin + location.pathname;
     track('enneagram_share');
-    if (navigator.share) { navigator.share({ text: text, url: url }).catch(function () {}); return; }
-    if (navigator.clipboard) navigator.clipboard.writeText(text + ' ' + url).then(function () { say(T.copied); }, function () { window.prompt('', url); });
-    else window.prompt('', url);
+    SaveShare.share(text, url, function () { say(T.copied); });
   };
   function wrap(g, text, max) {
     var out = []; var line = '';
@@ -193,13 +191,7 @@
     return c;
   }
   $('ea-img').onclick = function () {
-    picture().toBlob(function (b) {
-      if (!b) return;
-      var a = document.createElement('a');
-      a.href = URL.createObjectURL(b); a.download = 'enneagram.png';
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
-    }, 'image/png');
+    SaveShare.download(SaveShare.png(picture()), 'enneagram.png');
     track('enneagram_image');
   };
   Array.prototype.forEach.call(document.querySelectorAll('[data-rel]'), function (a) {

@@ -114,6 +114,7 @@
       }, 'image/png');
     }).catch(function () { st.textContent = t[2]; });
     function down(b, n) {
+      if (window.SaveShare && window.SaveShare.inApp) { window.SaveShare.download(b, n); return; }
       var u = URL.createObjectURL(b), a = document.createElement('a');
       a.href = u; a.download = n; document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(u); }, 10000); st.textContent = t[1];
@@ -145,5 +146,7 @@
     sync();
   }
   var s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
+  // Browsers inside other apps cannot download, so they are shown the picture instead.
+  if (!window.SaveShare) { var h = document.createElement('script'); h.src = '/portal/js/save-share.js?v=1'; document.head.appendChild(h); }
   document.querySelectorAll('.rn[data-result]').forEach(init);
 })();

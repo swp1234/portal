@@ -299,13 +299,10 @@
     return c;
   }
   function download(blob, name) {
-    var a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = name;
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
+    SaveShare.download(blob, name);
   }
   $('mc-img').onclick = function () {
-    picture().toBlob(function (b) { if (b) download(b, 'goal-chart.png'); }, 'image/png');
+    download(SaveShare.png(picture()), 'goal-chart.png');
     track('goal_chart_image');
   };
   var blankPaper = false;
@@ -325,8 +322,9 @@
   }
   window.addEventListener('beforeprint', paper);
   window.addEventListener('afterprint', function () { blankPaper = false; });
-  $('mc-print').onclick = function () { blankPaper = false; paper(); track('goal_chart_print', { surface: 'filled' }); window.print(); };
-  $('mc-blank').onclick = function () { blankPaper = true; paper(); track('goal_chart_print', { surface: 'blank' }); window.print(); };
+  $('mc-print').onclick = function () { blankPaper = false; paper(); track('goal_chart_print', { surface: 'filled' }); SaveShare.print(picture); };
+  $('mc-blank').onclick = function () { blankPaper = true; paper(); track('goal_chart_print', { surface: 'blank' }); SaveShare.print(); };
+  if (SaveShare.inApp) $('mc-backup').style.display = 'none'; // the browser inside an app cannot save this file
   $('mc-pdf').addEventListener('click', function () { track('goal_chart_print', { surface: 'pdf' }); });
   $('mc-backup').onclick = function () { download(new Blob([JSON.stringify(S)], { type: 'application/json' }), 'goal-chart-backup.json'); track('goal_chart_backup'); };
   $('mc-restore').onclick = function () { $('mc-file').click(); };

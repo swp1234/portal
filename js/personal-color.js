@@ -198,20 +198,13 @@
     text(T.palT, 70, 660, 34, '700', '#242039', 940);
     T.good[now.season].forEach(function (x, i) { box(70 + (i % 4) * 240, 700 + Math.floor(i / 4) * 180, 220, 160, x); });
     text('dopabrain.com', 70, 1290, 30, '600', '#5C586A', 940);
-    c.toBlob(function (b) {
-      if (!b) return;
-      var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'personal-color.png';
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
-    }, 'image/png');
+    SaveShare.download(SaveShare.png(c), 'personal-color.png');
     track('color_image');
   };
   $('pc-share').onclick = function () {
     var text = put(T.shareText, { x: T.types[now.type] }); var url = location.origin + location.pathname;
     track('color_share');
-    if (navigator.share) { navigator.share({ text: text, url: url }).catch(function () {}); return; }
-    if (navigator.clipboard) navigator.clipboard.writeText(text + ' ' + url).then(function () { say(T.copied); }, function () { window.prompt('', url); });
-    else window.prompt('', url);
+    SaveShare.share(text, url, function () { say(T.copied); });
   };
   Array.prototype.forEach.call(document.querySelectorAll('[data-rel]'), function (a) {
     a.addEventListener('click', function () { if (typeof window.gtag === 'function') window.gtag('event', 'content_cta_click', { surface: 'color_related', link_url: a.pathname, content_language: LANG }); });

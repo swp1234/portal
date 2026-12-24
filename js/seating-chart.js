@@ -388,7 +388,7 @@
     box.appendChild(S.flip ? g : f); box.appendChild(S.flip ? f : g);
   }
   window.addEventListener('beforeprint', paper);
-  $('sc-print').onclick = function () { paper(); track('seating_print'); window.print(); };
+  $('sc-print').onclick = function () { paper(); track('seating_print'); SaveShare.print(picture); };
   function picture() {
     var W = 180; var H = 110; var G = 14; var A = S.pairs ? 34 : 0; var P = 60;
     var aisles = S.pairs ? Math.ceil(S.cols / 2) - 1 : 0;
@@ -419,13 +419,7 @@
     return c;
   }
   $('sc-img').onclick = function () {
-    picture().toBlob(function (b) {
-      if (!b) return;
-      var a = document.createElement('a');
-      a.href = URL.createObjectURL(b); a.download = 'seating-chart.png';
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
-    }, 'image/png');
+    SaveShare.download(SaveShare.png(picture()), 'seating-chart.png');
     track('seating_image');
   };
   Array.prototype.forEach.call(document.querySelectorAll('[data-rel]'), function (a) {
