@@ -97,6 +97,8 @@
     // Same subject first, then the site's main tests, never the page itself.
     function choose(rows) {
         var mine = fields[appId];
+        // Lagling joined on 2026-12-24 while these two were being measured. Drop this line after the 2027-01-22 review.
+        if (appId === 'iq-test' || appId === 'color-blindness') rows = rows.filter(function (r) { return r[0] !== '/lagling/'; });
         var others = rows.filter(function (r) { return r[0] !== '/' + appId + '/'; });
         var same = others.filter(function (r) { return r[3] === mine; });
         var rest = others.filter(function (r) { return r[3] !== mine; });
