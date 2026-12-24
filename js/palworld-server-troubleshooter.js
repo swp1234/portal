@@ -2,14 +2,14 @@
   'use strict';
   const LANGS=['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr'];
   const en={
-    skip:'Skip to diagnosis',settingsLink:'← Server settings console',language:'Language',eyebrow:'PALWORLD SERVER RECOVERY DESK · DOCS 1.0',
+    skip:'Skip to diagnosis',settingsLink:'← Server settings console',language:'Language',eyebrow:'PALWORLD SERVER RECOVERY DESK · DOCS 1.1',
     title:'Palworld Server Troubleshooter',lead:'Choose the symptom, environment and last change. Get a prioritized checklist without risking the only copy of your world.',
     chipConnect:'Connection failed',chipSave:'World missing',chipConfig:'Settings ignored',chipMods:'Mod crash',chipLag:'Lag',
     safetyTitle:'First rule: preserve evidence',safetyBody:'If a save appears missing or corrupted, stop the server and copy the entire Saved directory before launching, restoring or changing anything else.',
     back:'Back',recoveryPlan:'RECOVERY PLAN',copyPlan:'Copy checklist',restart:'Start again',ad:'Advertisement',
     quickReference:'QUICK REFERENCE',matrixTitle:'Symptom-to-check matrix',nextStep:'NEXT STEP',consoleTitle:'Repair the configuration safely',
     consoleBody:'Use the companion console to compare presets, generate an INI, search 53 official parameters and copy admin commands.',openConsole:'Open settings console →',
-    sourcesTitle:'Official sources and limits',sourcesBody:"This independent decision aid is based on Pocketpair's official Palworld Server Guide 1.0. It cannot inspect your server or files. Keep backups and verify commands before use.",
+    sourcesTitle:'Official sources and limits',sourcesBody:"This independent decision aid is based on Pocketpair's official Palworld Server Guide 1.1. It cannot inspect your server or files. Keep backups and verify commands before use.",
     connectSource:'Official connection guide ↗',deploySource:'Official deployment guide ↗',modSource:'Official server mod guide ↗',allTools:'← All tools',
     copied:'Checklist copied',step:'Question {current} of {total}',resultTitle:'Your prioritized recovery path',resultSummary:'Work from top to bottom. Stop when the server is stable; do not make several unverified changes at once.',
     riskHigh:'High data-loss risk: preserve the entire Saved directory before attempting recovery.',riskNormal:'Controlled change: keep a known-good save and INI before restarting.',
@@ -37,14 +37,14 @@
     unknown:'Not sure',unknownDesc:'There are files, but they are unverified'
   };
   const ko={
-    skip:'진단으로 이동',settingsLink:'← 서버 설정 콘솔',language:'언어',eyebrow:'팰월드 서버 복구 데스크 · 공식 문서 1.0',
+    skip:'진단으로 이동',settingsLink:'← 서버 설정 콘솔',language:'언어',eyebrow:'팰월드 서버 복구 데스크 · 공식 문서 1.1',
     title:'팰월드 서버 문제 해결 진단기',lead:'증상, 운영 환경, 직전 변경 사항을 선택하면 월드 원본을 위험에 빠뜨리지 않는 우선순위 복구 절차를 만듭니다.',
     chipConnect:'접속 실패',chipSave:'월드 사라짐',chipConfig:'설정 미적용',chipMods:'모드 충돌',chipLag:'렉·동기화 지연',
     safetyTitle:'첫 번째 원칙: 증거부터 보존',safetyBody:'세이브가 사라지거나 손상된 것처럼 보인다면 추가 실행·복원·변경 전에 서버를 멈추고 Saved 폴더 전체를 복사하세요.',
     back:'이전',recoveryPlan:'복구 계획',copyPlan:'체크리스트 복사',restart:'처음부터',ad:'광고',
     quickReference:'빠른 참조',matrixTitle:'증상별 우선 확인표',nextStep:'다음 단계',consoleTitle:'설정을 안전하게 복구하세요',
     consoleBody:'함께 제공되는 콘솔에서 프리셋을 비교하고 INI를 생성하며 공식 파라미터 53개와 관리자 명령어를 검색할 수 있습니다.',openConsole:'설정 콘솔 열기 →',
-    sourcesTitle:'공식 출처와 한계',sourcesBody:'이 독립 진단 도구는 Pocketpair 공식 Palworld Server Guide 1.0을 기준으로 합니다. 서버나 파일을 직접 검사하지 않으므로 백업을 유지하고 명령을 확인한 뒤 사용하세요.',
+    sourcesTitle:'공식 출처와 한계',sourcesBody:'이 독립 진단 도구는 Pocketpair 공식 Palworld Server Guide 1.1을 기준으로 합니다. 서버나 파일을 직접 검사하지 않으므로 백업을 유지하고 명령을 확인한 뒤 사용하세요.',
     connectSource:'공식 접속 가이드 ↗',deploySource:'공식 설치 가이드 ↗',modSource:'공식 서버 모드 가이드 ↗',allTools:'← 모든 도구',
     copied:'체크리스트 복사됨',step:'질문 {total}개 중 {current}',resultTitle:'우선순위 복구 경로',resultSummary:'위에서 아래 순서로 진행하세요. 서버가 안정화되면 멈추고, 검증하지 않은 변경을 여러 개 동시에 적용하지 마세요.',
     riskHigh:'데이터 손실 위험이 높습니다. 복구 시도 전에 Saved 폴더 전체를 별도 위치에 보존하세요.',riskNormal:'통제 가능한 변경입니다. 재시작 전에 정상 세이브와 INI를 보관하세요.',
@@ -134,7 +134,7 @@
     $('back').hidden=step===0;
   }
   function choose(value){
-    const q=questions[step];answers[q.id]=value;event('palworld_troubleshooter_answer',{question:q.id,answer:value});
+    const q=questions[step];answers[q.id]=value;event('palworld_troubleshooter_answer',{question:q.id});
     if(step<questions.length-1){step++;renderQuestion()}else renderResult();
   }
   function actionKeys(){
@@ -154,22 +154,24 @@
     $('questionView').hidden=true;$('resultView').hidden=false;$('progressBar').style.width='100%';
     $('resultTitle').textContent=t('resultTitle');$('resultSummary').textContent=t('resultSummary');
     const high=answers.symptom==='save'||answers.backup!=='yes';$('riskBanner').className=`risk-banner ${high?'high':''}`;$('riskBanner').textContent=t(high?'riskHigh':'riskNormal');
+    // Someone who joins another person's server has no save files to protect.
+    $('riskBanner').hidden=answers.environment==='community';
     const keys=actionKeys();$('actionList').innerHTML=keys.map(k=>{const a=localizedAction(k);return `<li data-action="${k}"><strong>${esc(a[0])}</strong>${esc(a[1])}</li>`}).join('');
-    event('palworld_troubleshooter_result',{symptom:answers.symptom,environment:answers.environment,last_change:answers.changed,backup:answers.backup,risk:high?'high':'normal',action_count:keys.length});
+    event('palworld_troubleshooter_result');
   }
   function renderMatrix(){$('matrix').innerHTML=matrixRows.map(r=>`<article class="matrix-row"><strong>${esc(lang==='ko'?r[2]:r[0])}</strong><p>${esc(lang==='ko'?r[3]:r[1])}</p></article>`).join('')}
   async function copyPlan(){
     const items=[...$('actionList').querySelectorAll('li')].map((li,i)=>`${i+1}. ${li.innerText.replace(/\n/g,' — ')}`);
     const high=answers.symptom==='save'||answers.backup!=='yes';
-    const text=`${t('title')}\n${t(high?'riskHigh':'riskNormal')}\n\n${items.join('\n')}`;
+    const text=`${t('title')}\n${answers.environment==='community'?'':t(high?'riskHigh':'riskNormal')+'\n'}\n${items.join('\n')}`;
     try{await navigator.clipboard.writeText(text)}catch{const a=document.createElement('textarea');a.value=text;document.body.append(a);a.select();document.execCommand('copy');a.remove()}
-    $('toast').textContent=t('copied');$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1600);event('palworld_troubleshooter_copy',{symptom:answers.symptom});
+    $('toast').textContent=t('copied');$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1600);event('palworld_troubleshooter_copy');
   }
   $('language').addEventListener('change',e=>{const showingResult=!$('resultView').hidden;lang=e.target.value;localStorage.setItem('app_language',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState({},'',u);localize();if(showingResult)renderResult();else renderQuestion();renderMatrix();event('palworld_troubleshooter_language_change')});
   $('options').addEventListener('click',e=>{const b=e.target.closest('[data-value]');if(b)choose(b.dataset.value)});
   $('back').addEventListener('click',()=>{if(step>0){step--;renderQuestion()}});
   $('restart').addEventListener('click',()=>{step=0;answers={};renderQuestion();event('palworld_troubleshooter_restart')});
   $('copyPlan').addEventListener('click',copyPlan);
-  document.querySelector('.next-tool a').addEventListener('click',()=>event('palworld_troubleshooter_console_click',{symptom:answers.symptom||'none'}));
-  localize();renderQuestion();renderMatrix();event('palworld_troubleshooter_view',{official_docs_version:'1.0'});
+  document.querySelector('.next-tool a').addEventListener('click',()=>event('palworld_troubleshooter_console_click'));
+  localize();renderQuestion();renderMatrix();event('palworld_troubleshooter_view',{official_docs_version:'1.1.0'});
 })();

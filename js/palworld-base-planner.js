@@ -119,15 +119,15 @@
     $('zoneList').innerHTML=zoneText.map(z=>`<li><strong>${esc(lang==='ko'?z[2]:z[0])}</strong> — ${esc(lang==='ko'?z[3]:z[1])}</li>`).join('');
     const checks=[...baseChecks,bottleneckCheck[bottleneck]];$('checkList').innerHTML=checks.map(c=>`<li>${esc(lang==='ko'?c[1]:c[0])}</li>`).join('');
     $('loadWarning').textContent=t(slots>20?'loadHigh':'loadNormal');$('result').scrollIntoView({behavior:'smooth',block:'start'});
-    event('palworld_base_plan_generate',{goal,pace,bottleneck,worker_slots:slots,role_count:alloc.length,load_band:slots>20?'high':'normal'});
+    event('palworld_base_plan_generate');
   }
   async function copyPlan(){
     if(!lastAllocation)return;const lines=lastAllocation.alloc.map(x=>{const r=roleText(x.id);return `- ${r[0]}: ${x.count}`}),zones=zoneText.map((z,i)=>`${i+1}. ${lang==='ko'?z[2]:z[0]} — ${lang==='ko'?z[3]:z[1]}`);
     const text=`${t('title')}\n${t(goal)} · ${lastAllocation.slots}\n\n${lines.join('\n')}\n\n${t('zoneTitle')}\n${zones.join('\n')}`;
     try{await navigator.clipboard.writeText(text)}catch{const a=document.createElement('textarea');a.value=text;document.body.append(a);a.select();document.execCommand('copy');a.remove()}
-    $('toast').textContent=t('copied');$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1500);event('palworld_base_plan_copy',{goal,worker_slots:lastAllocation.slots});
+    $('toast').textContent=t('copied');$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1500);event('palworld_base_plan_copy');
   }
-  document.addEventListener('click',e=>{const b=e.target.closest('[data-choice]');if(!b)return;const type=b.dataset.choice,value=b.dataset.value;if(type==='goal')goal=value;if(type==='pace')pace=value;if(type==='bottleneck')bottleneck=value;renderChoices();event('palworld_base_choice',{choice_type:type,choice_value:value})});
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-choice]');if(!b)return;const type=b.dataset.choice,value=b.dataset.value;if(type==='goal')goal=value;if(type==='pace')pace=value;if(type==='bottleneck')bottleneck=value;renderChoices();event('palworld_base_choice',{choice_type:type})});
   $('workers').addEventListener('input',e=>$('workerOutput').textContent=e.target.value);$('buildPlan').addEventListener('click',buildPlan);$('copyPlan').addEventListener('click',copyPlan);
   $('language').addEventListener('change',e=>{const had=!$('result').hidden;lang=e.target.value;localStorage.setItem('app_language',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState({},'',u);localize();renderChoices();if(had)buildPlan();event('palworld_base_language_change')});
   document.querySelectorAll('.palworld-suite a').forEach(a=>a.addEventListener('click',()=>event('palworld_suite_click',{source:'base_planner',destination:a.href.split('/').pop().split('?')[0]})));
