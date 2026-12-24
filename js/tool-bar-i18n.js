@@ -13,6 +13,10 @@
   var english = [title.textContent, sub.textContent, action.textContent, bar.getAttribute('aria-label') || title.textContent];
   function apply() {
     var lang = (document.documentElement.lang || 'en').slice(0, 2);
+    // Open the next page in the language on screen, also when it came from the browser and not from the address.
+    var to = new URL(bar.href, location.href);
+    to.searchParams.set('lang', lang);
+    bar.setAttribute('href', to.pathname + to.search + to.hash);
     var own = names[lang];
     var text = own ? [own[0], own[1], OPEN[lang] + ' →', own[0]] : english;
     title.textContent = text[0];

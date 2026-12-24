@@ -597,7 +597,14 @@
       var p = new URLSearchParams(window.location.search).get('lang');
       if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     } catch (e) {}
-    return 'en';
+    // Russian, Hindi, Indonesian and Turkish are still mostly English here, so they open only when asked for.
+    var ready = ['ko', 'en', 'zh', 'ja', 'es', 'pt', 'de', 'fr'];
+    try {
+      var saved = localStorage.getItem('app_language');
+      if (ready.indexOf(saved) !== -1) return saved;
+    } catch (e) {}
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return ready.indexOf(nav) !== -1 ? nav : 'en';
   }
   function dict(lang) { return T[lang] || T.en; }
 
@@ -733,6 +740,8 @@
     var inp = document.getElementById('detailInput');
     if (inp) inp.placeholder = d.placeholder;
     document.getElementById('langSelect').value = currentLang;
+    document.querySelector('[data-all-tools]')?.setAttribute('href', currentLang === 'ko' ? '/portal/' : '/portal/' + currentLang + '/');
+    document.querySelector('.wl-brand-link')?.setAttribute('href', '/?lang=' + currentLang);
     document.getElementById('backLink')?.setAttribute('href', '/portal/tools/?lang=' + currentLang);
     document.getElementById('bridgeStressScript')?.setAttribute('href', '/stress-check/script.html?lang=' + currentLang + '&source=boundary_builder_bridge');
     document.querySelector('.revenue-sticky-cta')?.setAttribute('href', '/stress-check/script.html?lang=' + currentLang + '&source=boundary_builder_sticky');
@@ -790,6 +799,7 @@
     document.getElementById('langSelect')?.addEventListener('change', function (e) {
       var next = e.target.value;
       try { var u = new URL(window.location.href); u.searchParams.set('lang', next); window.history.replaceState({}, '', u.toString()); } catch (err) {}
+      try { localStorage.setItem('app_language', next); } catch (err) {}
       applyLanguage(next);
     });
     document.getElementById('buildBtn')?.addEventListener('click', function () { buildScript(true); });

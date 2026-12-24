@@ -375,7 +375,12 @@
       var p = new URLSearchParams(window.location.search).get('lang');
       if (p && SUPPORTED.indexOf(p.toLowerCase()) !== -1) return p.toLowerCase();
     } catch (e) {}
-    return 'en';
+    try {
+      var saved = localStorage.getItem('app_language');
+      if (SUPPORTED.indexOf(saved) !== -1) return saved;
+    } catch (e) {}
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
   }
   function dict(lang) { return T[lang] || T.en; }
 
@@ -544,6 +549,8 @@
       }
     });
     document.getElementById('langSelect').value = currentLang;
+    document.querySelector('[data-all-tools]')?.setAttribute('href', currentLang === 'ko' ? '/portal/' : '/portal/' + currentLang + '/');
+    document.querySelector('.wl-brand-link')?.setAttribute('href', '/?lang=' + currentLang);
     document.getElementById('backLink')?.setAttribute('href', '/portal/tools/?lang=' + currentLang);
     document.querySelector('.revenue-sticky-cta')?.setAttribute('href', '/stress-check/?lang=' + currentLang + '&source=daily_checkin_sticky');
     renderFrictions();
@@ -606,6 +613,7 @@
     document.getElementById('langSelect')?.addEventListener('change', function (e) {
       var next = e.target.value;
       try { var u = new URL(window.location.href); u.searchParams.set('lang', next); window.history.replaceState({}, '', u.toString()); } catch (err) {}
+      try { localStorage.setItem('app_language', next); } catch (err) {}
       applyLanguage(next);
     });
     document.getElementById('logBtn')?.addEventListener('click', function () { renderCheckin(true); });

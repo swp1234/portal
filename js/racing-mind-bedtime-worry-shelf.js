@@ -806,6 +806,8 @@
     });
     var back = document.getElementById('backLink');
     if (back) back.href = state.lang === 'en' ? '/portal/tools/' : '/portal/tools/?lang=' + state.lang;
+    document.querySelector('[data-all-tools]')?.setAttribute('href', state.lang === 'ko' ? '/portal/' : '/portal/' + state.lang + '/');
+    document.querySelector('.revenue-sticky-cta')?.setAttribute('href', '/white-noise/?source=tool_sticky_cta&lang=' + state.lang);
     buildAxes();
     if (!document.getElementById('resultCard').hidden) renderResult(false);
   }
