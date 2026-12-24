@@ -97,7 +97,7 @@ nav a:hover {
   min-width: 44px;
   cursor: pointer;
   touch-action: manipulation;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .lang-picker select{border-color:var(--t-line-strong)}/*end*/
 
 .hero-body {
   text-align: center;
@@ -140,7 +140,7 @@ h1 {
   border-radius: 20px;
   font-size: 0.8rem;
   color: var(--text-muted);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .chip{background:var(--t-surface);border-color:var(--t-line-strong)}/*end*/
 
 /* Main Container */
 main {
@@ -155,7 +155,7 @@ main {
   border-radius: 20px;
   padding: 24px 20px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .card-container{border-color:var(--t-line-strong)}/*end*/
 
 /* Real-Time Dashboard */
 .dashboard-bar {
@@ -165,7 +165,7 @@ main {
   margin-bottom: 28px;
   padding-bottom: 24px;
   border-bottom: 1px solid var(--card-border);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .dashboard-bar{border-bottom-color:var(--t-line-strong)}/*end*/
 
 @media (max-width: 540px) {
   .dashboard-bar {
@@ -178,7 +178,7 @@ main {
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 14px;
   padding: 16px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .dash-meter{background:var(--t-raised);border-color:var(--t-line-strong)}/*end*/
 
 .dash-label {
   display: flex;
@@ -197,10 +197,10 @@ main {
 
 .dash-val.ram {
   color: var(--warning);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .dash-val.ram{color:#845506}/*end*/
 .dash-val.bat {
   color: var(--success);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .dash-val.bat{color:#096b4b}/*end*/
 
 .progress-track {
   width: 100%;
@@ -209,7 +209,7 @@ main {
   border-radius: 6px;
   overflow: hidden;
   position: relative;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .progress-track{background:var(--t-surface)}/*end*/
 
 .progress-fill {
   height: 100%;
@@ -239,7 +239,7 @@ main {
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 14px;
   padding: 18px 16px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .q-box{background:var(--t-surface);border-color:var(--t-line-strong)}/*end*/
 
 .q-box-header {
   display: flex;
@@ -294,13 +294,13 @@ main {
   justify-content: center;
   text-align: center;
   touch-action: manipulation;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .opt-btn{background:var(--t-surface);border-color:var(--t-line-strong)}/*end*/
 
 .opt-btn:hover {
   background: rgba(255, 255, 255, 0.08);
   color: var(--text-primary);
   border-color: rgba(255, 255, 255, 0.2);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .opt-btn:hover{background:var(--t-tint);border-color:var(--t-line-strong)}/*end*/
 
 .opt-btn.active {
   background: var(--accent-glow);
@@ -317,7 +317,7 @@ main {
   border: 1px solid var(--accent);
   border-radius: 16px;
   animation: fadeIn 0.5s ease-out;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .result-card{background:var(--t-raised)}/*end*/
 
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(12px); }
@@ -374,7 +374,7 @@ main {
   border-radius: 12px;
   padding: 14px;
   text-align: center;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .metric-cell{background:var(--t-raised);border-color:var(--t-line-strong)}/*end*/
 
 .metric-title {
   display: block;
@@ -412,7 +412,7 @@ main {
   padding: 12px 14px;
   border-radius: 0 8px 8px 0;
   font-size: 0.95rem;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .protocol-list li{background:var(--t-surface)}/*end*/
 
 /* Buttons */
 .btn-row {
@@ -452,10 +452,10 @@ main {
   background: transparent;
   color: var(--text-primary);
   border: 1px solid var(--card-border);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .ghost-btn{border-color:var(--t-line-strong)}/*end*/
 .ghost-btn:hover {
   background: rgba(255, 255, 255, 0.08);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .ghost-btn:hover{background:var(--t-tint)}/*end*/
 
 /* Cross-Funnel Bridge Cards */
 .bridge-grid {
@@ -465,7 +465,7 @@ main {
   margin-top: 24px;
   padding-top: 24px;
   border-top: 1px solid var(--card-border);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .bridge-grid{border-top-color:var(--t-line-strong)}/*end*/
 
 @media (max-width: 680px) {
   .bridge-grid {
@@ -485,7 +485,7 @@ main {
   display: flex;
   flex-direction: column;
   touch-action: manipulation;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .bridge-card{background:var(--t-surface);border-color:var(--t-line-strong)}/*end*/
 
 .bridge-card:hover {
   transform: translateY(-2px);
@@ -519,7 +519,7 @@ main {
   border-radius: 12px;
   font-size: 0.82rem;
   color: var(--text-muted);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .disclaimer-box{background:var(--t-surface);border-color:var(--t-line-strong)}/*end*/
 .disclaimer-box strong {
   color: var(--text-primary);
   display: block;
@@ -531,14 +531,14 @@ main {
   margin-top: 36px;
   border-top: 1px solid var(--card-border);
   padding-top: 32px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .faq-section{border-top-color:var(--t-line-strong)}/*end*/
 
 .faq-section h3.faq-title {
   font-size: 1.35rem;
   font-weight: 700;
   margin-bottom: 20px;
   color: #fff;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .faq-section h3.faq-title{color:var(--t-ink)}/*end*/
 
 .faq-grid {
   display: flex;
@@ -551,7 +551,7 @@ main {
   border-radius: 12px;
   background: var(--card-bg);
   padding: 18px 20px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .faq-card{border-color:var(--t-line-strong)}/*end*/
 
 .faq-card h4 {
   margin: 0 0 8px;
@@ -559,7 +559,7 @@ main {
   font-weight: 700;
   color: #fff;
   line-height: 1.4;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .faq-card h4{color:var(--t-ink)}/*end*/
 
 .faq-card p {
   margin: 0;
@@ -577,7 +577,7 @@ main {
   font-size: 0.82rem;
   color: var(--text-muted);
   line-height: 1.6;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .references-box{background:var(--t-surface);border-color:var(--t-line-strong)}/*end*/
 
 .references-box h4 {
   margin: 0 0 8px;
@@ -603,7 +603,7 @@ footer {
   border-top: 1px solid var(--card-border);
   color: var(--text-muted);
   font-size: 0.85rem;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) footer{border-top-color:var(--t-line-strong)}/*end*/
 footer a {
   color: var(--text-muted);
   text-decoration: underline;

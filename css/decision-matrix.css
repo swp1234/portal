@@ -72,7 +72,7 @@ nav a, footer a {
   min-width: 44px;
   display: inline-flex;
   align-items: center;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) nav a,:where(html[data-dopabrain-theme="d"]) footer a{color:#096b4b}/*end*/
 
 nav label {
   display: flex;
@@ -89,7 +89,7 @@ nav select {
   background: var(--panel-alt);
   color: var(--text);
   min-height: 44px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) nav select{background:var(--t-raised)}/*end*/
 
 .eyebrow, .kicker {
   margin: 28px 0 8px;
@@ -98,7 +98,7 @@ nav select {
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .eyebrow,:where(html[data-dopabrain-theme="d"]) .kicker{color:#096b4b}/*end*/
 
 .hero h1 {
   max-width: 820px;
@@ -116,7 +116,7 @@ nav select {
   margin: 16px 0 20px;
   color: #cbd5e1;
   font-size: clamp(16px, 2vw, 19px);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .lead{color:var(--t-ink)}/*end*/
 
 .chips {
   display: flex;
@@ -132,7 +132,7 @@ nav select {
   font-size: 13px;
   font-weight: 600;
   color: var(--emerald);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .chips span{color:#096b4b}/*end*/
 
 main {
   width: min(980px, calc(100% - 32px));
@@ -147,7 +147,7 @@ main {
   border-radius: 20px;
   background: linear-gradient(145deg, rgba(19, 27, 46, 0.95), rgba(13, 21, 37, 0.95));
   box-shadow: var(--shadow);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .panel{background:var(--t-raised)}/*end*/
 
 .section-head, .result-head {
   display: flex;
@@ -175,7 +175,7 @@ main {
   border: 1px solid var(--line);
   border-radius: 14px;
   background: rgba(11, 15, 25, 0.5);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .option-box{background:var(--t-raised)}/*end*/
 
 .option-box label {
   display: block;
@@ -197,7 +197,7 @@ main {
   font-size: 16px;
   font-weight: 600;
   min-height: 48px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .option-box input{background:var(--t-raised)}/*end*/
 
 .option-box.opt-a {
   border-top: 3px solid var(--emerald);
@@ -218,7 +218,7 @@ main {
   border: 1px solid var(--line);
   border-radius: 16px;
   background: rgba(11, 15, 25, 0.4);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .criterion-card{background:var(--t-raised)}/*end*/
 
 .crit-header {
   display: flex;
@@ -233,7 +233,7 @@ main {
   font-size: 16px;
   font-weight: 700;
   color: #f8fafc;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .crit-title{color:var(--t-ink)}/*end*/
 
 .weight-selector {
   display: flex;
@@ -252,7 +252,7 @@ main {
   font-weight: 700;
   min-height: 44px;
   min-width: 68px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .weight-selector select{background:var(--t-raised);color:#845506}/*end*/
 
 .crit-ratings {
   display: grid;
@@ -356,7 +356,7 @@ main {
   font-weight: 800;
   text-transform: uppercase;
   margin-bottom: 8px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .verdict-tag{color:#096b4b}/*end*/
 
 .verdict-headline {
   font-size: 24px;
@@ -400,11 +400,11 @@ main {
 
 .score-box.box-a .score-val {
   color: var(--emerald);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .score-box.box-a .score-val{color:#096b4b}/*end*/
 
 .score-box.box-b .score-val {
   color: var(--indigo);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .score-box.box-b .score-val{color:#4f52c1}/*end*/
 
 .score-box .score-name {
   font-size: 14px;
@@ -448,7 +448,7 @@ main {
   border-radius: 14px;
   background: rgba(11, 15, 25, 0.5);
   border: 1px solid var(--line);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .method-card{background:var(--t-raised)}/*end*/
 
 .method-num {
   display: inline-flex;
@@ -461,7 +461,7 @@ main {
   color: var(--emerald);
   font-weight: 800;
   margin-bottom: 8px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .method-num{color:#096b4b}/*end*/
 
 .method-card h3 {
   margin: 0 0 6px;
@@ -495,7 +495,7 @@ main {
   text-decoration: none;
   min-height: 64px;
   transition: transform 0.2s, border-color 0.2s;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .related a{background:var(--t-raised)}/*end*/
 
 .related a:hover {
   border-color: var(--emerald);
@@ -530,7 +530,7 @@ main {
   border-radius: 12px;
   background: var(--panel-alt);
   padding: 16px 20px;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .faq-card{background:var(--t-raised)}/*end*/
 
 .faq-card h3 {
   margin: 0 0 8px;
@@ -538,7 +538,7 @@ main {
   font-weight: 700;
   color: #fff;
   line-height: 1.4;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .faq-card h3{color:var(--t-ink)}/*end*/
 
 .faq-card p {
   margin: 0;
@@ -599,7 +599,7 @@ footer {
   transform: translateY(10px);
   pointer-events: none;
   transition: 0.25s;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) #toast{color:#466657}/*end*/
 
 #toast.show {
   opacity: 1;

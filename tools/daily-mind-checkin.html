@@ -27,8 +27,8 @@
   <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/portal/css/wellness-lab-tool.css">
-  <link rel="stylesheet" href="/portal/css/blog-monetization.css">
+  <link rel="stylesheet" href="/portal/css/wellness-lab-tool.css?v=20261224a">
+  <link rel="stylesheet" href="/portal/css/blog-monetization.css?v=20261224a">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
@@ -38,9 +38,9 @@
   <style>
     :root { --accent: #14b8a6; --accent-2: #6366f1; --accent-glow: rgba(20, 184, 166, 0.22); }
     .slider-group { display: flex; flex-direction: column; gap: 14px; margin-bottom: 18px; }
-    .slider-row { background: rgba(255,255,255,0.035); border: 1px solid var(--line-soft); border-radius: 14px; padding: 14px 16px; }
+    .slider-row { background: rgba(255,255,255,0.035); border: 1px solid var(--line-soft); border-radius: 14px; padding: 14px 16px; }/*light*/:where(html[data-dopabrain-theme="d"]) .slider-row{background:var(--t-surface)}/*end*/
     .slider-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-weight: 700; font-size: 0.95rem; }
-    .slider-val { color: #2dd4bf; font-variant-numeric: tabular-nums; font-size: 1.05rem; }
+    .slider-val { color: #2dd4bf; font-variant-numeric: tabular-nums; font-size: 1.05rem; }/*light*/:where(html[data-dopabrain-theme="d"]) .slider-val{color:#166a5f}/*end*/
     .range-input { width: 100%; min-height: 44px; accent-color: #14b8a6; cursor: pointer; }
     .streak-strip { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; padding: 14px; background: rgba(20, 184, 166, 0.08); border: 1px solid rgba(20, 184, 166, 0.28); border-radius: 14px; margin-bottom: 18px; }
     .streak-bars { display: flex; align-items: flex-end; gap: 6px; height: 56px; }
@@ -127,7 +127,7 @@
 
       <div class="streak-strip" aria-label="Local check-in streak">
         <div>
-          <strong id="streakHeadline" style="font-size:1.1rem;color:#ffffff;">1-Day Local Check-In Streak</strong>
+          <strong id="streakHeadline" style="font-size:1.1rem;color:var(--text);">1-Day Local Check-In Streak</strong>
           <div id="streakSub" style="font-size:0.84rem;color:var(--muted);">Stored privately in your browser</div>
         </div>
         <div class="streak-bars" id="streakBars" aria-hidden="true"></div>

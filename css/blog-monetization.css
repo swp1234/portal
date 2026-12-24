@@ -2051,6 +2051,10 @@ html.bm-blog-article body > header.site-header {
     line-height: 1.2;
     white-space: nowrap;
 }
+html[data-dopabrain-theme] .revenue-sticky-cta-wrap .revenue-sticky-cta .sticky-cta-btn.sticky-cta-btn {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
 .revenue-sticky-cta-wrap .sticky-cta-text > span {
     display: none;
 }

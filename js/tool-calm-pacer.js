@@ -223,6 +223,9 @@
       '.db-pacer-actions{display:flex;flex-wrap:wrap;gap:8px}',
       '.db-pacer-btn{min-height:44px;min-width:44px;padding:10px 16px;border-radius:12px;font:inherit;font-size:0.88rem;font-weight:700;cursor:pointer;border:1px solid rgba(45,212,191,0.45);background:rgba(20,184,166,0.2);color:#f0fdfa}',
       '.db-pacer-btn.secondary{background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.16);color:#cbd5e1}',
+      'html[data-dopabrain-theme="d"] .db-pacer-ring{color:var(--t-ink);background:radial-gradient(circle,rgba(45,212,191,0.36),var(--t-surface))}',
+      'html[data-dopabrain-theme="d"] .db-pacer-btn{color:var(--t-ink);border-color:var(--t-line-strong);background:var(--t-tint)}',
+      'html[data-dopabrain-theme="d"] .db-pacer-btn.secondary{color:var(--t-ink);border-color:var(--t-line-strong);background:var(--t-surface)}',
       '@media (prefers-reduced-motion:reduce){.db-pacer-ring{transition:none;transform:none!important}}'
     ].join('');
     document.head.appendChild(st);

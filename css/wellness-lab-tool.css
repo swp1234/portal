@@ -105,7 +105,7 @@ input::placeholder,
 textarea::placeholder {
   color: #7D788D;
   opacity: 1;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) input::placeholder,:where(html[data-dopabrain-theme="d"]) textarea::placeholder{color:var(--t-muted)}/*end*/
 
 /* Header & Option D Top Navigation */
 .hero {
@@ -586,7 +586,7 @@ input[type="range"] {
   background: #503496;
   transform: translateY(-1px);
   box-shadow: 0 10px 24px rgba(98, 66, 173, 0.3);
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .primary-btn:hover,:where(html[data-dopabrain-theme="d"]) .story-btn:hover{background:var(--t-tint)}/*end*/
 
 .ghost-btn {
   background: #FFFFFF;
@@ -893,7 +893,7 @@ footer a:hover,
   z-index: 9999;
   max-width: calc(100vw - 32px);
   text-align: center;
-}
+}/*light*/:where(html[data-dopabrain-theme="d"]) .wl-toast{color:var(--t-ink)}/*end*/
 
 @media (max-width: 720px) {
   .hero {
