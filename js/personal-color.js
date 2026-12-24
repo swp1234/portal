@@ -92,6 +92,7 @@
   function ask() {
     var box = $('pc-opts'); var i = at - T.qs.length;
     box.textContent = ''; box.className = i < 0 ? '' : 'is-pair';
+    $('pc-hint').hidden = face || at < T.qs.length;
     document.querySelector('.pc-count').textContent = (at + 1) + ' / ' + N;
     document.querySelector('.pc-bar i').style.width = (at / N * 100) + '%';
     if (i < 0) {
@@ -99,6 +100,7 @@
       [1, -1, 0].forEach(function (v, k) { box.appendChild(button(v, T.qs[at][1][k])); });
     } else {
       $('pc-q').textContent = face ? T.cmpP : T.cmpN;
+      $('pc-hint').textContent = T.notFav;
       var p = PAIRS[i];
       (p[3] ? [1, -1] : [-1, 1]).forEach(function (v) {
         var b = button(v, null, 'pc-panel');

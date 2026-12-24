@@ -193,17 +193,19 @@
       else say(T.full);
     };
   });
-  $('mc-example').onclick = function () {
+  function example(areas) {
     var before = JSON.stringify(S);
     var keep = S;
     S = empty();
     S.c = keep.c; S.w = keep.w; S.total = keep.total;
-    T.areas.forEach(function (x, i) { S.s[i] = x[0]; S.a[i] = x[1].slice(); });
+    areas.forEach(function (x, i) { S.s[i] = x[0]; S.a[i] = x[1].slice(); });
     save(); setMode('write'); go(4);
     document.querySelector('.mc-tool').scrollIntoView();
     say(T.added, before);
     track('goal_chart_example');
-  };
+  }
+  $('mc-example').onclick = function () { example(T.areas); };
+  all('.mc-exuse').forEach(function (b) { b.onclick = function () { example(T.more2[b.dataset.i]); }; });
 
   // ---- three things a week -----------------------------------------------------
   function weekId() { // Monday of this week, local time

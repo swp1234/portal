@@ -42,11 +42,27 @@
     if (!words.length) return cells[0];
     return words.join(' ').replace(/^\d+[.)]?\s+(?=\S)|^\d+[.)](?=\S)/, '');
   }
+  // A list copied from a spreadsheet brings its heading row and a boy/girl column along. Neither is a name.
+  var HEAD = /^(번호|순번|연번|학번|반|학년|이름|성명|학생|학생 ?이름|학생명|성별|비고|no\.?|#|id|student( id)?|students?|name|student name|full name|first( name)?|last( name)?|given name|surname|family name|gender|sex|grade|class|番号|出席番号|氏名|名前|性別|学号|序号|姓名|性别|número|nº|n\.?º|nombres?|apellidos?|alumnos?|sexo|género|nome|sobrenome|aluno|gênero|nr\.?|vorname|nachname|geschlecht|prénom|nom|sexe|numéro|n°|élève|имя|фамилия|№|пол|ad|soyad|adı|soyadı|ad soyad|cinsiyet|nama|jenis kelamin|नाम|लिंग|क्रमांक)$/i;
+  var SEX = /^(남|여|남자|여자|남학생|여학생|m|f|male|female|boy|girl|b|g|男|女|男子|女子|h|w|м|ж|erkek|kadın|kız|e|k|l|p)$/i;
+  function sheet(lines) {
+    if (!lines.some(function (x) { return x.indexOf('\t') >= 0; })) return HEAD.test(lines[0].trim()) ? lines.slice(1) : lines;
+    var rows = lines.map(function (x) { return x.split('\t').map(function (c) { return c.trim(); }); });
+    var full = function (r) { return r.filter(Boolean); };
+    if (full(rows[0]).every(function (c) { return HEAD.test(c); })) rows.shift();
+    var wide = Math.max.apply(null, rows.map(function (r) { return r.length; }).concat(0));
+    for (var c = wide - 1; c >= 0; c--) {
+      var col = rows.map(function (r) { return r[c]; }).filter(Boolean);
+      // Two rows or more, nothing but "boy" or "girl", and a name left without it.
+      if (col.length > 1 && col.filter(function (x, i) { return col.indexOf(x) === i; }).length < 3 && col.every(function (x) { return SEX.test(x); }) && rows.every(function (r) { return !r[c] || full(r).some(function (x, i) { return x !== r[c] && !/^\d+[.)]?$/.test(x); }); })) rows.forEach(function (r) { r[c] = ''; });
+    }
+    return rows.filter(function (r) { return full(r).length; }).map(function (r) { return r.join('\t'); });
+  }
   function students() {
     var seen = Object.create(null);
     // Several lines: one line is one student, even "Smith, Olivia" or a number and a name pasted from a spreadsheet.
     var lines = S.names.split(/\r?\n/).filter(function (x) { return x.trim(); });
-    return (lines.length > 1 ? lines.map(oneName) : S.names.split(/[\t,;、，]+/)).map(function (x) { return x.trim().slice(0, 40); }).filter(Boolean).slice(0, 144).map(function (x) {
+    return (lines.length > 1 ? sheet(lines).map(oneName) : S.names.split(/[\t,;、，]+/)).map(function (x) { return x.trim().slice(0, 40); }).filter(Boolean).slice(0, 144).map(function (x) {
       var n = x; var i = 2;
       while (seen[n]) n = x + ' (' + i++ + ')';
       seen[n] = true;

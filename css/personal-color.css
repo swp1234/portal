@@ -25,6 +25,7 @@
 .pc-bar{height:8px;border-radius:4px;background:#E8E2F7;overflow:hidden}
 .pc-bar i{display:block;height:100%;width:0;border-radius:4px;background:var(--accent)}
 .pc-count{margin:12px 0 4px;color:var(--muted);font-variant-numeric:tabular-nums}
+#pc-hint{margin:0 0 14px;color:var(--muted);font-size:15px;line-height:1.5}
 #pc-q{display:flex;align-items:center;min-height:4.1em}
 #pc-opts{display:grid;gap:10px}
 #pc-opts.is-pair{grid-template-columns:1fr 1fr}
