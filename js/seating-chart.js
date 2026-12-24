@@ -44,7 +44,7 @@
   }
   // A list copied from a spreadsheet brings titles, a heading row and other columns along. When in doubt a word stays, because losing a real name is worse.
   // Headings are compared without spaces and without a note in brackets: "성 명(한글)" is "성명".
-  var NAME = /^(이름|성명|성|명|학생|학생이름|학생명|학생성명|students?|studentnames?|names?|fullname|first|firstname|last|lastname|givennames?|surname|familyname|氏名|名前|生徒名|児童名|姓名|姓|名|学生姓名|nombres?|nombrecompleto|nombresyapellidos|apellidosynombres|apellidos?|alumnos?|alumnas?|nomes?|nomecompleto|nomedoaluno|sobrenome|alunos?|vorname|nachname|schüler|prénom|nom|nometprénom|nomprénom|élèves?|имя|фамилия|фио|ф\.и\.о\.?|фамилияимя|фамилия,имя|ученик|ad|soyad|adsoyad|ad[ıi]|soyad[ıi]|ad[ıi]soyad[ıi]|öğrenciad[ıi]|öğrenciad[ıi]soyad[ıi]|nama|namasiswa|namalengkap|namamurid|नाम|छात्रकानाम|विद्यार्थीकानाम)$/i;
+  var NAME = /^(이름|성명|성|명|학생|학생이름|학생명|학생성명|students?|studentnames?|names?|fullname|first|firstname|last|lastname|givennames?|surname|familyname|氏名|名前|生徒名|児童名|姓名|姓|名|学生姓名|nombres?|nombrecompleto|nombresyapellidos|apellidosynombres|apellidos?|(?:primer|segundo)apellido|alumnos?|alumnas?|nomes?|nomecompleto|nomedoaluno|sobrenome|alunos?|vorname|nachname|schüler|prénom|nom|nometprénom|nomprénom|élèves?|имя|фамилия|фио|ф\.и\.о\.?|фамилияимя|фамилия,имя|ученик|ad|soyad|adsoyad|ad[ıi]|soyad[ıi]|ad[ıi]soyad[ıi]|öğrenciad[ıi]|öğrenciad[ıi]soyad[ıi]|nama|namasiswa|namalengkap|namamurid|नाम|छात्रकानाम|विद्यार्थीकानाम)$/i;
   // On their own these can be a person, such as 성 유리, so they need another heading next to them.
   var SHORT = /^(성|명|姓|名|ad|nom|first|last)$/i;
   var SEXHEAD = /^(성별|gender|sex|m\/f|f\/m|b\/g|性別|性别|sexo|género|gênero|geschlecht|sexe|пол|cinsiyet|cinsiyeti|jeniskelamin|l\/p|p\/l|लिंग)$/i;

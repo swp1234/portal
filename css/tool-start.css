@@ -1,0 +1,19 @@
+/* On a phone the first question or field of a tool should be on the first screen, because most people arrive from a shared link.
+   Loaded by the standalone tools after their own styles. Only the heading area gets tighter; nothing people need is hidden. */
+@media (max-width: 480px) {
+  .hero { padding-top: 10px !important; padding-bottom: 14px !important; margin-top: 0 !important; margin-bottom: 12px !important; min-height: 0 !important; }
+  .hero nav { flex-wrap: nowrap !important; margin-bottom: 10px !important; gap: 8px !important; }
+  .hero .lang-picker > label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .hero .lang-picker select { max-width: 150px; }
+  .hero .hero-body { padding-top: 12px !important; padding-bottom: 12px !important; margin-top: 0 !important; }
+  .hero .chips, .hero .badges, .hero .kicker, .hero .eyebrow { display: none !important; }
+  .hero h1 { font-size: 1.5rem !important; line-height: 1.25 !important; margin: 0 0 6px !important; }
+  .hero .lead { font-size: 1rem !important; line-height: 1.5 !important; margin: 0 !important; }
+  .hero + main, .hero ~ main { padding-top: 8px !important; margin-top: 0 !important; }
+  #groundMain .pulse-circle { width: 48px !important; height: 48px !important; font-size: 1.3rem !important; }
+  #groundMain .pulse-wrap { padding: 0 !important; margin: 0 0 10px !important; }
+  #main-content > .stats { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 6px !important; }
+  #main-content > .stats > * { padding: 8px 6px !important; font-size: .75rem !important; }
+  #main-content > .stats strong { font-size: 1.1rem !important; }
+  #diffMain .q-header { flex-direction: column !important; align-items: flex-start !important; gap: 8px !important; }
+}
