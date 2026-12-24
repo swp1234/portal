@@ -30,8 +30,8 @@
     return Promise.all([json('/portal/trends/assets/ui.json' + V), json('locales/' + lang + '.json' + V)]).then(function (got) {
       text = got[1];
       text.ui = Object.assign({}, got[0][lang], text.own);
-      text.next = {};
-      cfg.next.forEach(function (n) { text.next[n.id] = n.names[lang]; });
+      text.next = {}; text.note = {};
+      cfg.next.forEach(function (n) { text.next[n.id] = n.names[lang]; if (n.notes) text.note[n.id] = n.notes[lang]; });
       document.documentElement.lang = lang;
       document.title = text.meta.title;
       document.querySelector('meta[name="description"]').content = text.meta.description;
@@ -160,8 +160,11 @@
       x.fillStyle = color('--t-bg'); x.fillRect(0, 0, 1080, 1350);
       x.drawImage(img, 0, 0, 1080, 608);
       x.fillStyle = color('--t-ink');
-      var y = lines(x, text.r[resultKey][0], 64, 716, 952, 80, 800);
-      lines(x, text.r[resultKey][1], 64, y + 6, 952, 40, 500);
+      // Both texts shrink only when they need to: the name to two lines, the text to the space above the coloured bar.
+      for (var big = 88; big > 56 && lines(x, text.r[resultKey][0], 64, 0, 952, big, 800, true) > big * 2.8; big -= 2);
+      var y = lines(x, text.r[resultKey][0], 64, 730, 952, big, 800);
+      for (var size = 58; size > 34 && lines(x, text.r[resultKey][1], 64, y + 4, 952, size, 500, true) - size * 1.35 > 1150; size -= 2);
+      lines(x, text.r[resultKey][1], 64, y + 4, 952, size, 500);
       x.fillStyle = color('--t-accent'); x.fillRect(0, 1190, 1080, 160);
       x.fillStyle = '#fff';
       lines(x, text.ui.cardAsk, 64, 1260, 952, 46, 800);
@@ -183,14 +186,14 @@
     a.href = URL.createObjectURL(blob); a.download = cfg.slug + '.png'; a.click();
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
   }
-  function lines(x, s, left, top, width, size, weight) {
+  function lines(x, s, left, top, width, size, weight, measure) {
     var gap = /[\u3040-\u30ff\u4e00-\u9fff]/.test(s) ? '' : ' ', line = '';
     x.font = weight + ' ' + size + 'px ' + getComputedStyle(document.body).fontFamily;
     s.split(gap).forEach(function (w) {
       var t = line ? line + gap + w : w;
-      if (x.measureText(t).width > width && line) { x.fillText(line, left, top); top += size * 1.35; line = w; } else line = t;
+      if (x.measureText(t).width > width && line) { if (!measure) x.fillText(line, left, top); top += size * 1.35; line = w; } else line = t;
     });
-    x.fillText(line, left, top);
+    if (!measure) x.fillText(line, left, top);
     return top + size * 1.35;
   }
 

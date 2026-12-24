@@ -33,7 +33,7 @@
 <link rel="icon" href="/portal/icon-192.svg">
 <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
 <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
-<link rel="stylesheet" href="/portal/trends/assets/trends.css?v=864f4a6f">
+<link rel="stylesheet" href="/portal/trends/assets/trends.css?v=329845b3">
 <script>(function(){var m=/^#f=(\w+)$/.exec(location.hash);if(m){window.tqFriend=m[1];history.replaceState(null,'',location.pathname+location.search)}}())</script>
 <style>html[data-domain="trend"]{--t-bg:#FDEBD8;--t-ink:#2A1420;--t-accent:#B3261E;--t-accent-2:#A35C00}</style>
 <script src="/portal/js/ad-loader.js"></script>
@@ -45,7 +45,7 @@
 <main class="tq">
 <header class="tq-top"><a href="/">DopaBrain</a><select id="tq-lang" aria-label="Language"><option value="ko">한국어</option><option value="en" selected>English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="es">Español</option><option value="pt">Português</option><option value="id">Indonesia</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="fr">Français</option></select></header>
 <section id="tq-intro">
-<img class="tq-art" src="hero.svg?v=864f4a6f" width="960" height="540" alt="">
+<img class="tq-art" src="hero.svg?v=329845b3" width="960" height="540" alt="">
 <div class="tq-card tq-invite" id="tq-invite" hidden><span data-i18n="ui.friendGot">Your friend got</span><strong id="tq-invite-title"></strong><p data-i18n="ui.friendAsk">What will you get?</p></div>
 <h1 data-i18n="intro.h1">Which zodiac animal are you really?</h1>
 <p data-i18n="intro.lead">The Chinese zodiac year does not start on January 1, so many people born in January or February have the wrong animal. Enter your birthday to check yours, and see how it gets on with 2027, the Year of the Goat.</p>
@@ -82,12 +82,14 @@
 </div>
 <p class="tq-small" id="tq-shared" role="status"></p>
 <p class="tq-small" data-i18n="ui.linkNote">The link shows your friend this result. It does not include your answers.</p>
-<button type="button" id="tq-retry" class="tq-btn" data-i18n="ui.retry">Take it again</button>
 <h2 style="margin-top:32px" data-i18n="ui.more">Try another test</h2>
 <div class="tq-actions">
-<a class="tq-btn tq-next" data-path="/zodiac-match/" href="/zodiac-match/" data-i18n="next./zodiac-match/">Zodiac Compatibility</a>
-<a class="tq-btn tq-next" data-path="/daily-tarot/" href="/daily-tarot/" data-i18n="next./daily-tarot/">Daily Tarot Reading</a>
+<a class="tq-next" data-path="/portal/trends/new-year-rituals/" href="/portal/trends/new-year-rituals/"><img src="/portal/trends/new-year-rituals/hero.svg" width="960" height="540" alt="" loading="lazy"><span><strong data-i18n="next./portal/trends/new-year-rituals/">Which New Year ritual should you try?</strong></span></a>
+<a class="tq-next" data-path="/portal/trends/dunesday/" href="/portal/trends/dunesday/"><img src="/portal/trends/dunesday/hero.svg" width="960" height="540" alt="" loading="lazy"><span><strong data-i18n="next./portal/trends/dunesday/">Doomsday or Dune first?</strong></span></a>
+<a class="tq-next" data-path="/zodiac-match/" href="/zodiac-match/"><span><strong data-i18n="next./zodiac-match/">Zodiac Compatibility</strong><small data-i18n="note./zodiac-match/">Check your zodiac match</small></span></a>
+<a class="tq-next" data-path="/animal-personality/" href="/animal-personality/"><span><strong data-i18n="next./animal-personality/">Animal Personality Test</strong><small data-i18n="note./animal-personality/">Find your inner animal</small></span></a>
 </div>
+<button type="button" id="tq-retry" class="tq-back" data-i18n="ui.retry">Take it again</button>
 </section>
 <section class="tq-card">
 <h2 data-i18n="ui.facts">Good to know</h2>
@@ -114,8 +116,8 @@
 </section>
 <p class="tq-small"><a href="/portal/about.html" style="display:inline-block;padding:12px 12px 12px 0" data-i18n="ui.about">About</a> <a href="/portal/privacy.html" style="display:inline-block;padding:12px" data-i18n="ui.privacy">Privacy</a></p>
 </main>
-<script type="application/json" id="tq-config">{"slug":"chinese-zodiac-2027","version":"864f4a6f","format":"input","results":["rat","ox","tiger","rabbit","dragon","snake","horse","goat","monkey","rooster","dog","pig"],"next":[{"id":"/zodiac-match/","names":{"ko":"별자리 궁합","en":"Zodiac Compatibility","zh":"星座配对","hi":"राशि अनुकूलता","ru":"Совместимость зодиаков","ja":"星座相性診断","es":"Compatibilidad Zodiacal","pt":"Compatibilidade Zodiacal","id":"Kecocokan Zodiak","tr":"Burç Uyumu","de":"Sternzeichen-Kompatibilität","fr":"Compatibilité Astrologique"}},{"id":"/daily-tarot/","names":{"ko":"오늘의 타로 운세","en":"Daily Tarot Reading","zh":"每日塔罗占卜","hi":"दैनिक टैरो रीडिंग","ru":"Ежедневное Таро","ja":"今日のタロット占い","es":"Lectura Diaria de Tarot","pt":"Leitura Diária de Tarô","id":"Bacaan Tarot Harian","tr":"Günlük Tarot Okuması","de":"Tägliche Tarot-Lesung","fr":"Lecture de Tarot Quotidienne"}}]}</script>
-<script src="input.js?v=864f4a6f"></script>
-<script src="/portal/trends/assets/engine.js?v=864f4a6f"></script>
+<script type="application/json" id="tq-config">{"slug":"chinese-zodiac-2027","version":"329845b3","format":"input","results":["rat","ox","tiger","rabbit","dragon","snake","horse","goat","monkey","rooster","dog","pig"],"next":[{"id":"/portal/trends/new-year-rituals/","art":true,"names":{"ko":"나에게 맞는 새해 풍습은?","en":"Which New Year ritual should you try?","zh":"哪种跨年习俗最适合你？","hi":"नए साल की कौन सी परंपरा आपके लिए है?","ru":"Какой новогодний обычай ваш?","ja":"あなたに合う新年の風習は？","es":"¿Qué ritual de Año Nuevo va contigo?","pt":"Qual ritual de Ano Novo é a sua cara?","id":"Tradisi Tahun Baru mana yang cocok buatmu?","tr":"Hangi yılbaşı geleneği sana göre?","de":"Welcher Neujahrsbrauch passt zu dir?","fr":"Quel rituel du Nouvel An vous va ?"}},{"id":"/portal/trends/dunesday/","art":true,"names":{"ko":"둠스데이와 듄, 뭐부터 볼까?","en":"Doomsday or Dune first?","zh":"先看《复联》还是《沙丘3》？","hi":"पहले डूम्सडे या ड्यून?","ru":"Сначала «Мстители» или «Дюна»?","ja":"ドゥームズデイとデューン、どっちを先に観る？","es":"¿Primero Doomsday o Dune?","pt":"Vingadores ou Duna primeiro?","id":"Doomsday atau Dune dulu?","tr":"Önce Doomsday mi, Dune mu?","de":"Erst Doomsday oder erst Dune?","fr":"Doomsday ou Dune en premier ?"}},{"id":"/zodiac-match/","names":{"ko":"별자리 궁합","en":"Zodiac Compatibility","zh":"星座配对","hi":"राशि अनुकूलता","ru":"Совместимость зодиаков","ja":"星座相性診断","es":"Compatibilidad Zodiacal","pt":"Compatibilidade Zodiacal","id":"Kecocokan Zodiak","tr":"Burç Uyumu","de":"Sternzeichen-Kompatibilität","fr":"Compatibilité Astrologique"},"notes":{"ko":"나와 상대의 별자리 궁합","en":"Check your zodiac match","zh":"检查你的星座配对","hi":"अपनी राशि का मिलान जांचें","ru":"Проверьте совместимость знаков","ja":"あなたの星座の相性をチェック","es":"Verifica tu compatibilidad zodiacal","pt":"Verifique sua compatibilidade","id":"Periksa kecocokan zodiak Anda","tr":"Burç uyumunuzu kontrol edin","de":"Prüfe deine Sternzeichen-Kompatibilität","fr":"Vérifiez votre compatibilité zodiacale"}},{"id":"/animal-personality/","names":{"ko":"내면 동물 테스트","en":"Animal Personality Test","zh":"内心动物测试","hi":"पशु व्यक्तित्व परीक्षण","ru":"Тест: какое вы животное?","ja":"内なる動物診断","es":"Test de Personalidad Animal","pt":"Teste de Personalidade Animal","id":"Tes Kepribadian Hewan","tr":"Hayvan Kişilik Testi","de":"Tier-Persönlichkeitstest","fr":"Test de Personnalité Animale"},"notes":{"ko":"나의 내면 동물 찾기","en":"Find your inner animal","zh":"找到你的内在动物","hi":"अपना आंतरिक जानवर खोजें","ru":"Найдите свое внутреннее животное","ja":"あなたの内なる動物を見つけよう","es":"Encuentra tu animal interior","pt":"Encontre seu animal interior","id":"Temukan hewan batin Anda","tr":"İç hayvanınızı bulun","de":"Finde dein inneres Tier","fr":"Trouvez votre animal intérieur"}}]}</script>
+<script src="input.js?v=329845b3"></script>
+<script src="/portal/trends/assets/engine.js?v=329845b3"></script>
 </body>
 </html>
