@@ -4,22 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="description" content="Descubra qual animal você é com nosso teste de personalidade gratuito. Teste científico baseado em psicologia comportamental. Lobo, golfinho, urso ou águia?">
-    <meta name="keywords" content="teste de personalidade animal, qual animal eu sou, teste animal gratuito, personalidade animal, teste psicológico, teste comportamental, quiz de personalidade">
+    <meta name="description" content="Faça o teste de personalidade dos animais em 2 minutos: 10 perguntas, resultado em porcentagem para águia, gato, lobo e tubarão e o significado de cada perfil. Grátis e sem cadastro.">
     <meta name="author" content="DopaBrain">
     <meta name="theme-color" content="#8b5cf6">
-    <title>Qual Animal Você É? Teste de Personalidade Gratuito | DopaBrain</title>
+    <title>Teste dos animais: águia, gato, lobo ou tubarão? 10 perguntas grátis</title>
 
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Qual Animal Você É? Teste de Personalidade Animal Gratuito">
-    <meta property="og:description" content="Faça o teste de personalidade animal e descubra qual animal representa sua essência. Baseado em psicologia comportamental. 100% gratuito.">
+    <meta property="og:title" content="Teste dos animais: você é águia, gato, lobo ou tubarão?">
+    <meta property="og:description" content="Faça o teste de personalidade dos animais em 2 minutos: 10 perguntas, resultado em porcentagem para águia, gato, lobo e tubarão e o significado de cada perfil. Grátis e sem cadastro.">
 
     <meta property="og:url" content="https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html">
     <meta property="og:site_name" content="DopaBrain">
 
 
-    <meta name="twitter:title" content="Qual Animal Você É? Teste de Personalidade">
-    <meta name="twitter:description" content="Descubra qual animal representa sua personalidade. Teste gratuito baseado em psicologia comportamental.">
+    <meta name="twitter:title" content="Teste dos animais: você é águia, gato, lobo ou tubarão?">
+    <meta name="twitter:description" content="Faça o teste de personalidade dos animais em 2 minutos: 10 perguntas, resultado em porcentagem para águia, gato, lobo e tubarão e o significado de cada perfil. Grátis e sem cadastro.">
 
 
     <link rel="canonical" href="https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html">
@@ -36,467 +35,53 @@
     <script src="/portal/js/ad-loader.js"></script>
 
     <style>
-        :root {
-            --primary: #8b5cf6;
-            --primary-light: #a78bfa;
-            --secondary: #7c3aed;
-            --accent: #ec4899;
-            --bg-dark: #0f0f23;
-            --bg-light: #1a1a2e;
-            --text-primary: #f8f9fa;
-            --text-secondary: #b8bcc4;
-            --border-color: rgba(139, 92, 246, 0.12);
-            --card-bg: rgba(139, 92, 246, 0.06);
-            --success: #10b981;
-            --spacing: 1rem;
-        }
-
+        :root { --primary: #e74c3c; --primary-light: #ec7063; --secondary: #f1948a; --accent: #f5b7b1; --bg-dark: #0a0a0a; --bg-light: #1a1a1a; --text-primary: #f8f8f8; --text-secondary: #a8a8a0; --border-color: rgba(231,76,60,0.18); --card-bg: rgba(231,76,60,0.08); }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            background: #0f0f23;
-            color: var(--text-primary);
-            line-height: 1.7;
-            min-height: 100vh;
-            position: relative;
-            overflow-x: hidden;
-        }
-
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image:
-                radial-gradient(circle at 10% 30%, rgba(139, 92, 246, 0.08) 0%, transparent 50%),
-                radial-gradient(circle at 90% 70%, rgba(236, 72, 153, 0.06) 0%, transparent 50%);
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 50%, var(--accent) 100%);
-            width: 0%;
-            z-index: 1000;
-            transition: width 0.1s ease;
-        }
-
-        .header-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.25rem var(--spacing);
-            background: rgba(15, 15, 35, 0.9);
-            border-bottom: 1px solid var(--border-color);
-            backdrop-filter: blur(12px);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        .header-nav a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s ease;
-        }
-
-        .header-nav a:hover {
-            color: var(--secondary);
-            transform: translateX(-2px);
-        }
-
-        .hero-section {
-            position: relative;
-            padding: 6rem var(--spacing) 4rem;
-            text-align: center;
-            background: linear-gradient(135deg, rgba(139, 92, 246, 0.12) 0%, rgba(236, 72, 153, 0.08) 100%);
-            border-bottom: 1px solid var(--border-color);
-            overflow: hidden;
-        }
-
-        .hero-badge {
-            position: absolute;
-            top: 2rem;
-            right: 2rem;
-            background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
-            color: #fff;
-            padding: 0.6rem 1.2rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
-        }
-
-        .article-header h1 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            margin-bottom: 1.5rem;
-            line-height: 1.1;
-            letter-spacing: -1px;
-            color: var(--text-primary);
-        }
-
-        .article-header h1 span {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .article-meta {
-            display: flex;
-            justify-content: center;
-            gap: 2.5rem;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-bottom: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .article-desc {
-            font-size: 1.15rem;
-            color: var(--text-secondary);
-            max-width: 750px;
-            margin: 0 auto;
-            line-height: 1.8;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 var(--spacing);
-            position: relative;
-            z-index: 1;
-        }
-
-        .article-wrapper {
-            display: grid;
-            grid-template-columns: 280px 1fr;
-            gap: 3rem;
-            margin: 3rem auto;
-        }
-
-        .toc {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 2rem 1.5rem;
-            backdrop-filter: blur(10px);
-            height: fit-content;
-            position: sticky;
-            top: 70px;
-        }
-
-        .toc h2 {
-            color: var(--text-primary);
-            margin-bottom: 1.5rem;
-            font-size: 0.95rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .toc ol { list-style: none; padding-left: 0; }
-
-        .toc li {
-            margin-bottom: 0.9rem;
-            font-size: 0.9rem;
-        }
-
-        .toc li::before {
-            content: '';
-            display: inline-block;
-            width: 6px;
-            height: 6px;
-            background: var(--primary);
-            border-radius: 50%;
-            margin-right: 0.7rem;
-            opacity: 0.6;
-        }
-
-        .toc a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: all 0.3s ease;
-            font-weight: 500;
-        }
-
-        .toc a:hover {
-            color: var(--accent);
-            padding-left: 0.5rem;
-        }
-
-        .article-content { margin: 0; }
-        .article-content section { margin-bottom: 4rem; }
-
-        .article-content h2 {
-            font-size: 2rem;
-            font-weight: 800;
-            color: var(--text-primary);
-            margin: 0 0 1.5rem 0;
-            position: relative;
-            padding-bottom: 1rem;
-            letter-spacing: -0.5px;
-        }
-
-        .article-content h2::before {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 40px;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
-            border-radius: 2px;
-        }
-
-        .article-content h3 {
-            font-size: 1.35rem;
-            color: var(--text-primary);
-            margin: 1.8rem 0 1rem;
-            font-weight: 700;
-        }
-
-        .article-content h4 {
-            font-size: 1.05rem;
-            color: var(--primary);
-            margin: 1.2rem 0 0.7rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .article-content p {
-            margin-bottom: 1.2rem;
-            color: var(--text-secondary);
-            line-height: 1.85;
-            font-size: 1rem;
-        }
-
-        .article-content ul,
-        .article-content ol {
-            margin-left: 2rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-content li {
-            margin-bottom: 0.9rem;
-            color: var(--text-secondary);
-            line-height: 1.7;
-        }
-
-        .article-content strong {
-            color: var(--primary-light);
-            font-weight: 700;
-        }
-
-        .highlight-box {
-            background: var(--card-bg);
-            border-left: 4px solid var(--primary);
-            padding: 1.8rem;
-            margin: 2rem 0;
-            border-radius: 12px;
-            backdrop-filter: blur(8px);
-            border: 1px solid var(--border-color);
-        }
-
-        .game-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 2.5rem;
-            margin: 2.5rem 0;
-            backdrop-filter: blur(10px);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .game-card:hover {
-            border-color: rgba(139, 92, 246, 0.3);
-            background: rgba(139, 92, 246, 0.1);
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(139, 92, 246, 0.15);
-        }
-
-        .game-number {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 56px;
-            height: 56px;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
-            color: #fff;
-            border-radius: 14px;
-            font-weight: 800;
-            font-size: 1.4rem;
-            margin-bottom: 1.2rem;
-            box-shadow: 0 8px 16px rgba(139, 92, 246, 0.25);
-        }
-
-        .game-card h3 {
-            margin-top: 0;
-            color: var(--text-primary);
-            font-size: 1.45rem;
-            font-weight: 700;
-            margin-bottom: 0.8rem;
-        }
-
-        .game-card > p {
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-            line-height: 1.8;
-        }
-
-        .game-features {
-            background: rgba(255, 255, 255, 0.04);
-            border-radius: 10px;
-            padding: 1.3rem;
-            margin: 1.5rem 0;
-            font-size: 0.95rem;
-            color: var(--text-secondary);
-            border: 1px solid rgba(139, 92, 246, 0.1);
-            line-height: 1.8;
-        }
-
-        .game-features strong {
-            color: var(--secondary);
-            font-weight: 600;
-        }
-
-        .game-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
-            color: #fff;
-            padding: 0.95rem 2rem;
-            border-radius: 10px;
-            text-decoration: none;
-            font-weight: 700;
-            margin-top: 1.5rem;
-            transition: all 0.3s ease;
-            border: none;
-            cursor: pointer;
-            font-size: 0.95rem;
-            box-shadow: 0 6px 16px rgba(139, 92, 246, 0.2);
-        }
-
-        .game-link:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 12px 24px rgba(139, 92, 246, 0.35);
-        }
-
-        .cta-section {
-            background: linear-gradient(135deg, rgba(139, 92, 246, 0.12) 0%, rgba(236, 72, 153, 0.08) 100%);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 3rem 2.5rem;
-            text-align: center;
-            margin: 4rem 0;
-            backdrop-filter: blur(10px);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .cta-button {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.8rem;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: #fff;
-            padding: 1.1rem 3rem;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 1.05rem;
-            margin-top: 1.5rem;
-            transition: all 0.3s ease;
-            border: none;
-            cursor: pointer;
-            box-shadow: 0 12px 24px rgba(139, 92, 246, 0.3);
-            position: relative;
-            z-index: 1;
-        }
-
-        .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 18px 36px rgba(139, 92, 246, 0.4);
-        }
-
-        .related-posts {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin: 3rem 0;
-        }
-
-        .related-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 14px;
-            padding: 2rem;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            backdrop-filter: blur(8px);
-        }
-
-        .related-card:hover {
-            border-color: rgba(139, 92, 246, 0.3);
-            transform: translateY(-6px);
-            background: rgba(139, 92, 246, 0.1);
-            box-shadow: 0 16px 32px rgba(139, 92, 246, 0.12);
-        }
-
-        .related-card h3 {
-            color: var(--primary);
-            margin-top: 0;
-            margin-bottom: 0.8rem;
-            font-size: 1.2rem;
-            font-weight: 700;
-        }
-
-        .related-card p {
-            color: var(--text-secondary);
-            margin-bottom: 0;
-            line-height: 1.7;
-        }
-
-        .article-footer {
-            text-align: center;
-            padding: 3rem 0;
-            border-top: 1px solid var(--border-color);
-            margin-top: 4rem;
-            color: var(--text-secondary);
-        }
-
-        @media (max-width: 1024px) {
-            .article-wrapper {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-            .toc { display: none; }
-            .article-header h1 { font-size: 2.8rem; }
-        }
-
-        @media (max-width: 768px) {
-            .hero-badge { position: static; display: inline-block; margin-bottom: 1.5rem; }
-            .article-header h1 { font-size: 2rem; }
-            .article-meta { gap: 1rem; font-size: 0.85rem; }
-            .game-card { padding: 1.8rem; }
-        }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg-dark); color: var(--text-primary); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); margin-bottom: 24px; }
+        .breadcrumb a { color: var(--primary-light); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        h1 { font-size: 36px; font-weight: 800; line-height: 1.3; margin-bottom: 16px; background: linear-gradient(135deg, #ec7063, #e74c3c, #f1948a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .meta { font-size: 13px; color: var(--text-secondary); margin-bottom: 32px; }
+        h2 { font-size: 24px; font-weight: 700; color: var(--primary-light); margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--border-color); }
+        h3 { font-size: 20px; font-weight: 600; color: var(--text-primary); margin: 28px 0 12px; }
+        p { margin-bottom: 16px; color: var(--text-secondary); font-size: 16px; }
+        ul, ol { margin: 0 0 20px 24px; color: var(--text-secondary); }
+        li { margin-bottom: 8px; }
+        strong { color: var(--text-primary); }
+        em { color: var(--primary-light); font-style: italic; }
+        a.inline-link { color: var(--primary-light); text-decoration: none; }
+        a.inline-link:hover { text-decoration: underline; }
+        .toc { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
+        .toc h3 { margin: 0 0 12px; font-size: 16px; color: var(--primary-light); }
+        .toc ol { margin: 0 0 0 20px; }
+        .toc li { margin-bottom: 6px; font-size: 14px; }
+        .toc a { color: var(--secondary); text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        .cta-box { background: linear-gradient(135deg, rgba(231,76,60,0.18), rgba(236,112,99,0.1)); border: 1.5px solid rgba(231,76,60,0.35); border-radius: 16px; padding: 28px 24px; margin: 32px 0; text-align: center; }
+        .cta-box h3 { color: var(--primary-light); margin-top: 0; }
+        .cta-box p { color: var(--text-secondary); margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #e74c3c, #ec7063); color: #fff; text-decoration: none; border-radius: 12px; font-weight: 700; font-size: 16px; transition: all 0.3s; }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(231,76,60,0.35); }
+        .info-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px; margin: 20px 0; }
+        .info-card h4 { color: var(--primary-light); margin-bottom: 10px; font-size: 16px; }
+        .trait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+        .trait-item { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px; }
+        .trait-item strong { display: block; margin-bottom: 4px; font-size: 14px; }
+        .trait-item span { font-size: 13px; color: var(--text-secondary); }
+        .faq-item { margin: 20px 0; }
+        .faq-item h3 { font-size: 18px; color: var(--text-primary); margin-bottom: 8px; }
+        .faq-item p { font-size: 15px; }
+        .related-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+        .related-links a { padding: 10px 18px; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; color: var(--primary-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: all 0.2s; }
+        .related-links a:hover { background: rgba(231,76,60,0.18); border-color: var(--primary); }
+        footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border-color); margin-top: 40px; }
+        footer a { color: var(--primary-light); text-decoration: none; }
+        blockquote { border-left: 3px solid var(--primary); padding-left: 16px; margin: 20px 0; font-style: italic; color: var(--text-secondary); }
+        .boundary-box { background: var(--card-bg); border-left: 4px solid var(--primary); padding: 20px; margin: 20px 0; border-radius: 8px; }
+        .boundary-box h4 { color: var(--primary-light); margin-bottom: 12px; }
+        @media (max-width: 480px) { h1 { font-size: 28px; } .trait-grid { grid-template-columns: 1fr; } .container { padding: 20px 16px 40px; } }
 
 
         /* Indexing batch support */
@@ -653,119 +238,17 @@
             }
         }
 
+            #aq fieldset{border:0;margin:0 0 8px;padding:0;min-width:0}#aq legend,.aq-top{font-weight:700}#aq legend{padding:0;margin:8px 0 12px;font-size:1.15em;line-height:1.45}#aq legend:focus,#aq-result h3:focus{outline:none}#aq label{display:flex;align-items:center;gap:12px;min-height:52px;margin:0 0 10px;padding:10px 14px;border:1px solid #8d7bb8;border-radius:14px;cursor:pointer}#aq label:hover,#aq label:has(:checked){background:rgba(91,63,168,.1);border-color:#5b3fa8}#aq input{flex:none;width:20px;height:20px;accent-color:#5b3fa8}
+        .aq-card{margin:16px 0 28px;padding:18px;border:1px solid rgba(128,128,128,.35);border-radius:18px}.aq-top{display:flex;align-items:center;gap:12px}.aq-top progress{flex:1;height:8px;accent-color:#5b3fa8}.aq-btns,#aq-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}#aq-nav[hidden],#aq [hidden]{display:none}.aq-card button{min-height:44px;padding:8px 18px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}.aq-card button.aq-main,.aq-btns button:first-child{background:#5b3fa8;color:#fff}
+        .aq-you{margin:0!important}#aq-result h3{margin:4px 0 12px;font-size:1.7em}.aq-bars{list-style:none!important;margin:16px 0!important;padding:0!important}.aq-bars li{display:grid;grid-template-columns:6.4em 1fr 3em;align-items:center;gap:10px;margin:0 0 8px}.aq-bars b{height:12px;border-radius:6px;background:rgba(128,128,128,.2);overflow:hidden}.aq-bars i{display:block;height:100%;background:#5b3fa8}.aq-bars li span:last-child{text-align:right;font-variant-numeric:tabular-nums}#aq-status:empty{display:none}
+        .aq-table{overflow-x:auto}.aq-table table{width:100%;border-collapse:collapse}.aq-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}.aq-table :is(th,td):first-child{white-space:nowrap}#main-content h1{text-wrap:balance}
     </style>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "headline": "Qual Animal Você É ? Teste de Personalidade",
-      "description": "Descubra qual animal você é com nosso teste de personalidade gratuito. Teste científico baseado em psicologia comportamental. Lobo, golfinho, urso ou águia?",
-      "image": "https://dopabrain.com/portal/img/og/animal-personality.png",
-      "datePublished": "2026-02-16",
-      "dateModified": "2026-12-15",
-      "inLanguage": "pt",
-      "author": {
-        "@type": "Organization",
-        "name": "DopaBrain",
-        "url": "https://dopabrain.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "DopaBrain",
-        "url": "https://dopabrain.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://dopabrain.com/portal/icon-512.png"
-        }
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "DopaBrain",
-          "item": "https://dopabrain.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog PT",
-          "item": "https://dopabrain.com/portal/blog/pt/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Qual Animal Você É ? Teste de Personalidade",
-          "item": "https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html"
-        }
-      ]
-    }
-  ]
-}
-</script>
-    <style>
-        body.has-revenue-sticky-cta { padding-bottom: 112px; }
-        .revenue-sticky-cta {
-            position: fixed;
-            left: 50%;
-            bottom: calc(16px + env(safe-area-inset-bottom));
-            transform: translateX(-50%);
-            width: min(720px, calc(100vw - 24px));
-            min-height: 54px;
-            z-index: 2147483200;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            padding: 12px 16px;
-            color: #fff;
-            text-decoration: none;
-            background: linear-gradient(135deg, #7c3aed, #a855f7);
-            border: 1px solid rgba(255, 255, 255, 0.24);
-            border-radius: 14px;
-            box-shadow: 0 18px 38px rgba(0, 0, 0, 0.38), 0 10px 30px rgba(124, 58, 237, 0.28);
-            box-sizing: border-box;
-        }
-        .revenue-sticky-cta strong { display: block; color: #fff; font-size: 14.5px; line-height: 1.25; }
-        .revenue-sticky-cta span { display: block; color: rgba(255, 255, 255, 0.88); font-size: 12px; line-height: 1.35; }
-        .revenue-sticky-cta .sticky-cta-action {
-            flex: 0 0 auto;
-            display: inline-flex;
-            align-items: center;
-            min-height: 40px;
-            padding: 8px 13px;
-            color: #7c3aed;
-            background: #fff;
-            border-radius: 10px;
-            font-size: 13px;
-            font-weight: 800;
-            white-space: nowrap;
-        }
-        .revenue-sticky-cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-        @media (max-width: 480px) {
-            body.has-revenue-sticky-cta { padding-bottom: 152px; }
-            .revenue-sticky-cta { bottom: calc(74px + env(safe-area-inset-bottom)); padding: 11px 13px; gap: 10px; }
-            .revenue-sticky-cta strong { font-size: 13.5px; }
-            .revenue-sticky-cta span { font-size: 11px; }
-        }
-</style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Teste dos animais: você é águia, gato, lobo ou tubarão?","description":"Faça o teste de personalidade dos animais em 2 minutos: 10 perguntas, resultado em porcentagem para águia, gato, lobo e tubarão e o significado de cada perfil. Grátis e sem cadastro.","image":"https://dopabrain.com/portal/img/og/animal-personality.png","datePublished":"2026-02-16","dateModified":"2026-12-25","inLanguage":"pt","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://dopabrain.com/portal/blog/pt/"},{"@type":"ListItem","position":3,"name":"Teste dos animais: você é águia, gato, lobo ou tubarão?","item":"https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html"}]}]}</script>
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html">
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Blog" href="https://dopabrain.com/portal/blog/feed.xml">
-    <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Este teste é gratuito e privado?","acceptedAnswer":{"@type":"Answer","text":"Sim, todo o processamento ocorre localmente no navegador sem envio de respostas pessoais."}},{"@type":"Question","name":"Qual é o próximo passo após o resultado?","acceptedAnswer":{"@type":"Answer","text":"Use o laboratório interativo abaixo para aplicar um exercício guiado de 2 minutos."}}]}
-</script>
   <meta property="og:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -773,200 +256,66 @@
   <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
 </head>
 <body class="has-revenue-sticky-cta">
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
     <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=pt" aria-label="Início DopaBrain"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/pt/">Guias</a><a class="bm-d-nav-cta" href="/portal/pt/">Ferramentas ↗</a></nav></div></header>
-    <div class="progress-bar"></div>
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=pt">DopaBrain</a> &rsaquo; <a href="/portal/blog/pt/">Guias</a> &rsaquo; Teste dos animais</nav>
+        <article id="main-content">
+            <h1>Teste dos animais: você é águia, gato, lobo ou tubarão?</h1>
+            <div class="meta">Atualizado em 25 de dezembro de 2026 &bull; 2 minutos para o teste &bull; DopaBrain</div>
+            <p>Responda a 10 perguntas e veja quanto você tem de cada animal. É grátis, sem cadastro, e as respostas não saem do seu navegador.</p>
+<h2 id="teste">Teste dos animais: qual deles é você?</h2>
+            <div class="aq-card"><form id="aq"><div class="aq-top"><progress id="aq-bar" max="10" value="0" aria-label="Progresso do teste"></progress><span id="aq-pos">1 / 10</span></div><fieldset><legend tabindex="-1">1. Um projeto novo começa hoje. O que você faz primeiro?</legend><label><input type="radio" name="q0" value="gato"><span>Converso com quem vai participar</span></label><label><input type="radio" name="q0" value="aguia"><span>Imagino onde ele pode chegar</span></label><label><input type="radio" name="q0" value="tubarao"><span>Começo logo pela parte mais importante</span></label><label><input type="radio" name="q0" value="lobo"><span>Faço uma lista das etapas</span></label></fieldset><fieldset><legend tabindex="-1">2. O grupo discorda. Qual é a sua reação?</legend><label><input type="radio" name="q1" value="tubarao"><span>Escolho uma opção e sigo em frente</span></label><label><input type="radio" name="q1" value="aguia"><span>Proponho um caminho em que ninguém pensou</span></label><label><input type="radio" name="q1" value="gato"><span>Tento fazer todos se entenderem</span></label><label><input type="radio" name="q1" value="lobo"><span>Volto aos fatos e às regras combinadas</span></label></fieldset><fieldset><legend tabindex="-1">3. O que mais incomoda você?</legend><label><input type="radio" name="q2" value="aguia"><span>Rotina sem novidade</span></label><label><input type="radio" name="q2" value="tubarao"><span>Demora para decidir</span></label><label><input type="radio" name="q2" value="lobo"><span>Bagunça e falta de aviso</span></label><label><input type="radio" name="q2" value="gato"><span>Clima pesado entre as pessoas</span></label></fieldset><fieldset><legend tabindex="-1">4. Você vai viajar. Como se prepara?</legend><label><input type="radio" name="q3" value="lobo"><span>Reservo tudo e levo uma lista</span></label><label><input type="radio" name="q3" value="tubarao"><span>Resolvo o essencial em meia hora</span></label><label><input type="radio" name="q3" value="aguia"><span>Escolho o destino e descubro o resto lá</span></label><label><input type="radio" name="q3" value="gato"><span>Vejo primeiro quem vai comigo</span></label></fieldset><fieldset><legend tabindex="-1">5. Que elogio deixa você mais feliz?</legend><label><input type="radio" name="q4" value="gato"><span>"É bom ter você por perto."</span></label><label><input type="radio" name="q4" value="aguia"><span>"Que ideia criativa!"</span></label><label><input type="radio" name="q4" value="tubarao"><span>"Você faz acontecer."</span></label><label><input type="radio" name="q4" value="lobo"><span>"Posso confiar em você."</span></label></fieldset><fieldset><legend tabindex="-1">6. Algo deu errado. O que passa pela sua cabeça?</legend><label><input type="radio" name="q5" value="tubarao"><span>Como resolvo isso agora?</span></label><label><input type="radio" name="q5" value="aguia"><span>Dá para tentar de outro jeito</span></label><label><input type="radio" name="q5" value="gato"><span>Alguém ficou chateado?</span></label><label><input type="radio" name="q5" value="lobo"><span>Em que etapa falhou?</span></label></fieldset><fieldset><legend tabindex="-1">7. Como você aprende melhor?</legend><label><input type="radio" name="q6" value="aguia"><span>Explorando por conta própria</span></label><label><input type="radio" name="q6" value="tubarao"><span>Fazendo e corrigindo no caminho</span></label><label><input type="radio" name="q6" value="lobo"><span>Seguindo um passo a passo</span></label><label><input type="radio" name="q6" value="gato"><span>Trocando ideias com alguém</span></label></fieldset><fieldset><legend tabindex="-1">8. Em uma festa, você geralmente está...</legend><label><input type="radio" name="q7" value="lobo"><span>Com poucas pessoas que já conhece</span></label><label><input type="radio" name="q7" value="tubarao"><span>Organizando o jogo ou puxando a turma</span></label><label><input type="radio" name="q7" value="aguia"><span>Contando planos e histórias diferentes</span></label><label><input type="radio" name="q7" value="gato"><span>Conversando com todo mundo</span></label></fieldset><fieldset><legend tabindex="-1">9. Na hora de comprar algo caro, você...</legend><label><input type="radio" name="q8" value="gato"><span>Pede a opinião de quem confia</span></label><label><input type="radio" name="q8" value="aguia"><span>Vai no que combina com seus planos</span></label><label><input type="radio" name="q8" value="tubarao"><span>Decide rápido e leva</span></label><label><input type="radio" name="q8" value="lobo"><span>Compara preços e avaliações</span></label></fieldset><fieldset><legend tabindex="-1">10. O que é um bom dia para você?</legend><label><input type="radio" name="q9" value="tubarao"><span>Um dia em que terminei muita coisa</span></label><label><input type="radio" name="q9" value="aguia"><span>Um dia em que tive uma ideia nova</span></label><label><input type="radio" name="q9" value="gato"><span>Um dia com boas conversas</span></label><label><input type="radio" name="q9" value="lobo"><span>Um dia em que tudo saiu como planejado</span></label></fieldset><div id="aq-nav" hidden><button type="submit" class="aq-main">Continuar</button><button type="button" id="aq-back">Voltar</button></div></form><div id="aq-result" hidden></div><p id="aq-status" role="status"></p></div>
+<script>
+(function(){
+  var C={"lang": "pt", "order": ["aguia", "gato", "lobo", "tubarao"], "mix": null, "a": {"aguia": {"n": "Águia", "d": "Você olha longe. Gosta de ideias novas, liberdade e desafios, e costuma perguntar \"e se fosse diferente?\". Cuidado para não começar muita coisa e deixar os detalhes para depois."}, "gato": {"n": "Gato", "d": "Você cuida das relações. Percebe o clima do grupo, conversa com facilidade e gosta de ver todos bem. Cuidado para não fugir de conversas difíceis só para evitar conflito."}, "lobo": {"n": "Lobo", "d": "Você gosta de ordem. Planeja, confere e cumpre o que combinou, e as pessoas confiam no seu trabalho. Cuidado para não travar quando o plano muda ou nada está perfeito."}, "tubarao": {"n": "Tubarão", "d": "Você parte para a ação. Decide rápido, gosta de metas e assume o comando quando ninguém se mexe. Cuidado para não atropelar quem precisa de mais tempo."}}, "and": " e ", "colon": ": ", "you": "Seu resultado", "tie": "Deu empate: os dois jeitos aparecem com a mesma força nas suas respostas.", "share": "Enviar para um amigo", "again": "Fazer de novo", "msg": "Meu resultado no teste dos animais foi {a}. E o seu?", "url": "https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html", "copied": "Texto e link copiados. É só colar na conversa.", "fail": "Não foi possível copiar.", "pick": "Escolha uma resposta para continuar."},f=document.getElementById('aq'),q=[].slice.call(f.querySelectorAll('fieldset')),i=0,n=q.length,
+  bar=document.getElementById('aq-bar'),pos=document.getElementById('aq-pos'),back=document.getElementById('aq-back'),r=document.getElementById('aq-result'),st=document.getElementById('aq-status'),started=false,msg='';
+  function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:C.lang},p||{}))}
+  function show(k,focus){i=k;q.forEach(function(x,j){x.hidden=j!==k});pos.textContent=(k+1)+' / '+n;bar.value=k;back.hidden=k===0;if(focus)q[k].querySelector('legend').focus()}
+  function el(t,x,c){var e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e}
+  function finish(){
+    var s={};C.order.forEach(function(a){s[a]=0});
+    q.forEach(function(x){s[x.querySelector('input:checked').value]++});
+    var o=C.order.slice().sort(function(a,b){return s[b]-s[a]}),top=o.filter(function(a){return s[a]===s[o[0]]}),key;
+    if(C.mix&&s[o[0]]<=4&&s[o[2]]>=2)top=[C.mix];
+    key=top[0];
+    var names=top.map(function(a){return C.a[a].n}).join(C.and);
+    r.textContent='';r.appendChild(el('p',C.you,'aq-you'));var h=el('h3',names);h.tabIndex=-1;r.appendChild(h);
+    top.slice(0,2).forEach(function(a){r.appendChild(el('p',(top.length>1?C.a[a].n+C.colon:'')+C.a[a].d))});
+    if(top.length>1)r.appendChild(el('p',C.tie));
+    var ul=el('ul','','aq-bars');o.forEach(function(a){var li=el('li'),p=Math.round(s[a]*100/n);li.appendChild(el('span',C.a[a].n));var m=el('i');m.style.width=p+'%';var w=el('b');w.appendChild(m);li.appendChild(w);li.appendChild(el('span',p+'%'));ul.appendChild(li)});r.appendChild(ul);
+    var d=el('div','','aq-btns'),sh=el('button',C.share),ag=el('button',C.again);sh.type=ag.type='button';d.appendChild(sh);d.appendChild(ag);r.appendChild(d);
+    msg=C.msg.replace('{a}',names);
+    sh.onclick=function(){var u=C.url;track('animal_quiz_share',{result:key});if(navigator.share){navigator.share({text:msg,url:u}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+u).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
+    ag.onclick=function(){f.reset();f.hidden=false;r.hidden=true;st.textContent='';show(0,true)};
+    f.hidden=true;r.hidden=false;h.focus();track('animal_quiz_complete',{result:key});
+  }
+  f.addEventListener('click',function(ev){var x=ev.target;if(x.name&&x.type==='radio'&&ev.detail>0)next()});
+  f.addEventListener('change',function(){if(!started){started=true;track('animal_quiz_start')}});
+  function next(){if(!q[i].querySelector('input:checked')){st.textContent=C.pick;return}st.textContent='';if(i<n-1)show(i+1,true);else finish()}
+  f.addEventListener('submit',function(ev){ev.preventDefault();next()});
+  back.addEventListener('click',function(){st.textContent='';show(i-1,true)});
+  document.getElementById('aq-nav').hidden=false;show(0);
+})();
+</script>
+<h2 id="animais">O que significa cada animal</h2>
+            <div class="aq-table"><table><thead><tr><th scope="col">Animal</th><th scope="col">Ponto forte</th><th scope="col">O que pode atrapalhar</th></tr></thead><tbody><tr><td><strong>Águia</strong></td><td>Ideias, visão de futuro, criatividade</td><td>Esquece detalhes, muda de rumo</td></tr><tr><td><strong>Gato</strong></td><td>Conversa, empatia, trabalho em grupo</td><td>Evita conflito, demora a dizer não</td></tr><tr><td><strong>Lobo</strong></td><td>Organização, cuidado, constância</td><td>Resiste a mudanças, busca perfeição</td></tr><tr><td><strong>Tubarão</strong></td><td>Rapidez, iniciativa, foco no resultado</td><td>Impaciência, decide sem ouvir</td></tr></tbody></table></div>
+            <h3>Águia</h3><p>A águia vê o todo antes das partes. No trabalho, ajuda quando a equipe precisa de um caminho novo. Para render mais, combine uma data de entrega e peça ajuda com os detalhes.</p>
+            <h3>Gato</h3><p>O gato aproxima as pessoas. Ouve, apoia e percebe quando alguém não está bem. Para crescer, treine dizer o que pensa com calma, mesmo quando o outro pode discordar.</p>
+            <h3>Lobo</h3><p>O lobo dá segurança ao grupo. Sabe o que foi combinado e termina o que começa. Quando o plano mudar, defina o que precisa ficar perfeito e o que pode ficar só bom.</p>
+            <h3>Tubarão</h3><p>O tubarão não espera. Gosta de metas claras e de resolver. Antes de decidir pelos outros, pergunte: "Falta alguma informação?" Essa pausa curta evita retrabalho.</p>
+<h2 id="conviver">Como falar com cada perfil</h2>
+            <ul><li><strong>Com uma águia:</strong> comece pelo objetivo e deixe espaço para ideias.</li><li><strong>Com um gato:</strong> pergunte como a pessoa está antes de falar da tarefa.</li><li><strong>Com um lobo:</strong> envie datas e detalhes por escrito, com antecedência.</li><li><strong>Com um tubarão:</strong> vá direto ao ponto e diga o que precisa ser decidido.</li></ul>
+            <div class="cta-box"><h3>E se você fosse para a selva?</h3><p>Escolha um ambiente, tome 6 decisões de sobrevivência e descubra qual de 12 animais combina com você.</p><a href="/animal-personality/?lang=pt&amp;source=pt_animal_quiz" class="cta-btn" data-target-slug="animal-personality">Fazer a jornada dos 12 animais</a></div>
+<h2 id="confiavel">Esse teste é confiável?</h2>
+            <p>Use como uma brincadeira para pensar sobre você e conversar com outras pessoas. Águia, gato, lobo e tubarão são um modelo popular em treinamentos de empresas no Brasil. As perguntas desta página foram escritas por nós e não passaram por validação científica.</p>
+            <p>O resultado não deve decidir uma contratação, uma promoção ou um tratamento. No Brasil, testes psicológicos são aplicados por psicólogos, e o Conselho Federal de Psicologia mantém uma lista dos que têm parecer favorável, o <a href="https://satepsi.cfp.org.br/" target="_blank" rel="noopener">SATEPSI</a>.</p>
+<h2 id="faq">Perguntas frequentes</h2>
+            <h3>Posso ser mais de um animal?</h3><p>Sim. Quase todo mundo mistura os quatro. Olhe também o segundo colocado: ele costuma aparecer quando você muda de ambiente.</p>
+            <h3>Qual é o melhor animal?</h3><p>Nenhum. Um grupo só de tubarões decide rápido e esquece detalhes. Um grupo só de lobos planeja bem e demora a começar.</p>
+            <h3>O resultado pode mudar?</h3><p>Pode. Tente responder uma vez pensando no trabalho e outra pensando em casa. A diferença entre os dois resultados é a parte mais interessante.</p>
 
-    <div class="header-nav">
-        <a href="/portal/?lang=pt">&#8592; Voltar para DopaBrain</a>
-        <span style="color: var(--text-secondary);">Teste de Personalidade Animal</span>
-    </div>
-
-    <div class="hero-section">
-        <div class="hero-badge">TESTE GRATUITO</div>
-        <div class="container">
-            <header class="article-header">
-                <h1>Qual <span>Animal Você É</span>? Teste de Personalidade</h1>
-<aside class="bm-key-takeaways" role="note" aria-label="Pontos-Chave"><strong class="bm-kt-title">Pontos-Chave</strong><ul><li>Descubra qual animal você é com nosso teste de personalidade gratuito. Teste científico baseado em psicologia comportamental. Lobo, golfinho, urso ou águia?</li><li>Autoavaliação prática e 100% privada diretamente no seu navegador.</li><li>Use as ferramentas interativas abaixo para transformar leitura em ação diária.</li></ul></aside>
-
-                <div class="article-meta">
-                    <span>&#128197; 16 de Fevereiro, 2026</span>
-                    <span>&#128100; DopaBrain</span>
-                    <span>&#9201; Leitura ~16 min</span>
-                </div>
-                <p class="article-desc">
-                    Descubra qual animal representa sua verdadeira essência. Nosso teste de personalidade animal revela traços comportamentais profundos através de arquétipos da natureza. Gratuito, rápido e surpreendentemente preciso.
-                </p>
-            </header>
-        </div>
-    </div>
-
-    <div class="container">
-        <div class="article-wrapper">
-            <nav class="toc">
-                <h2>&#128209; Conteúdos</h2>
-                <ol>
-                    <li><a href="#o-que-e">O Que É o Teste Animal</a></li>
-                    <li><a href="#arquetipos">Os Arquétipos Animais</a></li>
-                    <li><a href="#ciencia">A Ciência Por Trás</a></li>
-                    <li><a href="#teste-animal">Fazer o Teste</a></li>
-                    <li><a href="#outros-testes">Outros Testes</a></li>
-                    <li><a href="#como-usar">Como Usar os Resultados</a></li>
-                    <li><a href="#faq">Perguntas Frequentes</a></li>
-                </ol>
-            </nav>
-
-            <main id="main-content" class="article-content">
-                <section class="indexing-quick-rail" aria-labelledby="indexing-quick-rail-title">
-                    
-<h2 id="indexing-quick-rail-title">Testes e ferramentas recomendadas</h2>
-                    <div class="quick-grid">
-                        <a class="quick-card" href="/animal-personality/?lang=pt" data-content-surface="quick_rail" data-target-slug="animal-personality"><strong>Teste de Personalidade Animal</strong><span>Encontre seu animal interior</span></a>
-                        <a class="quick-card" href="/future-self/?lang=pt" data-content-surface="quick_rail" data-target-slug="future-self"><strong>10 Anos no Futuro</strong><span>Descubra seu futuro pessoal</span></a>
-                        <a class="quick-card" href="/hsp-test/?lang=pt" data-content-surface="quick_rail" data-target-slug="hsp-test"><strong>Teste de Sensibilidade HSP</strong><span>Você é altamente sensível?</span></a>
-                        <a class="quick-card" href="/attachment-style/?lang=pt" data-content-surface="quick_rail" data-target-slug="attachment-style"><strong>Estilo de Apego</strong><span>Teste de estilo de apego</span></a>
-                    </div>
-                </section>
-
-                <section id="o-que-e">
-                    
-<h2>O Que É o Teste de Personalidade Animal</h2>
-                    <p>
-                        Desde os tempos mais antigos, os seres humanos usam animais como metáforas para entender a si mesmos. Culturas indígenas, mitologias ancestrais e até a psicologia moderna reconhecem que <strong>cada pessoa carrega traços comportamentais que se assemelham a determinados animais</strong>. O teste de personalidade animal transforma essa sabedoria milenar em uma ferramenta moderna de autoconhecimento.
-                    </p>
-                    <p>
-                        Diferente de testes de personalidade tradicionais que usam letras e números abstratos, o teste animal conecta seus traços a criaturas reais que você pode observar na natureza. Quando alguém diz que você é "um lobo solitário" ou "uma borboleta social", isso ressoa de forma imediata e intuitiva. É exatamente esse poder de conexão que torna o teste tão revelador.
-                    </p>
-                    <p>
-                        O teste funciona através de perguntas cuidadosamente elaboradas sobre como você reage em diferentes situações: como lida com conflitos, como se relaciona em grupo, como toma decisões, o que te motiva e o que te drena. Cada resposta é mapeada para padrões comportamentais que correspondem a arquétipos animais específicos.
-                    </p>
-
-                    <h3>Por Que Animais Funcionam Como Metáfora</h3>
-                    <p>
-                        A psicologia evolutiva explica que nosso cérebro está programado para reconhecer padrões na natureza. Quando associamos comportamentos humanos a animais, ativamos áreas cerebrais ligadas à empatia e compreensão intuitiva. É por isso que metáforas animais são tão poderosas: elas traduzem conceitos psicológicos complexos em imagens que qualquer pessoa entende instantaneamente.
-                    </p>
-                    <p>
-                        Além disso, animais não carregam julgamentos sociais. Dizer que alguém tem "personalidade tipo A" pode soar clínico ou rotulador. Mas dizer que alguém tem "a alma de uma águia" evoca respeito, admiração e curiosidade. Essa neutralidade emocional torna os resultados mais acolhedores e fáceis de aceitar.
-                    </p>
-
-                    <div class="highlight-box">
-                        <p><strong>Você Sabia?</strong> Metáforas animais podem ser um jeito leve de conversar sobre estilos de trabalho. Saber que seu colega é um "urso" (precisa de espaço e autonomia) muda completamente como você se comunica com ele.</p>
-                    </div>
-                </section>
-
-                <section id="arquetipos">
-                    <h2>Os Principais Arquétipos Animais</h2>
-                    <p>
-                        Cada animal representa um conjunto único de forças, vulnerabilidades e tendências comportamentais. Conhecer esses arquétipos ajuda não apenas a entender a si mesmo, mas também as pessoas ao seu redor. Vamos explorar os mais significativos:
-                    </p>
-
-                    <h3>O Lobo - Líder Natural</h3>
-                    <p>
-                        Pessoas com personalidade lobo são <strong>estrategistas natos com forte senso de lealdade</strong>. Valorizam profundamente suas "matilhas" (famílias e amigos próximos), mas também precisam de momentos de solidão para recarregar. São liders que inspiram pelo exemplo, não pela autoridade.
-                    </p>
-                    <ul>
-                        <li><strong>Forças:</strong> Liderança, lealdade, intuição, determinação</li>
-                        <li><strong>Desafios:</strong> Dificuldade em confiar em estranhos, tendência ao isolamento</li>
-                        <li><strong>No Trabalho:</strong> Excelentes em cargos de liderança e projetos que exigem visão de longo prazo</li>
-                    </ul>
-
-                    <h3>O Golfinho - Comunicador Nato</h3>
-                    <p>
-                        Golfinhos humanos são <strong>altamente sociais, criativos e empáticos</strong>. Adoram trabalho em equipe e tem uma habilidade natural para mediar conflitos. Sua energia contagiante eleva o humor de qualquer ambiente. São os que organizam festas, iniciam conversas e fazem todo mundo se sentir incluído.
-                    </p>
-                    <ul>
-                        <li><strong>Forças:</strong> Comunicação, empatia, criatividade, adaptabilidade</li>
-                        <li><strong>Desafios:</strong> Dificuldade em dizer não, tendência a se sobrecarregar emocionalmente</li>
-                        <li><strong>No Trabalho:</strong> Brilham em áreas de comunicação, recursos humanos e profissões criativas</li>
-                    </ul>
-
-                    <h3>O Urso - Força Tranquila</h3>
-                    <p>
-                        Pessoas-urso são <strong>pilares de estabilidade e proteção</strong>. Podem parecer reservadas no início, mas quando confiam em alguém, se tornam protetoras ferozes. Valorizam conforto, segurança e rotinas bem estabelecidas. Não são as primeiras a falar em uma reunião, mas quando falam, todos escutam.
-                    </p>
-                    <ul>
-                        <li><strong>Forças:</strong> Estabilidade, proteção, paciência, resistência</li>
-                        <li><strong>Desafios:</strong> Resistência a mudanças, tendência a procrastinar</li>
-                        <li><strong>No Trabalho:</strong> Ideais para funções que exigem consistência, análise profunda e atenção aos detalhes</li>
-                    </ul>
-
-                    <h3>A Águia - Visionário Ambicioso</h3>
-                    <p>
-                        Águias humanas têm <strong>visão panorâmica e ambição estratégica</strong>. Enxergam oportunidades onde outros veem obstáculos. São independentes, focadas em resultados e naturalmente competitivas. Preferem qualidade a quantidade em todos os aspectos da vida, incluindo relacionamentos.
-                    </p>
-                    <ul>
-                        <li><strong>Forças:</strong> Visão estratégica, foco, independência, coragem</li>
-                        <li><strong>Desafios:</strong> Impaciência com processos lentos, dificuldade em demonstrar vulnerabilidade</li>
-                        <li><strong>No Trabalho:</strong> Empreendedores naturais, estrategistas e profissionais que buscam excelência</li>
-                    </ul>
-                </section>
-
-                <!-- CTA 1 -->
-
-
-<div class="cta-section">
-                    <h2>Descubra Seu Animal Interior</h2>
-                    <p>Faça o teste de personalidade animal agora e descubra qual criatura da natureza melhor representa sua essência. 100% gratuito, resultado instantâneo.</p>
-                    <a href="/animal-personality/?lang=pt" class="cta-button">&#129441; Fazer o Teste Agora</a>
-                </div>
-
-                <section id="ciencia">
-                    <h2>A Ciência Por Trás dos Testes de Personalidade</h2>
-                    <p>
-                        Testes de personalidade não são apenas diversão. A psicologia científica reconhece que <strong>ferramentas de autoavaliação são catalisadores poderosos de autoconhecimento</strong>, desde que usadas com consciência. O modelo de personalidade animal se baseia em princípios consolidados da psicologia:
-                    </p>
-
-                    <h3>Teoria dos Traços de Personalidade</h3>
-                    <p>
-                        O modelo Big Five (OCEAN) identifica cinco dimensões fundamentais da personalidade: Abertura, Conscienciosidade, Extroversão, Amabilidade e Neuroticismo. Cada arquétipo animal corresponde a uma combinação específica dessas dimensões. Por exemplo, o Golfinho pontua alto em Extroversão e Amabilidade, enquanto a Águia pontua alto em Conscienciosidade e baixo em Amabilidade.
-                    </p>
-
-                    <h3>Psicologia dos Arquétipos</h3>
-                    <p>
-                        Carl Jung, um dos pais da psicologia moderna, desenvolveu a teoria dos arquétipos, que sugere que existem padrões universais de comportamento presentes no inconsciente coletivo de toda a humanidade. Os animais são alguns dos arquétipos mais poderosos, aparecendo em mitos, sonhos e simbolismos de todas as culturas do mundo.
-                    </p>
-
-                    <h3>Benefícios Comprovados do Autoconhecimento</h3>
-                    <ul>
-                        <li><strong>Melhores Relacionamentos:</strong> Entender seu estilo comportamental ajuda a comunicar suas necessidades com clareza</li>
-                        <li><strong>Escolhas Profissionais:</strong> Conhecer suas forças naturais guia decisões de carreira mais alinhadas</li>
-                        <li><strong>Gestão de Estresse:</strong> Saber como você reage sob pressão permite desenvolver estratégias personalizadas</li>
-                        <li><strong>Crescimento Pessoal:</strong> Identificar áreas de desenvolvimento se torna mais concreto e motivador</li>
-                    </ul>
-                </section>
-
-                <section id="teste-animal">
-                    <h2>Como Fazer o Teste de Personalidade Animal</h2>
-
-                    <div class="game-card">
-                        <div class="game-number">&#128062;</div>
-                        <h3>Teste de Personalidade Animal DopaBrain</h3>
-                        <p>
-                            Nosso teste de personalidade animal foi desenvolvido com base em princípios de psicologia comportamental e utiliza um algoritmo que analisa seus padrões de resposta para determinar qual animal melhor representa sua essência. O teste leva apenas 5 minutos e oferece resultados detalhados com descrição completa do seu perfil.
-                        </p>
-
-                        <h4>Como Funciona</h4>
-                        <div class="game-features">
-                            <strong>Perguntas Intuitivas:</strong> Situações do dia a dia para respostas naturais<br>
-                            <strong>Algoritmo Avançado:</strong> Análise multidimensional dos seus traços<br>
-                            <strong>Resultado Detalhado:</strong> Descrição completa com forças e desafios<br>
-                            <strong>Compartilhável:</strong> Envie para amigos e compare resultados
-                        </div>
-
-                        <h4>Dicas Para um Resultado Preciso</h4>
-                        <ul>
-                            <li><strong>Responda Intuitivamente:</strong> Não pense demais, vá com a primeira reação</li>
-                            <li><strong>Seja Honesto:</strong> Responda como você realmente e, não como gostaria de ser</li>
-                            <li><strong>Ambiente Tranquilo:</strong> Faça o teste em um momento calmo, sem pressas</li>
-                            <li><strong>Sem Respostas Certas:</strong> Não existe animal melhor ou pior, apenas diferentes</li>
-                        </ul>
-
-                        <a href="/animal-personality/?lang=pt" class="game-link">&#129441; Fazer o Teste Agora</a>
-                    </div>
-                </section>
-
-                <section id="outros-testes">
-                    <section class="db-next" aria-label="Experimente agora"><h2>Experimente agora</h2><ul class="db-next-apps"><li><a href="/animal-personality/?lang=pt"><strong>Teste de Personalidade Animal</strong><span>Encontre seu animal interior</span></a></li><li><a href="/brain-type/?lang=pt"><strong>Teste de Tipo Cerebral</strong><span>Qual é o seu tipo de cérebro?</span></a></li><li><a href="/hsp-test/?lang=pt"><strong>Teste de Sensibilidade HSP</strong><span>Você é altamente sensível?</span></a></li></ul><h3>Guias relacionados</h3><ul class="db-next-posts"><li><a href="/portal/blog/pt/tipo-sanguineo-personalidade.html">Personalidade por Tipo Sanguíneo: A, B, AB, O</a></li></ul></section>
+<section class="db-next" aria-label="Experimente agora"><h2>Experimente agora</h2><ul class="db-next-apps"><li><a href="/animal-personality/?lang=pt"><strong>Teste de Personalidade Animal</strong><span>Encontre seu animal interior</span></a></li><li><a href="/brain-type/?lang=pt"><strong>Teste de Tipo Cerebral</strong><span>Qual é o seu tipo de cérebro?</span></a></li><li><a href="/hsp-test/?lang=pt"><strong>Teste de Sensibilidade HSP</strong><span>Você é altamente sensível?</span></a></li></ul><h3>Guias relacionados</h3><ul class="db-next-posts"><li><a href="/portal/blog/pt/tipo-sanguineo-personalidade.html">Personalidade por Tipo Sanguíneo: A, B, AB, O</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="psychology_self_awareness" aria-label="Livros recomendados de Psicologia e Personalidade">
     <div class="curated-header">
         <span class="curated-badge">LEITURA RECOMENDADA</span>
@@ -992,135 +341,14 @@
     </div>
     <p class="curated-disclosure">Nota editorial: Livros selecionados sobre psicologia. Links da Amazon usam dopabrain-20 sem custo extra.</p>
 </section>
-<h2>Outros Testes de Personalidade Para Complementar</h2>
-                    <p>
-                        O teste de personalidade animal é um excelente ponto de partida, mas o autoconhecimento é uma jornada continua. Combinar diferentes testes oferece uma visão 360 graus da sua personalidade. Aqui estão dois complementos perfeitos:
-                    </p>
-
-                    <div class="game-card">
-                        <div class="game-number">&#129504;</div>
-                        <h3>Teste de Tipo Cerebral</h3>
-                        <p>
-                            Descubra se você é mais analítico (cérebro esquerdo) ou criativo (cérebro direito). Esse teste revela como seu cérebro processa informações e toma decisões. Combinado com o teste animal, você entende não apenas "o que" você faz, mas "como" você pensa.
-                        </p>
-                        <p>
-                            Pessoas com dominância do hemisfério esquerdo tendem a ser mais lógicas, organizadas e detalhistas. Já as com dominância direita são mais intuitivas, artísticas e pensam em imagens. Entender sua preferência cerebral pode revolucionar como você estuda, trabalha e se comunica.
-                        </p>
-                        <a href="/future-self/?lang=pt" class="game-link">&#129504; Fazer Teste Cerebral</a>
-                    </div>
-
-                    <div class="game-card">
-                        <div class="game-number">&#127912;</div>
-                        <h3>Teste de Personalidade por Cor</h3>
-                        <p>
-                            As cores que você prefere revelam aspectos profundos da sua personalidade e estado emocional. Esse teste utiliza psicologia das cores para mapear suas tendências emocionais, energéticas e relacionais. É o complemento perfeito para o teste animal.
-                        </p>
-                        <p>
-                            A psicologia das cores mostra que nossas preferências cromáticas estão ligadas ao nosso inconsciente. Quem prefere azul tende a valorizar harmonia e tranquilidade. Quem prefere vermelho busca ação e paixão. Combine seu animal com sua cor dominante para um retrato completo da sua personalidade.
-                        </p>
-                        <a href="/animal-personality/?lang=pt" class="game-link">&#127912; Fazer Teste de Cor</a>
-                    </div>
-                </section>
-
-                <section id="como-usar">
-                    <h2>Como Usar os Resultados do Teste na Vida Real</h2>
-
-                    <h3>Nos Relacionamentos</h3>
-                    <p>
-                        Entender o animal de cada pessoa no seu círculo social transforma relacionamentos. Se você é um Golfinho casado com um Urso, agora entende por que você quer socializar todo fim de semana enquanto seu parceiro prefere ficar em casa. <strong>Não é falta de interesse, é a natureza de cada um</strong>. Esse entendimento substitui frustração por compaixão.
-                    </p>
-
-                    <h3>Na Carreira</h3>
-                    <p>
-                        Lobos prosperam em posições de liderança. Golfinhos brilham em equipes colaborativas. Ursos se destacam em trabalho independente e detalhado. Águias dominam em ambientes competitivos e estratégicos. Saber seu animal ajuda a escolher empregos, projetos e estilos de trabalho que estejam em harmonia com sua natureza.
-                    </p>
-
-                    <h3>No Autodesenvolvimento</h3>
-                    <p>
-                        Cada animal tem pontos cegos. Lobos precisam aprender a confiar mais. Golfinhos precisam estabelecer limites. Ursos precisam abraçar mudanças. Águias precisam cultivar paciência. Conhecer seus desafios naturais é o primeiro passo para supera-los conscientemente.
-                    </p>
-
-                    <div class="highlight-box">
-                        <p><strong>Exercício Prático:</strong> Depois de fazer o teste, pergunte a três pessoas próximas qual animal elas acham que você é. Comparar a visão externa com sua autopercepção revela pontos cegos fascinantes e abre conversas profundas sobre identidade e comportamento.</p>
-                    </div>
-                </section>
-
-                <section id="faq">
-                    <h2>Perguntas Frequentes</h2>
-
-                    <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
-                        <h3 style="color: var(--primary); margin-top: 0;">P: O teste de personalidade animal é confiável?</h3>
-                        <p style="color: var(--text-secondary); margin-bottom: 0;">R: O teste é baseado em princípios de psicologia comportamental e arquétipos reconhecidos. Embora não substitua uma avaliação profissional, oferece insights valiosos sobre tendências comportamentais. É uma ferramenta de autoconhecimento, não um diagnóstico.</p>
-                    </div>
-
-                    <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
-                        <h3 style="color: var(--primary); margin-top: 0;">P: Quais animais posso ser no teste?</h3>
-                        <p style="color: var(--text-secondary); margin-bottom: 0;">R: O teste inclui diversos arquétipos como lobo (liderança), golfinho (sociabilidade), urso (estabilidade), águia (ambição), gato (independência) e outros. Cada animal representa um conjunto único de traços baseados em comportamentos observados na natureza.</p>
-                    </div>
-
-                    <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
-                        <h3 style="color: var(--primary); margin-top: 0;">P: Posso refazer o teste e obter resultado diferente?</h3>
-                        <p style="color: var(--text-secondary); margin-bottom: 0;">R: Sim, sua personalidade animal pode variar dependendo do momento da vida. É normal obter resultados diferentes em períodos distintos. O teste reflete seu estado atual, não uma identidade fixa. Refaça quantas vezes quiser.</p>
-                    </div>
-
-                    <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
-                        <h3 style="color: var(--primary); margin-top: 0;">P: O teste é gratuito mesmo?</h3>
-                        <p style="color: var(--text-secondary); margin-bottom: 0;">R: Totalmente gratuito. Não pedimos cadastro, email ou dados pessoais. Basta clicar, responder as perguntas e receber seu resultado instantaneamente. Sem custos ocultos ou assinaturas.</p>
-                    </div>
-                </section>
-
-                <!-- CTA 2 -->
-                <div class="cta-section">
-                    <h2>Pronto Para Se Conhecer Melhor?</h2>
-                    <p>Faça o teste de personalidade animal e descubra qual criatura da natureza vive dentro de você. Resultado instantâneo e compartilhável.</p>
-                    <a href="/animal-personality/?lang=pt" class="cta-button">&#129441; Descobrir Meu Animal</a>
-                </div>
-
-                
-            </main>
-        </div>
+        </article>
     </div>
 
-    
-<section class="faq-section" aria-label="FAQ"><div class="faq-item"><h3>Este teste é gratuito e privado?</h3><p>Sim, todo o processamento ocorre localmente no navegador sem envio de respostas pessoais.</p></div><div class="faq-item"><h3>Qual é o próximo passo após o resultado?</h3><p>Use o laboratório interativo abaixo para aplicar um exercício guiado de 2 minutos.</p></div></section>
-<footer class="article-footer">
-        <p>Autoconhecimento é a jornada mais importante que você pode fazer.</p>
-        <p>Descubra sua essência animal e entenda o que torna você único.</p>
+    <footer class="article-footer">
         <p>Copyright &copy; 2026 DopaBrain. Todos os direitos reservados.</p>
     </footer>
 
-    <script>
-        window.addEventListener('scroll', function() {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.querySelector('.progress-bar').style.width = scrolled + '%';
-        });
-
-        document.querySelectorAll('.toc a').forEach(link => {
-            link.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href').substring(1);
-                const targetElement = document.getElementById(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
-
-        document.querySelectorAll('.cta-button, .related-card, .game-link').forEach(element => {
-            element.addEventListener('click', function() {
-                if (window.gtag) {
-                    gtag('event', 'click', {
-                        'event_category': 'engagement',
-                        'event_label': this.textContent,
-                        'value': 1
-                    });
-                }
-            });
-        });
-    </script>
-
+    
     <script>
         (function indexingContentTelemetry() {
             function track(name, params) {
@@ -1160,27 +388,6 @@
     </script>
 
     <script src="/portal/js/cross-promo.js" defer></script>
-
-    <a class="revenue-sticky-cta" href="/animal-personality/?lang=pt&amp;start=1&amp;surface=pt_animal_sticky" data-content-surface="cta" data-target-slug="animal-personality">
-        <div>
-            <strong>Qual é o seu animal interior?</strong>
-            <span>Descubra seu arquétipo completo em 2 minutos</span>
-        </div>
-        <span class="sticky-cta-action">Fazer Teste →</span>
-    </a>
-    <script>
-      (function () {
-        var el = document.querySelector('.revenue-sticky-cta');
-        if (!el || typeof gtag !== 'function') return;
-        gtag('event', 'content_sticky_cta_view', {
-          event_category: 'content',
-          page_path: location.pathname,
-          content_locale: 'pt',
-          cta_surface: 'sticky_revenue_cta',
-          target_slug: 'animal-personality'
-        });
-      })();
-    </script>
 <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>
