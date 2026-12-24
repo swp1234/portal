@@ -73,9 +73,9 @@
     var ul=el('ul','','aq-bars');o.forEach(function(a){var li=el('li'),p=Math.round(s[a]*100/n);li.appendChild(el('span',C.a[a].n));var m=el('i');m.style.width=p+'%';var w=el('b');w.appendChild(m);li.appendChild(w);li.appendChild(el('span',p+'%'));ul.appendChild(li)});r.appendChild(ul);
     var d=el('div','','aq-btns'),sh=el('button',C.share),ag=el('button',C.again);sh.type=ag.type='button';d.appendChild(sh);d.appendChild(ag);r.appendChild(d);
     msg=C.msg.replace('{a}',names);
-    sh.onclick=function(){track('stress_4f_quiz_share',{result:key});if(navigator.share){navigator.share({text:msg,url:C.url}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+C.url).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
+    sh.onclick=function(){track('stress_4f_quiz_share');if(navigator.share){navigator.share({text:msg,url:C.url}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+C.url).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
     ag.onclick=function(){f.reset();f.hidden=false;r.hidden=true;st.textContent='';show(0,true)};
-    f.hidden=true;r.hidden=false;h.focus();track('stress_4f_quiz_complete',{result:key});
+    f.hidden=true;r.hidden=false;h.focus();track('stress_4f_quiz_complete');
   }
   f.addEventListener('click',function(ev){var x=ev.target;if(x.name&&x.type==='radio'&&ev.detail>0)next()});
   f.addEventListener('change',function(){if(!started){started=true;track('stress_4f_quiz_start')}});
@@ -101,7 +101,7 @@
 <h3>Peut-on avoir plusieurs réactions ?</h3><p>Oui. On peut se battre au travail et se figer en famille.</p>
 <h3>Peut-on changer sa réaction ?</h3><p>On ne choisit pas la première seconde. On peut apprendre à la reconnaître plus tôt et à décider de la suite.</p>
 <h3>Se figer, est-ce être faible ?</h3><p>Non. C’est une réaction du corps, pas un choix.</p>
-<h3>Mes réponses sont-elles enregistrées ?</h3><p>Non, elles restent sur votre appareil. Nous comptons seulement les tests terminés et le résultat.</p>
+<h3>Mes réponses sont-elles enregistrées ?</h3><p>Non, elles restent sur votre appareil. Nous comptons seulement les tests terminés.</p>
 
 <section class="db-next" aria-label="À essayer ensuite"><h2>À essayer ensuite</h2><ul class="db-next-apps"><li><a href="/stress-check/?lang=fr"><strong>Vérificateur de Niveau de Stress</strong><span>Mesurez votre niveau de stress</span></a></li><li><a href="/stress-check/plan.html?lang=fr"><strong>Programme Anti-Stress de 7 Jours</strong><span>Un plan d’action privé et personnalisé</span></a></li><li><a href="/portal/tools/burnout-stress-differential.html?lang=fr"><strong>Différentiel Burn-out vs Stress</strong><span>Distinguez surcharge passagère et épuisement chronique pour débloquer votre feuille de route</span></a></li></ul><h3>Guides associés</h3><ul class="db-next-posts"><li><a href="/portal/blog/fr/cognitive-distortions-list.html">15 distorsions cognitives : liste, exemples et quiz</a></li><li><a href="/portal/blog/fr/rejection-sensitivity-dysphoria.html">Rejection Sensitivity Dysphoria (RSD) : Signes, lien avec le TDAH &amp; stratégies d'adaptation</a></li><li><a href="/portal/blog/fr/dissociation-symptoms-grounding.html">Dissociation : symptômes et exercice 5-4-3-2-1 guidé</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="stress_burnout" aria-label="Livres de référence sélectionnés pour ce guide">
