@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh" class="bm-blog-d bm-blog-article">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="description" content="填好起床时间，马上知道几点该睡；也能算出昨晚睡了几个小时。附睡眠时间计算公式、成人每天要睡多久，以及90分钟睡眠周期准不准。">
+    <meta name="author" content="DopaBrain">
+    <meta name="theme-color" content="#3b82f6">
+    <title>睡眠时间计算器（在线）：算几点睡、睡了几个小时</title>
+
+    <!-- Open Graph Tags -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="睡眠时间计算器：几点睡，几点起？">
+    <meta property="og:description" content="填好起床时间，马上知道几点该睡；也能算出昨晚睡了几个小时。附睡眠时间计算公式、成人每天要睡多久，以及90分钟睡眠周期准不准。">
+
+    <meta property="og:url" content="https://dopabrain.com/portal/blog/zh/sleep-calculator.html">
+    <meta property="og:site_name" content="DopaBrain">
+
+    <!-- Twitter Card Tags -->
+
+    <meta name="twitter:title" content="睡眠时间计算器：几点睡，几点起？">
+    <meta name="twitter:description" content="填好起床时间，马上知道几点该睡；也能算出昨晚睡了几个小时。附睡眠时间计算公式、成人每天要睡多久，以及90分钟睡眠周期准不准。">
+
+<!-- Canonical & Alternate Links -->
+    <link rel="canonical" href="https://dopabrain.com/portal/blog/zh/sleep-calculator.html">
+<link rel="alternate" hreflang="ja" href="https://dopabrain.com/portal/blog/ja/sleep-calculator.html">
+<link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/blog/ko/sleep-calculator.html">
+<link rel="alternate" hreflang="zh" href="https://dopabrain.com/portal/blog/zh/sleep-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/ko/sleep-calculator.html">
+
+    <!-- Schema.org Article JSON-LD -->
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-J8GSWM40TV');
+    </script>
+
+    <!-- Google AdSense -->
+    <script src="/portal/js/ad-loader.js"></script>
+
+    <style>
+        :root { --primary: #e74c3c; --primary-light: #ec7063; --secondary: #f1948a; --accent: #f5b7b1; --bg-dark: #0a0a0a; --bg-light: #1a1a1a; --text-primary: #f8f8f8; --text-secondary: #a8a8a0; --border-color: rgba(231,76,60,0.18); --card-bg: rgba(231,76,60,0.08); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg-dark); color: var(--text-primary); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); margin-bottom: 24px; }
+        .breadcrumb a { color: var(--primary-light); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        h1 { font-size: 36px; font-weight: 800; line-height: 1.3; margin-bottom: 16px; background: linear-gradient(135deg, #ec7063, #e74c3c, #f1948a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .meta { font-size: 13px; color: var(--text-secondary); margin-bottom: 32px; }
+        h2 { font-size: 24px; font-weight: 700; color: var(--primary-light); margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--border-color); }
+        h3 { font-size: 20px; font-weight: 600; color: var(--text-primary); margin: 28px 0 12px; }
+        p { margin-bottom: 16px; color: var(--text-secondary); font-size: 16px; }
+        ul, ol { margin: 0 0 20px 24px; color: var(--text-secondary); }
+        li { margin-bottom: 8px; }
+        strong { color: var(--text-primary); }
+        em { color: var(--primary-light); font-style: italic; }
+        a.inline-link { color: var(--primary-light); text-decoration: none; }
+        a.inline-link:hover { text-decoration: underline; }
+        .toc { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
+        .toc h3 { margin: 0 0 12px; font-size: 16px; color: var(--primary-light); }
+        .toc ol { margin: 0 0 0 20px; }
+        .toc li { margin-bottom: 6px; font-size: 14px; }
+        .toc a { color: var(--secondary); text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        .cta-box { background: linear-gradient(135deg, rgba(231,76,60,0.18), rgba(236,112,99,0.1)); border: 1.5px solid rgba(231,76,60,0.35); border-radius: 16px; padding: 28px 24px; margin: 32px 0; text-align: center; }
+        .cta-box h3 { color: var(--primary-light); margin-top: 0; }
+        .cta-box p { color: var(--text-secondary); margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #e74c3c, #ec7063); color: #fff; text-decoration: none; border-radius: 12px; font-weight: 700; font-size: 16px; transition: all 0.3s; }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(231,76,60,0.35); }
+        .info-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px; margin: 20px 0; }
+        .info-card h4 { color: var(--primary-light); margin-bottom: 10px; font-size: 16px; }
+        .trait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+        .trait-item { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px; }
+        .trait-item strong { display: block; margin-bottom: 4px; font-size: 14px; }
+        .trait-item span { font-size: 13px; color: var(--text-secondary); }
+        .faq-item { margin: 20px 0; }
+        .faq-item h3 { font-size: 18px; color: var(--text-primary); margin-bottom: 8px; }
+        .faq-item p { font-size: 15px; }
+        .related-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+        .related-links a { padding: 10px 18px; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; color: var(--primary-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: all 0.2s; }
+        .related-links a:hover { background: rgba(231,76,60,0.18); border-color: var(--primary); }
+        footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border-color); margin-top: 40px; }
+        footer a { color: var(--primary-light); text-decoration: none; }
+        blockquote { border-left: 3px solid var(--primary); padding-left: 16px; margin: 20px 0; font-style: italic; color: var(--text-secondary); }
+        .boundary-box { background: var(--card-bg); border-left: 4px solid var(--primary); padding: 20px; margin: 20px 0; border-radius: 8px; }
+        .boundary-box h4 { color: var(--primary-light); margin-bottom: 12px; }
+        @media (max-width: 480px) { h1 { font-size: 28px; } .trait-grid { grid-template-columns: 1fr; } .container { padding: 20px 16px 40px; } }
+
+/* Indexing batch support */
+        .indexing-quick-rail {
+            margin: 0 0 3rem;
+        }
+
+        .indexing-quick-rail .quick-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .indexing-quick-rail .quick-card {
+            display: block;
+            min-height: 96px;
+            padding: 1rem;
+            background: var(--card-bg, rgba(255, 255, 255, 0.06));
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            text-decoration: none;
+            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .indexing-quick-rail .quick-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--primary, #8ab4ff);
+            background: rgba(255, 255, 255, 0.08);
+            text-decoration: none;
+        }
+
+        .indexing-quick-rail .quick-card strong {
+            display: block;
+            color: var(--text-primary, #fff);
+            margin-bottom: 0.35rem;
+        }
+
+        .indexing-quick-rail .quick-card span {
+            display: block;
+            color: var(--text-secondary, #cbd5e1);
+            font-size: 0.92rem;
+            line-height: 1.45;
+        }
+
+        .indexing-auto-ad {
+            min-height: 120px;
+            margin: 2.5rem 0;
+            padding: 1rem;
+            border: 1px dashed var(--border-color, rgba(255, 255, 255, 0.18));
+            border-radius: 8px;
+        }
+
+        /* Indexing table overflow support */
+        .indexing-quick-rail,
+        .indexing-auto-ad,
+        .indexing-followup-section {
+            max-width: 100%;
+            overflow-wrap: anywhere;
+        }
+
+        table {
+            max-width: 100%;
+        }
+
+        .compare-table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Indexing body overflow guard */
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        main,
+        article,
+        section,
+        .container,
+        .content,
+        .article-content,
+        .blog-content {
+            max-width: 100%;
+        }
+
+        p,
+        li,
+        a,
+        h1,
+        h2,
+        h3,
+        h4,
+        td,
+        th {
+            overflow-wrap: anywhere;
+        }
+
+        .compare-table,
+        .comparison-table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Indexing spectrum overflow guard */
+        .spectrum-labels {
+            max-width: 100%;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .spectrum-label {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .indexing-followup-section {
+            margin: 2.5rem 0;
+            padding: 1.5rem;
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            background: var(--card-bg, rgba(255, 255, 255, 0.06));
+        }
+
+        .indexing-followup-section .related-links {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin: 1rem 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .indexing-followup-section .related-links a {
+            display: block;
+            min-height: 44px;
+            padding: 0.8rem 0.9rem;
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .indexing-quick-rail .quick-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .indexing-followup-section .related-links {
+                grid-template-columns: 1fr;
+            }
+        }
+
+            .ej{display:grid;gap:18px;margin:16px 0}.ej label.f,.ej legend{display:block;margin:0 0 8px;padding:0;font-weight:600}.ej fieldset{border:0;margin:0;padding:0;min-width:0}.ej :is(textarea,select){display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid #8d7bb8;border-radius:12px;background:#fff;color:#1f1b2e;font:inherit;font-size:16px}.ej textarea{min-height:76px}.ej-chips{display:flex;flex-wrap:wrap;gap:8px}.ej-list{display:grid;gap:8px}.ej :is(.ej-chips,.ej-list) label{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border:1px solid #8d7bb8;border-radius:999px;cursor:pointer}.ej .ej-list label{border-radius:14px}.ej :is(.ej-chips,.ej-list) input{flex:none;width:20px;height:20px;margin:0;accent-color:#5b3fa8}.ej :is(.ej-chips,.ej-list) label:has(:checked){background:rgba(91,63,168,.12);border-color:#5b3fa8}
+        .ej-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.ej-btns button{min-height:44px;padding:8px 18px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}.ej-btns button:first-child{background:#5b3fa8;color:#fff}.ej-out{padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:16px}.ej-out pre{margin:0;font:inherit;white-space:pre-wrap}.ej-out[hidden]{display:none}[role=status]:empty{display:none}.em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}#main-content h1{text-wrap:balance}
+        .tl{margin:16px 0;padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:18px}.tl [hidden],.tl[hidden],#to[hidden],#tb2[hidden]{display:none!important}.tl p{margin:0 0 10px}.tl button{font:inherit;font-size:16px;color:inherit;cursor:pointer;touch-action:manipulation}.tabs{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:8px;margin:0 0 14px}.tabs button{min-height:48px;padding:6px;border:1px solid #8d7bb8;border-radius:14px;background:transparent}.tabs button[aria-pressed=true]{background:rgba(91,63,168,.12);border-color:#5b3fa8;font-weight:700}.tl .go{display:block;width:100%;min-height:52px;border:0;border-radius:999px;background:#5b3fa8;color:#fff;font-weight:700}#to{scroll-margin:90px;margin:16px 0 0;padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:16px}#to h3{margin:0 0 8px!important;font-size:1.5em}#to h3:focus{outline:none}#to p{margin:0 0 8px}
+        .em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}[role=status]:empty{display:none}#main-content h1{text-wrap:balance}
+        .tl label{display:block;margin:0 0 14px;font-weight:600}.tl :is(input,select){display:block;width:100%;min-height:52px;margin-top:6px;padding:8px 12px;border:1px solid #8d7bb8;border-radius:12px;background:#fff;color:#1f1b2e;font:inherit;font-size:18px}.sl{list-style:none!important;margin:0 0 10px!important;padding:0!important;display:grid;gap:8px}.sl li{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:0;padding:10px 14px;border-radius:12px;background:rgba(91,63,168,.09)}.sl strong{font-size:1.5em}
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"睡眠时间计算器：几点睡，几点起？","description":"填好起床时间，马上知道几点该睡；也能算出昨晚睡了几个小时。附睡眠时间计算公式、成人每天要睡多久，以及90分钟睡眠周期准不准。","image":"https://dopabrain.com/portal/img/og/white-noise.png","datePublished":"2026-12-25","dateModified":"2026-12-25","inLanguage":"zh","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/zh/sleep-calculator.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"指南","item":"https://dopabrain.com/portal/blog/zh/"},{"@type":"ListItem","position":3,"name":"睡眠时间计算器：几点睡，几点起？","item":"https://dopabrain.com/portal/blog/zh/sleep-calculator.html"}]}]}</script>
+    <link rel="stylesheet" href="/portal/css/blog-monetization.css">
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+    <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
+    <link rel="alternate" type="application/rss+xml" title="DopaBrain Blog" href="https://dopabrain.com/portal/blog/zh/feed.xml">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/white-noise.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/white-noise.png">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">跳到正文</a>
+    <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=zh" aria-label="DopaBrain 首页"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/zh/">指南</a><a class="bm-d-nav-cta" href="/portal/zh/">全部工具 ↗</a></nav></div></header>
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=zh">DopaBrain</a> &rsaquo; <a href="/portal/blog/zh/">指南</a> &rsaquo; 睡眠时间计算器</nav>
+        <article id="main-content">
+            <h1>睡眠时间计算器：几点睡，几点起？</h1>
+            <div class="meta">2026年12月25日 &bull; DopaBrain</div>
+            <p>填好起床时间，马上知道几点该睡。也可以算现在躺下几点起床，或者昨晚一共睡了几个小时。</p>
+<h2 id="calc">睡眠时间计算器</h2>
+            <div class="tl"><div class="tabs" style="--n:3" role="group" aria-label="想算什么"><button type="button" data-m="w" aria-pressed="true">几点睡？</button><button type="button" data-m="n" aria-pressed="false">现在睡</button><button type="button" data-m="c" aria-pressed="false">睡了多久？</button></div>
+            <div id="fw"><label>起床时间<input type="time" id="wt" value="07:00"></label></div><div id="fn" hidden><p>用现在的时间计算。</p></div><div id="fc" hidden><label>睡着的时间<input type="time" id="ca" value="23:30"></label><label>醒来的时间<input type="time" id="cb" value="07:00"></label></div>
+            <label id="la">躺下多久才睡着<select id="lat"><option value="5">5分钟</option><option value="15" selected>15分钟</option><option value="30">30分钟</option><option value="45">45分钟</option></select></label><button type="button" class="go" id="lgo">计算</button></div>
+            <div id="to" hidden></div><div class="ej-btns" id="tb2" hidden><button type="button" id="ts">复制结果</button></div><p id="tx" role="status"></p>
+            <div class="rn" hidden data-toc-after data-result="#to" data-name="今晚的睡眠计划" data-file="sleep" data-next="/white-noise/?lang=zh&amp;source=zh_sleep_next" data-next-title="听着白噪音入睡" data-next-desc="雨声到时间会自动停止"></div>
+<script>
+(function(){
+  var G=function(i){return document.getElementById(i)},u={"url":"https://dopabrain.com/portal/blog/zh/sleep-calculator.html","ok":"已复制，粘贴后就可以发送。","no":"复制失败，请再试一次。","h":"{h}小时","hm":"{h}小时{m}分钟","need":"请填写时间。","slept":"睡了{d}","less":"比成人建议的7小时少。今晚试着提早30分钟躺下。","good":"达到了成人建议的7小时。","more":"睡了超过9小时。前几天没睡够时很常见。如果总是睡很久还是累，请去医院问问。","bed":"想{t}起床，就在这些时间躺下","now":"现在（{t}）躺下，可以这样起床","row":"睡{d}（约{c}个周期）","short":"，偏少","lat":"已经加上入睡需要的{m}分钟。"},LANG='zh';
+  function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:LANG},p||{}))}
+  function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+  function fill(t,o){return t.replace(/\{(\w+)\}/g,function(m,k){return o[k]})}
+  function share(text,st,ev){track(ev);if(navigator.share)navigator.share({text:text,url:u.url}).catch(function(){});else navigator.clipboard.writeText(text+' '+u.url).then(function(){st.textContent=u.ok},function(){st.textContent=u.no})}
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+
+  var mode='w',txt='',o=G('to'),st=G('tx'),tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+  function p2(x){return (x<10?'0':'')+x}
+  function clock(m){m=((m%1440)+1440)%1440;return Math.floor(m/60)+':'+p2(m%60)}
+  function mins(v){var a=v.split(':');return a[0]*60+ +a[1]}
+  function dur(m){var h=Math.floor(m/60),r=m%60;return r?fill(u.hm,{h:h,m:r}):fill(u.h,{h:h})}
+  tabs.forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.m;tabs.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});['w','n','c'].forEach(function(k){G('f'+k).hidden=k!==mode});G('la').hidden=mode==='c';o.hidden=true;G('tb2').hidden=true;var r=document.querySelector('.rn');if(r)r.hidden=true})});
+  G('lgo').addEventListener('click',function(){var lat=+G('lat').value,C=[[540,6],[450,5],[360,4]],h,L=[];o.textContent='';st.textContent='';
+    if(mode==='c'){var a=G('ca').value,b=G('cb').value;if(!a||!b){st.textContent=u.need;return}var d=(mins(b)-mins(a)+1440)%1440;h=fill(u.slept,{d:dur(d)});L.push([d<420?u.less:d>540?u.more:u.good,'']);txt=h}
+    else{var base;if(mode==='w'){if(!G('wt').value){st.textContent=u.need;return}base=mins(G('wt').value);h=fill(u.bed,{t:clock(base)})}else{var z=new Date();base=z.getHours()*60+z.getMinutes();h=fill(u.now,{t:clock(base)})}
+      C.forEach(function(c){L.push([clock(mode==='w'?base-c[0]-lat:base+c[0]+lat),fill(u.row,{d:dur(c[0]),c:c[1]})+(c[0]<420?u.short:'')])});txt=h+'\n'+L.map(function(x){return x[0]+' '+x[1]}).join('\n')}
+    var t=el('h3',h);t.tabIndex=-1;o.appendChild(t);if(mode==='c')o.appendChild(el('p',L[0][0]));else{var l=el('ul',null,'sl');L.forEach(function(x){var i=el('li');i.appendChild(el('strong',x[0]));i.appendChild(el('span',x[1]));l.appendChild(i)});o.appendChild(l);o.appendChild(el('p',fill(u.lat,{m:lat})))}
+    o.hidden=false;G('tb2').hidden=false;t.focus({preventScroll:true});o.scrollIntoView({block:'nearest'});track('sleep_calc_result',{mode:mode})});
+  G('ts').addEventListener('click',function(){track('sleep_calc_copy');navigator.clipboard.writeText(txt).then(function(){st.textContent=u.ok},function(){st.textContent=u.no})});
+})();
+</script>
+<h2 id="hours">每天要睡几个小时？</h2>
+            <p>建议成人每天睡7小时以上（<a href="https://pubmed.ncbi.nlm.nih.gov/26039963/" rel="noopener">美国睡眠医学会等, 2015</a>）。孩子和青少年需要睡得更久。</p>
+            <div class="em-table"><table><thead><tr><th scope="col">起床时间</th><th scope="col">睡9小时</th><th scope="col">睡7个半小时</th></tr></thead><tbody><tr><td>6:00</td><td>20:45</td><td>22:15</td></tr><tr><td>6:30</td><td>21:15</td><td>22:45</td></tr><tr><td>7:00</td><td>21:45</td><td>23:15</td></tr><tr><td>8:00</td><td>22:45</td><td>0:15</td></tr></tbody></table></div>
+            <p>表格里是躺下的时间，按15分钟后睡着来算。</p>
+<h2 id="formula">睡眠时间计算公式</h2>
+            <p><strong>睡眠时间 = 醒来的时间 − 睡着的时间。</strong>跨过半夜时，先给醒来的时间加上24小时。例如23:30睡着，7:00醒来：31:00 − 23:30 = 7小时30分钟。</p>
+<h2 id="cycle">一定要睡够90分钟的倍数吗？</h2>
+            <p>不用。一项研究测量了369个人的睡眠，一个周期的中位数是96分钟，但每个人差别很大，第一个周期也比较短（<a href="https://pubmed.ncbi.nlm.nih.gov/37914631/" rel="noopener">Cajochen 等, 2024</a>）。只看时钟，没办法知道自己的周期什么时候结束。不要为了凑90分钟而少睡，先睡够总时间。</p>
+<h2 id="night">今晚早点睡着的步骤</h2>
+            <ol><li>睡前1小时把灯调暗。</li><li>手机放在离床远的地方充电。</li><li>把明天的事写在纸上，写三行就好。</li><li>躺了大约20分钟还睡不着，就起来做点安静的事，困了再回去。</li></ol>
+            <div class="cta-box"><h3>外面太吵，睡不着？</h3><p>放雨声或海浪声，到时间会自动停止。</p><a href="/white-noise/?lang=zh&amp;source=zh_sleep_calc" class="cta-btn" data-target-slug="white-noise">听白噪音</a></div>
+<h2 id="faq">常见问题</h2>
+            <h3>每天睡6小时够吗？</h3><p>只有很少的人够。如果白天想睡，或者休息日会多睡两个小时以上，就说明平时睡得不够。</p>
+            <h3>周末可以补觉吗？</h3><p>有一点帮助，但睡到中午，周日晚上会更难睡着。午睡20分钟左右就好。</p>
+            <h3>睡很久还是很累怎么办？</h3><p>如果打呼噜很大声，或者有人说你睡觉时会停止呼吸，请去医院检查。</p>
+
+<section class="db-next" aria-label="接下来试试"><h2>接下来试试</h2><ul class="db-next-apps"><li><a href="/white-noise/?lang=zh"><strong>白噪音</strong><span>会自动停止的雨声和海浪声</span></a></li><li><a href="/stress-check/?lang=zh"><strong>压力测试</strong><span>看看最近有多累</span></a></li><li><a href="/pomodoro-timer/?lang=zh"><strong>番茄钟</strong><span>专心25分钟，休息5分钟</span></a></li></ul><h3>相关文章</h3><ul class="db-next-posts"><li><a href="/portal/blog/zh/schulte-grid-test.html">舒尔特方格在线测试</a></li><li><a href="/portal/blog/zh/memory-test.html">记忆力测试：数字、图片、词语</a></li><li><a href="/portal/blog/zh/reaction-time-test-guide.html">反应速度测试</a></li></ul></section>
+
+        </article>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2026 <a href="/?lang=zh">DopaBrain</a>. 版权所有。</p>
+        <p><a href="/portal/blog/zh/">返回指南</a> &middot; <a href="/portal/privacy-policy.html">隐私政策</a></p>
+    </footer>
+    <script>if(typeof gtag==='function')gtag('event','content_view',{event_category:'content',content_locale:'zh'})</script>
+
+    <script src="/portal/js/cross-promo.js" defer></script>
+
+    <div class="revenue-sticky-cta-wrap" data-bm-sticky="1">
+        <a class="revenue-sticky-cta" href="/iq-test/?lang=zh&amp;start=1&amp;surface=blog_sticky_cta" data-content-surface="cta" data-target-slug="iq-test" aria-label="挑战10道图形与逻辑推理谜题">
+            <div class="revenue-sticky-copy">
+                <strong>挑战10道图形与逻辑推理谜题</strong>
+                <span>免费无语言障碍流体智力与规律测试</span>
+            </div>
+            <span class="sticky-cta-action">开始推理 →</span>
+        </a>
+        <button type="button" class="revenue-sticky-dismiss" aria-label="关闭提示栏">&times;</button>
+    </div>
+    <script src="/portal/js/result-next.js" defer></script>
+    <script src="/portal/js/blog-monetization.js" defer></script>
+</body>
+</html>

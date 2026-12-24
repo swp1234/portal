@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko" class="bm-blog-d bm-blog-article">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="description" content="일어날 시각을 넣으면 몇 시에 누워야 하는지 바로 나와요. 지금 자면 언제 일어날지, 몇 시간 잤는지도 계산해요. 90분 수면 주기가 정말 맞는지도 연구로 확인했습니다.">
+    <meta name="author" content="DopaBrain">
+    <meta name="theme-color" content="#3498db">
+    <title>수면 시간 계산기: 일어날 시각으로 잘 시각 찾기</title>
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="수면 시간 계산기: 몇 시에 자야 할까?">
+    <meta property="og:description" content="일어날 시각을 넣으면 몇 시에 누워야 하는지 바로 나와요. 지금 자면 언제 일어날지, 몇 시간 잤는지도 계산해요. 90분 수면 주기가 정말 맞는지도 연구로 확인했습니다.">
+
+    <meta property="og:url" content="https://dopabrain.com/portal/blog/ko/sleep-calculator.html">
+    <meta property="og:site_name" content="DopaBrain">
+
+<meta name="twitter:title" content="수면 시간 계산기: 몇 시에 자야 할까?">
+    <meta name="twitter:description" content="일어날 시각을 넣으면 몇 시에 누워야 하는지 바로 나와요. 지금 자면 언제 일어날지, 몇 시간 잤는지도 계산해요. 90분 수면 주기가 정말 맞는지도 연구로 확인했습니다.">
+
+<link rel="canonical" href="https://dopabrain.com/portal/blog/ko/sleep-calculator.html">
+<link rel="alternate" hreflang="ja" href="https://dopabrain.com/portal/blog/ja/sleep-calculator.html">
+<link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/blog/ko/sleep-calculator.html">
+<link rel="alternate" hreflang="zh" href="https://dopabrain.com/portal/blog/zh/sleep-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/ko/sleep-calculator.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-J8GSWM40TV');
+    </script>
+
+    <script src="/portal/js/ad-loader.js"></script>
+
+    <style>
+        :root { --primary: #e74c3c; --primary-light: #ec7063; --secondary: #f1948a; --accent: #f5b7b1; --bg-dark: #0a0a0a; --bg-light: #1a1a1a; --text-primary: #f8f8f8; --text-secondary: #a8a8a0; --border-color: rgba(231,76,60,0.18); --card-bg: rgba(231,76,60,0.08); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg-dark); color: var(--text-primary); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); margin-bottom: 24px; }
+        .breadcrumb a { color: var(--primary-light); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        h1 { font-size: 36px; font-weight: 800; line-height: 1.3; margin-bottom: 16px; background: linear-gradient(135deg, #ec7063, #e74c3c, #f1948a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .meta { font-size: 13px; color: var(--text-secondary); margin-bottom: 32px; }
+        h2 { font-size: 24px; font-weight: 700; color: var(--primary-light); margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--border-color); }
+        h3 { font-size: 20px; font-weight: 600; color: var(--text-primary); margin: 28px 0 12px; }
+        p { margin-bottom: 16px; color: var(--text-secondary); font-size: 16px; }
+        ul, ol { margin: 0 0 20px 24px; color: var(--text-secondary); }
+        li { margin-bottom: 8px; }
+        strong { color: var(--text-primary); }
+        em { color: var(--primary-light); font-style: italic; }
+        a.inline-link { color: var(--primary-light); text-decoration: none; }
+        a.inline-link:hover { text-decoration: underline; }
+        .toc { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
+        .toc h3 { margin: 0 0 12px; font-size: 16px; color: var(--primary-light); }
+        .toc ol { margin: 0 0 0 20px; }
+        .toc li { margin-bottom: 6px; font-size: 14px; }
+        .toc a { color: var(--secondary); text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        .cta-box { background: linear-gradient(135deg, rgba(231,76,60,0.18), rgba(236,112,99,0.1)); border: 1.5px solid rgba(231,76,60,0.35); border-radius: 16px; padding: 28px 24px; margin: 32px 0; text-align: center; }
+        .cta-box h3 { color: var(--primary-light); margin-top: 0; }
+        .cta-box p { color: var(--text-secondary); margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #e74c3c, #ec7063); color: #fff; text-decoration: none; border-radius: 12px; font-weight: 700; font-size: 16px; transition: all 0.3s; }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(231,76,60,0.35); }
+        .info-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px; margin: 20px 0; }
+        .info-card h4 { color: var(--primary-light); margin-bottom: 10px; font-size: 16px; }
+        .trait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+        .trait-item { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px; }
+        .trait-item strong { display: block; margin-bottom: 4px; font-size: 14px; }
+        .trait-item span { font-size: 13px; color: var(--text-secondary); }
+        .faq-item { margin: 20px 0; }
+        .faq-item h3 { font-size: 18px; color: var(--text-primary); margin-bottom: 8px; }
+        .faq-item p { font-size: 15px; }
+        .related-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+        .related-links a { padding: 10px 18px; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; color: var(--primary-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: all 0.2s; }
+        .related-links a:hover { background: rgba(231,76,60,0.18); border-color: var(--primary); }
+        footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border-color); margin-top: 40px; }
+        footer a { color: var(--primary-light); text-decoration: none; }
+        blockquote { border-left: 3px solid var(--primary); padding-left: 16px; margin: 20px 0; font-style: italic; color: var(--text-secondary); }
+        .boundary-box { background: var(--card-bg); border-left: 4px solid var(--primary); padding: 20px; margin: 20px 0; border-radius: 8px; }
+        .boundary-box h4 { color: var(--primary-light); margin-bottom: 12px; }
+        @media (max-width: 480px) { h1 { font-size: 28px; } .trait-grid { grid-template-columns: 1fr; } .container { padding: 20px 16px 40px; } }
+
+/* Indexing batch support */
+        .indexing-quick-rail {
+            margin: 0 0 3rem;
+        }
+
+        .indexing-quick-rail .quick-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .indexing-quick-rail .quick-card {
+            display: block;
+            min-height: 96px;
+            padding: 1rem;
+            background: var(--card-bg, rgba(255, 255, 255, 0.06));
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            text-decoration: none;
+            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .indexing-quick-rail .quick-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--primary, #8ab4ff);
+            background: rgba(255, 255, 255, 0.08);
+            text-decoration: none;
+        }
+
+        .indexing-quick-rail .quick-card strong {
+            display: block;
+            color: var(--text-primary, #fff);
+            margin-bottom: 0.35rem;
+        }
+
+        .indexing-quick-rail .quick-card span {
+            display: block;
+            color: var(--text-secondary, #cbd5e1);
+            font-size: 0.92rem;
+            line-height: 1.45;
+        }
+
+        .indexing-auto-ad {
+            min-height: 120px;
+            margin: 2.5rem 0;
+            padding: 1rem;
+            border: 1px dashed var(--border-color, rgba(255, 255, 255, 0.18));
+            border-radius: 8px;
+        }
+
+        /* Indexing table overflow support */
+        .indexing-quick-rail,
+        .indexing-auto-ad,
+        .indexing-followup-section {
+            max-width: 100%;
+            overflow-wrap: anywhere;
+        }
+
+        table {
+            max-width: 100%;
+        }
+
+        .compare-table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Indexing body overflow guard */
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        main,
+        article,
+        section,
+        .container,
+        .content,
+        .article-content,
+        .blog-content {
+            max-width: 100%;
+        }
+
+        p,
+        li,
+        a,
+        h1,
+        h2,
+        h3,
+        h4,
+        td,
+        th {
+            overflow-wrap: anywhere;
+        }
+
+        .compare-table,
+        .comparison-table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Indexing spectrum overflow guard */
+        .spectrum-labels {
+            max-width: 100%;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .spectrum-label {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .indexing-followup-section {
+            margin: 2.5rem 0;
+            padding: 1.5rem;
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            background: var(--card-bg, rgba(255, 255, 255, 0.06));
+        }
+
+        .indexing-followup-section .related-links {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin: 1rem 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .indexing-followup-section .related-links a {
+            display: block;
+            min-height: 44px;
+            padding: 0.8rem 0.9rem;
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .indexing-quick-rail .quick-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .indexing-followup-section .related-links {
+                grid-template-columns: 1fr;
+            }
+        }
+
+            .ej{display:grid;gap:18px;margin:16px 0}.ej label.f,.ej legend{display:block;margin:0 0 8px;padding:0;font-weight:600}.ej fieldset{border:0;margin:0;padding:0;min-width:0}.ej :is(textarea,select){display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid #8d7bb8;border-radius:12px;background:#fff;color:#1f1b2e;font:inherit;font-size:16px}.ej textarea{min-height:76px}.ej-chips{display:flex;flex-wrap:wrap;gap:8px}.ej-list{display:grid;gap:8px}.ej :is(.ej-chips,.ej-list) label{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border:1px solid #8d7bb8;border-radius:999px;cursor:pointer}.ej .ej-list label{border-radius:14px}.ej :is(.ej-chips,.ej-list) input{flex:none;width:20px;height:20px;margin:0;accent-color:#5b3fa8}.ej :is(.ej-chips,.ej-list) label:has(:checked){background:rgba(91,63,168,.12);border-color:#5b3fa8}
+        .ej-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.ej-btns button{min-height:44px;padding:8px 18px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}.ej-btns button:first-child{background:#5b3fa8;color:#fff}.ej-out{padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:16px}.ej-out pre{margin:0;font:inherit;white-space:pre-wrap}.ej-out[hidden]{display:none}[role=status]:empty{display:none}.em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}#main-content h1{text-wrap:balance}
+        .tl{margin:16px 0;padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:18px}.tl [hidden],.tl[hidden],#to[hidden],#tb2[hidden]{display:none!important}.tl p{margin:0 0 10px}.tl button{font:inherit;font-size:16px;color:inherit;cursor:pointer;touch-action:manipulation}.tabs{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:8px;margin:0 0 14px}.tabs button{min-height:48px;padding:6px;border:1px solid #8d7bb8;border-radius:14px;background:transparent}.tabs button[aria-pressed=true]{background:rgba(91,63,168,.12);border-color:#5b3fa8;font-weight:700}.tl .go{display:block;width:100%;min-height:52px;border:0;border-radius:999px;background:#5b3fa8;color:#fff;font-weight:700}#to{scroll-margin:90px;margin:16px 0 0;padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:16px}#to h3{margin:0 0 8px!important;font-size:1.5em}#to h3:focus{outline:none}#to p{margin:0 0 8px}
+        .em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}[role=status]:empty{display:none}#main-content h1{text-wrap:balance}
+        .tl label{display:block;margin:0 0 14px;font-weight:600}.tl :is(input,select){display:block;width:100%;min-height:52px;margin-top:6px;padding:8px 12px;border:1px solid #8d7bb8;border-radius:12px;background:#fff;color:#1f1b2e;font:inherit;font-size:18px}.sl{list-style:none!important;margin:0 0 10px!important;padding:0!important;display:grid;gap:8px}.sl li{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:0;padding:10px 14px;border-radius:12px;background:rgba(91,63,168,.09)}.sl strong{font-size:1.5em}
+#main-content :is(p,li,td,th,h1,h2,h3,h4,button,label){word-break:keep-all}
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"수면 시간 계산기: 몇 시에 자야 할까?","description":"일어날 시각을 넣으면 몇 시에 누워야 하는지 바로 나와요. 지금 자면 언제 일어날지, 몇 시간 잤는지도 계산해요. 90분 수면 주기가 정말 맞는지도 연구로 확인했습니다.","image":"https://dopabrain.com/portal/img/og/white-noise.png","datePublished":"2026-12-25","dateModified":"2026-12-25","inLanguage":"ko","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/ko/sleep-calculator.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://dopabrain.com/portal/blog/ko/"},{"@type":"ListItem","position":3,"name":"수면 시간 계산기: 몇 시에 자야 할까?","item":"https://dopabrain.com/portal/blog/ko/sleep-calculator.html"}]}]}</script>
+    <link rel="stylesheet" href="/portal/css/blog-monetization.css">
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+    <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="apple-touch-icon" href="/portal/icon-512.png">
+  <link rel="alternate" type="application/rss+xml" title="DopaBrain KO" href="https://dopabrain.com/portal/blog/ko/feed.xml">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/white-noise.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/white-noise.png">
+</head>
+<body>
+<a href="#main-content" class="skip-link">본문으로 건너뛰기</a>
+    <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=ko" aria-label="DopaBrain 홈"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/ko/">가이드</a><a class="bm-d-nav-cta" href="/portal/">전체 도구 ↗</a></nav></div></header>
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=ko">DopaBrain</a> &rsaquo; <a href="/portal/blog/ko/">가이드</a> &rsaquo; 수면 시간 계산기</nav>
+        <article id="main-content">
+            <h1>수면 시간 계산기: 몇 시에 자야 할까?</h1>
+            <div class="meta">2026년 12월 25일 &bull; DopaBrain</div>
+            <p>일어날 시각을 넣으면 몇 시에 누워야 하는지 알려 드려요. 지금 누우면 언제 일어날지, 어젯밤 몇 시간 잤는지도 계산할 수 있어요.</p>
+<h2 id="calc">수면 시간 계산기</h2>
+            <div class="tl"><div class="tabs" style="--n:3" role="group" aria-label="계산할 것"><button type="button" data-m="w" aria-pressed="true">언제 잘까?</button><button type="button" data-m="n" aria-pressed="false">지금 잔다면</button><button type="button" data-m="c" aria-pressed="false">몇 시간 잤지?</button></div>
+            <div id="fw"><label>일어날 시각<input type="time" id="wt" value="07:00"></label></div><div id="fn" hidden><p>지금 시각으로 계산해요.</p></div><div id="fc" hidden><label>잠든 시각<input type="time" id="ca" value="23:30"></label><label>일어난 시각<input type="time" id="cb" value="07:00"></label></div>
+            <label id="la">잠들 때까지 걸리는 시간<select id="lat"><option value="5">5분</option><option value="15" selected>15분</option><option value="30">30분</option><option value="45">45분</option></select></label><button type="button" class="go" id="lgo">계산하기</button></div>
+            <div id="to" hidden></div><div class="ej-btns" id="tb2" hidden><button type="button" id="ts">결과 복사하기</button></div><p id="tx" role="status"></p>
+            <div class="rn" hidden data-toc-after data-result="#to" data-name="오늘의 수면 계획" data-file="sleep" data-next="/white-noise/?lang=ko&amp;source=ko_sleep_next" data-next-title="잠들기 좋은 소리 듣기" data-next-desc="빗소리를 틀고 자동으로 꺼지게 해요"></div>
+<script>
+(function(){
+  var G=function(i){return document.getElementById(i)},u={"url":"https://dopabrain.com/portal/blog/ko/sleep-calculator.html","ok":"복사했어요. 대화창에 붙여 넣으세요.","no":"복사하지 못했어요. 다시 눌러 주세요.","h":"{h}시간","hm":"{h}시간 {m}분","need":"시각을 입력하세요.","slept":"{d} 잤어요","less":"어른에게 권하는 7시간보다 짧아요. 오늘은 평소보다 30분 일찍 누워 보세요.","good":"어른에게 권하는 7시간을 채웠어요.","more":"9시간 넘게 잤어요. 며칠 못 잔 뒤라면 그럴 수 있어요. 늘 이렇게 자도 피곤하면 병원에 물어보세요.","bed":"{t}에 일어나려면 이때 누우세요","now":"지금({t}) 누우면 이때 일어나세요","row":"{d} 자기 (약 {c}주기)","short":" · 부족해요","lat":"잠드는 데 걸리는 {m}분을 넣어 계산했어요."},LANG='ko';
+  function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:LANG},p||{}))}
+  function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+  function fill(t,o){return t.replace(/\{(\w+)\}/g,function(m,k){return o[k]})}
+  function share(text,st,ev){track(ev);if(navigator.share)navigator.share({text:text,url:u.url}).catch(function(){});else navigator.clipboard.writeText(text+' '+u.url).then(function(){st.textContent=u.ok},function(){st.textContent=u.no})}
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+
+  var mode='w',txt='',o=G('to'),st=G('tx'),tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+  function p2(x){return (x<10?'0':'')+x}
+  function clock(m){m=((m%1440)+1440)%1440;return Math.floor(m/60)+':'+p2(m%60)}
+  function mins(v){var a=v.split(':');return a[0]*60+ +a[1]}
+  function dur(m){var h=Math.floor(m/60),r=m%60;return r?fill(u.hm,{h:h,m:r}):fill(u.h,{h:h})}
+  tabs.forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.m;tabs.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});['w','n','c'].forEach(function(k){G('f'+k).hidden=k!==mode});G('la').hidden=mode==='c';o.hidden=true;G('tb2').hidden=true;var r=document.querySelector('.rn');if(r)r.hidden=true})});
+  G('lgo').addEventListener('click',function(){var lat=+G('lat').value,C=[[540,6],[450,5],[360,4]],h,L=[];o.textContent='';st.textContent='';
+    if(mode==='c'){var a=G('ca').value,b=G('cb').value;if(!a||!b){st.textContent=u.need;return}var d=(mins(b)-mins(a)+1440)%1440;h=fill(u.slept,{d:dur(d)});L.push([d<420?u.less:d>540?u.more:u.good,'']);txt=h}
+    else{var base;if(mode==='w'){if(!G('wt').value){st.textContent=u.need;return}base=mins(G('wt').value);h=fill(u.bed,{t:clock(base)})}else{var z=new Date();base=z.getHours()*60+z.getMinutes();h=fill(u.now,{t:clock(base)})}
+      C.forEach(function(c){L.push([clock(mode==='w'?base-c[0]-lat:base+c[0]+lat),fill(u.row,{d:dur(c[0]),c:c[1]})+(c[0]<420?u.short:'')])});txt=h+'\n'+L.map(function(x){return x[0]+' '+x[1]}).join('\n')}
+    var t=el('h3',h);t.tabIndex=-1;o.appendChild(t);if(mode==='c')o.appendChild(el('p',L[0][0]));else{var l=el('ul',null,'sl');L.forEach(function(x){var i=el('li');i.appendChild(el('strong',x[0]));i.appendChild(el('span',x[1]));l.appendChild(i)});o.appendChild(l);o.appendChild(el('p',fill(u.lat,{m:lat})))}
+    o.hidden=false;G('tb2').hidden=false;t.focus({preventScroll:true});o.scrollIntoView({block:'nearest'});track('sleep_calc_result',{mode:mode})});
+  G('ts').addEventListener('click',function(){track('sleep_calc_copy');navigator.clipboard.writeText(txt).then(function(){st.textContent=u.ok},function(){st.textContent=u.no})});
+})();
+</script>
+<h2 id="hours">몇 시간 자야 할까요?</h2>
+            <p>어른은 매일 7시간 이상 자는 것이 좋다고 권해요(<a href="https://pubmed.ncbi.nlm.nih.gov/26039963/" rel="noopener">미국수면학회, 2015</a>). 청소년과 어린이는 더 많이 자야 해요.</p>
+            <div class="em-table"><table><thead><tr><th scope="col">일어날 시각</th><th scope="col">9시간</th><th scope="col">7시간 30분</th></tr></thead><tbody><tr><td>오전 6시</td><td>오후 8시 45분</td><td>오후 10시 15분</td></tr><tr><td>오전 6시 30분</td><td>오후 9시 15분</td><td>오후 10시 45분</td></tr><tr><td>오전 7시</td><td>오후 9시 45분</td><td>오후 11시 15분</td></tr><tr><td>오전 8시</td><td>오후 10시 45분</td><td>밤 12시 15분</td></tr></tbody></table></div>
+            <p>누워서 15분 뒤에 잠든다고 보고 계산한 시각이에요.</p>
+<h2 id="cycle">90분 수면 주기, 꼭 맞춰야 할까요?</h2>
+            <p>맞추려고 잠을 줄이지 마세요. 369명의 잠을 잰 연구에서 한 주기는 가운데 값이 96분이었지만, 사람마다 많이 달랐고 첫 주기는 더 짧았어요(<a href="https://pubmed.ncbi.nlm.nih.gov/37914631/" rel="noopener">Cajochen 외, 2024</a>). 시계만 보고 내 주기가 끝나는 순간을 맞힐 수는 없어요. 주기보다 전체 시간을 먼저 채우세요.</p>
+<h2 id="night">오늘 밤 일찍 잠드는 순서</h2>
+            <ol><li>누울 시각 1시간 전에 방을 어둡게 해요.</li><li>휴대폰을 침대에서 먼 곳에 충전해요.</li><li>내일 할 일을 종이에 세 줄 적어요.</li><li>20분쯤 지나도 잠이 안 오면 일어나, 졸릴 때까지 조용한 일을 해요.</li></ol>
+            <div class="cta-box"><h3>주변 소리 때문에 잠이 안 온다면</h3><p>빗소리와 파도 소리를 틀고 자동으로 꺼지게 할 수 있어요.</p><a href="/white-noise/?lang=ko&amp;source=ko_sleep_calc" class="cta-btn" data-target-slug="white-noise">백색소음 듣기</a></div>
+<h2 id="faq">자주 묻는 질문</h2>
+            <h3>6시간만 자도 괜찮은 사람이 있나요?</h3><p>아주 드물게 있어요. 낮에 졸리거나 쉬는 날 두 시간 넘게 더 잔다면 잠이 부족하다는 신호예요.</p>
+            <h3>주말에 몰아 자도 되나요?</h3><p>조금 도움이 되지만, 늦게까지 자면 일요일 밤에 잠들기 어려워요. 낮잠은 20분 정도가 좋아요.</p>
+            <h3>오래 자도 피곤해요.</h3><p>코를 심하게 골거나 자다가 숨이 멈춘다는 말을 들었다면 병원에서 검사를 받아 보세요.</p>
+
+<section class="db-next" aria-label="다음으로 해볼 것"><h2>다음으로 해볼 것</h2><ul class="db-next-apps"><li><a href="/white-noise/?lang=ko"><strong>백색소음</strong><span>자동으로 꺼지는 빗소리와 파도 소리</span></a></li><li><a href="/stress-check/?lang=ko"><strong>스트레스 체크</strong><span>요즘 얼마나 지쳤는지 보기</span></a></li><li><a href="/pomodoro-timer/?lang=ko"><strong>뽀모도로 타이머</strong><span>25분 집중, 5분 쉬기</span></a></li></ul><h3>함께 읽을 글</h3><ul class="db-next-posts"><li><a href="/portal/blog/ko/focus-test-number-grid.html">집중력 테스트: 1부터 25까지 찾기</a></li><li><a href="/portal/blog/ko/memory-test.html">기억력 테스트: 숫자, 그림, 단어</a></li><li><a href="/portal/blog/ko/minesweeper-strategy-guide.html">지뢰찾기 공략</a></li></ul></section>
+
+        </article>
+    </div>
+
+    <footer class="article-footer">
+        <p>&copy; 2026 <a href="/?lang=ko">DopaBrain</a></p>
+        <p><a href="/portal/blog/ko/">가이드 더 보기</a> &middot; <a href="/portal/privacy-policy.html">개인정보처리방침</a></p>
+    </footer>
+    <script>if(typeof gtag==='function')gtag('event','content_view',{event_category:'content',content_locale:'ko'})</script>
+
+    <script src="/portal/js/cross-promo.js" defer></script>
+
+    <div class="revenue-sticky-cta-wrap" data-bm-sticky="1">
+        <a class="revenue-sticky-cta" href="/iq-test/?lang=ko&amp;start=1&amp;surface=blog_sticky_cta" data-content-surface="cta" data-target-slug="iq-test" aria-label="10개 추론 퍼즐로 두뇌 패턴력 테스트">
+            <div class="revenue-sticky-copy">
+                <strong>10개 추론 퍼즐로 두뇌 패턴력 테스트</strong>
+                <span>언어 중립 도형·수열 논리 무료 도전</span>
+            </div>
+            <span class="sticky-cta-action">IQ 퍼즐 시작 →</span>
+        </a>
+        <button type="button" class="revenue-sticky-dismiss" aria-label="하단 바 닫기">&times;</button>
+    </div>
+    <script src="/portal/js/result-next.js" defer></script>
+    <script src="/portal/js/blog-monetization.js" defer></script>
+</body>
+</html>
