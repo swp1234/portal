@@ -68,7 +68,7 @@
   function download(blob, name) {
     if (inApp && /^image\//.test(blob.type)) { picture(blob, say(0)); return false; }
     var a = document.createElement('a'); var u = URL.createObjectURL(blob);
-    a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    a.href = u; a.download = name; a.click(); // Never put it in the page: ad-loader.js adds ?lang= to links in the page, which broke the address.
     setTimeout(function () { URL.revokeObjectURL(u); }, 10000);
     return true;
   }

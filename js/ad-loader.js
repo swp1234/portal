@@ -97,7 +97,7 @@
                 function rewriteAnchor(a, lang) {
                     if (!a || !lang) return;
                     var raw = a.getAttribute('href');
-                    if (!raw || raw.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(raw)) return;
+                    if (!raw || raw.charAt(0) === '#' || /^(mailto:|tel:|javascript:|blob:|data:)/i.test(raw)) return;
                     try {
                         var u = new URL(raw, window.location.href);
                         if (u.origin !== window.location.origin) return;

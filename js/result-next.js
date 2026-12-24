@@ -147,6 +147,6 @@
   }
   var s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
   // Browsers inside other apps cannot download, so they are shown the picture instead.
-  if (!window.SaveShare) { var h = document.createElement('script'); h.src = '/portal/js/save-share.js?v=1'; document.head.appendChild(h); }
+  if (!window.SaveShare) { var h = document.createElement('script'); h.src = '/portal/js/save-share.js?v=3'; document.head.appendChild(h); }
   document.querySelectorAll('.rn[data-result]').forEach(init);
 })();
