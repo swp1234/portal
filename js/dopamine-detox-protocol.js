@@ -630,6 +630,22 @@
   Object.keys(TEXT).forEach(function (code) {
     I18N[code] = Object.assign({}, I18N.en, I18N[code], TEXT[code]);
   });
+  // The 12 ideas in the menu, in page order
+  var MENU = {
+    en: ["Splash cold water on your face", "Take 5 slow breaths", "Stretch your shoulders and neck", "Step outside into daylight", "Walk outside without audio", "Cook a meal from scratch", "Read a paper book", "Tidy one corner or your desk", "Brew a cup of herbal tea slowly", "Enjoy a scent you like", "Listen to calm music with your eyes closed", "Call a close friend"],
+    ko: ["찬물로 세수하기", "천천히 숨 쉬기 5번", "어깨와 목 스트레칭", "밖에 나가 햇빛 쬐기", "아무것도 듣지 않고 산책하기", "재료부터 직접 요리하기", "종이책 읽기", "책상이나 한 곳 정리하기", "허브차 천천히 우려 마시기", "좋아하는 향 맡기", "눈 감고 잔잔한 음악 듣기", "친한 친구에게 전화하기"],
+    ja: ["冷たい水で顔を洗う", "ゆっくり5回呼吸する", "肩と首を伸ばす", "外に出て日の光を浴びる", "何も聞かずに散歩する", "材料から料理する", "紙の本を読む", "机か一か所を片づける", "ハーブティーをゆっくりいれる", "好きな香りを楽しむ", "目を閉じて静かな音楽を聴く", "親しい友だちに電話する"],
+    zh: ["用冷水洗把脸", "慢慢呼吸5次", "拉伸肩膀和脖子", "到外面晒晒太阳", "不听任何声音，出门散步", "从食材开始做一顿饭", "读一本纸质书", "整理书桌或一个角落", "慢慢泡一杯花草茶", "闻闻喜欢的香味", "闭上眼睛听安静的音乐", "给好朋友打个电话"],
+    es: ["Mojarte la cara con agua fría", "5 respiraciones lentas", "Estirar hombros y cuello", "Salir a que te dé la luz", "Caminar sin escuchar nada", "Cocinar algo desde cero", "Leer un libro en papel", "Ordenar el escritorio o un rincón", "Preparar una infusión con calma", "Disfrutar un aroma que te guste", "Escuchar música tranquila con los ojos cerrados", "Llamar a una buena amistad"],
+    pt: ["Lavar o rosto com água fria", "5 respirações lentas", "Alongar ombros e pescoço", "Sair para pegar luz do dia", "Caminhar sem ouvir nada", "Cozinhar algo do zero", "Ler um livro de papel", "Arrumar a mesa ou um cantinho", "Preparar um chá com calma", "Sentir um aroma de que você gosta", "Ouvir música calma de olhos fechados", "Ligar para alguém próximo"],
+    de: ["Kaltes Wasser ins Gesicht", "5 langsame Atemzüge", "Schultern und Nacken dehnen", "Raus ans Tageslicht gehen", "Spazieren ohne etwas zu hören", "Etwas frisch kochen", "Ein Buch aus Papier lesen", "Schreibtisch oder eine Ecke aufräumen", "In Ruhe einen Kräutertee aufgießen", "Einen Duft genießen, den du magst", "Mit geschlossenen Augen ruhige Musik hören", "Eine gute Freundin oder einen guten Freund anrufen"],
+    fr: ["Se passer de l’eau froide sur le visage", "5 respirations lentes", "Étirer les épaules et la nuque", "Sortir à la lumière du jour", "Marcher sans rien écouter", "Cuisiner un plat maison", "Lire un livre papier", "Ranger son bureau ou un coin", "Préparer une tisane tranquillement", "Profiter d’une odeur que vous aimez", "Écouter une musique calme, les yeux fermés", "Appeler un proche"],
+    ru: ["Умыться холодной водой", "5 медленных вдохов и выдохов", "Размять плечи и шею", "Выйти на дневной свет", "Погулять без наушников", "Приготовить еду с нуля", "Почитать бумажную книгу", "Прибрать стол или один уголок", "Не спеша заварить травяной чай", "Вдохнуть любимый аромат", "Послушать спокойную музыку с закрытыми глазами", "Позвонить близкому другу"],
+    hi: ["ठंडे पानी से चेहरा धोएँ", "5 बार धीरे-धीरे साँस लें", "कंधे और गर्दन स्ट्रेच करें", "बाहर निकलकर धूप लें", "बिना कुछ सुने टहलें", "शुरू से कुछ पकाएँ", "काग़ज़ की किताब पढ़ें", "मेज़ या कोई एक कोना साफ़ करें", "आराम से हर्बल चाय बनाएँ", "अपनी पसंद की ख़ुशबू लें", "आँखें बंद कर शांत संगीत सुनें", "किसी करीबी दोस्त को फ़ोन करें"],
+    id: ["Basuh muka dengan air dingin", "Tarik napas pelan 5 kali", "Regangkan bahu dan leher", "Keluar mencari cahaya matahari", "Jalan kaki tanpa mendengarkan apa pun", "Masak sendiri dari bahan mentah", "Baca buku cetak", "Rapikan meja atau satu sudut", "Seduh teh herbal pelan-pelan", "Nikmati aroma yang Anda suka", "Dengarkan musik tenang sambil memejamkan mata", "Telepon teman dekat"],
+    tr: ["Yüzünüze soğuk su çarpın", "5 kez yavaşça nefes alın", "Omuz ve boynunuzu esnetin", "Dışarı çıkıp gün ışığı alın", "Hiçbir şey dinlemeden yürüyün", "Baştan sona bir yemek pişirin", "Basılı bir kitap okuyun", "Masanızı veya bir köşeyi toplayın", "Yavaşça bir bitki çayı demleyin", "Sevdiğiniz bir kokunun tadını çıkarın", "Gözleriniz kapalı sakin bir müzik dinleyin", "Yakın bir arkadaşınızı arayın"],
+  };
+  Object.keys(MENU).forEach(function (code) { MENU[code].forEach(function (text, i) { I18N[code]['menu' + (i + 1)] = text; }); });
 
   var currentLang = 'en';
   var answers = {

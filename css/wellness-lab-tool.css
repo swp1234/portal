@@ -893,7 +893,7 @@ footer a:hover,
   z-index: 9999;
   max-width: calc(100vw - 32px);
   text-align: center;
-}/*light*/:where(html[data-dopabrain-theme="d"]) .wl-toast{color:var(--t-ink)}/*end*/
+}
 
 @media (max-width: 720px) {
   .hero {

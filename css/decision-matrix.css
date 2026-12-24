@@ -599,7 +599,7 @@ footer {
   transform: translateY(10px);
   pointer-events: none;
   transition: 0.25s;
-}/*light*/:where(html[data-dopabrain-theme="d"]) #toast{color:#466657}/*end*/
+}
 
 #toast.show {
   opacity: 1;

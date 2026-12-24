@@ -414,8 +414,8 @@
       calcBtn: "Рассчитать Вердикт",
       resetBtn: "Сбросить",
       verdictKicker: "АНАЛИТИЧЕСКИЙ ВЕРДИКТ",
-      advantageA: "Уверенное преимущество у",
-      advantageB: "Уверенное преимущество у",
+      advantageA: "Заметно впереди:",
+      advantageB: "Заметно впереди:",
       balanced: "Равные позиции — оцените ключевые различия",
       diffLabel: "Разница баллов:",
       copyBtn: "Копировать отчет",
@@ -597,6 +597,22 @@
     tr: {"faq1Q":"Ağırlıklı karar matrisi nedir?","faq1A":"Önemli olanları yazar, her birine 1–5 ağırlık verir ve her seçeneği 1–10 arasında puanlarsınız. Çarpıp toplamak hangi seçeneğin önceliklerinize uyduğunu gösterir. Sayılar sizin değerlendirmenizdir; bu bir düşünme yoludur, doğru cevap değildir.","faq2Q":"Ağırlıkları nasıl vermeliyim?","faq2A":"Sağlık ya da maddi güvence gibi vazgeçmeyeceğiniz şeylere 5, normal önemdekilere 3, küçük tercihlere 1 verin.","faq3Q":"Puanlar çok yakınsa ne yapmalıyım?","faq3A":"Beraberlik sayın. Yalnızca ağırlığı 5 olanları karşılaştırın ya da hangi sonucu umduğunuza dikkat edin.","faq4Q":"Verilerim sunucuda saklanıyor mu?","faq4A":"Hayır. Adlar, ağırlıklar ve puanlar bu tarayıcıda hesaplanır ve bize gönderilmez. Site ziyaretleri ve tıklamaları Google Analytics ile sayar.","faqTitle":"Sık sorulan sorular","refTitle":"Kaynaklar","faqKicker":"SIK SORULAN SORULAR"}
   };
   Object.keys(MORE).forEach(function (code) { Object.assign(I18N[code], MORE[code]); });
+  var LABELS = {
+    en: {"language": "Language:", "optA": "Option A", "optB": "Option B", "weight1": "1 (Low)", "weight3": "3 (Normal)", "weight4": "4 (High)", "weight5": "5 (Critical)", "points": "{n} points"},
+    ko: {"language": "언어:", "optA": "선택지 A", "optB": "선택지 B", "weight1": "1 (낮음)", "weight3": "3 (보통)", "weight4": "4 (높음)", "weight5": "5 (아주 중요)", "points": "{n}점"},
+    ja: {"language": "言語:", "optA": "選択肢 A", "optB": "選択肢 B", "weight1": "1（低い）", "weight3": "3（普通）", "weight4": "4（高い）", "weight5": "5（とても重要）", "points": "{n}点"},
+    zh: {"language": "语言：", "optA": "选项 A", "optB": "选项 B", "weight1": "1（低）", "weight3": "3（一般）", "weight4": "4（高）", "weight5": "5（非常重要）", "points": "{n}分"},
+    es: {"language": "Idioma:", "optA": "Opción A", "optB": "Opción B", "weight1": "1 (baja)", "weight3": "3 (normal)", "weight4": "4 (alta)", "weight5": "5 (clave)", "points": "{n} puntos"},
+    pt: {"language": "Idioma:", "optA": "Opção A", "optB": "Opção B", "weight1": "1 (baixa)", "weight3": "3 (normal)", "weight4": "4 (alta)", "weight5": "5 (essencial)", "points": "{n} pontos"},
+    de: {"language": "Sprache:", "optA": "Option A", "optB": "Option B", "weight1": "1 (niedrig)", "weight3": "3 (normal)", "weight4": "4 (hoch)", "weight5": "5 (entscheidend)", "points": "{n} Punkte"},
+    fr: {"language": "Langue :", "optA": "Option A", "optB": "Option B", "weight1": "1 (faible)", "weight3": "3 (normal)", "weight4": "4 (élevé)", "weight5": "5 (essentiel)", "points": "{n} points"},
+    ru: {"language": "Язык:", "optA": "Вариант А", "optB": "Вариант Б", "weight1": "1 (низкий)", "weight3": "3 (обычный)", "weight4": "4 (высокий)", "weight5": "5 (решающий)", "points": "{n}"},
+    hi: {"language": "भाषा:", "optA": "विकल्प A", "optB": "विकल्प B", "weight1": "1 (कम)", "weight3": "3 (सामान्य)", "weight4": "4 (ज़्यादा)", "weight5": "5 (बहुत ज़रूरी)", "points": "{n} अंक"},
+    id: {"language": "Bahasa:", "optA": "Pilihan A", "optB": "Pilihan B", "weight1": "1 (rendah)", "weight3": "3 (biasa)", "weight4": "4 (tinggi)", "weight5": "5 (sangat penting)", "points": "{n} poin"},
+    tr: {"language": "Dil:", "optA": "Seçenek A", "optB": "Seçenek B", "weight1": "1 (düşük)", "weight3": "3 (normal)", "weight4": "4 (yüksek)", "weight5": "5 (çok önemli)", "points": "{n} puan"},
+  };
+  Object.keys(LABELS).forEach(function (code) { Object.assign(I18N[code], LABELS[code]); });
+  const points = (n) => t('points').replace('{n}', n);
 
   let currentLang = 'en';
 
@@ -627,6 +643,14 @@
       const val = k ? t(k) : undefined;
       if (val !== undefined) el.textContent = val;
     });
+
+    // Names read out for the weight lists and score sliders
+    for (let i = 1; i <= 4; i++) {
+      const name = t(`crit${i}`);
+      document.getElementById(`weight_${i}`)?.setAttribute('aria-label', `${name}, ${t('weightLabel').replace(/\s*[:：]\s*$/, '')}`);
+      document.getElementById(`scoreA_${i}`)?.setAttribute('aria-label', `${t('optA')}, ${name}`);
+      document.getElementById(`scoreB_${i}`)?.setAttribute('aria-label', `${t('optB')}, ${name}`);
+    }
 
     // Update placeholders
     const optAInput = document.getElementById('optAName');
@@ -717,13 +741,13 @@
 
     if (totalA > totalB && diff >= 8) {
       if (headline) headline.textContent = `🎯 ${t('advantageA')} ${optAName}`;
-      if (sub) sub.textContent = `${t('diffLabel')} +${diff} pts (${diffPct}% margin)`;
+      if (sub) sub.textContent = `${t('diffLabel')} ${points('+' + diff)} (${diffPct}%)`;
     } else if (totalB > totalA && diff >= 8) {
       if (headline) headline.textContent = `🎯 ${t('advantageB')} ${optBName}`;
-      if (sub) sub.textContent = `${t('diffLabel')} +${diff} pts (${diffPct}% margin)`;
+      if (sub) sub.textContent = `${t('diffLabel')} ${points('+' + diff)} (${diffPct}%)`;
     } else {
       if (headline) headline.textContent = `⚖️ ${t('balanced')}`;
-      if (sub) sub.textContent = `${t('diffLabel')} ±${diff} pts — ${totalA} vs ${totalB}`;
+      if (sub) sub.textContent = `${t('diffLabel')} ${points('±' + diff)} (${totalA} : ${totalB})`;
     }
 
     // Build Table Body
@@ -765,9 +789,9 @@
 
     const text = [
       `📊 [${t('title')}]`,
-      `• Option A: ${optAName} (${scoreValA} pts)`,
-      `• Option B: ${optBName} (${scoreValB} pts)`,
-      `• Verdict: ${headline}`,
+      `• ${t('optA')}: ${optAName} (${points(scoreValA)})`,
+      `• ${t('optB')}: ${optBName} (${points(scoreValB)})`,
+      headline,
       `🔗 https://dopabrain.com/portal/tools/decision-matrix.html?lang=${currentLang}`
     ].join('\n');
 
@@ -836,9 +860,9 @@
 
     const text = [
       '📊 [' + t('title') + ']',
-      '• Option A: ' + optAName + ' (' + scoreValA + ' pts)',
-      '• Option B: ' + optBName + ' (' + scoreValB + ' pts)',
-      '• Verdict: ' + headline,
+      '• ' + t('optA') + ': ' + optAName + ' (' + points(scoreValA) + ')',
+      '• ' + t('optB') + ': ' + optBName + ' (' + points(scoreValB) + ')',
+      headline,
       '🔗 https://dopabrain.com/portal/tools/decision-matrix.html?lang=' + currentLang
     ].join('\n');
 

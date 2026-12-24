@@ -1072,6 +1072,22 @@
   };
   Object.keys(PLAIN).forEach(function (code) { Object.assign(I18N[code], PLAIN[code]); });
 
+  var RESULT = {
+    en: {"verdictBadge": "YOUR RESULT", "copyBtn": "Copy result", "copied": "Result copied", "shareBtn": "Share result"},
+    ko: {"verdictBadge": "내 결과", "copyBtn": "결과 복사", "copied": "결과를 복사했어요", "shareBtn": "결과 공유"},
+    ja: {"verdictBadge": "あなたの結果", "copyBtn": "結果をコピー", "copied": "結果をコピーしました", "shareBtn": "結果を共有"},
+    zh: {"verdictBadge": "你的结果", "copyBtn": "复制结果", "copied": "已复制结果", "shareBtn": "分享结果"},
+    es: {"verdictBadge": "TU RESULTADO", "copyBtn": "Copiar resultado", "copied": "Resultado copiado", "shareBtn": "Compartir resultado"},
+    pt: {"verdictBadge": "SEU RESULTADO", "copyBtn": "Copiar resultado", "copied": "Resultado copiado", "shareBtn": "Compartilhar resultado"},
+    de: {"verdictBadge": "DEIN ERGEBNIS", "copyBtn": "Ergebnis kopieren", "copied": "Ergebnis kopiert", "shareBtn": "Ergebnis teilen"},
+    fr: {"verdictBadge": "VOTRE RÉSULTAT", "copyBtn": "Copier le résultat", "copied": "Résultat copié", "shareBtn": "Partager le résultat"},
+    ru: {"verdictBadge": "ВАШ РЕЗУЛЬТАТ", "copyBtn": "Скопировать результат", "copied": "Результат скопирован", "shareBtn": "Поделиться результатом"},
+    hi: {"verdictBadge": "आपका परिणाम", "copyBtn": "परिणाम कॉपी करें", "copied": "परिणाम कॉपी हो गया", "shareBtn": "परिणाम साझा करें"},
+    id: {"verdictBadge": "HASIL ANDA", "copyBtn": "Salin hasil", "copied": "Hasil disalin", "shareBtn": "Bagikan hasil"},
+    tr: {"verdictBadge": "SONUCUNUZ", "copyBtn": "Sonucu kopyala", "copied": "Sonuç kopyalandı", "shareBtn": "Sonucu paylaş"},
+  };
+  Object.keys(RESULT).forEach(function (code) { Object.assign(I18N[code], RESULT[code]); });
+
   const userAnswers = {};
   let currentLang = 'en';
 
@@ -1271,7 +1287,7 @@
         const title = document.getElementById('verdictTitle').textContent;
         const ram = document.getElementById('mRamVal').textContent;
         const bat = document.getElementById('mBatVal').textContent;
-        const summary = `DopaBrain Cognitive Load Report:\nStatus: ${title}\nMental RAM: ${ram}\nCognitive Battery: ${bat}\nMeasure yours: https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=${currentLang}`;
+        const summary = `${t('heroTitle')}\n${title}\n${t('m1Title')}: ${ram}\n${t('m2Title')}: ${bat}\nhttps://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=${currentLang}`;
 
         SaveShare.copy(summary).then((ok) => {
           if (!ok) return;
@@ -1289,7 +1305,7 @@
         if (navigator.share) {
           navigator.share({
             title: document.title,
-            text: `My Cognitive Load Profile: ${title}`,
+            text: `${t('heroTitle')}: ${title}`,
             url: window.location.href
           }).catch((e) => { if (copyBtn && (!e || e.name !== 'AbortError')) copyBtn.click(); });
         } else {

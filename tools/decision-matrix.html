@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://dopabrain.com/portal/img/share/decision-matrix.png">
 <link rel="alternate" hreflang="en" href="https://dopabrain.com/portal/tools/decision-matrix.html">
 <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/tools/decision-matrix.html">
-  <link rel="stylesheet" href="../css/decision-matrix.css?v=20261224a">
+  <link rel="stylesheet" href="../css/decision-matrix.css?v=20261225a">
   <script>
     (()=>{
       const langs = new Set(['en','ko','zh','hi','ru','ja','es','pt','id','tr','de','fr']);
@@ -164,21 +164,21 @@
             <div class="weight-selector">
               <span data-i18n="weightLabel">Weight:</span>
               <select id="weight_1" aria-label="Criterion 1 weight">
-                <option value="1">1 (Low)</option>
+                <option value="1" data-i18n="weight1">1 (Low)</option>
                 <option value="2">2</option>
-                <option value="3" selected>3 (Normal)</option>
+                <option value="3" selected data-i18n="weight3">3 (Normal)</option>
                 <option value="4">4</option>
-                <option value="5">5 (Critical)</option>
+                <option value="5" data-i18n="weight5">5 (Critical)</option>
               </select>
             </div>
           </div>
           <div class="crit-ratings">
             <div class="rating-col">
-              <label>Option A: <span class="score-badge" id="valA_1">6</span>/10</label>
+              <label><span data-i18n="optA">Option A</span>: <span class="score-badge" id="valA_1">6</span>/10</label>
               <input type="range" id="scoreA_1" min="1" max="10" value="6" aria-label="Option A score for criterion 1">
             </div>
             <div class="rating-col col-b">
-              <label>Option B: <span class="score-badge" id="valB_1">5</span>/10</label>
+              <label><span data-i18n="optB">Option B</span>: <span class="score-badge" id="valB_1">5</span>/10</label>
               <input type="range" id="scoreB_1" min="1" max="10" value="5" aria-label="Option B score for criterion 1">
             </div>
           </div>
@@ -194,18 +194,18 @@
                 <option value="1">1</option>
                 <option value="2">2</option>
                 <option value="3">3</option>
-                <option value="4" selected>4 (High)</option>
-                <option value="5">5 (Critical)</option>
+                <option value="4" selected data-i18n="weight4">4 (High)</option>
+                <option value="5" data-i18n="weight5">5 (Critical)</option>
               </select>
             </div>
           </div>
           <div class="crit-ratings">
             <div class="rating-col">
-              <label>Option A: <span class="score-badge" id="valA_2">5</span>/10</label>
+              <label><span data-i18n="optA">Option A</span>: <span class="score-badge" id="valA_2">5</span>/10</label>
               <input type="range" id="scoreA_2" min="1" max="10" value="5" aria-label="Option A score for criterion 2">
             </div>
             <div class="rating-col col-b">
-              <label>Option B: <span class="score-badge" id="valB_2">7</span>/10</label>
+              <label><span data-i18n="optB">Option B</span>: <span class="score-badge" id="valB_2">7</span>/10</label>
               <input type="range" id="scoreB_2" min="1" max="10" value="7" aria-label="Option B score for criterion 2">
             </div>
           </div>
@@ -222,17 +222,17 @@
                 <option value="2">2</option>
                 <option value="3">3</option>
                 <option value="4">4</option>
-                <option value="5" selected>5 (Critical)</option>
+                <option value="5" selected data-i18n="weight5">5 (Critical)</option>
               </select>
             </div>
           </div>
           <div class="crit-ratings">
             <div class="rating-col">
-              <label>Option A: <span class="score-badge" id="valA_3">8</span>/10</label>
+              <label><span data-i18n="optA">Option A</span>: <span class="score-badge" id="valA_3">8</span>/10</label>
               <input type="range" id="scoreA_3" min="1" max="10" value="8" aria-label="Option A score for criterion 3">
             </div>
             <div class="rating-col col-b">
-              <label>Option B: <span class="score-badge" id="valB_3">4</span>/10</label>
+              <label><span data-i18n="optB">Option B</span>: <span class="score-badge" id="valB_3">4</span>/10</label>
               <input type="range" id="scoreB_3" min="1" max="10" value="4" aria-label="Option B score for criterion 3">
             </div>
           </div>
@@ -247,7 +247,7 @@
               <select id="weight_4" aria-label="Criterion 4 weight">
                 <option value="1">1</option>
                 <option value="2">2</option>
-                <option value="3" selected>3 (Normal)</option>
+                <option value="3" selected data-i18n="weight3">3 (Normal)</option>
                 <option value="4">4</option>
                 <option value="5">5</option>
               </select>
@@ -255,11 +255,11 @@
           </div>
           <div class="crit-ratings">
             <div class="rating-col">
-              <label>Option A: <span class="score-badge" id="valA_4">6</span>/10</label>
+              <label><span data-i18n="optA">Option A</span>: <span class="score-badge" id="valA_4">6</span>/10</label>
               <input type="range" id="scoreA_4" min="1" max="10" value="6" aria-label="Option A score for criterion 4">
             </div>
             <div class="rating-col col-b">
-              <label>Option B: <span class="score-badge" id="valB_4">6</span>/10</label>
+              <label><span data-i18n="optB">Option B</span>: <span class="score-badge" id="valB_4">6</span>/10</label>
               <input type="range" id="scoreB_4" min="1" max="10" value="6" aria-label="Option B score for criterion 4">
             </div>
           </div>
@@ -433,7 +433,7 @@
   <div id="toast" role="status" aria-live="polite"></div>
 
   <script src="/portal/js/save-share.js?v=2" defer></script>
-  <script src="../js/decision-matrix.js?v=20261225t" defer></script>
+  <script src="../js/decision-matrix.js?v=20261225v" defer></script>
   <script src="/portal/js/cross-promo.js" defer></script>
 
     <a class="revenue-sticky-cta" href="/future-self/?source=decision_matrix_sticky" data-content-surface="sticky_revenue_cta" data-target-slug="future-self">
@@ -478,6 +478,6 @@
   <script src="/portal/js/blog-monetization.js" defer></script>
   <script src="/portal/js/viral-challenge-bar.js" defer></script>
   <script src="/portal/js/tool-bar-i18n.js?v=2" defer></script>
-  <script src="/portal/js/tool-text-i18n.js?v=1" defer></script>
+  <script src="/portal/js/tool-text-i18n.js?v=2" defer></script>
 </body>
 </html>

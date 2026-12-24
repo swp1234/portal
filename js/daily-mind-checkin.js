@@ -76,14 +76,14 @@
     },
     ko: {
       title: '하루 60초 마음 체크인 & 맞춤 웰니스 라우터 | DopaBrain',
-      metaDesc: '무료 12개국어 60초 일일 마음 체크인, 로컬 7일 연속 스트릭, 현재 상태에 딱 맞는 3가지 웰니스 도구 자동 처방.',
+      metaDesc: '무료 12개국어 60초 일일 마음 체크인, 로컬 7일 연속 스트릭, 현재 상태에 딱 맞는 3가지 웰니스 도구 추천.',
       skip: '일일 체크인으로 이동', back: '← 도구 카탈로그', langLabel: '언어:',
       kicker: '하루 60초 마음 상태 펄스', heroTitle: '데일리 마인드 체크인 & 도구 라우터',
-      heroLead: '에너지·긴장도·브레인포그 3가지 지표로 60초 만에 오늘의 컨디션을 기록하고, 지금 당장 필요한 DopaBrain 인터랙티브 도구 3가지를 처방받으세요.',
+      heroLead: '에너지·긴장도·브레인포그 3가지 지표로 60초 만에 오늘의 컨디션을 기록하고, 지금 당장 필요한 DopaBrain 인터랙티브 도구 3가지를 찾아보세요.',
       chip1: '3축 컨디션 펄스', chip2: '로컬 7일 연속 기록', chip3: '100% 로컬 비공개',
       step1Badge: '1단계 • 3축 신경계 펄스 점검', step1Title: '지금 내 몸과 마음의 상태는 어떤가요?', step1Sub: '1(낮음)부터 10(높음)까지 솔직하게 맞춰보세요. 기록은 오직 내 기기에만 저장됩니다.',
       energyLabel: '⚡ 신체·정신 에너지', tensionLabel: '🔥 스트레스·신체 긴장', fogLabel: '🌫️ 브레인포그·열린 할 일',
-      step2Badge: '2단계 • 오늘 가장 큰 마찰 선택', logBtn: '오늘 체크인 저장 & 맞춤 도구 처방', resetBtn: '초기화',
+      step2Badge: '2단계 • 오늘 가장 큰 마찰 선택', logBtn: '오늘 체크인 저장 & 맞춤 도구 찾기', resetBtn: '초기화',
       resultBadge: '오늘의 맞춤 웰니스 툴킷', meterReadiness: '컨디션 준비도', meterRecovery: '회복 우선순위',
       rxTitle: '지금 상태에 맞춘 3단계 추천 도구',
       storyBtn: '1080×1920 스토리 카드 저장 (PNG)', copyBtn: '체크인 요약 복사', shareBtn: '도구 공유',
@@ -349,6 +349,22 @@
     fr: {"faq1Q":"À quoi sert de faire le point chaque jour ?","faq1A":"Mettre des mots sur une émotion peut aider à la gérer, et les notes de quelques jours montrent quand vous allez moins bien. C’est une habitude pour remarquer, pas un traitement.","faq2Q":"Où sont gardés les 7 derniers jours ?","faq2A":"Seulement dans ce navigateur. Notes, dates et scores ne nous sont pas envoyés."}
   };
   Object.keys(MORE).forEach(function (code) { T[code] = Object.assign({}, T.en, T[code], MORE[code]); });
+  // One very bad slider must not be hidden by a good average.
+  var EXTREMES = {
+    en: {"vTense": "Very tense today. Calm your body first", "vTired": "Very low energy today. Rest first", "vFoggy": "Foggy head today. One thing at a time"},
+    ko: {"vTense": "오늘은 긴장이 아주 높아요. 몸부터 풀어 주세요", "vTired": "오늘은 힘이 많이 없어요. 쉬는 것부터 하세요", "vFoggy": "오늘은 머리가 많이 흐려요. 한 번에 하나만 하세요"},
+    ja: {"vTense": "今日は緊張がとても強めです。まず体をゆるめましょう", "vTired": "今日は元気がかなり少なめです。まず休みましょう", "vFoggy": "今日は頭がかなりぼんやりしています。一つずつ進めましょう"},
+    zh: {"vTense": "今天非常紧张，先让身体放松下来", "vTired": "今天精力很低，先休息", "vFoggy": "今天脑子很乱，一次只做一件事"},
+    es: {"vTense": "Hoy hay mucha tensión. Primero relaja el cuerpo", "vTired": "Hoy tienes muy poca energía. Primero descansa", "vFoggy": "Hoy tienes la mente nublada. Una cosa a la vez"},
+    pt: {"vTense": "Muita tensão hoje. Primeiro relaxe o corpo", "vTired": "Muito pouca energia hoje. Primeiro descanse", "vFoggy": "Cabeça confusa hoje. Uma coisa de cada vez"},
+    de: {"vTense": "Heute sehr angespannt. Entspanne zuerst den Körper", "vTired": "Heute sehr wenig Energie. Ruh dich zuerst aus", "vFoggy": "Heute viel Nebel im Kopf. Eins nach dem anderen"},
+    fr: {"vTense": "Beaucoup de tension aujourd’hui. Détendez d’abord le corps", "vTired": "Très peu d’énergie aujourd’hui. Reposez-vous d’abord", "vFoggy": "L’esprit est embrumé aujourd’hui. Une chose à la fois"},
+    ru: {"vTense": "Сегодня сильное напряжение. Сначала расслабьте тело", "vTired": "Сегодня очень мало сил. Сначала отдохните", "vFoggy": "Сегодня в голове туман. Делайте по одному делу"},
+    hi: {"vTense": "आज तनाव बहुत ज़्यादा है। पहले शरीर को ढीला छोड़ें", "vTired": "आज ऊर्जा बहुत कम है। पहले आराम करें", "vFoggy": "आज दिमाग़ बहुत धुंधला है। एक बार में एक ही काम करें"},
+    id: {"vTense": "Hari ini sangat tegang. Rilekskan tubuh dulu", "vTired": "Energi hari ini sangat rendah. Istirahat dulu", "vFoggy": "Pikiran hari ini berkabut. Kerjakan satu per satu"},
+    tr: {"vTense": "Bugün gerginlik çok yüksek. Önce bedeninizi gevşetin", "vTired": "Bugün enerjiniz çok düşük. Önce dinlenin", "vFoggy": "Bugün zihniniz çok bulanık. Her seferinde tek bir iş"},
+  };
+  Object.keys(EXTREMES).forEach(function (code) { Object.assign(T[code], EXTREMES[code]); });
 
   var currentLang = 'en';
   var selectedFriction = 'overthinking';
@@ -453,7 +469,7 @@
     var hist = isUserAction ? saveEntry(readiness) : loadHistory();
     if (hist.length === 0) hist = [{ day: todayKey(), readiness: readiness, friction: selectedFriction }];
 
-    document.getElementById('verdictTitle').textContent = readiness >= 70 ? d.vHigh : (readiness >= 45 ? d.vMid : d.vLow);
+    document.getElementById('verdictTitle').textContent = readiness < 45 ? d.vLow : tension >= 8 ? d.vTense : energy <= 3 ? d.vTired : fog >= 8 ? d.vFoggy : readiness >= 70 ? d.vHigh : d.vMid;
     document.getElementById('verdictDesc').textContent = (d.metricsTpl || T.en.metricsTpl)
       .replace('{e}', String(energy))
       .replace('{t}', String(tension))

@@ -847,6 +847,25 @@
   };
   Object.keys(MORE).forEach(function (code) { Object.assign(translations[code], MORE[code]); });
 
+  // The result only sums up the answers, so it must not read like a diagnosis.
+  var RESULT = {
+    en: {"verdictBadge": "YOUR RESULT", "copyBtn": "Copy result", "copied": "Result copied", "shareBtn": "Share result", "quadHealthy": "🌱 Both on the low side", "quadHealthySub": "Tension low, exhaustion low", "vHealthyTitle": "Tension and exhaustion both came out low", "vHealthyDesc": "Your answers put both tension and exhaustion on the low side for the past two weeks. This only adds up your answers. If you feel worse than it says, go by how you feel."},
+    ko: {"verdictBadge": "내 결과", "copyBtn": "결과 복사", "copied": "결과를 복사했어요", "shareBtn": "결과 공유", "quadHealthy": "🌱 둘 다 낮은 편", "quadHealthySub": "긴장도 낮은 편, 지침도 낮은 편", "vHealthyTitle": "긴장과 지침이 모두 낮은 편이에요", "vHealthyDesc": "지난 2주 동안 긴장도 지침도 낮은 편이라고 답하셨어요. 고른 답을 더한 결과일 뿐이니, 실제로 더 힘들게 느껴진다면 그 느낌을 먼저 믿으세요."},
+    ja: {"verdictBadge": "あなたの結果", "copyBtn": "結果をコピー", "copied": "結果をコピーしました", "shareBtn": "結果を共有", "quadHealthy": "🌱 どちらも低め", "quadHealthySub": "緊張も疲れも低め", "vHealthyTitle": "緊張も疲れも低めという答えです", "vHealthyDesc": "この2週間、緊張も疲れも低めだったという答えです。選んだ答えを足しただけなので、実際にはもっとつらいと感じるなら、その感じ方を優先してください。"},
+    zh: {"verdictBadge": "你的结果", "copyBtn": "复制结果", "copied": "已复制结果", "shareBtn": "分享结果", "quadHealthy": "🌱 两项都偏低", "quadHealthySub": "紧张偏低，疲惫也偏低", "vHealthyTitle": "紧张和疲惫都偏低", "vHealthyDesc": "你的回答显示，过去两周紧张和疲惫都偏低。这只是把你的选择加在一起。如果你实际感觉更难受，请以自己的感受为准。"},
+    es: {"verdictBadge": "TU RESULTADO", "copyBtn": "Copiar resultado", "copied": "Resultado copiado", "shareBtn": "Compartir resultado", "quadHealthy": "🌱 Ambos más bien bajos", "quadHealthySub": "Poca tensión, poco agotamiento", "vHealthyTitle": "Tensión y agotamiento, ambos más bien bajos", "vHealthyDesc": "Según tus respuestas, en las últimas dos semanas la tensión y el agotamiento fueron más bien bajos. Es solo la suma de lo que marcaste. Si te sientes peor de lo que dice, hazle caso a lo que sientes."},
+    pt: {"verdictBadge": "SEU RESULTADO", "copyBtn": "Copiar resultado", "copied": "Resultado copiado", "shareBtn": "Compartilhar resultado", "quadHealthy": "🌱 Os dois mais baixos", "quadHealthySub": "Pouca tensão, pouco esgotamento", "vHealthyTitle": "Tensão e esgotamento, os dois mais baixos", "vHealthyDesc": "Pelas suas respostas, a tensão e o esgotamento ficaram mais baixos nas últimas duas semanas. É só a soma do que você marcou. Se você se sente pior do que isso, confie no que sente."},
+    de: {"verdictBadge": "DEIN ERGEBNIS", "copyBtn": "Ergebnis kopieren", "copied": "Ergebnis kopiert", "shareBtn": "Ergebnis teilen", "quadHealthy": "🌱 Beides eher niedrig", "quadHealthySub": "Wenig Anspannung, wenig Erschöpfung", "vHealthyTitle": "Anspannung und Erschöpfung sind beide eher niedrig", "vHealthyDesc": "Nach deinen Antworten waren Anspannung und Erschöpfung in den letzten zwei Wochen eher niedrig. Das ist nur die Summe deiner Antworten. Wenn es dir schlechter geht, als hier steht, zählt dein Gefühl."},
+    fr: {"verdictBadge": "VOTRE RÉSULTAT", "copyBtn": "Copier le résultat", "copied": "Résultat copié", "shareBtn": "Partager le résultat", "quadHealthy": "🌱 Les deux plutôt bas", "quadHealthySub": "Peu de tension, peu d’épuisement", "vHealthyTitle": "Tension et épuisement, tous deux plutôt bas", "vHealthyDesc": "D’après vos réponses, la tension et l’épuisement ont été plutôt bas ces deux dernières semaines. C’est seulement la somme de vos réponses. Si vous vous sentez moins bien que cela, fiez-vous à ce que vous ressentez."},
+    ru: {"verdictBadge": "ВАШ РЕЗУЛЬТАТ", "copyBtn": "Скопировать результат", "copied": "Результат скопирован", "shareBtn": "Поделиться результатом", "quadHealthy": "🌱 Оба показателя невысокие", "quadHealthySub": "Мало напряжения, мало усталости", "vHealthyTitle": "И напряжение, и истощение невысокие", "vHealthyDesc": "Судя по ответам, за последние две недели и напряжение, и истощение были невысокими. Это просто сумма ваших ответов. Если вам тяжелее, чем здесь написано, верьте своим ощущениям."},
+    hi: {"verdictBadge": "आपका परिणाम", "copyBtn": "परिणाम कॉपी करें", "copied": "परिणाम कॉपी हो गया", "shareBtn": "परिणाम साझा करें", "quadHealthy": "🌱 दोनों कम", "quadHealthySub": "तनाव कम, थकान भी कम", "vHealthyTitle": "तनाव और थकान, दोनों कम निकले", "vHealthyDesc": "आपके जवाबों के हिसाब से पिछले दो हफ़्तों में तनाव और थकान दोनों कम रहे। यह सिर्फ़ आपके जवाबों का जोड़ है। अगर आपको इससे ज़्यादा बुरा लग रहा है, तो अपने एहसास पर भरोसा करें।"},
+    id: {"verdictBadge": "HASIL ANDA", "copyBtn": "Salin hasil", "copied": "Hasil disalin", "shareBtn": "Bagikan hasil", "quadHealthy": "🌱 Keduanya cenderung rendah", "quadHealthySub": "Tegang rendah, lelah rendah", "vHealthyTitle": "Tegang dan lelah sama-sama cenderung rendah", "vHealthyDesc": "Menurut jawaban Anda, rasa tegang dan lelah cenderung rendah dalam dua minggu terakhir. Ini hanya penjumlahan jawaban Anda. Jika Anda merasa lebih berat daripada ini, percayai perasaan Anda."},
+    tr: {"verdictBadge": "SONUCUNUZ", "copyBtn": "Sonucu kopyala", "copied": "Sonuç kopyalandı", "shareBtn": "Sonucu paylaş", "quadHealthy": "🌱 İkisi de düşük", "quadHealthySub": "Gerginlik düşük, tükenmişlik düşük", "vHealthyTitle": "Gerginlik de tükenmişlik de düşük çıktı", "vHealthyDesc": "Yanıtlarınıza göre son iki haftada gerginlik de tükenmişlik de düşüktü. Bu yalnızca yanıtlarınızın toplamıdır. Kendinizi burada yazandan daha kötü hissediyorsanız hissettiğinize güvenin."},
+  };
+  Object.keys(RESULT).forEach(function (code) { Object.assign(translations[code], RESULT[code]); });
+  translations.ko.quadCrisisSub = '긴장도 높은 편, 지침도 높은 편';
+  translations.zh.quadCrisisSub = '紧张偏高，疲惫也偏高';
+
   const userAnswers = { 1: null, 2: null, 3: null, 4: null, 5: null, 6: null };
   let currentLang = 'en';
 
@@ -1025,9 +1044,9 @@
 
     const text = [
       `📊 [${t('heroTitle')}]`,
-      `• Verdict: ${verdictTitle}`,
-      `• Situational Tension (Stress): ${stressPct}`,
-      `• Systemic Exhaustion (Burnout): ${burnoutPct}`,
+      `• ${verdictTitle}`,
+      `• ${t('stressMeterLabel')}: ${stressPct}`,
+      `• ${t('burnoutMeterLabel')}: ${burnoutPct}`,
       `🔗 https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=${currentLang}`
     ].join('\n');
 
@@ -1041,8 +1060,9 @@
 
     const text = [
       `📊 [${t('heroTitle')}]`,
-      `• Result: ${verdictTitle}`,
-      `• Stress: ${stressPct} | Burnout: ${burnoutPct}`,
+      `• ${verdictTitle}`,
+      `• ${t('stressMeterLabel')}: ${stressPct}`,
+      `• ${t('burnoutMeterLabel')}: ${burnoutPct}`,
       `🔗 https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=${currentLang}`
     ].join('\n');
 
@@ -1068,7 +1088,7 @@
     toast.style.bottom = '24px';
     toast.style.left = '50%';
     toast.style.transform = 'translateX(-50%)';
-    toast.style.background = '#10b981';
+    toast.style.background = '#047857';
     toast.style.color = '#fff';
     toast.style.padding = '12px 24px';
     toast.style.borderRadius = '999px';
