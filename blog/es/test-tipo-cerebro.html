@@ -3,975 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="index, follow, max-image-preview:large" data-indexing-focus="2026-08-29">
-    <meta name="description" content="Test de tipo de cerebro gratis. Descubre si tienes cerebro izquierdo (lógico) o cerebro derecho (creativo). Test cognitivo online, resultado instantáneo.">
-    <meta name="keywords" content="test tipo cerebro, test cognitivo, tipo de cerebro izquierdo derecho, test personalidad, test psicológico gratis, análisis cerebro">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <title>Test de tipo de cerebro: ¿lógico, creativo, práctico o empático?</title>
+    <meta name="description" content="10 preguntas para saber si piensas de forma lógica, creativa, práctica o empática. Gratis y sin registro. Y qué hay de cierto en el cerebro izquierdo y derecho.">
     <meta name="author" content="DopaBrain">
     <meta name="theme-color" content="#ec4899">
-    <title>Test de Tipo de Cerebro - ¿Eres Lógico o Creativo? | DopaBrain</title>
-
+    <link rel="canonical" href="https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html">
+<link rel="alternate" hreflang="es" href="https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Test de Tipo de Cerebro - ¿Eres Lógico o Creativo?">
-    <meta property="og:description" content="Descubre tu tipo de cerebro con este test psicológico gratis. ¿Cerebro izquierdo (analítico) o cerebro derecho (creativo)? Resultado instantáneo.">
-
+    <meta property="og:title" content="Test de tipo de cerebro: ¿cómo piensas?">
+    <meta property="og:description" content="10 preguntas para saber si piensas de forma lógica, creativa, práctica o empática. Gratis y sin registro. Y qué hay de cierto en el cerebro izquierdo y derecho.">
     <meta property="og:url" content="https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html">
     <meta property="og:site_name" content="DopaBrain">
-
-
-    <meta name="twitter:title" content="Test de Tipo de Cerebro Gratis">
-    <meta name="twitter:description" content="Test cognitivo para descubrir si eres lógico o creativo. Resultado científico instantáneo.">
-
-
-    <link rel="canonical" href="https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html">
-    <link rel="alternate" hreflang="es" href="https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+    <meta property="og:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Test de tipo de cerebro: ¿cómo piensas?">
+    <meta name="twitter:description" content="10 preguntas para saber si piensas de forma lógica, creativa, práctica o empática. Gratis y sin registro. Y qué hay de cierto en el cerebro izquierdo y derecho.">
+    <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
+    <link rel="apple-touch-icon" href="/portal/icon-512.png">
+    <link rel="alternate" type="application/rss+xml" title="DopaBrain ES" href="https://dopabrain.com/portal/blog/es/feed.xml">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-J8GSWM40TV');
     </script>
-
     <script src="/portal/js/ad-loader.js"></script>
-
     <style>
-        :root {
-            --primary: #A81D63;
-            --primary-light: #A81D63;
-            --secondary: #be185d;
-            --accent: #db2777;
-            --bg-dark: #0f0f23;
-            --bg-light: #1a1a2e;
-            --text-primary: #f8f9fa;
-            --text-secondary: #b8bcc4;
-            --border-color: rgba(236, 72, 153, 0.12);
-            --card-bg: rgba(236, 72, 153, 0.06);
-            --success: #ec4899;
-            --spacing: 1rem;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            background: #0f0f23;
-            color: var(--text-primary);
-            line-height: 1.7;
-            min-height: 100vh;
-            position: relative;
-            overflow-x: hidden;
-        }
-
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image:
-                radial-gradient(circle at 10% 30%, rgba(236, 72, 153, 0.08) 0%, transparent 50%),
-                radial-gradient(circle at 90% 70%, rgba(219, 39, 119, 0.06) 0%, transparent 50%);
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 50%, var(--accent) 100%);
-            width: 0%;
-            z-index: 1000;
-            transition: width 0.1s ease;
-        }
-
-        .header-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.25rem var(--spacing);
-            background: rgba(15, 15, 35, 0.9);
-            border-bottom: 1px solid var(--border-color);
-            backdrop-filter: blur(12px);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        .header-nav a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s ease;
-        }
-
-        .header-nav a:hover {
-            color: var(--secondary);
-            transform: translateX(-2px);
-        }
-
-        .hero-section {
-            position: relative;
-            padding: 6rem var(--spacing) 4rem;
-            text-align: center;
-            background: linear-gradient(135deg, rgba(236, 72, 153, 0.12) 0%, rgba(219, 39, 119, 0.08) 100%);
-            border-bottom: 1px solid var(--border-color);
-            overflow: hidden;
-        }
-
-        .hero-badge {
-            position: absolute;
-            top: 2rem;
-            right: 2rem;
-            background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%);
-            color: #0f0f23;
-            padding: 0.6rem 1.2rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            box-shadow: 0 8px 20px rgba(236, 72, 153, 0.3);
-        }
-
-        .article-header h1 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            margin-bottom: 1.5rem;
-            line-height: 1.1;
-            letter-spacing: -1px;
-            color: var(--text-primary);
-        }
-
-        .article-header h1 span {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .article-meta {
-            display: flex;
-            justify-content: center;
-            gap: 2.5rem;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-bottom: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .article-desc {
-            font-size: 1.15rem;
-            color: var(--text-secondary);
-            max-width: 750px;
-            margin: 0 auto;
-            line-height: 1.8;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 var(--spacing);
-            position: relative;
-            z-index: 1;
-        }
-
-        .article-wrapper {
-            display: grid;
-            grid-template-columns: 280px 1fr;
-            gap: 3rem;
-            margin: 3rem auto;
-        }
-
-        .toc {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 2rem 1.5rem;
-            backdrop-filter: blur(10px);
-            height: fit-content;
-            position: sticky;
-            top: 70px;
-        }
-
-        .toc h2 {
-            color: var(--text-primary);
-            margin-bottom: 1.5rem;
-            font-size: 0.95rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .toc ol {
-            list-style: none;
-            padding-left: 0;
-        }
-
-        .toc li {
-            margin-bottom: 0.9rem;
-            font-size: 0.9rem;
-        }
-
-        .toc li::before {
-            content: '';
-            display: inline-block;
-            width: 6px;
-            height: 6px;
-            background: var(--primary);
-            border-radius: 50%;
-            margin-right: 0.7rem;
-            opacity: 0.6;
-        }
-
-        .toc a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: all 0.3s ease;
-            font-weight: 500;
-        }
-
-        .toc a:hover {
-            color: var(--secondary);
-            padding-left: 0.5rem;
-        }
-
-        .article-content {
-            margin: 0;
-        }
-
-        .article-content section {
-            margin-bottom: 4rem;
-        }
-
-        .article-content h2 {
-            font-size: 2rem;
-            font-weight: 800;
-            color: var(--text-primary);
-            margin: 0 0 1.5rem 0;
-            position: relative;
-            padding-bottom: 1rem;
-            letter-spacing: -0.5px;
-        }
-
-        .article-content h2::before {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 40px;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
-            border-radius: 2px;
-        }
-
-        .article-content h3 {
-            font-size: 1.35rem;
-            color: var(--text-primary);
-            margin: 1.8rem 0 1rem;
-            font-weight: 700;
-        }
-
-        .article-content h4 {
-            font-size: 1.05rem;
-            color: var(--primary);
-            margin: 1.2rem 0 0.7rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .article-content p {
-            margin-bottom: 1.2rem;
-            color: var(--text-secondary);
-            line-height: 1.85;
-            font-size: 1rem;
-        }
-
-        .article-content ul,
-        .article-content ol {
-            margin-left: 2rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-content li {
-            margin-bottom: 0.9rem;
-            color: var(--text-secondary);
-            line-height: 1.7;
-        }
-
-        .article-content strong {
-            color: var(--primary-light);
-            font-weight: 700;
-        }
-
-        .highlight-box {
-            background: var(--card-bg);
-            border-left: 4px solid var(--primary);
-            padding: 1.8rem;
-            margin: 2rem 0;
-            border-radius: 12px;
-            backdrop-filter: blur(8px);
-            border: 1px solid var(--border-color);
-        }
-
-        .highlight-box p {
-            color: var(--text-primary);
-            margin-bottom: 0;
-            line-height: 1.7;
-        }
-
-        .brain-comparison {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-            margin: 2rem 0;
-        }
-
-        .brain-type {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 2rem;
-            backdrop-filter: blur(10px);
-            transition: all 0.3s ease;
-        }
-
-        .brain-type:hover {
-            border-color: rgba(236, 72, 153, 0.3);
-            background: rgba(236, 72, 153, 0.1);
-            transform: translateY(-6px);
-        }
-
-        .brain-type h3 {
-            color: var(--primary);
-            margin-top: 0;
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .brain-type ul {
-            margin: 1rem 1.5rem;
-        }
-
-        .brain-type li {
-            color: var(--text-secondary);
-            margin-bottom: 0.7rem;
-        }
-
-        .cta-section {
-            background: linear-gradient(135deg, rgba(236, 72, 153, 0.12) 0%, rgba(219, 39, 119, 0.08) 100%);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 3rem 2.5rem;
-            text-align: center;
-            margin: 4rem 0;
-            backdrop-filter: blur(10px);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .cta-button {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.8rem;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: #0f0f23;
-            padding: 1.1rem 3rem;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 1.05rem;
-            margin-top: 1.5rem;
-            transition: all 0.3s ease;
-            border: none;
-            cursor: pointer;
-            box-shadow: 0 12px 24px rgba(236, 72, 153, 0.3);
-            position: relative;
-            z-index: 1;
-        }
-
-        .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 18px 36px rgba(236, 72, 153, 0.4);
-        }
-
-        .related-posts {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin: 3rem 0;
-        }
-
-        .related-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 14px;
-            padding: 2rem;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            backdrop-filter: blur(8px);
-        }
-
-        .related-card:hover {
-            border-color: rgba(236, 72, 153, 0.3);
-            transform: translateY(-6px);
-            background: rgba(236, 72, 153, 0.1);
-            box-shadow: 0 16px 32px rgba(236, 72, 153, 0.12);
-        }
-
-        .related-card h3 {
-            color: var(--primary);
-            margin-top: 0;
-            margin-bottom: 0.8rem;
-            font-size: 1.2rem;
-            font-weight: 700;
-        }
-
-        .related-card p {
-            color: var(--text-secondary);
-            margin-bottom: 0;
-            line-height: 1.7;
-        }
-
-        .article-footer {
-            text-align: center;
-            padding: 3rem 0;
-            border-top: 1px solid var(--border-color);
-            margin-top: 4rem;
-            color: var(--text-secondary);
-        }
-
-        @media (max-width: 1024px) {
-            .article-wrapper {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-            .toc { display: none; }
-            .article-header h1 { font-size: 2.8rem; }
-            .brain-comparison { grid-template-columns: 1fr; }
-        }
-
-        @media (max-width: 768px) {
-            .hero-badge { position: static; display: inline-block; margin-bottom: 1.5rem; }
-            .article-header h1 { font-size: 2rem; }
-            .article-meta { gap: 1rem; font-size: 0.85rem; }
-        }
-
-
-        /* Indexing batch support */
-        .indexing-quick-rail {
-            margin: 0 0 3rem;
-        }
-
-        .indexing-quick-rail .quick-grid {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 1rem;
-            margin-top: 1rem;
-        }
-
-        .indexing-quick-rail .quick-card {
-            display: block;
-            min-height: 96px;
-            padding: 1rem;
-            background: var(--card-bg, rgba(255, 255, 255, 0.06));
-            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
-            border-radius: 8px;
-            text-decoration: none;
-            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-        }
-
-        .indexing-quick-rail .quick-card:hover {
-            transform: translateY(-2px);
-            border-color: var(--primary, #8ab4ff);
-            background: rgba(255, 255, 255, 0.08);
-            text-decoration: none;
-        }
-
-        .indexing-quick-rail .quick-card strong {
-            display: block;
-            color: var(--text-primary, #fff);
-            margin-bottom: 0.35rem;
-        }
-
-        .indexing-quick-rail .quick-card span {
-            display: block;
-            color: var(--text-secondary, #cbd5e1);
-            font-size: 0.92rem;
-            line-height: 1.45;
-        }
-
-        .indexing-auto-ad {
-            min-height: 120px;
-            margin: 2.5rem 0;
-            padding: 1rem;
-            border: 1px dashed var(--border-color, rgba(255, 255, 255, 0.18));
-            border-radius: 8px;
-        }
-
-        /* Indexing table overflow support */
-        .indexing-quick-rail,
-        .indexing-auto-ad,
-        .indexing-followup-section {
-            max-width: 100%;
-            overflow-wrap: anywhere;
-        }
-
-        table {
-            max-width: 100%;
-        }
-
-        .compare-table {
-            display: block;
-            max-width: 100%;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        /* Indexing body overflow guard */
-        html,
-        body {
-            max-width: 100%;
-            overflow-x: hidden;
-        }
-
-        main,
-        article,
-        section,
-        .container,
-        .content,
-        .article-content,
-        .blog-content {
-            max-width: 100%;
-        }
-
-        p,
-        li,
-        a,
-        h1,
-        h2,
-        h3,
-        h4,
-        td,
-        th {
-            overflow-wrap: anywhere;
-        }
-
-        .compare-table,
-        .comparison-table {
-            display: block;
-            max-width: 100%;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        /* Indexing spectrum overflow guard */
-        .spectrum-labels {
-            max-width: 100%;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .spectrum-label {
-            min-width: 0;
-            overflow-wrap: anywhere;
-        }
-
-        .indexing-followup-section {
-            margin: 2.5rem 0;
-            padding: 1.5rem;
-            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
-            border-radius: 8px;
-            background: var(--card-bg, rgba(255, 255, 255, 0.06));
-        }
-
-        .indexing-followup-section .related-links {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 0.75rem;
-            margin: 1rem 0 0;
-            padding: 0;
-            list-style: none;
-        }
-
-        .indexing-followup-section .related-links a {
-            display: block;
-            min-height: 44px;
-            padding: 0.8rem 0.9rem;
-            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
-            border-radius: 8px;
-            text-decoration: none;
-        }
-
-        @media (max-width: 760px) {
-            .indexing-quick-rail .quick-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .indexing-followup-section .related-links {
-                grid-template-columns: 1fr;
-            }
-        }
-
+*{margin:0;padding:0;box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}.container{max-width:760px;margin:0 auto;padding:32px 20px 60px}.breadcrumb{font-size:13px;margin-bottom:24px}h1{font-size:34px;font-weight:700;line-height:1.3;margin-bottom:16px}.meta{font-size:14px;margin-bottom:24px}h2{font-size:26px;font-weight:700;margin:48px 0 16px;line-height:1.35}h3{font-size:20px;font-weight:600;margin:28px 0 12px}p{margin-bottom:16px;font-size:16px}ul,ol{margin:0 0 20px 24px}li{margin-bottom:8px}p,li,a,h1,h2,h3,td,th{overflow-wrap:anywhere}.cta-box{border-radius:16px;padding:28px 24px;margin:32px 0;text-align:center}.cta-box h3{margin-top:0}.cta-btn{display:inline-block;padding:14px 32px;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px}footer{text-align:center;padding:32px 0;margin-top:40px}#main-content h1{text-wrap:balance}[role=status]:empty{display:none}@media(max-width:480px){h1{font-size:28px}.container{padding:20px 16px 40px}}
+.aq-table{overflow-x:auto;margin-bottom:16px}.aq-table table{width:100%;border-collapse:collapse}.aq-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}.aq-table :is(th,td){overflow-wrap:break-word;word-break:normal;hyphens:auto;hyphenate-limit-chars:12 5 5;hyphenate-character:'-'}.aq-table td:first-child{min-width:7em}@media(max-width:600px){.st thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.st :is(table,tbody,tr,td){display:block}.st tr{padding:12px 0;border-bottom:1px solid rgba(128,128,128,.35)}.st td{padding:2px 0!important;border:0!important}.st td:first-child{font-weight:700}.st td[data-l]::before{content:attr(data-l) ": ";font-size:.85em;color:#5c586a}}#aq fieldset{border:0;margin:0 0 8px;padding:0;min-width:0}#aq legend,.aq-top{font-weight:700}#aq legend{padding:0;margin:8px 0 12px;font-size:1.15em;line-height:1.45}#aq legend:focus,#aq-result h3:focus{outline:none}#aq label{display:flex;align-items:center;gap:12px;min-height:52px;margin:0 0 10px;padding:10px 14px;border:1px solid #8d7bb8;border-radius:14px;cursor:pointer}#aq label:hover,#aq label:has(:checked){background:rgba(91,63,168,.1);border-color:#5b3fa8}#aq input{flex:none;width:20px;height:20px;accent-color:#5b3fa8}
+.aq-card{margin:16px 0 28px;padding:18px;border:1px solid rgba(128,128,128,.35);border-radius:18px}.aq-top{display:flex;align-items:center;gap:12px}.aq-top progress{flex:1;height:8px;accent-color:#5b3fa8}.aq-btns,#aq-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}#aq-nav[hidden],#aq [hidden]{display:none}.aq-card button{min-height:44px;padding:8px 18px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}.aq-card button.aq-main,.aq-btns button:first-child{background:#5b3fa8;color:#fff}
+.aq-you{margin:0!important}#aq-result h3{margin:4px 0 12px;font-size:1.7em}.aq-bars{list-style:none!important;margin:16px 0!important;padding:0!important}.aq-bars li{display:grid;grid-template-columns:5.5em 1fr 3em;align-items:center;gap:10px;margin:0 0 8px}.aq-bars b{height:12px;border-radius:6px;background:rgba(128,128,128,.2);overflow:hidden}.aq-bars i{display:block;height:100%;background:#5b3fa8}.aq-bars li span:last-child{text-align:right;font-variant-numeric:tabular-nums}
     </style>
-
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Test de Tipo de Cerebro Lógico o Creativo","description":"Test de tipo de cerebro gratis. Descubre si tienes cerebro izquierdo (lógico) o cerebro derecho (creativo). Test cognitivo online, resultado instantáneo.","image":"https://dopabrain.com/portal/img/og/animal-personality.png","datePublished":"2026-02-10","dateModified":"2026-06-19","inLanguage":"es","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Blog ES","item":"https://dopabrain.com/portal/blog/es/"},{"@type":"ListItem","position":3,"name":"Test de Tipo de Cerebro Lógico o Creativo","item":"https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html"}]}]}</script>
-<link rel="stylesheet" href="/portal/css/blog-monetization.css">
-  <link rel="apple-touch-icon" href="/portal/icon-512.png">
-  <link rel="alternate" type="application/rss+xml" title="DopaBrain ES" href="https://dopabrain.com/portal/blog/es/feed.xml">
-  <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html">
-  <meta property="og:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Test de tipo de cerebro: ¿cómo piensas?","description":"10 preguntas para saber si piensas de forma lógica, creativa, práctica o empática. Gratis y sin registro. Y qué hay de cierto en el cerebro izquierdo y derecho.","image":"https://dopabrain.com/portal/img/og/animal-personality.png","datePublished":"2026-02-10","dateModified":"2026-12-25","inLanguage":"es","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://dopabrain.com/portal/blog/es/"},{"@type":"ListItem","position":3,"name":"Test de tipo de cerebro: ¿cómo piensas?","item":"https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html"}]}]}</script>
+    <link rel="stylesheet" href="/portal/css/blog-monetization.css">
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
 </head>
 <body>
-<a class="skip-link" href="#content">Saltar al contenido</a>
+    <a href="#main-content" class="skip-link">Saltar al contenido</a>
     <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=es" aria-label="Inicio DopaBrain"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/es/">Guías</a><a class="bm-d-nav-cta" href="/portal/es/">Herramientas ↗</a></nav></div></header>
-    <div class="progress-bar"></div>
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=es">DopaBrain</a> &rsaquo; <a href="/portal/blog/es/">Guías</a> &rsaquo; Test de tipo de cerebro</nav>
+        <article id="main-content">
+            <h1>Test de tipo de cerebro: ¿cómo piensas?</h1>
+            <div class="meta">Actualizado el 25 de diciembre de 2026 &bull; DopaBrain</div>
+<p>Diez situaciones de cada día para ver <strong>si tu forma de pensar favorita es lógica, creativa, práctica o empática</strong>. No hay respuestas correctas. El resultado sirve para conocerte y no mide tu cerebro.</p>
+<h2 id="test">Haz el test</h2>
+<div class="aq-card"><form id="aq"><div class="aq-top"><progress id="aq-bar" max="10" value="0" aria-label="Progreso del test"></progress><span id="aq-pos">1 / 10</span></div><fieldset><legend tabindex="-1">1. Tienes que montar un mueble. ¿Qué haces primero?</legend><label><input type="radio" name="q0" value="a"><span>Leer todas las instrucciones</span></label><label><input type="radio" name="q0" value="k"><span>Pensar qué otra cosa podría ser</span></label><label><input type="radio" name="q0" value="p"><span>Empezar y mirar cuando haga falta</span></label><label><input type="radio" name="q0" value="e"><span>Buscar a alguien para hacerlo juntos</span></label></fieldset><fieldset><legend tabindex="-1">2. En un museo</legend><label><input type="radio" name="q1" value="e"><span>miro qué le gusta a quien viene conmigo</span></label><label><input type="radio" name="q1" value="a"><span>leo los carteles</span></label><label><input type="radio" name="q1" value="k"><span>invento historias para los cuadros</span></label><label><input type="radio" name="q1" value="p"><span>busco lo que se puede tocar</span></label></fieldset><fieldset><legend tabindex="-1">3. Un amigo te cuenta un problema.</legend><label><input type="radio" name="q2" value="p"><span>Pregunto: «¿Qué hacemos?»</span></label><label><input type="radio" name="q2" value="e"><span>Primero solo escucho</span></label><label><input type="radio" name="q2" value="a"><span>Busco la causa</span></label><label><input type="radio" name="q2" value="k"><span>Se me ocurre algo raro que quizá funcione</span></label></fieldset><fieldset><legend tabindex="-1">4. ¿Cómo recuerdas un camino?</legend><label><input type="radio" name="q3" value="k"><span>Con imágenes: «la casa azul»</span></label><label><input type="radio" name="q3" value="p"><span>Lo hago una vez y ya está</span></label><label><input type="radio" name="q3" value="e"><span>Recuerdo con quién iba</span></label><label><input type="radio" name="q3" value="a"><span>Con el mapa</span></label></fieldset><fieldset><legend tabindex="-1">5. ¿Qué te apetece más?</legend><label><input type="radio" name="q4" value="a"><span>Un acertijo difícil</span></label><label><input type="radio" name="q4" value="k"><span>Una hoja en blanco</span></label><label><input type="radio" name="q4" value="p"><span>Arreglar algo</span></label><label><input type="radio" name="q4" value="e"><span>Preparar una fiesta para todos</span></label></fieldset><fieldset><legend tabindex="-1">6. Compras un regalo.</legend><label><input type="radio" name="q5" value="e"><span>Pienso mucho en esa persona</span></label><label><input type="radio" name="q5" value="a"><span>Comparo precios y opiniones</span></label><label><input type="radio" name="q5" value="k"><span>Lo hago yo o invento algo</span></label><label><input type="radio" name="q5" value="p"><span>Algo útil y listo</span></label></fieldset><fieldset><legend tabindex="-1">7. En una reunión, eres quien</legend><label><input type="radio" name="q6" value="p"><span>reparte las tareas</span></label><label><input type="radio" name="q6" value="e"><span>nota que alguien no ha hablado</span></label><label><input type="radio" name="q6" value="a"><span>pide los datos</span></label><label><input type="radio" name="q6" value="k"><span>dice «¿y si lo hacemos al revés?»</span></label></fieldset><fieldset><legend tabindex="-1">8. Un plan sale mal.</legend><label><input type="radio" name="q7" value="k"><span>A lo mejor así es más divertido</span></label><label><input type="radio" name="q7" value="p"><span>Paso al plan B</span></label><label><input type="radio" name="q7" value="e"><span>Miro si todos están bien</span></label><label><input type="radio" name="q7" value="a"><span>Quiero saber por qué</span></label></fieldset><fieldset><legend tabindex="-1">9. ¿Qué te molesta más?</legend><label><input type="radio" name="q8" value="a"><span>Que afirmen cosas sin razones</span></label><label><input type="radio" name="q8" value="k"><span>«Siempre se ha hecho así»</span></label><label><input type="radio" name="q8" value="p"><span>Hablar mucho y no hacer nada</span></label><label><input type="radio" name="q8" value="e"><span>Un tono frío</span></label></fieldset><fieldset><legend tabindex="-1">10. ¿Tu domingo perfecto?</legend><label><input type="radio" name="q9" value="e"><span>Una charla larga con mi gente</span></label><label><input type="radio" name="q9" value="a"><span>Un documental o un buen libro</span></label><label><input type="radio" name="q9" value="k"><span>Dibujar, música o soñar despierto</span></label><label><input type="radio" name="q9" value="p"><span>Cocina, plantas o bricolaje</span></label></fieldset><div id="aq-nav" hidden><button type="submit" class="aq-main">Siguiente</button><button type="button" id="aq-back">Atrás</button></div></form><div id="aq-result" hidden></div><p id="aq-status" role="status"></p></div>
+<script>
+(function(){
+  var C={"lang":"es","order":["a","k","p","e"],"a":{"a":{"n":"Lógico","d":"Quieres saber cómo funciona todo. Los datos y los pasos claros te dan seguridad. Tu fuerza: encuentras el fallo. Prueba hoy: decide algo pequeño sin comparar opciones."},"k":{"n":"Creativo","d":"Ves conexiones donde otros ven piezas sueltas. Tu fuerza: las ideas nuevas. Prueba hoy: apunta tu mejor idea y da solo el primer paso."},"p":{"n":"Práctico","d":"Aprendes haciendo y terminas lo que empiezas. Tu fuerza: contigo las cosas salen. Prueba hoy: antes de empezar, pregunta cuál es el objetivo."},"e":{"n":"Empático","d":"Notas cómo está cada uno, incluso cuando nadie lo dice. Tu fuerza: la gente confía en ti. Prueba hoy: di tu opinión antes de preguntar la de los demás."}},"and":" y ","colon":": ","you":"Tu forma de pensar favorita","tie":"Empate: cambias de una a otra según el momento.","tie3":"Hay empate: léelos todos y quédate con lo que encaje.","share":"Enviar mi resultado","again":"Repetir","msg":"Mi forma de pensar: {a}. ¿Y la tuya?","url":"https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html","copied":"Copiado. Pégalo en un chat.","fail":"No se ha podido copiar. Selecciona el texto.","pick":"Elige una respuesta."},f=document.getElementById('aq'),q=[].slice.call(f.querySelectorAll('fieldset')),i=0,n=q.length,
+  bar=document.getElementById('aq-bar'),pos=document.getElementById('aq-pos'),back=document.getElementById('aq-back'),r=document.getElementById('aq-result'),st=document.getElementById('aq-status'),started=false,msg='';
+  function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:C.lang},p||{}))}
+  function show(k,focus){i=k;q.forEach(function(x,j){x.hidden=j!==k});pos.textContent=(k+1)+' / '+n;bar.value=k;back.hidden=k===0;if(focus)q[k].querySelector('legend').focus()}
+  function el(t,x,c){var e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e}
+  function finish(){
+    var s={};C.order.forEach(function(a){s[a]=0});
+    q.forEach(function(x){s[x.querySelector('input:checked').value]++});
+    var o=C.order.slice().sort(function(a,b){return s[b]-s[a]}),top=o.filter(function(a){return s[a]===s[o[0]]}),key=top[0];
+    var names=top.map(function(a){return C.a[a].n}).join('|').replace(/\|(?=[^|]*$)/,C.and).replace(/\|/g,', ');
+    r.textContent='';r.appendChild(el('p',C.you,'aq-you'));var h=el('h3',names);h.tabIndex=-1;r.appendChild(h);
+    top.forEach(function(a){r.appendChild(el('p',(top.length>1?C.a[a].n+C.colon:'')+C.a[a].d))});
+    if(top.length>1)r.appendChild(el('p',top.length>2?C.tie3:C.tie));
+    var ul=el('ul','','aq-bars');o.forEach(function(a){var li=el('li'),p=Math.round(s[a]*100/n);li.appendChild(el('span',C.a[a].n));var m=el('i');m.style.width=p+'%';var w=el('b');w.appendChild(m);li.appendChild(w);li.appendChild(el('span',p+'%'));ul.appendChild(li)});r.appendChild(ul);
+    var d=el('div','','aq-btns'),sh=el('button',C.share),ag=el('button',C.again);sh.type=ag.type='button';d.appendChild(sh);d.appendChild(ag);r.appendChild(d);
+    msg=C.msg.replace('{a}',names);
+    sh.onclick=function(){track('brain_type_quiz_share');if(navigator.share){navigator.share({text:msg,url:C.url}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+C.url).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
+    ag.onclick=function(){f.reset();f.hidden=false;r.hidden=true;st.textContent='';show(0,true)};
+    f.hidden=true;r.hidden=false;h.focus();track('brain_type_quiz_complete');
+  }
+  f.addEventListener('click',function(ev){var x=ev.target;if(x.name&&x.type==='radio'&&ev.detail>0)next()});
+  f.addEventListener('change',function(){if(!started){started=true;track('brain_type_quiz_start')}});
+  function next(){if(!q[i].querySelector('input:checked')){st.textContent=C.pick;return}st.textContent='';if(i<n-1)show(i+1,true);else finish()}
+  f.addEventListener('submit',function(ev){ev.preventDefault();next()});
+  back.addEventListener('click',function(){st.textContent='';show(i-1,true)});
+  document.getElementById('aq-nav').hidden=false;show(0);
+})();
+</script>
+<div class="rn" hidden data-toc-after data-result="#aq-result" data-name="Mi forma de pensar" data-file="tipo-cerebro" data-next="/iq-test/?lang=es&amp;start=1&amp;source=es_cerebro_quiz" data-next-title="¿Te gustan los retos?" data-next-desc="Patrones y números, sin presión"></div>
+<h2 id="hemisferios">Cerebro izquierdo o derecho: ¿qué hay de cierto?</h2>
+<p>Algunas funciones sí se apoyan más en un lado, como parte del lenguaje. Lo que no se ha podido demostrar es que haya personas «de izquierda», lógicas, y personas «de derecha», creativas. Un equipo estudió imágenes del cerebro de <strong>1.011 personas</strong> de 7 a 29 años y los datos no encajaron con la idea de que en unas personas domine todo el lado izquierdo y en otras todo el derecho.</p>
+<p>Por eso aquí hablamos de formas de pensar y no de mitades del cerebro.</p>
+<h2 id="formas">Las cuatro formas de pensar</h2>
+<div class="aq-table"><table><thead><tr><th scope="col">Forma</th><th scope="col">Se te da bien</th><th scope="col">Una frase para ti</th></tr></thead><tbody><tr><td>Lógica</td><td>Encontrar fallos, planificar</td><td>«Con esto ya puedo empezar»</td></tr><tr><td>Creativa</td><td>Buscar otros caminos</td><td>«Voy a terminar esta idea»</td></tr><tr><td>Práctica</td><td>Hacer y arreglar</td><td>«¿Cuál es el objetivo?»</td></tr><tr><td>Empática</td><td>Escuchar y mediar</td><td>«A mí me gustaría esto»</td></tr></tbody></table></div>
+<h2 id="aprender">Cuatro maneras de estudiar lo mismo</h2>
+<ul><li><strong>Lógica:</strong> resume la regla en una frase.</li><li><strong>Creativa:</strong> dibuja el tema en una hoja.</li><li><strong>Práctica:</strong> haz un ejercicio enseguida.</li><li><strong>Empática:</strong> explícaselo a alguien.</li></ul>
+<p>Prueba las cuatro. Explicar algo o ponerte preguntas ayuda sea cual sea tu resultado.</p>
+<div class="cta-box"><h3>¿Ves los patrones?</h3><p>Un test corto de lógica para poner la cabeza en marcha.</p><a href="/iq-test/?lang=es&amp;start=1&amp;source=es_cerebro" class="cta-btn" data-target-slug="iq-test">Hacer el test de lógica</a></div>
+<h2 id="juntos">Hazlo con alguien</h2>
+<p>Responde primero como crees que contestaría la otra persona. Después cambiad. Donde falles hay una buena conversación: a menudo nadie lo hace mal, solo empezáis por sitios distintos.</p>
+<h2 id="faq">Preguntas frecuentes</h2>
+<h3>¿Es un test de inteligencia?</h3><p>No. Pregunta por tus preferencias, no por lo que sabes hacer.</p>
+<h3>¿Se puede cambiar?</h3><p>Puedes practicar otras formas de pensar. Si siempre planificas, improvisa un poco, y al revés.</p>
+<h3>¿Sirve para elegir carrera?</h3><p>No. Diez preguntas no bastan. En cualquier profesión hay gente de los cuatro tipos.</p>
+<h3>¿Se guardan mis respuestas?</h3><p>No, se quedan en tu dispositivo. Solo contamos cuántas veces se termina el test.</p>
+<h2 id="fuente">Fuente</h2>
+<ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/23967180/" target="_blank" rel="noopener">Nielsen y otros, 2013: la teoría de los hemisferios a prueba con 1.011 personas (en inglés)</a></li></ul>
 
-    <div class="header-nav">
-        <a href="/portal/?lang=es">← Volver a DopaBrain</a>
-        <span style="color: var(--text-secondary);">Test Tipo de Cerebro</span>
+<section class="db-next" aria-label="Prueba esto ahora"><h2>Prueba esto ahora</h2><ul class="db-next-apps"><li><a href="/brain-type/?lang=es"><strong>Test de Tipo de Cerebro</strong><span>¿Cuál es tu tipo de cerebro?</span></a></li><li><a href="/color-personality/?lang=es"><strong>Test de Color de Personalidad</strong><span>Descubre tu color de personalidad</span></a></li><li><a href="/iq-test/?lang=es"><strong>Prueba de IQ Rápida</strong><span>10 puzles de estilo CI, por diversión</span></a></li></ul><h3>Guías relacionadas</h3><ul class="db-next-posts"><li><a href="/portal/blog/es/personality-tests.html">10 tests de personalidad gratis: ¿cuál es para ti?</a></li><li><a href="/portal/blog/es/test-animal-espiritual-guia.html">¿Qué animal eres? Test de 9 preguntas y 12 significados</a></li><li><a href="/portal/blog/es/test-posicion-kpop-guia.html">Test de Posición K-pop: ¿Cuál sería tu rol en un grupo de K-pop?</a></li></ul></section>
+
+        </article>
     </div>
-
-    <div class="hero-section">
-        <div class="hero-badge">TEST PSICOLÓGICO</div>
-        <div class="container">
-            <header class="article-header">
-                <h1>Test de Tipo de <span>Cerebro Lógico o Creativo</span></h1>
-                <div class="article-meta">
-                    <span>📅 10 de Febrero, 2026</span>
-                    <span>👤 DopaBrain</span>
-                    <span>⏱️ Lectura ~13 min</span>
-                </div>
-                <p class="article-desc">
-                    Descubre tu tipo de cerebro con este test psicológico gratis basado en neurociencia. ¿Eres cerebro izquierdo (lógico y analítico) o cerebro derecho (creativo e imaginativo)? Responde 10 preguntas y obtén tu resultado instantáneo.
-                </p>
-            </header>
-        </div>
-    </div>
-
-    <div class="container">
-        <div class="article-wrapper">
-            <nav class="toc">
-                <h2>📑 Contenidos</h2>
-                <ol>
-                    <li><a href="#science">Ciencia del Cerebro</a></li>
-                    <li><a href="#left-brain">Cerebro Izquierdo</a></li>
-                    <li><a href="#right-brain">Cerebro Derecho</a></li>
-                    <li><a href="#test">El Test Explicado</a></li>
-                    <li><a href="#interpretacion">Interpretación Resultados</a></li>
-                    <li><a href="#carreras">Carreras Ideales</a></li>
-                </ol>
-            </nav>
-
-            <main id="content" class="article-content">
-                <section class="indexing-quick-rail" aria-labelledby="indexing-quick-rail-title">
-                    <h2 id="indexing-quick-rail-title">Tests y herramientas recomendadas</h2>
-                    <div class="quick-grid">
-                        <a class="quick-card" href="/animal-personality/?lang=es" data-content-surface="quick_rail" data-target-slug="animal-personality"><strong>Test de Personalidad Animal</strong><span>Encuentra tu animal interior</span></a>
-                        <a class="quick-card" href="/future-self/?lang=es" data-content-surface="quick_rail" data-target-slug="future-self"><strong>10 Años en el Futuro</strong><span>Descubre tu yo futuro</span></a>
-                        <a class="quick-card" href="/hsp-test/?lang=es" data-content-surface="quick_rail" data-target-slug="hsp-test"><strong>Test de Sensibilidad HSP</strong><span>¿Eres altamente sensible?</span></a>
-                        <a class="quick-card" href="/attachment-style/?lang=es" data-content-surface="quick_rail" data-target-slug="attachment-style"><strong>Estilo de Apego</strong><span>Test de estilo de apego</span></a>
-                    </div>
-                </section>
-
-                <section id="science">
-                    <h2>Neurociencia: Dominancia Cerebral</h2>
-                    <p>
-                        Durante décadas, los neurocientíficos han estudiado cómo diferentes áreas del cerebro controlan diferentes funciones. <strong>La teoría de la dominancia cerebral sugiere que la mayoría de las personas tienen un hemisferio dominante que influye en su forma de pensar y procesar información</strong>.
-                    </p>
-
-                    <h3>¿Qué Significa Dominancia Cerebral?</h3>
-                    <p>
-                        No significa que el otro lado sea menos importante. Significa que tienes preferencias naturales en cómo procesas información. Un cerebro izquierdo dominante tiende al análisis lógico. Un cerebro derecho dominante tiende a la intuición creativa.
-                    </p>
-
-                    <p>
-                        Aunque todos usamos ambos hemisferios constantemente, tu tipo de cerebro dominante influye en:
-                    </p>
-                    <ul>
-                        <li><strong>Tu carrera ideal:</strong> Programadores suelen ser cerebro izquierdo, artistas suelen ser cerebro derecho</li>
-                        <li><strong>Tu forma de aprender:</strong> Lógico vs visual, secuencial vs holístico</li>
-                        <li><strong>Tu estilo de comunicación:</strong> Datos y hechos vs narrativa e emoción</li>
-                        <li><strong>Tu resolución de problemas:</strong> Análisis sistemático vs pensamiento divergente</li>
-                    </ul>
-
-                    <div class="highlight-box">
-                        <p>🧠 <strong>Dato Científico:</strong> La investigación moderna sugiere que la dominancia cerebral es más un espectro que categorías fijas. La mayoría de las personas no son 100% izquierda o derecha, sino que existe un balance.</p>
-                    </div>
-                </section>
-
-                <section id="left-brain">
-                    <h2>Cerebro Izquierdo: El Lado Lógico</h2>
-
-                    <div class="brain-comparison">
-                        <div class="brain-type">
-                            <h3>🔢 Características</h3>
-                            <ul>
-                                <li>Pensamiento analítico y lógico</li>
-                                <li>Excelente con números y ecuaciones</li>
-                                <li>Procesamiento paso a paso</li>
-                                <li>Atención al detalle</li>
-                                <li>Planeación y organización</li>
-                                <li>Comunicación clara y directa</li>
-                                <li>Resolución sistemática de problemas</li>
-                            </ul>
-                        </div>
-
-                        <div class="brain-type">
-                            <h3>💼 Fortalezas en Trabajo</h3>
-                            <ul>
-                                <li>Análisis de datos complejos</li>
-                                <li>Programación y matemáticas</li>
-                                <li>Investigación científica</li>
-                                <li>Planificación estratégica</li>
-                                <li>Contabilidad y finanzas</li>
-                                <li>Gestión de proyectos</li>
-                                <li>Toma de decisiones racional</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <h3>¿Eres Cerebro Izquierdo?</h3>
-                    <p>
-                        Si te encuentras pensando en términos de lógica, amas resolver problemas matemáticos, prefieres datos sobre emoción, y disfrutas planificación detallada, probablemente tengas dominancia de cerebro izquierdo. Los cerebros izquierdos son naturales científicos, ingenieros, contadores y analistas.
-                    </p>
-                </section>
-
-                <section id="right-brain">
-                    <h2>Cerebro Derecho: El Lado Creativo</h2>
-
-                    <div class="brain-comparison">
-                        <div class="brain-type">
-                            <h3>🎨 Características</h3>
-                            <ul>
-                                <li>Pensamiento creativo e imaginativo</li>
-                                <li>Excelente con arte y música</li>
-                                <li>Perspectiva holística</li>
-                                <li>Intuición emocional fuerte</li>
-                                <li>Pensamiento divergente</li>
-                                <li>Sensibilidad estética</li>
-                                <li>Empatía y conexión interpersonal</li>
-                            </ul>
-                        </div>
-
-                        <div class="brain-type">
-                            <h3>🌟 Fortalezas en Trabajo</h3>
-                            <ul>
-                                <li>Diseño creativo y visual</li>
-                                <li>Escritura y narrativa</li>
-                                <li>Artes plásticas y música</li>
-                                <li>Marketing y publicidad</li>
-                                <li>Relaciones públicas</li>
-                                <li>Enseñanza y mentoring</li>
-                                <li>Negociación empática</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <h3>¿Eres Cerebro Derecho?</h3>
-                    <p>
-                        Si te encuentras soñando despierto, amando arte y música, confiando en tus instintos, y disfrutando expresión creativa, probablemente tengas dominancia de cerebro derecho. Los cerebros derechos son artistas naturales, diseñadores, músicos y emprendedores innovadores.
-                    </p>
-                </section>
-
-                <section id="test">
-                    <h2>Cómo Funciona el Test de Tipo de Cerebro</h2>
-
-                    <h3>Metodología del Test</h3>
-                    <p>
-                        Nuestro test de tipo de cerebro consiste en 10 preguntas que evalúan tu forma natural de pensar y procesar información. Las preguntas están diseñadas para:
-                    </p>
-                    <ul>
-                        <li><strong>Evaluar preferencias lógicas:</strong> ¿Prefieres datos o intuición?</li>
-                        <li><strong>Medir creatividad:</strong> ¿Generalmente piensas "fuera de la caja"?</li>
-                        <li><strong>Analizar estilo de comunicación:</strong> ¿Eres directo o narrativo?</li>
-                        <li><strong>Determinar resolución de problemas:</strong> ¿Sistemático u orgánico?</li>
-                    </ul>
-
-                    <h3>Cómo Interpretar Tu Puntuación</h3>
-                    <p>
-                        Después de completar el test, recibirás una puntuación en una escala de 0-100:
-                    </p>
-                    <ul>
-                        <li><strong>0-30:</strong> Fuertemente cerebro izquierdo (muy lógico)</li>
-                        <li><strong>31-45:</strong> Levemente cerebro izquierdo (lógico con algo de creatividad)</li>
-                        <li><strong>46-54:</strong> Equilibrado (ambos hemisferios desarrollados)</li>
-                        <li><strong>55-69:</strong> Levemente cerebro derecho (creativo con lógica)</li>
-                        <li><strong>70-100:</strong> Fuertemente cerebro derecho (muy creativo)</li>
-                    </ul>
-
-                    <div class="highlight-box">
-                        <p>💡 <strong>Nota Importante:</strong> Este test es psicométrico pero no diagnóstico. Es una herramienta de autoconocimiento, no prueba científica rigurosa. La dominancia cerebral existe en un espectro continuo.</p>
-                    </div>
-                </section>
-
-                <section id="interpretacion">
-                    <h2>Interpretación Profunda de Resultados</h2>
-
-                    <h3>Si Eres Fuertemente Izquierdo (0-30)</h3>
-                    <p>
-                        Tienes un pensamiento extraordinariamente lógico. Tu fortaleza es el análisis profundo, resolución de problemas complejos, y trabajo con datos. Desafío: recuerda incluir empatía en tus interacciones. Oportunidad: considera desarrollar pequeñas habilidades creativas—mejora tus habilidades de presentación y comunicación.
-                    </p>
-
-                    <h3>Si Eres Levemente Izquierdo (31-45)</h3>
-                    <p>
-                        Tienes una base sólida lógica con algo de creatividad. Eres versátil—puedes hacer análisis riguroso pero también pensar creativamente. Esta combinación es extraordinariamente valiosa en liderazgo, gestión de proyectos, y emprendimiento.
-                    </p>
-
-                    <h3>Si Eres Equilibrado (46-54)</h3>
-                    <p>
-                        Eres una persona completa cognitivamente. Tienes acceso a pensamiento lógico y creativo en partes iguales. Desafío: a veces equilibrio significa no ser excepcional en un área. Oportunidad: eres excelente en roles que requieren ambas habilidades—dirección creativa, diseño UX, innovación.
-                    </p>
-
-                    <h3>Si Eres Levemente Derecho (55-69)</h3>
-                    <p>
-                        Tu pensamiento es principalmente creativo con base lógica. Eres innovador natural pero con pies en tierra. Desafío: a veces evitas números, mejora tus habilidades analíticas. Oportunidad: tu creatividad + lógica es poderosa en negocio, marketing, y diseño estratégico.
-                    </p>
-
-                    <h3>Si Eres Fuertemente Derecho (70-100)</h3>
-                    <p>
-                        Eres extraordinariamente creativo e intuitivo. Tu fortaleza es innovación, expresión artística, y pensamiento imaginativo. Desafío: desarrolla habilidades lógicas para implementar tus ideas brillantes. Oportunidad: el mundo necesita mentes creativas—el limitante nunca es creatividad sino ejecución.
-                    </p>
-                </section>
-
-                <section id="carreras">
-                    <h2>Carreras Ideales por Tipo de Cerebro</h2>
-
-                    <h3>Para Cerebro Izquierdo</h3>
-                    <ul>
-                        <li>Ingeniero de software / Programador</li>
-                        <li>Contador / Auditor</li>
-                        <li>Analista de datos</li>
-                        <li>Científico investigador</li>
-                        <li>Abogado / Juez</li>
-                        <li>Cirujano / Médico especialista</li>
-                        <li>Gestor de proyectos</li>
-                        <li>Economista</li>
-                    </ul>
-
-                    <h3>Para Cerebro Derecho</h3>
-                    <ul>
-                        <li>Artista plástico / Escultor</li>
-                        <li>Músico / Compositor</li>
-                        <li>Diseñador gráfico / UX</li>
-                        <li>Escritor / Novelista</li>
-                        <li>Cineasta / Productor audiovisual</li>
-                        <li>Consultor creativo / Publicista</li>
-                        <li>Terapeuta emocional</li>
-                        <li>Emprendedor innovador</li>
-                    </ul>
-
-                    <h3>Para Cerebro Equilibrado</h3>
-                    <ul>
-                        <li>Director ejecutivo / CEO</li>
-                        <li>Emprendedor tech</li>
-                        <li>Consultor de negocio</li>
-                        <li>Diseñador de producto</li>
-                        <li>Director de marketing</li>
-                        <li>Profesor universitario</li>
-                        <li>Innovador en startups</li>
-                    </ul>
-                </section>
-
-<div class="cta-section">
-                    <h2>Realiza Tu Test Ahora</h2>
-                    <p>Responde 10 preguntas simples y descubre tu tipo de cerebro en menos de 5 minutos. Completamente gratis, sin registro necesario.</p>
-                    <a href="/brain-type/?lang=es" class="cta-button">🧠 Hacer Test de Tipo de Cerebro</a>
-                </div>
-
-                
-            </main>
-        </div>
-    </div>
-
-    <section class="db-next" aria-label="Prueba esto ahora"><h2>Prueba esto ahora</h2><ul class="db-next-apps"><li><a href="/brain-type/?lang=es"><strong>Test de Tipo de Cerebro</strong><span>¿Cuál es tu tipo de cerebro?</span></a></li><li><a href="/color-personality/?lang=es"><strong>Test de Color de Personalidad</strong><span>Descubre tu color de personalidad</span></a></li><li><a href="/iq-test/?lang=es"><strong>Prueba de IQ Rápida</strong><span>10 puzles de estilo CI, por diversión</span></a></li></ul><h3>Guías relacionadas</h3><ul class="db-next-posts"><li><a href="/portal/blog/es/personality-tests.html">10 tests de personalidad gratis: ¿cuál es para ti?</a></li><li><a href="/portal/blog/es/test-animal-espiritual-guia.html">¿Qué animal eres? Test de 9 preguntas y 12 significados</a></li><li><a href="/portal/blog/es/test-posicion-kpop-guia.html">Test de Posición K-pop: ¿Cuál sería tu rol en un grupo de K-pop?</a></li></ul></section>
-<footer class="article-footer">
-        <p>El test de tipo de cerebro es una herramienta de autoconocimiento basada en neurociencia.</p>
-        <p>Comprende tu forma natural de pensar y elige carreras que alineen con tu potencial.</p>
-        <p>Copyright © 2026 DopaBrain. Todos los derechos reservados.</p>
+    <footer class="article-footer">
+        <p>&copy; 2026 <a href="/?lang=es">DopaBrain</a></p>
+        <p><a href="/portal/blog/es/">Más guías</a> &middot; <a href="/portal/privacy-policy.html">Política de privacidad</a></p>
     </footer>
-
-    <script>
-        window.addEventListener('scroll', function() {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.querySelector('.progress-bar').style.width = scrolled + '%';
-        });
-
-        document.querySelectorAll('.toc a').forEach(link => {
-            link.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href').substring(1);
-                const targetElement = document.getElementById(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
-
-        document.querySelectorAll('.cta-button, .related-card').forEach(element => {
-            element.addEventListener('click', function() {
-                if (window.gtag) {
-                    gtag('event', 'click', {
-                        'event_category': 'engagement',
-                        'event_label': this.textContent,
-                        'value': 1
-                    });
-                }
-            });
-        });
-    </script>
-
     <script>
         (function indexingContentTelemetry() {
             function track(name, params) {
                 if (typeof gtag !== 'function') return;
-                gtag('event', name, Object.assign({
-                    event_category: 'content',
-                    page_path: location.pathname,
-                    content_locale: "es",
-                    content_id: "test-tipo-cerebro.html"
-                }, params || {}));
+                gtag('event', name, Object.assign({ event_category: 'content', page_path: location.pathname, content_locale: 'es', content_id: 'test-tipo-cerebro.html' }, params || {}));
             }
-
-            function emitInitialContentEvents() {
-                track('content_view');
-            }
-
-            if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', emitInitialContentEvents, { once: true });
-            } else {
-                emitInitialContentEvents();
-            }
-
-            document.addEventListener('click', function(event) {
-                var target = event.target && event.target.closest ? event.target.closest('a,button') : null;
-                if (!target) return;
-                if (target.closest('.quick-card')) {
-                    track('content_test_click', { link_url: target.href || '', target_slug: target.getAttribute('data-target-slug') || '' });
-                } else if (target.closest('.cta-section') || target.closest('.cta-box') || target.closest('.test-cta') || target.classList.contains('cta-btn') || target.classList.contains('cta-button') || target.classList.contains('game-link') || target.getAttribute('data-content-surface') === 'cta') {
-                    track('content_cta_click', { link_url: target.href || '' });
-                } else if (target.closest('.related-posts') || target.closest('.related-links') || target.classList.contains('related-link') || target.classList.contains('related-card') || target.closest('.related-card')) {
-                    track('content_related_click', { link_url: target.href || '' });
-                } else if (target.closest('.toc')) {
-                    track('content_toc_click', { target: target.getAttribute('href') || '' });
-                }
+            track('content_view');
+            document.addEventListener('click', function (event) {
+                var a = event.target.closest && event.target.closest('a');
+                if (a && (a.classList.contains('cta-btn') || a.getAttribute('data-content-surface') === 'cta')) track('content_cta_click', { link_url: a.href, target_slug: a.getAttribute('data-target-slug') || '' });
             }, true);
         })();
     </script>
-
     <script src="/portal/js/cross-promo.js" defer></script>
-<script src="/portal/js/blog-monetization.js" defer></script>
+    <div class="revenue-sticky-cta-wrap" data-bm-sticky="1">
+        <a class="revenue-sticky-cta" href="/iq-test/?lang=es&amp;start=1&amp;source=es_cerebro_sticky" data-content-surface="cta" data-target-slug="iq-test" aria-label="¿Te gustan los retos?">
+            <div class="revenue-sticky-copy">
+                <strong>¿Te gustan los retos?</strong>
+                <span>Test de lógica gratis</span>
+            </div>
+            <span class="sticky-cta-action">Empezar →</span>
+        </a>
+        <button type="button" class="revenue-sticky-dismiss" aria-label="Cerrar barra">&times;</button>
+    </div>
+    <script src="/portal/js/result-next.js" defer></script>
+    <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>
