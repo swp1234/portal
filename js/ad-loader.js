@@ -104,7 +104,9 @@
                         if (u.searchParams.has('lang')) return;
                         if (/^\/portal\/blog\/(ko|en|ja|zh|es|pt|de|fr|ru|hi|id|tr)\//i.test(u.pathname)) return;
                         if (/\.(png|jpg|jpeg|webp|svg|pdf|xml|json|css|js|ico|zip)$/i.test(u.pathname)) return;
-                        u.searchParams.set('lang', lang);
+                        // A link in a language menu keeps its own language. The visitor's one sent them straight back.
+                        var own = (a.getAttribute('hreflang') || '').toLowerCase().slice(0, 2);
+                        u.searchParams.set('lang', VALID_LANGS.test(own) ? own : lang);
                         a.setAttribute('href', u.pathname + u.search + u.hash);
                     } catch (e) {}
                 }
