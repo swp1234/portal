@@ -289,14 +289,17 @@
 
     var slug = String(opts.slug || 'dopabrain-tool').replace(/[^a-z0-9-_]/gi, '-').toLowerCase();
     var filename = slug + '-story-card.png';
-    var dataUrl = canvas.toDataURL('image/png');
+    // Pages that load save-share.js show the picture where the browser inside another app cannot download it.
+    var shown = !!global.SaveShare && global.SaveShare.inApp && !global.SaveShare.download(global.SaveShare.png(canvas), filename);
 
     var link = document.createElement('a');
     link.download = filename;
-    link.href = dataUrl;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    if (!shown) {
+      link.href = canvas.toDataURL('image/png');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
 
     if (typeof global.gtag === 'function') {
       try {
@@ -307,7 +310,7 @@
         });
       } catch (e) {}
     }
-    return true;
+    return !shown; // true only when a file was saved, because pages then say so
   }
 
   var BTN_LABELS = {

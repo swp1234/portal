@@ -17,14 +17,16 @@
     ru: ['Нажмите на картинку и удерживайте, чтобы сохранить. Если не получится, сделайте снимок экрана.', 'Нажмите на текст и удерживайте, чтобы скопировать.', 'В этом приложении печать не работает. Сохраните картинку и распечатайте её.', 'В этом приложении печать не работает. Откройте этот адрес в Chrome или Safari.', 'Закрыть', 'Картинка для сохранения'],
     hi: ['सहेजने के लिए तस्वीर को देर तक दबाएँ। न हो तो स्क्रीनशॉट लें।', 'कॉपी करने के लिए टेक्स्ट को देर तक दबाएँ।', 'इस ऐप के अंदर प्रिंट नहीं होता। तस्वीर सहेजकर प्रिंट करें।', 'इस ऐप के अंदर प्रिंट नहीं होता। यह पता Chrome या Safari में खोलें।', 'बंद करें', 'सहेजने की तस्वीर']
   };
-  var t = T[(document.documentElement.lang || 'en').slice(0, 2)] || T.en;
   var ua = navigator.userAgent;
   var inApp = /KAKAOTALK|NAVER\(inapp|DaumApps|Instagram|FBAN|FBAV|FB_IAB|MicroMessenger|\bQQ\/|Weibo|\bLine\/|BytedanceWebview|musical_ly|TikTok|Snapchat|\[Pinterest|; wv\)/i.test(ua) ||
     (/iPhone|iPad|iPod/.test(ua) && !/Safari\//.test(ua) && !navigator.standalone);
 
+  // The language can change without a new page. n is a place in the lists above.
+  function say(n) { return (T[(document.documentElement.lang || 'en').slice(0, 2)] || T.en)[n]; }
+
   function sheet(message, body) {
     var d = document.createElement('dialog'); var p = document.createElement('p'); var b = document.createElement('button'); var before = document.activeElement;
-    d.className = 'ss-sheet'; p.textContent = message; b.type = 'button'; b.textContent = t[4];
+    d.className = 'ss-sheet'; p.textContent = message; b.type = 'button'; b.textContent = say(4);
     p.id = 'ss-say'; d.setAttribute('aria-labelledby', 'ss-say');
     d.style.cssText = 'position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(92vw,480px);height:fit-content;max-height:92vh;overflow:auto;padding:16px;border:0;border-radius:20px;background:#fff;color:#1f1b2e;text-align:center;z-index:99999;box-shadow:0 0 0 100vmax rgba(31,27,46,.6)';
     p.style.cssText = 'margin:0 0 12px;font-size:17px;line-height:1.5;font-weight:700;color:#1f1b2e';
@@ -38,7 +40,7 @@
   function picture(blob, message) {
     var r = new FileReader();
     r.onload = function () {
-      var i = new Image(); i.src = r.result; i.alt = t[5];
+      var i = new Image(); i.src = r.result; i.alt = say(5);
       i.style.cssText = 'display:block;max-width:100%;max-height:62vh;margin:0 auto;border:1px solid #dbdad2;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto';
       sheet(message, i);
     };
@@ -59,12 +61,12 @@
       document.body.appendChild(a); a.focus({ preventScroll: true }); a.setSelectionRange(0, text.length);
       try { done = document.execCommand('copy'); } catch (e) { done = false; }
       a.remove();
-      if (!done) words(text, t[1]);
+      if (!done) words(text, say(1));
       return done;
     });
   }
   function download(blob, name) {
-    if (inApp && /^image\//.test(blob.type)) { picture(blob, t[0]); return false; }
+    if (inApp && /^image\//.test(blob.type)) { picture(blob, say(0)); return false; }
     var a = document.createElement('a'); var u = URL.createObjectURL(blob);
     a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(u); }, 10000);
@@ -81,15 +83,16 @@
     inApp: inApp,
     copy: copy,
     download: download, // false: the picture was shown instead of downloaded
-    share: function (text, url, copied) {
-      function byCopy() { copy(text + ' ' + url).then(function (ok) { if (ok) copied(); }); }
+    // title: only for the share menu. words: what to copy when it is not text and address.
+    share: function (text, url, copied, title, words) {
+      function byCopy() { copy(words || text + ' ' + url).then(function (ok) { if (ok) copied(); }); }
       if (!navigator.share) { byCopy(); return; }
-      try { navigator.share({ text: text, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') byCopy(); }); } catch (e) { byCopy(); }
+      try { navigator.share(title ? { title: title, text: text, url: url } : { text: text, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') byCopy(); }); } catch (e) { byCopy(); }
     },
     // draw: makes a canvas of the page, or is left out when there is only an empty form to print.
     print: function (draw) {
       if (!inApp) { window.print(); return; }
-      if (draw) picture(png(draw()), t[2]); else words(location.origin + location.pathname, t[3]);
+      if (draw) picture(png(draw()), say(2)); else words(location.origin + location.pathname, say(3));
     }
   };
 })();

@@ -843,21 +843,17 @@
     });
     document.getElementById('copyBtn').addEventListener('click', function () {
       var txt = document.getElementById('scriptOut').textContent;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(function () { showToast(t('copied')); }).catch(function () {});
-      }
+      SaveShare.copy(txt).then(function (ok) { if (ok) showToast(t('copied')); });
     });
     document.getElementById('shareBtn').addEventListener('click', function () {
       var shareUrl = "https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html" + (state.lang === 'en' ? '' : '?lang=' + state.lang);
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(shareUrl).then(function () { showToast(t('shared')); }).catch(function () {});
-      }
+      SaveShare.copy(shareUrl).then(function (ok) { if (ok) showToast(t('shared')); });
     });
     document.getElementById('storyCardBtn').addEventListener('click', function () {
       if (!window.DopaBrainStoryCard) return;
       var res = compute();
       var tObj = pickTier(res.tier);
-      window.DopaBrainStoryCard.downloadStoryCard({
+      var ok = window.DopaBrainStoryCard.downloadStoryCard({
         slug: "racing-mind-bedtime-worry-shelf",
         filename: "dopabrain-racing-mind-bedtime-worry-shelf-card.png",
         badge: t('kicker'),
@@ -871,7 +867,7 @@
         accent: "#8b5cf6",
         accent2: "#6366f1"
       });
-      showToast(t('savedCard'));
+      if (ok) showToast(t('savedCard'));
     });
 
     window.i18n = {

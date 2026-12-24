@@ -129,10 +129,7 @@
   function share() {
     var line = text.ui.sharetext.replace('{r}', text.r[resultKey][0]), url = link();
     track('share_click');
-    if (navigator.share) { navigator.share({ title: text.meta.title, text: line, url: url }).catch(function () {}); return; }
-    navigator.clipboard.writeText(line + ' ' + url).then(
-      function () { $('tq-shared').textContent = text.ui.copied; },
-      function () { $('tq-shared').textContent = url; });
+    SaveShare.share(line, url, function () { $('tq-shared').textContent = text.ui.copied; }, text.meta.title);
   }
 
   function invite() {
@@ -170,7 +167,7 @@
       lines(x, text.ui.cardAsk, 64, 1260, 952, 46, 800);
       x.font = '600 30px ' + getComputedStyle(document.body).fontFamily;
       x.fillText('dopabrain.com/portal/trends/' + cfg.slug, 64, 1312);
-      c.toBlob(save, 'image/png');
+      save(SaveShare.png(c));
     };
     img.src = art(resultKey);
     track('card_save');
@@ -179,12 +176,10 @@
     var file = typeof File === 'function' ? new File([blob], cfg.slug + '.png', { type: 'image/png' }) : null;
     // Phones, and browsers inside apps, often cannot download a picture; their share sheet can keep it.
     if (file && matchMedia('(pointer: coarse)').matches && navigator.canShare && navigator.canShare({ files: [file] })) {
-      navigator.share({ files: [file] }).catch(function () {});
+      navigator.share({ files: [file] }).catch(function (e) { if (!e || e.name !== 'AbortError') SaveShare.download(blob, file.name); });
       return;
     }
-    var a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = cfg.slug + '.png'; a.click();
-    setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    SaveShare.download(blob, cfg.slug + '.png');
   }
   function lines(x, s, left, top, width, size, weight, measure) {
     var gap = /[\u3040-\u30ff\u4e00-\u9fff]/.test(s) ? '' : ' ', line = '';
