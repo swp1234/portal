@@ -148,7 +148,8 @@
     f.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' || e.isComposing || e.keyCode === 229) return;
       e.preventDefault();
-      var own = all('textarea', f.closest('.mc-block'));
+      // The middle box comes first, then the eight around it in reading order.
+      var own = all('textarea', f.closest('.mc-block')); own.unshift(own.splice(4, 1)[0]);
       var next = own[own.indexOf(f) + 1];
       if (next) next.focus(); else f.blur();
     });
@@ -270,6 +271,8 @@
     if (line.trim()) out.push(line.trim());
     return out;
   }
+  // A word wider than the box asks for smaller letters instead of being cut in two.
+  function wide(g, text, max) { return text.split(/[\s\u3040-\u30ff\u4e00-\u9fff]+/).some(function (w) { return g.measureText(w).width > max; }); }
   function picture() {
     var c = document.createElement('canvas');
     var pad = 40; var cell = 200; var gap = 10; var top = 40;
@@ -286,7 +289,7 @@
       g.fillRect(x + 2, y + 2, cell - 4, cell - 4); g.strokeRect(x + 2, y + 2, cell - 4, cell - 4);
       g.fillStyle = o.k === 'core' ? '#FFFFFF' : o.k === 'area' ? '#1C4A36' : '#242039';
       var text = (o.d ? '✓ ' : '') + o.t; var size = 32; var rows;
-      do { g.font = (o.k ? '700 ' : '500 ') + size + 'px ' + font; rows = lines(g, text, cell - 28); size -= 2; } while (rows.length * (size + 2) * 1.3 > cell - 24 && size > 14);
+      do { g.font = (o.k ? '700 ' : '500 ') + size + 'px ' + font; rows = lines(g, text, cell - 28); size -= 2; } while ((rows.length * (size + 2) * 1.3 > cell - 24 || wide(g, text, cell - 28)) && size > 14);
       rows.forEach(function (s, i) { g.fillText(s, x + cell / 2, y + cell / 2 + (i - (rows.length - 1) / 2) * (size + 2) * 1.3); });
     }
     g.fillStyle = '#5C586A'; g.font = '500 26px ' + font;
