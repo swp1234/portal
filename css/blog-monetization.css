@@ -2110,3 +2110,44 @@ html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.ht
 html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.html"],link[rel=canonical][href$="/zh/dopamine-detox-guide-reset-brain.html"])) .bm-d-brand{gap:6px;font-size:1rem}
 html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.html"],link[rel=canonical][href$="/zh/dopamine-detox-guide-reset-brain.html"])) .bm-d-nav .bm-d-nav-link{display:none!important}
 }
+
+/* The next-step bar ends the article instead of floating where Google's anchor ad sits (js: dockStickyCta) */
+html:not(.bm-cta-floats) .revenue-sticky-cta-wrap,
+html:not(.bm-cta-floats) .revenue-sticky-cta {
+    position: static !important;
+    transform: none !important;
+    width: calc(100% - 32px) !important;
+    min-width: 0;
+    max-width: 720px;
+    margin: 40px auto !important;
+}
+html:not(.bm-cta-floats) .revenue-sticky-cta-wrap {
+    display: flex;
+    opacity: 1;
+    pointer-events: auto;
+}
+html:not(.bm-cta-floats) .revenue-sticky-cta-wrap .revenue-sticky-cta {
+    width: 100% !important;
+    margin: 0 !important;
+}
+html:not(.bm-cta-floats) .revenue-sticky-dismiss {
+    display: none;
+}
+html:not(.bm-cta-floats) body.has-bm-sticky,
+html:not(.bm-cta-floats) body.has-revenue-sticky-cta {
+    padding-bottom: 0 !important;
+}
+
+/* Room between a post's tool and whatever Google places before or after it */
+article .pk,
+article .ej,
+main .pk,
+main .ej {
+    margin-top: 40px !important;
+    margin-bottom: 40px !important;
+}
+
+/* A long word or wide table must not push the article past the phone's edge */
+html:not(.bm-cta-floats) .article-wrapper > .article-content {
+    min-width: 0;
+}

@@ -169,13 +169,37 @@
         }
     }
 
-    function initStickyCta() {
-        var wrap = document.querySelector('.revenue-sticky-cta-wrap[data-bm-sticky="1"]');
-        if (!wrap) return;
-        var link = wrap.querySelector('a.revenue-sticky-cta');
-        var dismissBtn = wrap.querySelector('.revenue-sticky-dismiss');
-        if (!link) return;
+    // Our "next step" bar must not float at the bottom edge: Google's anchor ad sits there, and AdSense
+    // policy forbids ads next to buttons. It ends the article instead. The two pages in the 2026-12-30
+    // index check keep the old bar until then (scripts/specs/held-edits-2026-12-30.json).
+    var FLOATING_CTA_HELD = /\/portal\/blog\/(ko|zh)\/dopamine-detox-guide-reset-brain\.html$/.test(window.location.pathname);
+    if (FLOATING_CTA_HELD) document.documentElement.classList.add('bm-cta-floats');
 
+    function dockStickyCta() {
+        var box = document.querySelector('.revenue-sticky-cta-wrap') || document.querySelector('a.revenue-sticky-cta');
+        if (!box) return;
+        var main = document.querySelector('main');
+        var footers = document.querySelectorAll('footer');
+        var footer = footers[footers.length - 1];
+        var article = document.querySelector('article');
+        if (main) main.appendChild(box);
+        else if (footer) footer.parentNode.insertBefore(box, footer);
+        else if (article) article.appendChild(box);
+        var link = box.matches('a') ? box : box.querySelector('a.revenue-sticky-cta');
+        if (!link || !box.matches('[data-bm-sticky="1"]') || typeof IntersectionObserver !== 'function') return;
+        var seen = new IntersectionObserver(function(entries) {
+            if (!entries.some(function(entry) { return entry.isIntersecting; })) return;
+            seen.disconnect();
+            sendEvent('content_sticky_cta_view', {
+                event_category: 'content',
+                cta_surface: 'sticky_revenue_cta',
+                target_slug: link.getAttribute('data-target-slug') || ''
+            });
+        }, { threshold: 0.5 });
+        seen.observe(box);
+    }
+
+    function floatStickyCta(wrap, link, dismissBtn) {
         var dismissed = false;
         try {
             dismissed = window.sessionStorage.getItem(DISMISS_KEY) === '1';
@@ -226,6 +250,16 @@
                 } catch (e) {}
             });
         }
+    }
+
+    function initStickyCta() {
+        var wrap = document.querySelector('.revenue-sticky-cta-wrap[data-bm-sticky="1"]');
+        if (!wrap) return;
+        var link = wrap.querySelector('a.revenue-sticky-cta');
+        var dismissBtn = wrap.querySelector('.revenue-sticky-dismiss');
+        if (!link) return;
+
+        if (FLOATING_CTA_HELD) floatStickyCta(wrap, link, dismissBtn);
 
         // Only emit content_cta_click if page has no native indexingContentTelemetry delegate.
         var hasNativeDelegate = false;
@@ -991,6 +1025,7 @@
         initReadingProgressAndToc();
         initCuratedCard();
         localizeBookNotes();
+        if (!FLOATING_CTA_HELD) dockStickyCta();
         initStickyCta();
         initShareBar();
         initToolChromeI18n();

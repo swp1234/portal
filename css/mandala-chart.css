@@ -1,7 +1,7 @@
 /* Goal chart: /portal/tools/mandala-chart.html and its language pages. Header, cards and footer come from hub.css.
    ad-loader.js adds theme-d.css, which paints every field and heading; the !important rules keep the chart's own colours. */
 .mc{--area:#D6EEE2;--area-ink:#1C4A36;--done:#FFF0B8}
-.mc-tool{margin-top:16px}
+.mc-tool{margin-top:32px}
 .mc:lang(ko){word-break:keep-all}
 .mc-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .mc-count{margin:0;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -70,7 +70,7 @@
 .mc-exgrid h3{display:inline-block;margin:0 0 8px;padding:4px 12px;border-radius:12px;background:var(--area)!important;color:var(--area-ink)!important;font-size:16px}
 .mc-exgrid ul{margin:0;padding:0;list-style:none}
 .mc-exgrid li{padding:4px 0;font-size:15px}
-.mc-toast{position:fixed;left:0;right:0;width:fit-content;margin-inline:auto;bottom:24px;z-index:50;display:none;align-items:center;gap:8px;max-width:calc(100% - 32px);padding:6px 8px 6px 20px;border-radius:26px;background:#242039;color:#fff;min-height:52px;font-size:15px}
+.mc-toast{position:fixed;left:0;right:0;width:fit-content;margin-inline:auto;bottom:132px;z-index:50;display:none;align-items:center;gap:8px;max-width:calc(100% - 32px);padding:6px 8px 6px 20px;border-radius:26px;background:#242039;color:#fff;min-height:52px;font-size:15px}
 .mc-toast.is-on{display:flex}
 .hub .mc-toast button{min-height:44px;padding:0 14px;border:0;border-radius:22px;background:none;color:#FFE08A;font-family:inherit;font-weight:700;font-size:15px;line-height:1.2;cursor:pointer;white-space:nowrap}
 #mc-paper{display:none}
