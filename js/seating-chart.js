@@ -42,21 +42,58 @@
     if (!words.length) return cells[0];
     return words.join(' ').replace(/^\d+[.)]?\s+(?=\S)|^\d+[.)](?=\S)/, '');
   }
-  // A list copied from a spreadsheet brings its heading row and a boy/girl column along. Neither is a name.
-  var HEAD = /^(번호|순번|연번|학번|반|학년|이름|성명|학생|학생 ?이름|학생명|성별|비고|no\.?|#|id|student( id)?|students?|name|student name|full name|first( name)?|last( name)?|given name|surname|family name|gender|sex|grade|class|番号|出席番号|氏名|名前|性別|学号|序号|姓名|性别|número|nº|n\.?º|nombres?|apellidos?|alumnos?|sexo|género|nome|sobrenome|aluno|gênero|nr\.?|vorname|nachname|geschlecht|prénom|nom|sexe|numéro|n°|élève|имя|фамилия|№|пол|ad|soyad|adı|soyadı|ad soyad|cinsiyet|nama|jenis kelamin|नाम|लिंग|क्रमांक)$/i;
-  var SEX = /^(남|여|남자|여자|남학생|여학생|m|f|male|female|boy|girl|b|g|男|女|男子|女子|h|w|м|ж|erkek|kadın|kız|e|k|l|p)$/i;
+  // A list copied from a spreadsheet brings titles, a heading row and other columns along. When in doubt a word stays, because losing a real name is worse.
+  // Headings are compared without spaces and without a note in brackets: "성 명(한글)" is "성명".
+  var NAME = /^(이름|성명|성|명|학생|학생이름|학생명|학생성명|students?|studentnames?|names?|fullname|first|firstname|last|lastname|givennames?|surname|familyname|氏名|名前|生徒名|児童名|姓名|姓|名|学生姓名|nombres?|nombrecompleto|nombresyapellidos|apellidosynombres|apellidos?|alumnos?|alumnas?|nomes?|nomecompleto|nomedoaluno|sobrenome|alunos?|vorname|nachname|schüler|prénom|nom|nometprénom|nomprénom|élèves?|имя|фамилия|фио|ф\.и\.о\.?|фамилияимя|фамилия,имя|ученик|ad|soyad|adsoyad|ad[ıi]|soyad[ıi]|ad[ıi]soyad[ıi]|öğrenciad[ıi]|öğrenciad[ıi]soyad[ıi]|nama|namasiswa|namalengkap|namamurid|नाम|छात्रकानाम|विद्यार्थीकानाम)$/i;
+  // On their own these can be a person, such as 성 유리, so they need another heading next to them.
+  var SHORT = /^(성|명|姓|名|ad|nom|first|last)$/i;
+  var SEXHEAD = /^(성별|gender|sex|m\/f|f\/m|b\/g|性別|性别|sexo|género|gênero|geschlecht|sexe|пол|cinsiyet|cinsiyeti|jeniskelamin|l\/p|p\/l|लिंग)$/i;
+  var OTHER = /^(번호|순번|연번|학번|반|학년|비고|no\.?|#|id|studentid|grade|class|番号|出席番号|学号|序号|número|nº|n\.?º|nr\.?|numéro|n°|№|क्रमांक)$/i;
+  var TITLE = /(명단|명렬표|명부|출석부|名单|名簿)$/;
+  // One letter, or only one of the two words, can be a real name: 남 주혁, Emma B, Boy Setiawan.
+  var PAIRS = ['남|여', '남자|여자', '남학생|여학생', 'male|female', 'boy|girl', '男|女', '男子|女子', '男生|女生', 'мужской|женский', 'erkek|kadın', 'erkek|kız', 'laki-laki|perempuan', 'पुरुष|महिला', 'लड़का|लड़की'];
+  var bare = function (c) { return c.replace(/[(（\[].*$/, '').replace(/\s+|[*:：]+$/g, ''); };
+  var isNo = function (x) { return /^\d+[.)]?$/.test(x); };
   function sheet(lines) {
-    if (!lines.some(function (x) { return x.indexOf('\t') >= 0; })) return HEAD.test(lines[0].trim()) ? lines.slice(1) : lines;
     var rows = lines.map(function (x) { return x.split('\t').map(function (c) { return c.trim(); }); });
     var full = function (r) { return r.filter(Boolean); };
-    if (full(rows[0]).every(function (c) { return HEAD.test(c); })) rows.shift();
-    var wide = Math.max.apply(null, rows.map(function (r) { return r.length; }).concat(0));
-    for (var c = wide - 1; c >= 0; c--) {
-      var col = rows.map(function (r) { return r[c]; }).filter(Boolean);
-      // Two rows or more, nothing but "boy" or "girl", and a name left without it.
-      if (col.length > 1 && col.filter(function (x, i) { return col.indexOf(x) === i; }).length < 3 && col.every(function (x) { return SEX.test(x); }) && rows.every(function (r) { return !r[c] || full(r).some(function (x, i) { return x !== r[c] && !/^\d+[.)]?$/.test(x); }); })) rows.forEach(function (r) { r[c] = ''; });
+    var known = function (c) { c = bare(c); return NAME.test(c) || SEXHEAD.test(c) || OTHER.test(c); };
+    var tabs = lines.some(function (x) { return x.indexOf('\t') >= 0; });
+    var at = -1;
+    for (var h = 0; h < 3 && h < rows.length && at < 0; h++) {
+      var f = full(rows[h]); var words = f.length === 1 ? f[0].split(/\s+/) : f;
+      if (words.every(known) || (f.length > 1 && f.some(function (c) { c = bare(c); return (NAME.test(c) && !SHORT.test(c)) || SEXHEAD.test(c); }))) at = h;
+      else if (f.length > 1) break;
+      else if (!tabs && !TITLE.test(f[0])) break;
     }
-    return rows.filter(function (r) { return full(r).length; }).map(function (r) { return r.join('\t'); });
+    var head = at < 0 ? [] : rows[at];
+    if (at >= 0) rows = rows.slice(at + 1);
+    else if (TITLE.test(full(rows[0]).join(' '))) rows.shift();
+    // The heading says which columns are names. The same heading twice means two lists side by side.
+    var groups = []; var raws = []; var bases = [];
+    head.forEach(function (c, i) {
+      var b = bare(c);
+      if (tabs && !c && i && groups.length && groups[groups.length - 1].indexOf(i - 1) >= 0) { groups[groups.length - 1].push(i); return; }
+      if (!tabs || !NAME.test(b)) return;
+      if (!groups.length || raws.indexOf(c) >= 0) { groups.push([]); raws = []; bases = []; }
+      if (bases.indexOf(b) < 0) groups[groups.length - 1].push(i);
+      raws.push(c); bases.push(b);
+    });
+    if (groups.length) {
+      var out = [];
+      groups.forEach(function (g) { rows.forEach(function (r) { var n = g.map(function (i) { return r[i] || ''; }).filter(Boolean); if (n.length) out.push(n.join('\t')); }); });
+      return out;
+    }
+    var wide = Math.max.apply(null, rows.map(function (r) { return r.length; }).concat(0));
+    for (var c = 0; c < wide; c++) {
+      var col = rows.map(function (r) { return (r[c] || '').toLowerCase(); });
+      var both = col.every(Boolean) && PAIRS.some(function (p) { p = p.split('|'); return p.every(function (x) { return col.indexOf(x) >= 0; }) && col.every(function (x) { return p.indexOf(x) >= 0; }); });
+      var named = rows.every(function (r) { return r.some(function (x, i) { return i !== c && x && !isNo(x); }); });
+      if (SEXHEAD.test(bare(head[c] || '')) || (both && named)) rows.forEach(function (r) { r[c] = ''; });
+    }
+    // A number with no name next to it is an empty line of the list, unless the whole list is numbers.
+    var numbered = rows.some(function (r) { var f = full(r); return f.length > 1 ? isNo(f[0]) && !f.every(isNo) : f.length && /^\d+[.)]?\s*\D/.test(f[0]) && !isNo(f[0]); });
+    return rows.filter(function (r) { var f = full(r); return f.length && !(numbered && f.every(isNo)); }).map(function (r) { return r.join('\t'); });
   }
   function students() {
     var seen = Object.create(null);

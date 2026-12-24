@@ -102,8 +102,8 @@
     return cv;
   }
   function save(host, box, st) {
-    var ready = document.fonts && document.fonts.ready || Promise.resolve();
-    ready.then(function () {
+    // A font server that never answers must not block saving.
+    Promise.race([document.fonts && document.fonts.ready, new Promise(function (r) { setTimeout(r, 1500); })]).then(function () {
       draw(host.dataset.name || document.title, read(box)).toBlob(function (b) {
         if (!b) { st.textContent = t[2]; return; }
         var f = new File([b], (host.dataset.file || 'dopabrain-result') + '.png', { type: 'image/png' });
