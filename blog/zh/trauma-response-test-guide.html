@@ -283,8 +283,10 @@
     msg=C.msg.replace('{a}',names);
     sh.onclick=function(){var u=C.url;track('fourf_quiz_share');if(navigator.share){navigator.share({text:msg,url:u}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+u).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
     ag.onclick=function(){f.reset();f.hidden=false;r.hidden=true;st.textContent='';show(0,true)};
-    f.hidden=true;r.hidden=false;h.focus();track('fourf_quiz_complete');
+    f.hidden=true;r.hidden=false;h.focus();next4(top.length===1?top[0]:'');track('fourf_quiz_complete');
   }
+  var N={fight:['/portal/blog/zh/emotional-regulation-techniques.html','火气上来时，先呼吸1分钟','跟着屏幕慢呼吸，再选一张情绪卡'],flight:['/portal/blog/zh/hypervigilance-trauma-signs-coping.html','安静下来也放松不了？','勾一勾过度警觉的10个表现'],freeze:['/portal/blog/zh/functional-freeze-signs-recovery.html','僵住的时候，先做三小步','点一下现在卡住的地方'],fawn:['/portal/blog/zh/rejection-sensitivity-dysphoria.html','很怕对方不高兴？','选一个情况，看现在怎么回']},n0;
+  function next4(k){var l=document.querySelector('.rn-next');if(!l)return;var c=l.querySelectorAll('small,strong');if(!n0)n0=[l.getAttribute('href'),c[1].textContent,c[2].textContent];var d=N[k]||n0;l.href=d[0];c[1].textContent=d[1];c[2].textContent=d[2]}
   f.addEventListener('click',function(ev){var x=ev.target;if(x.name&&x.type==='radio'&&ev.detail>0)next()});
   f.addEventListener('change',function(){if(!started){started=true;track('fourf_quiz_start')}});
   function next(){if(!q[i].querySelector('input:checked')){st.textContent=C.pick;return}st.textContent='';if(i<n-1)show(i+1,true);else finish()}
@@ -306,11 +308,11 @@
 <h2 id="faq">常见问题</h2>
             <h3>讨好型反应和善良有什么不同？</h3><p>心里愿意才去帮忙，和怕对方生气才顺从，是两回事。可以问自己：如果拒绝，我会觉得安全吗？</p>
             <h3>僵住是因为意志不坚定吗？</h3><p>不是。感到威胁时，身体会自己停下来。</p>
-            <h3>什么时候需要找专业人士？</h3><p>如果痛苦的记忆反复出现，或者睡眠、工作、关系受影响超过一个月，请去看精神科或心理科。如果有伤害自己的想法，请马上联系当地的急救电话或危机热线。</p>
+            <h3>什么时候需要找专业人士？</h3><p>如果痛苦的记忆反复出现，或者睡眠、工作、关系受影响超过一个月，请去看精神科或心理科。如果有伤害自己的想法，请马上告诉身边的人。在中国大陆可以拨打心理援助热线 <a href="tel:12356">12356</a>，有生命危险时拨打 120 或 110。台湾可以拨打 <a href="tel:1925">1925</a>，香港可以拨打 <a href="tel:18111">18111</a>。其他地区请拨打当地的急救电话。</p>
 <h2 id="sources">参考资料</h2>
             <ul><li><a href="https://www.who.int/publications/i/item/9789240003927" target="_blank" rel="noopener">WHO：在压力下做重要的事（英文）</a></li></ul>
 
-<section class="db-next" aria-label="接下来试试"><h2>接下来试试</h2><ul class="db-next-apps"><li><a href="/stress-response/?lang=zh"><strong>压力反应测试</strong><span>你的压力反应类型是什么？</span></a></li><li><a href="/portal/tools/grounding-exercise.html?lang=zh"><strong>5-4-3-2-1 感官着陆呼吸引导</strong><span>通过五感锚定与节奏呼吸，快速平复突发的焦虑与心慌</span></a></li><li><a href="/stress-check/?lang=zh"><strong>压力水平检查</strong><span>测量您的压力水平</span></a></li></ul><h3>相关文章</h3><ul class="db-next-posts"><li><a href="/portal/blog/zh/hypervigilance-trauma-signs-coping.html">过度警觉的10个表现、原因和缓解方法</a></li><li><a href="/portal/blog/zh/complex-ptsd-symptoms-recovery.html">复杂性创伤后应激障碍（CPTSD）：表现、和PTSD的区别、治疗</a></li><li><a href="/portal/blog/zh/dissociation-symptoms-grounding.html">解离：症状、类型与接地技术</a></li></ul></section>
+<section class="db-next" aria-label="接下来试试"><h2>接下来试试</h2><ul class="db-next-apps"><li><a href="/stress-response/?lang=zh"><strong>压力反应测试</strong><span>你的压力反应类型是什么？</span></a></li><li><a href="/portal/tools/grounding-exercise.html?lang=zh"><strong>54321 五感练习</strong><span>一步一步提示你看、摸、听、闻、尝</span></a></li><li><a href="/stress-check/?lang=zh"><strong>压力水平检查</strong><span>测量您的压力水平</span></a></li></ul><h3>相关文章</h3><ul class="db-next-posts"><li><a href="/portal/blog/zh/hypervigilance-trauma-signs-coping.html">过度警觉的10个表现、原因和缓解方法</a></li><li><a href="/portal/blog/zh/complex-ptsd-symptoms-recovery.html">复杂性创伤后应激障碍（CPTSD）：表现、和PTSD的区别、治疗</a></li><li><a href="/portal/blog/zh/dissociation-symptoms-grounding.html">解离是什么感觉？症状和54321练习</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="trauma_anxiety_emotion" aria-label="相关书籍（英文原版）">
         <div class="curated-header">
             <span class="curated-badge">延伸阅读</span>

@@ -291,9 +291,38 @@
             <div class="em-table"><table><thead><tr><th scope="col">名称</th><th scope="col">可能的感觉</th></tr></thead><tbody><tr><td>人格解体</td><td>好像从外面看着自己，手不像自己的手</td></tr><tr><td>现实解体</td><td>周围像梦或电影，像隔着一层玻璃</td></tr><tr><td>解离性遗忘</td><td>想不起重要的事，或者少了一段时间的记忆</td></tr><tr><td>走神</td><td>明明在听别人说话，却什么都没记住</td></tr></tbody></table></div>
 <h2 id="diff">和普通发呆有什么不同？</h2>
             <p>看书看得入迷、走熟悉的路时想着别的事，都很常见。如果常常发生、持续很久、让你害怕，或者影响到生活，就值得找人谈谈。</p>
+            <p>如果是一直在脑子里编故事、停不下来，那更像<a href="/portal/blog/zh/maladaptive-daydreaming-signs-test.html">非适应性白日梦</a>。</p>
 <h2 id="help">什么时候要看医生？</h2>
             <ul><li>好几次少了一段时间的记忆。</li><li>回过神来，发现自己在陌生的地方。</li><li>影响到上班、上学或开车。</li><li>痛苦的回忆常常突然出现。</li></ul>
-            <p>可以去精神科或心理科。如果刚撞到头、出现抽搐、突然说话不清楚，或一边手脚没有力气，可能是身体的急病，请马上拨打当地的急救电话。有伤害自己的想法时，也请马上联系急救电话或危机热线。</p>
+            <p>可以去精神科或心理科。如果刚撞到头、出现抽搐、突然说话不清楚，或一边手脚没有力气，可能是身体的急病，请马上拨打当地的急救电话。</p>
+            <p>有伤害自己的想法时，请马上告诉身边的人。在中国大陆可以拨打心理援助热线 <a href="tel:12356">12356</a>，有生命危险时拨打 120 或 110。台湾可以拨打 <a href="tel:1925">1925</a>，香港可以拨打 <a href="tel:18111">18111</a>。其他地区请拨打当地的急救电话。</p>
+<h2 id="note">刚才是什么情况？记一笔</h2>
+            <p>觉得好一点以后，用一分钟记下来。下次看医生时，可以直接给医生看。内容不会上传，也不是诊断。</p>
+            <form id="dr" class="ej" autocomplete="off">
+                <fieldset><legend>当时是什么感觉？</legend><div class="ej-list"><label><input type="checkbox" name="q" value="好像从外面看着自己"><span>好像从外面看着自己</span></label><label><input type="checkbox" name="q" value="周围像梦或电影，不真实"><span>周围像梦或电影，不真实</span></label><label><input type="checkbox" name="q" value="身体或情绪没有感觉"><span>身体或情绪没有感觉</span></label><label><input type="checkbox" name="q" value="少了一段时间，想不起来"><span>少了一段时间，想不起来</span></label><label><input type="checkbox" name="q" value="听得到声音，却反应不过来"><span>听得到声音，却反应不过来</span></label></div></fieldset>
+                <div><label class="f" for="dr-d">大概多久？</label><select id="dr-d" name="d"><option>几秒到几分钟</option><option>十几分钟到一小时</option><option>几个小时</option><option>一天以上</option><option>说不清</option></select></div>
+                <div><label class="f" for="dr-f">最近一个月有几次？</label><select id="dr-f" name="f"><option>第一次</option><option>两三次</option><option>每周都有</option><option>几乎每天</option></select></div>
+                <fieldset><legend>在那之前有什么？（可以不选）</legend><div class="ej-chips"><label><input type="checkbox" name="b" value="没睡好"><span>没睡好</span></label><label><input type="checkbox" name="b" value="压力很大"><span>压力很大</span></label><label><input type="checkbox" name="b" value="和人起了冲突"><span>和人起了冲突</span></label><label><input type="checkbox" name="b" value="想起难过的事"><span>想起难过的事</span></label><label><input type="checkbox" name="b" value="喝了酒或用了药"><span>喝了酒或用了药</span></label><label><input type="checkbox" name="b" value="说不清"><span>说不清</span></label></div></fieldset>
+                <fieldset><legend>有没有这些情况？</legend><div class="ej-list"><label><input type="checkbox" name="u" value="回过神来，在陌生的地方"><span>回过神来，在陌生的地方</span></label><label><input type="checkbox" name="u" value="发生在开车或用火的时候"><span>发生在开车或用火的时候</span></label><label><input type="checkbox" name="u" value="影响到上班、上学或生活"><span>影响到上班、上学或生活</span></label></div></fieldset>
+                <div class="ej-btns"><button type="submit">整理成记录</button></div>
+            </form>
+            <p id="dr-s" role="status"></p>
+            <div id="dr-r" class="ej-out" tabindex="-1" hidden><p id="dr-a"></p><pre id="dr-t"></pre><div class="ej-btns"><button type="button" id="dr-c">复制记录</button></div></div>
+            <div class="rn" hidden data-toc-after data-result="#dr-r" data-name="解离记录" data-file="dissociation-record" data-next="/portal/blog/zh/maladaptive-daydreaming-signs-test.html" data-next-title="其实是一直在幻想，停不下来？" data-next-desc="看看白日梦和走神有什么不同"></div>
+<script>
+(function(){
+  var f=document.getElementById('dr'),r=document.getElementById('dr-r'),o=document.getElementById('dr-t'),a=document.getElementById('dr-a'),st=document.getElementById('dr-s'),used=false;
+  function track(n){if(typeof gtag==='function')gtag('event',n,{event_category:'content',content_locale:'zh'})}
+  function v(n){return [].map.call(f.querySelectorAll('[name='+n+']:checked'),function(x){return x.value})}
+  f.addEventListener('change',function(){if(!used){used=true;track('content_self_check_start')}});
+  f.addEventListener('submit',function(e){e.preventDefault();var q=v('q'),b=v('b'),w=v('u'),n=new Date(),often=f.f.value==='每周都有'||f.f.value==='几乎每天',lost=q.indexOf('少了一段时间，想不起来')>-1;
+    if(!q.length){st.textContent='请至少选一个感觉。';r.hidden=true;return}
+    st.textContent='';o.textContent='记录日期：'+n.getFullYear()+'年'+(n.getMonth()+1)+'月'+n.getDate()+'日\n当时的感觉：\n'+q.map(function(x){return '· '+x}).join('\n')+'\n大概多久：'+f.d.value+'\n最近一个月：'+f.f.value+'\n在那之前：'+(b.length?b.join('、'):'（未填写）')+'\n需要告诉医生：'+(w.length?w.join('；'):'没有选');
+    a.textContent=w.length||lost?'这种情况建议早点去看精神科或心理科，把这份记录带上。看医生之前，先不要自己开车。':often||f.d.value==='几个小时'||f.d.value==='一天以上'?'出现得比较多，或者持续得比较久。建议带着这份记录去问问医生，原因有很多种。':'短暂的一两次很常见。先好好睡一觉，下次再出现时再记一笔。如果让你害怕，也可以直接去问医生。';
+    r.hidden=false;r.focus();track('content_self_check_complete')});
+  document.getElementById('dr-c').addEventListener('click',function(){navigator.clipboard.writeText(o.textContent).then(function(){st.textContent='已复制。';track('self_check_copy')}).catch(function(){st.textContent='复制失败，可以截图保存。'})});
+})();
+</script>
 <h2 id="friend">身边的人可以怎么做？</h2>
             <ul><li>叫他的名字，慢慢地说："你在客厅，我在这里。"</li><li>不要突然碰他，先问一声。</li><li>不要说"清醒一点"，等他慢慢回来。</li></ul>
             <div class="cta-box"><h3>不是觉得远，而是动不了？</h3><p>点一下卡住的地方，先做三个很小的动作。</p><a href="/portal/blog/zh/functional-freeze-signs-recovery.html" class="cta-btn">看看三小步</a></div>
@@ -302,7 +331,7 @@
             <h3>解离和解离障碍一样吗？</h3><p>不一样。短暂的解离很多人都有过。如果反复出现，还影响生活，医生会判断是不是疾病。</p>
             <h3>54321 能治好解离吗？</h3><p>它不是治疗方法，只是帮你把注意力放回现在。如果觉得不舒服，就停下来。</p>
 
-<section class="db-next" aria-label="接下来试试"><h2>接下来试试</h2><ul class="db-next-apps"><li><a href="/stress-response/?lang=zh"><strong>压力反应测试</strong><span>你的压力反应类型是什么？</span></a></li><li><a href="/portal/tools/grounding-exercise.html?lang=zh"><strong>5-4-3-2-1 感官着陆呼吸引导</strong><span>通过五感锚定与节奏呼吸，快速平复突发的焦虑与心慌</span></a></li><li><a href="/stress-check/?lang=zh"><strong>压力水平检查</strong><span>测量您的压力水平</span></a></li></ul><h3>相关文章</h3><ul class="db-next-posts"><li><a href="/portal/blog/zh/complex-ptsd-symptoms-recovery.html">复杂性创伤后应激障碍（CPTSD）：表现、和PTSD的区别、治疗</a></li><li><a href="/portal/blog/zh/functional-freeze-signs-recovery.html">功能性冻结：外表正常，内心却陷入麻木的状态 (2026)</a></li><li><a href="/portal/blog/zh/hypervigilance-trauma-signs-coping.html">过度警觉的10个表现、原因和缓解方法</a></li></ul></section>
+<section class="db-next" aria-label="接下来试试"><h2>接下来试试</h2><ul class="db-next-apps"><li><a href="/stress-response/?lang=zh"><strong>压力反应测试</strong><span>你的压力反应类型是什么？</span></a></li><li><a href="/portal/tools/grounding-exercise.html?lang=zh"><strong>54321 五感练习</strong><span>一步一步提示你看、摸、听、闻、尝</span></a></li><li><a href="/stress-check/?lang=zh"><strong>压力水平检查</strong><span>测量您的压力水平</span></a></li></ul><h3>相关文章</h3><ul class="db-next-posts"><li><a href="/portal/blog/zh/complex-ptsd-symptoms-recovery.html">复杂性创伤后应激障碍（CPTSD）：表现、和PTSD的区别、治疗</a></li><li><a href="/portal/blog/zh/functional-freeze-signs-recovery.html">功能性冻结：卡住的时候，先做三小步</a></li><li><a href="/portal/blog/zh/hypervigilance-trauma-signs-coping.html">过度警觉的10个表现、原因和缓解方法</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="trauma_anxiety_emotion" aria-label="相关书籍（英文原版）">
         <div class="curated-header">
             <span class="curated-badge">延伸阅读</span>
@@ -349,5 +378,6 @@
         <button type="button" class="revenue-sticky-dismiss" aria-label="关闭提示栏">&times;</button>
     </div>
     <script src="/portal/js/blog-monetization.js" defer></script>
+<script src="/portal/js/result-next.js" defer></script>
 </body>
 </html>
