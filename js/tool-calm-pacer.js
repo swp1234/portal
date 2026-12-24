@@ -356,8 +356,10 @@
       running = true;
       if (isFreshStart) track('wellness_pacer_start', slug);
       syncUI();
+      // Counted from the end time: a phone stops the page while its screen is off.
+      var endAt = Date.now() + remaining * 1000;
       timerId = global.setInterval(function () {
-        remaining -= 1;
+        remaining = Math.ceil((endAt - Date.now()) / 1000);
         if (remaining <= 0) {
           remaining = 0;
           completed = true;
@@ -609,8 +611,10 @@
         try { global.gtag('event', 'impulse_cooldown_start', { event_category: 'engagement', tool_slug: slug, duration_sec: totalSec, content_locale: getLocale() }); } catch (_) {}
       }
       syncCooldownUI();
+      // Counted from the end time: a phone stops the page while its screen is off.
+      var endAt = Date.now() + remaining * 1000;
       timerId = global.setInterval(function () {
-        remaining -= 1;
+        remaining = Math.ceil((endAt - Date.now()) / 1000);
         if (remaining <= 0) {
           remaining = 0;
           completed = true;
