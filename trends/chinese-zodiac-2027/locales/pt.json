@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "title": "Horóscopo chinês 2027: qual é o seu animal de verdade?",
+  "description": "Nasceu em janeiro ou fevereiro? Talvez você tenha o animal errado. Digite sua data e veja seu signo chinês, seu elemento e a relação com 2027, ano da Cabra."
+ },
+ "intro": {
+  "h1": "Qual é o seu animal chinês de verdade?",
+  "lead": "O ano chinês não começa em 1º de janeiro, então muita gente nascida em janeiro ou fevereiro acha que é de outro animal. Coloque sua data de nascimento e veja também como você se dá com 2027, o ano da Cabra."
+ },
+ "own": {
+  "plan": "Seu animal em detalhes"
+ },
+ "z": {
+  "ask": "Quando você nasceu?",
+  "year": "Ano",
+  "month": "Mês",
+  "day": "Dia",
+  "show": "Ver meu animal",
+  "bad": "Essa data não existe. Confira, por favor.",
+  "when": "Seu ano chinês",
+  "element": "Seu elemento",
+  "years": "Anos do seu animal",
+  "now": "Você e 2027",
+  "before": "Você nasceu antes do Ano-Novo Chinês daquele ano ({d}), então o seu animal é o do ano anterior.",
+  "differ": "Os calendários da China e da Coreia começam este ano com um dia de diferença, bem no seu aniversário. Na Coreia, vale o animal anterior.",
+  "el": [
+   "Madeira",
+   "Fogo",
+   "Terra",
+   "Metal",
+   "Água"
+  ],
+  "rel": [
+   "É o ano do seu próprio animal. O costume pede um pouco de cuidado, e muita gente usa algo vermelho.",
+   "O Boi fica bem em frente à Cabra, então a tradição fala em um ano de mudanças.",
+   "Dizem que o Rato e a Cabra se irritam um com o outro. A tradição aconselha escolher bem as brigas.",
+   "O Cachorro é um dos quatro animais que, pela tradição, têm um ano agitado com a Cabra.",
+   "O Cavalo e a Cabra são o par mais próximo da tradição. 2027 está do seu lado.",
+   "Coelho, Cabra e Porco formam um trio que, dizem, se dá muito bem.",
+   "Nenhum laço especial com a Cabra, nem bom nem ruim. Pela tradição, um ano calmo."
+  ]
+ },
+ "r": {
+  "rat": [
+   "Rato: primeiro no truque",
+   "Na velha história da grande corrida, o Rato atravessou o rio nas costas do Boi, pulou no fim e chegou em primeiro."
+  ],
+  "ox": [
+   "Boi: fez todo o trabalho",
+   "Na velha história da grande corrida, o Boi nadou com um passageiro nas costas e ainda chegou em segundo."
+  ],
+  "tiger": [
+   "Tigre: contra a correnteza",
+   "Na velha história da grande corrida, o Tigre lutou contra um rio que o arrastava e chegou em terceiro."
+  ],
+  "rabbit": [
+   "Coelho: pulo, pulo, tronco",
+   "Na velha história da grande corrida, o Coelho pulou de pedra em pedra, agarrou um tronco e chegou em quarto."
+  ],
+  "dragon": [
+   "Dragão: atrasado com motivo",
+   "Na velha história da grande corrida, o Dragão parou para levar chuva a uma vila e ajudar o Coelho. Chegou em quinto."
+  ],
+  "snake": [
+   "Serpente: surpresa na chegada",
+   "Na velha história da grande corrida, a Serpente se escondeu no casco do Cavalo, saiu no fim e chegou em sexto."
+  ],
+  "horse": [
+   "Cavalo: veloz, mas assustado",
+   "Na velha história da grande corrida, o Cavalo veio a galope, levou um susto com a Serpente e chegou em sétimo."
+  ],
+  "goat": [
+   "Cabra: 2027 é o seu ano",
+   "Na velha história da grande corrida, a Cabra atravessou numa jangada com o Macaco e o Galo. Chegou em oitavo."
+  ],
+  "monkey": [
+   "Macaco: puxou a jangada",
+   "Na velha história da grande corrida, o Macaco e a Cabra abriram caminho nas plantas e puxaram a jangada. Ele chegou em nono."
+  ],
+  "rooster": [
+   "Galo: achou a jangada",
+   "Na velha história da grande corrida, o Galo achou a jangada que levou três animais. Chegou em décimo."
+  ],
+  "dog": [
+   "Cachorro: parou para nadar",
+   "Na velha história da grande corrida, o Cachorro podia ganhar, mas ficou brincando no rio. Chegou em 11º."
+  ],
+  "pig": [
+   "Porco: comeu, dormiu, chegou",
+   "Na velha história da grande corrida, o Porco parou para comer, dormiu e mesmo assim chegou. Foi o 12º."
+  ]
+ },
+ "facts": [
+  [
+   "Qual é o animal de 2027?",
+   "A Cabra, também chamada de Ovelha ou Carneiro. Com o elemento, é ano da Cabra de Fogo. O último foi 1967."
+  ],
+  [
+   "Quando começa o ano da Cabra?",
+   "Em 6 de fevereiro de 2027 pelo calendário chinês e em 7 de fevereiro na Coreia. Até lá, ainda é ano do Cavalo. Na China, termina em 25 de janeiro de 2028."
+  ],
+  [
+   "Por que as datas mudam?",
+   "O ano começa no dia da lua nova. A Coreia está uma hora à frente da China, e às vezes a lua nova cai lá depois da meia-noite."
+  ],
+  [
+   "Existe outra data de início?",
+   "Alguns astrólogos trocam o animal por volta de 4 de fevereiro, no início da primavera chinesa. Aqui usamos o ano-novo lunar."
+  ],
+  [
+   "Os animais são iguais em todos os países?",
+   "Nem sempre. No Vietnã, o Gato fica no lugar do Coelho."
+  ],
+  [
+   "Isso é previsão?",
+   "Não. São histórias e costumes antigos. Eles não dizem como vai ser o seu ano."
+  ]
+ ]
+}

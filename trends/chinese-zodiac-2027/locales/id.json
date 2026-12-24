@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "title": "Shio 2027 Kambing Api: apa shio kamu sebenarnya?",
+  "description": "Lahir di Januari atau Februari? Bisa jadi shio kamu selama ini keliru. Masukkan tanggal lahir untuk melihat shio, elemen, dan hubunganmu dengan 2027."
+ },
+ "intro": {
+  "h1": "Apa shio kamu sebenarnya?",
+  "lead": "Tahun shio tidak dimulai 1 Januari, tetapi saat Imlek. Karena itu banyak orang yang lahir di Januari atau Februari salah mengira shionya. Masukkan tanggal lahirmu, lalu lihat juga cocok tidaknya kamu dengan 2027, tahun Kambing."
+ },
+ "own": {
+  "plan": "Shio kamu lebih lengkap"
+ },
+ "z": {
+  "ask": "Kapan kamu lahir?",
+  "year": "Tahun",
+  "month": "Bulan",
+  "day": "Tanggal",
+  "show": "Lihat shio saya",
+  "bad": "Tanggal itu tidak ada. Coba periksa lagi.",
+  "when": "Tahun shio kamu",
+  "element": "Elemen kamu",
+  "years": "Tahun-tahun shio kamu",
+  "now": "Kamu dan 2027",
+  "before": "Kamu lahir sebelum Imlek tahun itu ({d}), jadi shio kamu ikut tahun sebelumnya.",
+  "differ": "Tahun itu kalender Tiongkok dan Korea mulai berselisih satu hari, tepat di hari lahirmu. Di Korea, kamu ikut shio sebelumnya.",
+  "el": [
+   "Kayu",
+   "Api",
+   "Tanah",
+   "Logam",
+   "Air"
+  ],
+  "rel": [
+   "Ini tahun shio kamu sendiri. Menurut kebiasaan, jalani dengan sedikit lebih hati-hati, dan banyak orang memakai sesuatu yang merah.",
+   "Kerbau berada tepat berseberangan dengan Kambing, jadi tradisi menyebutnya tahun penuh perubahan.",
+   "Tikus dan Kambing konon suka saling mengusik. Kata tradisi, pilih-pilih kalau mau berdebat.",
+   "Anjing adalah satu dari empat shio yang konon menjalani tahun agak bergelombang di tahun Kambing.",
+   "Kuda dan Kambing adalah pasangan terdekat dalam tradisi. 2027 ada di pihakmu.",
+   "Kelinci, Kambing, dan Babi adalah trio yang konon sangat akur.",
+   "Tidak ada hubungan khusus dengan Kambing, baik atau buruk. Menurut tradisi, ini tahun yang tenang."
+  ]
+ },
+ "r": {
+  "rat": [
+   "Tikus: juara karena akal",
+   "Dalam kisah lama tentang lomba besar, Tikus menyeberangi sungai di punggung Kerbau, melompat di akhir, dan tiba pertama."
+  ],
+  "ox": [
+   "Kerbau: semua dia yang kerjakan",
+   "Dalam kisah lama tentang lomba besar, Kerbau berenang sambil membawa penumpang dan tetap tiba kedua."
+  ],
+  "tiger": [
+   "Macan: melawan arus",
+   "Dalam kisah lama tentang lomba besar, Macan melawan sungai yang terus menghanyutkannya dan tiba ketiga."
+  ],
+  "rabbit": [
+   "Kelinci: lompat, lompat, kayu",
+   "Dalam kisah lama tentang lomba besar, Kelinci melompat dari batu ke batu, meraih batang kayu, dan tiba keempat."
+  ],
+  "dragon": [
+   "Naga: telat, tapi ada alasannya",
+   "Dalam kisah lama tentang lomba besar, Naga berhenti untuk menurunkan hujan di desa dan menolong Kelinci. Ia tiba kelima."
+  ],
+  "snake": [
+   "Ular: kejutan di garis akhir",
+   "Dalam kisah lama tentang lomba besar, Ular bersembunyi di kuku Kuda, keluar di saat terakhir, dan tiba keenam."
+  ],
+  "horse": [
+   "Kuda: cepat, lalu kaget",
+   "Dalam kisah lama tentang lomba besar, Kuda berlari kencang, kaget melihat Ular, dan tiba ketujuh."
+  ],
+  "goat": [
+   "Kambing: 2027 tahunmu",
+   "Dalam kisah lama tentang lomba besar, Kambing menyeberang dengan satu rakit bersama Monyet dan Ayam. Ia tiba kedelapan."
+  ],
+  "monkey": [
+   "Monyet: penarik rakit",
+   "Dalam kisah lama tentang lomba besar, Monyet dan Kambing menyingkirkan tanaman air dan menarik rakit. Monyet tiba kesembilan."
+  ],
+  "rooster": [
+   "Ayam: penemu rakit",
+   "Dalam kisah lama tentang lomba besar, Ayam menemukan rakit yang membawa tiga hewan menyeberang. Ia tiba kesepuluh."
+  ],
+  "dog": [
+   "Anjing: keasyikan main air",
+   "Dalam kisah lama tentang lomba besar, Anjing sebenarnya bisa menang, tetapi asyik bermain di sungai. Ia tiba kesebelas."
+  ],
+  "pig": [
+   "Babi: makan, tidur, sampai",
+   "Dalam kisah lama tentang lomba besar, Babi berhenti makan, tertidur, dan tetap sampai. Ia tiba kedua belas."
+  ]
+ },
+ "facts": [
+  [
+   "Tahun 2027 shio apa?",
+   "Shio Kambing. Bersama elemennya, ini tahun Kambing Api. Yang terakhir adalah 1967."
+  ],
+  [
+   "Kapan tahun Kambing dimulai?",
+   "Tanggal 6 Februari 2027 menurut kalender Tiongkok, dan 7 Februari di Korea. Sebelum itu masih tahun Kuda. Di Tiongkok, tahun Kambing berakhir 25 Januari 2028."
+  ],
+  [
+   "Mengapa tanggalnya berbeda?",
+   "Tahun baru jatuh pada hari bulan baru. Waktu Korea satu jam lebih awal dari Tiongkok, jadi bulan baru di sana kadang jatuh setelah tengah malam."
+  ],
+  [
+   "Apakah ada tanggal mulai yang lain?",
+   "Sebagian ahli astrologi mengganti shio sekitar 4 Februari, saat awal musim semi. Halaman ini memakai Imlek."
+  ],
+  [
+   "Apakah hewannya sama di semua negara?",
+   "Tidak persis. Di Vietnam, Kucing menggantikan Kelinci."
+  ],
+  [
+   "Apakah ini ramalan?",
+   "Bukan. Ini kisah dan kebiasaan lama. Isinya tidak bisa memberi tahu bagaimana tahunmu nanti."
+  ]
+ ]
+}

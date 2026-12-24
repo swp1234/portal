@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "title": "2027 Çin burcu: gerçekte hangi hayvansın?",
+  "description": "Ocak veya şubatta mı doğdun? Çin burcunu yanlış biliyor olabilirsin. Doğum tarihini gir; hayvanını, elementini ve 2027 Keçi yılıyla bağını gör."
+ },
+ "intro": {
+  "h1": "Çin burcuna göre gerçekte hangi hayvansın?",
+  "lead": "Çin yılı 1 Ocak’ta başlamaz. Bu yüzden ocak veya şubatta doğan birçok kişi hayvanını yanlış bilir. Doğum tarihini girip kontrol et, 2027 Keçi yılıyla nasıl anlaştığına da bak."
+ },
+ "own": {
+  "plan": "Hayvanın hakkında ayrıntılar"
+ },
+ "z": {
+  "ask": "Ne zaman doğdun?",
+  "year": "Yıl",
+  "month": "Ay",
+  "day": "Gün",
+  "show": "Hayvanımı göster",
+  "bad": "Böyle bir tarih yok. Lütfen kontrol et.",
+  "when": "Senin Çin yılın",
+  "element": "Elementin",
+  "years": "Hayvanının yılları",
+  "now": "Sen ve 2027",
+  "before": "O yılın Çin Yeni Yılı’ndan ({d}) önce doğmuşsun, yani hayvanın bir önceki yılınki.",
+  "differ": "O yıl Çin ve Kore takvimleri bir gün arayla başlıyor ve doğum günün tam o güne denk geliyor. Kore’de bir önceki hayvan sayılırsın.",
+  "el": [
+   "Ağaç",
+   "Ateş",
+   "Toprak",
+   "Metal",
+   "Su"
+  ],
+  "rel": [
+   "Bu, kendi hayvanının yılı. Geleneğe göre biraz dikkatli geçirilir ve birçok kişi kırmızı bir şey takar.",
+   "Öküz, Keçi’nin tam karşısında durur. Gelenek bunu değişim yılı sayar.",
+   "Sıçan ile Keçi’nin birbirinin sinirine dokunduğu söylenir. Gelenek, her tartışmaya girme der.",
+   "Köpek, Keçi yılının biraz inişli çıkışlı geçtiği söylenen dört hayvandan biri.",
+   "At ve Keçi, geleneğin en yakın ikilisi. 2027 senden yana.",
+   "Tavşan, Keçi ve Domuz’un iyi anlaşan bir üçlü olduğu söylenir.",
+   "Keçi ile iyi ya da kötü özel bir bağın yok. Geleneğe göre sakin bir yıl."
+  ]
+ },
+ "r": {
+  "rat": [
+   "Sıçan: kurnazlıkla birinci",
+   "Büyük yarışın eski hikâyesinde Sıçan, nehri Öküz’ün sırtında geçti, sonunda atladı ve birinci oldu."
+  ],
+  "ox": [
+   "Öküz: bütün işi o yaptı",
+   "Büyük yarışın eski hikâyesinde Öküz, sırtında bir yolcuyla yüzdü ve yine de ikinci oldu."
+  ],
+  "tiger": [
+   "Kaplan: akıntıya karşı",
+   "Büyük yarışın eski hikâyesinde Kaplan, onu sürükleyen nehirle boğuştu ve üçüncü oldu."
+  ],
+  "rabbit": [
+   "Tavşan: hop, hop, kütük",
+   "Büyük yarışın eski hikâyesinde Tavşan taştan taşa atladı, bir kütüğe tutundu ve dördüncü oldu."
+  ],
+  "dragon": [
+   "Ejderha: gecikmesinin nedeni var",
+   "Büyük yarışın eski hikâyesinde Ejderha, bir köye yağmur yağdırıp Tavşan’a yardım etti. Beşinci oldu."
+  ],
+  "snake": [
+   "Yılan: bitişte sürpriz",
+   "Büyük yarışın eski hikâyesinde Yılan, At’ın toynağına saklandı, son anda çıktı ve altıncı oldu."
+  ],
+  "horse": [
+   "At: hızlıydı, sonra ürktü",
+   "Büyük yarışın eski hikâyesinde At dörtnala geldi, Yılan’ı görünce ürktü ve yedinci oldu."
+  ],
+  "goat": [
+   "Keçi: 2027 senin yılın",
+   "Büyük yarışın eski hikâyesinde Keçi, Maymun ve Horoz’la aynı salda nehri geçti. Sekizinci oldu."
+  ],
+  "monkey": [
+   "Maymun: salı o çekti",
+   "Büyük yarışın eski hikâyesinde Maymun ve Keçi otları temizleyip salı çekti. Maymun dokuzuncu oldu."
+  ],
+  "rooster": [
+   "Horoz: salı o buldu",
+   "Büyük yarışın eski hikâyesinde Horoz, üç hayvanı karşıya geçiren salı buldu. Onuncu oldu."
+  ],
+  "dog": [
+   "Köpek: suda oyuna daldı",
+   "Büyük yarışın eski hikâyesinde Köpek kazanabilirdi ama nehirde oynamaya daldı. On birinci oldu."
+  ],
+  "pig": [
+   "Domuz: yemek, uyku, varış",
+   "Büyük yarışın eski hikâyesinde Domuz yemek molası verdi, uyuyakaldı ama yine de vardı. On ikinci oldu."
+  ]
+ },
+ "facts": [
+  [
+   "2027 hangi hayvanın yılı?",
+   "Keçi yılı; Koyun da denir. Elementiyle birlikte Ateş Keçi yılıdır. Bir önceki 1967’ydi."
+  ],
+  [
+   "Keçi yılı ne zaman başlıyor?",
+   "Çin takvimine göre 6 Şubat 2027’de, Kore’de 7 Şubat’ta. O güne kadar hâlâ At yılı. Çin’de 25 Ocak 2028’de biter."
+  ],
+  [
+   "Tarihler neden farklı?",
+   "Yeni yıl, yeni ayın olduğu gün başlar. Kore, Çin’den bir saat ileridedir; bu yüzden yeni ay orada bazen gece yarısından sonraya denk gelir."
+  ],
+  [
+   "Başka bir başlangıç tarihi var mı?",
+   "Bazı astrologlar hayvanı 4 Şubat civarında, baharın başlangıcında değiştirir. Bu sayfa Ay Yeni Yılı’nı esas alır."
+  ],
+  [
+   "Hayvanlar her ülkede aynı mı?",
+   "Tam olarak değil. Vietnam’da Tavşan’ın yerinde Kedi vardır."
+  ],
+  [
+   "Bu bir tahmin mi?",
+   "Hayır. Bunlar eski hikâyeler ve gelenekler. Yılının nasıl geçeceğini söyleyemezler."
+  ]
+ ]
+}

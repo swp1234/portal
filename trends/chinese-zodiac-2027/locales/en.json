@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "title": "Your Chinese zodiac animal and the 2027 Year of the Goat",
+  "description": "Born in January or February? You may have the wrong animal. Enter your birthday to find your Chinese zodiac sign, element and tie to 2027, the Fire Goat year."
+ },
+ "intro": {
+  "h1": "Which zodiac animal are you really?",
+  "lead": "The Chinese zodiac year does not start on January 1, so many people born in January or February have the wrong animal. Enter your birthday to check yours, and see how it gets on with 2027, the Year of the Goat."
+ },
+ "own": {
+  "plan": "Your animal in detail"
+ },
+ "z": {
+  "ask": "When were you born?",
+  "year": "Year",
+  "month": "Month",
+  "day": "Day",
+  "show": "Show my animal",
+  "bad": "That date does not exist. Please check it.",
+  "when": "Your zodiac year",
+  "element": "Your element",
+  "years": "Years of your animal",
+  "now": "You and 2027",
+  "before": "You were born before the new year began that year ({d}), so your animal is the one of the year before.",
+  "differ": "The Chinese and Korean calendars start this year one day apart, and your birthday falls on that day. In Korea you count as the animal before.",
+  "el": [
+   "Wood",
+   "Fire",
+   "Earth",
+   "Metal",
+   "Water"
+  ],
+  "rel": [
+   "It is your own animal’s year. By custom you take it a little carefully, and many people wear something red.",
+   "The Ox sits opposite the Goat, so tradition calls this a year of change for you.",
+   "The Rat and the Goat are said to get on each other’s nerves. Tradition says: choose your battles.",
+   "The Dog is one of the four animals said to have a bumpy year with the Goat.",
+   "The Horse and the Goat are the closest pair in the tradition. This one is on your side.",
+   "The Rabbit, the Goat and the Pig are a trio said to get along well.",
+   "No special tie to the Goat, good or bad. By tradition, a calm year."
+  ]
+ },
+ "r": {
+  "rat": [
+   "Rat: first by a trick",
+   "In the old story of the great race, the Rat crossed the river on the Ox’s back, jumped off at the end and came first."
+  ],
+  "ox": [
+   "Ox: did all the work",
+   "In the old story of the great race, the Ox swam the river with a passenger on its back and still came second."
+  ],
+  "tiger": [
+   "Tiger: against the current",
+   "In the old story of the great race, the Tiger fought a river that kept pushing it downstream, and came third."
+  ],
+  "rabbit": [
+   "Rabbit: hop, hop, log",
+   "In the old story of the great race, the Rabbit jumped from stone to stone, grabbed a floating log and came fourth."
+  ],
+  "dragon": [
+   "Dragon: late for a good reason",
+   "In the old story of the great race, the Dragon stopped to bring rain to a village and help the Rabbit ashore. It came fifth."
+  ],
+  "snake": [
+   "Snake: surprise at the finish",
+   "In the old story of the great race, the Snake hid on the Horse’s hoof, slipped out at the end and came sixth."
+  ],
+  "horse": [
+   "Horse: fast, then startled",
+   "In the old story of the great race, the Horse galloped to the finish, jumped at the sight of the Snake and came seventh."
+  ],
+  "goat": [
+   "Goat: 2027 is your year",
+   "In the old story of the great race, the Goat, the Monkey and the Rooster crossed on one raft. The Goat came eighth."
+  ],
+  "monkey": [
+   "Monkey: pulled the raft",
+   "In the old story of the great race, the Monkey and the Goat cleared the weeds and pulled the raft across. The Monkey came ninth."
+  ],
+  "rooster": [
+   "Rooster: found the raft",
+   "In the old story of the great race, the Rooster found the raft that took three animals across. It came tenth."
+  ],
+  "dog": [
+   "Dog: stopped to swim",
+   "In the old story of the great race, the Dog could have won, but it stayed to play in the river. It came eleventh."
+  ],
+  "pig": [
+   "Pig: lunch, nap, finish",
+   "In the old story of the great race, the Pig stopped to eat, fell asleep and still arrived. It came twelfth."
+  ]
+ },
+ "facts": [
+  [
+   "Which animal is 2027?",
+   "The Goat, also called the Sheep or the Ram. With its element it is a Fire Goat year. The last one was 1967."
+  ],
+  [
+   "When does the Year of the Goat start?",
+   "On February 6, 2027 by the Chinese calendar and on February 7 in Korea. Until then it is still the Year of the Horse. It ends on January 25, 2028 in China."
+  ],
+  [
+   "Why do the dates differ?",
+   "The new year starts on the day of the new moon. Korea is one hour ahead of China, so now and then the new moon falls after midnight there."
+  ],
+  [
+   "Is there another start date?",
+   "Some astrologers change the animal around February 4, at the start of spring. This page uses the lunar new year."
+  ],
+  [
+   "Does every country use the same animals?",
+   "Not quite. In Vietnam the Cat takes the place of the Rabbit."
+  ],
+  [
+   "Is this a forecast?",
+   "No. These are old stories and customs. They cannot tell you how your year will go."
+  ]
+ ]
+}

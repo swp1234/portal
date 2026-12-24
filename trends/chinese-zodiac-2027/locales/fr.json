@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "title": "Horoscope chinois 2027 : quel animal êtes-vous vraiment ?",
+  "description": "Né en janvier ou février ? Vous avez peut-être le mauvais animal. Entrez votre date et trouvez votre signe chinois, votre élément et votre lien avec 2027."
+ },
+ "intro": {
+  "h1": "Quel est votre vrai signe chinois ?",
+  "lead": "L’année chinoise ne commence pas le 1er janvier. Beaucoup de personnes nées en janvier ou en février se trompent donc d’animal. Entrez votre date de naissance pour vérifier, et voyez comment vous vous entendez avec 2027, l’année de la Chèvre."
+ },
+ "own": {
+  "plan": "Votre animal en détail"
+ },
+ "z": {
+  "ask": "Quelle est votre date de naissance ?",
+  "year": "Année",
+  "month": "Mois",
+  "day": "Jour",
+  "show": "Voir mon animal",
+  "bad": "Cette date n’existe pas. Vérifiez-la.",
+  "when": "Votre année chinoise",
+  "element": "Votre élément",
+  "years": "Les années de votre animal",
+  "now": "Vous et 2027",
+  "before": "Vous êtes né avant le Nouvel An chinois de cette année-là ({d}) : votre animal est donc celui de l’année précédente.",
+  "differ": "Cette année-là, le Nouvel An tombe à un jour d’écart en Chine et en Corée, et votre anniversaire est juste entre les deux. En Corée, c’est l’animal précédent qui compte.",
+  "el": [
+   "Bois",
+   "Feu",
+   "Terre",
+   "Métal",
+   "Eau"
+  ],
+  "rel": [
+   "C’est l’année de votre propre animal. La coutume invite à un peu de prudence, et beaucoup portent quelque chose de rouge.",
+   "Le Bœuf est juste en face de la Chèvre : la tradition y voit une année de changements.",
+   "On dit que le Rat et la Chèvre s’agacent. La tradition conseille de bien choisir ses disputes.",
+   "Le Chien est l’un des quatre animaux à qui la tradition promet une année agitée avec la Chèvre.",
+   "Le Cheval et la Chèvre forment le duo le plus proche de la tradition. 2027 est de votre côté.",
+   "Le Lapin, la Chèvre et le Cochon forment un trio qui, dit-on, s’entend bien.",
+   "Pas de lien particulier avec la Chèvre, ni bon ni mauvais. Selon la tradition, une année calme."
+  ]
+ },
+ "r": {
+  "rat": [
+   "Rat : premier par ruse",
+   "Dans la vieille histoire de la grande course, le Rat traverse la rivière sur le dos du Bœuf, saute à la fin et arrive premier."
+  ],
+  "ox": [
+   "Bœuf : il a tout fait",
+   "Dans la vieille histoire de la grande course, le Bœuf nage avec un passager sur le dos et arrive quand même deuxième."
+  ],
+  "tiger": [
+   "Tigre : à contre-courant",
+   "Dans la vieille histoire de la grande course, le Tigre lutte contre une rivière qui l’emporte et arrive troisième."
+  ],
+  "rabbit": [
+   "Lapin : hop, hop, un tronc",
+   "Dans la vieille histoire de la grande course, le Lapin saute de pierre en pierre, s’accroche à un tronc et arrive quatrième."
+  ],
+  "dragon": [
+   "Dragon : en retard, et pour cause",
+   "Dans la vieille histoire de la grande course, le Dragon s’arrête pour faire pleuvoir sur un village et aider le Lapin. Il arrive cinquième."
+  ],
+  "snake": [
+   "Serpent : surprise à l’arrivée",
+   "Dans la vieille histoire de la grande course, le Serpent se cache sur le sabot du Cheval, sort à la fin et arrive sixième."
+  ],
+  "horse": [
+   "Cheval : rapide, puis surpris",
+   "Dans la vieille histoire de la grande course, le Cheval arrive au galop, sursaute en voyant le Serpent et finit septième."
+  ],
+  "goat": [
+   "Chèvre : 2027 est votre année",
+   "Dans la vieille histoire de la grande course, la Chèvre traverse sur un radeau avec le Singe et le Coq. Elle arrive huitième."
+  ],
+  "monkey": [
+   "Singe : il a tiré le radeau",
+   "Dans la vieille histoire de la grande course, le Singe et la Chèvre écartent les herbes et tirent le radeau. Le Singe arrive neuvième."
+  ],
+  "rooster": [
+   "Coq : il a trouvé le radeau",
+   "Dans la vieille histoire de la grande course, le Coq trouve le radeau qui fait traverser trois animaux. Il arrive dixième."
+  ],
+  "dog": [
+   "Chien : resté se baigner",
+   "Dans la vieille histoire de la grande course, le Chien pouvait gagner, mais il reste jouer dans la rivière. Il arrive onzième."
+  ],
+  "pig": [
+   "Cochon : repas, sieste, arrivée",
+   "Dans la vieille histoire de la grande course, le Cochon s’arrête manger, s’endort et arrive tout de même. Il est douzième."
+  ]
+ },
+ "facts": [
+  [
+   "Quel est l’animal de 2027 ?",
+   "La Chèvre, aussi appelée Mouton. Avec son élément, c’est l’année de la Chèvre de Feu. La dernière était en 1967."
+  ],
+  [
+   "Quand commence l’année de la Chèvre ?",
+   "Le 6 février 2027 selon le calendrier chinois et le 7 février en Corée. D’ici là, c’est encore l’année du Cheval. En Chine, elle se termine le 25 janvier 2028."
+  ],
+  [
+   "Pourquoi les dates sont-elles différentes ?",
+   "L’année commence le jour de la nouvelle lune. La Corée a une heure d’avance sur la Chine : la nouvelle lune y tombe parfois après minuit."
+  ],
+  [
+   "Existe-t-il une autre date de début ?",
+   "Certains astrologues changent d’animal vers le 4 février, au début du printemps chinois. Cette page suit le Nouvel An lunaire."
+  ],
+  [
+   "Les animaux sont-ils les mêmes partout ?",
+   "Pas tout à fait. Au Vietnam, le Chat remplace le Lapin."
+  ],
+  [
+   "Est-ce une prédiction ?",
+   "Non. Ce sont de vieilles histoires et des coutumes. Elles ne disent pas comment se passera votre année."
+  ]
+ ]
+}

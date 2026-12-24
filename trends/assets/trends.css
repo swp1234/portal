@@ -33,11 +33,16 @@ html[data-domain="trend"]:lang(ja) body { word-break: normal; }
 .tq-options .tq-btn { justify-content: flex-start; text-align: left; font-weight: 600; min-height: 64px; }
 .tq-options .is-right { background: #D9F2E1; border-color: #0B6B39; }
 .tq-options .is-wrong { background: #FBDCD5; border-color: #A81E00; }
+.tq-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(82px, 1fr)); gap: 12px; }
+.tq-options .tq-btn.is-main { justify-content: center; }
+.tq-field { display: block; font-weight: 700; }
+.tq-field select { display: block; width: 100%; min-height: 54px; margin-top: 6px; padding: 0 8px; border: 2px solid var(--t-ink); border-radius: 10px; background: #fff; color: #111; font: inherit; font-weight: 600; }
+.tq .tq-bad { margin: 0; font-weight: 700; }
 .tq-back { min-height: 44px; margin-top: 14px; padding: 0 6px; border: 0; background: none; color: var(--t-ink); font: inherit; text-decoration: underline; cursor: pointer; }
 .tq-card { margin: 18px 0; padding: 22px 20px; border: 2px solid var(--t-ink); border-radius: 14px; background: #fff; color: #17151F; }
 .tq-card h2, .tq-card h3, .tq-card p, .tq-card li, .tq-card dt, .tq-card dd { color: #17151F; }
 .tq-card h3 { margin: 18px 0 6px; font-size: 18px; }
-.tq-card ol { margin: 0; padding-left: 22px; }
+.tq-card ol, .tq-card ul { margin: 0; padding-left: 22px; }
 .tq-card li { margin: 0 0 8px; }
 .tq-card dl { margin: 0; }
 .tq-card dt { font-weight: 800; }

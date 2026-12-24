@@ -29,7 +29,7 @@
   function apply(lang) {
     return Promise.all([json('/portal/trends/assets/ui.json' + V), json('locales/' + lang + '.json' + V)]).then(function (got) {
       text = got[1];
-      text.ui = got[0][lang];
+      text.ui = Object.assign({}, got[0][lang], text.own);
       text.next = {};
       cfg.next.forEach(function (n) { text.next[n.id] = n.names[lang]; });
       document.documentElement.lang = lang;
@@ -52,6 +52,13 @@
   }
 
   function question() {
+    // A topic with its own input (format "input") asks, decides and explains through window.tqInput.
+    if (window.tqInput) {
+      show('question');
+      window.tqInput.ask(text, $('tq-options'), document.documentElement.lang, result);
+      $('tq-q').focus({ preventScroll: true });
+      return;
+    }
     var i = answers.length, q = text.q[i], box = $('tq-options');
     show('question');
     $('tq-q').textContent = q[0];
@@ -88,6 +95,7 @@
   function next() { if (answers.length < cfg.score.length) question(); else result(); }
 
   function decide() {
+    if (window.tqInput) return window.tqInput.decide(document.documentElement.lang);
     if (cfg.format === 'quiz') {
       var hits = answers.filter(function (n, i) { return cfg.score[i][n] === 1; }).length;
       return cfg.bands.filter(function (b) { return hits >= b.min; })[0].id;
@@ -106,7 +114,7 @@
     $('tq-r-title').textContent = r[0];
     $('tq-r-desc').textContent = r[1];
     $('tq-r-steps').innerHTML = '';
-    r.slice(2).forEach(function (s) { var li = document.createElement('li'); li.textContent = s; $('tq-r-steps').appendChild(li); });
+    (window.tqInput ? window.tqInput.lines(text, document.documentElement.lang) : r.slice(2)).forEach(function (s) { var li = document.createElement('li'); li.textContent = s; $('tq-r-steps').appendChild(li); });
     $('tq-r-art').src = art(resultKey);
     compare();
     $('tq-shared').textContent = '';

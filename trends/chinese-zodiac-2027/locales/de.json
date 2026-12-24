@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "title": "Chinesisches Horoskop 2027: Welches Tier bist du wirklich?",
+  "description": "Im Januar oder Februar geboren? Vielleicht kennst du das falsche Tier. Gib dein Geburtsdatum ein und finde Tierzeichen, Element und deinen Bezug zu 2027."
+ },
+ "intro": {
+  "h1": "Welches chinesische Tierzeichen bist du wirklich?",
+  "lead": "Das chinesische Jahr beginnt nicht am 1. Januar. Wer im Januar oder Februar geboren ist, kennt deshalb oft das falsche Tier. Gib dein Geburtsdatum ein und sieh nach, wie du zu 2027 passt, dem Jahr der Ziege."
+ },
+ "own": {
+  "plan": "Dein Tier im Detail"
+ },
+ "z": {
+  "ask": "Wann bist du geboren?",
+  "year": "Jahr",
+  "month": "Monat",
+  "day": "Tag",
+  "show": "Mein Tier zeigen",
+  "bad": "Dieses Datum gibt es nicht. Bitte prüfe es.",
+  "when": "Dein Tierjahr",
+  "element": "Dein Element",
+  "years": "Jahre deines Tiers",
+  "now": "Du und 2027",
+  "before": "Du bist vor dem chinesischen Neujahr dieses Jahres ({d}) geboren. Deshalb gilt das Tier des Vorjahres.",
+  "differ": "In diesem Jahr beginnt das neue Jahr in China und Korea an verschiedenen Tagen, und dein Geburtstag liegt genau dazwischen. In Korea gilt das Tier davor.",
+  "el": [
+   "Holz",
+   "Feuer",
+   "Erde",
+   "Metall",
+   "Wasser"
+  ],
+  "rel": [
+   "Es ist das Jahr deines eigenen Tiers. Nach altem Brauch lässt man es etwas vorsichtiger angehen, und viele tragen etwas Rotes.",
+   "Der Büffel steht der Ziege genau gegenüber. Die Tradition spricht von einem Jahr der Veränderung.",
+   "Ratte und Ziege gehen sich angeblich auf die Nerven. Die Tradition rät: Such dir deine Kämpfe aus.",
+   "Der Hund ist eines der vier Tiere, denen man im Ziegenjahr ein holpriges Jahr nachsagt.",
+   "Pferd und Ziege sind in der Tradition das engste Paar. 2027 ist auf deiner Seite.",
+   "Hase, Ziege und Schwein gelten als Trio, das gut miteinander auskommt.",
+   "Keine besondere Verbindung zur Ziege, weder gut noch schlecht. Nach der Tradition ein ruhiges Jahr."
+  ]
+ },
+ "r": {
+  "rat": [
+   "Ratte: mit Trick auf Platz 1",
+   "In der alten Geschichte vom großen Rennen ritt die Ratte auf dem Büffel über den Fluss, sprang am Ende ab und wurde Erste."
+  ],
+  "ox": [
+   "Büffel: hat alles gemacht",
+   "In der alten Geschichte vom großen Rennen schwamm der Büffel mit einem Fahrgast auf dem Rücken und wurde trotzdem Zweiter."
+  ],
+  "tiger": [
+   "Tiger: gegen den Strom",
+   "In der alten Geschichte vom großen Rennen kämpfte der Tiger gegen die Strömung, die ihn immer wieder abtrieb. Er wurde Dritter."
+  ],
+  "rabbit": [
+   "Hase: hopp, hopp, Baumstamm",
+   "In der alten Geschichte vom großen Rennen sprang der Hase von Stein zu Stein, hielt sich an einem Baumstamm fest und wurde Vierter."
+  ],
+  "dragon": [
+   "Drache: aus gutem Grund spät",
+   "In der alten Geschichte vom großen Rennen brachte der Drache erst einem Dorf Regen und half dem Hasen. Er wurde Fünfter."
+  ],
+  "snake": [
+   "Schlange: Überraschung im Ziel",
+   "In der alten Geschichte vom großen Rennen versteckte sich die Schlange am Huf des Pferdes, kam am Ende hervor und wurde Sechste."
+  ],
+  "horse": [
+   "Pferd: schnell, dann erschrocken",
+   "In der alten Geschichte vom großen Rennen kam das Pferd im Galopp, erschrak vor der Schlange und wurde Siebtes."
+  ],
+  "goat": [
+   "Ziege: 2027 ist dein Jahr",
+   "In der alten Geschichte vom großen Rennen fuhr die Ziege mit Affe und Hahn auf einem Floß über den Fluss. Sie wurde Achte."
+  ],
+  "monkey": [
+   "Affe: hat das Floß gezogen",
+   "In der alten Geschichte vom großen Rennen räumten Affe und Ziege die Wasserpflanzen weg und zogen das Floß. Der Affe wurde Neunter."
+  ],
+  "rooster": [
+   "Hahn: hat das Floß gefunden",
+   "In der alten Geschichte vom großen Rennen fand der Hahn das Floß, das drei Tiere hinüberbrachte. Er wurde Zehnter."
+  ],
+  "dog": [
+   "Hund: blieb zum Baden",
+   "In der alten Geschichte vom großen Rennen hätte der Hund gewinnen können, aber er spielte lieber im Fluss. Er wurde Elfter."
+  ],
+  "pig": [
+   "Schwein: essen, schlafen, da",
+   "In der alten Geschichte vom großen Rennen machte das Schwein Essenspause, schlief ein und kam trotzdem an. Es wurde Zwölftes."
+  ]
+ },
+ "facts": [
+  [
+   "Welches Tier ist 2027?",
+   "Die Ziege, auch Schaf genannt. Mit dem Element ist es das Jahr der Feuer-Ziege. Das letzte war 1967."
+  ],
+  [
+   "Wann beginnt das Jahr der Ziege?",
+   "Nach dem chinesischen Kalender am 6. Februar 2027, in Korea am 7. Februar. Bis dahin ist noch das Jahr des Pferdes. In China endet es am 25. Januar 2028."
+  ],
+  [
+   "Warum sind die Daten verschieden?",
+   "Das Jahr beginnt am Tag des Neumonds. Korea ist China eine Stunde voraus, deshalb fällt der Neumond dort manchmal schon hinter Mitternacht."
+  ],
+  [
+   "Gibt es noch einen anderen Beginn?",
+   "Manche Astrologen wechseln das Tier um den 4. Februar, zum Frühlingsbeginn. Diese Seite richtet sich nach dem Mondneujahr."
+  ],
+  [
+   "Sind die Tiere überall gleich?",
+   "Nicht ganz. In Vietnam steht die Katze an der Stelle des Hasen."
+  ],
+  [
+   "Ist das eine Vorhersage?",
+   "Nein. Es sind alte Geschichten und Bräuche. Wie dein Jahr wird, können sie nicht sagen."
+  ]
+ ]
+}

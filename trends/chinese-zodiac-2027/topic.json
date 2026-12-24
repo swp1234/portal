@@ -1,0 +1,140 @@
+{
+ "slug": "chinese-zodiac-2027",
+ "format": "input",
+ "fan": false,
+ "date": "2026-12-24",
+ "colors": {
+  "bg": "#FDEBD8",
+  "ink": "#2A1420",
+  "accent": "#B3261E",
+  "accent2": "#A35C00"
+ },
+ "results": [
+  "rat",
+  "ox",
+  "tiger",
+  "rabbit",
+  "dragon",
+  "snake",
+  "horse",
+  "goat",
+  "monkey",
+  "rooster",
+  "dog",
+  "pig"
+ ],
+ "checks": [
+  [
+   "ko",
+   "1988-02-17",
+   "rabbit"
+  ],
+  [
+   "en",
+   "1988-02-17",
+   "dragon"
+  ],
+  [
+   "zh",
+   "1990-01-26",
+   "snake"
+  ],
+  [
+   "hi",
+   "1990-01-27",
+   "horse"
+  ],
+  [
+   "ru",
+   "1985-02-19",
+   "rat"
+  ],
+  [
+   "ja",
+   "1985-02-20",
+   "ox"
+  ],
+  [
+   "es",
+   "2000-02-04",
+   "rabbit"
+  ],
+  [
+   "pt",
+   "1995-07-10",
+   "pig"
+  ],
+  [
+   "id",
+   "2027-02-05",
+   "horse"
+  ],
+  [
+   "tr",
+   "2027-02-06",
+   "goat"
+  ],
+  [
+   "de",
+   "1924-01-31",
+   "pig"
+  ],
+  [
+   "fr",
+   "1980-02-16",
+   "monkey"
+  ],
+  [
+   "ko",
+   "2027-02-06",
+   "horse"
+  ],
+  [
+   "ko",
+   "2027-02-07",
+   "goat"
+  ],
+  [
+   "ko",
+   "1997-02-07",
+   "rat"
+  ],
+  [
+   "en",
+   "1986-06-01",
+   "tiger"
+  ],
+  [
+   "en",
+   "2005-12-31",
+   "rooster"
+  ],
+  [
+   "en",
+   "2006-03-01",
+   "dog"
+  ]
+ ],
+ "next": [
+  "/zodiac-match/",
+  "/daily-tarot/"
+ ],
+ "sources": [
+  [
+   "Hong Kong Observatory: 2027 calendar conversion table",
+   "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2027e.txt"
+  ],
+  [
+   "Wikipedia: Chinese zodiac",
+   "https://en.wikipedia.org/wiki/Chinese_zodiac"
+  ],
+  [
+   "TVBS: animals and the 2027 Goat year (Chinese)",
+   "https://news.tvbs.com.tw/life/4066292"
+  ],
+  [
+   "datedb.net: 2027 holidays in Korea (Korean)",
+   "https://datedb.net/calendar/holidays/2027/"
+  ]
+ ]
+}
