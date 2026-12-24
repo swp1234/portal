@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Rituales de Año Nuevo 2027: ¿cuál va contigo?",
+  "description": "¿Doce uvas, siete olas o un paseo con la maleta? Responde 7 preguntas y descubre qué ritual de Año Nuevo probar para recibir 2027. Un minuto."
+ },
+ "intro": {
+  "h1": "¿Qué ritual de Año Nuevo va contigo?",
+  "lead": "En todo el mundo la gente come, salta, rompe cosas y pasea para atraer la suerte. Responde 7 preguntas y encuentra tu ritual para 2027."
+ },
+ "q": [
+  [
+   "¿Qué le pides sobre todo a 2027?",
+   "Más dinero y menos preocupaciones.",
+   "Lugares nuevos.",
+   "Paz y empezar de cero.",
+   "Más tiempo con mi gente."
+  ],
+  [
+   "Son las 23:59 del 31 de diciembre. ¿Dónde estás?",
+   "Entre una multitud, en plena cuenta atrás.",
+   "En la mesa, todavía comiendo.",
+   "De camino a casa de un amigo.",
+   "En la cama, con la alarma puesta."
+  ],
+  [
+   "¿Qué dejas con gusto en 2026?",
+   "La mala suerte.",
+   "La cartera vacía.",
+   "Las cuatro paredes de siempre.",
+   "Nada. Que siga todo igual."
+  ],
+  [
+   "¿Cuánto desorden aguantas?",
+   "Nada. Acabo de limpiar.",
+   "Unas migas, vale.",
+   "¿Zumo rojo en la entrada? Venga.",
+   "Arena en los zapatos, sin problema."
+  ],
+  [
+   "Elige un sonido.",
+   "Un gran reloj dando las doce.",
+   "Las olas al llegar.",
+   "Algo que se hace añicos.",
+   "Una olla burbujeando en la cocina."
+  ],
+  [
+   "¿Con quién estás?",
+   "A solas.",
+   "Con la gente de casa.",
+   "Con media calle.",
+   "Con una playa llena de desconocidos."
+  ],
+  [
+   "¿Cómo pides un deseo?",
+   "Uno solo, dicho despacio.",
+   "Todos los que me dejen.",
+   "Me levanto y hago algo.",
+   "Doy de comer a alguien."
+  ]
+ ],
+ "r": {
+  "grapes": [
+   "Doce uvas, doce deseos",
+   "Lo quieres todo, y a tiempo. En España se come una uva con cada campanada de medianoche, una por cada mes que viene.",
+   "Prepara doce uvas pequeñas y sin pepitas por persona. Córtalas para los niños.",
+   "Busca un reloj o una emisión que dé las campanadas.",
+   "Come una uva por campanada y pide un deseo con cada una."
+  ],
+  "lentils": [
+   "La fortuna se come",
+   "Te gusta la suerte calentita y en un plato. En Italia se comen lentejas en Nochevieja para pedir dinero y buena fortuna.",
+   "Cocina una olla de lentejas el 31 de diciembre.",
+   "Compártela lo más cerca posible de la medianoche.",
+   "Di una meta de dinero para 2027 antes de vaciar el plato."
+  ],
+  "suitcase": [
+   "A las 00:01 ya no estoy",
+   "Tu cabeza ya se ha ido de viaje. En Colombia se da una vuelta a la manzana con una maleta a medianoche para pedir un año lleno de viajes.",
+   "Deja una maleta junto a la puerta en Nochevieja.",
+   "A medianoche, dale una vuelta a la manzana, o al salón.",
+   "Di en voz alta el primer lugar que quieres ver en 2027."
+  ],
+  "waves": [
+   "Siete olas y cero dudas",
+   "Antes que quedarte quieto en un sitio, prefieres mojarte los pies. En Brasil la gente se viste de blanco, salta siete olas y pide un deseo con cada una.",
+   "Ponte algo blanco.",
+   "Salta siete olas pequeñas, solo donde el mar sea seguro.",
+   "¿No hay mar cerca? Valen siete saltos en casa. Un deseo por salto."
+  ],
+  "soba": [
+   "El año viejo, de un sorbo",
+   "Te gusta cerrar bien un año antes de abrir otro. En Japón se come soba en Nochevieja: fideos largos por una vida larga y fáciles de cortar para dejar atrás la mala suerte.",
+   "Prepara soba u otros fideos largos el 31 de diciembre. El soba lleva trigo sarraceno: ojo con las alergias.",
+   "Termina el cuenco antes de medianoche.",
+   "Con el último bocado, di algo que dejas en 2026."
+  ],
+  "sunrise": [
+   "Primera fila para el sol",
+   "Mientras los demás duermen, tu deseo ya está pedido. En Corea la gente se reúne en montes y playas el 1 de enero para ver el primer amanecer.",
+   "Mira a qué hora sale el sol donde vives.",
+   "Busca una colina, un puente o una ventana al este, y abrígate.",
+   "Pide un deseo cuando asome el sol. Con uno basta."
+  ],
+  "pomegranate": [
+   "Primero romper, luego barrer",
+   "Empezar en silencio no es lo tuyo. En Grecia se estrella una granada en la puerta de casa: cuantos más granos se esparcen, más suerte.",
+   "Compra una granada madura y ponte ropa que se pueda manchar.",
+   "Pasada la medianoche, lánzala con fuerza al suelo de la entrada, lejos de la gente.",
+   "Admira los granos y después barre."
+  ],
+  "firstFoot": [
+   "Quien abre el año",
+   "Para ti un buen año empieza con gente. En Escocia se dice que la primera visita después de medianoche marca la suerte de la casa, así que nadie llega con las manos vacías.",
+   "Pregunta a un amigo si puedes ser su primera visita de 2027.",
+   "Lleva algo pequeño, como galletas o una bebida.",
+   "Llama pasada la medianoche, o a una hora más amable el día 1."
+  ]
+ },
+ "facts": [
+  [
+   "España: las doce uvas",
+   "Una uva con cada campanada el 31 de diciembre. La costumbre existe al menos desde 1895 y se extendió a partir de 1909."
+  ],
+  [
+   "Italia: las lentejas",
+   "Se comen en Nochevieja para atraer suerte y prosperidad."
+  ],
+  [
+   "Colombia: la vuelta con la maleta",
+   "Una vuelta a la manzana a medianoche, para viajar mucho. Hay quien la llena y quien la lleva vacía."
+  ],
+  [
+   "Brasil: las siete olas",
+   "Justo después de medianoche, de blanco y con un deseo por ola."
+  ],
+  [
+   "Japón: el soba de fin de año",
+   "Se come el 31 de diciembre y suele terminarse antes de medianoche. En algunas regiones cambia."
+  ],
+  [
+   "Corea: el primer amanecer",
+   "Se llama haedoji. Jeongdongjin, en la costa este, es uno de los lugares más conocidos."
+  ],
+  [
+   "Grecia: la granada",
+   "Se rompe en la puerta de casa justo después de medianoche."
+  ],
+  [
+   "Escocia: la primera visita",
+   "La primera persona en entrar trae pequeños regalos, como carbón, galletas o whisky."
+  ],
+  [
+   "¿Funcionan de verdad?",
+   "Son costumbres, no predicciones, y cada familia las hace a su manera. Lo mejor es hacer una en compañía."
+  ]
+ ]
+}

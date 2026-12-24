@@ -1,0 +1,183 @@
+{
+ "slug": "new-year-rituals",
+ "format": "type",
+ "fan": false,
+ "date": "2026-12-24",
+ "colors": {
+  "bg": "#FBEFD9",
+  "ink": "#17213F",
+  "accent": "#8E1F3A",
+  "accent2": "#1C7A74"
+ },
+ "results": [
+  "grapes",
+  "lentils",
+  "suitcase",
+  "waves",
+  "soba",
+  "sunrise",
+  "pomegranate",
+  "firstFoot"
+ ],
+ "score": [
+  [
+   {
+    "lentils": 3,
+    "pomegranate": 1
+   },
+   {
+    "suitcase": 3,
+    "waves": 1
+   },
+   {
+    "soba": 2,
+    "sunrise": 2
+   },
+   {
+    "firstFoot": 3,
+    "grapes": 1
+   }
+  ],
+  [
+   {
+    "grapes": 2,
+    "waves": 1
+   },
+   {
+    "lentils": 2,
+    "soba": 1
+   },
+   {
+    "firstFoot": 2,
+    "suitcase": 1
+   },
+   {
+    "sunrise": 3
+   }
+  ],
+  [
+   {
+    "pomegranate": 2,
+    "soba": 2
+   },
+   {
+    "lentils": 2
+   },
+   {
+    "suitcase": 2,
+    "waves": 1
+   },
+   {
+    "grapes": 2,
+    "firstFoot": 1
+   }
+  ],
+  [
+   {
+    "sunrise": 1,
+    "soba": 1,
+    "firstFoot": 1
+   },
+   {
+    "grapes": 1,
+    "lentils": 1
+   },
+   {
+    "pomegranate": 3
+   },
+   {
+    "waves": 2,
+    "suitcase": 1
+   }
+  ],
+  [
+   {
+    "grapes": 2,
+    "firstFoot": 1
+   },
+   {
+    "waves": 2,
+    "sunrise": 1
+   },
+   {
+    "pomegranate": 3
+   },
+   {
+    "soba": 2,
+    "lentils": 1
+   }
+  ],
+  [
+   {
+    "sunrise": 2,
+    "suitcase": 1,
+    "soba": 1
+   },
+   {
+    "lentils": 1,
+    "pomegranate": 1,
+    "soba": 1
+   },
+   {
+    "firstFoot": 2,
+    "suitcase": 1
+   },
+   {
+    "waves": 2,
+    "grapes": 1
+   }
+  ],
+  [
+   {
+    "sunrise": 2,
+    "soba": 1
+   },
+   {
+    "grapes": 2,
+    "waves": 1
+   },
+   {
+    "suitcase": 2,
+    "pomegranate": 1
+   },
+   {
+    "firstFoot": 2,
+    "lentils": 1
+   }
+  ]
+ ],
+ "next": [
+  "/daily-tarot/",
+  "/future-self/"
+ ],
+ "sources": [
+  [
+   "Wikipedia: Twelve Grapes",
+   "https://en.wikipedia.org/wiki/Twelve_Grapes"
+  ],
+  [
+   "SBS News: New Year traditions",
+   "https://www.sbs.com.au/news/article/from-eating-grapes-to-breaking-dishes-how-cultures-around-the-world-celebrate-the-new-year/jaox3ybk7"
+  ],
+  [
+   "Sunset: 11 New Year traditions",
+   "https://sunset.com/lifestyle/culture/new-years-traditions-around-the-world"
+  ],
+  [
+   "Wikipedia: Toshikoshi soba",
+   "https://en.wikipedia.org/wiki/Toshikoshi_soba"
+  ],
+  [
+   "Korea JoongAng Daily: first sunrise",
+   "https://www.koreajoongangdaily.com/lifestyle/greeting-the-dawn-of-a-new-year/11728491"
+  ],
+  [
+   "To Vima: Greek New Year rituals",
+   "https://www.tovima.com/culture/the-greek-new-year-rituals-that-promise-luck-all-year-around"
+  ],
+  [
+   "Wikipedia: First-foot",
+   "https://en.wikipedia.org/wiki/First-foot"
+  ]
+ ]
+}

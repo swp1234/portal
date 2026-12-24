@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Which New Year ritual fits you? 2027 luck test",
+  "description": "Twelve grapes, seven waves or a walk with a suitcase? Answer 7 quick questions and find the New Year ritual to try for 2027. About 1 minute."
+ },
+ "intro": {
+  "h1": "Which New Year ritual should you try?",
+  "lead": "People around the world eat, jump, smash and walk their way to a lucky year. Answer 7 questions to find the ritual that fits you for 2027."
+ },
+ "q": [
+  [
+   "What do you want most from 2027?",
+   "More money, less worry.",
+   "New places.",
+   "Peace and a clean start.",
+   "More time with my people."
+  ],
+  [
+   "It is 11:59 p.m. on December 31. Where are you?",
+   "In a loud crowd, counting down.",
+   "At the table, still eating.",
+   "On my way to a friend’s door.",
+   "In bed, alarm set."
+  ],
+  [
+   "What are you happy to leave in 2026?",
+   "The bad luck.",
+   "The empty wallet.",
+   "The same four walls.",
+   "Nothing. More of the same, please."
+  ],
+  [
+   "How much mess can you live with?",
+   "None. I just cleaned.",
+   "A few crumbs.",
+   "Red juice on the doorstep? Go on.",
+   "Sand in my shoes is fine."
+  ],
+  [
+   "Pick a sound.",
+   "A big clock striking twelve.",
+   "Waves coming in.",
+   "Something smashing.",
+   "A pot bubbling in the kitchen."
+  ],
+  [
+   "Who is with you?",
+   "Just me.",
+   "The people I live with.",
+   "Half the street.",
+   "A beach full of strangers."
+  ],
+  [
+   "How do you make a wish?",
+   "One wish, said slowly.",
+   "As many as I am allowed.",
+   "I get up and do something.",
+   "I feed someone."
+  ]
+ ],
+ "r": {
+  "grapes": [
+   "Twelve grapes, twelve wishes",
+   "You want it all, and right on the beat. In Spain people eat one grape with each stroke of midnight, one for every month ahead.",
+   "Count out twelve small seedless grapes each. Cut them up for children.",
+   "Find a clock or a broadcast that strikes midnight.",
+   "Eat one grape per stroke and make a wish with each."
+  ],
+  "lentils": [
+   "Eat your way to riches",
+   "You like your luck warm and in a bowl. In Italy people eat lentils on New Year’s Eve as a wish for money and good fortune.",
+   "Cook a pot of lentils on December 31.",
+   "Share it as close to midnight as you can.",
+   "Name one money goal for 2027 before the bowl is empty."
+  ],
+  "suitcase": [
+   "Gone by 12:01",
+   "In your head you have already left. In Colombia people take a suitcase round the block at midnight, hoping for a year full of travel.",
+   "Put a suitcase by the door on New Year’s Eve.",
+   "At midnight, walk it once round the block, or round the living room.",
+   "Say out loud the first place you want to see in 2027."
+  ],
+  "waves": [
+   "Seven waves, no regrets",
+   "You would rather get your feet wet than sit still. In Brazil people dressed in white jump over seven waves and make a wish with each.",
+   "Wear something white.",
+   "Jump seven small waves, only where the water is safe.",
+   "No sea nearby? Seven hops at home will do. Keep one wish for each."
+  ],
+  "soba": [
+   "Slurp the old year away",
+   "You like to finish one year properly before starting the next. In Japan people eat soba on New Year’s Eve: long noodles for a long life, easy to bite through to cut off bad luck.",
+   "Cook soba or other long noodles on December 31. Soba is made with buckwheat, so check for allergies.",
+   "Finish the bowl before midnight.",
+   "With the last bite, name one thing you are leaving in 2026."
+  ],
+  "sunrise": [
+   "First in line for the sun",
+   "While everyone else sleeps, your wish is already in. In Korea people gather on hills and beaches on January 1 to watch the first sunrise.",
+   "Look up the sunrise time where you live.",
+   "Find a hill, a bridge or an east-facing window, and dress warmly.",
+   "Make one wish as the sun comes up. One is enough."
+  ],
+  "pomegranate": [
+   "Smash first, sweep later",
+   "A quiet start is not your style. In Greece people smash a pomegranate at the front door, and the more seeds scatter, the more luck for the house.",
+   "Buy one ripe pomegranate and wear clothes you do not mind staining.",
+   "After midnight, throw it down hard on the doorstep, away from people.",
+   "Admire the seeds, then sweep."
+  ],
+  "firstFoot": [
+   "First through the door",
+   "For you a good year starts with people. In Scotland the first visitor after midnight is said to set the luck of the home, so nobody comes empty-handed.",
+   "Ask a friend if you can be their first visitor of 2027.",
+   "Bring something small, such as shortbread or a drink.",
+   "Knock after midnight, or at a kinder hour on January 1."
+  ]
+ },
+ "facts": [
+  [
+   "Spain: twelve grapes",
+   "One grape with each stroke of midnight on December 31. The custom goes back to at least 1895 and spread widely from 1909."
+  ],
+  [
+   "Italy: lentils",
+   "Eaten on New Year’s Eve for luck and prosperity."
+  ],
+  [
+   "Colombia: the suitcase walk",
+   "Once round the block at midnight, for a year of travel. Some pack the suitcase, some leave it empty."
+  ],
+  [
+   "Brazil: seven waves",
+   "Just after midnight, dressed in white, with one wish for each wave."
+  ],
+  [
+   "Japan: year-crossing soba",
+   "Eaten on December 31 and usually finished before midnight. Some regions do it differently."
+  ],
+  [
+   "Korea: the first sunrise",
+   "Called haedoji. Jeongdongjin on the east coast is one of the best-known places to go."
+  ],
+  [
+   "Greece: the pomegranate",
+   "Smashed at the front door just after midnight."
+  ],
+  [
+   "Scotland: first-footing",
+   "The first guest of the year brings small gifts such as coal, shortbread or whisky."
+  ],
+  [
+   "Do they really work?",
+   "These are customs, not predictions, and every family does them a little differently. The fun part is doing one together."
+  ]
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Tradisi Tahun Baru mana yang cocok buatmu? Tes 2027",
+  "description": "Dua belas anggur, tujuh ombak, atau jalan-jalan bawa koper? Jawab 7 pertanyaan dan temukan tradisi Tahun Baru dunia untuk dicoba di 2027. Sekitar 1 menit."
+ },
+ "intro": {
+  "h1": "Tradisi Tahun Baru mana yang cocok buatmu?",
+  "lead": "Di seluruh dunia, orang makan, melompat, memecahkan, dan berjalan demi tahun yang baik. Jawab 7 pertanyaan dan temukan tradisimu untuk 2027."
+ },
+ "q": [
+  [
+   "Apa yang paling kamu mau dari 2027?",
+   "Uang bertambah, pusing berkurang.",
+   "Tempat-tempat baru.",
+   "Tenang dan mulai lagi dari awal.",
+   "Lebih banyak waktu bareng orang tersayang."
+  ],
+  [
+   "Pukul 23.59 tanggal 31 Desember. Kamu di mana?",
+   "Di tengah keramaian, ikut hitung mundur.",
+   "Di meja makan, masih makan.",
+   "Di jalan menuju rumah teman.",
+   "Di kasur, alarm sudah dipasang."
+  ],
+  [
+   "Apa yang rela kamu tinggalkan di 2026?",
+   "Nasib sial.",
+   "Dompet kosong.",
+   "Empat dinding yang itu-itu saja.",
+   "Tidak ada. Begini terus juga boleh."
+  ],
+  [
+   "Seberapa berantakan yang masih oke?",
+   "Jangan sama sekali. Baru beres-beres.",
+   "Remah sedikit tidak apa-apa.",
+   "Jus merah di depan pintu? Ayo.",
+   "Pasir di sepatu bukan masalah."
+  ],
+  [
+   "Pilih satu suara.",
+   "Jam besar berdentang dua belas kali.",
+   "Ombak datang ke pantai.",
+   "Sesuatu yang pecah berantakan.",
+   "Panci mendidih pelan di dapur."
+  ],
+  [
+   "Siapa yang bersamamu?",
+   "Aku sendiri.",
+   "Orang-orang serumah.",
+   "Separuh warga gang.",
+   "Sepantai penuh orang asing."
+  ],
+  [
+   "Bagaimana caramu membuat harapan?",
+   "Satu saja, diucapkan pelan.",
+   "Sebanyak yang dibolehkan.",
+   "Bangun dan melakukan sesuatu.",
+   "Memberi makan seseorang."
+  ]
+ ],
+ "r": {
+  "grapes": [
+   "Dua belas anggur, dua belas harapan",
+   "Kamu mau semuanya, dan harus pas di ketukannya. Di Spanyol, orang makan satu anggur pada tiap dentang tengah malam, satu untuk tiap bulan yang akan datang.",
+   "Siapkan dua belas anggur kecil tanpa biji per orang. Potong kecil untuk anak-anak.",
+   "Cari jam atau siaran yang berdentang di tengah malam.",
+   "Makan satu anggur tiap dentang dan ucapkan satu harapan."
+  ],
+  "lentils": [
+   "Rezeki disendok saja",
+   "Kamu suka keberuntungan yang hangat dan ada di mangkuk. Di Italia, orang makan lentil pada malam Tahun Baru sambil berharap uang dan nasib baik.",
+   "Masak sepanci lentil pada 31 Desember.",
+   "Makan bersama sedekat mungkin dengan tengah malam.",
+   "Sebutkan satu target uang untuk 2027 sebelum mangkuk kosong."
+  ],
+  "suitcase": [
+   "Pukul 00.01 sudah berangkat",
+   "Pikiranmu sudah jalan duluan. Di Kolombia, orang membawa koper keliling blok saat tengah malam, berharap setahun penuh perjalanan.",
+   "Taruh koper di dekat pintu pada malam Tahun Baru.",
+   "Saat tengah malam, bawa keliling blok, atau keliling ruang tamu.",
+   "Ucapkan keras-keras tempat pertama yang mau kamu datangi di 2027."
+  ],
+  "waves": [
+   "Tujuh ombak, tanpa ragu",
+   "Lebih baik kaki basah daripada duduk diam. Di Brasil, orang berbaju putih melompati tujuh ombak dan membuat satu harapan di tiap lompatan.",
+   "Pakai sesuatu yang putih.",
+   "Lompati tujuh ombak kecil, hanya di pantai yang aman.",
+   "Jauh dari laut? Tujuh lompatan di rumah juga sah. Satu lompatan, satu harapan."
+  ],
+  "soba": [
+   "Seruput habis tahun lama",
+   "Kamu suka menutup satu tahun dengan rapi sebelum membuka yang baru. Di Jepang, orang makan soba pada 31 Desember: panjang untuk umur panjang, mudah putus untuk memutus nasib sial.",
+   "Masak soba atau mi panjang lain pada 31 Desember. Soba dibuat dari buckwheat, jadi perhatikan alergi.",
+   "Habiskan sebelum tengah malam.",
+   "Di suapan terakhir, sebutkan satu hal yang kamu tinggalkan di 2026."
+  ],
+  "sunrise": [
+   "Antrean pertama matahari",
+   "Saat yang lain masih tidur, harapanmu sudah terkirim. Di Korea, orang berkumpul di bukit dan pantai pada 1 Januari untuk melihat matahari terbit pertama.",
+   "Cek jam matahari terbit di tempatmu.",
+   "Cari bukit, jembatan, atau jendela yang menghadap timur.",
+   "Ucapkan satu harapan saat matahari muncul. Satu sudah cukup."
+  ],
+  "pomegranate": [
+   "Pecahkan dulu, sapu nanti",
+   "Awal yang tenang bukan gayamu. Di Yunani, orang memecahkan buah delima di depan pintu rumah: makin banyak biji berserakan, makin besar rezekinya.",
+   "Beli satu delima matang dan pakai baju yang boleh kena noda.",
+   "Lewat tengah malam, lempar kuat-kuat ke lantai depan pintu, jauh dari orang.",
+   "Nikmati pemandangannya, lalu sapu."
+  ],
+  "firstFoot": [
+   "Tamu pertama tahun ini",
+   "Buatmu, tahun yang baik dimulai dari orang-orangnya. Di Skotlandia, tamu pertama setelah tengah malam dipercaya menentukan keberuntungan rumah, jadi tidak ada yang datang dengan tangan kosong.",
+   "Tanya temanmu, boleh tidak kamu jadi tamu pertamanya di 2027.",
+   "Bawa sesuatu yang kecil, seperti kue kering atau minuman.",
+   "Ketuk pintu setelah tengah malam, atau di jam yang lebih santai pada 1 Januari."
+  ]
+ },
+ "facts": [
+  [
+   "Spanyol: dua belas anggur",
+   "Satu anggur pada tiap dentang tengah malam 31 Desember. Kebiasaan ini ada setidaknya sejak 1895 dan menyebar luas mulai 1909."
+  ],
+  [
+   "Italia: lentil",
+   "Dimakan pada malam Tahun Baru demi keberuntungan dan kemakmuran."
+  ],
+  [
+   "Kolombia: jalan bawa koper",
+   "Keliling blok saat tengah malam agar banyak bepergian. Ada yang mengisi kopernya, ada yang membiarkannya kosong."
+  ],
+  [
+   "Brasil: tujuh ombak",
+   "Tepat setelah tengah malam, berbaju putih, satu harapan untuk tiap ombak."
+  ],
+  [
+   "Jepang: soba pergantian tahun",
+   "Dimakan pada 31 Desember dan biasanya habis sebelum tengah malam. Di beberapa daerah caranya berbeda."
+  ],
+  [
+   "Korea: matahari terbit pertama",
+   "Namanya haedoji. Jeongdongjin di pantai timur adalah salah satu tempat paling terkenal."
+  ],
+  [
+   "Yunani: buah delima",
+   "Dipecahkan di depan pintu rumah tepat setelah tengah malam."
+  ],
+  [
+   "Skotlandia: tamu pertama",
+   "Tamu pertama membawa hadiah kecil seperti batu bara, kue shortbread, atau wiski."
+  ],
+  [
+   "Benarkah manjur?",
+   "Ini kebiasaan, bukan ramalan, dan tiap keluarga melakukannya sedikit berbeda. Paling seru kalau dilakukan bersama."
+  ]
+ ]
+}

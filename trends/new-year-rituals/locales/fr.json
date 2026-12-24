@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Quel rituel du Nouvel An est fait pour vous ? Test 2027",
+  "description": "Douze raisins, sept vagues ou une promenade avec une valise ? Répondez à 7 questions et trouvez le rituel du Nouvel An à essayer pour 2027."
+ },
+ "intro": {
+  "h1": "Quel rituel du Nouvel An vous va ?",
+  "lead": "Partout dans le monde, on mange, on saute, on casse et on marche pour attirer la chance. Répondez à 7 questions et trouvez votre rituel pour 2027."
+ },
+ "q": [
+  [
+   "Que voulez-vous surtout en 2027 ?",
+   "Plus d’argent, moins de soucis.",
+   "De nouveaux endroits.",
+   "La paix et un nouveau départ.",
+   "Plus de temps avec mes proches."
+  ],
+  [
+   "Il est 23 h 59 le 31 décembre. Où êtes-vous ?",
+   "Dans la foule, en plein décompte.",
+   "À table, encore en train de manger.",
+   "En route vers chez des amis.",
+   "Au lit, le réveil est mis."
+  ],
+  [
+   "Que laissez-vous volontiers en 2026 ?",
+   "La malchance.",
+   "Le portefeuille vide.",
+   "Toujours les mêmes quatre murs.",
+   "Rien. On continue pareil."
+  ],
+  [
+   "Quel désordre pouvez-vous supporter ?",
+   "Aucun. Je viens de nettoyer.",
+   "Quelques miettes, ça va.",
+   "Du jus rouge devant la porte ? Allez.",
+   "Du sable dans les chaussures, pas grave."
+  ],
+  [
+   "Choisissez un son.",
+   "Une grande horloge qui sonne minuit.",
+   "Les vagues qui arrivent.",
+   "Quelque chose qui éclate.",
+   "Une casserole qui mijote."
+  ],
+  [
+   "Qui est avec vous ?",
+   "Personne, juste moi.",
+   "Les gens de la maison.",
+   "La moitié de la rue.",
+   "Une plage pleine d’inconnus."
+  ],
+  [
+   "Comment faites-vous un vœu ?",
+   "Un seul, dit lentement.",
+   "Autant qu’on m’en laisse.",
+   "Je me lève et je fais quelque chose.",
+   "Je prépare à manger pour quelqu’un."
+  ]
+ ],
+ "r": {
+  "grapes": [
+   "Douze raisins, douze vœux",
+   "Vous voulez tout, et en rythme. En Espagne, on mange un grain de raisin à chaque coup de minuit, un pour chaque mois à venir.",
+   "Comptez douze petits grains sans pépins par personne. Coupez-les pour les enfants.",
+   "Trouvez une horloge ou une émission qui sonne minuit.",
+   "Mangez un grain par coup et faites un vœu à chaque fois."
+  ],
+  "lentils": [
+   "La fortune à la cuillère",
+   "Vous aimez la chance bien chaude, dans une assiette. En Italie, on mange des lentilles le soir du 31 pour souhaiter argent et bonheur.",
+   "Faites cuire une casserole de lentilles le 31 décembre.",
+   "Partagez-la le plus près possible de minuit.",
+   "Annoncez un objectif d’argent pour 2027 avant de finir l’assiette."
+  ],
+  "suitcase": [
+   "Minuit une, en route",
+   "Dans votre tête, le voyage a commencé. En Colombie, on fait le tour du pâté de maisons avec une valise à minuit pour espérer une année de voyages.",
+   "Posez une valise près de la porte le 31.",
+   "À minuit, faites un tour du quartier, ou du salon.",
+   "Dites à voix haute le premier endroit à voir en 2027."
+  ],
+  "waves": [
+   "Sept vagues, zéro regret",
+   "Plutôt les pieds mouillés que rester sans bouger. Au Brésil, on s’habille en blanc, on saute sept vagues et on fait un vœu à chacune.",
+   "Portez quelque chose de blanc.",
+   "Sautez sept petites vagues, seulement là où la mer est sûre.",
+   "Pas de mer ? Sept petits sauts à la maison suffisent. Un vœu par saut."
+  ],
+  "soba": [
+   "L’année passée, avalée",
+   "Vous aimez bien finir une année avant d’en ouvrir une autre. Au Japon, on mange des soba le 31 : longues pour une longue vie, faciles à couper pour trancher la malchance.",
+   "Préparez des soba ou d’autres longues nouilles le 31. Les soba contiennent du sarrasin : attention aux allergies.",
+   "Finissez le bol avant minuit.",
+   "À la dernière bouchée, nommez une chose que vous laissez en 2026."
+  ],
+  "sunrise": [
+   "Au premier rang du soleil",
+   "Pendant que tout le monde dort, votre vœu est déjà fait. En Corée, on se retrouve sur les collines et les plages le 1er janvier pour voir le premier lever de soleil.",
+   "Cherchez l’heure du lever du soleil chez vous.",
+   "Trouvez une colline, un pont ou une fenêtre à l’est, et couvrez-vous bien.",
+   "Faites un vœu quand le soleil paraît. Un seul suffit."
+  ],
+  "pomegranate": [
+   "On casse, puis on balaie",
+   "Un début discret, très peu pour vous. En Grèce, on éclate une grenade devant la porte : plus les grains s’éparpillent, plus la maison aura de chance.",
+   "Achetez une grenade bien mûre (le fruit) et mettez des vêtements qui ne craignent rien.",
+   "Après minuit, lancez-la fort sur le seuil, loin des gens.",
+   "Admirez les grains, puis balayez."
+  ],
+  "firstFoot": [
+   "Première visite de l’année",
+   "Pour vous, une bonne année commence avec les autres. En Écosse, la première personne qui entre après minuit apporterait la chance de la maison : personne ne vient les mains vides.",
+   "Demandez à des amis si vous pouvez être leur première visite de 2027.",
+   "Apportez un petit quelque chose, comme des sablés ou une boisson.",
+   "Frappez après minuit, ou à une heure plus douce le 1er janvier."
+  ]
+ },
+ "facts": [
+  [
+   "Espagne : douze raisins",
+   "Un grain à chaque coup de minuit le 31 décembre. La coutume existe au moins depuis 1895 et s’est répandue à partir de 1909."
+  ],
+  [
+   "Italie : les lentilles",
+   "On les mange le soir du 31 pour la chance et la prospérité."
+  ],
+  [
+   "Colombie : le tour avec la valise",
+   "Un tour du pâté de maisons à minuit, pour voyager toute l’année. Certains la remplissent, d’autres la laissent vide."
+  ],
+  [
+   "Brésil : sept vagues",
+   "Juste après minuit, en blanc, avec un vœu par vague."
+  ],
+  [
+   "Japon : les soba du passage",
+   "On les mange le 31 décembre et on finit en général avant minuit. Certaines régions font autrement."
+  ],
+  [
+   "Corée : le premier lever de soleil",
+   "On l’appelle haedoji. Jeongdongjin, sur la côte est, est l’un des lieux les plus connus."
+  ],
+  [
+   "Grèce : la grenade",
+   "On éclate le fruit devant la porte juste après minuit."
+  ],
+  [
+   "Écosse : le premier visiteur",
+   "Il apporte de petits cadeaux comme du charbon, des sablés ou du whisky."
+  ],
+  [
+   "Est-ce que ça marche ?",
+   "Ce sont des coutumes, pas des prédictions, et chaque famille a sa façon de faire. Le mieux, c’est d’en faire une ensemble."
+  ]
+ ]
+}

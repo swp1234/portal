@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Welcher Neujahrsbrauch passt zu dir? Test für 2027",
+  "description": "Zwölf Trauben, sieben Wellen oder ein Spaziergang mit Koffer? Beantworte 7 Fragen und finde den Silvesterbrauch, den du für 2027 ausprobieren solltest."
+ },
+ "intro": {
+  "h1": "Welcher Neujahrsbrauch passt zu dir?",
+  "lead": "Überall auf der Welt essen, springen, werfen und laufen Menschen für ein glückliches Jahr. Beantworte 7 Fragen und finde deinen Brauch für 2027."
+ },
+ "q": [
+  [
+   "Was wünschst du dir von 2027 am meisten?",
+   "Mehr Geld, weniger Sorgen.",
+   "Neue Orte.",
+   "Ruhe und einen sauberen Neuanfang.",
+   "Mehr Zeit mit meinen Leuten."
+  ],
+  [
+   "Es ist 23:59 Uhr an Silvester. Wo bist du?",
+   "Mitten im Trubel beim Countdown.",
+   "Am Tisch, noch beim Essen.",
+   "Auf dem Weg zu Freunden.",
+   "Im Bett, der Wecker ist gestellt."
+  ],
+  [
+   "Was lässt du gern in 2026 zurück?",
+   "Das Pech.",
+   "Den leeren Geldbeutel.",
+   "Immer dieselben vier Wände.",
+   "Nichts. Bitte genau so weiter."
+  ],
+  [
+   "Wie viel Unordnung hältst du aus?",
+   "Keine. Ich habe gerade geputzt.",
+   "Ein paar Krümel sind okay.",
+   "Roter Saft vor der Haustür? Na los.",
+   "Sand in den Schuhen stört mich nicht."
+  ],
+  [
+   "Such dir ein Geräusch aus.",
+   "Eine große Uhr, die zwölf schlägt.",
+   "Wellen am Strand.",
+   "Etwas, das zerplatzt.",
+   "Ein Topf, der leise blubbert."
+  ],
+  [
+   "Wer ist bei dir?",
+   "Nur ich.",
+   "Die Leute, mit denen ich wohne.",
+   "Die halbe Straße.",
+   "Ein Strand voller Fremder."
+  ],
+  [
+   "Wie wünschst du dir etwas?",
+   "Ein Wunsch, langsam ausgesprochen.",
+   "So viele, wie ich darf.",
+   "Ich stehe auf und tue etwas.",
+   "Ich koche für jemanden."
+  ]
+ ],
+ "r": {
+  "grapes": [
+   "Zwölf Trauben, zwölf Wünsche",
+   "Du willst alles, und zwar im Takt. In Spanien isst man zu jedem Glockenschlag um Mitternacht eine Traube, eine für jeden Monat.",
+   "Zähle pro Person zwölf kleine, kernlose Trauben ab. Für Kinder klein schneiden.",
+   "Such eine Uhr oder Übertragung mit den zwölf Schlägen.",
+   "Iss pro Schlag eine Traube und wünsch dir jedes Mal etwas."
+  ],
+  "lentils": [
+   "Reichtum zum Löffeln",
+   "Du magst dein Glück warm und im Teller. In Italien isst man an Silvester Linsen und wünscht sich dabei Geld und Glück.",
+   "Koch am 31. Dezember einen Topf Linsen.",
+   "Teile ihn möglichst nah an Mitternacht.",
+   "Nenn ein Geldziel für 2027, bevor der Teller leer ist."
+  ],
+  "suitcase": [
+   "Um 0:01 Uhr schon weg",
+   "In Gedanken bist du längst unterwegs. In Kolumbien geht man um Mitternacht mit einem Koffer um den Block und hofft auf ein Jahr voller Reisen.",
+   "Stell an Silvester einen Koffer an die Tür.",
+   "Geh um Mitternacht damit einmal um den Block oder durchs Wohnzimmer.",
+   "Sag laut, welchen Ort du 2027 zuerst sehen willst."
+  ],
+  "waves": [
+   "Sieben Wellen, kein Zögern",
+   "Lieber nasse Füße als stillsitzen. In Brasilien springt man in Weiß über sieben Wellen und wünscht sich bei jeder etwas.",
+   "Zieh etwas Weißes an.",
+   "Spring über sieben kleine Wellen, aber nur, wo das Wasser sicher ist.",
+   "Kein Meer in der Nähe? Sieben Hüpfer daheim gelten auch. Ein Wunsch pro Sprung."
+  ],
+  "soba": [
+   "Das alte Jahr wegschlürfen",
+   "Du bringst ein Jahr gern ordentlich zu Ende. In Japan isst man an Silvester Soba: lange Nudeln für ein langes Leben, leicht durchzubeißen, um das Pech abzuschneiden.",
+   "Koch am 31. Dezember Soba oder andere lange Nudeln. Soba enthält Buchweizen, also auf Allergien achten.",
+   "Iss die Schale vor Mitternacht leer.",
+   "Nenn beim letzten Bissen etwas, das in 2026 bleibt."
+  ],
+  "sunrise": [
+   "Erste Reihe für die Sonne",
+   "Während alle schlafen, ist dein Wunsch schon raus. In Korea treffen sich Menschen am 1. Januar auf Bergen und an Stränden, um den ersten Sonnenaufgang zu sehen.",
+   "Schau nach, wann bei dir die Sonne aufgeht.",
+   "Such einen Hügel, eine Brücke oder ein Ostfenster und zieh dich warm an.",
+   "Wünsch dir etwas, wenn die Sonne kommt. Ein Wunsch reicht."
+  ],
+  "pomegranate": [
+   "Erst werfen, dann fegen",
+   "Ein leiser Start ist nichts für dich. In Griechenland wirft man einen Granatapfel vor die Haustür: Je mehr Kerne fliegen, desto mehr Glück.",
+   "Kauf einen reifen Granatapfel und zieh etwas an, das Flecken verträgt.",
+   "Wirf ihn nach Mitternacht kräftig vor die Tür, weg von anderen Leuten.",
+   "Bewundere die Kerne, dann feg sie weg."
+  ],
+  "firstFoot": [
+   "Der erste Gast des Jahres",
+   "Für dich beginnt ein gutes Jahr mit Menschen. In Schottland heißt es, der erste Besuch nach Mitternacht bestimmt das Glück im Haus. Deshalb kommt niemand mit leeren Händen.",
+   "Frag Freunde, ob du 2027 ihr erster Besuch sein darfst.",
+   "Bring eine Kleinigkeit mit, etwa Gebäck oder etwas zu trinken.",
+   "Klopf nach Mitternacht oder zu einer netteren Zeit am 1. Januar."
+  ]
+ },
+ "facts": [
+  [
+   "Spanien: zwölf Trauben",
+   "Eine Traube pro Glockenschlag am 31. Dezember. Den Brauch gibt es mindestens seit 1895, ab 1909 wurde er sehr beliebt."
+  ],
+  [
+   "Italien: Linsen",
+   "Man isst sie an Silvester für Glück und Wohlstand."
+  ],
+  [
+   "Kolumbien: der Koffergang",
+   "Um Mitternacht einmal um den Block, für ein Jahr voller Reisen. Manche packen den Koffer, manche lassen ihn leer."
+  ],
+  [
+   "Brasilien: sieben Wellen",
+   "Kurz nach Mitternacht, ganz in Weiß, mit einem Wunsch pro Welle."
+  ],
+  [
+   "Japan: Soba zum Jahreswechsel",
+   "Gegessen am 31. Dezember, meist vor Mitternacht. In manchen Regionen ist es anders."
+  ],
+  [
+   "Korea: der erste Sonnenaufgang",
+   "Er heißt Haedoji. Jeongdongjin an der Ostküste ist einer der bekanntesten Orte dafür."
+  ],
+  [
+   "Griechenland: der Granatapfel",
+   "Er wird kurz nach Mitternacht vor der Haustür zerschlagen."
+  ],
+  [
+   "Schottland: First Footing",
+   "Der erste Gast des Jahres bringt kleine Geschenke mit, etwa Kohle, Shortbread oder Whisky."
+  ],
+  [
+   "Hilft das wirklich?",
+   "Es sind Bräuche, keine Vorhersagen, und jede Familie macht es etwas anders. Am schönsten ist es gemeinsam."
+  ]
+ ]
+}

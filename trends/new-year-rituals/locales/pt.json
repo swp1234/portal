@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Simpatias de Ano Novo 2027: qual combina com você?",
+  "description": "Doze uvas, sete ondas ou uma volta com a mala? Responda a 7 perguntas e descubra qual ritual de Ano Novo testar na virada para 2027. Leva 1 minuto."
+ },
+ "intro": {
+  "h1": "Qual ritual de Ano Novo é a sua cara?",
+  "lead": "No mundo todo, as pessoas comem, pulam, quebram coisas e caminham para atrair sorte. Responda a 7 perguntas e ache o seu ritual para 2027."
+ },
+ "q": [
+  [
+   "O que você mais quer de 2027?",
+   "Mais dinheiro, menos preocupação.",
+   "Lugares novos.",
+   "Paz e um recomeço.",
+   "Mais tempo com a minha gente."
+  ],
+  [
+   "São 23h59 do dia 31 de dezembro. Onde você está?",
+   "No meio da multidão, na contagem regressiva.",
+   "À mesa, ainda comendo.",
+   "A caminho da casa de um amigo.",
+   "Na cama, com o alarme ligado."
+  ],
+  [
+   "O que você deixa em 2026 sem saudade?",
+   "O azar.",
+   "A carteira vazia.",
+   "As mesmas quatro paredes.",
+   "Nada. Pode continuar assim."
+  ],
+  [
+   "Quanta bagunça você aguenta?",
+   "Nenhuma. Acabei de limpar.",
+   "Umas migalhas, tudo bem.",
+   "Suco vermelho na entrada? Bora.",
+   "Areia no sapato não incomoda."
+  ],
+  [
+   "Escolha um som.",
+   "Um relógio grande batendo meia-noite.",
+   "As ondas chegando.",
+   "Alguma coisa se espatifando.",
+   "Uma panela borbulhando na cozinha."
+  ],
+  [
+   "Quem está com você?",
+   "Só eu.",
+   "Quem mora comigo.",
+   "Metade da rua.",
+   "Uma praia cheia de desconhecidos."
+  ],
+  [
+   "Como você faz um pedido?",
+   "Um só, bem devagar.",
+   "Quantos me deixarem.",
+   "Levanto e faço alguma coisa.",
+   "Dou comida para alguém."
+  ]
+ ],
+ "r": {
+  "grapes": [
+   "Doze uvas, doze pedidos",
+   "Você quer tudo, e no ritmo certo. Na Espanha, come-se uma uva a cada badalada da meia-noite, uma para cada mês que vem.",
+   "Separe doze uvas pequenas e sem semente por pessoa. Para crianças, corte em pedaços.",
+   "Ache um relógio ou uma transmissão com as badaladas.",
+   "Coma uma uva por badalada e faça um pedido em cada."
+  ],
+  "lentils": [
+   "Fortuna se come de colher",
+   "Você gosta da sorte quentinha e no prato. Na Itália, come-se lentilha na véspera de Ano Novo para pedir dinheiro e boa sorte.",
+   "Cozinhe uma panela de lentilha no dia 31.",
+   "Divida o mais perto possível da meia-noite.",
+   "Diga uma meta de dinheiro para 2027 antes de raspar o prato."
+  ],
+  "suitcase": [
+   "Meia-noite e um, já fui",
+   "Na sua cabeça, você já viajou. Na Colômbia, as pessoas dão uma volta no quarteirão com uma mala à meia-noite, pedindo um ano cheio de viagens.",
+   "Deixe uma mala perto da porta no dia 31.",
+   "À meia-noite, dê uma volta no quarteirão, ou na sala.",
+   "Diga em voz alta o primeiro lugar que quer ver em 2027."
+  ],
+  "waves": [
+   "Sete ondas, zero dúvida",
+   "Você prefere molhar os pés a ficar sem se mexer. No Brasil, a tradição é vestir branco, pular sete ondas e fazer um pedido em cada uma.",
+   "Vista uma peça branca.",
+   "Pule sete ondas pequenas, só onde o mar estiver seguro.",
+   "Longe da praia? Valem sete pulinhos em casa. Um pedido por pulo."
+  ],
+  "soba": [
+   "O ano velho desce macio",
+   "Você gosta de fechar bem um ano antes de abrir outro. No Japão, come-se sobá na véspera: macarrão comprido para uma vida longa, fácil de partir para cortar o azar.",
+   "Prepare sobá ou outro macarrão comprido no dia 31. O sobá japonês leva trigo-sarraceno: cuidado com alergias.",
+   "Termine a tigela antes da meia-noite.",
+   "Na última mordida, diga uma coisa que fica em 2026."
+  ],
+  "sunrise": [
+   "Primeiro da fila do sol",
+   "Enquanto todo mundo dorme, o seu pedido já foi feito. Na Coreia, as pessoas se reúnem em morros e praias no dia 1º para ver o primeiro nascer do sol.",
+   "Veja a que horas o sol nasce na sua cidade.",
+   "Ache um morro, uma ponte ou uma janela para o leste e leve um casaco se fizer frio.",
+   "Faça um pedido quando o sol aparecer. Um basta."
+  ],
+  "pomegranate": [
+   "Quebra agora, varre depois",
+   "Começo silencioso não é com você. Na Grécia, quebra-se uma romã na porta de casa: quanto mais sementes se espalham, mais sorte.",
+   "Compre uma romã madura e use uma roupa que possa manchar.",
+   "Depois da meia-noite, jogue com força no chão da entrada, longe das pessoas.",
+   "Admire as sementes e depois varra."
+  ],
+  "firstFoot": [
+   "A primeira visita do ano",
+   "Para você, ano bom começa com gente. Na Escócia, dizem que a primeira visita depois da meia-noite define a sorte da casa, então ninguém chega de mãos vazias.",
+   "Pergunte a um amigo se você pode ser a primeira visita dele em 2027.",
+   "Leve algo pequeno, como biscoitos ou uma bebida.",
+   "Bata à porta depois da meia-noite, ou num horário mais gentil no dia 1º."
+  ]
+ },
+ "facts": [
+  [
+   "Espanha: doze uvas",
+   "Uma uva a cada badalada no dia 31 de dezembro. O costume existe pelo menos desde 1895 e se espalhou a partir de 1909."
+  ],
+  [
+   "Itália: lentilha",
+   "Come-se na véspera de Ano Novo para atrair sorte e prosperidade."
+  ],
+  [
+   "Colômbia: a volta com a mala",
+   "Uma volta no quarteirão à meia-noite, para viajar muito. Há quem encha a mala e quem leve vazia."
+  ],
+  [
+   "Brasil: sete ondas",
+   "Logo depois da meia-noite, de branco, com um pedido para cada onda."
+  ],
+  [
+   "Japão: o sobá da virada",
+   "Come-se no dia 31 e costuma acabar antes da meia-noite. Em algumas regiões é diferente."
+  ],
+  [
+   "Coreia: o primeiro nascer do sol",
+   "Chama-se haedoji. Jeongdongjin, na costa leste, é um dos lugares mais conhecidos."
+  ],
+  [
+   "Grécia: a romã",
+   "É quebrada na porta de casa logo depois da meia-noite."
+  ],
+  [
+   "Escócia: a primeira visita",
+   "A primeira pessoa a entrar traz pequenos presentes, como carvão, biscoitos ou uísque."
+  ],
+  [
+   "Funciona mesmo?",
+   "São costumes, não previsões, e cada família faz do seu jeito. O melhor é fazer um deles em boa companhia."
+  ]
+ ]
+}

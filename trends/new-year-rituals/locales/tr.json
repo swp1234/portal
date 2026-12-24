@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Hangi yılbaşı geleneği sana uygun? 2027 testi",
+  "description": "On iki üzüm, yedi dalga ya da bavulla yürüyüş? 7 soruyu yanıtla, 2027’ye girerken deneyebileceğin yılbaşı geleneğini bul. Yaklaşık 1 dakika."
+ },
+ "intro": {
+  "h1": "Hangi yılbaşı geleneği sana göre?",
+  "lead": "Dünyanın dört yanında insanlar şans için yiyor, atlıyor, kırıyor ve yürüyor. 7 soruyu yanıtla, 2027 için kendi geleneğini bul."
+ },
+ "q": [
+  [
+   "2027’den en çok ne istiyorsun?",
+   "Daha çok para, daha az dert.",
+   "Yeni yerler.",
+   "Huzur ve temiz bir başlangıç.",
+   "Sevdiklerimle daha çok zaman."
+  ],
+  [
+   "31 Aralık, saat 23.59. Neredesin?",
+   "Gürültülü bir kalabalıkta, geri sayımda.",
+   "Sofrada, hâlâ yiyorum.",
+   "Bir arkadaşımın evine gidiyorum.",
+   "Yatakta, alarmı kurdum."
+  ],
+  [
+   "2026’da neyi seve seve bırakırsın?",
+   "Şanssızlığı.",
+   "Boş cüzdanı.",
+   "Hep aynı dört duvarı.",
+   "Hiçbir şeyi. Böyle devam etsin."
+  ],
+  [
+   "Ne kadar dağınıklığa dayanırsın?",
+   "Hiç. Daha yeni temizledim.",
+   "Birkaç kırıntı olur.",
+   "Kapı önünde kırmızı meyve suyu mu? Hadi.",
+   "Ayakkabımda kum olsa da olur."
+  ],
+  [
+   "Bir ses seç.",
+   "On ikiyi vuran büyük bir saat.",
+   "Kıyıya gelen dalgalar.",
+   "Paramparça olan bir şey.",
+   "Mutfakta fokurdayan tencere."
+  ],
+  [
+   "Yanında kim var?",
+   "Sadece ben.",
+   "Evdekiler.",
+   "Mahallenin yarısı.",
+   "Bir plaj dolusu yabancı."
+  ],
+  [
+   "Nasıl dilek tutarsın?",
+   "Tek dilek, yavaşça.",
+   "İzin verildiği kadar çok.",
+   "Kalkıp bir şey yaparım.",
+   "Birine yemek yaparım."
+  ]
+ ],
+ "r": {
+  "grapes": [
+   "On iki üzüm, on iki dilek",
+   "Hepsini istiyorsun, hem de tam vaktinde. İspanya’da gece yarısı saatin her vuruşunda bir üzüm yenir, gelecek her ay için bir tane.",
+   "Kişi başı on iki küçük, çekirdeksiz üzüm ayır. Çocuklar için küçük küçük kes.",
+   "Gece yarısını vuran bir saat ya da yayın bul.",
+   "Her vuruşta bir üzüm ye ve bir dilek tut."
+  ],
+  "lentils": [
+   "Bereket kaşıkla gelir",
+   "Şansı sıcak ve tabakta seviyorsun. İtalya’da yılbaşı gecesi para ve şans dileyerek mercimek yenir.",
+   "31 Aralık’ta bir tencere mercimek pişir.",
+   "Gece yarısına olabildiğince yakın bir saatte paylaş.",
+   "Tabak bitmeden 2027 için bir para hedefi söyle."
+  ],
+  "suitcase": [
+   "00.01’de yola çıktı bile",
+   "Aklın çoktan yolda. Kolombiya’da insanlar bol seyahatli bir yıl için gece yarısı bavulla mahallede bir tur atar.",
+   "Yılbaşı gecesi kapının yanına bir bavul koy.",
+   "Gece yarısı onunla mahallede ya da salonda bir tur at.",
+   "2027’de ilk görmek istediğin yeri yüksek sesle söyle."
+  ],
+  "waves": [
+   "Yedi dalga, sıfır tereddüt",
+   "Oturmaktansa ayaklarını ıslatırsın. Brezilya’da beyaz giyinen insanlar yedi dalganın üzerinden atlar ve her birinde dilek tutar.",
+   "Beyaz bir şey giy.",
+   "Yedi küçük dalgadan atla, ama yalnızca denizin güvenli olduğu yerde.",
+   "Yakında deniz yok mu? Evde yedi kez zıplamak da olur. Her zıplayışta bir dilek."
+  ],
+  "soba": [
+   "Eski yılı höpürdet gitsin",
+   "Yeni yıla başlamadan eskisini düzgünce bitirmeyi seversin. Japonya’da 31 Aralık’ta soba yenir: uzun olduğu için uzun ömre, kolay koptuğu için kötü şanstan kurtulmaya işaret eder.",
+   "31 Aralık’ta soba ya da başka uzun bir erişte pişir. Sobada karabuğday var, alerjiye dikkat et.",
+   "Kâseyi gece yarısından önce bitir.",
+   "Son lokmada 2026’da bıraktığın bir şeyi söyle."
+  ],
+  "sunrise": [
+   "Güneşin ilk sırasında",
+   "Herkes uyurken senin dileğin çoktan tutulmuş olur. Kore’de insanlar 1 Ocak’ta tepelerde ve sahillerde yılın ilk gün doğumunu izler.",
+   "Yaşadığın yerde güneşin kaçta doğduğuna bak.",
+   "Bir tepe, köprü ya da doğuya bakan pencere bul ve sıkı giyin.",
+   "Güneş çıkarken bir dilek tut. Bir tane yeter."
+  ],
+  "pomegranate": [
+   "Önce kır, sonra süpür",
+   "Sessiz bir başlangıç sana göre değil. Yunanistan’da evin kapısında nar kırılır: ne kadar çok tane saçılırsa eve o kadar şans gelir.",
+   "Olgun bir nar al ve lekelenmesi dert olmayan bir şey giy.",
+   "Gece yarısından sonra narı insanlardan uzakta, kapının önüne hızla at.",
+   "Tanelere bir bak, sonra süpür."
+  ],
+  "firstFoot": [
+   "Yılın ilk misafiri",
+   "Sana göre iyi bir yıl insanlarla başlar. İskoçya’da gece yarısından sonra gelen ilk misafirin evin şansını belirlediği söylenir, o yüzden kimse eli boş gelmez.",
+   "Bir arkadaşına 2027’deki ilk misafiri olup olamayacağını sor.",
+   "Kurabiye ya da içecek gibi küçük bir şey götür.",
+   "Kapıyı gece yarısından sonra ya da 1 Ocak’ta daha uygun bir saatte çal."
+  ]
+ },
+ "facts": [
+  [
+   "İspanya: on iki üzüm",
+   "31 Aralık gece yarısı her vuruşta bir üzüm. Gelenek en az 1895’ten beri var, 1909’dan sonra iyice yayıldı."
+  ],
+  [
+   "İtalya: mercimek",
+   "Şans ve bolluk için yılbaşı gecesi yenir."
+  ],
+  [
+   "Kolombiya: bavulla yürüyüş",
+   "Bol seyahat için gece yarısı mahallede bir tur. Kimi bavulu doldurur, kimi boş taşır."
+  ],
+  [
+   "Brezilya: yedi dalga",
+   "Gece yarısından hemen sonra, beyazlar içinde, her dalgaya bir dilek."
+  ],
+  [
+   "Japonya: yıl geçiren soba",
+   "31 Aralık’ta yenir ve genelde gece yarısından önce bitirilir. Bazı bölgelerde farklıdır."
+  ],
+  [
+   "Kore: ilk gün doğumu",
+   "Adı haedoji. Doğu kıyısındaki Jeongdongjin en bilinen yerlerden biri."
+  ],
+  [
+   "Yunanistan: nar",
+   "Gece yarısından hemen sonra evin kapısında kırılır."
+  ],
+  [
+   "İskoçya: ilk misafir",
+   "Yılın ilk misafiri kömür, kurabiye ya da viski gibi küçük hediyeler getirir."
+  ],
+  [
+   "Gerçekten işe yarıyor mu?",
+   "Bunlar gelenek, kehanet değil ve her aile biraz farklı yapar. En güzeli birlikte yapmak."
+  ]
+ ]
+}
