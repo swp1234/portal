@@ -78,8 +78,9 @@
     else if(pm>=60)L.push([home+15,'Something easy to eat, then rest']);
     if(pm>=90)L.push([bed-45,'Phone away, lights low']);
     L.push([bed,'Lights out']);
-    if(am<30)note=(am<10?'You would have to leave right after waking up.':'Your morning is only '+dur(am)+' long.')+' Wake up earlier or prepare everything the night before.';
-    else if(pm<0)note='These times do not leave '+dur(n)+' for sleep. Change one of them.';
+    if(am<0){L=[];note='You would have to leave before you wake up. Wake up at '+show(leave-45)+' or earlier, or shorten the trip.'}
+    else if(pm<0){L=[];note='These times do not leave '+dur(n)+' for sleep. Change one of them.'}
+    else if(am<30)note=(am<10?'You would have to leave right after waking up.':'Your morning is only '+dur(am)+' long.')+' Wake up earlier or prepare everything the night before.';
     else if(pm<150)note='Your evening is short: '+dur(pm)+' between getting home and bed. Keep it simple and move plans to a day off.';
     else note='You have '+dur(pm)+' between the end of your day and bedtime.';
     document.getElementById('rp-n2').textContent=note;
