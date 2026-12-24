@@ -2097,15 +2097,16 @@ html .bm-d-nav{flex-wrap:wrap;max-width:100%}
 html.bm-blog-article .breadcrumb span,html.bm-blog-article .breadcrumbs span{color:#5C586A}
 html.bm-blog-article details > summary{padding-block:10px;min-height:44px}
 
-/* Keep the blog header on one line on narrow phones, where the Spanish and Portuguese labels are longest. */
+/* Keep the blog header on one line on narrow phones, where the Spanish and Portuguese labels are longest.
+   The two excluded guides stay unchanged until their 2026-12-30 review. */
 @media (max-width:400px){
-html .bm-d-header-inner{gap:4px;padding-inline:12px}
-html .bm-d-nav{gap:0;flex-flow:row nowrap!important}
+html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.html"],link[rel=canonical][href$="/zh/dopamine-detox-guide-reset-brain.html"])) .bm-d-header-inner{gap:4px;padding-inline:12px}
+html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.html"],link[rel=canonical][href$="/zh/dopamine-detox-guide-reset-brain.html"])) .bm-d-nav{gap:0;flex-flow:row nowrap!important}
 html:lang(ru) .bm-d-nav .bm-d-nav-link{display:none!important}
-html .bm-d-nav .bm-d-nav-link{padding:0 8px!important}
-html .bm-d-nav .bm-d-nav-cta{padding:0 12px!important}
+html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.html"],link[rel=canonical][href$="/zh/dopamine-detox-guide-reset-brain.html"])) .bm-d-nav .bm-d-nav-link{padding:0 8px!important}
+html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.html"],link[rel=canonical][href$="/zh/dopamine-detox-guide-reset-brain.html"])) .bm-d-nav .bm-d-nav-cta{padding:0 12px!important}
 }
 @media (max-width:349px){
-html .bm-d-brand{gap:6px;font-size:1rem}
-html .bm-d-nav .bm-d-nav-link{display:none!important}
+html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.html"],link[rel=canonical][href$="/zh/dopamine-detox-guide-reset-brain.html"])) .bm-d-brand{gap:6px;font-size:1rem}
+html:not(:has(link[rel=canonical][href$="/ko/dopamine-detox-guide-reset-brain.html"],link[rel=canonical][href$="/zh/dopamine-detox-guide-reset-brain.html"])) .bm-d-nav .bm-d-nav-link{display:none!important}
 }
