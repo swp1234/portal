@@ -50,6 +50,7 @@
           <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">IP로는 되는데 목록에 없음</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#step3">-publiclobby 실행 옵션</a></td></tr>
           <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">설정을 바꿨는데 그대로임</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#step4">설정 파일 위치</a></td></tr>
           <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">모드를 넣은 뒤 꺼짐</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#step5">-NoMods로 확인</a></td></tr>
+          <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">업데이트 뒤 버전이 다르다고 나옴</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#version">서버와 게임의 버전</a></td></tr>
         </tbody></table></div>
         <p>질문 네 개에 답하면 내 상황에 맞는 점검표를 만들어 드립니다. 복사해서 서버 운영자에게 보낼 수도 있습니다.</p>
         <a class="cta" href="/portal/tools/palworld-server-troubleshooter.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="primary" data-target-slug="palworld-server-troubleshooter">내 증상으로 점검표 만들기</a>
@@ -84,6 +85,13 @@
         <p>실행 옵션에 <code>-NoMods</code>를 붙여 모드를 모두 끄고 켜 보세요. 정상으로 켜지면 모드를 하나씩 되돌리며 원인을 찾습니다. 서버용 모드는 현재 Windows 전용 서버에서만 작동합니다.</p>
         <p><b>먼저 백업하세요.</b> 월드가 사라진 것처럼 보이면 서버를 끄고 <code>Pal/Saved</code> 폴더 전체를 다른 곳에 복사한 뒤 시작합니다.</p>
       </section>
+      <section class="section" aria-labelledby="version">
+        <h2 id="version">6. 업데이트 뒤 버전이 다르다고 나올 때</h2>
+        <p>1.1 업데이트가 2026년 12월 15일에 나왔습니다. 서버와 게임의 버전이 다르면 <span lang="en">incompatible version</span>이라는 말이 든 안내가 나오고 들어갈 수 없습니다.</p>
+        <ol class="action-list"><li>내 게임의 버전은 시작 화면에서, 서버의 버전은 서버를 켤 때 나오는 첫 기록에서 확인합니다.</li><li>서버가 낮다면 끄고 <code>Pal/Saved</code> 폴더를 복사해 둔 뒤 업데이트합니다. 스팀으로 설치했다면 라이브러리의 Palworld Dedicated Server를 업데이트하고, SteamCMD라면 아래 명령을 씁니다. 설치할 때 <code>+force_install_dir</code>를 썼다면 <code>+login</code> 앞에 같은 경로를 붙입니다.</li><li>임대 서버는 다시 시작하면 업데이트되는 곳이 많습니다. 그대로라면 업체에 문의하세요.</li><li>친구만 안 된다면 친구의 게임이 덜 업데이트된 것입니다. 콘솔은 스팀과 배포 시각이 다를 수 있습니다.</li></ol>
+        <div class="rule"><code>steamcmd +login anonymous +app_update 2394010 validate +quit</code></div>
+        <p>1.1에서 저장한 월드는 예전 버전에서 열리지 않을 수 있습니다. 업데이트 전에 <a href="/portal/blog/ko/palworld-save-backup-transfer-guide.html" data-content-surface="related">세이브를 백업하는 방법</a>을 먼저 보세요.</p>
+      </section>
       <section class="section" aria-labelledby="faq-title">
         <h2 id="faq-title">자주 묻는 질문</h2>
         <h3>남의 서버에 접속이 안 되는데 제가 할 수 있는 일이 있나요?</h3><p>주소와 비밀번호를 다시 확인하고, 다른 네트워크(예: 휴대폰 테더링)로 시험해 보세요. 그래도 안 되면 접속한 시각과 오류 문구를 운영자에게 보내는 것이 가장 빠릅니다.</p>
@@ -91,11 +99,11 @@
       </section>
       <section class="section" aria-labelledby="src-title">
         <h2 id="src-title">확인한 자료</h2>
-        <p>2026년 12월 24일에 공식 서버 문서 1.1.0판으로 확인했습니다. 업데이트로 달라질 수 있습니다. UDP 8211과 통신사 주소 관련 내용은 공식 문서가 아니라 호스팅 업체와 이용자 안내를 바탕으로 적었습니다.</p>
+        <p>2026년 12월 24일에 공식 서버 문서 1.1.0판으로 확인했습니다. 업데이트로 달라질 수 있습니다. UDP 8211, 통신사 주소, 1.1 출시일과 버전 차이에 관한 내용은 공식 문서가 아니라 호스팅 업체와 이용자 안내를 바탕으로 적었습니다.</p>
         <ul class="action-list"><li><a href="https://docs.palworldgame.com/getting-started/connect-server/" target="_blank" rel="noopener">서버 접속 (공식, 영어)</a></li><li><a href="https://docs.palworldgame.com/settings-and-operation/arguments/" target="_blank" rel="noopener">실행 옵션 (공식, 영어)</a></li><li><a href="https://docs.palworldgame.com/settings-and-operation/configuration/" target="_blank" rel="noopener">설정 파일 (공식, 영어)</a></li><li><a href="https://docs.palworldgame.com/settings-and-operation/mod/" target="_blank" rel="noopener">서버 모드 (공식, 영어)</a></li></ul>
       </section>
     </article>
-    <section class="db-next" aria-label="팰월드 도구"><h3>팰월드를 하고 있다면</h3><ul class="db-next-apps"><li><a href="/portal/tools/palworld-base-planner.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>거점 작업 배치</strong><span>필요한 작업에 맞춰 팰 역할 나누기</span></a></li><li><a href="/portal/tools/palworld-breeding-notebook.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>교배 기록장</strong><span>부모와 알 진행 상황 적어 두기</span></a></li><li><a href="/portal/tools/palworld-field-guide.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>필드 가이드</strong><span>진행, 포획, 탐험 전술 찾아보기</span></a></li><li><a href="/portal/tools/palworld-server-settings.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>서버 설정 만들기</strong><span>배율과 인원을 고르고 설정 파일 복사하기</span></a></li></ul></section>
+    <section class="db-next" aria-label="팰월드 도구"><h3>팰월드를 하고 있다면</h3><ul class="db-next-apps"><li><a href="/portal/blog/ko/palworld-save-backup-transfer-guide.html" data-content-surface="related"><strong>세이브 백업과 이전</strong><span>복구하는 순서와 전용 서버로 옮기는 방법</span></a></li><li><a href="/portal/tools/palworld-base-planner.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>거점 작업 배치</strong><span>필요한 작업에 맞춰 팰 역할 나누기</span></a></li><li><a href="/portal/tools/palworld-breeding-notebook.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>교배 기록장</strong><span>부모와 알 진행 상황 적어 두기</span></a></li><li><a href="/portal/tools/palworld-field-guide.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>필드 가이드</strong><span>진행, 포획, 탐험 전술 찾아보기</span></a></li><li><a href="/portal/tools/palworld-server-settings.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>서버 설정 만들기</strong><span>배율과 인원을 고르고 설정 파일 복사하기</span></a></li></ul></section>
   </main>
   <footer><div><span>© 2026 DopaBrain · Pocketpair와 관계없는 비공식 안내입니다.</span></div></footer>
   <script>

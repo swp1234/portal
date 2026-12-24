@@ -3,7 +3,7 @@
 
   const LANGS = ['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr'];
   const en = {
-    skip:'Skip to generator',back:'← All tools',language:'Language',eyebrow:'PALWORLD SERVER CONTROL DESK · DOCS 1.0.3',
+    skip:'Skip to generator',back:'← All tools',language:'Language',eyebrow:'PALWORLD SERVER CONTROL DESK · DOCS 1.1.0',
     title:'Palworld Server Settings Generator',lead:'Build an INI safely, compare play styles, and keep the commands and recovery steps you actually need in one place.',
     chipGenerator:'INI generator',chipParameters:'Parameter finder',chipCommands:'Admin commands',chipOps:'Backup & mods',
     verified:'Verified against official server documentation',earlyTitle:'Before changing a live world',
@@ -24,7 +24,7 @@
     mods3:'Back up first: incompatible mods can cause crashes or save corruption.',mods4:'Restart to deploy changes; use -NoMods to isolate a mod-related failure.',
     troubleTitle:'Fast troubleshooting order',trouble1:'Validate server files and confirm the active INI path.',trouble2:'Restore the last known-good INI and remove outdated mods.',
     trouble3:'Check ports, firewall, PublicIP/PublicPort and allowed platforms.',trouble4:'Change one setting group at a time and inspect logs after each restart.',
-    sourcesTitle:'Official sources and scope',sourcesBody:"Setting names and operational notes are based on Pocketpair's official Palworld Server Guide version 1.0.3. This independent tool is not affiliated with Pocketpair. Game updates may change defaults or behavior.",
+    sourcesTitle:'Official sources and scope',sourcesBody:"Setting names and operational notes are based on Pocketpair's official Palworld Server Guide version 1.1.0. This independent tool is not affiliated with Pocketpair. Game updates may change defaults or behavior.",
     sourceConfig:'Official configuration parameters ↗',sourceCommands:'Official commands ↗',sourcePvp:'Official PvP requirements ↗',sourceMods:'Official server mod guide ↗',
     copied:'Copied',copy:'Copy',performance:'May affect performance',none:'No matching parameters',
     casual:'Casual',casualDesc:'Faster progress',balanced:'Balanced',balancedDesc:'Close to default',hard:'Hard survival',hardDesc:'Slower and riskier',
@@ -32,7 +32,7 @@
     management:'Management',feature:'Features',balance:'Game balance',performanceCat:'Performance'
   };
   const ko = {
-    skip:'설정 생성기로 이동',back:'← 모든 도구',language:'언어',eyebrow:'팰월드 서버 컨트롤 데스크 · 공식 문서 1.0.3',
+    skip:'설정 생성기로 이동',back:'← 모든 도구',language:'언어',eyebrow:'팰월드 서버 컨트롤 데스크 · 공식 문서 1.1.0',
     title:'팰월드 서버 설정 생성기',lead:'플레이 방식별 설정을 비교하고, 안전하게 INI를 만들며, 꼭 필요한 명령어와 복구 절차를 한곳에서 확인하세요.',
     chipGenerator:'INI 생성기',chipParameters:'파라미터 검색',chipCommands:'관리자 명령어',chipOps:'백업·모드',
     verified:'공식 서버 문서 기준 검증',earlyTitle:'운영 중인 월드를 변경하기 전에',
@@ -53,7 +53,7 @@
     mods3:'호환되지 않는 모드는 충돌이나 세이브 손상을 일으킬 수 있으므로 먼저 백업합니다.',mods4:'재시작해야 변경이 배포됩니다. -NoMods로 모드 관련 장애를 분리할 수 있습니다.',
     troubleTitle:'빠른 문제 해결 순서',trouble1:'서버 파일을 검증하고 실제 INI 경로를 확인합니다.',trouble2:'마지막 정상 INI를 복원하고 오래된 모드를 제거합니다.',
     trouble3:'포트, 방화벽, PublicIP/PublicPort, 허용 플랫폼을 확인합니다.',trouble4:'설정 묶음을 하나씩 바꾸고 재시작마다 로그를 확인합니다.',
-    sourcesTitle:'공식 출처와 범위',sourcesBody:'설정 이름과 운영 정보는 Pocketpair 공식 Palworld Server Guide 1.0.3을 기준으로 했습니다. 이 독립 도구는 Pocketpair와 제휴하지 않았으며 업데이트에 따라 기본값이나 동작이 달라질 수 있습니다.',
+    sourcesTitle:'공식 출처와 범위',sourcesBody:'설정 이름과 운영 정보는 Pocketpair 공식 Palworld Server Guide 1.1.0을 기준으로 했습니다. 이 독립 도구는 Pocketpair와 제휴하지 않았으며 업데이트에 따라 기본값이나 동작이 달라질 수 있습니다.',
     sourceConfig:'공식 설정 파라미터 ↗',sourceCommands:'공식 명령어 ↗',sourcePvp:'공식 PvP 요구사항 ↗',sourceMods:'공식 서버 모드 가이드 ↗',
     copied:'복사됨',copy:'복사',performance:'성능에 영향을 줄 수 있음',none:'일치하는 파라미터가 없습니다',
     casual:'캐주얼',casualDesc:'빠른 성장',balanced:'균형',balancedDesc:'기본값 중심',hard:'하드 생존',hardDesc:'느리고 위험하게',
@@ -172,7 +172,8 @@
     ['/UnBanPlayer <SteamID>','Remove a player ban','플레이어 차단 해제'],
     ['/TeleportToPlayer <SteamID>','Teleport yourself to a player','해당 플레이어에게 이동'],
     ['/TeleportToMe <SteamID>','Teleport a player to you','해당 플레이어를 내게 이동'],
-    ['/ToggleSpectate','Toggle spectator mode','관전자 모드 전환']
+    ['/ToggleSpectate','Toggle spectator mode','관전자 모드 전환'],
+    ['/DestroyPlayerBuilding <PlayerUID or UserId>','Destroy every building one player owns (1.1, cannot be undone)','한 플레이어의 건물 모두 파괴 (1.1, 되돌릴 수 없음)']
   ];
 
   let lang = detectLanguage();
@@ -200,7 +201,7 @@
     if (lang !== 'en' || new URLSearchParams(location.search).has('lang')) url.searchParams.set('lang',lang);
 
     document.querySelector('meta[property="og:url"]').content = url.href;
-    document.title = `${t('title')} (1.0.3)`;
+    document.title = `${t('title')} (1.1.0)`;
   }
   function defaultValues() {
     values = Object.fromEntries(settingDefs.map(d => [d[0],d[2]]));
@@ -275,7 +276,7 @@
       if (!visible || generatorViewSent) return;
       generatorViewTimer = setTimeout(() => {
         generatorViewSent = true;
-        event('palworld_generator_view',{official_docs_version:'1.0.3'});
+        event('palworld_generator_view',{official_docs_version:'1.1.0'});
         observer.disconnect();
       }, 500);
     }, {threshold:[0.5]});
@@ -318,5 +319,5 @@
 
   defaultValues(); rerender();
   observeGenerator();
-  event('palworld_server_tool_view',{official_docs_version:'1.0.3'});
+  event('palworld_server_tool_view',{official_docs_version:'1.1.0'});
 })();
