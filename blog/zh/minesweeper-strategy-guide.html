@@ -4,27 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="description" content="扫雷攻略 - 从入门到精通完整指南。学习基础规则、初级策略、高级技巧、概率计算，快速提升扫雷水平。">
-    <meta name="keywords" content="扫雷, 扫雷游戏, 扫雷攻略, 扫雷技巧, 扫雷策略, 扫雷教程, 益智游戏">
+    <meta name="description" content="把卡住的那一块数字填进来，扫雷求解器会标出安全的格子和有雷的格子。还可以点开1-1、1-2、1-2-1、1-2-2-1定式，边看边学。">
     <meta name="author" content="DopaBrain">
     <meta name="theme-color" content="#3b82f6">
-    <title>扫雷攻略：从入门到精通完整指南 | DopaBrain</title>
+    <title>扫雷技巧与扫雷求解器：安全格、1-2-1定式</title>
 
     <!-- Open Graph Tags -->
     <meta property="og:type" content="article">
-    <meta property="og:title" content="扫雷攻略 - 从入门到精通">
-    <meta property="og:description" content="学习扫雷基础、初级策略、高级技巧，快速成为扫雷高手。">
+    <meta property="og:title" content="扫雷技巧：填入数字，马上知道哪一格安全">
+    <meta property="og:description" content="把卡住的那一块数字填进来，扫雷求解器会标出安全的格子和有雷的格子。还可以点开1-1、1-2、1-2-1、1-2-2-1定式，边看边学。">
 
     <meta property="og:url" content="https://dopabrain.com/portal/blog/zh/minesweeper-strategy-guide.html">
     <meta property="og:site_name" content="DopaBrain">
 
     <!-- Twitter Card Tags -->
 
-    <meta name="twitter:title" content="扫雷攻略 - 完整指南">
-    <meta name="twitter:description" content="从入门到精通的扫雷教程和技巧">
+    <meta name="twitter:title" content="扫雷技巧：填入数字，马上知道哪一格安全">
+    <meta name="twitter:description" content="把卡住的那一块数字填进来，扫雷求解器会标出安全的格子和有雷的格子。还可以点开1-1、1-2、1-2-1、1-2-2-1定式，边看边学。">
 
-
-    <!-- Canonical & Alternate Links -->
+<!-- Canonical & Alternate Links -->
     <link rel="canonical" href="https://dopabrain.com/portal/blog/zh/minesweeper-strategy-guide.html">
 <link rel="alternate" hreflang="ja" href="https://dopabrain.com/portal/blog/ja/minesweeper-strategy-guide.html">
 <link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/blog/ko/minesweeper-strategy-guide.html">
@@ -32,8 +30,6 @@
 <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/ko/minesweeper-strategy-guide.html">
 
     <!-- Schema.org Article JSON-LD -->
-
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"扫雷攻略","description":"扫雷攻略 - 从入门到精通完整指南。学习基础规则、初级策略、高级技巧、概率计算，快速提升扫雷水平。","image":"https://dopabrain.com/portal/img/og/minesweeper.png","datePublished":"2026-02-10","dateModified": "2026-09-27","inLanguage":"zh","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://dopabrain.com/portal/blog/zh/minesweeper-strategy-guide.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Blog ZH","item":"https://dopabrain.com/portal/blog/zh/"},{"@type":"ListItem","position":3,"name":"扫雷攻略","item":"https://dopabrain.com/portal/blog/zh/minesweeper-strategy-guide.html"}]}]}</script>
 
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
@@ -48,155 +44,55 @@
     <script src="/portal/js/ad-loader.js"></script>
 
     <style>
-        :root {
-            --primary: #3b82f6;
-            --primary-light: #60a5fa;
-            --secondary: #1e40af;
-            --bg-dark: #0f0f23;
-            --bg-light: #1a1a2e;
-            --text-primary: #f8f9fa;
-            --text-secondary: #b8bcc4;
-            --border-color: rgba(59, 130, 246, 0.12);
-            --card-bg: rgba(59, 130, 246, 0.06);
-        }
-
+        :root { --primary: #e74c3c; --primary-light: #ec7063; --secondary: #f1948a; --accent: #f5b7b1; --bg-dark: #0a0a0a; --bg-light: #1a1a1a; --text-primary: #f8f8f8; --text-secondary: #a8a8a0; --border-color: rgba(231,76,60,0.18); --card-bg: rgba(231,76,60,0.08); }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
-            background: var(--bg-dark);
-            color: var(--text-primary);
-            line-height: 1.8;
-            min-height: 100vh;
-        }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg-dark); color: var(--text-primary); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); margin-bottom: 24px; }
+        .breadcrumb a { color: var(--primary-light); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        h1 { font-size: 36px; font-weight: 800; line-height: 1.3; margin-bottom: 16px; background: linear-gradient(135deg, #ec7063, #e74c3c, #f1948a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .meta { font-size: 13px; color: var(--text-secondary); margin-bottom: 32px; }
+        h2 { font-size: 24px; font-weight: 700; color: var(--primary-light); margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--border-color); }
+        h3 { font-size: 20px; font-weight: 600; color: var(--text-primary); margin: 28px 0 12px; }
+        p { margin-bottom: 16px; color: var(--text-secondary); font-size: 16px; }
+        ul, ol { margin: 0 0 20px 24px; color: var(--text-secondary); }
+        li { margin-bottom: 8px; }
+        strong { color: var(--text-primary); }
+        em { color: var(--primary-light); font-style: italic; }
+        a.inline-link { color: var(--primary-light); text-decoration: none; }
+        a.inline-link:hover { text-decoration: underline; }
+        .toc { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
+        .toc h3 { margin: 0 0 12px; font-size: 16px; color: var(--primary-light); }
+        .toc ol { margin: 0 0 0 20px; }
+        .toc li { margin-bottom: 6px; font-size: 14px; }
+        .toc a { color: var(--secondary); text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        .cta-box { background: linear-gradient(135deg, rgba(231,76,60,0.18), rgba(236,112,99,0.1)); border: 1.5px solid rgba(231,76,60,0.35); border-radius: 16px; padding: 28px 24px; margin: 32px 0; text-align: center; }
+        .cta-box h3 { color: var(--primary-light); margin-top: 0; }
+        .cta-box p { color: var(--text-secondary); margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #e74c3c, #ec7063); color: #fff; text-decoration: none; border-radius: 12px; font-weight: 700; font-size: 16px; transition: all 0.3s; }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(231,76,60,0.35); }
+        .info-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px; margin: 20px 0; }
+        .info-card h4 { color: var(--primary-light); margin-bottom: 10px; font-size: 16px; }
+        .trait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+        .trait-item { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px; }
+        .trait-item strong { display: block; margin-bottom: 4px; font-size: 14px; }
+        .trait-item span { font-size: 13px; color: var(--text-secondary); }
+        .faq-item { margin: 20px 0; }
+        .faq-item h3 { font-size: 18px; color: var(--text-primary); margin-bottom: 8px; }
+        .faq-item p { font-size: 15px; }
+        .related-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+        .related-links a { padding: 10px 18px; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; color: var(--primary-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: all 0.2s; }
+        .related-links a:hover { background: rgba(231,76,60,0.18); border-color: var(--primary); }
+        footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border-color); margin-top: 40px; }
+        footer a { color: var(--primary-light); text-decoration: none; }
+        blockquote { border-left: 3px solid var(--primary); padding-left: 16px; margin: 20px 0; font-style: italic; color: var(--text-secondary); }
+        .boundary-box { background: var(--card-bg); border-left: 4px solid var(--primary); padding: 20px; margin: 20px 0; border-radius: 8px; }
+        .boundary-box h4 { color: var(--primary-light); margin-bottom: 12px; }
+        @media (max-width: 480px) { h1 { font-size: 28px; } .trait-grid { grid-template-columns: 1fr; } .container { padding: 20px 16px 40px; } }
 
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 2rem;
-        }
-
-        header {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            padding: 3rem 2rem;
-            text-align: center;
-            margin-bottom: 2rem;
-            border-radius: 12px;
-        }
-
-        h1 { font-size: 2.5rem; margin-bottom: 1rem; font-weight: 700; }
-        .article-meta { opacity: 0.9; font-size: 0.95rem; }
-
-        .toc {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            padding: 1.5rem;
-            border-radius: 8px;
-            margin: 2rem 0;
-        }
-
-        .toc h2 { margin-bottom: 1rem; font-size: 1.3rem; }
-        .toc ul { list-style: none; }
-        .toc li { margin: 0.5rem 0; }
-        .toc a {
-            color: var(--primary-light);
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-        .toc a:hover { color: var(--primary); }
-
-        .content {
-            background: var(--bg-light);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 2rem;
-            margin: 2rem 0;
-        }
-
-        h2 {
-            font-size: 1.8rem;
-            margin: 2rem 0 1rem 0;
-            color: var(--primary-light);
-            border-left: 4px solid var(--primary);
-            padding-left: 1rem;
-        }
-
-        h3 {
-            font-size: 1.4rem;
-            margin: 1.5rem 0 0.8rem 0;
-            color: var(--text-primary);
-        }
-
-        p { margin-bottom: 1rem; line-height: 1.8; }
-
-        .strategy-box {
-            background: rgba(59, 130, 246, 0.1);
-            border-left: 4px solid var(--primary);
-            padding: 1.5rem;
-            margin: 1.5rem 0;
-            border-radius: 4px;
-        }
-
-        .tip {
-            background: rgba(16, 185, 129, 0.1);
-            border-left: 4px solid #10b981;
-            padding: 1rem;
-            margin: 1rem 0;
-            border-radius: 4px;
-        }
-
-        table {
-            width: 100%;
-            margin: 1.5rem 0;
-            border-collapse: collapse;
-            background: var(--bg-dark);
-            border-radius: 8px;
-            overflow: hidden;
-        }
-
-        th {
-            background: var(--primary);
-            padding: 1rem;
-            text-align: left;
-            font-weight: 600;
-        }
-
-        td {
-            padding: 1rem;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        tr:last-child td { border-bottom: none; }
-
-        .related-articles {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            padding: 2rem;
-            border-radius: 8px;
-            margin: 3rem 0;
-        }
-
-        .related-articles h3 { margin-top: 0; }
-        .article-link {
-            display: block;
-            color: var(--primary-light);
-            text-decoration: none;
-            margin: 0.8rem 0;
-            padding: 0.8rem;
-            border-radius: 4px;
-            transition: background 0.2s;
-        }
-        .article-link:hover { background: rgba(59, 130, 246, 0.2); }
-
-        footer {
-            text-align: center;
-            padding: 2rem;
-            color: var(--text-secondary);
-            border-top: 1px solid var(--border-color);
-            margin-top: 3rem;
-        }
-
-        /* Indexing batch support */
+/* Indexing batch support */
         .indexing-quick-rail {
             margin: 0 0 3rem;
         }
@@ -350,15 +246,18 @@
             }
         }
 
+            .ej{display:grid;gap:18px;margin:16px 0}.ej label.f,.ej legend{display:block;margin:0 0 8px;padding:0;font-weight:600}.ej fieldset{border:0;margin:0;padding:0;min-width:0}.ej :is(textarea,select){display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid #8d7bb8;border-radius:12px;background:#fff;color:#1f1b2e;font:inherit;font-size:16px}.ej textarea{min-height:76px}.ej-chips{display:flex;flex-wrap:wrap;gap:8px}.ej-list{display:grid;gap:8px}.ej :is(.ej-chips,.ej-list) label{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border:1px solid #8d7bb8;border-radius:999px;cursor:pointer}.ej .ej-list label{border-radius:14px}.ej :is(.ej-chips,.ej-list) input{flex:none;width:20px;height:20px;margin:0;accent-color:#5b3fa8}.ej :is(.ej-chips,.ej-list) label:has(:checked){background:rgba(91,63,168,.12);border-color:#5b3fa8}
+        .ej-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.ej-btns button{min-height:44px;padding:8px 18px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}.ej-btns button:first-child{background:#5b3fa8;color:#fff}.ej-out{padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:16px}.ej-out pre{margin:0;font:inherit;white-space:pre-wrap}.ej-out[hidden]{display:none}[role=status]:empty{display:none}.em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}#main-content h1{text-wrap:balance}
+        .ms{display:grid;gap:14px;margin:16px 0}.ms p{margin:0}.ms [hidden]{display:none!important}.mx,.mb{display:flex;flex-wrap:wrap;gap:8px}.ms button{font:inherit;cursor:pointer}.mx button,.mc2{min-height:44px;padding:8px 14px;border:1px solid #8d7bb8;border-radius:999px;background:transparent;color:inherit}.mb button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid #8d7bb8;border-radius:10px;background:#fff;color:#1f1b2e;font-weight:700}.mx button[aria-pressed=true],.mb button[aria-pressed=true]{background:#5b3fa8;border-color:#5b3fa8;color:#fff}
+        .mgw{overflow-x:auto;padding:2px}.mgd{display:grid;gap:2px;width:max-content;touch-action:manipulation}.mgd button{width:44px;height:44px;padding:0;border:1px solid #a99cc9;border-radius:6px;font-weight:700;font-size:17px;line-height:1;background:#fff;color:#1f1b2e}.mgd button[data-v=c]{background:#d9d0ec}.mgd button.s{background:#bfe8d1;color:#0d4a2b;border-color:#1d7a4a}.mgd button.m{background:#f6c9c6;color:#7a1712;border-color:#b3372f}.mgd button.p{font-size:14px}.mst{padding:12px 14px;border-radius:12px;background:#eee9f8;color:#1f1b2e;font-weight:600}.ms small{font-size:15px;line-height:1.6}
+        .pt{border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:14px 16px;margin:0 0 12px}.pt h3{margin:0 0 8px!important;padding:0!important}.pt p{margin:0 0 10px}.pt button{min-height:44px;padding:8px 16px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}
+        .em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left}#main-content h1{text-wrap:balance}:lang(ko) :is(li,p,td){word-break:keep-all;overflow-wrap:anywhere}
     </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"扫雷技巧：填入数字，马上知道哪一格安全","description":"把卡住的那一块数字填进来，扫雷求解器会标出安全的格子和有雷的格子。还可以点开1-1、1-2、1-2-1、1-2-2-1定式，边看边学。","image":"https://dopabrain.com/portal/img/og/minesweeper.png","datePublished":"2026-02-10","dateModified":"2026-12-25","inLanguage":"zh","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/zh/minesweeper-strategy-guide.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"指南","item":"https://dopabrain.com/portal/blog/zh/"},{"@type":"ListItem","position":3,"name":"扫雷技巧：填入数字，马上知道哪一格安全","item":"https://dopabrain.com/portal/blog/zh/minesweeper-strategy-guide.html"}]}]}</script>
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
     <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"扫雷中“1-2-1”和“1-2-2-1”定式怎么用？","acceptedAnswer":{"@type":"Answer","text":"当贴着边界出现连续的 1-2-1 时，两个“1”正对的格子里各有一颗雷，中间“2”正对的格子安全；出现 1-2-2-1 时，中间两个“2”正对的格子里各有雷，两端“1”正对的格子安全。"}},{"@type":"Question","name":"为什么高手都建议熟练使用双击（Chording）？","acceptedAnswer":{"@type":"Answer","text":"当某个数字周围的雷已经用旗子标满后，同时点击左右键（或中键）可以一次性打开该数字周围其余所有安全格，大幅降低误点率并提升破局速度。"}},{"@type":"Question","name":"扫雷开局点哪里最容易展开大片空白？","acceptedAnswer":{"@type":"Answer","text":"现代扫雷通常保证第一下不踩雷。一般建议从靠近棋盘中央或四分之一位置起手，比贴角点击更容易直接打开大面积“0”区。"}}]}
-    </script>
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Blog" href="https://dopabrain.com/portal/blog/zh/feed.xml">
   <meta property="og:image" content="https://dopabrain.com/portal/img/og/minesweeper.png">
@@ -368,177 +267,77 @@
   <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/minesweeper.png">
 </head>
 <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a href="#main-content" class="skip-link">跳到正文</a>
     <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=zh" aria-label="DopaBrain 首页"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/zh/">指南</a><a class="bm-d-nav-cta" href="/portal/zh/">全部工具 ↗</a></nav></div></header>
-                <section class="indexing-quick-rail" aria-labelledby="indexing-quick-rail-title">
-                    
-    <section class="faq-section" id="faq"><h2>常见问题（FAQ）</h2>
-<div class="faq-item"><div class="faq-question">扫雷中“1-2-1”和“1-2-2-1”定式怎么用？</div><div class="faq-answer">当贴着边界出现连续的 1-2-1 时，两个“1”正对的格子里各有一颗雷，中间“2”正对的格子安全；出现 1-2-2-1 时，中间两个“2”正对的格子里各有雷，两端“1”正对的格子安全。</div></div>
-<div class="faq-item"><div class="faq-question">为什么高手都建议熟练使用双击（Chording）？</div><div class="faq-answer">当某个数字周围的雷已经用旗子标满后，同时点击左右键（或中键）可以一次性打开该数字周围其余所有安全格，大幅降低误点率并提升破局速度。</div></div>
-<div class="faq-item"><div class="faq-question">扫雷开局点哪里最容易展开大片空白？</div><div class="faq-answer">现代扫雷通常保证第一下不踩雷。一般建议从靠近棋盘中央或四分之一位置起手，比贴角点击更容易直接打开大面积“0”区。</div></div>
-</section>
-<div class="bm-key-takeaways" role="note" aria-label="扫雷核心技巧速览（新手到高手通用）"><strong class="bm-kt-title">扫雷核心技巧速览（新手到高手通用）</strong><ul><li>先记熟基础定式：<strong>1-2-1 必出双雷在两侧</strong>，<strong>1-2-2-1 雷在中间两格</strong>，能更快解开许多常见局面。</li><li>利用“数字减法（已知雷数归零）”和“同时左右键（Chording）”快速安全扫开已标记数字周围的空白格。</li><li>遇到无法逻辑推导的二选一（50/50 猜雷）时尽早处理，避免在终盘前浪费推理时间。</li></ul></div>
-
-    <h2 id="indexing-quick-rail-title">推荐心理测评与工具</h2>
-                    <div class="quick-grid">
-                        <a class="quick-card" href="/puzzle-2048/coach.html?lang=zh" data-content-surface="quick_rail" data-target-slug="puzzle-2048"><strong>2048 棋盘分析器</strong><span>比较所有合法的下一步</span></a>
-                        <a class="quick-card" href="/iq-test/?lang=zh" data-content-surface="quick_rail" data-target-slug="iq-test"><strong>快速智商测试</strong><span>10道智商风格谜题，仅供娱乐</span></a>
-                        <a class="quick-card" href="/hsp-test/reset.html?lang=zh" data-content-surface="quick_rail" data-target-slug="sensory-reset"><strong>5分钟感官过载重置卡</strong><span>减少强烈刺激的计时口袋计划</span></a>
-                    </div>
-                </section>
-
-    <div id="main-content" class="container">
-        <header>
-            <h1>扫雷攻略</h1>
-            <p class="article-meta">从入门到精通完整指南 | 2026年2月10日</p>
-        </header>
-
-        <div class="toc">
-            <h2>目录</h2>
-            <ul>
-                <li><a href="#introduction">扫雷是什么</a></li>
-                <li><a href="#basics">基本规则</a></li>
-                <li><a href="#beginner">初级策略</a></li>
-                <li><a href="#intermediate">中级技巧</a></li>
-                <li><a href="#advanced">高级解析</a></li>
-                <li><a href="#probability">概率计算</a></li>
-                <li><a href="#practice">训练方法</a></li>
-                <li><a href="#conclusion">总结</a></li>
-            </ul>
-        </div>
-
-        <div class="content">
-            
-
-<h2 id="introduction">扫雷是什么</h2>
-            <p>扫雷是一个经典益智游戏，诞生于1980年代，至今仍受到全球数百万玩家的喜爱。这个游戏结合了逻辑推理、概率计算和战略思维，是训练大脑的最佳工具之一。</p>
-            <p>Microsoft Windows的推出让扫雷走进千家万户，使其成为最广为人知的益智游戏。如今，扫雷在手机、网页等多个平台上都可以进行，是日常休闲和脑力训练的完美结合。</p>
-
-            <h2 id="basics">基本规则</h2>
-            <p>掌握扫雷的基本规则是开始游戏的第一步。</p>
-
-            <div class="strategy-box">
-                <h3>核心规则</h3>
-                <ul>
-                    <li>点击方格来揭示隐藏的内容</li>
-                    <li>点到地雷时游戏结束</li>
-                    <li>数字表示周围8个方格中地雷的数量</li>
-                    <li>清除所有非地雷方格即获胜</li>
-                    <li>右键标记可疑地雷位置</li>
-                </ul>
-            </div>
-
-            <h2 id="beginner">初级策略</h2>
-            <p>新手玩家应该掌握以下基本策略来开始扫雷之旅。</p>
-
-            <h3>1. 从角落开始</h3>
-            <p>第一步最好点击棋盘四个角之一。角落周围的方格较少，更容易快速打开大面积区域。</p>
-
-            <h3>2. 理解数字含义</h3>
-            <p>数字代表该方格周围8个相邻方格中包含的地雷总数。理解这一点是成功的基础。</p>
-
-            <h3>3. 使用排除法</h3>
-            <p>当一个数字周围的地雷数已经满足时，其他方格就是安全的。反之亦然——当周围全是空白时，所有相邻方格都是安全的。</p>
-
-            <div class="tip">
-                <strong>初学者建议：</strong>从小规模开始（8×8），逐步掌握规则和常见模式，不必急于追求高难度。
-            </div>
-
-            <h2 id="intermediate">中级技巧</h2>
-            <p>掌握基础后，学习这些中级技巧可以显著提高速度和成功率。</p>
-
-            <h3>模式识别</h3>
-            <p>经验丰富的玩家能够快速识别常见的数字模式，如"1-2-1"或"2-2-2"等，这些模式有明确的逻辑推论。</p>
-
-            <h3>假设排除法</h3>
-            <p>当遇到不确定情况时，设置假设然后检查是否产生矛盾。如果假设导致逻辑矛盾，则该假设必然错误。</p>
-
-            <h3>边界分析</h3>
-            <p>关注已打开区域的边界线（边界），这些位置包含最多信息，是突破的关键点。</p>
-
-            <div class="strategy-box">
-                <h3>常见模式速查表</h3>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>模式</th>
-                            <th>含义</th>
-                            <th>操作</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>数字2周围有2个地雷</td>
-                            <td>剩余方格都是安全的</td>
-                            <td>全部点击</td>
-                        </tr>
-                        <tr>
-                            <td>数字1周围有1个地雷</td>
-                            <td>剩余方格都是安全的</td>
-                            <td>全部点击</td>
-                        </tr>
-                        <tr>
-                            <td>数字3周围有3个未标记地雷</td>
-                            <td>未标记的方格是地雷</td>
-                            <td>标记后避开</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <h2 id="advanced">高级解析</h2>
-            <p>顶尖玩家使用这些高级技术来实现完美扫雷。</p>
-
-            <h3>复杂逻辑推理</h3>
-            <p>同时考虑多个数字约束，通过数学推理计算最可能安全的方格。这需要大量的练习和经验。</p>
-
-            <h3>局部与全局分析</h3>
-            <p>局部分析专注于特定区域，全局分析考虑整个棋盘的地雷分布。结合两者才能做出最优决策。</p>
-
-            <h3>概率论应用</h3>
-            <p>精确计算每个未点击方格的地雷概率，选择最安全的方格点击。这是专家级玩家的标志。</p>
-
-            <h2 id="probability">概率计算</h2>
-            <p>概率是扫雷的核心科学基础。</p>
-
-            <h3>基础概率</h3>
-            <p>如果有n个未点击方格和m个已知地雷，则特定方格是地雷的概率为 m/n。</p>
-
-            <h3>条件概率</h3>
-            <p>当多个数字约束相互作用时，需要使用条件概率来计算精确概率。这在复杂局面中至关重要。</p>
-
-            <div class="tip">
-                <strong>概率决策：</strong>当概率为50/50时，两个选择的期望价值相同。此时应选择能获取最多信息的方格。
-            </div>
-
-            <h2 id="practice">训练方法</h2>
-            <p>系统的训练能够快速提升扫雷技能。</p>
-
-            <h3>渐进难度法</h3>
-            <p>初级（8×8, 10地雷）→ 中级（16×16, 40地雷）→ 高级（16×30, 99地雷），循序渐进。</p>
-
-            <h3>模式学习</h3>
-            <p>记录常见模式，反复练习直到能够立即识别。模式识别速度是提高整体速度的关键。</p>
-
-            <h3>计时训练</h3>
-            <p>在同一难度下反复挑战，记录最佳时间。时间压力能够加快反应速度。</p>
-
-            <h3>失败分析</h3>
-            <p>每次失败都是学习机会。分析失败的原因，避免重复错误是进步的捷径。</p>
-
-            <h2 id="conclusion">总结</h2>
-            <p>扫雷以其简洁的规则和深刻的策略，成为了经久不衰的益智游戏。从初学者到高手，每个阶段都有新的挑战和成长空间。</p>
-
-            <p>通过掌握基础规则、学习中级技巧、研究高级策略和概率计算，任何人都能成为扫雷高手。关键是持之以恒的练习和对每次失败的反思。</p>
-
-            <p>在DopaBrain的扫雷游戏中练习这些技巧，不仅能提升游戏水平，还能锻炼逻辑思维和集中力。立即开始你的扫雷之旅吧！</p>
-        </div>
-
-<section class="indexing-followup-section" aria-labelledby="indexing-followup-title">
-                    <h2 id="indexing-followup-title">继续探索 DopaBrain 测评工具</h2>
-                    <a class="cta-button" href="/puzzle-2048/coach.html?lang=zh" data-content-surface="cta" data-target-slug="puzzle-2048">2048 战术教练</a>
-                    
-                </section>
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=zh">DopaBrain</a> &rsaquo; <a href="/portal/blog/zh/">指南</a> &rsaquo; 扫雷技巧</nav>
+        <article id="main-content">
+            <h1>扫雷技巧：填入数字，马上知道哪一格安全</h1>
+            <div class="meta">2026年12月25日更新 &bull; DopaBrain</div>
+            <p>把卡住的那一块数字填到下面，马上就能看到安全的格子和有雷的格子。先点一个例子试试。</p>
+<h2 id="solver">扫雷求解器</h2>
+            <div class="ms"><div class="mx" role="group" aria-label="例子"><button type="button" data-x="1-1" aria-pressed="false">1-1</button><button type="button" data-x="1-2" aria-pressed="false">1-2</button><button type="button" data-x="1-2-1" aria-pressed="true">1-2-1</button><button type="button" data-x="1-2-2-1" aria-pressed="false">1-2-2-1</button><button type="button" data-x="" aria-pressed="false">填自己的局面</button></div><div id="me" class="ms" hidden style="margin:0"><p id="mbl"><strong>1. 选择要填的内容</strong></p><div class="mb" role="group" aria-labelledby="mbl"><button type="button" data-b="1" aria-pressed="true">1</button><button type="button" data-b="2" aria-pressed="false">2</button><button type="button" data-b="3" aria-pressed="false">3</button><button type="button" data-b="4" aria-pressed="false">4</button><button type="button" data-b="5" aria-pressed="false">5</button><button type="button" data-b="6" aria-pressed="false">6</button><button type="button" data-b="7" aria-pressed="false">7</button><button type="button" data-b="8" aria-pressed="false">8</button><button type="button" data-b="f" aria-pressed="false">⚑ 旗子</button><button type="button" data-b="o" aria-pressed="false">· 已打开</button><button type="button" data-b="c" aria-pressed="false">未打开</button></div><p><strong>2. 点格子填进去</strong></p></div><div class="mgw"><div class="mgd" id="mg" role="group" aria-label="扫雷求解器" style="min-height:90px"></div></div><p id="so" class="mst" role="status"></p><p id="mw"></p><p><small>绿色 O 表示安全，红色 X 表示有雷。% 是有雷可能性的估计。</small></p><div class="ej" style="margin:0"><label class="f">难度<select id="mlv"><option value="0.123">初级（10个雷）</option><option value="0.156">中级（40个雷）</option><option value="0.206">高级（99个雷）</option></select></label></div><button type="button" class="mc2" id="mcl" style="justify-self:start">全部清除</button></div>
+            <div class="rn" hidden data-toc-after data-result="#so" data-name="" data-file="mine-solver" data-next="/minesweeper/?lang=zh&amp;source=zh_mine_next" data-next-title="玩一局扫雷" data-next-desc="初级 9×9 的第一格一定安全" data-image="off"></div>
+<script>
+(function(){
+  var EX={"1-1":["ccccc","11ooo"],"1-2":["ccccc","o12oo"],"1-2-1":["ccccc","o121o"],"1-2-2-1":["cccccc","o1221o"]},PT={"1-1":"靠墙连续两个 1，第三个格子是安全的。因为第一个 1 的雷就在前两格里。","1-2":"1 和 2 相邻时，2 外侧的格子是雷。因为 1 说明前两格只有一个雷，而 2 还需要一个。","1-2-1":"看到 1-2-1，两边 1 的上方是雷，中间 2 的上方是安全的。","1-2-2-1":"看到 1-2-2-1，中间两个 2 的上方是雷，两边 1 的上方是安全的。"},u={"row":"行","col":"列","safe":"安全","mine":"有雷","m":{"s":"找到 {n} 个安全的格子，先打开标 O 的格子。","o":"暂时没有安全的格子，但有 {n} 个格子一定是雷。","g":"没有能确定的格子。一定要猜的话，选 {p}% 的格子最好。","e":"数字互相矛盾，请检查有没有填错。","n":"请至少填一个数字。","b":"局面太复杂，已停止计算。请只填卡住的那一小块。"},"bn":{"c":"未打开","f":"旗子","o":"已打开"}},G=function(i){return document.getElementById(i)},g=G('mg'),st=G('so'),W,H,V,brush='1',own=false,ran=false;
+  function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:'zh'},p||{}))}
+  function near(i){var x=i%W,y=(i-x)/W,a=[];for(var r=y-1;r<=y+1;r++)for(var c=x-1;c<=x+1;c++)if(r>=0&&c>=0&&r<H&&c<W&&(r!==y||c!==x))a.push(r*W+c);return a}
+  /* Try every mine layout that fits the numbers, one connected group at a time. */
+  function solve(dens){
+    var cons=[],owner={},bad=false;
+    V.forEach(function(v,i){if(!/\d/.test(v))return;var n=near(i),need=+v-n.filter(function(j){return V[j]==='f'}).length,c=n.filter(function(j){return V[j]==='c'});
+      if(need<0||need>c.length)bad=true;if(c.length)cons.push({c:c,n:need})});
+    if(bad)return{err:'e'};
+    if(!cons.length)return{err:V.some(function(v){return/\d/.test(v)})?'':'n',p:{}};
+    var par={};function f(x){while(par[x]!==x)x=par[x];return x}
+    cons.forEach(function(k){k.c.forEach(function(j){if(!(j in par))par[j]=j;par[f(j)]=f(k.c[0])})});
+    var groups={};Object.keys(par).forEach(function(j){(groups[f(+j)]=groups[f(+j)]||[]).push(+j)});
+    var P={},w=dens/(1-dens),steps=0,err='';
+    Object.keys(groups).forEach(function(k){if(err)return;var cells=groups[k].sort(function(a,b){return a-b}),mine=cons.filter(function(q){return f(q.c[0])===+k}),at={},tot=0,sum={};
+      cells.forEach(function(j){at[j]=[];sum[j]=0});mine.forEach(function(q){q.left=q.c.length;q.need=q.n;q.c.forEach(function(j){at[j].push(q)})});
+      var pick=[];(function go(i,wt){if(++steps>3e6){err='b';return}if(err)return;if(i===cells.length){tot+=wt;pick.forEach(function(j){sum[j]+=wt});return}
+        var j=cells[i];[0,1].forEach(function(m){var ok=true;at[j].forEach(function(q){q.left--;q.need-=m;if(q.need<0||q.need>q.left)ok=false});if(ok){if(m)pick.push(j);go(i+1,m?wt*w:wt);if(m)pick.pop()}at[j].forEach(function(q){q.left++;q.need+=m})})})(0,1);
+      if(err)return;if(!tot){err='e';return}cells.forEach(function(j){P[j]=sum[j]===0?0:Math.abs(sum[j]-tot)<tot*1e-12?1:sum[j]/tot})});
+    return err?{err:err}:{p:P}}
+  function label(i,x){return (Math.floor(i/W)+1)+u.row+' '+(i%W+1)+u.col+' '+x}
+  function draw(){
+    var dens=+G('mlv').value,r=solve(dens),P=r.p||{},s=0,m=0,best=1;
+    V.forEach(function(v,i){var b=g.children[i],q=P[i],t=v==='c'?'':v==='f'?'⚑':v==='o'?'·':v,l=u.bn[v]||v;b.className='';b.dataset.v=v;
+      if(v==='c'&&q!==undefined){if(q===0){t='O';b.className='s';l=u.safe;s++}else if(q===1){t='X';b.className='m';l=u.mine;m++}else{var z=Math.min(99,Math.max(1,Math.round(q*100)));t=z+'%';b.className='p';l=u.mine+' '+z+'%';best=Math.min(best,z/100)}}
+      b.textContent=t;b.setAttribute('aria-label',label(i,l))});
+    var k=r.err||(s?'s':m&&best===1?'o':best<1?'g':'');if(k==='g'&&m)k='o';
+    st.textContent=k?u.m[k].replace('{n}',s||m).replace('{p}',Math.round(best*100)):'';
+    if(own&&!r.err&&!ran){ran=true;track('mine_solver_use',{found:s?'safe':m?'mine':'guess'})}}
+  function board(rows){H=rows.length;W=rows[0].length;V=rows.join('').split('');g.textContent='';g.style.gridTemplateColumns='repeat('+W+',44px)';V.forEach(function(_,i){var b=document.createElement('button');b.type='button';b.addEventListener('click',function(){V[i]=V[i]===brush?'c':brush;own=true;draw()});g.appendChild(b)});draw()}
+  function press(sel,b){document.querySelectorAll(sel).forEach(function(x){x.setAttribute('aria-pressed',String(x===b))})}
+  function example(k,user){var b=document.querySelector('.mx [data-x="'+k+'"]');press('.mx button',b);own=false;G('mw').textContent=PT[k]||'';G('me').hidden=k!=='';board(k?EX[k]:['ccccccc','ccccccc','ccccccc','ccccccc','ccccccc','ccccccc']);if(user)track('mine_pattern_view',{pattern:k||'own'})}
+  document.querySelectorAll('.mx button').forEach(function(b){b.addEventListener('click',function(){example(b.dataset.x,true)})});
+  document.querySelectorAll('.mb button').forEach(function(b){b.addEventListener('click',function(){brush=b.dataset.b;press('.mb button',b)})});
+  document.querySelectorAll('.pt button').forEach(function(b){b.addEventListener('click',function(){example(b.dataset.x,true);G('solver').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})});
+  G('mlv').addEventListener('change',draw);G('mcl').addEventListener('click',function(){example('',false)});
+  example('1-2-1',false);
+})();
+</script>
+<h2 id="pattern">4个扫雷定式</h2>
+            <p>下面的定式适用于只有数字上方有未打开格子的情况。如果下方也有未打开的格子，请用求解器确认。</p>
+            <div class="pt"><h3>1-1</h3><p>靠墙连续两个 1，第三个格子是安全的。因为第一个 1 的雷就在前两格里。</p><button type="button" data-x="1-1">在棋盘上看</button></div><div class="pt"><h3>1-2</h3><p>1 和 2 相邻时，2 外侧的格子是雷。因为 1 说明前两格只有一个雷，而 2 还需要一个。</p><button type="button" data-x="1-2">在棋盘上看</button></div><div class="pt"><h3>1-2-1</h3><p>看到 1-2-1，两边 1 的上方是雷，中间 2 的上方是安全的。</p><button type="button" data-x="1-2-1">在棋盘上看</button></div><div class="pt"><h3>1-2-2-1</h3><p>看到 1-2-2-1，中间两个 2 的上方是雷，两边 1 的上方是安全的。</p><button type="button" data-x="1-2-2-1">在棋盘上看</button></div>
+<h2 id="rule">卡住时先检查两件事</h2>
+            <ol><li><strong>数字等于未打开格子的数量：</strong>这些格子全是雷，插上旗子。</li><li><strong>数字等于旗子的数量：</strong>其余未打开的格子全部安全，可以打开。</li></ol>
+            <p>数字是 3，旁边已经有 2 面旗子，就把它当成 1。这样在大数字旁边也能看出上面的定式。</p>
+<h2 id="guess">必须猜的时候</h2>
+            <p>扫雷有时会出现靠推理解不开的位置。这时选可能性最低的格子。</p>
+            <ul><li>不挨着数字的格子，有雷的比例大约是初级 12%、中级 16%、高级 21%。</li><li>数字 1 周围只剩两个未打开的格子时，每格都是 50%，远处的格子更安全。</li><li>角落里只剩两格又无法判断时，不要留到最后，先猜可以节省时间。</li></ul>
+<h2 id="fast">怎样更快</h2>
+            <ul><li><strong>点数字一次打开周围：</strong>旗子数量和数字相同时，点这个数字会一起打开周围的格子。</li><li><strong>少插旗子：</strong>能用定式直接打开的地方就不插旗。</li><li><strong>在同一处继续解：</strong>没卡住之前，不要跳到很远的地方。</li></ul>
+<h2 id="size">各难度的大小和雷数</h2>
+            <div class="em-table"><table><thead><tr><th scope="col">难度</th><th scope="col">大小</th><th scope="col">雷数</th><th scope="col">比例</th></tr></thead><tbody><tr><td>初级</td><td>9×9</td><td>10</td><td>12%</td></tr><tr><td>中级</td><td>16×16</td><td>40</td><td>16%</td></tr><tr><td>高级</td><td>30×16</td><td>99</td><td>21%</td></tr></tbody></table></div>
+            <div class="cta-box"><h3>用刚学的定式玩一局</h3><p>手机上也能直接玩。第一次打开的格子和周围都没有雷。</p><a href="/minesweeper/?lang=zh&amp;source=zh_mine_solver" class="cta-btn" data-target-slug="minesweeper">开始扫雷</a></div>
+<h2 id="faq">常见问题</h2>
+            <h3>扫雷的数字是什么意思？</h3><p>表示周围 8 个格子里有几个雷，斜方向也算。</p>
+            <h3>求解器的 % 准确吗？</h3><p>只要数字填对，安全和有雷的标记就是确定的。% 是按各难度的平均比例算出的估计，没有计入剩余雷数。</p>
+            <h3>局面比 7 格大怎么办？</h3><p>只填卡住的那一块。靠边、周围被截掉的数字，请填成"已打开"。</p>
+            <h3>扫雷可以不靠猜就一直赢吗？</h3><p>不一定。有时会剩下两格，其中一格有雷，却没有更多线索。</p>
 
 <section class="db-next" aria-label="接下来试试"><h2>接下来试试</h2><ul class="db-next-apps"><li><a href="/minesweeper/?lang=zh"><strong>扫雷游戏</strong><span>经典益智游戏</span></a></li><li><a href="/puzzle-2048/?lang=zh"><strong>2048 拼图</strong><span>合并数字瓷砖游戏</span></a></li><li><a href="/iq-test/?lang=zh"><strong>快速智商测试</strong><span>10道智商风格谜题，仅供娱乐</span></a></li></ul><h3>相关文章</h3><ul class="db-next-posts"><li><a href="/portal/blog/zh/2048-strategy-guide.html">2048游戏攻略：高分技巧与策略完全指南</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="cognitive_iq_games" aria-label="与本指南匹配的权威书籍推荐">
@@ -566,29 +365,13 @@
         </div>
         <p class="curated-disclosure">编辑说明：精选与本主题相关的参考书籍。Amazon 联盟链接（dopabrain-20）有助于维持本站免费工具运营。</p>
     </section>
-    <footer>
-            <p>&copy; 2026 DopaBrain. 版权所有 | <a href="/portal/?lang=zh">返回首页</a></p>
-        </footer>
+        </article>
     </div>
 
-    <script>
-        let scrollPercentage = 0;
-        window.addEventListener('scroll', () => {
-            const scrollTop = window.scrollY;
-            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-            scrollPercentage = docHeight > 0 ? Math.round((scrollTop / docHeight) * 100) : 0;
-        });
-
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    e.preventDefault();
-                    target.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
-    </script>
+    <footer>
+        <p>Copyright &copy; 2026 <a href="/?lang=zh">DopaBrain</a>. 版权所有。</p>
+        <p><a href="/portal/blog/zh/">返回指南</a> &middot; <a href="/portal/privacy-policy.html">隐私政策</a></p>
+    </footer>
 
     <script>
         (function indexingContentTelemetry() {
@@ -640,6 +423,7 @@
         </a>
         <button type="button" class="revenue-sticky-dismiss" aria-label="关闭提示栏">&times;</button>
     </div>
+    <script src="/portal/js/result-next.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>

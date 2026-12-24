@@ -4,69 +4,235 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="description" content="マインスイーパーの数字から安全マスと地雷候補を読む2つの基本ルールを、初心者向けの例題と無料ゲームで練習できます。">
+  <meta name="description" content="詰まった部分の数字をそのまま入れると、安全なマスと地雷のマスを表示するマインスイーパーのソルバーです。1-1、1-2、1-2-1、1-2-2-1のパターンも押して確かめられます。">
   <meta name="author" content="DopaBrain"><meta name="theme-color" content="#081427">
-  <title>マインスイーパー攻略：数字から安全マスを読む基本ルール | DopaBrain</title>
+  <title>マインスイーパー攻略とソルバー：安全なマスと1-2-1パターン</title>
   <link rel="canonical" href="https://dopabrain.com/portal/blog/ja/minesweeper-strategy-guide.html">
 <link rel="alternate" hreflang="ja" href="https://dopabrain.com/portal/blog/ja/minesweeper-strategy-guide.html">
 <link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/blog/ko/minesweeper-strategy-guide.html">
 <link rel="alternate" hreflang="zh" href="https://dopabrain.com/portal/blog/zh/minesweeper-strategy-guide.html">
 <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/ko/minesweeper-strategy-guide.html">
   <meta property="og:type" content="article"><meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="マインスイーパー攻略：数字から安全マスを読む基本ルール">
-  <meta property="og:description" content="暗記ではなく、隣接マスの数を数える2つのルールから始める初心者向けガイド。">
+  <meta property="og:title" content="マインスイーパー攻略：数字を入れると安全なマスがわかるツール">
+  <meta property="og:description" content="詰まった部分の数字をそのまま入れると、安全なマスと地雷のマスを表示するマインスイーパーのソルバーです。1-1、1-2、1-2-1、1-2-2-1のパターンも押して確かめられます。">
   <meta property="og:url" content="https://dopabrain.com/portal/blog/ja/minesweeper-strategy-guide.html">
-<meta name="twitter:title" content="マインスイーパー攻略：安全マスの読み方"><meta name="twitter:description" content="2つの数え方を例題と実戦で練習。">  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"マインスイーパー攻略：数字から安全マスを読む基本ルール","description":"マインスイーパーの数字から安全マスと地雷候補を読む2つの基本ルールを、初心者向けの例題と無料ゲームで練習できます。","image":"https://dopabrain.com/portal/img/og/minesweeper.png","datePublished":"2026-02-10","dateModified": "2026-12-13","inLanguage":"ja","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://dopabrain.com/portal/blog/ja/minesweeper-strategy-guide.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"日本語ブログ","item":"https://dopabrain.com/portal/blog/ja/"},{"@type":"ListItem","position":3,"name":"マインスイーパー攻略","item":"https://dopabrain.com/portal/blog/ja/minesweeper-strategy-guide.html"}]}]}</script>
+<meta name="twitter:title" content="マインスイーパー攻略：数字を入れると安全なマスがわかるツール"><meta name="twitter:description" content="詰まった部分の数字をそのまま入れると、安全なマスと地雷のマスを表示するマインスイーパーのソルバーです。1-1、1-2、1-2-1、1-2-2-1のパターンも押して確かめられます。">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script src="/portal/js/ad-loader.js"></script>
   <style>
-    :root{--bg:#081427;--panel:#0e213b;--text:#f5f8ff;--muted:#b7c5db;--line:#294666;--blue:#5db5ff;--green:#51d8a1;--amber:#ffd072;--danger:#ff8a8a}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 50% 0,#13365e 0,var(--bg) 38rem);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.75}a{color:inherit}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.7rem;z-index:10}.wrap{width:min(920px,calc(100% - 2rem));margin:auto}
-    header{padding:4.5rem 0 2rem}.crumbs{font-size:.85rem;color:var(--muted);margin-bottom:1.2rem}.crumbs a{text-decoration:none}.eyebrow{color:var(--green);font-weight:800;letter-spacing:.08em;font-size:.82rem}h1{font-size:clamp(2rem,6vw,3.65rem);line-height:1.12;margin:.55rem 0 1rem;max-width:15ch}.lead{color:var(--muted);font-size:1.1rem;max-width:44rem}.meta{font-size:.85rem;color:var(--muted)}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:1rem;align-items:stretch;margin:1.4rem 0 2.5rem}.hero-card,.toc,.panel,.quiz,.boundary,.related a{border:1px solid var(--line);background:rgba(14,33,59,.9);border-radius:18px}.hero-card{padding:1.5rem}.hero-card strong{display:block;font-size:1.25rem}.hero-card p{color:var(--muted);margin:.55rem 0 1rem}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.1rem;border-radius:12px;background:linear-gradient(135deg,#268ee9,#46c99a);color:#061321;text-decoration:none;font-weight:900}.cta:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}.toc{padding:1.25rem}.toc strong{display:block;margin-bottom:.4rem}.toc a{display:block;color:var(--muted);text-decoration:none;padding:.25rem 0}.toc a:hover{color:var(--blue)}
-    main{padding-bottom:3rem}section{scroll-margin-top:1rem;margin:2.5rem 0}h2{font-size:clamp(1.45rem,4vw,2rem);line-height:1.35;margin:0 0 .9rem}h3{font-size:1.15rem;margin:0 0 .5rem}p{margin:.65rem 0}.rule-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.panel{padding:1.35rem}.rule-no{display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--blue);color:#061321;font-weight:900}.formula{margin:.9rem 0;padding:.85rem;border-radius:10px;background:#071426;font-weight:800}.safe{color:var(--green)}.mine{color:var(--danger)}.board{display:grid;grid-template-columns:repeat(3,44px);gap:4px;margin:1rem 0}.cell{display:grid;place-items:center;width:44px;height:44px;border:1px solid #5c7796;border-radius:7px;background:#173657;font-weight:900}.cell.closed{background:#35658d}.legend{font-size:.87rem;color:var(--muted)}
-    .steps{counter-reset:step;display:grid;gap:.8rem}.step{position:relative;padding:1rem 1rem 1rem 3.6rem;border-left:2px solid var(--blue);background:rgba(17,42,73,.55);border-radius:0 12px 12px 0}.step:before{counter-increment:step;content:counter(step);position:absolute;left:1rem;top:1rem;width:1.65rem;height:1.65rem;display:grid;place-items:center;background:var(--blue);color:#071426;border-radius:50%;font-weight:900}.quiz{padding:1.4rem}.answers{display:grid;gap:.65rem;margin-top:1rem}.answers button{min-height:48px;text-align:left;padding:.75rem 1rem;border:1px solid #496b8f;border-radius:11px;background:#102b49;color:var(--text);font:inherit;cursor:pointer}.answers button:hover{border-color:var(--blue)}.answers button[aria-pressed="true"]{border-color:var(--green);background:#123d3c}.feedback{min-height:1.8rem;color:var(--amber);font-weight:700;margin-top:.8rem}.boundary{padding:1.25rem;border-color:#6c5c35;background:#282516}.boundary strong{color:var(--amber)}.boundary ul{margin:.6rem 0 0;padding-left:1.3rem}.boundary li+li{margin-top:.35rem}.related{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}.related a{padding:1rem;text-decoration:none}.related span{display:block;color:var(--muted);font-size:.85rem;margin-top:.3rem}.related a:hover{border-color:var(--blue)}footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.88rem}footer a{margin-right:1rem}@media(max-width:700px){header{padding-top:3rem}.hero-grid,.rule-grid,.related{grid-template-columns:1fr}.wrap{width:min(100% - 1.2rem,920px)}.hero-card,.toc,.panel,.quiz,.boundary{border-radius:14px}}
-  
-        .faq-section{margin:32px 0;padding:24px;border-radius:16px;border:1px solid rgba(148,163,184,0.25);background:rgba(148,163,184,0.08)}
-        .faq-section h2{margin:0 0 18px;font-size:1.35rem}
-        .faq-item{padding:14px 0;border-top:1px solid rgba(148,163,184,0.16)}
-        .faq-item:first-of-type{border-top:none;padding-top:0}
-        .faq-item h3,.faq-question{font-size:1.05rem;font-weight:700;margin:0 0 8px}
-        .faq-item p,.faq-answer{margin:0;line-height:1.65}
+        :root { --primary: #e74c3c; --primary-light: #ec7063; --secondary: #f1948a; --accent: #f5b7b1; --bg-dark: #0a0a0a; --bg-light: #1a1a1a; --text-primary: #f8f8f8; --text-secondary: #a8a8a0; --border-color: rgba(231,76,60,0.18); --card-bg: rgba(231,76,60,0.08); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg-dark); color: var(--text-primary); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); margin-bottom: 24px; }
+        .breadcrumb a { color: var(--primary-light); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        h1 { font-size: 36px; font-weight: 800; line-height: 1.3; margin-bottom: 16px; background: linear-gradient(135deg, #ec7063, #e74c3c, #f1948a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .meta { font-size: 13px; color: var(--text-secondary); margin-bottom: 32px; }
+        h2 { font-size: 24px; font-weight: 700; color: var(--primary-light); margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--border-color); }
+        h3 { font-size: 20px; font-weight: 600; color: var(--text-primary); margin: 28px 0 12px; }
+        p { margin-bottom: 16px; color: var(--text-secondary); font-size: 16px; }
+        ul, ol { margin: 0 0 20px 24px; color: var(--text-secondary); }
+        li { margin-bottom: 8px; }
+        strong { color: var(--text-primary); }
+        em { color: var(--primary-light); font-style: italic; }
+        a.inline-link { color: var(--primary-light); text-decoration: none; }
+        a.inline-link:hover { text-decoration: underline; }
+        .toc { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
+        .toc h3 { margin: 0 0 12px; font-size: 16px; color: var(--primary-light); }
+        .toc ol { margin: 0 0 0 20px; }
+        .toc li { margin-bottom: 6px; font-size: 14px; }
+        .toc a { color: var(--secondary); text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        .cta-box { background: linear-gradient(135deg, rgba(231,76,60,0.18), rgba(236,112,99,0.1)); border: 1.5px solid rgba(231,76,60,0.35); border-radius: 16px; padding: 28px 24px; margin: 32px 0; text-align: center; }
+        .cta-box h3 { color: var(--primary-light); margin-top: 0; }
+        .cta-box p { color: var(--text-secondary); margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #e74c3c, #ec7063); color: #fff; text-decoration: none; border-radius: 12px; font-weight: 700; font-size: 16px; transition: all 0.3s; }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(231,76,60,0.35); }
+        .info-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px; margin: 20px 0; }
+        .info-card h4 { color: var(--primary-light); margin-bottom: 10px; font-size: 16px; }
+        .trait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+        .trait-item { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px; }
+        .trait-item strong { display: block; margin-bottom: 4px; font-size: 14px; }
+        .trait-item span { font-size: 13px; color: var(--text-secondary); }
+        .faq-item { margin: 20px 0; }
+        .faq-item h3 { font-size: 18px; color: var(--text-primary); margin-bottom: 8px; }
+        .faq-item p { font-size: 15px; }
+        .related-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+        .related-links a { padding: 10px 18px; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; color: var(--primary-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: all 0.2s; }
+        .related-links a:hover { background: rgba(231,76,60,0.18); border-color: var(--primary); }
+        footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border-color); margin-top: 40px; }
+        footer a { color: var(--primary-light); text-decoration: none; }
+        blockquote { border-left: 3px solid var(--primary); padding-left: 16px; margin: 20px 0; font-style: italic; color: var(--text-secondary); }
+        .boundary-box { background: var(--card-bg); border-left: 4px solid var(--primary); padding: 20px; margin: 20px 0; border-radius: 8px; }
+        .boundary-box h4 { color: var(--primary-light); margin-bottom: 12px; }
+        @media (max-width: 480px) { h1 { font-size: 28px; } .trait-grid { grid-template-columns: 1fr; } .container { padding: 20px 16px 40px; } }
+
+/* Indexing batch support */
+        .indexing-quick-rail {
+            margin: 0 0 3rem;
+        }
+
+        .indexing-quick-rail .quick-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .indexing-quick-rail .quick-card {
+            display: block;
+            min-height: 96px;
+            padding: 1rem;
+            background: var(--card-bg, rgba(255, 255, 255, 0.06));
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            text-decoration: none;
+            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .indexing-quick-rail .quick-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--primary, #8ab4ff);
+            background: rgba(255, 255, 255, 0.08);
+            text-decoration: none;
+        }
+
+        .indexing-quick-rail .quick-card strong {
+            display: block;
+            color: var(--text-primary, #fff);
+            margin-bottom: 0.35rem;
+        }
+
+        .indexing-quick-rail .quick-card span {
+            display: block;
+            color: var(--text-secondary, #cbd5e1);
+            font-size: 0.92rem;
+            line-height: 1.45;
+        }
+
+        .indexing-auto-ad {
+            min-height: 120px;
+            margin: 2.5rem 0;
+            padding: 1rem;
+            border: 1px dashed var(--border-color, rgba(255, 255, 255, 0.18));
+            border-radius: 8px;
+        }
+
+        /* Indexing table overflow support */
+        .indexing-quick-rail,
+        .indexing-auto-ad,
+        .indexing-followup-section {
+            max-width: 100%;
+            overflow-wrap: anywhere;
+        }
+
+        table {
+            max-width: 100%;
+        }
+
+        .compare-table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Indexing body overflow guard */
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        main,
+        article,
+        section,
+        .container,
+        .content,
+        .article-content,
+        .blog-content {
+            max-width: 100%;
+        }
+
+        p,
+        li,
+        a,
+        h1,
+        h2,
+        h3,
+        h4,
+        td,
+        th {
+            overflow-wrap: anywhere;
+        }
+
+        .compare-table,
+        .comparison-table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Indexing spectrum overflow guard */
+        .spectrum-labels {
+            max-width: 100%;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .spectrum-label {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .indexing-followup-section {
+            margin: 2.5rem 0;
+            padding: 1.5rem;
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            background: var(--card-bg, rgba(255, 255, 255, 0.06));
+        }
+
+        .indexing-followup-section .related-links {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin: 1rem 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .indexing-followup-section .related-links a {
+            display: block;
+            min-height: 44px;
+            padding: 0.8rem 0.9rem;
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .indexing-quick-rail .quick-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .indexing-followup-section .related-links {
+                grid-template-columns: 1fr;
+            }
+        }
+
+            .ej{display:grid;gap:18px;margin:16px 0}.ej label.f,.ej legend{display:block;margin:0 0 8px;padding:0;font-weight:600}.ej fieldset{border:0;margin:0;padding:0;min-width:0}.ej :is(textarea,select){display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid #8d7bb8;border-radius:12px;background:#fff;color:#1f1b2e;font:inherit;font-size:16px}.ej textarea{min-height:76px}.ej-chips{display:flex;flex-wrap:wrap;gap:8px}.ej-list{display:grid;gap:8px}.ej :is(.ej-chips,.ej-list) label{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border:1px solid #8d7bb8;border-radius:999px;cursor:pointer}.ej .ej-list label{border-radius:14px}.ej :is(.ej-chips,.ej-list) input{flex:none;width:20px;height:20px;margin:0;accent-color:#5b3fa8}.ej :is(.ej-chips,.ej-list) label:has(:checked){background:rgba(91,63,168,.12);border-color:#5b3fa8}
+        .ej-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.ej-btns button{min-height:44px;padding:8px 18px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}.ej-btns button:first-child{background:#5b3fa8;color:#fff}.ej-out{padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:16px}.ej-out pre{margin:0;font:inherit;white-space:pre-wrap}.ej-out[hidden]{display:none}[role=status]:empty{display:none}.em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}#main-content h1{text-wrap:balance}
+        .ms{display:grid;gap:14px;margin:16px 0}.ms p{margin:0}.ms [hidden]{display:none!important}.mx,.mb{display:flex;flex-wrap:wrap;gap:8px}.ms button{font:inherit;cursor:pointer}.mx button,.mc2{min-height:44px;padding:8px 14px;border:1px solid #8d7bb8;border-radius:999px;background:transparent;color:inherit}.mb button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid #8d7bb8;border-radius:10px;background:#fff;color:#1f1b2e;font-weight:700}.mx button[aria-pressed=true],.mb button[aria-pressed=true]{background:#5b3fa8;border-color:#5b3fa8;color:#fff}
+        .mgw{overflow-x:auto;padding:2px}.mgd{display:grid;gap:2px;width:max-content;touch-action:manipulation}.mgd button{width:44px;height:44px;padding:0;border:1px solid #a99cc9;border-radius:6px;font-weight:700;font-size:17px;line-height:1;background:#fff;color:#1f1b2e}.mgd button[data-v=c]{background:#d9d0ec}.mgd button.s{background:#bfe8d1;color:#0d4a2b;border-color:#1d7a4a}.mgd button.m{background:#f6c9c6;color:#7a1712;border-color:#b3372f}.mgd button.p{font-size:14px}.mst{padding:12px 14px;border-radius:12px;background:#eee9f8;color:#1f1b2e;font-weight:600}.ms small{font-size:15px;line-height:1.6}
+        .pt{border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:14px 16px;margin:0 0 12px}.pt h3{margin:0 0 8px!important;padding:0!important}.pt p{margin:0 0 10px}.pt button{min-height:44px;padding:8px 16px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}
+        .em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left}#main-content h1{text-wrap:balance}:lang(ko) :is(li,p,td){word-break:keep-all;overflow-wrap:anywhere}
     </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"マインスイーパー攻略：数字を入れると安全なマスがわかるツール","description":"詰まった部分の数字をそのまま入れると、安全なマスと地雷のマスを表示するマインスイーパーのソルバーです。1-1、1-2、1-2-1、1-2-2-1のパターンも押して確かめられます。","image":"https://dopabrain.com/portal/img/og/minesweeper.png","datePublished":"2026-02-10","dateModified":"2026-12-25","inLanguage":"ja","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/ja/minesweeper-strategy-guide.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://dopabrain.com/portal/blog/ja/"},{"@type":"ListItem","position":3,"name":"マインスイーパー攻略：数字を入れると安全なマスがわかるツール","item":"https://dopabrain.com/portal/blog/ja/minesweeper-strategy-guide.html"}]}]}</script>
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "初心者が最初に覚えるべき基本パターン「1-2-1」とは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "開いた壁沿いに「1-2-1」と並んだ場合、両端の1の前に地雷があり真ん中の2の前は安全になる定番パターンです。覚えるだけで運任せが減ります。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "どうしても論理で特定できない盤面ではどう動けばよいですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "まず他の領域に確定できる数字（周囲の旗が満たされたマス）が残っていないか見直し、なければ残地雷数から確率が最も低いマスを選びます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "短時間のパズルプレイは集中力のリフレッシュに役立ちますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "数分間の論理パズルはSNSの無限スクロールと違い明確な終わりがあるため、作業の合間に思考を切り替える良い気分転換になります。"
-      }
-    }
-  ]
-}
-    </script>
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Blog" href="https://dopabrain.com/portal/blog/ja/feed.xml">
   <meta property="og:image" content="https://dopabrain.com/portal/img/og/minesweeper.png">
@@ -76,52 +242,96 @@
   <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/minesweeper.png">
 </head>
 <body data-ja-minesweeper-guide-contract="2026-09-01">
+    <a href="#main-content" class="skip-link">本文へ移動</a>
     <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=ja" aria-label="DopaBrain ホーム"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/ja/">ガイド</a><a class="bm-d-nav-cta" href="/portal/ja/">すべてのツール ↗</a></nav></div></header>
-  <a class="skip" href="#content">本文へ移動</a>
-  <header class="wrap">
-    <nav class="crumbs" aria-label="パンくず"><a href="/">DopaBrain</a> / <a href="/portal/blog/ja/">日本語ブログ</a> / マインスイーパー攻略</nav>
-    <div class="eyebrow">MINESWEEPER BASICS</div><h1>数字から安全マスを読む、2つの基本ルール</h1>
-    <p class="lead">マインスイーパーで最初に覚えるのはパターン名ではありません。「数字の周囲に地雷がいくつあるか」を数え、確定したマスだけを開く手順です。</p>
-    <p class="meta">更新日: 2026年9月1日 · 読了目安 5分</p>
-    <div class="hero-grid"><div class="hero-card"><strong>読み終えたら、初級 9×9 で試す</strong><p>DopaBrain版は最初に開いたマスと周囲8マスには地雷を置きません。数字が現れたら、このページの2ルールを使ってください。</p><a class="cta primary-cta" href="/minesweeper/?lang=ja&amp;source=ja_minesweeper_guide">日本語で無料プレイ →</a></div><nav class="toc" aria-label="目次"><strong>このページで分かること</strong><a href="#meaning">数字の意味</a><a href="#rules">2つの確定ルール</a><a href="#practice">ミニ例題</a><a href="#limits">ゲーム仕様と限界</a></nav></div>
-  </header>
-  <main id="content" class="wrap">
-    <section id="meaning" class="qualified-section"><h2>数字は「周囲8マスにある地雷の数」</h2><p>開いたマスの数字は、縦・横・斜めに接する最大8マスに隠れた地雷の合計です。数字そのものが地雷ではありません。盤面の端や角では接するマスが少なくなります。</p><div class="panel"><h3>例：中央の「1」</h3><div class="board" aria-label="中央の1と周囲の閉じたマスの例"><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell">1</span><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell closed">?</span></div><p class="legend">この8マスのどこかに地雷が1つあります。ほかの数字と重ねて候補を絞ります。</p></div></section>
-    <section id="rules">
-<aside class="bm-key-takeaways" role="note" aria-label="重要ポイント (Key Takeaways)"><strong class="bm-kt-title">重要ポイント (Key Takeaways)</strong><ul><li>マインスイーパーの数字から安全マスと地雷候補を読む2つの基本ルールを、初心者向けの例題と無料ゲームで練習できます。</li><li>本ガイドの主な内容： 迷ったら、この2式だけ確認する · 1手ごとの確認順 · ミニ例題：次の1手は？.</li><li>「数字から安全マスを読む、2つの基本ルール」の内容は、ページ内の無料・登録不要のローカル診断ツールと合わせてすぐ実践できます。</li></ul></aside>
-<h2>迷ったら、この2式だけ確認する</h2><div class="rule-grid"><article class="panel"><span class="rule-no">1</span><h3>閉じたマスがすべて地雷になる条件</h3><p>数字から、周囲に置いた旗の数を引きます。その残りと未確定の閉じたマス数が同じなら、閉じたマスはすべて地雷です。</p><div class="formula mine">数字 − 旗 = 未確定マス数 → すべて地雷</div><p>旗は「推測」ではなく、数字から確定できた場所にだけ置くと混乱が減ります。</p>
-</article><article class="panel"><span class="rule-no">2</span><h3>残りがすべて安全になる条件</h3><p>数字と周囲の旗の数が同じなら、その数字に接するほかの閉じたマスは安全です。</p><div class="formula safe">数字 = 旗の数 → 残りはすべて安全</div><p>数字をクリックする「同時開き」は、旗の数が数字と合うときだけ使います。旗が間違っていると地雷も開くため注意してください。</p></article></div></section>
-    <section><h2>1手ごとの確認順</h2><div class="steps"><div class="step"><strong>開いている数字を1つ選ぶ。</strong> 盤面全体ではなく、その数字の周囲だけを見ます。</div><div class="step"><strong>旗と閉じたマスを数える。</strong> 斜めのマスも含めます。</div><div class="step"><strong>2つの式に当てはめる。</strong> 確定しなければ、隣の数字と候補範囲を比較します。</div><div class="step"><strong>確定した操作だけ行う。</strong> 安全マスを開くか、地雷に旗を置きます。推測が必要なら最後まで保留します。</div></div></section>
-    <section id="practice" class="quiz" aria-labelledby="quiz-title"><h2 id="quiz-title">ミニ例題：次の1手は？</h2><p>数字「1」の周囲には、すでに旗が1本あります。同じ数字に接する閉じたマスがもう2つある場合、その2マスをどう扱いますか。</p><div class="answers"><button type="button" data-answer="safe" aria-pressed="false">2マスとも安全として開く</button><button type="button" data-answer="mine" aria-pressed="false">2マスとも地雷として旗を置く</button><button type="button" data-answer="guess" aria-pressed="false">どちらか1マスを推測で開く</button></div><p class="feedback" id="feedback" role="status" aria-live="polite"></p></section>
-    <section id="limits"><h2>DopaBrain版の仕様と、このガイドの限界</h2><div class="boundary"><strong>実装上の境界</strong><ul><li>最初に選んだマスと周囲8マスを安全にするのは、DopaBrain版の実装です。他のマインスイーパーに同じ仕様があるとは限りません。</li><li>ヒント機能は安全な未開封マスを示すゲーム補助です。論理の証明手順を説明するものではありません。</li><li>地雷は初手のあとにランダム配置されます。数字だけでは1つに決められず、推測が必要な盤面もあるため、必勝やクリア保証はしません。</li><li>この説明はDopaBrain版の公開ゲーム仕様と実際の操作に合わせています。盤面・選択・勝敗・時間は分析イベントへ送りません。</li></ul></div><p><a href="/minesweeper/?lang=ja&amp;source=ja_minesweeper_guide" class="cta primary-cta">初級盤で2つのルールを試す →</a></p></section>
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=ja">DopaBrain</a> &rsaquo; <a href="/portal/blog/ja/">ガイド</a> &rsaquo; マインスイーパー攻略</nav>
+        <article id="main-content">
+            <h1>マインスイーパー攻略：数字を入れると安全なマスがわかるツール</h1>
+            <div class="meta">2026年12月25日更新 &bull; DopaBrain</div>
+            <p>詰まった場所の数字を下の盤面に入れると、安全なマスと地雷のマスがすぐにわかります。まずは例を押してみてください。</p>
+<h2 id="solver">マインスイーパー ソルバー</h2>
+            <div class="ms"><div class="mx" role="group" aria-label="例"><button type="button" data-x="1-1" aria-pressed="false">1-1</button><button type="button" data-x="1-2" aria-pressed="false">1-2</button><button type="button" data-x="1-2-1" aria-pressed="true">1-2-1</button><button type="button" data-x="1-2-2-1" aria-pressed="false">1-2-2-1</button><button type="button" data-x="" aria-pressed="false">自分の盤面を入れる</button></div><div id="me" class="ms" hidden style="margin:0"><p id="mbl"><strong>1. 入れるものを選ぶ</strong></p><div class="mb" role="group" aria-labelledby="mbl"><button type="button" data-b="1" aria-pressed="true">1</button><button type="button" data-b="2" aria-pressed="false">2</button><button type="button" data-b="3" aria-pressed="false">3</button><button type="button" data-b="4" aria-pressed="false">4</button><button type="button" data-b="5" aria-pressed="false">5</button><button type="button" data-b="6" aria-pressed="false">6</button><button type="button" data-b="7" aria-pressed="false">7</button><button type="button" data-b="8" aria-pressed="false">8</button><button type="button" data-b="f" aria-pressed="false">⚑ 旗</button><button type="button" data-b="o" aria-pressed="false">· 開いたマス</button><button type="button" data-b="c" aria-pressed="false">閉じたマス</button></div><p><strong>2. マスを押して入れる</strong></p></div><div class="mgw"><div class="mgd" id="mg" role="group" aria-label="マインスイーパー ソルバー" style="min-height:90px"></div></div><p id="so" class="mst" role="status"></p><p id="mw"></p><p><small>緑の O は安全、赤の X は地雷です。% は地雷の可能性の目安です。</small></p><div class="ej" style="margin:0"><label class="f">難易度<select id="mlv"><option value="0.123">初級（地雷10個）</option><option value="0.156">中級（地雷40個）</option><option value="0.206">上級（地雷99個）</option></select></label></div><button type="button" class="mc2" id="mcl" style="justify-self:start">すべて消す</button></div>
+            <div class="rn" hidden data-toc-after data-result="#so" data-name="" data-file="mine-solver" data-next="/minesweeper/?lang=ja&amp;source=ja_mine_next" data-next-title="マインスイーパーで遊ぶ" data-next-desc="初級 9×9 は最初のマスが必ず安全です" data-image="off"></div>
+<script>
+(function(){
+  var EX={"1-1":["ccccc","11ooo"],"1-2":["ccccc","o12oo"],"1-2-1":["ccccc","o121o"],"1-2-2-1":["cccccc","o1221o"]},PT={"1-1":"壁ぎわに 1、1 と並んだら、3つ目のマスは安全です。最初の 1 の地雷が、手前の2マスのどちらかにあるからです。","1-2":"1 と 2 が並んだら、2 の外側のマスが地雷です。1 があるので手前の2マスの地雷は1つだけ。2 にはもう1つ必要です。","1-2-1":"1-2-1 は、両端の 1 の上が地雷、真ん中の 2 の上が安全です。","1-2-2-1":"1-2-2-1 は、真ん中の 2 と 2 の上が地雷、両端の 1 の上が安全です。"},u={"row":"行","col":"列","safe":"安全","mine":"地雷","m":{"s":"安全なマスが {n} 個見つかりました。O のマスから開けましょう。","o":"安全なマスはまだありません。地雷 {n} 個は確実です。","g":"確実なマスはありません。選ぶなら {p}% のマスが一番ましです。","e":"数字が合っていません。入れ間違いがないか確認してください。","n":"開いたマスの数字を1つ以上入れてください。","b":"盤面が複雑なため計算を止めました。詰まった部分だけを小さく入れてください。"},"bn":{"c":"閉じたマス","f":"旗","o":"開いたマス"}},G=function(i){return document.getElementById(i)},g=G('mg'),st=G('so'),W,H,V,brush='1',own=false,ran=false;
+  function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:'ja'},p||{}))}
+  function near(i){var x=i%W,y=(i-x)/W,a=[];for(var r=y-1;r<=y+1;r++)for(var c=x-1;c<=x+1;c++)if(r>=0&&c>=0&&r<H&&c<W&&(r!==y||c!==x))a.push(r*W+c);return a}
+  /* Try every mine layout that fits the numbers, one connected group at a time. */
+  function solve(dens){
+    var cons=[],owner={},bad=false;
+    V.forEach(function(v,i){if(!/\d/.test(v))return;var n=near(i),need=+v-n.filter(function(j){return V[j]==='f'}).length,c=n.filter(function(j){return V[j]==='c'});
+      if(need<0||need>c.length)bad=true;if(c.length)cons.push({c:c,n:need})});
+    if(bad)return{err:'e'};
+    if(!cons.length)return{err:V.some(function(v){return/\d/.test(v)})?'':'n',p:{}};
+    var par={};function f(x){while(par[x]!==x)x=par[x];return x}
+    cons.forEach(function(k){k.c.forEach(function(j){if(!(j in par))par[j]=j;par[f(j)]=f(k.c[0])})});
+    var groups={};Object.keys(par).forEach(function(j){(groups[f(+j)]=groups[f(+j)]||[]).push(+j)});
+    var P={},w=dens/(1-dens),steps=0,err='';
+    Object.keys(groups).forEach(function(k){if(err)return;var cells=groups[k].sort(function(a,b){return a-b}),mine=cons.filter(function(q){return f(q.c[0])===+k}),at={},tot=0,sum={};
+      cells.forEach(function(j){at[j]=[];sum[j]=0});mine.forEach(function(q){q.left=q.c.length;q.need=q.n;q.c.forEach(function(j){at[j].push(q)})});
+      var pick=[];(function go(i,wt){if(++steps>3e6){err='b';return}if(err)return;if(i===cells.length){tot+=wt;pick.forEach(function(j){sum[j]+=wt});return}
+        var j=cells[i];[0,1].forEach(function(m){var ok=true;at[j].forEach(function(q){q.left--;q.need-=m;if(q.need<0||q.need>q.left)ok=false});if(ok){if(m)pick.push(j);go(i+1,m?wt*w:wt);if(m)pick.pop()}at[j].forEach(function(q){q.left++;q.need+=m})})})(0,1);
+      if(err)return;if(!tot){err='e';return}cells.forEach(function(j){P[j]=sum[j]===0?0:Math.abs(sum[j]-tot)<tot*1e-12?1:sum[j]/tot})});
+    return err?{err:err}:{p:P}}
+  function label(i,x){return (Math.floor(i/W)+1)+u.row+' '+(i%W+1)+u.col+' '+x}
+  function draw(){
+    var dens=+G('mlv').value,r=solve(dens),P=r.p||{},s=0,m=0,best=1;
+    V.forEach(function(v,i){var b=g.children[i],q=P[i],t=v==='c'?'':v==='f'?'⚑':v==='o'?'·':v,l=u.bn[v]||v;b.className='';b.dataset.v=v;
+      if(v==='c'&&q!==undefined){if(q===0){t='O';b.className='s';l=u.safe;s++}else if(q===1){t='X';b.className='m';l=u.mine;m++}else{var z=Math.min(99,Math.max(1,Math.round(q*100)));t=z+'%';b.className='p';l=u.mine+' '+z+'%';best=Math.min(best,z/100)}}
+      b.textContent=t;b.setAttribute('aria-label',label(i,l))});
+    var k=r.err||(s?'s':m&&best===1?'o':best<1?'g':'');if(k==='g'&&m)k='o';
+    st.textContent=k?u.m[k].replace('{n}',s||m).replace('{p}',Math.round(best*100)):'';
+    if(own&&!r.err&&!ran){ran=true;track('mine_solver_use',{found:s?'safe':m?'mine':'guess'})}}
+  function board(rows){H=rows.length;W=rows[0].length;V=rows.join('').split('');g.textContent='';g.style.gridTemplateColumns='repeat('+W+',44px)';V.forEach(function(_,i){var b=document.createElement('button');b.type='button';b.addEventListener('click',function(){V[i]=V[i]===brush?'c':brush;own=true;draw()});g.appendChild(b)});draw()}
+  function press(sel,b){document.querySelectorAll(sel).forEach(function(x){x.setAttribute('aria-pressed',String(x===b))})}
+  function example(k,user){var b=document.querySelector('.mx [data-x="'+k+'"]');press('.mx button',b);own=false;G('mw').textContent=PT[k]||'';G('me').hidden=k!=='';board(k?EX[k]:['ccccccc','ccccccc','ccccccc','ccccccc','ccccccc','ccccccc']);if(user)track('mine_pattern_view',{pattern:k||'own'})}
+  document.querySelectorAll('.mx button').forEach(function(b){b.addEventListener('click',function(){example(b.dataset.x,true)})});
+  document.querySelectorAll('.mb button').forEach(function(b){b.addEventListener('click',function(){brush=b.dataset.b;press('.mb button',b)})});
+  document.querySelectorAll('.pt button').forEach(function(b){b.addEventListener('click',function(){example(b.dataset.x,true);G('solver').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})});
+  G('mlv').addEventListener('change',draw);G('mcl').addEventListener('click',function(){example('',false)});
+  example('1-2-1',false);
+})();
+</script>
+<h2 id="pattern">覚えておきたい4つのパターン</h2>
+            <p>下のパターンは、閉じたマスが数字の上側だけにあるときに使えます。下側にも閉じたマスがあるときは、ソルバーで確かめてください。</p>
+            <div class="pt"><h3>1-1</h3><p>壁ぎわに 1、1 と並んだら、3つ目のマスは安全です。最初の 1 の地雷が、手前の2マスのどちらかにあるからです。</p><button type="button" data-x="1-1">盤面で見る</button></div><div class="pt"><h3>1-2</h3><p>1 と 2 が並んだら、2 の外側のマスが地雷です。1 があるので手前の2マスの地雷は1つだけ。2 にはもう1つ必要です。</p><button type="button" data-x="1-2">盤面で見る</button></div><div class="pt"><h3>1-2-1</h3><p>1-2-1 は、両端の 1 の上が地雷、真ん中の 2 の上が安全です。</p><button type="button" data-x="1-2-1">盤面で見る</button></div><div class="pt"><h3>1-2-2-1</h3><p>1-2-2-1 は、真ん中の 2 と 2 の上が地雷、両端の 1 の上が安全です。</p><button type="button" data-x="1-2-2-1">盤面で見る</button></div>
+<h2 id="rule">詰まったら確認する2つのこと</h2>
+            <ol><li><strong>数字と閉じたマスの数が同じ：</strong>閉じたマスはすべて地雷です。旗を立てます。</li><li><strong>数字と旗の数が同じ：</strong>残りの閉じたマスはすべて安全です。開けます。</li></ol>
+            <p>数字が 3 で旗が2本あるなら、1 と考えます。大きい数字のそばでも、上のパターンが見つかります。</p>
+<h2 id="guess">運に頼るしかないとき</h2>
+            <p>マインスイーパーには、論理だけでは決められない場所が出ることがあります。そのときは可能性が一番低いマスを選びます。</p>
+            <ul><li>数字に触れていないマスの地雷の割合は、初級で約12%、中級で約16%、上級で約21%です。</li><li>数字 1 のまわりに閉じたマスが2つだけ残ったら、それぞれ50%です。離れたマスのほうが安全です。</li><li>角に2マスだけ残って決められないときは、後回しにせず先に選ぶと時間を節約できます。</li></ul>
+<h2 id="fast">タイムを縮めるコツ</h2>
+            <ul><li><strong>数字を押してまとめて開ける：</strong>旗の数が数字と同じとき、その数字を押すとまわりのマスが一度に開きます。</li><li><strong>旗を減らす：</strong>パターンですぐ開けられる場所には旗を立てません。</li><li><strong>同じ場所を続けて解く：</strong>詰まるまでは遠くへ移りません。</li></ul>
+<h2 id="size">難易度ごとの盤面と地雷の数</h2>
+            <div class="em-table"><table><thead><tr><th scope="col">難易度</th><th scope="col">盤面</th><th scope="col">地雷</th><th scope="col">割合</th></tr></thead><tbody><tr><td>初級</td><td>9×9</td><td>10</td><td>12%</td></tr><tr><td>中級</td><td>16×16</td><td>40</td><td>16%</td></tr><tr><td>上級</td><td>30×16</td><td>99</td><td>21%</td></tr></tbody></table></div>
+            <div class="cta-box"><h3>覚えたパターンで1ゲーム</h3><p>スマホでもすぐ遊べます。最初に開けたマスとそのまわりに地雷はありません。</p><a href="/minesweeper/?lang=ja&amp;source=ja_mine_solver" class="cta-btn" data-target-slug="minesweeper">マインスイーパーを始める</a></div>
+<h2 id="faq">よくある質問</h2>
+            <h3>マインスイーパーの数字の意味は？</h3><p>そのマスを囲む8マスにある地雷の数です。ななめも数えます。</p>
+            <h3>ソルバーの % は正確ですか？</h3><p>安全と地雷の表示は、入れた数字が正しければ確実です。% は難易度ごとの平均の割合で計算した目安で、残りの地雷の数は計算に入れていません。</p>
+            <h3>盤面が7マスより大きいときは？</h3><p>詰まった部分だけを入れてください。端にあってまわりが切れる数字は「開いたマス」として入れます。</p>
+            <h3>運に頼らず必ず勝てますか？</h3><p>必ずではありません。2マスのどちらかが地雷で、それ以上わからない場所ができることがあります。</p>
 
-<section class="faq-section" id="faq">
-            <h2>マインスイーパー攻略よくある質問</h2>
-            <div class="faq-item">
-                <h3>初心者が最初に覚えるべき基本パターン「1-2-1」とは？</h3>
-                <p>開いた壁沿いに「1-2-1」と並んだ場合、両端の1の前に地雷があり真ん中の2の前は安全になる定番パターンです。覚えるだけで運任せが減ります。</p>
-            </div>
-            <div class="faq-item">
-                <h3>どうしても論理で特定できない盤面ではどう動けばよいですか？</h3>
-                <p>まず他の領域に確定できる数字（周囲の旗が満たされたマス）が残っていないか見直し、なければ残地雷数から確率が最も低いマスを選びます。</p>
-            </div>
-            <div class="faq-item">
-                <h3>短時間のパズルプレイは集中力のリフレッシュに役立ちますか？</h3>
-                <p>数分間の論理パズルはSNSの無限スクロールと違い明確な終わりがあるため、作業の合間に思考を切り替える良い気分転換になります。</p>
-            </div>
-        </section>
 <section class="db-next" aria-label="次に試す"><h2>次に試す</h2><ul class="db-next-apps"><li><a href="/minesweeper/?lang=ja"><strong>マインスウィーパー</strong><span>クラシックパズルゲーム</span></a></li><li><a href="/puzzle-2048/?lang=ja"><strong>2048 パズル</strong><span>数字タイルマージゲーム</span></a></li><li><a href="/iq-test/?lang=ja"><strong>クイック IQテスト</strong><span>10問のIQスタイルパズル</span></a></li></ul><h3>関連記事</h3><ul class="db-next-posts"><li><a href="/portal/blog/ja/2048-puzzle-strategy-guide.html">2048パズル攻略ガイド：ハイスコアを出すための戦略</a></li><li><a href="/portal/blog/ja/reaction-time-test-guide.html">反応速度は「順位」より同じ条件で測る</a></li><li><a href="/portal/blog/ja/snake-game-guide.html">スネークゲーム攻略ガイド：クラシック蛇ゲームの高得点テクニック</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="brain" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
 <a href="https://www.amazon.com/dp/0374533555?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0374533555"><span class="curated-icon" aria-hidden="true">🧠</span><div class="curated-info"><strong>Thinking, Fast and Slow</strong><span>Daniel Kahneman • How cognitive focus, reasoning, and intuition shape decisions.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 <a href="https://www.amazon.com/dp/1455586692?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="1455586692"><span class="curated-icon" aria-hidden="true">🎯</span><div class="curated-info"><strong>Deep Work</strong><span>Cal Newport • Rules for focused cognitive training in a distracted world.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 </div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
-</main>
-  <footer><div class="wrap"><a href="/portal/blog/ja/">日本語ブログ</a><a href="/portal/privacy.html">プライバシー</a><a href="/portal/feedback.html">フィードバック</a><p>© 2026 DopaBrain</p></div></footer>
+        </article>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2026 <a href="/?lang=ja">DopaBrain</a>. All rights reserved.</p>
+        <p><a href="/portal/blog/ja/">ガイドに戻る</a> &middot; <a href="/portal/privacy-policy.html">プライバシーポリシー</a></p>
+    </footer>
   <script>
     (function(){var sent=new Set();function track(name,detail){if(sent.has(name)&&name!=='content_cta_click'&&name!=='content_related_click')return;if(name!=='content_cta_click'&&name!=='content_related_click')sent.add(name);if(typeof gtag==='function')gtag('event',name,Object.assign({event_category:'content',content_language:'ja',content_slug:'ja_minesweeper_strategy'},detail||{}))}track('content_view');var qualified=document.querySelector('.qualified-section');var timer=null;var observer=new IntersectionObserver(function(entries){var visible=entries.some(function(entry){return entry.isIntersecting&&entry.intersectionRatio>=.5});if(visible&&!timer){timer=setTimeout(function(){track('content_ja_minesweeper_rule_view');observer.disconnect();timer=null},500)}if(!visible&&timer){clearTimeout(timer);timer=null}},{threshold:[0,.5,1]});if(qualified)observer.observe(qualified);document.querySelectorAll('[data-answer]').forEach(function(button){button.addEventListener('click',function(){document.querySelectorAll('[data-answer]').forEach(function(item){item.setAttribute('aria-pressed','false')});button.setAttribute('aria-pressed','true');var correct=button.dataset.answer==='safe';document.getElementById('feedback').textContent=correct?'正解です。数字と旗が同数なので、残りの2マスは安全です。':'もう一度、ルール2「数字 = 旗の数」を確認してください。';track('content_ja_minesweeper_rule_use')})});document.querySelectorAll('.primary-cta').forEach(function(link){link.addEventListener('click',function(){track('content_cta_click',{target_slug:'minesweeper_ja'})})});document.querySelectorAll('.related-link').forEach(function(link){link.addEventListener('click',function(){track('content_related_click',{target_slug:link.dataset.targetSlug})})})}());
   </script>
 
 <div class="revenue-sticky-cta-wrap" data-bm-sticky="1"><a class="revenue-sticky-cta" href="/portal/tools/brain-game-workout.html?lang=ja&amp;start=1&amp;surface=blog_sticky_cta" data-content-surface="cta" data-target-slug="brain-game-workout" aria-label="短い脳トレメニューを作る"><div class="revenue-sticky-copy"><strong>短い脳トレメニューを作る</strong><span>登録不要・無料のゲームメニュー</span></div><span class="sticky-cta-action">診断する →</span></a><button type="button" class="revenue-sticky-dismiss" aria-label="Close">&times;</button></div>
+    <script src="/portal/js/result-next.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>
