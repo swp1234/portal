@@ -337,25 +337,25 @@
   "ru": {
     "title": "Полка тревог перед сном и 90-секундный когнитивный шаффл | DopaBrain",
     "heroTitle": "Полка тревог перед сном и 90-секундный когнитивный шаффл",
-    "heroLead": "Отложите ночные мысли до завтра на 10 утра и мягко переключите мозг в сон.",
+    "heroLead": "Запишите тревожные мысли на завтра, на 10 утра, и 90 секунд представляйте не связанные между собой вещи.",
     "back": "← All tools"
   },
   "hi": {
     "title": "सोने से पहले चिंता शेल्फ़ और 90-सेकंड कॉग्निटिव शफ़ल | DopaBrain",
     "heroTitle": "सोने से पहले चिंता शेल्फ़ और 90-सेकंड कॉग्निटिव शफ़ल",
-    "heroLead": "तेज़ रात के विचारों को कल सुबह 10 बजे पर पार्क करें और शांत नींद पाएं।",
+    "heroLead": "सोने से पहले की चिंताएँ कल सुबह 10 बजे के लिए लिख दें, फिर 90 सेकंड तक अलग-अलग चीज़ों की कल्पना करें",
     "back": "← All tools"
   },
   "id": {
     "title": "Rak Pikiran Sebelum Tidur & Cognitive Shuffle 90 Detik | DopaBrain",
     "heroTitle": "Rak Pikiran Sebelum Tidur & Cognitive Shuffle 90 Detik",
-    "heroLead": "Parkir pikiran ramai ke besok pagi dan aktifkan kantuk alami dengan teknik visual acak.",
+    "heroLead": "Catat kekhawatiran untuk besok jam 10 pagi, lalu bayangkan hal-hal yang tidak berhubungan selama 90 detik.",
     "back": "← All tools"
   },
   "tr": {
     "title": "Uyku Öncesi Düşünce Rafı ve 90 Saniye Bilişsel Karıştırma | DopaBrain",
     "heroTitle": "Uyku Öncesi Düşünce Rafı ve 90 Saniye Bilişsel Karıştırma",
-    "heroLead": "Yastıkta hızlanan düşünceleri yarına park edip bilişsel karıştırma ile uykuya geçin.",
+    "heroLead": "Endişelerinizi yarın saat 10 için yazın, sonra 90 saniye boyunca birbiriyle ilgisiz şeyler hayal edin.",
     "back": "← All tools"
   }
 };
