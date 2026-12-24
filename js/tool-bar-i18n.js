@@ -17,6 +17,7 @@
     var to = new URL(bar.href, location.href);
     to.searchParams.set('lang', lang);
     bar.setAttribute('href', to.pathname + to.search + to.hash);
+    document.querySelectorAll('a[href="/portal/tools/"], a[href^="/portal/tools/?"]').forEach(function (a) { a.setAttribute('href', '/portal/tools/?lang=' + lang); });
     var own = names[lang];
     var text = own ? [own[0], own[1], OPEN[lang] + ' →', own[0]] : english;
     title.textContent = text[0];
