@@ -195,7 +195,7 @@
   function localize() {
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
-    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => { el.placeholder = t(el.dataset.i18nPlaceholder); });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => { el.placeholder = t(el.dataset.i18nPlaceholder); el.setAttribute('aria-label', el.placeholder); });
     $('language').value = lang;
     const url = new URL(location.pathname, location.origin);
     if (lang !== 'en' || new URLSearchParams(location.search).has('lang')) url.searchParams.set('lang',lang);
