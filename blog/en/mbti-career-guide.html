@@ -58,9 +58,11 @@
 (function(){
   var C={"v":{"a":["I get energy from talking things through with others","I do my best thinking in quiet blocks of time"],"b":["I like clear tasks and results I can see","I like new ideas and open questions"],"c":["I look at what works and why","I look at what it does to the people involved"],"e":["I like a plan and finishing early","I like room to change course"],"g":["pay and security","learning something new","good people around me","enough free time","work that helps someone"]},"t":"HOW I WORK BEST\n\n{a}.\n{b}.\n{c}.\n{e}.\n\nMost important right now: {g}.\n\nAsk in the interview:\n1. What does a normal Tuesday look like?\n2. How are decisions made here?\n3. How much of the day is spent in meetings?"},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'en'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('mbti_work_note_make')}});
-  document.getElementById('mk-c').addEventListener('click',function(){track('mbti_work_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copied. Paste it into a chat."}).catch(function(){o.select();m.textContent="Copying did not work. Select the text instead."})});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Rebuild from my choices";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Your own edits are kept."}else{draw();m.textContent=''}if(!used){used=true;track('mbti_work_note_make')}});
+  document.getElementById('mk-c').addEventListener('click',function(){track('mbti_work_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copied. Paste it into your notes or a message."}).catch(function(){o.select();m.textContent="Copying did not work. Select the text instead."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('mbti_work_note_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();
 })();

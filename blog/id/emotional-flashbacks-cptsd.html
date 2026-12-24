@@ -83,9 +83,11 @@
 (function(){
   var C={"v":{"a":["kritik atau nada kesal","pesan tidak dibalas","orang bertengkar di dekat saya","saya berbuat salah di depan orang lain","kumpul keluarga","bau, lagu, atau tempat tertentu","saya belum tahu"],"b":["malu","takut","tidak berdaya","marah","merasa ditinggalkan","kosong"],"c":["seperti anak kecil","seperti anak sekolah","seperti remaja","seumur saya sekarang","sulit dijelaskan"],"e":["beberapa menit","sekitar satu jam","seharian","beberapa hari"],"g":["pindah tempat","bicara dengan seseorang","memegang benda dingin","menyebut tanggal hari ini","tidur","belum ada"]},"t":"CATATAN SAYA\n\nTanggal:\n\nTepat sebelumnya: {a}.\nPerasaan: {b}.\nSaya merasa: {c}.\nLamanya: {e}.\nYang membantu: {g}.\n\nHari ini berbeda karena:\n\nYang ingin saya ceritakan:"},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'id'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('flashback_note_make')}});
-  document.getElementById('mk-c').addEventListener('click',function(){track('flashback_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Tersalin. Tempel di chat."}).catch(function(){o.select();m.textContent="Gagal menyalin. Pilih teksnya."})});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Buat ulang dari pilihan";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Perubahan Anda tetap ada."}else{draw();m.textContent=''}if(!used){used=true;track('flashback_note_make')}});
+  document.getElementById('mk-c').addEventListener('click',function(){track('flashback_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Tersalin. Tempel di catatan atau pesan."}).catch(function(){o.select();m.textContent="Gagal menyalin. Pilih teksnya."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('flashback_note_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();
 })();

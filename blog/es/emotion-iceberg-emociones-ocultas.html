@@ -60,9 +60,11 @@
 (function(){
   var C={"v":{"a":["me enfadé","me quedé en silencio","hice una broma","dije «estoy bien»","me fui","me puse a trabajar sin parar"],"b":["alguien me criticó","no me respondieron","me interrumpieron","cambiaron el plan sin avisar","cometí un error","nadie me dio las gracias"],"c":["miedo a que esa persona se aleje","tristeza","vergüenza","mucho cansancio","soledad","decepción","algo que todavía no sé nombrar"],"d":["que me escucharan cinco minutos","descansar","saber que todo está bien entre nosotros","que alguien viera mi esfuerzo","un poco de tiempo para pensar","un abrazo"]},"t":"MI ICEBERG\n\nLo que se vio: {a}.\n\nLo que pasó antes: {b}.\n\nLo que había debajo: {c}.\n\nLo que necesitaba: {d}.\n\nPara decirlo:\n«Cuando {b}, sentí {c}. Me ayudaría {d}.»"},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'es'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('iceberg_note_make')}});
-  document.getElementById('mk-c').addEventListener('click',function(){track('iceberg_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copiado. Pégalo en un chat."}).catch(function(){o.select();m.textContent="No se ha podido copiar. Selecciona el texto."})});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Rehacer con mis opciones";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Tus cambios se mantienen."}else{draw();m.textContent=''}if(!used){used=true;track('iceberg_note_make')}});
+  document.getElementById('mk-c').addEventListener('click',function(){track('iceberg_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copiado. Pégalo en tus notas o en un mensaje."}).catch(function(){o.select();m.textContent="No se ha podido copiar. Selecciona el texto."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('iceberg_note_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();
 })();

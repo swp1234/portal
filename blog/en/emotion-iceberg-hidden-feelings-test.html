@@ -60,9 +60,11 @@
 (function(){
   var C={"v":{"a":["I snapped","I went quiet","I made a joke","I said \"I’m fine\"","I left","I buried myself in work"],"b":["someone criticized me","nobody answered me","I was interrupted","the plan changed without warning","I made a mistake","nobody said thank you"],"c":["afraid of losing you","sad","ashamed","worn out","lonely","disappointed","something I can’t name yet"],"d":["five minutes of listening","some rest","to know that we’re okay","a thank-you","a little time to think","a hug"]},"t":"MY ICEBERG\n\nWhat people saw: {a}.\n\nWhat came before: {b}.\n\nWhat was underneath: {c}.\n\nWhat I needed: {d}.\n\nTo say it:\n\"When {b}, I felt {c}. What would help me is {d}.\""},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'en'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('iceberg_note_make')}});
-  document.getElementById('mk-c').addEventListener('click',function(){track('iceberg_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copied. Paste it into a chat."}).catch(function(){o.select();m.textContent="Copying did not work. Select the text instead."})});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Rebuild from my choices";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Your own edits are kept."}else{draw();m.textContent=''}if(!used){used=true;track('iceberg_note_make')}});
+  document.getElementById('mk-c').addEventListener('click',function(){track('iceberg_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copied. Paste it into your notes or a message."}).catch(function(){o.select();m.textContent="Copying did not work. Select the text instead."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('iceberg_note_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();
 })();

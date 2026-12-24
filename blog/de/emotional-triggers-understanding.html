@@ -56,8 +56,10 @@
 (function(){
   var C={"v":{"a":["ich kritisiert wurde","ich unterbrochen wurde","ich keine Antwort bekam","jemand laut wurde","über mich gelacht wurde","der Plan plötzlich geändert wurde","jemand für mich entschieden hat"],"b":["Wut","Scham","Angst","Traurigkeit","Leere","Hilflosigkeit"],"c":["in der Brust","im Hals","im Gesicht","im Bauch","im Kiefer"],"e":["Respekt","Sicherheit","mehr Zeit","Nähe","ein Mitspracherecht","Ruhe"]},"t":"MEINE TRIGGER-NOTIZ\n\nAls {a}, kam zuerst: {b}.\nGespürt habe ich es {c}.\n\nGebraucht hätte ich: {e}.\n\nEin Satz für später:\n\"Als {a}, hat mich das getroffen. Mir hilft {e}.\"\n\nKenne ich das Gefühl von früher?\n"},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'de'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('trigger_note_make')}});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Aus der Auswahl neu erstellen";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Ihre Änderungen bleiben erhalten."}else{draw();m.textContent=''}if(!used){used=true;track('trigger_note_make')}});
   document.getElementById('mk-c').addEventListener('click',function(){track('trigger_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Kopiert. Jetzt können Sie den Text einfügen."}).catch(function(){o.select();m.textContent="Kopieren hat nicht geklappt. Bitte markieren Sie den Text."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('trigger_note_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();

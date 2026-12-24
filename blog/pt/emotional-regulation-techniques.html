@@ -89,9 +89,11 @@
 (function(){
   var C={"v":{"a":["uma discussão","uma crítica","muita coisa para fazer","alguém não respondeu","uma notícia ruim","nada que eu consiga apontar"],"b":["raiva","ansiedade","tristeza","vergonha","irritação","vazio"],"c":["fraco, entre 1 e 3","médio, entre 4 e 6","forte, entre 7 e 10"],"e":["uma pausa","ser ouvido","respeito","ajuda","descanso","um abraço"],"g":["soltar o ar devagar","sair por dez minutos","escrever e não enviar","chamar alguém","resolver uma coisa pequena"]},"t":"MEU REGISTRO DE HOJE\n\nAconteceu: {a}.\nSenti: {b}.\nIntensidade: {c}.\nEu precisava de: {e}.\nPrimeiro vou: {g}.\n\nUma hora depois, de 1 a 10:\nO que ajudou:"},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'pt'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('emotion_diary_make')}});
-  document.getElementById('mk-c').addEventListener('click',function(){track('emotion_diary_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copiado. Cole em uma conversa."}).catch(function(){o.select();m.textContent="Não foi possível copiar. Selecione o texto."})});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Refazer com minhas escolhas";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Suas alterações foram mantidas."}else{draw();m.textContent=''}if(!used){used=true;track('emotion_diary_make')}});
+  document.getElementById('mk-c').addEventListener('click',function(){track('emotion_diary_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copiado. Cole nas suas notas ou em uma mensagem."}).catch(function(){o.select();m.textContent="Não foi possível copiar. Selecione o texto."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('emotion_diary_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();
 })();

@@ -96,9 +96,11 @@
 (function(){
   var C={"v":{"a":["someone raises their voice","someone criticizes me","someone goes quiet or does not reply","too many people want something at once","someone stands too close or touches me","someone says \"we need to talk\""],"b":["push back","get away","go blank","say yes to keep the peace"],"c":["lower my voice and ask one question","stay for one more minute with both feet on the floor","move my fingers and name five things I see","say \"Let me think about it. I’ll tell you tomorrow\""],"e":["my partner","a friend","someone in my family","my therapist or doctor","just me for now"]},"t":"MY REACTION PLAN\n\nWhen {a}, my first move is to {b}.\n\nNext time I will {c}.\n\nWho knows about this plan: {e}.\n\nIf I am really in danger, I leave and get help."},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'en'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('reaction_plan_make')}});
-  document.getElementById('mk-c').addEventListener('click',function(){track('reaction_plan_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copied. Paste it into a chat."}).catch(function(){o.select();m.textContent="Copying did not work. Select the text instead."})});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Rebuild from my choices";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Your own edits are kept."}else{draw();m.textContent=''}if(!used){used=true;track('reaction_plan_make')}});
+  document.getElementById('mk-c').addEventListener('click',function(){track('reaction_plan_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copied. Paste it into your notes or a message."}).catch(function(){o.select();m.textContent="Copying did not work. Select the text instead."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('reaction_plan_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();
 })();

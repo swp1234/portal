@@ -57,9 +57,11 @@
 (function(){
   var C={"v":{"s":["Solte o ar devagar três vezes, por mais tempo do que puxa.","Levante-se e balance braços e pernas por um minuto.","Aperte as mãos uma contra a outra por cinco segundos e solte. Três vezes.","Deite de lado, solte a mandíbula e apague a luz mais forte."],"l":["Diminua a luz e desligue um som. Um banho morno também serve.","Vá ao banheiro ou à escada e lave as mãos com água fria.","Encoste as costas em algo firme e olhe para o ponto mais distante.","Diga: \"Preciso de cinco minutos, já volto.\""],"t":["Beba água em goles pequenos, sem o celular.","Ande devagar por dez minutos e sinta os pés no chão.","Faça uma coisa simples com as mãos: cozinhar, dobrar roupa, cuidar das plantas."]},"t":"MEU PLANO\n\n1. {s}\n\n2. {l}\n\n3. {t}"},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'pt'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('calm_plan_make')}});
-  document.getElementById('mk-c').addEventListener('click',function(){track('calm_plan_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copiado. Cole em uma conversa."}).catch(function(){o.select();m.textContent="Não foi possível copiar. Selecione o texto."})});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Refazer com minhas escolhas";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Suas alterações foram mantidas."}else{draw();m.textContent=''}if(!used){used=true;track('calm_plan_make')}});
+  document.getElementById('mk-c').addEventListener('click',function(){track('calm_plan_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Copiado. Cole nas suas notas ou em uma mensagem."}).catch(function(){o.select();m.textContent="Não foi possível copiar. Selecione o texto."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('calm_plan_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();
 })();

@@ -56,8 +56,10 @@
 (function(){
   var C={"v":{"a":["der Arbeit","dem Code","dem Spiel","dem Lernstoff","der Recherche","dem Projekt"],"b":["den angefangenen Satz beenden","speichern und einmal testen","ab dem Speicherpunkt weiterspielen","die nächste Seite lesen","die offenen Links durchsehen"],"c":["heute nach dem Essen","heute Abend für eine Stunde","morgen früh","am Wochenende"],"e":["essen und trinken","schlafen gehen","zu meinem Termin gehen","Zeit mit den anderen","nach draußen gehen"]},"t":"LESEZEICHEN\n\nIch war bei {a}.\nBeim nächsten Mal zuerst: {b}.\nWeiter geht es {c}.\n\nJetzt: {e}.\n\nEs läuft mir nicht weg. Es steht hier."},w=document.getElementById('mk'),o=document.getElementById('mk-o'),m=document.getElementById('mk-m'),s=document.getElementById('mk-s'),used=false;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'de'})}
-  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}
-  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;draw();m.textContent='';if(!used){used=true;track('hyperfocus_note_make')}});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent="Aus der Auswahl neu erstellen";document.getElementById('mk-c').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();m.textContent='';o.focus()});
+  function draw(){o.value=C.t.replace(/\{(\w+)\}/g,function(a,k){var x=w.querySelector('[data-k="'+k+'"]'),v=C.v[k];return Array.isArray(v)?v[+x.value]:(x.value.trim()||v.d)}).replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();last=o.value;r.hidden=true}
+  w.addEventListener('input',function(e){if(!e.target.dataset.k)return;if(o.value.trim()&&o.value!==last){r.hidden=false;m.textContent="Ihre Änderungen bleiben erhalten."}else{draw();m.textContent=''}if(!used){used=true;track('hyperfocus_note_make')}});
   document.getElementById('mk-c').addEventListener('click',function(){track('hyperfocus_note_copy');navigator.clipboard.writeText(o.value).then(function(){m.textContent="Kopiert. Jetzt können Sie den Text einfügen."}).catch(function(){o.select();m.textContent="Kopieren hat nicht geklappt. Bitte markieren Sie den Text."})});
   if(navigator.share){s.hidden=false;s.addEventListener('click',function(){track('hyperfocus_note_copy');navigator.share({text:o.value}).catch(function(){})})}
   draw();
