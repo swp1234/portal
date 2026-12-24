@@ -84,9 +84,11 @@
     else if(pm<150)note='Your evening is short: '+dur(pm)+' between getting home and bed. Keep it simple and move plans to a day off.';
     else note='You have '+dur(pm)+' between the end of your day and bedtime.';
     document.getElementById('rp-n2').textContent=note;
-    g('o').value=L.map(function(x){return show(x[0])+'  '+x[1]}).join('\n');
+    g('o').value=L.map(function(x){return show(x[0])+'  '+x[1]}).join('\n');last=g('o').value;r.hidden=true;
   }
-  document.getElementById('rp').addEventListener('input',function(x){if(x.target.id==='rp-o')return;draw();g('m2').textContent='';if(!used){used=true;track('routine_plan_make')}});
+  var last='',r=document.createElement('button');r.type='button';r.hidden=true;r.textContent='Rebuild from my choices';g('b').parentNode.appendChild(r);
+  r.addEventListener('click',function(){draw();g('m2').textContent='';g('o').focus()});
+  document.getElementById('rp').addEventListener('input',function(x){if(x.target.id==='rp-o')return;if(g('o').value.trim()&&g('o').value!==last){r.hidden=false;g('m2').textContent='Your changes are kept.'}else{draw();g('m2').textContent=''}if(!used){used=true;track('routine_plan_make')}});
   g('b').addEventListener('click',function(){track('routine_plan_copy');navigator.clipboard.writeText(g('o').value).then(function(){g('m2').textContent='Copied. Paste it into your calendar or notes.'}).catch(function(){g('o').select();g('m2').textContent='Could not copy. Select the text and copy it.'})});
   draw();
 })();
