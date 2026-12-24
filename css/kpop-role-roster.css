@@ -8,7 +8,7 @@ a{color:var(--accent)}
 .hero{width:min(1000px,calc(100% - 32px));margin:auto;padding:16px 0 4px}
 nav{display:flex;align-items:center;justify-content:space-between;gap:14px}
 nav>a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none}
-header.hero nav>a{background:none!important}
+header.hero nav>a{padding:0 14px;border:1px solid;border-radius:12px}
 nav label{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft)}
 nav select{width:auto}
 select,input[type=text]{width:100%;padding:10px 12px;border:1px solid #b9afa0;border-radius:10px;background:#fff;color:var(--ink)}
