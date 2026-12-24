@@ -272,9 +272,9 @@
   function el(t,x){var e=document.createElement(t);e.textContent=x;return e}
   function show(k,user){var d=D[k];if(!d)return;cur=k;B.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.k===k))});o.textContent='';o.appendChild(el('h3',d.n));
     d.s.forEach(function(x){o.appendChild(el('h4',x[0]));if(Array.isArray(x[1])){var l=document.createElement('ul');x[1].forEach(function(y){l.appendChild(el('li',y))});o.appendChild(l)}else o.appendChild(el('p',x[1]))});
-    o.hidden=false;G('pb').hidden=false;st.textContent='';if(user){track('distortion_view',{choice:k});var h=o.querySelector('h3');h.tabIndex=-1;h.focus({preventScroll:true});o.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
+    o.hidden=false;G('pb').hidden=false;st.textContent='';if(user){track('distortion_view');var h=o.querySelector('h3');h.tabIndex=-1;h.focus({preventScroll:true});o.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
   B.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.k,true)})});
-  G('pc').addEventListener('click',function(){navigator.clipboard.writeText(D[cur].c).then(function(){st.textContent=u.ok;track('distortion_copy',{choice:cur})},function(){st.textContent=u.no})});
+  G('pc').addEventListener('click',function(){navigator.clipboard.writeText(D[cur].c).then(function(){st.textContent=u.ok;track('distortion_copy')},function(){st.textContent=u.no})});
 })();
 </script>
 <h2 id="list">15种认知扭曲一览</h2>
@@ -294,10 +294,10 @@
             <ul><li><a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts/" target="_blank" rel="noopener">NHS：重新看待没有帮助的想法（英文）</a></li></ul>
 
 <section class="db-next" aria-label="接下来试试"><h2>接下来试试</h2><ul class="db-next-apps"><li><a href="/stress-check/?lang=zh"><strong>压力水平检查</strong><span>测量您的压力水平</span></a></li><li><a href="/stress-check/plan.html?lang=zh"><strong>7天压力重置计划</strong><span>私密的个性化行动计划</span></a></li><li><a href="/portal/tools/burnout-stress-differential.html?lang=zh"><strong>职业倦怠与压力鉴别自查</strong><span>区分短期高压与慢性倦怠枯竭，获取分阶段恢复指南</span></a></li></ul><h3>相关文章</h3><ul class="db-next-posts"><li><a href="/portal/blog/zh/emotion-management.html">情绪管理的四个方法：情绪失控时怎么做，附情绪日记模板</a></li><li><a href="/portal/blog/zh/emotional-regulation-techniques.html">快速平复情绪的方法：1分钟呼吸和12张情绪调节卡</a></li><li><a href="/portal/blog/zh/rejection-sensitivity-dysphoria.html">RSD是正式诊断吗？</a></li></ul></section>
-<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="cbt" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
-<a href="https://www.amazon.com/dp/168373288X?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="168373288X"><span class="curated-icon" aria-hidden="true">💡</span><div class="curated-info"><strong>Feeling Great</strong><span>David D. Burns, M.D. • Evidence-based CBT tools to challenge cognitive distortions.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-<a href="https://www.amazon.com/dp/0374533555?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0374533555"><span class="curated-icon" aria-hidden="true">🧠</span><div class="curated-info"><strong>Thinking, Fast and Slow</strong><span>Daniel Kahneman • Classic behavioral psychology on mental shortcuts and bias.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-</div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
+<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="cbt" aria-label="相关书籍（英文原版）"><div class="curated-header"><span class="curated-badge">延伸阅读</span><h3 class="curated-title">相关书籍（英文原版）</h3></div><div class="curated-grid">
+<a href="https://www.amazon.com/dp/168373288X?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="168373288X"><span class="curated-icon" aria-hidden="true">💡</span><div class="curated-info"><strong>Feeling Great</strong><span>David D. Burns, M.D.</span></div><span class="curated-ext-pill">在 Amazon 查看 ↗</span></a>
+<a href="https://www.amazon.com/dp/0374533555?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0374533555"><span class="curated-icon" aria-hidden="true">🧠</span><div class="curated-info"><strong>Thinking, Fast and Slow</strong><span>Daniel Kahneman</span></div><span class="curated-ext-pill">在 Amazon 查看 ↗</span></a>
+</div><p class="curated-disclosure">联盟说明：通过亚马逊链接购买，DopaBrain 可能获得佣金，你无需多付费用。</p></section>
         </article>
     </div>
 

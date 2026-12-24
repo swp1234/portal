@@ -280,7 +280,7 @@
     var p=P[k];t.textContent=p[0];l.textContent='第 '+(c+1)+' 次，共 6 次';i.style.transition='transform '+p[1]+'s linear';i.style.transform='scale('+p[2]+')';to=setTimeout(function(){step(k===2?c+1:c,(k+1)%3,id)},p[1]*1000)}
   b.addEventListener('click',function(){if(run){stop();return}run=Date.now();b.textContent='停止';st.textContent='';track('calm_breath_start');step(0,0,run)});
   var B=document.querySelectorAll('.mo button'),L=document.querySelectorAll('#cards li');
-  B.forEach(function(x){x.addEventListener('click',function(){B.forEach(function(y){y.setAttribute('aria-pressed',String(y===x))});L.forEach(function(c){c.hidden=x.dataset.f!=='all'&&c.dataset.m.split(' ').indexOf(x.dataset.f)<0});track('calm_card_filter',{mood:x.dataset.f})})});
+  B.forEach(function(x){x.addEventListener('click',function(){B.forEach(function(y){y.setAttribute('aria-pressed',String(y===x))});L.forEach(function(c){c.hidden=x.dataset.f!=='all'&&c.dataset.m.split(' ').indexOf(x.dataset.f)<0});track('calm_card_filter')})});
   document.getElementById('pc').addEventListener('click',function(){track('calm_card_print');window.print()});
 })();
 </script>

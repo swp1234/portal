@@ -278,14 +278,14 @@
     key=top[0];
     var names=top.map(function(a){return C.a[a].n}).join(C.and);
     r.textContent='';r.appendChild(el('p',C.you,'aq-you'));var h=el('h3',names);h.tabIndex=-1;r.appendChild(h);
-    top.slice(0,2).forEach(function(a){r.appendChild(el('p',(top.length>1?C.a[a].n+C.colon:'')+C.a[a].d))});
-    if(top.length>1)r.appendChild(el('p',C.tie));
+    top.forEach(function(a){r.appendChild(el('p',(top.length>1?C.a[a].n+C.colon:'')+C.a[a].d))});
+    if(top.length>1)r.appendChild(el('p',top.length>2?'有几项一样强，说明你比较均衡。':C.tie));
     var ul=el('ul','','aq-bars');o.forEach(function(a){var li=el('li'),p=Math.round(s[a]*100/n);li.appendChild(el('span',C.a[a].n));var m=el('i');m.style.width=p+'%';var w=el('b');w.appendChild(m);li.appendChild(w);li.appendChild(el('span',p+'%'));ul.appendChild(li)});r.appendChild(ul);
     var d=el('div','','aq-btns'),sh=el('button',C.share),ag=el('button',C.again);sh.type=ag.type='button';d.appendChild(sh);d.appendChild(ag);r.appendChild(d);
     msg=C.msg.replace('{a}',names);
-    sh.onclick=function(){var u=C.url;track('eq_quiz_share',{result:key});if(navigator.share){navigator.share({text:msg,url:u}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+u).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
+    sh.onclick=function(){var u=C.url;track('eq_quiz_share');if(navigator.share){navigator.share({text:msg,url:u}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+u).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
     ag.onclick=function(){f.reset();f.hidden=false;r.hidden=true;st.textContent='';show(0,true)};
-    f.hidden=true;r.hidden=false;h.focus();track('eq_quiz_complete',{result:key});
+    f.hidden=true;r.hidden=false;h.focus();track('eq_quiz_complete');
   }
   f.addEventListener('click',function(ev){var x=ev.target;if(x.name&&x.type==='radio'&&ev.detail>0)next()});
   f.addEventListener('change',function(){if(!started){started=true;track('eq_quiz_start')}});

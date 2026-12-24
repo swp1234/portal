@@ -71,7 +71,7 @@
     o.hidden=false;sh.hidden=false;st.textContent='';
     document.querySelectorAll('.mg .on').forEach(function(e){e.classList.remove('on')});
     var r=document.querySelectorAll('.mg tbody tr')[a.selectedIndex-1];if(r)r.children[b.selectedIndex].classList.add('on');
-    if(user&&!used){used=true;track('mbti_match_view',{same_letters:n})}
+    if(user&&!used){used=true;track('mbti_match_view')}
   }
   [a,b].forEach(function(e){e.addEventListener('change',function(){draw(true)})});
   addEventListener('DOMContentLoaded',function(){var m=/^#([a-z]{4})-([a-z]{4})$/.exec(location.hash);if(m){a.value=m[1].toUpperCase();b.value=m[2].toUpperCase();draw(false)}});

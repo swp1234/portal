@@ -65,16 +65,16 @@
     var s={};C.order.forEach(function(a){s[a]=0});
     q.forEach(function(x){s[x.querySelector('input:checked').value]++});
     var o=C.order.slice().sort(function(a,b){return s[b]-s[a]}),top=o.filter(function(a){return s[a]===s[o[0]]}),key=top[0];
-    var names=top.slice(0,2).map(function(a){return C.a[a].n}).join(C.and);
+    var names=top.map(function(a){return C.a[a].n}).join('|').replace(/\|(?=[^|]*$)/,C.and).replace(/\|/g,', ');
     r.textContent='';r.appendChild(el('p',C.you,'aq-you'));var h=el('h3',names);h.tabIndex=-1;r.appendChild(h);
-    top.slice(0,2).forEach(function(a){r.appendChild(el('p',(top.length>1?C.a[a].n+C.colon:'')+C.a[a].d))});
-    if(top.length>1)r.appendChild(el('p',C.tie));
+    top.forEach(function(a){r.appendChild(el('p',(top.length>1?C.a[a].n+C.colon:'')+C.a[a].d))});
+    if(top.length>1)r.appendChild(el('p',top.length>2?'Égalité : ces styles sont aussi forts les uns que les autres dans vos réponses.':C.tie));
     var ul=el('ul','','aq-bars');o.forEach(function(a){var li=el('li'),p=Math.round(s[a]*100/n);li.appendChild(el('span',C.a[a].n));var m=el('i');m.style.width=p+'%';var w=el('b');w.appendChild(m);li.appendChild(w);li.appendChild(el('span',p+'%'));ul.appendChild(li)});r.appendChild(ul);
     var d=el('div','','aq-btns'),sh=el('button',C.share),ag=el('button',C.again);sh.type=ag.type='button';d.appendChild(sh);d.appendChild(ag);r.appendChild(d);
     msg=C.msg.replace('{a}',names);
-    sh.onclick=function(){track('brain_style_share',{result:key});if(navigator.share){navigator.share({text:msg,url:C.url}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+C.url).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
+    sh.onclick=function(){track('brain_style_share');if(navigator.share){navigator.share({text:msg,url:C.url}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+C.url).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
     ag.onclick=function(){f.reset();f.hidden=false;r.hidden=true;st.textContent='';show(0,true)};
-    f.hidden=true;r.hidden=false;h.focus();track('brain_style_complete',{result:key});
+    f.hidden=true;r.hidden=false;h.focus();track('brain_style_complete');
   }
   f.addEventListener('click',function(ev){var x=ev.target;if(x.name&&x.type==='radio'&&ev.detail>0)next()});
   f.addEventListener('change',function(){if(!started){started=true;track('brain_style_start')}});
@@ -101,10 +101,10 @@
 <ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/23967180/" target="_blank" rel="noopener">Nielsen et al., 2013 : cerveau gauche et cerveau droit (en anglais)</a></li></ul>
 
 <section class="db-next" aria-label="À essayer ensuite"><h2>À essayer ensuite</h2><ul class="db-next-apps"><li><a href="/brain-type/?lang=fr"><strong>Test de Type de Cerveau</strong><span>Quel est votre type de cerveau?</span></a></li><li><a href="/color-personality/?lang=fr"><strong>Test de Couleur de Personnalité</strong><span>Découvrez votre couleur de personnalité</span></a></li><li><a href="/iq-test/?lang=fr"><strong>Test de QI Rapide</strong><span>10 énigmes de type QI, pour le plaisir</span></a></li></ul><h3>Guides associés</h3><ul class="db-next-posts"><li><a href="/portal/blog/fr/tests-personnalite-gratuits-2026.html">Tests de personnalité gratuits 2026</a></li><li><a href="/portal/blog/fr/blood-type-personality.html">Analyse de personnalité par groupe sanguin : Guide complet A, B, O, AB</a></li><li><a href="/portal/blog/fr/dopamine-type-guide.html">Quel est Votre Type de Dopamine ? Découvrez le Système de Récompense de Votre Cerveau</a></li></ul></section>
-<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="brain" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
-<a href="https://www.amazon.com/dp/0374533555?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0374533555"><span class="curated-icon" aria-hidden="true">🧠</span><div class="curated-info"><strong>Thinking, Fast and Slow</strong><span>Daniel Kahneman • How cognitive focus, reasoning, and intuition shape decisions.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-<a href="https://www.amazon.com/dp/1455586692?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="1455586692"><span class="curated-icon" aria-hidden="true">🎯</span><div class="curated-info"><strong>Deep Work</strong><span>Cal Newport • Rules for focused cognitive training in a distracted world.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-</div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
+<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="brain" aria-label="Livres sur le sujet (en anglais)"><div class="curated-header"><span class="curated-badge">LECTURES RECOMMANDÉES</span><h3 class="curated-title">Livres sur le sujet (en anglais)</h3></div><div class="curated-grid">
+<a href="https://www.amazon.com/dp/0374533555?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0374533555"><span class="curated-icon" aria-hidden="true">🧠</span><div class="curated-info"><strong>Thinking, Fast and Slow</strong><span>Daniel Kahneman</span></div><span class="curated-ext-pill">Voir sur Amazon ↗</span></a>
+<a href="https://www.amazon.com/dp/1455586692?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="1455586692"><span class="curated-icon" aria-hidden="true">🎯</span><div class="curated-info"><strong>Deep Work</strong><span>Cal Newport</span></div><span class="curated-ext-pill">Voir sur Amazon ↗</span></a>
+</div><p class="curated-disclosure">Liens affiliés : si vous achetez via les liens Amazon, DopaBrain peut toucher une commission. Le prix reste le même pour vous.</p></section>
         </article>
     </div>
     <footer class="article-footer">

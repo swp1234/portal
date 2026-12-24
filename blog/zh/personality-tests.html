@@ -281,7 +281,7 @@
 (function(){
   var B=document.querySelectorAll('.tf button'),L=document.querySelectorAll('.tl li'),n=document.getElementById('tn');
   function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:'zh'},p||{}))}
-  B.forEach(function(b){b.addEventListener('click',function(){var c=0;B.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});L.forEach(function(x){x.hidden=b.dataset.f!=='all'&&x.dataset.g!==b.dataset.f;if(!x.hidden)c++});n.textContent='共有{n}个测试。'.replace('{n}',c);track('test_list_filter',{choice:b.dataset.f})})});
+  B.forEach(function(b){b.addEventListener('click',function(){var c=0;B.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});L.forEach(function(x){x.hidden=b.dataset.f!=='all'&&x.dataset.g!==b.dataset.f;if(!x.hidden)c++});n.textContent='共有{n}个测试。'.replace('{n}',c);track('test_list_filter')})});
   L.forEach(function(x){x.querySelector('a').addEventListener('click',function(){track('test_list_click',{test:x.dataset.t})})});
 })();
 </script>

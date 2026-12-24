@@ -255,7 +255,7 @@
 (function(){
   var B=document.querySelectorAll('.tf button'),L=document.querySelectorAll('.tl li'),n=document.getElementById('tn');
   function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:'ko'},p||{}))}
-  B.forEach(function(b){b.addEventListener('click',function(){var c=0;B.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});L.forEach(function(x){x.hidden=b.dataset.f!=='all'&&x.dataset.g!==b.dataset.f;if(!x.hidden)c++});n.textContent='{n}가지 테스트가 있어요.'.replace('{n}',c);track('test_list_filter',{choice:b.dataset.f})})});
+  B.forEach(function(b){b.addEventListener('click',function(){var c=0;B.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});L.forEach(function(x){x.hidden=b.dataset.f!=='all'&&x.dataset.g!==b.dataset.f;if(!x.hidden)c++});n.textContent='{n}가지 테스트가 있어요.'.replace('{n}',c);track('test_list_filter')})});
   L.forEach(function(x){x.querySelector('a').addEventListener('click',function(){track('test_list_click',{test:x.dataset.t})})});
 })();
 </script>
@@ -274,10 +274,10 @@
             <ul><li><a href="https://www.apa.org/topics/psychological-testing-assessment" target="_blank" rel="noopener">미국심리학회: 심리검사와 평가(영문)</a></li></ul>
 
 <section class="db-next" aria-label="다음으로 해볼 것"><h2>다음으로 해볼 것</h2><ul class="db-next-apps"><li><a href="/brain-type/"><strong>두뇌 유형 테스트</strong><span>나의 두뇌는 어떤 유형?</span></a></li><li><a href="/color-personality/"><strong>성격 색상 테스트</strong><span>나의 성격 색상 찾기</span></a></li><li><a href="/iq-test/"><strong>빠른 IQ 테스트</strong><span>10문제로 즐기는 IQ 스타일 퍼즐</span></a></li></ul><h3>함께 읽을 글</h3><ul class="db-next-posts"><li><a href="/portal/blog/ko/future-self-prediction-test.html">미래의 나 테스트: 10년 뒤 예측 대신 지금의 선택 읽기</a></li></ul></section>
-<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="personality" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
-<a href="https://www.amazon.com/dp/0307352153?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0307352153"><span class="curated-icon" aria-hidden="true">✨</span><div class="curated-info"><strong>Quiet</strong><span>Susan Cain • Temperament, introversion, and leveraging your personality strengths.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-<a href="https://www.amazon.com/dp/0345472322?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0345472322"><span class="curated-icon" aria-hidden="true">🌱</span><div class="curated-info"><strong>Mindset</strong><span>Carol S. Dweck, Ph.D. • Psychology of self-growth and adaptive identity.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-</div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
+<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="personality" aria-label="함께 읽을 책 (영어 원서)"><div class="curated-header"><span class="curated-badge">함께 읽을 책</span><h3 class="curated-title">함께 읽을 책 (영어 원서)</h3></div><div class="curated-grid">
+<a href="https://www.amazon.com/dp/0307352153?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0307352153"><span class="curated-icon" aria-hidden="true">✨</span><div class="curated-info"><strong>Quiet</strong><span>Susan Cain</span></div><span class="curated-ext-pill">아마존에서 보기 ↗</span></a>
+<a href="https://www.amazon.com/dp/0345472322?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0345472322"><span class="curated-icon" aria-hidden="true">🌱</span><div class="curated-info"><strong>Mindset</strong><span>Carol S. Dweck, Ph.D.</span></div><span class="curated-ext-pill">아마존에서 보기 ↗</span></a>
+</div><p class="curated-disclosure">제휴 안내: 아마존 링크로 구매하면 DopaBrain이 수수료를 받을 수 있으며, 추가 비용은 없습니다.</p></section>
         </article>
     </div>
 

@@ -267,7 +267,7 @@
     L[k].classList.add('ok');if(!hit)L[+c.value].classList.add('no');x.querySelectorAll('input').forEach(function(z){z.disabled=true});
     w.textContent=(hit?'选对了。':(x.dataset.k==='i'?'正确答案是第 ':'更合适的是第 ')+(k+1)+' 个。')+w.dataset.w;w.hidden=false;w.tabIndex=-1;w.focus({preventScroll:true});
     if(!n)track('iq_eq_test_start');n++;if(hit)s[x.dataset.k]++;
-    if(n===F.length){r.textContent='推理题 '+s.i+' / 5，情景题 '+s.e+' / 5。'+(s.i>s.e?'这次推理题答得更顺。':s.e>s.i?'这次情景题答得更顺。':'这次两边一样多。');ag.hidden=false;track('iq_eq_test_complete',{reasoning:s.i,situations:s.e})}else r.textContent=''}
+    if(n===F.length){r.textContent='推理题 '+s.i+' / 5，情景题 '+s.e+' / 5。'+(s.i>s.e?'这次推理题答得更顺。':s.e>s.i?'这次情景题答得更顺。':'这次两边一样多。');ag.hidden=false;track('iq_eq_test_complete')}else r.textContent=''}
   f.addEventListener('submit',function(e){e.preventDefault()});
   f.addEventListener('click',function(e){if(e.target.type==='radio'&&e.detail>0)mark(e.target.closest('fieldset'))});
   f.addEventListener('keydown',function(e){if(e.target.type==='radio'&&(e.key==='Enter'||e.key===' ')){if(e.key===' ')e.target.checked=true;e.preventDefault();mark(e.target.closest('fieldset'))}});

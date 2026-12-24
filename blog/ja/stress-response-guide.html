@@ -269,9 +269,9 @@
   function el(t,x){var e=document.createElement(t);e.textContent=x;return e}
   function show(k,user){var d=D[k];if(!d)return;cur=k;B.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.k===k))});o.textContent='';o.appendChild(el('h3',d.n));
     d.s.forEach(function(x){o.appendChild(el('h4',x[0]));if(Array.isArray(x[1])){var l=document.createElement('ul');x[1].forEach(function(y){l.appendChild(el('li',y))});o.appendChild(l)}else o.appendChild(el('p',x[1]))});
-    o.hidden=false;G('pb').hidden=false;st.textContent='';if(user){track('stress_sign_view',{choice:k});var h=o.querySelector('h3');h.tabIndex=-1;h.focus({preventScroll:true});o.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
+    o.hidden=false;G('pb').hidden=false;st.textContent='';if(user){track('stress_sign_view');var h=o.querySelector('h3');h.tabIndex=-1;h.focus({preventScroll:true});o.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
   B.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.k,true)})});
-  G('pc').addEventListener('click',function(){navigator.clipboard.writeText(D[cur].c).then(function(){st.textContent=u.ok;track('stress_sign_copy',{choice:cur})},function(){st.textContent=u.no})});
+  G('pc').addEventListener('click',function(){navigator.clipboard.writeText(D[cur].c).then(function(){st.textContent=u.ok;track('stress_sign_copy')},function(){st.textContent=u.no})});
 })();
 </script>
             <p>これは診断ではありません。急に始まった強い痛み、息苦しさ、しびれがあるときは、ストレスと決めつけずに受診してください。</p>

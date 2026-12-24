@@ -266,7 +266,7 @@
     document.querySelectorAll('.no-group').forEach(function(g){g.hidden=b.dataset.f!=='all'&&g.dataset.g!==b.dataset.f});
   })});
   document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){
-    navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent='已复制';st.textContent='已复制';setTimeout(function(){b.textContent='复制';st.textContent=''},1800);if(typeof gtag==='function')gtag('event','reply_line_copy',{event_category:'content',content_locale:'zh',situation:b.closest('.no-group').dataset.g})}).catch(function(){st.textContent='复制失败，请长按文字复制。'});
+    navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent='已复制';st.textContent='已复制';setTimeout(function(){b.textContent='复制';st.textContent=''},1800);if(typeof gtag==='function')gtag('event','reply_line_copy',{event_category:'content',content_locale:'zh'})}).catch(function(){st.textContent='复制失败，请长按文字复制。'});
   })});
 })();
 </script>

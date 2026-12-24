@@ -275,7 +275,7 @@
     var k=s.a>=5&&s.v>=5?'both':s.a>=5?'a':s.v>=5?'v':'low',o=R[k];say=o[2];
     document.getElementById('ax-h').textContent=o[0];document.getElementById('ax-d').textContent=o[1];document.getElementById('ax-q').textContent=o[2];
     ['a','v'].forEach(function(i){document.getElementById('ax-'+i).value=s[i];document.getElementById('ax-n'+i).textContent=s[i]+' / 8'});
-    f.hidden=true;r.hidden=false;document.getElementById('ax-h').focus();track('attachment_check_complete',{result:k})});
+    f.hidden=true;r.hidden=false;document.getElementById('ax-h').focus();track('attachment_check_complete')});
   document.getElementById('ax-c').addEventListener('click',function(){navigator.clipboard.writeText(say).then(function(){st.textContent='已复制。';track('attachment_check_copy')}).catch(function(){st.textContent='复制失败，请长按文字复制。'})});
   document.getElementById('ax-again').addEventListener('click',function(){f.reset();f.hidden=false;r.hidden=true;st.textContent='';f.querySelector('input').focus()});
 })();

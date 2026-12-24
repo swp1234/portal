@@ -265,9 +265,9 @@
   function el(t,x){var e=document.createElement(t);e.textContent=x;return e}
   function show(k,user){var d=D[k];if(!d)return;cur=k;B.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.k===k))});o.textContent='';o.appendChild(el('h3',d.n));
     d.s.forEach(function(x){o.appendChild(el('h4',x[0]));if(Array.isArray(x[1])){var l=document.createElement('ul');x[1].forEach(function(y){l.appendChild(el('li',y))});o.appendChild(l)}else o.appendChild(el('p',x[1]))});
-    o.hidden=false;G('pb').hidden=false;st.textContent='';if(user){track('fear_step_view',{choice:k});var h=o.querySelector('h3');h.tabIndex=-1;h.focus({preventScroll:true});o.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
+    o.hidden=false;G('pb').hidden=false;st.textContent='';if(user){track('fear_step_view');var h=o.querySelector('h3');h.tabIndex=-1;h.focus({preventScroll:true});o.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
   B.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.k,true)})});
-  G('pc').addEventListener('click',function(){navigator.clipboard.writeText(D[cur].c).then(function(){st.textContent=u.ok;track('fear_step_copy',{choice:cur})},function(){st.textContent=u.no})});
+  G('pc').addEventListener('click',function(){navigator.clipboard.writeText(D[cur].c).then(function(){st.textContent=u.ok;track('fear_step_copy')},function(){st.textContent=u.no})});
 })();
 </script>
 <h2 id="worst">최악, 최선, 가장 있을 법한 일 적어 보기</h2>
@@ -284,10 +284,10 @@
             <h3>언제 상담을 받는 게 좋을까요?</h3><p>두려움 때문에 학교나 회사 일을 계속 피하게 되거나, 잠과 식사가 몇 주째 무너졌다면 상담을 받아 보세요. 스스로를 해치고 싶은 생각이 들면 109로 바로 전화하세요. 24시간 받습니다.</p>
 
 <section class="db-next" aria-label="다음으로 해볼 것"><h2>다음으로 해볼 것</h2><ul class="db-next-apps"><li><a href="/stress-check/"><strong>스트레스 레벨 체크</strong><span>당신의 스트레스 측정하기</span></a></li><li><a href="/stress-check/plan.html"><strong>7일 스트레스 리셋 플랜</strong><span>개인 맞춤형 7일 실천 체크리스트</span></a></li><li><a href="/portal/tools/burnout-stress-differential.html"><strong>번아웃 vs 스트레스 감별 진단</strong><span>일시적 스트레스와 만성 번아웃을 정밀 구분하고 맞춤 회복 로드맵을 받으세요</span></a></li></ul><h3>함께 읽을 글</h3><ul class="db-next-posts"><li><a href="/portal/blog/emotion-management-guide.html">감정 일기 쓰는 법: 바로 쓰는 양식과 감정 단어 72개</a></li><li><a href="/portal/blog/ko/cognitive-distortions-list.html">15가지 인지 왜곡: 완벽한 목록 &amp; 도전하는 방법</a></li><li><a href="/portal/blog/ko/emotional-regulation-techniques.html">감정 조절 방법: 지금–다음–나중 3단계</a></li></ul></section>
-<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="personality" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
-<a href="https://www.amazon.com/dp/0307352153?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0307352153"><span class="curated-icon" aria-hidden="true">✨</span><div class="curated-info"><strong>Quiet</strong><span>Susan Cain • Temperament, introversion, and leveraging your personality strengths.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-<a href="https://www.amazon.com/dp/0345472322?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0345472322"><span class="curated-icon" aria-hidden="true">🌱</span><div class="curated-info"><strong>Mindset</strong><span>Carol S. Dweck, Ph.D. • Psychology of self-growth and adaptive identity.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-</div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
+<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="personality" aria-label="함께 읽을 책 (영어 원서)"><div class="curated-header"><span class="curated-badge">함께 읽을 책</span><h3 class="curated-title">함께 읽을 책 (영어 원서)</h3></div><div class="curated-grid">
+<a href="https://www.amazon.com/dp/0307352153?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0307352153"><span class="curated-icon" aria-hidden="true">✨</span><div class="curated-info"><strong>Quiet</strong><span>Susan Cain</span></div><span class="curated-ext-pill">아마존에서 보기 ↗</span></a>
+<a href="https://www.amazon.com/dp/0345472322?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0345472322"><span class="curated-icon" aria-hidden="true">🌱</span><div class="curated-info"><strong>Mindset</strong><span>Carol S. Dweck, Ph.D.</span></div><span class="curated-ext-pill">아마존에서 보기 ↗</span></a>
+</div><p class="curated-disclosure">제휴 안내: 아마존 링크로 구매하면 DopaBrain이 수수료를 받을 수 있으며, 추가 비용은 없습니다.</p></section>
         </article>
     </div>
 

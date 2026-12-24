@@ -71,7 +71,7 @@
     o.hidden=false;sh.hidden=false;st.textContent='';
     document.querySelectorAll('.mg .on').forEach(function(e){e.classList.remove('on')});
     var r=document.querySelectorAll('.mg tbody tr')[a.selectedIndex-1];if(r)r.children[b.selectedIndex].classList.add('on');
-    if(user&&!used){used=true;track('mbti_match_view',{same_letters:n})}
+    if(user&&!used){used=true;track('mbti_match_view')}
   }
   [a,b].forEach(function(e){e.addEventListener('change',function(){draw(true)})});
   addEventListener('DOMContentLoaded',function(){var m=/^#([a-z]{4})-([a-z]{4})$/.exec(location.hash);if(m){a.value=m[1].toUpperCase();b.value=m[2].toUpperCase();draw(false)}});
@@ -101,10 +101,10 @@
 <p>DopaBrain n’a aucun lien avec The Myers-Briggs Company ni avec la Myers and Briggs Foundation.</p>
 
 <section class="db-next" aria-label="À essayer ensuite"><h2>À essayer ensuite</h2><ul class="db-next-apps"><li><a href="/mbti-love/?lang=fr"><strong>Test Amour MBTI</strong><span>Quel est votre style amoureux ?</span></a></li><li><a href="/mbti-love/deck.html?lang=fr"><strong>Cartes de Conversation MBTI en Couple</strong><span>12 cartes à tirer et discuter à deux</span></a></li><li><a href="/mbti-city/?lang=fr"><strong>Test Ville MBTI</strong><span>Quelle ville correspond à votre MBTI?</span></a></li></ul><h3>Guides associés</h3><ul class="db-next-posts"><li><a href="/portal/blog/fr/attachment-style-test-quiz.html">Style d’attachement : test gratuit en 8 questions</a></li><li><a href="/portal/blog/fr/gaslighting-signs-recovery-guide.html">Gaslighting ou simple désaccord ? Quiz de 8 phrases</a></li><li><a href="/portal/blog/fr/red-flag-test-relationship-warning-signs.html">Red flag ou pas ? Test de 10 situations de couple</a></li></ul></section>
-<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="attachment" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
-<a href="https://www.amazon.com/dp/1585429139?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="1585429139"><span class="curated-icon" aria-hidden="true">💞</span><div class="curated-info"><strong>Attached</strong><span>Amir Levine, M.D. & Rachel Heller • Evidence-based adult attachment science for healthier bonds.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-<a href="https://www.amazon.com/dp/0593192095?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0593192095"><span class="curated-icon" aria-hidden="true">🧭</span><div class="curated-info"><strong>Set Boundaries, Find Peace</strong><span>Nedra Glover Tawwab • Practical scripts for healthy relational limits.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
-</div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
+<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="attachment" aria-label="Livres sur le sujet (en anglais)"><div class="curated-header"><span class="curated-badge">LECTURES RECOMMANDÉES</span><h3 class="curated-title">Livres sur le sujet (en anglais)</h3></div><div class="curated-grid">
+<a href="https://www.amazon.com/dp/1585429139?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="1585429139"><span class="curated-icon" aria-hidden="true">💞</span><div class="curated-info"><strong>Attached</strong><span>Amir Levine, M.D. & Rachel Heller</span></div><span class="curated-ext-pill">Voir sur Amazon ↗</span></a>
+<a href="https://www.amazon.com/dp/0593192095?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0593192095"><span class="curated-icon" aria-hidden="true">🧭</span><div class="curated-info"><strong>Set Boundaries, Find Peace</strong><span>Nedra Glover Tawwab</span></div><span class="curated-ext-pill">Voir sur Amazon ↗</span></a>
+</div><p class="curated-disclosure">Liens affiliés : si vous achetez via les liens Amazon, DopaBrain peut toucher une commission. Le prix reste le même pour vous.</p></section>
         </article>
     </div>
     <footer class="article-footer">

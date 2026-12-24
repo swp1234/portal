@@ -287,12 +287,12 @@
   function show(t,user){cur=t;o.textContent='';var L=t.split('');o.appendChild(el('h3',t));
     o.appendChild(el('h4',u.jobs));o.appendChild(el('p',D.J[t].join(', ')));sec(u.like,L.map(function(x){return D.L[x][0]}));sec(u.tired,L.map(function(x){return D.L[x][1]}));sec(u.ask,L.map(function(x){return D.L[x][2]}));
     o.appendChild(el('h4',u.ans));var p=el('p',D.A[t]);p.id='ja';o.appendChild(p);var n=el('p',u.ansn);n.setAttribute('data-card-skip','');o.appendChild(n);
-    o.hidden=false;G('jb').hidden=false;st.textContent='';if(user)track('mbti_job_view',{mbti_type:t})}
+    o.hidden=false;G('jb').hidden=false;st.textContent='';if(user)track('mbti_job_view')}
   se.addEventListener('change',function(){if(se.value){show(se.value,true)}else{o.hidden=true;G('jb').hidden=true}});
   G('jg').addEventListener('click',function(){var t='';['a','b','c','d'].forEach(function(k){var c=document.querySelector('input[name=j'+k+']:checked');t+=c?c.value:''});
     if(t.length<4){G('jn').textContent=u.need;return}G('jn').textContent='';se.value=t;show(t,true);o.querySelector('h3').tabIndex=-1;o.querySelector('h3').focus();o.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
-  G('jc').addEventListener('click',function(){navigator.clipboard.writeText(D.A[cur]).then(function(){st.textContent=u.copied;track('mbti_job_copy',{mbti_type:cur})},function(){st.textContent=u.fail})});
-  G('jm').addEventListener('click',function(){var link='https://dopabrain.com/portal/blog/ko/mbti-career.html?type='+cur,x=cur+u.share;track('mbti_job_share',{mbti_type:cur});
+  G('jc').addEventListener('click',function(){navigator.clipboard.writeText(D.A[cur]).then(function(){st.textContent=u.copied;track('mbti_job_copy')},function(){st.textContent=u.fail})});
+  G('jm').addEventListener('click',function(){var link='https://dopabrain.com/portal/blog/ko/mbti-career.html?type='+cur,x=cur+u.share;track('mbti_job_share');
     if(navigator.share)navigator.share({text:x,url:link}).catch(function(){});else navigator.clipboard.writeText(x+' '+link).then(function(){st.textContent=u.sent},function(){st.textContent=u.fail})});
   function open(){var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS')d.open=true}
   addEventListener('hashchange',open);open();

@@ -298,7 +298,7 @@
     document.querySelectorAll('.no-group').forEach(function(g){g.hidden=b.dataset.f!=='all'&&g.dataset.g!==b.dataset.f});
   })});
   document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){
-    navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent='복사했어요';st.textContent='복사했습니다.';setTimeout(function(){b.textContent='복사';st.textContent=''},1800);track('decline_copy',{situation:b.closest('.no-group').dataset.g})}).catch(function(){st.textContent='복사하지 못했습니다. 문장을 길게 눌러 복사하세요.'});
+    navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent='복사했어요';st.textContent='복사했습니다.';setTimeout(function(){b.textContent='복사';st.textContent=''},1800);track('decline_copy')}).catch(function(){st.textContent='복사하지 못했습니다. 문장을 길게 눌러 복사하세요.'});
   })});
 })();
 </script>

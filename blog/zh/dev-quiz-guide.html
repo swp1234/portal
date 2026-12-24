@@ -267,7 +267,7 @@
   G('dn').addEventListener('click',function(){if(i<q.length-1){i++;show(true);return}
     var o=G('do');o.textContent='';var h=el('h3',ok+' / '+q.length+'：'+(ok===8?'全对！':ok>5?'基础很稳':ok>3?'再补几个就好':'从基础开始刚刚好'));h.tabIndex=-1;o.appendChild(h);
     if(wrong.length){o.appendChild(el('p','三天后再看这几题：'));var l=el('ul','');wrong.forEach(function(k){l.appendChild(el('li',q[k].querySelector('legend').textContent))});o.appendChild(l)}else o.appendChild(el('p','可以挑战更难的题目了。'));
-    t='编程小测验我答对了 '+ok+' / '+q.length+' 题，你来试试：https://dopabrain.com/portal/blog/zh/dev-quiz-guide.html';G('dq').hidden=true;o.hidden=false;G('db').hidden=false;h.focus({preventScroll:true});o.scrollIntoView({block:'nearest'});track('dev_quiz_complete',{score:ok})});
+    t='编程小测验我答对了 '+ok+' / '+q.length+' 题，你来试试：https://dopabrain.com/portal/blog/zh/dev-quiz-guide.html';G('dq').hidden=true;o.hidden=false;G('db').hidden=false;h.focus({preventScroll:true});o.scrollIntoView({block:'nearest'});track('dev_quiz_complete')});
   G('dc').addEventListener('click',function(){navigator.clipboard.writeText(t).then(function(){G('ds').textContent='已复制，可以发给朋友。'},function(){G('ds').textContent='复制失败，请再试一次。'})});
   G('dx').addEventListener('click',function(){i=ok=0;wrong=[];q.forEach(function(x){x.querySelectorAll('button').forEach(function(c){c.removeAttribute('aria-disabled');c.classList.remove('ok','no')})});G('dq').hidden=false;G('do').hidden=true;G('db').hidden=true;G('ds').textContent='';show(true)});
   show(false);

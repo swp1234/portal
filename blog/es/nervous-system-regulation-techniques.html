@@ -65,10 +65,10 @@
 })();
 </script>
 <h2 id="breath">Respiración guiada de 1 minuto</h2>
-<div class="br"><div class="br-c"><i id="br-i"></i><span id="br-t">¿Empezamos?</span></div><p id="br-l">6 veces, un minuto más o menos</p><button type="button" id="br-b">Empezar</button><p id="br-s" role="status"></p></div>
+<div class="br"><div class="br-c"><i id="br-i"></i><span id="br-t">¿Listo?</span></div><p id="br-l">6 veces, un minuto más o menos</p><button type="button" id="br-b">Empezar</button><p id="br-s" role="status"></p></div>
 <script>
 (function(){
-  var C={"ready":"¿Empezamos?","sub":"6 veces, un minuto más o menos","start":"Empezar","stop":"Parar","done":"Hecho. Si sigue siendo difícil, repite o sigue el plan de arriba.","of":"{c} de {n}","n":6,"P":[["Toma aire",4,1],["Suelta despacio",6,0.55]]},b=document.getElementById('br-b'),t=document.getElementById('br-t'),i=document.getElementById('br-i'),l=document.getElementById('br-l'),st=document.getElementById('br-s'),run=0,to;
+  var C={"ready":"¿Listo?","sub":"6 veces, un minuto más o menos","start":"Empezar","stop":"Parar","done":"Hecho. Si sigue siendo difícil, repite o sigue el plan de arriba.","of":"{c} de {n}","n":6,"P":[["Toma aire",4,1],["Suelta despacio",6,0.55]]},b=document.getElementById('br-b'),t=document.getElementById('br-t'),i=document.getElementById('br-i'),l=document.getElementById('br-l'),st=document.getElementById('br-s'),run=0,to;
   function track(e){if(typeof gtag==='function')gtag('event',e,{event_category:'content',content_locale:'es'})}
   function stop(m){clearTimeout(to);run=0;b.textContent=C.start;t.textContent=C.ready;l.textContent=C.sub;i.style.transition='transform .4s';i.style.transform='';st.textContent=m||''}
   function step(c,k,id){if(id!==run)return;if(c===C.n){stop(C.done);track('calm_breath_complete');return}
