@@ -37,7 +37,7 @@
   <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/portal/icon-512.png">
   <link rel="stylesheet" href="/portal/css/hub.css">
-  <link rel="stylesheet" href="/portal/css/seating-chart.css?v=20261225a">
+  <link rel="stylesheet" href="/portal/css/seating-chart.css?v=20261225b">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script src="/portal/js/ad-loader.js"></script>
@@ -62,6 +62,7 @@
 <section class="sc-view" id="sc-view" aria-label="Mapa de sala de aula">
 <div class="sc-bar"><div class="sc-modes" role="group"><button type="button" data-m="0" aria-pressed="true">Trocar</button><button type="button" data-m="1" aria-pressed="false">Fixar</button><button type="button" data-m="2" aria-pressed="false">Sem carteira</button></div><label class="sc-check"><input type="checkbox" id="sc-flip"><span>Visão do professor</span></label></div>
 <p class="sc-hint" id="sc-hint">Toque em dois lugares para trocá-los.</p>
+<p class="sc-hint" id="sc-swipe" hidden>Deslize para o lado para ver o resto da sala.</p>
 <div class="sc-scroll"><div class="sc-room" id="sc-room"><div class="sc-front">Quadro</div><div class="sc-grid" id="sc-grid"></div></div></div>
 <p class="sc-msg" id="sc-msg" role="status"></p>
 <div class="sc-left" id="sc-left" hidden><p></p><button type="button" class="sc-btn" id="sc-seat">Colocar em lugares vazios</button></div>
@@ -84,7 +85,7 @@
 <div id="sc-paper" aria-hidden="true"></div>
 <div class="sc-toast" id="sc-toast" role="status" aria-live="polite"></div>
 <script type="application/json" id="sc-text">{"count":"{n} alunos","kinds":["Separar","Sentar lado a lado","Primeira fila"],"pick":"Escolha um aluno","del":"Remover regra: {x}","hints":["Toque em dois lugares para trocá-los.","Lugares fixos não mudam no sorteio.","Ninguém senta onde você tocar. Toque de novo para trazer a carteira de volta."],"aLock":"fixo","aFree":"vazio","aCover":"lugar escondido","short":"Faltam {n} lugares. Adicione carteiras.","few":"Escreva pelo menos dois nomes.","ok":"Lugares definidos.","broke":"Regras que não deu para cumprir: {n}. Veja em Regras.","same":"Lugares ou vizinhos repetidos da última vez: {n}.","left":"Ainda sem lugar: {x}","front":"Quadro","kept":"Salvo. O próximo sorteio vai evitar estes lugares e vizinhos.","see":"Ver","rm":"Apagar","sure":"Apagar todos os nomes, regras e mapas anteriores? Não dá para desfazer.","cleared":"Tudo apagado.","nosave":"Seu navegador não permite salvar. Imprima o mapa ou salve a imagem.","h1":"Mapa de sala de aula"}</script>
-<script src="/portal/js/seating-chart.js?v=20261225a" defer></script>
+<script src="/portal/js/seating-chart.js?v=20261225b" defer></script>
 <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>

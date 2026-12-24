@@ -30,14 +30,23 @@
   }
   function msg(text, bad) { $('sc-msg').textContent = text; $('sc-msg').classList.toggle('is-bad', !!bad); }
   function save() {
+    S.cover = Object.keys(cover); // a reload in the middle of a reveal must not show the rest
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { if (!warned) { warned = true; $('sc-saved').textContent = T.nosave; } }
   }
 
   // ---- the class and the room ------------------------------------------------
   // Two students with the same name become "Name" and "Name (2)", so rules and seats can tell them apart.
+  function oneName(line) {
+    var cells = line.split('\t').map(function (x) { return x.trim(); }).filter(Boolean);
+    var words = cells.filter(function (x) { return !/^\d+[.)]?$/.test(x); });
+    if (!words.length) return cells[0];
+    return words.join(' ').replace(/^\d+[.)]?\s+(?=\S)|^\d+[.)](?=\S)/, '');
+  }
   function students() {
     var seen = Object.create(null);
-    return S.names.split(/[\n\t,;、，]+/).map(function (x) { return x.trim().slice(0, 40); }).filter(Boolean).slice(0, 144).map(function (x) {
+    // Several lines: one line is one student, even "Smith, Olivia" or a number and a name pasted from a spreadsheet.
+    var lines = S.names.split(/\r?\n/).filter(function (x) { return x.trim(); });
+    return (lines.length > 1 ? lines.map(oneName) : S.names.split(/[\t,;、，]+/)).map(function (x) { return x.trim().slice(0, 40); }).filter(Boolean).slice(0, 144).map(function (x) {
       var n = x; var i = 2;
       while (seen[n]) n = x + ' (' + i++ + ')';
       seen[n] = true;
@@ -184,6 +193,7 @@
       grid.appendChild(b);
       if (focus === k) b.focus({ preventScroll: true });
     });
+    hint();
     $('sc-all').hidden = !Object.keys(cover).length;
     $('sc-keep').hidden = !Object.keys(S.seats).length || !$('sc-all').hidden;
     var names = students(); var seated = Object.keys(S.seats).map(function (k) { return S.seats[k]; });
@@ -194,6 +204,8 @@
     $('sc-count').textContent = names.length ? put(T.count, { n: names.length }) : '';
     $('sc-fill').hidden = !!S.names.trim();
   }
+  function hint() { var b = document.querySelector('.sc-scroll'); $('sc-swipe').hidden = b.scrollWidth <= b.clientWidth + 1; }
+  window.addEventListener('resize', hint);
   function ruleText(r) { return r[1] + (r[0] === 2 ? '' : ' · ' + r[2]) + ': ' + T.kinds[r[0]]; }
   function drawRules() {
     var names = students(); var live = liveRules(names); var list = $('sc-list');
@@ -269,7 +281,7 @@
   $('sc-grid').onclick = function (e) {
     var b = e.target.closest('.sc-seat'); if (!b) return;
     var k = b.dataset.k; var off = S.off.indexOf(k);
-    if (cover[k]) { delete cover[k]; draw(); return; }
+    if (cover[k]) { delete cover[k]; draw(); save(); return; }
     if (mode === 2) { if (off >= 0) S.off.splice(off, 1); else S.off.push(k); if (!Object.keys(S.seats).length) sized(); changed(); return; }
     if (off >= 0) return;
     if (mode === 1) {
@@ -286,7 +298,7 @@
     }
     picked = null; draw(); report(); save();
   };
-  $('sc-all').onclick = function () { cover = {}; draw(); };
+  $('sc-all').onclick = function () { cover = {}; draw(); save(); };
   $('sc-seat').onclick = function () {
     var seated = Object.keys(S.seats).map(function (k) { return S.seats[k]; });
     var free = cells().filter(function (k) { return !S.seats[k]; });
@@ -379,6 +391,6 @@
   }
   var old = null;
   try { old = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
-  if (valid(old)) { S = old; tidy(); if (S.hist.length) track('seating_return'); }
+  if (valid(old)) { S = old; tidy(); (Array.isArray(old.cover) ? old.cover : []).forEach(function (k) { if (S.seats[k]) cover[k] = true; }); if (S.hist.length) track('seating_return'); }
   fields(); drawRules();
 })();

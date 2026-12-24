@@ -37,7 +37,7 @@
   <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/portal/icon-512.png">
   <link rel="stylesheet" href="/portal/css/hub.css">
-  <link rel="stylesheet" href="/portal/css/seating-chart.css?v=20261225a">
+  <link rel="stylesheet" href="/portal/css/seating-chart.css?v=20261225b">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script src="/portal/js/ad-loader.js"></script>
@@ -62,6 +62,7 @@
 <section class="sc-view" id="sc-view" aria-label="Classroom Seating Chart Maker">
 <div class="sc-bar"><div class="sc-modes" role="group"><button type="button" data-m="0" aria-pressed="true">Swap</button><button type="button" data-m="1" aria-pressed="false">Lock</button><button type="button" data-m="2" aria-pressed="false">No desk</button></div><label class="sc-check"><input type="checkbox" id="sc-flip"><span>Teacher’s view</span></label></div>
 <p class="sc-hint" id="sc-hint">Tap two seats to swap them.</p>
+<p class="sc-hint" id="sc-swipe" hidden>Swipe sideways to see the rest of the room.</p>
 <div class="sc-scroll"><div class="sc-room" id="sc-room"><div class="sc-front">Board</div><div class="sc-grid" id="sc-grid"></div></div></div>
 <p class="sc-msg" id="sc-msg" role="status"></p>
 <div class="sc-left" id="sc-left" hidden><p></p><button type="button" class="sc-btn" id="sc-seat">Seat them in empty desks</button></div>
@@ -84,7 +85,7 @@
 <div id="sc-paper" aria-hidden="true"></div>
 <div class="sc-toast" id="sc-toast" role="status" aria-live="polite"></div>
 <script type="application/json" id="sc-text">{"count":"{n} students","kinds":["Keep apart","Sit side by side","Sit in the front row"],"pick":"Choose a student","del":"Remove rule: {x}","hints":["Tap two seats to swap them.","Locked seats stay the same when you shuffle.","Nobody sits where you tap. Tap again to bring the desk back."],"aLock":"locked","aFree":"empty","aCover":"hidden seat","short":"You need {n} more desks. Add a row or a column.","few":"Enter at least two names.","ok":"Seats are set.","broke":"Rules that could not be kept: {n}. See the Rules section.","same":"Seats or neighbors repeated from last time: {n}.","left":"No seat yet: {x}","front":"Board","kept":"Saved. The next shuffle will avoid these seats and neighbors.","see":"View","rm":"Delete","sure":"Erase all names, rules and past charts? This cannot be undone.","cleared":"Everything was erased.","nosave":"Your browser is blocking storage. Print the chart or save it as an image.","h1":"Classroom Seating Chart Maker"}</script>
-<script src="/portal/js/seating-chart.js?v=20261225a" defer></script>
+<script src="/portal/js/seating-chart.js?v=20261225b" defer></script>
 <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>

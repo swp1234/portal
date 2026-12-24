@@ -37,7 +37,7 @@
   <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/portal/icon-512.png">
   <link rel="stylesheet" href="/portal/css/hub.css">
-  <link rel="stylesheet" href="/portal/css/seating-chart.css?v=20261225a">
+  <link rel="stylesheet" href="/portal/css/seating-chart.css?v=20261225b">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script src="/portal/js/ad-loader.js"></script>
@@ -62,6 +62,7 @@
 <section class="sc-view" id="sc-view" aria-label="Plano de asientos para clase">
 <div class="sc-bar"><div class="sc-modes" role="group"><button type="button" data-m="0" aria-pressed="true">Cambiar</button><button type="button" data-m="1" aria-pressed="false">Fijar</button><button type="button" data-m="2" aria-pressed="false">Sin mesa</button></div><label class="sc-check"><input type="checkbox" id="sc-flip"><span>Vista del profesor</span></label></div>
 <p class="sc-hint" id="sc-hint">Toca dos asientos para intercambiarlos.</p>
+<p class="sc-hint" id="sc-swipe" hidden>Desliza hacia un lado para ver el resto del aula.</p>
 <div class="sc-scroll"><div class="sc-room" id="sc-room"><div class="sc-front">Pizarra</div><div class="sc-grid" id="sc-grid"></div></div></div>
 <p class="sc-msg" id="sc-msg" role="status"></p>
 <div class="sc-left" id="sc-left" hidden><p></p><button type="button" class="sc-btn" id="sc-seat">Sentar en sitios libres</button></div>
@@ -84,7 +85,7 @@
 <div id="sc-paper" aria-hidden="true"></div>
 <div class="sc-toast" id="sc-toast" role="status" aria-live="polite"></div>
 <script type="application/json" id="sc-text">{"count":"{n} alumnos","kinds":["Separar","Sentar juntos","Primera fila"],"pick":"Elige un alumno","del":"Quitar condición: {x}","hints":["Toca dos asientos para intercambiarlos.","Los asientos fijos no cambian al sortear.","Nadie se sienta donde toques. Toca otra vez para recuperar la mesa."],"aLock":"fijo","aFree":"vacío","aCover":"asiento oculto","short":"Faltan {n} asientos. Añade mesas.","few":"Escribe al menos dos nombres.","ok":"Asientos listos.","broke":"Condiciones que no se pudieron cumplir: {n}. Míralas en Condiciones.","same":"Sitios o compañeros repetidos de la última vez: {n}.","left":"Aún sin asiento: {x}","front":"Pizarra","kept":"Guardado. El próximo sorteo evitará estos sitios y compañeros.","see":"Ver","rm":"Borrar","sure":"¿Borrar todos los nombres, condiciones y planos anteriores? No se puede deshacer.","cleared":"Todo borrado.","nosave":"Tu navegador no permite guardar. Imprime el plano o guarda la imagen.","h1":"Plano de asientos para clase"}</script>
-<script src="/portal/js/seating-chart.js?v=20261225a" defer></script>
+<script src="/portal/js/seating-chart.js?v=20261225b" defer></script>
 <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>
