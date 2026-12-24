@@ -1,132 +1,157 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr" class="bm-blog-d bm-blog-article">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="description" content="Stratégie Démineur pour débuter : deux règles de comptage pour repérer une case sûre ou une mine, un mini-exercice et un jeu gratuit en français.">
-  <meta name="dateModified" content="2026-12-13">
-  <title>Stratégie Démineur : 2 règles pour trouver une case sûre | DopaBrain</title>
-  <link rel="canonical" href="https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html">
-    <link rel="alternate" hreflang="fr" href="https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html">
-    <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html">
-  <meta property="og:type" content="article"><meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="Stratégie Démineur : 2 règles pour trouver une case sûre">
-  <meta property="og:description" content="Comptez les drapeaux et les cases fermées avant de cliquer.">
-  <meta property="og:url" content="https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html">
-<meta name="twitter:title" content="Stratégie Démineur : les 2 règles de base"><meta name="twitter:description" content="Un exercice court, puis une grille en français.">  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Stratégie Démineur : 2 règles pour trouver une case sûre","description":"Deux règles de comptage pour repérer les cases sûres et les mines au Démineur.","image":"https://dopabrain.com/portal/img/og/minesweeper.png","datePublished":"2026-02-10","dateModified": "2026-12-13","inLanguage":"fr","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Blog français","item":"https://dopabrain.com/portal/blog/fr/"},{"@type":"ListItem","position":3,"name":"Stratégie Démineur","item":"https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html"}]}]}</script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
-  <script src="/portal/js/ad-loader.js"></script>
-  <style>
-    :root{color-scheme:dark;--bg:#071426;--panel:#10243e;--text:#f6f8ff;--muted:#bcc9dc;--line:#31506f;--blue:#69baff;--green:#61dba8;--amber:#ffd176;--danger:#ff9696}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 50% 0,#173b64 0,var(--bg) 40rem);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.72}a{color:inherit}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.7rem;z-index:10}.wrap{width:min(920px,calc(100% - 2rem));margin:auto}header{padding:4.2rem 0 2rem}.crumbs{font-size:.86rem;color:var(--muted);margin-bottom:1.2rem}.crumbs a{text-decoration:none}.eyebrow{color:var(--green);font-weight:850;letter-spacing:.07em;font-size:.82rem}h1{max-width:17ch;margin:.55rem 0 1rem;font-size:clamp(2rem,6vw,3.65rem);line-height:1.12}.lead{max-width:45rem;color:var(--muted);font-size:1.1rem}.meta{color:var(--muted);font-size:.85rem}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:1rem;margin:1.4rem 0 2.5rem}.hero-card,.toc,.panel,.quiz,.boundary,.related a{border:1px solid var(--line);border-radius:18px;background:rgba(16,36,62,.92)}.hero-card{padding:1.5rem}.hero-card strong{display:block;font-size:1.22rem}.hero-card p{color:var(--muted)}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.1rem;border-radius:12px;background:linear-gradient(135deg,#3197ef,#54d19e);color:#061321;text-decoration:none;font-weight:900}.cta:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}.toc{padding:1.25rem}.toc strong{display:block;margin-bottom:.4rem}.toc a{display:block;padding:.25rem 0;color:var(--muted);text-decoration:none}main{padding-bottom:3rem}section{margin:2.5rem 0;scroll-margin-top:1rem}h2{margin:0 0 .9rem;font-size:clamp(1.45rem,4vw,2rem);line-height:1.3}h3{margin:0 0 .5rem;font-size:1.15rem}p{margin:.65rem 0}.rule-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.panel{padding:1.35rem}.rule-no{display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--blue);color:#061321;font-weight:900}.formula{margin:.9rem 0;padding:.85rem;border-radius:10px;background:#071426;font-weight:850}.safe{color:var(--green)}.mine{color:var(--danger)}.board{display:grid;grid-template-columns:repeat(3,44px);gap:4px;margin:1rem 0}.cell{display:grid;place-items:center;width:44px;height:44px;border:1px solid #65809e;border-radius:7px;background:#193a5c;font-weight:900}.cell.closed{background:#3b6b94}.legend{color:var(--muted);font-size:.88rem}.steps{counter-reset:step;display:grid;gap:.8rem}.step{position:relative;padding:1rem 1rem 1rem 3.6rem;border-left:2px solid var(--blue);border-radius:0 12px 12px 0;background:rgba(17,42,73,.6)}.step:before{counter-increment:step;content:counter(step);position:absolute;left:1rem;top:1rem;display:grid;place-items:center;width:1.65rem;height:1.65rem;border-radius:50%;background:var(--blue);color:#071426;font-weight:900}.quiz{padding:1.4rem}.answers{display:grid;gap:.65rem;margin-top:1rem}.answers button{min-height:48px;padding:.75rem 1rem;border:1px solid #527396;border-radius:11px;background:#122e4e;color:var(--text);font:inherit;text-align:left;cursor:pointer}.answers button[aria-pressed="true"]{border-color:var(--green);background:#123d3c}.feedback{min-height:1.8rem;color:var(--amber);font-weight:750}.boundary{padding:1.25rem;border-color:#746139;background:#292616}.boundary strong{color:var(--amber)}.boundary li+li{margin-top:.4rem}.related{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}.related a{padding:1rem;text-decoration:none}.related span{display:block;margin-top:.3rem;color:var(--muted);font-size:.85rem}footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}footer a{margin-right:1rem}@media(max-width:700px){header{padding-top:3rem}.hero-grid,.rule-grid,.related{grid-template-columns:1fr}.wrap{width:min(100% - 1.2rem,920px)}.hero-card,.toc,.panel,.quiz,.boundary{border-radius:14px}.cta{width:100%}}
-  
-        .faq-section{margin:32px 0;padding:24px;border-radius:16px;border:1px solid rgba(148,163,184,0.25);background:rgba(148,163,184,0.08)}
-        .faq-section h2{margin:0 0 18px;font-size:1.35rem}
-        .faq-item{padding:14px 0;border-top:1px solid rgba(148,163,184,0.16)}
-        .faq-item:first-of-type{border-top:none;padding-top:0}
-        .faq-item h3,.faq-question{font-size:1.05rem;font-weight:700;margin:0 0 8px}
-        .faq-item p,.faq-answer{margin:0;line-height:1.65}
-    </style>
-    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
-    <link rel="stylesheet" href="/portal/css/blog-monetization.css">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Comment repérer immédiatement des cases sûres avec le motif 1-2-1 ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sur une rangée droite le long d’un mur découvert, deux mines se trouvent toujours aux extrémités du 1-2-1, ce qui rend la case centrale devant le 2 garantie sûre."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Que faire quand aucune logique certaine n’apparaît sur le plateau ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Vérifiez d’abord s’il reste d’autres zones avec des drapeaux complets (accords directs), puis comptez les mines restantes pour choisir la case de probabilité minimale."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Le Démineur entraîne-t-il vraiment la concentration déductive ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui, l’élimination rapide par contraintes locales exerce la mémoire de travail, la reconnaissance de motifs et la prise de décision méthodique."
-      }
-    }
-  ]
-}
-    </script>
-    <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <title>Démineur : solveur gratuit et 4 motifs à connaître</title>
+    <meta name="description" content="Bloqué au Démineur ? Recopiez les nombres : le solveur montre les cases sûres et les mines. Avec les motifs 1-1, 1-2, 1-2-1 et 1-2-2-1 expliqués.">
+    <meta name="author" content="DopaBrain">
     <meta name="theme-color" content="#0f172a">
-    <link rel="alternate" type="application/rss+xml" title="DopaBrain Blog" href="https://dopabrain.com/portal/blog/fr/feed.xml">
-  <meta property="og:image" content="https://dopabrain.com/portal/img/og/minesweeper.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/minesweeper.png">
+    <link rel="canonical" href="https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html">
+<link rel="alternate" hreflang="fr" href="https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Démineur : entrez les nombres, le solveur trouve les cases sûres">
+    <meta property="og:description" content="Bloqué au Démineur ? Recopiez les nombres : le solveur montre les cases sûres et les mines. Avec les motifs 1-1, 1-2, 1-2-1 et 1-2-2-1 expliqués.">
+    <meta property="og:url" content="https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html">
+    <meta property="og:site_name" content="DopaBrain">
+    <meta property="og:image" content="https://dopabrain.com/portal/img/og/minesweeper.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Démineur : entrez les nombres, le solveur trouve les cases sûres">
+    <meta name="twitter:description" content="Bloqué au Démineur ? Recopiez les nombres : le solveur montre les cases sûres et les mines. Avec les motifs 1-1, 1-2, 1-2-1 et 1-2-2-1 expliqués.">
+    <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/minesweeper.png">
+    <link rel="apple-touch-icon" href="/portal/icon-512.png">
+    <link rel="alternate" type="application/rss+xml" title="DopaBrain FR" href="https://dopabrain.com/portal/blog/fr/feed.xml">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-J8GSWM40TV');
+    </script>
+    <script src="/portal/js/ad-loader.js"></script>
+    <style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}.container{max-width:760px;margin:0 auto;padding:32px 20px 60px}.breadcrumb{font-size:13px;margin-bottom:24px}h1{font-size:34px;font-weight:700;line-height:1.3;margin-bottom:16px}.meta{font-size:14px;margin-bottom:24px}h2{font-size:26px;font-weight:700;margin:48px 0 16px;line-height:1.35}h3{font-size:20px;font-weight:600;margin:28px 0 12px}p{margin-bottom:16px;font-size:16px}ul,ol{margin:0 0 20px 24px}li{margin-bottom:8px}p,li,a,h1,h2,h3,td,th{overflow-wrap:anywhere}.cta-box{border-radius:16px;padding:28px 24px;margin:32px 0;text-align:center}.cta-box h3{margin-top:0}.cta-btn{display:inline-block;padding:14px 32px;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px}footer{text-align:center;padding:32px 0;margin-top:40px}#main-content h1{text-wrap:balance}[role=status]:empty{display:none}@media(max-width:480px){h1{font-size:28px}.container{padding:20px 16px 40px}}
+.aq-table{overflow-x:auto;margin-bottom:16px}.aq-table table{width:100%;border-collapse:collapse}.aq-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}.aq-table :is(th,td){overflow-wrap:break-word;word-break:normal;hyphens:auto;hyphenate-limit-chars:12 5 5;hyphenate-character:'-'}.aq-table td:first-child{min-width:7em}@media(max-width:600px){.st thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.st :is(table,tbody,tr,td){display:block}.st tr{padding:12px 0;border-bottom:1px solid rgba(128,128,128,.35)}.st td{padding:2px 0!important;border:0!important}.st td:first-child{font-weight:700}.st td[data-l]::before{content:attr(data-l) ": ";font-size:.85em;color:#5c586a}}.ms{display:grid;gap:14px;margin:16px 0}.ms p{margin:0}.ms [hidden]{display:none!important}.mx,.mb{display:flex;flex-wrap:wrap;gap:8px}.ms button{font:inherit;cursor:pointer}.mx button,.mc2{min-height:44px;padding:8px 14px;border:1px solid #8d7bb8;border-radius:999px;background:transparent;color:inherit}.mb button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid #8d7bb8;border-radius:10px;background:#fff;color:#1f1b2e;font-weight:700}.mx button[aria-pressed=true],.mb button[aria-pressed=true]{background:#5b3fa8;border-color:#5b3fa8;color:#fff}
+        .mgw{overflow-x:auto;padding:2px}.mgd{display:grid;gap:2px;width:max-content;touch-action:manipulation}.mgd button{width:44px;height:44px;padding:0;border:1px solid #a99cc9;border-radius:6px;font-weight:700;font-size:17px;line-height:1;background:#fff;color:#1f1b2e}.mgd button[data-v=c]{background:#d9d0ec}.mgd button.s{background:#bfe8d1;color:#0d4a2b;border-color:#1d7a4a}.mgd button.m{background:#f6c9c6;color:#7a1712;border-color:#b3372f}.mgd button.p{font-size:14px}.mst{padding:12px 14px;border-radius:12px;background:#eee9f8;color:#1f1b2e;font-weight:600}.ms small{font-size:15px;line-height:1.6}
+        .pt{border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:14px 16px;margin:0 0 12px}.pt h3{margin:0 0 8px!important;padding:0!important}.pt p{margin:0 0 10px}.pt button{min-height:44px;padding:8px 16px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}
+        .ms .ej label{display:flex;align-items:center;gap:10px;font-weight:700}.ms select{min-height:48px;padding:0 12px;border:1px solid #8d7bb8;border-radius:10px;background:#fff;color:#1f1b2e;font:inherit;font-size:16px}
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Démineur : entrez les nombres, le solveur trouve les cases sûres","description":"Bloqué au Démineur ? Recopiez les nombres : le solveur montre les cases sûres et les mines. Avec les motifs 1-1, 1-2, 1-2-1 et 1-2-2-1 expliqués.","image":"https://dopabrain.com/portal/img/og/minesweeper.png","datePublished":"2026-02-10","dateModified":"2026-12-25","inLanguage":"fr","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://dopabrain.com/portal/blog/fr/"},{"@type":"ListItem","position":3,"name":"Démineur : entrez les nombres, le solveur trouve les cases sûres","item":"https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html"}]}]}</script>
+    <link rel="stylesheet" href="/portal/css/blog-monetization.css">
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
 </head>
-<body data-fr-minesweeper-guide-contract="2026-09-01">
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu</a>
     <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=fr" aria-label="Accueil DopaBrain"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/fr/">Guides</a><a class="bm-d-nav-cta" href="/portal/fr/">Tous les outils ↗</a></nav></div></header>
-  <a class="skip" href="#contenu">Aller au contenu</a>
-  <header class="wrap">
-    <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">DopaBrain</a> / <a href="/portal/blog/fr/">Blog français</a> / Stratégie Démineur</nav>
-    <div class="eyebrow">DÉMINEUR · RÈGLES DE BASE</div>
-    <h1>Stratégie Démineur : 2 règles pour trouver une case sûre</h1>
-    <p class="lead">Commencez par compter autour d’un nombre. Les noms de motifs viennent ensuite : les deux égalités ci-dessous suffisent pour de nombreux premiers coups.</p>
-    <p class="meta">Mis à jour le 1er septembre 2026 · Lecture : environ 5 minutes</p>
-    <div class="hero-grid"><div class="hero-card"><strong>Essayez ensuite sur une grille débutant</strong><p>Dans la version DopaBrain, la première case ouverte et ses huit voisines ne contiennent pas de mine. Dès que les nombres apparaissent, appliquez les deux règles.</p><a class="cta primary-cta" href="/minesweeper/?lang=fr&amp;source=fr_minesweeper_guide">Jouer gratuitement en français →</a></div><nav class="toc" aria-label="Sommaire"><strong>Sur cette page</strong><a href="#sens">Lire un nombre</a><a href="#regles">Deux règles certaines</a><a href="#exercice">Mini-exercice</a><a href="#limites">Règles et limites</a></nav></div>
-  </header>
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=fr">DopaBrain</a> &rsaquo; <a href="/portal/blog/fr/">Guides</a> &rsaquo; Stratégie Démineur</nav>
+        <article id="main-content">
+            <h1>Démineur : entrez les nombres, le solveur trouve les cases sûres</h1>
+            <div class="meta">Mis à jour le 25 décembre 2026 &bull; DopaBrain</div>
+<p>Recopiez la zone où vous êtes bloqué. Le solveur montre tout de suite <strong>les cases sûres et les mines</strong>. Commencez par un exemple.</p>
+<h2 id="solver">Solveur de Démineur</h2>
+<div class="ms"><div class="mx" role="group" aria-label="Exemples"><button type="button" data-x="1-1" aria-pressed="false">1-1</button><button type="button" data-x="1-2" aria-pressed="false">1-2</button><button type="button" data-x="1-2-1" aria-pressed="true">1-2-1</button><button type="button" data-x="1-2-2-1" aria-pressed="false">1-2-2-1</button><button type="button" data-x="" aria-pressed="false">Ma grille</button></div><div id="me" class="ms" hidden style="margin:0"><p id="mbl"><strong>1. Choisissez quoi placer</strong></p><div class="mb" role="group" aria-labelledby="mbl"><button type="button" data-b="1" aria-pressed="true">1</button><button type="button" data-b="2" aria-pressed="false">2</button><button type="button" data-b="3" aria-pressed="false">3</button><button type="button" data-b="4" aria-pressed="false">4</button><button type="button" data-b="5" aria-pressed="false">5</button><button type="button" data-b="6" aria-pressed="false">6</button><button type="button" data-b="7" aria-pressed="false">7</button><button type="button" data-b="8" aria-pressed="false">8</button><button type="button" data-b="f" aria-pressed="false">⚑ Drapeau</button><button type="button" data-b="o" aria-pressed="false">· Ouverte</button><button type="button" data-b="c" aria-pressed="false">Fermée</button></div><p><strong>2. Touchez les cases</strong></p></div><div class="mgw"><div class="mgd" id="mg" role="group" aria-label="Grille du solveur" style="min-height:90px"></div></div><p id="so" class="mst" role="status"></p><p id="mw"></p><p><small>O vert : case sûre. X rouge : mine. Le % est une estimation du risque.</small></p><div class="ej" style="margin:0"><label class="f">Niveau<select id="mlv"><option value="0.123">Débutant (10 mines)</option><option value="0.156">Intermédiaire (40 mines)</option><option value="0.206">Expert (99 mines)</option></select></label></div><button type="button" class="mc2" id="mcl" style="justify-self:start">Tout effacer</button></div>
+            <div class="rn" hidden data-toc-after data-result="#so" data-name="" data-file="mine-solver" data-next="/minesweeper/?lang=fr&amp;source=fr_mine_next" data-next-title="Jouer une partie" data-next-desc="La première case est toujours sûre" data-image="off"></div>
+<script>
+(function(){
+  var EX={"1-1":["ccccc","11ooo"],"1-2":["ccccc","o12oo"],"1-2-1":["ccccc","o121o"],"1-2-2-1":["cccccc","o1221o"]},PT={"1-1":"Contre un mur, si 1 et 1 se suivent, la troisième case est sûre. La mine du premier 1 se trouve déjà dans les deux premières cases.","1-2":"Quand 1 et 2 se suivent, la case extérieure du côté du 2 est une mine. Le 1 n’en autorise qu’une dans les deux premières cases, et le 2 en demande une de plus.","1-2-1":"Avec 1-2-1, les cases au-dessus des deux 1 sont des mines et celle au-dessus du 2 est sûre.","1-2-2-1":"Avec 1-2-2-1, les cases au-dessus des deux 2 sont des mines et celles au-dessus des 1 sont sûres."},u={"row":"ligne","col":"colonne","safe":"sûre","mine":"mine","m":{"s":"Cases sûres trouvées : {n}. Ouvrez les O.","o":"Pas encore de case sûre. Mines certaines : {n}.","g":"Aucune case n’est certaine. S’il faut choisir, la case à {p} % est la moins risquée.","e":"Ces nombres se contredisent. Vérifiez que vous les avez bien recopiés.","n":"Placez au moins un nombre.","b":"La zone est trop complexe. Recopiez seulement la partie bloquée."},"bn":{"c":"fermée","f":"drapeau","o":"case ouverte"}},G=function(i){return document.getElementById(i)},g=G('mg'),st=G('so'),W,H,V,brush='1',own=false,ran=false;
+  function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:'fr'},p||{}))}
+  function near(i){var x=i%W,y=(i-x)/W,a=[];for(var r=y-1;r<=y+1;r++)for(var c=x-1;c<=x+1;c++)if(r>=0&&c>=0&&r<H&&c<W&&(r!==y||c!==x))a.push(r*W+c);return a}
+  /* Try every mine layout that fits the numbers, one connected group at a time. */
+  function solve(dens){
+    var cons=[],owner={},bad=false;
+    V.forEach(function(v,i){if(!/\d/.test(v))return;var n=near(i),need=+v-n.filter(function(j){return V[j]==='f'}).length,c=n.filter(function(j){return V[j]==='c'});
+      if(need<0||need>c.length)bad=true;if(c.length)cons.push({c:c,n:need})});
+    if(bad)return{err:'e'};
+    if(!cons.length)return{err:V.some(function(v){return/\d/.test(v)})?'':'n',p:{}};
+    var par={};function f(x){while(par[x]!==x)x=par[x];return x}
+    cons.forEach(function(k){k.c.forEach(function(j){if(!(j in par))par[j]=j;par[f(j)]=f(k.c[0])})});
+    var groups={};Object.keys(par).forEach(function(j){(groups[f(+j)]=groups[f(+j)]||[]).push(+j)});
+    var P={},w=dens/(1-dens),steps=0,err='';
+    Object.keys(groups).forEach(function(k){if(err)return;var cells=groups[k].sort(function(a,b){return a-b}),mine=cons.filter(function(q){return f(q.c[0])===+k}),at={},tot=0,sum={};
+      cells.forEach(function(j){at[j]=[];sum[j]=0});mine.forEach(function(q){q.left=q.c.length;q.need=q.n;q.c.forEach(function(j){at[j].push(q)})});
+      var pick=[];(function go(i,wt){if(++steps>3e6){err='b';return}if(err)return;if(i===cells.length){tot+=wt;pick.forEach(function(j){sum[j]+=wt});return}
+        var j=cells[i];[0,1].forEach(function(m){var ok=true;at[j].forEach(function(q){q.left--;q.need-=m;if(q.need<0||q.need>q.left)ok=false});if(ok){if(m)pick.push(j);go(i+1,m?wt*w:wt);if(m)pick.pop()}at[j].forEach(function(q){q.left++;q.need+=m})})})(0,1);
+      if(err)return;if(!tot){err='e';return}cells.forEach(function(j){P[j]=sum[j]===0?0:Math.abs(sum[j]-tot)<tot*1e-12?1:sum[j]/tot})});
+    return err?{err:err}:{p:P}}
+  function label(i,x){return u.row+' '+(Math.floor(i/W)+1)+', '+u.col+' '+(i%W+1)+', '+x}
+  function draw(){
+    var dens=+G('mlv').value,r=solve(dens),P=r.p||{},s=0,m=0,best=1;
+    V.forEach(function(v,i){var b=g.children[i],q=P[i],t=v==='c'?'':v==='f'?'⚑':v==='o'?'·':v,l=u.bn[v]||v;b.className='';b.dataset.v=v;
+      if(v==='c'&&q!==undefined){if(q===0){t='O';b.className='s';l=u.safe;s++}else if(q===1){t='X';b.className='m';l=u.mine;m++}else{var z=Math.min(99,Math.max(1,Math.round(q*100)));t=z+'%';b.className='p';l=u.mine+' '+z+'%';best=Math.min(best,z/100)}}
+      b.textContent=t;b.setAttribute('aria-label',label(i,l))});
+    var k=r.err||(s?'s':m&&best===1?'o':best<1?'g':'');if(k==='g'&&m)k='o';
+    st.textContent=k?u.m[k].replace('{n}',s||m).replace('{p}',Math.round(best*100)):'';
+    if(own&&!r.err&&!ran){ran=true;track('mine_solver_use',{found:s?'safe':m?'mine':'guess'})}}
+  function board(rows){H=rows.length;W=rows[0].length;V=rows.join('').split('');g.textContent='';g.style.gridTemplateColumns='repeat('+W+',44px)';V.forEach(function(_,i){var b=document.createElement('button');b.type='button';b.addEventListener('click',function(){V[i]=V[i]===brush?'c':brush;own=true;draw()});g.appendChild(b)});draw()}
+  function press(sel,b){document.querySelectorAll(sel).forEach(function(x){x.setAttribute('aria-pressed',String(x===b))})}
+  function example(k,user){var b=document.querySelector('.mx [data-x="'+k+'"]');press('.mx button',b);own=false;G('mw').textContent=PT[k]||'';G('me').hidden=k!=='';board(k?EX[k]:['ccccccc','ccccccc','ccccccc','ccccccc','ccccccc','ccccccc']);if(user)track('mine_pattern_view',{pattern:k||'own'})}
+  document.querySelectorAll('.mx button').forEach(function(b){b.addEventListener('click',function(){example(b.dataset.x,true)})});
+  document.querySelectorAll('.mb button').forEach(function(b){b.addEventListener('click',function(){brush=b.dataset.b;press('.mb button',b)})});
+  document.querySelectorAll('.pt button').forEach(function(b){b.addEventListener('click',function(){example(b.dataset.x,true);G('solver').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})});
+  G('mlv').addEventListener('change',draw);G('mcl').addEventListener('click',function(){example('',false)});
+  example('1-2-1',false);
+})();
+</script>
+<h2 id="motifs">Les 4 motifs à connaître</h2>
+<p>Ils sont vrais quand les cases fermées se trouvent d’un seul côté des nombres. Sinon, vérifiez avec le solveur.</p>
+<div class="pt"><h3>1-1</h3><p>Contre un mur, si 1 et 1 se suivent, la troisième case est sûre. La mine du premier 1 se trouve déjà dans les deux premières cases.</p><button type="button" data-x="1-1">Voir sur la grille</button></div><div class="pt"><h3>1-2</h3><p>Quand 1 et 2 se suivent, la case extérieure du côté du 2 est une mine. Le 1 n’en autorise qu’une dans les deux premières cases, et le 2 en demande une de plus.</p><button type="button" data-x="1-2">Voir sur la grille</button></div><div class="pt"><h3>1-2-1</h3><p>Avec 1-2-1, les cases au-dessus des deux 1 sont des mines et celle au-dessus du 2 est sûre.</p><button type="button" data-x="1-2-1">Voir sur la grille</button></div><div class="pt"><h3>1-2-2-1</h3><p>Avec 1-2-2-1, les cases au-dessus des deux 2 sont des mines et celles au-dessus des 1 sont sûres.</p><button type="button" data-x="1-2-2-1">Voir sur la grille</button></div>
+<h2 id="regles">Les deux règles de base</h2>
+<ol><li><strong>Autant de cases fermées que le nombre :</strong> ce sont toutes des mines. Posez les drapeaux.</li><li><strong>Autant de drapeaux que le nombre :</strong> les autres cases fermées sont sûres. Ouvrez-les.</li></ol>
+<p>Un 3 qui touche déjà deux drapeaux se lit comme un 1. En faisant cette soustraction, on retrouve les motifs partout.</p>
+<h2 id="hasard">Quand il faut deviner</h2>
+<ul><li>Certaines grilles ne se résolvent pas par la logique. Ce n’est pas toujours votre faute.</li><li>Loin des nombres, une case cache une mine dans environ 12 % des cas au niveau débutant, 16 % au niveau intermédiaire et 21 % au niveau expert.</li><li>Deux cases fermées autour d’un 1, c’est 50 %. Une case éloignée est donc souvent un meilleur choix.</li><li>S’il reste un angle impossible à résoudre, tentez votre chance tôt : vous perdrez moins de temps.</li></ul>
+<h2 id="vitesse">Aller plus vite</h2>
+<ul><li>Touchez un nombre dont tous les drapeaux sont posés : dans beaucoup de versions, ses voisines s’ouvrent ensemble.</li><li>Ne posez pas de drapeau là où vous pouvez ouvrir directement.</li><li>Restez dans la même zone tant que vous avancez.</li></ul>
+<h2 id="tailles">Tailles de grille et nombre de mines</h2>
+<div class="aq-table st"><table><thead><tr><th scope="col">Niveau</th><th scope="col">Grille</th><th scope="col">Mines</th><th scope="col">Part</th></tr></thead><tbody><tr><td>Débutant</td><td data-l="Grille">9×9</td><td data-l="Mines">10</td><td data-l="Part">12 %</td></tr><tr><td>Intermédiaire</td><td data-l="Grille">16×16</td><td data-l="Mines">40</td><td data-l="Part">16 %</td></tr><tr><td>Expert</td><td data-l="Grille">30×16</td><td data-l="Mines">99</td><td data-l="Part">21 %</td></tr></tbody></table></div>
+<div class="cta-box"><h3>Essayez le motif tout de suite</h3><p>Une grille pour débutant. La première case et ses voisines sont sans mine.</p><a href="/minesweeper/?lang=fr&amp;source=fr_mine_solver" class="cta-btn" data-target-slug="minesweeper">Jouer au Démineur</a></div>
+<h2 id="faq">Questions fréquentes</h2>
+<h3>Que veut dire le nombre sur une case ?</h3><p>C’est le nombre de mines dans les huit cases autour, diagonales comprises.</p>
+<h3>Le pourcentage est-il exact ?</h3><p>Les cases « sûres » et les mines le sont, si vos nombres sont bien recopiés. Le pourcentage est une estimation à partir du nombre moyen de mines. Il ne compte pas les mines restantes.</p>
+<h3>Ma grille est plus grande que 7 cases. Que faire ?</h3><p>Recopiez seulement la partie bloquée. Pour un nombre coupé par le bord, placez « Ouverte ».</p>
+<h3>Peut-on toujours gagner sans deviner ?</h3><p>Non. Il arrive que deux cases soient aussi probables l’une que l’autre.</p>
 
-  <main id="contenu" class="wrap">
-    <aside class="bm-key-takeaways" role="note" aria-label="Points clés à retenir"><strong class="bm-kt-title">Points clés à retenir</strong><ul><li>Stratégie Démineur pour débuter : deux règles de comptage pour repérer une case sûre ou une mine, un mini-exercice et un jeu gratuit en français.</li><li>Ce que couvre ce guide : Un nombre compte les mines dans les cases voisines · Vérifiez ces deux égalités avant de cliquer · Une vérification en quatre étapes.</li><li>Complétez ce guide sur « Stratégie Démineur : 2 règles pour trouver une case sûre » avec l’outil interactif gratuit et 100 % local intégré sur cette page — sans inscription.</li></ul></aside>
-<section id="sens" class="qualified-section"><h2>Un nombre compte les mines dans les cases voisines</h2><p>Le chiffre d’une case ouverte indique le nombre total de mines dans les cases qui la touchent horizontalement, verticalement ou en diagonale, au maximum huit. Le chiffre n’est pas lui-même une mine. Sur un bord ou dans un angle, il y a moins de voisines.</p><div class="panel"><h3>Exemple : un « 1 » au centre</h3><div class="board" aria-label="Un 1 central entouré de huit cases fermées"><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell">1</span><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell closed">?</span><span class="cell closed">?</span></div><p class="legend">Il y a exactement une mine parmi ces huit cases. Les nombres voisins permettent de réduire les possibilités.</p></div></section>
-
-    <section id="regles">
-<h2>Vérifiez ces deux égalités avant de cliquer</h2><div class="rule-grid">
-      <article class="panel"><span class="rule-no">1</span><h3>Toutes les cases fermées sont des mines</h3><p>Soustrayez du nombre les drapeaux déjà confirmés autour de lui. Si le résultat égale le nombre de cases fermées encore indéterminées, toutes ces cases contiennent une mine.</p><div class="formula mine">Nombre − drapeaux = cases fermées → toutes sont des mines</div><p>Posez un drapeau seulement quand le comptage le confirme. Un drapeau placé au hasard fausse les étapes suivantes.</p>
-</article>
-      <article class="panel"><span class="rule-no">2</span><h3>Toutes les autres cases sont sûres</h3><p>Si le nombre égale déjà le nombre de drapeaux confirmés qui le touchent, les autres cases fermées autour de ce nombre sont sûres.</p><div class="formula safe">Nombre = drapeaux → les autres cases sont sûres</div><p>L’ouverture groupée n’est sûre que si les drapeaux sont correctement placés. Sinon, elle peut ouvrir une mine.</p></article>
-    </div></section>
-
-    <section><h2>Une vérification en quatre étapes</h2><div class="steps"><div class="step"><strong>Choisissez un nombre ouvert.</strong> Regardez d’abord uniquement les cases qui le touchent.</div><div class="step"><strong>Comptez les drapeaux et les cases fermées.</strong> N’oubliez pas les diagonales.</div><div class="step"><strong>Testez les deux égalités.</strong> Si aucune ne fonctionne, comparez avec un nombre voisin.</div><div class="step"><strong>Ne jouez que le coup confirmé.</strong> Ouvrez une case sûre ou posez un drapeau. Gardez les suppositions pour la fin.</div></div></section>
-
-    <section id="exercice" class="quiz" aria-labelledby="titre-exercice"><h2 id="titre-exercice">Mini-exercice : quel est le prochain coup ?</h2><p>Un « 1 » touche déjà un drapeau confirmé. Deux autres cases fermées touchent le même « 1 ». Que faire de ces deux cases ?</p><div class="answers"><button type="button" data-answer="safe" aria-pressed="false">Les ouvrir : elles sont toutes les deux sûres</button><button type="button" data-answer="mine" aria-pressed="false">Poser un drapeau sur les deux</button><button type="button" data-answer="guess" aria-pressed="false">En ouvrir une au hasard</button></div><p class="feedback" id="feedback" role="status" aria-live="polite"></p></section>
-
-    <section id="limites"><h2>Spécificités de DopaBrain et limites du guide</h2><div class="boundary"><strong>Ce que cette page peut affirmer</strong><ul><li>La sécurité de la première case et de ses huit voisines est propre à la version DopaBrain. Les autres versions peuvent fonctionner autrement.</li><li>Le bouton indice montre une case non minée encore fermée. C’est une aide de jeu, pas une démonstration du raisonnement.</li><li>Les mines sont placées aléatoirement après le premier clic. Certains plateaux exigent une supposition : aucune garantie de victoire ou de résolution n’est donnée.</li><li>La grille, les cases, la victoire ou défaite et le temps ne sont pas envoyés aux événements Analytics.</li></ul></div><p><a class="cta primary-cta" href="/minesweeper/?lang=fr&amp;source=fr_minesweeper_guide">Tester les deux règles sur une grille →</a></p></section>
-
-<section class="faq-section" id="faq">
-            <h2>Questions fréquentes sur la stratégie au Démineur</h2>
-            <div class="faq-item">
-                <h3>Comment repérer immédiatement des cases sûres avec le motif 1-2-1 ?</h3>
-                <p>Sur une rangée droite le long d’un mur découvert, deux mines se trouvent toujours aux extrémités du 1-2-1, ce qui rend la case centrale devant le 2 garantie sûre.</p>
-            </div>
-            <div class="faq-item">
-                <h3>Que faire quand aucune logique certaine n’apparaît sur le plateau ?</h3>
-                <p>Vérifiez d’abord s’il reste d’autres zones avec des drapeaux complets (accords directs), puis comptez les mines restantes pour choisir la case de probabilité minimale.</p>
-            </div>
-            <div class="faq-item">
-                <h3>Le Démineur entraîne-t-il vraiment la concentration déductive ?</h3>
-                <p>Oui, l’élimination rapide par contraintes locales exerce la mémoire de travail, la reconnaissance de motifs et la prise de décision méthodique.</p>
-            </div>
-        </section>
 <section class="db-next" aria-label="À essayer ensuite"><h2>À essayer ensuite</h2><ul class="db-next-apps"><li><a href="/minesweeper/?lang=fr"><strong>Démineur</strong><span>Jeu de puzzle classique</span></a></li><li><a href="/puzzle-2048/?lang=fr"><strong>Puzzle 2048</strong><span>Jeu de fusion de tuiles numériques</span></a></li><li><a href="/iq-test/?lang=fr"><strong>Test de QI Rapide</strong><span>10 énigmes de type QI, pour le plaisir</span></a></li></ul><h3>Guides associés</h3><ul class="db-next-posts"><li><a href="/portal/blog/fr/guide-quiz-developpeur.html">Quiz développeur : 10 questions avec réponses expliquées</a></li><li><a href="/portal/blog/fr/jeux-entrainement-cerveau-2026.html">Les 10 meilleurs jeux d'entraînement cérébral gratuits en 2026</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="brain" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
 <a href="https://www.amazon.com/dp/0374533555?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0374533555"><span class="curated-icon" aria-hidden="true">🧠</span><div class="curated-info"><strong>Thinking, Fast and Slow</strong><span>Daniel Kahneman • How cognitive focus, reasoning, and intuition shape decisions.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 <a href="https://www.amazon.com/dp/1455586692?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="1455586692"><span class="curated-icon" aria-hidden="true">🎯</span><div class="curated-info"><strong>Deep Work</strong><span>Cal Newport • Rules for focused cognitive training in a distracted world.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 </div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
-</main>
-  <footer><div class="wrap"><a href="/portal/blog/fr/">Blog français</a><a href="/portal/privacy.html">Confidentialité</a><a href="/portal/feedback.html">Avis</a><p>© 2026 DopaBrain</p></div></footer>
-  <script>
-    (function(){var sent=new Set();function track(name,detail){if(sent.has(name)&&name!=='content_cta_click'&&name!=='content_related_click')return;if(name!=='content_cta_click'&&name!=='content_related_click')sent.add(name);if(typeof gtag==='function')gtag('event',name,Object.assign({event_category:'content',content_language:'fr',content_slug:'fr_minesweeper_strategy'},detail||{}))}track('content_view');var qualified=document.querySelector('.qualified-section'),timer=null;var observer=new IntersectionObserver(function(entries){var visible=entries.some(function(entry){return entry.isIntersecting&&entry.intersectionRatio>=.5});if(visible&&!timer){timer=setTimeout(function(){track('content_fr_minesweeper_rule_view');observer.disconnect();timer=null},500)}if(!visible&&timer){clearTimeout(timer);timer=null}},{threshold:[0,.5,1]});if(qualified)observer.observe(qualified);document.querySelectorAll('[data-answer]').forEach(function(button){button.addEventListener('click',function(){document.querySelectorAll('[data-answer]').forEach(function(item){item.setAttribute('aria-pressed','false')});button.setAttribute('aria-pressed','true');document.getElementById('feedback').textContent=button.dataset.answer==='safe'?'Correct. Le nombre et le drapeau sont égaux : les deux autres cases sont sûres.':'Relisez la règle 2 : nombre = drapeaux.';track('content_fr_minesweeper_rule_use')})});document.querySelectorAll('.primary-cta').forEach(function(link){link.addEventListener('click',function(){track('content_cta_click',{target_slug:'minesweeper_fr'})})});document.querySelectorAll('.related-link').forEach(function(link){link.addEventListener('click',function(){track('content_related_click',{target_slug:link.dataset.targetSlug})})})}());
-  </script>
-
-<div class="revenue-sticky-cta-wrap" data-bm-sticky="1"><a class="revenue-sticky-cta" href="/portal/tools/brain-game-workout.html?lang=fr&amp;start=1&amp;surface=blog_sticky_cta" data-content-surface="cta" data-target-slug="brain-game-workout" aria-label="Composez une courte séance de jeux cérébraux"><div class="revenue-sticky-copy"><strong>Composez une courte séance de jeux cérébraux</strong><span>Gratuit et sans inscription</span></div><span class="sticky-cta-action">Commencer →</span></a><button type="button" class="revenue-sticky-dismiss" aria-label="Close">&times;</button></div>
+        </article>
+    </div>
+    <footer class="article-footer">
+        <p>&copy; 2026 <a href="/?lang=fr">DopaBrain</a></p>
+        <p><a href="/portal/blog/fr/">Plus de guides</a> &middot; <a href="/portal/privacy-policy.html">Politique de confidentialité</a></p>
+    </footer>
+    <script>
+        (function indexingContentTelemetry() {
+            function track(name, params) {
+                if (typeof gtag !== 'function') return;
+                gtag('event', name, Object.assign({ event_category: 'content', page_path: location.pathname, content_locale: 'fr', content_id: 'minesweeper-strategy.html' }, params || {}));
+            }
+            track('content_view');
+            document.addEventListener('click', function (event) {
+                var a = event.target.closest && event.target.closest('a');
+                if (a && (a.classList.contains('cta-btn') || a.getAttribute('data-content-surface') === 'cta')) track('content_cta_click', { link_url: a.href, target_slug: a.getAttribute('data-target-slug') || '' });
+            }, true);
+        })();
+    </script>
+    <script src="/portal/js/cross-promo.js" defer></script>
+    <div class="revenue-sticky-cta-wrap" data-bm-sticky="1">
+        <a class="revenue-sticky-cta" href="/iq-test/?lang=fr&amp;start=1&amp;source=fr_mine_sticky" data-content-surface="cta" data-target-slug="iq-test" aria-label="Test de logique">
+            <div class="revenue-sticky-copy">
+                <strong>Test de logique</strong>
+                <span>10 énigmes, sans inscription</span>
+            </div>
+            <span class="sticky-cta-action">Commencer →</span>
+        </a>
+        <button type="button" class="revenue-sticky-dismiss" aria-label="Fermer la barre">&times;</button>
+    </div>
+    <script src="/portal/js/result-next.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>
