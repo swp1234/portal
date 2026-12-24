@@ -775,15 +775,14 @@
   function copySummary() {
     var text = getShareText();
     var dict = I18N[currentLang] || I18N.en;
-    navigator.clipboard.writeText(text).then(function () {
+    SaveShare.copy(text).then(function (ok) {
+      if (!ok) return;
       var copyBtn = document.getElementById('copyBtn');
       var orig = copyBtn.textContent;
       copyBtn.textContent = "✓ " + dict.copiedToast;
       setTimeout(function () {
         copyBtn.textContent = orig;
       }, 2500);
-    }).catch(function () {
-      alert(text);
     });
   }
 
@@ -794,7 +793,7 @@
         title: (I18N[currentLang] || I18N.en).heroTitle,
         text: text,
         url: window.location.origin + "/portal/tools/dopamine-detox-protocol.html?lang=" + currentLang
-      }).catch(function () {});
+      }).catch(function (e) { if (!e || e.name !== 'AbortError') copySummary(); });
     } else {
       copySummary();
     }

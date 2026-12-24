@@ -562,15 +562,13 @@
   function copyCheckin() {
     var d = dict(currentLang);
     var txt = [d.heroTitle, document.getElementById('verdictTitle')?.textContent || '', document.getElementById('streakHeadline')?.textContent || '', 'https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=' + currentLang].join('\n');
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { showToast(d.copied); }).catch(function () {});
-    else showToast(d.copied);
+    SaveShare.copy(txt).then(function (ok) { if (ok) showToast(d.copied); });
   }
 
   function shareTool() {
     var d = dict(currentLang);
     var url = 'https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=' + currentLang;
-    if (navigator.share) navigator.share({ title: d.heroTitle, text: d.heroLead, url: url }).catch(function () {});
-    else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { showToast(d.copied); }).catch(function () {});
+    SaveShare.share(d.heroLead, url, function () { showToast(d.copied); }, d.heroTitle, url);
   }
 
   window.i18n = {

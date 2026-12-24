@@ -820,15 +820,14 @@
         method: 'copy'
       });
     }
-    navigator.clipboard.writeText(text).then(function () {
+    SaveShare.copy(text).then(function (ok) {
+      if (!ok) return;
       var copyBtn = document.getElementById('copyBtn');
       var orig = copyBtn.textContent;
       copyBtn.textContent = "✓ " + dict.copiedToast;
       setTimeout(function () {
         copyBtn.textContent = orig;
       }, 2500);
-    }).catch(function () {
-      alert(text);
     });
   }
 
@@ -845,7 +844,7 @@
         title: "DopaBrain 5-4-3-2-1 Grounding Session",
         text: text,
         url: window.location.origin + "/portal/tools/grounding-exercise.html?lang=" + currentLang
-      }).catch(function () {});
+      }).catch(function (e) { if (!e || e.name !== 'AbortError') copyLog(); });
     } else {
       copyLog();
     }

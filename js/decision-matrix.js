@@ -771,21 +771,7 @@
       `🔗 https://dopabrain.com/portal/tools/decision-matrix.html?lang=${currentLang}`
     ].join('\n');
 
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(() => showToast());
-    } else {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        document.execCommand('copy');
-        showToast();
-      } catch (e) {}
-      ta.remove();
-    }
+    SaveShare.copy(text).then((ok) => { if (ok) showToast(); });
   }
 
   function showToast() {
@@ -861,7 +847,7 @@
         title: t('title'),
         text: text,
         url: 'https://dopabrain.com/portal/tools/decision-matrix.html?lang=' + currentLang
-      }).catch(() => {});
+      }).catch((e) => { if (!e || e.name !== 'AbortError') copyReport(); });
     } else {
       copyReport();
     }
