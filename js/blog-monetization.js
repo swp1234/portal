@@ -94,13 +94,23 @@
         ru: { badge: 'РЕКОМЕНДУЕМЫЕ КНИГИ', title: 'Подборка научно обоснованных книг', pill: 'Смотреть на Amazon ↗', disc: 'Примечание: отобранная литература по теме. Ссылки Amazon содержат партнёрский тег dopabrain-20 без доплаты для вас.' }
     };
 
+    // Book cards on game, idol and story tools: the psychology wording above does not describe their books.
+    var CURATED_GENERAL = {
+        en: ['RELATED READING', 'Related books'], ko: ['함께 읽을 책', '관련 도서 (영문)'], zh: ['延伸阅读', '相关书籍（英文）'], ja: ['関連書籍', '関連する本（英語）'],
+        es: ['LECTURA RELACIONADA', 'Libros relacionados (en inglés)'], pt: ['LEITURA RELACIONADA', 'Livros relacionados (em inglês)'],
+        de: ['PASSENDE BÜCHER', 'Passende Bücher (auf Englisch)'], fr: ['À LIRE AUSSI', 'Livres sur le sujet (en anglais)'],
+        id: ['BACAAN TERKAIT', 'Buku terkait (bahasa Inggris)'], tr: ['İLGİLİ KİTAPLAR', 'İlgili kitaplar (İngilizce)'],
+        hi: ['संबंधित किताबें', 'संबंधित किताबें (अंग्रेज़ी)'], ru: ['КНИГИ ПО ТЕМЕ', 'Книги по теме (на английском)']
+    };
+
     function localizeCuratedCard(card) {
         if (!card) return;
         var loc = getLocale();
         var copy = CURATED_I18N[loc];
         if (!copy) return;
+        var general = card.hasAttribute('data-bm-general') ? CURATED_GENERAL[loc] : null;
         var badge = card.querySelector('.curated-badge');
-        if (badge && !badge.hasAttribute('data-i18n')) badge.textContent = copy.badge;
+        if (badge && !badge.hasAttribute('data-i18n')) badge.textContent = general ? general[0] : copy.badge;
         var title = card.querySelector('.curated-title');
         if (title && !title.hasAttribute('data-i18n')) {
             var origTitle = title.getAttribute('data-bm-orig-title');
@@ -108,7 +118,8 @@
                 origTitle = (title.textContent || '').trim();
                 title.setAttribute('data-bm-orig-title', origTitle);
             }
-            if (/^Curated Evidence-Based Books$/i.test(origTitle)) {
+            if (general) title.textContent = general[1];
+            else if (/^Curated Evidence-Based Books$/i.test(origTitle)) {
                 title.textContent = copy.title;
             }
         }

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Palworld Server Settings Generator & Admin Guide">
   <meta property="og:description" content="A practical Palworld server console: presets, INI generator, parameter reference, commands, backups, mods and troubleshooting.">
   <meta property="og:url" content="https://dopabrain.com/portal/tools/palworld-server-settings.html">
-  <meta property="og:image" content="https://dopabrain.com/portal/img/og/puzzle-2048.png">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/palworld-server.png">
 <meta property="og:image:type" content="image/png">
   <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://dopabrain.com/portal/tools/palworld-server-settings.html">
@@ -210,17 +210,17 @@
     
     <section id="sizing-matrix" class="panel">
       <p class="kicker">CAPACITY GUIDE</p>
-      <h2>Recommended Server RAM, CPU &amp; Base-Cap Pairing</h2>
-      <p class="section-lead">Pair your generated INI limits with realistic hardware headroom so mid-game breeding bases do not stall server tick rates.</p>
+      <h2>Server RAM and base worker limits by group size</h2>
+      <p class="section-lead">The official guide asks for 16 GB and recommends more than 32 GB. The rows below are our own starting points, not official figures. Watch your own server and lower the worker limit first if it lags.</p>
       <div class="sizing-wrap">
         <table class="sizing-table">
           <thead>
-            <tr><th>Group Size</th><th>Recommended RAM</th><th>Suggested BaseCampMaxWorkers</th><th>Drop &amp; Raid Hygiene</th></tr>
+            <tr><th>Group Size</th><th>Suggested RAM</th><th>Pals per base (BaseCampWorkerMaxNum)</th><th>Also check</th></tr>
           </thead>
           <tbody>
-            <tr><td>2–4 Co-op Friends</td><td>16 GB+</td><td>15–20 workers</td><td>Daily restart + keep <code>MaxItemNum</code> &le; 3000</td></tr>
-            <tr><td>5–12 Squad Server</td><td>24–32 GB</td><td>15 workers (strict cap)</td><td>Enable rotating backups + limit <code>BaseCampMaxNum</code></td></tr>
-            <tr><td>13–32 Public / PvP</td><td>32–64 GB NVMe</td><td>12–15 workers</td><td>Pair with <a href="palworld-server-troubleshooter.html?source=server_matrix">Lag &amp; Save Troubleshooter</a></td></tr>
+            <tr><td>2–4 Co-op Friends</td><td>16 GB+</td><td>15–20 workers</td><td>Restart once a day</td></tr>
+            <tr><td>5–12 Squad Server</td><td>24–32 GB</td><td>15 workers</td><td>Rotating backups; limit <code>BaseCampMaxNum</code></td></tr>
+            <tr><td>13–32 Public / PvP</td><td>32–64 GB NVMe</td><td>12–15 workers</td><td>Use the <a href="palworld-server-troubleshooter.html?source=server_matrix">Lag &amp; Save Troubleshooter</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -237,7 +237,7 @@
       </div>
     </section>
   
-<section class="curated-resources-card" data-bm-curated="1" data-bm-topic="gaming_server" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
+<section class="curated-resources-card" data-bm-curated="1" data-bm-general="1" data-bm-topic="gaming_server" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
 <a href="https://www.amazon.com/dp/1098157966?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="1098157966"><span class="curated-icon" aria-hidden="true">🖥️</span><div class="curated-info"><strong>Linux Pocket Guide (4th Ed.)</strong><span>Daniel J. Barrett • Essential CLI reference for dedicated game server hosting & tuning.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 <a href="https://www.amazon.com/dp/0062651234?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0062651234"><span class="curated-icon" aria-hidden="true">🎮</span><div class="curated-info"><strong>Blood, Sweat, and Pixels</strong><span>Jason Schreier • Behind-the-scenes stories of how modern hit games are built.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 </div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
@@ -279,5 +279,6 @@
     </script>
   <script src="/portal/js/blog-monetization.js" defer></script>
   <script src="/portal/js/tool-bar-i18n.js?v=1" defer></script>
+  <script src="/portal/js/tool-text-i18n.js?v=1" defer></script>
 </body>
 </html>

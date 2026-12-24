@@ -89,8 +89,8 @@
     verifyPath:['Verify the active configuration path','Edit PalWorldSettings.ini under Pal/Saved/Config/WindowsServer or LinuxServer. Changes to DefaultPalWorldSettings.ini do not apply.','실제 설정 경로 확인','Pal/Saved/Config/WindowsServer 또는 LinuxServer 아래 PalWorldSettings.ini를 수정하세요. DefaultPalWorldSettings.ini 변경은 적용되지 않습니다.'],
     stopEdit:['Stop before editing','Shut down the server cleanly, edit the active file, then restart once and check the log for parsing errors.','수정 전 서버 중지','서버를 정상 종료하고 실제 파일을 수정한 뒤 한 번만 재시작해 로그의 파싱 오류를 확인합니다.'],
     connectDirect:['Test direct connection first','Use the server IP and port entry below the server list. Test locally, then from an external network to separate server and router failures.','직접 접속부터 시험','서버 목록 아래 IP와 포트 입력란을 사용하세요. 로컬 접속 후 외부 네트워크에서 시험해 서버 문제와 공유기 문제를 분리합니다.'],
-    network:['Check the complete network path','Confirm the listen port, PublicIP/PublicPort, router forwarding, host firewall and provider firewall. Do not expose RCON or REST API unless secured.','전체 네트워크 경로 확인','리슨 포트, PublicIP/PublicPort, 공유기 포워딩, OS 방화벽, 호스팅 방화벽을 확인합니다. 보호 없이 RCON·REST API를 노출하지 마세요.'],
-    communityList:['Separate listing from reachability','A community listing can fail while direct IP connection still works. Verify direct access before changing world settings.','목록 표시와 접속 가능성 분리','커뮤니티 목록에 없어도 직접 IP 접속은 될 수 있습니다. 월드 설정을 바꾸기 전에 직접 접속을 확인하세요.'],
+    network:['Check the complete network path','Confirm the listen port (-port=8211 unless you changed it),  router forwarding, host firewall and provider firewall. PublicPort does not change the port the server listens on. Do not expose RCON or REST API unless secured.','전체 네트워크 경로 확인','서버 포트(바꾸지 않았다면 8211), 공유기 포워딩, OS 방화벽, 호스팅 방화벽을 확인합니다. PublicPort를 바꿔도 서버가 실제로 쓰는 포트는 바뀌지 않습니다. 보호 없이 RCON·REST API를 노출하지 마세요.'],
+    communityList:['Separate listing from reachability','A community server must be started with -publiclobby. If direct IP connection works but the server is not listed, check that launch option first, then -publicip and -publicport.','목록 표시와 접속 가능성 분리','커뮤니티 서버는 -publiclobby 옵션으로 켜야 목록에 올라갑니다. IP로는 접속되는데 목록에 없다면 이 옵션부터 확인하고, 그다음 -publicip와 -publicport를 확인하세요.'],
     rollback:['Roll back the last change only','Restore the previous known-good INI or launch options without changing the save. Start once and compare the log.','마지막 변경만 롤백','세이브는 건드리지 말고 이전 정상 INI 또는 실행 옵션만 복원합니다. 한 번 실행해 로그를 비교하세요.'],
     validate:['Validate the dedicated server files','Run steamcmd +login anonymous +app_update 2394010 validate +quit, then start without extra launch options.','전용 서버 파일 검증','steamcmd +login anonymous +app_update 2394010 validate +quit를 실행한 뒤 추가 실행 옵션 없이 시작합니다.'],
     noMods:['Isolate all mods','Start once with -NoMods. If stable, verify server compatibility, dependencies and Info.json, then restore mods one at a time.','모드 전체 격리','-NoMods로 한 번 시작합니다. 안정적이면 서버 호환성, 의존성, Info.json을 확인하고 모드를 하나씩 복원합니다.'],
@@ -108,7 +108,7 @@
   };
   const matrixRows=[
     ['Connection failed','Direct IP → listen port → firewall → router/provider','접속 실패','직접 IP → 리슨 포트 → 방화벽 → 공유기·업체'],
-    ['Server not listed','Direct access first; then PublicIP/PublicPort and community listing','목록에 없음','직접 접속 먼저 → PublicIP/PublicPort → 커뮤니티 목록'],
+    ['Server not listed','Direct access first; then the -publiclobby launch option','목록에 없음','직접 접속 먼저 → -publiclobby 실행 옵션'],
     ['Settings ignored','Stop server → active INI path → syntax → single restart','설정 무시','서버 중지 → 실제 INI 경로 → 문법 → 한 번 재시작'],
     ['World missing','Stop → clone Saved → identify active world → restore separately','월드 사라짐','중지 → Saved 복제 → 실제 월드 확인 → 별도 복원'],
     ['Mod crash','Backup → -NoMods → dependencies/Info.json → one-by-one restore','모드 충돌','백업 → -NoMods → 의존성·Info.json → 하나씩 복원'],

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko" class="bm-blog-d bm-blog-article">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="dateModified" content="2026-12-24">
+  <title>팰월드 서버 접속 안 될 때: 접속 실패·목록에 안 보임 해결 순서</title>
+  <meta name="description" content="팰월드 전용 서버에 접속이 안 되거나 커뮤니티 목록에 안 보일 때 확인할 순서입니다. IP 직접 접속, 8211 포트, 공유기와 방화벽, -publiclobby, 설정 파일 위치까지 정리했습니다.">
+  <link rel="canonical" href="https://dopabrain.com/portal/blog/ko/palworld-server-connection-guide.html">
+<link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/blog/ko/palworld-server-connection-guide.html">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/ko/palworld-server-connection-guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="팰월드 서버 접속 안 될 때: 접속 실패·목록에 안 보임 해결 순서">
+  <meta property="og:description" content="IP 직접 접속부터 포트, 방화벽, 커뮤니티 서버 실행 옵션, 설정 파일 위치까지 확인할 순서를 정리했습니다.">
+  <meta property="og:url" content="https://dopabrain.com/portal/blog/ko/palworld-server-connection-guide.html">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/palworld-server.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/palworld-server.png">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
+  <script src="/portal/js/ad-loader.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"팰월드 서버 접속 안 될 때: 접속 실패·목록에 안 보임 해결 순서","description":"팰월드 전용 서버에 접속이 안 되거나 커뮤니티 목록에 안 보일 때 확인할 순서입니다. IP 직접 접속, 8211 포트, 공유기와 방화벽, -publiclobby, 설정 파일 위치까지 정리했습니다.","datePublished":"2026-12-24","dateModified":"2026-12-24","inLanguage":"ko","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"mainEntityOfPage":"https://dopabrain.com/portal/blog/ko/palworld-server-connection-guide.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dopabrain.com/portal/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://dopabrain.com/portal/blog/ko/"},{"@type":"ListItem","position":3,"name":"팰월드 서버 접속 안 될 때","item":"https://dopabrain.com/portal/blog/ko/palworld-server-connection-guide.html"}]}]}</script>
+  <style>
+    :root{--bg:#07131d;--panel:#102331;--soft:#153243;--line:#2a4d60;--text:#f4fbff;--muted:#b5c8d2;--mint:#6ee7b7;--blue:#7dd3fc;--gold:#fbd38d;--radius:18px}*{box-sizing:border-box}html{overflow-x:hidden;scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 0,#173f4d 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.72 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--blue)}button{font:inherit}.skip{position:fixed;top:-80px;left:12px;z-index:30;padding:10px 14px;border-radius:10px;background:var(--gold);color:#221800}.skip:focus{top:12px}.site-head{border-bottom:1px solid var(--line);background:rgba(7,19,29,.92)}.site-head div{max-width:960px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;gap:20px}.brand{font-weight:900;color:#fff;text-decoration:none}.wrap{max-width:960px;margin:auto;padding:34px 20px 72px}.crumb{color:var(--muted);font-size:14px}.hero{padding:34px 0 10px}.eyebrow,.kicker{margin:0 0 8px;color:var(--mint);font-size:12px;font-weight:900;letter-spacing:.13em}.hero h1{max-width:820px;margin:0;font-size:clamp(36px,7vw,64px);line-height:1.07;letter-spacing:-.045em}.lede{max-width:760px;margin:20px 0;color:var(--muted);font-size:clamp(18px,2.5vw,22px)}.boundary{max-width:820px;padding:14px 16px;border-left:4px solid var(--gold);border-radius:12px;background:rgba(251,211,141,.09)}.primary-box,.quick-rail,.section{margin-top:28px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(21,50,67,.96),rgba(10,29,42,.98));box-shadow:0 18px 48px rgba(0,0,0,.2)}.primary-box{padding:24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.primary-box h2,.primary-box p{margin:0}.primary-box p{margin-top:5px;color:var(--muted)}.cta{display:inline-flex;min-height:48px;align-items:center;justify-content:center;padding:11px 18px;border-radius:12px;background:var(--mint);color:#06241a;text-decoration:none;font-weight:900}.quick-rail{padding:22px}.quick-rail h2{margin:0 0 14px;font-size:20px}.quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.quick-card{min-height:88px;padding:14px;border:1px solid var(--line);border-radius:13px;background:#091c28;color:var(--text);text-decoration:none}.quick-card strong,.quick-card span{display:block}.quick-card span{margin-top:4px;color:var(--muted);font-size:13px}.section{padding:clamp(22px,4vw,38px)}.section h2{margin:5px 0 12px;font-size:clamp(27px,4vw,38px);line-height:1.2}.muted{color:var(--muted)}.steps,.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}.step,.theme{padding:18px;border:1px solid var(--line);border-radius:14px;background:#091c28}.step strong{display:flex;width:36px;height:36px;align-items:center;justify-content:center;border-radius:50%;background:var(--mint);color:#06241a}.step h3,.theme h3{margin:12px 0 6px}.step p,.theme p{margin:0;color:var(--muted)}.rule{margin-top:18px;padding:18px;border:1px solid var(--line);border-radius:14px;background:#081823}.rule code{color:var(--gold);white-space:normal}.action-list{display:grid;gap:10px;margin-top:16px}.action-list li{padding-left:6px;color:var(--muted)}.footer-cta{text-align:center}.footer-cta p{color:var(--muted)}footer{border-top:1px solid var(--line);color:var(--muted)}footer div{max-width:960px;margin:auto;padding:24px 20px;display:flex;justify-content:space-between;gap:18px}.related{display:flex;flex-wrap:wrap;gap:12px}.related a{display:inline-flex;min-height:44px;align-items:center}@media(max-width:760px){.wrap{padding:25px 15px 58px}.primary-box{grid-template-columns:1fr}.quick-grid{grid-template-columns:1fr 1fr}.steps,.themes{grid-template-columns:1fr}.quick-card{min-height:76px}footer div{flex-direction:column}}@media(max-width:460px){.quick-grid{grid-template-columns:1fr}.hero h1{font-size:38px}.primary-box,.quick-rail,.section{border-radius:15px}}
+  </style>
+  <link rel="stylesheet" href="/portal/css/blog-monetization.css">
+  <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="alternate" type="application/rss+xml" title="DopaBrain Blog" href="https://dopabrain.com/portal/blog/ko/feed.xml">
+</head>
+<body>
+  <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=ko" aria-label="DopaBrain 홈"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/ko/">가이드</a><a class="bm-d-nav-cta" href="/portal/">전체 도구 ↗</a></nav></div></header>
+  <a class="skip" href="#start">해결 순서로 이동</a>
+  <main class="wrap">
+    <article>
+      <nav class="crumb" aria-label="현재 위치"><a href="/portal/">홈</a> · <a href="/portal/blog/ko/">가이드</a> · 팰월드 서버</nav>
+      <header class="hero">
+        <h1>팰월드 서버 접속 안 될 때: 접속 실패·목록에 안 보임 해결 순서</h1>
+        <p class="lede">목록에서 찾기 전에 IP로 직접 접속해 보세요. 그 결과에 따라 서버, 공유기, 목록 설정 중 어디를 봐야 하는지가 갈립니다.</p>
+      </header>
+      <section id="start" class="primary-box" aria-labelledby="start-title" style="display:block">
+        <h2 id="start-title">증상별로 먼저 볼 곳</h2>
+        <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th scope="col" style="text-align:left;padding:10px 8px;border-bottom:2px solid currentColor">증상</th><th scope="col" style="text-align:left;padding:10px 8px;border-bottom:2px solid currentColor">먼저 볼 곳</th></tr></thead><tbody>
+          <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">서버 PC에서도 접속이 안 됨</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#step1">서버가 켜졌는지, 포트가 맞는지</a></td></tr>
+          <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">나는 되는데 친구만 안 됨</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#step2">공유기 포트 포워딩과 방화벽</a></td></tr>
+          <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">IP로는 되는데 목록에 없음</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#step3">-publiclobby 실행 옵션</a></td></tr>
+          <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">설정을 바꿨는데 그대로임</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#step4">설정 파일 위치</a></td></tr>
+          <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)">모드를 넣은 뒤 꺼짐</td><td style="padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35)"><a href="#step5">-NoMods로 확인</a></td></tr>
+        </tbody></table></div>
+        <p>질문 네 개에 답하면 내 상황에 맞는 점검표를 만들어 드립니다. 복사해서 서버 운영자에게 보낼 수도 있습니다.</p>
+        <a class="cta" href="/portal/tools/palworld-server-troubleshooter.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="primary" data-target-slug="palworld-server-troubleshooter">내 증상으로 점검표 만들기</a>
+      </section>
+      <section class="section" id="step1" aria-labelledby="t1">
+        <h2 id="t1">1. IP와 포트로 직접 접속해 보기</h2>
+        <p>게임의 서버 목록 화면 아래쪽 입력란에 <b>IP주소:포트</b>를 넣습니다. 포트를 바꾸지 않았다면 보통 <code>8211</code>입니다. 서버를 켠 PC에서 게임도 실행한다면 <code>127.0.0.1:8211</code>로 먼저 시험해 보세요.</p>
+        <ul class="action-list"><li>서버 PC에서도 안 되면 서버가 아직 켜지는 중이거나 포트가 다릅니다. 실행 옵션에 <code>-port=</code>가 있는지 봅니다.</li><li>Windows에서는 명령 프롬프트에 <code>netstat -ano | findstr 8211</code>을 입력해 줄이 나오는지 확인합니다. 아무것도 안 나오면 서버가 그 포트를 쓰고 있지 않은 것입니다.</li></ul>
+      </section>
+      <section class="section" id="step2" aria-labelledby="t2">
+        <h2 id="t2">2. 나는 되는데 친구만 안 될 때</h2>
+        <p>서버는 정상이고, 바깥에서 들어오는 길이 막힌 경우입니다.</p>
+        <ol class="action-list"><li>공유기에서 <b>UDP 8211</b>을 서버 PC의 내부 IP로 포트 포워딩합니다. TCP로만 열어 둔 경우가 있으니 종류를 확인하세요.</li><li>서버 PC의 내부 IP가 바뀌지 않았는지 봅니다. 바뀌었다면 포워딩도 새 주소로 고쳐야 합니다.</li><li>Windows 방화벽에서 팰월드 서버 또는 UDP 8211을 허용합니다. 임대 서버라면 업체 관리 화면의 방화벽도 확인합니다.</li><li>공유기의 외부 IP가 <code>100.64</code>~<code>100.127</code>로 시작하면 통신사가 주소를 여러 집에 나눠 쓰는 방식일 수 있습니다. 이때는 포트 포워딩만으로 해결되지 않으니 통신사에 공인 IP를 문의하세요.</li></ol>
+        <p>설정 파일의 <code>PublicPort</code>를 바꿔도 서버가 실제로 쓰는 포트는 바뀌지 않습니다. 실제 포트는 실행 옵션 <code>-port=</code>로 바꿉니다.</p>
+      </section>
+      <section class="section" id="step3" aria-labelledby="t3">
+        <h2 id="t3">3. IP로는 되는데 서버 목록에 안 보일 때</h2>
+        <p>커뮤니티 서버로 등록하려면 서버를 켤 때 <code>-publiclobby</code> 옵션이 필요합니다.</p>
+        <pre style="overflow-x:auto;padding:14px;border:1px solid rgba(128,128,128,.35);border-radius:12px"><code>PalServer.exe -port=8211 -publiclobby</code></pre>
+        <p>외부 IP와 포트는 자동으로 찾지만, 잘못 잡히면 <code>-publicip=</code>와 <code>-publicport=</code>로 직접 적을 수 있습니다. 게임에서는 서버 목록 왼쪽의 <b>커뮤니티 서버</b>를 고른 뒤 찾습니다. 친구끼리만 쓰는 서버라면 목록에 없어도 IP로 접속하면 됩니다.</p>
+      </section>
+      <section class="section" id="step4" aria-labelledby="t4">
+        <h2 id="t4">4. 설정을 바꿨는데 적용되지 않을 때</h2>
+        <p><code>DefaultPalWorldSettings.ini</code>를 고치면 아무 일도 일어나지 않습니다. 이 파일은 견본이고, 실제로 읽는 파일은 아래에 있습니다.</p>
+        <ul class="action-list" style="overflow-wrap:anywhere"><li>Windows: <code>PalServer\Pal\Saved\Config\WindowsServer\PalWorldSettings.ini</code></li><li>Linux: <code>PalServer/Pal/Saved/Config/LinuxServer/PalWorldSettings.ini</code></li></ul>
+        <ol class="action-list"><li>폴더가 없으면 서버를 한 번 켰다가 끕니다. 그때 만들어집니다.</li><li>견본 파일의 내용을 실제 파일에 복사합니다.</li><li>서버를 끈 상태에서 값을 고치고 다시 켭니다.</li></ol>
+        <p>경험치, 포획률, 최대 인원 같은 값은 화면에서 고르고 완성된 내용을 복사할 수 있습니다.</p>
+        <a class="cta" href="/portal/tools/palworld-server-settings.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="primary" data-target-slug="palworld-server-settings">서버 설정 파일 만들기</a>
+      </section>
+      <section class="section" id="step5" aria-labelledby="t5">
+        <h2 id="t5">5. 모드를 넣은 뒤 서버가 꺼질 때</h2>
+        <p>실행 옵션에 <code>-NoMods</code>를 붙여 모드를 모두 끄고 켜 보세요. 정상으로 켜지면 모드를 하나씩 되돌리며 원인을 찾습니다. 서버용 모드는 현재 Windows 전용 서버에서만 작동합니다.</p>
+        <p><b>먼저 백업하세요.</b> 월드가 사라진 것처럼 보이면 서버를 끄고 <code>Pal/Saved</code> 폴더 전체를 다른 곳에 복사한 뒤 시작합니다.</p>
+      </section>
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <h3>남의 서버에 접속이 안 되는데 제가 할 수 있는 일이 있나요?</h3><p>주소와 비밀번호를 다시 확인하고, 다른 네트워크(예: 휴대폰 테더링)로 시험해 보세요. 그래도 안 되면 접속한 시각과 오류 문구를 운영자에게 보내는 것이 가장 빠릅니다.</p>
+        <h3>콘솔 친구도 들어올 수 있나요?</h3><p>설정의 <code>CrossplayPlatforms</code>에 적힌 기기만 들어올 수 있습니다. 공식 문서의 기본값은 Steam, Xbox, PS5, Mac입니다.</p>
+      </section>
+      <section class="section" aria-labelledby="src-title">
+        <h2 id="src-title">확인한 자료</h2>
+        <p>2026년 12월 24일에 공식 서버 문서 1.1.0판으로 확인했습니다. 업데이트로 달라질 수 있습니다. UDP 8211과 통신사 주소 관련 내용은 공식 문서가 아니라 호스팅 업체와 이용자 안내를 바탕으로 적었습니다.</p>
+        <ul class="action-list"><li><a href="https://docs.palworldgame.com/getting-started/connect-server/" target="_blank" rel="noopener">서버 접속 (공식, 영어)</a></li><li><a href="https://docs.palworldgame.com/settings-and-operation/arguments/" target="_blank" rel="noopener">실행 옵션 (공식, 영어)</a></li><li><a href="https://docs.palworldgame.com/settings-and-operation/configuration/" target="_blank" rel="noopener">설정 파일 (공식, 영어)</a></li><li><a href="https://docs.palworldgame.com/settings-and-operation/mod/" target="_blank" rel="noopener">서버 모드 (공식, 영어)</a></li></ul>
+      </section>
+    </article>
+    <section class="db-next" aria-label="팰월드 도구"><h3>팰월드를 하고 있다면</h3><ul class="db-next-apps"><li><a href="/portal/tools/palworld-base-planner.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>거점 작업 배치</strong><span>필요한 작업에 맞춰 팰 역할 나누기</span></a></li><li><a href="/portal/tools/palworld-breeding-notebook.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>교배 기록장</strong><span>부모와 알 진행 상황 적어 두기</span></a></li><li><a href="/portal/tools/palworld-field-guide.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>필드 가이드</strong><span>진행, 포획, 탐험 전술 찾아보기</span></a></li><li><a href="/portal/tools/palworld-server-settings.html?lang=ko&amp;source=ko_palworld_guide" data-content-surface="related"><strong>서버 설정 만들기</strong><span>배율과 인원을 고르고 설정 파일 복사하기</span></a></li></ul></section>
+  </main>
+  <footer><div><span>© 2026 DopaBrain · Pocketpair와 관계없는 비공식 안내입니다.</span></div></footer>
+  <script>
+  (()=>{
+    const track=(name,params={})=>window.gtag?.('event',name,{event_category:'content',content_id:'palworld-server-connection-guide',content_locale:'ko',page_path:location.pathname,transport_type:'beacon',...params});
+    document.addEventListener('click',event=>{const link=event.target.closest('a');if(!link)return;const params={target_slug:link.dataset.targetSlug||'',link_url:link.href};if(link.dataset.contentSurface==='primary')track('content_cta_click',params);else if(link.dataset.contentSurface==='related')track('content_related_click',params)},true);
+    track('content_view');
+  })();
+  </script>
+  <script src="/portal/js/blog-monetization.js" defer></script>
+</body>
+</html>
