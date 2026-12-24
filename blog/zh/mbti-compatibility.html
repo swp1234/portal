@@ -4,16 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="description" content="MBTI恋爱配对指南｜16种人格的完美匹配。256种配对分析，找到你的理想伴侣。MBTI相性诊断、沟通技巧、爱情建议。">
-    <meta name="keywords" content="MBTI配对, MBTI恋爱, 16型人格配对, 相性分析, 恋爱测试, 情侣相性, 配对指南">
+    <meta name="description" content="免费MBTI配对查询：选择两个人的类型，马上看到合拍的地方、容易有分歧的地方和可以互相问的问题。附16型人格配对表和每个类型的恋爱小提示。">
     <meta name="author" content="DopaBrain">
     <meta name="theme-color" content="#8b5cf6">
-    <title>MBTI恋爱配对指南｜16种人格的完美匹配</title>
+    <title>MBTI配对表：16型人格恋爱配对查询</title>
 
     <!-- Open Graph Tags -->
     <meta property="og:type" content="article">
-    <meta property="og:title" content="MBTI恋爱配对指南｜16种人格的完美匹配">
-    <meta property="og:description" content="深入分析256种MBTI配对。了解你和伴侣的性格类型，学习有效的沟通技巧，改善关系质量。">
+    <meta property="og:title" content="MBTI配对查询：选两个类型，看恋爱合不合拍">
+    <meta property="og:description" content="免费MBTI配对查询：选择两个人的类型，马上看到合拍的地方、容易有分歧的地方和可以互相问的问题。附16型人格配对表和每个类型的恋爱小提示。">
 
     <meta property="og:url" content="https://dopabrain.com/portal/blog/zh/mbti-compatibility.html">
 
@@ -38,336 +37,55 @@
     <script src="/portal/js/ad-loader.js"></script>
 
     <style>
-        :root {
-            --primary: #8b5cf6;
-            --secondary: #06b6d4;
-            --bg-dark: #0a0a1a;
-            --text-primary: #f0f0f8;
-            --text-secondary: #a0a0b8;
-            --border-color: rgba(139, 92, 246, 0.15);
-            --card-bg: rgba(139, 92, 246, 0.08);
-        }
+        :root { --primary: #e74c3c; --primary-light: #ec7063; --secondary: #f1948a; --accent: #f5b7b1; --bg-dark: #0a0a0a; --bg-light: #1a1a1a; --text-primary: #f8f8f8; --text-secondary: #a8a8a0; --border-color: rgba(231,76,60,0.18); --card-bg: rgba(231,76,60,0.08); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg-dark); color: var(--text-primary); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+        .breadcrumb { font-size: 13px; color: var(--text-secondary); margin-bottom: 24px; }
+        .breadcrumb a { color: var(--primary-light); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        h1 { font-size: 36px; font-weight: 800; line-height: 1.3; margin-bottom: 16px; background: linear-gradient(135deg, #ec7063, #e74c3c, #f1948a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .meta { font-size: 13px; color: var(--text-secondary); margin-bottom: 32px; }
+        h2 { font-size: 24px; font-weight: 700; color: var(--primary-light); margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--border-color); }
+        h3 { font-size: 20px; font-weight: 600; color: var(--text-primary); margin: 28px 0 12px; }
+        p { margin-bottom: 16px; color: var(--text-secondary); font-size: 16px; }
+        ul, ol { margin: 0 0 20px 24px; color: var(--text-secondary); }
+        li { margin-bottom: 8px; }
+        strong { color: var(--text-primary); }
+        em { color: var(--primary-light); font-style: italic; }
+        a.inline-link { color: var(--primary-light); text-decoration: none; }
+        a.inline-link:hover { text-decoration: underline; }
+        .toc { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
+        .toc h3 { margin: 0 0 12px; font-size: 16px; color: var(--primary-light); }
+        .toc ol { margin: 0 0 0 20px; }
+        .toc li { margin-bottom: 6px; font-size: 14px; }
+        .toc a { color: var(--secondary); text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        .cta-box { background: linear-gradient(135deg, rgba(231,76,60,0.18), rgba(236,112,99,0.1)); border: 1.5px solid rgba(231,76,60,0.35); border-radius: 16px; padding: 28px 24px; margin: 32px 0; text-align: center; }
+        .cta-box h3 { color: var(--primary-light); margin-top: 0; }
+        .cta-box p { color: var(--text-secondary); margin-bottom: 16px; }
+        .cta-btn { display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #e74c3c, #ec7063); color: #fff; text-decoration: none; border-radius: 12px; font-weight: 700; font-size: 16px; transition: all 0.3s; }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(231,76,60,0.35); }
+        .info-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px; margin: 20px 0; }
+        .info-card h4 { color: var(--primary-light); margin-bottom: 10px; font-size: 16px; }
+        .trait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+        .trait-item { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px; }
+        .trait-item strong { display: block; margin-bottom: 4px; font-size: 14px; }
+        .trait-item span { font-size: 13px; color: var(--text-secondary); }
+        .faq-item { margin: 20px 0; }
+        .faq-item h3 { font-size: 18px; color: var(--text-primary); margin-bottom: 8px; }
+        .faq-item p { font-size: 15px; }
+        .related-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+        .related-links a { padding: 10px 18px; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; color: var(--primary-light); text-decoration: none; font-size: 14px; font-weight: 500; transition: all 0.2s; }
+        .related-links a:hover { background: rgba(231,76,60,0.18); border-color: var(--primary); }
+        footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border-color); margin-top: 40px; }
+        footer a { color: var(--primary-light); text-decoration: none; }
+        blockquote { border-left: 3px solid var(--primary); padding-left: 16px; margin: 20px 0; font-style: italic; color: var(--text-secondary); }
+        .boundary-box { background: var(--card-bg); border-left: 4px solid var(--primary); padding: 20px; margin: 20px 0; border-radius: 8px; }
+        .boundary-box h4 { color: var(--primary-light); margin-bottom: 12px; }
+        @media (max-width: 480px) { h1 { font-size: 28px; } .trait-grid { grid-template-columns: 1fr; } .container { padding: 20px 16px 40px; } }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif;
-            background: #0a0a1a;
-            color: var(--text-primary);
-            line-height: 1.8;
-            min-height: 100vh;
-        }
-
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image:
-                radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(6, 182, 212, 0.08) 0%, transparent 50%);
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 50%, #a78bfa 100%);
-            width: 0%;
-            z-index: 1000;
-        }
-
-        .header-nav {
-            display: flex;
-            justify-content: space-between;
-            padding: 1.25rem 1rem;
-            background: rgba(10, 10, 26, 0.85);
-            border-bottom: 1px solid var(--border-color);
-            backdrop-filter: blur(12px);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        .header-nav a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .hero-section {
-            padding: 6rem 1rem 4rem;
-            text-align: center;
-            background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(6, 182, 212, 0.1) 100%);
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .hero-badge {
-            display: inline-block;
-            background: linear-gradient(135deg, #8b5cf6 0%, #06b6d4 100%);
-            color: white;
-            padding: 0.6rem 1.2rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            margin-bottom: 2rem;
-        }
-
-        .article-header h1 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            margin-bottom: 1.5rem;
-            line-height: 1.1;
-        }
-
-        .article-header h1 span {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .article-meta {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .article-desc {
-            font-size: 1.15rem;
-            color: var(--text-secondary);
-            max-width: 750px;
-            margin: 0 auto;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 1rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .article-content {
-            margin: 3rem auto;
-        }
-
-        .article-content section {
-            margin-bottom: 4rem;
-        }
-
-        .article-content h2 {
-            font-size: 2rem;
-            font-weight: 800;
-            color: var(--text-primary);
-            margin: 0 0 1.5rem 0;
-            position: relative;
-            padding-bottom: 1rem;
-        }
-
-        .article-content h2::before {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 40px;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
-        }
-
-        .article-content h3 {
-            font-size: 1.3rem;
-            color: var(--text-primary);
-            margin: 1.5rem 0 1rem;
-            font-weight: 700;
-        }
-
-        .article-content p {
-            margin-bottom: 1.2rem;
-            color: var(--text-secondary);
-            line-height: 1.85;
-        }
-
-        .article-content ul {
-            margin-left: 2rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-content li {
-            margin-bottom: 0.8rem;
-            color: var(--text-secondary);
-        }
-
-        .article-content strong {
-            color: #a78bfa;
-            font-weight: 700;
-        }
-
-        .highlight-box {
-            background: var(--card-bg);
-            border-left: 4px solid var(--primary);
-            padding: 1.8rem;
-            margin: 2rem 0;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-        }
-
-        .highlight-box p {
-            color: var(--text-primary);
-            margin-bottom: 0;
-        }
-
-        .test-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 2rem;
-            margin: 2rem 0;
-            transition: all 0.3s ease;
-        }
-
-        .test-card:hover {
-            border-color: rgba(139, 92, 246, 0.3);
-            background: rgba(139, 92, 246, 0.1);
-            transform: translateY(-4px);
-        }
-
-        .test-card h3 {
-            color: var(--text-primary);
-            font-size: 1.3rem;
-            font-weight: 700;
-            margin-bottom: 0.8rem;
-        }
-
-        .test-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: white;
-            padding: 0.9rem 2rem;
-            border-radius: 10px;
-            text-decoration: none;
-            font-weight: 700;
-            margin-top: 1rem;
-            transition: all 0.3s ease;
-        }
-
-        .test-link:hover {
-            transform: translateY(-2px);
-        }
-
-        .faq-item {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            margin-bottom: 1rem;
-        }
-
-        .faq-item.active {
-            border-color: rgba(139, 92, 246, 0.3);
-            background: rgba(139, 92, 246, 0.1);
-        }
-
-        .faq-question {
-            padding: 1.5rem;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            user-select: none;
-        }
-
-        .faq-question h4 {
-            margin: 0;
-            color: var(--text-primary);
-            font-weight: 600;
-        }
-
-        .faq-toggle {
-            color: var(--primary);
-            font-size: 1.2rem;
-            transition: transform 0.3s ease;
-        }
-
-        .faq-item.active .faq-toggle {
-            transform: rotate(45deg);
-        }
-
-        .faq-answer {
-            padding: 0 1.5rem 1.5rem;
-            color: var(--text-secondary);
-            display: none;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .faq-item.active .faq-answer {
-            display: block;
-        }
-
-        .cta-section {
-            background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(6, 182, 212, 0.1) 100%);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 3rem;
-            text-align: center;
-            margin: 4rem 0;
-        }
-
-        .cta-button {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.8rem;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: white;
-            padding: 1rem 2.5rem;
-            border-radius: 10px;
-            text-decoration: none;
-            font-weight: 700;
-            margin-top: 1rem;
-        }
-
-        .article-footer {
-            text-align: center;
-            padding: 2rem 0;
-            border-top: 1px solid var(--border-color);
-            margin-top: 4rem;
-            color: var(--text-secondary);
-        }
-
-        @media (max-width: 768px) {
-            .article-header h1 {
-                font-size: 2rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .article-header h1 {
-                font-size: 1.5rem;
-            }
-            .cta-button {
-                width: 100%;
-                justify-content: center;
-            }
-        }
-
-
-        /* Indexing batch support */
+/* Indexing batch support */
         .indexing-quick-rail {
             margin: 0 0 3rem;
         }
@@ -521,229 +239,99 @@
             }
         }
 
+            .ej{display:grid;gap:18px;margin:16px 0}.ej label.f,.ej legend{display:block;margin:0 0 8px;padding:0;font-weight:600}.ej fieldset{border:0;margin:0;padding:0;min-width:0}.ej :is(textarea,select){display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid #8d7bb8;border-radius:12px;background:#fff;color:#1f1b2e;font:inherit;font-size:16px}.ej textarea{min-height:76px}.ej-chips{display:flex;flex-wrap:wrap;gap:8px}.ej-list{display:grid;gap:8px}.ej :is(.ej-chips,.ej-list) label{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border:1px solid #8d7bb8;border-radius:999px;cursor:pointer}.ej .ej-list label{border-radius:14px}.ej :is(.ej-chips,.ej-list) input{flex:none;width:20px;height:20px;margin:0;accent-color:#5b3fa8}.ej :is(.ej-chips,.ej-list) label:has(:checked){background:rgba(91,63,168,.12);border-color:#5b3fa8}
+        .ej-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.ej-btns button{min-height:44px;padding:8px 18px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}.ej-btns button:first-child{background:#5b3fa8;color:#fff}.ej-out{padding:16px;border:1px solid rgba(128,128,128,.4);border-radius:16px}.ej-out pre{margin:0;font:inherit;white-space:pre-wrap}.ej-out[hidden]{display:none}[role=status]:empty{display:none}.em-table{overflow-x:auto;margin-bottom:16px}.em-table table{width:100%;border-collapse:collapse}.em-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}#main-content h1{text-wrap:balance}
+        .mp{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mc{padding:18px;border:1px solid rgba(128,128,128,.35);border-radius:18px}#mo{margin-top:18px}#mo h3{margin:0 0 4px}#mo h4{margin:16px 0 6px;font-size:1rem}#mo ul{margin:0;padding-left:20px}
+        .mgw{overflow-x:auto;margin:0 0 16px;border:1px solid rgba(128,128,128,.35);border-radius:12px}.mg{border-collapse:separate;border-spacing:0;font-size:14px;font-variant-numeric:tabular-nums}.mg :is(th,td){min-width:50px;height:36px;padding:0 6px!important;white-space:nowrap;word-break:normal;border:0;border-bottom:1px solid rgba(128,128,128,.2);text-align:center;color:#1f1b2e}.mg th{background:#fbfaf5;font-weight:600}.mg tbody th,.mg thead th:first-child{position:sticky;left:0;z-index:1;border-right:1px solid rgba(128,128,128,.35)}.mg .s4{background:#b9a5e6}.mg .s3{background:#d6c9f2}.mg .s2{background:#ebe4f9}.mg .s1{background:#f6f3fc}.mg .s0{background:#fff}.mg .on{outline:3px solid #5b3fa8;outline-offset:-3px;font-weight:700}
+        .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#main-content details{border-bottom:1px solid rgba(128,128,128,.35)}#main-content summary{display:flex;align-items:center;min-height:48px;font-weight:600;cursor:pointer}#main-content summary::after{content:"+";margin-left:auto;font-size:1.3em}#main-content details[open] summary::after{content:"\2212"}
     </style>
-
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"MBTI恋爱配对指南｜ 完美匹配","description":"MBTI恋爱配对指南｜16种人格的完美匹配。256种配对分析，找到你的理想伴侣。MBTI相性诊断、沟通技巧、爱情建议。","image":"https://dopabrain.com/portal/img/og/attachment-style.png","datePublished":"2026-02-09","dateModified": "2026-12-15","inLanguage":"zh","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://dopabrain.com/portal/blog/zh/mbti-compatibility.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Blog ZH","item":"https://dopabrain.com/portal/blog/zh/"},{"@type":"ListItem","position":3,"name":"MBTI恋爱配对指南｜ 完美匹配","item":"https://dopabrain.com/portal/blog/zh/mbti-compatibility.html"}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"MBTI配对查询：选两个类型，看恋爱合不合拍","description":"免费MBTI配对查询：选择两个人的类型，马上看到合拍的地方、容易有分歧的地方和可以互相问的问题。附16型人格配对表和每个类型的恋爱小提示。","image":"https://dopabrain.com/portal/img/og/mbti-love.png","datePublished":"2026-02-09","dateModified":"2026-12-25","inLanguage":"zh","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/zh/mbti-compatibility.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"指南","item":"https://dopabrain.com/portal/blog/zh/"},{"@type":"ListItem","position":3,"name":"MBTI配对查询：选两个类型，看恋爱合不合拍","item":"https://dopabrain.com/portal/blog/zh/mbti-compatibility.html"}]}]}</script>
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <meta name="dateModified" content="2026-12-15">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/zh/feed.xml">
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
-  <meta property="og:image" content="https://dopabrain.com/portal/img/og/attachment-style.png">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/mbti-love.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/attachment-style.png">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/mbti-love.png">
 </head>
 <body>
-    <a href="#top-article" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to content</a>
+    <a href="#main-content" class="skip-link">跳到正文</a>
     <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=zh" aria-label="DopaBrain 首页"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/zh/">指南</a><a class="bm-d-nav-cta" href="/portal/zh/">全部工具 ↗</a></nav></div></header>
-                <section class="indexing-quick-rail" aria-labelledby="indexing-quick-rail-title">
-                    
-<div class="bm-key-takeaways" role="note" aria-label="核心要点：MBTI 人格配对与真实沟通节奏"><strong class="bm-kt-title">核心要点：MBTI 人格配对与真实沟通节奏</strong><ul><li>性格契合的关键在于理解彼此获取能量与处理冲突的偏好，而非单纯分数高低。</li><li>即使功能堆叠不同的伴侣，只要尊重各自休息与表达节奏也能建立稳定连接。</li><li>欢迎结合依恋类型测试深入了解亲密关系中的深层默契。</li></ul></div>
-<h2 id="indexing-quick-rail-title">推荐心理测评与工具</h2>
-                    <div class="quick-grid">
-                        <a class="quick-card" href="/animal-personality/?lang=zh" data-content-surface="quick_rail" data-target-slug="animal-personality"><strong>内心动物测试</strong><span>找到你的内在动物</span></a>
-                        <a class="quick-card" href="/future-self/?lang=zh" data-content-surface="quick_rail" data-target-slug="future-self"><strong>10年后的你</strong><span>发现你的未来自我</span></a>
-                        <a class="quick-card" href="/hsp-test/?lang=zh" data-content-surface="quick_rail" data-target-slug="hsp-test"><strong>HSP 敏感度测试</strong><span>你是高敏感人群吗？</span></a>
-                        <a class="quick-card" href="/attachment-style/?lang=zh" data-content-surface="quick_rail" data-target-slug="attachment-style"><strong>依恋类型</strong><span>依恋类型测试</span></a>
-                    </div>
-                </section>
-
-    <div class="progress-bar"></div>
-
-    <div class="header-nav">
-        <a href="/portal/?lang=zh">← 返回 DopaBrain</a>
-    </div>
-
-    <div class="hero-section">
-        <div class="hero-badge">256种配对</div>
-        <div class="container" id="top-article">
-            <header class="article-header">
-                <h1>MBTI恋爱配对指南｜<span>完美匹配</span></h1>
-                <div class="article-meta">
-                    <span>📅 2026年2月9日</span>
-                    <span>👤 DopaBrain</span>
-                    <span>⏱️ 阅读约14分钟</span>
-                </div>
-                <p class="article-desc">
-                    想了解你和伴侣的真正相性吗？MBTI恋爱配对指南帮你分析256种配对组合，发现沟通技巧，改善关系质量。
-                </p>
-            </header>
-        </div>
-    </div>
-
-    <div class="container">
-        <div class="article-content">
-            <section>
-                
-<h2>MBTI配对的科学基础</h2>
-                <p>
-                    MBTI（迈尔斯-布里格斯类型指标）是世界上应用最广泛的性格评估工具。16种性格类型的配对组合共有256种，每种都有独特的动力和挑战。
-                </p>
-
-                <h3>MBTI的4个维度</h3>
-                <ul>
-                    <li><strong>外向-内向 (E/I):</strong> 能量来源和社交风格</li>
-                    <li><strong>感知-直觉 (S/N):</strong> 信息处理和决策方式</li>
-                    <li><strong>思维-感受 (T/F):</strong> 判断标准和优先级</li>
-                    <li><strong>判断-感知 (J/P):</strong> 生活方式和计划偏好</li>
-                </ul>
-
-                <div class="highlight-box">
-                    <p>💡 <strong>关键理解:</strong> 没有"最佳"或"最差"的配对。相反，每种配对都有其独特的优势和需要管理的挑战。相互理解和尊重才是关键。</p>
-                </div>
-            </section>
-
-            <section>
-                <h2>高相性的配对组合</h2>
-
-                <div class="test-card">
-                    <h3>1. 感受型同伴配对 (xSFx)</h3>
-                    <p>
-                        ISFJ与ISFP、ESFJ与ESFP等感受型伴侣往往有更深的同理心和情感连接。他们重视和谐、家庭和个人成长。这些配对通常具有深厚的精神纽带。
-                    </p>
-                    <p><strong>优势:</strong> 共同的价值观，深度的情感理解</p>
-                    <p><strong>挑战:</strong> 有时过于感情化，可能避免必要的冲突</p>
-                </div>
-
-                <div class="test-card">
-                    <h3>2. 思维型伴侣配对 (xSTx)</h3>
-                    <p>
-                        ISTJ与ISTJ、ESTJ与ESTJ等思维型伴侣在目标和价值观上往往达成一致。他们都注重效率、责任和长期规划，能够一起建立稳定的人生。
-                    </p>
-                    <p><strong>优势:</strong> 目标一致，生活规划清晰</p>
-                    <p><strong>挑战:</strong> 可能过于注重逻辑，忽视情感需求</p>
-                </div>
-
-                <div class="test-card">
-                    <h3>3. 互补型配对 (不同维度)</h3>
-                    <p>
-                        ENFP与INTJ、ESFP与ISTJ等互补配对虽然初期容易产生误解，但长期看，他们能够互相补充缺陷。外向的一方带来活力，内向的一方提供深度思考。
-                    </p>
-                    <p><strong>优势:</strong> 成长潜力大，视角多样化</p>
-                    <p><strong>挑战:</strong> 初期可能沟通困难，需要耐心</p>
-                </div>
-            </section>
-
-            <section>
-                <h2>改善MBTI配对关系的5种方法</h2>
-
-                <h3>1. 理解，而不是改变</h3>
-                <p>你的伴侣不是"错的"，只是与你不同。接受这种差异，而不是试图改变对方。</p>
-
-                <h3>2. 适应沟通风格</h3>
-                <p>思维型需要逻辑论证，感受型需要情感确认。学会用对方的"语言"沟通。</p>
-
-                <h3>3. 明确期望</h3>
-                <p>不要假设对方了解你的需求。明确、坦诚的沟通是解决冲突的基础。</p>
-
-                <h3>4. 充分利用彼此的优势</h3>
-                <p>一方擅长规划，另一方适应变化。分配角色和责任时，考虑各自的优势。</p>
-
-                <h3>5. 定期进行关系检视</h3>
-                <p>定期进行"关系健康检查"。讨论满意度、不满之处和改进方向。</p>
-
-                <a href="/mbti-love/?lang=zh" class="test-link">💕 MBTI恋爱配对诊断</a>
-            </section>
-
-            <section>
-                <h2>常见问题</h2>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h4>Q. MBTI配对分析真的准确吗？</h4>
-                        <span class="faq-toggle">+</span>
-                    </div>
-                    <div class="faq-answer">
-                        A. MBTI配对没有可靠的科学依据，关系好不好取决于许多因素——沟通、相互尊重、承诺等。配对分析提供洞察，但不是宿命。
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h4>Q. 相性不好意味着要分手吗？</h4>
-                        <span class="faq-toggle">+</span>
-                    </div>
-                    <div class="faq-answer">
-                        A. 完全不是。事实上，相性"困难"的配对有时会产生最强的关系，因为他们必须学会理解和欣赏彼此的差异。
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h4>Q. MBTI类型会改变吗？</h4>
-                        <span class="faq-toggle">+</span>
-                    </div>
-                    <div class="faq-answer">
-                        A. 核心的性格倾向通常保持稳定，但随着人生经验和成长，一个人可能在如何表现这些倾向上有所变化。
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h4>Q. 中国文化如何影响MBTI配对？</h4>
-                        <span class="faq-toggle">+</span>
-                    </div>
-                    <div class="faq-answer">
-                        A. 中国文化强调和谐和家庭。MBTI原理在任何文化中都适用，但解释可能因文化背景而有所不同。沟通和相互尊重跨越所有文化。
-                    </div>
-                </div>
-            </section>
-
-<div class="cta-section">
-                <h2>发现你的完美配对</h2>
-                <p>相互理解是爱情的基础。现在就开始你的MBTI配对之旅。</p>
-                <a href="/mbti-love/?lang=zh" class="cta-button">🎯 开始MBTI恋爱诊断</a>
-            </div>
-        </div>
-    </div>
-
-
-                <section class="indexing-followup-section" aria-labelledby="indexing-followup-title">
-                    <h2 id="indexing-followup-title">继续探索 DopaBrain 测评工具</h2>
-                    <a class="cta-button" href="/animal-personality/?lang=zh" data-content-surface="cta" data-target-slug="animal-personality">动物性格测试</a>
-                    
-                </section>
-
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=zh">DopaBrain</a> &rsaquo; <a href="/portal/blog/zh/">指南</a> &rsaquo; MBTI配对</nav>
+        <article id="main-content">
+            <h1>MBTI配对查询：选两个类型，看恋爱合不合拍</h1>
+            <div class="meta">2026年12月25日更新 &bull; DopaBrain</div>
+            <p>选好自己和对方的 MBTI 类型，马上看到合拍的地方、容易有分歧的地方和可以互相问的问题。下面还有 16 型人格配对表，以及每个类型的恋爱小提示。</p>
+<h2 id="match">MBTI配对查询：选两个类型</h2>
+            <div class="mc ej"><div class="mp"><label class="f">我的类型<select id="ta"><option value="">选择</option><option>INFJ</option><option>INFP</option><option>ENFJ</option><option>ENFP</option><option>INTJ</option><option>INTP</option><option>ENTJ</option><option>ENTP</option><option>ISFJ</option><option>ISFP</option><option>ESFJ</option><option>ESFP</option><option>ISTJ</option><option>ISTP</option><option>ESTJ</option><option>ESTP</option></select></label><label class="f">对方的类型<select id="tb"><option value="">选择</option><option>INFJ</option><option>INFP</option><option>ENFJ</option><option>ENFP</option><option>INTJ</option><option>INTP</option><option>ENTJ</option><option>ENTP</option><option>ISFJ</option><option>ISFP</option><option>ESFJ</option><option>ESFP</option><option>ISTJ</option><option>ISTP</option><option>ESTJ</option><option>ESTP</option></select></label></div><div id="mo" role="status" hidden></div><div class="ej-btns"><button type="button" id="mshare" hidden>发给对方</button></div><p id="ms" role="status">请选择两个类型。</p></div>
+            <div class="rn" hidden data-toc-after data-result="#mo" data-name="MBTI配对" data-file="mbti-match" data-next="/portal/blog/zh/zodiac-compatibility-guide.html" data-next-title="再看看星座配对" data-next-desc="选好两个人的生日就能看到结果"></div>
+<script>
+(function(){
+  var X=[
+   {k:'EI',s:{E:'都喜欢和人在一起，约出门很容易。',I:'都需要安静的时间，不说话也自在。'},d:'一个还想玩，一个想回家休息。',q:'一周见几次你最舒服？'},
+   {k:'SN',s:{S:'都爱聊真实发生的事，一说就懂。',N:'都爱聊想象和"如果"，一聊就停不下来。'},d:'一个先说眼前的事实，一个先说以后的可能，容易各说各的。',q:'聊一年后的我们，你觉得有意思还是太远？'},
+   {k:'TF',s:{T:'都先找办法，问题解决得快，但容易忘了安慰。',F:'都先照顾感受，很体贴，但不舒服的话容易拖着不说。'},d:'一个想要安慰，一个直接给建议，容易觉得委屈。',q:'难过的时候，你想要安慰还是办法？'},
+   {k:'JP',s:{J:'都喜欢提前定好，旅行和约会准备起来省心。',P:'都喜欢说走就走，订票和截止日期要有一个人负责。'},d:'一个想提前定好，一个想当天再说。',q:'去旅行，哪一件事你一定要提前定好？'}];
+  var a=document.getElementById('ta'),b=document.getElementById('tb'),o=document.getElementById('mo'),st=document.getElementById('ms'),sh=document.getElementById('mshare'),used=false;
+  function li(h,L){return L.length?'<h4>'+h+'</h4><ul><li>'+L.join('</li><li>')+'</li></ul>':''}
+  function draw(user){
+    if(!a.value||!b.value)return;
+    var same=[],diff=[],ask=[],n=0;
+    X.forEach(function(x,i){var p=a.value[i],q=b.value[i];if(p===q){n++;same.push('<b>'+p+'</b> '+x.s[p])}else{diff.push('<b>'+p+' · '+q+'</b> '+x.d);ask.push(x.q)}});
+    if(!ask.length)ask=[X[2].q,X[0].q];
+    o.innerHTML='<h3>'+a.value+' × '+b.value+'</h3><p>'+(n===4?'四个字母都一样。':n===0?'四个字母都不一样。':'四个字母里有 '+n+' 个一样。')+'</p>'+li('合拍的地方',same)+li('容易有分歧的地方',diff)+li('可以互相问的问题',ask.slice(0,2));
+    o.hidden=false;sh.hidden=false;st.textContent='';
+    document.querySelectorAll('.mg .on').forEach(function(e){e.classList.remove('on')});
+    var A=a.selectedIndex,C=b.selectedIndex,r=document.querySelectorAll('.mg tbody tr')[A-1];if(r)r.children[C].classList.add('on');
+    if(user&&!used&&typeof gtag==='function'){used=true;gtag('event','mbti_match_view',{event_category:'content',content_locale:'zh',same_letters:n})}
+  }
+  [a,b].forEach(function(e){e.addEventListener('change',function(){draw(true)})});
+  var m=/^#([a-z]{4})-([a-z]{4})$/.exec(location.hash);
+  if(m){a.value=m[1].toUpperCase();b.value=m[2].toUpperCase();draw(false)}
+  sh.addEventListener('click',function(){
+    var u='https://dopabrain.com/portal/blog/zh/mbti-compatibility.html#'+a.value.toLowerCase()+'-'+b.value.toLowerCase(),t=a.value+' × '+b.value+' MBTI 配对，你看看说得准不准？';
+    if(typeof gtag==='function')gtag('event','mbti_match_share',{event_category:'content',content_locale:'zh'});
+    if(navigator.share)navigator.share({text:t,url:u}).catch(function(){});
+    else navigator.clipboard.writeText(t+' '+u).then(function(){st.textContent='已复制，粘贴到聊天窗口就可以发送。'}).catch(function(){st.textContent='复制失败，请再试一次。'});
+  });
+})();
+</script>
+<h2 id="chart">16型人格配对表：有几个字母一样</h2>
+            <p>数字是四个字母里相同的个数。颜色越深，相似的地方越多；颜色越浅，不同的地方越多。数字大不代表更适合。</p>
+            <div class="mgw" tabindex="0" role="region" aria-label="16型人格配对表，可以左右滑动"><table class="mg"><thead><tr><th scope="col"><span class="vh">我的类型</span></th><th scope="col">INFJ</th><th scope="col">INFP</th><th scope="col">ENFJ</th><th scope="col">ENFP</th><th scope="col">INTJ</th><th scope="col">INTP</th><th scope="col">ENTJ</th><th scope="col">ENTP</th><th scope="col">ISFJ</th><th scope="col">ISFP</th><th scope="col">ESFJ</th><th scope="col">ESFP</th><th scope="col">ISTJ</th><th scope="col">ISTP</th><th scope="col">ESTJ</th><th scope="col">ESTP</th></tr></thead><tbody><tr><th scope="row">INFJ</th><td class="s4">4</td><td class="s3">3</td><td class="s3">3</td><td class="s2">2</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s2">2</td><td class="s1">1</td><td class="s1">1</td><td class="s0">0</td></tr><tr><th scope="row">INFP</th><td class="s3">3</td><td class="s4">4</td><td class="s2">2</td><td class="s3">3</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s1">1</td><td class="s2">2</td><td class="s0">0</td><td class="s1">1</td></tr><tr><th scope="row">ENFJ</th><td class="s3">3</td><td class="s2">2</td><td class="s4">4</td><td class="s3">3</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s1">1</td><td class="s0">0</td><td class="s2">2</td><td class="s1">1</td></tr><tr><th scope="row">ENFP</th><td class="s2">2</td><td class="s3">3</td><td class="s3">3</td><td class="s4">4</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s0">0</td><td class="s1">1</td><td class="s1">1</td><td class="s2">2</td></tr><tr><th scope="row">INTJ</th><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s4">4</td><td class="s3">3</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s1">1</td><td class="s0">0</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td></tr><tr><th scope="row">INTP</th><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s3">3</td><td class="s4">4</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s0">0</td><td class="s1">1</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td></tr><tr><th scope="row">ENTJ</th><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s3">3</td><td class="s2">2</td><td class="s4">4</td><td class="s3">3</td><td class="s1">1</td><td class="s0">0</td><td class="s2">2</td><td class="s1">1</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td></tr><tr><th scope="row">ENTP</th><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s2">2</td><td class="s3">3</td><td class="s3">3</td><td class="s4">4</td><td class="s0">0</td><td class="s1">1</td><td class="s1">1</td><td class="s2">2</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td></tr><tr><th scope="row">ISFJ</th><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s2">2</td><td class="s1">1</td><td class="s1">1</td><td class="s0">0</td><td class="s4">4</td><td class="s3">3</td><td class="s3">3</td><td class="s2">2</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td></tr><tr><th scope="row">ISFP</th><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s1">1</td><td class="s2">2</td><td class="s0">0</td><td class="s1">1</td><td class="s3">3</td><td class="s4">4</td><td class="s2">2</td><td class="s3">3</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td></tr><tr><th scope="row">ESFJ</th><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s1">1</td><td class="s0">0</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s4">4</td><td class="s3">3</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td></tr><tr><th scope="row">ESFP</th><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s0">0</td><td class="s1">1</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s3">3</td><td class="s4">4</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td></tr><tr><th scope="row">ISTJ</th><td class="s2">2</td><td class="s1">1</td><td class="s1">1</td><td class="s0">0</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s4">4</td><td class="s3">3</td><td class="s3">3</td><td class="s2">2</td></tr><tr><th scope="row">ISTP</th><td class="s1">1</td><td class="s2">2</td><td class="s0">0</td><td class="s1">1</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s3">3</td><td class="s4">4</td><td class="s2">2</td><td class="s3">3</td></tr><tr><th scope="row">ESTJ</th><td class="s1">1</td><td class="s0">0</td><td class="s2">2</td><td class="s1">1</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s2">2</td><td class="s1">1</td><td class="s3">3</td><td class="s2">2</td><td class="s3">3</td><td class="s2">2</td><td class="s4">4</td><td class="s3">3</td></tr><tr><th scope="row">ESTP</th><td class="s0">0</td><td class="s1">1</td><td class="s1">1</td><td class="s2">2</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s1">1</td><td class="s2">2</td><td class="s2">2</td><td class="s3">3</td><td class="s2">2</td><td class="s3">3</td><td class="s3">3</td><td class="s4">4</td></tr></tbody></table></div>
+<h2 id="types">每个类型的恋爱小提示</h2>
+            <p>点开类型，看看什么时候最自在、什么时候容易委屈。这些是常见的说法，每个人都不一样。</p>
+            <details id="infj"><summary>INFJ 配对</summary><ul><li><strong>最自在：</strong>能聊心里话的时候</li><li><strong>容易委屈：</strong>一直等对方看懂自己，等到累的时候</li><li><strong>可以这样说：</strong>"最近有什么放在心里吗？慢慢说。"</li><li><strong>三个字母一样的类型：</strong>INFP、ENFJ、INTJ、ISFJ</li><li><strong>完全相反的类型：</strong>ESTP</li></ul></details><details id="infp"><summary>INFP 配对</summary><ul><li><strong>最自在：</strong>真实的自己被接受的时候</li><li><strong>容易委屈：</strong>认真说的话被随便带过的时候</li><li><strong>可以这样说：</strong>"这件事对你很重要，再多说一点吧。"</li><li><strong>三个字母一样的类型：</strong>INFJ、ENFP、INTP、ISFP</li><li><strong>完全相反的类型：</strong>ESTJ</li></ul></details><details id="enfj"><summary>ENFJ 配对</summary><ul><li><strong>最自在：</strong>付出被感谢的时候</li><li><strong>容易委屈：</strong>照顾别人被当成理所当然的时候</li><li><strong>可以这样说：</strong>"今天换我照顾你，想做什么？"</li><li><strong>三个字母一样的类型：</strong>INFJ、ENFP、ENTJ、ESFJ</li><li><strong>完全相反的类型：</strong>ISTP</li></ul></details><details id="enfp"><summary>ENFP 配对</summary><ul><li><strong>最自在：</strong>一起开始新事情的时候</li><li><strong>容易委屈：</strong>兴奋地分享却没有回应的时候</li><li><strong>可以这样说：</strong>"听起来很有意思，这周末试试？"</li><li><strong>三个字母一样的类型：</strong>INFP、ENFJ、ENTP、ESFP</li><li><strong>完全相反的类型：</strong>ISTJ</li></ul></details><details id="intj"><summary>INTJ 配对</summary><ul><li><strong>最自在：</strong>独处时间被尊重的时候</li><li><strong>容易委屈：</strong>计划没有理由就改变的时候</li><li><strong>可以这样说：</strong>"我想改一下计划，先说原因。"</li><li><strong>三个字母一样的类型：</strong>INFJ、INTP、ENTJ、ISTJ</li><li><strong>完全相反的类型：</strong>ESFP</li></ul></details><details id="intp"><summary>INTP 配对</summary><ul><li><strong>最自在：</strong>奇怪的想法也有人一起讨论的时候</li><li><strong>容易委屈：</strong>被催着马上回答的时候</li><li><strong>可以这样说：</strong>"不急，想好了明天告诉我。"</li><li><strong>三个字母一样的类型：</strong>INFP、INTJ、ENTP、ISTP</li><li><strong>完全相反的类型：</strong>ESFJ</li></ul></details><details id="entj"><summary>ENTJ 配对</summary><ul><li><strong>最自在：</strong>一起定目标的时候</li><li><strong>容易委屈：</strong>说好的事不了了之的时候</li><li><strong>可以这样说：</strong>"我们定一下，什么时候做完什么。"</li><li><strong>三个字母一样的类型：</strong>ENFJ、INTJ、ENTP、ESTJ</li><li><strong>完全相反的类型：</strong>ISFP</li></ul></details><details id="entp"><summary>ENTP 配对</summary><ul><li><strong>最自在：</strong>玩笑和辩论都接得上的时候</li><li><strong>容易委屈：</strong>每天都一样的时候</li><li><strong>可以这样说：</strong>"你的看法不一样，我想听听为什么。"</li><li><strong>三个字母一样的类型：</strong>ENFP、INTP、ENTJ、ESTP</li><li><strong>完全相反的类型：</strong>ISFJ</li></ul></details><details id="isfj"><summary>ISFJ 配对</summary><ul><li><strong>最自在：</strong>小小的体贴被看见的时候</li><li><strong>容易委屈：</strong>一直忍着却没人发现的时候</li><li><strong>可以这样说：</strong>"有没有什么是你在忍着的？"</li><li><strong>三个字母一样的类型：</strong>INFJ、ISFP、ESFJ、ISTJ</li><li><strong>完全相反的类型：</strong>ENTP</li></ul></details><details id="isfp"><summary>ISFP 配对</summary><ul><li><strong>最自在：</strong>安静地待在一起的时候</li><li><strong>容易委屈：</strong>被逼着解释感受的时候</li><li><strong>可以这样说：</strong>"不说也没关系，去散散步？"</li><li><strong>三个字母一样的类型：</strong>INFP、ISFJ、ESFP、ISTP</li><li><strong>完全相反的类型：</strong>ENTJ</li></ul></details><details id="esfj"><summary>ESFJ 配对</summary><ul><li><strong>最自在：</strong>联系和表达都稳定的时候</li><li><strong>容易委屈：</strong>回复很短，显得冷淡的时候</li><li><strong>可以这样说：</strong>"刚才在忙，晚上给你打电话。"</li><li><strong>三个字母一样的类型：</strong>ENFJ、ISFJ、ESFP、ESTJ</li><li><strong>完全相反的类型：</strong>INTP</li></ul></details><details id="esfp"><summary>ESFP 配对</summary><ul><li><strong>最自在：</strong>一起享受当下的时候</li><li><strong>容易委屈：</strong>气氛沉重又拖很久的时候</li><li><strong>可以这样说：</strong>"重要的事聊十分钟，然后去吃好吃的。"</li><li><strong>三个字母一样的类型：</strong>ENFP、ISFP、ESFJ、ESTP</li><li><strong>完全相反的类型：</strong>INTJ</li></ul></details><details id="istj"><summary>ISTJ 配对</summary><ul><li><strong>最自在：</strong>约定被认真遵守的时候</li><li><strong>容易委屈：</strong>行程突然改变的时候</li><li><strong>可以这样说：</strong>"我可能会迟到，7点20分到。"</li><li><strong>三个字母一样的类型：</strong>INTJ、ISFJ、ISTP、ESTJ</li><li><strong>完全相反的类型：</strong>ENFP</li></ul></details><details id="istp"><summary>ISTP 配对</summary><ul><li><strong>最自在：</strong>各做各的也很自在的时候</li><li><strong>容易委屈：</strong>整天被要求回消息的时候</li><li><strong>可以这样说：</strong>"忙完再联系我，我不急。"</li><li><strong>三个字母一样的类型：</strong>INTP、ISFP、ISTJ、ESTP</li><li><strong>完全相反的类型：</strong>ENFJ</li></ul></details><details id="estj"><summary>ESTJ 配对</summary><ul><li><strong>最自在：</strong>分工清楚的时候</li><li><strong>容易委屈：</strong>只说不做的时候</li><li><strong>可以这样说：</strong>"这件事我来，周六之前做好。"</li><li><strong>三个字母一样的类型：</strong>ENTJ、ESFJ、ISTJ、ESTP</li><li><strong>完全相反的类型：</strong>INFP</li></ul></details><details id="estp"><summary>ESTP 配对</summary><ul><li><strong>最自在：</strong>一起动起来玩的时候</li><li><strong>容易委屈：</strong>旧事一再被提起的时候</li><li><strong>可以这样说：</strong>"现在只解决一件事，好吗？"</li><li><strong>三个字母一样的类型：</strong>ENTP、ESFP、ISTP、ESTJ</li><li><strong>完全相反的类型：</strong>INFJ</li></ul></details>
+            <div class="cta-box"><h3>两个人一起玩</h3><p>轮流抽 12 张问题卡，比较彼此的答案。</p><a href="/mbti-love/deck.html?lang=zh&amp;source=zh_mbti_pair" class="cta-btn" data-target-slug="couple-deck">打开情侣问题卡</a></div>
+<h2 id="true">MBTI配对准吗？</h2>
+            <p>当作参考就好。各个网站的"最佳配对"并不一样，MBTI 官方的说明也说，没有哪种组合更容易成功。</p>
+            <p>性格相似的情侣会更幸福吗？2023 年一项研究调查了 1,294 对情侣，发现性格相似的程度和关系满意度没有稳定的关系。这项研究用的不是 MBTI，而是另一种性格量表。</p>
+            <p>所以这里不打分，也不排名。不一样的字母不是分手的理由，而是可以提前聊一聊的话题。</p>
+<h2 id="faq">常见问题</h2>
+            <h3>INFP和ENTJ差别很大，会不合适吗？</h3><p>不会因此就不合适，只是要商量的事情多一些。先说好多久见一次、怎么联系、钱怎么花，会轻松很多。</p>
+            <h3>两个人MBTI一样好不好？</h3><p>容易聊到一起，但也可能一起逃避同一件事。比如两个 P 都忘了订票，两个 F 都不说不舒服的话。</p>
+            <h3>朋友或同事也能用吗？</h3><p>可以，把问题换一下就行。例如把"旅行"换成"开会"或"截止日期"。</p>
+            <h3>不知道自己的MBTI怎么办？</h3><p>可以先在 <a href="/portal/mbti/?lang=zh">MBTI 专区</a>轻松了解。需要正式结果时，请找有资质的机构做测评。</p>
+<h2 id="sources">参考资料</h2>
+            <ul><li><a href="https://www.myersbriggs.org/type-in-my-life/personality-type-and-relationships/home.htm" target="_blank" rel="noopener">Myers &amp; Briggs Foundation：性格类型与关系（英文）</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37396145/" target="_blank" rel="noopener">Weidmann 等，2023：情侣的性格相似度与满意度（英文）</a></li></ul>
+            <p>DopaBrain 与 Myers-Briggs Company 和 Foundation 没有关系。</p>
 
 <section class="db-next" aria-label="接下来试试"><h2>接下来试试</h2><ul class="db-next-apps"><li><a href="/mbti-love/?lang=zh"><strong>MBTI 恋爱配对</strong><span>你的恋爱风格是？</span></a></li><li><a href="/mbti-love/deck.html?lang=zh"><strong>MBTI情侣对话卡</strong><span>两个人一起抽的12张对话卡</span></a></li><li><a href="/mbti-city/?lang=zh"><strong>MBTI城市测试</strong><span>哪个城市与你的MBTI匹配？</span></a></li></ul><h3>相关文章</h3><ul class="db-next-posts"><li><a href="/portal/blog/zh/mbti-career-guide.html">MBTI性格类型职业指南：找到最适合你的工作</a></li><li><a href="/portal/blog/zh/mbti-city-chengshi-xingge.html">MBTI城市测试：你的8个旅行选择会走向哪座城市？</a></li><li><a href="/portal/blog/zh/zodiac-compatibility-guide.html">星座配对查询：输入两人生日，看十二星座配对表</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="attachment" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
 <a href="https://www.amazon.com/dp/1585429139?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="1585429139"><span class="curated-icon" aria-hidden="true">💞</span><div class="curated-info"><strong>Attached</strong><span>Amir Levine, M.D. & Rachel Heller • Evidence-based adult attachment science for healthier bonds.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 <a href="https://www.amazon.com/dp/0593192095?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0593192095"><span class="curated-icon" aria-hidden="true">🧭</span><div class="curated-info"><strong>Set Boundaries, Find Peace</strong><span>Nedra Glover Tawwab • Practical scripts for healthy relational limits.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 </div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
-<footer class="article-footer">
-        <p>本文基于MBTI心理学理论和2026年爱情趋势研究编写。</p>
-        <p>版权 © 2026 DopaBrain.</p>
+        </article>
+    </div>
+
+    <footer class="article-footer">
+        <p>Copyright &copy; 2026 <a href="/?lang=zh">DopaBrain</a>. 版权所有。</p>
+        <p><a href="/portal/blog/zh/">返回指南</a> &middot; <a href="/portal/privacy-policy.html">隐私政策</a></p>
     </footer>
-
-    <script>
-        window.addEventListener('scroll', function() {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.querySelector('.progress-bar').style.width = scrolled + '%';
-        });
-
-        document.querySelectorAll('.faq-question').forEach(question => {
-            question.addEventListener('click', function() {
-                const item = this.parentElement;
-                item.classList.toggle('active');
-            });
-        });
-
-        document.querySelectorAll('.test-link, .cta-button').forEach(element => {
-            element.addEventListener('click', function() {
-                if (window.gtag) {
-                    gtag('event', 'click', {
-                        'event_category': 'engagement',
-                        'event_label': this.textContent,
-                        'value': 1
-                    });
-                }
-            });
-        });
-    </script>
 
     <script>
         (function indexingContentTelemetry() {
@@ -786,6 +374,7 @@
     <script src="/portal/js/cross-promo.js" defer></script>
 
 <div class="revenue-sticky-cta-wrap" data-bm-sticky="1"><a class="revenue-sticky-cta" href="/attachment-style/?lang=zh&amp;start=1&amp;surface=blog_sticky_cta" data-content-surface="cta" data-target-slug="attachment-style" aria-label="探索你的亲密关系依恋类型"><div class="revenue-sticky-copy"><strong>探索你的亲密关系依恋类型</strong><span>本地隐私自测 • 即时关系建议</span></div><span class="sticky-cta-action">开始探索 →</span></a><button type="button" class="revenue-sticky-dismiss" aria-label="Close">&times;</button></div>
+    <script src="/portal/js/result-next.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>

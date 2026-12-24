@@ -633,7 +633,9 @@
 
         nav.appendChild(toggle);
         nav.appendChild(list);
-        var introEnd = findIntroEnd(scope);
+        // A page can keep its own tool on the first screen by marking the element the contents list should follow.
+        var tocAfter = scope.querySelector('[data-toc-after]');
+        var introEnd = tocAfter || findIntroEnd(scope);
         if (introEnd) introEnd.parentNode.insertBefore(nav, introEnd.nextSibling);
         else headings[0].parentNode.insertBefore(nav, headings[0]);
     }
