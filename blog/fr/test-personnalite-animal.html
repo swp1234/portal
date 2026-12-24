@@ -4,29 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="description" content="Test de personnalité animal gratuit : Quel animal êtes-vous ? 12 animaux possibles, résultats en 2 minutes. Découvrez votre animal totem et ce qu'il révèle sur vous.">
-    <meta name="keywords" content="test animal totem, quel animal suis-je, test personnalité animal, animal totem, quiz animal, test psychologique animal, personnalité animale, test gratuit">
+    <title>Quel animal êtes-vous ? Quiz en 9 questions</title>
+    <meta name="description" content="Répondez à 9 questions : loup, renard, hibou, dauphin, lion ou chat ? Lisez ensuite ce que symbolisent 12 animaux et comparez votre résultat avec un ami.">
     <meta name="author" content="DopaBrain">
     <meta name="theme-color" content="#f59e0b">
-
-    <title>Quel Animal Êtes-vous ? Test de Personnalité Animal Gratuit (2026)</title>
-
+    <link rel="canonical" href="https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html">
+<link rel="alternate" hreflang="fr" href="https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Quel Animal Êtes-vous ? Test de Personnalité Animal Gratuit">
-    <meta property="og:description" content="Découvrez votre animal totem parmi 12 types. Test gratuit en 2 minutes avec analyse de personnalité détaillée. Sans inscription.">
-
+    <meta property="og:title" content="Quel animal êtes-vous ? Le quiz en 9 questions">
+    <meta property="og:description" content="Répondez à 9 questions : loup, renard, hibou, dauphin, lion ou chat ? Lisez ensuite ce que symbolisent 12 animaux et comparez votre résultat avec un ami.">
     <meta property="og:url" content="https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html">
     <meta property="og:site_name" content="DopaBrain">
-
-
-    <meta name="twitter:title" content="Quel Animal Êtes-vous ? Test Gratuit 2026">
-    <meta name="twitter:description" content="12 animaux, 2 minutes, résultats instantanés. Découvrez votre animal totem!">
-
-
-    <link rel="canonical" href="https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html">
-    <link rel="alternate" hreflang="fr" href="https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html">
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+    <meta property="og:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Quel animal êtes-vous ? Le quiz en 9 questions">
+    <meta name="twitter:description" content="Répondez à 9 questions : loup, renard, hibou, dauphin, lion ou chat ? Lisez ensuite ce que symbolisent 12 animaux et comparez votre résultat avec un ami.">
+    <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
+    <link rel="apple-touch-icon" href="/portal/icon-512.png">
+    <link rel="alternate" type="application/rss+xml" title="DopaBrain FR" href="https://dopabrain.com/portal/blog/fr/feed.xml">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
@@ -34,484 +33,108 @@
         gtag('config', 'G-J8GSWM40TV');
     </script>
     <script src="/portal/js/ad-loader.js"></script>
-
     <style>
-        :root {
-            --primary: #f59e0b;
-            --primary-light: #fbbf24;
-            --secondary: #d97706;
-            --accent: #fde68a;
-            --bg-dark: #0f0f23;
-            --text-primary: #f8f9fa;
-            --text-secondary: #b8bcc4;
-            --border-color: rgba(245, 158, 11, 0.12);
-            --card-bg: rgba(245, 158, 11, 0.06);
-            --success: #10b981;
-            --spacing: 1rem;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif; background: #0f0f23; color: var(--text-primary); line-height: 1.7; min-height: 100vh; overflow-x: hidden; }
-        body::before { content: ''; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-image: radial-gradient(circle at 10% 30%, rgba(245, 158, 11, 0.08) 0%, transparent 50%), radial-gradient(circle at 90% 70%, rgba(217, 119, 6, 0.06) 0%, transparent 50%); pointer-events: none; z-index: 0; }
-        .progress-bar { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent)); width: 0%; z-index: 1000; transition: width 0.1s ease; }
-        .header-nav { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem var(--spacing); background: rgba(15, 15, 35, 0.9); border-bottom: 1px solid var(--border-color); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 100; }
-        .header-nav a { color: var(--primary); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
-        .header-nav span { font-size: 0.85rem; letter-spacing: 0.5px; text-transform: uppercase; }
-        .hero-section { position: relative; padding: 6rem var(--spacing) 4rem; text-align: center; background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(217, 119, 6, 0.08)); border-bottom: 1px solid var(--border-color); overflow: hidden; }
-        .hero-badge { position: absolute; top: 2rem; right: 2rem; background: linear-gradient(135deg, #f59e0b, #fbbf24); color: #1a1a2e; padding: 0.6rem 1.2rem; border-radius: 50px; font-size: 0.85rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
-        .article-header { position: relative; z-index: 10; }
-        .article-header h1 { font-size: 3.2rem; font-weight: 800; margin-bottom: 1.5rem; line-height: 1.1; }
-        .article-header h1 span { background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-        .article-meta { display: flex; justify-content: center; gap: 2rem; color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
-        .article-meta span { display: flex; align-items: center; gap: 0.4rem; }
-        .article-desc { font-size: 1.15rem; color: var(--text-secondary); max-width: 750px; margin: 0 auto; line-height: 1.8; }
-        .container { max-width: 900px; margin: 0 auto; padding: 0 var(--spacing); position: relative; z-index: 1; }
-        .article-content { margin: 3rem auto; }
-        .article-content section { margin-bottom: 3rem; }
-        .article-content h2 { font-size: 1.8rem; font-weight: 800; margin: 0 0 1.2rem 0; position: relative; padding-bottom: 0.8rem; }
-        .article-content h2::before { content: ''; position: absolute; bottom: 0; left: 0; width: 40px; height: 4px; background: linear-gradient(90deg, var(--primary), var(--secondary)); border-radius: 2px; }
-        .article-content h3 { font-size: 1.25rem; color: var(--text-primary); margin: 1.5rem 0 0.8rem; font-weight: 700; }
-        .article-content p { margin-bottom: 1.2rem; color: var(--text-secondary); line-height: 1.85; }
-        .article-content ul, .article-content ol { margin-left: 2rem; margin-bottom: 1.5rem; }
-        .article-content li { margin-bottom: 0.8rem; color: var(--text-secondary); line-height: 1.7; }
-        .article-content strong { color: var(--primary-light); font-weight: 700; }
-        .highlight-box { background: var(--card-bg); border-left: 4px solid var(--primary); padding: 1.5rem; margin: 2rem 0; border-radius: 12px; border: 1px solid var(--border-color); }
-        .highlight-box p { color: var(--text-primary); margin-bottom: 0; }
-        .animal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
-        .animal-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 1.8rem; backdrop-filter: blur(10px); transition: all 0.3s ease; }
-        .animal-card:hover { border-color: rgba(245, 158, 11, 0.3); transform: translateY(-4px); box-shadow: 0 12px 24px rgba(245, 158, 11, 0.12); }
-        .animal-card .emoji { font-size: 2.5rem; margin-bottom: 0.8rem; display: block; }
-        .animal-card h3 { margin-top: 0; font-size: 1.15rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--primary-light); }
-        .animal-card p { color: var(--text-secondary); margin-bottom: 0; font-size: 0.95rem; }
-        .game-link { display: inline-flex; align-items: center; gap: 0.6rem; background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: #1a1a2e; padding: 0.9rem 1.8rem; border-radius: 10px; text-decoration: none; font-weight: 700; margin-top: 1rem; transition: all 0.3s ease; box-shadow: 0 6px 16px rgba(245, 158, 11, 0.2); }
-        .game-link:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(245, 158, 11, 0.35); }
-        .cta-section { background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(217, 119, 6, 0.08)); border: 1px solid var(--border-color); border-radius: 16px; padding: 3rem 2rem; text-align: center; margin: 3rem 0; }
-        .cta-button { display: inline-flex; align-items: center; gap: 0.8rem; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #1a1a2e; padding: 1rem 2.5rem; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 1.05rem; margin-top: 1rem; transition: all 0.3s ease; box-shadow: 0 12px 24px rgba(245, 158, 11, 0.3); }
-        .cta-button:hover { transform: translateY(-3px); box-shadow: 0 18px 36px rgba(245, 158, 11, 0.4); }
-        .faq-item { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; }
-        .faq-item h3 { color: var(--primary-light); font-size: 1.1rem; margin-bottom: 0.8rem; }
-        .faq-item p { color: var(--text-secondary); margin-bottom: 0; }
-        .related-posts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
-        .related-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 14px; padding: 1.5rem; text-decoration: none; transition: all 0.3s ease; }
-        .related-card:hover { border-color: rgba(245, 158, 11, 0.3); transform: translateY(-4px); }
-        .related-card h3 { color: var(--primary); font-size: 1.1rem; margin-bottom: 0.5rem; }
-        .related-card p { color: var(--text-secondary); margin-bottom: 0; font-size: 0.9rem; }
-        .article-footer { text-align: center; padding: 3rem 0; border-top: 1px solid var(--border-color); margin-top: 3rem; color: var(--text-secondary); }
-        .article-footer p { margin-bottom: 0.5rem; font-size: 0.9rem; }
-        @media (max-width: 768px) {
-            .hero-badge { position: static; display: inline-block; margin-bottom: 1rem; }
-            .hero-section { padding: 3rem var(--spacing) 2rem; }
-            .article-header h1 { font-size: 1.8rem; }
-            .cta-section { padding: 2rem 1.5rem; }
-            .article-content h2 { font-size: 1.5rem; }
-            .animal-grid { grid-template-columns: 1fr 1fr; }
-        }
-        @media (max-width: 480px) {
-            .article-header h1 { font-size: 1.5rem; }
-            .article-meta { flex-direction: column; gap: 0.5rem; }
-            .animal-grid { grid-template-columns: 1fr; }
-        }
-
-
-        /* Indexing batch support */
-        .indexing-quick-rail {
-            margin: 0 0 3rem;
-        }
-
-        .indexing-quick-rail .quick-grid {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 1rem;
-            margin-top: 1rem;
-        }
-
-        .indexing-quick-rail .quick-card {
-            display: block;
-            min-height: 96px;
-            padding: 1rem;
-            background: var(--card-bg, rgba(255, 255, 255, 0.06));
-            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
-            border-radius: 8px;
-            text-decoration: none;
-            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-        }
-
-        .indexing-quick-rail .quick-card:hover {
-            transform: translateY(-2px);
-            border-color: var(--primary, #8ab4ff);
-            background: rgba(255, 255, 255, 0.08);
-            text-decoration: none;
-        }
-
-        .indexing-quick-rail .quick-card strong {
-            display: block;
-            color: var(--text-primary, #fff);
-            margin-bottom: 0.35rem;
-        }
-
-        .indexing-quick-rail .quick-card span {
-            display: block;
-            color: var(--text-secondary, #cbd5e1);
-            font-size: 0.92rem;
-            line-height: 1.45;
-        }
-
-        .indexing-auto-ad {
-            min-height: 120px;
-            margin: 2.5rem 0;
-            padding: 1rem;
-            border: 1px dashed var(--border-color, rgba(255, 255, 255, 0.18));
-            border-radius: 8px;
-        }
-
-        /* Indexing table overflow support */
-        .indexing-quick-rail,
-        .indexing-auto-ad,
-        .indexing-followup-section {
-            max-width: 100%;
-            overflow-wrap: anywhere;
-        }
-
-        table {
-            max-width: 100%;
-        }
-
-        .compare-table {
-            display: block;
-            max-width: 100%;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        /* Indexing body overflow guard */
-        html,
-        body {
-            max-width: 100%;
-            overflow-x: hidden;
-        }
-
-        main,
-        article,
-        section,
-        .container,
-        .content,
-        .article-content,
-        .blog-content {
-            max-width: 100%;
-        }
-
-        p,
-        li,
-        a,
-        h1,
-        h2,
-        h3,
-        h4,
-        td,
-        th {
-            overflow-wrap: anywhere;
-        }
-
-        .compare-table,
-        .comparison-table {
-            display: block;
-            max-width: 100%;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        /* Indexing spectrum overflow guard */
-        .spectrum-labels {
-            max-width: 100%;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .spectrum-label {
-            min-width: 0;
-            overflow-wrap: anywhere;
-        }
-
-        .indexing-followup-section {
-            margin: 2.5rem 0;
-            padding: 1.5rem;
-            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
-            border-radius: 8px;
-            background: var(--card-bg, rgba(255, 255, 255, 0.06));
-        }
-
-        .indexing-followup-section .related-links {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 0.75rem;
-            margin: 1rem 0 0;
-            padding: 0;
-            list-style: none;
-        }
-
-        .indexing-followup-section .related-links a {
-            display: block;
-            min-height: 44px;
-            padding: 0.8rem 0.9rem;
-            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.14));
-            border-radius: 8px;
-            text-decoration: none;
-        }
-
-        @media (max-width: 760px) {
-            .indexing-quick-rail .quick-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .indexing-followup-section .related-links {
-                grid-template-columns: 1fr;
-            }
-        }
-
+*{margin:0;padding:0;box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}.container{max-width:760px;margin:0 auto;padding:32px 20px 60px}.breadcrumb{font-size:13px;margin-bottom:24px}h1{font-size:34px;font-weight:700;line-height:1.3;margin-bottom:16px}.meta{font-size:14px;margin-bottom:24px}h2{font-size:26px;font-weight:700;margin:48px 0 16px;line-height:1.35}h3{font-size:20px;font-weight:600;margin:28px 0 12px}p{margin-bottom:16px;font-size:16px}ul,ol{margin:0 0 20px 24px}li{margin-bottom:8px}p,li,a,h1,h2,h3,td,th{overflow-wrap:anywhere}.cta-box{border-radius:16px;padding:28px 24px;margin:32px 0;text-align:center}.cta-box h3{margin-top:0}.cta-btn{display:inline-block;padding:14px 32px;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px}footer{text-align:center;padding:32px 0;margin-top:40px}#main-content h1{text-wrap:balance}[role=status]:empty{display:none}@media(max-width:480px){h1{font-size:28px}.container{padding:20px 16px 40px}}
+.aq-table{overflow-x:auto;margin-bottom:16px}.aq-table table{width:100%;border-collapse:collapse}.aq-table :is(th,td){padding:10px 8px;border-bottom:1px solid rgba(128,128,128,.35);text-align:left;vertical-align:top}.aq-table th,.aq-table td:first-child{overflow-wrap:normal}.aq-table td:first-child{min-width:7em}@media(max-width:600px){.st thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.st :is(table,tbody,tr,td){display:block}.st tr{padding:12px 0;border-bottom:1px solid rgba(128,128,128,.35)}.st td{padding:2px 0!important;border:0!important}.st td:first-child{font-weight:700}.st td[data-l]::before{content:attr(data-l) ": ";font-size:.85em;color:#5c586a}}#aq fieldset{border:0;margin:0 0 8px;padding:0;min-width:0}#aq legend,.aq-top{font-weight:700}#aq legend{padding:0;margin:8px 0 12px;font-size:1.15em;line-height:1.45}#aq legend:focus,#aq-result h3:focus{outline:none}#aq label{display:flex;align-items:center;gap:12px;min-height:52px;margin:0 0 10px;padding:10px 14px;border:1px solid #8d7bb8;border-radius:14px;cursor:pointer}#aq label:hover,#aq label:has(:checked){background:rgba(91,63,168,.1);border-color:#5b3fa8}#aq input{flex:none;width:20px;height:20px;accent-color:#5b3fa8}
+.aq-card{margin:16px 0 28px;padding:18px;border:1px solid rgba(128,128,128,.35);border-radius:18px}.aq-top{display:flex;align-items:center;gap:12px}.aq-top progress{flex:1;height:8px;accent-color:#5b3fa8}.aq-btns,#aq-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}#aq-nav[hidden],#aq [hidden]{display:none}.aq-card button{min-height:44px;padding:8px 18px;border:1px solid #5b3fa8;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:16px;cursor:pointer}.aq-card button.aq-main,.aq-btns button:first-child{background:#5b3fa8;color:#fff}
+.aq-you{margin:0!important}#aq-result h3{margin:4px 0 12px;font-size:1.7em}.aq-bars{list-style:none!important;margin:16px 0!important;padding:0!important}.aq-bars li{display:grid;grid-template-columns:5.5em 1fr 3em;align-items:center;gap:10px;margin:0 0 8px}.aq-bars b{height:12px;border-radius:6px;background:rgba(128,128,128,.2);overflow:hidden}.aq-bars i{display:block;height:100%;background:#5b3fa8}.aq-bars li span:last-child{text-align:right;font-variant-numeric:tabular-nums}
     </style>
-
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Quel Animal Êtes-vous ? Test de Personnalité Animal","description":"Test de personnalité animal gratuit : Quel animal êtes-vous ? 12 animaux possibles, résultats en 2 minutes. Découvrez votre animal totem et ce qu'il révèle sur vous.","image":"https://dopabrain.com/portal/img/og/animal-personality.png","datePublished":"2026-02-14","dateModified":"2026-06-19","inLanguage":"fr","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Blog FR","item":"https://dopabrain.com/portal/blog/fr/"},{"@type":"ListItem","position":3,"name":"Quel Animal Êtes-vous ? Test de Personnalité Animal","item":"https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html"}]}]}</script>
-    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Quel animal êtes-vous ? Le quiz en 9 questions","description":"Répondez à 9 questions : loup, renard, hibou, dauphin, lion ou chat ? Lisez ensuite ce que symbolisent 12 animaux et comparez votre résultat avec un ami.","image":"https://dopabrain.com/portal/img/og/animal-personality.png","datePublished":"2026-02-14","dateModified":"2026-12-25","inLanguage":"fr","author":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com","logo":{"@type":"ImageObject","url":"https://dopabrain.com/portal/icon-512.png"}},"mainEntityOfPage":"https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://dopabrain.com/portal/blog/fr/"},{"@type":"ListItem","position":3,"name":"Quel animal êtes-vous ? Le quiz en 9 questions","item":"https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html"}]}]}</script>
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
-  <link rel="apple-touch-icon" href="/portal/icon-512.png">
-  <link rel="alternate" type="application/rss+xml" title="DopaBrain FR" href="https://dopabrain.com/portal/blog/fr/feed.xml">
-  <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html">
-  <meta property="og:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/animal-personality.png">
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
 </head>
 <body>
-<a class="skip-link" href="#content">Aller au contenu</a>
+    <a href="#main-content" class="skip-link">Aller au contenu</a>
     <header class="bm-d-header" role="banner"><div class="bm-d-header-inner"><a class="bm-d-brand" href="/?lang=fr" aria-label="Accueil DopaBrain"><img src="/portal/img/d/logo.svg" alt="" width="30" height="30" decoding="async"><span>DopaBrain</span></a><nav class="bm-d-nav" aria-label="DopaBrain navigation"><a class="bm-d-nav-link" href="/portal/blog/fr/">Guides</a><a class="bm-d-nav-cta" href="/portal/fr/">Tous les outils ↗</a></nav></div></header>
-                <section class="indexing-quick-rail" aria-labelledby="indexing-quick-rail-title">
-                    <h2 id="indexing-quick-rail-title">Tests et outils recommandés</h2>
-                    <div class="quick-grid">
-                        <a class="quick-card" href="/animal-personality/?lang=fr" data-content-surface="quick_rail" data-target-slug="animal-personality"><strong>Test de Personnalité Animale</strong><span>Trouvez votre animal intérieur</span></a>
-                        <a class="quick-card" href="/future-self/?lang=fr" data-content-surface="quick_rail" data-target-slug="future-self"><strong>10 Ans Plus Tard</strong><span>Découvrez votre futur moi</span></a>
-                        <a class="quick-card" href="/hsp-test/?lang=fr" data-content-surface="quick_rail" data-target-slug="hsp-test"><strong>Test de Sensibilité HSP</strong><span>Êtes-vous hypersensible ?</span></a>
-                        <a class="quick-card" href="/attachment-style/?lang=fr" data-content-surface="quick_rail" data-target-slug="attachment-style"><strong>Style d'Attachement</strong><span>Test de style d'attachement</span></a>
-                    </div>
-                </section>
-
-    <div class="progress-bar" id="progressBar"></div>
-
-    <nav class="header-nav">
-        <a href="/portal/?lang=fr">← DopaBrain</a>
-        <span>Blog FR</span>
-    </nav>
-
-    <div class="hero-section">
-        <div class="hero-badge">QUIZ 2026</div>
-        <div class="article-header">
-            <h1 id="content">Quel Animal Êtes-vous ? <span>Test de Personnalité Animal</span></h1>
-            <div class="article-meta">
-                <span>📅 14 février 2026</span>
-                <span>⏱ 5 min de lecture</span>
-                <span>🐾 Personnalité</span>
-            </div>
-            <p class="article-desc">Chaque personnalité a un animal totem. Découvrez le vôtre parmi 12 types en répondant à quelques questions simples. Résultats instantanés avec analyse détaillée.</p>
-        </div>
-    </div>
-
-    <div class="container">
-        <div class="article-content">
-
-<div class="cta-section">
-                
-<h2>🐾 Faites le Test Maintenant</h2>
-                <p>2 minutes pour découvrir votre animal totem. 12 résultats possibles, analyse de personnalité détaillée.</p>
-                <a href="/animal-personality/?lang=fr" class="cta-button">Découvrir Mon Animal Totem →</a>
-            </div>
-
-            <section id="concept">
-                <h2>🌿 Pourquoi un Test de Personnalité Animal ?</h2>
-                <p>Depuis des millénaires, les humains se sont identifiés aux animaux pour mieux comprendre leur propre nature. Des traditions amérindiennes aux horoscopes chinois, les <strong>animaux totems</strong> sont un miroir puissant de notre personnalité.</p>
-                <p>Notre test utilise les principes de la psychologie moderne (modèle Big Five) traduits en métaphores animales intuitives. Le résultat est plus mémorable et plus facile à partager qu'un profil psychologique classique.</p>
-                <div class="highlight-box">
-                    <p><strong>🎯 Pourquoi ça marche :</strong> Les métaphores animales activent notre imagination et notre mémoire émotionnelle, rendant les insights sur notre personnalité plus concrets et plus durables.</p>
-                </div>
-            </section>
-
-            <section id="animaux">
-                <h2>🐾 Les 12 Animaux de Personnalité</h2>
-                <p>Voici les 12 types d'animaux que vous pourriez obtenir :</p>
-
-                <div class="animal-grid">
-                    <div class="animal-card">
-                        <span class="emoji">🦁</span>
-                        <h3>Lion — Le Leader</h3>
-                        <p>Charismatique et courageux. Vous inspirez naturellement les autres et n'hésitez pas à prendre des décisions.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🐬</span>
-                        <h3>Dauphin — Le Social</h3>
-                        <p>Joueur et empathique. Vous créez des liens facilement et votre joie de vivre est contagieuse.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🦉</span>
-                        <h3>Hibou — Le Sage</h3>
-                        <p>Observateur et réfléchi. Vous analysez avant d'agir et votre sagesse est précieuse pour votre entourage.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🐱</span>
-                        <h3>Chat — L'Indépendant</h3>
-                        <p>Autonome et mystérieux. Vous appréciez votre liberté et suivez votre propre chemin.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🐕</span>
-                        <h3>Chien — Le Loyal</h3>
-                        <p>Fidèle et protecteur. Vos relations comptent plus que tout et vous êtes toujours là pour les autres.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🦊</span>
-                        <h3>Renard — Le Rusé</h3>
-                        <p>Intelligent et adaptable. Vous trouvez des solutions créatives et naviguer les situations complexes avec aisance.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🦅</span>
-                        <h3>Aigle — Le Visionnaire</h3>
-                        <p>Ambitieux et perspicace. Vous voyez la vue d'ensemble et visez toujours plus haut.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🐻</span>
-                        <h3>Ours — Le Protecteur</h3>
-                        <p>Fort et doux à la fois. Vous protégez ceux que vous aimez avec une force tranquille.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🦋</span>
-                        <h3>Papillon — Le Créatif</h3>
-                        <p>Artistique et en transformation. Vous évoluez constamment et votre créativité illumine votre entourage.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🐺</span>
-                        <h3>Loup — L'Instinctif</h3>
-                        <p>Intuitif et fidèle au clan. Vous faites confiance à votre instinct et valorisez les liens profonds.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🐢</span>
-                        <h3>Tortue — Le Patient</h3>
-                        <p>Persévérant et sage. Vous avancez à votre rythme avec une détermination inébranlable.</p>
-                    </div>
-                    <div class="animal-card">
-                        <span class="emoji">🦜</span>
-                        <h3>Perroquet — Le Communicateur</h3>
-                        <p>Expressif et sociable. Vous avez le don de la parole et savez captiver votre audience.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="interpretation">
-                <h2>🔮 Comment Interpréter Votre Résultat</h2>
-                <p>Votre animal totem révèle plusieurs aspects de votre personnalité :</p>
-                <ul>
-                    <li><strong>Forces naturelles</strong> — Les qualités que vous exprimez sans effort</li>
-                    <li><strong>Style de communication</strong> — Comment vous interagissez avec les autres</li>
-                    <li><strong>Environnement idéal</strong> — Les conditions dans lesquelles vous vous épanouissez</li>
-                    <li><strong>Défis potentiels</strong> — Les domaines de croissance personnelle</li>
-                    <li><strong>Compatibilité</strong> — Les animaux avec lesquels vous vous entendez le mieux</li>
-                </ul>
-                <p>N'hésitez pas à partager votre résultat avec vos proches — c'est souvent un excellent sujet de conversation et de découverte mutuelle!</p>
-            </section>
-
-            <section id="psychologie">
-                <h2>🧠 La Psychologie Derrière les Animaux Totems</h2>
-                <p>Notre test s'appuie sur des fondements psychologiques solides :</p>
-                <ul>
-                    <li><strong>Modèle Big Five</strong> — Les 5 grands traits de personnalité (ouverture, conscience, extraversion, agréabilité, névrosisme) sont traduits en caractéristiques animales</li>
-                    <li><strong>Théorie des archétypes (Jung)</strong> — Les animaux représentent des archétypes universels de l'inconscient collectif</li>
-                    <li><strong>Psychologie positive</strong> — Focus sur les forces plutôt que les faiblesses</li>
-                </ul>
-                <p>Envie de creuser plus loin ? Essayez aussi notre <a href="/brain-type/?lang=fr" style="color: var(--primary);">test de type de cerveau</a> ou le <a href="/color-personality/?lang=fr" style="color: var(--primary);">test de personnalité par couleur</a> pour un portrait plus complet.</p>
-            </section>
-
-            <div class="cta-section">
-                <h2>🐾 Prêt à Découvrir Votre Animal Totem ?</h2>
-                <p>Test gratuit, sans inscription. 2 minutes. 12 résultats possibles avec analyse détaillée.</p>
-                <a href="/animal-personality/?lang=fr" class="cta-button">Commencer le Test Animal →</a>
-            </div>
-
-            <section class="faq-section" id="faq">
-                <h2>❓ Questions Fréquentes</h2>
-                <div class="faq-item">
-                    <h3>Comment fonctionne le test de personnalité animal ?</h3>
-                    <p>Le test analyse vos réponses à des questions sur vos comportements et préférences. Un algorithme détermine quel animal parmi 12 types correspond le mieux à votre personnalité.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Quels sont les 12 animaux possibles ?</h3>
-                    <p>Lion (leader), Dauphin (social), Hibou (sage), Chat (indépendant), Chien (loyal), Renard (rusé), Aigle (visionnaire), Ours (protecteur), Papillon (créatif), Loup (instinctif), Tortue (patient) et Perroquet (communicateur).</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Mon résultat peut-il changer ?</h3>
-                    <p>Oui ! Votre animal totem peut évoluer selon vos expériences de vie. Refaites le test tous les 6 mois pour observer votre évolution personnelle.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Ce test est-il scientifique ?</h3>
-                    <p>Il s'inspire du modèle Big Five en psychologie. Les métaphores animales rendent les résultats plus intuitifs. C'est un outil ludique d'auto-connaissance.</p>
-                </div>
-            </section>
-
-</div>
-    </div>
+    <div class="container" role="main">
+        <nav class="breadcrumb"><a href="/?lang=fr">DopaBrain</a> &rsaquo; <a href="/portal/blog/fr/">Guides</a> &rsaquo; Quel animal êtes-vous</nav>
+        <article id="main-content">
+            <h1>Quel animal êtes-vous ? Le quiz en 9 questions</h1>
+            <div class="meta">Mis à jour le 25 décembre 2026 &bull; DopaBrain</div>
+<p>Neuf questions, environ une minute. Vous verrez <strong>quel animal vous ressemble le plus et quelle part vous avez des cinq autres</strong>. C’est gratuit, sans inscription, et vos réponses restent dans votre navigateur.</p>
+<h2 id="quiz">Quiz : quel animal êtes-vous ?</h2>
+<div class="aq-card"><form id="aq"><div class="aq-top"><progress id="aq-bar" max="9" value="0" aria-label="Progression du test"></progress><span id="aq-pos">1 / 9</span></div><fieldset><legend tabindex="-1">1. Vos amis préparent un voyage. Vous</legend><label><input type="radio" name="q0" value="wolf"><span>veillez à n’oublier personne</span></label><label><input type="radio" name="q0" value="fox"><span>trouvez le petit endroit absent des guides</span></label><label><input type="radio" name="q0" value="owl"><span>lisez les avis et la carte</span></label><label><input type="radio" name="q0" value="lion"><span>réservez, pour que ça se fasse</span></label></fieldset><fieldset><legend tabindex="-1">2. La fête devient bruyante. Vous</legend><label><input type="radio" name="q1" value="dolphin"><span>parlez à quelqu’un de nouveau</span></label><label><input type="radio" name="q1" value="cat"><span>partez quand vous en avez assez, sans discours</span></label><label><input type="radio" name="q1" value="fox"><span>lancez un jeu idiot</span></label><label><input type="radio" name="q1" value="wolf"><span>restez près de votre meilleur ami</span></label></fieldset><fieldset><legend tabindex="-1">3. Quelque chose casse à la maison. Vous</legend><label><input type="radio" name="q2" value="owl"><span>cherchez comment ça marche</span></label><label><input type="radio" name="q2" value="lion"><span>réparez tout de suite, joli ou pas</span></label><label><input type="radio" name="q2" value="cat"><span>attendez que ça vous gêne</span></label><label><input type="radio" name="q2" value="dolphin"><span>appelez quelqu’un pour le faire à deux</span></label></fieldset><fieldset><legend tabindex="-1">4. Qu’est-ce qu’on vous demande souvent ?</legend><label><input type="radio" name="q3" value="fox"><span>Des idées</span></label><label><input type="radio" name="q3" value="wolf"><span>Une promesse que vous tiendrez</span></label><label><input type="radio" name="q3" value="lion"><span>Une décision</span></label><label><input type="radio" name="q3" value="dolphin"><span>Une bonne discussion</span></label></fieldset><fieldset><legend tabindex="-1">5. Un dimanche libre, sans programme.</legend><label><input type="radio" name="q4" value="cat"><span>Parfait, on ne change rien</span></label><label><input type="radio" name="q4" value="owl"><span>Lire longtemps ou apprendre quelque chose</span></label><label><input type="radio" name="q4" value="dolphin"><span>Déjeuner avec du monde</span></label><label><input type="radio" name="q4" value="lion"><span>Un but, comme monter au sommet</span></label></fieldset><fieldset><legend tabindex="-1">6. Vous n’êtes pas d’accord avec le groupe. Vous</legend><label><input type="radio" name="q5" value="lion"><span>le dites tout haut</span></label><label><input type="radio" name="q5" value="fox"><span>proposez une troisième solution</span></label><label><input type="radio" name="q5" value="owl"><span>posez d’abord trois questions</span></label><label><input type="radio" name="q5" value="wolf"><span>en parlez à une personne de confiance</span></label></fieldset><fieldset><legend tabindex="-1">7. Qu’est-ce qui vous blesse le plus ?</legend><label><input type="radio" name="q6" value="dolphin"><span>Une tension avec quelqu’un que vous aimez</span></label><label><input type="radio" name="q6" value="cat"><span>Qu’on vous dise comment faire</span></label><label><input type="radio" name="q6" value="wolf"><span>Un ami qui vous laisse tomber</span></label><label><input type="radio" name="q6" value="fox"><span>S’ennuyer une semaine entière</span></label></fieldset><fieldset><legend tabindex="-1">8. On vous félicite au travail. Quelle phrase préférez-vous ?</legend><label><input type="radio" name="q7" value="owl"><span>« Tu as vu ce que personne n’avait vu. »</span></label><label><input type="radio" name="q7" value="dolphin"><span>« L’équipe va mieux avec toi. »</span></label><label><input type="radio" name="q7" value="lion"><span>« Tu as mené ça jusqu’au bout. »</span></label><label><input type="radio" name="q7" value="cat"><span>« Tu l’as fait à ta façon. »</span></label></fieldset><fieldset><legend tabindex="-1">9. Le téléphone sonne, numéro inconnu.</legend><label><input type="radio" name="q8" value="wolf"><span>Vous répondez, c’est peut-être la famille</span></label><label><input type="radio" name="q8" value="fox"><span>Vous répondez avec une drôle de voix</span></label><label><input type="radio" name="q8" value="cat"><span>Vous laissez sonner</span></label><label><input type="radio" name="q8" value="owl"><span>Vous cherchez d’abord le numéro</span></label></fieldset><div id="aq-nav" hidden><button type="submit" class="aq-main">Suivant</button><button type="button" id="aq-back">Retour</button></div></form><div id="aq-result" hidden></div><p id="aq-status" role="status"></p></div>
+<script>
+(function(){
+  var C={"lang":"fr","order":["wolf","fox","owl","dolphin","lion","cat"],"a":{"wolf":{"n":"Loup","d":"Vous choisissez bien vos proches et vous leur restez fidèle. Vous remarquez qui manque à table. Attention à ne pas tout porter avant de demander de l’aide."},"fox":{"n":"Renard","d":"Vous trouvez la porte de derrière pendant que les autres poussent celle de devant. Vous êtes vif, curieux et drôle. Attention à ne pas lancer une idée avant d’avoir fini la précédente."},"owl":{"n":"Hibou","d":"Vous observez d’abord, vous parlez ensuite, et ce que vous dites est utile. Vous aimez comprendre. Attention à ne pas réfléchir jusqu’à laisser passer le moment."},"dolphin":{"n":"Dauphin","d":"Vous sentez l’ambiance en quelques secondes et vous mettez les gens à l’aise. Parler règle presque tout. Attention à ne pas dire oui quand vous pensez non."},"lion":{"n":"Lion","d":"Quand personne ne décide, vous décidez. Les autres se détendent, car quelqu’un a un plan. Attention à ne pas choisir pour ceux qui voulaient juste une minute."},"cat":{"n":"Chat","d":"Vous aimez votre rythme et votre espace. Vous êtes chaleureux avec les rares personnes en qui vous avez confiance. Attention au silence, quand « ce soir, j’ai besoin d’être seul » suffirait."}},"and":" et ","colon":" : ","you":"Votre animal","tie":"C’est une égalité : vous gardez les deux.","share":"Envoyer à un ami","again":"Recommencer","msg":"Au quiz des animaux, j’ai obtenu {a}. Et vous ?","url":"https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html","copied":"Copié. Collez-le dans une conversation.","fail":"La copie n’a pas marché. Sélectionnez le texte.","pick":"Choisissez une réponse."},f=document.getElementById('aq'),q=[].slice.call(f.querySelectorAll('fieldset')),i=0,n=q.length,
+  bar=document.getElementById('aq-bar'),pos=document.getElementById('aq-pos'),back=document.getElementById('aq-back'),r=document.getElementById('aq-result'),st=document.getElementById('aq-status'),started=false,msg='';
+  function track(e,p){if(typeof gtag==='function')gtag('event',e,Object.assign({event_category:'content',content_locale:C.lang},p||{}))}
+  function show(k,focus){i=k;q.forEach(function(x,j){x.hidden=j!==k});pos.textContent=(k+1)+' / '+n;bar.value=k;back.hidden=k===0;if(focus)q[k].querySelector('legend').focus()}
+  function el(t,x,c){var e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e}
+  function finish(){
+    var s={};C.order.forEach(function(a){s[a]=0});
+    q.forEach(function(x){s[x.querySelector('input:checked').value]++});
+    var o=C.order.slice().sort(function(a,b){return s[b]-s[a]}),top=o.filter(function(a){return s[a]===s[o[0]]}),key=top[0];
+    var names=top.slice(0,2).map(function(a){return C.a[a].n}).join(C.and);
+    r.textContent='';r.appendChild(el('p',C.you,'aq-you'));var h=el('h3',names);h.tabIndex=-1;r.appendChild(h);
+    top.slice(0,2).forEach(function(a){r.appendChild(el('p',(top.length>1?C.a[a].n+C.colon:'')+C.a[a].d))});
+    if(top.length>1)r.appendChild(el('p',C.tie));
+    var ul=el('ul','','aq-bars');o.forEach(function(a){var li=el('li'),p=Math.round(s[a]*100/n);li.appendChild(el('span',C.a[a].n));var m=el('i');m.style.width=p+'%';var w=el('b');w.appendChild(m);li.appendChild(w);li.appendChild(el('span',p+'%'));ul.appendChild(li)});r.appendChild(ul);
+    var d=el('div','','aq-btns'),sh=el('button',C.share),ag=el('button',C.again);sh.type=ag.type='button';d.appendChild(sh);d.appendChild(ag);r.appendChild(d);
+    msg=C.msg.replace('{a}',names);
+    sh.onclick=function(){track('animal_quiz_share',{result:key});if(navigator.share){navigator.share({text:msg,url:C.url}).catch(function(){})}else navigator.clipboard.writeText(msg+' '+C.url).then(function(){st.textContent=C.copied}).catch(function(){st.textContent=C.fail})};
+    ag.onclick=function(){f.reset();f.hidden=false;r.hidden=true;st.textContent='';show(0,true)};
+    f.hidden=true;r.hidden=false;h.focus();track('animal_quiz_complete',{result:key});
+  }
+  f.addEventListener('click',function(ev){var x=ev.target;if(x.name&&x.type==='radio'&&ev.detail>0)next()});
+  f.addEventListener('change',function(){if(!started){started=true;track('animal_quiz_start')}});
+  function next(){if(!q[i].querySelector('input:checked')){st.textContent=C.pick;return}st.textContent='';if(i<n-1)show(i+1,true);else finish()}
+  f.addEventListener('submit',function(ev){ev.preventDefault();next()});
+  back.addEventListener('click',function(){st.textContent='';show(i-1,true)});
+  document.getElementById('aq-nav').hidden=false;show(0);
+})();
+</script>
+<div class="rn" hidden data-toc-after data-result="#aq-result" data-name="Quel animal êtes-vous" data-file="animal-quiz" data-next="/animal-personality/?lang=fr&amp;source=fr_animal_quiz" data-next-title="L’aventure des 12 animaux" data-next-desc="Faites 6 choix en pleine nature, puis comparez avec un ami"></div>
+<h2 id="meanings">Ce que symbolisent 12 animaux</h2>
+<div class="aq-table"><table><thead><tr><th scope="col">Animal</th><th scope="col">Symbolise souvent</th><th scope="col">Son point faible</th></tr></thead><tbody><tr><td>Loup</td><td>Loyauté, famille, esprit d’équipe</td><td>Porte tout seul</td></tr><tr><td>Ours</td><td>Force tranquille, protection</td><td>Change lentement</td></tr><tr><td>Renard</td><td>Ruse, humour</td><td>Saute les étapes ennuyeuses</td></tr><tr><td>Dauphin</td><td>Gentillesse, jeu, discussion</td><td>Évite les conflits</td></tr><tr><td>Chat</td><td>Indépendance, goût</td><td>Difficile à deviner</td></tr><tr><td>Hibou</td><td>Patience, savoir</td><td>Réfléchit trop</td></tr><tr><td>Aigle</td><td>Vue d’ensemble, concentration</td><td>Oublie les détails proches</td></tr><tr><td>Lion</td><td>Courage, autorité</td><td>Décide trop vite</td></tr><tr><td>Dragon</td><td>Ambition, imagination</td><td>Tout ou rien</td></tr><tr><td>Lapin</td><td>Attention aux autres, vigilance</td><td>S’inquiète d’avance</td></tr><tr><td>Papillon</td><td>Changement, légèreté</td><td>Se lasse vite</td></tr><tr><td>Licorne</td><td>Originalité, idéal</td><td>Attend la perfection</td></tr></tbody></table></div>
+<p>Ce sont des idées de la culture populaire, pas des faits sur les animaux. Le même animal change de sens selon les lieux : le hibou est sage dans un conte et de mauvais augure dans un autre.</p>
+<div class="cta-box"><h3>Essayez avec les 12 animaux</h3><p>Choisissez un milieu, prenez 6 décisions de survie et découvrez lequel des 12 animaux vous êtes. Puis comparez avec un ami.</p><a href="/animal-personality/?lang=fr&amp;source=fr_animal_guide" class="cta-btn" data-target-slug="animal-personality">Commencer l’aventure</a></div>
+<h2 id="friends">Y jouer entre amis</h2>
+<ul><li><strong>Devinez d’abord.</strong> Avant le quiz, chacun écrit un animal pour les autres.</li><li><strong>Regardez la deuxième place.</strong> Cet animal apparaît souvent au travail ou en famille.</li><li><strong>Posez une question.</strong> « Quand as-tu agi comme cet animal pour la dernière fois ? » donne de meilleures histoires que le résultat.</li></ul>
+<h2 id="accurate">Ce test est-il fiable ? Et l’animal totem ?</h2>
+<p>C’est un jeu. Nous avons écrit les questions nous-mêmes et aucune étude ne les a validées. Servez-vous-en pour discuter, pas pour choisir un métier ou un partenaire.</p><p>Beaucoup de gens cherchent leur « animal totem ». Chez plusieurs peuples autochtones, les animaux ont un sens spirituel qui appartient à leurs traditions. Ce quiz parle de personnalité, pour s’amuser, et ne prétend pas en faire partie.</p>
+<h2 id="faq">Questions fréquentes</h2>
+<h3>Peut-on être deux animaux ?</h3><p>Oui. Presque tout le monde a des points dans trois animaux ou plus. En cas d’égalité, vous obtenez les deux.</p>
+<h3>Comment trouver son animal totem ?</h3><p>Aucun test ne peut le prouver. Celui-ci donne un animal qui ressemble à votre façon d’agir. Pour le sens spirituel, tournez-vous vers les personnes dont c’est la tradition.</p>
+<h3>Mon animal peut-il changer ?</h3><p>Oui. Répondez une fois en pensant au travail, une fois en pensant à la maison. La différence est la partie intéressante.</p>
+<h3>Est-ce adapté aux enfants ?</h3><p>Oui, les questions sont sans danger. Les plus petits auront peut-être besoin d’aide pour lire.</p>
 
 <section class="db-next" aria-label="À essayer ensuite"><h2>À essayer ensuite</h2><ul class="db-next-apps"><li><a href="/animal-personality/?lang=fr"><strong>Test de Personnalité Animale</strong><span>Trouvez votre animal intérieur</span></a></li><li><a href="/brain-type/?lang=fr"><strong>Test de Type de Cerveau</strong><span>Quel est votre type de cerveau?</span></a></li><li><a href="/hsp-test/?lang=fr"><strong>Test de Sensibilité HSP</strong><span>Êtes-vous hypersensible ?</span></a></li></ul><h3>Guides associés</h3><ul class="db-next-posts"><li><a href="/portal/blog/fr/tests-personnalite-gratuits-2026.html">Tests de personnalité gratuits 2026</a></li><li><a href="/portal/blog/fr/test-type-cerveau.html">Quel style utilisez-vous dans vos choix ?</a></li><li><a href="/portal/blog/fr/what-your-favorite-color-says-about-you.html">Ce que votre couleur préférée révèle sur votre personnalité</a></li></ul></section>
 <section class="curated-resources-card" data-bm-curated="1" data-bm-topic="personality" aria-label="Curated Evidence-Based Books"><div class="curated-header"><span class="curated-badge">RECOMMENDED READING</span><h3 class="curated-title">Curated Evidence-Based Books</h3></div><div class="curated-grid">
 <a href="https://www.amazon.com/dp/0307352153?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0307352153"><span class="curated-icon" aria-hidden="true">✨</span><div class="curated-info"><strong>Quiet</strong><span>Susan Cain • Temperament, introversion, and leveraging your personality strengths.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 <a href="https://www.amazon.com/dp/0345472322?tag=dopabrain-20" target="_blank" rel="noopener noreferrer nofollow sponsored" class="curated-item" data-resource-id="0345472322"><span class="curated-icon" aria-hidden="true">🌱</span><div class="curated-info"><strong>Mindset</strong><span>Carol S. Dweck, Ph.D. • Psychology of self-growth and adaptive identity.</span></div><span class="curated-ext-pill">View on Amazon ↗</span></a>
 </div><p class="curated-disclosure">Editorial note: Hand-picked resources relevant to this topic. Amazon links use affiliate tag dopabrain-20 and support free tools at no extra cost.</p></section>
-<footer class="article-footer">
-        <p>© 2026 DopaBrain. Tous droits réservés.</p>
-        <p><a href="/portal/?lang=fr" style="color: var(--primary);">Accueil</a> · <a href="https://dopabrain.com/portal/blog/fr/tests-personnalite-gratuits-2026.html" style="color: var(--primary);">Blog FR</a></p>
+        </article>
+    </div>
+    <footer class="article-footer">
+        <p>&copy; 2026 <a href="/?lang=fr">DopaBrain</a></p>
+        <p><a href="/portal/blog/fr/">Plus de guides</a> &middot; <a href="/portal/privacy-policy.html">Politique de confidentialité</a></p>
     </footer>
-
-    <script>
-        window.addEventListener('scroll', () => {
-            const h = document.documentElement.scrollHeight - window.innerHeight;
-            document.getElementById('progressBar').style.width = (window.scrollY / h * 100) + '%';
-        });
-    </script>
-
     <script>
         (function indexingContentTelemetry() {
             function track(name, params) {
                 if (typeof gtag !== 'function') return;
-                gtag('event', name, Object.assign({
-                    event_category: 'content',
-                    page_path: location.pathname,
-                    content_locale: "fr",
-                    content_id: "test-personnalite-animal.html"
-                }, params || {}));
+                gtag('event', name, Object.assign({ event_category: 'content', page_path: location.pathname, content_locale: 'fr', content_id: 'test-personnalite-animal.html' }, params || {}));
             }
-
-            function emitInitialContentEvents() {
-                track('content_view');
-            }
-
-            if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', emitInitialContentEvents, { once: true });
-            } else {
-                emitInitialContentEvents();
-            }
-
-            document.addEventListener('click', function(event) {
-                var target = event.target && event.target.closest ? event.target.closest('a') : null;
-                if (!target) return;
-                if (target.closest('.quick-card')) {
-                    track('content_test_click', { link_url: target.href, target_slug: target.getAttribute('data-target-slug') || '' });
-                } else if (target.closest('.cta-section') || target.closest('.cta-box') || target.closest('.test-cta') || target.classList.contains('cta-btn') || target.classList.contains('cta-button') || target.classList.contains('game-link') || target.getAttribute('data-content-surface') === 'cta') {
-                    track('content_cta_click', { link_url: target.href });
-                } else if (target.closest('.related-posts') || target.closest('.related-links') || target.classList.contains('related-link') || target.classList.contains('related-card') || target.closest('.related-card')) {
-                    track('content_related_click', { link_url: target.href });
-                } else if (target.closest('.toc')) {
-                    track('content_toc_click', { target: target.getAttribute('href') || '' });
-                }
+            track('content_view');
+            document.addEventListener('click', function (event) {
+                var a = event.target.closest && event.target.closest('a');
+                if (a && (a.classList.contains('cta-btn') || a.getAttribute('data-content-surface') === 'cta')) track('content_cta_click', { link_url: a.href, target_slug: a.getAttribute('data-target-slug') || '' });
             }, true);
         })();
     </script>
-
     <script src="/portal/js/cross-promo.js" defer></script>
-
-<div class="revenue-sticky-cta-wrap" data-bm-sticky="1"><a class="revenue-sticky-cta" href="/animal-personality/?lang=fr&amp;surface=blog_sticky_cta" data-content-surface="cta" data-target-slug="animal-personality" aria-label="Test de Personnalité Animale"><div class="revenue-sticky-copy"><strong>Test de Personnalité Animale</strong><span>Trouvez votre animal intérieur</span></div><span class="sticky-cta-action">Commencer →</span></a><button type="button" class="revenue-sticky-dismiss" aria-label="Close">&times;</button></div>
+    <div class="revenue-sticky-cta-wrap" data-bm-sticky="1">
+        <a class="revenue-sticky-cta" href="/animal-personality/?lang=fr&amp;source=fr_animal_sticky" data-content-surface="cta" data-target-slug="animal-personality" aria-label="Lequel des 12 animaux ?">
+            <div class="revenue-sticky-copy">
+                <strong>Lequel des 12 animaux ?</strong>
+                <span>Six choix en pleine nature</span>
+            </div>
+            <span class="sticky-cta-action">Commencer →</span>
+        </a>
+        <button type="button" class="revenue-sticky-dismiss" aria-label="Fermer la barre">&times;</button>
+    </div>
+    <script src="/portal/js/result-next.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>
