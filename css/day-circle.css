@@ -17,8 +17,14 @@
 .dc-dials text{pointer-events:none;user-select:none}
 .dc-dials [data-row]{cursor:pointer}
 .dc-dials [data-row]:hover{filter:brightness(.95)}
-.dc-msg{margin:8px 0 0;color:#A32020;font-weight:600}
-.dc-msg:empty{display:none}
+.dc .dc-msg{margin:8px 0 0;color:#A32020!important;font-weight:600}
+.dc .dc-msg:empty{display:none}
+.dc .dc-rows .dc-msg{grid-column:1/-1;margin:0;line-height:1.5}
+.hub .dc .dc-rows input[aria-invalid=true]{border:2px solid #A32020!important}
+.dc-hint{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 16px;margin-top:8px;text-align:center}
+.dc-hint p{margin:0;color:var(--muted)}
+.hub .dc-hint .dc-btn{text-decoration:none}
+#dc-list{scroll-margin-top:16px}
 .dc-check{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;margin-top:8px;cursor:pointer}
 .dc-check input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--accent)}
 .dc-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
@@ -31,6 +37,7 @@
 .dc-box h2{margin:0 0 10px;font-size:18px;line-height:1.4}
 .dc-exs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hub .dc-exs .dc-btn{padding:6px 10px;font-weight:600}
+.dc-exs .dc-btn:last-child{grid-column:1/-1}
 .hub .dc input:not([type=checkbox]){box-sizing:border-box;width:100%;min-width:0;min-height:48px;padding:8px 12px;border:1px solid var(--edge)!important;border-radius:14px!important;background:#fff!important;color:var(--ink)!important;font:inherit;font-size:16px;line-height:1.4}
 .dc ::placeholder{color:#6B6778;opacity:1}
 .dc-rows{list-style:none;display:grid;gap:8px;margin:12px 0;padding:0}
@@ -57,10 +64,12 @@
 .dc-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
 .dc-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
 .dc-toast.is-on{display:block}
+.hub .dc-toast button{min-width:44px;min-height:44px;margin:-10px -8px -10px 10px;padding:0 8px;border:0;background:none;color:#fff;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.hub .dc-toast button:focus-visible{outline:3px solid #fff;outline-offset:-2px}
 #dc-paper{display:none}
 @media (max-width:359px){.hub .dc-modes button{padding:4px 12px;font-size:15px}.dc-box{padding:16px 12px}.dc-rows li{gap:4px;padding-left:6px}.hub .dc .dc-rows input[type=time]{width:94px;padding:4px}.hub .dc .dc-rows input[type=text]{padding:8px}}
 @media (max-width:719px){.hub .dc-acts .dc-btn{flex:1 1 40%}}
-@media (min-width:960px){.dc-tool{grid-template-columns:minmax(0,1fr) 380px;gap:32px}.dc-view{position:sticky;top:16px;align-self:start}.dc-acts,.dc-check{margin-inline:auto;justify-content:center}}
+@media (min-width:960px){.hub .dc-hint .dc-btn{display:none}.dc-tool{grid-template-columns:minmax(0,1fr) 380px;gap:32px}.dc-view{position:sticky;top:16px;align-self:start}.dc-acts,.dc-check{margin-inline:auto;justify-content:center}}
 @media print{
   @page{size:A4 portrait;margin:10mm}
   html,body.hub,html[data-dopabrain-theme][lang],html[data-dopabrain-theme] body.hub{background:#fff!important;--bg:#fff;min-height:0!important}

@@ -8,12 +8,14 @@
   var DAY = 1440;
   var MAX = 24;
   var INK = '#242039';
-  var COLORS = ['#FFE9A8', '#BFE3D0', '#F9CCD6', '#CFE0FA', '#FFD9BC', '#E0D6F7', '#D9E8A8', '#BFE6EA', '#F3D3EE', '#E6DCC8', '#C9D3F2', '#FFC9B8'];
+  var COLORS = ['#FFE9A8', '#BFE3D0', '#F9CCD6', '#CFE0FA', '#FFD9BC', '#E0D6F7', '#D9E8A8', '#BFE6EA', '#F3D3EE', '#E6DCC8', '#C9D3F2', '#FFC9B8',
+    '#C4E8B0', '#F0998F', '#9CC3DE', '#D9B98C', '#B9A6E6', '#8FD0C4', '#F2C27E', '#C4C2CC', '#EFA9C4', '#8FADEB', '#C9CF8E', '#E3B8E8']; // as many as MAX, so no two activities share one
   var FONT = '"Noto Sans KR","Noto Sans SC","Noto Sans JP",system-ui,-apple-system,"Segoe UI","Microsoft YaHei","PingFang SC","Hiragino Sans",sans-serif';
   var $ = function (id) { return document.getElementById(id); };
   var S = null;
   var last = null; // the activity touched last; a new one goes after it
   var toastTimer;
+  var cutAt = 0; // when an activity was last deleted
 
   function track(name) {
     if (typeof window.gtag !== 'function') return;
@@ -21,13 +23,17 @@
   }
   var put = function (s, o) { return s.replace(/\{(\w)\}/g, function (_, k) { return o[k]; }); };
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-  function say(text) {
+  function say(text, undo) {
     var box = $('dc-toast');
     box.textContent = text;
+    if (undo) { var b = el('button', '', T.undo); b.type = 'button'; b.addEventListener('click', undo); box.appendChild(b); }
     box.classList.add('is-on');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { box.classList.remove('is-on'); }, 4000);
+    toastTimer = setTimeout(hush, undo ? 10000 : 4000);
   }
+  function hush() { $('dc-toast').classList.remove('is-on'); }
+  // Deleting moves the next row under the finger, so a second quick tap must not count.
+  function quick() { return Date.now() - cutAt < 350; }
   var mins = function (s) { var m = /^(\d\d):(\d\d)/.exec(s || ''); return m && +m[1] < 24 && +m[2] < 60 ? +m[1] * 60 + +m[2] : null; };
   var two = function (n) { return (n < 10 ? '0' : '') + n; };
   var clock = function (m) { return two(Math.floor(m / 60)) + ':' + two(m % 60); };
@@ -37,23 +43,22 @@
     if (r || !h) out.push(put(T.hm[1], { m: r }));
     return out.join(T.hm[2]);
   }
-  function example(i) { return T.ex[i].map(function (x) { return { t: mins(x[0]), n: x[1] }; }); }
+  // Example -1 is the empty plan: one activity without a name fills the day.
+  function example(i) { return i < 0 ? [{ t: 480, n: '' }] : T.ex[i].map(function (x) { return { t: mins(x[0]), n: x[1] }; }); }
   function fresh() { return { v: 1, title: '', face: 0, white: false, ex: 0, rows: example(0), own: false }; }
+  function known(i) { return i === -1 || T.ex[i] ? i : 0; }
   function load() {
     try {
       var o = JSON.parse(localStorage.getItem(KEY));
       if (o && o.v === 1 && Array.isArray(o.rows) && o.rows.length && o.rows.length <= MAX && o.rows.every(function (r) { return r && Number.isInteger(r.t) && r.t >= 0 && r.t < DAY && typeof r.n === 'string'; })) {
-        return { v: 1, title: String(o.title || '').slice(0, 40), face: o.face ? 1 : 0, white: !!o.white, ex: T.ex[o.ex] ? o.ex : 0,
+        return { v: 1, title: String(o.title || '').slice(0, 40), face: o.face ? 1 : 0, white: !!o.white, ex: known(o.ex),
           // An example nobody changed is shown in the language of the page, not in the one it was first opened in.
-          rows: o.own ? o.rows.map(function (r) { return { t: r.t, n: r.n.slice(0, 30) }; }) : example(T.ex[o.ex] ? o.ex : 0), own: !!o.own };
+          rows: o.own ? o.rows.map(function (r) { return { t: r.t, n: r.n.slice(0, 30) }; }) : example(known(o.ex)), own: !!o.own };
       }
     } catch (e) {}
     return fresh();
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { $('dc-saved').textContent = T.nosave; } }
-
-  // The 13th colour is not the first again, so two neighbours never look the same.
-  function tint(i) { return COLORS[(i + 5 * Math.floor(i / COLORS.length)) % COLORS.length]; }
 
   // ---- the day -----------------------------------------------------------------
   function sorted() { return S.rows.slice().sort(function (a, b) { return a.t - b.t; }); }
@@ -64,7 +69,7 @@
     r.forEach(function (x, i) {
       var to = i + 1 < r.length ? r[i + 1].t : r[0].t + DAY;
       var n = x.n.trim();
-      if (to > x.t) out.push({ from: x.t, to: to, n: n, row: x, color: n ? tint(names.indexOf(n)) : '#FFFFFF' });
+      if (to > x.t) out.push({ from: x.t, to: to, n: n, row: x, color: n ? COLORS[names.indexOf(n)] : '#FFFFFF' });
     });
     return out;
   }
@@ -137,7 +142,8 @@
     var add = function (tag, o) { var e = document.createElementNS(NS, tag); for (var k in o) e.setAttribute(k, o[k]); root.appendChild(e); return e; };
     root.setAttribute('viewBox', '-475 -475 950 950'); root.setAttribute('role', 'img'); root.setAttribute('aria-label', label);
     shapes.forEach(function (s) {
-      if (s.k === 'disc' || (s.k === 'wedge' && s.whole)) add('circle', { r: s.r, fill: s.fill });
+      if (s.k === 'disc') add('circle', { r: s.r, fill: s.fill });
+      else if (s.k === 'wedge' && s.whole) add('circle', { r: s.r, fill: s.fill, 'data-row': s.row });
       else if (s.k === 'wedge') {
         var p = function (a) { return (s.r * Math.sin(a)).toFixed(2) + ' ' + (-s.r * Math.cos(a)).toFixed(2); };
         var e = add('path', { d: 'M0 0L' + p(s.a) + 'A' + s.r + ' ' + s.r + ' 0 ' + (s.b - s.a > Math.PI ? 1 : 0) + ' 1 ' + p(s.b) + 'z', fill: s.fill, 'data-row': s.row });
@@ -221,7 +227,13 @@
     sum.forEach(function (x) { var li = el('li'); var i = el('i'); i.style.background = x.color; li.appendChild(i); li.appendChild(el('span', '', x.n)); li.appendChild(el('b', '', long(x.m))); ul.appendChild(li); });
     r.forEach(function (x, i) { if (i && r[i - 1].t === x.t) twice = x.t; });
     $('dc-msg').textContent = twice === null ? '' : put(T.same, { t: clock(twice) });
-    [].forEach.call($('dc-rows').children, function (li) { var p = list.filter(function (x) { return x.row === li.row; })[0]; li.style.borderLeftColor = p ? p.color : 'transparent'; });
+    [].forEach.call($('dc-rows').children, function (li) { var p = list.filter(function (x) { return x.row === li.row; })[0]; li.style.borderLeftColor = p ? p.color : 'transparent';
+      // Said under the row as well: the line by the circle is off the screen while the list is being edited.
+      var same = r.filter(function (x) { return x.t === li.row.t; }); var note = li.querySelector('p'); var time = li.firstChild;
+      var tell = same.length > 1 && li.row === (same.indexOf(last) < 0 ? same[same.length - 1] : last);
+      if (note && !tell) { li.removeChild(note); time.removeAttribute('aria-invalid'); }
+      if (tell) { if (!note) { note = li.appendChild(el('p', 'dc-msg')); time.setAttribute('aria-invalid', 'true'); } note.textContent = put(T.same, { t: clock(li.row.t) }); }
+    });
     [].forEach.call(document.querySelectorAll('.dc-modes button'), function (b) { b.setAttribute('aria-pressed', String(+b.dataset.f === S.face)); });
   }
   function rows() {
@@ -236,8 +248,17 @@
       t.addEventListener('blur', function () { if (mins(t.value) === null) t.value = clock(x.t); });
       n.addEventListener('input', function () { x.n = n.value; S.own = true; draw(); save(); });
       d.addEventListener('click', function () {
+        if (quick()) return;
+        cutAt = Date.now();
         var i = S.rows.indexOf(x); S.rows.splice(i, 1); S.own = true; last = null; all();
-        var next = $('dc-rows').children[Math.min(i, S.rows.length - 1)]; if (next) next.querySelector('input[type=text]').focus({ preventScroll: true });
+        var next = $('dc-rows').children[Math.min(i, S.rows.length - 1)].querySelector('button'); // not the text field: that would open the keyboard
+        (next.disabled ? $('dc-add') : next).focus({ preventScroll: true });
+        say(put(T.gone, { x: clock(x.t) + (x.n.trim() ? ' ' + x.n.trim() : '') }), function () {
+          if (quick()) return;
+          hush();
+          if (S.rows.length >= MAX) { say(T.max); return; }
+          S.rows.push(x); all(); go(x, true);
+        });
       });
       li.addEventListener('focusin', function () { last = x; });
       // Put the list in order only after the row is left, so it does not jump while a time is being typed.
@@ -255,18 +276,21 @@
     });
   }
   function all() { rows(); draw(); save(); $('dc-title').value = S.title; $('dc-white').checked = S.white; }
-  function go(row) {
+  function go(row, still) {
     var li = [].filter.call($('dc-rows').children, function (x) { return x.row === row; })[0]; if (!li) return;
-    var n = li.querySelector('input[type=text]');
+    var n = li.querySelector(still ? 'button' : 'input[type=text]');
     li.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     n.focus({ preventScroll: true });
   }
   function add() {
     if (S.rows.length >= MAX) { say(T.max); return; }
     var list = parts(); var p = last && list.filter(function (x) { return x.row === last; })[0];
-    // Without a hint, take the longest stretch that is not the night (the one that holds 3 am).
-    if (!p) p = list.filter(function (x) { return !(x.from <= 180 && x.to > 180) && !(x.to > DAY + 180); }).sort(function (a, b) { return (b.to - b.from) - (a.to - a.from); })[0] || list[0];
-    var len = p.to - p.from; var m = p.from + (len >= 20 ? Math.max(10, Math.round(len / 20) * 10) : Math.max(1, Math.floor(len / 2)));
+    // Without a hint, or with no room after it, take the longest stretch that is not the night (the one that holds 3 am).
+    if (!p || p.to - p.from < 20) {
+      list.sort(function (a, b) { return (b.to - b.from) - (a.to - a.from); });
+      p = list.filter(function (x) { return x.to - x.from >= 20 && !(x.from <= 180 && x.to > 180) && !(x.to > DAY + 180); })[0] || list[0];
+    }
+    var m = p.from + Math.min(60, Math.max(10, Math.round((p.to - p.from) / 20) * 10));
     var row = { t: m % DAY, n: '' };
     S.rows.push(row); S.own = true; all(); go(row);
   }
@@ -281,8 +305,9 @@
   [].forEach.call(document.querySelectorAll('.dc-modes button'), function (b) { b.addEventListener('click', function () { face(+b.dataset.f); track('day_circle_face'); }); });
   [].forEach.call(document.querySelectorAll('[data-ex]'), function (b) {
     b.addEventListener('click', function () {
-      if (S.own && !window.confirm(T.swap)) return;
-      S.ex = +b.dataset.ex; S.rows = example(S.ex); S.own = false; last = null; all(); track('day_circle_example');
+      var i = +b.dataset.ex;
+      if (S.own && !window.confirm(i < 0 ? T.swapNone : T.swap)) return;
+      hush(); S.ex = i; S.rows = example(S.ex); S.own = false; last = null; all(); track('day_circle_example');
     });
   });
   $('dc-print').addEventListener('click', function () { paper(false); track('day_circle_print'); window.SaveShare.print(picture); });
@@ -295,8 +320,7 @@
   $('dc-img').addEventListener('click', function () { track('day_circle_image'); window.SaveShare.download(window.SaveShare.png(picture()), 'day-circle.png'); });
   $('dc-clear').addEventListener('click', function () {
     if (!window.confirm(T.sure)) return;
-    S = fresh(); last = null; all();
-    try { localStorage.removeItem(KEY); } catch (e) {}
+    S = fresh(); S.ex = -1; S.rows = example(-1); last = null; all();
     say(T.cleared);
   });
 })();
