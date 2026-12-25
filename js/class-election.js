@@ -6,16 +6,30 @@
   var NTH = ['첫째', '둘째', '셋째', '넷째'];
   // Read aloud at a calm pace: about 300 syllables a minute.
   function seconds(s) { return Math.round((s.replace(/\[[^\]]*\]/g, '').match(/[가-힣0-9A-Za-z]/g) || []).length / 5); }
+  var WANT = { 30: 2, 60: 3, 120: 4 }; // promises that fill the time
+  /** The student's own promise as a spoken sentence: "매일 인사하기" becomes "매일 인사하기를 약속합니다." */
+  function vow(x) {
+    x = x.trim().replace(/[\s.~]+$/, ''); if (/[!?]$/.test(x) && /[다요][!?]+$/.test(x)) return x; x = x.replace(/[\s!?~.]+$/, '').replace(/겠음$/, '겠습니다');
+    if (/[다요]$/.test(x)) return x + '.';
+    var c = x.charCodeAt(x.length - 1) - 0xAC00; var b = x.charCodeAt(x.length - 2) - 0xAC00;
+    if (/게$/.test(x) && b >= 0 && b < 11172 && b % 28 === 8) return x + '요.'; // 할게, 줄게
+    return x + (c < 0 || c >= 11172 ? ', 이것을' : c % 28 ? '을' : '를') + ' 약속합니다.';
+  }
+  // Food, goods or money for votes: school rules usually have something to say about them.
+  function gift(x) { return /간식|선물|과자|사탕|초콜릿|초콜렛|젤리|음료|피자|치킨|햄버거|떡볶이|아이스크림|빵을|상품|기프티콘|현금|용돈|돈을 |한턱|쏘겠|쏠게|쏩니다|(^|\s)사\s?(주|줄|줍|드리|드립|드릴)/.test(x); }
   // What only the student can write stays a [blank], so no speech is finished without it and no two are the same.
   /** o: seat {n, vice, head, s}, name, why, len 30|60|120, tone plain|fun, turn, picks (promises), own, story */
   function speech(o, w) {
-    var fill = function (x) { return x.replace(/\{seat\}/g, o.seat.n).replace(/\{head\}/g, o.seat.head || '').replace(/\{usObj\}/g, o.seat.s === 'school' ? '우리 학교를' : '우리 반을').replace(/\{us\}/g, o.seat.s === 'school' ? '우리 학교' : '우리 반').replace(/\{n\}/g, COUNT[list.length]).replace(/\{name\}/g, function () { return o.name || w.blank.name; }); };
+    var no = /^(?:기호\s*)?(\d{1,2})\s*번[\s,]*(.*)$/.exec(o.name || ''); var name = no ? no[2] : o.name; // "기호 1번 김하늘" is said as "기호 1번 반장 후보 김하늘"
+    var fill = function (x) { return x.replace(/\{seat\}/g, o.seat.n).replace(/\{head\}/g, o.seat.head || '').replace(/\{usObj\}/g, o.seat.s === 'school' ? '우리 학교를' : '우리 반을').replace(/\{us\}/g, o.seat.s === 'school' ? '우리 학교' : '우리 반').replace(/\{n\}/g, COUNT[list.length]).replace(/\{name\}/g, function () { return name || w.blank.name; }); };
     var end = function (x) { x = x.trim(); return /[.!?]$/.test(x) ? x : x + '.'; };
     var at = function (a) { return a[o.turn % a.length]; };
     var list = o.picks.map(function (x) { return [x.p].concat(o.len > 30 ? [x.h] : [], o.len > 60 ? [x.c] : []).join(' '); });
-    if (o.own) list.push(/[다요][.!?]?$/.test(o.own.trim()) ? end(o.own) : '약속합니다. ' + end(o.own));
-    else if (list.length < (o.len > 30 ? 3 : 2)) list.push(w.blank.own);
-    var out = [w.hello + (o.len > 30 ? ' ' + at(w.open[o.tone]) : '')];
+    if (o.own) list.push(vow(o.own));
+    else if (list.length < WANT[o.len]) list.push(w.blank.own);
+    // A two minute speech is not called short, and the reason for standing is given once.
+    var first = w.open[o.tone].filter(function (x) { return !(o.len > 60 && /짧습니다/.test(x)) && !(o.why === 'first' && /이유/.test(x)); });
+    var out = [w.hello.replace('{no}', no ? '기호 ' + no[1] + '번 ' : '') + (o.len > 30 ? ' ' + at(first) : '')];
     if (o.why) out.push(o.len > 30 ? w.why[o.why][1] : w.why[o.why][1].split(/(?<=\.) /)[0]);
     out.push(o.story ? end(o.story) : w.blank.story.replace('{x}', w.why[o.why] ? w.why[o.why][2] : w.blank.any));
     if (o.seat.vice && o.len > 30) out.push(w.vice);
@@ -24,13 +38,13 @@
     out.push(at(w.close[o.tone]) + ' ' + w.bye);
     return out.map(fill).join('\n\n');
   }
-  var E = { speech: speech, seconds: seconds };
+  var E = { speech: speech, seconds: seconds, gift: gift };
   if (typeof module !== 'undefined' && module.exports) { module.exports = E; return; }
 
   var X = JSON.parse(document.getElementById('ce-text').textContent); var t = X.t; var KEY = 'dopabrain-election';
   function any(a) { return a[Math.floor(Math.random() * a.length)]; }
   var $ = function (id) { return document.getElementById(id); }; var sent = {}; var drawn = 0;
-  var S = { level: 'm', seat: 'ban', name: '', why: any(Object.keys(X.w.why)), len: 60, tone: 'plain', turn: Math.floor(Math.random() * 60), picks: [], own: '', story: '', text: null };
+  var S = { level: 'm', seat: 'ban', name: '', why: any(Object.keys(X.w.why)), len: 60, tone: 'plain', turn: Math.floor(Math.random() * 60), picks: [], own: '', story: '', text: null, kept: false };
   try {
     var old = JSON.parse(localStorage.getItem(KEY)) || {};
     if (old.level === 'h') S.level = 'h';
@@ -39,8 +53,8 @@
     if ([30, 60, 120].indexOf(old.len) >= 0) S.len = old.len;
     if (old.tone === 'fun') S.tone = 'fun';
     if (old.turn >= 0 && old.turn < 100) S.turn = Math.floor(old.turn);
-    ['name', 'own', 'story'].forEach(function (k) { if (typeof old[k] === 'string') S[k] = old[k].slice(0, 200); });
-    if (typeof old.text === 'string') S.text = old.text.slice(0, 5000);
+    ['name', 'own', 'story'].forEach(function (k) { if (typeof old[k] === 'string') S[k] = old[k].slice(0, 300); });
+    if (typeof old.text === 'string') { S.text = old.text.slice(0, 5000); S.kept = old.kept === true; }
     if (Array.isArray(old.picks)) S.picks = old.picks.filter(function (x, i, a) { return byId(x) && a.indexOf(x) === i; }).slice(0, 4);
   } catch (e) { /* a damaged record starts over */ }
 
@@ -55,9 +69,10 @@
   function room() { return 4 - (S.own.trim() ? 1 : 0); }
 
   function time() {
-    var n = seconds($('ce-out').value); $('ce-time').textContent = t.time.replace('{t}', clock(n));
-    var gaps = ($('ce-out').value.match(/\[[^\]]*\]/g) || []).length; $('ce-gaps').textContent = gaps ? t.gaps.replace('{n}', gaps) : t.done;
-    $('ce-hint').textContent = gaps ? '' : n > S.len * 1.3 ? t.long : n < S.len * 0.6 ? t.short : '';
+    var v = $('ce-out').value; var n = seconds(v); var none = !v.trim(); $('ce-time').textContent = none ? '' : t.time.replace('{t}', clock(n));
+    var gaps = (v.match(/\[[^\]]*\]/g) || []).length; $('ce-gaps').textContent = none ? t.empty : gaps ? t.gaps.replace('{n}', gaps) : t.done;
+    $('ce-hint').textContent = gaps || none ? '' : n > S.len * 1.3 ? t.long : n < S.len * 0.8 ? (S.picks.length < room() ? t.short : t.shortStory) : '';
+    $('ce-kept').textContent = S.kept && S.text !== null && !none ? t.kept : '';
   }
   function text() {
     if (S.text === null) $('ce-out').value = make();
@@ -96,7 +111,13 @@
     $('ce-hintstory').textContent = X.w.why[S.why] ? X.w.why[S.why][2] : X.w.blank.any;
     text();
   }
-  function change() { track('election_speech_start'); save(); show(); }
+  /** typing: the letters of a field, where a message at every key would be noise */
+  function change(typing) {
+    if (S.text !== null) { if (S.text.trim() && !(typing && S.kept)) say(t.kept); S.kept = true; }
+    track('election_speech_start'); save(); show();
+  }
+  function fresh() { S.text = null; S.kept = false; }
+  function empty() { if ($('ce-out').value.trim()) return false; say(t.empty); return true; }
   /** Promises of another school or seat do not fit: drop them, and offer a first choice when none is left. */
   function fit() {
     var ids = open().map(function (x) { return x.id; }); S.picks = S.picks.filter(function (x) { return ids.indexOf(x) >= 0; }).slice(0, room());
@@ -111,20 +132,25 @@
   $('ce-why').onchange = function () { S.why = this.value; change(); };
   ['name', 'story', 'own'].forEach(function (k) {
     $('ce-' + k).value = S[k];
-    $('ce-' + k).oninput = function () { if (k === 'own' && !S.own.trim() && this.value.trim() && S.picks.length > 3) { S.picks.length = 3; say(t.dropped); } S[k] = this.value; change(); };
+    $('ce-' + k).oninput = function () { if (k === 'own' && !S.own.trim() && this.value.trim() && S.picks.length > 3) { S.picks.length = 3; say(t.dropped); } S[k] = this.value; change(true); if (k === 'own') rule(); };
   });
+  function rule() { var x = gift(S.own) ? t.gift : ''; if ($('ce-rule').textContent !== x) $('ce-rule').textContent = x; }
+  rule();
   $('ce-seat').value = S.seat; $('ce-why').value = S.why;
   $('ce-mix').onclick = function () { // other promises: one from each group first
     S.picks = draw(Math.min(room(), Math.max(2, S.picks.length))); change();
   };
-  $('ce-turn').onclick = function () { if (S.text !== null && !confirm(t.lose)) return; S.turn = (S.turn + 1) % 60; S.text = null; change(); };
-  $('ce-again').onclick = function () { S.text = null; change(); $('ce-out').focus({ preventScroll: true }); };
+  $('ce-turn').onclick = function () { if (S.text !== null && !confirm(t.lose)) return; S.turn = (S.turn + 1) % 60; fresh(); change(); };
+  $('ce-again').onclick = function () { fresh(); change(); $('ce-out').focus({ preventScroll: true }); };
   $('ce-out').oninput = function () { S.text = this.value; track('election_speech_start'); save(); $('ce-again').hidden = false; time(); };
-  $('ce-copy').onclick = function () { track('election_speech_save'); SaveShare.copy($('ce-out').value).then(function (ok) { if (ok) say(/\[[^\]]*\]/.test($('ce-out').value) ? t.copiedGaps : t.copied); }); };
+  document.querySelectorAll('.ce-jump').forEach(function (b) {
+    b.onclick = function () { $('ce-result').focus({ preventScroll: true }); $('ce-result').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
+  });
+  $('ce-copy').onclick = function () { if (empty()) return; track('election_speech_save'); SaveShare.copy($('ce-out').value).then(function (ok) { if (ok) say(/\[[^\]]*\]/.test($('ce-out').value) ? t.copiedGaps : t.copied); }); };
   $('ce-send').onclick = function () { track('election_share'); SaveShare.share(t.shareText, location.origin + location.pathname, function () { say(t.linkCopied); }, document.title); };
   $('ce-print').hidden = SaveShare.inApp; // printing does nothing inside KakaoTalk and similar apps; copying works there
   function paper() { var p = $('ce-paper'); p.textContent = ''; $('ce-out').value.split(/\n+/).forEach(function (x) { if (x.trim()) p.append(el('p', '', x)); }); }
-  $('ce-print').onclick = function () { track('election_speech_save'); paper(); window.print(); };
+  $('ce-print').onclick = function () { if (empty()) return; track('election_speech_save'); paper(); window.print(); };
   addEventListener('beforeprint', paper);
   $('ce-clear').onclick = function () { try { localStorage.removeItem(KEY); } catch (e) { /* nothing stored */ } location.reload(); };
 
@@ -132,6 +158,7 @@
   var run = 0; var tick; var box = $('ce-stage');
   function stop() { clearInterval(tick); run = 0; $('ce-go').textContent = t.go; }
   $('ce-try').onclick = function () {
+    if (empty()) return;
     var p = $('ce-big'); p.textContent = ''; $('ce-out').value.split(/\n+/).forEach(function (x) { if (x.trim()) p.append(el('p', '', x)); });
     $('ce-clock').textContent = '0초'; stop(); track('election_practice'); box.showModal(); p.scrollTop = 0; drawn = Date.now();
   };
