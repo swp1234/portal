@@ -1,0 +1,68 @@
+/* Leave planner: /portal/tools/<lang>/leave-planner.html. Header, cards and footer come from hub.css.
+   ad-loader.js adds theme-d.css, which paints every field and heading; the !important rules keep the planner's own colours. */
+.lp{--rest:#D6EEE2;--hol:#FBDDE3;--hol-ink:#8A1C34}
+.lp:lang(ko){word-break:keep-all}
+.lp-tool{margin-top:28px;padding:24px;border-radius:24px;background:var(--surface);border:1px solid var(--line)}
+.lp-form{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.lp-field{display:block;font-weight:600;font-size:15px;color:var(--muted)}
+.lp-field[hidden],.lp-check[hidden],.lp-acts[hidden]{display:none!important}
+.hub .lp select,.hub .lp input[type=date]{display:block;width:100%;min-height:52px;margin-top:6px;padding:0 14px;border:1px solid #8D889C!important;border-radius:16px;background:var(--surface)!important;color:var(--ink)!important;font-family:inherit;font-size:17px;font-weight:600}
+.hub .lp input[type=date]{width:auto;margin:0;border-radius:24px;min-height:48px}
+.lp-step,.lp-seg{display:flex;align-items:center;margin-top:6px;border:1px solid #8D889C;border-radius:26px;background:var(--surface);padding:3px}
+.lp-step output{flex:1;text-align:center;font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.hub .lp-step button{flex:none;width:52px;height:44px;border:0;border-radius:22px;background:var(--rest);color:#1C4A36;font-family:inherit;font-weight:700;font-size:26px!important;line-height:1;cursor:pointer;touch-action:manipulation}
+.hub .lp-step button:disabled{opacity:.4;cursor:default}
+.hub .lp-seg button{flex:1;min-height:44px;padding:4px 10px;border:0;border-radius:22px;background:none;color:var(--muted);font-family:inherit;font-weight:600;font-size:15px;line-height:1.2;cursor:pointer;touch-action:manipulation}
+.hub .lp-seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.lp-check{display:flex;align-items:center;gap:12px;min-height:48px;margin-top:12px;cursor:pointer}
+.lp-check input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--accent)}
+.lp-more summary,.lp-faq summary{display:flex;align-items:center;min-height:48px;cursor:pointer;font-weight:600}
+.lp-more summary::after,.lp-faq summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.lp-more[open] summary::after,.lp-faq[open] summary::after{content:'\2212'}
+.lp-faq{border-bottom:1px solid var(--line)}
+.lp-faq p{margin:0 0 16px}
+.lp-note{margin:12px 0 0;color:var(--muted);font-size:15px}
+.hub .lp-sum{margin:20px 0 12px;font-size:21px;line-height:1.4}
+.lp-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.hub .lp-card{display:flex;flex-direction:column;gap:4px;width:100%;height:100%;padding:16px 18px;border:2px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);font-family:inherit;font-size:16px;line-height:1.45;text-align:left;cursor:pointer;touch-action:manipulation}
+.hub .lp-card[aria-pressed=true]{border-color:var(--accent);background:var(--surface)}
+.hub div.lp-card{box-sizing:border-box;cursor:default}
+.lp-card strong{font-size:20px}
+.lp-card .lp-leave{color:var(--accent);font-weight:600}
+.lp-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.lp-acts:empty{display:none}
+.hub .lp-btn,.hub .lp-chip{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:1px solid #8D889C;border-radius:24px;background:var(--surface)!important;color:var(--ink)!important;font-family:inherit;font-weight:600;font-size:16px;line-height:1.25;cursor:pointer;touch-action:manipulation}
+.hub .lp-btn[hidden]{display:none}
+.hub .lp-btn.is-main{background:var(--accent)!important;border-color:var(--accent);color:#fff!important}
+.hub .lp-chip{border-color:transparent;background:var(--rest)!important;color:#1C4A36!important}
+.hub .lp button:focus-visible,.hub .lp summary:focus-visible,.hub .lp select:focus-visible,.hub .lp input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.lp-sec{margin-top:44px}
+.hub .lp-sec h2{margin:0 0 10px;font-size:22px;line-height:1.35}
+.lp-sec p,.lp-sec li{max-width:70ch;line-height:1.7}
+.lp-sec a:not(.hub-card){display:inline-flex;align-items:center;min-height:44px;color:var(--accent)}
+.lp-legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.lp-legend span{padding:4px 14px;border-radius:14px;font-size:15px;font-weight:600}
+.lp-legend .is-off{background:var(--rest);color:#1C4A36}
+.lp-legend .is-hol{background:var(--hol);color:var(--hol-ink)}
+.lp-legend .is-leave{background:var(--accent);color:#fff}
+.lp-cal{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.lp-month{padding:14px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.hub .lp-month h3{margin:0 0 8px;font-size:17px}
+.lp-days{display:grid;grid-template-columns:repeat(7,1fr);gap:3px 0;text-align:center;font-size:14px;font-variant-numeric:tabular-nums}
+.lp-days b{color:var(--muted);font-size:12px;font-weight:600}
+.lp-days span{position:relative;padding:5px 0;color:var(--ink)}
+.lp-days .is-off{color:#66627A}
+.lp-days .is-hol{color:var(--hol-ink);font-weight:700}
+.lp-days .is-in{background:var(--rest);color:#1C4A36}
+.lp-days .is-in.is-hol{background:var(--hol);color:var(--hol-ink)}
+.lp-days .is-leave{background:var(--accent);color:#fff;font-weight:700}
+.lp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lp-scroll{overflow-x:auto}
+.lp-table{width:100%;border-collapse:collapse}
+.lp-table th,.lp-table td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5}
+.lp-table th{font-size:14px;color:var(--muted)}
+.lp-table td:first-child{font-weight:600}
+.lp-old{padding:14px 18px;border-radius:16px;background:#FFF7DB}
+.lp-toast{position:fixed;left:0;right:0;width:fit-content;margin-inline:auto;bottom:132px;z-index:50;display:none;align-items:center;max-width:calc(100% - 32px);padding:12px 20px;border-radius:26px;background:#242039;color:#fff;font-size:15px}
+.lp-toast.is-on{display:flex}
+@media (max-width:480px){.lp-tool{padding:20px 16px}.hub .lp #lp-acts .lp-btn{flex:1 1 calc(50% - 4px)}}
