@@ -1,0 +1,51 @@
+/* Project Zomboid server checker: /portal/tools/<lang>/zomboid-server-check.html. Header, cards and footer come from hub.css.
+   ad-loader.js adds theme-d.css, which paints every field and heading; the !important rules keep the tool's own colours. */
+.zc{--soft:#D6EEE2;overflow-wrap:anywhere}
+.zc:lang(ko){word-break:keep-all}
+.zc-tool{margin-top:28px;padding:24px;border-radius:24px;background:var(--surface);border:1px solid var(--line)}
+.zc-field{display:block;margin-top:16px;font-weight:600;font-size:16px;color:var(--ink)}
+.hub .zc select,.hub .zc textarea{display:block;box-sizing:border-box;width:100%;min-height:52px;margin-top:6px;padding:0 14px;border:1px solid #8D889C!important;border-radius:16px;background:var(--surface)!important;color:var(--ink)!important;font-family:inherit;font-size:16px;font-weight:600}
+.hub .zc textarea{padding:14px;font-family:ui-monospace,Consolas,monospace;font-weight:400;line-height:1.5;resize:vertical}
+.hub .zc ::placeholder{color:#66627A;opacity:1}
+.zc-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.zc-acts:empty{display:none}
+.zc-acts .zc-note{flex-basis:100%;margin:4px 0 0}
+.hub .zc-btn,.hub .zc-chip{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:6px 20px;border:1px solid #8D889C;border-radius:24px;background:var(--surface)!important;color:var(--ink)!important;font-family:inherit;font-weight:600;font-size:16px;line-height:1.3;cursor:pointer;touch-action:manipulation}
+.hub .zc-btn.is-main{background:var(--accent)!important;border-color:var(--accent);color:#fff!important}
+.hub .zc-btn:disabled{background:#E5E3EC!important;border-color:#E5E3EC;color:#625F70!important;cursor:default}
+.hub .zc-chip{border-color:transparent;background:var(--soft)!important;color:#1C4A36!important}
+.zc-pick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.zc-pick:focus-within,.hub .zc button:focus-visible,.hub .zc summary:focus-visible,.hub .zc select:focus-visible,.hub .zc textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.zc-more summary,.zc-faq summary{display:flex;align-items:center;min-height:48px;cursor:pointer;font-weight:600}
+.zc-more summary::after,.zc-faq summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.zc-more[open] summary::after,.zc-faq[open] summary::after{content:'\2212'}
+.zc-more ul{margin:0 0 8px;padding-left:20px;line-height:1.7}
+.zc-faq{border-bottom:1px solid var(--line)}
+.zc-faq p{margin:0 0 16px}
+.zc-note{margin:12px 0 0;color:var(--muted);font-size:15px;line-height:1.6}
+#zc-out{margin-top:24px;padding-top:8px;border-top:1px solid var(--line)}
+.hub .zc-sum{margin:20px 0 0;font-size:22px;line-height:1.4;scroll-margin-top:16px}
+.hub .zc-h{margin:28px 0 10px;font-size:18px;line-height:1.4}
+.zc-items{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.zc-item{display:grid;gap:4px;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--bg);line-height:1.6}
+.zc-item.is-stop{border-color:#C23A52;background:#FDF0F2}
+.zc-item.is-reset{border-color:#B98500;background:#FFF9E8}
+.zc-item strong{font-size:17px;line-height:1.45}
+.zc-item p{margin:0}
+.zc-where{font-size:14px;color:#5A566C}
+.zc-tag{justify-self:start;padding:2px 12px;border-radius:12px;background:var(--soft);color:#1C4A36;font-size:14px;font-weight:600}
+.zc-form{display:grid;gap:0 16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.zc-sec{margin-top:44px}
+.hub .zc-sec h2{margin:0 0 10px;font-size:22px;line-height:1.35}
+.zc-sec p,.zc-sec li{max-width:70ch;line-height:1.7}
+.zc-steps{padding-left:22px}
+.zc-steps li{margin-bottom:10px}
+.zc-sec a:not(.hub-card){display:inline-flex;align-items:center;min-height:44px;color:var(--accent)}
+.zc-scroll{overflow-x:auto}
+.zc-table{width:100%;border-collapse:collapse}
+.zc-table th,.zc-table td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5}
+.zc-table th{font-size:14px;color:var(--muted)}
+.zc-table td:first-child{font-weight:600;white-space:nowrap}
+.zc-toast{position:fixed;left:0;right:0;width:fit-content;margin-inline:auto;bottom:132px;z-index:50;display:none;align-items:center;max-width:calc(100% - 32px);padding:12px 20px;border-radius:26px;background:#242039;color:#fff;font-size:15px}
+.zc-toast.is-on{display:flex}
+@media (max-width:480px){.zc-tool{padding:20px 16px}.hub .zc-pick{width:100%;box-sizing:border-box}}
