@@ -9,7 +9,7 @@
   // What only the student can write stays a [blank], so no speech is finished without it and no two are the same.
   /** o: seat {n, vice, head, s}, name, why, len 30|60|120, tone plain|fun, turn, picks (promises), own, story */
   function speech(o, w) {
-    var fill = function (x) { return x.replace(/\{seat\}/g, o.seat.n).replace(/\{head\}/g, o.seat.head || '').replace(/\{name\}/g, o.name || w.blank.name).replace(/\{us\}/g, o.seat.s === 'school' ? '우리 학교' : '우리 반').replace(/\{n\}/g, COUNT[list.length]); };
+    var fill = function (x) { return x.replace(/\{seat\}/g, o.seat.n).replace(/\{head\}/g, o.seat.head || '').replace(/\{usObj\}/g, o.seat.s === 'school' ? '우리 학교를' : '우리 반을').replace(/\{us\}/g, o.seat.s === 'school' ? '우리 학교' : '우리 반').replace(/\{n\}/g, COUNT[list.length]).replace(/\{name\}/g, function () { return o.name || w.blank.name; }); };
     var end = function (x) { x = x.trim(); return /[.!?]$/.test(x) ? x : x + '.'; };
     var at = function (a) { return a[o.turn % a.length]; };
     var list = o.picks.map(function (x) { return [x.p].concat(o.len > 30 ? [x.h] : [], o.len > 60 ? [x.c] : []).join(' '); });
@@ -117,7 +117,7 @@
   $('ce-mix').onclick = function () { // other promises: one from each group first
     S.picks = draw(Math.min(room(), Math.max(2, S.picks.length))); change();
   };
-  $('ce-turn').onclick = function () { S.turn = (S.turn + 1) % 60; S.text = null; change(); };
+  $('ce-turn').onclick = function () { if (S.text !== null && !confirm(t.lose)) return; S.turn = (S.turn + 1) % 60; S.text = null; change(); };
   $('ce-again').onclick = function () { S.text = null; change(); $('ce-out').focus({ preventScroll: true }); };
   $('ce-out').oninput = function () { S.text = this.value; track('election_speech_start'); save(); $('ce-again').hidden = false; time(); };
   $('ce-copy').onclick = function () { track('election_speech_save'); SaveShare.copy($('ce-out').value).then(function (ok) { if (ok) say(/\[[^\]]*\]/.test($('ce-out').value) ? t.copiedGaps : t.copied); }); };
