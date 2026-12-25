@@ -1,0 +1,147 @@
+/* Class and school election speech maker: /portal/tools/ko/class-election.html. Texts come from scripts/election.
+   What a student types stays on the device: nothing of it goes to analytics. */
+(function (root) {
+  'use strict';
+  var COUNT = ['', '한', '두', '세', '네'];
+  var NTH = ['첫째', '둘째', '셋째', '넷째'];
+  // Read aloud at a calm pace: about 300 syllables a minute.
+  function seconds(s) { return Math.round((s.replace(/\[[^\]]*\]/g, '').match(/[가-힣0-9A-Za-z]/g) || []).length / 5); }
+  // What only the student can write stays a [blank], so no speech is finished without it and no two are the same.
+  /** o: seat {n, vice, head, s}, name, why, len 30|60|120, tone plain|fun, turn, picks (promises), own, story */
+  function speech(o, w) {
+    var fill = function (x) { return x.replace(/\{seat\}/g, o.seat.n).replace(/\{head\}/g, o.seat.head || '').replace(/\{name\}/g, o.name || w.blank.name).replace(/\{us\}/g, o.seat.s === 'school' ? '우리 학교' : '우리 반').replace(/\{n\}/g, COUNT[list.length]); };
+    var end = function (x) { x = x.trim(); return /[.!?]$/.test(x) ? x : x + '.'; };
+    var at = function (a) { return a[o.turn % a.length]; };
+    var list = o.picks.map(function (x) { return [x.p].concat(o.len > 30 ? [x.h] : [], o.len > 60 ? [x.c] : []).join(' '); });
+    if (o.own) list.push(/[다요][.!?]?$/.test(o.own.trim()) ? end(o.own) : '약속합니다. ' + end(o.own));
+    else if (list.length < (o.len > 30 ? 3 : 2)) list.push(w.blank.own);
+    var out = [w.hello + (o.len > 30 ? ' ' + at(w.open[o.tone]) : '')];
+    if (o.why) out.push(o.len > 30 ? w.why[o.why][1] : w.why[o.why][1].split(/(?<=\.) /)[0]);
+    out.push(o.story ? end(o.story) : w.blank.story.replace('{x}', w.why[o.why] ? w.why[o.why][2] : w.blank.any));
+    if (o.seat.vice && o.len > 30) out.push(w.vice);
+    if (list.length) out.push([at(w.promise)].concat(list.length > 1 ? list.map(function (x, i) { return NTH[i] + ', ' + x; }) : list).join('\n'));
+    if (o.len > 60) out.push(w.keep);
+    out.push(at(w.close[o.tone]) + ' ' + w.bye);
+    return out.map(fill).join('\n\n');
+  }
+  var E = { speech: speech, seconds: seconds };
+  if (typeof module !== 'undefined' && module.exports) { module.exports = E; return; }
+
+  var X = JSON.parse(document.getElementById('ce-text').textContent); var t = X.t; var KEY = 'dopabrain-election';
+  function any(a) { return a[Math.floor(Math.random() * a.length)]; }
+  var $ = function (id) { return document.getElementById(id); }; var sent = {}; var drawn = 0;
+  var S = { level: 'm', seat: 'ban', name: '', why: any(Object.keys(X.w.why)), len: 60, tone: 'plain', turn: Math.floor(Math.random() * 60), picks: [], own: '', story: '', text: null };
+  try {
+    var old = JSON.parse(localStorage.getItem(KEY)) || {};
+    if (old.level === 'h') S.level = 'h';
+    if (X.seats[old.seat]) S.seat = old.seat;
+    if (old.why === '' || X.w.why[old.why]) S.why = old.why;
+    if ([30, 60, 120].indexOf(old.len) >= 0) S.len = old.len;
+    if (old.tone === 'fun') S.tone = 'fun';
+    if (old.turn >= 0 && old.turn < 100) S.turn = Math.floor(old.turn);
+    ['name', 'own', 'story'].forEach(function (k) { if (typeof old[k] === 'string') S[k] = old[k].slice(0, 200); });
+    if (typeof old.text === 'string') S.text = old.text.slice(0, 5000);
+    if (Array.isArray(old.picks)) S.picks = old.picks.filter(function (x, i, a) { return byId(x) && a.indexOf(x) === i; }).slice(0, 4);
+  } catch (e) { /* a damaged record starts over */ }
+
+  function byId(id) { return X.list.filter(function (x) { return x.id === id; })[0]; }
+  function open() { var s = X.seats[S.seat].s; return X.list.filter(function (x) { return x.s === s && (!x.v || x.v === S.level); }); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function track(name) { if (sent[name] || typeof gtag !== 'function') return; sent[name] = 1; gtag('event', name, { content_language: 'ko' }); }
+  var timer; function say(s) { var b = $('ce-toast'); b.textContent = s; b.classList.add('is-on'); clearTimeout(timer); timer = setTimeout(function () { b.classList.remove('is-on'); }, 3500); }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* works without storage */ } }
+  function make() { return speech({ seat: X.seats[S.seat], name: S.name.trim(), why: S.why, len: S.len, tone: S.tone, turn: S.turn, picks: S.picks.map(byId), own: S.own.trim(), story: S.story.trim() }, X.w); }
+  function clock(n) { return n < 60 ? n + '초' : Math.floor(n / 60) + '분' + (n % 60 ? ' ' + n % 60 + '초' : ''); }
+  function room() { return 4 - (S.own.trim() ? 1 : 0); }
+
+  function time() {
+    var n = seconds($('ce-out').value); $('ce-time').textContent = t.time.replace('{t}', clock(n));
+    var gaps = ($('ce-out').value.match(/\[[^\]]*\]/g) || []).length; $('ce-gaps').textContent = gaps ? t.gaps.replace('{n}', gaps) : t.done;
+    $('ce-hint').textContent = gaps ? '' : n > S.len * 1.3 ? t.long : n < S.len * 0.6 ? t.short : '';
+  }
+  function text() {
+    if (S.text === null) $('ce-out').value = make();
+    else if ($('ce-out').value !== S.text) $('ce-out').value = S.text;
+    $('ce-again').hidden = S.text === null; time();
+  }
+  /** Some promises nobody has picked yet, at random, from different groups first. */
+  function draw(n) {
+    var all = open().filter(function (x) { return S.picks.indexOf(x.id) < 0; }).map(function (x) { return [Math.random(), x]; }).sort(function (a, b) { return a[0] - b[0]; }).map(function (x) { return x[1]; });
+    var seen = {}; var first = all.filter(function (x) { if (seen[x.g]) return false; return (seen[x.g] = true); });
+    return first.concat(all.filter(function (x) { return first.indexOf(x) < 0; })).slice(0, n).map(function (x) { return x.id; });
+  }
+  function list() {
+    var box = $('ce-list'); box.textContent = '';
+    Object.keys(t.groups).forEach(function (g) {
+      var some = open().filter(function (x) { return x.g === g; }); if (!some.length) return;
+      var set = el('div', 'ce-group'); set.append(el('h3', '', t.groups[g]));
+      some.forEach(function (x) {
+        var b = el('button', 'ce-pick'); b.type = 'button'; b.dataset.id = x.id;
+        b.append(el('strong', '', x.t), el('span', '', t.before + ' ' + x.k));
+        b.onclick = function () {
+          var i = S.picks.indexOf(x.id);
+          if (i < 0 && S.picks.length >= room()) { say(t.max); return; }
+          if (i < 0) S.picks.push(x.id); else S.picks.splice(i, 1);
+          change();
+        };
+        set.append(b);
+      });
+      box.append(set);
+    });
+  }
+  function show() {
+    document.querySelectorAll('.ce [data-k]').forEach(function (b) { b.setAttribute('aria-pressed', String(String(S[b.dataset.k]) === b.dataset.v)); });
+    document.querySelectorAll('.ce-pick').forEach(function (b) { b.setAttribute('aria-pressed', String(S.picks.indexOf(b.dataset.id) >= 0)); });
+    $('ce-n').textContent = t.count.replace('{n}', S.picks.length + (S.own.trim() ? 1 : 0));
+    $('ce-hintstory').textContent = X.w.why[S.why] ? X.w.why[S.why][2] : X.w.blank.any;
+    text();
+  }
+  function change() { track('election_speech_start'); save(); show(); }
+  /** Promises of another school or seat do not fit: drop them, and offer a first choice when none is left. */
+  function fit() {
+    var ids = open().map(function (x) { return x.id; }); S.picks = S.picks.filter(function (x) { return ids.indexOf(x) >= 0; }).slice(0, room());
+    if (!S.picks.length) S.picks = draw(2);
+    list();
+  }
+
+  document.querySelectorAll('.ce [data-k]').forEach(function (b) {
+    b.onclick = function () { var k = b.dataset.k; S[k] = k === 'len' ? Number(b.dataset.v) : b.dataset.v; if (k === 'level') fit(); change(); };
+  });
+  $('ce-seat').onchange = function () { S.seat = this.value; fit(); change(); };
+  $('ce-why').onchange = function () { S.why = this.value; change(); };
+  ['name', 'story', 'own'].forEach(function (k) {
+    $('ce-' + k).value = S[k];
+    $('ce-' + k).oninput = function () { if (k === 'own' && !S.own.trim() && this.value.trim() && S.picks.length > 3) { S.picks.length = 3; say(t.dropped); } S[k] = this.value; change(); };
+  });
+  $('ce-seat').value = S.seat; $('ce-why').value = S.why;
+  $('ce-mix').onclick = function () { // other promises: one from each group first
+    S.picks = draw(Math.min(room(), Math.max(2, S.picks.length))); change();
+  };
+  $('ce-turn').onclick = function () { S.turn = (S.turn + 1) % 60; S.text = null; change(); };
+  $('ce-again').onclick = function () { S.text = null; change(); $('ce-out').focus({ preventScroll: true }); };
+  $('ce-out').oninput = function () { S.text = this.value; track('election_speech_start'); save(); $('ce-again').hidden = false; time(); };
+  $('ce-copy').onclick = function () { track('election_speech_save'); SaveShare.copy($('ce-out').value).then(function (ok) { if (ok) say(/\[[^\]]*\]/.test($('ce-out').value) ? t.copiedGaps : t.copied); }); };
+  $('ce-send').onclick = function () { track('election_share'); SaveShare.share(t.shareText, location.origin + location.pathname, function () { say(t.linkCopied); }, document.title); };
+  $('ce-print').hidden = SaveShare.inApp; // printing does nothing inside KakaoTalk and similar apps; copying works there
+  function paper() { var p = $('ce-paper'); p.textContent = ''; $('ce-out').value.split(/\n+/).forEach(function (x) { if (x.trim()) p.append(el('p', '', x)); }); }
+  $('ce-print').onclick = function () { track('election_speech_save'); paper(); window.print(); };
+  addEventListener('beforeprint', paper);
+  $('ce-clear').onclick = function () { try { localStorage.removeItem(KEY); } catch (e) { /* nothing stored */ } location.reload(); };
+
+  // Practice: large letters and a stopwatch.
+  var run = 0; var tick; var box = $('ce-stage');
+  function stop() { clearInterval(tick); run = 0; $('ce-go').textContent = t.go; }
+  $('ce-try').onclick = function () {
+    var p = $('ce-big'); p.textContent = ''; $('ce-out').value.split(/\n+/).forEach(function (x) { if (x.trim()) p.append(el('p', '', x)); });
+    $('ce-clock').textContent = '0초'; stop(); track('election_practice'); box.showModal(); p.scrollTop = 0; drawn = Date.now();
+  };
+  $('ce-go').onclick = function () {
+    if (Date.now() - drawn < 350) return; drawn = Date.now();
+    if (run) { stop(); return; }
+    run = Date.now(); $('ce-big').scrollTop = 0; $('ce-go').textContent = t.halt; $('ce-clock').textContent = '0초';
+    tick = setInterval(function () { $('ce-clock').textContent = clock(Math.floor((Date.now() - run) / 1000)); }, 200);
+  };
+  $('ce-close').onclick = function () { box.close(); };
+  box.addEventListener('close', stop);
+  fit(); show();
+})(this);

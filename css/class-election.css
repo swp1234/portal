@@ -1,0 +1,78 @@
+/* Election speech maker: /portal/tools/ko/class-election.html. Header, cards and footer come from hub.css.
+   ad-loader.js adds theme-d.css, which paints every field and heading; the !important rules keep the tool's own colours. */
+.ce{--soft:#D6EEE2;word-break:keep-all}
+.ce-tool{margin-top:28px;padding:24px;border-radius:24px;background:var(--surface);border:1px solid var(--line)}
+.ce-form{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.ce-field{display:block;font-weight:600;font-size:15px;color:var(--muted)}
+.hub .ce select,.hub .ce input[type=text],.hub .ce textarea{display:block;box-sizing:border-box;width:100%;min-height:52px;margin-top:6px;padding:0 14px;border:1px solid #8D889C!important;border-radius:16px;background:var(--surface)!important;color:var(--ink)!important;font-family:inherit;font-size:17px;font-weight:500}
+.hub .ce textarea{padding:16px;font-size:18px;line-height:1.7;resize:vertical}
+.hub .ce ::placeholder{color:#66627A;opacity:1}
+.ce-seg{display:flex;margin-top:6px;border:1px solid #8D889C;border-radius:26px;background:var(--surface);padding:3px}
+.hub .ce-seg button{flex:1;min-width:44px;min-height:44px;padding:4px 8px;border:0;border-radius:22px;background:none;color:var(--muted);font-family:inherit;font-weight:600;font-size:16px;line-height:1.2;cursor:pointer;touch-action:manipulation}
+.hub .ce-seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.ce-cols{display:grid;gap:28px;margin-top:28px}
+.ce-cols>*{min-width:0}
+.hub .ce-tool h2{margin:0;font-size:22px;line-height:1.35}
+.ce-time{margin:6px 0 0;min-height:27px;line-height:1.6;color:var(--muted)}
+.ce-time strong{color:var(--accent)}
+.ce-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.ce-head p{margin:0;color:var(--muted)}
+.hub .ce-group h3{margin:18px 0 8px;font-size:16px;color:var(--muted)}
+.hub .ce-pick{display:flex;flex-direction:column;gap:2px;width:100%;margin-top:8px;padding:12px 16px;border:2px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);font-family:inherit;font-size:15px;line-height:1.45;text-align:left;cursor:pointer;touch-action:manipulation}
+.hub .ce-pick strong{font-size:17px;font-weight:600}
+.hub .ce-pick span{color:#5A566C}
+.hub .ce-pick[aria-pressed=true]{border-color:var(--accent);background:var(--soft)}
+.hub .ce-pick[aria-pressed=true] strong::before{content:'\2713\00a0'}
+.ce-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.hub .ce-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:1px solid #8D889C;border-radius:24px;background:var(--surface)!important;color:var(--ink)!important;font-family:inherit;font-weight:600;font-size:16px;line-height:1.25;cursor:pointer;touch-action:manipulation}
+.hub .ce-btn[hidden]{display:none}
+.hub .ce-btn.is-main{background:var(--accent)!important;border-color:var(--accent);color:#fff!important}
+.ce-faq summary{display:flex;align-items:center;min-height:48px;cursor:pointer;font-weight:600}
+.ce-faq summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.ce-faq[open] summary::after{content:'\2212'}
+.ce-mine{margin-top:16px}
+.ce-gaps{margin:2px 0 0;line-height:1.6;color:#1C4A36;font-weight:600}
+.ce-faq{border-bottom:1px solid var(--line)}
+.ce-faq p{margin:0 0 16px}
+.ce-note{margin:24px 0 0;color:var(--muted);font-size:15px;line-height:1.6}
+.hub .ce button:focus-visible,.hub .ce summary:focus-visible,.hub .ce select:focus-visible,.hub .ce input:focus-visible,.hub .ce textarea:focus-visible,.ce [tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ce-sec{margin-top:44px}
+.hub .ce-sec h2{margin:0 0 10px;font-size:22px;line-height:1.35}
+.ce-sec p,.ce-sec li{max-width:70ch;line-height:1.7}
+.ce-sec a:not(.hub-card),.ce-link a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent)}
+.ce-tips{margin:0;padding-left:1.3em}
+.ce-tips p{margin:2px 0 12px}
+.ce-scroll{overflow-x:auto}
+.ce-table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.6}
+.ce-table th,.ce-table td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.ce-table thead th{color:var(--muted);font-size:15px}
+.ce-table small{display:inline-block;padding:0 8px;border-radius:10px;background:var(--soft);color:#1C4A36;font-size:13px}
+.ce-ex{margin-top:16px;padding:20px 22px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+.hub .ce-ex h3{margin:0 0 8px;font-size:18px}
+.ce-ex p{margin:0 0 10px}
+.ce-stage{box-sizing:border-box;width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:100dvh;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink)}
+.ce-stage[open]{display:flex;flex-direction:column}
+.ce-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--surface)}
+.ce-bar strong{flex:1;font-size:22px;font-variant-numeric:tabular-nums}
+.ce-big{flex:1;overflow:auto;padding:20px max(20px,calc(50vw - 380px)) 40vh;font-size:clamp(24px,5vw,36px);line-height:1.65;font-weight:600}
+.hub .ce-big p{margin:0 0 .7em;color:var(--ink)}
+.ce-toast{position:fixed;left:50%;bottom:24px;z-index:60;transform:translate(-50%,20px);max-width:calc(100vw - 40px);width:max-content;box-sizing:border-box;padding:12px 20px;border-radius:20px;background:#1F1B2E;color:#fff;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;word-break:keep-all}
+.ce-toast.is-on{opacity:1;transform:translate(-50%,0)}
+#ce-paper{display:none}
+@media (max-width:640px){
+  .ce-tool{padding:18px 16px}
+  .ce-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .ce-table tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+  .ce-table th,.ce-table td{display:block;padding:2px 0;border:0}
+  .ce-table td:last-child{color:#5A566C;font-size:15px}
+  .ce-table td:last-child::before{content:'먼저 확인: '}
+}
+@media (min-width:900px){.ce-cols{grid-template-columns:1.15fr 1fr}.ce-out{position:sticky;top:16px;align-self:start}}
+@media (prefers-reduced-motion:reduce){.ce-toast{transition:none}}
+@media print{
+  @page{size:A4;margin:18mm}
+  body.hub{background:#fff}
+  body.hub>*:not(#ce-paper){display:none!important}
+  #ce-paper{display:block;color:#000;font-size:19pt;line-height:1.75;word-break:keep-all}
+  #ce-paper p{margin:0 0 .6em;break-inside:avoid}
+}
