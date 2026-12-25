@@ -28,7 +28,7 @@
   <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/portal/icon-512.png">
   <link rel="stylesheet" href="/portal/css/hub.css">
-  <link rel="stylesheet" href="/portal/css/leave-planner.css?v=20261225e">
+  <link rel="stylesheet" href="/portal/css/leave-planner.css?v=20261225f">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script src="/portal/js/ad-loader.js"></script>
@@ -46,7 +46,7 @@
 <p class="lp-old" id="lp-old" hidden>L’année 2027 est terminée. Les nouvelles dates sont en préparation.</p>
 <div class="lp-form">
 <label class="lp-field">Région<select id="lp-region"><option value="FR">France, cas général</option><option value="AM">Alsace-Moselle</option></select></label>
-<div class="lp-field" role="group" aria-labelledby="lp-q"><span id="lp-q">Jours à poser</span><div class="lp-step"><button type="button" id="lp-less" aria-label="Un jour de moins">−</button><output id="lp-n" aria-live="polite">4 jours</output><button type="button" id="lp-plus" aria-label="Un jour de plus">+</button></div></div>
+<div class="lp-field" role="group" aria-labelledby="lp-q"><span id="lp-q">Jours à poser</span><div class="lp-step"><button type="button" id="lp-less" aria-label="Un jour de moins">−</button><output id="lp-n" aria-live="polite">4 jours</output><button type="button" id="lp-plus" aria-label="Un jour de plus">+</button></div><p class="lp-now" id="lp-now"></p></div>
 <div class="lp-field" role="group" aria-labelledby="lp-mode"><span id="lp-mode">Façon de partir</span><div class="lp-seg"><button type="button" id="lp-one" aria-pressed="true">Une longue pause</button><button type="button" id="lp-many" aria-pressed="false">Plusieurs pauses</button></div></div>
 <label class="lp-field" id="lp-minbox" hidden>Durée de chaque pause<select id="lp-min"><option value="4">4 jours ou plus</option><option value="5">5 jours ou plus</option><option value="7">7 jours ou plus</option><option value="9">9 jours ou plus</option></select></label>
 </div>
@@ -54,6 +54,7 @@
 <details class="lp-more"><summary>Ajouter les jours fermés de l’entreprise</summary><p class="lp-note">Pont offert, fermeture annuelle : ajoutez ces jours, ils seront comptés comme du repos.</p><div class="lp-acts"><input type="date" id="lp-date" min="2027-01-01" max="2027-12-31" aria-label="Date"><button type="button" class="lp-btn" id="lp-add">Ajouter</button></div><div class="lp-acts" id="lp-own"></div></details>
 <h2 class="lp-sum" id="lp-sum" aria-live="polite"></h2>
 <ol class="lp-list" id="lp-list"></ol>
+<div id="lp-extbox" hidden><h3 class="lp-extT">Prolonger avec les jours restants</h3><ol class="lp-list" id="lp-ext"></ol></div>
 <div class="lp-acts" id="lp-acts"><button type="button" class="lp-btn is-main" id="lp-copy">Copier les dates</button><button type="button" class="lp-btn" id="lp-ics">Ajouter à l’agenda</button><button type="button" class="lp-btn" id="lp-send">Partager l’outil</button></div>
 <p class="lp-note">Vos choix restent sur cet appareil.</p>
 </section>
@@ -69,9 +70,9 @@
   <p>© 2026 DopaBrain</p></div></footer>
 <div id="lp-paper" aria-hidden="true"></div>
 <div class="lp-toast" id="lp-toast" role="status" aria-live="polite"></div>
-<script type="application/json" id="lp-text">{"from":"2026-12-26","to":"2028-01-09","monday":true,"c":{"n":4,"regions":["FR","AM"],"days":[["2027-01-01","Jour de l’An"],["2027-03-26","Vendredi saint",["AM"]],["2027-03-29","Lundi de Pâques"],["2027-05-01","Fête du Travail"],["2027-05-06","Ascension"],["2027-05-08","Victoire 1945"],["2027-05-17","Lundi de Pentecôte"],["2027-07-14","Fête nationale"],["2027-08-15","Assomption"],["2027-11-01","Toussaint"],["2027-11-11","Armistice 1918"],["2027-12-25","Noël"],["2027-12-26","Saint-Étienne",["AM"]],["2028-01-01","Jour de l’An"]],"extras":[{"id":"pentecost","on":false,"rem":["2027-05-17"]}]},"t":{"num":"{n} jours","num1":"{n} jour","sumOne":"Avec {n} jours de congé au plus, vous pouvez avoir jusqu’à {d} jours de repos à la suite.","sumOne1":"Avec un jour de congé, vous pouvez avoir jusqu’à {d} jours de repos à la suite.","sumMany":"Pauses : {k}. Jours posés : {u}. Jours restants : {r}.","none":"Aucune date ne correspond. Ajoutez des jours ou choisissez une pause plus courte.","off":"{n} jours de repos","take":"{n} jours posés","take1":"{n} jour posé","leave":"Congé","del":"retirer","pickDate":"Choisissez une date de 2027.","copied":"Dates copiées.","linkCopied":"Adresse copiée.","icsDone":"Ouvrez le fichier pour ajouter vos congés à votre agenda.","shareText":"Calculez où poser vos congés en 2027 pour avoir le plus de repos."}}</script>
+<script type="application/json" id="lp-text">{"from":"2026-12-26","to":"2028-01-09","monday":true,"c":{"n":4,"regions":["FR","AM"],"days":[["2027-01-01","Jour de l’An"],["2027-03-26","Vendredi saint",["AM"]],["2027-03-29","Lundi de Pâques"],["2027-05-01","Fête du Travail"],["2027-05-06","Ascension"],["2027-05-08","Victoire 1945"],["2027-05-17","Lundi de Pentecôte"],["2027-07-14","Fête nationale"],["2027-08-15","Assomption"],["2027-11-01","Toussaint"],["2027-11-11","Armistice 1918"],["2027-12-25","Noël"],["2027-12-26","Saint-Étienne",["AM"]],["2028-01-01","Jour de l’An"]],"extras":[{"id":"pentecost","on":false,"rem":["2027-05-17"]}]},"t":{"num":"{n} jours","num1":"{n} jour","sumOne":"Avec {n} jours de congé au plus, vous pouvez avoir jusqu’à {d} jours de repos à la suite.","sumOne1":"Avec un jour de congé, vous pouvez avoir jusqu’à {d} jours de repos à la suite.","sumMany":"Pauses : {k}. Jours posés : {u}. Jours restants : {r}.","none":"Aucune date ne correspond. Ajoutez des jours ou choisissez une pause plus courte.","now":"{d} jours au plus : {r}","nowMany":"Pauses : {k}, soit {d} jours de repos","nowNone":"Aucune date","free":"Sans poser de congé","ext":"Passer de {a} à {b} jours","plusLeave":"Congé en plus","undo":"Annuler","off":"{n} jours de repos","take":"{n} jours posés","take1":"{n} jour posé","leave":"Congé","del":"retirer","pickDate":"Choisissez une date de 2027.","copied":"Dates copiées.","linkCopied":"Adresse copiée.","icsDone":"Ouvrez le fichier pour ajouter vos congés à votre agenda.","shareText":"Calculez où poser vos congés en 2027 pour avoir le plus de repos."}}</script>
 <script src="/portal/js/save-share.js?v=3" defer></script>
-<script src="/portal/js/leave-planner.js?v=20261225e" defer></script>
+<script src="/portal/js/leave-planner.js?v=20261225f" defer></script>
 <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>

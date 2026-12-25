@@ -28,7 +28,7 @@
   <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/portal/icon-512.png">
   <link rel="stylesheet" href="/portal/css/hub.css">
-  <link rel="stylesheet" href="/portal/css/leave-planner.css?v=20261225e">
+  <link rel="stylesheet" href="/portal/css/leave-planner.css?v=20261225f">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script src="/portal/js/ad-loader.js"></script>
@@ -46,7 +46,7 @@
 <p class="lp-old" id="lp-old" hidden>2027년이 지나서 새 날짜를 준비하고 있습니다.</p>
 <div class="lp-form">
 
-<div class="lp-field" role="group" aria-labelledby="lp-q"><span id="lp-q">쓸 연차</span><div class="lp-step"><button type="button" id="lp-less" aria-label="하루 줄이기">−</button><output id="lp-n" aria-live="polite">2일</output><button type="button" id="lp-plus" aria-label="하루 늘리기">+</button></div></div>
+<div class="lp-field" role="group" aria-labelledby="lp-q"><span id="lp-q">쓸 연차</span><div class="lp-step"><button type="button" id="lp-less" aria-label="하루 줄이기">−</button><output id="lp-n" aria-live="polite">2일</output><button type="button" id="lp-plus" aria-label="하루 늘리기">+</button></div><p class="lp-now" id="lp-now"></p></div>
 <div class="lp-field" role="group" aria-labelledby="lp-mode"><span id="lp-mode">쉬는 방법</span><div class="lp-seg"><button type="button" id="lp-one" aria-pressed="true">한 번에 길게</button><button type="button" id="lp-many" aria-pressed="false">여러 번 나눠서</button></div></div>
 <label class="lp-field" id="lp-minbox" hidden>한 번에 쉴 날<select id="lp-min"><option value="4">4일 이상</option><option value="5">5일 이상</option><option value="7">7일 이상</option><option value="9">9일 이상</option></select></label>
 </div>
@@ -54,6 +54,7 @@
 <details class="lp-more"><summary>회사 휴무일 더하기</summary><p class="lp-note">창립기념일처럼 회사만 쉬는 날을 넣으면 함께 계산합니다.</p><div class="lp-acts"><input type="date" id="lp-date" min="2027-01-01" max="2027-12-31" aria-label="날짜"><button type="button" class="lp-btn" id="lp-add">더하기</button></div><div class="lp-acts" id="lp-own"></div></details>
 <h2 class="lp-sum" id="lp-sum" aria-live="polite"></h2>
 <ol class="lp-list" id="lp-list"></ol>
+<div id="lp-extbox" hidden><h3 class="lp-extT">남는 연차로 더 길게 쉬기</h3><ol class="lp-list" id="lp-ext"></ol></div>
 <div class="lp-acts" id="lp-acts"><button type="button" class="lp-btn is-main" id="lp-copy">날짜 복사</button><button type="button" class="lp-btn" id="lp-ics">달력에 넣기</button><button type="button" class="lp-btn" id="lp-send">도구 공유</button></div>
 <p class="lp-note">고른 내용은 이 기기에만 저장됩니다.</p>
 </section>
@@ -69,9 +70,9 @@
   <p>© 2026 DopaBrain</p></div></footer>
 <div id="lp-paper" aria-hidden="true"></div>
 <div class="lp-toast" id="lp-toast" role="status" aria-live="polite"></div>
-<script type="application/json" id="lp-text">{"from":"2026-12-26","to":"2028-01-09","monday":false,"c":{"n":2,"regions":null,"days":[["2027-01-01","신정"],["2027-02-06","설 연휴"],["2027-02-07","설날"],["2027-02-08","설 연휴"],["2027-02-09","설 대체공휴일"],["2027-03-01","삼일절"],["2027-05-01","노동절"],["2027-05-03","노동절 대체공휴일"],["2027-05-05","어린이날"],["2027-05-13","부처님오신날"],["2027-06-06","현충일"],["2027-07-17","제헌절"],["2027-07-19","제헌절 대체공휴일"],["2027-08-15","광복절"],["2027-08-16","광복절 대체공휴일"],["2027-09-14","추석 연휴"],["2027-09-15","추석"],["2027-09-16","추석 연휴"],["2027-10-03","개천절"],["2027-10-04","개천절 대체공휴일"],["2027-10-09","한글날"],["2027-10-11","한글날 대체공휴일"],["2027-12-25","성탄절"],["2027-12-27","성탄절 대체공휴일"],["2028-01-01","신정"]],"extras":[]},"t":{"num":"{n}일","sumOne":"연차 {n}일 안에서 가장 길게는 {d}일 연속 쉴 수 있어요.","sumMany":"{k}번 쉬고 연차 {u}일을 씁니다. 남는 연차는 {r}일이에요.","none":"조건에 맞는 날이 없습니다. 연차를 늘리거나 한 번에 쉴 날을 줄여 보세요.","off":"{n}일 연속 휴식","take":"연차 {n}일","leave":"연차","del":"빼기","pickDate":"2027년 날짜를 골라 주세요.","copied":"날짜를 복사했습니다.","linkCopied":"주소를 복사했습니다.","icsDone":"받은 파일을 열면 달력에 연차가 들어갑니다.","shareText":"2027년 연차를 어디에 붙이면 가장 길게 쉬는지 계산해 보세요."}}</script>
+<script type="application/json" id="lp-text">{"from":"2026-12-26","to":"2028-01-09","monday":false,"c":{"n":2,"regions":null,"days":[["2027-01-01","신정"],["2027-02-06","설 연휴"],["2027-02-07","설날"],["2027-02-08","설 연휴"],["2027-02-09","설 대체공휴일"],["2027-03-01","삼일절"],["2027-05-01","노동절"],["2027-05-03","노동절 대체공휴일"],["2027-05-05","어린이날"],["2027-05-13","부처님오신날"],["2027-06-06","현충일"],["2027-07-17","제헌절"],["2027-07-19","제헌절 대체공휴일"],["2027-08-15","광복절"],["2027-08-16","광복절 대체공휴일"],["2027-09-14","추석 연휴"],["2027-09-15","추석"],["2027-09-16","추석 연휴"],["2027-10-03","개천절"],["2027-10-04","개천절 대체공휴일"],["2027-10-09","한글날"],["2027-10-11","한글날 대체공휴일"],["2027-12-25","성탄절"],["2027-12-27","성탄절 대체공휴일"],["2028-01-01","신정"]],"extras":[]},"t":{"num":"{n}일","sumOne":"연차 {n}일 안에서 가장 길게는 {d}일 연속 쉴 수 있어요.","sumMany":"{k}번 쉬고 연차 {u}일을 씁니다. 남는 연차는 {r}일이에요.","none":"조건에 맞는 날이 없습니다. 연차를 늘리거나 한 번에 쉴 날을 줄여 보세요.","now":"가장 길게 {d}일: {r}","nowMany":"{k}번, 모두 {d}일 쉬기","nowNone":"맞는 날이 없어요","free":"연차 없이 쉬는 날","ext":"{a}일을 {b}일로 늘리기","plusLeave":"더 쓸 연차","undo":"원래대로","off":"{n}일 연속 휴식","take":"연차 {n}일","leave":"연차","del":"빼기","pickDate":"2027년 날짜를 골라 주세요.","copied":"날짜를 복사했습니다.","linkCopied":"주소를 복사했습니다.","icsDone":"받은 파일을 열면 달력에 연차가 들어갑니다.","shareText":"2027년 연차를 어디에 붙이면 가장 길게 쉬는지 계산해 보세요."}}</script>
 <script src="/portal/js/save-share.js?v=3" defer></script>
-<script src="/portal/js/leave-planner.js?v=20261225e" defer></script>
+<script src="/portal/js/leave-planner.js?v=20261225f" defer></script>
 <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>

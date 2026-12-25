@@ -28,7 +28,7 @@
   <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/portal/icon-512.png">
   <link rel="stylesheet" href="/portal/css/hub.css">
-  <link rel="stylesheet" href="/portal/css/leave-planner.css?v=20261225e">
+  <link rel="stylesheet" href="/portal/css/leave-planner.css?v=20261225f">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script src="/portal/js/ad-loader.js"></script>
@@ -46,7 +46,7 @@
 <p class="lp-old" id="lp-old" hidden>2027年は終わりました。新しい年の日付を準備しています。</p>
 <div class="lp-form">
 
-<div class="lp-field" role="group" aria-labelledby="lp-q"><span id="lp-q">使う有給</span><div class="lp-step"><button type="button" id="lp-less" aria-label="1日減らす">−</button><output id="lp-n" aria-live="polite">3日</output><button type="button" id="lp-plus" aria-label="1日増やす">+</button></div></div>
+<div class="lp-field" role="group" aria-labelledby="lp-q"><span id="lp-q">使う有給</span><div class="lp-step"><button type="button" id="lp-less" aria-label="1日減らす">−</button><output id="lp-n" aria-live="polite">3日</output><button type="button" id="lp-plus" aria-label="1日増やす">+</button></div><p class="lp-now" id="lp-now"></p></div>
 <div class="lp-field" role="group" aria-labelledby="lp-mode"><span id="lp-mode">休み方</span><div class="lp-seg"><button type="button" id="lp-one" aria-pressed="true">まとめて長く</button><button type="button" id="lp-many" aria-pressed="false">何回かに分けて</button></div></div>
 <label class="lp-field" id="lp-minbox" hidden>1回の連休<select id="lp-min"><option value="4">4日以上</option><option value="5">5日以上</option><option value="7">7日以上</option><option value="9">9日以上</option></select></label>
 </div>
@@ -54,6 +54,7 @@
 <details class="lp-more"><summary>会社の休みを追加</summary><p class="lp-note">夏季休業や創立記念日など、会社だけの休みを入れると一緒に計算します。</p><div class="lp-acts"><input type="date" id="lp-date" min="2027-01-01" max="2027-12-31" aria-label="日付"><button type="button" class="lp-btn" id="lp-add">追加</button></div><div class="lp-acts" id="lp-own"></div></details>
 <h2 class="lp-sum" id="lp-sum" aria-live="polite"></h2>
 <ol class="lp-list" id="lp-list"></ol>
+<div id="lp-extbox" hidden><h3 class="lp-extT">残りの有給で連休をのばす</h3><ol class="lp-list" id="lp-ext"></ol></div>
 <div class="lp-acts" id="lp-acts"><button type="button" class="lp-btn is-main" id="lp-copy">日付をコピー</button><button type="button" class="lp-btn" id="lp-ics">カレンダーに追加</button><button type="button" class="lp-btn" id="lp-send">ツールを共有</button></div>
 <p class="lp-note">選んだ内容はこの端末にだけ保存されます。</p>
 </section>
@@ -69,9 +70,9 @@
   <p>© 2026 DopaBrain</p></div></footer>
 <div id="lp-paper" aria-hidden="true"></div>
 <div class="lp-toast" id="lp-toast" role="status" aria-live="polite"></div>
-<script type="application/json" id="lp-text">{"from":"2026-12-26","to":"2028-01-09","monday":false,"c":{"n":3,"regions":null,"days":[["2027-01-01","元日"],["2027-01-11","成人の日"],["2027-02-11","建国記念の日"],["2027-02-23","天皇誕生日"],["2027-03-21","春分の日"],["2027-03-22","振替休日"],["2027-04-29","昭和の日"],["2027-05-03","憲法記念日"],["2027-05-04","みどりの日"],["2027-05-05","こどもの日"],["2027-07-19","海の日"],["2027-08-11","山の日"],["2027-09-20","敬老の日"],["2027-09-23","秋分の日"],["2027-10-11","スポーツの日"],["2027-11-03","文化の日"],["2027-11-23","勤労感謝の日"],["2028-01-01","元日"]],"extras":[{"id":"nenmatsu","on":true,"add":["2026-12-29","2026-12-30","2026-12-31","2027-01-02","2027-01-03","2027-12-29","2027-12-30","2027-12-31","2028-01-02","2028-01-03"]}]},"t":{"num":"{n}日","sumOne":"有給{n}日以内なら、最長で{d}連休にできます。","sumMany":"連休は{k}回、使う有給は{u}日。残りは{r}日です。","none":"条件に合う日がありません。有給を増やすか、1回の連休を短くしてみてください。","off":"{n}連休","take":"有給{n}日","leave":"有給","del":"削除","pickDate":"2027年の日付を選んでください。","copied":"日付をコピーしました。","linkCopied":"アドレスをコピーしました。","icsDone":"保存したファイルを開くと、有給の予定がカレンダーに入ります。","shareText":"2027年、有給をどこで取ると一番長く休めるか計算できます。"}}</script>
+<script type="application/json" id="lp-text">{"from":"2026-12-26","to":"2028-01-09","monday":false,"c":{"n":3,"regions":null,"days":[["2027-01-01","元日"],["2027-01-11","成人の日"],["2027-02-11","建国記念の日"],["2027-02-23","天皇誕生日"],["2027-03-21","春分の日"],["2027-03-22","振替休日"],["2027-04-29","昭和の日"],["2027-05-03","憲法記念日"],["2027-05-04","みどりの日"],["2027-05-05","こどもの日"],["2027-07-19","海の日"],["2027-08-11","山の日"],["2027-09-20","敬老の日"],["2027-09-23","秋分の日"],["2027-10-11","スポーツの日"],["2027-11-03","文化の日"],["2027-11-23","勤労感謝の日"],["2028-01-01","元日"]],"extras":[{"id":"nenmatsu","on":true,"add":["2026-12-29","2026-12-30","2026-12-31","2027-01-02","2027-01-03","2027-12-29","2027-12-30","2027-12-31","2028-01-02","2028-01-03"]}]},"t":{"num":"{n}日","sumOne":"有給{n}日以内なら、最長で{d}連休にできます。","sumMany":"連休は{k}回、使う有給は{u}日。残りは{r}日です。","none":"条件に合う日がありません。有給を増やすか、1回の連休を短くしてみてください。","now":"最長{d}連休：{r}","nowMany":"{k}回、合わせて{d}日の休み","nowNone":"合う日がありません","free":"有給なしで休める連休","ext":"{a}連休を{b}連休に","plusLeave":"追加の有給","undo":"元に戻す","off":"{n}連休","take":"有給{n}日","leave":"有給","del":"削除","pickDate":"2027年の日付を選んでください。","copied":"日付をコピーしました。","linkCopied":"アドレスをコピーしました。","icsDone":"保存したファイルを開くと、有給の予定がカレンダーに入ります。","shareText":"2027年、有給をどこで取ると一番長く休めるか計算できます。"}}</script>
 <script src="/portal/js/save-share.js?v=3" defer></script>
-<script src="/portal/js/leave-planner.js?v=20261225e" defer></script>
+<script src="/portal/js/leave-planner.js?v=20261225f" defer></script>
 <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>

@@ -21,20 +21,6 @@
     (own || []).forEach(function (s) { if (!off[num(s)]) off[num(s)] = ''; });
     return off;
   }
-  /** Every break that joins two or more stretches of days off with at most `max` leave days. Leave days fall in 2027, from `first` on. */
-  function breaks(off, first, max) {
-    var days = Object.keys(off).map(Number).sort(function (a, b) { return a - b; }); var runs = []; var out = [];
-    days.forEach(function (d) { var r = runs[runs.length - 1]; if (r && r[1] === d - 1) r[1] = d; else runs.push([d, d]); });
-    var lo = Math.max(num('2027-01-01'), first || 0); var hi = num('2027-12-31');
-    for (var i = 0; i < runs.length; i++) for (var j = i + 1; j < runs.length; j++) {
-      var leave = [];
-      for (var k = i; k < j; k++) for (var d = runs[k][1] + 1; d < runs[k + 1][0]; d++) leave.push(d);
-      if (leave.length > max) break;
-      if (leave[0] < lo || leave[leave.length - 1] > hi) continue;
-      out.push({ a: runs[i][0], b: runs[j][1], len: runs[j][1] - runs[i][0] + 1, leave: leave });
-    }
-    return out;
-  }
   /** From every possible first day, the furthest each number of leave days from 1 to `max` reaches. Leave may also sit at either end of a break. */
   function spans(off, first, max) {
     var days = Object.keys(off).map(Number); var from = Math.min.apply(null, days); var to = Math.max.apply(null, days); var out = [];
@@ -59,13 +45,21 @@
     });
     return out;
   }
-  /** As many separate breaks of at least `min` days as `n` leave days allow; then fewer leave days, then more days off. */
-  function split(all, n, min) {
-    var w = all.filter(function (b) { return b.len >= min && b.leave.length <= n; }).sort(function (x, y) { return x.b - y.b || x.a - y.a; });
-    function better(p, q) { return !q || p.c > q.c || (p.c === q.c && (p.u < q.u || (p.u === q.u && p.t > q.t))); }
+  /** As many separate breaks of at least `min` days as `n` leave days allow; then fewer leave days, then more days off.
+      Long stretches that need no leave count too; a stretched ordinary weekend does not. */
+  function split(off, first, n, min) {
+    var w = []; var last;
+    for (var d in off) {
+      var a = Number(d); if (off[a - 1] !== undefined) continue;
+      for (var b = a; off[b + 1] !== undefined;) b++;
+      if (b - a + 1 >= min && a >= (first || 0) && b >= num('2027-01-01') && a <= num('2027-12-31')) w.push({ a: a, b: b, len: b - a + 1, leave: [] });
+    }
+    spans(off, first, n).forEach(function (x) { if (x.a !== last && x.len >= min && x.len > x.leave.length + 2) { w.push(x); last = x.a; } }); // more leave from the same day never helps here
+    w.sort(function (x, y) { return x.b - y.b || x.a - y.a; });
+    function better(p, q) { return p.c > q.c || (p.c === q.c && (p.u < q.u || (p.u === q.u && p.t > q.t))); }
     var best = [[]]; for (var z = 0; z <= n; z++) best[0][z] = { c: 0, u: 0, t: 0, prev: null };
     for (var i = 0; i < w.length; i++) {
-      var k = i; while (k > 0 && w[k - 1].b >= w[i].a) k--;
+      var k = i; while (k > 0 && w[k - 1].b >= w[i].a - 1) k--; // at least one working day between two breaks
       best[i + 1] = [];
       for (var m = 0; m <= n; m++) {
         var keep = best[i][m]; var cost = w[i].leave.length;
@@ -77,13 +71,28 @@
     while (at && at.w) { out.unshift(at.w); at = at.prev; }
     return out;
   }
-  var api = { first: first, num: num, iso: iso, wd: wd, offDays: offDays, breaks: breaks, spans: spans, longest: longest, split: split };
+  /** Where `spare` leave days would stretch a planned break by more than they cost: the best way for each break, best first, up to three. */
+  function grow(off, first, plan, spare) {
+    if (spare < 1) return [];
+    var all = spans(off, first, plan.reduce(function (s, x) { return Math.max(s, x.leave.length); }, 0) + spare); var out = [];
+    plan.forEach(function (x, i) {
+      var lo = i ? plan[i - 1].b + 2 : 0; var hi = i + 1 < plan.length ? plan[i + 1].a - 2 : Infinity; var best = null;
+      all.forEach(function (y) {
+        var extra = y.leave.length - x.leave.length; var gain = y.len - x.len;
+        if (y.a > x.a || y.b < x.b || y.a < lo || y.b > hi || extra < 1 || extra > spare || gain <= extra) return;
+        var g = { i: i, to: y, rate: gain / extra, gain: gain }; if (!best || g.rate > best.rate || (g.rate === best.rate && g.gain > best.gain)) best = g;
+      });
+      if (best) { best.add = best.to.leave.filter(function (d) { return x.leave.indexOf(d) < 0; }); out.push(best); }
+    });
+    return out.sort(function (p, q) { return q.rate - p.rate || q.gain - p.gain; }).slice(0, 3);
+  }
+  var api = { first: first, num: num, iso: iso, wd: wd, offDays: offDays, spans: spans, longest: longest, split: split, grow: grow };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   var $ = function (id) { return document.getElementById(id); };
   var X = JSON.parse($('lp-text').textContent); var t = X.t; var C = X.c; var lang = document.documentElement.lang; var KEY = 'dopabrain-leave';
   var S = { n: C.n, mode: 'one', min: 5, region: C.regions ? C.regions[0] : '', x: {}, own: [] };
-  var list = []; var sel = 0; var removed = 0; var sent = {};
+  var list = []; var sel = 0; var tapped = 0; var sent = {};
   C.extras.forEach(function (x) { S.x[x.id] = x.on; });
   try {
     var old = JSON.parse(localStorage.getItem(KEY)) || {};
@@ -108,21 +117,37 @@
     return out.map(function (r) { return r[0] === r[1] ? md(r[0]) : md(r[0]) + ' – ' + md(r[1]); }).join(', ');
   }
 
+  function took(b) { return b.leave.length ? days('take', b.leave.length) + ': ' + ranges(b.leave) : t.free; }
+
   function results() {
-    var o = off(); var from = today() + 1; var box = $('lp-list');
-    list = S.mode === 'one' ? longest(spans(o, from, S.n), 5) : split(breaks(o, from, S.n), S.n, S.min);
+    var o = off(); var from = today() + 1;
+    list = S.mode === 'one' ? longest(spans(o, from, S.n), 5) : split(o, from, S.n, S.min);
     if (sel >= list.length) sel = 0;
-    box.textContent = '';
+    render();
+  }
+  function quick() { if (Date.now() - tapped < 350) return true; tapped = Date.now(); return false; } // the next button slides under the finger
+  function render() {
+    var box = $('lp-list'); box.textContent = '';
     var used = list.reduce(function (s, b) { return s + b.leave.length; }, 0);
     $('lp-sum').textContent = !list.length ? t.none : S.mode === 'one' ? fill(days('sumOne', S.n), { d: list[0].len }) : fill(t.sumMany, { k: list.length, u: used, r: S.n - used });
+    $('lp-now').textContent = !list.length ? t.nowNone : S.mode === 'one' ? fill(t.now, { d: list[0].len, r: md(list[0].a) + ' – ' + md(list[0].b) }) : fill(t.nowMany, { k: list.length, d: list.reduce(function (s, b) { return s + b.len; }, 0) });
     list.forEach(function (b, i) {
       var li = el('li'); var pick = S.mode === 'one'; var btn = el(pick ? 'button' : 'div', 'lp-card'); // several breaks belong to one plan, so there is nothing to pick
       if (pick) { btn.type = 'button'; btn.setAttribute('aria-pressed', String(i === sel)); }
-      btn.append(el('strong', '', days('off', b.len)), el('span', 'lp-when', md(b.a) + ' – ' + md(b.b)), el('span', 'lp-leave', days('take', b.leave.length) + ': ' + ranges(b.leave)));
+      btn.append(el('strong', '', days('off', b.len)), el('span', 'lp-when', md(b.a) + ' – ' + md(b.b)), el('span', 'lp-leave', took(b)));
       if (pick) btn.onclick = function () { sel = i; track('leave_plan_pick'); draw(); $('lp-list').querySelectorAll('button').forEach(function (x, j) { x.setAttribute('aria-pressed', String(j === i)); }); };
-      li.append(btn); box.append(li);
+      li.append(btn);
+      if (b.was) { var back = el('button', 'lp-chip', t.undo); back.type = 'button'; back.onclick = function () { if (quick()) return; list[i] = b.was; render(); }; btn.append(back); }
+      box.append(li);
     });
-    $('lp-acts').hidden = !list.length;
+    var more = S.mode === 'many' ? grow(off(), today() + 1, list, S.n - used) : []; var ext = $('lp-ext'); ext.textContent = ''; $('lp-extbox').hidden = !more.length;
+    more.forEach(function (g) {
+      var b = el('button', 'lp-card'); b.type = 'button';
+      b.append(el('strong', '', fill(t.ext, { a: list[g.i].len, b: g.to.len })), el('span', 'lp-when', md(g.to.a) + ' – ' + md(g.to.b)), el('span', 'lp-leave', t.plusLeave + ': ' + ranges(g.add)));
+      b.onclick = function () { if (quick()) return; g.to.was = list[g.i].was || list[g.i]; list[g.i] = g.to; track('leave_plan_pick'); render(); };
+      var li = el('li'); li.append(b); ext.append(li);
+    });
+    $('lp-acts').hidden = !list.length; $('lp-ics').hidden = SaveShare.inApp || !used; // a calendar file cannot be saved inside KakaoTalk and similar apps; copying works there
     draw();
   }
   function draw() {
@@ -144,7 +169,7 @@
   }
   function own() {
     var box = $('lp-own'); box.textContent = '';
-    S.own.sort().forEach(function (d) { var b = el('button', 'lp-chip', md(num(d)) + ' ×'); b.type = 'button'; b.setAttribute('aria-label', md(num(d)) + ' ' + t.del); b.onclick = function () { if (Date.now() - removed < 350) return; removed = Date.now(); S.own = S.own.filter(function (x) { return x !== d; }); change(); }; box.append(b); });
+    S.own.sort().forEach(function (d) { var b = el('button', 'lp-chip', md(num(d)) + ' ×'); b.type = 'button'; b.setAttribute('aria-label', md(num(d)) + ' ' + t.del); b.onclick = function () { if (quick()) return; S.own = S.own.filter(function (x) { return x !== d; }); change(); }; box.append(b); });
   }
   function show() {
     $('lp-n').textContent = days('num', S.n); $('lp-less').disabled = S.n <= 1; $('lp-plus').disabled = S.n >= 25;
@@ -167,11 +192,9 @@
   var timer; function say(s) { var b = $('lp-toast'); b.textContent = s; b.classList.add('is-on'); clearTimeout(timer); timer = setTimeout(function () { b.classList.remove('is-on'); }, 3500); }
   function chosen() { return S.mode === 'one' ? list.slice(sel, sel + 1) : list; }
   $('lp-copy').onclick = function () {
-    var text = chosen().map(function (b) { return days('take', b.leave.length) + ': ' + ranges(b.leave) + '\n' + days('off', b.len) + ': ' + md(b.a) + ' – ' + md(b.b); }).join('\n\n');
+    var text = chosen().map(function (b) { return took(b) + '\n' + days('off', b.len) + ': ' + md(b.a) + ' – ' + md(b.b); }).join('\n\n');
     track('leave_plan_save'); SaveShare.copy(text).then(function (ok) { if (ok) say(t.copied); });
   };
-  // A calendar file cannot be saved inside KakaoTalk and similar apps; copying works there.
-  if (SaveShare.inApp) $('lp-ics').hidden = true;
   $('lp-ics').onclick = function () {
     var day = function (n) { return iso(n).replace(/-/g, ''); }; var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DopaBrain//Leave planner//EN'];
     var stamp = new Date().toISOString().replace(/[-:]|\.\d+/g, '');
