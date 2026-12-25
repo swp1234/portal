@@ -849,6 +849,12 @@
                     anchor.parentNode.insertBefore(kt, cursor.nextSibling);
                     cursor = kt;
                 }
+                // An intro in a header outside the article is already above a rail that opens the article: leave that rail alone.
+                var titleHeader = title && !article.contains(title) && title.closest('header');
+                var introAbove = titleHeader && Array.prototype.some.call(titleHeader.querySelectorAll('p'), function (p) {
+                    return (p.textContent || '').trim().length >= 40;
+                });
+                if (introAbove && rail && article.firstElementChild === rail) rail = null;
                 var introEnd = rail && findIntroEnd(article);
                 if (introEnd) {
                     if (!article.contains(rail) || (rail.compareDocumentPosition(introEnd) & Node.DOCUMENT_POSITION_FOLLOWING)) {
