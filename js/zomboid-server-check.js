@@ -146,15 +146,17 @@
       var has = function (x) { return Object.prototype.hasOwnProperty.call(opts, x); };
       var net = T.slice(i + 1).reduce(function (sum, x) { return sum + (x.t === '{' ? 1 : x.t === '}' ? -1 : 0); }, 0); var many = net < 1 - depth; // more } than {
       if (depth === 1 ? !(has(next.s) || TABLES[next.s] || next.s === 'VERSION' || peek(n + 3).t === ',' || many)
-        : !(depth === 2 && TABLES[path] && (!has(next.s) || out.v[next.s]) && (has(path + '.' + next.s) || (path === 'ZombieLore' && next.s === 'Decomp'))) && !(many && n === 1)) return false;
+        : !(depth === 2 && TABLES[path] && (!has(next.s) || (out.v[next.s] && many)) && (has(path + '.' + next.s) || (path === 'ZombieLore' && next.s === 'Decomp'))) && !(many && n === 1)) return false;
       var before = T[i - 1]; var sep = before.t === ',' || before.t === ';' || before.t === '{' ? '' : ',';
-      stop('extra', peek(), {}, depth === 1 && moved ? null : { a: peek().a, b: peek(n - 1).b, s: sep }); i += n; return true;
+      stop('extra', peek(), {}, (depth === 1 && moved) || (depth === 2 && has(next.s) && has(path + '.' + next.s) && !out.v[next.s]) ? null : { a: peek().a, b: peek(n - 1).b, s: sep }); i += n; return true;
     }
+    // Farming is a setting of its own and also one of MultiplierConfig: right after that group closes, nobody can tell which one it is.
+    function twoHomes(path) { var x = peek(/^[,;]$/.test(peek().t) ? 1 : 0); return x.t === 'name' && Object.prototype.hasOwnProperty.call(opts, x.s) && Object.prototype.hasOwnProperty.call(opts, path + '.' + x.s); }
     function fields(path, depth) { // after '{'; returns after the matching '}'
       while (!halt) {
         var k = peek();
         if (k.t === 'end') { if (depth === 1 && out.items.every(function (x) { return x.level !== 'stop' || x.fixed; })) { stop('brace', null, {}, { a: text.replace(/\s+$/, '').length, b: text.replace(/\s+$/, '').length, s: '\n}' }); halt = true; } else fail('brace', null); return; }
-        if (k.t === '}') { if (early(path, depth)) continue; i++; if (depth === 2) { closed = true; moved = false; } return; }
+        if (k.t === '}') { if (early(path, depth)) continue; i++; if (depth === 2) { closed = true; moved = twoHomes(path); } return; }
         if (k.t === ',' || k.t === ';') { fail('spare', k, { value: k.s }); return; }
         if (k.t === 'open') { fail('quote', k); return; }
         if (depth === 2 && TABLES[path] && k.t === 'name' && TABLES[k.s] && peek(1).t === '=' && peek(2).t === '{') { stop('inner', k, { name: path, value: k.s }, { a: T[i - 1].b, b: T[i - 1].b, s: (T[i - 1].t === ',' || T[i - 1].t === '{' ? '' : ',') + '\n    },' }); return 'early'; }
