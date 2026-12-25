@@ -9,8 +9,12 @@
   var WANT = { 30: 2, 60: 3, 120: 4 }; // promises that fill the time
   /** The student's own promise as a spoken sentence: "매일 인사하기" becomes "매일 인사하기를 약속합니다." */
   function vow(x) {
-    x = x.trim().replace(/[\s.~]+$/, ''); if (/[!?]$/.test(x) && /[다요][!?]+$/.test(x)) return x; x = x.replace(/[\s!?~.]+$/, '').replace(/겠음$/, '겠습니다');
-    if (/[다요]$/.test(x)) return x + '.';
+    // Emoji, ㅎㅎ and marks at the end are not read aloud; only ! and ? stay behind a finished sentence.
+    var all = x.trim(); x = all.replace(/(?:[\s.,~!?…·^*♡♥☆★ㄱ-ㅎㅏ-ㅣ\u200d\ufe0f]|\p{Extended_Pictographic}|\p{Emoji_Modifier})+$/u, '');
+    var mark = (/^[!?]+/.exec(all.slice(x.length)) || ['.'])[0]; if (!x) return '';
+    x = x.replace(/겠[음슴]$/, '겠습니다').replace(/께(요?)$/, function (m, y, at) { return at && (x.charCodeAt(at - 1) - 0xAC00) % 28 === 8 ? '게' + y : m; }) // 할께
+      .replace(/거(?:야|임)$/, '겁니다').replace(/것임$/, '것입니다').replace(/싶(?:어|음)$/, '싶습니다').replace(/약속$/, '약속합니다');
+    if (/[다요죠]$/.test(x)) return x + mark;
     var c = x.charCodeAt(x.length - 1) - 0xAC00; var b = x.charCodeAt(x.length - 2) - 0xAC00;
     if (/게$/.test(x) && b >= 0 && b < 11172 && b % 28 === 8) return x + '요.'; // 할게, 줄게
     return x + (c < 0 || c >= 11172 ? ', 이것을' : c % 28 ? '을' : '를') + ' 약속합니다.';
@@ -20,12 +24,13 @@
   // What only the student can write stays a [blank], so no speech is finished without it and no two are the same.
   /** o: seat {n, vice, head, s}, name, why, len 30|60|120, tone plain|fun, turn, picks (promises), own, story */
   function speech(o, w) {
-    var no = /^(?:기호\s*)?(\d{1,2})\s*번[\s,]*(.*)$/.exec(o.name || ''); var name = no ? no[2] : o.name; // "기호 1번 김하늘" is said as "기호 1번 반장 후보 김하늘"
+    var no = /^(?:기호\s*)?(\d{1,2})\s*번(?!째)[\s,.:!]*(.*)$/.exec(o.name || '');
+    var name = (no ? no[2] : o.name || '').replace(/^(?:학급\s*|전교\s*)?부?(?:반장|회장)\s*후보\s*/, '').replace(/\s*입니다[.!]*$/, ''); // "기호 1번 김하늘" is said as "기호 1번 반장 후보 김하늘"
     var fill = function (x) { return x.replace(/\{seat\}/g, o.seat.n).replace(/\{head\}/g, o.seat.head || '').replace(/\{usObj\}/g, o.seat.s === 'school' ? '우리 학교를' : '우리 반을').replace(/\{us\}/g, o.seat.s === 'school' ? '우리 학교' : '우리 반').replace(/\{n\}/g, COUNT[list.length]).replace(/\{name\}/g, function () { return name || w.blank.name; }); };
     var end = function (x) { x = x.trim(); return /[.!?]$/.test(x) ? x : x + '.'; };
     var at = function (a) { return a[o.turn % a.length]; };
     var list = o.picks.map(function (x) { return [x.p].concat(o.len > 30 ? [x.h] : [], o.len > 60 ? [x.c] : []).join(' '); });
-    if (o.own) list.push(vow(o.own));
+    if (o.own) list.push(vow(o.own) || w.blank.own);
     else if (list.length < WANT[o.len]) list.push(w.blank.own);
     // A two minute speech is not called short, and the reason for standing is given once.
     var first = w.open[o.tone].filter(function (x) { return !(o.len > 60 && /짧습니다/.test(x)) && !(o.why === 'first' && /이유/.test(x)); });

@@ -72,7 +72,7 @@
   .ce-table td:last-child{color:#5A566C;font-size:15px}
   .ce-table td:last-child::before{content:'먼저 확인: '}
 }
-@media (max-width:899px){.ce-head{position:sticky;top:0;z-index:2;padding:8px 0;background:var(--surface)}}
+@media (max-width:899px){.ce-head{position:sticky;top:0;z-index:2;padding:8px 0;background:var(--surface)}.hub .ce-head{gap:4px}.hub .ce-head .ce-btn{padding:0 11px}.hub .ce-pick{scroll-margin-top:112px}}
 @media (min-width:900px){.hub .ce-jump{display:none}.ce-cols{grid-template-columns:1.15fr 1fr}.ce-out{position:sticky;top:16px;align-self:start}}
 @media (prefers-reduced-motion:reduce){.ce-toast{transition:none}}
 @media print{
