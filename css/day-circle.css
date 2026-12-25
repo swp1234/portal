@@ -10,7 +10,7 @@
 .dc-modes{display:flex;width:fit-content;max-width:100%;margin-inline:auto;padding:4px;border-radius:26px;background:#EDEBE4}
 .hub .dc-modes button{min-height:44px;padding:4px 18px;border:0;border-radius:22px;background:none;color:var(--ink);font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;cursor:pointer}
 .hub .dc-modes button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px rgba(36,32,57,.25)}
-.dc-dials{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:12px}
+.dc-dials{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:12px}
 .dc-dials figure{margin:0;text-align:center}
 .dc-dials figcaption{font-size:18px;font-weight:700}
 .dc-dials svg{display:block;width:100%;max-width:600px;height:auto;margin-inline:auto}

@@ -38,12 +38,14 @@
     return out.join(T.hm[2]);
   }
   function example(i) { return T.ex[i].map(function (x) { return { t: mins(x[0]), n: x[1] }; }); }
-  function fresh() { return { v: 1, title: '', face: 0, white: false, rows: example(0), own: false }; }
+  function fresh() { return { v: 1, title: '', face: 0, white: false, ex: 0, rows: example(0), own: false }; }
   function load() {
     try {
       var o = JSON.parse(localStorage.getItem(KEY));
       if (o && o.v === 1 && Array.isArray(o.rows) && o.rows.length && o.rows.length <= MAX && o.rows.every(function (r) { return r && Number.isInteger(r.t) && r.t >= 0 && r.t < DAY && typeof r.n === 'string'; })) {
-        return { v: 1, title: String(o.title || '').slice(0, 40), face: o.face ? 1 : 0, white: !!o.white, rows: o.rows.map(function (r) { return { t: r.t, n: r.n.slice(0, 30) }; }), own: !!o.own };
+        return { v: 1, title: String(o.title || '').slice(0, 40), face: o.face ? 1 : 0, white: !!o.white, ex: T.ex[o.ex] ? o.ex : 0,
+          // An example nobody changed is shown in the language of the page, not in the one it was first opened in.
+          rows: o.own ? o.rows.map(function (r) { return { t: r.t, n: r.n.slice(0, 30) }; }) : example(T.ex[o.ex] ? o.ex : 0), own: !!o.own };
       }
     } catch (e) {}
     return fresh();
@@ -280,7 +282,7 @@
   [].forEach.call(document.querySelectorAll('[data-ex]'), function (b) {
     b.addEventListener('click', function () {
       if (S.own && !window.confirm(T.swap)) return;
-      S.rows = example(+b.dataset.ex); S.own = false; last = null; all(); track('day_circle_example');
+      S.ex = +b.dataset.ex; S.rows = example(S.ex); S.own = false; last = null; all(); track('day_circle_example');
     });
   });
   $('dc-print').addEventListener('click', function () { paper(false); track('day_circle_print'); window.SaveShare.print(picture); });
