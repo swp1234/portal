@@ -35,11 +35,27 @@
     }
     return out;
   }
-  /** The longest breaks that do not overlap each other. */
+  /** From every possible first day, the furthest each number of leave days from 1 to `max` reaches. Leave may also sit at either end of a break. */
+  function spans(off, first, max) {
+    var days = Object.keys(off).map(Number); var from = Math.min.apply(null, days); var to = Math.max.apply(null, days); var out = [];
+    var lo = Math.max(num('2027-01-01'), first || 0); var hi = num('2027-12-31');
+    for (var a = from; a <= to; a++) {
+      if (off[a - 1] !== undefined) continue; // starting a day earlier costs nothing
+      for (var leave = [], b = a; b <= to; b++) {
+        if (off[b] !== undefined) continue;
+        if (leave.length) out.push({ a: a, b: b - 1, len: b - a, leave: leave.slice() });
+        if (leave.length === max || b < lo || b > hi) break;
+        leave.push(b);
+      }
+      if (b > to && leave.length) out.push({ a: a, b: to, len: to - a + 1, leave: leave });
+    }
+    return out;
+  }
+  /** The longest breaks that do not overlap each other. After the first, one that only stretches an ordinary weekend is left out. */
   function longest(all, count) {
     var out = [];
     all.slice().sort(function (x, y) { return y.len - x.len || x.leave.length - y.leave.length || x.a - y.a; }).forEach(function (b) {
-      if (out.length < count && !out.some(function (o) { return b.a <= o.b && o.a <= b.b; })) out.push(b);
+      if (out.length < count && (!out.length || b.len > b.leave.length + 2) && !out.some(function (o) { return b.a <= o.b && o.a <= b.b; })) out.push(b);
     });
     return out;
   }
@@ -61,13 +77,13 @@
     while (at && at.w) { out.unshift(at.w); at = at.prev; }
     return out;
   }
-  var api = { first: first, num: num, iso: iso, wd: wd, offDays: offDays, breaks: breaks, longest: longest, split: split };
+  var api = { first: first, num: num, iso: iso, wd: wd, offDays: offDays, breaks: breaks, spans: spans, longest: longest, split: split };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   var $ = function (id) { return document.getElementById(id); };
   var X = JSON.parse($('lp-text').textContent); var t = X.t; var C = X.c; var lang = document.documentElement.lang; var KEY = 'dopabrain-leave';
   var S = { n: C.n, mode: 'one', min: 5, region: C.regions ? C.regions[0] : '', x: {}, own: [] };
-  var list = []; var sel = 0; var sent = {};
+  var list = []; var sel = 0; var removed = 0; var sent = {};
   C.extras.forEach(function (x) { S.x[x.id] = x.on; });
   try {
     var old = JSON.parse(localStorage.getItem(KEY)) || {};
@@ -93,8 +109,8 @@
   }
 
   function results() {
-    var o = off(); var all = breaks(o, today() + 1, S.n); var box = $('lp-list');
-    list = S.mode === 'one' ? longest(all, 5) : split(all, S.n, S.min);
+    var o = off(); var from = today() + 1; var box = $('lp-list');
+    list = S.mode === 'one' ? longest(spans(o, from, S.n), 5) : split(breaks(o, from, S.n), S.n, S.min);
     if (sel >= list.length) sel = 0;
     box.textContent = '';
     var used = list.reduce(function (s, b) { return s + b.leave.length; }, 0);
@@ -128,7 +144,7 @@
   }
   function own() {
     var box = $('lp-own'); box.textContent = '';
-    S.own.sort().forEach(function (d) { var b = el('button', 'lp-chip', md(num(d)) + ' ×'); b.type = 'button'; b.setAttribute('aria-label', md(num(d)) + ' ' + t.del); b.onclick = function () { S.own = S.own.filter(function (x) { return x !== d; }); change(); }; box.append(b); });
+    S.own.sort().forEach(function (d) { var b = el('button', 'lp-chip', md(num(d)) + ' ×'); b.type = 'button'; b.setAttribute('aria-label', md(num(d)) + ' ' + t.del); b.onclick = function () { if (Date.now() - removed < 350) return; removed = Date.now(); S.own = S.own.filter(function (x) { return x !== d; }); change(); }; box.append(b); });
   }
   function show() {
     $('lp-n').textContent = days('num', S.n); $('lp-less').disabled = S.n <= 1; $('lp-plus').disabled = S.n >= 25;
