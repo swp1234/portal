@@ -1,0 +1,28 @@
+{
+  "slug": "first-zelda",
+  "format": "type",
+  "date": "2026-12-25",
+  "colors": { "bg": "#E4EFE6", "ink": "#16302E", "accent": "#1F5F6B", "accent2": "#C4572B" },
+  "results": ["wild", "ocarina", "past", "awakening", "echoes", "wind", "skyward"],
+  "score": [
+    [{ "wind": -20 }, {}, {}],
+    [{ "wild": 2, "skyward": 1 }, { "awakening": 2, "ocarina": 1 }, { "echoes": 2, "past": 1 }, { "wind": 3, "awakening": 1 }],
+    [{ "wild": 2, "echoes": 1 }, { "awakening": 3 }, { "wind": 3, "skyward": 1 }, { "past": 2, "ocarina": 2 }],
+    [{ "wild": 2, "skyward": 1 }, { "ocarina": 2, "past": 1 }, { "echoes": 3 }, { "past": 2, "skyward": 1 }],
+    [{ "wild": 2, "past": 1 }, { "skyward": 3, "ocarina": 1 }, { "wind": 3 }, { "echoes": 2, "awakening": 1 }],
+    [{ "awakening": 2, "past": 1 }, { "ocarina": 2, "skyward": 1 }, { "wild": 1, "wind": 2 }, { "echoes": 2, "past": 1 }],
+    [{ "ocarina": 3 }, { "skyward": 3 }, { "awakening": 2, "wind": 1 }, { "past": 3, "wild": 1 }]
+  ],
+  "next": ["/animal-personality/", "/color-personality/"],
+  "sources": [
+    ["Nintendo: Ocarina of Time for Nintendo Switch 2", "https://www.nintendo.com/us/whatsnew/its-time-experience-the-legend-of-zelda-ocarina-of-time-reborn-exclusively-for-nintendo-switch-2/"],
+    ["Nintendo: Breath of the Wild", "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/"],
+    ["Nintendo: Link's Awakening", "https://www.nintendo.com/us/store/products/the-legend-of-zelda-links-awakening-switch/"],
+    ["Nintendo: Echoes of Wisdom", "https://www.nintendo.com/us/store/products/the-legend-of-zelda-echoes-of-wisdom-switch/"],
+    ["Nintendo: Skyward Sword HD", "https://www.nintendo.com/us/store/products/the-legend-of-zelda-skyward-sword-hd-switch/"],
+    ["Nintendo: GameCube, Nintendo Classics", "https://www.nintendo.com/us/store/products/nintendo-gamecube-nintendo-classics-switch-2/"],
+    ["Nintendo Australia: Nintendo Classics list", "https://www.nintendo.com/au/hardware/nintendo-switch-online/classic-games/"],
+    ["Wikipedia: A Link to the Past", "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past"],
+    ["Engadget: film trailer and date", "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/"]
+  ]
+}
