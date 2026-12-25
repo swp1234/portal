@@ -22,6 +22,12 @@
     });
     return best;
   }
+  // Names that only files from before Build 42 have; the limits here do not apply to such a file.
+  var OLD_INI = /^(PingFrequency|KickFastPlayers|nightlengthmodifier)$/; var OLD_LUA = /^(XpMultiplier|FoodLoot|WeaponLoot|OtherLoot|CannedFoodLoot|LootRespawn)$/;
+  /** A name worth showing: a piece of a password or token that landed on its own line is not one. */
+  function safeName(key, val) { return /^[A-Za-z][\w.]{0,60}$/.test(key) && (key.match(/\d/g) || []).length < 4 && val[0] !== '='; }
+  /** Steam IDs, addresses and home folders are left out of everything that is shown or copied. */
+  function mask(s) { return String(s).replace(/7656119\d{10}/g, '…').replace(/\b\d{1,3}(\.\d{1,3}){3}\b/g, '…').replace(/([\\/](?:Users|home)[\\/])[^\\/]+/gi, '$1…'); }
   function lineAt(text, pos) { for (var n = 1, i = text.indexOf('\n'); i >= 0 && i < pos; i = text.indexOf('\n', i + 1)) n++; return n; }
 
   /** What is wrong with one value: null, or { code, fix, ... }. `lua` files are stricter about true and false. */
@@ -35,7 +41,7 @@
     }
     if (isNaN(num) || (quoted && !lua)) {
       var m = v.match(/^\s*([+-]?\d+)[.,]?(\d*)/); var got = m && Number(m[1] + (m[2] ? '.' + m[2] : ''));
-      if (m && got >= opt.min && got <= opt.max && (/^\s*[+-]?\d+([.,]\d+)?\s*([#;]|--|$)/.test(v))) return { code: 'number', fix: String(got) };
+      if (m && got >= opt.min && got <= opt.max && (opt.type === 'd' || !m[2]) && !/^\s*[+-]?\d+,\d{3}\b/.test(v) && (/^\s*[+-]?\d+([.,]\d+)?\s*([#;]|--|$)/.test(v))) return { code: 'number', fix: String(got) };
       return { code: 'number', fix: null };
     }
     var cut = opt.type === 'd' ? num : Math.trunc(num);
@@ -58,17 +64,19 @@
       var name = key; var opt = Object.prototype.hasOwnProperty.call(opts, key) ? opts[key] : null;
       if (!opt) {
         var trimmed = key.trim(); name = Object.prototype.hasOwnProperty.call(opts, trimmed) ? trimmed : near(trimmed, names);
-        if (!name) { unknown.push(trimmed.slice(0, 40)); return; }
+        if (!name) { if (OLD_INI.test(trimmed)) out.old = true; if (safeName(trimmed, val)) unknown.push(trimmed.slice(0, 40)); return; }
         var sure = name.toLowerCase() === trimmed.toLowerCase();
         add('reset', 'name', n, { name: trimmed.slice(0, 40), want: name }, sure ? { a: at + lead, b: at + lead + eq, s: name } : null);
         if (!sure) return; opt = opts[name];
       }
       out.count++;
       var bad = judge(opt, val, false);
-      if (bad) add('reset', bad.code, n, { name: name, value: val.slice(0, 40), want: bad.fix, min: bad.min, max: bad.max, type: opt.type }, bad.fix === null ? null : { a: va, b: ve, s: bad.fix });
+      if (bad && bad.code === 'range' && /^(DefaultPort|UDPPort|RCONPort|ResetID)$/.test(name)) bad.fix = null; // a made-up port or world number is worse than none
+      if (bad) add('reset', bad.code, n, { name: name, value: val.slice(0, 40), want: bad.fix, min: bad.min, max: bad.max, type: opt.type, where: bad.code === 'range' && bad.fix === null ? 'own' : '' }, bad.fix === null ? null : { a: va, b: ve, s: bad.fix, range: bad.code === 'range' });
       if (seen[name] && seen[name].val !== val) add('check', 'twice', n, { name: name, first: seen[name].line });
       if (!bad) { seen[name] = { val: val, line: n, a: va, b: ve }; out.v[name] = seen[name]; }
     });
+    if (out.old) { out.items = out.items.filter(function (x) { return x.code !== 'range'; }); out.edits = out.edits.filter(function (e) { return !e.range; }); }
     if (unknown.length) add('note', 'unknown', 0, { list: unknown });
     lists(out, add);
     return out;
@@ -82,7 +90,11 @@
       add('reset', 'idForm', W.line, { want: clean && clean.slice(0, 120) }, clean ? { a: W.a, b: W.b, s: clean } : null);
       if (clean) out.ids = ids = clean.split(';');
     }
-    if (M && !/;/.test(M.val) && /,/.test(M.val) && !/\b(KY|by)\b/.test(M.val)) { mods = out.mods = M.val.split(',').map(function (x) { return x.replace(/\\/g, '').trim(); }).filter(Boolean); add('reset', 'modComma', M.line, {}, { a: M.a, b: M.b, s: mods.join(';') }); }
+    if (M && !/;/.test(M.val) && /,/.test(M.val) && !/\b(KY|by)\b/.test(M.val)) { 
+      // One workshop number and a comma: it may be a single mod whose name has a comma, so the line is only pointed at.
+      var parts = M.val.split(',').map(function (x) { return x.trim(); }).filter(Boolean); var many = ids.length !== 1; if (many) mods = out.mods = parts.map(function (x) { return x.replace(/\\/g, ''); });
+      add(many ? 'reset' : 'check', 'modComma', M.line, {}, many ? { a: M.a, b: M.b, s: parts.join(';') } : null);
+    }
     var digits = mods.filter(function (x) { return /^\d{8,}$/.test(x); }); if (digits.length) add('check', 'modNumber', M.line, { list: digits });
     if (M && W && ids.length && !mods.length) add('reset', 'onlyItems', M.line, { n: ids.length });
     if (M && W && mods.length && !ids.length) add('check', 'onlyMods', W.line, { n: mods.length });
@@ -103,6 +115,7 @@
         m = text.slice(i + 2).match(/^\[(=*)\[/); var end = m ? text.indexOf(']' + m[1] + ']', i + 4) : text.indexOf('\n', i);
         i = end < 0 ? text.length : end + (m ? m[1].length + 2 : 0); continue;
       }
+      if (c === '[' && (m = text.slice(i, i + 40).match(/^\[(=*)\[/)) && text.indexOf(']' + m[1] + ']', i) > 0) { var z = text.indexOf(']' + m[1] + ']', i) + m[1].length + 2; out.push({ t: 'str', a: i, b: z, s: text.slice(i, z) }); i = z; continue; }
       if (c === '"' || c === "'") {
         var j = i + 1; while (j < text.length && text[j] !== c && text[j] !== '\n') j += text[j] === '\\' ? 2 : 1;
         if (text[j] !== c) { out.push({ t: 'open', a: i, b: Math.min(j, text.length) }); i = j; continue; }
@@ -116,6 +129,7 @@
   }
   function readLua(text, opts) {
     var out = { type: 'lua', items: [], edits: [], v: {}, count: 0, open: {} }; var T = tokens(text); var i = 0; var halt = false; var names = Object.keys(opts); var unknown = []; var broken = 0;
+    var closed = false; var moved = false; // an unknown name after a group: with a } too many it may have fallen out of a mod's group, so nothing is repaired by guess
     var WIDE = { '，': ',', '＝': '=', '｛': '{', '｝': '}', '；': ',' };
     // Full-width signs come from Chinese, Japanese and Korean keyboards; the rest of the file is read as if they were right.
     T.forEach(function (k) { if (WIDE[k.t]) { stop('sign', k, { value: k.s, want: WIDE[k.t] }, { a: k.a, b: k.b, s: WIDE[k.t] }); k.t = WIDE[k.t]; k.s = k.t; } });
@@ -125,21 +139,37 @@
     function peek(n) { return T[i + (n || 0)] || { t: 'end', a: text.length, b: text.length, s: '' }; }
     function shown(tok) { return (tok.s || text.slice(tok.a, tok.b)).slice(0, 30); }
 
+    function decimal(k) { return k.t === 'num' && T[i - 1] && T[i - 1].t === ',' && T[i - 2] && T[i - 2].t === 'num' && T[i - 1].b === k.a && T[i - 2].b === T[i - 1].a; }
+    // A } that comes too early: settings of the same group still follow it. Taken out, the group goes on.
+    function early(path, depth) {
+      var n = peek(1).t === ',' || peek(1).t === ';' ? 2 : 1; var next = peek(n); if (next.t !== 'name' || peek(n + 1).t !== '=') return false;
+      var has = function (x) { return Object.prototype.hasOwnProperty.call(opts, x); };
+      var net = T.slice(i + 1).reduce(function (sum, x) { return sum + (x.t === '{' ? 1 : x.t === '}' ? -1 : 0); }, 0); var many = net < 1 - depth; // more } than {
+      if (depth === 1 ? !(has(next.s) || TABLES[next.s] || next.s === 'VERSION' || peek(n + 3).t === ',' || many)
+        : !(depth === 2 && TABLES[path] && (!has(next.s) || out.v[next.s]) && (has(path + '.' + next.s) || (path === 'ZombieLore' && next.s === 'Decomp'))) && !(many && n === 1)) return false;
+      var before = T[i - 1]; var sep = before.t === ',' || before.t === ';' || before.t === '{' ? '' : ',';
+      stop('extra', peek(), {}, depth === 1 && moved ? null : { a: peek().a, b: peek(n - 1).b, s: sep }); i += n; return true;
+    }
     function fields(path, depth) { // after '{'; returns after the matching '}'
       while (!halt) {
         var k = peek();
-        if (k.t === 'end') { if (depth === 1 && !broken) { stop('brace', null, {}, { a: text.replace(/\s+$/, '').length, b: text.replace(/\s+$/, '').length, s: '\n}' }); halt = true; } else fail('brace', null); return; }
-        if (k.t === '}') { i++; return; }
+        if (k.t === 'end') { if (depth === 1 && out.items.every(function (x) { return x.level !== 'stop' || x.fixed; })) { stop('brace', null, {}, { a: text.replace(/\s+$/, '').length, b: text.replace(/\s+$/, '').length, s: '\n}' }); halt = true; } else fail('brace', null); return; }
+        if (k.t === '}') { if (early(path, depth)) continue; i++; if (depth === 2) { closed = true; moved = false; } return; }
         if (k.t === ',' || k.t === ';') { fail('spare', k, { value: k.s }); return; }
         if (k.t === 'open') { fail('quote', k); return; }
         if (depth === 2 && TABLES[path] && k.t === 'name' && TABLES[k.s] && peek(1).t === '=' && peek(2).t === '{') { stop('inner', k, { name: path, value: k.s }, { a: T[i - 1].b, b: T[i - 1].b, s: (T[i - 1].t === ',' || T[i - 1].t === '{' ? '' : ',') + '\n    },' }); return 'early'; }
         var name = null; var key = k;
-        if (k.t === 'name' && peek(1).t === '=') { name = k.s; i += 2; }
+        if (k.t === 'name' && peek(1).t === '=' && peek(2).t === '=' && /^(num|str|name|-)$/.test(peek(3).t)) { add('reset', 'twoEquals', k.a, { name: k.s }, { a: peek(2).a, b: peek(2).b, s: '', stop: true }); name = k.s; i += 3; }
+        else if (/^(num|str|\{)$/.test(k.t) && !decimal(k) && (k.t === '{' || peek(1).t === ',' || peek(1).t === ';' || peek(1).t === '}')) { // a list: legal, but not a setting of the game
+          if (!path || TABLES[path]) add('check', 'nameless', k.a, { value: k.t === '{' ? '{ }' : shown(k) });
+          i++; if (k.t === '{') { fields((path ? path + '.' : '') + '#', depth + 1); if (halt) return; } if (peek().t === ',' || peek().t === ';') i++; continue;
+        }
+        else if (k.t === 'name' && peek(1).t === '=') { name = k.s; i += 2; }
         else if (k.t === '[' && peek(1).t === 'str' && peek(2).t === ']' && peek(3).t === '=') { name = peek(1).s.slice(1, -1); i += 4; }
         else if (k.t === 'name' && peek(1).t === ':') { stop('equals', k, { name: k.s }, { a: peek(1).a, b: peek(1).b, s: ' =' }); name = k.s; i += 2; }
         else if (k.t === 'name' && !/^(true|false|nil)$/.test(k.s) && /^(num|str|\{)$/.test(peek(1).t)) { stop('equals', k, { name: k.s }, { a: k.b, b: k.b, s: ' =' }); name = k.s; i += 1; }
-        else if (k.t === 'num' && T[i - 1] && T[i - 1].t === ',' && T[i - 2] && T[i - 2].t === 'num' && T[i - 1].b === k.a) {
-          var last = out.last; stop('decimal', k, { name: last && last.name, value: T[i - 2].s + ',' + k.s, want: T[i - 2].s + '.' + k.s }, { a: T[i - 1].a, b: T[i - 1].b, s: '.' });
+        else if (decimal(k)) {
+          var last = out.last; add('reset', 'decimal', k.a, { name: last && last.name, value: T[i - 2].s + ',' + k.s, want: T[i - 2].s + '.' + k.s }, { a: T[i - 1].a, b: T[i - 1].b, s: '.', stop: true });
           if (last) { out.items = out.items.filter(function (x) { return x !== last.item; }); out.edits = out.edits.filter(function (x) { return x !== last.edit; }); }
           i++; if (peek().t === ',') i++; continue;
         } else { fail(k.t === 'name' || k.t === 'num' || k.t === 'str' || k.t === '{' ? 'loose' : 'sign', k, { value: shown(k) }); return; }
@@ -165,7 +195,7 @@
       var opt = Object.prototype.hasOwnProperty.call(opts, full) ? opts[full] : null; var want = full; var edit = null;
       if (!opt) {
         want = near(name, names.filter(function (n) { return path ? n.indexOf(path + '.') === 0 : n.indexOf('.') < 0; }).map(function (n) { return n.split('.').pop(); })); if (want && path) want = path + '.' + want;
-        if (!want) { unknown.push(full.slice(0, 50)); return; }
+        if (!want) { unknown.push(full.slice(0, 50)); if (!path && closed) moved = true; return; }
         var sure = want.toLowerCase() === full.toLowerCase(); add('reset', 'name', key.a, { name: name.slice(0, 40), want: want.split('.').pop() }, sure ? { a: key.a, b: key.b, s: want.split('.').pop() } : null);
         if (!sure) return; opt = opts[want];
       }
@@ -183,11 +213,11 @@
     if (i >= T.length) { i = 0; add('stop', 'noTable', 0); return out; }
     i += 2; if (peek().t !== '{') { fail('noTable', peek()); return out; }
     out.root = peek().b; i++; fields('', 1);
-    if (!halt && i < T.length) { var x = peek(); if (x.t === '}' && T.length === i + 1) stop('extra', x, {}, { a: x.a, b: x.b, s: '' }); else if (x.t !== ';' && x.t !== 'name') stop('extra', x); }
-    out.halt = halt; out.broken = broken;
+    if (!halt && i < T.length) { var x = peek(); if (x.t === '}' && T.length === i + 1) stop('extra', x, {}, moved ? null : { a: x.a, b: x.b, s: '' }); else if (x.t !== ';' && x.t !== 'name') stop('extra', x); }
+    out.halt = halt; out.broken = broken; if (out.version === undefined && unknown.some(function (n) { return OLD_LUA.test(n); })) out.version = 0;
     if (!halt && out.version === undefined) add('check', 'noVersion', null, {}, { a: out.root, b: out.root, s: '\n    VERSION = 6,' });
     if (out.version !== undefined && out.version < 6) { // an older file: limits and names of Build 42 do not apply to it
-      out.old = true; out.items = out.items.filter(function (y) { return y.level === 'stop'; }); out.edits = out.edits.filter(function (y) { return y.stop; });
+      out.old = true; out.items = out.items.filter(function (y) { return y.level === 'stop' || y.code === 'decimal' || y.code === 'twoEquals'; }); out.edits = out.edits.filter(function (y) { return y.stop; });
     } else {
       if (unknown.length) add('note', 'unknown', null, { list: unknown });
       var z = out.v.Zombies; var p = out.v['ZombieConfig.PopulationMultiplier'];
@@ -197,6 +227,7 @@
   }
 
   // ---- server-console.txt, coop-console.txt ----------------------------------------------------------
+  var CLIENT = /^[a-z]/; // frameRate and the like belong to the game's own options, not to the server
   var SIGNS = [
     ['stop', 'logLua', /Exiting due to errors loading\s*(\S.*)?/, function (m) { return { value: (m[1] || '').replace(/^.*[\\/]/, '').slice(0, 80) }; }],
     ['stop', 'logPort', /RakNet\.Startup\(\) return code: ([1-9]\d*) |Connection Startup Failed\. Code: (\d+)/, function (m) { return { value: m[1] || m[2] }; }],
@@ -206,8 +237,8 @@
     ['stop', 'logSteam', /Failed to connect to Steam servers/],
     ['stop', 'logDownload', /Workshop:\s+onItemNotDownloaded\s+itemID=(\d+)|Workshop:\s+GetItemInstallFolder\(\) failed ID=(\d+)/, function (m) { return { id: m[1] || m[2] }; }],
     ['reset', 'logMod', /required mod "([^"]{1,120})" not found/, function (m) { return { id: m[1].replace(/\\/g, '') }; }],
-    ['reset', 'logRange', /ConfigOption\.setValue\(\) "([^"]{1,60})" (\S+) is (?:less than min|greater than max)=(\S+)/, function (m) { return SECRET.test(m[1]) ? null : { id: m[1], name: m[1], value: m[2].slice(0, 30), want: m[3] }; }],
-    ['reset', 'logParse', /ConfigOption\.parse\(\) "([^"]{1,60})" string="([^"]*)"/, function (m) { return SECRET.test(m[1]) ? null : { id: m[1], name: m[1], value: m[2].slice(0, 30) }; }],
+    ['reset', 'logRange', /ConfigOption\.setValue\(\) "([^"]{1,60})" (\S+) is (?:less than min|greater than max)=(\S+)/, function (m) { return SECRET.test(m[1]) || CLIENT.test(m[1]) ? null : { id: m[1], name: m[1], value: m[2].slice(0, 30), want: m[3] }; }],
+    ['reset', 'logParse', /ConfigOption\.parse\(\) "([^"]{1,60})" string="([^"]*)"/, function (m) { return SECRET.test(m[1]) || CLIENT.test(m[1]) ? null : { id: m[1], name: m[1], value: m[2].slice(0, 30) }; }],
     ['check', 'logUpdate', /CheckModsNeedUpdate: Mods need update/]
   ];
   function readLog(text) {
@@ -242,7 +273,16 @@
       if (x.code === 'logDownload') x.where = ini.ids && ini.ids.indexOf(x.id) >= 0 ? 'listed' : '';
     });
   }
-  function apply(text, edits) { return edits.slice().sort(function (a, b) { return b.a - a.a || b.b - a.b; }).reduce(function (s, e) { return s.slice(0, e.a) + e.s + s.slice(e.b); }, text); }
+  /** The parts of one paste that holds the ini and the sandbox file together. */
+  function parts(text) {
+    var at = text.search(/^[ \t]*SandboxVars\s*=/m); if (at < 0) return [text]; var end = text.slice(at).search(/^\}[ \t]*\r?$/m); end = end < 0 ? text.length : at + end + 1;
+    var isIni = function (s) { return /^\s*(PVP|Mods|WorkshopItems|Map|MaxPlayers|DefaultPort|UDPPort|PublicName|PauseEmpty|Open|Public|Password)=/m.test(s); };
+    if (isIni(text.slice(0, at))) return [text.slice(0, at), text.slice(at)]; if (isIni(text.slice(end))) return [text.slice(0, end), text.slice(end).replace(/^\s+/, '')]; return [text];
+  }
+  function apply(text, edits) {
+    if (/\r\n/.test(text)) edits = edits.map(function (e) { return { a: e.a, b: e.b, s: e.s.replace(/\r?\n/g, '\r\n') }; });
+    return edits.slice().sort(function (a, b) { return b.a - a.a || b.b - a.b; }).reduce(function (s, e) { return s.slice(0, e.a) + e.s + s.slice(e.b); }, text);
+  }
   /** The file with one sandbox setting changed, or added when it is missing. */
   function put(text, name, val, D) {
     var o = readLua(text, D.lua); if (o.halt || o.broken || o.root === undefined) return null;
@@ -251,7 +291,7 @@
     if (o.open[p[0]] !== undefined) return apply(text, [{ a: o.open[p[0]], b: o.open[p[0]], s: '\n        ' + p[1] + ' = ' + val + ',' }]);
     return apply(text, [{ a: o.root, b: o.root, s: '\n    ' + p[0] + ' = {\n        ' + p[1] + ' = ' + val + ',\n    },' }]);
   }
-  var API = { table: table, near: near, judge: judge, readIni: readIni, readLua: readLua, readLog: readLog, kind: kind, read: read, cross: cross, apply: apply, put: put, CROWD: CROWD };
+  var API = { table: table, near: near, judge: judge, readIni: readIni, readLua: readLua, readLog: readLog, kind: kind, read: read, cross: cross, parts: parts, mask: mask, apply: apply, put: put, CROWD: CROWD };
   if (typeof module !== 'undefined' && module.exports) { module.exports = API; return; }
 
   // ---- page ---------------------------------------------------------------------------------------
@@ -260,9 +300,9 @@
   function track(name) { if (sent[name] || typeof gtag !== 'function') return; sent[name] = 1; gtag('event', name, { content_language: lang }); }
   var timer; function say(s) { var b = $('zc-toast'); b.textContent = s; b.classList.add('is-on'); clearTimeout(timer); timer = setTimeout(function () { b.classList.remove('is-on'); }, 3500); }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
-  function fill(s, x) { return s.replace(/\{(\w+)\}/g, function (_, k) { var v = x[k]; return Array.isArray(v) ? v.slice(0, 12).join(', ') + (v.length > 12 ? ' …' : '') : v === undefined || v === null || v === '' ? '?' : String(v); }); }
-  function words(x) { var m = t.msg[x.code]; var how = x.where && m[1 + '_' + x.where] ? m[1 + '_' + x.where] : m[1]; return [fill(m[0], x), fill(how, x)]; }
-  function name(doc) { return doc.file || t.kinds[doc.type]; }
+  function fill(s, x) { return mask(s.replace(/\{(\w+)\}/g, function (_, k) { var v = x[k]; return Array.isArray(v) ? v.slice(0, 12).join(', ') + (v.length > 12 ? ' …' : '') : v === undefined || v === null || v === '' ? '?' : String(v); })); }
+  function words(x) { var m = t.msg[x.code]; var how = (x.where && m[2] && m[2][x.where]) || m[1]; return [fill(m[0], x), fill(how, x)]; }
+  function name(doc) { return doc.file ? mask(doc.file) : t.kinds[doc.type]; }
 
   function draw() {
     var have = ORDER.filter(function (k) { return docs[k]; }); cross(docs);
@@ -306,7 +346,7 @@
       var r = new FileReader(); r.onload = function () { if (take(String(r.result), f.name, false)) good++; if (!--left && good) $('zc-sum').scrollIntoView({ block: 'start' }); }; r.onerror = function () { left--; say(t.badFile); }; r.readAsText(f);
     });
   });
-  $('zc-run').addEventListener('click', function () { var s = $('zc-paste').value; if (!s.trim()) { say(t.empty); $('zc-paste').focus(); return; } if (take(s, '', true)) $('zc-paste').value = ''; });
+  $('zc-run').addEventListener('click', function () { var s = $('zc-paste').value; if (!s.trim()) { say(t.empty); $('zc-paste').focus(); return; } if (parts(s).map(function (x) { return take(x, '', true); }).some(Boolean)) $('zc-paste').value = ''; });
   $('zc-demo').addEventListener('click', function () { docs = {}; Object.keys(data.demo).forEach(function (f) { take(data.demo[f], f, false, true); }); $('zc-sum').scrollIntoView({ block: 'start' }); });
   $('zc-copy').addEventListener('click', function () {
     var s = [$('zc-sum').textContent]; [].forEach.call(document.querySelectorAll('.zc-item'), function (li) { s.push('- ' + [].map.call(li.children, function (c) { return c.textContent; }).join(' / ')); }); s.push(location.origin + location.pathname);
