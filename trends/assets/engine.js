@@ -6,7 +6,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var cfg = JSON.parse($('tq-config').textContent);
   var V = '?v=' + cfg.version;
-  var text = null, answers = [], shown = '', completed = false, resultKey = '';
+  var text = null, answers = [], shown = '', completed = false, resultKey = '', drawnAt = 0;
   var ids = cfg.results || cfg.bands.map(function (b) { return b.id; });
   var friend = ids.indexOf(window.tqFriend) >= 0 ? window.tqFriend : '';
 
@@ -47,7 +47,7 @@
   function show(name) {
     ['intro', 'question', 'result'].forEach(function (s) { $('tq-' + s).hidden = s !== name; });
     var changed = shown !== name;
-    shown = name;
+    shown = name; drawnAt = performance.now();
     if (changed && name !== 'intro') window.scrollTo(0, 0);
   }
 
@@ -192,6 +192,10 @@
     return top + size * 1.35;
   }
 
+  // The second tap of a quick double tap lands on the screen drawn by the first one. It must not answer or press anything there.
+  document.addEventListener('click', function (e) {
+    if (performance.now() - drawnAt < 350 && ($('tq-question').contains(e.target) || $('tq-result').contains(e.target))) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
   $('tq-start').addEventListener('click', function () { answers = []; completed = false; track('test_start'); question(); });
   $('tq-retry').addEventListener('click', function () { answers = []; completed = false; track('test_start'); question(); });
   $('tq-back').addEventListener('click', function () { if (answers.length) { answers.pop(); question(); } else show('intro'); });
