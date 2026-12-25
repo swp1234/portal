@@ -21,9 +21,8 @@
 .dc .dc-msg:empty{display:none}
 .dc .dc-rows .dc-msg{grid-column:1/-1;margin:0;line-height:1.5}
 .hub .dc .dc-rows input[aria-invalid=true]{border:2px solid #A32020!important}
-.dc-hint{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 16px;margin-top:8px;text-align:center}
-.dc-hint p{margin:0;color:var(--muted)}
-.hub .dc-hint .dc-btn{text-decoration:none}
+.dc-hint{margin:8px 0 0;color:var(--muted);text-align:center}
+.hub .dc-btn.dc-edit{display:flex;width:fit-content;margin:10px auto 0;text-decoration:none}
 #dc-list{scroll-margin-top:16px}
 .dc-check{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;margin-top:8px;cursor:pointer}
 .dc-check input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--accent)}
@@ -69,7 +68,7 @@
 #dc-paper{display:none}
 @media (max-width:359px){.hub .dc-modes button{padding:4px 12px;font-size:15px}.dc-box{padding:16px 12px}.dc-rows li{gap:4px;padding-left:6px}.hub .dc .dc-rows input[type=time]{width:94px;padding:4px}.hub .dc .dc-rows input[type=text]{padding:8px}}
 @media (max-width:719px){.hub .dc-acts .dc-btn{flex:1 1 40%}}
-@media (min-width:960px){.hub .dc-hint .dc-btn{display:none}.dc-tool{grid-template-columns:minmax(0,1fr) 380px;gap:32px}.dc-view{position:sticky;top:16px;align-self:start}.dc-acts,.dc-check{margin-inline:auto;justify-content:center}}
+@media (min-width:960px){.hub .dc-btn.dc-edit{display:none}.dc-tool{grid-template-columns:minmax(0,1fr) 380px;gap:32px}.dc-view{position:sticky;top:16px;align-self:start}.dc-acts,.dc-check{margin-inline:auto;justify-content:center}}
 @media print{
   @page{size:A4 portrait;margin:10mm}
   html,body.hub,html[data-dopabrain-theme][lang],html[data-dopabrain-theme] body.hub{background:#fff!important;--bg:#fff;min-height:0!important}

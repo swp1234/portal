@@ -255,8 +255,9 @@
         (next.disabled ? $('dc-add') : next).focus({ preventScroll: true });
         say(put(T.gone, { x: clock(x.t) + (x.n.trim() ? ' ' + x.n.trim() : '') }), function () {
           if (quick()) return;
-          hush();
           if (S.rows.length >= MAX) { say(T.max); return; }
+          // The message stays a moment longer, so a second quick tap lands on it and not on the field behind it.
+          cutAt = Date.now(); clearTimeout(toastTimer); toastTimer = setTimeout(hush, 400);
           S.rows.push(x); all(); go(x, true);
         });
       });
