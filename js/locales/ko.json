@@ -95,7 +95,15 @@
     "next_blog_habit": "습관 만들기 가이드",
     "next_blog_detox": "디지털 디톡스 가이드",
     "next_blog_stress": "스트레스 관리 가이드",
-    "modal_match_suffix": " 궁합"
+    "modal_match_suffix": " 궁합",
+    "pick_hint": "내 유형만 고르면 잘 맞는 순서가, 둘 다 고르면 두 사람의 궁합이 나와요.",
+    "pick_me": "내 유형",
+    "pick_you": "상대 유형",
+    "pick_choose": "선택",
+    "pick_best": "{t}와 잘 맞는 순서",
+    "pick_about": "{t} 자세히 보기",
+    "pick_copy": "이 궁합 링크 복사",
+    "pick_copied": "링크를 복사했어요"
   },
   "hub_tests": {
     "title": "무료 성격 테스트",

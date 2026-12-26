@@ -95,7 +95,15 @@
     "next_blog_habit": "Habit Building Guide",
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
-    "modal_match_suffix": " Match"
+    "modal_match_suffix": " ",
+    "pick_hint": "सबसे अच्छे मेल देखने के लिए अपना टाइप चुनें, या उस जोड़ी को देखने के लिए दोनों चुनें।",
+    "pick_me": "आपका टाइप",
+    "pick_you": "उनका टाइप",
+    "pick_choose": "चुनें",
+    "pick_best": "{t}: सबसे अच्छे मेल पहले",
+    "pick_about": "{t} के बारे में विस्तार से",
+    "pick_copy": "इस जोड़ी का लिंक कॉपी करें",
+    "pick_copied": "लिंक कॉपी हो गया"
   },
   "hub_tests": {
     "title": "मुफ्त व्यक्तित्व परीक्षण",

@@ -95,7 +95,15 @@
     "next_blog_habit": "Habit Building Guide",
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
-    "modal_match_suffix": " Match"
+    "modal_match_suffix": " ",
+    "pick_hint": "Выберите свой тип, чтобы увидеть лучшие сочетания, или оба типа, чтобы посмотреть пару.",
+    "pick_me": "Ваш тип",
+    "pick_you": "Тип партнёра",
+    "pick_choose": "Выбрать",
+    "pick_best": "{t}: сначала лучшие сочетания",
+    "pick_about": "Подробнее о {t}",
+    "pick_copy": "Скопировать ссылку на пару",
+    "pick_copied": "Ссылка скопирована"
   },
   "hub_tests": {
     "title": "Бесплатные тесты личности",

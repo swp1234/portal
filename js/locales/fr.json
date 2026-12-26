@@ -95,7 +95,15 @@
     "next_blog_habit": "Habit Building Guide",
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
-    "modal_match_suffix": " Match"
+    "modal_match_suffix": " ",
+    "pick_hint": "Choisissez votre type pour voir vos meilleures affinités, ou les deux pour voir ce duo.",
+    "pick_me": "Votre type",
+    "pick_you": "Son type",
+    "pick_choose": "Choisir",
+    "pick_best": "{t} : meilleures affinités d’abord",
+    "pick_about": "En savoir plus sur {t}",
+    "pick_copy": "Copier le lien de ce duo",
+    "pick_copied": "Lien copié"
   },
   "hub_tests": {
     "title": "Tests de Personnalité Gratuits",

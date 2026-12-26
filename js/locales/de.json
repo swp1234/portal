@@ -95,7 +95,15 @@
     "next_blog_habit": "Habit Building Guide",
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
-    "modal_match_suffix": " Match"
+    "modal_match_suffix": " ",
+    "pick_hint": "Wählen Sie Ihren Typ für die besten Kombinationen oder beide Typen für genau dieses Paar.",
+    "pick_me": "Ihr Typ",
+    "pick_you": "Anderer Typ",
+    "pick_choose": "Auswählen",
+    "pick_best": "{t}: beste Kombinationen zuerst",
+    "pick_about": "Mehr über {t}",
+    "pick_copy": "Link zu diesem Paar kopieren",
+    "pick_copied": "Link kopiert"
   },
   "hub_tests": {
     "title": "Kostenlose Persönlichkeitstests",

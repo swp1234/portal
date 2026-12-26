@@ -95,7 +95,15 @@
     "next_blog_habit": "Habit Building Guide",
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
-    "modal_match_suffix": " Match"
+    "modal_match_suffix": " ",
+    "pick_hint": "自分のタイプだけ選ぶと相性のよい順、両方選ぶと二人の相性が出ます。",
+    "pick_me": "自分のタイプ",
+    "pick_you": "相手のタイプ",
+    "pick_choose": "選ぶ",
+    "pick_best": "{t}と相性のよい順",
+    "pick_about": "{t}を詳しく見る",
+    "pick_copy": "この相性のリンクをコピー",
+    "pick_copied": "リンクをコピーしました"
   },
   "hub_tests": {
     "title": "無料性格テスト",

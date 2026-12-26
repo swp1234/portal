@@ -95,7 +95,15 @@
     "next_blog_habit": "Habit Building Guide",
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
-    "modal_match_suffix": " Match"
+    "modal_match_suffix": " ",
+    "pick_hint": "Pilih tipemu untuk melihat pasangan paling cocok, atau pilih keduanya untuk melihat pasangan itu.",
+    "pick_me": "Tipemu",
+    "pick_you": "Tipe dia",
+    "pick_choose": "Pilih",
+    "pick_best": "{t}: dari yang paling cocok",
+    "pick_about": "Selengkapnya tentang {t}",
+    "pick_copy": "Salin tautan pasangan ini",
+    "pick_copied": "Tautan disalin"
   },
   "hub_tests": {
     "title": "Tes Kepribadian Gratis",

@@ -95,7 +95,15 @@
     "next_blog_habit": "Habit Building Guide",
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
-    "modal_match_suffix": " Match"
+    "modal_match_suffix": " ",
+    "pick_hint": "En iyi eşleşmeleri görmek için kendi tipinizi, bir çifti görmek için iki tipi de seçin.",
+    "pick_me": "Sizin tipiniz",
+    "pick_you": "Onun tipi",
+    "pick_choose": "Seçin",
+    "pick_best": "{t}: en uyumlu olanlar önce",
+    "pick_about": "{t} hakkında ayrıntılar",
+    "pick_copy": "Bu çiftin bağlantısını kopyala",
+    "pick_copied": "Bağlantı kopyalandı"
   },
   "hub_tests": {
     "title": "Ücretsiz Kişilik Testleri",

@@ -95,7 +95,15 @@
     "next_blog_habit": "Habit Building Guide",
     "next_blog_detox": "Digital Detox Guide",
     "next_blog_stress": "Stress Management Guide",
-    "modal_match_suffix": " Match"
+    "modal_match_suffix": " ",
+    "pick_hint": "只选自己的类型，可以看最合拍的排序；两个都选，可以看这一对的配对结果。",
+    "pick_me": "我的类型",
+    "pick_you": "对方的类型",
+    "pick_choose": "请选择",
+    "pick_best": "和{t}合拍的类型排序",
+    "pick_about": "{t}详细介绍",
+    "pick_copy": "复制这一对的链接",
+    "pick_copied": "链接已复制"
   },
   "hub_tests": {
     "title": "免费性格测试",
