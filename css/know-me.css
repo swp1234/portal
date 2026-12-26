@@ -12,6 +12,7 @@
 .km-app h3{margin:28px 0 8px;font-size:18px;line-height:1.4;overflow-wrap:anywhere}
 .km-app p{margin-top:8px;line-height:1.6;overflow-wrap:anywhere}
 .km-soft{color:var(--muted)}
+.km-app .km-turnline{margin-bottom:4px;font-weight:700;color:var(--accent)}
 .km-top{display:flex;align-items:center;justify-content:space-between;min-height:44px;color:var(--muted);font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
 .km-dots{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:4px 0 24px!important;padding:0;list-style:none}
 .km-dots li{height:8px;border-radius:4px;background:var(--line)}

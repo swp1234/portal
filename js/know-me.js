@@ -106,7 +106,7 @@
       var i = S.a.length; var q = S.order[i];
       if (S.cut) add('p', 'km-warn', T.cut);
       bar(i, i || S.re ? function () { if (i) { S.a.pop(); show('make'); } else show('done'); } : null);
-      add('p', 'km-soft', T.which); var h = add('h2', '', T.q[q][0]); h.tabIndex = -1;
+      add('p', S.re ? 'km-turnline' : 'km-soft', S.re ? put(T.whichBack, { n: S.re.name }) : T.which); var h = add('h2', '', T.q[q][0]); h.tabIndex = -1;
       answers(q, function (k) { if (!i) track(S.re ? 'start_back' : 'start'); S.cut = false; S.a.push([q, k]); show(S.a.length < N ? 'make' : 'name'); });
       if (S.order.length > N) button('km-link', T.skip, function () { S.order.push(S.order.splice(i, 1)[0]); show('make'); });
       if (!i && !S.re && D.mine.length) { var m = add('div', 'km-mine'); button('km-btn', T.mine, function () { S.code = D.mine[D.mine.length - 1]; S.re = null; show('ready'); }, m); }
