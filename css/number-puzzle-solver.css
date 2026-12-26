@@ -19,6 +19,8 @@
 .np-text p{margin:0 0 12px;line-height:1.7}
 .np-faq{border-bottom:1px solid var(--line)}
 .np-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.np-faq summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.np-faq[open] summary::after{content:'\2212'}
 .hub .np button:focus-visible,.hub .np summary:focus-visible,.hub .np input:focus-visible,.hub .np select:focus-visible,.hub .np textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .hub .np-btn:disabled{opacity:.45;cursor:default}
 .np-tool{display:grid;gap:14px;margin-top:18px;justify-items:center}

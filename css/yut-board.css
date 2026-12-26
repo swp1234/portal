@@ -27,6 +27,8 @@
 .yb-text p{margin:0 0 12px;line-height:1.7}
 .yb-faq{border-bottom:1px solid var(--line)}
 .yb-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.yb-faq summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.yb-faq[open] summary::after{content:'\2212'}
 .yb-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
 .yb-toast.is-on{display:block}
 .hub .yb-toast button{min-width:44px;min-height:44px;margin:-10px -8px -10px 10px;padding:0 8px;border:0;background:none;color:#fff;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}

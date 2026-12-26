@@ -49,6 +49,7 @@
   // ---- words inside a circle ----------------------------------------------------------
   var pen = document.createElement('canvas').getContext('2d'); pen.font = '600 100px ' + FONT;
   var wide = function (s) { return pen.measureText(s).width / 100; };
+  // A Korean counting word ("한 번") stays with what it counts.
   // Breaks `s` into lines that fit a circle of radius r at this size, or null. `any`: also inside a word.
   function wrap(s, r, size, any) {
     for (var n = 1; n < 7; n++) {
@@ -56,7 +57,7 @@
       for (var i = 0; i < n && left; i++) {
         var y = Math.abs(i - (n - 1) / 2) * size * 1.18 + size * 0.5; if (y >= r) { out = null; break; }
         var room = 2 * Math.sqrt(r * r - y * y) / size; var k = left.length;
-        while (k > 0 && (wide(left.slice(0, k).trim()) > room || (!any && k < left.length && left[k] !== ' ' && left[k - 1] !== ' '))) k--;
+        while (k > 0 && (wide(left.slice(0, k).trim()) > room || (!any && k < left.length && (left[k] !== ' ' && left[k - 1] !== ' ' || /(^| )[한두세네다] ?$/.test(left.slice(0, k)))))) k--;
         if (!k) { out = null; break; }
         out.push(left.slice(0, k).trim()); left = left.slice(k).trim();
       }

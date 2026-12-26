@@ -61,6 +61,8 @@
 .ew-text p{margin:0 0 12px;line-height:1.7}
 .ew-faq{border-bottom:1px solid var(--line)}
 .ew-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.ew-faq summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.ew-faq[open] summary::after{content:'\2212'}
 .ew-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
 .ew-toast.is-on{display:block}
 .hub .ew button:focus-visible,.hub .ew summary:focus-visible,.hub .ew input:focus-visible,.hub .ew textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}

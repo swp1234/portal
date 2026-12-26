@@ -73,6 +73,9 @@
 .sc-text p{margin:0 0 12px;line-height:1.7}
 .sc-faq{border-bottom:1px solid var(--line)}
 .sc-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.sc-faq summary::after,.sc-rules summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.sc-faq[open] summary::after,.sc-rules[open] summary::after{content:'\2212'}
+.sc-rules summary b{margin-left:auto}.sc-rules summary:has(b:not(:empty))::after{margin-left:0}
 .sc-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
 .sc-toast.is-on{display:block}
 #sc-paper{display:none}

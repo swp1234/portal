@@ -52,6 +52,7 @@
 .pc-sw+h3,.pc-part .pc-strip+h3{margin-top:18px}
 .pc-part p{margin:0;line-height:1.65}
 .pc-part .pc-note{margin-top:6px}
+.pc-part .pc-near{margin-top:16px}
 .pc-parts,.pc-grid{display:grid;gap:12px;margin-top:12px}
 .pc-parts .pc-part,.pc-grid .pc-part{margin:0}
 .pc-sw{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:10px}
@@ -73,6 +74,8 @@
 .pc-text p{margin:0 0 12px;line-height:1.7}
 .pc-faq{border-bottom:1px solid var(--line)}
 .pc-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.pc-faq summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.pc-faq[open] summary::after{content:'\2212'}
 .pc-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
 .pc-toast.is-on{display:block}
 #pc-paper{display:none}
