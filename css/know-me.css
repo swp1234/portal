@@ -1,0 +1,72 @@
+/* Friend quiz. Header, cards and footer come from hub.css. ad-loader.js adds theme-d.css, which repaints fields and headings;
+   the !important rules keep this page's own colours. */
+.km{--edge:#8D889C;--yes:#BFE3D0;--no:#F9CCD6}
+.km-head{max-width:640px;margin:24px auto 0;text-align:center}
+.km-head h1{margin:0 0 6px;font-size:clamp(30px,7vw,46px);line-height:1.15;text-wrap:balance}
+.km-head p{margin:0;color:var(--muted)}
+.km-in .km-head,.km-on .km-head{display:none}
+.km-app{box-sizing:border-box;max-width:640px;min-height:470px;margin:20px auto 0;padding:24px 20px;border:1px solid var(--line);border-radius:28px;background:var(--surface)}
+.km-app>*{margin:0}
+.km-app :is(h1,h2):focus{outline:none}
+.km-app h1,.km-app h2{font-size:clamp(24px,6vw,32px);line-height:1.25;overflow-wrap:anywhere}
+.km-app h3{margin:28px 0 8px;font-size:18px;line-height:1.4;overflow-wrap:anywhere}
+.km-app p{margin-top:8px;line-height:1.6;overflow-wrap:anywhere}
+.km-soft{color:var(--muted)}
+.km-top{display:flex;align-items:center;justify-content:space-between;min-height:44px;color:var(--muted);font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.km-dots{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:4px 0 24px!important;padding:0;list-style:none}
+.km-dots li{height:8px;border-radius:4px;background:var(--line)}
+.km-dots .on{background:var(--accent)}
+.km-dots .yes{background:#2F8F63}
+.km-dots .no{background:#D9708C}
+.km-opts{display:grid;gap:10px;margin-top:20px!important}
+.hub .km-opt{display:block;width:100%;min-height:60px;padding:14px 18px;border:2px solid var(--line);border-radius:18px;background:var(--surface);color:var(--ink);font:inherit;font-size:17px;font-weight:600;line-height:1.35;text-align:left;cursor:pointer;touch-action:manipulation}
+@media (hover:hover){.hub .km-opt:enabled:hover{border-color:var(--accent)}}
+.hub .km-opt:enabled:active{transform:scale(.985)}
+.hub .km-opt.is-yes{border-color:#2F8F63;background:var(--yes)}
+.hub .km-opt.is-no{border-color:#D9708C;background:var(--no)}
+.hub .km-opt:disabled{cursor:default;color:var(--ink);opacity:1}
+.hub .km-opt:disabled:not(.is-yes,.is-no){opacity:.5}
+.km-say{min-height:52px;padding-top:4px;font-weight:700}
+.hub .km-btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin-top:12px;padding:10px 20px;border:1px solid var(--edge);border-radius:28px;background:var(--surface);color:var(--ink);font:inherit;font-size:17px;font-weight:700;line-height:1.25;overflow-wrap:anywhere;cursor:pointer;touch-action:manipulation}
+.hub .km-btn.is-main{border-color:var(--accent);background:var(--accent);color:#fff}
+.hub .km-btn:active{transform:scale(.98)}
+.hub .km-btn:disabled{opacity:.45;cursor:default}
+.km-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:0 10px}
+.km-pic{display:block;width:100%;height:auto;margin-bottom:20px!important;border-radius:20px}
+.hub .km-link{min-height:44px;padding:0;border:0;background:none;color:var(--accent);font:inherit;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.km-app label{display:block;margin-top:20px;font-weight:600}
+.hub .km input{box-sizing:border-box;width:100%;min-height:56px;margin-top:6px;padding:10px 18px;border:1px solid var(--edge)!important;border-radius:18px!important;background:#fff!important;color:var(--ink)!important;font:inherit;font-size:18px}
+.km-app .km-num{margin:0 0 12px;color:var(--accent)!important;font-size:clamp(72px,24vw,112px);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.km-num small{color:var(--muted);font-size:.45em;letter-spacing:0}
+.km-turn{margin-top:24px!important;padding:20px;border-radius:22px;background:#EDE6FB}
+.km-turn h3{margin:0;font-size:20px}
+.km-duel{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 0!important}
+.km-duel div{min-width:0;padding:16px;border-radius:20px;background:var(--yes)}
+.km-duel div+div{background:var(--no)}
+.km-duel dt{font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.km-duel dd{margin:4px 0 0;font-size:44px;font-weight:800;line-height:1.1}
+.km-list{padding:0;list-style:none}
+.km-list li{padding:12px 0;border-top:1px solid var(--line);line-height:1.5;overflow-wrap:anywhere}
+.km-list span{display:block;color:var(--muted);font-size:15px}
+.km-list b::before{content:'\2713\00a0';color:#23714D}
+.km-list .miss b::before{content:'\2717\00a0';color:#A83253}
+.km-board li{display:flex;justify-content:space-between;gap:12px}
+.km-warn{margin-bottom:16px!important;padding:14px 16px;border-radius:16px;background:#FFF0B8}
+.km-mine{margin-top:24px!important;padding-top:16px;border-top:1px solid var(--line)}
+.km-text{max-width:640px;margin:0 auto}
+:lang(ko) :is(.km-text,.km-app,.km-head){word-break:keep-all}
+.km-in .km-text,.km-on .km-text{display:none}
+.km-text section{margin-top:48px}
+.km-text h2{margin:0 0 12px;font-size:24px;line-height:1.35}
+.km-text ol{margin:0;padding-left:1.3em}
+.km-text li{margin-bottom:8px;line-height:1.7}
+.km-text p{margin:0 0 12px;line-height:1.7}
+.km-faq{border-bottom:1px solid var(--line)}
+.km-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.km-faq summary::after{content:'+';margin-left:auto;padding-left:12px;font-size:22px;line-height:1}
+.km-faq[open] summary::after{content:'\2212'}
+#km-paper{display:none}
+.km-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
+.km-toast.is-on{display:block}
+.hub .km button:focus-visible,.hub .km summary:focus-visible,.hub .km input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (min-width:720px){.km-app{padding:36px 40px}}
