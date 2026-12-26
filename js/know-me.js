@@ -15,6 +15,11 @@
     s.split('').forEach(function (c) { v = (v << 5 | ABC.indexOf(c)) & 0xffff; n += 5; if (n >= 8) { out.push(v >> (n - 8) & 255); n -= 8; } });
     return new TextDecoder('utf-8', { fatal: true }).decode(new Uint8Array(out));
   }
+  // A name made only of blanks that no one can see (Hangul filler, zero width space) is no name. Marks that turn text around are dropped.
+  function tidy(s) {
+    s = s.replace(/[\u0000-\u001f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/[\ud800-\udbff]$/, '').replace(/\s+/g, ' ').trim();
+    return /[\p{L}\p{N}\p{P}\p{S}]/u.test(s.replace(/[\u115f\u1160\u3164\uffa0\u2800]/g, '')) ? s : '';
+  }
   function sum(s) { var h = 7; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 1021; return ABC[h >> 5] + ABC[h & 31]; }
   function encode(q) {
     var s = q.id + q.a.map(function (x) { return ABC[x[0]] + x[1]; }).join('') + b32(q.name);
@@ -27,14 +32,15 @@
     try {
       var a = m[4].match(/../g).map(function (x) { return [ABC.indexOf(x[0]), +x[1]]; });
       if (a.some(function (x, i) { return x[0] >= total || a.some(function (y, k) { return k < i && y[0] === x[0]; }); })) return null;
-      return { id: m[3], a: a, name: un32(m[5]), re: m[6] ? { id: m[6], s: +m[7], name: un32(m[8]) } : null };
+      var name = tidy(un32(m[5])); var other = m[6] ? tidy(un32(m[8])) : 'x'; if (!name || !other) return null;
+      return { id: m[3], a: a, name: name, re: m[6] ? { id: m[6], s: +m[7], name: other } : null };
     } catch (e) { return null; }
   }
-  if (typeof module === 'object' && module.exports) { module.exports = { encode: encode, decode: decode }; return; }
+  if (typeof module === 'object' && module.exports) { module.exports = { encode: encode, decode: decode, tidy: tidy }; return; }
 
   var $ = function (id) { return document.getElementById(id); };
   var T = JSON.parse($('km-text').textContent); var app = $('km-app'); var lang = document.documentElement.lang;
-  var KEY = 'dopabrain-know-me'; var drawn = 0; var timer; var S; var D;
+  var KEY = 'dopabrain-know-me'; var drawn = 0; var timer; var S; var D; var opened;
   function put(s, o) { return s.replace(/\{(\w)\}/g, function (_, k) { return o[k]; }); }
   function track(name) { if (typeof root.gtag === 'function') root.gtag('event', 'know_me_' + name, { content_language: lang }); }
   function read(box, or) { try { return JSON.parse(root[box].getItem(KEY)) || or; } catch (e) { return or; } }
@@ -49,7 +55,8 @@
   function mix(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
   function newId() { var s = ''; for (var i = 0; i < 4; i++) s += ABC[Math.floor(Math.random() * 32)]; return s; }
   function score() { return S.g.filter(function (x, i) { return x === S.q.a[i][1]; }).length; }
-  function mine(id) { return D.mine.some(function (m) { return decode(m, T.q.length).id === id; }); }
+  // D.own: quizzes made in another browser that the person here called their own.
+  function mine(id) { return D.own.indexOf(id) >= 0 || D.mine.some(function (m) { return decode(m, T.q.length).id === id; }); }
   function heading(text) { var h = add('h1', '', text); h.tabIndex = -1; return h; }
 
   // S.v is the screen; S.q the friend's quiz, S.g the guesses; S.order the questions to answer, S.a own answers; S.code own finished quiz.
@@ -58,11 +65,19 @@
     document.documentElement.classList.toggle('km-in', v !== 'make' || !!S.re);
     document.documentElement.classList.toggle('km-on', v === 'make' && S.a.length > 0);
     screens[v]();
+    if ((v === 'play' || v === 'name' || v === 'make' && (S.a.length || S.re)) && !(history.state && history.state.km)) history.pushState({ km: 1 }, '');
     if (first) return;
     var h = app.querySelector('h1,h2'); if (h) h.focus({ preventScroll: true });
     if (app.getBoundingClientRect().top < 0) app.scrollIntoView();
   }
   function fresh(cut) { return { v: '', a: [], order: mix(T.q.map(function (_, i) { return i; })), cut: cut }; }
+  function again() { var d = S.draft; S = fresh(); if (d) { S.a = d.a; S.order = d.order; } S.v = 'x'; show(S.a.length < N ? 'make' : 'name'); }
+  function note(q) { D.board = D.board.filter(function (x) { return x.i !== q.id; }).concat({ i: q.id, n: q.name, s: q.re.s }).slice(-30); keep('localStorage', D); }
+  // Made in Chrome, answered inside KakaoTalk: this browser does not know the quiz, but the person does.
+  function claim() {
+    var re = S.q.re; if (!re || mine(re.id) || mine(S.q.id)) return;
+    button('km-btn', put(T.claim, { o: re.name }), function () { D.own = D.own.concat(re.id).slice(-20); note(S.q); track('claim'); show(S.v); });
+  }
   function bar(i, back, marks) {
     var t = add('div', 'km-top'); if (back) button('km-link', T.back, back, t); add('span', '', put(T.count, { i: i + 1 }), t);
     var d = add('ol', 'km-dots'); d.setAttribute('aria-hidden', 'true');
@@ -102,12 +117,12 @@
       var l = add('label', '', T.nameL); l.htmlFor = 'km-name';
       var f = add('input'); f.id = 'km-name'; f.maxLength = 12; f.autocomplete = 'off'; f.enterKeyHint = 'done'; f.value = D.name || '';
       function go() {
-        var name = f.value.replace(/\s+/g, ' ').trim(); if (!name) { f.focus(); return; }
+        var name = tidy(f.value); if (!name) { f.focus(); return; }
         D.name = name; S.code = encode({ id: newId(), a: S.a, name: name, re: S.re });
         D.mine = D.mine.concat(S.code).slice(-20); keep('localStorage', D); track(S.re ? 'made_back' : 'made'); show('ready');
       }
-      var b = button('km-btn is-main', T.make, go); b.disabled = !f.value.trim();
-      f.addEventListener('input', function () { b.disabled = !f.value.trim(); });
+      var b = button('km-btn is-main', T.make, go); b.disabled = !tidy(f.value);
+      f.addEventListener('input', function () { b.disabled = !tidy(f.value); });
       f.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); go(); } });
     },
     ready: function () {
@@ -116,7 +131,7 @@
       sendBox(o ? (S.round ? T.sNew : put(T.sBack, o)) : T.sMake, S.code, o ? put(T.sendBack, o) : T.send, o ? 'sent_back' : 'sent');
       board();
       add('h3', '', T.ownT); var l = add('ol', 'km-list'); q.a.forEach(function (x) { var li = add('li', '', '', l); add('span', '', T.q[x[0]][0], li); add('strong', '', T.q[x[0]][x[1] + 1], li); });
-      button('km-link', T.again, function () { S = fresh(); S.v = 'x'; show('make'); });
+      button('km-link', T.again, again);
     },
     intro: function () {
       var q = S.q; var own = mine(q.id); var re = q.re; var o = { n: q.name };
@@ -124,8 +139,8 @@
       heading(own ? T.mine : put(T.inT, o));
       add('p', '', own ? T.mineN : re ? put(mine(re.id) ? T.inBack : T.inOther, { n: q.name, s: re.s, o: re.name }) : put(T.inN, o));
       if (own) sendBox(T.sMake, S.raw, T.send, 'sent');
-      button(own ? 'km-btn' : 'km-btn is-main', own ? T.peek : T.start, function () { track('play'); show('play'); });
-      if (own) board();
+      button(own ? 'km-btn' : 'km-btn is-main', own ? T.peek : S.g.length ? T.goOn : T.start, function () { track('play'); show('play'); });
+      if (own) board(); else claim();
     },
     play: function () {
       var i = S.g.length; var q = S.q.a[i]; var marks = S.g.map(function (x, k) { return x === S.q.a[k][1]; });
@@ -139,7 +154,7 @@
         if (go.getBoundingClientRect().bottom > innerHeight) go.scrollIntoView({ block: 'end' });
       });
       var line = add('p', 'km-say', ''); line.setAttribute('role', 'status');
-      var go = button('km-btn is-main', i < N - 1 ? T.next : T.last, function () { if (S.g.length < N) show('play'); else { track('done'); if (S.q.re && mine(S.q.re.id)) track('duel'); show('done'); } });
+      var go = button('km-btn is-main', i < N - 1 ? T.next : T.last, function () { if (S.g.length < N) show('play'); else { track('done'); if (!mine(S.q.id)) { D.played = D.played.concat([[S.raw, S.g]]).slice(-30); keep('localStorage', D); } if (S.q.re && mine(S.q.re.id)) track('duel'); show('done'); } });
       go.hidden = true;
     },
     done: function () {
@@ -158,26 +173,37 @@
           S.a = []; S.round = !!duel; S.re = { id: q.id, s: s, name: q.name }; S.order = duel ? rest : used.concat(rest); show('make');
         }, t);
         var note; button('km-btn', T.score, function () { track('score_sent'); root.SaveShare.share(put(T.sScore, o), location.origin + location.pathname + '#' + S.raw, function () { note.textContent = T.copied; say(T.copied); }); });
-        note = add('p', 'km-soft', '');
+        note = add('p', 'km-soft', ''); claim();
       }
       add('h3', '', put(T.listT, o)); var l = add('ol', 'km-list');
       q.a.forEach(function (x, i) { var hit = S.g[i] === x[1]; var li = add('li', hit ? '' : 'miss', '', l); add('span', '', T.q[x[0]][0], li); add('b', '', T.q[x[0]][x[1] + 1], li); if (!hit) add('span', '', put(T.yourPick, { a: T.q[x[0]][S.g[i] + 1] }), li); });
-      button('km-link', T.again, function () { S = fresh(); S.v = 'x'; show('make'); });
+      button('km-link', T.again, again);
     }
   };
 
   function open() {
-    D = read('localStorage', {}); D = { name: D.name || '', mine: (D.mine || []).filter(function (c) { return decode(c, T.q.length); }), board: D.board || [] };
-    var raw = root.kmIn; root.kmIn = null; var old = raw ? null : read('sessionStorage', null);
+    D = read('localStorage', {}); D = { name: D.name || '', mine: (D.mine || []).filter(function (c) { return decode(c, T.q.length); }), board: D.board || [], own: D.own || [], played: D.played || [] };
+    var raw = root.kmIn; root.kmIn = null; var old = read('sessionStorage', null); opened = true;
     if (raw) {
-      var q = decode(raw, T.q.length); S = fresh(!q); if (!q) { show('make'); return; }
+      var q = decode(raw, T.q.length); S = fresh(!q); if (old) S.draft = old.draft || (!old.re && old.a && old.a.length && (old.v === 'make' || old.v === 'name') ? { a: old.a, order: old.order } : null); if (!q) { show('make'); return; }
       S.q = q; S.g = []; S.raw = raw; track(mine(q.id) ? 'own_open' : q.re && mine(q.re.id) ? 'open_back' : 'open');
-      if (q.re && mine(q.re.id) && !mine(q.id)) { D.board = D.board.filter(function (x) { return x.i !== q.id; }).concat({ i: q.id, n: q.name, s: q.re.s }).slice(-30); keep('localStorage', D); }
-      show('intro'); return;
+      if (q.re && mine(q.re.id) && !mine(q.id)) note(q);
+      // The first score stands: opening the link again after seeing the answers shows it.
+      var past = D.played.filter(function (x) { return x[0] === raw; })[0]; if (past) S.g = past[1];
+      show(past ? 'done' : 'intro'); return;
     }
     S = old && screens[old.v] ? old : fresh(); var v = S.v || 'make'; S.v = '';
     if (v === 'play' && S.g.length >= N) v = 'done';
     show(v);
   }
-  root.kmOpen = open; open();
+  // The phone's back button goes one step back in the quiz instead of leaving it.
+  root.addEventListener('popstate', function () {
+    if (opened) { opened = false; return; }
+    if (location.hash || history.state && history.state.km) return;
+    if (S.v === 'play') show('intro');
+    else if (S.v === 'name' || S.v === 'make' && S.a.length) { S.a.pop(); show('make'); }
+    else if (S.v === 'make' && S.re) show('done');
+    else history.back();
+  });
+  root.kmOpen = open; open(); opened = false;
 })(typeof window === 'object' ? window : this);
