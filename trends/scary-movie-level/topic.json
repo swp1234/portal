@@ -1,0 +1,31 @@
+{
+  "slug": "scary-movie-level",
+  "format": "type",
+  "date": "2026-12-26",
+  "colors": { "bg": "#F4E4DF", "ink": "#2A1420", "accent": "#7A1F3D", "accent2": "#B4500F" },
+  "results": ["blanket", "joker", "candle", "detective", "coaster", "stone"],
+  "score": [
+    [{ "blanket": 2, "candle": 1 }, { "joker": 3 }, { "detective": 2, "stone": 1 }, { "coaster": 3 }],
+    [{ "blanket": 2, "coaster": 1 }, { "joker": 2, "detective": 1 }, { "candle": 3 }, { "stone": 3 }],
+    [{ "blanket": 2, "candle": 1 }, { "candle": 2, "joker": 1 }, { "detective": 3 }, { "stone": 2, "coaster": 1 }],
+    [{ "blanket": 3 }, { "joker": 2, "coaster": 1 }, { "candle": 2, "stone": 1 }, { "coaster": 2, "detective": 1 }],
+    [{ "blanket": 2, "joker": 1 }, { "coaster": 3 }, { "detective": 2, "candle": 1 }, { "stone": 2, "joker": 1 }],
+    [{ "blanket": 2, "coaster": 1 }, { "joker": 3 }, { "candle": 3 }, { "detective": 2, "stone": 1 }],
+    [{ "blanket": 2, "candle": 1 }, { "coaster": 2, "joker": 1 }, { "detective": 2, "candle": 1 }, { "stone": 3 }]
+  ],
+  "next": ["/animal-personality/", "/color-personality/"],
+  "sources": [
+    ["BBFC: The Curse of the Were-Rabbit", "https://www.bbfc.co.uk/release/wallace-gromit-the-curse-of-the-were-rabbit-q29sbgvjdglvbjpwwc00otg2nde"],
+    ["BBFC: Ghostbusters", "https://www.bbfc.co.uk/release/ghostbusters-1984-q29sbgvjdglvbjpwwc00mzk5oty"],
+    ["BBFC: Shaun of the Dead", "https://www.bbfc.co.uk/release/shaun-of-the-dead-q29sbgvjdglvbjpwwc0znty4ndc"],
+    ["BBFC: The Others", "https://www.bbfc.co.uk/release/the-others-q29sbgvjdglvbjpwwc0zmzixnju"],
+    ["BBFC: Get Out", "https://www.bbfc.co.uk/release/get-out-q29sbgvjdglvbjpwwc0zotu0ntc"],
+    ["BBFC: A Quiet Place", "https://www.bbfc.co.uk/release/a-quiet-place-q29sbgvjdglvbjpwwc00odmwndq"],
+    ["BBFC: The Conjuring", "https://www.bbfc.co.uk/release/the-conjuring-q29sbgvjdglvbjpwwc0znzgwmjc"],
+    ["BBFC: Hereditary", "https://www.bbfc.co.uk/release/hereditary-q29sbgvjdglvbjpwwc00mdmzmdu"],
+    ["Parent Previews: Werwulf", "https://parentpreviews.com/movie-reviews/werwulf"],
+    ["Wikipedia: Werwulf", "https://en.wikipedia.org/wiki/Werwulf"],
+    ["Aarhus University: Playing with Fear", "https://cc.au.dk/recreational-fear-lab/news-and-events/show/artikel/new-publication-playing-with-fear"],
+    ["Association for Psychological Science: Playing with Fear", "https://www.psychologicalscience.org/observer/playing-with-fear"]
+  ]
+}
