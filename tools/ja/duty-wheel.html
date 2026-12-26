@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(){var q=(new URLSearchParams(location.search).get('lang')||'').slice(0,2).toLowerCase(),m=["de","fr"];if(m.indexOf(q)>=0)location.replace(q==='en'?'/portal/tools/duty-wheel.html':'/portal/tools/'+q+'/duty-wheel.html')})();</script>
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>当番表（円・回転式）を無料で作成｜2〜36分割、印刷用テンプレート | DopaBrain</title>
+  <meta name="description" content="名前と当番を入れるだけで、くるくる回す円の当番表ができます。3分割、6分割、8分割など2〜36分割に対応。A4の2枚を切って重ねるだけ。白紙テンプレートと日付入りの一覧表も印刷できます。登録不要。">
+  <meta name="dateModified" content="2026-12-27">
+  <link rel="canonical" href="https://dopabrain.com/portal/tools/ja/duty-wheel.html">
+  <link rel="alternate" hreflang="ja" href="https://dopabrain.com/portal/tools/ja/duty-wheel.html">
+  <link rel="alternate" hreflang="de" href="https://dopabrain.com/portal/tools/de/duty-wheel.html">
+  <link rel="alternate" hreflang="fr" href="https://dopabrain.com/portal/tools/fr/duty-wheel.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DopaBrain">
+  <meta property="og:title" content="円の当番表をつくる">
+  <meta property="og:description" content="名前と当番を入れると、人数に合わせて円が分かれます。印刷して切り抜くか、画面で回して使えます。">
+  <meta property="og:url" content="https://dopabrain.com/portal/tools/ja/duty-wheel.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/duty-wheel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/duty-wheel.png">
+  <meta name="theme-color" content="#FBFAF5">
+  <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/portal/icon-512.png">
+  <link rel="stylesheet" href="/portal/css/hub.css">
+  <link rel="stylesheet" href="/portal/css/duty-wheel.css?v=20261227a">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
+  <script src="/portal/js/ad-loader.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"円の当番表メーカー","description":"名前と当番を入れるだけで、くるくる回す円の当番表ができます。3分割、6分割、8分割など2〜36分割に対応。A4の2枚を切って重ねるだけ。白紙テンプレートと日付入りの一覧表も印刷できます。登録不要。","url":"https://dopabrain.com/portal/tools/ja/duty-wheel.html","inLanguage":"ja","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"dateModified":"2026-12-27","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body class="hub">
+<a class="hub-skip skip-link" href="#main">本文へ移動</a>
+<header class="hub-top"><div class="hub-wrap hub-bar">
+  <a class="hub-logo" href="/?lang=ja">DopaBrain</a>
+  <details class="hub-lang"><summary>日本語</summary><ul><li><a href="/portal/tools/ja/duty-wheel.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="/portal/tools/de/duty-wheel.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/portal/tools/fr/duty-wheel.html" hreflang="fr" lang="fr">Français</a></li></ul></details>
+</div><nav class="hub-wrap hub-nav" aria-label="DopaBrain"><a href="/portal/ja/">すべて</a><a href="/portal/ja/#tests">テスト</a><a href="/portal/ja/#games">ゲーム</a><a href="/portal/ja/#tools" aria-current="page">ツール</a><a href="/portal/blog/ja/">ガイド</a></nav></header>
+<main id="main" class="hub-wrap dw">
+<section class="dw-head"><h1>円の当番表をつくる</h1><p>名前と当番を入れると、人数に合わせて円が分かれます。印刷して切り抜くか、画面で回して使えます。</p></section>
+<div class="dw-tool">
+<section class="dw-view" aria-label="円の当番表をつくる">
+<div class="dw-turn"><button type="button" class="dw-btn" id="dw-prev" aria-label="前の回">←</button><p id="dw-when" role="status"></p><button type="button" class="dw-btn" id="dw-next" aria-label="次の回">→</button></div>
+<button type="button" class="dw-link" id="dw-now" hidden>今の回に戻る</button>
+<div id="dw-wheel"></div>
+<p class="dw-msg" id="dw-msg" role="status"></p>
+<ul class="dw-who" id="dw-who"></ul>
+<p class="dw-note" id="dw-free"></p>
+<div class="dw-acts"><button type="button" class="dw-btn is-main" id="dw-print">円を印刷</button><button type="button" class="dw-btn" id="dw-table">一覧表を印刷</button><button type="button" class="dw-btn" id="dw-img">画像で保存</button></div>
+</section>
+<div class="dw-set">
+<section class="dw-box"><h2>例から始める</h2><div class="dw-exs"><button type="button" class="dw-btn" data-ex="0">掃除当番（6班）</button><button type="button" class="dw-btn" data-ex="1">給食当番（8人）</button><button type="button" class="dw-btn" data-ex="2">家事の分担</button></div></section>
+<section class="dw-box"><h2><label for="dw-names">名前・班</label><span id="dw-nn"></span></h2><textarea id="dw-names" rows="7" spellcheck="false" autocomplete="off" aria-describedby="dw-line"></textarea><p class="dw-note" id="dw-line">1行に1つ。36行まで。</p><div class="dw-row"><label>数<select id="dw-n"><option>2</option><option>3</option><option>4</option><option>5</option><option selected>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option><option>31</option><option>32</option><option>33</option><option>34</option><option>35</option><option>36</option></select></label><button type="button" class="dw-btn" id="dw-fill">番号を入れる</button></div></section>
+<section class="dw-box"><h2><label for="dw-jobs">当番・場所</label><span id="dw-nj"></span></h2><textarea id="dw-jobs" rows="6" spellcheck="false" autocomplete="off" aria-describedby="dw-line"></textarea></section>
+<section class="dw-box"><h2>日付と見た目</h2><div class="dw-row"><label>最初の日<input type="date" id="dw-start" min="2020-01-01" max="2099-12-31" required></label><label>交代<select id="dw-every"><option value="day">毎日（月〜金）</option><option value="week">毎週</option><option value="two">2週間ごと</option><option value="month">毎月</option></select></label></div><label class="dw-one">印刷するタイトル（なくても可）<input type="text" id="dw-title" maxlength="40" autocomplete="off"></label><label class="dw-check"><input type="checkbox" id="dw-white"><span>色なし（インクの節約・ぬり絵用）</span></label></section>
+<section class="dw-box"><h2>白紙テンプレート</h2><p class="dw-note">手書き用の、何も書いていない円です。</p><div class="dw-row"><label>分割数<select id="dw-parts"><option>2</option><option>3</option><option>4</option><option>5</option><option selected>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option><option>31</option><option>32</option><option>33</option><option>34</option><option>35</option><option>36</option></select></label><button type="button" class="dw-btn" id="dw-blank">白紙を印刷</button></div></section>
+<p class="dw-note" id="dw-saved">入力した内容はこのブラウザの中だけに残ります。名前は送信しません。</p><button type="button" class="dw-link" id="dw-clear">すべて消す</button>
+</div>
+</div>
+<div class="dw-text">
+<section><h2>回る当番表の作り方</h2><ol><li>厚めの紙に、倍率100%（実際のサイズ）で印刷します。円は1枚に1つ、全部で2枚です。</li><li>大きい円（直径18.6cm）と小さい円（直径12cm）を切り抜きます。</li><li>中心の十字に穴を開け、小さい円を上に重ねて割りピンで留めます。</li><li>交代の日に、小さい円を右（時計回り）に1つ分回します。</li></ol></section>
+<section><h2>人数と当番の数が合わないとき</h2><ul><li>当番のほうが少ないときは、間をあけて並びます。空いたところに来た人は、その回はお休みです。</li><li>全員に当番をつけたいときは、「教室1」「教室2」のように同じ場所を分けて書きます。</li><li>当番のほうが多いときは、1つの枠に2つ以上の当番が入ります。</li><li>20人を超えると文字が小さくなります。教室に貼るなら、名前より出席番号や班のほうが遠くから読めます。</li></ul></section>
+<section><h2>よくある質問</h2><details class="dw-faq"><summary>何分割まで作れますか？</summary><p>2分割から36分割までです。名前の行数に合わせて自動で分かれます。名前なしの円は「白紙テンプレート」で分割数を選んでください。</p></details><details class="dw-faq"><summary>エクセルは必要ですか？</summary><p>必要ありません。このページで作り、そのまま印刷できます。エクセルのファイルとしては保存できません。</p></details><details class="dw-faq"><summary>あとから直せますか？</summary><p>同じ端末の同じブラウザなら、前に入れた内容が残っています。ブラウザのデータを消すとなくなります。ほかの端末には移りません。</p></details><details class="dw-faq"><summary>一覧表には何が載りますか？</summary><p>画面に出ている回から6回分の日付と、当番ごとの担当者です。祝日や長期休みは考慮しないので、休み明けは「最初の日」を選び直してください。最初の回から始まります。</p></details></section>
+</div>
+<section class="hub-sec" style="padding-top:40px"><h2 data-f="focus">毎日の予定に役立つツール</h2><ul class="hub-grid"><li><a class="hub-card" data-f="focus" data-rel href="/routine-planner/?lang=ja"><strong>モーニングルーチンプランナー</strong><span>朝の習慣と生産性アプリ</span></a></li><li><a class="hub-card" data-f="focus" data-rel href="/habit-tracker/?lang=ja"><strong>習慣トラッカー</strong><span>毎日の習慣を追跡する</span></a></li><li><a class="hub-card" data-f="focus" data-rel href="/pomodoro-timer/?lang=ja"><strong>ポモドーロタイマー</strong><span>やることを1つ決めて、カメと一緒に集中</span></a></li></ul></section>
+</main>
+<footer class="hub-foot"><div class="hub-wrap">
+  <a href="/portal/ja/">すべてのツール</a><a href="/portal/blog/ja/">ガイド</a><a href="/portal/about.html">サイトについて</a><a href="/portal/terms.html">利用規約</a><a href="/portal/privacy-policy.html">プライバシー</a>
+  <p>© 2026 DopaBrain</p></div></footer>
+<div id="dw-paper" aria-hidden="true"></div>
+<div class="dw-toast" id="dw-toast" role="status" aria-live="polite"></div>
+<script type="application/json" id="dw-text">{"sheet":"当番表","ex":[[["1班","2班","3班","4班","5班","6班"],["教室","廊下","階段","トイレ","手洗い場","特別教室"]],[["あおい","はると","ゆい","そうた","さくら","りく","ひなた","めい"],["ごはん","汁物","主菜","副菜","牛乳","食器","おぼん","台ふき"]],[["お父さん","お母さん","ゆうと","みお"],["食器洗い","お風呂掃除","洗濯","ゴミ出し"]]],"every0":["week","week","week"],"count":"（{n}）","few":"名前を2つ以上、当番を1つ以上入れてください。","max":"円は36分割までです。37行目からは使われません。","free":"この回に当番がない人・班：{n}","duty":"当番","wheel":"当番表：外側が名前、内側が当番","no":"{n}番","swap":"入力した内容を置き換えますか？","sure":"名前、当番、設定をすべて消しますか？","cleared":"消しました。例に戻りました。","nosave":"このブラウザでは保存できませんでした。ページを閉じる前に印刷してください。"}</script>
+<script src="/portal/js/save-share.js?v=3" defer></script>
+<script src="/portal/js/duty-wheel.js?v=20261227a" defer></script>
+<script src="/portal/js/cross-promo.js" defer></script>
+</body>
+</html>

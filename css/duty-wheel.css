@@ -1,0 +1,78 @@
+/* Two-disc duty wheel. Header, cards and footer come from hub.css. ad-loader.js adds theme-d.css, which repaints fields and headings;
+   the !important rules keep this page's own colours. */
+.dw{--edge:#8D889C}
+.dw-head{margin-top:24px}
+.dw-head h1{margin:0 0 6px;font-size:clamp(28px,5vw,40px);line-height:1.25}
+.dw-head p{margin:0;color:var(--muted)}
+.dw-tool{display:grid;gap:24px;margin-top:20px}
+.dw-tool>*{min-width:0}
+.dw .dw-msg{margin:8px 0 0;color:#A32020!important;font-weight:600}
+.dw .dw-msg:empty{display:none}
+.dw-check{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;margin-top:8px;cursor:pointer}
+.dw-check input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--accent)}
+.dw-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.hub .dw-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border:1px solid var(--edge);border-radius:24px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:16px;font-weight:700;line-height:1.25;cursor:pointer;touch-action:manipulation}
+.hub .dw-btn.is-main{background:var(--accent);border-color:var(--accent);color:#fff}
+.hub .dw-btn:active{transform:scale(.98)}
+.dw-set{display:grid;gap:12px;align-content:start}
+.dw-box{min-width:0;padding:18px 16px;border-radius:24px;background:var(--surface);border:1px solid var(--line)}
+.dw-box h2{margin:0 0 10px;font-size:18px;line-height:1.4}
+.dw-exs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hub .dw-exs .dw-btn{padding:6px 10px;font-weight:600}
+.dw-exs .dw-btn:last-child{grid-column:1/-1}
+.dw-note{margin:4px 0 0;color:var(--muted);font-size:15px;line-height:1.55}
+.hub .dw-link{justify-self:start;min-height:44px;padding:0;border:0;background:none;color:var(--accent);font-family:inherit;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.dw-text{max-width:70ch}
+.dw-text section{margin-top:48px}
+.dw-text h2{margin:0 0 12px;font-size:24px;line-height:1.35}
+.dw-text ol,.dw-text ul{margin:0;padding-left:1.3em}
+.dw-text li{margin-bottom:8px;line-height:1.7}
+.dw-text p{margin:0 0 12px;line-height:1.7}
+.dw-faq{border-bottom:1px solid var(--line)}
+.dw-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.dw-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
+.dw-toast.is-on{display:block}
+.hub .dw-toast button{min-width:44px;min-height:44px;margin:-10px -8px -10px 10px;padding:0 8px;border:0;background:none;color:#fff;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.hub .dw-toast button:focus-visible{outline:3px solid #fff;outline-offset:-2px}
+.hub .dw button:focus-visible,.hub .dw summary:focus-visible,.hub .dw input:focus-visible,.hub .dw select:focus-visible,.hub .dw textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hub .dw-btn:disabled{opacity:.45;cursor:default}
+.dw-turn{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;gap:8px;align-items:center;max-width:460px;margin-inline:auto}
+.dw-turn p{margin:0;font-size:19px;font-weight:700;text-align:center}
+.hub .dw-turn .dw-btn{padding:0;font-size:22px}
+#dw-now{display:block;margin-inline:auto}
+#dw-now[hidden]{display:none}
+#dw-wheel svg{display:block;width:100%;max-width:600px;height:auto;margin:8px auto 0}
+.dw-who{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:0 24px;margin:12px 0 0;padding:0}
+.dw-who li{display:grid;grid-template-columns:18px minmax(0,1fr) minmax(0,auto);gap:10px;align-items:center;min-height:40px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.dw-who i{width:18px;height:18px;border-radius:5px;border:1px solid var(--edge)}
+.dw-who b{text-align:right}
+.dw-box h2{display:flex;gap:6px;align-items:baseline}
+.dw-box h2 span{color:var(--muted);font-weight:400}
+.hub .dw textarea,.hub .dw select,.hub .dw input:not([type=checkbox]){box-sizing:border-box;width:100%;min-width:0;min-height:48px;padding:10px 14px;border:1px solid var(--edge)!important;border-radius:14px!important;background:#fff!important;color:var(--ink)!important;font:inherit;font-size:16px;line-height:1.5}
+.hub .dw textarea{display:block;resize:vertical}
+.dw-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;margin-top:10px}
+.dw-row>*{min-width:0}
+.dw-row label,.dw-one{color:var(--muted);font-size:15px}
+.dw-row select,.dw-row input,.dw-one input{margin-top:4px}
+.dw-one{display:block;margin-top:12px}
+#dw-paper{display:none}
+@media (max-width:359px){.dw-box{padding:16px 12px}.hub .dw-btn{padding:8px 12px}.hub .dw select,.hub .dw input[type=date]{padding:10px 8px!important}}
+@media (max-width:719px){.hub .dw-acts .dw-btn{flex:1 1 40%}.hub .dw-acts .is-main{flex-basis:100%}}
+@media (min-width:960px){.dw-tool{grid-template-columns:minmax(0,1fr) 380px;gap:32px}.dw-acts{justify-content:center}}
+@media print{
+  @page{size:A4 portrait;margin:10mm}
+  html,body.hub,html[data-dopabrain-theme][lang],html[data-dopabrain-theme] body.hub{background:#fff!important;--bg:#fff;min-height:0!important}
+  body.hub>*{display:none!important}
+  body.hub>#dw-paper{display:block!important;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #dw-paper h2{margin:0 0 6mm;font-size:22pt;line-height:1.2;text-align:center;color:#000;background:none!important}
+  #dw-paper figure{margin:0;break-inside:avoid}
+  #dw-paper figure+figure{break-before:page}
+  /* One unit of the drawing is one millimetre, so both discs come out in the size the page names. */
+  #dw-paper svg{display:block;width:190mm;height:190mm;margin:0 auto}
+  #dw-paper table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11pt;line-height:1.3}
+  #dw-paper table.is-long{font-size:8.5pt}
+  #dw-paper th,#dw-paper td{padding:2mm 1.5mm;border:.4pt solid #000;color:#000;background:none;text-align:center;overflow-wrap:anywhere}
+  #dw-paper .is-long th,#dw-paper .is-long td{padding:1mm}
+  #dw-paper thead th:first-child{width:21%}
+  #dw-paper tbody th{text-align:left}
+}
