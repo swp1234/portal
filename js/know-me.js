@@ -192,6 +192,8 @@
       var past = D.played.filter(function (x) { return x[0] === raw; })[0]; if (past) S.g = past[1];
       show(past ? 'done' : 'intro'); return;
     }
+    // Visitors from another page of this site, counted apart from friends' links (open).
+    if (!old && document.referrer.indexOf(location.origin + '/') === 0 && !/know-me/.test(document.referrer)) track('from_site');
     S = old && screens[old.v] ? old : fresh(); var v = S.v || 'make'; S.v = '';
     if (v === 'play' && S.g.length >= N) v = 'done';
     show(v);

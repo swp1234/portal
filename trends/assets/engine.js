@@ -31,12 +31,17 @@
       text = got[1];
       text.ui = Object.assign({}, got[0][lang], text.own);
       text.next = {}; text.note = {};
-      cfg.next.forEach(function (n) { text.next[n.id] = n.names[lang]; if (n.notes) text.note[n.id] = n.notes[lang]; });
+      cfg.next.forEach(function (n) { var k = n.id.replace('.html', ''); text.next[k] = n.names[lang]; if (n.notes) text.note[k] = n.notes[lang]; });
       document.documentElement.lang = lang;
       document.title = text.meta.title;
       document.querySelector('meta[name="description"]').content = text.meta.description;
       Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) { put(el, el.getAttribute('data-i18n')); });
-      Array.prototype.forEach.call(document.querySelectorAll('.tq-next'), function (a) { a.href = a.getAttribute('data-path') + '?lang=' + lang; });
+      Array.prototype.forEach.call(document.querySelectorAll('.tq-next'), function (a) {
+        var path = a.getAttribute('data-path'), only = a.getAttribute('data-langs');
+        a.hidden = !!only && only.split(',').indexOf(lang) < 0;
+        // A page with one address per language is opened at that address.
+        a.href = !only ? path + '?lang=' + lang : lang === 'en' ? path : path.replace('/tools/', '/tools/' + lang + '/');
+      });
       $('tq-lang').value = lang;
       invite();
       if (shown === 'question') question();
@@ -209,6 +214,9 @@
     apply(lang);
   });
   Array.prototype.forEach.call(document.querySelectorAll('.tq-next'), function (a) { a.addEventListener('click', function () { track('next_click'); }); });
+  // Whoever came through a friend's link sees the quiz for friends first.
+  var forFriends = document.querySelector('.tq-next[data-langs]');
+  if (friend && forFriends) forFriends.parentNode.prepend(forFriends);
   if (friend) track('friend_open');
   apply(pickLang()).then(function () { $('tq-start').disabled = false; }, function () {
     return apply('en').then(function () { $('tq-start').disabled = false; });
