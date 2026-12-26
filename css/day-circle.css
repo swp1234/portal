@@ -52,6 +52,8 @@
 .dc-sum i{width:18px;height:18px;border-radius:5px;border:1px solid var(--edge)}
 .dc-sum b{white-space:nowrap}
 .dc-note{margin:4px 0 0;color:var(--muted);font-size:15px;line-height:1.55}
+.dc-pdf{display:flex;flex-wrap:wrap;gap:0 20px;margin:8px 0 0}
+.hub .dc-pdf .dc-link{display:inline-flex;align-items:center}
 .hub .dc-link{justify-self:start;min-height:44px;padding:0;border:0;background:none;color:var(--accent);font-family:inherit;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .dc-text{max-width:70ch}
 .dc-text section{margin-top:48px}
@@ -68,7 +70,7 @@
 #dc-paper{display:none}
 @media (max-width:359px){.hub .dc-modes button{padding:4px 12px;font-size:15px}.dc-box{padding:16px 12px}.dc-rows li{gap:4px;padding-left:6px}.hub .dc .dc-rows input[type=time]{width:94px;padding:4px}.hub .dc .dc-rows input[type=text]{padding:8px}}
 @media (max-width:719px){.hub .dc-acts .dc-btn{flex:1 1 40%}}
-@media (min-width:960px){.hub .dc-btn.dc-edit{display:none}.dc-tool{grid-template-columns:minmax(0,1fr) 380px;gap:32px}.dc-view{position:sticky;top:16px;align-self:start}.dc-acts,.dc-check{margin-inline:auto;justify-content:center}}
+@media (min-width:960px){.hub .dc-btn.dc-edit{display:none}.dc-tool{grid-template-columns:minmax(0,1fr) 380px;gap:32px}.dc-view{position:sticky;top:16px;align-self:start}.dc-acts,.dc-check,.dc-pdf{margin-inline:auto;justify-content:center}}
 @media print{
   @page{size:A4 portrait;margin:10mm}
   html,body.hub,html[data-dopabrain-theme][lang],html[data-dopabrain-theme] body.hub{background:#fff!important;--bg:#fff;min-height:0!important}

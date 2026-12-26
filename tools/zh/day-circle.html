@@ -7,7 +7,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large">
   <title>时间饼图生成器：24小时圆形作息时间表，带钟表、可打印 | DopaBrain</title>
   <meta name="description" content="只填开始时间和要做的事，就能生成24小时时间饼图。可以画成一个圆，也可以画成上午、下午两个钟表。寒假作息时间表、空白模板、涂色版都能用 A4 打印。免费，无需注册。">
-  <meta name="dateModified" content="2026-12-25">
+  <meta name="dateModified" content="2026-12-26">
   <link rel="canonical" href="https://dopabrain.com/portal/tools/zh/day-circle.html">
   <link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/tools/ko/day-circle.html">
   <link rel="alternate" hreflang="en" href="https://dopabrain.com/portal/tools/day-circle.html">
@@ -29,11 +29,11 @@
   <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/portal/icon-512.png">
   <link rel="stylesheet" href="/portal/css/hub.css">
-  <link rel="stylesheet" href="/portal/css/day-circle.css?v=20261225d">
+  <link rel="stylesheet" href="/portal/css/day-circle.css?v=20261226a">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script src="/portal/js/ad-loader.js"></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"24小时时间饼图","description":"只填开始时间和要做的事，就能生成24小时时间饼图。可以画成一个圆，也可以画成上午、下午两个钟表。寒假作息时间表、空白模板、涂色版都能用 A4 打印。免费，无需注册。","url":"https://dopabrain.com/portal/tools/zh/day-circle.html","inLanguage":"zh","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"dateModified":"2026-12-25","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"24小时时间饼图","description":"只填开始时间和要做的事，就能生成24小时时间饼图。可以画成一个圆，也可以画成上午、下午两个钟表。寒假作息时间表、空白模板、涂色版都能用 A4 打印。免费，无需注册。","url":"https://dopabrain.com/portal/tools/zh/day-circle.html","inLanguage":"zh","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"dateModified":"2026-12-26","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 </head>
 <body class="hub">
 <a class="hub-skip skip-link" href="#main">跳到正文</a>
@@ -52,6 +52,7 @@
 <p class="dc-hint">点一格就能修改。</p>
 <label class="dc-check"><input type="checkbox" id="dc-white"><span>留白，自己涂色</span></label>
 <div class="dc-acts"><button type="button" class="dc-btn is-main" id="dc-print">打印</button><button type="button" class="dc-btn" id="dc-img">保存为图片</button><button type="button" class="dc-btn" id="dc-blank">打印空白模板</button></div>
+<p class="dc-pdf"><a class="dc-link" href="/portal/tools/day-circle/blank-24h-a4.pdf" download>空白模板PDF（24小时圆形）</a><a class="dc-link" href="/portal/tools/day-circle/blank-am-pm-zh-a4.pdf" download>空白模板PDF（上午、下午）</a></p>
 </section>
 <div class="dc-set">
 <section class="dc-box"><h2>从示例开始</h2><div class="dc-exs"><button type="button" class="dc-btn" data-ex="0">小学生寒假</button><button type="button" class="dc-btn" data-ex="1">中学生寒假</button><button type="button" class="dc-btn" data-ex="2">上学日</button><button type="button" class="dc-btn" data-ex="3">上班族</button><button type="button" class="dc-btn" data-ex="-1">空白计划</button></div></section>
@@ -63,7 +64,8 @@
 <div class="dc-text">
 <section><h2>怎么做</h2><ol><li>选一个相近的示例，写上标题。</li><li>改开始时间和要做的事。点圆里的一格，就会跳到那一项。</li><li>孩子还在学看钟表时，可以换成上午、下午两个钟表，数字位置和墙上的钟一样。</li><li>打印出来，或保存为图片。</li></ol></section>
 <section><h2>怎样排出能坚持的作息</h2><ul><li>先放睡觉和吃饭。教育部2021年的通知建议小学生每天睡10小时，初中生9小时，高中生8小时。</li><li>学习时间按孩子真正坐得住的时长来分，中间留出休息。</li><li>也要有空着的时间。不写要做的事，那一格就显示为空闲。</li><li>试三天，总是做不到的项目就换个时间，或者去掉。</li></ul></section>
-<section><h2>常见问题</h2><details class="dc-faq"><summary>时间饼图是什么？</summary><p>把一天24小时画成一个圆，每件事占多少时间就画多大一块。它能让人一眼看出时间用在了哪里，适合做作息时间表和时间管理复盘。</p></details><details class="dc-faq"><summary>可以只打印空白的24小时圆形模板吗？</summary><p>可以。按“打印空白模板”，会在一张 A4 上打印只有时间刻度的圆，可以自己画线、涂色。</p></details><details class="dc-faq"><summary>睡觉跨过半夜12点怎么填？</summary><p>只填睡觉的开始时间就行，会一直画到第二天第一件事开始。</p></details><details class="dc-faq"><summary>在微信里打不开打印怎么办？</summary><p>微信里不能打印。请长按图片保存后再打印，或用手机浏览器打开这个网址。</p></details></section>
+<section><h2>手绘方法：1小时是15度</h2><ol><li>打印空白模板PDF，或者用圆规画一个大圆，在中心点一个点。</li><li>最上面是0点，右边是6点，最下面是中午12点，左边是18点。</li><li>用量角器画线。24小时的圆里，1小时是15度，30分钟是7.5度。睡9小时就是135度。</li><li>如果分成上午、下午两个钟面，1小时是30度，30分钟是15度。</li><li>先涂大块的时间。睡觉、上学、吃饭涂好以后，剩下的时间就看得出来了。</li></ol></section>
+<section><h2>常见问题</h2><details class="dc-faq"><summary>时间饼图是什么？</summary><p>把一天24小时画成一个圆，每件事占多少时间就画多大一块。它能让人一眼看出时间用在了哪里，适合做作息时间表和时间管理复盘。</p></details><details class="dc-faq"><summary>可以只打印空白的24小时圆形模板吗？</summary><p>可以。按“打印空白模板”，会在一张 A4 上打印只有时间刻度的圆，可以自己画线、涂色。</p></details><details class="dc-faq"><summary>睡觉跨过半夜12点怎么填？</summary><p>只填睡觉的开始时间就行，会一直画到第二天第一件事开始。</p></details><details class="dc-faq"><summary>在微信里打不开打印怎么办？</summary><p>微信里不能打印。请长按图片保存后再打印，或用手机浏览器打开这个网址。</p></details><details class="dc-faq"><summary>可以放进 Word、Excel 或 PPT 吗？</summary><p>可以。按“保存为图片”，再把图片插入文档就行。想手写的话，用空白模板PDF。</p></details></section>
 </div>
 <section class="hub-sec" style="padding-top:40px"><h2 data-f="focus">接着试试</h2><ul class="hub-grid"><li><a class="hub-card" data-f="focus" data-rel href="/routine-planner/?lang=zh"><strong>早晨日常规划器</strong><span>早晨日常管理应用</span></a></li><li><a class="hub-card" data-f="focus" data-rel href="/pomodoro-timer/?lang=zh"><strong>番茄工作法计时器</strong><span>定好一件事，和乌龟一起专注</span></a></li><li><a class="hub-card" data-f="focus" data-rel href="/habit-tracker/?lang=zh"><strong>习惯追踪器</strong><span>记录你每天的习惯</span></a></li></ul></section>
 </main>
@@ -74,7 +76,7 @@
 <div class="dc-toast" id="dc-toast" role="status" aria-live="polite"></div>
 <script type="application/json" id="dc-text">{"ex":[[["07:30","起床、早饭"],["08:30","寒假作业"],["10:00","户外活动"],["11:00","阅读"],["12:00","午饭"],["13:00","午休"],["14:00","兴趣练习"],["15:30","自由玩耍"],["17:30","做家务"],["18:00","晚饭"],["19:00","亲子时间"],["20:30","洗漱、整理"],["21:00","睡觉"]],[["07:00","起床、早饭"],["08:00","数学"],["10:00","英语"],["12:00","午饭、午休"],["14:00","语文"],["15:30","运动"],["17:00","自由时间"],["18:00","晚饭"],["19:00","复习"],["21:00","放松、洗漱"],["22:00","睡觉"]],[["07:00","起床、早饭"],["07:50","上学"],["16:30","放学、点心"],["17:00","作业"],["18:00","晚饭"],["19:00","运动"],["20:00","阅读"],["20:30","洗漱"],["21:00","睡觉"]],[["07:00","起床、早饭"],["08:00","通勤"],["09:00","工作"],["12:00","午饭、午休"],["13:30","工作"],["18:00","通勤"],["19:00","晚饭"],["20:00","运动"],["21:00","自己的时间"],["23:00","睡觉"]]],"del":"删除：{x}","time":"开始时间","what":"要做的事","ph":"要做的事","am":"上午","pm":"下午","hm":["{h}小时","{m}分钟",""],"free":"空闲","same":"有两件事都从 {t} 开始，请改一下其中一个时间。","max":"最多可以填 24 项。","swap":"要删掉现在的安排，换成示例吗？","swapNone":"要删掉现在的安排，从空白开始吗？","gone":"已删除：{x}","undo":"撤销","sure":"要清除所有安排和标题吗？清除后无法恢复。","cleared":"已全部清除。","nosave":"浏览器不允许保存，请打印或存成图片。","h1":"时间饼图生成器：圆形作息时间表"}</script>
 <script src="/portal/js/save-share.js?v=3" defer></script>
-<script src="/portal/js/day-circle.js?v=20261225d" defer></script>
+<script src="/portal/js/day-circle.js?v=20261226a" defer></script>
 <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>
