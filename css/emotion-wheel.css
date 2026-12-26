@@ -1,0 +1,94 @@
+/* Emotion wheel. Header, cards and footer come from hub.css. ad-loader.js adds theme-d.css, which repaints fields and headings;
+   the !important rules keep this page's own colours. */
+.ew{--edge:#8D889C}
+.ew [hidden]{display:none!important}
+.ew:lang(ko){word-break:keep-all}
+/* A locally installed Noto Sans KR draws the Turkish dotted capital I badly. */
+.hub:lang(tr),.hub:lang(tr) :is(h1,h2,h3,button,textarea,.ew-wheel text){font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important}
+.ew-head{margin-top:24px}
+.ew-head h1{margin:0 0 6px;font-size:clamp(28px,5vw,40px);line-height:1.25}
+.ew-head p{margin:0;color:var(--muted)}
+.ew-tool{display:grid;gap:20px;margin-top:16px}
+.ew-tool>*{min-width:0}
+.ew-wheel{display:block;width:100%;max-width:440px;margin-inline:auto;overflow:visible}
+.ew-wheel g{cursor:pointer;outline:none;-webkit-tap-highlight-color:transparent}
+.ew-wheel path{stroke:#fff;stroke-width:2}
+.ew-wheel text{font-size:10px;font-weight:600;text-anchor:middle;fill:#242039;pointer-events:none}
+.ew-wheel .ew-mark{fill:none;stroke:#242039;stroke-width:2.5;pointer-events:none}
+.ew-wheel g[aria-pressed=true] text{font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.ew-wheel g:focus-visible path{stroke:var(--accent);stroke-width:7}
+.ew-words{scroll-margin-top:12px}
+.ew-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px}
+.ew-bar p{margin:0;color:var(--muted)}
+.ew-fam+.ew-fam{margin-top:28px}
+.ew-fam h2{margin:8px 0 12px;font-size:20px;line-height:1.5}
+.ew-fam h2 span{display:inline-block;padding:2px 16px;border-radius:18px;background:var(--c)}
+.ew-fam ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px;margin:0;padding:0;list-style:none}
+.hub .ew-word{display:block;width:100%;height:100%;min-height:64px;padding:10px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);font:inherit;text-align:left;cursor:pointer;touch-action:manipulation}
+.ew-word b{display:block;font-size:17px;line-height:1.4}
+.ew-word span{display:block;color:var(--muted);font-size:15px;line-height:1.45}
+.hub .ew-word[aria-pressed=true]{border-color:#242039;background:var(--c);box-shadow:inset 0 0 0 1px #242039}
+.ew-word[aria-pressed=true] span{color:#3B3650}
+.ew-word[aria-pressed=true] b:after{content:"✓";float:right}
+.ew-box{padding:18px 16px;border-radius:24px;background:var(--surface);border:1px solid var(--line)}
+.ew-box h2,.ew-print h2{margin:0 0 10px;font-size:20px;line-height:1.4}
+.ew-box label{display:block;margin:12px 0 4px;color:var(--muted);font-size:15px}
+.ew-note{margin:4px 0 0;color:var(--muted);font-size:15px;line-height:1.55}
+#ew-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.hub .ew-chip{min-height:44px;padding:6px 16px;border:0;border-radius:22px;color:#242039;font:inherit;font-weight:700;cursor:pointer}
+.ew-chip:after{content:"×";margin-left:8px;font-weight:400}
+.hub .ew textarea{display:block;box-sizing:border-box;width:100%;padding:10px 14px;border:1px solid var(--edge)!important;border-radius:14px!important;background:#fff!important;color:var(--ink)!important;font:inherit;font-size:16px;line-height:1.5;resize:vertical}
+.ew-acts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.hub .ew-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border:1px solid var(--edge);border-radius:24px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:16px;font-weight:700;line-height:1.25;cursor:pointer;touch-action:manipulation}
+.hub .ew-btn.is-main{background:var(--accent);border-color:var(--accent);color:#fff}
+.hub .ew-btn:active{transform:scale(.98)}
+.hub .ew-btn:disabled{opacity:.45;cursor:default}
+.hub .ew-link{min-height:44px;padding:0;border:0;background:none;color:var(--accent);font-family:inherit;font-size:15px;font-weight:600;text-align:left;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.ew-check{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;margin:8px 0;cursor:pointer}
+.ew-check input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--accent)}
+.ew-print{margin-top:48px}
+.ew-print h2{font-size:24px}
+.ew-print2{display:grid;gap:20px;align-items:center}
+.ew-print2>*{min-width:0}
+.ew-print img{display:block;width:100%;height:auto;border-radius:20px;background:#fff}
+.ew-sheets{display:grid;gap:8px}
+.ew-text{max-width:70ch}
+.ew-text section{margin-top:48px}
+.ew-text h2{margin:0 0 12px;font-size:24px;line-height:1.35}
+.ew-text h3{margin:20px 0 4px;font-size:18px;line-height:1.4}
+.ew-text ol{margin:0;padding-left:1.3em}
+.ew-text li{margin-bottom:8px;line-height:1.7}
+.ew-text p{margin:0 0 12px;line-height:1.7}
+.ew-faq{border-bottom:1px solid var(--line)}
+.ew-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.ew-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
+.ew-toast.is-on{display:block}
+.hub .ew button:focus-visible,.hub .ew summary:focus-visible,.hub .ew input:focus-visible,.hub .ew textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#ew-paper{display:none}
+@media (max-width:719px){.hub .ew-acts .ew-btn{flex:1 1 40%}.hub .ew-acts .is-main{flex-basis:100%}}
+@media (min-width:720px){.ew-print2{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}}
+@media (min-width:960px){.ew-tool{grid-template-columns:400px minmax(0,1fr);grid-template-rows:auto 1fr;gap:24px 32px}.ew-words{grid-column:2;grid-row:1/3}.ew-mine{align-self:start}}
+@media print{
+  /* These margins keep a 190 mm wheel inside both A4 (210 x 297) and Letter (216 x 279). */
+  @page{size:auto;margin:8mm 10mm}
+  html,body.hub,html[data-dopabrain-theme][lang],html[data-dopabrain-theme] body.hub{background:#fff!important;--bg:#fff;min-height:0!important}
+  body.hub>*{display:none!important}
+  body.hub>#ew-paper{display:block!important;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #ew-paper section{margin:0;break-inside:avoid}
+  #ew-paper section+section{break-before:page}
+  #ew-paper h2{margin:0 0 6mm;color:#000;background:none!important;font-size:24pt;line-height:1.2;text-align:center}
+  #ew-paper .ew-full{width:190mm;margin:0 auto}
+  #ew-paper .ew-full svg{display:block;width:190mm;height:190mm}
+  #ew-paper .ew-cards{display:grid;grid-template-columns:repeat(4,47mm);grid-auto-rows:64mm;justify-content:center}
+  #ew-paper .ew-card{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3mm;overflow:hidden;padding:2mm;border:.2mm dashed #777;border-top:7mm solid;text-align:center;color:#000}
+  #ew-paper .ew-card small{font-size:9pt}
+  #ew-paper .ew-card b{font-size:15pt;line-height:1.25}
+  #ew-paper:lang(tr) .ew-card b{font-size:13pt}
+  #ew-paper .ew-card span{font-size:9.5pt;line-height:1.4}
+  #ew-paper table{width:190mm;border-collapse:collapse;table-layout:fixed}
+  #ew-paper th,#ew-paper td{border:.3mm solid #000;font-size:10.5pt;line-height:1.3;color:#000;background:none!important}
+  #ew-paper th{padding:2mm 1mm}
+  #ew-paper td{height:31mm}
+  #ew-paper th:nth-child(1),#ew-paper th:nth-child(4){width:22mm}
+  #ew-paper th:nth-child(2){width:58mm}
+}
