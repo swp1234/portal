@@ -1,0 +1,76 @@
+/* Sliding number puzzle solver. Header, cards and footer come from hub.css. ad-loader.js adds theme-d.css, which repaints headings;
+   the !important rules keep this page's own colours. */
+.np{--edge:#8D889C}
+.np:lang(ko){word-break:keep-all}
+.np-head{margin-top:24px}
+.np-head h1{margin:0 0 6px;font-size:clamp(28px,5vw,40px);line-height:1.25}
+.np-head p{margin:0;color:var(--muted)}
+.np-check{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;margin-top:8px;cursor:pointer}
+.np-check input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--accent)}
+.np-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.hub .np-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border:1px solid var(--edge);border-radius:24px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:16px;font-weight:700;line-height:1.25;cursor:pointer;touch-action:manipulation}
+.hub .np-btn.is-main{background:var(--accent);border-color:var(--accent);color:#fff}
+.hub .np-btn:active{transform:scale(.98)}
+.np-text{max-width:70ch}
+.np-text section{margin-top:48px}
+.np-text h2{margin:0 0 12px;font-size:24px;line-height:1.35}
+.np-text ol,.np-text ul{margin:0;padding-left:1.3em}
+.np-text li{margin-bottom:8px;line-height:1.7}
+.np-text p{margin:0 0 12px;line-height:1.7}
+.np-faq{border-bottom:1px solid var(--line)}
+.np-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.hub .np button:focus-visible,.hub .np summary:focus-visible,.hub .np input:focus-visible,.hub .np select:focus-visible,.hub .np textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hub .np-btn:disabled{opacity:.45;cursor:default}
+.np-tool{display:grid;gap:14px;margin-top:18px;justify-items:center}
+.np-tool>*{min-width:0;max-width:100%}
+.np-sizes{display:flex;flex-wrap:wrap;justify-content:center;width:fit-content;max-width:100%;padding:4px;border-radius:26px;background:#EDEBE4}
+.hub .np-sizes button{min-width:60px;min-height:44px;padding:4px 14px;border:0;border-radius:22px;background:none;color:var(--ink);font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;cursor:pointer}
+.hub .np-sizes button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px rgba(36,32,57,.25)}
+.np-grid{display:grid;grid-template:repeat(var(--n),minmax(0,1fr))/repeat(var(--n),minmax(0,1fr));gap:4px;box-sizing:border-box;width:min(100%,400px);aspect-ratio:1;padding:6px;border-radius:20px;background:#242039;scroll-margin-top:12px}
+.hub .np-grid button{position:relative;display:grid;place-items:center;min-width:0;padding:0;border:0;border-radius:12px;background:#fff;color:#242039!important;font-family:inherit;opacity:1;cursor:default}
+.np-grid{--big:calc(120px / var(--n))}
+.hub .np-grid button{font-size:clamp(18px,var(--big),40px);font-weight:800;line-height:1}
+.hub .np-grid .is-home{background:#BFE3D0}
+.hub .np-grid .is-gap{background:none;color:#fff!important;font-size:14px;font-weight:600}
+.hub .np-grid .is-move{background:#6242AD;color:#fff!important;cursor:pointer}
+.np-grid .is-move i{position:absolute;right:6%;top:4%;font-style:normal;font-size:.62em}
+.np-grid.is-edit button{cursor:pointer}
+.hub .np-grid.is-edit .is-gap{background:#4A4560}
+.hub .np-grid.is-edit .is-empty{background:#6B6680}
+.hub .np-grid.is-edit .is-now{box-shadow:0 0 0 3px #FFD35C}
+.np-side{width:min(100%,560px)}
+.np-say{margin:0 0 10px;font-size:20px;font-weight:700;line-height:1.4;text-align:center}
+.np-now{margin:-6px 0 10px;color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}
+.np-pad{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:6px}
+.hub .np-pad button{min-height:48px;padding:0;border:1px solid var(--edge);border-radius:12px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:18px;font-weight:700;cursor:pointer;touch-action:manipulation}
+.hub .np-pad button.is-gap{font-size:14px}
+.hub .np-pad button:disabled{border-color:var(--line);background:none;color:var(--muted);opacity:.35;cursor:default}
+.np-go{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:8px;margin-bottom:16px}
+#np-way .np-sizes{margin-inline:auto}
+.np-sum{margin:12px 0;text-align:center}
+.np-steps{list-style:none;margin:0;padding:0}
+.np-steps li{border-top:1px solid var(--line);padding-bottom:6px}
+.hub .np-step{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;min-height:48px;padding:4px 8px;border:0;border-radius:10px;background:none;color:var(--ink);font-family:inherit;font-size:16px;font-weight:600;text-align:left;cursor:pointer}
+.np-step b{white-space:nowrap;color:var(--muted)}
+.np-steps .is-on .np-step{background:#E8E2F7}
+.np-list{margin:0;padding:0 8px;color:var(--muted);font-size:15px;line-height:1.7;overflow-wrap:anywhere;word-break:normal}
+.np-bad{margin-top:14px;padding:16px;border-radius:16px;background:#FFF1D6}
+.np-bad p{margin:0 0 10px;color:#242039}
+#np-other{margin-top:14px}
+#np-way[hidden],#np-enter[hidden],#np-bad[hidden],#np-other[hidden]{display:none}
+.np-figs{display:flex;gap:10px;max-width:480px;margin:4px 0 20px}
+.np-fig{flex:1;display:grid;grid-template:repeat(4,minmax(0,1fr))/repeat(4,minmax(0,1fr));gap:2px;padding:3px;border-radius:8px;background:#242039;aspect-ratio:1;box-sizing:border-box}
+.np-fig i{display:grid;place-items:center;border-radius:4px;background:#fff;color:#242039;font-style:normal;font-size:13px;font-weight:700;line-height:1}
+.np-fig .is-any{background:#C9C6D2}
+.np-fig .is-gap{background:none}
+.np-fig .is-home{background:#BFE3D0}
+.np-fig .is-move{background:#6242AD;color:#fff}
+.np-wide{overflow-x:auto}
+.np-text table{width:100%;max-width:480px;margin:0 0 12px;border-collapse:collapse}
+.np-text th,.np-text td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+.np-acts{justify-content:center;margin-top:14px}
+/* While numbers are typed in, the board is small enough for the number keys to fit below it on a phone. */
+@media (max-width:719px){.np-grid.is-edit{width:min(100%,calc(var(--n)*50px + 24px))}}
+@media (max-width:359px){.np-grid{gap:2px;padding:4px}.hub .np-btn{padding:8px 12px}.np-figs{gap:6px}.np-fig i{font-size:11px}}
+@media (min-width:960px){.np-tool{grid-template-columns:420px minmax(0,1fr);column-gap:48px;align-items:start;justify-items:start}.np-tool>.np-sizes{grid-column:1}.np-tool>.np-grid{grid-column:1;width:420px}.np-side{grid-column:2;grid-row:1/span 3}.np-acts{justify-content:start}}
+@media print{.hub-top,.hub-foot,.np-go,.np-acts{display:none}}

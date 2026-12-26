@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(){var q=(new URLSearchParams(location.search).get('lang')||'').slice(0,2).toLowerCase(),m=["zh"];if(m.indexOf(q)>=0)location.replace(q==='en'?'/portal/tools/number-puzzle-solver.html':'/portal/tools/'+q+'/number-puzzle-solver.html')})();</script>
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>숫자 퍼즐 맞추는 법: 내 퍼즐을 넣으면 순서대로 풀어 줘요 | DopaBrain</title>
+  <meta name="description" content="밀어서 맞추는 숫자 퍼즐(15퍼즐)이 안 풀리나요? 지금 놓인 숫자를 그대로 입력하면 한 칸씩 맞추는 순서를 보여 줍니다. 3x3, 4x4, 5x5, 6x6 지원. 외우기 쉬운 방법과 공식, 못 맞추는 배열 확인까지.">
+  <meta name="dateModified" content="2026-12-27">
+  <link rel="canonical" href="https://dopabrain.com/portal/tools/ko/number-puzzle-solver.html">
+  <link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/tools/ko/number-puzzle-solver.html">
+  <link rel="alternate" hreflang="zh" href="https://dopabrain.com/portal/tools/zh/number-puzzle-solver.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DopaBrain">
+  <meta property="og:title" content="숫자 퍼즐 맞추는 법">
+  <meta property="og:description" content="손에 든 퍼즐의 숫자를 그대로 눌러 넣으세요. 어떤 조각을 어디로 밀지 한 칸씩 알려 드려요.">
+  <meta property="og:url" content="https://dopabrain.com/portal/tools/ko/number-puzzle-solver.html">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/number-puzzle-solver.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/number-puzzle-solver.png">
+  <meta name="theme-color" content="#FBFAF5">
+  <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/portal/icon-512.png">
+  <link rel="stylesheet" href="/portal/css/hub.css">
+  <link rel="stylesheet" href="/portal/css/number-puzzle-solver.css?v=20261227a">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
+  <script src="/portal/js/ad-loader.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"숫자 퍼즐 풀이","description":"밀어서 맞추는 숫자 퍼즐(15퍼즐)이 안 풀리나요? 지금 놓인 숫자를 그대로 입력하면 한 칸씩 맞추는 순서를 보여 줍니다. 3x3, 4x4, 5x5, 6x6 지원. 외우기 쉬운 방법과 공식, 못 맞추는 배열 확인까지.","url":"https://dopabrain.com/portal/tools/ko/number-puzzle-solver.html","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"dateModified":"2026-12-27","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body class="hub">
+<a class="hub-skip skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="hub-top"><div class="hub-wrap hub-bar">
+  <a class="hub-logo" href="/">DopaBrain</a>
+  <details class="hub-lang"><summary>한국어</summary><ul><li><a href="/portal/tools/ko/number-puzzle-solver.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="/portal/tools/zh/number-puzzle-solver.html" hreflang="zh" lang="zh">中文</a></li></ul></details>
+</div><nav class="hub-wrap hub-nav" aria-label="DopaBrain"><a href="/portal/">전체</a><a href="/portal/#tests">테스트</a><a href="/portal/#games">게임</a><a href="/portal/#tools" aria-current="page">도구</a><a href="/portal/blog/ko/">가이드</a></nav></header>
+<main id="main" class="hub-wrap np">
+<section class="np-head"><h1>숫자 퍼즐 맞추는 법</h1><p>손에 든 퍼즐의 숫자를 그대로 눌러 넣으세요. 어떤 조각을 어디로 밀지 한 칸씩 알려 드려요.</p></section>
+<div class="np-tool" id="np-tool">
+<div class="np-sizes" role="group" aria-label="퍼즐 크기"><button type="button" data-n="3" aria-pressed="false">3×3</button><button type="button" data-n="4" aria-pressed="true">4×4</button><button type="button" data-n="5" aria-pressed="false">5×5</button><button type="button" data-n="6" aria-pressed="false">6×6</button></div>
+<div class="np-grid" id="np-grid"></div>
+<div class="np-side">
+<div id="np-enter">
+<p class="np-say" id="np-ask" role="status"></p>
+<div class="np-pad" id="np-pad" role="group" aria-label="남은 숫자"></div>
+<div class="np-acts"><button type="button" class="np-btn" id="np-back">한 칸 지우기</button><button type="button" class="np-btn" id="np-new">새로 입력</button><button type="button" class="np-btn" id="np-ex">예시로 보기</button></div>
+<div class="np-bad" id="np-bad" hidden><p><strong>이 배열은 밀어서는 맞출 수 없어요.</strong></p><p>먼저 숫자를 잘못 넣지 않았는지 보세요. 맞게 넣었다면 조각을 뺐다가 다른 자리에 끼운 퍼즐일 수 있어요. 두 조각만 서로 바꿔 끼우면 풀립니다.</p><button type="button" class="np-btn" id="np-swap"></button><div id="np-other"><p></p><button type="button" class="np-btn">그 모양으로 풀기</button></div></div>
+<label class="np-check"><input type="checkbox" id="np-first"><span>빈칸이 왼쪽 위로 가는 퍼즐이에요</span></label>
+</div>
+<div id="np-way" hidden>
+<p class="np-say" id="np-say" role="status"></p><p class="np-now" id="np-now"></p>
+<div class="np-go"><button type="button" class="np-btn" id="np-prev">이전</button><button type="button" class="np-btn is-main" id="np-next">다음</button><button type="button" class="np-btn" id="np-auto">자동</button></div>
+<div class="np-sizes" role="group" aria-label="푸는 방법"><button type="button" data-mode="learn" aria-pressed="true">외우기 쉬운 순서</button><button type="button" data-mode="short" aria-pressed="false">적게 움직이기</button></div>
+<p class="np-sum" id="np-sum" role="status"></p>
+<ol class="np-steps" id="np-steps"></ol>
+<div class="np-acts"><button type="button" class="np-btn" id="np-edit">숫자 고치기</button><button type="button" class="np-btn" id="np-restart">새로 입력</button></div>
+</div>
+</div>
+</div>
+<div class="np-text">
+<section><h2>외워 두면 되는 방법</h2><p>맨 윗줄부터 한 줄씩 맞추고, 그다음 맨 왼쪽 세로줄을 맞춥니다. 맞춘 줄은 다시 건드리지 않습니다. 남은 칸이 3x3이 될 때까지 되풀이해요. 4x4라면 1, 2, 3, 4를 맞춘 다음 5, 9, 13을 맞추면 3x3만 남습니다.</p><p>막히는 곳은 거의 언제나 줄의 마지막 두 조각입니다. 3을 먼저 제자리에 넣으면 4가 들어갈 길이 없어져요. 그래서 둘을 한꺼번에 넣습니다. 3을 4의 자리(모서리)에, 4를 바로 그 아래에 두고, 3의 자리를 비우세요. 이제 3을 왼쪽으로, 4를 위로 밀면 끝입니다.</p><div class="np-figs" role="img" aria-label="3을 모서리에, 4를 그 아래에 두고 3을 왼쪽으로, 4를 위로 미는 그림"><div class="np-fig" aria-hidden="true"><i class="is-home">1</i><i class="is-home">2</i><i class="is-gap"></i><i class="is-move">3</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-move">4</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i></div><div class="np-fig" aria-hidden="true"><i class="is-home">1</i><i class="is-home">2</i><i class="is-move">3</i><i class="is-gap"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-move">4</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i></div><div class="np-fig" aria-hidden="true"><i class="is-home">1</i><i class="is-home">2</i><i class="is-move">3</i><i class="is-move">4</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-gap"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i></div></div><p>세로줄도 똑같습니다. 9를 13의 자리(왼쪽 아래 모서리)에, 13을 그 오른쪽에 두고, 9의 자리를 비웁니다. 9를 위로, 13을 왼쪽으로 밀면 두 조각이 함께 들어갑니다.</p><div class="np-figs" role="img" aria-label="9를 왼쪽 아래 모서리에, 13을 그 오른쪽에 두고 9를 위로, 13을 왼쪽으로 미는 그림"><div class="np-fig" aria-hidden="true"><i class="is-home">1</i><i class="is-home">2</i><i class="is-home">3</i><i class="is-home">4</i><i class="is-home">5</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-gap"></i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-move">9</i><i class="is-move">13</i><i class="is-any"></i><i class="is-any"></i></div><div class="np-fig" aria-hidden="true"><i class="is-home">1</i><i class="is-home">2</i><i class="is-home">3</i><i class="is-home">4</i><i class="is-home">5</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-move">9</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-gap"></i><i class="is-move">13</i><i class="is-any"></i><i class="is-any"></i></div><div class="np-fig" aria-hidden="true"><i class="is-home">1</i><i class="is-home">2</i><i class="is-home">3</i><i class="is-home">4</i><i class="is-home">5</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-move">9</i><i class="is-any"></i><i class="is-any"></i><i class="is-any"></i><i class="is-move">13</i><i class="is-gap"></i><i class="is-any"></i><i class="is-any"></i></div></div><p>마지막 3x3도 같은 순서입니다. 윗줄의 끝 두 조각을 함께 넣고, 왼쪽 세로줄의 두 조각을 함께 넣으면 네 칸이 남아요. 빈칸을 한 방향으로 돌리면 제자리를 찾습니다. 이 도구는 여기서부터 가장 짧은 길을 보여 줍니다.</p></section>
+<section><h2>크기별로 몇 번이나 움직일까</h2><div class="np-wide"><table><thead><tr><th scope="col">크기</th><th scope="col">외우기 쉬운 순서</th><th scope="col">적게 움직이기</th></tr></thead><tbody><tr><th scope="row">3×3</th><td>약 22번</td><td>약 22번</td></tr><tr><th scope="row">4×4</th><td>약 84번</td><td>약 53번</td></tr><tr><th scope="row">5×5</th><td>약 194번</td><td>약 120번</td></tr><tr><th scope="row">6×6</th><td>약 378번</td><td>약 262번</td></tr></tbody></table></div><p>이 도구로 무작위 배열을 풀어 본 평균입니다. 3x3은 아무리 섞여 있어도 31번, 4x4는 80번 안에 맞출 수 있다고 알려져 있습니다.</p></section>
+<section><h2>절대 안 맞춰지는 배열도 있어요</h2><p>조각을 마음대로 끼우면 절반은 밀어서 맞출 수 없는 배열이 됩니다. 마지막에 14와 15만 바뀐 채 남았다면 그런 경우예요. 아무리 밀어도 바뀌지 않으니, 두 조각을 빼서 바꿔 끼워야 합니다.</p><p>직접 확인하는 방법도 있습니다. 숫자를 왼쪽 위부터 차례로 읽으면서 큰 숫자가 작은 숫자보다 앞에 나온 쌍을 모두 셉니다. 가로 칸이 홀수(3x3, 5x5)면 그 수가 짝수일 때 맞출 수 있어요. 가로 칸이 짝수(4x4, 6x6)면 그 수에 빈칸 아래에 있는 줄 수를 더해서 짝수일 때 맞출 수 있습니다. 빈칸이 오른쪽 아래로 가는 퍼즐 기준입니다.</p></section>
+<section><h2>자주 묻는 질문</h2><details class="np-faq"><summary>그림 퍼즐도 풀 수 있나요?</summary><p>네. 완성된 그림에서 왼쪽 위부터 1, 2, 3 순서로 조각에 번호를 매긴 뒤, 지금 놓인 번호를 넣으면 됩니다. 조각 뒷면에 번호가 적혀 있는 제품도 있어요.</p></details><details class="np-faq"><summary>중간에 잘못 밀었어요.</summary><p>‘숫자 고치기’를 누르고 새로 입력하거나, 화면의 판과 같은 모양이 될 때까지 되돌리세요. ‘이전’을 누르면 한 칸씩 뒤로 갑니다.</p></details><details class="np-faq"><summary>외우기 쉬운 순서와 적게 움직이기는 무엇이 다른가요?</summary><p>앞의 것은 한 줄씩 차례로 맞춰서 사람이 따라 하고 외우기 좋습니다. 뒤의 것은 횟수가 적지만 중간에 규칙이 보이지 않아요. 5x5와 6x6의 짧은 풀이는 가장 짧다는 보장이 없습니다.</p></details><details class="np-faq"><summary>입력한 퍼즐이 저장되나요?</summary><p>이 브라우저 안에만 남습니다. 다음에 열면 이어서 볼 수 있고, ‘새로 입력’을 누르면 지워집니다.</p></details></section>
+</div>
+<section class="hub-sec" style="padding-top:40px"><h2 data-f="focus">숫자와 퍼즐을 좋아한다면</h2><ul class="hub-grid"><li><a class="hub-card" data-f="brain" data-rel href="/puzzle-2048/?lang=ko"><strong>2048 퍼즐</strong><span>타일 합치기 숫자 게임</span></a></li><li><a class="hub-card" data-f="brain" data-rel href="/minesweeper/?lang=ko"><strong>지뢰찾기</strong><span>숨은 지뢰를 피해 칸을 여는 퍼즐</span></a></li><li><a class="hub-card" data-f="brain" data-rel href="/iq-test/?lang=ko"><strong>빠른 IQ 테스트</strong><span>10문제로 즐기는 IQ 스타일 퍼즐</span></a></li></ul></section>
+</main>
+<footer class="hub-foot"><div class="hub-wrap">
+  <a href="/portal/">전체 도구</a><a href="/portal/blog/ko/">가이드</a><a href="/portal/about.html">소개</a><a href="/portal/terms.html">이용약관</a><a href="/portal/privacy-policy.html">개인정보처리방침</a>
+  <p>© 2026 DopaBrain</p></div></footer>
+<div id="np-paper" aria-hidden="true"></div>
+<div class="np-toast" id="np-toast" role="status" aria-live="polite"></div>
+<script type="application/json" id="np-text">{"gap":"빈칸","cell":"{r}번째 줄 {c}번째 칸","ask":"{c}에 있는 숫자를 누르세요.","full":"숫자를 다 넣었어요.","done":"이미 다 맞춰진 퍼즐이에요.","think":"더 짧은 길을 찾는 중이에요. 몇 초 걸릴 수 있어요.","sumLearn":"모두 {n}번 움직여요. 앞에서 맞춘 줄은 다시 흐트러지지 않아요.","sumBest":"{n}번이면 돼요. 이보다 짧은 방법은 없어요.","sumShort":"{n}번이면 돼요. 더 짧은 방법이 있을 수도 있어요.","all":"전체 순서","times":"{n}번","one":"{a} 자리 맞추기","two":"{a}, {b} 함께 맞추기","rest":"남은 3x3 맞추기","say":"{t}을(를) {d}","dirs":["왼쪽으로","오른쪽으로","위로","아래로"],"end":"다 맞췄어요.","pause":"멈춤","auto":"자동","swap":"{a}과(와) {b}을(를) 바꿔 끼우고 풀기","otherFirst":"빈칸을 왼쪽 위에 두고 그 옆부터 1, 2, 3 순서로 놓는 모양이라면 지금 그대로 맞출 수 있어요.","otherLast":"빈칸을 오른쪽 아래에 두는 모양이라면 지금 그대로 맞출 수 있어요.","ex":{"3":[3,1,5,4,8,2,6,0,7],"4":[2,1,5,7,10,4,15,6,14,11,0,9,13,8,12,3],"5":[9,10,22,20,12,18,5,4,2,1,0,19,13,23,17,11,7,15,21,14,6,24,3,8,16],"6":[20,7,8,6,33,2,19,23,1,30,9,21,5,29,4,10,34,25,31,15,13,12,24,35,14,0,11,22,18,27,26,28,32,16,17,3]}}</script>
+<script src="/portal/js/save-share.js?v=3" defer></script>
+<script src="/portal/js/number-puzzle-solver.js?v=20261227a" defer></script>
+<script src="/portal/js/cross-promo.js" defer></script>
+</body>
+</html>
