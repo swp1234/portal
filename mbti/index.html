@@ -573,6 +573,15 @@ a('ESFJ','ISFP',3,'Warm Hearts','Both caring and values-oriented. ESFJ expresses
 a('ESFJ','ESTP',3,'Social Energy','Both social and pragmatic. ESFJ brings emotional warmth, ESTP brings exciting spontaneity. Lively together.','Shared social energy and practical outlook on life.','ESFJ wants emotional depth; ESTP prefers keeping things light and fun.');
 a('ESFJ','ESFP',4,'Fun & Care','Both warm, social, and people-oriented. ESFJ provides emotional stability, ESFP provides fun and excitement.','Shared warmth, social nature, and positive energy.','Both may avoid serious discussions and difficult emotional conversations.');
 
+// Pair texts in other languages; English stays when a file is missing
+const PAIR_LANGS=['zh','ru','id'];
+function loadPairs(lang){
+  if(!PAIR_LANGS.includes(lang))return Promise.resolve();
+  return fetch('/portal/mbti/pairs/'+lang+'.json').then(r=>r.ok?r.json():{}).then(p=>{
+    Object.keys(p).forEach(k=>{const v=p[k],t=k.split('-');[k,t[1]+'-'+t[0]].forEach(x=>{if(D[x])Object.assign(D[x],{title:v[0],desc:v[1],str:v[2],chl:v[3]})})});
+  }).catch(()=>{});
+}
+
 // Build matrix
 const matrix=document.getElementById('matrix');
 const groupLabels=['Analysts','Diplomats','Sentinels','Explorers'];
@@ -821,7 +830,9 @@ document.addEventListener('click',e=>{
 
 // i18n
 try {
+  var pairsReady = loadPairs(i18n.getCurrentLanguage());
   i18n.loadTranslations(i18n.getCurrentLanguage()).then(function() {
+    pairsReady.then(renderPick);
     document.querySelectorAll('[data-i18n]').forEach(function(el) {
       el.textContent = i18n.t(el.getAttribute('data-i18n'));
     });
