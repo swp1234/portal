@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(){var q=(new URLSearchParams(location.search).get('lang')||'').slice(0,2).toLowerCase(),m=["en"];if(m.indexOf(q)>=0)location.replace(q==='en'?'/portal/tools/yut-board.html':'/portal/tools/'+q+'/yut-board.html')})();</script>
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>윷놀이판 도안 무료 인쇄: 미션 넣기, A4부터 대형 말판까지 | DopaBrain</title>
+  <meta name="description" content="윷놀이 말판 도안을 바로 인쇄하세요. 빈 판도 되고, 칸마다 미션이나 벌칙을 직접 써넣을 수도 있습니다. A4 한 장, 네 장(38cm), 아홉 장(57cm) 크기와 말 16개, 빽도·낙·지름길을 정한 우리 집 규칙표까지. 가입 없이 무료.">
+  <meta name="dateModified" content="2026-12-27">
+  <link rel="canonical" href="https://dopabrain.com/portal/tools/ko/yut-board.html">
+  <link rel="alternate" hreflang="ko" href="https://dopabrain.com/portal/tools/ko/yut-board.html">
+  <link rel="alternate" hreflang="en" href="https://dopabrain.com/portal/tools/yut-board.html">
+  <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/tools/yut-board.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DopaBrain">
+  <meta property="og:title" content="윷놀이판 만들기">
+  <meta property="og:description" content="말판을 그대로 인쇄하거나, 칸을 눌러 미션을 써넣으세요. 말과 규칙표도 함께 나옵니다.">
+  <meta property="og:url" content="https://dopabrain.com/portal/tools/ko/yut-board.html">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/yut-board.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/yut-board.png">
+  <meta name="theme-color" content="#FBFAF5">
+  <link rel="icon" href="/portal/icon-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/portal/icon-512.png">
+  <link rel="stylesheet" href="/portal/css/hub.css">
+  <link rel="stylesheet" href="/portal/css/yut-board.css?v=20261227a">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
+  <script src="/portal/js/ad-loader.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"윷놀이판 만들기","description":"윷놀이 말판 도안을 바로 인쇄하세요. 빈 판도 되고, 칸마다 미션이나 벌칙을 직접 써넣을 수도 있습니다. A4 한 장, 네 장(38cm), 아홉 장(57cm) 크기와 말 16개, 빽도·낙·지름길을 정한 우리 집 규칙표까지. 가입 없이 무료.","url":"https://dopabrain.com/portal/tools/ko/yut-board.html","inLanguage":"ko","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"dateModified":"2026-12-27","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body class="hub">
+<a class="hub-skip skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="hub-top"><div class="hub-wrap hub-bar">
+  <a class="hub-logo" href="/">DopaBrain</a>
+  <details class="hub-lang"><summary>한국어</summary><ul><li><a href="/portal/tools/ko/yut-board.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="/portal/tools/yut-board.html" hreflang="en" lang="en">English</a></li></ul></details>
+</div><nav class="hub-wrap hub-nav" aria-label="DopaBrain"><a href="/portal/">전체</a><a href="/portal/#tests">테스트</a><a href="/portal/#games">게임</a><a href="/portal/#tools" aria-current="page">도구</a><a href="/portal/blog/ko/">가이드</a></nav></header>
+<main id="main" class="hub-wrap yb">
+<section class="yb-head"><h1>윷놀이판 만들기</h1><p>말판을 그대로 인쇄하거나, 칸을 눌러 미션을 써넣으세요. 말과 규칙표도 함께 나옵니다.</p></section>
+<div class="yb-tool">
+<section class="yb-view" aria-label="윷놀이 말판">
+<div class="yb-board" id="yb-board"><div id="yb-svg"></div><div id="yb-hits"></div></div>
+<div class="yb-edit"><p id="yb-pick">칸을 누르면 글을 쓸 수 있어요. 한꺼번에 채우려면 ‘미션’에서 고르세요.</p><div id="yb-cell" hidden><label for="yb-in" id="yb-inl"></label><div class="yb-row2"><input type="text" id="yb-in" maxlength="30" autocomplete="off"><button type="button" class="yb-btn" id="yb-del">이 칸 비우기</button></div></div></div>
+<div class="yb-acts"><button type="button" class="yb-btn is-main" id="yb-print">인쇄하기</button><button type="button" class="yb-btn" id="yb-img">이미지 저장</button></div>
+</section>
+<div class="yb-set">
+<section class="yb-box"><h2>미션</h2><div class="yb-exs"><button type="button" class="yb-btn" data-set="0" aria-pressed="false">빈 판</button><button type="button" class="yb-btn" data-set="1" aria-pressed="false">가족 모임</button><button type="button" class="yb-btn" data-set="2" aria-pressed="false">친구·회사 모임</button></div>
+<div id="yb-mis"><label class="yb-one" for="yb-list">미션 목록</label><textarea id="yb-list" rows="6" spellcheck="false" autocomplete="off" aria-describedby="yb-listn"></textarea><p class="yb-note" id="yb-listn">한 줄에 하나씩 쓰세요. 고치거나 지워도 됩니다.</p><div class="yb-row"><label>넣을 칸 수<select id="yb-n"><option value="4">4</option><option value="6">6</option><option value="8">8</option><option value="10">10</option><option value="12">12</option><option value="16">16</option><option value="20">20</option><option value="28">28</option></select></label><button type="button" class="yb-btn" id="yb-place">판에 다시 섞어 넣기</button></div></div></section>
+<section class="yb-box"><h2>크기와 모양</h2><label class="yb-one">판 크기<select id="yb-size"><option value="1">A4 1장 (19cm)</option><option value="2">A4 4장 (38cm)</option><option value="3">A4 9장 (57cm)</option></select></label><label class="yb-check"><input type="checkbox" id="yb-tok"><span>말 16개도 인쇄</span></label><label class="yb-check"><input type="checkbox" id="yb-rule"><span>규칙표도 인쇄</span></label><label class="yb-check"><input type="checkbox" id="yb-white"><span>색 없이 인쇄 (잉크 절약)</span></label></section>
+<section class="yb-box"><h2>우리 집 규칙</h2><p class="yb-note">집마다 다른 규칙이에요. 시작하기 전에 정해 두면 다툴 일이 없습니다. 고른 대로 규칙표에 찍힙니다.</p><label class="yb-one">빽도<select data-rule="0"><option value="0">빽도는 쓰지 않아요</option><option value="1">빽도가 나오면 한 칸 뒤로 가요</option></select></label><label class="yb-one">판에 말이 없는데 빽도<select data-rule="1"><option value="0">그냥 다음 사람 차례예요</option><option value="1">출발 자리에 말을 올려 둬요</option></select></label><label class="yb-one">출발 자리에 딱 멈추면<select data-rule="2"><option value="0">아직 안 났어요, 더 가야 나요</option><option value="1">바로 난 것으로 쳐요</option></select></label><label class="yb-one">모서리에 멈추면<select data-rule="3"><option value="0">꼭 지름길로 가요</option><option value="1">지름길과 바깥 길 중에 골라요</option></select></label><label class="yb-one">낙(윷이 밖으로 나가면)<select data-rule="4"><option value="0">무효, 다음 사람 차례예요</option><option value="1">한 번 다시 던져요</option></select></label><label class="yb-one">윷이나 모로 상대 말을 잡으면<select data-rule="5"><option value="0">한 번 더 던져요</option><option value="1">두 번 더 던져요</option></select></label><label class="yb-one">미션을 못 하면<select data-rule="6"><option value="0">말을 원래 자리로 되돌려요</option><option value="1">한 번 쉬어요</option></select></label></section>
+<p class="yb-note" id="yb-saved">써넣은 내용은 이 브라우저에만 저장됩니다.</p><button type="button" class="yb-link" id="yb-clear">처음 상태로</button>
+</div>
+</div>
+<div class="yb-text">
+<section><h2>인쇄해서 쓰는 방법</h2><ol><li>판 크기를 고르고 ‘인쇄하기’를 누르세요. 인쇄 창에서 배율은 100%(실제 크기)로 둡니다.</li><li>4장이나 9장으로 뽑았다면 바깥 선을 따라 오린 다음, 장마다 적힌 줄과 순서대로 뒤에서 테이프로 붙이세요.</li><li>말을 오려서 팀마다 네 개씩 나눕니다. 병뚜껑이나 바둑알, 동전을 써도 됩니다.</li><li>던지기 전에 규칙표를 같이 읽으면 중간에 말이 갈리지 않아요.</li></ol></section>
+<section><h2>말이 가는 길과 지름길</h2><p>말판에는 모두 29개의 칸이 있습니다. 오른쪽 아래에서 출발해 위로 올라가고, 바깥 길로 한 바퀴를 돌면 20칸입니다.</p><p>첫 모서리(5칸째)에 딱 멈추면 가운데로 꺾을 수 있어요. 가운데 칸에 또 멈추면 바로 출발 자리로 내려올 수 있어서 11칸이면 돌아옵니다. 가운데를 지나치면 왼쪽 아래 모서리로 가서 모두 16칸이 됩니다.</p><p>둘째 모서리(10칸째)에 멈춰 가운데를 가로질러도 16칸입니다. 모서리를 그냥 지나치면 지름길로 갈 수 없어요.</p></section>
+<section><h2>도, 개, 걸, 윷, 모가 나올 확률</h2><p>윷가락 네 개가 앞뒤로 반반씩 떨어진다고 치면 열여섯 가지 가운데 도 4, 개 6, 걸 4, 윷 1, 모 1입니다. 도와 걸이 25%, 개가 37.5%, 윷과 모가 6.25%씩이에요.</p><p>진짜 윷가락은 한쪽이 둥글어서 반반이 아닙니다. 모양과 바닥에 따라 달라지니 참고만 하세요.</p></section>
+<section><h2>자주 묻는 질문</h2><details class="yb-faq"><summary>빽도는 꼭 있어야 하나요?</summary><p>아니요. 국립민속박물관은 빽도를 가락 하나에 표시를 해 두고 하는 변형 규칙으로 소개합니다. 넣을지 말지는 함께 하는 사람끼리 정하면 됩니다.</p></details><details class="yb-faq"><summary>처음 던졌는데 빽도가 나오면요?</summary><p>판에 뒤로 물릴 말이 없으니 그냥 차례를 넘기는 집이 있고, 출발 자리에 말을 올려 두는 집도 있습니다. 위의 ‘우리 집 규칙’에서 고르면 규칙표에 적힙니다.</p></details><details class="yb-faq"><summary>윷가락이 없으면 어떻게 하나요?</summary><p>나무젓가락 두 개를 반으로 잘라 한쪽 면에만 색을 칠하면 네 가락이 됩니다. 하나에는 점을 찍어 빽도로 쓰세요. 자른 끝은 사포로 다듬으세요.</p></details><details class="yb-faq"><summary>글이 칸에 다 안 들어가요.</summary><p>글자 수에 맞춰 크기가 줄어듭니다. 열 글자 안팎이 읽기 좋고, 30자까지 쓸 수 있어요. 길게 쓰고 싶으면 판을 4장이나 9장 크기로 뽑으세요.</p></details></section>
+</div>
+<section class="hub-sec" style="padding-top:40px"><h2 data-f="focus">함께 해 볼 만한 것</h2><ul class="hub-grid"><li><a class="hub-card" data-f="culture" data-rel href="/zodiac-match/?lang=ko"><strong>별자리 궁합 테스트</strong><span>두 별자리를 골라 비교해 보기</span></a></li><li><a class="hub-card" data-f="relationship" data-rel href="/mbti-love/?lang=ko"><strong>MBTI 연애 테스트</strong><span>내 연애 스타일과 연인 유형 비교</span></a></li><li><a class="hub-card" data-f="personality" data-rel href="/animal-personality/?lang=ko"><strong>동물 성격 테스트</strong><span>나와 닮은 동물 찾기</span></a></li></ul></section>
+</main>
+<footer class="hub-foot"><div class="hub-wrap">
+  <a href="/portal/">전체 도구</a><a href="/portal/blog/ko/">가이드</a><a href="/portal/about.html">소개</a><a href="/portal/terms.html">이용약관</a><a href="/portal/privacy-policy.html">개인정보처리방침</a>
+  <p>© 2026 DopaBrain</p></div></footer>
+<div id="yb-paper" aria-hidden="true"></div>
+<div class="yb-toast" id="yb-toast" role="status" aria-live="polite"></div>
+<script type="application/json" id="yb-text">{"start":"출발·도착","cellN":"{n}번 칸","none":"비어 있음","cellL":"{n}번 칸에 쓸 말","board":"윷놀이 말판","swap":"판에 직접 써넣은 글이 지워집니다. 계속할까요?","rules":[["빽도",["빽도는 쓰지 않아요","빽도가 나오면 한 칸 뒤로 가요"]],["판에 말이 없는데 빽도",["그냥 다음 사람 차례예요","출발 자리에 말을 올려 둬요"]],["출발 자리에 딱 멈추면",["아직 안 났어요, 더 가야 나요","바로 난 것으로 쳐요"]],["모서리에 멈추면",["꼭 지름길로 가요","지름길과 바깥 길 중에 골라요"]],["낙(윷이 밖으로 나가면)",["무효, 다음 사람 차례예요","한 번 다시 던져요"]],["윷이나 모로 상대 말을 잡으면",["한 번 더 던져요","두 번 더 던져요"]],["미션을 못 하면",["말을 원래 자리로 되돌려요","한 번 쉬어요"]]],"rules0":[1,0,0,0,0,0,0],"sheetT":"윷놀이 규칙","throws":[["도","1칸"],["개","2칸"],["걸","3칸"],["윷","4칸, 한 번 더"],["모","5칸, 한 번 더"]],"back":["빽도","뒤로 1칸"],"backN":"점을 찍은 가락 하나만 뒤집히면 빽도예요.","basics":["오른쪽 아래에서 출발해 시계 반대 방향으로 돌아요.","내 말이 있는 칸에 멈추면 업어서 함께 가요.","상대 말이 있는 칸에 멈추면 잡아서 처음으로 돌려보내고 한 번 더 던져요.","말 네 개가 먼저 다 나면 이겨요."],"houseT":"우리 집 규칙","tokT":"말","tokN":"선을 따라 오려서 쓰세요. 한 팀에 네 개씩, 네 팀까지 할 수 있어요.","tile":"{r}번째 줄 {c}번째 장. 바깥 선을 따라 오린 뒤 이어 붙이세요.","nosave":"이 브라우저에는 저장할 수 없어요. 닫기 전에 인쇄하세요.","sure":"써넣은 미션과 규칙을 모두 지울까요?","cleared":"처음 상태로 돌아갔어요.","pools":[["한 번 더 던지기","앞으로 한 칸","뒤로 두 칸","한 번 쉬기","출발로 돌아가기","덕담 한마디","노래 한 소절","옆 사람 어깨 안마 10번","올해 목표 말하기","웃긴 표정 짓기","세배 한 번","옆 사람 칭찬하기","다 같이 사진 한 장","한 발로 10초 서기","간식 가져오기","어릴 적 이야기 하나","사투리로 한마디","설거지 당번"],["한 번 더 던지기","앞으로 한 칸","뒤로 두 칸","한 번 쉬기","출발로 돌아가기","자기소개 한 줄","요즘 빠진 것 말하기","올해 목표 말하기","옆 사람 칭찬하기","성대모사 하나","이름으로 삼행시","모두와 하이파이브","여행 가고 싶은 곳","좋아하는 노래 한 소절","다 같이 사진 한 장","맛집 하나 추천","커피 당번","숨은 특기 보여 주기"]]}</script>
+<script src="/portal/js/save-share.js?v=3" defer></script>
+<script src="/portal/js/yut-board.js?v=20261227a" defer></script>
+<script src="/portal/js/cross-promo.js" defer></script>
+</body>
+</html>

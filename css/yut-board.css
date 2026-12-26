@@ -1,0 +1,88 @@
+/* Yut Nori board to print. Header, cards and footer come from hub.css. ad-loader.js adds theme-d.css, which repaints fields and headings;
+   the !important rules keep this page's own colours. */
+.yb{--edge:#8D889C}
+.yb-head{margin-top:24px}
+.yb-head h1{margin:0 0 6px;font-size:clamp(28px,5vw,40px);line-height:1.25}
+.yb-head p{margin:0;color:var(--muted)}
+.yb-tool{display:grid;gap:24px;margin-top:20px}
+.yb-tool>*{min-width:0}
+.yb-check{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;margin-top:8px;cursor:pointer}
+.yb-check input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--accent)}
+.yb-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.hub .yb-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border:1px solid var(--edge);border-radius:24px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:16px;font-weight:700;line-height:1.25;cursor:pointer;touch-action:manipulation}
+.hub .yb-btn.is-main{background:var(--accent);border-color:var(--accent);color:#fff}
+.hub .yb-btn:active{transform:scale(.98)}
+.yb-set{display:grid;gap:12px;align-content:start}
+.yb-box{min-width:0;padding:18px 16px;border-radius:24px;background:var(--surface);border:1px solid var(--line)}
+.yb-box h2{margin:0 0 10px;font-size:18px;line-height:1.4}
+.yb-exs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hub .yb-exs .yb-btn{padding:6px 10px;font-weight:600}
+.yb-note{margin:4px 0 0;color:var(--muted);font-size:15px;line-height:1.55}
+.hub .yb-link{justify-self:start;min-height:44px;padding:0;border:0;background:none;color:var(--accent);font-family:inherit;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.yb-text{max-width:70ch}
+.yb-text section{margin-top:48px}
+.yb-text h2{margin:0 0 12px;font-size:24px;line-height:1.35}
+.yb-text ol,.yb-text ul{margin:0;padding-left:1.3em}
+.yb-text li{margin-bottom:8px;line-height:1.7}
+.yb-text p{margin:0 0 12px;line-height:1.7}
+.yb-faq{border-bottom:1px solid var(--line)}
+.yb-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer;font-weight:600}
+.yb-toast{position:fixed;left:0;right:0;bottom:132px;z-index:50;display:none;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;margin-inline:auto;padding:14px 22px;border-radius:26px;background:#242039;color:#fff}
+.yb-toast.is-on{display:block}
+.hub .yb-toast button{min-width:44px;min-height:44px;margin:-10px -8px -10px 10px;padding:0 8px;border:0;background:none;color:#fff;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.hub .yb-toast button:focus-visible{outline:3px solid #fff;outline-offset:-2px}
+.hub .yb button:focus-visible,.hub .yb summary:focus-visible,.hub .yb input:focus-visible,.hub .yb select:focus-visible,.hub .yb textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hub .yb-btn:disabled{opacity:.45;cursor:default}
+.hub .yb textarea,.hub .yb select,.hub .yb input:not([type=checkbox]){box-sizing:border-box;width:100%;min-width:0;min-height:48px;padding:10px 14px;border:1px solid var(--edge)!important;border-radius:14px!important;background:#fff!important;color:var(--ink)!important;font:inherit;font-size:16px;line-height:1.5}
+.hub .yb textarea{display:block;resize:vertical}
+.yb-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;margin-top:10px}
+.yb-row>*{min-width:0}
+.yb-row label,.yb-one{display:block;color:var(--muted);font-size:15px}
+.yb-row select,.yb-row input,.yb-one input{margin-top:4px}
+.yb-one{display:block;margin-top:12px}
+#yb-paper{display:none}
+.yb:lang(ko){word-break:keep-all}
+.hub .yb-exs .yb-btn[aria-pressed=true]{background:#E8E2F7;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.yb-one select,.yb-one+textarea{margin-top:4px}
+.yb-view{min-width:0}
+.yb-board{position:relative;width:100%;max-width:620px;aspect-ratio:1;margin-inline:auto;border-radius:20px;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.yb-board svg{display:block;width:100%;height:auto}
+.hub #yb-hits button{position:absolute;width:13.7%;aspect-ratio:1;padding:0;border:0;border-radius:50%;background:none;transform:translate(-50%,-50%);cursor:pointer;touch-action:manipulation}
+.hub #yb-hits button[aria-pressed=true]{box-shadow:0 0 0 3px var(--accent)}
+.yb-edit{min-height:92px;margin-top:14px}
+.yb-edit p{margin:0;padding-top:12px;text-align:center;color:var(--muted)}
+.yb-edit label{display:block;margin-bottom:4px;font-weight:600}
+.yb-row2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+#yb-cell,.yb-edit{max-width:620px;margin-inline:auto}
+#yb-cell[hidden],#yb-pick[hidden],#yb-mis[hidden]{display:none}
+@media (max-width:719px){.hub .yb-acts .yb-btn{flex:1 1 40%}.hub .yb-acts .is-main{flex-basis:100%}}
+@media (min-width:960px){.yb-tool{grid-template-columns:minmax(0,1fr) 380px;gap:32px}.yb-acts{justify-content:center}}
+@media (max-width:374px){.yb-board{width:auto;margin-inline:-16px;border-radius:0}.yb-row2{grid-template-columns:1fr}.yb-box{padding:16px 12px}.hub .yb-btn{padding:8px 12px}.hub .yb select,.hub .yb input[type=date]{padding:10px 8px!important}}
+@media print{
+  /* These margins keep a 190 mm board inside both A4 (210 x 297) and Letter (216 x 279). */
+  @page{size:auto;margin:8mm 10mm}
+  html,body.hub,html[data-dopabrain-theme][lang],html[data-dopabrain-theme] body.hub{background:#fff!important;--bg:#fff;min-height:0!important}
+  body.hub>*{display:none!important}
+  body.hub>#yb-paper{display:block!important;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #yb-paper section{margin:0;break-inside:avoid}
+  #yb-paper section+section{break-before:page}
+  #yb-paper h2,#yb-paper h3{margin:0 0 5mm;color:#000;background:none!important;line-height:1.2}
+  #yb-paper h2{font-size:24pt;text-align:center}
+  #yb-paper h3{margin-top:7mm;font-size:16pt}
+  #yb-paper p,#yb-paper li,#yb-paper dt,#yb-paper dd{font-size:12pt;line-height:1.45;color:#000}
+  #yb-paper p{margin:3mm 0;text-align:center}
+  /* One unit of the drawing is one millimetre on a single sheet. */
+  #yb-paper .yb-sheet{width:190mm;margin:0 auto}
+  #yb-paper .yb-sheet svg{display:block;width:190mm;height:190mm}
+  #yb-paper .is-part{outline:.3mm dashed #777;outline-offset:-.15mm}
+  #yb-paper .yb-throws{display:grid;grid-template-columns:repeat(6,1fr);gap:3mm;text-align:center}
+  #yb-paper .yb-throws svg{display:block;width:26mm;max-width:100%;margin:0 auto 2mm}
+  #yb-paper .yb-throws b{display:block;font-size:14pt}
+  #yb-paper .yb-throws span{font-size:10pt}
+  #yb-paper ul{margin:5mm 0 0;padding-left:6mm}
+  #yb-paper dl{margin:0;display:grid;grid-template-columns:62mm 1fr;border-top:.3mm solid #000}
+  #yb-paper dt,#yb-paper dd{margin:0;padding:2.5mm 2mm;border-bottom:.3mm solid #999}
+  #yb-paper dt{font-weight:700}
+  #yb-paper .yb-tokg{display:grid;grid-template-columns:repeat(4,26mm);justify-content:center;gap:10mm 14mm;margin-top:8mm}
+  #yb-paper .yb-tokg svg{display:block;width:26mm;height:26mm}
+}
