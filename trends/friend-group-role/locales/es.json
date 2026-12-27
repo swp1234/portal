@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "¿Qué tipo de amigo eres en tu grupo? Test de 7 preguntas",
+  "description": "¿Organizas todo, dices «llego en cinco minutos» o lees y nunca contestas? 7 preguntas para saber tu papel en el grupo de amigos y mandárselo a los demás."
+ },
+ "intro": {
+  "h1": "¿Qué tipo de amigo eres en tu grupo?",
+  "lead": "En todos los grupos hay alguien que reserva mesa, alguien que sigue en la ducha y alguien que leyó los 84 mensajes y no dijo nada. Responde 7 preguntas y descubre por qué tus amigos estarían perdidos sin ti."
+ },
+ "own": {
+  "plan": "Tus tareas desde hoy",
+  "sharetext": "Mi papel oficial en el grupo: «{r}». ¿Y el tuyo?",
+  "friendGot": "El papel de tu amigo",
+  "friendAsk": "¿Y cuál es el tuyo?",
+  "same": "¡Mismo papel! Si ya son dos, ¿quién hace el resto?",
+  "different": "Papeles distintos. Así sobrevive un grupo.",
+  "cardAsk": "¿Y tú qué amigo eres en el grupo?"
+ },
+ "q": [
+  [
+   "En el chat del grupo: «¿Alguien libre el sábado?»",
+   "Abro una encuesta con tres horarios.",
+   "«¡YO! ¿Qué hacemos? Da igual. ¡YO!»",
+   "Lo leo, asiento y guardo el móvil.",
+   "«¿Va todo bien? Tú nunca preguntas eso.»"
+  ],
+  [
+   "Tres días fuera con el grupo. ¿Qué llevas en la bolsa?",
+   "Tiritas, pañuelos, cargador. Para todos.",
+   "Ni idea. Hago la maleta al salir.",
+   "Los billetes. Impresos. Dos copias.",
+   "Una cámara y las fotos de la última vez"
+  ],
+  [
+   "Pasa de medianoche y la fiesta sigue. ¿Dónde estás?",
+   "En la cocina, escuchando la vida entera de alguien",
+   "Convenciendo a todos de ir a un sitio más",
+   "Acabo de llegar. ¿Qué me perdí?",
+   "En la cama. Nadie me vio salir."
+  ],
+  [
+   "Nadie decide dónde comer.",
+   "Reservé mesa el martes.",
+   "«Tengo galletas. Sin prisa.»",
+   "«¡Donde se rompió la silla! ¿Se acuerdan?»",
+   "«Caminemos hasta que algo huela bien.»"
+  ],
+  [
+   "Se acaba de ir el último tren.",
+   "«¡Por fin una aventura!»",
+   "Reparto galletas y un jersey de repuesto.",
+   "Culpa mía. Me estaban esperando a mí.",
+   "Llevo grabando todo el rato."
+  ],
+  [
+   "Te llega un mensaje: «Día horrible.»",
+   "Llamo. Hablamos dos horas.",
+   "Mando nuestra peor foto. Nunca falla.",
+   "Ya estoy en su puerta con una sopa.",
+   "Contesto a los tres días. Una novela."
+  ],
+  [
+   "¿Qué te dicen más tus amigos?",
+   "«¿DÓNDE ESTÁS?»",
+   "«¡Anda, sigues con vida!»",
+   "«¿A qué hora habíamos quedado?»",
+   "«¿Te puedo contar una cosa?»"
+  ]
+ ],
+ "r": {
+  "planner": [
+   "Hace un Excel por diversión",
+   "Sin ti, el grupo seguiría pensando adónde ir en 2024. Reservas, cuentas cabezas y te sabes los horarios. ¿Mandar? No. Alguien tiene que aterrizar el avión.",
+   "Planea una noche sin ningún plan. Respira.",
+   "Dale una tarea a la persona menos fiable. Mira con cariño.",
+   "Deja que otra persona elija el restaurante. Una vez."
+  ],
+  "late": [
+   "Ya voy (sigue en la ducha)",
+   "Tus cinco minutos tienen su propio huso horario. Pero cuando entras empieza la noche, y a nadie le ha durado el enfado más que tu entrada.",
+   "Di una vez tu hora real de llegada. Puede que alguien se desmaye.",
+   "Lleva algo rico a quien más haya esperado.",
+   "Pide que te digan la hora 30 minutos antes. Todos saben por qué."
+  ],
+  "ghost": [
+   "Lo lee todo y contesta en primavera",
+   "¿84 mensajes sin leer? Los leíste todos, te reíste dos veces y no dijiste nada. Conoces todos los secretos, y cuando por fin escribes, es la frase de la semana.",
+   "Manda un solo emoji hoy. El grupo hará una fiesta.",
+   "Contesta el mensaje más viejo que tengas pendiente.",
+   "La próxima vez que te vayas pronto, saluda. Con una vez basta."
+  ],
+  "medic": [
+   "Botiquín con piernas",
+   "Dolor de cabeza, hambre, batería a cero, corazón roto: todo tiene arreglo en tu bolsa. La gente se relaja cuando llegas, y no solo por las galletas.",
+   "Vacía esa bolsa. Ahí dentro hay algo del verano pasado.",
+   "Para variar, deja que alguien te lleve sopa a ti.",
+   "Pregunta a cada uno su antojo favorito y repón existencias."
+  ],
+  "spark": [
+   "¿Qué podría salir mal?",
+   "La mitad de las mejores historias del grupo empieza con tu idea. La mitad de los zapatos perdidos, también. Sin ti todos estarían durmiendo a las diez, con los dos zapatos.",
+   "Propón una pequeña aventura para esta semana. Solo legales.",
+   "Pídele una idea a la persona más callada y hagan esa.",
+   "Antes del próximo plan, mira a qué hora sale el último tren."
+  ],
+  "listener": [
+   "Abierto 24 horas, sin cita previa",
+   "La gente te cuenta cosas que aún no se ha contado a sí misma. Te sabes el nombre del ex, del jefe y del perro del jefe. Tus tarifas serían razonables, si cobraras.",
+   "Cuéntale a alguien cómo fue TU semana. Entera.",
+   "Elige una noche con el móvil en silencio.",
+   "Pregúntale a alguien: «¿Y tú con quién hablas?»"
+  ],
+  "archivist": [
+   "Guarda las fotos vergonzosas",
+   "Tienes la foto. Todos saben que tienes la foto. Recuerdas quién dijo qué, dónde y con qué chaqueta horrible, y por eso siguen vivos los chistes de siempre.",
+   "Publica una foto de hace cinco años. Una bonita.",
+   "Crea un álbum compartido, así las pruebas estarán a salvo.",
+   "Ponte tú delante de la cámara. Faltas en casi todas."
+  ]
+ },
+ "facts": [
+  [
+   "¿De verdad hay papeles en los grupos?",
+   "En cierto modo, sí. En 1948 Kenneth Benne y Paul Sheats describieron los papeles que asume la gente en un grupo. Uno de ellos calma la tensión, muchas veces con una broma. Hablaban de grupos de trabajo, no de tu chat."
+  ],
+  [
+   "¿Puedo tener más de uno?",
+   "Claro. Es normal tener varios, y con otros amigos quizá seas alguien muy distinto."
+  ],
+  [
+   "¿Cuánto se tarda en hacer un amigo íntimo?",
+   "Un estudio de la Universidad de Kansas contó las horas juntos: unas 50 para una amistad casual, 90 para una amistad y más de 200 para una íntima."
+  ],
+  [
+   "¿Cuántos amigos íntimos se suelen tener?",
+   "Según la teoría de Robin Dunbar, unos cinco en el círculo más cercano, 15 buenos amigos y 50 amigos. Son promedios, no una meta."
+  ],
+  [
+   "¿Cómo jugamos en grupo?",
+   "Todos hacen el test, pero antes cada uno adivina qué le tocará a los demás. Los fallos son lo mejor."
+  ],
+  [
+   "¿Es un test psicológico?",
+   "No, es solo por diversión. Nadie tiene que quedarse en su papel."
+  ]
+ ]
+}

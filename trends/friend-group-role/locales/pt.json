@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Qual amigo você é no grupo? Teste com 7 perguntas",
+  "description": "Quem organiza tudo, quem está “chegando em cinco minutos” ou quem lê e nunca responde? 7 perguntas para descobrir seu papel no grupo e mandar para a turma."
+ },
+ "intro": {
+  "h1": "Qual amigo você é no grupo?",
+  "lead": "Todo grupo tem alguém que reserva a mesa, alguém que ainda está no banho e alguém que leu as 84 mensagens e não disse nada. Responda a 7 perguntas e descubra por que seus amigos estariam perdidos sem você."
+ },
+ "own": {
+  "plan": "Suas tarefas a partir de hoje",
+  "sharetext": "Meu papel oficial no grupo: “{r}”. E o seu?",
+  "friendGot": "O papel do seu amigo",
+  "friendAsk": "E o seu, qual é?",
+  "same": "Mesmo papel! Se já são dois, quem faz o resto?",
+  "different": "Papéis diferentes. É assim que um grupo sobrevive.",
+  "cardAsk": "E você, qual amigo é no grupo?"
+ },
+ "q": [
+  [
+   "No grupo do WhatsApp: “Alguém livre no sábado?”",
+   "Abro uma enquete com três horários.",
+   "“EU! Fazer o quê? Tanto faz. EU!”",
+   "Leio, faço que sim com a cabeça e guardo o celular.",
+   "“Está tudo bem? Você nunca pergunta isso.”"
+  ],
+  [
+   "Três dias fora com a turma. O que tem na sua bolsa?",
+   "Curativo, lenço, carregador. Para todo mundo.",
+   "Não sei ainda. Arrumo na hora de sair.",
+   "As passagens. Impressas. Duas vias.",
+   "Uma câmera e as fotos da última viagem"
+  ],
+  [
+   "Já passou da meia-noite na festa. Onde você está?",
+   "Na cozinha, ouvindo a história da vida de alguém",
+   "Convencendo todo mundo a ir para mais um lugar",
+   "Acabei de chegar. Perdi o quê?",
+   "Na cama. Ninguém me viu sair."
+  ],
+  [
+   "Ninguém decide onde comer.",
+   "Reservei mesa na terça.",
+   "“Tenho biscoito. Sem pressa.”",
+   "“Aquele lugar em que a cadeira quebrou! Lembram?”",
+   "“Vamos andando até sentir um cheiro bom.”"
+  ],
+  [
+   "O último trem acabou de sair.",
+   "“Até que enfim, uma aventura!”",
+   "Distribuo biscoito e um casaco reserva.",
+   "Culpa minha. Era eu que vocês estavam esperando.",
+   "Estou filmando desde o começo."
+  ],
+  [
+   "Chega uma mensagem: “Dia horrível.”",
+   "Ligo na hora. Duas horas de conversa.",
+   "Mando nossa pior foto. Sempre funciona.",
+   "Já estou na porta com uma sopa.",
+   "Respondo três dias depois. Um textão."
+  ],
+  [
+   "O que seus amigos mais dizem para você?",
+   "“CADÊ VOCÊ?”",
+   "“Olha só quem apareceu!”",
+   "“Que horas a gente se encontra mesmo?”",
+   "“Posso te contar uma coisa?”"
+  ]
+ ],
+ "r": {
+  "planner": [
+   "Faz planilha por diversão",
+   "Sem você, o grupo ainda estaria decidindo para onde ir em 2024. Você reserva, conta as pessoas e sabe os horários de cor. Mandar? Não. Alguém precisa pousar o avião.",
+   "Planeje uma noite sem plano nenhum. Respire.",
+   "Dê uma tarefa à pessoa menos confiável. Observe com carinho.",
+   "Deixe outra pessoa escolher o restaurante. Uma vez."
+  ],
+  "late": [
+   "Tô chegando (ainda no banho)",
+   "Seus cinco minutos têm fuso horário próprio. Mas quando você entra a noite começa, e a bronca nunca durou mais do que a sua entrada.",
+   "Diga uma vez o seu horário verdadeiro. Alguém pode desmaiar.",
+   "Leve um agrado para quem esperou mais tempo.",
+   "Peça para avisarem o horário 30 minutos antes. Todo mundo sabe por quê."
+  ],
+  "ghost": [
+   "Lê tudo e responde na primavera",
+   "84 mensagens não lidas? Você leu todas, riu duas vezes e não disse nada. Conhece todos os segredos do grupo, e quando escreve é a frase da semana.",
+   "Mande um único emoji hoje. O grupo vai comemorar.",
+   "Responda à mensagem mais antiga que ainda está pendente.",
+   "Da próxima vez que sair cedo, dê tchau. Um só já basta."
+  ],
+  "medic": [
+   "Kit de emergência com pernas",
+   "Dor de cabeça, fome, bateria no fim, coração partido: tem solução na sua bolsa. Todo mundo relaxa quando você chega, e não é só pelos biscoitos.",
+   "Esvazie essa bolsa. Tem coisa ali do verão passado.",
+   "Para variar, deixe alguém levar sopa para você.",
+   "Pergunte a cada um qual é o lanche preferido e reponha o estoque."
+  ],
+  "spark": [
+   "O que pode dar errado?",
+   "Metade das melhores histórias do grupo começa com uma ideia sua. Metade dos sapatos perdidos também. Sem você, estaria todo mundo dormindo às dez, com os dois sapatos.",
+   "Proponha uma pequena aventura para esta semana. Só das permitidas por lei.",
+   "Peça uma ideia à pessoa mais quieta e façam essa.",
+   "Antes do próximo plano, veja a que horas sai o último trem."
+  ],
+  "listener": [
+   "Aberto 24 horas, sem hora marcada",
+   "As pessoas contam a você coisas que ainda não contaram a si mesmas. Você sabe o nome do ex, do chefe e do cachorro do chefe. Seu preço seria justo, se você cobrasse.",
+   "Conte a alguém como foi a SUA semana. Inteira.",
+   "Escolha uma noite com o celular no silencioso.",
+   "Pergunte a alguém: “E você, conversa com quem?”"
+  ],
+  "archivist": [
+   "Guarda as fotos vergonhosas",
+   "Você tem a foto. Todo mundo sabe que você tem a foto. Você lembra quem disse o quê, onde e com qual casaco horroroso, e por isso as piadas antigas continuam vivas.",
+   "Poste uma foto de cinco anos atrás. Uma boa.",
+   "Crie um álbum compartilhado, para as provas ficarem seguras.",
+   "Entre na foto também. Você falta na maioria delas."
+  ]
+ },
+ "facts": [
+  [
+   "Os grupos têm papéis de verdade?",
+   "De certa forma, sim. Em 1948, Kenneth Benne e Paul Sheats descreveram os papéis que as pessoas assumem em grupos. Um deles alivia a tensão, muitas vezes com uma piada. Eles falavam de grupos de trabalho, não do seu grupo de mensagens."
+  ],
+  [
+   "Dá para ter mais de um?",
+   "Claro. É comum ter vários, e com outros amigos você pode ser alguém bem diferente."
+  ],
+  [
+   "Quanto tempo leva para virar amigo próximo?",
+   "Um estudo da Universidade do Kansas contou as horas juntos: cerca de 50 para um colega, 90 para um amigo e mais de 200 para um amigo próximo."
+  ],
+  [
+   "Quantos amigos próximos as pessoas têm?",
+   "Pela teoria de Robin Dunbar, uns cinco no círculo mais íntimo, 15 bons amigos e 50 amigos. São médias, não uma meta."
+  ],
+  [
+   "Como jogar em grupo?",
+   "Todo mundo faz o teste, mas antes cada um tenta adivinhar o papel dos outros. Os palpites errados são a melhor parte."
+  ],
+  [
+   "É um teste psicológico?",
+   "Não, é só diversão. Ninguém precisa ficar no mesmo papel."
+  ]
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Quel ami êtes-vous dans le groupe ? Test en 7 questions",
+  "description": "Qui organise tout, qui « arrive dans cinq minutes », qui lit sans jamais répondre ? 7 questions pour trouver votre rôle dans la bande et l'envoyer aux autres."
+ },
+ "intro": {
+  "h1": "Quel ami êtes-vous dans le groupe ?",
+  "lead": "Dans chaque bande, quelqu'un réserve la table, quelqu'un est encore sous la douche et quelqu'un a lu les 84 messages sans rien dire. Répondez à 7 questions et découvrez pourquoi vos amis seraient perdus sans vous."
+ },
+ "own": {
+  "plan": "Vos missions à partir d'aujourd'hui",
+  "sharetext": "Mon rôle officiel dans la bande : « {r} ». Et toi ?",
+  "friendGot": "Le rôle de votre ami",
+  "friendAsk": "Et vous, quel est le vôtre ?",
+  "same": "Même rôle ! Vous êtes deux, alors qui fait le reste ?",
+  "different": "Rôles différents. C'est comme ça qu'une bande survit.",
+  "cardAsk": "Et toi, quel ami es-tu ?"
+ },
+ "q": [
+  [
+   "Dans la conversation de groupe : « Quelqu'un est libre samedi ? »",
+   "Je lance un sondage avec trois horaires.",
+   "« MOI ! On fait quoi ? Peu importe. MOI ! »",
+   "Je lis, je hoche la tête, je range mon téléphone.",
+   "« Tout va bien ? Tu ne demandes jamais ça. »"
+  ],
+  [
+   "Trois jours ensemble. Qu'y a-t-il dans votre sac ?",
+   "Pansements, mouchoirs, chargeur. Pour tout le monde.",
+   "Aucune idée. Je fais mon sac en partant.",
+   "Les billets. Imprimés. En double.",
+   "Un appareil photo et les images de la dernière fois"
+  ],
+  [
+   "Minuit est passé, la fête continue. Où êtes-vous ?",
+   "Dans la cuisine, à écouter l'histoire d'une vie",
+   "En train de convaincre tout le monde d'aller ailleurs",
+   "J'arrive à peine. J'ai raté quoi ?",
+   "Au lit. Personne ne m'a vu partir."
+  ],
+  [
+   "Personne n'arrive à choisir le resto.",
+   "J'ai réservé mardi.",
+   "« J'ai des biscuits. Prenez votre temps. »",
+   "« Là où la chaise a cassé ! Vous vous souvenez ? »",
+   "« On marche jusqu'à ce que ça sente bon. »"
+  ],
+  [
+   "Le dernier train vient de partir.",
+   "« Enfin de l'aventure ! »",
+   "Je distribue des biscuits et un pull de rechange.",
+   "C'est ma faute. C'est moi que vous attendiez.",
+   "Je filme depuis le début."
+  ],
+  [
+   "Un message arrive : « Journée horrible. »",
+   "J'appelle. On parle deux heures.",
+   "J'envoie notre pire photo. Ça marche toujours.",
+   "Je suis déjà à la porte avec une soupe.",
+   "Je réponds trois jours après. Un vrai roman."
+  ],
+  [
+   "Que vous disent vos amis le plus souvent ?",
+   "« T'ES OÙ ? »",
+   "« Ah, tu es en vie ! »",
+   "« On se retrouve à quelle heure, déjà ? »",
+   "« Je peux te raconter un truc ? »"
+  ]
+ ],
+ "r": {
+  "planner": [
+   "Fait des tableaux Excel pour s'amuser",
+   "Sans vous, la bande se demanderait encore où partir en 2024. Vous réservez, vous comptez les présents, vous connaissez les horaires. Autoritaire ? Non. Il faut bien que quelqu'un pose l'avion.",
+   "Prévoyez une soirée sans rien prévoir. Respirez.",
+   "Confiez une mission à la personne la moins fiable. Regardez avec tendresse.",
+   "Laissez quelqu'un d'autre choisir le resto. Une fois."
+  ],
+  "late": [
+   "J'arrive ! (encore sous la douche)",
+   "Vos cinq minutes ont leur propre fuseau horaire. Mais quand vous entrez, la soirée commence, et personne n'est jamais resté fâché plus longtemps que votre entrée.",
+   "Donnez une fois votre vraie heure d'arrivée. Quelqu'un risque de s'évanouir.",
+   "Apportez une douceur à la personne qui a attendu le plus longtemps.",
+   "Demandez qu'on vous donne l'heure avec 30 minutes d'avance. Vous savez pourquoi."
+  ],
+  "ghost": [
+   "Lit tout, répond au printemps",
+   "84 messages non lus ? Vous les avez tous lus, vous avez ri deux fois et vous n'avez rien dit. Vous connaissez tous les secrets, et quand vous écrivez enfin, c'est la phrase de la semaine.",
+   "Envoyez un seul emoji aujourd'hui. Le groupe fera la fête.",
+   "Répondez au plus vieux message en attente.",
+   "La prochaine fois que vous filez tôt, faites un signe. Un seul."
+  ],
+  "medic": [
+   "Trousse de secours sur pattes",
+   "Mal de tête, petite faim, batterie vide, cœur brisé : tout est dans votre sac. On respire mieux quand vous arrivez, et pas seulement grâce aux biscuits.",
+   "Videz ce sac. Quelque chose y traîne depuis l'été dernier.",
+   "Pour changer, laissez quelqu'un vous apporter une soupe.",
+   "Demandez à chacun son goûter préféré et refaites le stock."
+  ],
+  "spark": [
+   "Qu'est-ce qui pourrait mal tourner ?",
+   "La moitié des meilleures histoires de la bande commence par votre idée. La moitié des chaussures perdues aussi. Sans vous, tout le monde dormirait à dix heures, avec ses deux chaussures.",
+   "Proposez une petite aventure cette semaine. Légale, évidemment.",
+   "Demandez une idée à la personne la plus discrète et faites celle-là.",
+   "Avant le prochain plan, regardez l'heure du dernier train."
+  ],
+  "listener": [
+   "Ouvert 24 h/24, sans rendez-vous",
+   "On vous raconte des choses qu'on ne s'est pas encore avouées. Vous connaissez le nom de l'ex, du chef et du chien du chef. Vos tarifs seraient corrects, si vous en aviez.",
+   "Racontez VOTRE semaine à quelqu'un. En entier.",
+   "Choisissez une soirée où le téléphone reste en silencieux.",
+   "Demandez à un ami : « Et toi, tu parles à qui ? »"
+  ],
+  "archivist": [
+   "Gardien des photos ratées",
+   "Vous avez la photo. Tout le monde sait que vous avez la photo. Vous vous rappelez qui a dit quoi, où et dans quelle veste affreuse. C'est grâce à vous que les vieilles blagues vivent encore.",
+   "Publiez une photo d'il y a cinq ans. Une gentille.",
+   "Créez un album partagé, pour mettre les preuves à l'abri.",
+   "Passez de l'autre côté de l'objectif. Vous manquez sur presque toutes."
+  ]
+ },
+ "facts": [
+  [
+   "Les groupes ont-ils vraiment des rôles ?",
+   "En un sens, oui. En 1948, Kenneth Benne et Paul Sheats ont décrit les rôles que l'on prend dans un groupe. L'un d'eux consiste à détendre l'atmosphère, souvent avec une blague. Il s'agissait de groupes de travail, pas de votre conversation."
+  ],
+  [
+   "Peut-on en avoir plusieurs ?",
+   "Bien sûr. On en cumule souvent plusieurs, et avec d'autres amis vous êtes peut-être quelqu'un de tout à fait différent."
+  ],
+  [
+   "Combien de temps faut-il pour devenir proches ?",
+   "Une étude de l'université du Kansas a compté les heures passées ensemble : environ 50 pour un copain, 90 pour un ami et plus de 200 pour un ami proche."
+  ],
+  [
+   "Combien d'amis proches a-t-on ?",
+   "Selon la théorie de Robin Dunbar, environ cinq dans le premier cercle, 15 bons amis et 50 amis. Ce sont des moyennes, pas un objectif."
+  ],
+  [
+   "Comment y jouer à plusieurs ?",
+   "Tout le monde fait le test, mais d'abord chacun devine le rôle des autres. Les erreurs sont le meilleur moment."
+  ],
+  [
+   "Est-ce un test psychologique ?",
+   "Non, c'est pour s'amuser. Personne n'est obligé de garder son rôle."
+  ]
+ ]
+}

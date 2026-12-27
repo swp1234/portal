@@ -1,0 +1,24 @@
+{
+  "slug": "friend-group-role",
+  "format": "type",
+  "date": "2026-12-28",
+  "fan": false,
+  "colors": { "bg": "#DDEDEA", "ink": "#17282E", "accent": "#1B5E63", "accent2": "#C23B4E" },
+  "results": ["planner", "late", "ghost", "medic", "spark", "listener", "archivist"],
+  "score": [
+    [{ "planner": 3, "medic": 1 }, { "spark": 3, "late": 1 }, { "ghost": 3, "late": 1 }, { "listener": 3, "medic": 1 }],
+    [{ "medic": 3, "planner": 1 }, { "late": 3, "spark": 1 }, { "planner": 3, "ghost": 1 }, { "archivist": 3, "listener": 1 }],
+    [{ "listener": 3, "archivist": 1 }, { "spark": 3, "planner": 1 }, { "late": 3, "spark": 1 }, { "ghost": 3, "listener": 1 }],
+    [{ "planner": 3, "archivist": 1 }, { "medic": 3, "ghost": 1 }, { "archivist": 3, "spark": 1 }, { "spark": 3, "late": 1 }],
+    [{ "spark": 3, "archivist": 1 }, { "medic": 3, "listener": 1 }, { "late": 3, "ghost": 1 }, { "archivist": 3, "medic": 1 }],
+    [{ "listener": 3, "late": 1 }, { "archivist": 3, "ghost": 1 }, { "medic": 3, "spark": 1 }, { "ghost": 3, "planner": 1 }],
+    [{ "late": 3, "archivist": 1 }, { "ghost": 3, "listener": 1 }, { "planner": 3, "medic": 1 }, { "listener": 3, "planner": 1 }]
+  ],
+  "next": ["/animal-personality/", "/eq-test/"],
+  "sources": [
+    ["University of Pittsburgh: Roles in Groups", "https://www.comm.pitt.edu/roles-groups"],
+    ["Oklahoma State University: Group Communication Roles", "https://open.library.okstate.edu/orgcomm/?p=593"],
+    ["University of Kansas: hours it takes to make a friend", "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend"],
+    ["BBC Future: Dunbar's number", "https://www.bbc.com/future/article/20191001-dunbars-number-why-we-can-only-maintain-150-relationships"]
+  ]
+}

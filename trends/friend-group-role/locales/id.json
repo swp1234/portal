@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Kamu Teman yang Mana di Tongkrongan? Tes 7 Pertanyaan",
+  "description": "Yang mengatur semuanya, yang bilang “otw” padahal masih mandi, atau yang baca doang? Jawab 7 pertanyaan, temukan peranmu, lalu kirim ke grup."
+ },
+ "intro": {
+  "h1": "Kamu teman yang mana di tongkrongan?",
+  "lead": "Di setiap tongkrongan ada yang memesan tempat, ada yang masih mandi, dan ada yang membaca 84 pesan tanpa bilang apa-apa. Jawab 7 pertanyaan dan cari tahu kenapa teman-temanmu bakal repot tanpa kamu."
+ },
+ "own": {
+  "plan": "Tugasmu mulai hari ini",
+  "sharetext": "Peran resmiku di tongkrongan: “{r}”. Kamu yang mana?",
+  "friendGot": "Peran temanmu",
+  "friendAsk": "Kalau kamu, yang mana?",
+  "same": "Perannya sama! Kalau sudah ada dua, sisanya siapa yang urus?",
+  "different": "Perannya beda. Justru itu tongkrongan bisa bertahan.",
+  "cardAsk": "Kamu teman yang mana di tongkrongan?"
+ },
+ "q": [
+  [
+   "Di grup chat: “Sabtu ada yang kosong?”",
+   "Aku bikin polling dengan tiga pilihan jam.",
+   "“AKU! Ngapain? Terserah deh. AKU!”",
+   "Kubaca, mengangguk, lalu kutaruh ponselnya.",
+   "“Kamu nggak apa-apa? Tumben ngajak.”"
+  ],
+  [
+   "Liburan tiga hari bareng. Apa isi tasmu?",
+   "Plester, tisu, charger. Cukup untuk semua.",
+   "Belum tahu. Aku berkemas sambil berangkat.",
+   "Tiketnya. Dicetak. Dua rangkap.",
+   "Kamera, dan foto dari liburan terakhir"
+  ],
+  [
+   "Sudah lewat tengah malam di pesta. Kamu di mana?",
+   "Di dapur, mendengarkan kisah hidup seseorang",
+   "Membujuk semua orang pindah ke satu tempat lagi",
+   "Baru sampai. Aku ketinggalan apa?",
+   "Di kasur. Tidak ada yang sadar aku pulang."
+  ],
+  [
+   "Tidak ada yang bisa memutuskan mau makan di mana.",
+   "Aku sudah pesan tempat sejak Selasa.",
+   "“Aku bawa camilan. Santai saja.”",
+   "“Tempat yang kursinya patah itu! Ingat?”",
+   "“Jalan saja sampai ada yang baunya enak.”"
+  ],
+  [
+   "Kereta terakhir baru saja berangkat.",
+   "“Akhirnya, petualangan!”",
+   "Aku membagikan biskuit dan jaket cadangan.",
+   "Salahku. Yang kalian tunggu tadi memang aku.",
+   "Aku sudah merekam dari awal."
+  ],
+  [
+   "Teman mengirim pesan: “Hari ini parah banget.”",
+   "Langsung kutelepon. Dua jam ngobrol.",
+   "Kukirim foto terjelek kami. Selalu manjur.",
+   "Aku sudah di depan pintunya bawa sup.",
+   "Kubalas tiga hari kemudian. Panjangnya seperti esai."
+  ],
+  [
+   "Apa yang paling sering temanmu bilang ke kamu?",
+   "“KAMU DI MANA?!”",
+   "“Eh, masih hidup!”",
+   "“Kita ketemu jam berapa sih?”",
+   "“Aku boleh cerita nggak?”"
+  ]
+ ],
+ "r": {
+  "planner": [
+   "Main pun pakai spreadsheet",
+   "Tanpa kamu, grup ini masih membahas mau ke mana tahun 2024. Kamu yang pesan, yang menghitung orang, yang hafal jadwal kereta. Cerewet? Bukan. Harus ada yang mendaratkan pesawatnya.",
+   "Rencanakan satu malam tanpa rencana. Tarik napas.",
+   "Beri satu tugas ke teman yang paling tidak bisa diandalkan. Amati dengan sayang.",
+   "Biarkan orang lain memilih restoran. Sekali saja."
+  ],
+  "late": [
+   "Otw! (masih mandi)",
+   "Lima menitmu punya zona waktu sendiri. Tapi acara baru benar-benar mulai saat kamu masuk, dan belum ada yang marahnya lebih lama dari kedatanganmu.",
+   "Sebutkan jam tibamu yang sebenarnya, sekali saja. Bisa ada yang pingsan.",
+   "Bawakan sesuatu yang enak untuk yang paling lama menunggu.",
+   "Minta diberi tahu jam 30 menit lebih awal. Kalian sama-sama tahu alasannya."
+  ],
+  "ghost": [
+   "Dibaca semua, dibalas kapan-kapan",
+   "84 pesan belum dibaca? Sudah kamu baca semua, ketawa dua kali, lalu diam. Kamu tahu semua rahasia grup, dan sekali menulis, itu jadi kalimat terbaik minggu ini.",
+   "Kirim satu emoji hari ini. Grup akan merayakannya.",
+   "Balas pesan paling lama yang masih kamu utang.",
+   "Kalau pulang duluan lagi, lambaikan tangan. Sekali cukup."
+  ],
+  "medic": [
+   "Kotak P3K berjalan",
+   "Sakit kepala, lapar, baterai habis, patah hati: semua ada obatnya di tasmu. Orang jadi tenang saat kamu datang, dan bukan cuma karena biskuitnya.",
+   "Kosongkan tas itu. Pasti ada barang dari liburan tahun lalu.",
+   "Sekali-sekali, biarkan orang lain membawakanmu sup.",
+   "Tanya camilan favorit setiap teman, lalu isi ulang stoknya."
+  ],
+  "spark": [
+   "Emang bisa salah apanya?",
+   "Separuh cerita terbaik grup ini berawal dari idemu. Separuh sepatu yang hilang juga. Tanpa kamu, semua sudah tidur jam sepuluh, dengan sepatu lengkap sepasang.",
+   "Usulkan satu petualangan kecil minggu ini. Yang legal saja.",
+   "Minta ide dari teman yang paling pendiam, lalu lakukan itu.",
+   "Sebelum rencana berikutnya, cek jam kereta terakhir."
+  ],
+  "listener": [
+   "Buka 24 jam, tanpa janji temu",
+   "Orang menceritakan hal yang belum mereka akui pada diri sendiri. Kamu ingat nama mantannya, bosnya, sampai anjing bosnya. Kalau pasang tarif, kamu sudah kaya.",
+   "Ceritakan minggumu SENDIRI ke seseorang. Semuanya.",
+   "Pilih satu malam dengan ponsel mode senyap.",
+   "Tanya satu teman: “Kalau kamu, ceritanya ke siapa?”"
+  ],
+  "archivist": [
+   "Penjaga foto aib",
+   "Fotonya ada di kamu. Semua orang tahu fotonya ada di kamu. Kamu ingat siapa bilang apa, di mana, pakai jaket seburuk apa, dan karena itulah lelucon lama masih hidup.",
+   "Kirim satu foto dari lima tahun lalu. Yang bagus.",
+   "Buat album bersama, supaya barang buktinya aman.",
+   "Ikutlah masuk foto. Kamu tidak ada di kebanyakan foto."
+  ]
+ },
+ "facts": [
+  [
+   "Apa benar ada peran dalam kelompok?",
+   "Bisa dibilang begitu. Pada 1948 Kenneth Benne dan Paul Sheats menjelaskan peran yang diambil orang dalam kelompok. Salah satunya meredakan ketegangan, sering lewat candaan. Yang mereka bahas kelompok kerja, bukan grup chat kalian."
+  ],
+  [
+   "Bisa punya lebih dari satu peran?",
+   "Tentu. Orang sering merangkap beberapa peran, dan bersama teman lain kamu bisa jadi orang yang sama sekali berbeda."
+  ],
+  [
+   "Berapa lama sampai jadi sahabat?",
+   "Studi University of Kansas menghitung jam yang dihabiskan bersama: sekitar 50 untuk teman biasa, 90 untuk teman, dan lebih dari 200 untuk teman dekat."
+  ],
+  [
+   "Biasanya orang punya berapa teman dekat?",
+   "Menurut teori Robin Dunbar, sekitar lima orang di lingkaran terdekat, 15 teman baik, dan 50 teman. Itu rata-rata, bukan target."
+  ],
+  [
+   "Bagaimana memainkannya ramai-ramai?",
+   "Semua ikut tes, tapi sebelumnya saling tebak siapa dapat apa. Tebakan yang meleset justru paling seru."
+  ],
+  [
+   "Apakah ini tes psikologi?",
+   "Bukan, ini untuk seru-seruan. Tidak ada yang harus terus memegang peran yang sama."
+  ]
+ ]
+}

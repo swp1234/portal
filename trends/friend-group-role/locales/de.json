@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Wer bist du in der Freundesgruppe? Test mit 7 Fragen",
+  "description": "Planst du alles, bist du „in fünf Minuten da“ oder liest du nur mit? 7 Fragen zeigen deine Rolle in der Freundesgruppe. Ergebnis ab in den Gruppenchat."
+ },
+ "intro": {
+  "h1": "Wer bist du in der Freundesgruppe?",
+  "lead": "In jeder Gruppe gibt es jemanden, der den Tisch reserviert, jemanden, der noch unter der Dusche steht, und jemanden, der alle 84 Nachrichten gelesen und nichts gesagt hat. 7 Fragen zeigen, warum ohne dich nichts läuft."
+ },
+ "own": {
+  "plan": "Deine Pflichten ab heute",
+  "sharetext": "Meine offizielle Rolle in unserer Gruppe: „{r}“. Und deine?",
+  "friendGot": "Das Ergebnis aus deiner Gruppe",
+  "friendAsk": "Und welche hast du?",
+  "same": "Gleiche Rolle! Zwei davon, und wer macht den Rest?",
+  "different": "Verschiedene Rollen. Genau so überlebt eine Gruppe.",
+  "cardAsk": "Wer bist du in der Gruppe?"
+ },
+ "q": [
+  [
+   "Im Gruppenchat steht: „Hat am Samstag jemand Zeit?“",
+   "Ich starte eine Umfrage mit drei Uhrzeiten.",
+   "„ICH! Was machen wir? Egal. ICH!“",
+   "Ich lese es, nicke und lege das Handy weg.",
+   "„Alles okay bei dir? Das fragst du sonst nie.“"
+  ],
+  [
+   "Drei Tage zusammen weg. Was ist in deiner Tasche?",
+   "Pflaster, Taschentücher, Ladekabel. Für alle.",
+   "Keine Ahnung. Ich packe beim Rausgehen.",
+   "Die Tickets. Ausgedruckt. Zweimal.",
+   "Eine Kamera und die Bilder vom letzten Mal"
+  ],
+  [
+   "Die Party geht nach Mitternacht weiter. Wo bist du?",
+   "In der Küche, mitten in einer Lebensgeschichte",
+   "Ich überrede alle zu noch einem Laden.",
+   "Gerade angekommen. Was hab ich verpasst?",
+   "Im Bett. Niemand hat mich gehen sehen."
+  ],
+  [
+   "Niemand kann sich entscheiden, wo ihr esst.",
+   "Ich habe am Dienstag reserviert.",
+   "„Ich hab Snacks dabei. Lasst euch Zeit.“",
+   "„Da, wo der Stuhl zusammengebrochen ist! Wisst ihr noch?“",
+   "„Wir laufen, bis es irgendwo gut riecht.“"
+  ],
+  [
+   "Der letzte Zug ist gerade weg.",
+   "„Endlich ein Abenteuer!“",
+   "Ich verteile Kekse und einen Ersatzpulli.",
+   "Meine Schuld. Auf mich habt ihr gewartet.",
+   "Ich filme schon die ganze Zeit."
+  ],
+  [
+   "Eine Nachricht kommt rein: „Furchtbarer Tag.“",
+   "Ich rufe an. Wir reden zwei Stunden.",
+   "Ich schicke das schlimmste Foto von uns. Hilft immer.",
+   "Ich stehe schon mit Suppe vor der Tür.",
+   "Ich antworte drei Tage später. In Aufsatzlänge."
+  ],
+  [
+   "Was hörst du von deinen Leuten am häufigsten?",
+   "„WO BIST DU?“",
+   "„Oh, du lebst!“",
+   "„Wann treffen wir uns noch mal?“",
+   "„Kann ich dir was erzählen?“"
+  ]
+ ],
+ "r": {
+  "planner": [
+   "Hat dafür eine Excel-Tabelle",
+   "Ohne dich würde die Gruppe heute noch überlegen, wohin sie 2024 fährt. Du buchst, du zählst durch, du kennst den Fahrplan. Streng? Nein. Irgendwer muss das Flugzeug landen.",
+   "Plane einen Abend ganz ohne Plan. Tief durchatmen.",
+   "Gib der unzuverlässigsten Person eine Aufgabe. Schau liebevoll zu.",
+   "Lass jemand anderen das Restaurant aussuchen. Einmal."
+  ],
+  "late": [
+   "Bin gleich da, noch unter der Dusche",
+   "Deine fünf Minuten haben eine eigene Zeitzone. Aber wenn du reinkommst, geht der Abend los, und länger als dein Auftritt war noch nie jemand sauer.",
+   "Nenn einmal deine echte Ankunftszeit. Es könnte jemand umkippen.",
+   "Bring der Person etwas Schönes mit, die am längsten gewartet hat.",
+   "Lass dir die Uhrzeit künftig 30 Minuten früher sagen. Ihr wisst beide, warum."
+  ],
+  "ghost": [
+   "Liest alles, antwortet im Frühling",
+   "84 ungelesene Nachrichten? Du hast alle gelesen, zweimal gelacht und nichts gesagt. Du kennst jedes Geheimnis der Gruppe, und wenn du mal schreibst, ist es der Satz der Woche.",
+   "Schick heute ein einziges Emoji. Die Gruppe wird feiern.",
+   "Beantworte die älteste Nachricht, die noch offen ist.",
+   "Wenn du wieder früher gehst: winken. Einmal reicht."
+  ],
+  "medic": [
+   "Notfallkoffer auf zwei Beinen",
+   "Kopfweh, Hunger, leerer Akku, Liebeskummer: Die Lösung steckt in deiner Tasche. Alle werden ruhiger, wenn du kommst, und das liegt nicht nur an den Keksen.",
+   "Räum die Tasche mal aus. Irgendwas darin ist vom letzten Sommer.",
+   "Lass dir zur Abwechslung selbst Suppe bringen.",
+   "Frag alle nach ihrem Lieblingssnack und füll den Vorrat auf."
+  ],
+  "spark": [
+   "Was soll schon schiefgehen?",
+   "Die Hälfte der besten Geschichten eurer Gruppe beginnt mit deiner Idee. Die Hälfte der verlorenen Schuhe auch. Ohne dich lägen alle um zehn im Bett, mit beiden Schuhen.",
+   "Schlag für diese Woche ein kleines Abenteuer vor. Nur legale.",
+   "Frag die stillste Person nach einer Idee und macht genau die.",
+   "Schau vor dem nächsten Plan nach, wann der letzte Zug fährt."
+  ],
+  "listener": [
+   "Rund um die Uhr geöffnet, ohne Termin",
+   "Dir erzählen Leute Dinge, die sie sich selbst noch nicht erzählt haben. Du kennst die Namen von Ex, Chef und Hund vom Chef. Dein Stundensatz wäre fair, wenn du einen hättest.",
+   "Erzähl jemandem, wie DEINE Woche war. Alles.",
+   "Such dir einen Abend aus, an dem das Handy stumm bleibt.",
+   "Frag jemanden: „Und mit wem redest du?“"
+  ],
+  "archivist": [
+   "Hütet die peinlichen Fotos",
+   "Du hast das Bild. Alle wissen, dass du das Bild hast. Du weißt noch, wer was gesagt hat und in welcher furchtbaren Jacke, und nur deshalb leben die alten Witze noch.",
+   "Poste ein Foto von vor fünf Jahren. Ein nettes.",
+   "Leg ein gemeinsames Album an, dann sind die Beweise sicher.",
+   "Geh selbst mal mit aufs Bild. Auf den meisten fehlst du."
+  ]
+ },
+ "facts": [
+  [
+   "Gibt es in Gruppen wirklich Rollen?",
+   "In gewisser Weise ja. 1948 beschrieben Kenneth Benne und Paul Sheats, welche Rollen Menschen in Gruppen übernehmen. Eine davon entspannt die Stimmung, oft mit einem Witz. Es ging um Arbeitsgruppen, nicht um euren Chat."
+  ],
+  [
+   "Kann ich mehrere Rollen haben?",
+   "Klar. Viele übernehmen mehrere, und in einer anderen Gruppe bist du vielleicht jemand ganz anderes."
+  ],
+  [
+   "Wie lange dauert es, bis man eng befreundet ist?",
+   "Eine Studie der University of Kansas zählte die gemeinsamen Stunden: rund 50 für eine lockere Freundschaft, 90 für eine richtige und über 200 für eine enge."
+  ],
+  [
+   "Wie viele enge Freunde hat man?",
+   "Nach der Theorie von Robin Dunbar etwa fünf im engsten Kreis, 15 gute Freunde und 50 Freunde. Das sind Durchschnittswerte, kein Ziel."
+  ],
+  [
+   "Wie spielen wir das zusammen?",
+   "Alle machen den Test, aber vorher tippt jeder, wer welche Rolle bekommt. Die falschen Tipps sind das Beste."
+  ],
+  [
+   "Ist das ein psychologischer Test?",
+   "Nein, nur Spaß. Niemand muss in seiner Rolle bleiben."
+  ]
+ ]
+}

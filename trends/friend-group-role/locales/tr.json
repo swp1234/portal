@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Arkadaş Grubunda Sen Hangisisin? 7 Soruluk Test",
+  "description": "Her şeyi planlayan mı, “beş dakikaya oradayım” diyen mi, okuyup cevap yazmayan mı? 7 soruda gruptaki rolünü bul, sonucu arkadaşlarına gönder."
+ },
+ "intro": {
+  "h1": "Arkadaş grubunda sen hangisisin?",
+  "lead": "Her grupta masayı ayırtan biri, hâlâ duşta olan biri ve 84 mesajın hepsini okuyup tek kelime yazmayan biri vardır. 7 soruyu cevapla, arkadaşlarının sensiz neden perişan olacağını öğren."
+ },
+ "own": {
+  "plan": "Bugünden itibaren görevlerin",
+  "sharetext": "Gruptaki resmî rolüm: “{r}”. Seninki ne?",
+  "friendGot": "Arkadaşının rolü",
+  "friendAsk": "Peki bu grupta sen hangisisin?",
+  "same": "Aynı rol! İki kişiyseniz gerisini kim yapıyor?",
+  "different": "Farklı roller. Bir grup zaten böyle ayakta kalır.",
+  "cardAsk": "Arkadaş grubunda sen hangisisin?"
+ },
+ "q": [
+  [
+   "Grup sohbetinde: “Cumartesi müsait olan var mı?”",
+   "Üç saat seçeneğiyle anket açarım.",
+   "“BEN! Ne yapıyoruz? Fark etmez. BEN!”",
+   "Okurum, başımı sallarım, telefonu bırakırım.",
+   "“İyi misin? Sen hiç böyle sormazdın.”"
+  ],
+  [
+   "Birlikte üç günlük gezi. Çantanda ne var?",
+   "Yara bandı, mendil, şarj aleti. Herkese yetecek kadar.",
+   "Daha bilmiyorum. Çıkarken hazırlarım.",
+   "Biletler. Çıktısı alınmış. İkişer kopya.",
+   "Fotoğraf makinesi ve geçen gezinin fotoğrafları"
+  ],
+  [
+   "Partide gece yarısı geçti. Neredesin?",
+   "Mutfakta, birinin hayat hikâyesini dinliyorum",
+   "Herkesi bir yere daha gitmeye ikna ediyorum",
+   "Yeni geldim. Ne kaçırdım?",
+   "Yatakta. Gittiğimi kimse fark etmedi."
+  ],
+  [
+   "Kimse nerede yiyeceğinize karar veremiyor.",
+   "Salı günü yer ayırttım.",
+   "“Bende bisküvi var. Acele etmeyin.”",
+   "“Sandalyenin kırıldığı yer! Hatırladınız mı?”",
+   "“Güzel bir koku gelene kadar yürüyelim.”"
+  ],
+  [
+   "Son tren az önce kalktı.",
+   "“Sonunda macera!”",
+   "Bisküvi ve yedek kazak dağıtırım.",
+   "Benim suçum. Beklediğiniz kişi bendim.",
+   "Baştan beri videoya çekiyorum."
+  ],
+  [
+   "Bir arkadaşın yazıyor: “Berbat bir gündü.”",
+   "Hemen ararım. İki saat konuşuruz.",
+   "En kötü fotoğrafımızı atarım. Hep işe yarar.",
+   "Elimde çorbayla kapısındayım bile.",
+   "Üç gün sonra cevap yazarım. Kompozisyon gibi."
+  ],
+  [
+   "Arkadaşların sana en çok ne diyor?",
+   "“NEREDESİN?”",
+   "“Aa, yaşıyormuşsun!”",
+   "“Saat kaçta buluşuyorduk?”",
+   "“Sana bir şey anlatabilir miyim?”"
+  ]
+ ],
+ "r": {
+  "planner": [
+   "Eğlenceye bile Excel açar",
+   "Sen olmasan bu grup hâlâ 2024'te nereye gideceğini tartışıyor olurdu. Yer ayırtırsın, kişi sayarsın, tren saatlerini bilirsin. Patronluk mu? Hayır. Uçağı birinin indirmesi lazım.",
+   "Hiçbir planın olmadığı bir akşam planla. Derin nefes al.",
+   "En güvenilmez arkadaşına bir görev ver. Sevgiyle izle.",
+   "Restoranı başkası seçsin. Bir kerelik."
+  ],
+  "late": [
+   "Geldim sayılır (hâlâ duşta)",
+   "Senin beş dakikanın kendi saat dilimi var. Ama akşam sen içeri girince başlıyor ve kimsenin kızgınlığı senin girişinden uzun sürmedi.",
+   "Bir kere gerçek varış saatini söyle. Bayılan olabilir.",
+   "En uzun süre bekleyene güzel bir şey götür.",
+   "Sana saati 30 dakika erken söylemelerini iste. Nedenini hepiniz biliyorsunuz."
+  ],
+  "ghost": [
+   "Hepsini okur, baharda cevaplar",
+   "84 okunmamış mesaj mı? Hepsini okudun, iki kere güldün, hiçbir şey yazmadın. Grubun bütün sırlarını biliyorsun ve yazdığın zaman haftanın cümlesi o oluyor.",
+   "Bugün tek bir emoji gönder. Grup bayram eder.",
+   "Cevap borçlu olduğun en eski mesajı yanıtla.",
+   "Bir dahaki erken kaçışında el salla. Bir kere yeter."
+  ],
+  "medic": [
+   "Ayaklı ilk yardım çantası",
+   "Baş ağrısı, açlık, biten şarj, kırık kalp: Hepsinin çaresi çantanda. Sen gelince herkes rahatlıyor ve bu yalnızca bisküviler yüzünden değil.",
+   "O çantayı bir boşalt. İçinde geçen yazdan kalma bir şey var.",
+   "Değişiklik olsun, bu sefer çorbayı sana getirsinler.",
+   "Herkese en sevdiği atıştırmalığı sor ve stoku yenile."
+  ],
+  "spark": [
+   "Ne ters gidebilir ki?",
+   "Grubun en iyi hikâyelerinin yarısı senin fikrinle başlıyor. Kaybolan ayakkabıların yarısı da. Sen olmasan herkes onda uyumuş olurdu, iki ayakkabısı da yerinde.",
+   "Bu hafta için küçük bir macera öner. Yalnızca yasal olanlardan.",
+   "En sessiz arkadaşından bir fikir iste ve onu yapın.",
+   "Bir sonraki plandan önce son tren saatine bak."
+  ],
+  "listener": [
+   "7/24 açık, randevusuz",
+   "İnsanlar sana daha kendilerine bile söylemedikleri şeyleri anlatıyor. Eski sevgilinin, patronun ve patronun köpeğinin adını biliyorsun. Ücret alsaydın şimdiye zengindin.",
+   "Birine SENİN haftanın nasıl geçtiğini anlat. Tamamını.",
+   "Telefonun sessizde kalacağı bir akşam seç.",
+   "Bir arkadaşına sor: “Peki sen kiminle dertleşiyorsun?”"
+  ],
+  "archivist": [
+   "Rezil fotoğrafların bekçisi",
+   "O fotoğraf sende. Herkes o fotoğrafın sende olduğunu biliyor. Kim, nerede, hangi korkunç ceketle ne demişti, hepsi aklında. Eski şakalar bu yüzden hâlâ yaşıyor.",
+   "Beş yıl öncesinden bir fotoğraf paylaş. Güzel bir tane.",
+   "Ortak albüm aç, deliller güvende olsun.",
+   "Bu sefer kareye sen de gir. Çoğu fotoğrafta yoksun."
+  ]
+ },
+ "facts": [
+  [
+   "Gruplarda gerçekten roller var mı?",
+   "Bir bakıma evet. 1948'de Kenneth Benne ve Paul Sheats insanların gruplarda üstlendiği rolleri anlattı. Bunlardan biri, çoğu zaman bir şakayla gerginliği azaltan kişi. Konu birlikte çalışan gruplardı, sizin sohbet grubunuz değil."
+  ],
+  [
+   "Birden fazla rolüm olabilir mi?",
+   "Tabii. İnsanlar çoğu zaman birkaç rol üstlenir, başka arkadaşlarla ise bambaşka biri olabilirsin."
+  ],
+  [
+   "Yakın arkadaş olmak ne kadar sürer?",
+   "Kansas Üniversitesi'nin bir araştırması birlikte geçirilen saatleri saydı: Tanıdıktan biraz ötesi için yaklaşık 50, arkadaşlık için 90, yakın arkadaşlık için 200'den fazla."
+  ],
+  [
+   "İnsanların kaç yakın arkadaşı olur?",
+   "Robin Dunbar'ın kuramına göre en yakın çevrede yaklaşık beş kişi, 15 iyi arkadaş ve 50 arkadaş. Bunlar ortalama, hedef değil."
+  ],
+  [
+   "Grupça nasıl oynanır?",
+   "Herkes testi çözer ama önce kime ne çıkacağını tahmin edin. En eğlencelisi yanlış tahminler."
+  ],
+  [
+   "Bu bir psikolojik test mi?",
+   "Hayır, sadece eğlence için. Kimse rolünde kalmak zorunda değil."
+  ]
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Which Friend Are You in the Group? 7-Question Quiz",
+  "description": "The planner, the one who is “five minutes away”, the one who never replies? Answer 7 questions, get your role in the friend group and send it to the others."
+ },
+ "intro": {
+  "h1": "Which friend are you in the group?",
+  "lead": "Every group has one who books the table, one who is still in the shower and one who read all 84 messages and said nothing. Answer 7 questions and find out what your friends would be lost without."
+ },
+ "own": {
+  "plan": "Your duties from now on",
+  "sharetext": "My official role in our group: “{r}”. Which one are you?",
+  "friendGot": "Your friend's role",
+  "friendAsk": "And what are you in this group?",
+  "same": "Same role! Two of you, so who does the rest?",
+  "different": "Different roles. That's how a group survives.",
+  "cardAsk": "Which friend are you in the group?"
+ },
+ "q": [
+  [
+   "In the group chat: “Anyone free on Saturday?”",
+   "I post a poll with three times.",
+   "“ME! What are we doing? Doesn't matter. ME!”",
+   "I read it, nod, and put my phone away.",
+   "“Is everything OK? You never ask that.”"
+  ],
+  [
+   "Three days away together. What's in your bag?",
+   "Plasters, tissues, a charger. Enough for everyone.",
+   "No idea yet. I pack on the way out.",
+   "The tickets. Printed. Twice.",
+   "A camera, and the pictures from last time"
+  ],
+  [
+   "It's past midnight at the party. Where are you?",
+   "In the kitchen, deep in somebody's life story",
+   "Talking everyone into one more place",
+   "I just got here. What did I miss?",
+   "In bed. Nobody noticed me leave."
+  ],
+  [
+   "Nobody can decide where to eat.",
+   "I booked a table on Tuesday.",
+   "“I have snacks. Take your time.”",
+   "“The place where the chair broke! Remember?”",
+   "“Let's walk until something smells good.”"
+  ],
+  [
+   "The last train has just left.",
+   "“Finally, an adventure!”",
+   "I hand out biscuits and a spare jumper.",
+   "My fault. I'm the one you all waited for.",
+   "I've been filming the whole time."
+  ],
+  [
+   "A friend writes: “Awful day.”",
+   "I call. We talk for two hours.",
+   "I send the worst photo of us. It always works.",
+   "I'm already at the door with soup.",
+   "I answer three days later. It's an essay."
+  ],
+  [
+   "What do your friends say to you most often?",
+   "“WHERE ARE YOU?”",
+   "“Oh, you're alive!”",
+   "“What time are we meeting again?”",
+   "“Can I tell you something?”"
+  ]
+ ],
+ "r": {
+  "planner": [
+   "Has a spreadsheet for fun",
+   "Without you this group would still be discussing where to go in 2024. You book, you count heads, you know the train times. Bossy? No. Somebody has to land the plane.",
+   "Plan one evening with nothing planned. Breathe.",
+   "Hand one job to the least reliable friend. Watch with love.",
+   "Let somebody else choose the restaurant. Once."
+  ],
+  "late": [
+   "On my way, still in the shower",
+   "Your five minutes have their own time zone. But when you walk in, the evening starts, and nobody has ever stayed angry for longer than your entrance takes.",
+   "Tell the group your real arrival time once. They may faint.",
+   "Bring something nice for whoever waited longest.",
+   "Ask the planner to give you a time 30 minutes early. You both know why."
+  ],
+  "ghost": [
+   "Reads everything, replies in spring",
+   "84 unread messages? You read them all, laughed twice and said nothing. You know every secret in the group, and when you do write, it's the best line of the week.",
+   "Send one emoji today. The group will celebrate.",
+   "Reply to the oldest message you still owe.",
+   "Next time you leave early, wave. One wave."
+  ],
+  "medic": [
+   "Walking emergency kit",
+   "Headache, hunger, flat battery, broken heart: it's all in your bag. People relax when you arrive, and not only because of the biscuits.",
+   "Empty that bag. Something in there is from last summer.",
+   "Let someone bring you soup for a change.",
+   "Ask each friend for their favourite snack. Restock."
+  ],
+  "spark": [
+   "What could possibly go wrong?",
+   "Half of the group's best stories begin with your idea. So do half of its lost shoes. Without you everyone would be asleep by ten, with both shoes.",
+   "Suggest one small adventure for this week. Legal ones only.",
+   "Ask the quietest friend for an idea, and do that one.",
+   "Before the next plan, look up the last train home."
+  ],
+  "listener": [
+   "Open 24 hours, no appointment",
+   "People tell you things they haven't told themselves yet. You remember the name of the ex, the boss and the boss's dog. Prices would be reasonable, if you charged.",
+   "Tell someone how YOUR week was. All of it.",
+   "Pick one evening with the phone on silent.",
+   "Ask one friend: “And who do you talk to?”"
+  ],
+  "archivist": [
+   "Keeper of the bad photos",
+   "You have the picture. Everyone knows you have the picture. You remember who said what, where and in which terrible jacket, and that's why the old jokes still live.",
+   "Post one photo from five years ago. A kind one.",
+   "Make a shared album, so the evidence is in safe hands.",
+   "Get into the picture yourself. You're missing from most of them."
+  ]
+ },
+ "facts": [
+  [
+   "Do groups really have roles?",
+   "Yes, in a way. In 1948 Kenneth Benne and Paul Sheats described the parts people play in groups. One is the harmonizer, who eases tension, often with a joke. They looked at groups that work together, not at your group chat."
+  ],
+  [
+   "Can I be more than one?",
+   "Of course. People take on several roles, and with other friends you may be somebody else entirely."
+  ],
+  [
+   "How long does it take to make a close friend?",
+   "A University of Kansas study counted the hours spent together: roughly 50 for a casual friend, 90 for a friend and more than 200 for a close one."
+  ],
+  [
+   "How many close friends do people have?",
+   "According to Robin Dunbar's theory about five in the inner circle, 15 good friends and 50 friends. These are averages, not a target."
+  ],
+  [
+   "How do we play it as a group?",
+   "Everyone takes the test, but first each of you guesses who gets what. The wrong guesses are the best part."
+  ],
+  [
+   "Is this a psychological test?",
+   "No, it's just for fun. Nobody has to stay in their role."
+  ]
+ ]
+}
