@@ -44,7 +44,12 @@
       });
       $('tq-lang').value = lang;
       invite();
-      if (shown === 'question') question();
+      if (shown === 'question') {
+        // A quiz answer that is still on screen with its reason is drawn again in the new language.
+        var open = cfg.format === 'quiz' && !$('tq-continue').hidden ? answers.pop() : null;
+        question();
+        if (open != null) choose(answers.length, open, $('tq-options').children[open]);
+      }
       if (shown === 'result') result();
     });
   }

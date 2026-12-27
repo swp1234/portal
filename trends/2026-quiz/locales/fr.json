@@ -4,14 +4,14 @@
   "description": "Coupe du monde, vol vers la Lune, Toy Story 5, nuit en plein jour : 10 questions sur l'actualité 2026, une explication après chaque réponse, puis défiez vos amis."
  },
  "intro": {
-  "h1": "De quoi vous souvenez-vous en 2026 ?",
+  "h1": "Vous souvenez-vous bien de 2026 ?",
   "lead": "Il s'est passé beaucoup de choses en douze mois, et presque tout est déjà flou. Dix questions sur le sport, le cinéma, la musique, les jeux vidéo et l'espace. La réponse arrive après chaque question, et à la fin vous gagnez un titre à montrer ou à cacher."
  },
  "own": {
   "plan": "Que faire de ce résultat",
   "sharetext": "Quiz 2026 : je suis « {r} ». Tu fais mieux ?",
   "friendAsk": "Ferez-vous mieux ?",
-  "cardAsk": "De quoi te souviens-tu en 2026 ?",
+  "cardAsk": "Te souviens-tu bien de 2026 ?",
   "same": "Même niveau ! Vous avez vécu la même année.",
   "different": "Niveaux différents. L'un de vous deux a mieux suivi."
  },
