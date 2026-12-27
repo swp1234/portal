@@ -9,11 +9,10 @@
  },
  "own": {
   "plan": "Langkah setelah hasil ini",
-  "sharetext": "Kuis 2026: aku “{r}”. Bisa kalahkan aku?",
+  "sharetext": "Kuis 2026: skorku {s}, hasilnya “{r}”. Bisa kalahkan aku?",
   "friendAsk": "Bisa lebih baik?",
   "cardAsk": "Seberapa ingat kamu soal 2026?",
-  "same": "Levelnya sama! Kalian menjalani tahun yang sama.",
-  "different": "Levelnya beda. Salah satu dari kalian lebih memperhatikan."
+  "same": "Levelnya sama! Kalian menjalani tahun yang sama."
  },
  "q": [
   [
@@ -90,35 +89,35 @@
  "r": {
   "archive": [
    "Arsip resmi tongkrongan",
-   "8 benar atau lebih. Bukan kamu yang mengikuti berita, berita yang minta konfirmasi ke kamu. Soal 2026, tidak ada yang bisa menang debat denganmu.",
+   "Bukan kamu yang mengikuti berita, berita yang minta konfirmasi ke kamu. Soal 2026, tidak ada yang bisa menang debat denganmu.",
    "Jadi pembaca soal di kumpul-kumpul berikutnya: kamu membaca, mereka keringatan.",
    "Catat juga tiga momen dari tahunmu sendiri. Itu tidak ada di internet.",
    "Kirim ke teman yang selalu bilang “aku juga tahu kok”."
   ],
   "camera": [
    "Nyaris banget, gemas",
-   "6 atau 7 benar. Hampir semuanya kamu ingat, dan yang salah akan muncul lagi saat mandi. Skor bagus dengan sedikit rasa gemas.",
+   "Hampir semuanya kamu ingat, dan yang salah akan muncul lagi saat mandi. Skor bagus dengan sedikit rasa gemas.",
    "Pilih satu yang salah dan ceritakan ke seseorang hari ini.",
    "Tantang dulu teman yang pasti kalah. Lalu yang belum tentu.",
    "Buka foto-foto tahun ini. Satu di antaranya butuh keterangan."
   ],
   "tabs": [
    "Baca judulnya saja",
-   "4 atau 5 benar. Kamu tahu ada sesuatu, kamu ingat ada videonya, sisanya ada di tab yang mau dibaca nanti. Ada 47 tab.",
+   "Kamu tahu ada sesuatu, kamu ingat ada videonya, sisanya ada di tab yang mau dibaca nanti. Ada 47 tab.",
    "Tutup tiga tab. Baca satu dulu.",
    "Pilih satu jawaban yang mengejutkan dan cari tahu lebih jauh.",
    "Satu tim dengan teman, lalu coba lagi."
   ],
   "sieve": [
    "Ingatan seperti saringan",
-   "2 atau 3 benar, sama dengan hasil menebak. Hal besar sudah bocor semua, tapi kamu pasti ingat satu detail aneh yang dilupakan orang lain.",
+   "Menebak saja hasilnya juga segitu. Hal besar sudah bocor semua, tapi kamu pasti ingat satu detail aneh yang dilupakan orang lain.",
    "Tanya temanmu: “Apa hal terbaik yang kita lakukan tahun ini?”",
    "Pilih satu foto untuk tiap bulan dan jadikan album.",
    "Coba lagi besok. Sekarang kamu sudah tahu jawabannya."
   ],
   "bear": [
    "Hibernasi sepanjang 2026",
-   "0 atau 1 benar. Menebak saja biasanya lebih tinggi, jadi ini bakat. Mungkin tahunmu sibuk, mungkin selimutmu terlalu nyaman.",
+   "Menebak saja biasanya lebih tinggi, jadi ini bakat. Mungkin tahunmu sibuk, mungkin selimutmu terlalu nyaman.",
    "Tonton satu film dari kuis ini malam ini. Tidak perlu belajar dulu.",
    "Minta teman menceritakan tiga momen terbaik 2026.",
    "Teruskan ke teman. Pasti ada yang skornya sama."

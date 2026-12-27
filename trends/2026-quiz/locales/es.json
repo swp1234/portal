@@ -9,11 +9,10 @@
  },
  "own": {
   "plan": "Qué hacer con este resultado",
-  "sharetext": "Quiz de 2026: soy «{r}». ¿Me ganas?",
+  "sharetext": "Quiz de 2026: saqué {s}. Mi resultado: «{r}». ¿Me ganas?",
   "friendAsk": "¿Puedes hacerlo mejor?",
   "cardAsk": "¿Cuánto recuerdas de 2026?",
-  "same": "¡Mismo nivel! Los dos vivieron el mismo año.",
-  "different": "Niveles distintos. Alguien estaba prestando más atención."
+  "same": "¡Mismo nivel! Los dos vivieron el mismo año."
  },
  "q": [
   [
@@ -90,35 +89,35 @@
  "r": {
   "archive": [
    "El archivo oficial del grupo",
-   "8 aciertos o más. No sigues las noticias: ellas te consultan primero. Nadie te gana una discusión sobre 2026.",
+   "No sigues las noticias: ellas te consultan primero. Nadie te gana una discusión sobre 2026.",
    "En la próxima fiesta, haz tú las preguntas: tú lees y los demás sudan.",
    "Apunta también tres momentos de tu propio año. Esos no están en internet.",
    "Envíaselo a quien siempre dice «eso ya lo sabía»."
   ],
   "camera": [
    "Por poco, y qué rabia",
-   "6 o 7 aciertos. Te enteraste de casi todo, y los fallos volverán en la ducha. Una nota muy buena que pica un poquito.",
+   "Te enteraste de casi todo, y los fallos volverán en la ducha. Una nota muy buena que pica un poquito.",
    "Elige una que fallaste y cuéntale hoy la historia a alguien.",
    "Reta primero a quien seguro que ganas. Luego, a quien no tan seguro.",
    "Repasa tus fotos del año. Una de ellas pide una frase."
   ],
   "tabs": [
    "Leyó el titular y siguió",
-   "4 o 5 aciertos. Sabes que pasó algo, sabes que había un vídeo, y el resto está en una pestaña para luego. Tienes 47.",
+   "Sabes que pasó algo, sabes que había un vídeo, y el resto está en una pestaña para luego. Tienes 47.",
    "Cierra tres pestañas. Antes, lee una.",
    "Elige una respuesta que te sorprendió y búscala con calma.",
    "Haz equipo con alguien y repite el quiz."
   ],
   "sieve": [
    "Memoria de colador",
-   "2 o 3 aciertos, lo mismo que sale al azar. Lo grande se te escapó, pero seguro que recuerdas un detalle raro que los demás han olvidado.",
+   "Es más o menos lo que sale al azar. Lo grande se te escapó, pero seguro que recuerdas un detalle raro que los demás han olvidado.",
    "Pregunta a un amigo: «¿Qué fue lo mejor que hicimos este año?»",
    "Elige una foto de cada mes y haz un álbum.",
    "Repite el quiz mañana. Ahora ya sabes las respuestas."
   ],
   "bear": [
    "Hibernó todo 2026",
-   "0 o 1 acierto. Hasta al azar se suele sacar más, así que esto es talento. Quizá tuviste un año muy lleno, quizá una manta muy buena.",
+   "Hasta al azar se suele sacar más, así que esto es talento. Quizá tuviste un año muy lleno, quizá una manta muy buena.",
    "Mira esta noche una película del quiz. No hace falta repasar.",
    "Pide a un amigo sus tres mejores momentos de 2026.",
    "Pásalo. Alguien más habrá sacado lo mismo."

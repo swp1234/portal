@@ -9,11 +9,10 @@
  },
  "own": {
   "plan": "Que faire de ce résultat",
-  "sharetext": "Quiz 2026 : je suis « {r} ». Tu fais mieux ?",
+  "sharetext": "Quiz 2026 : j'ai eu {s}. Mon résultat : « {r} ». Tu fais mieux ?",
   "friendAsk": "Ferez-vous mieux ?",
   "cardAsk": "Te souviens-tu bien de 2026 ?",
-  "same": "Même niveau ! Vous avez vécu la même année.",
-  "different": "Niveaux différents. L'un de vous deux a mieux suivi."
+  "same": "Même niveau ! Vous avez vécu la même année."
  },
  "q": [
   [
@@ -90,35 +89,35 @@
  "r": {
   "archive": [
    "L'archive officielle du groupe",
-   "8 bonnes réponses ou plus. Vous ne suivez pas l'actualité, c'est elle qui vous demande confirmation. Personne ne gagnera un débat sur 2026 contre vous.",
+   "Vous ne suivez pas l'actualité, c'est elle qui vous demande confirmation. Personne ne gagnera un débat sur 2026 contre vous.",
    "À la prochaine soirée, posez les questions : vous lisez, les autres transpirent.",
    "Notez aussi trois moments de votre année à vous. Ils ne sont pas en ligne.",
    "Envoyez ceci à l'ami qui dit toujours « je le savais »."
   ],
   "camera": [
    "Si près, c'est rageant",
-   "6 ou 7 bonnes réponses. Vous avez presque tout vu passer, et les erreurs vous reviendront sous la douche. Très bon score, petite piqûre.",
+   "Vous avez presque tout vu passer, et les erreurs vous reviendront sous la douche. Très bon score, petite piqûre.",
    "Choisissez une question ratée et racontez l'histoire à quelqu'un aujourd'hui.",
    "Défiez d'abord quelqu'un que vous êtes sûr de battre. Ensuite, l'autre.",
    "Parcourez vos photos de l'année. L'une d'elles mérite une légende."
   ],
   "tabs": [
    "A lu le titre, puis basta",
-   "4 ou 5 bonnes réponses. Vous savez qu'il s'est passé quelque chose, il y avait une vidéo, et le reste attend dans un onglet. Vous en avez 47.",
+   "Vous savez qu'il s'est passé quelque chose, il y avait une vidéo, et le reste attend dans un onglet. Vous en avez 47.",
    "Fermez trois onglets. Lisez-en un avant.",
    "Prenez une réponse qui vous a surpris et creusez un peu.",
    "Faites équipe avec un ami et recommencez."
   ],
   "sieve": [
    "Une mémoire de passoire",
-   "2 ou 3 bonnes réponses, soit ce que donne le hasard. Les grands moments ont filé, mais vous gardez sûrement un détail bizarre que tout le monde a oublié.",
+   "C'est à peu près ce que donne le hasard. Les grands moments ont filé, mais vous gardez sûrement un détail bizarre que tout le monde a oublié.",
    "Demandez à un ami : « C'était quoi, notre meilleur moment cette année ? »",
    "Choisissez une photo par mois et faites-en un album.",
    "Refaites le quiz demain. Maintenant, vous avez les réponses."
   ],
   "bear": [
    "A hiberné toute l'année",
-   "0 ou 1 bonne réponse. Même au hasard on fait souvent mieux, c'est donc un talent. L'année était chargée, ou la couette excellente.",
+   "Même au hasard on fait souvent mieux, c'est donc un talent. L'année était chargée, ou la couette excellente.",
    "Regardez ce soir un film cité dans le quiz. Aucune révision nécessaire.",
    "Demandez à un ami ses trois grands moments de 2026.",
    "Faites passer. Quelqu'un a forcément le même score."

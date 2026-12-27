@@ -63,6 +63,7 @@ html[data-domain="trend"]:lang(ja) body { word-break: normal; }
 .tq-invite p { margin: 0; }
 .tq-result { padding: 0; overflow: hidden; }
 .tq-result > div { padding: 20px 20px 22px; }
+.tq-score { margin: 0; color: var(--t-accent-2); font-size: 40px; font-weight: 800; line-height: 1.1; }
 .tq-match { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .tq-match img { border-radius: 8px; }
 .tq-match strong { display: block; margin-top: 6px; line-height: 1.35; }

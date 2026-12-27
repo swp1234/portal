@@ -9,11 +9,10 @@
  },
  "own": {
   "plan": "Bu sonuçla ne yapmalı",
-  "sharetext": "2026 testi: Ben “{r}” çıktım. Beni geçebilir misin?",
+  "sharetext": "2026 testi: {s} doğru yaptım. Sonucum: “{r}”. Beni geçebilir misin?",
   "friendAsk": "Daha iyisini yapabilir misin?",
   "cardAsk": "2026'dan ne kadarını hatırlıyorsun?",
-  "same": "Aynı seviye! İkiniz de aynı yılı yaşamışsınız.",
-  "different": "Farklı seviyeler. Biriniz daha dikkatliymiş."
+  "same": "Aynı seviye! İkiniz de aynı yılı yaşamışsınız."
  },
  "q": [
   [
@@ -90,35 +89,35 @@
  "r": {
   "archive": [
    "Grubun resmî arşivi",
-   "8 veya daha fazla doğru. Sen haberleri takip etmiyorsun, haberler sana danışıyor. 2026 tartışmasında seni kimse yenemez.",
+   "Sen haberleri takip etmiyorsun, haberler sana danışıyor. 2026 tartışmasında seni kimse yenemez.",
    "Bir sonraki buluşmada soruları sen sor: Sen oku, onlar terlesin.",
    "Kendi yılından da üç an yaz. Onlar internette yok.",
    "Bunu hep “ben biliyordum” diyen arkadaşına gönder."
   ],
   "camera": [
    "Kıl payı, sinir bozucu",
-   "6 veya 7 doğru. Neredeyse her şeyi yakaladın, kaçırdıkların duşta aklına gelecek. Çok iyi bir puan, azıcık da sızı.",
+   "Neredeyse her şeyi yakaladın, kaçırdıkların duşta aklına gelecek. Çok iyi bir puan, azıcık da sızı.",
    "Yanlış yaptığın bir soruyu seç ve hikâyesini bugün birine anlat.",
    "Önce kesin yeneceğin kişiye meydan oku. Sonra emin olmadığına.",
    "Yılın fotoğraflarına bak. Birinin altına bir cümle yaz."
   ],
   "tabs": [
    "Başlığı okudu, geçti",
-   "4 veya 5 doğru. Bir şey olduğunu biliyorsun, videosu da vardı, gerisi sonra okunacak bir sekmede. O sekmelerden 47 tane var.",
+   "Bir şey olduğunu biliyorsun, videosu da vardı, gerisi sonra okunacak bir sekmede. O sekmelerden 47 tane var.",
    "Üç sekmeyi kapat. Birini önce oku.",
    "Seni şaşırtan bir cevabı seç ve iyice araştır.",
    "Bir arkadaşınla takım olup yeniden dene."
   ],
   "sieve": [
    "Hafıza değil, süzgeç",
-   "2 veya 3 doğru, rastgele seçince de bu kadar çıkıyor. Büyük olaylar akıp gitmiş ama herkesin unuttuğu tuhaf bir ayrıntıyı kesin hatırlıyorsun.",
+   "Rastgele seçince de bu kadar çıkıyor. Büyük olaylar akıp gitmiş ama herkesin unuttuğu tuhaf bir ayrıntıyı kesin hatırlıyorsun.",
    "Bir arkadaşına sor: “Bu yıl yaptığımız en güzel şey neydi?”",
    "Her ay için bir fotoğraf seç ve albüm yap.",
    "Yarın yeniden dene. Artık cevapları biliyorsun."
   ],
   "bear": [
    "2026'yı uyuyarak geçirdi",
-   "0 veya 1 doğru. Rastgele seçince bile genelde daha çok çıkar, yani bu bir yetenek. Belki yılın yoğundu, belki battaniyen çok iyiydi.",
+   "Rastgele seçince bile genelde daha çok çıkar, yani bu bir yetenek. Belki yılın yoğundu, belki battaniyen çok iyiydi.",
    "Bu akşam testteki filmlerden birini izle. Hazırlık gerekmez.",
    "Bir arkadaşından 2026'nın en iyi üç anını dinle.",
    "Sen de gönder. Aynı puanı alan biri mutlaka vardır."

@@ -9,11 +9,10 @@
  },
  "own": {
   "plan": "What to do with this result",
-  "sharetext": "2026 quiz: I'm “{r}”. Can you beat me?",
+  "sharetext": "I got {s} on the 2026 quiz. My result: “{r}”. Can you beat me?",
   "friendAsk": "Can you do better?",
   "cardAsk": "How much of 2026 do you remember?",
-  "same": "Same level! You two lived through the same year.",
-  "different": "Different levels. One of you was paying attention."
+  "same": "Same level! You two lived through the same year."
  },
  "q": [
   [
@@ -90,35 +89,35 @@
  "r": {
   "archive": [
    "The group's official archive",
-   "8 or more right. You don't follow the news, the news checks with you first. Nobody will ever win an argument about 2026 against you.",
+   "You don't follow the news, the news checks with you first. Nobody will ever win an argument about 2026 against you.",
    "Be the quizmaster at the next party: you read, they sweat.",
    "Write down three moments of your own year too. Those aren't online.",
    "Send this to the friend who always says “I knew that”."
   ],
   "camera": [
    "So close, so annoying",
-   "6 or 7 right. You caught almost everything, and you will think about the ones you missed in the shower. A very good score with a small sting.",
+   "You caught almost everything, and you will think about the ones you missed in the shower. A very good score with a small sting.",
    "Find the one you missed and tell someone the story today.",
    "Challenge the person you're sure you can beat. Then the one you're not.",
    "Scroll through your photos of the year. One of them needs a caption."
   ],
   "tabs": [
    "Read the headline, moved on",
-   "4 or 5 right. You know that something happened, you know there was a video, and the rest is a tab you will open later. You have 47 of those.",
+   "You know that something happened, you know there was a video, and the rest is a tab you will open later. You have 47 of those.",
    "Close three tabs. Read one of them first.",
    "Pick one answer that surprised you and look it up properly.",
    "Team up with a friend and take the quiz together."
   ],
   "sieve": [
    "Memory like a colander",
-   "2 or 3 right, which is what pure guessing gets. The big things drained away, but you surely remember one weird detail nobody else does.",
+   "That is about what pure guessing gets. The big things drained away, but you surely remember one weird detail nobody else does.",
    "Ask a friend: “What was the best thing we did this year?”",
    "Put one photo from each month into an album.",
    "Take the quiz again tomorrow. Now you know the answers."
   ],
   "bear": [
    "Slept through 2026",
-   "0 or 1 right. Even guessing usually does better, so this is a talent. Maybe you had a busy year, maybe a very good blanket.",
+   "Even guessing usually does better, so this is a talent. Maybe you had a busy year, maybe a very good blanket.",
    "Watch one film from this quiz tonight. No homework needed.",
    "Let a friend tell you their three highlights of 2026.",
    "Send this on. Somebody must have scored the same."

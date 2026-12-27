@@ -9,11 +9,10 @@
  },
  "own": {
   "plan": "Was du jetzt damit machst",
-  "sharetext": "Quiz zu 2026: Ich bin „{r}“. Schlägst du mich?",
+  "sharetext": "Quiz zu 2026: Ich habe {s} richtig. Mein Ergebnis: „{r}“. Schlägst du mich?",
   "friendAsk": "Schaffst du mehr?",
   "cardAsk": "Wie viel weißt du noch von 2026?",
-  "same": "Gleiche Stufe! Ihr habt dasselbe Jahr erlebt.",
-  "different": "Verschiedene Stufen. Eine Person hat besser aufgepasst."
+  "same": "Gleiche Stufe! Ihr habt dasselbe Jahr erlebt."
  },
  "q": [
   [
@@ -90,35 +89,35 @@
  "r": {
   "archive": [
    "Das wandelnde Jahresarchiv",
-   "8 oder mehr richtig. Du verfolgst die Nachrichten nicht, sie fragen vorher bei dir nach. Eine Diskussion über 2026 gewinnt gegen dich niemand.",
+   "Du verfolgst die Nachrichten nicht, sie fragen vorher bei dir nach. Eine Diskussion über 2026 gewinnt gegen dich niemand.",
    "Übernimm bei der nächsten Party das Quiz: Du liest vor, die anderen schwitzen.",
    "Schreib auch drei Momente aus deinem eigenen Jahr auf. Die stehen nirgends im Netz.",
    "Schick das der Person, die immer sagt: „Wusste ich doch.“"
   ],
   "camera": [
    "Knapp daneben, und es nagt",
-   "6 oder 7 richtig. Du hast fast alles mitbekommen, und der Rest fällt dir unter der Dusche wieder ein. Sehr gutes Ergebnis mit kleinem Stich.",
+   "Du hast fast alles mitbekommen, und der Rest fällt dir unter der Dusche wieder ein. Sehr gutes Ergebnis mit kleinem Stich.",
    "Such dir eine falsche Antwort aus und erzähl heute jemandem die Geschichte.",
    "Fordere erst jemanden heraus, den du sicher schlägst. Dann jemanden, bei dem du zweifelst.",
    "Geh deine Fotos vom Jahr durch. Eins davon braucht einen Satz."
   ],
   "tabs": [
    "Nur die Überschrift gelesen",
-   "4 oder 5 richtig. Du weißt, da war was, es gab auch ein Video, und der Rest liegt in einem Tab für später. Davon hast du 47.",
+   "Du weißt, da war was, es gab auch ein Video, und der Rest liegt in einem Tab für später. Davon hast du 47.",
    "Mach drei Tabs zu. Einen davon liest du vorher.",
    "Nimm eine Antwort, die dich überrascht hat, und lies nach.",
    "Bildet zu zweit ein Team und spielt noch einmal."
   ],
   "sieve": [
    "Gedächtnis wie ein Nudelsieb",
-   "2 oder 3 richtig, so viel schafft man auch mit Raten. Das Große ist durchgerutscht, aber du kennst bestimmt ein schräges Detail, das alle anderen vergessen haben.",
+   "So viel schafft man auch mit Raten. Das Große ist durchgerutscht, aber du kennst bestimmt ein schräges Detail, das alle anderen vergessen haben.",
    "Frag jemanden: „Was war das Beste, das wir dieses Jahr gemacht haben?“",
    "Such für jeden Monat ein Foto aus und mach ein Album daraus.",
    "Spiel morgen noch einmal. Jetzt kennst du die Lösungen."
   ],
   "bear": [
    "2026 komplett verschlafen",
-   "0 oder 1 richtig. Selbst Raten bringt meist mehr, das ist also ein Talent. Vielleicht war dein Jahr voll, vielleicht deine Decke sehr gut.",
+   "Selbst Raten bringt meist mehr, das ist also ein Talent. Vielleicht war dein Jahr voll, vielleicht deine Decke sehr gut.",
    "Schau heute Abend einen Film aus dem Quiz. Ganz ohne Vorbereitung.",
    "Lass dir von jemandem drei Höhepunkte aus 2026 erzählen.",
    "Schick es weiter. Irgendwer hat bestimmt genauso viele."

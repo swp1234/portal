@@ -1,5 +1,6 @@
 /* Runs every trend test. The page carries its topic config in #tq-config and English text in the HTML;
-   other languages come from locales/<lang>.json. Answers and results are never sent or put in a link. */
+   other languages come from locales/<lang>.json. Answers, results and scores are never sent to analytics.
+   A friend link carries the result after '#': the result id, or for a quiz with right answers the number of right ones. */
 (function () {
   'use strict';
   var LANGS = ['ko', 'en', 'zh', 'hi', 'ru', 'ja', 'es', 'pt', 'id', 'tr', 'de', 'fr'];
@@ -8,7 +9,10 @@
   var V = '?v=' + cfg.version;
   var text = null, answers = [], shown = '', completed = false, resultKey = '', drawnAt = 0;
   var ids = cfg.results || cfg.bands.map(function (b) { return b.id; });
-  var friend = ids.indexOf(window.tqFriend) >= 0 ? window.tqFriend : '';
+  var quiz = cfg.format === 'quiz', hits = 0, friendHits = -1;
+  if (quiz && /^\d{1,2}$/.test(window.tqFriend) && +window.tqFriend <= cfg.score.length) friendHits = +window.tqFriend;
+  // Older quiz links carry only the level.
+  var friend = friendHits >= 0 ? band(friendHits) : ids.indexOf(window.tqFriend) >= 0 ? window.tqFriend : '';
 
   function get(path) {
     return path.split('.').reduce(function (o, k) { return o == null ? o : o[k]; }, text);
@@ -46,7 +50,7 @@
       invite();
       if (shown === 'question') {
         // A quiz answer that is still on screen with its reason is drawn again in the new language.
-        var open = cfg.format === 'quiz' && !$('tq-continue').hidden ? answers.pop() : null;
+        var open = quiz && !$('tq-continue').hidden ? answers.pop() : null;
         question();
         if (open != null) choose(answers.length, open, $('tq-options').children[open]);
       }
@@ -75,7 +79,8 @@
     $('tq-count').textContent = (i + 1) + ' / ' + cfg.score.length;
     $('tq-note').hidden = true;
     $('tq-continue').hidden = true;
-    $('tq-back').hidden = false;
+    // Once a quiz has shown an answer, that question cannot be answered again.
+    $('tq-back').hidden = quiz && i > 0;
     $('tq-punch').innerHTML = cfg.score.map(function (_, n) { return '<li' + (n < i ? ' class="on"' : '') + '></li>'; }).join('');
     box.innerHTML = '';
     cfg.score[i].forEach(function (_, n) {
@@ -90,7 +95,7 @@
   function choose(i, n, button) {
     if (answers.length !== i) return;
     answers.push(n);
-    if (cfg.format !== 'quiz') return next();
+    if (!quiz) return next();
     // Knowledge quiz: show the right answer and why before moving on. Text index 4 holds the reason.
     var right = cfg.score[i].indexOf(1), all = $('tq-options').children;
     Array.prototype.forEach.call(all, function (b) { b.disabled = true; });
@@ -104,11 +109,13 @@
   }
   function next() { if (answers.length < cfg.score.length) question(); else result(); }
 
+  function band(n) { return cfg.bands.filter(function (b) { return n >= b.min; })[0].id; }
+  function score(n) { return n + '/' + cfg.score.length; }
   function decide() {
     if (window.tqInput) return window.tqInput.decide(document.documentElement.lang);
-    if (cfg.format === 'quiz') {
-      var hits = answers.filter(function (n, i) { return cfg.score[i][n] === 1; }).length;
-      return cfg.bands.filter(function (b) { return hits >= b.min; })[0].id;
+    if (quiz) {
+      hits = answers.filter(function (n, i) { return cfg.score[i][n] === 1; }).length;
+      return band(hits);
     }
     var sum = {};
     cfg.results.forEach(function (r) { sum[r] = 0; });
@@ -121,6 +128,7 @@
     resultKey = decide();
     var r = text.r[resultKey];
     show('result');
+    if (quiz) $('tq-r-score').textContent = score(hits);
     $('tq-r-title').textContent = r[0];
     $('tq-r-desc').textContent = r[1];
     $('tq-r-steps').innerHTML = '';
@@ -134,27 +142,31 @@
 
   // The result travels after '#', which browsers never send to a server; the page removes it before analytics starts.
   function link() {
-    return location.origin + '/portal/trends/' + cfg.slug + '/' + document.documentElement.lang + '/#f=' + resultKey;
+    return location.origin + '/portal/trends/' + cfg.slug + '/' + document.documentElement.lang + '/#f=' + (quiz ? hits : resultKey);
   }
   function share() {
-    var line = text.ui.sharetext.replace('{r}', text.r[resultKey][0]), url = link();
+    var line = text.ui.sharetext.replace('{s}', quiz ? score(hits) : '').replace('{r}', text.r[resultKey][0]), url = link();
     track('share_click');
     SaveShare.share(line, url, function () { $('tq-shared').textContent = text.ui.copied; }, text.meta.title);
   }
 
   function invite() {
     if (!friend) return;
-    $('tq-invite-title').textContent = text.r[friend][0];
+    $('tq-invite-title').textContent = friendTitle();
     $('tq-invite').hidden = false;
   }
+  function friendTitle() { return (friendHits >= 0 ? score(friendHits) + ' · ' : '') + text.r[friend][0]; }
   function compare() {
     $('tq-match').hidden = !friend;
     if (!friend) return;
     $('tq-match-you').src = art(resultKey);
     $('tq-match-friend').src = art(friend);
-    $('tq-match-you-title').textContent = text.r[resultKey][0];
-    $('tq-match-friend-title').textContent = text.r[friend][0];
-    $('tq-match-text').textContent = friend === resultKey ? text.ui.same : text.ui.different;
+    $('tq-match-you-title').textContent = (friendHits >= 0 ? score(hits) + ' · ' : '') + text.r[resultKey][0];
+    $('tq-match-friend-title').textContent = friendTitle();
+    // Bands are listed from the best down, so an older link still tells who won unless both are in the same one.
+    var ahead = friendHits >= 0 ? hits - friendHits : ids.indexOf(friend) - ids.indexOf(resultKey);
+    $('tq-match-text').textContent = !quiz ? (friend === resultKey ? text.ui.same : text.ui.different)
+      : ahead ? (ahead > 0 ? text.ui.win : text.ui.lose) : friendHits >= 0 ? text.ui.tie : text.ui.same;
   }
   function art(key) { return 'results/' + key + '.svg' + V; }
 
@@ -169,7 +181,8 @@
       x.fillStyle = color('--t-ink');
       // Both texts shrink only when they need to: the name to two lines, the text to the space above the coloured bar.
       for (var big = 88; big > 56 && lines(x, text.r[resultKey][0], 64, 0, 952, big, 800, true) > big * 2.8; big -= 2);
-      var y = lines(x, text.r[resultKey][0], 64, 730, 952, big, 800);
+      if (quiz) { x.fillStyle = color('--t-accent-2'); lines(x, score(hits), 64, 716, 952, 88, 800); x.fillStyle = color('--t-ink'); }
+      var y = lines(x, text.r[resultKey][0], 64, quiz ? 820 : 730, 952, big, 800);
       for (var size = 58; size > 34 && lines(x, text.r[resultKey][1], 64, y + 4, 952, size, 500, true) - size * 1.35 > 1150; size -= 2);
       lines(x, text.r[resultKey][1], 64, y + 4, 952, size, 500);
       x.fillStyle = color('--t-accent'); x.fillRect(0, 1190, 1080, 160);
