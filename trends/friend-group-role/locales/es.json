@@ -21,14 +21,14 @@
    "En el chat del grupo: «¿Alguien libre el sábado?»",
    "Abro una encuesta con tres horarios.",
    "«¡YO! ¿Qué hacemos? Da igual. ¡YO!»",
-   "Lo leo, asiento y guardo el móvil.",
+   "Lo leo, asiento y guardo el teléfono.",
    "«¿Va todo bien? Tú nunca preguntas eso.»"
   ],
   [
    "Tres días fuera con el grupo. ¿Qué llevas en la bolsa?",
-   "Tiritas, pañuelos, cargador. Para todos.",
+   "Vendas, pañuelos, cargador. Para todos.",
    "Ni idea. Hago la maleta al salir.",
-   "Los billetes. Impresos. Dos copias.",
+   "Las reservas. Impresas. Dos copias.",
    "Una cámara y las fotos de la última vez"
   ],
   [
@@ -42,13 +42,13 @@
    "Nadie decide dónde comer.",
    "Reservé mesa el martes.",
    "«Tengo galletas. Sin prisa.»",
-   "«¡Donde se rompió la silla! ¿Se acuerdan?»",
+   "«¡Donde se rompió la silla! ¿Cómo olvidarlo?»",
    "«Caminemos hasta que algo huela bien.»"
   ],
   [
    "Se acaba de ir el último tren.",
    "«¡Por fin una aventura!»",
-   "Reparto galletas y un jersey de repuesto.",
+   "Reparto galletas y un abrigo de repuesto.",
    "Culpa mía. Me estaban esperando a mí.",
    "Llevo grabando todo el rato."
   ],
@@ -62,7 +62,7 @@
   [
    "¿Qué te dicen más tus amigos?",
    "«¿DÓNDE ESTÁS?»",
-   "«¡Anda, sigues con vida!»",
+   "«¡Vaya, sigues con vida!»",
    "«¿A qué hora habíamos quedado?»",
    "«¿Te puedo contar una cosa?»"
   ]
@@ -100,14 +100,14 @@
    "¿Qué podría salir mal?",
    "La mitad de las mejores historias del grupo empieza con tu idea. La mitad de los zapatos perdidos, también. Sin ti todos estarían durmiendo a las diez, con los dos zapatos.",
    "Propón una pequeña aventura para esta semana. Solo legales.",
-   "Pídele una idea a la persona más callada y hagan esa.",
+   "Pídele una idea a la persona más callada y sigue esa.",
    "Antes del próximo plan, mira a qué hora sale el último tren."
   ],
   "listener": [
    "Abierto 24 horas, sin cita previa",
    "La gente te cuenta cosas que aún no se ha contado a sí misma. Te sabes el nombre del ex, del jefe y del perro del jefe. Tus tarifas serían razonables, si cobraras.",
    "Cuéntale a alguien cómo fue TU semana. Entera.",
-   "Elige una noche con el móvil en silencio.",
+   "Elige una noche con el teléfono en silencio.",
    "Pregúntale a alguien: «¿Y tú con quién hablas?»"
   ],
   "archivist": [
