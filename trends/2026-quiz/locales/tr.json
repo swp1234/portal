@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "title": "2026 Testi: Bu Yıldan Ne Kadarını Hatırlıyorsun?",
+  "description": "Dünya Kupası, Ay uçuşu, Oyuncak Hikâyesi 5, gündüz kararan gökyüzü: 2026 hakkında 10 soru ve her cevabın kısa hikâyesi. Sonra arkadaşına meydan oku."
+ },
+ "intro": {
+  "h1": "2026'dan ne kadarını hatırlıyorsun?",
+  "lead": "On iki ayda çok şey oldu ve çoğu şimdiden bulanık. Spor, sinema, müzik, oyun ve uzaydan on soru. Cevabı her sorudan sonra görürsün, sonunda da ister göster ister sakla, bir unvan kazanırsın."
+ },
+ "own": {
+  "plan": "Bu sonuçla ne yapmalı",
+  "sharetext": "2026 testi: Ben “{r}” çıktım. Beni geçebilir misin?",
+  "friendAsk": "Daha iyisini yapabilir misin?",
+  "cardAsk": "2026'dan ne kadarını hatırlıyorsun?",
+  "same": "Aynı seviye! İkiniz de aynı yılı yaşamışsınız.",
+  "different": "Farklı seviyeler. Biriniz daha dikkatliymiş."
+ },
+ "q": [
+  [
+   "Erkekler Dünya Kupası'nı kim kazandı?",
+   "Arjantin",
+   "İspanya",
+   "Fransa",
+   "İspanya 19 Temmuz'da uzatmalarda Arjantin'i 1-0 yendi. 2010'dan sonra ikinci kupası."
+  ],
+  [
+   "Nisanda dört astronot Ay'a uçtu. Hangisini YAPMADILAR?",
+   "Ay'ın uzak yüzünü görmek",
+   "Dünya'dan en uzağa gitme rekorunu kırmak",
+   "Ay'a inmek",
+   "Artemis II, Ay'ın çevresinden dönüp gelen bir deneme uçuşuydu. 1972'den beri ilk insanlı yolculuktu ama kimse aşağı inmedi."
+  ],
+  [
+   "Oyuncak Hikâyesi 5'te oyuncakların yeni rakibi ne?",
+   "Bir tablet",
+   "Bir robot köpek",
+   "Bir oyun konsolu",
+   "Adı Lilypad ve kurbağa şeklinde. Bonnie onu elinden bırakmıyor."
+  ],
+  [
+   "İtalya'daki Kış Olimpiyatları'nda ilk kez yer alan spor hangisi?",
+   "Buz tırmanışı",
+   "Kar voleybolu",
+   "Dağ kayağı",
+   "Sporcular kayaklar ayakta ya da sırtta yukarı çıkar, sonra kayarak iner. Oyunların tek yeni sporuydu."
+  ],
+  [
+   "Sabastian Sawe Londra Maratonu'nda resmî bir yarışta ilk kez neyi başardı?",
+   "İki saatin altında bitirmeyi",
+   "Yalın ayak kazanmayı",
+   "İlk maratonunu kazanmayı",
+   "26 Nisan'da 1:59:30 koştu. İkinci olan Yomif Kejelcha da iki saatin altında kaldı."
+  ],
+  [
+   "Hangi ülke Eurovision'u tarihinde ilk kez kazandı?",
+   "Finlandiya",
+   "Bulgaristan",
+   "Avustralya",
+   "Dara, Viyana'da “Bangaranga” ile kazandı. Şarkı yine aklına takıldıysa kusura bakma."
+  ],
+  [
+   "BTS “Arirang” albümüyle döndü. Albüm adını nereden alıyor?",
+   "İlk prova odalarının sokağından",
+   "Bir Kore halk şarkısından",
+   "Uzak bir yıldızdan",
+   "Arirang Kore'de kuşaklardır, pek çok farklı biçimde söyleniyor. UNESCO'nun somut olmayan miras listesinde yer alıyor."
+  ],
+  [
+   "12 Ağustos'ta Ay, Güneş'i tamamen örttü. Milyonlarca kişi nerede izlemeye çıktı?",
+   "İspanya'da",
+   "Avustralya'da",
+   "Arjantin'de",
+   "Gölge Grönland ve İzlanda'dan da geçti. İspanya anakarası için yüz yılı aşkın sürede ilk tam tutulmaydı."
+  ],
+  [
+   "Christopher Nolan'ın “Odyssey” filminden önce hiçbir uzun metrajlı film neyi yapmamıştı?",
+   "Yalnızca siyah beyaz kullanmayı",
+   "Yalnızca Eski Yunanca kullanmayı",
+   "Yalnızca IMAX film kameraları kullanmayı",
+   "Bu kameralar büyük ve gürültülü olduğu için diğer filmler onları birkaç sahnede kullanırdı. Nolan her şeyi onlarla çekti."
+  ],
+  [
+   "Grand Theft Auto VI kasımda çıktı. Beşinci oyundan ne kadar sonra?",
+   "Yaklaşık 9 yıl",
+   "Yaklaşık 13 yıl",
+   "Yaklaşık 17 yıl",
+   "Beşinci oyun Eylül 2013'te çıktı. O yıl ilkokula başlayan bir çocuk, altıncısı geldiğinde 18'ini geçmişti."
+  ]
+ ],
+ "r": {
+  "archive": [
+   "Grubun resmî arşivi",
+   "8 veya daha fazla doğru. Sen haberleri takip etmiyorsun, haberler sana danışıyor. 2026 tartışmasında seni kimse yenemez.",
+   "Bir sonraki buluşmada soruları sen sor: Sen oku, onlar terlesin.",
+   "Kendi yılından da üç an yaz. Onlar internette yok.",
+   "Bunu hep “ben biliyordum” diyen arkadaşına gönder."
+  ],
+  "camera": [
+   "Kıl payı, sinir bozucu",
+   "6 veya 7 doğru. Neredeyse her şeyi yakaladın, kaçırdıkların duşta aklına gelecek. Çok iyi bir puan, azıcık da sızı.",
+   "Yanlış yaptığın bir soruyu seç ve hikâyesini bugün birine anlat.",
+   "Önce kesin yeneceğin kişiye meydan oku. Sonra emin olmadığına.",
+   "Yılın fotoğraflarına bak. Birinin altına bir cümle yaz."
+  ],
+  "tabs": [
+   "Başlığı okudu, geçti",
+   "4 veya 5 doğru. Bir şey olduğunu biliyorsun, videosu da vardı, gerisi sonra okunacak bir sekmede. O sekmelerden 47 tane var.",
+   "Üç sekmeyi kapat. Birini önce oku.",
+   "Seni şaşırtan bir cevabı seç ve iyice araştır.",
+   "Bir arkadaşınla takım olup yeniden dene."
+  ],
+  "sieve": [
+   "Hafıza değil, süzgeç",
+   "2 veya 3 doğru, rastgele seçince de bu kadar çıkıyor. Büyük olaylar akıp gitmiş ama herkesin unuttuğu tuhaf bir ayrıntıyı kesin hatırlıyorsun.",
+   "Bir arkadaşına sor: “Bu yıl yaptığımız en güzel şey neydi?”",
+   "Her ay için bir fotoğraf seç ve albüm yap.",
+   "Yarın yeniden dene. Artık cevapları biliyorsun."
+  ],
+  "bear": [
+   "2026'yı uyuyarak geçirdi",
+   "0 veya 1 doğru. Rastgele seçince bile genelde daha çok çıkar, yani bu bir yetenek. Belki yılın yoğundu, belki battaniyen çok iyiydi.",
+   "Bu akşam testteki filmlerden birini izle. Hazırlık gerekmez.",
+   "Bir arkadaşından 2026'nın en iyi üç anını dinle.",
+   "Sen de gönder. Aynı puanı alan biri mutlaka vardır."
+  ]
+ },
+ "facts": [
+  [
+   "Test ne hakkında?",
+   "Şubat ile Kasım 2026 arasında birçok ülkede konuşulan on olay: spor, sinema, müzik, oyun ve uzay. Siyaset, savaş ve ölüm yok."
+  ],
+  [
+   "Puan nasıl hesaplanıyor?",
+   "Her doğru bir puan, en fazla on. Üç seçenek olduğu için rastgele seçince yaklaşık üç doğru çıkar."
+  ],
+  [
+   "Spoiler var mı?",
+   "Hiçbir filmin veya oyunun sonu anlatılmıyor."
+  ],
+  [
+   "Grupça nasıl oynanır?",
+   "Bir kişi yüksek sesle okur, diğerleri aynı anda bir, iki veya üç parmak gösterir. Fikir değiştirmek yok."
+  ],
+  [
+   "Cevaplar nasıl kontrol edildi?",
+   "Her biri 27 Aralık 2026'da aşağıdaki kaynaklardan en az ikisiyle karşılaştırıldı."
+  ]
+ ]
+}

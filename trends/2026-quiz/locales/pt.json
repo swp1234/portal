@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "title": "Quiz de 2026: quanto você lembra do ano?",
+  "description": "Copa do Mundo, voo à Lua, Toy Story 5, noite no meio do dia: 10 perguntas sobre 2026, com a história por trás de cada resposta. Depois, desafie os amigos."
+ },
+ "intro": {
+  "h1": "Quanto você lembra de 2026?",
+  "lead": "Aconteceu muita coisa em doze meses, e quase tudo já virou borrão. Dez perguntas sobre esporte, cinema, música, games e espaço. A resposta aparece depois de cada uma e, no fim, você ganha um título para exibir ou esconder."
+ },
+ "own": {
+  "plan": "O que fazer com esse resultado",
+  "sharetext": "Quiz de 2026: deu “{r}”. Você me vence?",
+  "friendAsk": "Consegue ir melhor?",
+  "cardAsk": "Quanto você lembra de 2026?",
+  "same": "Mesmo nível! Vocês viveram o mesmo ano.",
+  "different": "Níveis diferentes. Alguém estava prestando mais atenção."
+ },
+ "q": [
+  [
+   "Quem ganhou a Copa do Mundo masculina?",
+   "Argentina",
+   "Espanha",
+   "França",
+   "A Espanha venceu a Argentina por 1 a 0 na prorrogação, em 19 de julho. É o segundo título, depois do de 2010."
+  ],
+  [
+   "Em abril, quatro astronautas foram até a Lua. O que eles NÃO fizeram?",
+   "Ver o lado oculto",
+   "Ir mais longe da Terra do que qualquer pessoa antes",
+   "Pousar nela",
+   "A Artemis II foi um voo de teste em volta da Lua. Ninguém ia até lá desde 1972, e ninguém desceu."
+  ],
+  [
+   "Em Toy Story 5, qual é o novo rival dos brinquedos?",
+   "Um tablet",
+   "Um cachorro robô",
+   "Um videogame",
+   "O nome é Lilypad, e o formato é de sapo. Bonnie não larga mais."
+  ],
+  [
+   "Que esporte estreou nos Jogos de Inverno da Itália?",
+   "Escalada no gelo",
+   "Vôlei na neve",
+   "Esqui de montanha",
+   "A pessoa sobe com os esquis nos pés ou nas costas e depois desce esquiando. Foi o único esporte novo dos Jogos."
+  ],
+  [
+   "O que Sabastian Sawe fez na Maratona de Londres pela primeira vez numa prova oficial?",
+   "Completou em menos de duas horas",
+   "Venceu descalço",
+   "Venceu na primeira maratona da vida",
+   "1h59min30s em 26 de abril. O segundo colocado, Yomif Kejelcha, também ficou abaixo de duas horas."
+  ],
+  [
+   "Que país venceu o Eurovision pela primeira vez na história?",
+   "Finlândia",
+   "Bulgária",
+   "Austrália",
+   "Dara venceu em Viena com “Bangaranga”. Se a música voltou para a sua cabeça, desculpe."
+  ],
+  [
+   "O BTS voltou com o álbum “Arirang”. De onde vem o nome?",
+   "Da rua da primeira sala de ensaio",
+   "De uma canção popular coreana",
+   "De uma estrela distante",
+   "Arirang é cantada na Coreia há gerações, em muitas versões. Está na lista de patrimônio imaterial da UNESCO."
+  ],
+  [
+   "Em 12 de agosto, a Lua cobriu o Sol por inteiro. Onde milhões de pessoas saíram para ver?",
+   "Na Espanha",
+   "Na Austrália",
+   "Na Argentina",
+   "A sombra também passou pela Groenlândia e pela Islândia. Na Espanha continental, foi o primeiro eclipse total em mais de um século."
+  ],
+  [
+   "O que nenhum longa tinha feito antes de “A Odisseia”, de Christopher Nolan?",
+   "Usar só preto e branco",
+   "Usar só grego antigo",
+   "Usar só câmeras IMAX de película",
+   "São câmeras grandes e barulhentas, então outros filmes usavam em poucas cenas. Nolan filmou tudo com elas."
+  ],
+  [
+   "Grand Theft Auto VI saiu em novembro. Quanto tempo depois do quinto?",
+   "Uns 9 anos",
+   "Uns 13 anos",
+   "Uns 17 anos",
+   "O quinto saiu em setembro de 2013. Quem entrou na escola naquele ano já era maior de idade quando o sexto chegou."
+  ]
+ ],
+ "r": {
+  "archive": [
+   "O arquivo oficial da turma",
+   "8 acertos ou mais. Você não acompanha as notícias, são elas que confirmam com você. Ninguém ganha de você numa discussão sobre 2026.",
+   "Na próxima festa, faça as perguntas: você lê, os outros suam.",
+   "Anote também três momentos do seu próprio ano. Esses não estão na internet.",
+   "Mande para quem sempre diz “isso eu já sabia”."
+  ],
+  "camera": [
+   "Quase! Que raiva",
+   "6 ou 7 acertos. Você pegou quase tudo, e os erros vão voltar na hora do banho. Nota ótima, com uma pontinha de dor.",
+   "Escolha uma que errou e conte a história para alguém hoje.",
+   "Desafie primeiro quem você vence com certeza. Depois, quem talvez não.",
+   "Reveja suas fotos do ano. Uma delas merece legenda."
+  ],
+  "tabs": [
+   "Leu a manchete e passou",
+   "4 ou 5 acertos. Você sabe que aconteceu algo, sabe que tinha um vídeo, e o resto está numa aba para depois. São 47 abas.",
+   "Feche três abas. Leia uma delas antes.",
+   "Pegue uma resposta que surpreendeu você e pesquise com calma.",
+   "Forme dupla com alguém e faça o quiz de novo."
+  ],
+  "sieve": [
+   "Memória de peneira",
+   "2 ou 3 acertos, o mesmo que sai no chute. As coisas grandes escaparam, mas você com certeza lembra um detalhe estranho que todo mundo esqueceu.",
+   "Pergunte a alguém: “Qual foi a melhor coisa que a gente fez este ano?”",
+   "Escolha uma foto de cada mês e monte um álbum.",
+   "Faça o quiz de novo amanhã. Agora você sabe as respostas."
+  ],
+  "bear": [
+   "Hibernou o ano inteiro",
+   "0 ou 1 acerto. Até no chute costuma sair mais, então isso é talento. Talvez o ano tenha sido corrido, talvez o cobertor fosse bom demais.",
+   "Veja hoje um filme do quiz. Não precisa estudar antes.",
+   "Peça a alguém os três melhores momentos de 2026.",
+   "Passe adiante. Mais alguém fez a mesma pontuação."
+  ]
+ },
+ "facts": [
+  [
+   "Sobre o que é o quiz?",
+   "Dez coisas que deram o que falar em muitos países entre fevereiro e novembro de 2026: esporte, cinema, música, games e espaço. Sem política, guerras ou mortes."
+  ],
+  [
+   "Como conta os pontos?",
+   "Um ponto por acerto, dez no máximo. Com três opções, no chute saem uns três."
+  ],
+  [
+   "Tem spoiler?",
+   "Não contamos o final de nenhum filme ou jogo."
+  ],
+  [
+   "Como jogar em grupo?",
+   "Uma pessoa lê em voz alta e as outras mostram ao mesmo tempo um, dois ou três dedos. Não vale mudar."
+  ],
+  [
+   "Como as respostas foram conferidas?",
+   "Cada uma em pelo menos duas das fontes abaixo, em 27 de dezembro de 2026."
+  ]
+ ]
+}

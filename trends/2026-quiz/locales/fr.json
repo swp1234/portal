@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "title": "Quiz de l'année 2026 : de quoi vous souvenez-vous ?",
+  "description": "Coupe du monde, vol vers la Lune, Toy Story 5, nuit en plein jour : 10 questions sur l'actualité 2026, une explication après chaque réponse, puis défiez vos amis."
+ },
+ "intro": {
+  "h1": "De quoi vous souvenez-vous en 2026 ?",
+  "lead": "Il s'est passé beaucoup de choses en douze mois, et presque tout est déjà flou. Dix questions sur le sport, le cinéma, la musique, les jeux vidéo et l'espace. La réponse arrive après chaque question, et à la fin vous gagnez un titre à montrer ou à cacher."
+ },
+ "own": {
+  "plan": "Que faire de ce résultat",
+  "sharetext": "Quiz 2026 : je suis « {r} ». Tu fais mieux ?",
+  "friendAsk": "Ferez-vous mieux ?",
+  "cardAsk": "De quoi te souviens-tu en 2026 ?",
+  "same": "Même niveau ! Vous avez vécu la même année.",
+  "different": "Niveaux différents. L'un de vous deux a mieux suivi."
+ },
+ "q": [
+  [
+   "Qui a gagné la Coupe du monde masculine de football ?",
+   "L'Argentine",
+   "L'Espagne",
+   "La France",
+   "L'Espagne a battu l'Argentine 1 à 0 après prolongation, le 19 juillet. C'est son deuxième titre après 2010."
+  ],
+  [
+   "En avril, quatre astronautes sont partis vers la Lune. Qu'est-ce qu'ils n'ont PAS fait ?",
+   "Voir la face cachée",
+   "S'éloigner de la Terre plus que quiconque avant eux",
+   "Se poser dessus",
+   "Artemis II était un vol d'essai autour de la Lune. Personne n'y était retourné depuis 1972, et personne n'est descendu."
+  ],
+  [
+   "Dans Toy Story 5, qui est la nouvelle rivale des jouets ?",
+   "Une tablette",
+   "Une chienne robot",
+   "Une console de jeux",
+   "Elle s'appelle Lilypad et ressemble à une grenouille. Bonnie ne la lâche plus."
+  ],
+  [
+   "Quel sport faisait ses débuts aux Jeux d'hiver en Italie ?",
+   "L'escalade sur glace",
+   "Le volley sur neige",
+   "Le ski-alpinisme",
+   "On monte à skis ou skis sur le dos, puis on redescend. C'était le seul nouveau sport de ces Jeux."
+  ],
+  [
+   "Qu'a fait Sabastian Sawe au marathon de Londres, une première en course officielle ?",
+   "Finir en moins de deux heures",
+   "Gagner pieds nus",
+   "Gagner dès son premier marathon",
+   "1 h 59 min 30 s le 26 avril. Le deuxième, Yomif Kejelcha, est aussi passé sous les deux heures."
+  ],
+  [
+   "Quel pays a gagné l'Eurovision pour la toute première fois ?",
+   "La Finlande",
+   "La Bulgarie",
+   "L'Australie",
+   "Dara l'a emporté à Vienne avec « Bangaranga ». Si la chanson vous revient en tête, toutes nos excuses."
+  ],
+  [
+   "BTS est revenu avec l'album « Arirang ». D'où vient ce nom ?",
+   "De la rue de leur première salle de répétition",
+   "D'une chanson traditionnelle coréenne",
+   "D'une étoile lointaine",
+   "Arirang se chante en Corée depuis des générations, avec de nombreuses versions. Elle est inscrite au patrimoine immatériel de l'UNESCO."
+  ],
+  [
+   "Le 12 août, la Lune a entièrement caché le Soleil. Où des millions de gens sont-ils sortis la regarder ?",
+   "En Espagne",
+   "En Australie",
+   "En Argentine",
+   "L'ombre est aussi passée sur le Groenland et l'Islande. En Espagne continentale, c'était la première éclipse totale depuis plus d'un siècle."
+  ],
+  [
+   "Qu'est-ce qu'aucun long métrage n'avait fait avant « L'Odyssée » de Christopher Nolan ?",
+   "Tout filmer en noir et blanc",
+   "Tout jouer en grec ancien",
+   "Tout tourner avec des caméras IMAX à pellicule",
+   "Ces caméras sont grosses et bruyantes : les autres films les gardaient pour quelques scènes. Nolan a tout tourné avec."
+  ],
+  [
+   "Grand Theft Auto VI est sorti en novembre. Combien de temps après le cinquième ?",
+   "Environ 9 ans",
+   "Environ 13 ans",
+   "Environ 17 ans",
+   "Le cinquième date de septembre 2013. Un enfant entré au CP cette année-là était majeur à la sortie du sixième."
+  ]
+ ],
+ "r": {
+  "archive": [
+   "L'archive officielle du groupe",
+   "8 bonnes réponses ou plus. Vous ne suivez pas l'actualité, c'est elle qui vous demande confirmation. Personne ne gagnera un débat sur 2026 contre vous.",
+   "À la prochaine soirée, posez les questions : vous lisez, les autres transpirent.",
+   "Notez aussi trois moments de votre année à vous. Ils ne sont pas en ligne.",
+   "Envoyez ceci à l'ami qui dit toujours « je le savais »."
+  ],
+  "camera": [
+   "Si près, c'est rageant",
+   "6 ou 7 bonnes réponses. Vous avez presque tout vu passer, et les erreurs vous reviendront sous la douche. Très bon score, petite piqûre.",
+   "Choisissez une question ratée et racontez l'histoire à quelqu'un aujourd'hui.",
+   "Défiez d'abord quelqu'un que vous êtes sûr de battre. Ensuite, l'autre.",
+   "Parcourez vos photos de l'année. L'une d'elles mérite une légende."
+  ],
+  "tabs": [
+   "A lu le titre, puis basta",
+   "4 ou 5 bonnes réponses. Vous savez qu'il s'est passé quelque chose, il y avait une vidéo, et le reste attend dans un onglet. Vous en avez 47.",
+   "Fermez trois onglets. Lisez-en un avant.",
+   "Prenez une réponse qui vous a surpris et creusez un peu.",
+   "Faites équipe avec un ami et recommencez."
+  ],
+  "sieve": [
+   "Une mémoire de passoire",
+   "2 ou 3 bonnes réponses, soit ce que donne le hasard. Les grands moments ont filé, mais vous gardez sûrement un détail bizarre que tout le monde a oublié.",
+   "Demandez à un ami : « C'était quoi, notre meilleur moment cette année ? »",
+   "Choisissez une photo par mois et faites-en un album.",
+   "Refaites le quiz demain. Maintenant, vous avez les réponses."
+  ],
+  "bear": [
+   "A hiberné toute l'année",
+   "0 ou 1 bonne réponse. Même au hasard on fait souvent mieux, c'est donc un talent. L'année était chargée, ou la couette excellente.",
+   "Regardez ce soir un film cité dans le quiz. Aucune révision nécessaire.",
+   "Demandez à un ami ses trois grands moments de 2026.",
+   "Faites passer. Quelqu'un a forcément le même score."
+  ]
+ },
+ "facts": [
+  [
+   "De quoi parle le quiz ?",
+   "De dix choses dont on a parlé dans beaucoup de pays entre février et novembre 2026 : sport, cinéma, musique, jeux vidéo et espace. Ni politique, ni guerre, ni décès."
+  ],
+  [
+   "Comment compte-t-on les points ?",
+   "Un point par bonne réponse, dix au maximum. Avec trois choix, le hasard donne environ trois points."
+  ],
+  [
+   "Y a-t-il des spoilers ?",
+   "Non, aucune fin de film ou de jeu n'est dévoilée."
+  ],
+  [
+   "Comment jouer à plusieurs ?",
+   "Une personne lit à voix haute, les autres lèvent en même temps un, deux ou trois doigts. Interdit de changer d'avis."
+  ],
+  [
+   "Comment les réponses ont-elles été vérifiées ?",
+   "Chacune avec au moins deux des sources ci-dessous, le 27 décembre 2026."
+  ]
+ ]
+}

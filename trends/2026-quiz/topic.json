@@ -1,0 +1,32 @@
+{
+  "slug": "2026-quiz",
+  "format": "quiz",
+  "date": "2026-12-27",
+  "colors": { "bg": "#FBEFD2", "ink": "#1C2340", "accent": "#24407F", "accent2": "#C2412D" },
+  "score": [[0, 1, 0], [0, 0, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0], [0, 1, 0], [0, 1, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0]],
+  "bands": [{ "id": "archive", "min": 8 }, { "id": "camera", "min": 6 }, { "id": "tabs", "min": 4 }, { "id": "sieve", "min": 2 }, { "id": "bear", "min": 0 }],
+  "next": ["/animal-personality/", "/color-personality/"],
+  "sources": [
+    ["FIFA: World Cup 2026 final", "https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026"],
+    ["Wikipedia: 2026 FIFA World Cup", "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"],
+    ["NASA: Artemis II", "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"],
+    ["Wikipedia: Artemis II", "https://en.wikipedia.org/wiki/Artemis_II"],
+    ["Pixar: Toy Story 5", "https://www.pixar.com/toy-story-5"],
+    ["Disney: Toy Story 5", "https://movies.disney.com/toy-story-5"],
+    ["NBC Olympics: new at the 2026 Winter Games", "https://www.nbcolympics.com/news/ski-mountaineering-2026-milan-cortina-winter-olympics"],
+    ["Wikipedia: 2026 Winter Olympics", "https://en.wikipedia.org/wiki/2026_Winter_Olympics"],
+    ["World Athletics: London Marathon 2026", "https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon"],
+    ["Wikipedia: 2026 London Marathon", "https://en.wikipedia.org/wiki/2026_London_Marathon"],
+    ["Eurovision: Vienna 2026", "https://www.eurovision.com/eurovision-song-contest/vienna-2026/"],
+    ["PBS News: Eurovision 2026", "https://www.pbs.org/newshour/arts/bulgaria-wins-the-70th-eurovision-song-contest-with-bangaranga"],
+    ["The Korea Herald: the BTS album title", "https://www.koreaherald.com/article/10657290"],
+    ["UNESCO: Arirang", "https://ich.unesco.org/en/RL/arirang-lyrical-folk-song-in-the-republic-of-korea-00445"],
+    ["PBS News: eclipse of August 12, 2026", "https://www.pbs.org/newshour/world/photos-millions-gather-to-watch-europes-first-total-solar-eclipse-in-decades"],
+    ["Wikipedia: eclipse of August 12, 2026", "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_12,_2026"],
+    ["Wikipedia: The Odyssey (2026)", "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)"],
+    ["Variety Australia: The Odyssey in IMAX", "https://au.variety.com/2026/film/features/odyssey-box-office-christopher-nolan-list-38714/"],
+    ["Rockstar Games: Grand Theft Auto VI date", "https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-coming-november-19-2026"],
+    ["Wikipedia: Grand Theft Auto VI", "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"],
+    ["Wikipedia: Grand Theft Auto V", "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"]
+  ]
+}

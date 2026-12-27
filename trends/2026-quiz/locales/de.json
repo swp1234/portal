@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "title": "Quiz zum Jahresrückblick 2026: Wie viel weißt du noch?",
+  "description": "WM, Mondflug, Toy Story 5 und ein dunkler Himmel am Tag: 10 Fragen zum Jahr 2026, mit kurzer Erklärung nach jeder Antwort. Wer von euch weiß mehr?"
+ },
+ "intro": {
+  "h1": "Wie viel weißt du noch von 2026?",
+  "lead": "In zwölf Monaten ist viel passiert, und das meiste ist schon wieder verschwommen. Zehn Fragen zu Sport, Film, Musik, Games und Weltraum. Die Lösung kommt nach jeder Frage, am Ende gibt es einen Titel zum Angeben oder Verschweigen."
+ },
+ "own": {
+  "plan": "Was du jetzt damit machst",
+  "sharetext": "Quiz zu 2026: Ich bin „{r}“. Schlägst du mich?",
+  "friendAsk": "Schaffst du mehr?",
+  "cardAsk": "Wie viel weißt du noch von 2026?",
+  "same": "Gleiche Stufe! Ihr habt dasselbe Jahr erlebt.",
+  "different": "Verschiedene Stufen. Eine Person hat besser aufgepasst."
+ },
+ "q": [
+  [
+   "Wer wurde Fußball-Weltmeister der Männer?",
+   "Argentinien",
+   "Spanien",
+   "Frankreich",
+   "Spanien gewann das Finale am 19. Juli mit 1:0 nach Verlängerung gegen Argentinien. Es ist der zweite Titel nach 2010."
+  ],
+  [
+   "Im April flogen vier Menschen zum Mond. Was haben sie NICHT gemacht?",
+   "Die Rückseite gesehen",
+   "Sich weiter von der Erde entfernt als je ein Mensch zuvor",
+   "Den Mond betreten",
+   "Artemis II war ein Testflug um den Mond und zurück. Zum ersten Mal seit 1972 waren wieder Menschen dort, aber niemand stieg aus."
+  ],
+  [
+   "Wer macht den Spielzeugen in „Toy Story 5“ Konkurrenz?",
+   "Ein Tablet",
+   "Ein Roboterhund",
+   "Eine Spielkonsole",
+   "Sie heißt Lilypad und sieht aus wie ein Frosch. Bonnie legt sie nicht mehr aus der Hand."
+  ],
+  [
+   "Welche Sportart war bei den Winterspielen in Italien neu?",
+   "Eisklettern",
+   "Schneevolleyball",
+   "Skibergsteigen",
+   "Erst geht es bergauf, zum Teil mit den Ski auf dem Rücken, dann auf Ski hinunter. Es war die einzige neue Sportart."
+  ],
+  [
+   "Was gelang Sabastian Sawe beim London-Marathon als erstem Mann in einem offiziellen Rennen?",
+   "Unter zwei Stunden bleiben",
+   "Barfuß gewinnen",
+   "Gleich den ersten Marathon gewinnen",
+   "1:59:30 Stunden am 26. April. Auch der Zweite, Yomif Kejelcha, blieb unter zwei Stunden."
+  ],
+  [
+   "Welches Land gewann zum allerersten Mal den ESC?",
+   "Finnland",
+   "Bulgarien",
+   "Australien",
+   "Dara gewann in Wien mit „Bangaranga“. Falls du jetzt wieder einen Ohrwurm hast: Entschuldigung."
+  ],
+  [
+   "BTS kamen mit dem Album „Arirang“ zurück. Wonach ist es benannt?",
+   "Nach der Straße ihres ersten Proberaums",
+   "Nach einem koreanischen Volkslied",
+   "Nach einem fernen Stern",
+   "Arirang wird in Korea seit Generationen gesungen, in vielen Fassungen. Das Lied gehört zum immateriellen Kulturerbe der UNESCO."
+  ],
+  [
+   "Am 12. August verdeckte der Mond die Sonne ganz. Wo gingen Millionen Menschen zum Zuschauen raus?",
+   "In Spanien",
+   "In Australien",
+   "In Argentinien",
+   "Der Schatten zog auch über Grönland und Island. Auf dem spanischen Festland war es die erste totale Sonnenfinsternis seit über hundert Jahren."
+  ],
+  [
+   "Was hatte vor Christopher Nolans „Die Odyssee“ noch kein Spielfilm gemacht?",
+   "Nur Schwarz-Weiß benutzt",
+   "Nur Altgriechisch benutzt",
+   "Nur IMAX-Filmkameras benutzt",
+   "Die Kameras sind groß und laut, deshalb nahm man sie sonst nur für einzelne Szenen. Nolan drehte alles damit."
+  ],
+  [
+   "Im November erschien „Grand Theft Auto VI“. Wie lange nach Teil fünf?",
+   "Rund 9 Jahre",
+   "Rund 13 Jahre",
+   "Rund 17 Jahre",
+   "Teil fünf kam im September 2013. Wer in dem Jahr eingeschult wurde, war bei Teil sechs schon volljährig."
+  ]
+ ],
+ "r": {
+  "archive": [
+   "Das wandelnde Jahresarchiv",
+   "8 oder mehr richtig. Du verfolgst die Nachrichten nicht, sie fragen vorher bei dir nach. Eine Diskussion über 2026 gewinnt gegen dich niemand.",
+   "Übernimm bei der nächsten Party das Quiz: Du liest vor, die anderen schwitzen.",
+   "Schreib auch drei Momente aus deinem eigenen Jahr auf. Die stehen nirgends im Netz.",
+   "Schick das der Person, die immer sagt: „Wusste ich doch.“"
+  ],
+  "camera": [
+   "Knapp daneben, und es nagt",
+   "6 oder 7 richtig. Du hast fast alles mitbekommen, und der Rest fällt dir unter der Dusche wieder ein. Sehr gutes Ergebnis mit kleinem Stich.",
+   "Such dir eine falsche Antwort aus und erzähl heute jemandem die Geschichte.",
+   "Fordere erst jemanden heraus, den du sicher schlägst. Dann jemanden, bei dem du zweifelst.",
+   "Geh deine Fotos vom Jahr durch. Eins davon braucht einen Satz."
+  ],
+  "tabs": [
+   "Nur die Überschrift gelesen",
+   "4 oder 5 richtig. Du weißt, da war was, es gab auch ein Video, und der Rest liegt in einem Tab für später. Davon hast du 47.",
+   "Mach drei Tabs zu. Einen davon liest du vorher.",
+   "Nimm eine Antwort, die dich überrascht hat, und lies nach.",
+   "Bildet zu zweit ein Team und spielt noch einmal."
+  ],
+  "sieve": [
+   "Gedächtnis wie ein Nudelsieb",
+   "2 oder 3 richtig, so viel schafft man auch mit Raten. Das Große ist durchgerutscht, aber du kennst bestimmt ein schräges Detail, das alle anderen vergessen haben.",
+   "Frag jemanden: „Was war das Beste, das wir dieses Jahr gemacht haben?“",
+   "Such für jeden Monat ein Foto aus und mach ein Album daraus.",
+   "Spiel morgen noch einmal. Jetzt kennst du die Lösungen."
+  ],
+  "bear": [
+   "2026 komplett verschlafen",
+   "0 oder 1 richtig. Selbst Raten bringt meist mehr, das ist also ein Talent. Vielleicht war dein Jahr voll, vielleicht deine Decke sehr gut.",
+   "Schau heute Abend einen Film aus dem Quiz. Ganz ohne Vorbereitung.",
+   "Lass dir von jemandem drei Höhepunkte aus 2026 erzählen.",
+   "Schick es weiter. Irgendwer hat bestimmt genauso viele."
+  ]
+ },
+ "facts": [
+  [
+   "Worum geht es im Quiz?",
+   "Um zehn Dinge von Februar bis November 2026, über die man in vielen Ländern sprach: Sport, Film, Musik, Games und Weltraum. Keine Politik, keine Kriege, keine Todesfälle."
+  ],
+  [
+   "Wie wird gezählt?",
+   "Ein Punkt pro richtiger Antwort, höchstens zehn. Bei drei Möglichkeiten bringt reines Raten etwa drei Punkte."
+  ],
+  [
+   "Gibt es Spoiler?",
+   "Nein, kein Ende eines Films oder Spiels wird verraten."
+  ],
+  [
+   "Wie spielen wir in der Gruppe?",
+   "Eine Person liest vor, alle anderen zeigen gleichzeitig einen, zwei oder drei Finger. Umentscheiden gilt nicht."
+  ],
+  [
+   "Wie wurden die Antworten geprüft?",
+   "Jede am 27. Dezember 2026 mit mindestens zwei der Quellen unten."
+  ]
+ ]
+}

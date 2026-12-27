@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "title": "Kuis 2026: Seberapa Ingat Kamu Tahun Ini?",
+  "description": "Piala Dunia, terbang ke Bulan, Toy Story 5, siang yang mendadak gelap: 10 pertanyaan soal 2026 dengan cerita di balik tiap jawaban. Lalu adu skor dengan temanmu."
+ },
+ "intro": {
+  "h1": "Seberapa ingat kamu soal 2026?",
+  "lead": "Banyak yang terjadi dalam dua belas bulan, dan sebagian besar sudah samar. Sepuluh pertanyaan soal olahraga, film, musik, game, dan luar angkasa. Jawabannya langsung muncul, dan di akhir kamu dapat gelar untuk dipamerkan atau disembunyikan."
+ },
+ "own": {
+  "plan": "Langkah setelah hasil ini",
+  "sharetext": "Kuis 2026: aku “{r}”. Bisa kalahkan aku?",
+  "friendAsk": "Bisa lebih baik?",
+  "cardAsk": "Seberapa ingat kamu soal 2026?",
+  "same": "Levelnya sama! Kalian menjalani tahun yang sama.",
+  "different": "Levelnya beda. Salah satu dari kalian lebih memperhatikan."
+ },
+ "q": [
+  [
+   "Siapa juara Piala Dunia sepak bola putra?",
+   "Argentina",
+   "Spanyol",
+   "Prancis",
+   "Spanyol mengalahkan Argentina 1-0 lewat perpanjangan waktu pada 19 Juli. Ini gelar kedua setelah 2010."
+  ],
+  [
+   "Bulan April, empat astronaut terbang ke Bulan. Apa yang TIDAK mereka lakukan?",
+   "Melihat sisi jauh Bulan",
+   "Pergi lebih jauh dari Bumi daripada siapa pun sebelumnya",
+   "Mendarat di sana",
+   "Artemis II adalah penerbangan uji mengelilingi Bulan. Ini kunjungan manusia pertama sejak 1972, tapi tidak ada yang turun."
+  ],
+  [
+   "Di Toy Story 5, siapa saingan baru para mainan?",
+   "Sebuah tablet",
+   "Anjing robot",
+   "Konsol game",
+   "Namanya Lilypad, bentuknya seperti katak. Bonnie tidak mau melepasnya."
+  ],
+  [
+   "Cabang apa yang baru di Olimpiade Musim Dingin Italia?",
+   "Panjat es",
+   "Voli salju",
+   "Ski mountaineering",
+   "Atlet mendaki dengan ski di kaki atau di punggung, lalu meluncur turun. Ini satu-satunya cabang baru."
+  ],
+  [
+   "Apa yang dilakukan Sabastian Sawe di London Marathon, pertama kali dalam lomba resmi?",
+   "Finis di bawah dua jam",
+   "Menang tanpa sepatu",
+   "Menang di maraton pertamanya",
+   "1 jam 59 menit 30 detik pada 26 April. Yomif Kejelcha di posisi kedua juga di bawah dua jam."
+  ],
+  [
+   "Negara mana yang menang Eurovision untuk pertama kalinya?",
+   "Finlandia",
+   "Bulgaria",
+   "Australia",
+   "Dara menang di Wina dengan “Bangaranga”. Kalau lagunya terngiang lagi, maaf ya."
+  ],
+  [
+   "BTS kembali dengan album “Arirang”. Namanya diambil dari apa?",
+   "Jalan tempat ruang latihan pertama mereka",
+   "Lagu rakyat Korea",
+   "Sebuah bintang jauh",
+   "Arirang dinyanyikan turun-temurun di Korea dalam banyak versi. Lagu ini masuk daftar warisan takbenda UNESCO."
+  ],
+  [
+   "Pada 12 Agustus, Bulan menutupi Matahari sepenuhnya. Di mana jutaan orang keluar untuk menonton?",
+   "Spanyol",
+   "Australia",
+   "Argentina",
+   "Bayangannya juga melewati Greenland dan Islandia. Di daratan utama Spanyol, ini gerhana total pertama dalam lebih dari seabad."
+  ],
+  [
+   "Apa yang belum pernah dilakukan film panjang mana pun sebelum “The Odyssey” karya Christopher Nolan?",
+   "Hanya memakai hitam putih",
+   "Hanya memakai bahasa Yunani kuno",
+   "Hanya memakai kamera film IMAX",
+   "Kameranya besar dan berisik, jadi film lain memakainya untuk beberapa adegan saja. Nolan memakainya untuk semua."
+  ],
+  [
+   "Grand Theft Auto VI rilis pada November. Berapa lama setelah seri kelima?",
+   "Sekitar 9 tahun",
+   "Sekitar 13 tahun",
+   "Sekitar 17 tahun",
+   "Seri kelima rilis September 2013. Anak yang masuk SD tahun itu sudah lulus SMA saat seri keenam datang."
+  ]
+ ],
+ "r": {
+  "archive": [
+   "Arsip resmi tongkrongan",
+   "8 benar atau lebih. Bukan kamu yang mengikuti berita, berita yang minta konfirmasi ke kamu. Soal 2026, tidak ada yang bisa menang debat denganmu.",
+   "Jadi pembaca soal di kumpul-kumpul berikutnya: kamu membaca, mereka keringatan.",
+   "Catat juga tiga momen dari tahunmu sendiri. Itu tidak ada di internet.",
+   "Kirim ke teman yang selalu bilang “aku juga tahu kok”."
+  ],
+  "camera": [
+   "Nyaris banget, gemas",
+   "6 atau 7 benar. Hampir semuanya kamu ingat, dan yang salah akan muncul lagi saat mandi. Skor bagus dengan sedikit rasa gemas.",
+   "Pilih satu yang salah dan ceritakan ke seseorang hari ini.",
+   "Tantang dulu teman yang pasti kalah. Lalu yang belum tentu.",
+   "Buka foto-foto tahun ini. Satu di antaranya butuh keterangan."
+  ],
+  "tabs": [
+   "Baca judulnya saja",
+   "4 atau 5 benar. Kamu tahu ada sesuatu, kamu ingat ada videonya, sisanya ada di tab yang mau dibaca nanti. Ada 47 tab.",
+   "Tutup tiga tab. Baca satu dulu.",
+   "Pilih satu jawaban yang mengejutkan dan cari tahu lebih jauh.",
+   "Satu tim dengan teman, lalu coba lagi."
+  ],
+  "sieve": [
+   "Ingatan seperti saringan",
+   "2 atau 3 benar, sama dengan hasil menebak. Hal besar sudah bocor semua, tapi kamu pasti ingat satu detail aneh yang dilupakan orang lain.",
+   "Tanya temanmu: “Apa hal terbaik yang kita lakukan tahun ini?”",
+   "Pilih satu foto untuk tiap bulan dan jadikan album.",
+   "Coba lagi besok. Sekarang kamu sudah tahu jawabannya."
+  ],
+  "bear": [
+   "Hibernasi sepanjang 2026",
+   "0 atau 1 benar. Menebak saja biasanya lebih tinggi, jadi ini bakat. Mungkin tahunmu sibuk, mungkin selimutmu terlalu nyaman.",
+   "Tonton satu film dari kuis ini malam ini. Tidak perlu belajar dulu.",
+   "Minta teman menceritakan tiga momen terbaik 2026.",
+   "Teruskan ke teman. Pasti ada yang skornya sama."
+  ]
+ },
+ "facts": [
+  [
+   "Kuis ini tentang apa?",
+   "Sepuluh hal dari Februari sampai November 2026 yang ramai dibicarakan di banyak negara: olahraga, film, musik, game, dan luar angkasa. Tanpa politik, perang, atau kematian."
+  ],
+  [
+   "Bagaimana skornya dihitung?",
+   "Satu poin per jawaban benar, paling banyak sepuluh. Dengan tiga pilihan, menebak saja dapat sekitar tiga."
+  ],
+  [
+   "Ada spoiler?",
+   "Tidak ada akhir film atau game yang dibocorkan."
+  ],
+  [
+   "Bagaimana main ramai-ramai?",
+   "Satu orang membaca, yang lain mengangkat satu, dua, atau tiga jari bersamaan. Tidak boleh ganti jawaban."
+  ],
+  [
+   "Bagaimana jawabannya diperiksa?",
+   "Tiap jawaban dicocokkan dengan minimal dua sumber di bawah pada 27 Desember 2026."
+  ]
+ ]
+}

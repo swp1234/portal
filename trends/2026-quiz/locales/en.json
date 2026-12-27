@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "title": "2026 Quiz: How Much of the Year Do You Remember?",
+  "description": "World Cup, Moon flight, Toy Story 5, a dark midday sky: 10 quick questions about 2026, with the story behind each answer. Then see if a friend can beat you."
+ },
+ "intro": {
+  "h1": "How much of 2026 do you remember?",
+  "lead": "A lot happened in twelve months, and most of it is already a blur. Ten questions on sport, film, music, games and space. You get the answer after each one, and a title you may or may not want to show your friends."
+ },
+ "own": {
+  "plan": "What to do with this result",
+  "sharetext": "2026 quiz: I'm “{r}”. Can you beat me?",
+  "friendAsk": "Can you do better?",
+  "cardAsk": "How much of 2026 do you remember?",
+  "same": "Same level! You two lived through the same year.",
+  "different": "Different levels. One of you was paying attention."
+ },
+ "q": [
+  [
+   "Who won the men's World Cup this summer?",
+   "Argentina",
+   "Spain",
+   "France",
+   "Spain beat Argentina 1–0 after extra time on July 19. It is their second title after 2010."
+  ],
+  [
+   "In April, four astronauts flew to the Moon. What did they NOT do?",
+   "See the far side",
+   "Travel farther from Earth than anyone before",
+   "Land on it",
+   "Artemis II was a test flight around the Moon and back. It was the first crewed trip there since 1972, and nobody got out."
+  ],
+  [
+   "In Toy Story 5, what is the toys' new rival?",
+   "A tablet",
+   "A robot dog",
+   "A games console",
+   "Her name is Lilypad and she is shaped like a frog. Bonnie can't put her down."
+  ],
+  [
+   "Which sport was new at the Winter Olympics in Italy?",
+   "Ice climbing",
+   "Snow volleyball",
+   "Ski mountaineering",
+   "You race uphill, partly with your skis on your back, then ski down. It was the only new sport of the Games."
+  ],
+  [
+   "Sabastian Sawe did something at the London Marathon that no man had officially done. What?",
+   "Finish in under two hours",
+   "Win it barefoot",
+   "Win his very first marathon",
+   "1:59:30 on April 26. The runner-up, Yomif Kejelcha, also stayed under two hours."
+  ],
+  [
+   "Which country won Eurovision for the very first time?",
+   "Finland",
+   "Bulgaria",
+   "Australia",
+   "Dara won in Vienna with “Bangaranga”. If it is back in your head now, sorry."
+  ],
+  [
+   "BTS came back with the album “Arirang”. What is it named after?",
+   "The street of their first practice room",
+   "A Korean folk song",
+   "A distant star",
+   "Koreans have sung Arirang for generations, in many different versions. It is on UNESCO's list of living heritage."
+  ],
+  [
+   "On August 12 the Moon covered the Sun completely. Where did millions go out to watch?",
+   "Spain",
+   "Australia",
+   "Argentina",
+   "The shadow also crossed Greenland and Iceland. For mainland Spain it was the first total eclipse in more than a century."
+  ],
+  [
+   "What had no feature film done before Christopher Nolan's “The Odyssey”?",
+   "Used only black and white",
+   "Used only ancient Greek",
+   "Used only IMAX film cameras",
+   "These cameras are big and loud, so other films kept them for a few scenes. Nolan used them for everything."
+  ],
+  [
+   "Grand Theft Auto VI came out in November. How long after part five?",
+   "About 9 years",
+   "About 13 years",
+   "About 17 years",
+   "Part five came out in September 2013. A child who started school that year was old enough to vote before part six arrived."
+  ]
+ ],
+ "r": {
+  "archive": [
+   "The group's official archive",
+   "8 or more right. You don't follow the news, the news checks with you first. Nobody will ever win an argument about 2026 against you.",
+   "Be the quizmaster at the next party: you read, they sweat.",
+   "Write down three moments of your own year too. Those aren't online.",
+   "Send this to the friend who always says “I knew that”."
+  ],
+  "camera": [
+   "So close, so annoying",
+   "6 or 7 right. You caught almost everything, and you will think about the ones you missed in the shower. A very good score with a small sting.",
+   "Find the one you missed and tell someone the story today.",
+   "Challenge the person you're sure you can beat. Then the one you're not.",
+   "Scroll through your photos of the year. One of them needs a caption."
+  ],
+  "tabs": [
+   "Read the headline, moved on",
+   "4 or 5 right. You know that something happened, you know there was a video, and the rest is a tab you will open later. You have 47 of those.",
+   "Close three tabs. Read one of them first.",
+   "Pick one answer that surprised you and look it up properly.",
+   "Team up with a friend and take the quiz together."
+  ],
+  "sieve": [
+   "Memory like a colander",
+   "2 or 3 right, which is what pure guessing gets. The big things drained away, but you surely remember one weird detail nobody else does.",
+   "Ask a friend: “What was the best thing we did this year?”",
+   "Put one photo from each month into an album.",
+   "Take the quiz again tomorrow. Now you know the answers."
+  ],
+  "bear": [
+   "Slept through 2026",
+   "0 or 1 right. Even guessing usually does better, so this is a talent. Maybe you had a busy year, maybe a very good blanket.",
+   "Watch one film from this quiz tonight. No homework needed.",
+   "Let a friend tell you their three highlights of 2026.",
+   "Send this on. Somebody must have scored the same."
+  ]
+ },
+ "facts": [
+  [
+   "What is the quiz about?",
+   "Ten things from February to November 2026 that people talked about in many countries: sport, film, music, games and space. No politics, no wars, no deaths."
+  ],
+  [
+   "How is it scored?",
+   "One point for each right answer, ten at most. With three choices each, guessing alone gets about three."
+  ],
+  [
+   "Are there spoilers?",
+   "Not about how any film or game ends."
+  ],
+  [
+   "How can we play it in a group?",
+   "One person reads aloud and the others hold up one, two or three fingers at the same time. No changing your mind."
+  ],
+  [
+   "How were the answers checked?",
+   "Each one against at least two of the sources below, on December 27, 2026."
+  ]
+ ]
+}
