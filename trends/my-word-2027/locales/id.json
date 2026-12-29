@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Apa kata untuk 2027-mu? Tes 7 pertanyaan",
+  "description": "Catatan setengah jadi, baju menumpuk di kursi, “kapan-kapan ketemu ya”? Jawab 7 pertanyaan, dapatkan satu kata untuk 2027 dan tiga cara kecil memakainya."
+ },
+ "intro": {
+  "h1": "Kata apa yang cocok untuk 2027-mu?",
+  "lead": "Sepuluh resolusi gampang lupa. Satu kata tidak. Jawab 7 pertanyaan soal laci, hari Minggu, dan alasan andalanmu, lalu temukan kata yang dibutuhkan tahun barumu."
+ },
+ "own": {
+  "plan": "Cara memakai katamu",
+  "sharetext": "Kataku untuk 2027: “{r}”. Kamu apa?",
+  "friendGot": "Kata temanmu untuk 2027",
+  "friendAsk": "Kalau kamu, apa katanya?",
+  "same": "Katanya sama! Kalian bisa saling mengingatkan sepanjang tahun.",
+  "different": "Dua kata berbeda. Digabung, hampir jadi rencana.",
+  "cardAsk": "Apa katamu untuk 2027?"
+ },
+ "q": [
+  [
+   "Buka aplikasi catatan di HP. Isinya apa?",
+   "Sembilan ide besar, semuanya setengah jadi",
+   "Alasan sopan yang kupakai berulang kali",
+   "Daftar belanja tahun 2023",
+   "Pesan yang tidak pernah kukirim"
+  ],
+  [
+   "1 Januari, jam 11 siang. Kamu sedang apa?",
+   "Balas satu email kantor. Satu saja. Oke, tiga.",
+   "Melihat-lihat foto pesta orang lain",
+   "Mencuci baju. Harus ada yang mengerjakan.",
+   "Mulai belajar bahasa Italia. Dan drum."
+  ],
+  [
+   "Ada yang minta tolong di satu-satunya Minggu kosongmu.",
+   "“Bisa, santai aja!” Padahal tidak bisa.",
+   "Kuselipkan di antara dua permintaan lain.",
+   "“Mau! Siapa lagi yang ikut?”",
+   "“Ya sudah.” Rencana besarku menunggu. Lagi."
+  ],
+  [
+   "Apa yang tidak pernah dilihat tamu di rumahmu?",
+   "Laci berisi 14 kabel tanpa alatnya",
+   "Syal setengah jadi, jarumnya masih menancap",
+   "Board game yang plastiknya belum dibuka",
+   "Betapa barunya sofaku. Aku tak sempat duduk."
+  ],
+  [
+   "Kalimat apa yang paling sering kamu ucapkan di 2026?",
+   "“Maaf, maaf, maaf banget!”",
+   "“Kapan-kapan kita ketemu, ya!”",
+   "“Mungkin tahun depan.”",
+   "“Jangan dibuang, nanti kepakai.”"
+  ],
+  [
+   "Acaramu batal. Semalaman kosong.",
+   "Akhirnya bisa membersihkan kompor.",
+   "Kepikiran menelepon seseorang. Masih kupikirkan.",
+   "Memenangkan debat tahun 2019 di kepala.",
+   "Mulai serial baru. Empat yang lain nanti saja."
+  ],
+  [
+   "Desember 2027. Kalimat apa yang ingin kamu ucapkan?",
+   "“Aku menolak, dan dunia tetap berputar.”",
+   "“Aku berhasil, walau lututku gemetar.”",
+   "“Aku bosan sesorean. Nikmat sekali.”",
+   "“Aku ketawa sampai kuah keluar dari hidung.”"
+  ]
+ ],
+ "r": {
+  "finish": [
+   "Tuntas",
+   "Soal memulai, kamu kelas dunia. Entah di mana ada setengah syal, seperempat novel, dan bahasa Italia yang berhenti di “ciao”. Di 2027 kamu akan kenal perasaan langka: selesai juga.",
+   "Pilih proyek yang paling dekat garis akhir, bukan yang paling seru.",
+   "Kerjakan 20 menit hari ini, lalu tulis langkah berikutnya.",
+   "Resmi hentikan satu proyek lain. Itu juga termasuk tuntas."
+  ],
+  "nope": [
+   "Nggak dulu",
+   "Kamu bilang iya sebelum orangnya selesai bertanya. Kalendermu penuh dengan hari Minggu orang lain. Kata ini gratis dan bisa diucapkan sambil tersenyum.",
+   "Selama seminggu, jawab semua permintaan dengan “Aku cek dulu, ya”.",
+   "Sisihkan satu malam untuk tidak melakukan apa-apa dan jaga seperti janji dokter gigi.",
+   "Tolak satu hal kecil hari ini. Tanpa tiga alasan."
+  ],
+  "dare": [
+   "Nekat",
+   "Kamu sudah hampir melakukannya sejak sekitar 2022. Rencananya bagus, pesannya sudah ditulis, tinggal jempolnya. Lutut boleh gemetar. Dia pasti ikut juga.",
+   "Kirim pesan di draf itu, kalau besok kamu masih akan senang sudah mengirimnya.",
+   "Kecilkan hal yang menakutkan jadi versi sepuluh menit. Kerjakan yang itu.",
+   "Beri tahu tanggalnya ke teman yang pasti menagih."
+  ],
+  "slow": [
+   "Pelan-pelan",
+   "Kamu makan sambil berdiri dan menyebutnya makan siang. Liburanmu pun ada jadwalnya. Di 2027 pelatihmu seekor siput, dan menurutnya kamu sudah hebat.",
+   "Sekali sehari, minum sesuatu sambil duduk, tanpa HP.",
+   "Minggu ini, sekali saja berangkat sepuluh menit lebih awal dan lewat jalan yang indah.",
+   "Coret satu hal dari daftarmu tanpa mengerjakannya."
+  ],
+  "play": [
+   "Main",
+   "Di dekatmu, tanaman pun tumbuh lebih tegak. Tapi kapan terakhir kali kamu melakukan hal yang sama sekali tidak berguna? Kompor sudah bersih. Sana main.",
+   "Buka board game itu minggu ini. Plastiknya juga.",
+   "Sengaja lakukan sesuatu dengan jelek: menggambar, bernyanyi, joget di dapur.",
+   "Tanya teman lama, dulu umur 12 kalian menertawakan apa. Ulangi."
+  ],
+  "closer": [
+   "Kumpul",
+   "Kamu bilang “kapan-kapan ketemu” sesering itu sampai hampir jadi nama panggilan. Orangnya ada, sayangnya ada, tinggal tanggalnya.",
+   "Kirim hari dan jam ke satu teman, bukan “kapan-kapan”.",
+   "Telepon seseorang sambil mencuci piring. Sepuluh menit cukup.",
+   "Mulai janji yang berulang: bakso tiap Kamis pertama."
+  ],
+  "lighter": [
+   "Lepas",
+   "Kamu membawa 14 kabel, celana jin dari zaman lain, dan debat tahun 2019 yang selalu kamu menangkan. Di 2027 kamu melepasnya, satu laci demi satu laci.",
+   "Kosongkan satu laci hari ini. Satu saja. Lalu duduk dan kagumi.",
+   "Hapus 20 foto tempat parkir dan struk belanja.",
+   "Tulis debat lama itu di kertas, lalu buang kertasnya."
+  ]
+ },
+ "facts": [
+  [
+   "Apa itu kata pribadi untuk satu tahun?",
+   "Satu kata yang memandu tahunmu, sebagai ganti daftar resolusi. Gunanya untuk diingat saat harus memilih."
+  ],
+  [
+   "Apakah sama dengan kata tahun ini versi kamus?",
+   "Tidak, itu melihat ke belakang. Untuk 2026, kamus Amerika Merriam-Webster memilih “agency”, kemampuan bertindak atas kemauan sendiri. Katamu melihat ke depan."
+  ],
+  [
+   "Harus mulai 1 Januari?",
+   "Tidak. Peneliti Wharton menjelaskan “efek awal baru”: ulang tahun, semester baru, bahkan Senin depan juga bisa memberi dorongan."
+  ],
+  [
+   "Supaya katanya bertahan sampai Februari?",
+   "Ikat dengan situasi: “Kalau ada yang minta tolong, aku bilang mau cek dulu.” Tinjauan atas 94 penelitian menemukan bahwa rencana “jika, maka” seperti ini membantu orang mencapai tujuan. Yang diteliti rencananya, bukan satu kata."
+  ],
+  [
+   "Boleh pilih kata lain?",
+   "Boleh sekali. Kalau hasil ini membuatmu terpikir kata yang lebih pas, pakai itu. Ini tahunmu."
+  ],
+  [
+   "Apakah ini ramalan 2027?",
+   "Bukan, ini cuma untuk seru-seruan. Kata ini hanya tahu apa yang kamu ketuk."
+  ]
+ ]
+}

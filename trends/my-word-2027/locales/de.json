@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Mein Wort für 2027: Welches passt zu mir? Test",
+  "description": "Halbe Notizen, Kleiderberg, „wir müssen uns mal wieder sehen“? 7 Fragen, ein Wort für dein 2027 und drei kleine Ideen, wie du es benutzt."
+ },
+ "intro": {
+  "h1": "Welches Wort passt zu deinem 2027?",
+  "lead": "Zehn Vorsätze vergisst man schnell, ein Wort nicht. Beantworte 7 Fragen zu deinen Schubladen, deinen Sonntagen und deinen Ausreden und hol dir das Wort, das dein neues Jahr gebrauchen kann."
+ },
+ "own": {
+  "plan": "So benutzt du dein Wort",
+  "sharetext": "Mein Wort für 2027: „{r}“. Und deins?",
+  "friendGot": "Ein Wort aus deinem Freundeskreis",
+  "friendAsk": "Und welches Wort bekommst du?",
+  "same": "Dasselbe Wort! Ihr könnt euch das ganze Jahr daran erinnern.",
+  "different": "Zwei verschiedene Wörter. Zusammen ist das fast ein Plan.",
+  "cardAsk": "Was ist dein Wort für 2027?"
+ },
+ "q": [
+  [
+   "Öffne die Notizen auf deinem Handy. Was steht da?",
+   "Neun große Ideen, alle halb fertig",
+   "Eine höfliche Ausrede, die ich immer wieder benutze",
+   "Ein Einkaufszettel von 2023",
+   "Eine Nachricht, die ich nie abgeschickt habe"
+  ],
+  [
+   "1. Januar, 11 Uhr. Was machst du?",
+   "Eine Arbeitsmail beantworten. Nur eine. Okay, drei.",
+   "Mir die Partys der anderen auf dem Handy ansehen",
+   "Wäsche. Einer muss ja.",
+   "Italienisch anfangen. Und Schlagzeug."
+  ],
+  [
+   "Jemand braucht Hilfe, genau an deinem einzigen freien Sonntag.",
+   "„Klar, kein Problem!“ Es ist ein Problem.",
+   "Ich quetsche es zwischen zwei andere Gefallen.",
+   "„Ja! Kommen noch andere?“",
+   "„Na gut.“ Mein eigener großer Plan kann warten. Wieder mal."
+  ],
+  [
+   "Was bekommt dein Besuch nie zu sehen?",
+   "Die Schublade mit 14 Kabeln und null Geräten",
+   "Einen halben Schal. Die Nadeln stecken noch drin.",
+   "Die Brettspiele, noch in Folie",
+   "Wie neu das Sofa aussieht. Ich sitze nie drauf."
+  ],
+  [
+   "Was hast du 2026 am häufigsten gesagt?",
+   "„Sorry, Entschuldigung, tut mir leid!“",
+   "„Wir müssen uns unbedingt mal wieder sehen!“",
+   "„Vielleicht nächstes Jahr.“",
+   "„Nicht wegwerfen, das brauche ich noch.“"
+  ],
+  [
+   "Deine Verabredung fällt aus. Der ganze Abend ist frei.",
+   "Endlich kann ich den Backofen putzen.",
+   "Ich überlege, wen ich anrufen könnte. Und überlege weiter.",
+   "Ich gewinne im Kopf einen Streit von 2019.",
+   "Ich fange eine neue Serie an. Die anderen vier können warten."
+  ],
+  [
+   "Dezember 2027. Welchen Satz würdest du gern sagen?",
+   "„Ich hab Nein gesagt, und die Welt dreht sich noch.“",
+   "„Ich hab's gemacht. Mit weichen Knien.“",
+   "„Ich hab mich einen ganzen Nachmittag gelangweilt. Herrlich.“",
+   "„Ich hab so gelacht, dass mir Suppe aus der Nase kam.“"
+  ]
+ ],
+ "r": {
+  "finish": [
+   "Fertig",
+   "Im Anfangen bist du Weltklasse. Irgendwo liegen ein halber Schal, ein Viertelroman und Italienisch bis „ciao“. 2027 lernst du ein Gefühl kennen, das du kaum kennst: Es ist geschafft.",
+   "Nimm das Projekt, das am nächsten am Ziel ist, nicht das spannendste.",
+   "Arbeite heute 20 Minuten daran und schreib dann den nächsten Schritt auf.",
+   "Gib ein anderes Projekt ganz offiziell auf. Das zählt auch als fertig."
+  ],
+  "nope": [
+   "Nö",
+   "Du sagst Ja, bevor die Frage zu Ende ist. Dein Kalender ist voll mit den Sonntagen anderer Leute. Dieses Wort ist kurz, kostenlos und geht auch höflich.",
+   "Antworte eine Woche lang auf jede Bitte: „Ich schau mal und melde mich.“",
+   "Halte dir einen Abend für nichts frei und verteidige ihn wie einen Zahnarzttermin.",
+   "Sag heute ein kleines Nein. Ohne drei Gründe dazu."
+  ],
+  "dare": [
+   "Mut",
+   "Du machst es gleich, und zwar seit ungefähr 2022. Der Plan ist gut, die Nachricht ist geschrieben, es fehlt nur der Daumen. Weiche Knie sind erlaubt. Die kommen sowieso mit.",
+   "Schick die Nachricht aus den Entwürfen ab, wenn du morgen noch froh darüber wärst.",
+   "Mach das Gruselige so klein, dass es zehn Minuten dauert. Dann mach das.",
+   "Nenn jemandem den Termin. Jemandem, der nachfragt."
+  ],
+  "slow": [
+   "Gemach",
+   "Du isst im Stehen und nennst es Mittagspause. Sogar dein Urlaub hat einen Zeitplan. 2027 trainiert dich eine Schnecke, und die findet, du machst das super.",
+   "Trink einmal am Tag etwas im Sitzen, ohne Handy.",
+   "Geh diese Woche einmal zehn Minuten früher los und nimm den schönen Weg.",
+   "Streich etwas von deiner Liste, ohne es zu tun."
+  ],
+  "play": [
+   "Quatsch",
+   "Neben dir wachsen sogar die Zimmerpflanzen gerader. Aber wann hast du zuletzt etwas völlig Sinnloses getan? Der Backofen ist sauber. Geh spielen.",
+   "Pack diese Woche das Brettspiel aus. Auch die Folie kommt ab.",
+   "Mach etwas mit Absicht schlecht: malen, singen, in der Küche tanzen.",
+   "Frag jemanden von früher, worüber ihr mit 12 gelacht habt. Und dann noch mal."
+  ],
+  "closer": [
+   "Nähe",
+   "„Wir müssen uns mal wieder sehen“ sagst du so oft, es könnte dein Name sein. Die Leute sind da, die Liebe ist da, nur das Datum fehlt.",
+   "Schick jemandem Tag und Uhrzeit statt „bald mal“.",
+   "Ruf beim Abwaschen jemanden an. Zehn Minuten zählen.",
+   "Fang etwas an, das sich wiederholt: Suppe an jedem ersten Donnerstag."
+  ],
+  "lighter": [
+   "Loslassen",
+   "Du trägst 14 Kabel, eine Jeans aus einer anderen Zeit und einen Streit von 2019, den du jedes Mal gewinnst. 2027 legst du ab, Schublade für Schublade.",
+   "Leere heute eine Schublade. Nur eine. Dann setz dich hin und bewundere sie.",
+   "Lösch 20 Fotos von Parkplätzen und Kassenzetteln.",
+   "Schreib den alten Streit auf und wirf den Zettel weg."
+  ]
+ },
+ "facts": [
+  [
+   "Was ist ein persönliches Wort des Jahres?",
+   "Ein Wort, das dich durchs Jahr begleitet, statt einer langen Liste mit Vorsätzen. Es hilft als Erinnerung, wenn du dich entscheiden musst."
+  ],
+  [
+   "Ist das dasselbe wie das „Wort des Jahres“ in den Nachrichten?",
+   "Nein, das blickt zurück. Das US-Wörterbuch Merriam-Webster wählte für 2026 „agency“, also Handlungsmacht. Dein Wort blickt nach vorn."
+  ],
+  [
+   "Muss es am 1. Januar losgehen?",
+   "Nein. Forschende der Wharton School beschreiben einen „Fresh-Start-Effekt“: Auch ein Geburtstag, ein neues Semester oder der nächste Montag kann Schwung für ein Ziel geben."
+  ],
+  [
+   "Wie übersteht das Wort den Februar?",
+   "Häng es an eine Situation: „Wenn mich jemand um etwas bittet, dann sage ich, dass ich erst nachschaue.“ Eine Auswertung von 94 Studien zeigt: Solche Wenn-dann-Pläne helfen beim Erreichen von Zielen. Untersucht wurden Pläne, nicht einzelne Wörter."
+  ],
+  [
+   "Darf ich ein anderes Wort nehmen?",
+   "Klar. Wenn dir beim Ergebnis ein besseres einfällt, nimm das. Es ist dein Jahr."
+  ],
+  [
+   "Sagt der Test mein 2027 voraus?",
+   "Nein, er ist nur zum Spaß. Das Wort weiß bloß, was du angetippt hast."
+  ]
+ ]
+}

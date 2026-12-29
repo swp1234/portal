@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "What's My Word for 2027? Free 7-Question Quiz",
+  "description": "Half-written notes, clothes on the chair, “we should catch up soon”? Answer 7 questions, get one word for 2027 and three small ways to use it."
+ },
+ "intro": {
+  "h1": "What should your word for 2027 be?",
+  "lead": "A list of ten resolutions is hard to remember. One word isn't. Answer 7 questions about the state of your drawers, your Sundays and your excuses, and get the word your year is asking for."
+ },
+ "own": {
+  "plan": "How to use your word",
+  "sharetext": "My word for 2027 is “{r}”. What's yours?",
+  "friendGot": "Your friend's word for 2027",
+  "friendAsk": "And what's yours?",
+  "same": "Same word! Now you can remind each other all year.",
+  "different": "Two different words. Together that's almost a plan.",
+  "cardAsk": "What's your word for 2027?"
+ },
+ "q": [
+  [
+   "Open the notes app on your phone. What's in there?",
+   "Nine big ideas, all half written",
+   "A polite excuse I keep reusing",
+   "A shopping list from 2023",
+   "A message I never sent"
+  ],
+  [
+   "It's January 1, 11 a.m. What are you doing?",
+   "Answering one work email. Just one. Okay, three.",
+   "Scrolling through other people's parties",
+   "Laundry. Somebody has to.",
+   "Starting to learn Italian. And the drums."
+  ],
+  [
+   "Someone wants a favor on your only free Sunday.",
+   "“Sure, no problem!” It is a problem.",
+   "I squeeze it in between two other favors.",
+   "“Yes! Will other people be there?”",
+   "“Sure.” My own big plan can wait. Again."
+  ],
+  [
+   "What do guests at your place never get to see?",
+   "The drawer with 14 cables and no devices",
+   "Half a scarf. The needles are still in it.",
+   "The board games, still in their plastic wrap",
+   "How new the couch looks. I'm never on it."
+  ],
+  [
+   "What did you say most often in 2026?",
+   "“Sorry, sorry, sorry!”",
+   "“We should really catch up soon!”",
+   "“Maybe next year.”",
+   "“Don't throw that out, I might need it.”"
+  ],
+  [
+   "Your plans get canceled. A whole evening is free.",
+   "Finally, I can clean the oven.",
+   "I think about calling someone. Then I think some more.",
+   "I win an argument from 2019 in my head.",
+   "I start a new series. The other four can wait."
+  ],
+  [
+   "It's December 2027. What would you love to be able to say?",
+   "“I said no, and the world kept turning.”",
+   "“I did it. My knees were shaking.”",
+   "“I was bored for a whole afternoon. Heaven.”",
+   "“I laughed until soup came out of my nose.”"
+  ]
+ ],
+ "r": {
+  "finish": [
+   "Done",
+   "You are world class at starting. Somewhere there are half a scarf, a quarter of a novel and Italian up to “ciao”. In 2027 you get to meet a feeling you barely know: finished.",
+   "Pick the project that is closest to the end, not the most exciting one.",
+   "Work on it for 20 minutes today, then write down the very next step.",
+   "Officially quit one other project. That counts as done too."
+  ],
+  "nope": [
+   "Nope",
+   "You say yes so fast that people haven't finished asking. Your calendar is full of other people's Sundays. This word is short, free and works in full sentences too.",
+   "For one week, answer every request with “Let me check and get back to you.”",
+   "Block one evening for nothing and defend it like a dentist appointment.",
+   "Say one small no today. Don't add three reasons."
+  ],
+  "dare": [
+   "Dare",
+   "You've been about to do it since roughly 2022. The plan is good, the message is written, only your thumb is missing. Shaky knees are allowed. They come along anyway.",
+   "Send the message that's sitting in your drafts, if you'd still be glad you did tomorrow.",
+   "Shrink the scary thing to a version that takes ten minutes. Do that one.",
+   "Tell one friend the date you'll do it. A friend who asks questions."
+  ],
+  "slow": [
+   "Slow",
+   "You eat standing up and call it lunch. Even your vacations have a schedule. In 2027 the snail is your coach, and the snail thinks you're doing great.",
+   "Have one drink a day sitting down, without your phone.",
+   "Leave ten minutes earlier once this week and take the pretty way.",
+   "Cross one thing off your list without doing it."
+  ],
+  "play": [
+   "Play",
+   "You're so responsible that plants grow straighter around you. But when did you last do something completely pointless? The oven is clean. Go outside.",
+   "Open that board game this week. The plastic wrap comes off too.",
+   "Do one thing badly on purpose: draw, sing, dance in the kitchen.",
+   "Ask a friend what you two found funny at 12. Do that again."
+  ],
+  "closer": [
+   "Closer",
+   "You've said “we should catch up” so often that it's practically your name. The people are there, the love is there, only the date is missing.",
+   "Send one friend a day and a time instead of “soon”.",
+   "Call somebody while you do the dishes. Ten minutes count.",
+   "Start something that repeats, like soup every first Thursday."
+  ],
+  "lighter": [
+   "Lighter",
+   "You're carrying 14 cables, jeans from another era and an argument from 2019 that you're winning. In 2027 you put things down, one drawer at a time.",
+   "Empty one drawer today. Only one. Then sit and admire it.",
+   "Delete 20 photos of parking spots and receipts.",
+   "Write that old argument down, then throw the paper away."
+  ]
+ },
+ "facts": [
+  [
+   "What is a personal word of the year?",
+   "One word you pick to guide your year, instead of a list of resolutions. People use it as a reminder when they have to choose."
+  ],
+  [
+   "Is it the same as the dictionary's word of the year?",
+   "No. That one looks back. For 2026 Merriam-Webster chose “agency”. Yours looks ahead."
+  ],
+  [
+   "Does it have to start on January 1?",
+   "No. Researchers at Wharton described a “fresh start effect”: a birthday, a new semester or even next Monday can also get people going on a goal."
+  ],
+  [
+   "How does the word survive February?",
+   "Tie it to a moment: “If someone asks for a favor, then I say I'll check first.” A review of 94 studies found that if-then plans like this help people reach goals. It looked at plans, not at single words."
+  ],
+  [
+   "Can I pick another word?",
+   "Of course. If your result made you think of a better one, take that. It's your year."
+  ],
+  [
+   "Does this predict my 2027?",
+   "No. It's just for fun. The word only knows what you clicked."
+  ]
+ ]
+}

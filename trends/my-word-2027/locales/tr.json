@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "2027 kelimem ne olmalı? 7 soruluk test",
+  "description": "Yarım kalmış notlar, sandalyede giysi dağı, “bir ara görüşelim” mi? 7 soruyu cevapla, 2027 için bir kelime ve onu kullanmanın üç küçük yolunu öğren."
+ },
+ "intro": {
+  "h1": "2027 kelimen ne olmalı?",
+  "lead": "On tane yeni yıl kararı unutulur, tek bir kelime unutulmaz. Çekmecelerin, pazar günlerin ve bahanelerin hakkında 7 soruyu cevapla, yeni yılının istediği kelimeyi bul."
+ },
+ "own": {
+  "plan": "Kelimeni böyle kullan",
+  "sharetext": "2027 kelimem: “{r}”. Seninki ne?",
+  "friendGot": "Arkadaşının 2027 kelimesi",
+  "friendAsk": "Peki seninki hangisi?",
+  "same": "Aynı kelime! Bütün yıl birbirinize hatırlatabilirsiniz.",
+  "different": "İki farklı kelime. Birleşince neredeyse bir plan.",
+  "cardAsk": "Senin 2027 kelimen ne?"
+ },
+ "q": [
+  [
+   "Telefonundaki notları aç. Ne var orada?",
+   "Dokuz büyük fikir, hepsi yarım",
+   "Tekrar tekrar kullandığım kibar bir bahane",
+   "2023'ten kalma alışveriş listesi",
+   "Hiç göndermediğim bir mesaj"
+  ],
+  [
+   "1 Ocak, saat 11.00. Ne yapıyorsun?",
+   "Bir iş e-postasına cevap yazıyorum. Tek bir tane. Tamam, üç.",
+   "Başkalarının partilerine bakıyorum.",
+   "Çamaşır yıkıyorum. Birinin yapması lazım.",
+   "İtalyancaya başladım. Davula da."
+  ],
+  [
+   "Tek boş pazar gününde biri senden bir iyilik istiyor.",
+   "“Tabii, sorun değil!” Aslında sorun.",
+   "İki başka iyiliğin arasına sıkıştırırım.",
+   "“Olur! Başka kimler geliyor?”",
+   "“Peki.” Kendi büyük planım bekler. Yine."
+  ],
+  [
+   "Misafirlerin evinde asla göremediği şey ne?",
+   "İçinde 14 kablo olan, cihazı olmayan çekmece",
+   "Yarım bir atkı. Şişler hâlâ üstünde.",
+   "Ambalajı açılmamış kutu oyunları",
+   "Kanepenin ne kadar yeni olduğu. Hiç oturmuyorum."
+  ],
+  [
+   "2026'da en çok ne dedin?",
+   "“Pardon, özür dilerim, kusura bakma!”",
+   "“Mutlaka görüşelim artık!”",
+   "“Belki seneye.”",
+   "“Atma onu, lazım olur.”"
+  ],
+  [
+   "Planın iptal oldu. Bütün akşam boş.",
+   "Sonunda fırını temizleyebilirim.",
+   "Birini arasam mı diye düşünürüm. Hâlâ düşünüyorum.",
+   "2019'daki bir tartışmayı kafamda kazanırım.",
+   "Yeni bir diziye başlarım. Diğer dördü beklesin."
+  ],
+  [
+   "Aralık 2027. Hangi cümleyi kurmak isterdin?",
+   "“Hayır dedim, dünya dönmeye devam etti.”",
+   "“Yaptım. Dizlerim titriyordu ama yaptım.”",
+   "“Bütün öğleden sonra sıkıldım. Cennet gibiydi.”",
+   "“O kadar güldüm ki burnumdan çorba geldi.”"
+  ]
+ ],
+ "r": {
+  "finish": [
+   "Bitti",
+   "Başlama konusunda dünya çapındasın. Evin bir yerinde yarım atkı, çeyrek roman ve “ciao”ya kadar İtalyanca var. 2027'de az bildiğin bir duyguyla tanışacaksın: Tamamdır, bitti.",
+   "En heyecanlı işi değil, sonuna en yakın olanı seç.",
+   "Bugün 20 dakika uğraş, sonra bir sonraki adımı yaz.",
+   "Başka bir işi resmen bırak. O da bitmiş sayılır."
+  ],
+  "nope": [
+   "Hayır",
+   "Daha soru bitmeden evet diyorsun. Takvimin başkalarının pazarlarıyla dolu. Bu kelime kısa, bedava ve kibarca da söyleniyor.",
+   "Bir hafta boyunca her isteğe “Bakıp döneyim” de.",
+   "Bir akşamı hiçbir şeye ayır ve diş hekimi randevusu gibi koru.",
+   "Bugün küçük bir hayır de. Yanına üç sebep ekleme."
+  ],
+  "dare": [
+   "Cesaret",
+   "Aşağı yukarı 2022'den beri yapmak üzeresin. Plan iyi, mesaj hazır, eksik olan tek şey başparmağın. Dizlerin titreyebilir. Nasılsa onlar da geliyor.",
+   "Taslaktaki mesajı gönder, yarın da iyi ki gönderdim diyeceksen.",
+   "Korkutan şeyi on dakikalık hâline küçült. Onu yap.",
+   "Tarihi bir arkadaşına söyle. Mutlaka soracak birine."
+  ],
+  "slow": [
+   "Yavaş",
+   "Ayakta yiyip ona öğle yemeği diyorsun. Tatilinin bile programı var. 2027'de koçun bir salyangoz ve çok iyi gittiğini düşünüyor.",
+   "Günde bir kez bir şeyi oturarak ve telefonsuz iç.",
+   "Bu hafta bir gün on dakika erken çık, güzel yoldan git.",
+   "Listenden bir şeyi yapmadan sil."
+  ],
+  "play": [
+   "Oyun",
+   "Yanında çiçekler bile daha düzgün büyüyor. Peki en son ne zaman tamamen gereksiz bir şey yaptın? Fırın tertemiz. Hadi oynamaya.",
+   "Bu hafta o kutu oyununu aç. Ambalajı da çıkar.",
+   "Bir şeyi bilerek kötü yap: çiz, şarkı söyle, mutfakta dans et.",
+   "Bir arkadaşınla 12 yaşında neye güldüğünüzü hatırlayın. Tekrarlayın."
+  ],
+  "closer": [
+   "Buluşma",
+   "“Görüşelim” demekten neredeyse adın bu olacak. İnsanlar var, sevgi var, eksik olan tek şey tarih.",
+   "Birine “bir ara” yerine gün ve saat yaz.",
+   "Bulaşık yıkarken birini ara. On dakika yeter.",
+   "Tekrarlanan bir şey başlat: her ayın ilk perşembesi çorba."
+  ],
+  "lighter": [
+   "Hafifle",
+   "14 kablo, başka çağdan kalma bir kot ve hep senin kazandığın bir 2019 tartışması taşıyorsun. 2027'de hepsini çekmece çekmece bırakıyorsun.",
+   "Bugün bir çekmeceyi boşalt. Sadece birini. Sonra oturup seyret.",
+   "Park yeri ve fiş fotoğraflarından 20 tanesini sil.",
+   "O eski tartışmayı kâğıda yaz, sonra kâğıdı at."
+  ]
+ },
+ "facts": [
+  [
+   "Kişisel yılın kelimesi nedir?",
+   "Uzun bir karar listesi yerine yılına yön veren tek bir kelime. Seçim yapman gerektiğinde aklına gelsin diye."
+  ],
+  [
+   "Sözlüklerin seçtiği yılın kelimesiyle aynı mı?",
+   "Hayır, onlar geriye bakar. ABD'li Merriam-Webster 2026 için “agency”yi, yani kendi kararıyla hareket edebilmeyi seçti. Seninki ileriye bakar."
+  ],
+  [
+   "1 Ocak'ta başlamak şart mı?",
+   "Hayır. Wharton araştırmacıları “yeni başlangıç etkisi”ni anlattı: doğum günü, yeni dönem, hatta önümüzdeki pazartesi de hedefe başlamak için itici olabilir."
+  ],
+  [
+   "Kelime şubata nasıl sağ çıkar?",
+   "Bir duruma bağla: “Biri benden bir şey isterse, önce bakacağımı söylerim.” 94 çalışmayı inceleyen bir derleme, böyle “eğer olursa, şunu yaparım” planlarının hedeflere ulaşmaya yardım ettiğini buldu. İncelenen tek kelimeler değil, planlardı."
+  ],
+  [
+   "Başka bir kelime seçebilir miyim?",
+   "Elbette. Sonuç aklına daha iyisini getirdiyse onu al. Bu senin yılın."
+  ],
+  [
+   "Bu test 2027'mi tahmin ediyor mu?",
+   "Hayır, sadece eğlence için. Kelime yalnızca neye dokunduğunu biliyor."
+  ]
+ ]
+}

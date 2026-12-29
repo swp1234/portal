@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Qual é a minha palavra para 2027? Teste com 7 perguntas",
+  "description": "Notas pela metade, roupa na cadeira e “vamos marcar”? Responda a 7 perguntas e receba uma palavra para o seu 2027, com três jeitos simples de usar."
+ },
+ "intro": {
+  "h1": "Qual é a sua palavra para 2027?",
+  "lead": "Dez metas a gente esquece. Uma palavra, não. Responda a 7 perguntas sobre suas gavetas, seus domingos e suas desculpas e descubra a palavra que o seu ano está pedindo."
+ },
+ "own": {
+  "plan": "Como usar a sua palavra",
+  "sharetext": "Minha palavra para 2027 é “{r}”. E a sua?",
+  "friendGot": "A palavra do seu amigo para 2027",
+  "friendAsk": "E qual é a sua?",
+  "same": "A mesma palavra! Dá para um lembrar o outro o ano todo.",
+  "different": "Duas palavras diferentes. Juntas, são quase um plano.",
+  "cardAsk": "Qual é a sua palavra para 2027?"
+ },
+ "q": [
+  [
+   "Abra o bloco de notas do celular. O que tem lá?",
+   "Nove grandes ideias, todas pela metade",
+   "Uma desculpa educada que eu vivo reutilizando",
+   "Uma lista de compras de 2023",
+   "Uma mensagem que nunca enviei"
+  ],
+  [
+   "1º de janeiro, 11 da manhã. O que você está fazendo?",
+   "Respondendo a um e-mail do trabalho. Só um. Tá, três.",
+   "Vendo a festa dos outros no celular",
+   "Lavando roupa. Alguém tem que lavar.",
+   "Começando a aprender italiano. E bateria."
+  ],
+  [
+   "Pedem um favor bem no seu único domingo livre.",
+   "“Claro, sem problema!” Tem problema, sim.",
+   "Encaixo entre outros dois favores.",
+   "“Bora! Vai mais gente?”",
+   "“Tá bom.” Meu grande plano pode esperar. De novo."
+  ],
+  [
+   "O que as visitas nunca veem na sua casa?",
+   "A gaveta com 14 cabos e nenhum aparelho",
+   "Meio cachecol, ainda com as agulhas",
+   "Os jogos de tabuleiro, ainda no plástico",
+   "Como o sofá está novo. Eu nunca sento nele."
+  ],
+  [
+   "Qual foi a sua frase mais repetida de 2026?",
+   "“Desculpa, foi mal, perdão!”",
+   "“Vamos marcar alguma coisa!”",
+   "“Quem sabe ano que vem.”",
+   "“Não joga fora, vai que precisa.”"
+  ],
+  [
+   "Cancelaram o programa. A noite inteira livre.",
+   "Finalmente vou poder limpar o forno.",
+   "Penso em ligar para alguém. Continuo pensando.",
+   "Ganho na minha cabeça uma discussão de 2019.",
+   "Começo uma série nova. As outras quatro que esperem."
+  ],
+  [
+   "Dezembro de 2027. O que você adoraria dizer?",
+   "“Eu disse não, e o mundo continuou girando.”",
+   "“Eu fiz. Com as pernas tremendo.”",
+   "“Passei uma tarde inteira no tédio. Que delícia.”",
+   "“Ri tanto que saiu sopa pelo nariz.”"
+  ]
+ ],
+ "r": {
+  "finish": [
+   "Concluir",
+   "Em começar coisas, você é nível mundial. Em algum canto há meio cachecol, um quarto de romance e um italiano que vai até o “ciao”. Em 2027 você vai conhecer uma sensação rara: acabei.",
+   "Escolha o projeto mais perto do fim, não o mais empolgante.",
+   "Trabalhe nele por 20 minutos hoje e anote o próximo passo.",
+   "Desista oficialmente de outro projeto. Também conta como concluir."
+  ],
+  "nope": [
+   "Limites",
+   "Você diz sim antes de terminarem a pergunta. Sua agenda está cheia dos domingos dos outros. Esta palavra é de graça e pode ser dita com um sorriso.",
+   "Por uma semana, responda a tudo: “Vou ver e te falo”.",
+   "Reserve uma noite para nada e defenda como consulta no dentista.",
+   "Diga um não pequeno hoje. Sem dar três motivos."
+  ],
+  "dare": [
+   "Coragem",
+   "Você está quase fazendo isso desde 2022, mais ou menos. O plano é bom, a mensagem está escrita, só falta o polegar. Perna bamba é permitida. Ela vai junto de qualquer jeito.",
+   "Envie a mensagem que está no rascunho, se amanhã você ainda ficar feliz com isso.",
+   "Encolha o que dá medo até caber em dez minutos. Faça essa versão.",
+   "Conte a data para alguém que vai cobrar."
+  ],
+  "slow": [
+   "Calma",
+   "Você come em pé e chama de almoço. Até as suas férias têm cronograma. Em 2027 seu treinador é um caracol, e ele acha que você está indo muito bem.",
+   "Uma vez por dia, sente para beber alguma coisa, sem celular.",
+   "Nesta semana, saia uma vez dez minutos antes e vá pelo caminho bonito.",
+   "Risque um item da lista sem fazer."
+  ],
+  "play": [
+   "Diversão",
+   "Perto de você, até as plantas crescem mais retas. Mas quando foi a última vez que você fez algo totalmente inútil? O forno está limpo. Vá brincar.",
+   "Abra aquele jogo de tabuleiro nesta semana. O plástico sai também.",
+   "Faça algo mal de propósito: desenhar, cantar, dançar na cozinha.",
+   "Pergunte a um amigo do que vocês riam aos 12 anos. Façam de novo."
+  ],
+  "closer": [
+   "Presença",
+   "Você já disse “vamos marcar” tantas vezes que virou quase um apelido. As pessoas existem, o carinho existe, só falta a data.",
+   "Mande para alguém um dia e uma hora, em vez de “qualquer dia”.",
+   "Ligue para alguém enquanto lava a louça. Dez minutos já valem.",
+   "Comece algo que se repete: sopa toda primeira quinta do mês."
+  ],
+  "lighter": [
+   "Desapego",
+   "Você carrega 14 cabos, um jeans de outra época e uma discussão de 2019 que sempre ganha. Em 2027 você vai largando tudo, uma gaveta por vez.",
+   "Esvazie uma gaveta hoje. Só uma. Depois sente e admire.",
+   "Apague 20 fotos de vaga de estacionamento e de recibo.",
+   "Escreva aquela discussão antiga e jogue o papel fora."
+  ]
+ },
+ "facts": [
+  [
+   "O que é uma palavra do ano pessoal?",
+   "Uma única palavra que guia o seu ano, no lugar de uma lista de metas. Serve de lembrete na hora de escolher."
+  ],
+  [
+   "É a mesma coisa que a palavra do ano dos dicionários?",
+   "Não, essas olham para trás. Para 2026, o americano Merriam-Webster escolheu “agency”, a capacidade de agir. A sua olha para a frente."
+  ],
+  [
+   "Precisa começar em 1º de janeiro?",
+   "Não. Pesquisadores da Wharton descreveram o “efeito do novo começo”: um aniversário, um novo semestre ou até a próxima segunda também podem dar impulso."
+  ],
+  [
+   "Como a palavra sobrevive a fevereiro?",
+   "Prenda a palavra a uma situação: “Se me pedirem um favor, então digo que vou ver antes”. Uma revisão de 94 estudos concluiu que planos do tipo “se… então” ajudam a alcançar metas. Ela analisou planos, não palavras soltas."
+  ],
+  [
+   "Posso escolher outra palavra?",
+   "Claro. Se o resultado fez você pensar em uma melhor, fique com ela. O ano é seu."
+  ],
+  [
+   "Isso prevê o meu 2027?",
+   "Não, é só diversão. A palavra só sabe onde você tocou."
+  ]
+ ]
+}

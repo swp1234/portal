@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "title": "Quel est mon mot pour 2027 ? Test en 7 questions",
+  "description": "Notes à moitié écrites, vêtements sur la chaise, « il faut qu'on se voie » ? 7 questions, un mot pour votre année 2027 et trois petites façons de s'en servir."
+ },
+ "intro": {
+  "h1": "Quel mot pour votre année 2027 ?",
+  "lead": "Dix bonnes résolutions, on les oublie. Un mot, non. Répondez à 7 questions sur vos tiroirs, vos dimanches et vos excuses, et repartez avec le mot dont votre année a besoin."
+ },
+ "own": {
+  "plan": "Comment se servir de ce mot",
+  "sharetext": "Mon mot pour 2027 : « {r} ». Et toi ?",
+  "friendGot": "Le mot de votre ami pour 2027",
+  "friendAsk": "Et le vôtre ?",
+  "same": "Le même mot ! Vous pourrez vous le rappeler toute l'année.",
+  "different": "Deux mots différents. Ensemble, c'est presque un plan.",
+  "cardAsk": "Et toi, quel est ton mot pour 2027 ?"
+ },
+ "q": [
+  [
+   "Ouvrez les notes de votre téléphone. On y trouve quoi ?",
+   "Neuf grandes idées, toutes à moitié écrites",
+   "Une excuse polie que je réutilise sans arrêt",
+   "Une liste de courses de 2023",
+   "Un message jamais envoyé"
+  ],
+  [
+   "1er janvier, 11 heures. Vous faites quoi ?",
+   "Je réponds à un mail du boulot. Un seul. Bon, trois.",
+   "Je regarde les soirées des autres sur mon téléphone.",
+   "Une lessive. Il faut bien.",
+   "Je me mets à l'italien. Et à la batterie."
+  ],
+  [
+   "On vous demande un service, le seul dimanche libre.",
+   "« Pas de souci ! » Il y a un souci.",
+   "Je le case entre deux autres services.",
+   "« Oui ! Il y aura du monde ? »",
+   "« D'accord. » Mon grand projet attendra. Encore."
+  ],
+  [
+   "Qu'est-ce que vos invités ne voient jamais ?",
+   "Le tiroir aux 14 câbles, sans aucun appareil",
+   "Une demi-écharpe. Les aiguilles sont encore dessus.",
+   "Les jeux de société, encore sous plastique",
+   "À quel point le canapé est neuf. Je n'y suis jamais."
+  ],
+  [
+   "Votre phrase la plus fréquente de 2026 ?",
+   "« Pardon, oups, excusez-moi ! »",
+   "« Il faut absolument qu'on se voie ! »",
+   "« L'année prochaine, peut-être. »",
+   "« Ne jette pas, ça peut servir. »"
+  ],
+  [
+   "Votre soirée est annulée. Tout ce temps libre !",
+   "Enfin, je vais pouvoir nettoyer le four.",
+   "Je pense à appeler quelqu'un. J'y pense encore.",
+   "Je gagne dans ma tête une dispute de 2019.",
+   "Je commence une série. Les quatre autres attendront."
+  ],
+  [
+   "Décembre 2027. Quelle phrase aimeriez-vous dire ?",
+   "« J'ai dit non, et la Terre tourne toujours. »",
+   "« Je l'ai fait. J'avais les jambes en coton. »",
+   "« Un après-midi entier à ne rien faire. Le bonheur. »",
+   "« J'ai tellement ri que la soupe est sortie par le nez. »"
+  ]
+ ],
+ "r": {
+  "finish": [
+   "Finir",
+   "Pour commencer, vous êtes imbattable. Quelque part traînent une demi-écharpe, un quart de roman et de l'italien jusqu'à « ciao ». En 2027, vous allez découvrir une sensation rare : c'est terminé.",
+   "Prenez le projet le plus proche de la fin, pas le plus excitant.",
+   "Avancez de 20 minutes aujourd'hui, puis notez l'étape suivante.",
+   "Abandonnez officiellement un autre projet. Ça compte aussi."
+  ],
+  "nope": [
+   "Non",
+   "Vous dites oui avant la fin de la question. Votre agenda est rempli des dimanches des autres. Ce mot est court, gratuit et peut se dire avec le sourire.",
+   "Pendant une semaine, répondez à tout : « Je regarde et je te dis. »",
+   "Bloquez une soirée pour rien et défendez-la comme un rendez-vous chez le dentiste.",
+   "Dites un petit non aujourd'hui. Sans donner trois raisons."
+  ],
+  "dare": [
+   "Oser",
+   "Vous êtes sur le point de le faire depuis 2022 environ. Le plan est bon, le message est écrit, il ne manque que le pouce. Les jambes en coton sont autorisées. Elles viendront de toute façon.",
+   "Envoyez le message qui dort dans vos brouillons, à condition de ne pas le regretter demain.",
+   "Réduisez ce qui fait peur à une version de dix minutes. Faites celle-là.",
+   "Donnez la date à quelqu'un qui posera des questions."
+  ],
+  "slow": [
+   "Ralentir",
+   "Vous mangez debout et vous appelez ça déjeuner. Même vos vacances ont un planning. En 2027, votre coach est un escargot, et il vous trouve formidable.",
+   "Une fois par jour, installez-vous pour boire quelque chose, sans téléphone.",
+   "Cette semaine, partez une fois dix minutes plus tôt et prenez le joli chemin.",
+   "Rayez une tâche de votre liste sans la faire."
+  ],
+  "play": [
+   "Jouer",
+   "À côté de vous, même les plantes poussent plus droit. Mais à quand remonte votre dernière activité parfaitement inutile ? Le four est propre. Allez jouer.",
+   "Ouvrez ce jeu de société cette semaine. Le plastique aussi.",
+   "Faites exprès de mal faire : dessiner, chanter, danser dans la cuisine.",
+   "Demandez à un ami ce qui vous faisait rire à 12 ans. Recommencez."
+  ],
+  "closer": [
+   "Ensemble",
+   "« Il faut qu'on se voie » : vous le dites si souvent que c'est presque votre prénom. Les gens sont là, l'affection aussi. Il ne manque que la date.",
+   "Envoyez à quelqu'un un jour et une heure, pas « bientôt ».",
+   "Appelez quelqu'un en faisant la vaisselle. Dix minutes suffisent.",
+   "Lancez un rendez-vous régulier : une soupe chaque premier jeudi du mois."
+  ],
+  "lighter": [
+   "Alléger",
+   "Vous portez 14 câbles, un jean d'une autre époque et une dispute de 2019 que vous gagnez à chaque fois. En 2027, vous posez tout ça, un tiroir après l'autre.",
+   "Videz un tiroir aujourd'hui. Un seul. Puis asseyez-vous pour l'admirer.",
+   "Supprimez 20 photos de places de parking et de tickets de caisse.",
+   "Écrivez cette vieille dispute, puis jetez le papier."
+  ]
+ },
+ "facts": [
+  [
+   "C'est quoi, un mot de l'année personnel ?",
+   "Un seul mot pour guider l'année, au lieu d'une liste de résolutions. On y pense au moment de faire un choix."
+  ],
+  [
+   "Est-ce comme le mot de l'année des dictionnaires ?",
+   "Non, eux regardent en arrière. Pour 2026, l'américain Merriam-Webster a choisi « agency », la capacité d'agir. Le vôtre regarde devant."
+  ],
+  [
+   "Faut-il commencer le 1er janvier ?",
+   "Non. Des chercheurs de Wharton ont décrit un « effet nouveau départ » : un anniversaire, une rentrée ou même lundi prochain peut aussi donner de l'élan."
+  ],
+  [
+   "Comment tenir jusqu'en février ?",
+   "Attachez le mot à une situation : « Si on me demande un service, alors je dis que je vérifie d'abord. » Une analyse de 94 études montre que ces plans « si… alors » aident à atteindre un objectif. Elle portait sur les plans, pas sur les mots seuls."
+  ],
+  [
+   "Puis-je choisir un autre mot ?",
+   "Bien sûr. Si le résultat vous en inspire un meilleur, gardez celui-là. C'est votre année."
+  ],
+  [
+   "Est-ce une prédiction pour 2027 ?",
+   "Non, c'est pour s'amuser. Le mot sait seulement où vous avez cliqué."
+  ]
+ ]
+}

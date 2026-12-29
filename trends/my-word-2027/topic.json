@@ -1,0 +1,28 @@
+{
+  "slug": "my-word-2027",
+  "format": "type",
+  "date": "2026-12-29",
+  "fan": false,
+  "colors": { "bg": "#E9E4F8", "ink": "#221A3D", "accent": "#4B3B9C", "accent2": "#C8432B" },
+  "results": ["finish", "nope", "dare", "slow", "play", "closer", "lighter"],
+  "score": [
+    [{ "finish": 3, "play": 1 }, { "nope": 3, "slow": 1 }, { "lighter": 3, "finish": 1 }, { "dare": 3, "closer": 1 }],
+    [{ "slow": 3, "nope": 1 }, { "closer": 3, "dare": 1 }, { "play": 3, "lighter": 1 }, { "finish": 3, "dare": 1 }],
+    [{ "nope": 3, "play": 1 }, { "slow": 3, "lighter": 1 }, { "closer": 3, "nope": 1 }, { "dare": 3, "finish": 1 }],
+    [{ "lighter": 3, "slow": 1 }, { "finish": 3, "lighter": 1 }, { "play": 3, "closer": 1 }, { "slow": 3, "play": 1 }],
+    [{ "nope": 3, "dare": 1 }, { "closer": 3, "slow": 1 }, { "dare": 3, "play": 1 }, { "lighter": 3, "closer": 1 }],
+    [{ "play": 3, "nope": 1 }, { "closer": 3, "dare": 1 }, { "lighter": 3, "slow": 1 }, { "finish": 3, "nope": 1 }],
+    [{ "nope": 3, "finish": 1 }, { "dare": 3, "closer": 1 }, { "slow": 3, "lighter": 1 }, { "play": 3, "finish": 1 }]
+  ],
+  "next": ["/animal-personality/", "/future-self/"],
+  "sources": [
+    ["My One Word: one word instead of a list", "https://myoneword.org/"],
+    ["Kappan: what is your one word?", "https://kappanonline.org/whats-your-oneword-for-2026/"],
+    ["OPB: Merriam-Webster's word of 2026", "https://www.opb.org/article/2026/12/14/merriam-webster-declares-agency-its-word-of-the-year"],
+    ["ABC7: Merriam-Webster's word of 2026", "https://abc7.com/story/merriam-webster-declares-agency-word-year/20161034/"],
+    ["Wharton: how to begin a fresh start", "https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/"],
+    ["University of Pennsylvania: the fresh start effect", "https://chibe.upenn.edu/news/the-fresh-start-effect/"],
+    ["University of Konstanz: review of if-then plans", "https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f"],
+    ["US National Cancer Institute: if-then plans", "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions"]
+  ]
+}
