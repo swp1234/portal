@@ -36,7 +36,7 @@
 #q-list .so-opt:disabled{cursor:default;color:#14213D;opacity:1}
 #q-list .wg-right{background:#14213D!important;color:#fff!important}
 #q-list .wg-wrong{text-decoration:line-through}
-.wg-none{border-style:dashed}
+.wg-none{border-style:dashed}#q-next{scroll-margin-bottom:190px}#q-open{padding-bottom:150px}
 .wg-score{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .wg-score .wg-card{padding:14px 12px;text-align:center}
 .wg-score .wg-card>*+*{margin-top:4px}
@@ -159,7 +159,7 @@ table{width:100%;border-collapse:collapse}th,td{padding:8px 4px;text-align:cente
     hits.push(ok);
     Array.from($('q-list').children).forEach(function (x) {
       x.disabled = true;
-      if (x.textContent === w[3]) x.classList.add('wg-right'); else if (x === b) x.classList.add('wg-wrong'); else x.hidden = true;
+      if (x.textContent === w[3]) x.classList.add('wg-right'); else if (x === b && label !== 'No idea') x.classList.add('wg-wrong'); else x.hidden = true;
     });
     $('q-said').textContent = (ok ? 'Yes. ' : label === 'No idea' ? 'Now you know. ' : 'Nope. ') + 'More ' + more + ' say they know this one.';
     $('q-bars').className = 'so-list wg-go';
