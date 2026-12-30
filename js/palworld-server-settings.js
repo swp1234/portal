@@ -159,6 +159,8 @@
     ['PalSpawnNumRate','balance','Pal spawn multiplier; affects performance','팰 출현 배율, 성능에 영향',1],
     ['SupplyDropSpan','balance','Meteorite and supply drop interval in minutes','운석·보급품 투하 간격(분)']
   ];
+  // Setting names and meanings for the file check (palworld-ini-check.js).
+  window.PalServerFacts = {common:settingDefs.map(d => d[0]),text:Object.fromEntries([...parameters.map(p => [p[0],[p[2],p[3]]]),...settingDefs.map(d => [d[0],[d[3],d[4]]])])};
   const commands = [
     ['/AdminPassword <password>','Authenticate as administrator','관리자로 인증'],
     ['/Save','Save world data','월드 데이터 저장'],

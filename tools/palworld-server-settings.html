@@ -6,7 +6,7 @@
   <meta name="robots" content="index,follow,max-image-preview:large">
   <title>Palworld Server Settings Generator & Admin Guide (1.1.0)</title>
   <meta name="description" content="Generate a PalWorldSettings.ini starter block, enable PvP with all three required flags, search official server parameters, and copy admin commands. Verified against Palworld server docs 1.1.0.">
-  <meta name="dateModified" content="2026-12-24">
+  <meta name="dateModified" content="2026-12-30">
   <link rel="canonical" href="https://dopabrain.com/portal/tools/palworld-server-settings.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Palworld Server Settings Generator & Admin Guide">
@@ -17,13 +17,13 @@
   <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://dopabrain.com/portal/tools/palworld-server-settings.html">
 <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/portal/tools/palworld-server-settings.html">
-  <link rel="stylesheet" href="../css/palworld-server-settings.css?v=20261224c">
+  <link rel="stylesheet" href="../css/palworld-server-settings.css?v=20261230p">
   <style>.path-note code{overflow-wrap:anywhere;word-break:break-word}.suite-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:22px}.suite-links a{padding:16px;border:1px solid var(--line);border-radius:15px;background:#0b2029;color:var(--text);text-decoration:none}/*light*/:where(html[data-dopabrain-theme="d"]) .suite-links a{background:var(--t-raised)}/*end*/.suite-links a:hover{border-color:var(--cyan)}.suite-links strong,.suite-links small{display:block}.suite-links small{color:var(--muted);margin-top:3px}@media(max-width:700px){.suite-links{grid-template-columns:1fr}}</style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <script id="lang-wait">(function(){try{var l=new URLSearchParams(location.search).get('lang')||navigator.language||'en';if(/^en/i.test(l))return;var h=document.documentElement,s=document.createElement('style'),done=function(){s.remove()};s.textContent='body{visibility:hidden}';h.firstElementChild.appendChild(s);document.addEventListener('DOMContentLoaded',done,{once:true});setTimeout(done,3000)}catch(e){}})();</script><link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c"><script src="/portal/js/ad-loader.js"></script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Palworld Server Settings Generator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://dopabrain.com/portal/tools/palworld-server-settings.html","softwareVersion":"1.1.0 docs contract","dateModified":"2026-12-24","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Generate a PalWorldSettings.ini starter block and browse Palworld dedicated server settings, commands, backups, mods and troubleshooting information."}
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Palworld Server Settings Generator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://dopabrain.com/portal/tools/palworld-server-settings.html","softwareVersion":"1.1.0 docs contract","dateModified":"2026-12-30","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Generate a PalWorldSettings.ini starter block and browse Palworld dedicated server settings, commands, backups, mods and troubleshooting information."}
   </script>
     <style>
         body.has-revenue-sticky-cta { padding-bottom: 112px; }
@@ -102,6 +102,7 @@
     <p class="lead" data-i18n="lead">Build an INI safely, compare play styles, and keep the commands and recovery steps you actually need in one place.</p>
     <div class="chips">
       <a href="#generator" data-i18n="chipGenerator">INI generator</a>
+      <a href="#ini-check" data-ic="chip">Check my file</a>
       <a href="#parameters" data-i18n="chipParameters">Parameter finder</a>
       <a href="#commands" data-i18n="chipCommands">Admin commands</a>
       <a href="#operations" data-i18n="chipOps">Backup & mods</a>
@@ -129,6 +130,7 @@
       <p class="path-note"><strong data-i18n="activeFile">Active file:</strong> <code>Pal/Saved/Config/WindowsServer/PalWorldSettings.ini</code></p>
       <pre id="iniOutput" tabindex="0"></pre>
       <p class="fine" data-i18n="generatorNote">This generator covers common settings, not every reserved or deprecated key. Merge the generated values into the OptionSettings line of your active file.</p>
+      <p class="ic-link"><a href="#ini-check" data-ic="link">Already have a file that is not being applied? Check my settings file</a></p>
       <div class="settings-head">
         <p class="kicker" data-i18n="optional">OPTIONAL</p>
         <h3 data-i18n="settingsTitle">Tune individual values</h3>
@@ -137,6 +139,32 @@
       <div id="settings" class="settings"></div>
     </section>
 
+    <section id="ini-check" class="panel ini-check" aria-labelledby="icTitle">
+      <p class="kicker" data-ic="kicker">FILE CHECK</p><h2 id="icTitle" data-ic="title">When your settings file is not applied</h2>
+      <p class="section-lead" data-ic="lead">Paste your current PalWorldSettings.ini to find what may stop it from being read and get a mended file. Your values stay as they are, except the ones you change yourself. Passwords and setting names are changed only after asking you.</p>
+      <div id="icIn">
+        <textarea id="icText" rows="5" spellcheck="false" autocomplete="off" autocapitalize="off" data-ic-label="box" placeholder="Paste the contents of the file here" aria-label="Paste the contents of the file here"></textarea>
+        <div class="ic-row"><button id="icRun" class="primary" type="button" data-ic="run">Check</button><input id="icFile" class="ic-file" type="file" accept=".ini,.txt"><label for="icFile" class="ghost" data-ic="file">Choose a file</label></div>
+      </div>
+      <p class="fine" data-ic="privacy">The file is read only inside this browser. It is not sent or stored anywhere, and passwords and the server address are hidden on screen.</p>
+      <p id="icSay" class="ic-say" role="status" aria-live="polite"></p>
+      <div id="icOut" hidden>
+        <h3 id="icHead" tabindex="-1"></h3><p id="icCount" class="fine"></p><p class="ic-link"><a href="#icResult" data-ic="goResult">Go to your file</a></p>
+        <div id="icList"></div>
+        <p class="fine" data-ic="legend">"Official docs" means it is written in the Palworld server guide, version 1.1.0. "Possible" means it is judged from the wiki, server hosts and the file format.</p>
+        <h3 class="ic-part" data-ic="valuesT">Change values</h3><p class="fine" data-ic="valuesLead">Change only what you need. Common settings come first.</p>
+        <input id="icFind" type="search" autocomplete="off" data-ic-label="find" placeholder="Search by setting name" aria-label="Search by setting name">
+        <ul id="icRows" class="settings"></ul><p id="icMore" class="fine"></p>
+        <h3 id="icResult" class="ic-part" tabindex="-1" data-ic="resultT">Your file</h3><p id="icChanged" class="fine"></p><p id="icWarn" class="warning" role="status"></p>
+        <p id="icSame" data-ic="same" hidden>Nothing to fix, so you can keep using your current file.</p>
+        <div id="icGet"><div class="ic-row"><button id="icCopy" class="primary" type="button" data-ic="copyReal">Copy mended file</button><button id="icSave" class="ghost" type="button" data-ic="save">Save as a file</button></div><p id="icDone" class="ic-say ic-done" role="status" aria-live="polite"></p><p class="ic-how" data-ic="apply">Stop the server, keep a copy of the original file, replace its whole contents, then start the server again.</p><p class="fine" data-ic="warnReal">The copied or saved file contains your real passwords. Do not send it to anyone.</p></div>
+        <details><summary data-ic="view">Preview with passwords hidden</summary><pre id="icView" tabindex="0"></pre></details>
+        <div class="ic-row"><button id="icAsk" class="ghost" type="button" data-ic="ask">Copy for asking others (passwords hidden)</button><button id="icAgain" class="ghost" type="button" data-ic="again">Check another file</button></div>
+        <p id="icDone2" class="ic-say ic-done" role="status" aria-live="polite"></p>
+      </div>
+      <h3 class="ic-part" data-ic="causeT">If the file is fine but the game has not changed</h3>
+      <ol id="icCauses" class="ic-causes"><li><span class="tag">Official docs</span> Editing DefaultPalWorldSettings.ini in the top folder has no effect. Edit PalWorldSettings.ini in the WindowsServer or LinuxServer folder inside Pal/Saved/Config.</li><li><span class="tag">Possible</span> If you edited it while the server was running, it may be overwritten with the old values when the server stops. Stop the server, edit, then start it again.</li><li><span class="tag">Possible</span> If the world save folder has WorldOption.sav, its values may be used first. It appears when a single-player or co-op world is moved to a server. Back up the world, then rename this file to check.</li><li><span class="tag">Possible</span> With a rented server or Docker, the control panel or environment values may rewrite the file at every start. Change them there.</li></ol>
+    </section>
     <nav class="suite-links" aria-label="Palworld guides">
       <a href="palworld-base-planner.html?source=server_console"><strong>🏗️ Base Workforce Planner</strong><small>Allocate worker roles and production zones</small></a>
       <a href="palworld-field-guide.html?source=server_console"><strong>🧭 Palworld Field Guide</strong><small>Progression, capture, base, breeding, exploration and combat</small></a>
@@ -244,7 +272,8 @@
 </main>
   <footer><a href="/portal/tools/" data-i18n="back">← All tools</a><span>Palworld is a trademark of its respective owner.</span></footer>
   <div id="toast" role="status" aria-live="polite"></div>
-  <script src="../js/palworld-server-settings.js?v=20261224c" defer></script>
+  <script src="../js/palworld-server-settings.js?v=20261230p" defer></script>
+  <script src="../js/palworld-ini-check.js?v=20261230p" defer></script>
   <script src="../js/cross-promo.js" defer></script>
 
     <a class="revenue-sticky-cta" href="/portal/tools/palworld-base-planner.html?source=palworld_server_sticky" data-content-surface="cta" data-target-slug="palworld-base-planner">
