@@ -860,10 +860,8 @@
         filename: "dopabrain-racing-mind-bedtime-worry-shelf-card.png",
         badge: t('kicker'),
         headline: tObj.T,
-        subtitle: t('meterLabel') + ': ' + res.pct + '%',
         metrics: [
-          { label: t('cardIdxLabel') || 'Index', value: res.pct + '%' },
-          { label: t('cardModeLabel') || 'Mode', value: res.band.toUpperCase() }
+          { label: t('meterLabel'), pct: res.pct }
         ],
         quote: tObj.S,
         accent: "#8b5cf6",

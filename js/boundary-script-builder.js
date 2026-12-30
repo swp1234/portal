@@ -754,18 +754,14 @@
     if (!window.DopaBrainStoryCard) return;
     var ok = window.DopaBrainStoryCard.downloadStoryCard({
       slug: 'boundary-script-builder',
-      badge: d.kicker,
+      badge: document.querySelector('[data-i18n="kicker"]')?.textContent || d.kicker,
       emoji: '🛡️',
-      toolName: d.heroTitle,
+      toolName: document.querySelector('[data-i18n="heroTitle"]')?.textContent || d.heroTitle,
       headline: document.getElementById('verdictTitle')?.textContent || '',
       subtitle: document.getElementById('guiltAnchor')?.textContent || '',
       accent: '#f43f5e',
       accent2: '#a855f7',
-      metrics: [
-        { label: 'Clarity Level', pct: 96, valueText: 'Zero JADE', color: '#fb7185' },
-        { label: 'Energy Protected', pct: 92, valueText: 'Healthy Limit', color: '#c084fc' }
-      ],
-      takeawayLabel: d.scriptTitle,
+      takeawayLabel: document.querySelector('[data-i18n="scriptTitle"]')?.textContent || d.scriptTitle,
       takeaway: document.getElementById('scriptOutput')?.textContent || '',
       footerUrl: 'dopabrain.com/portal/tools/boundary-script-builder.html'
     });

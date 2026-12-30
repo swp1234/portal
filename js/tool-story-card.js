@@ -1,6 +1,7 @@
 /**
- * DopaBrain Shared 1080x1920 Viral Story Card Generator (Client-Side HTML5 Canvas)
- * Privacy-first: renders locally in browser; never transmits private scores or text to analytics.
+ * Draws a 1080x1920 picture of a result in the browser. Scores and text are never sent to analytics.
+ * Rows (metrics) show only values the page itself shows: a bar needs a real pct, without one the row is text.
+ * No fixed bars and no English filler: what the page does not say is left out (scripts/verify-story-card.js).
  */
 (function (global) {
   'use strict';
@@ -66,7 +67,11 @@
   }
 
   function renderStoryCanvas(config) {
-    var opts = config || {};
+    var opts = Object.assign({}, config || {});
+    // Names some pages use for the same fields.
+    opts.toolName = opts.toolName || opts.title;
+    opts.headline = opts.headline || opts.verdict || opts.toolName;
+    opts.takeaway = opts.takeaway || opts.quote;
     var width = 1080;
     var height = 1920;
     var canvas = document.createElement('canvas');
@@ -74,6 +79,12 @@
     canvas.height = height;
     var ctx = canvas.getContext('2d');
     if (!ctx) return null;
+    var free = paint(0);
+    if (free > 80) paint(Math.min(free / 2, 380));
+    return canvas;
+
+    // Draws everything with the text moved down by shift and returns the empty space left above the footer.
+    function paint(shift) {
 
     var accent = opts.accent || '#6366f1';
     var accent2 = opts.accent2 || '#10b981';
@@ -113,7 +124,7 @@
     ctx.stroke();
 
     // 3. Top kicker badge
-    var badgeText = String(opts.badge || 'DOPABRAIN WELLNESS').toUpperCase();
+    var badgeText = String(opts.badge || 'DOPABRAIN').toUpperCase();
     ctx.font = '700 28px ' + fontStack;
     var badgeWidth = Math.min(cardW - 120, ctx.measureText(badgeText).width + 72);
     var badgeX = (width - badgeWidth) / 2;
@@ -131,7 +142,7 @@
     ctx.fillText(badgeText, width / 2, badgeY + 33);
 
     // 4. Emoji / Emblem circle
-    var cursorY = badgeY + 130;
+    var cursorY = badgeY + 130 + shift;
     if (opts.emoji) {
       ctx.beginPath();
       ctx.arc(width / 2, cursorY + 46, 56, 0, Math.PI * 2);
@@ -140,6 +151,7 @@
       ctx.lineWidth = 2;
       ctx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
       ctx.stroke();
+      ctx.fillStyle = '#ffffff';
       ctx.font = '56px ' + fontStack;
       ctx.fillText(opts.emoji, width / 2, cursorY + 50);
       cursorY += 140;
@@ -149,12 +161,18 @@
     var innerW = cardW - 120;
     ctx.fillStyle = '#94a3b8';
     ctx.font = '600 32px ' + fontStack;
-    ctx.fillText(String(opts.toolName || 'DopaBrain Tool'), width / 2, cursorY);
-    cursorY += 66;
+    if (opts.toolName && opts.toolName !== opts.headline) {
+      var nameLines = wrapText(ctx, opts.toolName, innerW, 2);
+      for (var n = 0; n < nameLines.length; n++) {
+        ctx.fillText(nameLines[n], width / 2, cursorY);
+        cursorY += 44;
+      }
+      cursorY += 22;
+    }
 
     ctx.fillStyle = '#ffffff';
     ctx.font = '800 62px ' + fontStack;
-    var titleLines = wrapText(ctx, opts.headline || 'Self-Reflection Snapshot', innerW, 3);
+    var titleLines = wrapText(ctx, opts.headline || 'DopaBrain', innerW, 3);
     for (var t = 0; t < titleLines.length; t++) {
       ctx.fillText(titleLines[t], width / 2, cursorY);
       cursorY += 76;
@@ -172,14 +190,26 @@
       }
     }
 
-    // 7. Metrics bars panel
-    var metrics = Array.isArray(opts.metrics) ? opts.metrics.slice(0, 4) : [];
+    // 7. Rows: a label with its value, and a bar only where the page gave a percentage
+    var metrics = (Array.isArray(opts.metrics) ? opts.metrics : []).concat((Array.isArray(opts.bullets) ? opts.bullets : []).map(function (b) {
+      return { label: b };
+    })).filter(function (item) { return item && item.label; }).slice(0, 5);
     if (metrics.length > 0) {
       cursorY += 36;
       var panelX = padX + 56;
       var panelW = cardW - 112;
-      var rowH = 112;
-      var panelH = metrics.length * rowH + 56;
+      var barX = panelX + 40;
+      var barW = panelW - 80;
+      var rows = metrics.map(function (item) {
+        var hasBar = item.pct != null && isFinite(Number(item.pct));
+        var value = item.valueText != null ? item.valueText : (item.value != null ? item.value : (hasBar ? Math.round(item.pct) + '%' : ''));
+        ctx.font = '800 30px ' + fontStack;
+        var valueW = value === '' ? 0 : ctx.measureText(String(value)).width + 24;
+        ctx.font = '600 30px ' + fontStack;
+        var lines = wrapText(ctx, item.label, barW - valueW, 2);
+        return { item: item, hasBar: hasBar, value: String(value), lines: lines, h: lines.length * 40 + (hasBar ? 72 : 32) };
+      });
+      var panelH = rows.reduce(function (sum, row) { return sum + row.h; }, 40);
       roundRect(ctx, panelX, cursorY, panelW, panelH, 28);
       ctx.fillStyle = 'rgba(255, 255, 255, 0.04)';
       ctx.fill();
@@ -187,38 +217,37 @@
       ctx.strokeStyle = 'rgba(255, 255, 255, 0.1)';
       ctx.stroke();
 
-      var barY = cursorY + 48;
-      var barX = panelX + 40;
-      var barW = panelW - 80;
-      for (var m = 0; m < metrics.length; m++) {
-        var item = metrics[m] || {};
-        var pct = Math.max(0, Math.min(100, Number(item.pct) || 0));
-        var valueLabel = item.valueText != null ? String(item.valueText) : (Math.round(pct) + '%');
-
+      var rowY = cursorY + 52;
+      for (var m = 0; m < rows.length; m++) {
+        var row = rows[m];
+        var color = row.item.color || accent2;
         ctx.textAlign = 'left';
         ctx.fillStyle = '#e2e8f0';
         ctx.font = '600 30px ' + fontStack;
-        ctx.fillText(String(item.label || ''), barX, barY);
+        for (var k = 0; k < row.lines.length; k++) ctx.fillText(row.lines[k], barX, rowY + k * 40);
 
         ctx.textAlign = 'right';
-        ctx.fillStyle = item.color || accent2;
+        ctx.fillStyle = color;
         ctx.font = '800 30px ' + fontStack;
-        ctx.fillText(valueLabel, barX + barW, barY);
+        ctx.fillText(row.value, barX + barW, rowY);
 
-        roundRect(ctx, barX, barY + 26, barW, 24, 12);
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.1)';
-        ctx.fill();
-
-        if (pct > 0) {
-          var fillW = Math.max(24, (barW * pct) / 100);
-          roundRect(ctx, barX, barY + 26, fillW, 24, 12);
-          var barGrad = ctx.createLinearGradient(barX, 0, barX + fillW, 0);
-          barGrad.addColorStop(0, item.color || accent);
-          barGrad.addColorStop(1, accent2);
-          ctx.fillStyle = barGrad;
+        if (row.hasBar) {
+          var pct = Math.max(0, Math.min(100, Number(row.item.pct)));
+          var barY = rowY + (row.lines.length - 1) * 40 + 28;
+          roundRect(ctx, barX, barY, barW, 24, 12);
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.1)';
           ctx.fill();
+          if (pct > 0) {
+            var fillW = Math.max(24, (barW * pct) / 100);
+            roundRect(ctx, barX, barY, fillW, 24, 12);
+            var barGrad = ctx.createLinearGradient(barX, 0, barX + fillW, 0);
+            barGrad.addColorStop(0, color);
+            barGrad.addColorStop(1, accent2);
+            ctx.fillStyle = barGrad;
+            ctx.fill();
+          }
         }
-        barY += rowH;
+        rowY += row.h;
       }
       cursorY += panelH + 40;
     }
@@ -227,8 +256,10 @@
     if (opts.takeaway) {
       var boxX = padX + 56;
       var boxW = cardW - 112;
-      var remainingH = Math.min(300, Math.max(180, cardY + cardH - 210 - cursorY));
-      if (remainingH >= 150) {
+      ctx.font = '500 31px ' + fontStack;
+      var qLines = wrapText(ctx, opts.takeaway, boxW - 72, 5);
+      var remainingH = 98 + qLines.length * 44;
+      if (cardY + cardH - 190 - cursorY >= remainingH) {
         roundRect(ctx, boxX, cursorY, boxW, remainingH, 28);
         ctx.fillStyle = accent + '1a';
         ctx.fill();
@@ -247,12 +278,12 @@
 
         ctx.fillStyle = '#e2e8f0';
         ctx.font = '500 31px ' + fontStack;
-        var qLines = wrapText(ctx, opts.takeaway, boxW - 72, 4);
         var qY = cursorY + 98;
         for (var q = 0; q < qLines.length; q++) {
           ctx.fillText(qLines[q], boxX + 36, qY);
           qY += 44;
         }
+        cursorY += remainingH;
       }
     }
 
@@ -277,9 +308,14 @@
 
     ctx.fillStyle = '#94a3b8';
     ctx.font = '500 24px ' + fontStack;
-    ctx.fillText(String(opts.footerUrl || 'dopabrain.com/portal/tools/'), width / 2, footerY + 86);
+    ctx.fillText(String(opts.footerUrl || pageUrl()), width / 2, footerY + 86);
+    return footerY - 60 - cursorY;
+    }
+  }
 
-    return canvas;
+  // The address of the page the picture was made on, without the language or anything else after it.
+  function pageUrl() {
+    return 'dopabrain.com' + String(global.location.pathname || '/').replace(/index\.html$/, '');
   }
 
   function downloadStoryCard(config) {
@@ -373,17 +409,6 @@
     tr: "Tarayıcıda ücretsiz araçlar · Hiçbir şey gönderilmez"
   };
 
-  var CARD_COPY = {
-    en: { reflection: 'DAILY REFLECTION', archetype: 'ARCHETYPE INSIGHT', greeting: 'GREETING SNAPSHOT', role: 'ROLE SNAPSHOT', acoustic: 'ACOUSTIC ROUTINE', detox: 'ATTENTION RESTORATION', warmth: 'Warmth Index', resonance: 'Resonance Tone' },
-    ko: { reflection: '오늘의 성찰', archetype: '유형 인사이트', greeting: '새해 인사말 카드', role: '포지션 스냅샷', acoustic: '사운드 루틴', detox: '집중력 회복', warmth: '마음 온도', resonance: '전달 공명도' },
-    ja: { reflection: '今日の気づき', archetype: 'タイプ分析', greeting: 'グリーティングカード', role: 'ポジション分析', acoustic: 'サウンド習慣', detox: '集中力回復', warmth: '温かみ指数', resonance: '共鳴トーン' },
-    zh: { reflection: '每日感悟', archetype: '人格洞察', greeting: '新年祝福卡', role: '团队定位', acoustic: '声景日常', detox: '注意力恢复', warmth: '心意温度', resonance: '共鸣度' },
-    es: { reflection: 'REFLEXIÓN DIARIA', archetype: 'PERFIL ARQUETIPO', greeting: 'TARJETA DE SALUDO', role: 'ROL DEL EQUIPO', acoustic: 'RUTINA SONORA', detox: 'ATENCIÓN PLENA', warmth: 'Calidez', resonance: 'Tono Armónico' },
-    pt: { reflection: 'REFLEXÃO DIÁRIA', archetype: 'PERFIL ARQUÉTIPO', greeting: 'CARTÃO DE SAUDACÃO', role: 'PAPEL NO GRUPO', acoustic: 'ROTINA SONORA', detox: 'FOCO RESTAURADO', warmth: 'Calor Humano', resonance: 'Ressonância' },
-    de: { reflection: 'TAGESIMPULS', archetype: 'ARCHETYP-EINBLICK', greeting: 'GRUSSKARTE', role: 'TEAMROLLE', acoustic: 'KLANGROUTINE', detox: 'FOKUS-RESET', warmth: 'Herzlichkeit', resonance: 'Klangfarbe' },
-    fr: { reflection: 'PENSÉE DU JOUR', archetype: 'PROFIL ARCHÉTYPE', greeting: 'CARTE DE VŒUX', role: 'RÔLE ÉQUIPE', acoustic: 'ROUTINE SONORE', detox: 'RETOUR AU CALME', warmth: 'Chaleur', resonance: 'Résonance' }
-  };
-
   function getText(id) {
     var el = document.getElementById(id);
     return el ? String(el.textContent || '').trim() : '';
@@ -394,51 +419,52 @@
     return m ? Math.max(0, Math.min(100, Number(m[1]))) : 0;
   }
 
+  // Text of one element inside the same box as the element with this id, such as its label.
+  function near(id, selector) {
+    var el = document.getElementById(id);
+    var found = el && el.parentElement ? el.parentElement.querySelector(selector) : null;
+    return found ? String(found.textContent || '').trim() : '';
+  }
+
+  function firstText(selector) {
+    var el = document.querySelector(selector);
+    return el ? String(el.textContent || '').replace(/\s+/g, ' ').trim() : '';
+  }
+
+  // The sentence of a box without the bold heading in front of it.
+  function plainText(selector) {
+    var el = document.querySelector(selector);
+    if (!el) return '';
+    var copy = el.cloneNode(true);
+    Array.prototype.forEach.call(copy.querySelectorAll('strong, b, h3, h4'), function (h) { h.remove(); });
+    return String(copy.textContent || '').replace(/\s+/g, ' ').trim();
+  }
+
+  // Reads the result from the page. Leave a field out when the page does not show it.
   function extractToolPayload(slug) {
-    var lang = (document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
-    var cc = CARD_COPY[lang] || CARD_COPY.en;
-    var h1 = (document.querySelector('h1') || {}).textContent || 'DopaBrain Tool';
-    var kicker = (document.querySelector('.kicker') || {}).textContent || 'DOPABRAIN WELLNESS';
-    var base = {
-      slug: slug,
-      badge: kicker.trim(),
-      toolName: h1.trim(),
-      footerUrl: 'dopabrain.com/portal/tools/' + slug + '.html'
-    };
+    var h1 = firstText('h1');
+    var base = { slug: slug, badge: firstText('header .kicker'), toolName: h1, headline: getText('verdictTitle') || h1, subtitle: getText('verdictDesc') };
 
     if (slug === 'burnout-stress-differential') {
-      var sTxt = getText('stressPctText') || '50%';
-      var bTxt = getText('burnoutPctText') || '50%';
-      var firstLi = (document.querySelector('#protocolList li') || {}).textContent || '';
       return Object.assign(base, {
         emoji: '🔥',
         accent: '#f43f5e',
         accent2: '#f59e0b',
-        headline: getText('verdictTitle') || h1,
-        subtitle: getText('verdictDesc'),
         metrics: [
-          { label: getText('stressMeterLabel') || 'Stress', pct: parsePct(sTxt), valueText: sTxt, color: '#f59e0b' },
-          { label: getText('burnoutMeterLabel') || 'Burnout', pct: parsePct(bTxt), valueText: bTxt, color: '#f43f5e' }
+          { label: getText('stressMeterLabel') || near('stressPctText', 'span'), pct: parsePct(getText('stressPctText')), valueText: getText('stressPctText'), color: '#f59e0b' },
+          { label: getText('burnoutMeterLabel') || near('burnoutPctText', 'span'), pct: parsePct(getText('burnoutPctText')), valueText: getText('burnoutPctText'), color: '#f43f5e' }
         ],
-        takeawayLabel: 'NEXT PROTOCOL',
-        takeaway: firstLi.trim()
+        takeaway: firstText('#protocolList li')
       });
     }
     if (slug === 'cognitive-load-calculator') {
-      var ram = getText('mRamVal') || getText('ramText') || '60%';
-      var firstCog = (document.querySelector('#protocolList li') || {}).textContent || '';
+      var ram = getText('mRamVal') || getText('ramText');
       return Object.assign(base, {
         emoji: '🧠',
         accent: '#8b5cf6',
         accent2: '#06b6d4',
-        headline: getText('verdictTitle') || h1,
-        subtitle: getText('verdictDesc'),
-        metrics: [
-          { label: 'Mental RAM', pct: parsePct(ram), valueText: ram, color: '#a78bfa' },
-          { label: 'Available Headroom', pct: Math.max(0, 100 - parsePct(ram)), valueText: Math.max(0, 100 - parsePct(ram)) + '%', color: '#22d3ee' }
-        ],
-        takeawayLabel: 'DECOMPRESSION STEP',
-        takeaway: firstCog.trim()
+        metrics: [{ label: near('mRamVal', '[data-i18n]'), pct: parsePct(ram), valueText: ram, color: '#a78bfa' }],
+        takeaway: firstText('#protocolList li')
       });
     }
     if (slug === 'decision-matrix') {
@@ -452,28 +478,20 @@
         headline: getText('verdictHeadline') || h1,
         subtitle: getText('verdictSub'),
         metrics: [
-          { label: getText('scoreNameA') || 'Option A', pct: Math.round((sA / maxS) * 100), valueText: String(sA), color: '#34d399' },
-          { label: getText('scoreNameB') || 'Option B', pct: Math.round((sB / maxS) * 100), valueText: String(sB), color: '#60a5fa' }
-        ],
-        takeawayLabel: 'DECISION CLARITY',
-        takeaway: getText('verdictSub') || h1
+          { label: getText('scoreNameA') || 'A', pct: Math.round((sA / maxS) * 100), valueText: String(sA), color: '#34d399' },
+          { label: getText('scoreNameB') || 'B', pct: Math.round((sB / maxS) * 100), valueText: String(sB), color: '#60a5fa' }
+        ]
       });
     }
     if (slug === 'dopamine-detox-protocol') {
-      var cheap = getText('cheapVal') || getText('cheapPct') || '50%';
-      var comp = getText('compoundVal') || getText('compoundPct') || '50%';
       return Object.assign(base, {
         emoji: '⚡',
         accent: '#f59e0b',
         accent2: '#10b981',
-        headline: getText('verdictTitle') || h1,
-        subtitle: getText('verdictDesc'),
-        metrics: [
-          { label: 'Cheap Stimulation', pct: parsePct(cheap), valueText: cheap, color: '#f59e0b' },
-          { label: 'Compound Focus', pct: parsePct(comp), valueText: comp, color: '#10b981' }
-        ],
-        takeawayLabel: '24H RESET FOCUS',
-        takeaway: getText('verdictDesc')
+        metrics: ['cheapValText', 'compValText'].map(function (id, i) {
+          var shown = /^\s*([^(]*)\(([^)]*)\)/.exec(getText(id)) || [];
+          return { label: (shown[2] || '').trim(), pct: parsePct(shown[1]), valueText: (shown[1] || '').trim(), color: ['#f59e0b', '#10b981'][i] };
+        })
       });
     }
     if (slug === 'grounding-exercise') {
@@ -481,346 +499,85 @@
         emoji: '🌊',
         accent: '#06b6d4',
         accent2: '#10b981',
-        headline: '5-4-3-2-1 Grounding Complete',
-        subtitle: getText('stageDesc') || 'Nervous system anchored back to present sensory cues.',
-        metrics: [
-          { label: 'Sensory Anchors Logged', pct: 100, valueText: '15 / 15', color: '#38bdf8' },
-          { label: 'Autonomic Calm Shift', pct: 95, valueText: 'Restored', color: '#34d399' }
-        ],
-        takeawayLabel: 'SOMATIC ANCHOR',
-        takeaway: 'Two slow inhales + one long cyclic sigh lowers acute heart rate in under 60 seconds.'
+        headline: firstText('.complete-title') || h1,
+        subtitle: '',
+        bullets: [5, 4, 3, 2, 1].map(function (n) { return firstText('#stepInd' + n + ' .step-name'); }),
+        takeaway: firstText('.complete-desc')
       });
     }
     if (slug === 'brain-game-workout') {
-      var planTitle = getText('planHeadline') || getText('resultTitle') || h1;
-      var planSub = getText('planSummary') || getText('resultSummary') || 'Daily short-session cognitive warm-up plan built locally.';
       return Object.assign(base, {
         emoji: '🧩',
         accent: '#6366f1',
         accent2: '#22d3ee',
-        headline: planTitle,
-        subtitle: planSub,
-        metrics: [
-          { label: 'Focus Warm-Up', pct: 85, valueText: '5 min', color: '#818cf8' },
-          { label: 'Mental Flexibility', pct: 90, valueText: 'Active', color: '#22d3ee' }
-        ],
-        takeaway: planSub
+        badge: getText('planDate'),
+        headline: getText('planTitle') || h1,
+        subtitle: getText('planSubtitle'),
+        metrics: [{ label: near('planStreak', 'small'), valueText: getText('planStreak'), color: '#22d3ee' }]
       });
     }
     if (slug === 'color-blindness') {
       var cbScore = getText('score-number') || '0';
-      var cbLvl = getText('stat-level') || '1';
-      var cbCorrect = getText('stat-correct') || '0';
-      var cbTitle = getText('result-title') || h1;
-      var cbDesc = getText('result-desc') || 'Chromatic JND discrimination profile built locally.';
-      var cbPct = Math.max(0, Math.min(100, parseInt(cbScore, 10) || 0));
-      var cbLvlPct = Math.min(100, Math.round((parseInt(cbLvl, 10) || 1) * 4));
       return Object.assign(base, {
         emoji: '🎨',
         accent: '#00cec9',
         accent2: '#0984e3',
-        headline: cbTitle,
-        subtitle: cbDesc,
+        headline: getText('result-title') || h1,
+        subtitle: getText('result-desc'),
         metrics: [
-          { label: 'Sensitivity Score', pct: cbPct, valueText: cbScore + '/100', color: '#2dd4bf' },
-          { label: 'Level Reached', pct: cbLvlPct, valueText: 'Lv.' + cbLvl + ' (' + cbCorrect + '✓)', color: '#38bdf8' }
-        ],
-        takeawayLabel: 'COLOR PERCEPTION',
-        takeaway: cbDesc
+          { label: near('score-number', '[data-i18n]') || h1, pct: parsePct(cbScore), valueText: cbScore + ' / 100', color: '#2dd4bf' },
+          { label: near('stat-level', '[data-i18n]'), valueText: getText('stat-level'), color: '#38bdf8' },
+          { label: near('stat-correct', '[data-i18n]'), valueText: getText('stat-correct'), color: '#38bdf8' }
+        ]
       });
     }
     if (slug === 'white-noise') {
-      var activeEls = document.querySelectorAll('.sound-card.active .sound-name');
-      var activeNames = [];
-      for (var sIdx = 0; sIdx < activeEls.length; sIdx++) {
-        var sName = (activeEls[sIdx].textContent || '').trim();
-        if (sName) activeNames.push(sName);
-      }
-      var timerText = getText('timer-display') || '∞';
-      var layerCount = activeNames.length || 1;
+      var names = Array.prototype.map.call(document.querySelectorAll('.sound-card.active .sound-name'), function (el) {
+        return String(el.textContent || '').trim();
+      }).filter(Boolean);
       return Object.assign(base, {
         emoji: '🌙',
         accent: '#8b5cf6',
         accent2: '#38bdf8',
-        headline: activeNames.length ? activeNames.slice(0, 3).join(' + ') : 'Calm Ambient Soundscape',
-        subtitle: 'Custom browser-local acoustic mix for deep sleep and focus.',
-        metrics: [
-          { label: 'Active Layers', pct: Math.min(100, Math.max(25, activeNames.length * 25)), valueText: layerCount + ' Sound(s)', color: '#a78bfa' },
-          { label: 'Sleep Timer', pct: 85, valueText: timerText, color: '#38bdf8' }
-        ],
-        takeawayLabel: cc.acoustic,
-        takeaway: 'Consistent pink/brown sound masking helps smooth sudden ambient noise spikes.'
-      });
-    }
-    if (slug === 'kpop-position') {
-      var kpTitle = getText('result-title') || getText('result-en') || 'K-Pop Role Archetype';
-      var kpSub = getText('result-subtitle') || 'Stage & creative chemistry profile from 12 scenarios.';
-      var kpDesc = getText('result-desc') || kpSub;
-      var kpEmoji = getText('result-emoji') || '🎤';
-      var barRows = document.querySelectorAll('#spectrum-bars > *');
-      var kpMetrics = [];
-      for (var bIdx = 0; bIdx < barRows.length && kpMetrics.length < 3; bIdx++) {
-        var rowText = (barRows[bIdx].textContent || '').replace(/\s+/g, ' ').trim();
-        var pctMatch = rowText.match(/(\d{1,3})\s*%/);
-        var pctVal = pctMatch ? Math.max(10, Math.min(100, parseInt(pctMatch[1], 10))) : 78;
-        var labelPart = rowText.replace(/\d{1,3}\s*%/, '').trim() || ('Role Axis ' + (kpMetrics.length + 1));
-        kpMetrics.push({
-          label: labelPart.slice(0, 26),
-          pct: pctVal,
-          valueText: pctVal + '%',
-          color: ['#ec4899', '#a855f7', '#38bdf8'][kpMetrics.length]
-        });
-      }
-      if (!kpMetrics.length) {
-        kpMetrics.push({ label: 'Stage Presence', pct: 88, valueText: 'High', color: '#ec4899' });
-        kpMetrics.push({ label: 'Team Synergy', pct: 82, valueText: 'Active', color: '#a855f7' });
-      }
-      return Object.assign(base, {
-        emoji: kpEmoji,
-        accent: '#e91e63',
-        accent2: '#8b5cf6',
-        headline: kpTitle,
-        subtitle: kpSub,
-        metrics: kpMetrics,
-        takeawayLabel: cc.role,
-        takeaway: kpDesc
+        headline: names.length ? names.slice(0, 3).join(' + ') : h1,
+        subtitle: firstText('.app-header .subtitle'),
+        bullets: names.slice(3)
       });
     }
     if (slug === 'detox-timer') {
-      var dtTitle = getText('complete-title') || 'Digital Detox Session';
-      var dtMsg = getText('complete-message') || 'Browser-local screen-free focus & dopamine reset checkpoint.';
-      var dtTime = getText('result-time') || getText('total-time') || '25m';
-      var dtStreak = getText('result-streak') || getText('total-sessions') || '1';
-      var dtRate = getText('success-rate') || '100%';
       return Object.assign(base, {
         emoji: '🌿',
         accent: '#00b894',
         accent2: '#0984e3',
-        headline: dtTitle,
-        subtitle: dtMsg,
+        toolName: '',
+        headline: getText('complete-title') || h1,
+        subtitle: getText('complete-message'),
         metrics: [
-          { label: 'Focus Duration', pct: 90, valueText: dtTime, color: '#00b894' },
-          { label: 'Streak / Sessions', pct: 82, valueText: String(dtStreak), color: '#38bdf8' },
-          { label: 'Completion Rate', pct: Math.max(15, Math.min(100, parseInt(dtRate, 10) || 100)), valueText: dtRate, color: '#a855f7' }
-        ],
-        takeawayLabel: cc.detox,
-        takeaway: 'Screen-free focus blocks reduce variable-reward arousal and restore directed attention.'
-      });
-    }
-    if (slug === 'fortune-cookie') {
-      var fcText = getText('fortune-text') || 'Your daily clarity prompt awaits.';
-      var fcNum = getText('lucky-number') || '7';
-      var fcColor = getText('lucky-color') || 'Gold';
-      var fcMood = getText('lucky-mood') || 'Calm';
-      var fcCount = getText('cookie-count') || '1';
-      return Object.assign(base, {
-        emoji: '🥠',
-        accent: '#f59e0b',
-        accent2: '#ec4899',
-        headline: fcMood + ' Fortune #' + fcNum,
-        subtitle: fcText,
-        metrics: [
-          { label: 'Lucky Number', pct: 85, valueText: '#' + fcNum, color: '#f59e0b' },
-          { label: 'Daily Color', pct: 80, valueText: fcColor, color: '#ec4899' },
-          { label: 'Cookies Opened', pct: Math.min(100, Math.max(25, (parseInt(fcCount, 10) || 1) * 20)), valueText: String(fcCount), color: '#38bdf8' }
-        ],
-        takeawayLabel: cc.reflection,
-        takeaway: fcText
-      });
-    }
-    if (slug === 'animal-personality') {
-      var apTitle = getText('resultTitle') || h1 || 'Spirit Animal Archetype';
-      var apSub = getText('resultSubtitle') || 'Wilderness temperament & social instinct profile.';
-      var apDesc = getText('resultCharacteristics') || apSub;
-      var apEmoji = getText('resultAnimalIcon') || '🦊';
-      return Object.assign(base, {
-        footerUrl: 'dopabrain.com/animal-personality/',
-        emoji: apEmoji,
-        accent: '#10b981',
-        accent2: '#6366f1',
-        headline: apTitle,
-        subtitle: apSub,
-        metrics: [
-          { label: 'Instinct Clarity', pct: 88, valueText: 'High', color: '#10b981' },
-          { label: 'Pack Synergy', pct: 84, valueText: 'Balanced', color: '#818cf8' }
-        ],
-        takeawayLabel: cc.archetype,
-        takeaway: apDesc
+          { label: near('result-time', '.result-label'), valueText: getText('result-time'), color: '#00b894' },
+          { label: near('result-streak', '.result-label'), valueText: getText('result-streak'), color: '#38bdf8' }
+        ]
       });
     }
     if (slug === 'love-language') {
-      var llTitle = getText('resultTitle') || h1 || 'Love Language Profile';
-      var llPrimary = getText('resultPrimaryLabel') || 'Primary Love Language';
-      var llDesc = getText('resultDesc') || 'Emotional connection & affection preference snapshot.';
-      var llAdvice = getText('resultAdvice') || llDesc;
-      var llEmoji = getText('resultIcon') || '💝';
       return Object.assign(base, {
-        badge: llPrimary.toUpperCase(),
-        footerUrl: 'dopabrain.com/love-language/',
-        emoji: llEmoji,
+        badge: getText('resultPrimaryLabel'),
+        emoji: getText('resultIcon') || '💝',
         accent: '#ec4899',
         accent2: '#8b5cf6',
-        headline: llTitle,
-        subtitle: llDesc,
-        metrics: [
-          { label: 'Affection Clarity', pct: 90, valueText: 'Primary', color: '#ec4899' },
-          { label: 'Connection Sync', pct: 85, valueText: 'Active', color: '#a855f7' }
-        ],
-        takeaway: llAdvice
+        headline: getText('resultTitle') || h1,
+        metrics: Array.prototype.map.call(document.querySelectorAll('#scoreBars .score-item'), function (el, i) {
+          var fill = el.querySelector('[data-width]');
+          return {
+            label: (el.querySelector('.score-label-left') || {}).textContent || '',
+            pct: fill ? parsePct(fill.getAttribute('data-width')) : null,
+            valueText: ((el.querySelector('.score-pct') || {}).textContent || '').trim(),
+            color: i ? '#a855f7' : '#ec4899'
+          };
+        }),
+        takeaway: plainText('#resultAdvice') || plainText('#resultDesc')
       });
     }
-    if (slug === 'toxic-trait') {
-      var ttTitle = getText('resultTitle') || h1 || 'Shadow Trait Profile';
-      var ttIntro = getText('verdictIntro') || 'Behavioral blind-spot & boundary snapshot.';
-      var ttDesc = getText('resultDesc') || ttIntro;
-      var ttEmoji = getText('resultEmoji') || '⚖️';
-      return Object.assign(base, {
-        footerUrl: 'dopabrain.com/toxic-trait/',
-        emoji: ttEmoji,
-        accent: '#a855f7',
-        accent2: '#f43f5e',
-        headline: ttTitle,
-        subtitle: ttIntro,
-        metrics: [
-          { label: 'Pattern Awareness', pct: 88, valueText: 'Mapped', color: '#a855f7' },
-          { label: 'Boundary Shift', pct: 84, valueText: 'Ready', color: '#f43f5e' }
-        ],
-        takeaway: ttDesc
-      });
-    }
-    if (slug === 'love-frequency') {
-      var lfTitle = getText('result-title') || getText('result-name') || h1 || 'Love Resonance';
-      var lfFreq = getText('freq-value') || '528 Hz';
-      var lfDesc = getText('result-desc') || getText('result-subtitle') || 'Harmonic emotional compatibility frequency.';
-      var lfTip = getText('result-tip') || lfDesc;
-      var lfEmoji = getText('result-emoji') || '💓';
-      return Object.assign(base, {
-        footerUrl: 'dopabrain.com/love-frequency/',
-        emoji: lfEmoji,
-        accent: '#ec4899',
-        accent2: '#06b6d4',
-        headline: lfTitle,
-        subtitle: lfFreq + ' · ' + (getText('result-subtitle') || lfDesc),
-        metrics: [
-          { label: 'Resonance Hz', pct: 92, valueText: lfFreq, color: '#ec4899' },
-          { label: 'Acoustic Calm', pct: 86, valueText: 'Active', color: '#06b6d4' }
-        ],
-        takeaway: lfTip
-      });
-    }
-    if (slug === 'name-match') {
-      var nmNames = getText('result-names') || h1 || 'Name Chemistry';
-      var nmScore = getText('score-number') || '85%';
-      var nmLabel = getText('score-label') || 'Compatibility Resonance';
-      var nmDesc = getText('score-desc') || 'Symbolic harmonic compatibility snapshot.';
-      return Object.assign(base, {
-        footerUrl: 'dopabrain.com/name-match/',
-        emoji: '💘',
-        accent: '#f43f5e',
-        accent2: '#f59e0b',
-        headline: nmNames,
-        subtitle: nmLabel,
-        metrics: [
-          { label: 'Harmony Index', pct: Math.max(15, parsePct(nmScore) || 85), valueText: /%/.test(nmScore) ? nmScore : (nmScore + '%'), color: '#f43f5e' },
-          { label: 'Signal Match', pct: 84, valueText: nmLabel.slice(0, 18), color: '#f59e0b' }
-        ],
-        takeaway: nmDesc
-      });
-    }
-    if (slug === 'would-you-rather') {
-      var wyrDesc = getText('summary-desc') || 'Personal dilemma & value-tradeoff snapshot.';
-      var wyrStats = getText('summary-stats') || 'Decision style mapped locally.';
-      return Object.assign(base, {
-        footerUrl: 'dopabrain.com/would-you-rather/',
-        emoji: '🤔',
-        accent: '#6366f1',
-        accent2: '#ec4899',
-        headline: h1.trim() || 'Would You Rather',
-        subtitle: wyrDesc,
-        metrics: [
-          { label: 'Choice Profile', pct: 90, valueText: 'Complete', color: '#6366f1' },
-          { label: 'Decision Lens', pct: 85, valueText: 'Mapped', color: '#ec4899' }
-        ],
-        takeaway: wyrStats
-      });
-    }
-    if (slug === 'life-in-numbers') {
-      var linAge = getText('age-summary') || 'Perspective timeline across days, breaths & seasons.';
-      var statEls = document.querySelectorAll('.stat-card, .number-card, .stat-item');
-      var linMetrics = [];
-      for (var lnIdx = 0; lnIdx < statEls.length && linMetrics.length < 3; lnIdx++) {
-        var cardText = (statEls[lnIdx].textContent || '').replace(/\s+/g, ' ').trim();
-        if (cardText) {
-          linMetrics.push({
-            label: cardText.slice(0, 26),
-            pct: 88 - linMetrics.length * 8,
-            valueText: 'Logged',
-            color: ['#0ea5e9', '#10b981', '#8b5cf6'][linMetrics.length]
-          });
-        }
-      }
-      if (!linMetrics.length) {
-        linMetrics.push({ label: 'Life Milestones', pct: 90, valueText: 'Active', color: '#0ea5e9' });
-        linMetrics.push({ label: 'Present Awareness', pct: 85, valueText: 'Mindful', color: '#10b981' });
-      }
-      return Object.assign(base, {
-        footerUrl: 'dopabrain.com/life-in-numbers/',
-        emoji: '⏳',
-        accent: '#0ea5e9',
-        accent2: '#10b981',
-        headline: h1.trim() || 'Life in Numbers',
-        subtitle: linAge,
-        metrics: linMetrics,
-        takeaway: linAge
-      });
-    }
-    if (slug === '2026-emotional-wrapped' || slug === '2027-word-of-the-year-finder' || slug === 'holiday-gathering-stress-shield' || slug === '2027-life-balance-wheel' || slug === '2027-habit-streak-calculator' || slug === 'social-media-screen-time-cost-calculator' || slug === 'sleep-debt-recovery-calculator' || slug === 'deep-work-focus-capacity-calculator' || slug === 'workplace-burnout-recovery-timeline' || slug === 'dopamine-menu-builder' || slug === 'imposter-comparison-detox-calculator' || slug === 'nervous-system-reset-timer-planner' || slug === 'night-overthinking-brain-dump-calculator' || slug === 'impulse-purchase-hours-worked-calculator' || slug === 'meeting-fatigue-calendar-audit' || slug === 'caffeine-half-life-sleep-cutoff-calculator' || slug === 'weekly-energy-audit-battery-planner') {
-      var wHeadline = getText('verdictTitle') || h1.trim();
-      var wSub = getText('verdictDesc') || '';
-      var wPct = getText('pctOut') || '72%';
-      var wPctNum = parseInt(wPct, 10);
-      if (isNaN(wPctNum)) wPctNum = 72;
-      var wScript = getText('scriptOut') || wSub;
-      var wAccent = slug === '2026-emotional-wrapped' ? '#ec4899' : (slug === '2027-word-of-the-year-finder' || slug === 'sleep-debt-recovery-calculator' ? '#6366f1' : (slug === '2027-life-balance-wheel' || slug === 'imposter-comparison-detox-calculator' ? '#38bdf8' : (slug === '2027-habit-streak-calculator' || slug === 'workplace-burnout-recovery-timeline' ? '#10b981' : (slug === 'social-media-screen-time-cost-calculator' || slug === 'dopamine-menu-builder' ? '#f59e0b' : '#14b8a6'))));
-      var wAccent2 = slug === '2026-emotional-wrapped' || slug === 'dopamine-menu-builder' ? '#8b5cf6' : (slug === '2027-word-of-the-year-finder' ? '#2dd4bf' : (slug === '2027-life-balance-wheel' ? '#a855f7' : (slug === 'sleep-debt-recovery-calculator' || slug === 'imposter-comparison-detox-calculator' ? '#22d3ee' : (slug === 'deep-work-focus-capacity-calculator' ? '#6366f1' : (slug === 'social-media-screen-time-cost-calculator' ? '#ef4444' : '#f59e0b')))));
-      var wEmoji = slug === '2026-emotional-wrapped' ? '🪩' : (slug === '2027-word-of-the-year-finder' ? '✨' : (slug === '2027-life-balance-wheel' ? '🎡' : (slug === '2027-habit-streak-calculator' ? '🌱' : (slug === 'social-media-screen-time-cost-calculator' ? '⏳' : (slug === 'sleep-debt-recovery-calculator' ? '🌙' : (slug === 'deep-work-focus-capacity-calculator' ? '🎯' : (slug === 'workplace-burnout-recovery-timeline' ? '🌿' : (slug === 'dopamine-menu-builder' ? '⚡' : (slug === 'imposter-comparison-detox-calculator' ? '🪞' : '🛡️')))))))));
-      return Object.assign(base, {
-        footerUrl: 'dopabrain.com/portal/tools/' + slug + '.html',
-        emoji: wEmoji,
-        accent: wAccent,
-        accent2: wAccent2,
-        headline: wHeadline,
-        subtitle: wSub,
-        metrics: [
-          { label: cc.resonance, pct: Math.min(100, Math.max(20, wPctNum)), valueText: wPct, color: wAccent }
-        ],
-        takeawayLabel: cc.greeting,
-        takeaway: wScript
-      });
-    }
-    if (slug === 'seollal-greetings') {
-      var sgCardEl = document.querySelector('#greeting-cards .greeting-text, #greeting-cards .greeting-card p, #greeting-cards .greeting-card');
-      var sgText = (sgCardEl && sgCardEl.textContent ? sgCardEl.textContent.replace(/\s+/g, ' ').trim() : '') || getText('greeting-cards') || h1.trim();
-      return Object.assign(base, {
-        footerUrl: 'dopabrain.com/seollal-greetings/',
-        emoji: '🧧',
-        accent: '#f59e0b',
-        accent2: '#ef4444',
-        headline: h1.trim() || 'Lunar New Year Greeting',
-        subtitle: cc.greeting,
-        metrics: [
-          { label: cc.warmth, pct: 94, valueText: '94%', color: '#f59e0b' },
-          { label: cc.resonance, pct: 90, valueText: '100%', color: '#ef4444' }
-        ],
-        takeawayLabel: cc.greeting,
-        takeaway: sgText
-      });
-    }
-    return Object.assign(base, {
-      emoji: '✨',
-      headline: getText('verdictTitle') || h1,
-      subtitle: getText('verdictDesc')
-    });
+    return Object.assign(base, { emoji: '✨' });
   }
 
   function autoBind() {
@@ -876,7 +633,7 @@
   }
 
   global.DopaBrainStoryCard = {
-    version: '2026-11-21',
+    version: '2026-12-30',
     renderStoryCanvas: renderStoryCanvas,
     downloadStoryCard: downloadStoryCard,
     autoBind: autoBind

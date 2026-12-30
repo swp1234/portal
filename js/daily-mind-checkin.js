@@ -566,7 +566,7 @@
       slug: 'daily-mind-checkin',
       badge: d.kicker,
       emoji: '🧭',
-      toolName: d.heroTitle,
+      toolName: document.querySelector('[data-i18n="heroTitle"]')?.textContent || d.heroTitle,
       headline: document.getElementById('verdictTitle')?.textContent || '',
       subtitle: document.getElementById('streakHeadline')?.textContent || '',
       accent: '#14b8a6',
@@ -575,7 +575,7 @@
         { label: d.meterReadiness, pct: ready, color: '#2dd4bf' },
         { label: d.meterRecovery, pct: rec, color: '#818cf8' }
       ],
-      takeawayLabel: d.rxTitle,
+      takeawayLabel: document.querySelector('[data-i18n="rxTitle"]')?.textContent || d.rxTitle,
       takeaway: (document.querySelector('#rxGrid strong') || {}).textContent || '',
       footerUrl: 'dopabrain.com/portal/tools/daily-mind-checkin.html'
     });

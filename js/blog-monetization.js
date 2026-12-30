@@ -6,8 +6,6 @@
     if (window.__dopabrainBlogMonetizationInit) return;
     window.__dopabrainBlogMonetizationInit = true;
 
-    var DISMISS_KEY = 'db_bm_sticky_dismissed';
-    var SCROLL_REVEAL_PX = 260;
 
     var SUPPORTED_LOCS = { ko: 1, en: 1, zh: 1, hi: 1, ru: 1, ja: 1, es: 1, pt: 1, id: 1, tr: 1, de: 1, fr: 1 };
     var langMutated = false;
@@ -170,11 +168,7 @@
     }
 
     // Our "next step" bar must not float at the bottom edge: Google's anchor ad sits there, and AdSense
-    // policy forbids ads next to buttons. It ends the article instead. The two pages in the 2026-12-30
-    // index check keep the old bar until then (scripts/specs/held-edits-2026-12-30.json).
-    var FLOATING_CTA_HELD = /\/portal\/blog\/(ko|zh)\/dopamine-detox-guide-reset-brain\.html$/.test(window.location.pathname);
-    if (FLOATING_CTA_HELD) document.documentElement.classList.add('bm-cta-floats');
-
+    // policy forbids ads next to buttons. It ends the article instead.
     function dockStickyCta() {
         var box = document.querySelector('.revenue-sticky-cta-wrap') || document.querySelector('a.revenue-sticky-cta');
         if (!box) return;
@@ -199,67 +193,11 @@
         seen.observe(box);
     }
 
-    function floatStickyCta(wrap, link, dismissBtn) {
-        var dismissed = false;
-        try {
-            dismissed = window.sessionStorage.getItem(DISMISS_KEY) === '1';
-        } catch (e) {}
-
-        if (dismissed) {
-            wrap.classList.add('is-dismissed');
-            return;
-        }
-
-        var viewTracked = false;
-        function reveal() {
-            if (wrap.classList.contains('is-dismissed')) return;
-            if (!wrap.classList.contains('is-visible')) {
-                wrap.classList.add('is-visible');
-                document.body.classList.add('has-bm-sticky');
-            }
-            if (!viewTracked) {
-                viewTracked = true;
-                sendEvent('content_sticky_cta_view', {
-                    event_category: 'content',
-                    cta_surface: 'sticky_revenue_cta',
-                    target_slug: link.getAttribute('data-target-slug') || ''
-                });
-            }
-        }
-
-        function checkScroll() {
-            var scrollY = window.scrollY || window.pageYOffset || 0;
-            var docHeight = Math.max(document.documentElement.scrollHeight || 0, document.body ? document.body.scrollHeight : 0);
-            if (scrollY >= SCROLL_REVEAL_PX || docHeight <= (window.innerHeight || 800) + SCROLL_REVEAL_PX) {
-                reveal();
-                window.removeEventListener('scroll', checkScroll);
-            }
-        }
-
-        window.addEventListener('scroll', checkScroll, { passive: true });
-        checkScroll();
-
-        if (dismissBtn) {
-            dismissBtn.addEventListener('click', function() {
-                wrap.classList.remove('is-visible');
-                wrap.classList.add('is-dismissed');
-                document.body.classList.remove('has-bm-sticky');
-                window.removeEventListener('scroll', checkScroll);
-                try {
-                    window.sessionStorage.setItem(DISMISS_KEY, '1');
-                } catch (e) {}
-            });
-        }
-    }
-
     function initStickyCta() {
         var wrap = document.querySelector('.revenue-sticky-cta-wrap[data-bm-sticky="1"]');
         if (!wrap) return;
         var link = wrap.querySelector('a.revenue-sticky-cta');
-        var dismissBtn = wrap.querySelector('.revenue-sticky-dismiss');
         if (!link) return;
-
-        if (FLOATING_CTA_HELD) floatStickyCta(wrap, link, dismissBtn);
 
         // Only emit content_cta_click if page has no native indexingContentTelemetry delegate.
         var hasNativeDelegate = false;
@@ -1031,7 +969,7 @@
         initReadingProgressAndToc();
         initCuratedCard();
         localizeBookNotes();
-        if (!FLOATING_CTA_HELD) dockStickyCta();
+        dockStickyCta();
         initStickyCta();
         initShareBar();
         initToolChromeI18n();
