@@ -85,15 +85,14 @@
     if ((v === 'name' || v === 'pass' || v === 'sign' || v === 'guess' && S.here) && !(history.state && history.state.jw)) history.pushState({ jw: 1 }, '');
     if (first) return;
     var h = app.querySelector('h1,h2'); if (h) h.focus({ preventScroll: true });
-    if (app.getBoundingClientRect().top < 0) app.scrollIntoView();
+    root.scrollTo(0, 0); // At the very top the page makes room for a fixed ad; further down the ad covers the heading.
   }
   function fresh() { return { v: '', me: [], p: [], cut: false }; }
 
   /** The word list. `a` is filled in place; `next` runs once five are chosen. */
   function chooser(a, label, next, begin) {
-    // The bar sticks to the top: a fixed ad at the bottom of the screen would cover it.
-    var foot = add('div', 'jw-bar'); var box = add('div', 'jw-words'); box.setAttribute('role', 'group'); box.setAttribute('aria-label', app.querySelector('h1,h2').textContent);
-    var n = add('span', '', '', foot); n.setAttribute('role', 'status');
+    var box = add('div', 'jw-words'); box.setAttribute('role', 'group'); box.setAttribute('aria-label', app.querySelector('h1,h2').textContent);
+    var foot = add('div', 'jw-bar'); var n = add('span', '', '', foot); n.setAttribute('role', 'status');
     function count() { n.textContent = put(T.count, { i: a.length }); go.disabled = a.length < N; }
     T.w.forEach(function (x, i) {
       var b = add('button', 'jw-word', x, box); b.type = 'button'; b.setAttribute('aria-pressed', a.indexOf(i) >= 0);
@@ -102,6 +101,8 @@
         var k = a.indexOf(i);
         if (k >= 0) a.splice(k, 1); else if (a.length >= N) { say(T.full); return; } else { if (!a.length && begin) begin(); a.push(i); }
         b.setAttribute('aria-pressed', k < 0); keep('sessionStorage', S); count();
+        // Fixed ads can cover 300px at the top and 100px at the bottom, so the next step comes to the middle instead of sticking to an edge.
+        if (k < 0 && a.length === N) { drawn = performance.now(); foot.scrollIntoView({ block: 'center', behavior: root.matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); }
       });
     });
     var go = button('jw-btn is-main', label, function () { if (a.length === N) next(); }, foot); count();

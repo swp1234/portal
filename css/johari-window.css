@@ -19,7 +19,7 @@
 .hub .jw-word:active{transform:scale(.97)}
 .hub .jw-word[aria-pressed=true]{border-color:var(--ink);background:var(--open)}
 .hub .jw-word[aria-pressed=true]::before{content:'\2713\00a0'}
-.jw-bar{margin-top:12px!important;position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:16px;margin-inline:-16px!important;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--surface)}
+.jw-bar{margin-top:16px!important;display:flex;align-items:center;gap:16px;margin-inline:-16px!important;padding:16px 16px 0;border-top:1px solid var(--line)}
 .jw-bar span{flex:none;min-width:48px;font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}
 .jw-bar .jw-btn{margin-top:0!important}
 .hub .jw-btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin-top:12px;padding:12px 20px;border:1px solid var(--edge);border-radius:28px;background:var(--surface);color:var(--ink);font:inherit;font-size:16px;font-weight:700;line-height:1.25;overflow-wrap:anywhere;cursor:pointer;touch-action:manipulation}
