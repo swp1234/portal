@@ -57,6 +57,8 @@
 .jw-text h2{margin:0 0 12px;font-size:24px;line-height:1.35}
 .jw-text :is(ol,ul){margin:0;padding-left:1.3em}
 .jw-text li{margin-bottom:8px;line-height:1.7}
+.jw-text .jw-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:4px 16px;padding:0;list-style:none}
+.jw-text .jw-list li{margin:0}
 .jw-text p{margin:0 0 12px;line-height:1.7}
 .jw-text dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin:0}
 .jw-text dl div{padding:16px;border-radius:16px}
