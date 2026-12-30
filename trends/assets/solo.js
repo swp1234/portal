@@ -144,7 +144,7 @@
   function share(list, r) {
     var n = list.length, words = n > 1 && n < MAX ? say(t.sharetextGroup, { i: n }) : say(t.sharetext, { c: S.look === 'mug' ? r.c.charAt(0).toLowerCase() + r.c.slice(1) : r.c });
     track('share_click');
-    SaveShare.share(words, location.origin + '/portal/trends/' + S.slug + '/#f=' + write(list), function () { $('said').textContent = t.copied; $('said').scrollIntoView({ block: 'nearest' }); }, S.meta.share);
+    SaveShare.share(words, location.origin + '/portal/trends/' + S.slug + '/#f=' + write(list), function () { $('said').textContent = t.copied; $('said').scrollIntoView({ block: 'center' }); }, S.meta.share);
   }
   function save(making, file) { track('card_save'); making.then(function (c) { SaveShare.download(SaveShare.png(c), file + '.png'); }); }
 

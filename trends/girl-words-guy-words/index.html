@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#BFDDF5">
 <link rel="icon" href="/portal/icon-192.svg">
-<link rel="stylesheet" href="/portal/trends/assets/solo.css?v=e809baf0">
+<link rel="stylesheet" href="/portal/trends/assets/solo.css?v=395ec14b">
 <style>
 .wg-card{background:#fff;color:#14213D;border:4px solid #14213D;border-radius:14px;padding:18px 20px}
 .wg-card>*+*{margin-top:12px}
@@ -36,7 +36,7 @@
 #q-list .so-opt:disabled{cursor:default;color:#14213D;opacity:1}
 #q-list .wg-right{background:#14213D!important;color:#fff!important}
 #q-list .wg-wrong{text-decoration:line-through}
-.wg-none{border-style:dashed}#q-next{scroll-margin-bottom:190px}#q-open{padding-bottom:150px}
+.wg-none{border-style:dashed}
 .wg-score{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .wg-score .wg-card{padding:14px 12px;text-align:center}
 .wg-score .wg-card>*+*{margin-top:4px}
@@ -117,7 +117,7 @@ table{width:100%;border-collapse:collapse}th,td{padding:8px 4px;text-align:cente
 <footer class="so-small"><a href="/portal/about.html#contact" data-google-vignette="false">Made by DopaBrain: about and contact</a><a href="/portal/privacy.html" data-google-vignette="false">Privacy</a></footer>
 </main>
 <script type="application/json" id="data">{"slug":"girl-words-guy-words","url":"https://dopabrain.com/portal/trends/girl-words-guy-words/","words":[["tulle",27,77,"Fine netting, used for veils and tutus",["A small garden shovel","A folded French pancake","The rope that ties up a boat"]],["howitzer",84,53,"A big gun that fires shells in a high arc",["A truck that tows broken tanks","A tall German beer glass","A very loud alarm clock"]],["chignon",24,72,"A low bun at the back of the head",["A tiny French guard dog","A fried onion topping","A long silk scarf"]],["parsec",83,44,"A unit of distance in space",["A tiny fraction of a second","A lawyer in a wig","A herb that looks like parsley"]],["espadrille",36,73,"A light shoe with a rope sole",["A strong iced coffee","A frame for climbing plants","A fast Spanish dance"]],["katana",80,47,"A long, curved Japanese sword",["A cone-shaped sushi roll","A folding paper fan","A wooden bath tub"]],["peplum",13,64,"A short ruffle at the waist of a top",["A pink stomach medicine","A small, sour plum","A long roll on a drum"]],["aileron",55,22,"A hinged flap on a plane’s wing",["A creamy garlic sauce","A shampoo ingredient","A thin gold necklace"]],["kohl",36,77,"Dark powder worn around the eyes",["A clay pot for slow cooking","A baby goat","A cold wind from the sea"]],["strafe",83,46,"To fire on the ground from a low plane, or to dodge sideways in a game",["To grate the skin off a lemon","To fold a letter in three","To fail a driving test"]],["chenille",34,76,"Soft, fuzzy yarn or fabric",["A cold cucumber soup","A small glass chandelier","A perfume made from lilies"]],["checksum",58,25,"A number that shows if data got damaged",["Splitting the bill evenly","The final move in chess","What is left in your bank account"]],["doula",21,59,"A person who supports a mother through childbirth",["A two-string guitar","A canoe for two","A round, flat bread"]],["yakuza",69,32,"Japanese organized crime",["A bath with bubbles","A bowl of rice and eel","A sleeveless robe"]],["taffeta",53,87,"Crisp, shiny fabric for party dresses",["A chewy, pulled candy","Bread with olive oil","A small roof terrace"]],["azimuth",58,27,"A compass direction, measured in degrees",["A deep blue gemstone","The highest point of a mountain","An old word for a wizard"]]]}</script>
-<script src="/portal/js/save-share.js?v=e809baf0"></script>
+<script src="/portal/js/save-share.js?v=395ec14b"></script>
 <script>
 (function () {
   'use strict';
@@ -167,7 +167,16 @@ table{width:100%;border-collapse:collapse}th,td{padding:8px 4px;text-align:cente
     $('q-next').textContent = at + 1 < W.length ? 'Next word' : 'See my score';
     $('q-open').hidden = false;
     $('q-said').focus({ preventScroll: true });
-    $('q-next').scrollIntoView({ block: 'nearest' });
+    clear($('q-next'));
+  }
+  // Bring a button between the fixed ads. Before an ad has loaded, leave the room one usually takes.
+  function clear(el) {
+    var top = 0, low = innerHeight - 120, r = el.getBoundingClientRect();
+    document.querySelectorAll('ins.adsbygoogle[data-anchor-status="displayed"]').forEach(function (a) {
+      var b = a.getBoundingClientRect();
+      if (b.height) { if (b.top < 2) top = Math.max(top, b.bottom); else low = Math.min(low, b.top); }
+    });
+    if (r.bottom + 16 > low) scrollBy(0, r.bottom + 16 - low); else if (r.top < top + 8) scrollBy(0, r.top - top - 8);
   }
   function count(h, girl) { return W.reduce(function (n, w, i) { return n + (h[i] && (w[2] > w[1]) === girl ? 1 : 0); }, 0); }
   function verdict(guy, girl) {
