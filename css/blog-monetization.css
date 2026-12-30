@@ -376,8 +376,11 @@ body.has-bm-sticky {
         gap: 8px;
     }
 
+    /* The whole title on a phone: one line cut the end off longer ones. */
     .revenue-sticky-cta-wrap .revenue-sticky-copy strong {
         font-size: 13px;
+        white-space: normal;
+        overflow-wrap: break-word;
     }
 
     .revenue-sticky-cta-wrap .revenue-sticky-copy span {
