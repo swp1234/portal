@@ -1184,3 +1184,9 @@ html[data-dopabrain-theme="d"] .next-journey-section { background: var(--t-surfa
 html[data-dopabrain-theme="d"] .next-journey-section :is(h3, a, a div)[style*="color:#fff"] { color: var(--t-ink) !important; -webkit-text-fill-color: var(--t-ink) !important; }
 html[data-dopabrain-theme="d"] .next-journey-section a div[style*="color:#8a8aa3"] { color: var(--t-body) !important; -webkit-text-fill-color: var(--t-body) !important; }
 html[data-dopabrain-theme="d"] :is(.btn-tweet, .btn-twitter) { background: #0B5C94 !important; color: var(--t-on-accent) !important; -webkit-text-fill-color: var(--t-on-accent) !important; }
+
+/* While Google's fixed ad covers the top of the screen (about 320px on a phone), page jumps stop below it, and above
+   the one at the bottom. Only our own scrolling changes; the ad is left as Google draws it. Without an ad nothing applies. */
+@media (max-width: 767px) {
+    html:has(ins.adsbygoogle[data-anchor-status="displayed"][style*="top: 0px"]) { scroll-padding: 330px 0 84px; }
+}
