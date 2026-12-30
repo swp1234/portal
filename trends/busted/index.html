@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-dopabrain-theme="d" style="background:#FF8A1F;--t-page:#FF8A1F;--t-ink:#17130F;--t-muted:#17130F;--so-ink:#17130F;--so-paper:#FFF6E8;--so-soft:#FFD9AE;--so-on:#17130F;--so-card:#FFF6E8;--so-dim:rgba(23,19,15,.2);--so-main:#17130F;--so-main-ink:#fff;--so-ring:#17130F;--so-pick:#FFD9AE;--so-hero:1080/1100">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var h=location.hash,m=/^#f=([\w~-]+)$/.exec(h);if(m)window.soloIn=m[1];if(/^#p=/.test(h))window.soloPick=h;if(location.hash)history.replaceState(null,'',location.pathname+location.search)}());addEventListener('hashchange',function(){if(/^#[fp]=/.test(location.hash))location.reload()});</script>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="googlebot" content="noindex, follow">
+<title>What Would You Get Arrested For? Funny Mugshot Quiz</title>
+<meta name="description" content="Answer 7 questions, take your mugshot and find out what you did. Then name a friend as your accomplice. Free, one minute, no sign-up.">
+<link rel="canonical" href="https://dopabrain.com/portal/trends/busted/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DopaBrain">
+<meta property="og:title" content="Your friend turned you in. Was it the fries?">
+<meta property="og:description" content="A silly mugshot quiz about very small crimes. Seven questions, no sign-up.">
+<meta property="og:url" content="https://dopabrain.com/portal/trends/busted/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dopabrain.com/portal/trends/busted/og.png?v=20261231">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF8A1F">
+<link rel="icon" href="/portal/icon-192.svg">
+<link rel="stylesheet" href="/portal/trends/assets/solo.css?v=98bd104a">
+
+<script src="/portal/js/ad-loader.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J8GSWM40TV',window.soloIn||window.soloPick?{campaign_source:'friend_link',campaign_medium:'social',campaign_name:'trend_busted'}:{});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"What Would You Get Arrested For? Funny Mugshot Quiz","description":"Answer 7 questions, take your mugshot and find out what you did. Then name a friend as your accomplice. Free, one minute, no sign-up.","url":"https://dopabrain.com/portal/trends/busted/","datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"DopaBrain","url":"https://dopabrain.com/"}}</script>
+</head>
+<body>
+<main class="so">
+<header class="so-top"><a href="/?lang=en">DopaBrain</a></header>
+<section id="intro">
+<h1>You’ve been arrested. What did you do?</h1>
+<img id="hero" width="1080" height="1100" alt="">
+<p>Seven questions, one mugshot, no lawyer. Your friends are not surprised.</p>
+<button type="button" class="so-go so-start">Book me</button>
+<button type="button" class="so-go so-line" id="pick-open">Turn in a friend first</button>
+<p class="so-small">Just for fun. Only petty crimes, all of them made up.</p>
+</section>
+<section id="pick" hidden></section>
+<section id="got" hidden></section>
+<section id="guess" hidden>
+<h1 id="guess-h1"></h1>
+<p id="guess-lead"></p>
+<div class="so-who" id="guess-face"></div>
+<h2 id="guess-h"></h2>
+<div class="so-list" id="guess-list"></div>
+<div id="guess-open" hidden>
+<p id="guess-said" tabindex="-1"></p>
+<p id="guess-was"></p>
+<p style="margin:20px 0 16px">Your turn. What do they have on you?</p>
+<button type="button" class="so-go so-start">Take my mugshot</button>
+</div>
+<p class="so-small">Just for fun. Only petty crimes, all of them made up.</p>
+</section>
+<section id="question" hidden>
+<p class="so-small" id="q-count" aria-live="polite"></p>
+<div class="so-track" aria-hidden="true"><div id="q-bar"></div></div>
+<h2 id="q-text" tabindex="-1"></h2>
+<div class="so-list" id="q-list"></div>
+<button type="button" class="so-plain" id="q-back">Back</button>
+</section>
+<section id="photo" hidden>
+<h2 id="photo-h" tabindex="-1">Mugshot time. Which one is you?</h2>
+<form id="photo-form">
+<div class="so-faces" id="faces"></div>
+<label for="name" style="margin-top:20px">Name for the sign</label>
+<input id="name" maxlength="12" autocomplete="off" enterkeyhint="done" placeholder="First name or nickname" aria-describedby="name-n">
+<p class="so-small" id="name-n" style="margin:8px 0 16px">It goes on your picture and in the link you send. We never receive it.</p>
+<button type="submit" class="so-go" id="photo-go" disabled>Take the picture</button>
+</form>
+<button type="button" class="so-plain" id="photo-back">Back</button>
+</section>
+<section id="result" hidden>
+<h2 id="r-h" tabindex="-1"></h2>
+<div id="after" hidden><p id="after-say" style="font-weight:800;font-size:19px;margin-bottom:12px"></p><button type="button" class="so-go so-line" id="after-back"></button></div>
+<img class="so-pic" id="card" width="1080" height="1350" alt="">
+<button type="button" class="so-go so-share">Send to my accomplice</button>
+<button type="button" class="so-go so-line" id="save">Save my mugshot</button>
+<p id="said" class="so-lead" role="status"></p>
+<div class="so-paper">
+<h3>The police report</h3><p id="r-report"></p>
+<div id="witness"><h3>What your friends told us</h3><p id="r-witness"></p></div>
+<h3>The sentence</h3><p id="r-sentence"></p>
+</div>
+<div class="so-group"><h2>The usual suspects</h2><p id="g-say" style="margin:8px 0 16px"></p></div>
+<img class="so-pic" id="lineup" alt="">
+<button type="button" class="so-go so-share">Add a friend to the lineup</button>
+<button type="button" class="so-go so-line" id="save-group">Save the lineup</button>
+<p class="so-small so-lead">The link holds the name, face and charge of everyone in the lineup. We never receive them.</p>
+<button type="button" class="so-plain" id="retry">Deny everything and start over</button>
+<div class="so-group"><h2>Get into more trouble</h2></div>
+<div><a class="so-next" href="/portal/tools/know-me.html"><strong>How well do you know me?</strong>Your friends guess your answers</a><a class="so-next" href="/animal-personality/?lang=en"><strong>Animal Personality Test</strong>Find your inner animal</a></div>
+</section>
+<footer class="so-small"><a href="/portal/about.html">About</a><a href="/portal/privacy.html">Privacy</a></footer>
+</main>
+<div id="flash" aria-hidden="true"></div>
+<script type="application/json" id="solo">{"slug":"busted","look":"mug","colors":{"bg":"#FF8A1F","ink":"#17130F","paper":"#FFF6E8","soft":"#FFD9AE"},"meta":{"share":"You’ve been arrested. What did you do?"},"t":{"h1":"You’ve been arrested. What did you do?","lead":"Seven questions, one mugshot, no lawyer. Your friends are not surprised.","start":"Book me","fun":"Just for fun. Only petty crimes, all of them made up.","inviteH1":"{n} got arrested and named you as an accomplice.","inviteLead":"First, tell us what you know.","inviteStart":"Take my mugshot","someone":"Your friend","count":"Question {i} of 7","back":"Back","faceH":"Mugshot time. Which one is you?","faceN":"Face {i}","nameL":"Name for the sign","nameP":"First name or nickname","nameN":"It goes on your picture and in the link you send. We never receive it.","make":"Take the picture","noName":"John Doe","report":"The police report","witness":"What your friends told us","sentence":"The sentence","share":"Send to my accomplice","save":"Save my mugshot","copied":"Copied. Now paste it to your accomplice.","linkNote":"The link holds the name, face and charge of everyone in the lineup. We never receive them.","sharetext":"This quiz arrested me for {c}. I named you as my accomplice. Go take your mugshot:","more":"Get into more trouble","retry":"Deny everything and start over","wanted":"Charged with","secret":"it’s bad","stat":"Cracked after","cardAsk":"What would they get you for?","alt":"Mugshot of {n}. Charged with: {c}. Cracked after: {s}","about":"About","privacy":"Privacy","guessH":"What do you think {n} did?","guessYes":"Of course you knew. {n} was arrested for:","guessNo":"Nope. {n} was arrested for:","guessNext":"Your turn. What do they have on you?","groupH":"The usual suspects","groupHead":"The usual suspects: {i} of {m}","groupFull":"The usual suspects. All {m} of them.","groupN":"{f} cracked fastest.","groupSame":"Two of you did the same thing. That’s not a coincidence, that’s a gang.","groupMore":"{k} more and the lineup is full. Send it to whoever comes to mind first.","groupOne":"Four spots left in the lineup. Someone made you do it. Who?","groupDone":"The lineup is full. Post it where all of them can see it.","empty":"Still at large","shareGroup":"Add a friend to the lineup","saveGroup":"Save the lineup","sharetextGroup":"This quiz has arrested {i} of us and we all named you. Go take your mugshot:","guessAnon":"What do you think they did?"},"q":[["Dinner is at 7. It’s 6:58. Where are you?",["“Five minutes away!” I’m in a towel.","late","ghost"],["In the parking lot. Since 6:40.","sorry","late"],["At home, hoping someone cancels.","noshow","ghost"],["At the table. I ordered for everyone. Mostly me.","fries","loud"]],["Your friend orders fries. You said you weren’t hungry.",["I use the wait to tell them what Jess did.","tea","fries"],["I take one. Eleven times.","fries","shop"],["I’m on my phone buying an air fryer.","shop","ghost"],["I don’t touch them. I say sorry for looking.","sorry","late"]],["You have 43 unread texts. How come?",["I read them all. I answered in my head.","ghost","noshow"],["Forty of them are about something I started.","tea","shop"],["I’m typing “omg so sorry, just seeing this!!” 43 times.","sorry","late"],["They all say “where are you??”","late","noshow"]],["It’s 2 a.m. and you’re wide awake. Why?",["Karaoke. In my kitchen. Round three.","loud","shop"],["Leftovers. They had someone else’s name on them.","fries","sorry"],["A kayak is 40% off. I live on the fourth floor.","shop","fries"],["I’m writing the text that gets me out of tomorrow.","noshow","ghost"]],["Your song comes on in the grocery store.",["Song? My coworker’s ex is right there by the yogurt.","tea","late"],["I perform. Aisle 5 got the full chorus.","loud","fries"],["I see someone I know and hide behind the cereal.","ghost","sorry"],["I hum along next to a $90 candle I now own.","shop","loud"]],["Someone texts the group: “We should go camping!”",["That was me. I’ll be sick that weekend.","noshow","shop"],["“Yes!! Start without me, I’ll be there by nine.”","late","tea"],["I gave it a thumbs-up. That’s my final statement.","ghost","fries"],["I’m bringing the speaker. The big one.","loud","late"]],["You have the right to remain silent. Do you?",["“I’m so sorry. What did I do? I’m so sorry.”","sorry","late"],["“No. And I have names.”","tea","loud"],["“Can I make my statement as a song?”","loud","shop"],["“Could we do this next week? I have a thing.”","noshow","ghost"]]],"r":{"late":{"c":"Impersonating a punctual person","s":"40 minutes. They were late for questioning.","k":5,"d":"Suspect texted “5 minutes away” from inside the shower. The water was still running when we called.","w":"“We tell them 6:30 when we mean 7. They know. They’re still late.”","p":"Community service, 9 a.m. sharp. They’ve been told 8.","g":"Fake punctuality"},"ghost":{"c":"Read and run","s":"Never. They read our questions and left.","k":7,"d":"Suspect opened 43 texts, laughed at six of them and fled. No replies were found at the scene.","w":"“Oh, they’ll answer. In spring.”","p":"200 hours of typing “haha yes”.","g":"Read and run"},"fries":{"c":"Grand theft fries","s":"2 minutes. We had snacks.","k":2,"d":"Suspect said “I’m not hungry,” then ate eleven fries, half a burger and the pickle. We found ketchup on both hands.","w":"“I got a large because of them. It wasn’t enough.”","p":"Ordering their own. For life.","g":"Fry theft"},"tea":{"c":"Possession of tea with intent to spill","s":"4 seconds. We hadn’t asked anything yet.","k":1,"d":"Suspect said “I really shouldn’t say anything,” then talked for 52 minutes. There were slides.","w":"“I told them one thing. My dentist knows.”","p":"One week without a phone. They gasped.","g":"Spilling tea"},"shop":{"c":"Shopping under the influence of 2 a.m.","s":"20 minutes. We showed them a coupon.","k":4,"d":"We found a kayak, a second air fryer and a label maker. Suspect lives on the fourth floor and has labeled nothing.","w":"“They told me they saved $200. By spending $300.”","p":"Returning one kayak. In person. By bus.","g":"2 a.m. shopping"},"loud":{"c":"Disturbing the peace in aisle 5","s":"3 minutes. The confession had a chorus.","k":3,"d":"Suspect’s song came on next to the frozen peas. There was choreography. One employee joined in and is also being questioned.","w":"“Nine years of friendship. I’ve never once heard the original singer.”","p":"Two years of headphones.","g":"Aisle 5 concert"},"noshow":{"c":"Failure to appear at their own party","s":"1 week. They kept rescheduling.","k":6,"d":"Suspect planned the trip, picked the date and got “a weird stomach thing” at 5 p.m. We found them on the couch, fully recovered.","w":"“It was their idea. It’s always their idea.”","p":"House arrest. They said thank you.","g":"Skipped own party"},"sorry":{"c":"Confessing to something they didn’t do","s":"0 seconds. They called us.","k":0,"d":"Suspect bumped into our door, apologized to it and turned themselves in. We have no open case.","w":"“I stepped on their foot. They said sorry.”","p":"None. They thanked us and cleaned the cell.","g":"Nothing. Said sorry."}},"reach":{"pick":{"open":"Turn in a friend first","h":"What did your friend do?","lead":"Pick the crime. They’ll get the warrant.","nameL":"Your name, so they know who talked","nameP":"Or stay anonymous","note":"The link holds the crime and the name you typed. We never receive either.","send":"Send the warrant","copied":"Copied. Paste it to your friend.","back":"Back"},"got":{"h":"{n} told us everything.","anon":"An anonymous friend","lead":"You’re wanted for:","yes":"Take the seven questions and clear my name","fun":"Just for fun. Nobody is in trouble."},"after":{"same":"{n} was right. We’d like to thank the witness.","different":"{n} was wrong about the crime. Not about you.","back":"Turn {n} in too"},"say":{"late":"You’re wanted for impersonating a punctual person. I’m the witness. Take your mugshot:","ghost":"You’re wanted for leaving me on read. You’ll probably read this too. Take your mugshot:","fries":"You’re wanted for grand theft fries. I’m the victim. Take your mugshot:","tea":"You’re wanted for spilling the tea. I’m the tea. Take your mugshot:","shop":"You’re wanted for what you bought at 2 a.m. The kayak is evidence. Take your mugshot:","loud":"You’re wanted for that concert in aisle 5. You know which song. Take your mugshot:","noshow":"You’re wanted for skipping a party you planned. Take your mugshot, if you show up:","sorry":"You’re wanted for apologizing to a door. Don’t say sorry. Take your mugshot:"}}}</script>
+<script src="/portal/js/save-share.js?v=98bd104a"></script><script src="/portal/trends/assets/solo-art.js?v=98bd104a"></script><script src="/portal/trends/assets/solo-pick.js?v=98bd104a"></script><script src="/portal/trends/assets/solo.js?v=98bd104a"></script>
+</body>
+</html>

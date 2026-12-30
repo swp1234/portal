@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light" data-dopabrain-theme="d" style="background:#123C3A;--t-page:#123C3A;--t-ink:#fff;--t-muted:#fff;--so-ink:#0D2322;--so-paper:#F3F7F1;--so-soft:#CFE6DA;--so-on:#fff;--so-card:#fff;--so-dim:rgba(255,255,255,.25);--so-main:#FFC928;--so-main-ink:#17130F;--so-ring:#FFC928;--so-pick:#FFE08A;--so-hero:1080/1070">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var h=location.hash,m=/^#f=([\w~-]+)$/.exec(h);if(m)window.soloIn=m[1];if(/^#p=/.test(h))window.soloPick=h;if(location.hash)history.replaceState(null,'',location.pathname+location.search)}());addEventListener('hashchange',function(){if(/^#[fp]=/.test(location.hash))location.reload()});</script>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="googlebot" content="noindex, follow">
+<title>저장명 테스트: 친구 폰에 나는 뭐라고 저장돼 있을까?</title>
+<meta name="description" content="질문 7개에 답하면 친구 폰에 뜰 내 저장명과 친구가 몰래 적어 둔 메모가 나와요. 1분이면 끝나고 가입도 없어요.">
+<link rel="canonical" href="https://dopabrain.com/portal/trends/saved-name/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DopaBrain">
+<meta property="og:title" content="네 저장명은 뭐라고 나올까?">
+<meta property="og:description" content="저장명 테스트. 질문 7개, 가입 없이 1분.">
+<meta property="og:url" content="https://dopabrain.com/portal/trends/saved-name/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://dopabrain.com/portal/trends/saved-name/og.png?v=20261231">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#123C3A">
+<link rel="icon" href="/portal/icon-192.svg">
+<link rel="stylesheet" href="/portal/trends/assets/solo.css?v=951b2741">
+
+<script src="/portal/js/ad-loader.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J8GSWM40TV',window.soloIn||window.soloPick?{campaign_source:'friend_link',campaign_medium:'social',campaign_name:'trend_saved-name'}:{});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"저장명 테스트: 친구 폰에 나는 뭐라고 저장돼 있을까?","description":"질문 7개에 답하면 친구 폰에 뜰 내 저장명과 친구가 몰래 적어 둔 메모가 나와요. 1분이면 끝나고 가입도 없어요.","url":"https://dopabrain.com/portal/trends/saved-name/","datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"ko","isPartOf":{"@type":"WebSite","name":"DopaBrain","url":"https://dopabrain.com/"}}</script>
+</head>
+<body>
+<main class="so">
+<header class="so-top"><a href="/?lang=ko">DopaBrain</a></header>
+<section id="intro">
+<h1>친구 폰에 나는 뭐라고 저장돼 있을까?</h1>
+<img id="hero" width="1080" height="1100" alt="">
+<p>이름 석 자로 저장돼 있을 거라고 믿고 있죠? 질문 7개면 알 수 있어요.</p>
+<button type="button" class="so-go so-start">내 저장명 보기</button>
+<button type="button" class="so-go so-line" id="pick-open">친구 저장명 지어서 보내기</button>
+<p class="so-small">재미로 하는 테스트예요. 실제 연락처는 보지 않아요.</p>
+</section>
+<section id="pick" hidden></section>
+<section id="got" hidden></section>
+<section id="guess" hidden>
+<h1 id="guess-h1"></h1>
+<p id="guess-lead"></p>
+<div class="so-who" id="guess-face"></div>
+<h2 id="guess-h"></h2>
+<div class="so-list" id="guess-list"></div>
+<div id="guess-open" hidden>
+<p id="guess-said" tabindex="-1"></p>
+<p id="guess-was"></p>
+<p style="margin:20px 0 16px">그럼 같은 친구 폰에 나는?</p>
+<button type="button" class="so-go so-start">내 저장명 보기</button>
+</div>
+<p class="so-small">재미로 하는 테스트예요. 실제 연락처는 보지 않아요.</p>
+</section>
+<section id="question" hidden>
+<p class="so-small" id="q-count" aria-live="polite"></p>
+<div class="so-track" aria-hidden="true"><div id="q-bar"></div></div>
+<h2 id="q-text" tabindex="-1"></h2>
+<div class="so-list" id="q-list"></div>
+<button type="button" class="so-plain" id="q-back">이전</button>
+</section>
+<section id="photo" hidden>
+<h2 id="photo-h" tabindex="-1">전화 올 때 뜨는 내 사진은?</h2>
+<form id="photo-form">
+<div class="so-faces" id="faces"></div>
+<label for="name" style="margin-top:20px">내 이름이나 별명</label>
+<input id="name" maxlength="12" autocomplete="off" enterkeyhint="done" placeholder="안 써도 돼요" aria-describedby="name-n">
+<p class="so-small" id="name-n" style="margin:8px 0 16px">그림과 내가 보내는 링크에만 들어가요. 저희에게는 오지 않아요.</p>
+<button type="submit" class="so-go" id="photo-go" disabled>내 저장명 확인하기</button>
+</form>
+<button type="button" class="so-plain" id="photo-back">이전</button>
+</section>
+<section id="result" hidden>
+<h2 id="r-h" tabindex="-1"></h2>
+<div id="after" hidden><p id="after-say" style="font-weight:800;font-size:19px;margin-bottom:12px"></p><button type="button" class="so-go so-line" id="after-back"></button></div>
+<img class="so-pic" id="card" width="1080" height="1350" alt="">
+<button type="button" class="so-go so-share">친구한테 보내기</button>
+<button type="button" class="so-go so-line" id="save">그림 저장</button>
+<p id="said" class="so-lead" role="status"></p>
+<div class="so-paper">
+<h3>이렇게 저장한 이유</h3><p id="r-report"></p>
+<div id="witness"><h3>친구가 적어 둔 메모</h3><p id="r-witness"></p></div>
+<h3>내 전화가 울리면</h3><p id="r-sentence"></p>
+</div>
+<div class="so-group"><h2>우리 연락처</h2><p id="g-say" style="margin:8px 0 16px"></p></div>
+<img class="so-pic" id="lineup" alt="">
+<button type="button" class="so-go so-share">연락처에 친구 추가</button>
+<button type="button" class="so-go so-line" id="save-group">연락처 그림 저장</button>
+<p class="so-small so-lead">링크에는 연락처에 나온 사람들의 이름, 얼굴 그림, 저장명만 들어 있어요. 저희에게는 오지 않아요.</p>
+<button type="button" class="so-plain" id="retry">인정 못 해요, 다시 하기</button>
+<div class="so-group"><h2>친구랑 하나 더</h2></div>
+<div><a class="so-next" href="/portal/tools/ko/know-me.html"><strong>너는 나를 얼마나 알아?</strong>친구가 내 답을 맞히는 퀴즈</a><a class="so-next" href="/animal-personality/?lang=ko"><strong>동물 성격 테스트</strong>나와 닮은 동물 찾기</a></div>
+</section>
+<footer class="so-small"><a href="/portal/about.html">소개</a><a href="/portal/privacy.html">개인정보</a></footer>
+</main>
+<div id="flash" aria-hidden="true"></div>
+<script type="application/json" id="solo">{"slug":"saved-name","look":"call","colors":{"bg":"#123C3A","ink":"#0D2322","paper":"#F3F7F1","soft":"#CFE6DA"},"meta":{"share":"친구 폰에 나는 뭐라고 저장돼 있을까?"},"t":{"h1":"친구 폰에 나는 뭐라고 저장돼 있을까?","lead":"이름 석 자로 저장돼 있을 거라고 믿고 있죠? 질문 7개면 알 수 있어요.","start":"내 저장명 보기","fun":"재미로 하는 테스트예요. 실제 연락처는 보지 않아요.","inviteH1":"{n}의 저장명이 나왔어요.","inviteLead":"먼저 맞혀 보세요. 하나는 진짜예요.","inviteStart":"내 저장명 보기","someone":"친구","count":"7개 중 {i}번째","back":"이전","faceH":"전화 올 때 뜨는 내 사진은?","faceN":"{i}번 얼굴","nameL":"내 이름이나 별명","nameP":"안 써도 돼요","nameN":"그림과 내가 보내는 링크에만 들어가요. 저희에게는 오지 않아요.","make":"내 저장명 확인하기","noName":"나","report":"이렇게 저장한 이유","witness":"친구가 적어 둔 메모","sentence":"내 전화가 울리면","share":"친구한테 보내기","save":"그림 저장","copied":"복사했어요. 친구 대화방에 붙여 넣으세요.","linkNote":"링크에는 연락처에 나온 사람들의 이름, 얼굴 그림, 저장명만 들어 있어요. 저희에게는 오지 않아요.","sharetext":"나 저장명 테스트 했는데 ‘{c}’ 나옴ㅋㅋㅋ 인정? 너도 해 봐","more":"친구랑 하나 더","retry":"인정 못 해요, 다시 하기","wanted":"전화 왔어요","secret":"■■■■","stat":"바로 받을 확률","cardAsk":"네 저장명은 뭐야?","alt":"{n}의 저장명은 {c}. 친구가 바로 받을 확률 {s}","about":"소개","privacy":"개인정보","guessH":"친구 폰에 {n}, 뭐라고 저장돼 있을까요?","guessYes":"맞혔어요. 친구 맞네요. {n}의 저장명은","guessNo":"땡. {n}의 저장명은","guessNext":"그럼 같은 친구 폰에 나는?","groupH":"우리 연락처","groupHead":"우리 연락처 {i}/{m}명","groupFull":"우리 연락처 {m}명 완성","groupN":"다 같이 전화하면 {f} 전화부터 받아요.","groupSame":"저장명이 같은 사람이 있어요. 전화가 와도 누군지 몰라요.","groupMore":"{k}명만 더 하면 연락처가 꽉 차요. 제일 먼저 떠오른 사람한테 보내세요.","groupOne":"연락처에 네 자리가 비었어요. 제일 먼저 떠오른 사람은 뭐라고 나올까요?","groupDone":"다섯 명이 다 모였어요. 이제 단톡방에 올릴 차례예요.","empty":"다음은 누구?","shareGroup":"연락처에 친구 추가","saveGroup":"연락처 그림 저장","sharetextGroup":"우리 연락처 {i}명 나왔는데 너만 없어ㅋㅋ 너는 뭐라고 나와?","guessAnon":"이 친구, 뭐라고 저장돼 있을까요?"},"q":[["7시 약속, 지금 6시 58분. 나는?",["“거의 다 왔어!” 지금 머리 감는 중.","late","ghost"],["6시 반에 왔어요. 늦을까 봐 뛰어왔어요.","sorry","late"],["아직 집. “오늘 다들 안 피곤해?”","noshow","ghost"],["먼저 들어가서 사이드까지 시켜 놨어요.","fries","loud"]],["친구가 라면을 끓여요. 나는 안 먹는다고 했어요.",["먹는 동안 심심할까 봐 어제 들은 얘기를 풀어요.","tea","fries"],["한 입만. 국물도. 혹시 밥 있어?","fries","shop"],["옆에서 라면 냄비를 주문해요. 집에 두 개 있어요.","shop","ghost"],["안 먹어요. 쳐다봐서 미안하다고 해요.","sorry","late"]],["단톡방에 안 읽은 메시지가 43개예요. 왜죠?",["방금 다 읽었어요. 대답은 속으로 했어요.","ghost","noshow"],["그중 40개는 내가 던진 얘기 때문이에요.","tea","shop"],["몰라요. “헐 미안 이제 봤어ㅠㅠㅠ”부터 보내요.","sorry","late"],["전부 “어디야?”예요.","late","noshow"]],["새벽 2시. 안 자고 뭐 해요?",["이불 속에서 콘서트 중이에요. 앙코르까지 했어요.","loud","shop"],["냉장고에 남은 치킨을 해결해요. 내 건 아니에요.","fries","sorry"],["캠핑 의자가 40% 할인이에요. 캠핑은 안 가요.","shop","fries"],["내일 약속 취소할 문장을 다듬는 중이에요.","noshow","ghost"]],["마트에서 내가 좋아하는 노래가 나와요.",["노래요? 저기 우리 과장님이 누구랑 있는데요?","tea","late"],["불러요. 시식 코너까지 들렸대요.","loud","fries"],["아는 사람을 봤어요. 라면 코너 뒤로 숨어요.","ghost","sorry"],["흥얼거리다 보니 카트에 에어프라이어가 있어요.","shop","loud"]],["단톡방에 “우리 여행 가자!”가 올라왔어요.",["제가 올렸어요. 그날 아플 예정이에요.","noshow","shop"],["“좋아! 먼저들 가 있어. 저녁쯤 갈게.”","late","tea"],["하트만 눌러요. 그게 제 마지막 말이에요.","ghost","fries"],["숙소에 노래방 기계 있는지부터 물어봐요.","loud","late"]],["친구가 “너한테만 말하는 건데…” 하고 입을 열어요.",["내가 뭐 잘못했나 싶어서 사과부터 준비해요.","sorry","late"],["“나도 너한테만 말하는 건데”로 받아쳐요.","tea","loud"],["“뭐?!!!” 카페 사람들이 다 알게 됐어요.","loud","shop"],["“만나서 얘기하자.” 그 약속은 제가 취소해요.","noshow","ghost"]]],"r":{"late":{"c":"출발했대 (안 믿음)","s":"62%","k":3,"d":"“거의 다 왔어” 뒤로 샤워기 소리가 들렸어요. 친구는 그날 저장명을 바꿨어요.","w":"7시 약속이면 6시 반이라고 말할 것. 그래도 늦음.","p":"친구는 받기 전에 커피를 한 잔 더 시켜요. 오래 걸릴 걸 아니까요."},"ghost":{"c":"읽씹 장인","s":"100%","k":7,"d":"메시지 43개를 다 읽고, 여섯 번 웃고, 한 번도 답하지 않았어요. 본인은 답장한 줄 알아요.","w":"답장은 옴. 계절이 바뀌면.","p":"바로 받아요. 전화를 다 하다니, 큰일 난 줄 알고요."},"fries":{"c":"한입만","s":"48%","k":0,"d":"안 먹는다더니 젓가락을 제일 먼저 뜯었어요. 한 입이 국물, 밥, 달걀까지 이어졌고요.","w":"라면은 무조건 두 개 끓일 것. 달걀은 먼저 먹어 둘 것.","p":"친구는 씹던 걸 다 삼키고 받아요. 소리로 들키거든요."},"tea":{"c":"소문의 시작","s":"99%","k":6,"d":"“이거 말하면 안 되는데”로 시작해서 52분을 말했어요. 중간에 관계도도 그렸고요.","w":"하나만 말했는데 우리 엄마가 알고 있었음.","p":"하던 일을 멈추고 받아요. 오늘은 누구 얘긴지 궁금하니까요."},"shop":{"c":"텅장 (또 샀음)","s":"55%","k":1,"d":"캠핑 의자가 네 개인데 캠핑은 한 번도 안 갔어요. 할인받았으니 돈을 번 거래요.","w":"“살까 말까?” 하고 물으면 이미 산 것임.","p":"친구는 “사지 마”부터 말하고 “여보세요”를 해요."},"loud":{"c":"마이크 주지 마","s":"58%","k":2,"d":"마트에서 노래가 나오자 안무까지 했어요. 직원 한 분도 같이 췄고요.","w":"간주 점프 누르면 삐짐. 이 노래 원곡 가수 목소리가 기억 안 남.","p":"친구는 볼륨부터 줄이고 받아요. 그래도 옆 사람이 다 들어요."},"noshow":{"c":"당일 취소 전문","s":"90%","k":4,"d":"약속은 제일 먼저 잡아 놓고 당일 5시에 배가 아파요. 취소되면 제일 빨리 나아요.","w":"우리가 먼저 취소해 주면 진심으로 기뻐함.","p":"약속 날이면 친구는 받기도 전에 잠옷으로 갈아입어요."},"sorry":{"c":"미안하다고 그만해","s":"97%","k":5,"d":"문에 부딪히고 문한테 사과했어요. 옆에 있던 사람한테도 했고요.","w":"내가 발을 밟았는데 얘가 사과함. 칭찬하면 3분 정도 고장 남.","p":"꼭 받아요. 안 받으면 “전화해서 미안해”가 장문으로 와요."}},"reach":{"pick":{"open":"친구 저장명 지어서 보내기","h":"그 친구, 뭐라고 저장할까요?","lead":"하나 고르면 친구한테 바로 보낼 수 있어요.","nameL":"내 이름이나 별명","nameP":"안 쓰면 누군지 몰라요","note":"링크에는 고른 저장명과 적은 이름만 들어가요. 저희에게는 오지 않아요.","send":"친구한테 보내기","copied":"복사했어요. 친구 대화방에 붙여 넣으세요.","back":"이전"},"got":{"h":"{n} 폰에 이렇게 저장돼 있대요.","anon":"어떤 친구","lead":"전화 왔어요","yes":"인정 못 해요, 테스트로 확인하기","fun":"재미로 하는 거예요. 실제 연락처는 보지 않아요."},"after":{"same":"{n} 말이 맞았어요. 바꿔 달라고 하긴 글렀네요.","different":"{n} 말은 틀렸어요. 근데 이쪽도 만만치 않아요.","back":"{n} 저장명도 정해 주기"},"say":{"late":"너 저장명 바꿨어. 이유는 네가 알 거야. 지금 출발했다며","ghost":"너 저장명 바꿨어. 이것도 읽고 답 안 하면 확정이야","fries":"너 저장명 바꿨어. 안 먹는다며. 안 먹는다며!!","shop":"너 저장명 바꿨어. 어제 또 샀지?","loud":"너 저장명 바꿨어. 노래방 가기 전에 확인해","noshow":"너 저장명 바꿨어. 우리 이번 주에 보는 거 맞지?","sorry":"너 저장명 바꿨어. 미안하다고 하지 마"},"exclude":["tea"]}}</script>
+<script src="/portal/js/save-share.js?v=951b2741"></script><script src="/portal/trends/assets/solo-art.js?v=951b2741"></script><script src="/portal/trends/assets/solo-pick.js?v=951b2741"></script><script src="/portal/trends/assets/solo.js?v=951b2741"></script>
+</body>
+</html>
