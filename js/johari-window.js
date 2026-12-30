@@ -91,8 +91,9 @@
 
   /** The word list. `a` is filled in place; `next` runs once five are chosen. */
   function chooser(a, label, next, begin) {
-    var box = add('div', 'jw-words'); box.setAttribute('role', 'group'); box.setAttribute('aria-label', app.querySelector('h1,h2').textContent);
-    var foot = add('div', 'jw-foot'); var n = add('span', '', '', foot); n.setAttribute('role', 'status');
+    // The bar sticks to the top: a fixed ad at the bottom of the screen would cover it.
+    var foot = add('div', 'jw-bar'); var box = add('div', 'jw-words'); box.setAttribute('role', 'group'); box.setAttribute('aria-label', app.querySelector('h1,h2').textContent);
+    var n = add('span', '', '', foot); n.setAttribute('role', 'status');
     function count() { n.textContent = put(T.count, { i: a.length }); go.disabled = a.length < N; }
     T.w.forEach(function (x, i) {
       var b = add('button', 'jw-word', x, box); b.type = 'button'; b.setAttribute('aria-pressed', a.indexOf(i) >= 0);
