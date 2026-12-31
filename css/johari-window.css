@@ -5,6 +5,7 @@
 .jw-head h1{margin:0 0 8px;font-size:clamp(30px,7vw,46px);line-height:1.18;text-wrap:balance}
 .jw-head p{margin:0;color:var(--muted)}
 .jw-head .jw-name{margin-bottom:8px;color:var(--accent);font-weight:700}
+.jw-head .jw-jump{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;color:var(--accent);font-weight:600;line-height:1.4;text-decoration:underline;text-underline-offset:4px}
 .jw-in .jw-head{display:none}
 .jw-app{box-sizing:border-box;max-width:720px;min-height:560px;margin:20px auto 0;padding:24px 16px;border:1px solid var(--line);border-radius:28px;background:var(--surface)}
 .jw-app>*{margin:0}
@@ -59,6 +60,9 @@
 .jw-text li{margin-bottom:8px;line-height:1.7}
 .jw-text .jw-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:4px 16px;padding:0;list-style:none}
 .jw-text .jw-list li{margin:0}
+.jw-text h3{margin:24px 0 8px;font-size:18px;line-height:1.4}
+.jw-plan strong{display:block}
+.jw-plan small{margin-left:8px;color:var(--muted);font-size:14px;font-weight:600}
 .jw-text p{margin:0 0 12px;line-height:1.7}
 .jw-text dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin:0}
 .jw-text dl div{padding:16px;border-radius:16px}

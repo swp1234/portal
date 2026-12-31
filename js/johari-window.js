@@ -251,6 +251,7 @@
     var q = add('div', 'jw-quad', null, box); ['open', 'blind', 'hidden', 'dark'].forEach(function (k) { var d = add('div', '', null, q); add('strong', '', T[k][0], d); add('span', '', T[k][1], d); });
   }
   root.addEventListener('beforeprint', paper);
+  if ($('jw-jump')) $('jw-jump').addEventListener('click', function () { track('plan'); });
   $('jw-print').addEventListener('click', function () { paper(); track('print'); root.SaveShare.print(); });
 
   function open() {
