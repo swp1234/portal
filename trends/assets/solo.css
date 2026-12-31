@@ -44,7 +44,7 @@ html .so input[maxlength]::placeholder{color:#6b655d!important;font-weight:500}
 .so-paper{--t-ink:var(--so-ink);--t-muted:var(--so-ink);background:var(--so-card);color:var(--so-ink);border:4px solid var(--so-ink);border-radius:14px;padding:20px}
 .so-paper h3{margin-top:18px}.so-paper>h3:first-child{margin-top:0}.so-paper p{margin-top:4px}
 .so-group{color:var(--so-on);padding-top:16px}
-.so-next{display:block;padding:14px 18px;border:3px solid var(--so-ink);border-radius:14px;background:var(--so-card);color:var(--so-ink);text-decoration:none!important}
+.so-next{display:block;word-break:keep-all;padding:14px 18px;border:3px solid var(--so-ink);border-radius:14px;background:var(--so-card);color:var(--so-ink);text-decoration:none!important}
 .so-next strong{display:block;font-weight:800}.so-next+.so-next{margin-top:12px}
 #said:empty{display:none}#said{font-weight:800}
 .so footer{color:var(--so-on)!important}html[lang] .so footer a[href]{color:var(--so-on)!important;display:inline-block;padding:12px 16px 12px 0}

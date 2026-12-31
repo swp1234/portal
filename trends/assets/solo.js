@@ -124,7 +124,7 @@
     var same = list.some(function (a, i) { return list.some(function (b, j) { return i < j && a.mood === b.mood; }); });
     var head = n >= MAX ? say(t.groupFull, { m: MAX }) : say(t.groupHead, { i: n, m: MAX });
     var group = put($('lineup'), SoloArt.group(base({ head: head }), list), head + '. ' + list.map(function (p) { return p.name + ': ' + p.title; }).join('. '));
-    $('r-h').textContent = r.c;
+    $('r-h').textContent = r.c; $('r-to').textContent = r.to;
     $('r-report').textContent = r.d; $('r-witness').textContent = r.w; $('witness').hidden = S.look === 'call'; $('r-sentence').textContent = r.p;
     $('g-say').textContent = n < 2 ? t.groupOne : (same ? t.groupSame : say(t.groupN, { f: first.name })) + ' ' + (n < MAX ? say(t.groupMore, { k: MAX - n }) : t.groupDone);
     $('save-group').hidden = n < 2;
@@ -142,7 +142,7 @@
     }, function () { busy = false; });
   }
   function share(list, r) {
-    var n = list.length, words = n > 1 && n < MAX ? say(t.sharetextGroup, { i: n }) : say(t.sharetext, { c: S.look === 'mug' ? r.c.charAt(0).toLowerCase() + r.c.slice(1) : r.c });
+    var n = list.length, words = n > 1 && n < MAX ? say(t.sharetextGroup, { i: n }) : r.x;
     track('share_click');
     SaveShare.share(words, location.origin + '/portal/trends/' + S.slug + '/#f=' + write(list), function () { $('said').textContent = t.copied; $('said').scrollIntoView({ block: 'center' }); }, S.meta.share);
   }
