@@ -165,7 +165,9 @@ details h3{margin-top:16px}details p:last-child{padding-bottom:20px}
       v.line = 'Easier on yourself ' + times(easy.length) + ', harder on yourself ' + times(hard.length) + '.';
       v.say = 'You do have double standards. They just don’t agree on who to protect.';
     }
-    v.diff = keys.filter(gap).sort(function (a, b) { return Math.abs(gap(b)) - Math.abs(gap(a)); });
+    // Exhibit A has to back up the verdict: first the differences in its direction, the biggest first.
+    var way = hard.length > easy.length ? -1 : 1;
+    v.diff = keys.filter(gap).sort(function (a, b) { return (gap(b) * way > 0) - (gap(a) * way > 0) || Math.abs(gap(b)) - Math.abs(gap(a)); });
     return v;
   }
   function result() {
